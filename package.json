@@ -4,6 +4,7 @@
   "private": true,
   "packageManager": "pnpm@12.21.0",
   "scripts": {
+    "rodar": "node scripts/start-all.mjs",
     "dev": "pnpm --filter @bordo/web dev",
     "dev:tiles": "pnpm --filter @bordo/tiles dev",
     "build": "pnpm -r build",

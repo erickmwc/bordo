@@ -4,7 +4,10 @@ import { createRecord, updateRecord } from '@/db/mutations';
 import { deleteOfflinePackFile, saveOfflinePackFile } from '@/storage/offlineFiles';
 
 const TILES_SERVICE_URL =
-  import.meta.env.VITE_TILES_SERVICE_URL?.trim() || 'http://127.0.0.1:8787';
+  import.meta.env.VITE_TILES_SERVICE_URL?.trim() ||
+  (typeof window !== 'undefined' && window.location.origin
+    ? `${window.location.origin}/tiles`
+    : 'http://127.0.0.1:8787');
 
 export function getTilesServiceUrl(): string {
   return TILES_SERVICE_URL;

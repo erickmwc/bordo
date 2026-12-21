@@ -4,7 +4,7 @@ Este guia foi escrito passo a passo para quem **não é programador**. Você pod
 
 ---
 
-## Parte 1 — Rodar no seu computador (teste local)
+## Parte 1 — Rodar no seu computador (jeito mais fácil: 1 comando só)
 
 ### O que precisa estar instalado
 1. **Node.js 22** (https://nodejs.org — escolha a versão LTS).
@@ -12,12 +12,20 @@ Este guia foi escrito passo a passo para quem **não é programador**. Você pod
    ```bash
    npm install -g pnpm
    ```
-3. **Docker Desktop** (ou Docker Engine no Linux) — usado para subir o banco de dados **PocketBase** com 1 comando.
-4. **go-pmtiles** (apenas se você quiser gerar mapas offline no seu computador):
-   - Baixe o binário pronto para seu sistema em: https://github.com/protomaps/go-pmtiles/releases
-   - Descompacte o arquivo `pmtiles` e coloque em uma pasta no seu `PATH` (ex.: `/usr/local/bin/pmtiles` no Linux/Mac).
+3. **Docker Desktop** *(opcional — só para testar conta/sincronização local; sem ele o app funciona normalmente em modo local).*
+4. **go-pmtiles** *(opcional — só se quiser gerar pacotes de mapa offline no seu computador; baixe em https://github.com/protomaps/go-pmtiles/releases).*
+
+### Jeito rápido (recomendado)
+Na pasta raiz do projeto, rode apenas **dois comandos** na primeira vez (nas vezes seguintes, só o último):
+```bash
+pnpm install
+pnpm rodar
+```
+O comando `pnpm rodar` faz tudo sozinho: cria o arquivo `.env` automaticamente já com o mapa mais recente da Protomaps, sobe o PocketBase, sobe o serviço de mapas offline e abre o aplicativo em **http://localhost:5173**!
 
 ---
+
+### Jeito manual (passo a passo, caso prefira controlar cada serviço)
 
 ### Passo 1: Preparar o arquivo `.env`
 Na pasta raiz do projeto, copie o modelo `.env.example` para `.env`:

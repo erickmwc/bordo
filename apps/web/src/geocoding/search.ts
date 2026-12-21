@@ -24,7 +24,10 @@ export interface GeocodingResult {
 }
 
 const TILES_SERVICE_URL =
-  import.meta.env.VITE_TILES_SERVICE_URL?.trim() || 'http://127.0.0.1:8787';
+  import.meta.env.VITE_TILES_SERVICE_URL?.trim() ||
+  (typeof window !== 'undefined' && window.location.origin
+    ? `${window.location.origin}/tiles`
+    : 'http://127.0.0.1:8787');
 const APP_CONTACT = import.meta.env.VITE_APP_CONTACT?.trim() || 'contato@bordo.local';
 
 // Controle global de taxa: no máximo 1 requisição externa por segundo (política Nominatim/Photon)

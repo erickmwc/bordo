@@ -39,6 +39,7 @@ export default defineConfig({
         globPatterns: ['**/*.{js,css,html,svg,png,woff2,json,pbf}'],
         maximumFileSizeToCacheInBytes: 10 * 1024 * 1024,
         navigateFallback: '/index.html',
+        navigateFallbackDenylist: [/^\/pb/, /^\/tiles/],
         runtimeCaching: [
           {
             urlPattern: ({ url }) => url.pathname.startsWith('/map-assets/'),
@@ -63,9 +64,35 @@ export default defineConfig({
   server: {
     port: 5173,
     host: '0.0.0.0',
+    allowedHosts: true,
+    proxy: {
+      '/pb': {
+        target: 'http://127.0.0.1:8090',
+        changeOrigin: true,
+        rewrite: (p) => p.replace(/^\/pb/, ''),
+      },
+      '/tiles': {
+        target: 'http://127.0.0.1:8787',
+        changeOrigin: true,
+        rewrite: (p) => p.replace(/^\/tiles/, ''),
+      },
+    },
   },
   preview: {
     port: 4173,
     host: '0.0.0.0',
+    allowedHosts: true,
+    proxy: {
+      '/pb': {
+        target: 'http://127.0.0.1:8090',
+        changeOrigin: true,
+        rewrite: (p) => p.replace(/^\/pb/, ''),
+      },
+      '/tiles': {
+        target: 'http://127.0.0.1:8787',
+        changeOrigin: true,
+        rewrite: (p) => p.replace(/^\/tiles/, ''),
+      },
+    },
   },
 });

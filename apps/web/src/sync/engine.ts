@@ -27,7 +27,10 @@ export interface SyncStateSnapshot {
 }
 
 const DEFAULT_PB_URL =
-  import.meta.env.VITE_POCKETBASE_URL?.trim() || 'http://127.0.0.1:8090';
+  import.meta.env.VITE_POCKETBASE_URL?.trim() ||
+  (typeof window !== 'undefined' && window.location.origin
+    ? `${window.location.origin}/pb`
+    : 'http://127.0.0.1:8090');
 
 const COLLECTION_MAP: Record<SyncTableName, string> = {
   users: 'bordo_profiles',
