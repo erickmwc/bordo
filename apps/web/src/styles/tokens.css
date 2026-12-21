@@ -1,0 +1,86 @@
+/* ==========================================================================
+   Design System "Caderno de Bordo" — Tokens CSS (claro padrão + escuro)
+   ========================================================================== */
+
+:root {
+  color-scheme: light;
+
+  /* Superfícies e tinta — Tema Claro (padrão) */
+  --color-paper: #f6f1e7;
+  --color-surface: #fffdf8;
+  --color-surface-elevated: #ffffff;
+  --color-surface-muted: #efe8d9;
+  --color-ink: #1c2a30;
+  --color-ink-muted: #4b5d64;
+  --color-line: #e4dccb;
+  --color-line-strong: #cfc4ae;
+
+  /* Acentos editoriais */
+  --color-terracotta: #d9643a;
+  --color-terracotta-hover: #c1542d;
+  --color-terracotta-fg: #fffdf8;
+  --color-seagreen: #2a9d8f;
+  --color-seagreen-soft: #e0f2ef;
+  --color-amber: #e0a100;
+  --color-amber-soft: #fdf4d7;
+  --color-danger: #c2412d;
+  --color-danger-soft: #fae5e1;
+
+  /* Paleta das 10 cores dos dias (legível em claro) */
+  --day-0: #d9643a;
+  --day-1: #2a9d8f;
+  --day-2: #3b6ea5;
+  --day-3: #b87a14;
+  --day-4: #8c4a6b;
+  --day-5: #4f7342;
+  --day-6: #b85042;
+  --day-7: #277482;
+  --day-8: #72548a;
+  --day-9: #9c5b34;
+
+  /* Sombras quentes de papel */
+  --shadow-paper-sm: 0 1px 2px rgba(28, 42, 48, 0.06), 0 1px 1px rgba(28, 42, 48, 0.04);
+  --shadow-paper-md: 0 6px 20px -4px rgba(28, 42, 48, 0.1), 0 2px 6px -2px rgba(28, 42, 48, 0.05);
+  --shadow-paper-lg: 0 16px 36px -8px rgba(28, 42, 48, 0.16), 0 4px 12px -4px rgba(28, 42, 48, 0.08);
+}
+
+.dark {
+  color-scheme: dark;
+
+  /* Superfícies e tinta — Tema Escuro */
+  --color-paper: #0f2a33;
+  --color-surface: #16363f;
+  --color-surface-elevated: #1c424d;
+  --color-surface-muted: #123039;
+  --color-ink: #f3ede2;
+  --color-ink-muted: #b5c7cc;
+  --color-line: #274c56;
+  --color-line-strong: #376470;
+
+  /* Acentos ajustados para contraste AA no fundo escuro */
+  --color-terracotta: #e6744c;
+  --color-terracotta-hover: #ef835d;
+  --color-terracotta-fg: #10242b;
+  --color-seagreen: #3bb8a8;
+  --color-seagreen-soft: #143f40;
+  --color-amber: #f0b429;
+  --color-amber-soft: #3a3118;
+  --color-danger: #e25d49;
+  --color-danger-soft: #402020;
+
+  /* Paleta das 10 cores dos dias (legível em escuro) */
+  --day-0: #e6744c;
+  --day-1: #3bb8a8;
+  --day-2: #649bd4;
+  --day-3: #e8b03a;
+  --day-4: #c97ea2;
+  --day-5: #84b072;
+  --day-6: #e07667;
+  --day-7: #4eb2c2;
+  --day-8: #ab8dc4;
+  --day-9: #d48e61;
+
+  --shadow-paper-sm: 0 1px 2px rgba(0, 0, 0, 0.25);
+  --shadow-paper-md: 0 8px 24px -4px rgba(0, 0, 0, 0.4);
+  --shadow-paper-lg: 0 18px 40px -6px rgba(0, 0, 0, 0.55);
+}

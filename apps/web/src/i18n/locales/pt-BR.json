@@ -1,0 +1,390 @@
+{
+  "app": {
+    "tagline": "Seu caderno de bordo offline para planejar e viver cada viagem.",
+    "skipToContent": "Ir para o conteúdo principal"
+  },
+  "nav": {
+    "trips": "Minhas viagens",
+    "itinerary": "Roteiro",
+    "overview": "Visão geral",
+    "reservations": "Reservas",
+    "documents": "Documentos",
+    "checklists": "Checklists",
+    "offlineMaps": "Mapas offline",
+    "discover": "Descobrir",
+    "expenses": "Gastos",
+    "more": "Mais",
+    "settings": "Configurações",
+    "designSystem": "Design System"
+  },
+  "sync": {
+    "saved_local": "Salvo no aparelho",
+    "syncing": "Sincronizando",
+    "synced": "Sincronizado",
+    "offline": "Offline",
+    "syncNow": "Sincronizar agora",
+    "pendingCount": "{{count}} pendente(s)"
+  },
+  "common": {
+    "save": "Salvar",
+    "cancel": "Cancelar",
+    "delete": "Excluir",
+    "edit": "Editar",
+    "add": "Adicionar",
+    "close": "Fechar",
+    "back": "Voltar",
+    "next": "Continuar",
+    "confirm": "Confirmar",
+    "duplicate": "Duplicar",
+    "search": "Buscar",
+    "loading": "Carregando…",
+    "none": "Nenhum",
+    "optional": "Opcional",
+    "undo": "Desfazer",
+    "redo": "Refazer",
+    "copy": "Copiar",
+    "copied": "Copiado!",
+    "openExternal": "Abrir no mapa",
+    "comingSoonPhase3": "Disponível na Fase 3",
+    "comingSoonDesc": "Esta área será ativada na próxima etapa do roadmap (gastos multimoeda e guia de lugares offline)."
+  },
+  "theme": {
+    "label": "Aparência",
+    "light": "Claro (papel)",
+    "dark": "Escuro (noturno)",
+    "system": "Seguir o sistema"
+  },
+  "trips": {
+    "title": "Minhas viagens",
+    "subtitle": "Todos os seus cadernos guardados no aparelho e prontos para viajar sem sinal.",
+    "newTrip": "Nova viagem",
+    "loadDemo": "Carregar viagem de exemplo (Bálcãs 2027)",
+    "demoBadge": "Exemplo",
+    "sections": {
+      "ongoing": "Em andamento",
+      "upcoming": "Próximas viagens",
+      "past": "Viagens passadas"
+    },
+    "countdown": {
+      "startsIn": "Faltam {{days}} dias",
+      "startsTomorrow": "Começa amanhã",
+      "startsToday": "Começa hoje!",
+      "dayOf": "Dia {{current}} de {{total}}",
+      "finished": "Concluída",
+      "daysCount": "{{count}} dias"
+    },
+    "empty": {
+      "title": "Seu caderno ainda está em branco",
+      "description": "Comece planejando sua próxima aventura ou carregue a viagem de demonstração pelos Bálcãs e Europa Central para explorar tudo pronto."
+    },
+    "wizard": {
+      "title": "Nova viagem",
+      "step1": "Nome e datas",
+      "step2": "Cidades do roteiro",
+      "step3": "Quem vai e moeda",
+      "tripTitleLabel": "Nome da viagem",
+      "tripTitlePlaceholder": "Ex.: Bálcãs e Europa Central — 2027",
+      "startDate": "Data de início",
+      "endDate": "Data de volta",
+      "baseCurrency": "Moeda base da viagem",
+      "addCityLabel": "Buscar cidade para adicionar",
+      "addCityPlaceholder": "Digite o nome da cidade (ex.: Budapeste, Praga…)",
+      "manualCityName": "Ou adicione manualmente o nome da cidade",
+      "arrival": "Chegada",
+      "departure": "Saída",
+      "travelersLabel": "Quem vai viajar (separado por vírgula)",
+      "travelersPlaceholder": "Ex.: Você, Ana",
+      "create": "Criar caderno da viagem"
+    }
+  },
+  "itinerary": {
+    "ideaBank": "Banco de ideias",
+    "ideaBankSubtitle": "Lugares sem dia definido — arraste para qualquer dia do roteiro",
+    "ideaBankEmpty": "Arraste ideias para cá ou salve lugares para encaixar depois.",
+    "addItem": "Adicionar parada",
+    "addNote": "Nota do dia",
+    "optimizeDay": "Otimizar ordem do dia",
+    "clearDay": "Limpar dia",
+    "noLodgingAlert": "Sem hospedagem nesta noite",
+    "lodgingTonight": "Hospedagem: {{name}}",
+    "dayTotalDistance": "{{distance}} no dia",
+    "stopsCount": "{{count}} parada(s)",
+    "selectMultiple": "Selecionar vários",
+    "moveSelectedTo": "Mover {{count}} selecionado(s) para…",
+    "cancelSelection": "Cancelar seleção",
+    "views": {
+      "list": "Roteiro",
+      "timeline": "Linha do tempo",
+      "calendar": "Calendário"
+    },
+    "itemTypes": {
+      "visit": "Visita",
+      "meal": "Refeição",
+      "activity": "Atividade",
+      "transport": "Transporte",
+      "note": "Nota"
+    },
+    "status": {
+      "planned": "Planejado",
+      "done": "Concluído",
+      "skipped": "Pulado"
+    },
+    "connector": {
+      "walk": "~{{distance}} · {{minutes}} min a pé",
+      "drive": "~{{distance}} · {{minutes}} min de transporte"
+    },
+    "actions": {
+      "go": "Ir",
+      "markDone": "Marcar concluído",
+      "moveToDay": "Mover para outro dia",
+      "moveToIdeas": "Enviar ao banco de ideias",
+      "details": "Detalhes"
+    },
+    "addModal": {
+      "title": "Adicionar ao roteiro",
+      "tabSearch": "Buscar lugar",
+      "tabGoogleLink": "Colar link do Google Maps",
+      "tabFree": "Item livre",
+      "searchPlaceholder": "Ex.: Parlamento da Hungria, café, museu…",
+      "searching": "Buscando lugares…",
+      "cachedBadge": "Do cache offline",
+      "linkPlaceholder": "Cole aqui um link do Google Maps (ou maps.app.goo.gl)…",
+      "parseLink": "Ler link",
+      "linkError": "Não foi possível extrair coordenadas deste link. Verifique se é um link válido do Google Maps.",
+      "freeTitle": "Título da parada ou nota",
+      "freeType": "Tipo",
+      "dayLabel": "Dia",
+      "startTime": "Horário (fixo na otimização)",
+      "duration": "Duração (min)",
+      "cost": "Custo estimado",
+      "currency": "Moeda",
+      "notes": "Notas"
+    },
+    "optimizeModal": {
+      "title": "Otimizar ordem de {{date}}",
+      "subtitle": "Mantemos fixos todos os itens com horário marcado e reduzimos os deslocamentos entre os demais.",
+      "before": "Ordem atual ({{distance}})",
+      "after": "Ordem sugerida ({{distance}})",
+      "saved": "Economia estimada de {{distance}}",
+      "alreadyOptimal": "A ordem atual já está ótima! Nenhuma mudança necessária.",
+      "apply": "Aplicar nova ordem"
+    },
+    "emptyDay": {
+      "title": "Dia livre no caderno",
+      "description": "Adicione uma parada, cole um link do Google Maps, toque longo no mapa ou arraste algo do Banco de Ideias."
+    },
+    "shortcuts": "Atalhos: ←/→ troca dia · N nova parada · / busca · Ctrl+Z desfaz"
+  },
+  "map": {
+    "filterDay": "Só este dia",
+    "filterCity": "Esta cidade",
+    "filterTrip": "Viagem inteira",
+    "offlineBanner": "Offline: mapa de {{city}} disponível",
+    "offlineFallbackBanner": "Sem internet: mostrando mapa-múndi e pacotes salvos",
+    "longPressHint": "Clique com botão direito ou toque longo no mapa para criar uma parada",
+    "providerProtomaps": "Protomaps",
+    "providerOpenFreeMap": "OpenFreeMap",
+    "providerOffline": "Pacote Offline (PMTiles)"
+  },
+  "overview": {
+    "title": "Visão geral e saúde da viagem",
+    "nightsCovered": "{{covered}} de {{total}} noites cobertas",
+    "citiesCount": "{{count}} cidades",
+    "daysCount": "{{count}} dias",
+    "healthTitle": "Painel de saúde do roteiro",
+    "allHealthy": "Tudo em ordem! Nenhum furo encontrado no seu roteiro.",
+    "fixAction": "Corrigir",
+    "offlineReadiness": {
+      "title": "Prontidão offline",
+      "badge": "Pronto para viajar sem sinal: {{ready}} de {{total}} cidades",
+      "allReady": "Todas as {{total}} cidades estão baixadas e prontas sem sinal!",
+      "missingList": "Falta baixar: {{cities}}",
+      "downloadAll": "Baixar tudo"
+    }
+  },
+  "health": {
+    "alerts": {
+      "missing_lodging": {
+        "title": "Noite sem hospedagem em {{city}} ({{date}})",
+        "description": "Nenhuma reserva de hospedagem cobre a noite de {{date}}."
+      },
+      "duplicate_lodging": {
+        "title": "Duas ou mais hospedagens em {{date}}",
+        "description": "{{count}} reservas sobrepostas nesta noite: {{providers}}."
+      },
+      "lodging_city_mismatch": {
+        "title": "Hospedagem em cidade diferente ({{date}})",
+        "description": "O roteiro indica {{expectedCity}}, mas {{provider}} está em {{lodgingCity}}."
+      },
+      "missing_intercity_transport": {
+        "title": "Troca de cidade sem transporte ({{fromCity}} → {{toCity}})",
+        "description": "Nenhum voo, trem, ônibus ou carro cadastrado para o deslocamento em {{date}}."
+      },
+      "checkin_before_arrival": {
+        "title": "Check-in antes da chegada ({{date}})",
+        "description": "O check-in de {{provider}} está marcado antes da chegada de {{transport}}."
+      },
+      "checkout_after_departure": {
+        "title": "Check-out depois da partida ({{date}})",
+        "description": "O check-out de {{provider}} é depois da saída de {{transport}}."
+      },
+      "item_outside_trip_dates": {
+        "title": "Item fora das datas da viagem",
+        "description": "\"{{title}}\" está agendado em {{date}}, fora do período {{startDate}} a {{endDate}}."
+      },
+      "pending_required_document": {
+        "title": "Documento obrigatório pendente",
+        "description": "Item pendente no checklist: {{text}}."
+      }
+    }
+  },
+  "reservations": {
+    "title": "Reservas",
+    "subtitle": "Hospedagens cobrem noites automaticamente e transportes aparecem nos dias do roteiro.",
+    "newReservation": "Nova reserva",
+    "types": {
+      "flight": "Voo",
+      "lodging": "Hospedagem",
+      "train": "Trem",
+      "bus": "Ônibus",
+      "car": "Carro",
+      "event": "Evento",
+      "restaurant": "Restaurante",
+      "other": "Outro"
+    },
+    "fields": {
+      "type": "Tipo de reserva",
+      "provider": "Empresa / Hotel / Local",
+      "confirmationCode": "Código de confirmação",
+      "startAt": "Início (data e hora)",
+      "startTimeZone": "Fuso de saída / check-in",
+      "endAt": "Fim (data e hora)",
+      "endTimeZone": "Fuso de chegada / check-out",
+      "origin": "Origem",
+      "destination": "Destino",
+      "city": "Cidade",
+      "address": "Endereço",
+      "gateOrPlatform": "Portão / Plataforma / Assento",
+      "price": "Preço",
+      "currency": "Moeda",
+      "notes": "Observações"
+    },
+    "empty": {
+      "title": "Nenhuma reserva cadastrada ainda",
+      "description": "Adicione hotéis, voos, trens ou ônibus para gerar seus bilhetes picotados e validar a saúde da viagem."
+    }
+  },
+  "documents": {
+    "title": "Documentos offline",
+    "subtitle": "PDFs e imagens guardados diretamente no aparelho para abrir no aeroporto sem sinal.",
+    "upload": "Anexar PDF ou imagem",
+    "localOnly": "Só neste aparelho",
+    "localOnlyHint": "Documentos sensíveis nunca sobem para o servidor",
+    "boardingBrightness": "Modo cartão de embarque (brilho máximo)",
+    "brightnessWebNote": "No Android o brilho sobe automaticamente para 100%; no navegador aumente o brilho da tela manualmente.",
+    "types": {
+      "passport": "Passaporte",
+      "insurance": "Seguro viagem",
+      "boarding_pass": "Cartão de embarque",
+      "voucher": "Voucher / Reserva",
+      "ticket": "Ingresso",
+      "visa": "Visto",
+      "other": "Outro"
+    },
+    "fields": {
+      "title": "Título do documento",
+      "person": "Pessoa",
+      "type": "Categoria",
+      "expiresAt": "Validade (opcional)",
+      "file": "Arquivo (PDF ou imagem)"
+    },
+    "empty": {
+      "title": "Cofre de documentos vazio",
+      "description": "Suba passaportes, apólice de seguro Schengen, reservas em PDF ou cartões de embarque para acesso imediato offline."
+    }
+  },
+  "checklists": {
+    "title": "Checklists",
+    "subtitle": "Listas de preparo com responsável, prazo e verificação automática de documentos obrigatórios.",
+    "newList": "Nova lista",
+    "templatesTitle": "Criar a partir de modelo pronto",
+    "templates": {
+      "schengen": "Documentos para o espaço Schengen",
+      "luggage": "Mala",
+      "before_leaving": "Antes de sair de casa"
+    },
+    "addItemPlaceholder": "Adicionar item à lista…",
+    "assigneePlaceholder": "Responsável",
+    "requiredDoc": "Documento obrigatório (alerta na saúde)",
+    "progress": "{{done}} de {{total}} feitos"
+  },
+  "offlineMaps": {
+    "title": "Mapas offline",
+    "subtitle": "Baixe os recortes de cada cidade (com margem de 3 km) para navegar nas ruas sem internet.",
+    "worldBase": "Mapa-múndi leve (visão geral z0–z6)",
+    "worldBaseDesc": "Baixado uma única vez para enxergar continentes, fronteiras e rotas entre cidades offline.",
+    "estimateSize": "Calcular tamanho",
+    "download": "Baixar mapa",
+    "redownload": "Atualizar",
+    "remove": "Apagar do aparelho",
+    "ready": "Pronto offline",
+    "downloading": "Baixando {{progress}}%",
+    "notDownloaded": "Não baixado",
+    "error": "Erro ao baixar",
+    "estimatedSize": "{{city}}: {{size}}",
+    "storageTotal": "Espaço ocupado no aparelho: {{size}}",
+    "serviceUnavailable": "Serviço de tiles offline indisponível no momento ({{url}}). Confira se services/tiles está rodando."
+  },
+  "settings": {
+    "title": "Configurações",
+    "subtitle": "Preferências pessoais, sincronização com PocketBase, mapas offline e backup completo.",
+    "account": {
+      "title": "Conta e sincronização",
+      "localModeTitle": "Modo local (sem login)",
+      "localModeDesc": "Seus dados ficam salvos apenas neste aparelho. Entre ou crie uma conta no seu PocketBase para sincronizar entre celular e computador.",
+      "email": "E-mail",
+      "password": "Senha",
+      "name": "Seu nome",
+      "signIn": "Entrar",
+      "signUp": "Criar conta",
+      "signOut": "Sair da conta",
+      "loggedAs": "Conectado como {{email}}",
+      "serverUrl": "Servidor: {{url}}"
+    },
+    "preferences": {
+      "title": "Preferências de viagem",
+      "homeCurrency": "Moeda de casa",
+      "homeCurrencyHint": "Usada como padrão em novas viagens e relatórios de câmbio (ex.: BRL, EUR, USD).",
+      "distanceUnit": "Unidade de distância",
+      "km": "Quilômetros (km)",
+      "mi": "Milhas (mi)"
+    },
+    "demo": {
+      "title": "Viagem de demonstração",
+      "description": "Ative ou recrie a viagem fictícia \"Bálcãs e Europa Central — abr/mai 2027\" com 6 cidades, lugares reais, alerta em Praga e checklist Schengen.",
+      "activate": "Carregar viagem de exemplo",
+      "reset": "Recriar viagem de exemplo",
+      "loaded": "Viagem de demonstração pronta em Minhas viagens!"
+    },
+    "backup": {
+      "title": "Exportar tudo (Backup ZIP)",
+      "description": "Baixa um arquivo .ZIP contendo todas as suas viagens em JSON e todos os documentos/PDFs anexados.",
+      "exportButton": "Exportar arquivo ZIP",
+      "exporting": "Montando ZIP…"
+    }
+  },
+  "design": {
+    "title": "Design System — {{appName}}",
+    "subtitle": "Identidade visual \"Caderno de Bordo\": papel quente, tinta legível, carimbos de dia e cartões-bilhete."
+  },
+  "payment": {
+    "hints": {
+      "br": {
+        "feePercentLabel": "IOF + spread (%)"
+      },
+      "generic": {
+        "feeFixedLabel": "Tarifa fixa por transação"
+      }
+    }
+  }
+}

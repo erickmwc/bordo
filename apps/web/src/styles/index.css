@@ -1,0 +1,128 @@
+@import '@fontsource-variable/fraunces';
+@import '@fontsource-variable/inter';
+@import 'tailwindcss';
+@import './tokens.css';
+
+@theme inline {
+  --color-paper: var(--color-paper);
+  --color-surface: var(--color-surface);
+  --color-surface-elevated: var(--color-surface-elevated);
+  --color-surface-muted: var(--color-surface-muted);
+  --color-ink: var(--color-ink);
+  --color-ink-muted: var(--color-ink-muted);
+  --color-line: var(--color-line);
+  --color-line-strong: var(--color-line-strong);
+  --color-terracotta: var(--color-terracotta);
+  --color-terracotta-hover: var(--color-terracotta-hover);
+  --color-terracotta-fg: var(--color-terracotta-fg);
+  --color-seagreen: var(--color-seagreen);
+  --color-seagreen-soft: var(--color-seagreen-soft);
+  --color-amber: var(--color-amber);
+  --color-amber-soft: var(--color-amber-soft);
+  --color-danger: var(--color-danger);
+  --color-danger-soft: var(--color-danger-soft);
+
+  --font-serif: 'Fraunces Variable', 'Fraunces', Georgia, serif;
+  --font-sans: 'Inter Variable', 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    font-family: var(--font-sans);
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-editorial {
+    font-family: var(--font-serif);
+    font-variation-settings: 'SOFT' 50, 'WONK' 1;
+  }
+
+  /* Foco visível acessível AA em todos os controles */
+  *:focus-visible {
+    outline: 2px solid var(--color-terracotta);
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Textura editorial discreta de caderno de papel */
+.notebook-paper {
+  background-color: var(--color-paper);
+  background-image: radial-gradient(var(--color-line) 0.75px, transparent 0.75px);
+  background-size: 20px 20px;
+}
+
+/* Cartão-bilhete com linha picotada e recortes semicirculares */
+.ticket-perforation {
+  position: relative;
+  border-top: 1.5px dashed var(--color-line-strong);
+}
+
+@media (min-width: 640px) {
+  .ticket-perforation {
+    border-top: none;
+    border-left: 1.5px dashed var(--color-line-strong);
+  }
+
+  .ticket-perforation::before,
+  .ticket-perforation::after {
+    content: '';
+    position: absolute;
+    left: -9px;
+    width: 16px;
+    height: 16px;
+    border-radius: 9999px;
+    background-color: var(--color-paper);
+    border: 1px solid var(--color-line);
+  }
+
+  .ticket-perforation::before {
+    top: -9px;
+  }
+
+  .ticket-perforation::after {
+    bottom: -9px;
+  }
+}
+
+/* Carimbo editorial da fita de dias */
+.stamp-border {
+  box-shadow: var(--shadow-paper-sm);
+}
+
+/* Scrollbar sutil */
+.thin-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.thin-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.thin-scrollbar::-webkit-scrollbar-thumb {
+  background: var(--color-line-strong);
+  border-radius: 9999px;
+}
+
+/* Respeito rigoroso a prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,69 @@
+import { useEffect, useState } from 'react';
+import { BrowserRouter, Navigate, Route, Routes } from 'react-router';
+import { ThemeProvider } from './components/theme/ThemeProvider';
+import { ensureLocalDeviceAndProfile } from './db/database';
+import { ChecklistsPage } from './features/checklists/ChecklistsPage';
+import { DesignSystemPage } from './features/design-system/DesignSystemPage';
+import { DocumentsPage } from './features/documents/DocumentsPage';
+import { ItineraryPage } from './features/itinerary/ItineraryPage';
+import { OfflineMapsPage } from './features/offline-maps/OfflineMapsPage';
+import { OverviewPage } from './features/overview/OverviewPage';
+import { ReservationsPage } from './features/reservations/ReservationsPage';
+import { SettingsPage } from './features/settings/SettingsPage';
+import { ComingSoonTripPage } from './features/trips/ComingSoonTripPage';
+import { TripsHomePage } from './features/trips/TripsHomePage';
+import { syncEngine } from './sync/engine';
+
+export function App() {
+  const [ready, setReady] = useState(false);
+
+  useEffect(() => {
+    let active = true;
+    void (async () => {
+      await ensureLocalDeviceAndProfile();
+      await syncEngine.start();
+      if (active) setReady(true);
+    })();
+    return () => {
+      active = false;
+    };
+  }, []);
+
+  if (!ready) {
+    return (
+      <div className="flex h-screen items-center justify-center bg-paper text-ink">
+        <div className="text-center space-y-2">
+          <div className="mx-auto h-10 w-10 animate-pulse rounded-2xl bg-terracotta/25" />
+          <p className="font-serif text-lg italic text-ink-muted">Abrindo o caderno…</p>
+        </div>
+      </div>
+    );
+  }
+
+  return (
+    <ThemeProvider>
+      <BrowserRouter>
+        <Routes>
+          <Route path="/" element={<TripsHomePage />} />
+          <Route path="/trips/:tripId" element={<ItineraryPage />} />
+          <Route path="/trips/:tripId/overview" element={<OverviewPage />} />
+          <Route path="/trips/:tripId/reservations" element={<ReservationsPage />} />
+          <Route path="/trips/:tripId/documents" element={<DocumentsPage />} />
+          <Route path="/trips/:tripId/checklists" element={<ChecklistsPage />} />
+          <Route path="/trips/:tripId/offline-maps" element={<OfflineMapsPage />} />
+          <Route
+            path="/trips/:tripId/discover"
+            element={<ComingSoonTripPage section="discover" />}
+          />
+          <Route
+            path="/trips/:tripId/expenses"
+            element={<ComingSoonTripPage section="expenses" />}
+          />
+          <Route path="/design" element={<DesignSystemPage />} />
+          <Route path="/settings" element={<SettingsPage />} />
+          <Route path="*" element={<Navigate to="/" replace />} />
+        </Routes>
+      </BrowserRouter>
+    </ThemeProvider>
+  );
+}

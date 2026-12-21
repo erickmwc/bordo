@@ -1,0 +1,6 @@
+name = "bordo-email-worker"
+main = "src/index.ts"
+compatibility_date = "2026-01-01"
+
+# Variáveis e segredos devem ser configurados via `wrangler secret put`
+# POCKETBASE_URL = "https://pb.seu-dominio.com"

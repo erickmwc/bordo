@@ -1,0 +1,27 @@
+{
+  "name": "bordo-monorepo",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@12.21.0",
+  "scripts": {
+    "dev": "pnpm --filter @bordo/web dev",
+    "dev:tiles": "pnpm --filter @bordo/tiles dev",
+    "build": "pnpm -r build",
+    "test": "pnpm --filter @bordo/core test && pnpm --filter @bordo/tiles test",
+    "test:e2e": "pnpm --filter @bordo/web test:e2e",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "typecheck": "pnpm -r typecheck"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.25.0",
+    "eslint": "^9.25.0",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "eslint-plugin-react-refresh": "^0.4.19",
+    "globals": "^16.0.0",
+    "prettier": "^3.5.3",
+    "typescript": "^5.8.3",
+    "typescript-eslint": "^8.31.0"
+  }
+}

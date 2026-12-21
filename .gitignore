@@ -1,0 +1,42 @@
+# Dependências
+node_modules/
+.pnpm-store/
+
+# Builds e caches
+dist/
+build/
+coverage/
+.vite/
+.turbo/
+*.tsbuildinfo
+
+# Variáveis de ambiente locais (nunca commitar segredos!)
+.env
+.env.local
+.env.*.local
+
+# PocketBase dados locais
+pocketbase/pb_data/
+pocketbase/pb_public/
+
+# Tiles cache local
+cache/
+services/tiles/cache/
+services/tiles/data/
+
+# Playwright
+playwright-report/
+test-results/
+
+# Android / Capacitor build artifacts
+apps/web/android/.gradle/
+apps/web/android/app/build/
+apps/web/android/build/
+apps/web/android/local.properties
+*.apk
+*.aab
+*.keystore
+
+# Sistema
+.DS_Store
+Thumbs.db
