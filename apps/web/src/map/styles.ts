@@ -10,18 +10,32 @@ export interface MapProviderConfig {
   labelKey: string;
 }
 
+function isStandalonePreview(): boolean {
+  if (typeof window === 'undefined') return false;
+  return Boolean(
+    (window as unknown as { __BORDO_STANDALONE__?: boolean }).__BORDO_STANDALONE__ ||
+      window.location.protocol === 'file:' ||
+      window.location.protocol === 'about:' ||
+      window.location.protocol === 'blob:',
+  );
+}
+
 function getLocalAssetOrigin(): string {
-  if (typeof window !== 'undefined' && window.location.origin) {
+  if (typeof window !== 'undefined' && window.location.origin && window.location.origin !== 'null') {
     return window.location.origin;
   }
   return '';
 }
 
 function getLocalGlyphsUrl(): string {
+  if (isStandalonePreview()) {
+    return 'https://tiles.openfreemap.org/fonts/{fontstack}/{range}.pbf';
+  }
   return `${getLocalAssetOrigin()}/map-assets/fonts/{fontstack}/{range}.pbf`;
 }
 
-function getLocalSpriteUrl(theme: ResolvedTheme): string {
+function getLocalSpriteUrl(theme: ResolvedTheme): string | undefined {
+  if (isStandalonePreview()) return undefined;
   return `${getLocalAssetOrigin()}/map-assets/sprites/v4/${theme}`;
 }
 
@@ -95,11 +109,12 @@ export function buildProtomapsStyle(
   const flavor = buildBordoProtomapsFlavor(theme);
   const mapLayers = layers('protomaps', flavor, { lang: 'pt' });
 
+  const sprite = getLocalSpriteUrl(theme);
   return {
     version: 8,
     name: `Bordo Protomaps (${theme})`,
     glyphs: getLocalGlyphsUrl(),
-    sprite: getLocalSpriteUrl(theme),
+    ...(sprite ? { sprite } : {}),
     sources: {
       protomaps:
         sourceType === 'pmtiles'
@@ -154,11 +169,12 @@ export function buildOpenFreeMapStyle(theme: ResolvedTheme): StyleSpecification 
         halo: '#FFFDF8',
       };
 
+  const sprite = getLocalSpriteUrl(theme);
   return {
     version: 8,
     name: `Bordo OpenFreeMap (${theme})`,
     glyphs: getLocalGlyphsUrl(),
-    sprite: getLocalSpriteUrl(theme),
+    ...(sprite ? { sprite } : {}),
     sources: {
       openmaptiles: {
         type: 'vector',

@@ -1,5 +1,5 @@
-import { useEffect, useState } from 'react';
-import { BrowserRouter, Navigate, Route, Routes } from 'react-router';
+import { useEffect, useState, type ReactNode } from 'react';
+import { BrowserRouter, MemoryRouter, Navigate, Route, Routes } from 'react-router';
 import { ThemeProvider } from './components/theme/ThemeProvider';
 import { ensureLocalDeviceAndProfile } from './db/database';
 import { ChecklistsPage } from './features/checklists/ChecklistsPage';
@@ -13,6 +13,22 @@ import { SettingsPage } from './features/settings/SettingsPage';
 import { ComingSoonTripPage } from './features/trips/ComingSoonTripPage';
 import { TripsHomePage } from './features/trips/TripsHomePage';
 import { syncEngine } from './sync/engine';
+
+function AppRouter({ children }: { children: ReactNode }) {
+  const isStandalone =
+    typeof window !== 'undefined' &&
+    Boolean(
+      (window as unknown as { __BORDO_STANDALONE__?: boolean }).__BORDO_STANDALONE__ ||
+        window.location.protocol === 'file:' ||
+        window.location.protocol === 'about:' ||
+        window.location.protocol === 'blob:' ||
+        window.location.pathname.endsWith('.html'),
+    );
+  if (isStandalone) {
+    return <MemoryRouter initialEntries={['/']}>{children}</MemoryRouter>;
+  }
+  return <BrowserRouter>{children}</BrowserRouter>;
+}
 
 export function App() {
   const [ready, setReady] = useState(false);
@@ -42,7 +58,7 @@ export function App() {
 
   return (
     <ThemeProvider>
-      <BrowserRouter>
+      <AppRouter>
         <Routes>
           <Route path="/" element={<TripsHomePage />} />
           <Route path="/trips/:tripId" element={<ItineraryPage />} />
@@ -63,7 +79,7 @@ export function App() {
           <Route path="/settings" element={<SettingsPage />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
-      </BrowserRouter>
+      </AppRouter>
     </ThemeProvider>
   );
 }
