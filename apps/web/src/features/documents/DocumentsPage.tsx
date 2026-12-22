@@ -5,12 +5,10 @@ import {
   Image as ImageIcon,
   Lock,
   Plus,
-  Sun,
   Trash2,
   Upload,
-  X,
 } from 'lucide-react';
-import { useEffect, useMemo, useState } from 'react';
+import { useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { useParams } from 'react-router';
 import {
@@ -21,6 +19,7 @@ import {
   type DocumentType,
   type TripDocument,
 } from '@bordo/core';
+import { DocumentFullscreenViewer } from '@/components/signature/DocumentFullscreenViewer';
 import { EmptyState } from '@/components/signature/EmptyState';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
@@ -102,31 +101,8 @@ export function DocumentsPage() {
   const [selectedFile, setSelectedFile] = useState<File | null>(null);
   const [uploading, setUploading] = useState(false);
 
-  // Visualizador em tela cheia offline
+  // Visualizador em tela cheia offline (com brilho nativo no Android)
   const [viewerDoc, setViewerDoc] = useState<TripDocument | null>(null);
-  const [viewerUrl, setViewerUrl] = useState<string | null>(null);
-  const [boardingMode, setBoardingMode] = useState(false);
-
-  useEffect(() => {
-    let activeUrl: string | null = null;
-    if (!viewerDoc) {
-      setViewerUrl(null);
-      setBoardingMode(false);
-      return;
-    }
-
-    void (async () => {
-      const entry = await db.file_blobs.get(viewerDoc.blobId);
-      if (entry) {
-        activeUrl = URL.createObjectURL(entry.data);
-        setViewerUrl(activeUrl);
-      }
-    })();
-
-    return () => {
-      if (activeUrl) URL.revokeObjectURL(activeUrl);
-    };
-  }, [viewerDoc]);
 
   const health = useMemo(() => {
     if (!trip) return null;
@@ -377,66 +353,12 @@ export function DocumentsPage() {
         </DialogContent>
       </Dialog>
 
-      {/* Visualizador em tela cheia 100% offline */}
-      {viewerDoc && (
-        <div
-          data-testid="document-fullscreen-viewer"
-          className={`fixed inset-0 z-50 flex flex-col ${
-            boardingMode ? 'bg-white text-black' : 'bg-paper text-ink'
-          }`}
-        >
-          <div className="flex items-center justify-between gap-3 border-b border-line bg-surface px-4 py-3 text-ink">
-            <div className="min-w-0">
-              <h3 className="font-serif text-base font-bold truncate">{viewerDoc.title}</h3>
-              <p className="text-xs text-ink-muted truncate">{viewerDoc.fileName}</p>
-            </div>
-            <div className="flex items-center gap-2">
-              <Button
-                size="sm"
-                variant={boardingMode ? 'primary' : 'secondary'}
-                onClick={() => setBoardingMode((v) => !v)}
-              >
-                <Sun className="h-4 w-4" />
-                <span className="hidden sm:inline">{t('documents.boardingBrightness')}</span>
-              </Button>
-              <Button
-                size="sm"
-                variant="secondary"
-                onClick={() => setViewerDoc(null)}
-                data-testid="close-doc-viewer"
-              >
-                <X className="h-4 w-4" />
-                {t('common.close')}
-              </Button>
-            </div>
-          </div>
-
-          {boardingMode && (
-            <div className="bg-amber-soft px-4 py-1.5 text-center text-xs font-medium text-ink">
-              {t('documents.brightnessWebNote')}
-            </div>
-          )}
-
-          <div className="flex-1 min-h-0 flex items-center justify-center p-4 overflow-auto">
-            {!viewerUrl ? (
-              <p className="text-sm text-ink-muted">{t('common.loading')}</p>
-            ) : viewerDoc.mimeType.includes('pdf') ? (
-              <iframe
-                src={viewerUrl}
-                title={viewerDoc.title}
-                data-testid="offline-pdf-iframe"
-                className="h-full w-full rounded-xl border border-line bg-white"
-              />
-            ) : (
-              <img
-                src={viewerUrl}
-                alt={viewerDoc.title}
-                className="max-h-full max-w-full rounded-xl object-contain shadow-md"
-              />
-            )}
-          </div>
-        </div>
-      )}
+      {/* Visualizador em tela cheia 100% offline com brilho nativo */}
+      <DocumentFullscreenViewer
+        document={viewerDoc}
+        initialBoardingMode={viewerDoc?.type === 'boarding_pass'}
+        onClose={() => setViewerDoc(null)}
+      />
     </TripShellLayout>
   );
 }

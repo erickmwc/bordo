@@ -48,6 +48,9 @@ const COLLECTION_MAP: Record<SyncTableName, string> = {
   currency_lots: 'currency_lots',
   expenses: 'expenses',
   offline_packs: 'offline_packs',
+  track_points: 'track_points',
+  steps: 'steps',
+  photos: 'photos',
 };
 
 interface PBRecordEnvelope {

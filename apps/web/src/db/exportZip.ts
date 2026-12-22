@@ -13,7 +13,7 @@ export async function exportFullBackupZip(): Promise<Blob> {
 
   const manifest: Record<string, unknown> = {
     exportedAt: new Date().toISOString(),
-    schemaVersion: 1,
+    schemaVersion: 2,
     counts: {} as Record<string, number>,
   };
 

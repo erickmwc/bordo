@@ -8,6 +8,7 @@ import {
   FileText,
   Map as MapIcon,
   MoreHorizontal,
+  Sun,
   Ticket,
   Wallet,
 } from 'lucide-react';
@@ -36,6 +37,7 @@ export function TripShellLayout({
   const base = `/trips/${tripId}`;
 
   const desktopLinks = [
+    { to: `${base}/today`, label: t('nav.today'), icon: Sun },
     { to: base, label: t('nav.itinerary'), icon: MapIcon, exact: true },
     { to: `${base}/overview`, label: t('nav.overview'), icon: Activity, badge: alertCount },
     { to: `${base}/discover`, label: t('nav.discover'), icon: Compass },
@@ -102,11 +104,23 @@ export function TripShellLayout({
         {children}
       </div>
 
-      {/* Barra inferior no celular: Roteiro, Descobrir, Gastos, Documentos, Mais */}
+      {/* Barra inferior no celular: Hoje, Roteiro, Gastos, Documentos, Mais */}
       <nav
         aria-label="Navegação inferior"
         className="lg:hidden fixed inset-x-0 bottom-0 z-40 flex h-16 items-center justify-around border-t border-line bg-surface/95 px-1 backdrop-blur-md pb-[env(safe-area-inset-bottom)]"
       >
+        <Link
+          to={`${base}/today`}
+          data-testid="mobile-nav-today"
+          className={cn(
+            'flex flex-col items-center justify-center gap-0.5 min-w-[60px] min-h-11 rounded-xl text-[11px] font-medium',
+            isActive(`${base}/today`) ? 'text-terracotta font-semibold' : 'text-ink-muted',
+          )}
+        >
+          <Sun className="h-5 w-5" />
+          <span>{t('nav.today')}</span>
+        </Link>
+
         <Link
           to={base}
           className={cn(
@@ -116,17 +130,6 @@ export function TripShellLayout({
         >
           <MapIcon className="h-5 w-5" />
           <span>{t('nav.itinerary')}</span>
-        </Link>
-
-        <Link
-          to={`${base}/discover`}
-          className={cn(
-            'flex flex-col items-center justify-center gap-0.5 min-w-[60px] min-h-11 rounded-xl text-[11px] font-medium',
-            isActive(`${base}/discover`) ? 'text-terracotta font-semibold' : 'text-ink-muted',
-          )}
-        >
-          <Compass className="h-5 w-5" />
-          <span>{t('nav.discover')}</span>
         </Link>
 
         <Link
@@ -173,6 +176,7 @@ export function TripShellLayout({
               className="z-50 w-56 rounded-2xl border border-line bg-surface p-2 shadow-[var(--shadow-paper-lg)] space-y-1"
             >
               {[
+                { to: `${base}/discover`, label: t('nav.discover'), icon: Compass },
                 { to: `${base}/overview`, label: t('nav.overview'), icon: Activity, badge: alertCount },
                 { to: `${base}/reservations`, label: t('nav.reservations'), icon: Ticket },
                 { to: `${base}/checklists`, label: t('nav.checklists'), icon: CheckSquare },

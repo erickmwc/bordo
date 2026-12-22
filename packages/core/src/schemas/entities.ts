@@ -388,41 +388,56 @@ export const OfflinePackSchema = SyncableFieldsSchema.extend({
 });
 export type OfflinePack = z.infer<typeof OfflinePackSchema>;
 
-// 13. Tipos da Fase 4 (rastreio GPS, passos e fotos — apenas tipos agora)
-export interface TrackPoint {
-  id: string;
-  tripId: string;
-  recordedAt: string;
-  lat: number;
-  lng: number;
-  accuracyMeters: number | null;
-  altitudeMeters: number | null;
-  speedMps: number | null;
-}
+// 13. Captura da Fase 4 (rastreio GPS, passos e fotos EXIF)
+export const TrackPointSourceSchema = z.enum(['gps', 'imported', 'simulated']);
+export type TrackPointSource = z.infer<typeof TrackPointSourceSchema>;
 
-export interface TripStep {
-  id: string;
-  tripId: string;
-  startedAt: string;
-  endedAt: string;
-  centerLat: number;
-  centerLng: number;
-  placeId: string | null;
-  title: string;
-  note: string;
-}
+export const TrackPointSchema = SyncableFieldsSchema.extend({
+  tripId: z.string().min(1),
+  recordedAt: z.string().min(1),
+  lat: z.number().min(-90).max(90),
+  lng: z.number().min(-180).max(180),
+  accuracyMeters: z.number().min(0).nullable().default(null),
+  altitudeMeters: z.number().nullable().default(null),
+  speedMps: z.number().min(0).nullable().default(null),
+  source: TrackPointSourceSchema.default('gps'),
+});
+export type TrackPoint = z.infer<typeof TrackPointSchema>;
 
-export interface TripPhoto {
-  id: string;
-  tripId: string;
-  stepId: string | null;
-  takenAt: string;
-  lat: number | null;
-  lng: number | null;
-  localPath: string;
-  remoteFile: string | null;
-  caption: string;
-}
+export const TripStepSchema = SyncableFieldsSchema.extend({
+  tripId: z.string().min(1),
+  date: DateStringSchema,
+  startedAt: z.string().min(1),
+  endedAt: z.string().min(1),
+  centerLat: z.number().min(-90).max(90),
+  centerLng: z.number().min(-180).max(180),
+  placeId: z.string().nullable().default(null),
+  itineraryItemId: z.string().nullable().default(null),
+  title: z.string().min(1),
+  note: z.string().default(''),
+  isAutoDetected: z.boolean().default(true),
+});
+export type TripStep = z.infer<typeof TripStepSchema>;
+
+export const PhotoExifSourceSchema = z.enum(['exif', 'file_mtime', 'manual']);
+export type PhotoExifSource = z.infer<typeof PhotoExifSourceSchema>;
+
+export const TripPhotoSchema = SyncableFieldsSchema.extend({
+  tripId: z.string().min(1),
+  stepId: z.string().nullable().default(null),
+  takenAt: z.string().min(1),
+  lat: z.number().min(-90).max(90).nullable().default(null),
+  lng: z.number().min(-180).max(180).nullable().default(null),
+  blobId: z.string().min(1),
+  fileName: z.string().min(1),
+  mimeType: z.string().min(1),
+  fileSize: z.number().int().min(0).default(0),
+  localPath: z.string().default(''),
+  remoteFile: z.string().nullable().default(null),
+  caption: z.string().default(''),
+  exifSource: PhotoExifSourceSchema.default('exif'),
+});
+export type TripPhoto = z.infer<typeof TripPhotoSchema>;
 
 export type SyncTableName =
   | 'users'
@@ -439,7 +454,10 @@ export type SyncTableName =
   | 'payment_methods'
   | 'currency_lots'
   | 'expenses'
-  | 'offline_packs';
+  | 'offline_packs'
+  | 'track_points'
+  | 'steps'
+  | 'photos';
 
 export const SYNCABLE_TABLES: readonly SyncTableName[] = [
   'users',
@@ -456,4 +474,7 @@ export const SYNCABLE_TABLES: readonly SyncTableName[] = [
   'payment_methods',
   'currency_lots',
   'expenses',
+  'track_points',
+  'steps',
+  'photos',
 ] as const;

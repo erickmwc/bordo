@@ -6,7 +6,8 @@ import { Capacitor } from '@capacitor/core';
  * - Na web: URL de direções do Google Maps (sem SDK nem API paga).
  */
 export function openExternalNavigation(lat: number, lng: number, label?: string): void {
-  const encodedLabel = label ? encodeURIComponent(label) : '';
+  const safeLabel = label ? label.replace(/[()]/g, '').trim() : '';
+  const encodedLabel = safeLabel ? encodeURIComponent(safeLabel) : '';
   if (Capacitor.isNativePlatform()) {
     const geoUrl = encodedLabel
       ? `geo:${lat},${lng}?q=${lat},${lng}(${encodedLabel})`

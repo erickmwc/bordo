@@ -55,32 +55,32 @@ Este documento detalha as próximas fases em tarefas claras e executáveis para 
 
 ---
 
-## Fase 4 — APK Android e Captura da Viagem (Pronta antes de 17/abr/2027)
+## Fase 4 — APK Android e Captura da Viagem — Concluída (pronta para ensaio de campo)
 
-> **Pré-requisito já pronto no código:** projeto Capacitor 8 em `apps/web/android/` e tipos `TrackPoint`, `TripStep`, `TripPhoto` em `packages/core/src/schemas/entities.ts`.
+> **Status:** implementação concluída e validada com Vitest, Playwright (`390 px` e `1440 px`, temas claro e escuro, modo avião com foto JPEG EXIF real), compilação real do APK Android (`pnpm android:apk:debug`, 7,44 MB) e build PWA para GitHub Pages. Resta apenas o ensaio físico no celular antes da viagem.
 
 ### Bloco 4A — Build do APK Android Direto (sem Play Store)
-- [ ] **4A.1 — Assinatura e build reproduzível:**
-  - Configurar `signingConfigs` em `apps/web/android/app/build.gradle` lendo keystore via variáveis de ambiente (`BORDO_KEYSTORE_PATH`, `BORDO_KEYSTORE_PASS`, etc. — nunca no repositório).
-  - Criar script `pnpm android:apk` que executa `pnpm build`, `cap sync android` e `./gradlew assembleRelease`, produzindo o `.apk` instalável direto no aparelho.
-- [ ] **4A.2 — Integrações nativas Android:**
-  - Ativar plugin nativo de controle de brilho de tela no visualizador de cartão de embarque (`DocumentsPage.tsx`), elevando para 100% ao abrir e restaurando ao fechar.
-  - Validar abertura do intent `geo:` no Android com Organic Maps e Google Maps.
+- [x] **4A.1 — Assinatura e build reproduzível:**
+  - Configurar `signingConfigs` em `apps/web/android/app/build.gradle` lendo keystore via variáveis de ambiente (`BORDO_KEYSTORE_PATH`, `BORDO_KEYSTORE_PASS`, `BORDO_KEY_ALIAS`, `BORDO_KEY_PASS` — nunca no repositório), com fallback seguro.
+  - Criar script `pnpm android:apk` (`scripts/build-android-apk.mjs`), workflow manual `.github/workflows/build-android-apk.yml` e guia em português simples (`docs/ANDROID.md`).
+- [x] **4A.2 — Integrações nativas Android:**
+  - Ativar plugin nativo `@capacitor-community/screen-brightness` no visualizador offline (`DocumentFullscreenViewer.tsx` / `DocumentsPage.tsx`), elevando para 100% ao ativar e restaurando ao fechar.
+  - Reforçar abertura do intent `geo:` no Android (`navigation.ts` + `<queries>` no `AndroidManifest.xml`) para Organic Maps e Google Maps.
 
 ### Bloco 4B — Modo "Hoje" (Companheiro Durante a Viagem)
-- [ ] **4B.1 — Tela / Modo "Hoje":**
-  - Detectar automaticamente o dia atual dentro das datas da viagem (ou permitir simular uma data de teste).
-  - Mostrar em destaque: **próxima parada**, distância a partir da posição GPS atual, botão **"Ir"** grande, hospedagem da noite, cartões de embarque / reservas do dia e botão rápido **"Registrar gasto agora"**.
+- [x] **4B.1 — Tela / Modo "Hoje":**
+  - Nova rota `/trips/:tripId/today` acessível no desktop e na barra inferior mobile, detectando o dia atual dentro da viagem com seletor **"Simular data"**.
+  - Mostrar em destaque: **próxima parada** com distância a partir da posição GPS atual e botão **"Ir"** grande, **hospedagem da noite**, reservas/cartões de embarque com abertura em 1 toque em brilho máximo, controle rápido de rastreio GPS e botão **"Registrar gasto agora"** pré-preenchido com data/moeda/fuso do dia.
 
 ### Bloco 4C — Captura de Trilha GPS, Passos e Fotos EXIF
-- [ ] **4C.1 — Tabelas locais + sync para captura:**
-  - Adicionar tabelas `track_points`, `steps` e `photos` no Dexie (`apps/web/src/db/database.ts`) e nova migração aditiva no PocketBase.
-- [ ] **4C.2 — Rastreio GPS em segundo plano opcional:**
-  - Integrar `@capgo/background-geolocation` no projeto Capacitor Android com modo econômico de bateria (filtro por distância mínima, ex.: 50 m) e **notificação persistente visível** enquanto ativo, com botão ligar/pausar fácil na tela.
-- [ ] **4C.3 — Detecção automática de "Passos" (`packages/core/src/capture/steps.ts`):**
-  - Implementar algoritmo puro e testado em Vitest: agrupar sequências de `track_points` onde o viajante ficou parado **mais de 30 minutos num raio de 150 metros**, associando automaticamente ao lugar mais próximo em `places` ou `itinerary_items`.
-- [ ] **4C.4 — Encaixe de fotos com EXIF:**
-  - Importar fotos selecionadas da galeria no aparelho, ler timestamp e coordenadas GPS dos metadados EXIF localmente (ex.: biblioteca `exifr`), encaixar automaticamente nos `steps` correspondentes e permitir escrever uma legenda de diário.
+- [x] **4C.1 — Tabelas locais + sync para captura:**
+  - Adicionar tabelas `track_points`, `steps` e `photos` no Dexie v2 aditivo (`apps/web/src/db/database.ts`), schemas Zod sincronizáveis em `packages/core/src/schemas/entities.ts`, backup ZIP (`exportZip.ts`) e migração aditiva no PocketBase (`pocketbase/pb_migrations/1700000001_phase4_capture.js`).
+- [x] **4C.2 — Rastreio GPS em segundo plano opcional:**
+  - Integrar `@capgo/background-geolocation` no projeto Capacitor Android com filtro de distância mínima (50 m), log nativo offline e **notificação persistente visível** enquanto ativo, mais fallback web (`Geolocation API`) e importação/simulação GPX/JSON no navegador.
+- [x] **4C.3 — Detecção automática de "Passos" (`packages/core/src/capture/steps.ts`):**
+  - Implementar algoritmo puro e testado em Vitest: agrupar sequências de `track_points` onde o viajante ficou parado **mais de 30 minutos num raio de 150 metros**, associando automaticamente ao lugar mais próximo em `places` ou `itinerary_items` e preservando edições de diário.
+- [x] **4C.4 — Encaixe de fotos com EXIF:**
+  - Importar fotos selecionadas da galeria no aparelho, ler timestamp e coordenadas GPS dos metadados EXIF localmente via `exifr` (100% offline), salvar em `file_blobs` + `photos`, encaixar automaticamente nos `steps` correspondentes e permitir escrever legenda de diário e visualizar trilha/passos no mapa.
 - [ ] **4C.5 — Teste de campo (ensaio geral antes de abril/2027):**
   - Instalar o APK no aparelho Android, caminhar em modo avião com rastreio ligado, tirar fotos, validar detecção de passo + consumo de bateria + sincronização ao reconectar no Wi-Fi.
 

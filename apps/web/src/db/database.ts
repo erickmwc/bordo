@@ -16,9 +16,12 @@ import {
   type Place,
   type Reservation,
   type SyncTableName,
+  type TrackPoint,
   type Trip,
   type TripDocument,
   type TripMember,
+  type TripPhoto,
+  type TripStep,
   type UserProfile,
 } from '@bordo/core';
 
@@ -65,6 +68,9 @@ export class BordoDatabase extends Dexie {
   currency_lots!: Table<CurrencyLot, string>;
   expenses!: Table<Expense, string>;
   offline_packs!: Table<OfflinePack, string>;
+  track_points!: Table<TrackPoint, string>;
+  steps!: Table<TripStep, string>;
+  photos!: Table<TripPhoto, string>;
 
   // Tabelas internas do aparelho (nunca sincronizadas diretamente)
   outbox!: Table<OutboxEntry, string>;
@@ -89,6 +95,31 @@ export class BordoDatabase extends Dexie {
       currency_lots: 'id, userId, tripId, currency, updatedAt, deletedAt',
       expenses: 'id, tripId, occurredAt, updatedAt, deletedAt',
       offline_packs: 'id, tripId, destinationId, status, isWorldBase, updatedAt, deletedAt',
+      outbox: 'id, table, recordId, createdAt',
+      sync_meta: 'key',
+      file_blobs: 'id, localOnly, createdAt',
+    });
+
+    // Fase 4: evolução aditiva para rastreio GPS, passos detectados e fotos EXIF
+    this.version(2).stores({
+      users: 'id, updatedAt, deletedAt',
+      trips: 'id, ownerId, startDate, updatedAt, deletedAt',
+      trip_members: 'id, tripId, userId, updatedAt, deletedAt',
+      destinations: 'id, tripId, arrivalDate, orderKey, updatedAt, deletedAt',
+      day_notes: 'id, [tripId+date], tripId, updatedAt, deletedAt',
+      places: 'id, name, city, osmId, *searchKeys, updatedAt, deletedAt',
+      itinerary_items: 'id, tripId, [tripId+date], date, orderKey, placeId, updatedAt, deletedAt',
+      reservations: 'id, tripId, type, startAt, updatedAt, deletedAt',
+      documents: 'id, tripId, type, localOnly, updatedAt, deletedAt',
+      checklists: 'id, tripId, orderKey, updatedAt, deletedAt',
+      checklist_items: 'id, tripId, checklistId, orderKey, done, updatedAt, deletedAt',
+      payment_methods: 'id, userId, updatedAt, deletedAt',
+      currency_lots: 'id, userId, tripId, currency, updatedAt, deletedAt',
+      expenses: 'id, tripId, occurredAt, updatedAt, deletedAt',
+      offline_packs: 'id, tripId, destinationId, status, isWorldBase, updatedAt, deletedAt',
+      track_points: 'id, tripId, [tripId+recordedAt], recordedAt, updatedAt, deletedAt',
+      steps: 'id, tripId, [tripId+date], startedAt, placeId, updatedAt, deletedAt',
+      photos: 'id, tripId, stepId, takenAt, updatedAt, deletedAt',
       outbox: 'id, table, recordId, createdAt',
       sync_meta: 'key',
       file_blobs: 'id, localOnly, createdAt',

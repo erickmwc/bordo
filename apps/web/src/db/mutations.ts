@@ -18,9 +18,12 @@ import {
   type Reservation,
   type SyncableFields,
   type SyncTableName,
+  type TrackPoint,
   type Trip,
   type TripDocument,
   type TripMember,
+  type TripPhoto,
+  type TripStep,
   type UserProfile,
 } from '@bordo/core';
 import { db, getCurrentActorId, type OutboxEntry } from './database';
@@ -41,6 +44,9 @@ export interface TableEntityMap {
   currency_lots: CurrencyLot;
   expenses: Expense;
   offline_packs: OfflinePack;
+  track_points: TrackPoint;
+  steps: TripStep;
+  photos: TripPhoto;
 }
 
 export interface UndoOperation {

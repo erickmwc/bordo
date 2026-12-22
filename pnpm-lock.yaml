@@ -211,6 +211,9 @@ importers:
       '@bordo/core':
         specifier: workspace:*
         version: link:../../packages/core
+      '@capacitor-community/screen-brightness':
+        specifier: ^8.0.0
+        version: 8.0.0(@capacitor/core@8.7.1)
       '@capacitor/android':
         specifier: ^8.7.1
         version: 8.7.1(@capacitor/core@8.7.1)
@@ -220,6 +223,9 @@ importers:
       '@capacitor/filesystem':
         specifier: ^8.1.6
         version: 8.1.6(@capacitor/core@8.7.1)
+      '@capgo/background-geolocation':
+        specifier: ^8.6.5
+        version: 8.6.5(@capacitor/core@8.7.1)
       '@dnd-kit/core':
         specifier: ^6.3.1
         version: 6.3.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -292,6 +298,9 @@ importers:
       dexie-react-hooks:
         specifier: ^4.2.0
         version: 4.4.0(dexie@4.4.7)(react@19.3.1)
+      exifr:
+        specifier: ^7.1.3
+        version: 7.1.3
       i18next:
         specifier: ^25.0.1
         version: 25.10.10(typescript@5.9.3)
@@ -934,6 +943,11 @@ packages:
     resolution: {integrity: sha512-Ba/6lOf3owPUZdMZL2e28M8VRCJ9MTC8Kni0sIdTAneihvp+frPRIuVDBMktmpx2Wpk74ZH7OYQ+SZq+KN58Kg==}
     engines: {node: '>=6.9.0'}
 
+  '@capacitor-community/screen-brightness@8.0.0':
+    resolution: {integrity: sha512-gR0GPofqSSzaFhOYcv89RfTOldDUH+7A77+iIpZXxBe5tW60H0BEvl5H6S3dtfbljCGgsddXoIBtJ3GXp+aUJA==}
+    peerDependencies:
+      '@capacitor/core': '>=8.0.0'
+
   '@capacitor/android@8.7.1':
     resolution: {integrity: sha512-SAEjhi2IbjTKpGKi/D2NPJViJnqtPsdo23kTotOHH4kLbxlrt5tyDyaItmsvodhLbbWScrx6dvIRHsIl7rpvwA==}
     peerDependencies:
@@ -954,6 +968,11 @@ packages:
 
   '@capacitor/synapse@1.0.4':
     resolution: {integrity: sha512-/C1FUo8/OkKuAT4nCIu/34ny9siNHr9qtFezu4kxm6GY1wNFxrCFWjfYx5C1tUhVGz3fxBABegupkpjXvjCHrw==}
+
+  '@capgo/background-geolocation@8.6.5':
+    resolution: {integrity: sha512-vrctMnMvNS0pnebMfWpl5fnAB+QjSrpvDo7YCQhSyLMTs+/dglAp1MpkVh2+j2XuqrF+vupbepTyesNXgM5sUg==}
+    peerDependencies:
+      '@capacitor/core': '>=8.0.0'
 
   '@cloudflare/workers-types@4.20260702.1':
     resolution: {integrity: sha512-mOhf5TUEB1m2vPrxtqoIGfz0fUC9xyxRDx5gWHy5s+OCo6dcV+g7wI1R7gYCMFohhqF/2y2xeKVwMwCJjfn/WA==}
@@ -2792,6 +2811,9 @@ packages:
   eta@4.6.1:
     resolution: {integrity: sha512-odwOCWIEfyStcDCfVBp54924ZnaqXxUUHR9HV8Mt+Kir9pA+EfJ6V8alZRZlLjthQ5jz+Ibm8kscnMYp9qXpMA==}
     engines: {node: '>=20'}
+
+  exifr@7.1.3:
+    resolution: {integrity: sha512-g/aje2noHivrRSLbAUtBPWFbxKdKhgj/xr1vATDdUXPOFYJlQ62Ft0oy+72V6XLIpDJfHs6gXLbBLAolqOXYRw==}
 
   expect-type@1.4.0:
     resolution: {integrity: sha512-KfYbmpRm0VbLjEvVa9yGwCi9GI34xvi7A/HXYWQO65CSD2u3MczUJSuwXKFIxlGsgBQizV9q5J9NHj4VG0n+pA==}
@@ -5089,6 +5111,10 @@ snapshots:
       '@babel/helper-string-parser': 7.29.20
       '@babel/helper-validator-identifier': 7.29.20
 
+  '@capacitor-community/screen-brightness@8.0.0(@capacitor/core@8.7.1)':
+    dependencies:
+      '@capacitor/core': 8.7.1
+
   '@capacitor/android@8.7.1(@capacitor/core@8.7.1)':
     dependencies:
       '@capacitor/core': 8.7.1
@@ -5126,6 +5152,10 @@ snapshots:
       '@capacitor/synapse': 1.0.4
 
   '@capacitor/synapse@1.0.4': {}
+
+  '@capgo/background-geolocation@8.6.5(@capacitor/core@8.7.1)':
+    dependencies:
+      '@capacitor/core': 8.7.1
 
   '@cloudflare/workers-types@4.20260702.1': {}
 
@@ -6939,6 +6969,8 @@ snapshots:
   esutils@2.0.3: {}
 
   eta@4.6.1: {}
+
+  exifr@7.1.3: {}
 
   expect-type@1.4.0: {}
 

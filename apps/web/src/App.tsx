@@ -13,6 +13,7 @@ import { OfflineMapsPage } from './features/offline-maps/OfflineMapsPage';
 import { OverviewPage } from './features/overview/OverviewPage';
 import { ReservationsPage } from './features/reservations/ReservationsPage';
 import { SettingsPage } from './features/settings/SettingsPage';
+import { TodayPage } from './features/today/TodayPage';
 import { TripsHomePage } from './features/trips/TripsHomePage';
 import { syncEngine } from './sync/engine';
 
@@ -68,6 +69,7 @@ export function App() {
         <Routes>
           <Route path="/" element={<TripsHomePage />} />
           <Route path="/trips/:tripId" element={<ItineraryPage />} />
+          <Route path="/trips/:tripId/today" element={<TodayPage />} />
           <Route path="/trips/:tripId/overview" element={<OverviewPage />} />
           <Route path="/trips/:tripId/reservations" element={<ReservationsPage />} />
           <Route path="/trips/:tripId/documents" element={<DocumentsPage />} />

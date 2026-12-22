@@ -95,6 +95,9 @@ export function ExpenseFormModal({
   fxSnapshot,
   currencies,
   editingExpense,
+  initialDate,
+  initialCurrency,
+  initialTimeZone,
 }: {
   open: boolean;
   onOpenChange: (open: boolean) => void;
@@ -110,6 +113,9 @@ export function ExpenseFormModal({
   fxSnapshot: FxRatesSnapshot;
   currencies: string[];
   editingExpense: Expense | null;
+  initialDate?: string;
+  initialCurrency?: string;
+  initialTimeZone?: string;
 }) {
   const { t } = useTranslation();
 
@@ -153,15 +159,18 @@ export function ExpenseFormModal({
       return;
     }
 
-    const firstDest = destinations[0];
-    const defaultDate = firstDest?.arrivalDate || tripStartDate;
-    const suggestedCur = suggestCurrencyForCountry(firstDest?.countryCode, 'EUR');
+    const matchedDest = initialDate
+      ? destinations.find((d) => initialDate >= d.arrivalDate && initialDate <= d.departureDate)
+      : destinations[0];
+    const defaultDate = initialDate || matchedDest?.arrivalDate || tripStartDate;
+    const suggestedCur =
+      initialCurrency || suggestCurrencyForCountry(matchedDest?.countryCode, 'EUR');
 
     setDescription('');
     setOriginalAmount('');
     setOriginalCurrency(suggestedCur);
     setOccurredAtLocal(`${defaultDate}T12:00`);
-    setTimeZone('Europe/Budapest');
+    setTimeZone(initialTimeZone || 'Europe/Budapest');
     setCategory('food');
     setPlaceId('');
     setPaymentMethodId(paymentMethods[0]?.id ?? '');
@@ -173,7 +182,17 @@ export function ExpenseFormModal({
     }
     setSplitValues(equalMap);
     setReceiptFile(null);
-  }, [open, editingExpense, destinations, tripStartDate, paymentMethods, travelers]);
+  }, [
+    open,
+    editingExpense,
+    destinations,
+    tripStartDate,
+    paymentMethods,
+    travelers,
+    initialDate,
+    initialCurrency,
+    initialTimeZone,
+  ]);
 
   // Sugerir moeda ao mudar a data (apenas na criação)
   const handleDateChange = (nextDateTime: string) => {

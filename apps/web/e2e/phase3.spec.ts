@@ -133,7 +133,8 @@ test.describe('Fase 3 — Gastos, Câmbio Honesto e Aba Descobrir Offline', () =
     if (isDesktop) {
       await page.getByRole('link', { name: 'Descobrir' }).first().click();
     } else {
-      await page.locator('nav[aria-label="Navegação inferior"] a', { hasText: 'Descobrir' }).click();
+      await page.getByTestId('mobile-nav-more').click();
+      await page.getByRole('link', { name: 'Descobrir' }).first().click();
     }
 
     await expect(page).toHaveURL(/\/discover/);
