@@ -108,3 +108,8 @@ Funcionalidades registradas para depois do retorno da viagem (sem urgência ante
    - **Cartão de deslocamento entre cidades:** resumo visual dos dias de transição (check-out → transporte → check-in → fuso).
    - **Cofre de emergência:** acesso em 1 toque (mesmo offline) para telefones locais de emergência, consulado, número da apólice de seguro e bloqueio de cartões.
    - **Planejado × Vivido:** comparação lado a lado entre o roteiro planejado antes da viagem e a trilha/passos efetivamente vividos.
+
+---
+
+> 📌 **Plano detalhado de expansão global, Especial "Filmes, Séries e Livros", pacotes por país sob demanda e operação pública gratuita:** veja [ROADMAP_ESCALA.md](./ROADMAP_ESCALA.md).
+
