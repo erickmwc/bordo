@@ -46,6 +46,7 @@ Este documento organiza, em português simples, o plano estratégico para evolui
   - Modal **"Guias offline"** para baixar, atualizar ou remover países com segurança (mostrando espaço liberado e preservando 100% das paradas e notas do roteiro).
 - [x] **6.3 — Linha de Produção Contínua de Novos Países:**
   - Qualquer novo país (ex.: Itália, Japão, Portugal, Argentina, Croácia, Grécia) entra só colocando `data/countries/<CC>/` e rodando `pnpm country:build <CC>` (gera `<CC>.json` + atualiza `countries-index.json` automaticamente, zero alteração de código no app!).
+  - **Regra obrigatória para todos os próximos prompts de países:** a seção `culturalMedia` deve incluir **séries** (`type: "series"`) além de filmes, documentários, livros e música (mínimo sugerido: 2–4 séries relevantes passadas ou filmadas no país, além dos filmes, livros e álbuns/artistas).
 - [ ] **6.4 — Rede de Segurança Mundial:**
   - Manter busca aberta gratuita (OpenStreetMap/Photon + Wikipédia) no botão "+ Adicionar parada" para qualquer cidadezinha do planeta que ainda não tenha guia editorial v2.
 
@@ -122,6 +123,10 @@ Lista viva de diferenciais exclusivos selecionados a partir da análise competit
   - **O que é:** tela cheia de alto contraste com o nome e endereço do hotel/parada no **alfabeto local** (ex.: cirílico na Sérvia, japonês, árabe), mais ~40 frases prontas essenciais (ex.: *"sou alérgico a amendoim"*, *"preciso de uma farmácia"*).
   - **Por que supera os rivais:** nenhum dos concorrentes oferece cartão local legível para mostrar direto ao motorista/atendente.
   - **Como funciona com custo R$ 0:** nomes locais já vêm do OpenStreetMap/catálogo; frases fixas por idioma são traduzidas e revisadas por falante nativo (especialmente alergias e saúde) uma única vez e salvas offline.
+- [ ] **[Prioridade 5 · Esforço Baixo a Médio] Página de Colecionáveis / Adesivos de Viagem (Passaporte de Selos):**
+  - **O que é:** uma página especial em estilo "caderno de passaporte / mala de adesivos" onde o viajante desbloqueia **selos e adesivos ilustrados** conforme visita cada país (e marcos especiais), com data do primeiro registro e contagem da coleção (ex.: *"5/5 países dos Bálcãs & Europa Central"*).
+  - **Por que encanta e diferencia:** traz o prazer tátil de colecionar carimbos de passaporte e adesivos de mala para dentro do Caderno de Bordo — sem gamificação irritante nem anúncios.
+  - **Como funciona com custo R$ 0:** adesivos vetoriais leves (SVG) embutidos no app + desbloqueio 100% local no Dexie com base nos países presentes em viagens concluídas, paradas marcadas como feitas ou Passos GPS registrados no país.
 
 ### Em Avaliação / Integração Futura
 - [ ] **[Observação · Integração futura · Esforço Médio] Modo Surpresa:**
