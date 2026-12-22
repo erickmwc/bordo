@@ -5,7 +5,10 @@ import { defineConfig } from 'vite';
 import { VitePWA } from 'vite-plugin-pwa';
 import { APP_CONFIG } from '@bordo/core';
 
+const basePath = process.env.VITE_BASE_PATH || '/';
+
 export default defineConfig({
+  base: basePath,
   plugins: [
     react(),
     tailwindcss(),
@@ -20,15 +23,16 @@ export default defineConfig({
         theme_color: '#F6F1E7',
         background_color: '#F6F1E7',
         display: 'standalone',
-        start_url: '/',
+        start_url: basePath,
+        scope: basePath,
         icons: [
           {
-            src: '/pwa-192.png',
+            src: `${basePath}pwa-192.png`,
             sizes: '192x192',
             type: 'image/png',
           },
           {
-            src: '/pwa-512.png',
+            src: `${basePath}pwa-512.png`,
             sizes: '512x512',
             type: 'image/png',
             purpose: 'any maskable',
@@ -38,11 +42,11 @@ export default defineConfig({
       workbox: {
         globPatterns: ['**/*.{js,css,html,svg,png,woff2,json,pbf}'],
         maximumFileSizeToCacheInBytes: 10 * 1024 * 1024,
-        navigateFallback: '/index.html',
+        navigateFallback: `${basePath}index.html`,
         navigateFallbackDenylist: [/^\/pb/, /^\/tiles/],
         runtimeCaching: [
           {
-            urlPattern: ({ url }) => url.pathname.startsWith('/map-assets/'),
+            urlPattern: ({ url }) => url.pathname.includes('/map-assets/'),
             handler: 'CacheFirst',
             options: {
               cacheName: 'bordo-map-assets-v1',

@@ -1,5 +1,5 @@
 import { useEffect, useState, type ReactNode } from 'react';
-import { BrowserRouter, MemoryRouter, Navigate, Route, Routes } from 'react-router';
+import { BrowserRouter, HashRouter, MemoryRouter, Navigate, Route, Routes } from 'react-router';
 import { ThemeProvider } from './components/theme/ThemeProvider';
 import { ensureLocalDeviceAndProfile } from './db/database';
 import { ChecklistsPage } from './features/checklists/ChecklistsPage';
@@ -26,6 +26,9 @@ function AppRouter({ children }: { children: ReactNode }) {
     );
   if (isStandalone) {
     return <MemoryRouter initialEntries={['/']}>{children}</MemoryRouter>;
+  }
+  if (import.meta.env.BASE_URL && import.meta.env.BASE_URL !== '/') {
+    return <HashRouter>{children}</HashRouter>;
   }
   return <BrowserRouter>{children}</BrowserRouter>;
 }

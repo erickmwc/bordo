@@ -31,12 +31,14 @@ function getLocalGlyphsUrl(): string {
   if (isStandalonePreview()) {
     return 'https://tiles.openfreemap.org/fonts/{fontstack}/{range}.pbf';
   }
-  return `${getLocalAssetOrigin()}/map-assets/fonts/{fontstack}/{range}.pbf`;
+  const base = import.meta.env.BASE_URL || '/';
+  return `${getLocalAssetOrigin()}${base}map-assets/fonts/{fontstack}/{range}.pbf`;
 }
 
 function getLocalSpriteUrl(theme: ResolvedTheme): string | undefined {
   if (isStandalonePreview()) return undefined;
-  return `${getLocalAssetOrigin()}/map-assets/sprites/v4/${theme}`;
+  const base = import.meta.env.BASE_URL || '/';
+  return `${getLocalAssetOrigin()}${base}map-assets/sprites/v4/${theme}`;
 }
 
 /**
