@@ -57,6 +57,17 @@ export interface CountryFoodCultureItem {
   whereToTry: string;
 }
 
+export interface CountryCulturalMediaItem {
+  title: string;
+  originalTitle?: string | null;
+  type: 'film' | 'series' | 'documentary' | 'book' | 'music' | string;
+  year?: number | string | null;
+  creator?: string | null;
+  relatedPlaces?: string[];
+  whyWatchOrRead: string;
+  contentWarning?: string | null;
+}
+
 export interface CountryMasterOverview {
   currency: {
     code: string;
@@ -79,6 +90,7 @@ export interface CountryMasterOverview {
   monthlyCalendar: CountryMonthlyInfo[];
   regions: CountryRegionInfo[];
   localFoodAndCulture: CountryFoodCultureItem[];
+  culturalMedia?: CountryCulturalMediaItem[];
 }
 
 export interface RecommendationPlace {
@@ -132,7 +144,7 @@ export interface CountryRecommendationCatalog {
 const memoryCache = new Map<SupportedRecommendationCountry, CountryRecommendationCatalog>();
 
 function cacheKey(code: SupportedRecommendationCountry): string {
-  return `rec_catalog_v3:${code}`;
+  return `rec_catalog_v4:${code}`;
 }
 
 function resolveCatalogUrl(code: SupportedRecommendationCountry): string {

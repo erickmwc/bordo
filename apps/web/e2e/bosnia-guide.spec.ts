@@ -15,21 +15,33 @@ test.describe('Guia da Bósnia v2 + Pontuação 0-100 (Descobrir e Autoplanejado
     const tripId = page.url().match(/\/trips\/([^/?]+)/)?.[1] ?? '';
     expect(tripId).not.toBe('');
 
-    // 1. Abrir Descobrir e validar banner multi-guias (BA, RS, PL) e paginação
+    // 1. Abrir Descobrir e validar banner multi-guias (BA, RS, HU, PL) e paginação
     await page.goto(`/trips/${tripId}/discover`);
     await expect(page.getByTestId('discover-country-guide-banner')).toBeVisible();
     await expect(page.getByTestId('discover-open-country-guide-BA')).toBeVisible();
     await expect(page.getByTestId('discover-open-country-guide-RS')).toBeVisible();
+    await expect(page.getByTestId('discover-open-country-guide-HU')).toBeVisible();
     await expect(page.getByTestId('discover-open-country-guide-PL')).toBeVisible();
     await expect(page.getByTestId('discover-show-more-btn')).toBeVisible();
     await expect(page.getByTestId('discover-scoring-panel')).toBeVisible();
 
-    // Validar Sérvia (297 lugares) e Polônia (492 lugares)
+    // Validar Sérvia (297), Polônia (492) e Hungria (702 + aba Filmes, livros e música!)
     await page.getByTestId('discover-country-select').selectOption('RS');
     await expect(page.getByTestId('discover-results-count')).toContainText('297');
     await page.getByTestId('discover-country-select').selectOption('PL');
     await expect(page.getByTestId('discover-results-count')).toContainText('492');
     await expect(page.getByTestId('discover-country-guide-banner')).toContainText(/6 regiões/i);
+    await page.getByTestId('discover-country-select').selectOption('HU');
+    await expect(page.getByTestId('discover-results-count')).toContainText('702');
+    await page.getByTestId('discover-open-country-guide-btn').click();
+    await expect(page.getByTestId('guide-tab-media')).toBeVisible();
+    await page.getByTestId('guide-tab-media').click();
+    await expect(page.getByTestId('guide-media-panel')).toContainText(/O Filho de Saul/i);
+    await page.screenshot({
+      path: `${SCREENSHOT_DIR}/hungary-media-tab-${projectName}-light.png`,
+      fullPage: false,
+    });
+    await page.keyboard.press('Escape');
 
     // Filtrar Bósnia e Herzegovina e confirmar 124 lugares
     await page.getByTestId('discover-country-select').selectOption('BA');

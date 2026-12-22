@@ -12,20 +12,20 @@ Este documento organiza, em português simples, o plano estratégico para evolui
   - **Bósnia e Herzegovina (`BA`):** 124 lugares · 5 regiões · 23 itens gastronômicos
   - **Sérvia (`RS`):** 297 lugares · 5 regiões · 24 itens gastronômicos
   - **Polônia (`PL`):** 492 lugares · 6 regiões · 26 itens gastronômicos
-  - *(Total atual v2: **913 lugares** com **913/913 fotos verificadas** + Hungria e Rep. Tcheca ainda no formato v1)*
+  - **Hungria (`HU`):** 702 lugares · 5 regiões · 28 itens gastronômicos · 18 obras culturais (Filmes, livros e música)
+  - *(Total atual v2: **1.615 lugares** com **1.615/1.615 fotos verificadas** + Rep. Tcheca em andamento)*
 
 ---
 
 ## Etapa 5 — Fechar os 5 Países da Rota 2027 + Especial "Filmes, Séries e Livros"
 **Objetivo:** Deixar todos os países da viagem de abril/2027 no padrão máximo v2 e inaugurar o diferencial cultural do Bordo.
 
-- [ ] **5.1 — Guia completo v2 da Hungria (`HU`):** testar coleta unificada (experimento em 1 prompt) vs. lotes temáticos, auditar qualidade, enriquecer 100% das fotos via `pnpm country:build HU`.
-- [ ] **5.2 — Guia completo v2 da República Tcheca (`CZ`):** Praga (3 lotes), Boêmia do Sul (Český Krumlov), Morávia (Brno/Olomouc), Oeste Termal (Karlovy Vary) e Norte/Bohemian Switzerland.
-- [ ] **5.3 — Expansão opcional da Bósnia (`BA`):** ampliar Sarajevo (25 → ~70) e Herzegovina/Mostar (25 → ~50) usando o Caminho A (lotes temáticos).
+- [x] **5.1 — Guia completo v2 da Hungria (`HU`):** 702 lugares em documento único `full_country` + 100% fotos verificadas + 18 obras culturais via `pnpm country:build HU`.
+- [ ] **5.2 — Guia completo v2 da República Tcheca (`CZ`):** documento único `full_country` (5 regiões + `culturalMedia`).
+- [ ] **5.3 — Expansão opcional da Bósnia (`BA`):** ampliar Sarajevo (25 → ~70) e Herzegovina/Mostar (25 → ~50) usando lotes temáticos.
 - [ ] **5.4 — Especial "Para entrar no clima: Filmes, Séries, Livros e Música":**
-  - Adicionar seção opcional `culturalMedia` em `overview.json` (título em pt-BR + original, tipo `filme | serie | documentario | livro | musica`, ano, diretor/autor, cidade/região retratada, motivo para ver/ler antes de viajar e aviso de tema sensível).
-  - Criar **5ª aba no Guia Completo do País** (`CountryGuideModal.tsx`) 100% offline e sem API paga.
-  - Preencher `culturalMedia` para BA, RS, PL, HU e CZ.
+  - [x] Adicionar seção opcional `culturalMedia` em `overview` e criar **5ª aba no Guia Completo do País** (`CountryGuideModal.tsx`) 100% offline e sem API paga (estreando na Hungria!).
+  - [ ] Preencher `culturalMedia` também para BA, RS, PL (e CZ já inclui).
 
 ---
 

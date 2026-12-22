@@ -1,23 +1,28 @@
 import {
   AlertTriangle,
+  BookOpen,
   Calendar,
+  Clapperboard,
   Compass,
   CreditCard,
+  Film,
   Globe,
   MapPin,
+  Music,
   ShieldAlert,
   Sparkles,
   Thermometer,
   Train,
   Utensils,
 } from 'lucide-react';
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { getMonthShortLabelPt } from '@bordo/core';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Dialog, DialogContent } from '@/components/ui/dialog';
 import type {
+  CountryCulturalMediaItem,
   CountryFoodCultureItem,
   CountryRecommendationCatalog,
 } from './catalog';
@@ -48,6 +53,8 @@ const FOOD_TYPES: Array<'all' | CountryFoodCultureItem['type']> = [
   'experience',
 ];
 
+const MEDIA_TYPES = ['all', 'film', 'series', 'documentary', 'book', 'music'] as const;
+
 export function CountryGuideModal({
   open,
   onOpenChange,
@@ -62,11 +69,24 @@ export function CountryGuideModal({
   onSelectRegion: (countryCode: string, regionId: string) => void;
 }) {
   const { t } = useTranslation();
-  const [tab, setTab] = useState<'calendar' | 'regions' | 'practical' | 'food'>('calendar');
+  const [tab, setTab] = useState<'calendar' | 'regions' | 'practical' | 'food' | 'media'>('calendar');
   const [selectedMonth, setSelectedMonth] = useState<number>(initialMonth ?? 5);
   const [foodFilter, setFoodFilter] = useState<'all' | CountryFoodCultureItem['type']>('all');
+  const [mediaFilter, setMediaFilter] = useState<string>('all');
 
   const overview = catalog?.overview;
+  const culturalMedia = useMemo<CountryCulturalMediaItem[]>(
+    () => overview?.culturalMedia ?? [],
+    [overview?.culturalMedia],
+  );
+
+  // Ao trocar de país no modal, evitar ficar preso na aba media se o outro país ainda não tiver
+  useEffect(() => {
+    if (tab === 'media' && culturalMedia.length === 0) {
+      setTab('calendar');
+    }
+    setMediaFilter('all');
+  }, [catalog?.countryCode, culturalMedia.length, tab]);
 
   const activeMonthInfo = useMemo(() => {
     if (!overview) return null;
@@ -83,7 +103,25 @@ export function CountryGuideModal({
     return overview.localFoodAndCulture.filter((item) => item.type === foodFilter);
   }, [overview, foodFilter]);
 
+  const availableMediaTypes = useMemo(() => {
+    const present = new Set(culturalMedia.map((m) => m.type));
+    return MEDIA_TYPES.filter((mt) => mt === 'all' || present.has(mt));
+  }, [culturalMedia]);
+
+  const filteredMedia = useMemo(() => {
+    if (mediaFilter === 'all') return culturalMedia;
+    return culturalMedia.filter((m) => m.type === mediaFilter);
+  }, [culturalMedia, mediaFilter]);
+
   if (!catalog || !overview) return null;
+
+  const tabs: Array<readonly ['calendar' | 'regions' | 'practical' | 'food' | 'media', typeof Calendar]> = [
+    ['calendar', Calendar],
+    ['regions', Compass],
+    ['practical', ShieldAlert],
+    ['food', Utensils],
+    ...(culturalMedia.length > 0 ? ([['media', Clapperboard]] as const) : []),
+  ];
 
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
@@ -98,14 +136,7 @@ export function CountryGuideModal({
         <div className="space-y-4" data-testid="country-guide-modal">
           {/* Abas */}
           <div className="flex flex-wrap gap-1.5 border-b border-line pb-3">
-            {(
-              [
-                ['calendar', Calendar],
-                ['regions', Compass],
-                ['practical', ShieldAlert],
-                ['food', Utensils],
-              ] as const
-            ).map(([key, Icon]) => (
+            {tabs.map(([key, Icon]) => (
               <button
                 key={key}
                 type="button"
@@ -387,6 +418,110 @@ export function CountryGuideModal({
                       <p className="text-[11px] text-ink">
                         <strong>Onde provar:</strong> {item.whereToTry}
                       </p>
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
+          )}
+
+          {/* 5. Filmes, livros e música (Para entrar no clima) */}
+          {tab === 'media' && culturalMedia.length > 0 && (
+            <div className="space-y-3" data-testid="guide-media-panel">
+              <p className="text-xs text-ink-muted">{t('discover.guide.mediaSubtitle')}</p>
+
+              <div className="flex flex-wrap gap-1.5">
+                {availableMediaTypes.map((mt) => (
+                  <button
+                    key={mt}
+                    type="button"
+                    onClick={() => setMediaFilter(mt)}
+                    className={`rounded-full border px-3 py-1 text-xs font-medium transition-colors cursor-pointer ${
+                      mediaFilter === mt
+                        ? 'border-terracotta bg-terracotta text-white'
+                        : 'border-line bg-surface-muted text-ink-muted hover:text-ink'
+                    }`}
+                  >
+                    {t(`discover.guide.mediaTypes.${mt}`)}
+                  </button>
+                ))}
+              </div>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                {filteredMedia.map((item) => {
+                  const TypeIcon =
+                    item.type === 'book'
+                      ? BookOpen
+                      : item.type === 'music'
+                        ? Music
+                        : Film;
+                  const typeLabel =
+                    item.type === 'film' ||
+                    item.type === 'series' ||
+                    item.type === 'documentary' ||
+                    item.type === 'book' ||
+                    item.type === 'music'
+                      ? t(`discover.guide.mediaTypes.${item.type}`)
+                      : item.type;
+
+                  return (
+                    <div
+                      key={`${item.type}-${item.title}`}
+                      className="rounded-2xl border border-line bg-paper/70 p-3.5 space-y-2"
+                    >
+                      <div className="flex items-start justify-between gap-2">
+                        <div className="space-y-0.5">
+                          <h4 className="font-serif text-sm font-bold text-ink leading-snug">
+                            {item.title}
+                            {item.year ? (
+                              <span className="font-sans text-xs font-normal text-ink-muted">
+                                {' '}
+                                ({item.year})
+                              </span>
+                            ) : null}
+                          </h4>
+                          {item.originalTitle && item.originalTitle !== item.title && (
+                            <p className="text-[11px] italic text-ink-muted">
+                              {item.originalTitle}
+                            </p>
+                          )}
+                          {item.creator && (
+                            <p className="text-[11px] font-medium text-ink-muted">{item.creator}</p>
+                          )}
+                        </div>
+                        <Badge variant="seagreen" className="shrink-0">
+                          <TypeIcon className="h-3 w-3" />
+                          {typeLabel}
+                        </Badge>
+                      </div>
+
+                      <p className="text-xs leading-relaxed text-ink">{item.whyWatchOrRead}</p>
+
+                      {item.relatedPlaces && item.relatedPlaces.length > 0 && (
+                        <div className="flex flex-wrap items-center gap-1 pt-0.5">
+                          <span className="text-[10px] font-semibold text-ink-muted">
+                            {t('discover.guide.relatedPlaces')}
+                          </span>
+                          {item.relatedPlaces.map((rp) => (
+                            <span
+                              key={rp}
+                              className="rounded-md bg-surface-muted px-1.5 py-0.5 text-[10px] text-ink"
+                            >
+                              {rp}
+                            </span>
+                          ))}
+                        </div>
+                      )}
+
+                      {item.contentWarning && (
+                        <p className="text-[11px] text-terracotta flex items-start gap-1">
+                          <AlertTriangle className="h-3 w-3 shrink-0 mt-0.5" />
+                          <span>
+                            <strong>{t('discover.guide.contentWarning')}</strong>{' '}
+                            {item.contentWarning}
+                          </span>
+                        </p>
+                      )}
                     </div>
                   );
                 })}

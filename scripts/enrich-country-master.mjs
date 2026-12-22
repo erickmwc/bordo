@@ -61,6 +61,18 @@ const CURATED_COMMONS_HINTS = {
   'pirot-kod-pirocanca': ['Pirot Serbia', 'Pirot fortress'],
   'kopaonik-restaurante-mecava': ['Kopaonik ski', 'Karadjordjeva snicla'],
   'sokobanja-restaurante-marko-polo': ['Sokograd', 'Rtanj Serbia'],
+  'tisza-to-barco': ['Lake Tisza Hungary', 'Tisza-tó'],
+  'zselic-parque-estrelas': ['Zselic Hungary', 'Zselic forest'],
+  'sopron-loverek-karoly': ['Károly-kilátó Sopron', 'Sopron tower'],
+  'berekfurdo-termas': ['Berekfürdő', 'Hungarian thermal bath'],
+  'cserkeszolo-termas': ['Cserkeszőlő', 'Thermal bath Hungary'],
+  'sopron-vinho-kekfrankos': ['Sopron Firewatch Tower', 'Hungarian red wine'],
+  'szombathely-iseum': ['Iseum Szombathely', 'Szombathely'],
+  'kecskemet-museu-brinquedos': ['Kecskemét Hungary', 'Kecskemét center'],
+  'kecskemet-sinagoga': ['Kecskemét Synagogue', 'Kecskemét'],
+  'szekesfehervar-relogio-musical': ['Székesfehérvár', 'Székesfehérvár old town'],
+  'sopron-sinagoga-antiga': ['Sopron Old Synagogue', 'Synagogue Sopron'],
+  'godollo-arboreto': ['Gödöllő Palace park', 'Gödöllő'],
 };
 
 function stripHtml(str) {
@@ -356,42 +368,73 @@ async function processWithConcurrency(items, concurrency, worker) {
 async function main() {
   const countryCode = (process.argv[2] || 'BA').toUpperCase();
   const countryDir = path.join(ROOT, 'data', 'countries', countryCode);
+  const fullPath = path.join(countryDir, 'full.json');
   const overviewPath = path.join(countryDir, 'overview.json');
   const regionsDir = path.join(countryDir, 'regions');
   const outPath = path.join(ROOT, 'apps', 'web', 'public', 'recommendations', `${countryCode}.json`);
 
-  if (!fs.existsSync(overviewPath)) {
-    console.error(`Arquivo não encontrado: ${overviewPath}`);
-    process.exit(1);
-  }
-
-  const overview = JSON.parse(fs.readFileSync(overviewPath, 'utf8'));
-  const regionFiles = fs
-    .readdirSync(regionsDir)
-    .filter((f) => f.endsWith('.json'))
-    .sort();
-
+  let overview = null;
+  let countryName = countryCode;
   const rawPlaces = [];
   const seenSlugs = new Set();
   let duplicateSlugs = 0;
+  let sourceCount = 0;
 
-  for (const file of regionFiles) {
-    const fileBase = file.replace(/\.json$/, '');
-    const regionData = JSON.parse(fs.readFileSync(path.join(regionsDir, file), 'utf8'));
-    const canonicalRegion = resolveCanonicalRegion(fileBase, regionData, overview.regions || []);
-
-    for (const p of regionData.places || []) {
+  if (fs.existsSync(fullPath)) {
+    const fullDoc = JSON.parse(fs.readFileSync(fullPath, 'utf8'));
+    overview = fullDoc.overview || fullDoc;
+    countryName = fullDoc.countryName || overview.countryName || countryCode;
+    sourceCount++;
+    const regionsList = overview.regions || [];
+    for (const p of fullDoc.places || []) {
       if (!p.slug || seenSlugs.has(p.slug)) {
         duplicateSlugs++;
         continue;
       }
       seenSlugs.add(p.slug);
+      const canonicalRegion =
+        regionsList.find((r) => r.id === p.regionId) ??
+        resolveCanonicalRegion(p.regionId || 'default', { regionId: p.regionId }, regionsList);
       rawPlaces.push({
         ...p,
         countryCode,
         regionId: canonicalRegion.id,
         regionName: canonicalRegion.name,
       });
+    }
+  } else if (fs.existsSync(overviewPath)) {
+    overview = JSON.parse(fs.readFileSync(overviewPath, 'utf8'));
+    countryName = overview.countryName || countryCode;
+  } else {
+    console.error(`Arquivo não encontrado: ${fullPath} nem ${overviewPath}`);
+    process.exit(1);
+  }
+
+  if (fs.existsSync(regionsDir)) {
+    const regionFiles = fs
+      .readdirSync(regionsDir)
+      .filter((f) => f.endsWith('.json'))
+      .sort();
+
+    for (const file of regionFiles) {
+      sourceCount++;
+      const fileBase = file.replace(/\.json$/, '');
+      const regionData = JSON.parse(fs.readFileSync(path.join(regionsDir, file), 'utf8'));
+      const canonicalRegion = resolveCanonicalRegion(fileBase, regionData, overview.regions || []);
+
+      for (const p of regionData.places || []) {
+        if (!p.slug || seenSlugs.has(p.slug)) {
+          duplicateSlugs++;
+          continue;
+        }
+        seenSlugs.add(p.slug);
+        rawPlaces.push({
+          ...p,
+          countryCode,
+          regionId: canonicalRegion.id,
+          regionName: canonicalRegion.name,
+        });
+      }
     }
   }
 
@@ -417,7 +460,7 @@ async function main() {
   }
 
   console.log(
-    `[${countryCode}] Enriquecendo ${rawPlaces.length} lugares de ${regionFiles.length} arquivo(s) ` +
+    `[${countryCode}] Enriquecendo ${rawPlaces.length} lugares de ${sourceCount} arquivo(s) ` +
       `(reaproveitando ${existingBySlug.size} fotos já verificadas)...`,
   );
 
@@ -516,7 +559,7 @@ async function main() {
   const output = {
     schemaVersion: 'bordo-country-master-v2',
     countryCode,
-    countryName: overview.countryName,
+    countryName,
     generatedAt: new Date().toISOString(),
     attributions: {
       wikidata: 'Wikidata (CC0 1.0)',
@@ -529,6 +572,9 @@ async function main() {
       monthlyCalendar: overview.monthlyCalendar,
       regions: overview.regions,
       localFoodAndCulture: overview.localFoodAndCulture,
+      ...(Array.isArray(overview.culturalMedia) && overview.culturalMedia.length > 0
+        ? { culturalMedia: overview.culturalMedia }
+        : {}),
     },
     places: enrichedPlaces,
   };
