@@ -84,10 +84,45 @@ Este documento organiza, em português simples, o plano estratégico para evolui
 
 ## Diferenciais Priorizados (Comparativo de Mercado · Prioridade 1 = maior → 5 = menor)
 
-Lista viva de diferenciais exclusivos selecionados a partir da análise competitiva contra Wanderlog e TripProf (sempre com **custo R$ 0** e **zero tokens de IA**):
+Lista viva de diferenciais exclusivos selecionados a partir da análise competitiva contra Wanderlog e TripProf (sempre com **custo ~R$ 0** e **zero tokens de IA**):
 
+### Prioridade 3
+- [ ] **[Prioridade 3 · Esforço Médio] Dia Gêmeo de chuva:**
+  - **O que é:** cada dia já nasce com um plano B. Choveu, um toque troca atrações ao ar livre (mirantes/parques) por museus/espaços fechados e empurra o mirante para outro dia de sol — sem mexer em reservas com hora marcada.
+  - **Por que supera os rivais:** nem Wanderlog nem TripProf ajustam o roteiro automaticamente por clima.
+  - **Como funciona com custo R$ 0:** o Bordo já tem a nota de "dia de chuva" (`goodOnRainyDay` / `rainyDayMode`) e o motor matemático local do Autoplanejar.
+- [ ] **[Prioridade 3 · Esforço Médio a Alto] Livro de Bordo eterno (HTML único + PDF):**
+  - **O que é:** ao fim da viagem, o app gera um arquivo único e bonito (`.html` autocontido com mapa animado, fotos reduzidas, passos e textos do diário) que abre em qualquer navegador daqui a 20 anos — além da versão em PDF pronta para imprimir.
+  - **Por que supera os rivais:** o Polarsteps vende livro impresso e o TripProf prende as memórias no servidor deles; aqui a lembrança é um arquivo eterno que pertence ao viajante.
+  - **Como funciona com custo R$ 0:** tudo é montado localmente no aparelho com as fotos já reduzidas; nada sobe para servidor.
+
+### Prioridade 4
+- [ ] **[Prioridade 4 · Esforço Baixo] Prova do Modo Avião:**
+  - **O que é:** antes de embarcar, 1 toque testa tudo no aparelho e responde **"Pronto para voar"** ou aponta exatamente o que falta (ex.: *"Falta baixar o mapa offline de Cracóvia"*, *"Falta PDF do voo"*). Confere mapas, PDFs, guias dos países da rota e cotações salvas.
+  - **Por que supera os rivais:** no Wanderlog, o próprio conselho oficial é testar manualmente em modo avião por conta própria.
+  - **Como funciona com custo R$ 0:** extensão direta do Painel de Saúde verificando os caches locais do Dexie/Service Worker.
+- [ ] **[Prioridade 4 · Esforço Médio] "O que cabe agora?" (Modo Janela de Tempo):**
+  - **O que é:** você informa *"tenho 1h40 até o trem"* e o app lista exatamente o que dá para visitar perto da sua posição atual **e voltar a tempo**, destacando a hora-limite de saída.
+  - **Por que supera os rivais:** outros apps só mostram lugares próximos, sem garantir retorno com margem de segurança.
+  - **Como funciona com custo R$ 0:** combina nota 0–100 + distância GPS + `durationMinutes` do catálogo + margem de folga generosa (compensando trajeto real vs. linha reta).
+
+### Prioridade 5
 - [ ] **[Prioridade 5 · Esforço Baixo] Viagem num link, sem conta (ótimo para grupos também):**
   - **O que é:** um botão gera um link ou QR code da viagem. Quem abre vê o roteiro inteiro (mesmo sem criar conta) e pode tocar em **"Copiar para mim"**. Gastos pessoais e documentos/passagens ficam automaticamente de fora por privacidade.
   - **Por que supera os rivais:** no TripProf, quem entra numa viagem grátis só lê; no Wanderlog, o plano fica preso no servidor deles e exige conta.
-  - **Como funciona com custo R$ 0:** o roteiro vai compactado dentro do próprio endereço após o `#` (hash da URL), que nunca é enviado a nenhum servidor. Para viagens muito grandes (ou envio em grupo), gera automaticamente um arquivo leve (`.bordo.json` / `.zip` de roteiro) pronto para mandar direto no WhatsApp.
+  - **Como funciona com custo R$ 0:** o roteiro vai compactado dentro do próprio endereço após o `#` (hash da URL), que nunca é enviado a nenhum servidor. Para viagens muito grandes (ou envio em grupo), gera automaticamente um arquivo leve pronto para mandar no WhatsApp.
+- [ ] **[Prioridade 5 · Esforço Baixo] Mostre ao Taxista (Cartão Local em Tela Cheia):**
+  - **O que é:** tela cheia de alto contraste com o nome e endereço do hotel/parada no **alfabeto local** (ex.: cirílico na Sérvia, japonês, árabe), mais ~40 frases prontas essenciais (ex.: *"sou alérgico a amendoim"*, *"preciso de uma farmácia"*).
+  - **Por que supera os rivais:** nenhum dos concorrentes oferece cartão local legível para mostrar direto ao motorista/atendente.
+  - **Como funciona com custo R$ 0:** nomes locais já vêm do OpenStreetMap/catálogo; frases fixas por idioma são traduzidas e revisadas por falante nativo (especialmente alergias e saúde) uma única vez e salvas offline.
+
+### Em Avaliação / Integração Futura
+- [ ] **[Observação · Integração futura · Esforço Médio] Modo Surpresa:**
+  - **O que é:** quem planeja esconde o destino e envia uma viagem lacrada ao parceiro/amigo, com envelopes que abrem por data ou GPS (*"leve casaco"*, *"vá ao portão 12"*, *"é Budapeste!"*).
+  - **Nota do dono:** já existe um outro projeto/app próprio feito separadamente com esse conceito — avaliar trazer/integrar para dentro do Bordo no futuro (usando a mesma mecânica de link sem servidor da ideia "Viagem num link").
+- [ ] **[Prioridade a definir · Esforço Médio] Índice Bordo do Câmbio (Página Pública Mensal):**
+  - **O que é:** ranking público mensal mostrando quanto cada cartão/conta multimoeda realmente cobrou acima da cotação de referência, medido a partir de conciliações reais de faturas enviadas voluntariamente e de forma anônima pelos viajantes (apenas 3 campos: nome do cartão, mês e % acima da referência).
+  - **Por que gera divulgação orgânica:** nenhum rival tem conciliação de fatura real; jornalistas, YouTubers e blogs de milhas adoram citar esse tipo de índice transparente.
+  - **Como funciona com custo R$ 0:** coleta anônima via Cloudflare Workers (plano grátis: 100 mil req/dia) + publicação apenas com volume mínimo de amostras por cartão e metodologia aberta.
+
 
