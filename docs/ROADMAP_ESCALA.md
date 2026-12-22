@@ -79,3 +79,15 @@ Este documento organiza, em português simples, o plano estratégico para evolui
   - **Atlas Pessoal Acumulativo** (mapa-múndi com todos os países e km percorridos);
   - **Medidor de cansaço do dia**, **Cartão de deslocamento entre cidades**, **Cofre de emergência offline** e **Planejado × Vivido**;
   - **Novos idiomas** (`en`, `es`) sobre a base `i18next` já pronta.
+
+---
+
+## Diferenciais Priorizados (Comparativo de Mercado · Prioridade 1 = maior → 5 = menor)
+
+Lista viva de diferenciais exclusivos selecionados a partir da análise competitiva contra Wanderlog e TripProf (sempre com **custo R$ 0** e **zero tokens de IA**):
+
+- [ ] **[Prioridade 5 · Esforço Baixo] Viagem num link, sem conta (ótimo para grupos também):**
+  - **O que é:** um botão gera um link ou QR code da viagem. Quem abre vê o roteiro inteiro (mesmo sem criar conta) e pode tocar em **"Copiar para mim"**. Gastos pessoais e documentos/passagens ficam automaticamente de fora por privacidade.
+  - **Por que supera os rivais:** no TripProf, quem entra numa viagem grátis só lê; no Wanderlog, o plano fica preso no servidor deles e exige conta.
+  - **Como funciona com custo R$ 0:** o roteiro vai compactado dentro do próprio endereço após o `#` (hash da URL), que nunca é enviado a nenhum servidor. Para viagens muito grandes (ou envio em grupo), gera automaticamente um arquivo leve (`.bordo.json` / `.zip` de roteiro) pronto para mandar direto no WhatsApp.
+
