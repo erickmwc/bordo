@@ -681,10 +681,13 @@
       "wheelchair": "Acessível",
       "needsCar": "Melhor de carro"
     },
+    "showMore": "Mostrar mais ({{remaining}} restantes)",
     "guide": {
       "openButton": "Guia completo de {{country}}",
+      "availableGuidesTitle": "Guias completos offline disponíveis",
+      "availableGuidesSubtitle": "Clima mês a mês, regiões, dinheiro, segurança, transportes e gastronomia típica de cada país.",
       "bannerTitle": "Guia completo: {{country}}",
-      "bannerSubtitle": "Clima mês a mês, 5 regiões, dinheiro, segurança, transportes e {{foodCount}} sabores e experiências locais.",
+      "bannerSubtitle": "Clima mês a mês, {{regionCount}} regiões, dinheiro, segurança, transportes e {{foodCount}} sabores e experiências locais.",
       "tabs": {
         "calendar": "Mês a mês",
         "regions": "Regiões",

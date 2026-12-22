@@ -1,0 +1,4415 @@
+{
+  "schemaVersion": "bordo-country-master-v2",
+  "part": "region_places",
+  "countryCode": "RS",
+  "regionId": "vojvodina-north",
+  "regionName": "Vojvodina",
+  "places": [
+    {
+      "slug": "novi-sad-fortaleza-petrovaradin",
+      "name": "Fortaleza de Petrovaradin",
+      "localName": "Petrovaradinska tvrđava",
+      "city": "Petrovaradin",
+      "baseCity": "Novi Sad",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 2.8,
+      "estimatedTravelMinutesFromBase": 10,
+      "category": "monument",
+      "isUnesco": false,
+      "lat": 45.25216,
+      "lng": 19.86383,
+      "address": "Petrovaradin, margem direita do Danúbio",
+      "wikipediaTitle": "Petrovaradin_Fortress",
+      "commonsSearchQuery": "Petrovaradin Fortress Novi Sad",
+      "scores": {
+        "historyAndCulture": 9,
+        "museums": 5,
+        "panoramicsAndPhoto": 10,
+        "natureAndOutdoors": 4,
+        "architectureAndTowns": 9,
+        "foodAndCoffee": 4,
+        "adventureAndSports": 3,
+        "relaxAndSlow": 8,
+        "nightlifeAndVibe": 4,
+        "iconicMustSee": 10,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "Gramados verdes e subida confortável.",
+          "summer": "Calor forte à tarde; em julho pode haver evento e acesso controlado.",
+          "autumn": "Luz dourada sobre o Danúbio e menos excursões.",
+          "winter": "Vento forte no alto e degraus escorregadios."
+        }
+      },
+      "travelerFit": {
+        "solo": 10,
+        "couple": 10,
+        "familyKids": 8,
+        "seniors": 6,
+        "budgetTier": "free",
+        "physicalEffort": 4,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 120,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "afternoon",
+          "sunset"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": "0",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Área externa aberta 24h",
+        "pairWellWithSlugs": [
+          "petrovaradin-torre-do-relogio",
+          "petrovaradin-museu-e-galerias-subterraneas"
+        ]
+      },
+      "summary": "Enorme fortaleza austríaca erguida entre 1692 e o fim do século XVIII, chamada de 'Gibraltar do Danúbio'. Do terraço se vê Novi Sad inteira. Por baixo há cerca de 16 km de galerias em quatro níveis.",
+      "practicalTips": "Atravesse a ponte Varadin a pé, uns 25 minutos desde o centro, e suba pela escadaria. O terraço dos restaurantes é o melhor lugar no pôr do sol. O festival EXIT, que acontecia aqui, passou por mudanças, então confira a edição do ano."
+    },
+    {
+      "slug": "petrovaradin-torre-do-relogio",
+      "name": "Torre do relógio 'bêbado'",
+      "localName": "Sat-kula (Pijani sat)",
+      "city": "Petrovaradin",
+      "baseCity": "Novi Sad",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 2.7,
+      "estimatedTravelMinutesFromBase": 10,
+      "category": "viewpoint",
+      "isUnesco": false,
+      "lat": 45.25355,
+      "lng": 19.86119,
+      "address": "Terraço da Fortaleza de Petrovaradin",
+      "wikipediaTitle": "Petrovaradin_Clock_Tower",
+      "commonsSearchQuery": "Petrovaradin Clock Tower",
+      "scores": {
+        "historyAndCulture": 6,
+        "museums": 0,
+        "panoramicsAndPhoto": 10,
+        "natureAndOutdoors": 1,
+        "architectureAndTowns": 7,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 6,
+        "nightlifeAndVibe": 1,
+        "iconicMustSee": 9,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "Bom ponto para ver o rio cheio.",
+          "summer": "Chegue uma hora antes do pôr do sol para achar lugar.",
+          "autumn": "As melhores cores de fim de tarde.",
+          "winter": "Vista limpa nos dias frios e secos."
+        }
+      },
+      "travelerFit": {
+        "solo": 9,
+        "couple": 10,
+        "familyKids": 8,
+        "seniors": 6,
+        "budgetTier": "free",
+        "physicalEffort": 3,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 20,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "sunset"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": "0",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Vista externa 24h",
+        "pairWellWithSlugs": [
+          "novi-sad-fortaleza-petrovaradin",
+          "petrovaradin-museu-e-galerias-subterraneas"
+        ]
+      },
+      "summary": "Símbolo da fortaleza, com os ponteiros trocados: o grande marca as horas, para os pescadores enxergarem de longe. Fica na beira do terraço, com a vista mais fotografada da cidade.",
+      "practicalTips": "Não se entra na torre; o programa é a vista. O relógio também costuma atrasar no frio, daí o apelido. Leve um casaco, porque venta mesmo no verão."
+    },
+    {
+      "slug": "petrovaradin-museu-e-galerias-subterraneas",
+      "name": "Museu da Cidade e galerias subterrâneas",
+      "localName": "Muzej grada Novog Sada i podzemne vojne galerije",
+      "city": "Petrovaradin",
+      "baseCity": "Novi Sad",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 2.8,
+      "estimatedTravelMinutesFromBase": 10,
+      "category": "museum",
+      "isUnesco": false,
+      "lat": 45.25216,
+      "lng": 19.86217,
+      "address": "Tvrđava 4, Petrovaradin",
+      "wikipediaTitle": "City_Museum_of_Novi_Sad",
+      "commonsSearchQuery": "Petrovaradin Fortress underground tunnels",
+      "scores": {
+        "historyAndCulture": 9,
+        "museums": 8,
+        "panoramicsAndPhoto": 1,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 6,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 4,
+        "relaxAndSlow": 1,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 8,
+        "hiddenGem": 2
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "spring": "Marque a visita junto com o passeio pelas muralhas.",
+          "summer": "Fresco lá embaixo, ótimo nas horas mais quentes.",
+          "autumn": "Grupos menores que no verão.",
+          "winter": "A temperatura embaixo quase não muda; abrigue-se."
+        }
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 8,
+        "familyKids": 8,
+        "seniors": 4,
+        "budgetTier": "low",
+        "physicalEffort": 3,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 75,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": "700",
+        "currency": "RSD",
+        "advanceBooking": "recommended",
+        "openingPattern": "Terça a domingo, 9h–17h; galerias só com guia, em horários marcados",
+        "pairWellWithSlugs": [
+          "novi-sad-fortaleza-petrovaradin",
+          "petrovaradin-torre-do-relogio"
+        ]
+      },
+      "summary": "Museu instalado no antigo arsenal, com a vida da cidade nos séculos XVIII a XX. Dele saem as visitas guiadas a cerca de 1 km dos túneis militares, com seteiras, armadilhas e corredores escuros.",
+      "practicalTips": "Em 2024 o museu custava 400 RSD e as galerias, 300. Pergunte pelo horário em inglês assim que chegar. Não é indicado para quem tem claustrofobia. Leve casaco e sapato fechado."
+    },
+    {
+      "slug": "novi-sad-praca-da-liberdade",
+      "name": "Praça da Liberdade e prefeitura",
+      "localName": "Trg slobode i Gradska kuća",
+      "city": "Novi Sad",
+      "baseCity": "Novi Sad",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.1,
+      "estimatedTravelMinutesFromBase": 1,
+      "category": "attraction",
+      "isUnesco": false,
+      "lat": 45.25512,
+      "lng": 19.84489,
+      "address": "Trg slobode, Stari Grad",
+      "wikipediaTitle": "Novi_Sad_City_Hall",
+      "commonsSearchQuery": "Novi Sad Freedom Square City Hall",
+      "scores": {
+        "historyAndCulture": 7,
+        "museums": 0,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 9,
+        "foodAndCoffee": 5,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 6,
+        "nightlifeAndVibe": 4,
+        "iconicMustSee": 9,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "Mesas ao ar livre e eventos de rua.",
+          "summer": "Cheia à noite; de dia, o piso reflete muito calor.",
+          "autumn": "Boa base para passear pelo centro.",
+          "winter": "Feira e pista de inverno costumam ocupar a praça."
+        }
+      },
+      "travelerFit": {
+        "solo": 9,
+        "couple": 9,
+        "familyKids": 9,
+        "seniors": 9,
+        "budgetTier": "free",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 30,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "evening"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": "0",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Aberta 24h",
+        "pairWellWithSlugs": [
+          "novi-sad-igreja-nome-de-maria",
+          "novi-sad-ruas-zmaj-jovina-dunavska",
+          "novi-sad-sinagoga"
+        ]
+      },
+      "summary": "Praça principal, com a prefeitura neorrenascentista de 1895 de um lado e a igreja católica do outro. No centro está a estátua de Svetozar Miletić, prefeito e líder político sérvio do século XIX.",
+      "practicalTips": "Repare no Palácio do Homem de Ferro, na esquina, com um cavaleiro no topo. Comece o passeio a pé aqui e siga pela Zmaj Jovina."
+    },
+    {
+      "slug": "novi-sad-igreja-nome-de-maria",
+      "name": "Igreja do Nome de Maria",
+      "localName": "Crkva imena Marijinog",
+      "city": "Novi Sad",
+      "baseCity": "Novi Sad",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.1,
+      "estimatedTravelMinutesFromBase": 1,
+      "category": "church",
+      "isUnesco": false,
+      "lat": 45.25556,
+      "lng": 19.84556,
+      "address": "Trg slobode",
+      "wikipediaTitle": "Name_of_Mary_Church",
+      "commonsSearchQuery": "Name of Mary Church Novi Sad",
+      "scores": {
+        "historyAndCulture": 6,
+        "museums": 0,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 9,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 5,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 8,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "spring": "Luz boa na fachada durante a manhã.",
+          "summer": "Interior fresco para uma pausa breve.",
+          "autumn": "Bonita iluminada quando anoitece cedo.",
+          "winter": "O telhado colorido contrasta com o céu claro."
+        }
+      },
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 5,
+        "seniors": 8,
+        "budgetTier": "free",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 20,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": "0",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Diariamente durante o dia; horário exato não confirmado",
+        "pairWellWithSlugs": [
+          "novi-sad-praca-da-liberdade",
+          "novi-sad-ruas-zmaj-jovina-dunavska",
+          "novi-sad-catedral-sao-jorge"
+        ]
+      },
+      "summary": "Maior igreja da cidade, neogótica, do fim do século XIX, que muita gente chama de catedral, embora não seja. A torre passa de 70 metros e o telhado tem telhas de cerâmica colorida.",
+      "practicalTips": "Entrada grátis fora das missas. Para a foto do telhado, afaste-se até o lado da prefeitura."
+    },
+    {
+      "slug": "novi-sad-ruas-zmaj-jovina-dunavska",
+      "name": "Ruas Zmaj Jovina e Dunavska",
+      "localName": "Zmaj Jovina i Dunavska ulica",
+      "city": "Novi Sad",
+      "baseCity": "Novi Sad",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.3,
+      "estimatedTravelMinutesFromBase": 4,
+      "category": "attraction",
+      "isUnesco": false,
+      "lat": 45.25629,
+      "lng": 19.84721,
+      "address": "Zmaj Jovina e Dunavska, Stari Grad",
+      "wikipediaTitle": null,
+      "commonsSearchQuery": "Dunavska street Novi Sad",
+      "scores": {
+        "historyAndCulture": 6,
+        "museums": 0,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 8,
+        "foodAndCoffee": 8,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 7,
+        "nightlifeAndVibe": 6,
+        "iconicMustSee": 8,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "Flores nas janelas e sorveterias reabertas.",
+          "summer": "Movimento até tarde; as passagens internas têm sombra.",
+          "autumn": "Ótimas para cafés e lojas sem pressa.",
+          "winter": "Luzes de fim de ano e vinho quente."
+        }
+      },
+      "travelerFit": {
+        "solo": 9,
+        "couple": 10,
+        "familyKids": 9,
+        "seniors": 9,
+        "budgetTier": "free",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 60,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "afternoon",
+          "evening"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": "0",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Abertas 24h; lojas em horário comercial",
+        "pairWellWithSlugs": [
+          "novi-sad-praca-da-liberdade",
+          "novi-sad-catedral-sao-jorge",
+          "novi-sad-parque-danubio"
+        ]
+      },
+      "summary": "As duas ruas de pedestres mais bonitas do centro, com casas baixas coloridas dos séculos XVIII e XIX, cafés e pátios internos. Levam da praça principal ao parque do Danúbio.",
+      "practicalTips": "Entre nas passagens (pasaži), onde ficam bares e ateliês. As sorveterias da Dunavska são uma tradição dos moradores."
+    },
+    {
+      "slug": "novi-sad-catedral-sao-jorge",
+      "name": "Catedral de São Jorge e Palácio do Bispo",
+      "localName": "Saborna crkva Svetog Đorđa i Vladičanski dvor",
+      "city": "Novi Sad",
+      "baseCity": "Novi Sad",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.5,
+      "estimatedTravelMinutesFromBase": 6,
+      "category": "church",
+      "isUnesco": false,
+      "lat": 45.25722,
+      "lng": 19.84806,
+      "address": "Nikole Pašića 4",
+      "wikipediaTitle": "Saint_George_Cathedral,_Novi_Sad",
+      "commonsSearchQuery": "Bishop's Palace Novi Sad",
+      "scores": {
+        "historyAndCulture": 7,
+        "museums": 0,
+        "panoramicsAndPhoto": 7,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 9,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 4,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 6,
+        "hiddenGem": 2
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "spring": "Fachada do palácio com sol pela manhã.",
+          "summer": "Pausa fresca no fim da rua de pedestres.",
+          "autumn": "Tijolos avermelhados combinam com a luz da estação.",
+          "winter": "Serviços ortodoxos de Natal no início de janeiro."
+        }
+      },
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 3,
+        "seniors": 8,
+        "budgetTier": "free",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 25,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": "0",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Igreja aberta durante o dia; palácio visto só por fora",
+        "pairWellWithSlugs": [
+          "novi-sad-ruas-zmaj-jovina-dunavska",
+          "novi-sad-igreja-nome-de-maria",
+          "novi-sad-almaski-kraj"
+        ]
+      },
+      "summary": "Catedral ortodoxa reconstruída depois do bombardeio de 1849, com iconóstase pintada por Paja Jovanović. Em frente, o Palácio do Bispo, de 1901, mistura tijolo aparente e detalhes mouriscos.",
+      "practicalTips": "O palácio é residência e não abre para visita. Na catedral, roupa discreta e silêncio. São dois pontos vistos em meia hora."
+    },
+    {
+      "slug": "novi-sad-sinagoga",
+      "name": "Sinagoga de Novi Sad",
+      "localName": "Novosadska sinagoga",
+      "city": "Novi Sad",
+      "baseCity": "Novi Sad",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.6,
+      "estimatedTravelMinutesFromBase": 8,
+      "category": "monument",
+      "isUnesco": false,
+      "lat": 45.25313,
+      "lng": 19.84071,
+      "address": "Jevrejska 9",
+      "wikipediaTitle": "Novi_Sad_Synagogue",
+      "commonsSearchQuery": "Novi Sad Synagogue",
+      "scores": {
+        "historyAndCulture": 8,
+        "museums": 1,
+        "panoramicsAndPhoto": 6,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 9,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 1,
+        "iconicMustSee": 7,
+        "hiddenGem": 2
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "spring": "Temporada de concertos no salão.",
+          "summer": "Interior fresco, quando há visita ou evento.",
+          "autumn": "Boa época para concertos de música clássica.",
+          "winter": "Um concerto aqui salva uma noite fria."
+        }
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 8,
+        "familyKids": 3,
+        "seniors": 7,
+        "budgetTier": "low",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 30,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "evening"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": "200",
+        "currency": "RSD",
+        "advanceBooking": "recommended",
+        "openingPattern": "Aberta em concertos e visitas; sem horário fixo confirmado",
+        "pairWellWithSlugs": [
+          "novi-sad-praca-da-liberdade",
+          "novi-sad-mercado-futoska",
+          "novi-sad-galeria-matica-srpska"
+        ]
+      },
+      "summary": "Sinagoga de 1909 do arquiteto Lipót Baumhorn, em estilo art nouveau, hoje usada como sala de concertos pela boa acústica. Lembra uma comunidade de cerca de 4 mil judeus, a maioria morta na Segunda Guerra.",
+      "practicalTips": "Veja a programação: assistir a um concerto é a melhor forma de conhecer o interior. O valor da visita é uma estimativa. A fachada pode ser vista a qualquer hora."
+    },
+    {
+      "slug": "novi-sad-parque-danubio",
+      "name": "Parque do Danúbio",
+      "localName": "Dunavski park",
+      "city": "Novi Sad",
+      "baseCity": "Novi Sad",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.7,
+      "estimatedTravelMinutesFromBase": 9,
+      "category": "park",
+      "isUnesco": false,
+      "lat": 45.25533,
+      "lng": 19.85138,
+      "address": "Dunavska, junto ao centro",
+      "wikipediaTitle": "Danube_Park",
+      "commonsSearchQuery": "Dunavski park Novi Sad",
+      "scores": {
+        "historyAndCulture": 2,
+        "museums": 0,
+        "panoramicsAndPhoto": 5,
+        "natureAndOutdoors": 7,
+        "architectureAndTowns": 2,
+        "foodAndCoffee": 1,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 9,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 5,
+        "hiddenGem": 1
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          3,
+          7,
+          8,
+          11
+        ],
+        "avoidMonths": [
+          1,
+          2,
+          12
+        ],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "Canteiros floridos e patos no lago.",
+          "summer": "A melhor sombra do centro.",
+          "autumn": "Folhas coloridas em volta do lago.",
+          "winter": "Bonito com neve, mas a visita fica curta."
+        }
+      },
+      "travelerFit": {
+        "solo": 7,
+        "couple": 9,
+        "familyKids": 9,
+        "seniors": 9,
+        "budgetTier": "free",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 30,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": "0",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Aberto 24h",
+        "pairWellWithSlugs": [
+          "novi-sad-museu-da-vojvodina",
+          "novi-sad-cais-e-memorial-da-razia",
+          "novi-sad-ruas-zmaj-jovina-dunavska"
+        ]
+      },
+      "summary": "Parque pequeno e bem cuidado de 1895, com lago, cisnes e uma ilhota. É o descanso natural entre as ruas de pedestres, os museus e o rio.",
+      "practicalTips": "Use como pausa entre o museu e a travessia para a fortaleza. Tem parquinho e bancos à sombra."
+    },
+    {
+      "slug": "novi-sad-galeria-matica-srpska",
+      "name": "Galeria da Matica Srpska",
+      "localName": "Galerija Matice srpske",
+      "city": "Novi Sad",
+      "baseCity": "Novi Sad",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.4,
+      "estimatedTravelMinutesFromBase": 5,
+      "category": "museum",
+      "isUnesco": false,
+      "lat": 45.25248,
+      "lng": 19.84567,
+      "address": "Trg galerija 1",
+      "wikipediaTitle": "Gallery_of_Matica_srpska",
+      "commonsSearchQuery": "Gallery of Matica Srpska Novi Sad",
+      "scores": {
+        "historyAndCulture": 8,
+        "museums": 9,
+        "panoramicsAndPhoto": 0,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 4,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 4,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 6,
+        "hiddenGem": 3
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "spring": "Sexta-feira grátis até as 22h.",
+          "summer": "Silêncio e ar-condicionado no meio da tarde.",
+          "autumn": "Época de novas exposições.",
+          "winter": "Ideal para um dia de chuva ou neve."
+        }
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 8,
+        "familyKids": 4,
+        "seniors": 8,
+        "budgetTier": "low",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 75,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "afternoon"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": "400",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Ter a qui 10h–20h; sex 10h–22h; sáb e dom 10h–18h; fecha segunda",
+        "pairWellWithSlugs": [
+          "novi-sad-sinagoga",
+          "novi-sad-praca-da-liberdade"
+        ]
+      },
+      "summary": "Principal coleção de pintura sérvia, dos ícones do século XVI à arte do século XX. Fica na Praça das Galerias, ao lado de outros dois museus de arte.",
+      "practicalTips": "Ingresso de 400 RSD, ou grátis na sexta. A última entrada é 30 minutos antes de fechar. Dá para juntar com a Coleção Beljanski, que fica ao lado."
+    },
+    {
+      "slug": "novi-sad-museu-da-vojvodina",
+      "name": "Museu da Vojvodina",
+      "localName": "Muzej Vojvodine",
+      "city": "Novi Sad",
+      "baseCity": "Novi Sad",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.7,
+      "estimatedTravelMinutesFromBase": 9,
+      "category": "museum",
+      "isUnesco": false,
+      "lat": 45.25655,
+      "lng": 19.85176,
+      "address": "Dunavska 35–37",
+      "wikipediaTitle": "Museum_of_Vojvodina",
+      "commonsSearchQuery": "Museum of Vojvodina Roman helmets",
+      "scores": {
+        "historyAndCulture": 9,
+        "museums": 9,
+        "panoramicsAndPhoto": 0,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 3,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 2,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 6,
+        "hiddenGem": 2
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "spring": "Combine com o parque do Danúbio, ao lado.",
+          "summer": "Refúgio no calor, com muito para ver.",
+          "autumn": "Boa preparação para os sítios romanos da região.",
+          "winter": "Uma manhã inteira protegida do frio."
+        }
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 6,
+        "familyKids": 7,
+        "seniors": 7,
+        "budgetTier": "low",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 90,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": "200",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Fecha na segunda; demais horários variam, confirme",
+        "pairWellWithSlugs": [
+          "novi-sad-parque-danubio",
+          "novi-sad-cais-e-memorial-da-razia"
+        ]
+      },
+      "summary": "O maior museu da região, da pré-história à Segunda Guerra. As estrelas são três elmos romanos dourados do século IV, achados perto de Sremska Mitrovica.",
+      "practicalTips": "Vá direto aos elmos e à parte de arqueologia se tiver pouco tempo. O preço é uma estimativa, porque as fontes trazem valores antigos."
+    },
+    {
+      "slug": "novi-sad-cais-e-memorial-da-razia",
+      "name": "Cais do Danúbio e memorial da Razia",
+      "localName": "Kej žrtava racije",
+      "city": "Novi Sad",
+      "baseCity": "Novi Sad",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 1.2,
+      "estimatedTravelMinutesFromBase": 16,
+      "category": "memorial",
+      "isUnesco": false,
+      "lat": 45.25219,
+      "lng": 19.85602,
+      "address": "Kej žrtava racije",
+      "wikipediaTitle": "Monument_to_the_victims_of_the_raid_in_Novi_Sad",
+      "commonsSearchQuery": "Novi Sad raid victims monument Danube quay",
+      "scores": {
+        "historyAndCulture": 8,
+        "museums": 0,
+        "panoramicsAndPhoto": 7,
+        "natureAndOutdoors": 3,
+        "architectureAndTowns": 3,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 2,
+        "relaxAndSlow": 6,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 5,
+        "hiddenGem": 3
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "Rio cheio e movimento de ciclistas.",
+          "summer": "Melhor cedo ou no fim da tarde.",
+          "autumn": "Caminhada calma com vista da fortaleza.",
+          "winter": "Cerimônia de memória em 23 de janeiro."
+        }
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 8,
+        "budgetTier": "free",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 40,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "sunset"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": "0",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Aberto 24h",
+        "pairWellWithSlugs": [
+          "novi-sad-parque-danubio",
+          "novi-sad-museu-da-vojvodina",
+          "novi-sad-fortaleza-petrovaradin"
+        ]
+      },
+      "summary": "Calçadão com vista direta para a fortaleza. A escultura 'A Família', de Jovan Soldatović, lembra mais de mil judeus, sérvios e ciganos mortos em janeiro de 1942 por forças húngaras e jogados no rio gelado.",
+      "practicalTips": "Pare alguns minutos diante das placas com os nomes. Depois siga pelo cais até a praia Štrand, uns 2 km no plano."
+    },
+    {
+      "slug": "novi-sad-praia-strand",
+      "name": "Praia Štrand",
+      "localName": "Štrand",
+      "city": "Novi Sad",
+      "baseCity": "Novi Sad",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 3.2,
+      "estimatedTravelMinutesFromBase": 9,
+      "category": "park",
+      "isUnesco": false,
+      "lat": 45.23612,
+      "lng": 19.84813,
+      "address": "Sunčani kej, ponte Sloboda",
+      "wikipediaTitle": "Štrand",
+      "commonsSearchQuery": "Strand beach Novi Sad Danube",
+      "scores": {
+        "historyAndCulture": 2,
+        "museums": 0,
+        "panoramicsAndPhoto": 6,
+        "natureAndOutdoors": 6,
+        "architectureAndTowns": 1,
+        "foodAndCoffee": 5,
+        "adventureAndSports": 5,
+        "relaxAndSlow": 9,
+        "nightlifeAndVibe": 5,
+        "iconicMustSee": 6,
+        "hiddenGem": 1
+      },
+      "seasonality": {
+        "bestMonths": [
+          6,
+          7,
+          8
+        ],
+        "okMonths": [
+          5,
+          9
+        ],
+        "avoidMonths": [
+          1,
+          2,
+          3,
+          4,
+          10,
+          11,
+          12
+        ],
+        "indoor": false,
+        "weatherSensitivity": "high",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "A temporada abre em 1º de maio, com pouca gente.",
+          "summer": "Auge do movimento; vá cedo no fim de semana.",
+          "autumn": "A bilheteria encerra em 30 de setembro.",
+          "winter": "Sem estrutura; serve só para caminhar."
+        }
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 8,
+        "familyKids": 10,
+        "seniors": 6,
+        "budgetTier": "low",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 180,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": "70",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Temporada de 1º de maio a 30 de setembro",
+        "pairWellWithSlugs": [
+          "novi-sad-distrito-criativo",
+          "novi-sad-cais-e-memorial-da-razia",
+          "novi-sad-fortaleza-petrovaradin"
+        ]
+      },
+      "summary": "Praia de areia no Danúbio, com mais de um século, cabines coloridas, árvores e bares. É o programa de verão dos moradores e uma das melhores praias de rio do país.",
+      "practicalTips": "Entrada de 70 RSD por dia na temporada de 2026. A correnteza é forte: fique dentro da área das boias. Leve dinheiro trocado."
+    },
+    {
+      "slug": "novi-sad-almaski-kraj",
+      "name": "Almaški kraj e Svilara",
+      "localName": "Almaški kraj",
+      "city": "Novi Sad",
+      "baseCity": "Novi Sad",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 1.2,
+      "estimatedTravelMinutesFromBase": 16,
+      "category": "attraction",
+      "isUnesco": false,
+      "lat": 45.26305,
+      "lng": 19.84666,
+      "address": "Almaška e arredores, Podbara",
+      "wikipediaTitle": "Almaški_Kraj",
+      "commonsSearchQuery": "Almaski kraj Novi Sad old houses",
+      "scores": {
+        "historyAndCulture": 7,
+        "museums": 0,
+        "panoramicsAndPhoto": 5,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 7,
+        "foodAndCoffee": 3,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 6,
+        "nightlifeAndVibe": 1,
+        "iconicMustSee": 2,
+        "hiddenGem": 9
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "Ruas tortas e pátios floridos.",
+          "summer": "Bairro calmo; leve água, há poucos cafés.",
+          "autumn": "Luz baixa nas fachadas antigas.",
+          "winter": "Passeio curto, bom em dia seco."
+        }
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 7,
+        "familyKids": 4,
+        "seniors": 6,
+        "budgetTier": "free",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 60,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": "0",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Bairro aberto 24h; centro cultural Svilara conforme a programação",
+        "pairWellWithSlugs": [
+          "novi-sad-catedral-sao-jorge",
+          "novi-sad-restaurante-project-72",
+          "novi-sad-ruas-zmaj-jovina-dunavska"
+        ]
+      },
+      "summary": "O bairro mais antigo da cidade a manter o traçado irregular do século XVIII, poupado do bombardeio de 1849. Tem casas térreas, a igreja Almaška e a antiga fábrica de seda, hoje centro cultural.",
+      "practicalTips": "Ande sem pressa pelas ruas Almaška, Zemljane ćuprije e Baranjska. É residencial, então fale baixo à noite. Pouca gente de fora chega até aqui."
+    },
+    {
+      "slug": "novi-sad-distrito-criativo",
+      "name": "Distrito Criativo",
+      "localName": "Kreativni distrikt (Kineska četvrt)",
+      "city": "Novi Sad",
+      "baseCity": "Novi Sad",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 2.4,
+      "estimatedTravelMinutesFromBase": 7,
+      "category": "experience",
+      "isUnesco": false,
+      "lat": 45.24482,
+      "lng": 19.85224,
+      "address": "Bulevar despota Stefana 5, Liman",
+      "wikipediaTitle": null,
+      "commonsSearchQuery": "Novi Sad creative district Fabrika SKCNS",
+      "scores": {
+        "historyAndCulture": 4,
+        "museums": 2,
+        "panoramicsAndPhoto": 5,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 6,
+        "foodAndCoffee": 4,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 8,
+        "iconicMustSee": 3,
+        "hiddenGem": 7
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "Festivais e feiras voltam ao pátio.",
+          "summer": "Shows ao ar livre à noite.",
+          "autumn": "Programação universitária a pleno vapor.",
+          "winter": "Shows em salas fechadas; confira a agenda."
+        }
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 6,
+        "familyKids": 2,
+        "seniors": 2,
+        "budgetTier": "free",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 90,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "evening"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": "0",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Área aberta; eventos conforme a programação",
+        "pairWellWithSlugs": [
+          "novi-sad-praia-strand",
+          "novi-sad-cais-e-memorial-da-razia",
+          "novi-sad-rua-laze-teleckog"
+        ]
+      },
+      "summary": "Antigo conjunto de fábricas e depósitos do século XIX, conhecido como 'Bairro Chinês', renovado para o ano de Capital Europeia da Cultura, em 2022. Hoje reúne shows, exposições e estúdios.",
+      "practicalTips": "De dia pode estar vazio: vá quando houver evento. Fica perto do campus e da praia Štrand."
+    },
+    {
+      "slug": "novi-sad-rua-laze-teleckog",
+      "name": "Rua Laze Telečkog, noite de Novi Sad",
+      "localName": "Ulica Laze Telečkog",
+      "city": "Novi Sad",
+      "baseCity": "Novi Sad",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.3,
+      "estimatedTravelMinutesFromBase": 4,
+      "category": "experience",
+      "isUnesco": false,
+      "lat": 45.25645,
+      "lng": 19.84625,
+      "address": "Laze Telečkog, Stari Grad",
+      "wikipediaTitle": null,
+      "commonsSearchQuery": "Laze Teleckog street Novi Sad bars",
+      "scores": {
+        "historyAndCulture": 3,
+        "museums": 0,
+        "panoramicsAndPhoto": 3,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 5,
+        "foodAndCoffee": 6,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 2,
+        "nightlifeAndVibe": 9,
+        "iconicMustSee": 5,
+        "hiddenGem": 1
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "Mesas na rua a partir das primeiras noites quentes.",
+          "summer": "Cheia todas as noites, até de madrugada.",
+          "autumn": "Movimento de estudantes, bom de quinta a sábado.",
+          "winter": "Os bares seguem cheios na parte interna."
+        }
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 8,
+        "familyKids": 1,
+        "seniors": 2,
+        "budgetTier": "low",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 120,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "evening"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": "1000",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Principalmente à noite, até cerca de 2h",
+        "pairWellWithSlugs": [
+          "novi-sad-restaurante-lazin-salas",
+          "novi-sad-ruas-zmaj-jovina-dunavska",
+          "novi-sad-distrito-criativo"
+        ]
+      },
+      "summary": "Rua curta de pedestres que concentra bares, pubs e música ao vivo, o centro da noite na cidade. É mais tranquila e barata que a de Belgrado, e tudo se faz a pé.",
+      "practicalTips": "O custo é uma estimativa de duas ou três bebidas. Escolha hospedagem em outra rua se tiver sono leve."
+    },
+    {
+      "slug": "novi-sad-restaurante-lazin-salas",
+      "name": "Restaurante Lazin salaš",
+      "localName": "Lazin salaš",
+      "city": "Novi Sad",
+      "baseCity": "Novi Sad",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.2,
+      "estimatedTravelMinutesFromBase": 3,
+      "category": "restaurant",
+      "isUnesco": false,
+      "lat": 45.25633,
+      "lng": 19.84614,
+      "address": "Laze Telečkog 5",
+      "wikipediaTitle": null,
+      "commonsSearchQuery": "Vojvodina traditional food salas",
+      "scores": {
+        "historyAndCulture": 5,
+        "museums": 0,
+        "panoramicsAndPhoto": 1,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 4,
+        "foodAndCoffee": 8,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 5,
+        "nightlifeAndVibe": 5,
+        "iconicMustSee": 5,
+        "hiddenGem": 2
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "spring": "Mesas externas na rua de pedestres.",
+          "summer": "Lotado à noite; reserve ou chegue cedo.",
+          "autumn": "Época de pratos de panela e pato.",
+          "winter": "Ambiente rústico e aquecido."
+        }
+      },
+      "travelerFit": {
+        "solo": 6,
+        "couple": 9,
+        "familyKids": 7,
+        "seniors": 8,
+        "budgetTier": "medium",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 90,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "afternoon",
+          "evening"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": "2500",
+        "currency": "RSD",
+        "advanceBooking": "recommended",
+        "openingPattern": "Diariamente, do fim da manhã até cerca de 2h",
+        "pairWellWithSlugs": [
+          "novi-sad-rua-laze-teleckog",
+          "novi-sad-praca-da-liberdade",
+          "novi-sad-ruas-zmaj-jovina-dunavska"
+        ]
+      },
+      "summary": "Restaurante decorado como uma fazenda da planície, bem no centro, com cozinha da Vojvodina: goulash, massas caseiras, carnes e strudel. Costuma ter música de tamburica à noite.",
+      "practicalTips": "Conta média de 1.900 a 3.000 RSD por pessoa. Porções grandes, boas para dividir. Se quiser a experiência na fazenda de verdade, vá ao Salaš 137."
+    },
+    {
+      "slug": "novi-sad-restaurante-project-72",
+      "name": "Project 72 Wine & Deli",
+      "localName": "Project 72 Wine & Deli",
+      "city": "Novi Sad",
+      "baseCity": "Novi Sad",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.8,
+      "estimatedTravelMinutesFromBase": 10,
+      "category": "restaurant",
+      "isUnesco": false,
+      "lat": 45.25969,
+      "lng": 19.84939,
+      "address": "Kosovska 15",
+      "wikipediaTitle": null,
+      "commonsSearchQuery": "Novi Sad modern Serbian cuisine",
+      "scores": {
+        "historyAndCulture": 1,
+        "museums": 0,
+        "panoramicsAndPhoto": 0,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 3,
+        "foodAndCoffee": 9,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 5,
+        "nightlifeAndVibe": 3,
+        "iconicMustSee": 4,
+        "hiddenGem": 5
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "spring": "Cardápio muda com os vegetais da estação.",
+          "summer": "Salão climatizado; reserve para o jantar.",
+          "autumn": "Vinhos da Fruška Gora e pratos de caça.",
+          "winter": "Bom jantar para uma noite fria."
+        }
+      },
+      "travelerFit": {
+        "solo": 6,
+        "couple": 10,
+        "familyKids": 2,
+        "seniors": 6,
+        "budgetTier": "high",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 100,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "evening"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": "4500",
+        "currency": "RSD",
+        "advanceBooking": "recommended",
+        "openingPattern": "Horário não confirmado; reserve antes",
+        "pairWellWithSlugs": [
+          "novi-sad-almaski-kraj",
+          "novi-sad-catedral-sao-jorge",
+          "novi-sad-rua-laze-teleckog"
+        ]
+      },
+      "summary": "Bistrô de cozinha criativa com ingredientes locais, do chef Dejan Popović, com nota 16/20 no guia Gault&Millau de 2026. É o melhor contraponto moderno às kafanas da cidade.",
+      "practicalTips": "O custo por pessoa é uma estimativa, porque o cardápio com preços não foi confirmado. Peça sugestão de vinhos da região."
+    },
+    {
+      "slug": "novi-sad-mercado-futoska",
+      "name": "Mercado Futoška",
+      "localName": "Futoška pijaca",
+      "city": "Novi Sad",
+      "baseCity": "Novi Sad",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.9,
+      "estimatedTravelMinutesFromBase": 12,
+      "category": "experience",
+      "isUnesco": false,
+      "lat": 45.25305,
+      "lng": 19.83716,
+      "address": "Žike Popovića 4",
+      "wikipediaTitle": null,
+      "commonsSearchQuery": "Futoska pijaca market Novi Sad",
+      "scores": {
+        "historyAndCulture": 3,
+        "museums": 0,
+        "panoramicsAndPhoto": 3,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 1,
+        "foodAndCoffee": 8,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 4,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 3,
+        "hiddenGem": 5
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "Morangos, aspargos e queijos novos.",
+          "summer": "Vá antes das 9h, pelo calor e pela oferta.",
+          "autumn": "Uvas, pimentões e abóboras.",
+          "winter": "Conservas, linguiças e chucrute de Futog."
+        }
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 6,
+        "familyKids": 5,
+        "seniors": 7,
+        "budgetTier": "low",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 40,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": "500",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Diariamente, 7h–14h",
+        "pairWellWithSlugs": [
+          "novi-sad-sinagoga",
+          "novi-sad-praca-da-liberdade",
+          "novi-sad-galeria-matica-srpska"
+        ]
+      },
+      "summary": "Mercado de produtores no centro, com queijos, embutidos, mel, massas caseiras e o repolho de Futog, famoso na região. É frequentado por moradores, com pouco clima turístico.",
+      "practicalTips": "Leve dinheiro em notas pequenas. O custo é uma estimativa de lanche e compras. Em dias de semana, dá para conversar com os vendedores com calma."
+    },
+    {
+      "slug": "cenej-salas-137",
+      "name": "Salaš 137, fazenda tradicional",
+      "localName": "Salaš 137",
+      "city": "Čenej",
+      "baseCity": "Novi Sad",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 13.8,
+      "estimatedTravelMinutesFromBase": 22,
+      "category": "restaurant",
+      "isUnesco": false,
+      "lat": 45.3666,
+      "lng": 19.84025,
+      "address": "Međunarodni put 137, Čenej",
+      "wikipediaTitle": null,
+      "commonsSearchQuery": "Salas 137 Cenej Vojvodina farm",
+      "scores": {
+        "historyAndCulture": 6,
+        "museums": 0,
+        "panoramicsAndPhoto": 5,
+        "natureAndOutdoors": 6,
+        "architectureAndTowns": 6,
+        "foodAndCoffee": 9,
+        "adventureAndSports": 4,
+        "relaxAndSlow": 9,
+        "nightlifeAndVibe": 1,
+        "iconicMustSee": 5,
+        "hiddenGem": 5
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "spring": "Campos verdes e passeio de charrete.",
+          "summer": "Almoço à sombra das árvores no jardim.",
+          "autumn": "Caldos, assados e tortas da estação.",
+          "winter": "Sala com lareira e, com neve, passeio de trenó."
+        }
+      },
+      "travelerFit": {
+        "solo": 5,
+        "couple": 9,
+        "familyKids": 10,
+        "seniors": 9,
+        "budgetTier": "medium",
+        "physicalEffort": 1,
+        "needsCar": true,
+        "publicTransportAccess": "limited",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 150,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": "2800",
+        "currency": "RSD",
+        "advanceBooking": "recommended",
+        "openingPattern": "Ter a qui e dom 8h–20h; sex e sáb 8h–1h; fecha segunda",
+        "pairWellWithSlugs": [
+          "novi-sad-praca-da-liberdade",
+          "sremski-karlovci-centro"
+        ]
+      },
+      "summary": "Fazenda típica da planície transformada em restaurante e pousada, com cavalos, charretes e móveis antigos. Serve a cozinha farta da Vojvodina, com sopas, assados, massas e strudel de papoula.",
+      "practicalTips": "Conta média de 2.200 a 3.400 RSD por pessoa. Reserve no domingo, dia das famílias. Quem quiser andar a cavalo deve combinar antes."
+    },
+    {
+      "slug": "sremski-karlovci-centro",
+      "name": "Centro de Sremski Karlovci e Fonte dos Quatro Leões",
+      "localName": "Trg Branka Radičevića i Česma Četiri lava",
+      "city": "Sremski Karlovci",
+      "baseCity": "Novi Sad",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 10.5,
+      "estimatedTravelMinutesFromBase": 20,
+      "category": "village",
+      "isUnesco": false,
+      "lat": 45.20287,
+      "lng": 19.93362,
+      "address": "Trg Branka Radičevića",
+      "wikipediaTitle": "Sremski_Karlovci",
+      "commonsSearchQuery": "Sremski Karlovci Four Lions Fountain",
+      "scores": {
+        "historyAndCulture": 9,
+        "museums": 3,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 1,
+        "architectureAndTowns": 10,
+        "foodAndCoffee": 7,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 8,
+        "nightlifeAndVibe": 1,
+        "iconicMustSee": 9,
+        "hiddenGem": 2
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "Praça florida e clima bom para caminhar.",
+          "summer": "Vá cedo; os grupos chegam no fim da manhã.",
+          "autumn": "Festa da uva no fim de setembro, com ruas cheias.",
+          "winter": "Cidade quieta, ideal para vinho e bolo."
+        }
+      },
+      "travelerFit": {
+        "solo": 9,
+        "couple": 10,
+        "familyKids": 7,
+        "seniors": 8,
+        "budgetTier": "free",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 120,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": "0",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Praça aberta 24h",
+        "pairWellWithSlugs": [
+          "sremski-karlovci-catedral-e-patriarcado",
+          "sremski-karlovci-adega-zivanovic"
+        ]
+      },
+      "summary": "Pequena cidade barroca que foi centro político, religioso e cultural dos sérvios sob os Habsburgo. Tudo gira em torno da praça com a fonte de mármore de 1799: diz a lenda que quem bebe dela volta para se casar aqui.",
+      "practicalTips": "Os ônibus urbanos 60, 61 e 62 vêm de Novi Sad em cerca de 20 minutos. Prove o kuglof, bolo típico, e o vinho bermet. Reserve meio dia, com calma."
+    },
+    {
+      "slug": "sremski-karlovci-catedral-e-patriarcado",
+      "name": "Catedral de São Nicolau e Palácio do Patriarcado",
+      "localName": "Saborna crkva i Patrijaršijski dvor",
+      "city": "Sremski Karlovci",
+      "baseCity": "Novi Sad",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 10.6,
+      "estimatedTravelMinutesFromBase": 20,
+      "category": "church",
+      "isUnesco": false,
+      "lat": 45.20333,
+      "lng": 19.93471,
+      "address": "Trg Branka Radičevića 8",
+      "wikipediaTitle": "Saint_Nicholas_Cathedral,_Sremski_Karlovci",
+      "commonsSearchQuery": "Sremski Karlovci Cathedral Patriarchate palace",
+      "scores": {
+        "historyAndCulture": 9,
+        "museums": 4,
+        "panoramicsAndPhoto": 6,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 9,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 5,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 7,
+        "hiddenGem": 2
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "spring": "Boa luz nas duas torres pela manhã.",
+          "summer": "Interior fresco no meio do passeio.",
+          "autumn": "Combina com a festa da colheita.",
+          "winter": "Pouca fila e tempo para ver os detalhes."
+        }
+      },
+      "travelerFit": {
+        "solo": 7,
+        "couple": 8,
+        "familyKids": 3,
+        "seniors": 8,
+        "budgetTier": "free",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 45,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": "0",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Catedral aberta durante o dia; palácio só por fora ou com visita combinada",
+        "pairWellWithSlugs": [
+          "sremski-karlovci-centro",
+          "sremski-karlovci-adega-zivanovic"
+        ]
+      },
+      "summary": "Catedral barroca de 1758 a 1762, com uma das iconóstases mais importantes da arte sérvia, pintada por Teodor Kračun e Jakov Orfelin. Ao lado, o palácio dos patriarcas, de 1894, ainda é sede religiosa.",
+      "practicalTips": "Entrada grátis na igreja. Pergunte na informação turística da praça sobre visita ao tesouro do palácio, que só recebe em horários combinados."
+    },
+    {
+      "slug": "sremski-karlovci-capela-da-paz",
+      "name": "Capela da Paz",
+      "localName": "Kapela mira",
+      "city": "Sremski Karlovci",
+      "baseCity": "Novi Sad",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 11.4,
+      "estimatedTravelMinutesFromBase": 22,
+      "category": "monument",
+      "isUnesco": false,
+      "lat": 45.1973,
+      "lng": 19.9423,
+      "address": "Colina no sul de Sremski Karlovci",
+      "wikipediaTitle": "Chapel_of_Peace,_Sremski_Karlovci",
+      "commonsSearchQuery": "Chapel of Peace Sremski Karlovci",
+      "scores": {
+        "historyAndCulture": 8,
+        "museums": 0,
+        "panoramicsAndPhoto": 6,
+        "natureAndOutdoors": 2,
+        "architectureAndTowns": 7,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 4,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 4,
+        "hiddenGem": 6
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "Subida curta entre jardins.",
+          "summer": "Vá de manhã; a ladeira pega sol.",
+          "autumn": "Vista bonita dos telhados e vinhedos.",
+          "winter": "Costuma estar fechada; vale pela vista."
+        }
+      },
+      "travelerFit": {
+        "solo": 7,
+        "couple": 6,
+        "familyKids": 3,
+        "seniors": 4,
+        "budgetTier": "free",
+        "physicalEffort": 4,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 30,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": "0",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Exterior visível a qualquer hora; interior raramente aberto",
+        "pairWellWithSlugs": [
+          "sremski-karlovci-adega-zivanovic",
+          "sremski-karlovci-centro"
+        ]
+      },
+      "summary": "Capela redonda construída no lugar onde se assinou a Paz de Karlowitz, em 1699, entre o Império Otomano e a Santa Liga. As quatro portas lembram as da tenda da negociação, onde se usou uma mesa redonda.",
+      "practicalTips": "São uns 10 a 15 minutos a pé da praça, com subida. Confirme no centro turístico se dá para entrar. Combine com a adega Živanović, no caminho."
+    },
+    {
+      "slug": "sremski-karlovci-adega-zivanovic",
+      "name": "Adega Živanović e Museu do Mel",
+      "localName": "Muzej pčelarstva i vinski podrum Živanović",
+      "city": "Sremski Karlovci",
+      "baseCity": "Novi Sad",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 11.3,
+      "estimatedTravelMinutesFromBase": 22,
+      "category": "experience",
+      "isUnesco": false,
+      "lat": 45.19912,
+      "lng": 19.94058,
+      "address": "Mitropolita Stratimirovića 86",
+      "wikipediaTitle": null,
+      "commonsSearchQuery": "Sremski Karlovci bermet wine cellar",
+      "scores": {
+        "historyAndCulture": 7,
+        "museums": 6,
+        "panoramicsAndPhoto": 2,
+        "natureAndOutdoors": 1,
+        "architectureAndTowns": 5,
+        "foodAndCoffee": 9,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 8,
+        "nightlifeAndVibe": 1,
+        "iconicMustSee": 6,
+        "hiddenGem": 4
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "spring": "Visita tranquila antes dos meses cheios.",
+          "summer": "Adega fresca nas tardes de calor.",
+          "autumn": "Colheita: melhor época e a mais disputada.",
+          "winter": "Bermet e mel combinam com o frio."
+        }
+      },
+      "travelerFit": {
+        "solo": 7,
+        "couple": 9,
+        "familyKids": 5,
+        "seniors": 8,
+        "budgetTier": "medium",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 60,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": "1000",
+        "currency": "RSD",
+        "advanceBooking": "recommended",
+        "openingPattern": "Visitas com reserva; horário não confirmado",
+        "pairWellWithSlugs": [
+          "sremski-karlovci-centro",
+          "sremski-karlovci-capela-da-paz",
+          "sremski-karlovci-catedral-e-patriarcado"
+        ]
+      },
+      "summary": "Família que produz vinho e mel há gerações, com museu de colmeias antigas, uma delas em forma de igreja. É o lugar clássico para provar o bermet, vinho doce com ervas que, segundo a tradição, estava na carta do Titanic.",
+      "practicalTips": "Degustações na cidade custam de 500 a 1.000 RSD. Ligue antes, principalmente fora do fim de semana. Vai beber? Volte de ônibus."
+    },
+    {
+      "slug": "fruska-gora-iriski-venac",
+      "name": "Iriški venac e monumento Sloboda",
+      "localName": "Iriški venac i spomenik Sloboda",
+      "city": "Irig",
+      "baseCity": "Novi Sad",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 17.5,
+      "estimatedTravelMinutesFromBase": 30,
+      "category": "monument",
+      "isUnesco": false,
+      "lat": 45.15273,
+      "lng": 19.83992,
+      "address": "Iriški venac, Parque Nacional Fruška Gora",
+      "wikipediaTitle": "Sloboda_Monument",
+      "commonsSearchQuery": "Sloboda Monument Iriski venac Fruska Gora",
+      "scores": {
+        "historyAndCulture": 7,
+        "museums": 2,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 8,
+        "architectureAndTowns": 5,
+        "foodAndCoffee": 3,
+        "adventureAndSports": 5,
+        "relaxAndSlow": 7,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 7,
+        "hiddenGem": 2
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          3,
+          7,
+          8,
+          11
+        ],
+        "avoidMonths": [
+          1,
+          2,
+          12
+        ],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "Bosque florido e trilhas secas.",
+          "summer": "Mais fresco que a cidade; lota no fim de semana.",
+          "autumn": "Tílias e carvalhos em amarelo e vermelho.",
+          "winter": "Pode ter neve e neblina no alto."
+        }
+      },
+      "travelerFit": {
+        "solo": 7,
+        "couple": 8,
+        "familyKids": 8,
+        "seniors": 7,
+        "budgetTier": "free",
+        "physicalEffort": 3,
+        "needsCar": true,
+        "publicTransportAccess": "limited",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 75,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": "0",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Aberto 24h",
+        "pairWellWithSlugs": [
+          "fruska-gora-estrada-da-crista",
+          "fruska-gora-mosteiro-novo-hopovo",
+          "irig-vinicola-kovacevic"
+        ]
+      },
+      "summary": "Passo no alto da Fruška Gora, ponto de partida de várias trilhas do parque nacional. O monumento de 1951, de Sreten Stojanović, tem uma coluna alta e homenageia os guerrilheiros da Segunda Guerra.",
+      "practicalTips": "No local há centro de informações, restaurantes e estacionamento. É o melhor lugar para pegar mapa das trilhas. No feriado de 1º de maio, evite."
+    },
+    {
+      "slug": "fruska-gora-estrada-da-crista",
+      "name": "Estrada da crista (Partizanski put)",
+      "localName": "Partizanski put",
+      "city": "Irig",
+      "baseCity": "Novi Sad",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 19.8,
+      "estimatedTravelMinutesFromBase": 33,
+      "category": "scenic_drive",
+      "isUnesco": false,
+      "lat": 45.15832,
+      "lng": 19.86167,
+      "address": "Entre Banstol, Iriški venac e Crveni čot",
+      "wikipediaTitle": "Fruška_Gora_National_Park",
+      "commonsSearchQuery": "Fruska Gora National Park forest road",
+      "scores": {
+        "historyAndCulture": 2,
+        "museums": 0,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 9,
+        "architectureAndTowns": 1,
+        "foodAndCoffee": 2,
+        "adventureAndSports": 6,
+        "relaxAndSlow": 7,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 5,
+        "hiddenGem": 5
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          3,
+          7,
+          8,
+          11
+        ],
+        "avoidMonths": [
+          1,
+          2,
+          12
+        ],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "Verde novo e pouco trânsito.",
+          "summer": "Boa sombra; cuidado com ciclistas.",
+          "autumn": "O melhor passeio de carro da região nesta época.",
+          "winter": "Gelo e neve; só com pneu adequado."
+        }
+      },
+      "travelerFit": {
+        "solo": 6,
+        "couple": 9,
+        "familyKids": 6,
+        "seniors": 8,
+        "budgetTier": "free",
+        "physicalEffort": 1,
+        "needsCar": true,
+        "publicTransportAccess": "none",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 90,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": "0",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Estrada pública, aberta 24h",
+        "pairWellWithSlugs": [
+          "fruska-gora-iriski-venac",
+          "fruska-gora-strazilovo"
+        ]
+      },
+      "summary": "Estrada que segue o alto da montanha por dentro da mata, com mais de 20 km reformados. Liga mirantes, trilhas e as saídas para os mosteiros, e é também a favorita dos ciclistas.",
+      "practicalTips": "Faça o trecho Banstol, Iriški venac, Zmajevac e desça por Vrdnik. O lago de Ledinci, muito citado em guias antigos, está fechado ao público. Há animais e bicicletas, então vá devagar. Pare só nos recuos."
+    },
+    {
+      "slug": "fruska-gora-strazilovo",
+      "name": "Stražilovo e túmulo de Branko Radičević",
+      "localName": "Stražilovo",
+      "city": "Sremski Karlovci",
+      "baseCity": "Novi Sad",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 15.3,
+      "estimatedTravelMinutesFromBase": 32,
+      "category": "park",
+      "isUnesco": false,
+      "lat": 45.16667,
+      "lng": 19.91361,
+      "address": "Colina Stražilovo, 4 km ao sul de Karlovci",
+      "wikipediaTitle": "Stražilovo",
+      "commonsSearchQuery": "Strazilovo Branko Radicevic grave",
+      "scores": {
+        "historyAndCulture": 6,
+        "museums": 1,
+        "panoramicsAndPhoto": 7,
+        "natureAndOutdoors": 8,
+        "architectureAndTowns": 3,
+        "foodAndCoffee": 3,
+        "adventureAndSports": 6,
+        "relaxAndSlow": 8,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 5,
+        "hiddenGem": 5
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          3,
+          7,
+          8,
+          11
+        ],
+        "avoidMonths": [
+          1,
+          2,
+          12
+        ],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "Mata cheia de flores e alho-selvagem.",
+          "summer": "Trilha com sombra e riacho.",
+          "autumn": "Folhagem colorida e pouca lama.",
+          "winter": "Trilha escorregadia; leve bota."
+        }
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 8,
+        "familyKids": 9,
+        "seniors": 5,
+        "budgetTier": "free",
+        "physicalEffort": 4,
+        "needsCar": true,
+        "publicTransportAccess": "limited",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 120,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": "0",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Aberto 24h",
+        "pairWellWithSlugs": [
+          "sremski-karlovci-centro",
+          "fruska-gora-estrada-da-crista"
+        ]
+      },
+      "summary": "Área de piquenique e trilhas na floresta, com subida até o túmulo do poeta romântico Branko Radičević. É a caminhada mais fácil da montanha para quem está em Karlovci.",
+      "practicalTips": "A subida ao túmulo leva cerca de 20 a 30 minutos. Quem gosta de andar pode vir a pé desde Karlovci, uns 4 km. Verifique se há carrapatos depois da trilha."
+    },
+    {
+      "slug": "fruska-gora-mosteiro-krusedol",
+      "name": "Mosteiro de Krušedol",
+      "localName": "Manastir Krušedol",
+      "city": "Krušedol",
+      "baseCity": "Novi Sad",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 22.1,
+      "estimatedTravelMinutesFromBase": 36,
+      "category": "church",
+      "isUnesco": false,
+      "lat": 45.11944,
+      "lng": 19.94528,
+      "address": "Krušedol Selo, Irig",
+      "wikipediaTitle": "Krušedol_Monastery",
+      "commonsSearchQuery": "Krusedol Monastery Fruska Gora",
+      "scores": {
+        "historyAndCulture": 9,
+        "museums": 2,
+        "panoramicsAndPhoto": 6,
+        "natureAndOutdoors": 5,
+        "architectureAndTowns": 9,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 7,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 8,
+        "hiddenGem": 3
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "spring": "Jardim florido em volta do portão vermelho.",
+          "summer": "Visita fresca e curta na rota dos mosteiros.",
+          "autumn": "Vinhedos próximos em plena colheita.",
+          "winter": "Poucos visitantes; leve casaco."
+        }
+      },
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 4,
+        "seniors": 7,
+        "budgetTier": "free",
+        "physicalEffort": 1,
+        "needsCar": true,
+        "publicTransportAccess": "none",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 45,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": "0",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Diariamente durante o dia; horário exato não confirmado",
+        "pairWellWithSlugs": [
+          "fruska-gora-mosteiro-novo-hopovo",
+          "sremski-karlovci-centro"
+        ]
+      },
+      "summary": "O mais importante dos mosteiros da Fruška Gora, fundado entre 1509 e 1514 pela família Branković. Guarda túmulos de patriarcas, da princesa Ljubica e do rei Milan Obrenović, e aparece na moeda de 5 dinares.",
+      "practicalTips": "Se for ver só um mosteiro da montanha, este é o mais completo. Ombros e joelhos cobertos, e sem fotos dentro da igreja, salvo permissão. Deixe uma doação."
+    },
+    {
+      "slug": "fruska-gora-mosteiro-novo-hopovo",
+      "name": "Mosteiro de Novo Hopovo",
+      "localName": "Manastir Novo Hopovo",
+      "city": "Irig",
+      "baseCity": "Novi Sad",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 20.2,
+      "estimatedTravelMinutesFromBase": 33,
+      "category": "church",
+      "isUnesco": false,
+      "lat": 45.12833,
+      "lng": 19.84639,
+      "address": "Irig",
+      "wikipediaTitle": "Novo_Hopovo_Monastery",
+      "commonsSearchQuery": "Novo Hopovo Monastery",
+      "scores": {
+        "historyAndCulture": 9,
+        "museums": 1,
+        "panoramicsAndPhoto": 6,
+        "natureAndOutdoors": 6,
+        "architectureAndTowns": 9,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 7,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 6,
+        "hiddenGem": 4
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "spring": "Vale verde em volta da cúpula de pedra.",
+          "summer": "Parada com sombra perto da estrada.",
+          "autumn": "Bosque colorido atrás da igreja.",
+          "winter": "Fácil de alcançar mesmo no inverno."
+        }
+      },
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 4,
+        "seniors": 7,
+        "budgetTier": "free",
+        "physicalEffort": 1,
+        "needsCar": true,
+        "publicTransportAccess": "limited",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 40,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": "0",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Diariamente durante o dia; horário exato não confirmado",
+        "pairWellWithSlugs": [
+          "fruska-gora-iriski-venac",
+          "irig-vinicola-kovacevic"
+        ]
+      },
+      "summary": "Mosteiro com igreja de 1576, de cúpula com doze lados rodeada por colunas, e afrescos do começo do século XVII. É dos mais bonitos por fora e fica ao lado da estrada principal.",
+      "practicalTips": "Dá para encaixar entre Iriški venac e a vinícola Kovačević. Dê a volta na igreja para ver a cúpula. Entrada grátis, com doação opcional."
+    },
+    {
+      "slug": "fruska-gora-mosteiro-grgeteg",
+      "name": "Mosteiro de Grgeteg",
+      "localName": "Manastir Grgeteg",
+      "city": "Grgeteg",
+      "baseCity": "Novi Sad",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 26.9,
+      "estimatedTravelMinutesFromBase": 42,
+      "category": "church",
+      "isUnesco": false,
+      "lat": 45.13803,
+      "lng": 19.90225,
+      "address": "Grgeteg, Irig",
+      "wikipediaTitle": "Grgeteg_Monastery",
+      "commonsSearchQuery": "Grgeteg Monastery Fruska Gora",
+      "scores": {
+        "historyAndCulture": 7,
+        "museums": 1,
+        "panoramicsAndPhoto": 5,
+        "natureAndOutdoors": 6,
+        "architectureAndTowns": 7,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 8,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 4,
+        "hiddenGem": 5
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "spring": "Jardins muito bem cuidados.",
+          "summer": "Bom para descansar à sombra.",
+          "autumn": "Cores fortes da mata em volta.",
+          "winter": "Silencioso, com visitas rápidas."
+        }
+      },
+      "travelerFit": {
+        "solo": 6,
+        "couple": 6,
+        "familyKids": 3,
+        "seniors": 7,
+        "budgetTier": "free",
+        "physicalEffort": 1,
+        "needsCar": true,
+        "publicTransportAccess": "none",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 35,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": "0",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Diariamente durante o dia; horário exato não confirmado",
+        "pairWellWithSlugs": [
+          "fruska-gora-mosteiro-krusedol",
+          "fruska-gora-iriski-venac"
+        ]
+      },
+      "summary": "Mosteiro que a tradição liga a Vuk Grgurević, no século XV, com igreja atual de 1898 a 1902. A iconóstase é do pintor Uroš Predić, e o conjunto branco com jardins é um dos mais fotogênicos.",
+      "practicalTips": "No fim de semana o estacionamento é pequeno. Junte com Krušedol e Novo Hopovo em uma volta de meio dia."
+    },
+    {
+      "slug": "vrdnik-torre",
+      "name": "Torre de Vrdnik",
+      "localName": "Vrdnička kula",
+      "city": "Vrdnik",
+      "baseCity": "Novi Sad",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 20.6,
+      "estimatedTravelMinutesFromBase": 36,
+      "category": "viewpoint",
+      "isUnesco": false,
+      "lat": 45.14399,
+      "lng": 19.77525,
+      "address": "Mata acima de Vrdnik",
+      "wikipediaTitle": null,
+      "commonsSearchQuery": "Vrdnik Tower Fruska Gora",
+      "scores": {
+        "historyAndCulture": 6,
+        "museums": 0,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 7,
+        "architectureAndTowns": 5,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 5,
+        "relaxAndSlow": 6,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 4,
+        "hiddenGem": 7
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          3,
+          7,
+          8,
+          11
+        ],
+        "avoidMonths": [
+          1,
+          2,
+          12
+        ],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "Trilha curta entre árvores floridas.",
+          "summer": "Suba no fim da tarde.",
+          "autumn": "Vista sobre a mata colorida.",
+          "winter": "Lama e gelo na trilha."
+        }
+      },
+      "travelerFit": {
+        "solo": 7,
+        "couple": 8,
+        "familyKids": 7,
+        "seniors": 4,
+        "budgetTier": "free",
+        "physicalEffort": 5,
+        "needsCar": true,
+        "publicTransportAccess": "none",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 60,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "sunset"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": "0",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Aberta 24h, sem bilheteria",
+        "pairWellWithSlugs": [
+          "vrdnik-termas",
+          "fruska-gora-estrada-da-crista"
+        ]
+      },
+      "summary": "Torre isolada, o que sobrou de uma fortaleza medieval citada pela primeira vez em 1315. O caminho pela floresta é curto e termina em uma vista ampla de Vrdnik.",
+      "practicalTips": "Use tênis com boa sola. A subida leva de 15 a 25 minutos, conforme onde estacionar. Não há água nem banheiro no topo."
+    },
+    {
+      "slug": "vrdnik-termas",
+      "name": "Termas de Vrdnik",
+      "localName": "Banja Vrdnik, Termal",
+      "city": "Vrdnik",
+      "baseCity": "Novi Sad",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 24.3,
+      "estimatedTravelMinutesFromBase": 40,
+      "category": "experience",
+      "isUnesco": false,
+      "lat": 45.13603,
+      "lng": 19.79304,
+      "address": "Vrdnik",
+      "wikipediaTitle": null,
+      "commonsSearchQuery": "Vrdnik spa thermal pools",
+      "scores": {
+        "historyAndCulture": 1,
+        "museums": 0,
+        "panoramicsAndPhoto": 3,
+        "natureAndOutdoors": 4,
+        "architectureAndTowns": 1,
+        "foodAndCoffee": 3,
+        "adventureAndSports": 3,
+        "relaxAndSlow": 10,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 5,
+        "hiddenGem": 2
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "spring": "Piscinas internas antes ou depois das trilhas.",
+          "summer": "Piscina externa cheia; chegue cedo.",
+          "autumn": "Água morna depois de um dia de mosteiros.",
+          "winter": "A melhor época para as piscinas quentes cobertas."
+        }
+      },
+      "travelerFit": {
+        "solo": 6,
+        "couple": 10,
+        "familyKids": 9,
+        "seniors": 9,
+        "budgetTier": "medium",
+        "physicalEffort": 1,
+        "needsCar": true,
+        "publicTransportAccess": "limited",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 180,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "afternoon"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": "1000",
+        "currency": "RSD",
+        "advanceBooking": "recommended",
+        "openingPattern": "Piscina externa 9h–19h na temporada; internas conforme o hotel",
+        "pairWellWithSlugs": [
+          "vrdnik-torre",
+          "fruska-gora-estrada-da-crista"
+        ]
+      },
+      "summary": "Vila termal na encosta sul da montanha, com água mineral morna. Há o complexo público Termal e hotéis com spa que vendem entrada por dia.",
+      "practicalTips": "A piscina externa do Termal custa 1.000 RSD por adulto e não aceita comida de fora. Os spas de hotel são mais caros e lotam no inverno, então reserve."
+    },
+    {
+      "slug": "irig-vinicola-kovacevic",
+      "name": "Vinícola e restaurante Kovačević",
+      "localName": "Vinska kuća Kovačević",
+      "city": "Irig",
+      "baseCity": "Novi Sad",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 23.6,
+      "estimatedTravelMinutesFromBase": 36,
+      "category": "experience",
+      "isUnesco": false,
+      "lat": 45.09223,
+      "lng": 19.86064,
+      "address": "Krstašice, Irig",
+      "wikipediaTitle": null,
+      "commonsSearchQuery": "Fruska Gora vineyard Irig winery",
+      "scores": {
+        "historyAndCulture": 4,
+        "museums": 0,
+        "panoramicsAndPhoto": 6,
+        "natureAndOutdoors": 5,
+        "architectureAndTowns": 4,
+        "foodAndCoffee": 9,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 8,
+        "nightlifeAndVibe": 1,
+        "iconicMustSee": 6,
+        "hiddenGem": 4
+      },
+      "seasonality": {
+        "bestMonths": [
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          4,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "spring": "Vinhedos brotando e jardim aberto.",
+          "summer": "Almoço no jardim, melhor cedo.",
+          "autumn": "Colheita em setembro; reserve com antecedência.",
+          "winter": "Salão com pratos fortes e tintos."
+        }
+      },
+      "travelerFit": {
+        "solo": 6,
+        "couple": 10,
+        "familyKids": 5,
+        "seniors": 8,
+        "budgetTier": "high",
+        "physicalEffort": 1,
+        "needsCar": true,
+        "publicTransportAccess": "none",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 120,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": "4000",
+        "currency": "RSD",
+        "advanceBooking": "recommended",
+        "openingPattern": "Restaurante diariamente, 8h–23h; degustação com reserva",
+        "pairWellWithSlugs": [
+          "fruska-gora-mosteiro-novo-hopovo",
+          "fruska-gora-iriski-venac",
+          "fruska-gora-mosteiro-krusedol"
+        ]
+      },
+      "summary": "Uma das vinícolas mais conhecidas da Sérvia, em antiga cave cooperativa de 1930. Tem restaurante com cozinha regional e várias opções de degustação com comida.",
+      "practicalTips": "O custo é uma estimativa de almoço com vinho por pessoa. Prove o Chardonnay e o Aurelius. Combine quem dirige, porque o limite de álcool é muito baixo."
+    },
+    {
+      "slug": "sremska-mitrovica-palacio-sirmium",
+      "name": "Palácio Imperial de Sirmium",
+      "localName": "Carska palata Sirmijum",
+      "city": "Sremska Mitrovica",
+      "baseCity": "Novi Sad",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 59.9,
+      "estimatedTravelMinutesFromBase": 72,
+      "category": "museum",
+      "isUnesco": false,
+      "lat": 44.96667,
+      "lng": 19.60742,
+      "address": "Pivarska 2, Sremska Mitrovica",
+      "wikipediaTitle": "Sirmium",
+      "commonsSearchQuery": "Sirmium Imperial Palace Sremska Mitrovica",
+      "scores": {
+        "historyAndCulture": 9,
+        "museums": 8,
+        "panoramicsAndPhoto": 2,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 5,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 6,
+        "hiddenGem": 6
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "spring": "Junte com o rio Sava e o centro da cidade.",
+          "summer": "Área coberta, boa no calor.",
+          "autumn": "Pouco movimento e visita calma.",
+          "winter": "Aberto o ano todo e abrigado."
+        }
+      },
+      "travelerFit": {
+        "solo": 7,
+        "couple": 6,
+        "familyKids": 5,
+        "seniors": 7,
+        "budgetTier": "low",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "limited",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 60,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": "300",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Diariamente, 8h–16h; chegue uma hora antes de fechar",
+        "pairWellWithSlugs": [
+          "fruska-gora-mosteiro-novo-hopovo",
+          "novi-sad-museu-da-vojvodina",
+          "irig-vinicola-kovacevic"
+        ]
+      },
+      "summary": "Restos do palácio de uma das quatro capitais do Império Romano na época da Tetrarquia, em 293. Passarelas passam sobre mosaicos e aquecimento de piso, dentro de um prédio moderno. Cerca de dez imperadores nasceram na cidade ou perto.",
+      "practicalTips": "O valor é uma estimativa. Há trem e ônibus desde Belgrado. Veja também o Museu de Srem, no centro, se quiser completar a visita."
+    },
+    {
+      "slug": "bac-fortaleza",
+      "name": "Fortaleza de Bač",
+      "localName": "Tvrđava Bač",
+      "city": "Bač",
+      "baseCity": "Novi Sad",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 65.1,
+      "estimatedTravelMinutesFromBase": 76,
+      "category": "monument",
+      "isUnesco": false,
+      "lat": 45.3931,
+      "lng": 19.2217,
+      "address": "Bač",
+      "wikipediaTitle": "Bač_Fortress",
+      "commonsSearchQuery": "Bac Fortress Vojvodina",
+      "scores": {
+        "historyAndCulture": 8,
+        "museums": 3,
+        "panoramicsAndPhoto": 7,
+        "natureAndOutdoors": 4,
+        "architectureAndTowns": 8,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 6,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 5,
+        "hiddenGem": 8
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          3,
+          7,
+          8,
+          11
+        ],
+        "avoidMonths": [
+          1,
+          2,
+          12
+        ],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "Campo verde em volta das torres.",
+          "summer": "Pouca sombra; vá de manhã.",
+          "autumn": "Luz boa para fotografar os tijolos.",
+          "winter": "Horário reduzido; ligue antes."
+        }
+      },
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 7,
+        "seniors": 4,
+        "budgetTier": "low",
+        "physicalEffort": 3,
+        "needsCar": true,
+        "publicTransportAccess": "limited",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 75,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": "200",
+        "currency": "RSD",
+        "advanceBooking": "recommended",
+        "openingPattern": "Terça a domingo, 9h–17h; torre com acompanhamento",
+        "pairWellWithSlugs": [
+          "novi-sad-fortaleza-petrovaradin",
+          "novi-sad-museu-da-vojvodina",
+          "sombor-centro"
+        ]
+      },
+      "summary": "A fortaleza medieval mais bem preservada da Vojvodina, erguida entre 1338 e 1342 por Carlos Roberto de Anjou, em um antigo braço de rio. A torre principal tem mais de 20 metros e foi restaurada.",
+      "practicalTips": "O preço é uma estimativa. Visite também o mosteiro franciscano da cidade e, com carro, o de Bođani, com afrescos barrocos de 1737. Fora do verão, combine antes com o turismo local."
+    },
+    {
+      "slug": "zrenjanin-carska-bara",
+      "name": "Reserva Carska Bara",
+      "localName": "Stari Begej – Carska bara",
+      "city": "Zrenjanin",
+      "baseCity": "Novi Sad",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 71.3,
+      "estimatedTravelMinutesFromBase": 86,
+      "category": "park",
+      "isUnesco": false,
+      "lat": 45.26304,
+      "lng": 20.39905,
+      "address": "17 km ao sul de Zrenjanin",
+      "wikipediaTitle": null,
+      "commonsSearchQuery": "Carska bara nature reserve boat birds",
+      "scores": {
+        "historyAndCulture": 1,
+        "museums": 0,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 10,
+        "architectureAndTowns": 0,
+        "foodAndCoffee": 2,
+        "adventureAndSports": 6,
+        "relaxAndSlow": 8,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 5,
+        "hiddenGem": 7
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          7,
+          8
+        ],
+        "avoidMonths": [
+          1,
+          2,
+          3,
+          11,
+          12
+        ],
+        "indoor": false,
+        "weatherSensitivity": "high",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "Ninhos de garças; melhor época para as aves.",
+          "summer": "Passeio de barco cedo, com repelente.",
+          "autumn": "Aves migratórias e luz baixa.",
+          "winter": "Passeios parados e chão alagado."
+        }
+      },
+      "travelerFit": {
+        "solo": 7,
+        "couple": 8,
+        "familyKids": 9,
+        "seniors": 7,
+        "budgetTier": "medium",
+        "physicalEffort": 2,
+        "needsCar": true,
+        "publicTransportAccess": "none",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 150,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": "1000",
+        "currency": "RSD",
+        "advanceBooking": "recommended",
+        "openingPattern": "Temporada a partir de maio; barco diariamente das 9h às 18h",
+        "pairWellWithSlugs": [
+          "cenej-salas-137",
+          "vrsac-torre"
+        ]
+      },
+      "summary": "A maior área pantanosa da Sérvia, com centenas de espécies de aves, entre garças, colhereiros e águias. O passeio de barco pelo velho rio Begej é a forma mais fácil de ver os animais.",
+      "practicalTips": "Pacote de 1.000 RSD com entrada, caminhada guiada e barco em 2026; barco sozinho por 500. Leve repelente e binóculo. Canoa e bicicleta também são alugadas."
+    },
+    {
+      "slug": "kikinda-corujas-e-museu",
+      "name": "Kikinda: praça das corujas e museu do mamute",
+      "localName": "Trg srpskih dobrovoljaca, Kikinda",
+      "city": "Kikinda",
+      "baseCity": "Novi Sad",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 103.8,
+      "estimatedTravelMinutesFromBase": 108,
+      "category": "experience",
+      "isUnesco": false,
+      "lat": 45.83053,
+      "lng": 20.46481,
+      "address": "Trg srpskih dobrovoljaca 21, Kikinda",
+      "wikipediaTitle": "Kikinda",
+      "commonsSearchQuery": "Kikinda long-eared owls",
+      "scores": {
+        "historyAndCulture": 5,
+        "museums": 6,
+        "panoramicsAndPhoto": 5,
+        "natureAndOutdoors": 9,
+        "architectureAndTowns": 4,
+        "foodAndCoffee": 2,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 4,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 5,
+        "hiddenGem": 9
+      },
+      "seasonality": {
+        "bestMonths": [
+          11,
+          12,
+          1,
+          2
+        ],
+        "okMonths": [
+          3,
+          10
+        ],
+        "avoidMonths": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "As corujas vão embora em março.",
+          "summer": "Sem corujas; só o museu e o moinho.",
+          "autumn": "Elas começam a chegar em outubro.",
+          "winter": "De novembro a fevereiro, centenas dormem nas árvores da praça."
+        }
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 7,
+        "familyKids": 9,
+        "seniors": 8,
+        "budgetTier": "low",
+        "physicalEffort": 1,
+        "needsCar": true,
+        "publicTransportAccess": "limited",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 120,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": "200",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Praça aberta 24h; museu de terça a sábado, 10h–20h",
+        "pairWellWithSlugs": [
+          "zrenjanin-carska-bara",
+          "subotica-prefeitura",
+          "cenej-salas-137"
+        ]
+      },
+      "summary": "No inverno, a praça central vira um dos maiores dormitórios de corujas-orelhudas (bufo-pequeno) do mundo, com centenas de aves nas árvores. O museu ao lado guarda o esqueleto da mamute Kika, achada em uma fábrica de tijolos em 1996.",
+      "practicalTips": "Fale baixo, não use flash e olhe para o alto das coníferas. O museu custa 200 RSD. O moinho a cavalo Suvača abre só de abril a outubro. É longe: vale para quem gosta de natureza."
+    },
+    {
+      "slug": "subotica-prefeitura",
+      "name": "Prefeitura de Subotica",
+      "localName": "Gradska kuća",
+      "city": "Subotica",
+      "baseCity": "Subotica",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.1,
+      "estimatedTravelMinutesFromBase": 1,
+      "category": "monument",
+      "isUnesco": false,
+      "lat": 46.09966,
+      "lng": 19.66458,
+      "address": "Trg slobode 1",
+      "wikipediaTitle": "Subotica_City_Hall",
+      "commonsSearchQuery": "Subotica City Hall",
+      "scores": {
+        "historyAndCulture": 8,
+        "museums": 4,
+        "panoramicsAndPhoto": 9,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 10,
+        "foodAndCoffee": 1,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 10,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "spring": "Boa luz para os telhados coloridos.",
+          "summer": "Chegue antes do meio-dia para a visita da torre.",
+          "autumn": "Menos excursões e boa luz nas cerâmicas.",
+          "winter": "Fachada bonita com neve; confirme a torre."
+        }
+      },
+      "travelerFit": {
+        "solo": 9,
+        "couple": 9,
+        "familyKids": 6,
+        "seniors": 6,
+        "budgetTier": "low",
+        "physicalEffort": 3,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 60,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": "300",
+        "currency": "RSD",
+        "advanceBooking": "recommended",
+        "openingPattern": "Visita guiada da torre uma vez ao dia, ao meio-dia, em dias úteis; sábado só para grupos",
+        "pairWellWithSlugs": [
+          "subotica-sinagoga",
+          "subotica-korzo",
+          "subotica-palacio-raichle"
+        ]
+      },
+      "summary": "Obra-prima do art nouveau húngaro, feita entre 1908 e 1912 por Komor e Jakab. Corações, tulipas e cerâmica Zsolnay cobrem fachada e corredores, e a torre tem mirante a 45 metros.",
+      "practicalTips": "O valor é uma estimativa. Se perder a visita, veja ao menos o hall e a fachada por todos os lados. O salão nobre tem vitrais com reis húngaros."
+    },
+    {
+      "slug": "subotica-sinagoga",
+      "name": "Sinagoga de Subotica",
+      "localName": "Sinagoga u Subotici",
+      "city": "Subotica",
+      "baseCity": "Subotica",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.4,
+      "estimatedTravelMinutesFromBase": 5,
+      "category": "monument",
+      "isUnesco": false,
+      "lat": 46.10167,
+      "lng": 19.66139,
+      "address": "Trg Jakaba i Komora 6",
+      "wikipediaTitle": "Subotica_Synagogue",
+      "commonsSearchQuery": "Subotica Synagogue",
+      "scores": {
+        "historyAndCulture": 9,
+        "museums": 4,
+        "panoramicsAndPhoto": 7,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 10,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 4,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 9,
+        "hiddenGem": 1
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "spring": "Vitrais com sol da manhã.",
+          "summer": "Interior fresco e iluminado.",
+          "autumn": "Concertos e luz suave pela tarde.",
+          "winter": "Aberta o ano todo, exceto segunda."
+        }
+      },
+      "travelerFit": {
+        "solo": 9,
+        "couple": 9,
+        "familyKids": 4,
+        "seniors": 8,
+        "budgetTier": "low",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 45,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": "250",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Fecha segunda; no fim de semana, só até 14h",
+        "pairWellWithSlugs": [
+          "subotica-prefeitura",
+          "subotica-palacio-raichle"
+        ]
+      },
+      "summary": "Sinagoga de 1901 a 1903, única no estilo art nouveau húngaro, com cúpula que parece uma tenda pintada de flores e penas de pavão. Reabriu em 2018 depois de um longo restauro.",
+      "practicalTips": "Ingresso por volta de 2,10 euros, uns 250 RSD, e crianças até 10 anos não pagam. No fim de semana vá de manhã. O memorial no jardim lembra 4 mil judeus da cidade mortos na guerra."
+    },
+    {
+      "slug": "subotica-palacio-raichle",
+      "name": "Palácio Raichle",
+      "localName": "Rajhlova palata",
+      "city": "Subotica",
+      "baseCity": "Subotica",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.5,
+      "estimatedTravelMinutesFromBase": 6,
+      "category": "museum",
+      "isUnesco": false,
+      "lat": 46.10153,
+      "lng": 19.66865,
+      "address": "Park Ferenca Rajhla 5",
+      "wikipediaTitle": "Raichle's_Palace",
+      "commonsSearchQuery": "Raichle Palace Subotica",
+      "scores": {
+        "historyAndCulture": 7,
+        "museums": 5,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 10,
+        "foodAndCoffee": 1,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 8,
+        "hiddenGem": 1
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "spring": "Fachada colorida com sol da manhã.",
+          "summer": "Passagem rápida perto da estação de trem.",
+          "autumn": "Contraste bonito com as árvores do parque.",
+          "winter": "O café e a galeria servem de abrigo."
+        }
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 9,
+        "familyKids": 4,
+        "seniors": 8,
+        "budgetTier": "low",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 35,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": "200",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Terça a sábado; fecha domingo e segunda",
+        "pairWellWithSlugs": [
+          "subotica-korzo",
+          "subotica-prefeitura",
+          "subotica-sinagoga"
+        ]
+      },
+      "summary": "Casa que o arquiteto Ferenc Raichle fez para si em 1904, a fachada mais ousada da cidade, com portal em forma de coração e mosaicos. Ele faliu poucos anos depois e perdeu a casa, hoje galeria de arte.",
+      "practicalTips": "Fica ao lado da estação, então é a primeira ou a última parada. Ingresso por volta de 1,70 euro. Mesmo fechada, a fachada já vale a visita."
+    },
+    {
+      "slug": "subotica-korzo",
+      "name": "Korzo e centro de Subotica",
+      "localName": "Korzo i Trg slobode",
+      "city": "Subotica",
+      "baseCity": "Subotica",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.3,
+      "estimatedTravelMinutesFromBase": 4,
+      "category": "attraction",
+      "isUnesco": false,
+      "lat": 46.10049,
+      "lng": 19.66726,
+      "address": "Korzo, centro",
+      "wikipediaTitle": null,
+      "commonsSearchQuery": "Subotica Korzo street",
+      "scores": {
+        "historyAndCulture": 6,
+        "museums": 0,
+        "panoramicsAndPhoto": 7,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 9,
+        "foodAndCoffee": 7,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 7,
+        "nightlifeAndVibe": 4,
+        "iconicMustSee": 6,
+        "hiddenGem": 1
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "Cafés do lado de fora e fonte azul ligada.",
+          "summer": "Agradável à noite, com sorvete na mão.",
+          "autumn": "Boa época para confeitarias e vinhos locais.",
+          "winter": "Feira de inverno e luzes."
+        }
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 9,
+        "familyKids": 8,
+        "seniors": 9,
+        "budgetTier": "free",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 60,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "afternoon",
+          "evening"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": "0",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Ruas abertas 24h",
+        "pairWellWithSlugs": [
+          "subotica-prefeitura",
+          "subotica-palacio-raichle",
+          "subotica-restaurante-boss"
+        ]
+      },
+      "summary": "Rua de pedestres com prédios art nouveau de cores fortes, cafés e o Teatro Nacional. A cidade é bilíngue, com muita presença húngara e croata, o que se nota nas placas e na comida.",
+      "practicalTips": "O trem rápido desde Belgrado leva cerca de 79 minutos, e desde Novi Sad, menos. O centro todo se faz a pé em meio dia. Prove burek e doces húngaros."
+    },
+    {
+      "slug": "subotica-restaurante-boss",
+      "name": "Restaurante Boss Caffe",
+      "localName": "Boss Caffe",
+      "city": "Subotica",
+      "baseCity": "Subotica",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.5,
+      "estimatedTravelMinutesFromBase": 6,
+      "category": "restaurant",
+      "isUnesco": false,
+      "lat": 46.10203,
+      "lng": 19.66778,
+      "address": "Matije Korvina 7",
+      "wikipediaTitle": null,
+      "commonsSearchQuery": "Subotica restaurant garden",
+      "scores": {
+        "historyAndCulture": 1,
+        "museums": 0,
+        "panoramicsAndPhoto": 1,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 4,
+        "foodAndCoffee": 8,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 6,
+        "nightlifeAndVibe": 4,
+        "iconicMustSee": 3,
+        "hiddenGem": 3
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "spring": "Pátio interno volta a abrir.",
+          "summer": "Jardim fresco no jantar.",
+          "autumn": "Sopas de abóbora e vinhos da região.",
+          "winter": "Sala aquecida e sobremesas húngaras."
+        }
+      },
+      "travelerFit": {
+        "solo": 7,
+        "couple": 9,
+        "familyKids": 8,
+        "seniors": 8,
+        "budgetTier": "medium",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 80,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "afternoon",
+          "evening"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": "2000",
+        "currency": "RSD",
+        "advanceBooking": "recommended",
+        "openingPattern": "Diariamente; horário não confirmado",
+        "pairWellWithSlugs": [
+          "subotica-korzo",
+          "subotica-palacio-raichle",
+          "subotica-prefeitura"
+        ]
+      },
+      "summary": "Restaurante popular com jardim, citado no guia Gault&Millau de 2026. O cardápio mistura carnes, massas e pratos locais, com doces húngaros como o somlói.",
+      "practicalTips": "O custo por pessoa é uma estimativa. É boa opção para grupo com gostos diferentes. Na loja do complexo há vinhos Zvonko Bogdan."
+    },
+    {
+      "slug": "palic-lago-e-grande-terraco",
+      "name": "Lago Palić e Grande Terraço",
+      "localName": "Palićko jezero i Velika terasa",
+      "city": "Palić",
+      "baseCity": "Subotica",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 8.4,
+      "estimatedTravelMinutesFromBase": 14,
+      "category": "park",
+      "isUnesco": false,
+      "lat": 46.09868,
+      "lng": 19.75849,
+      "address": "Park heroja, Palić",
+      "wikipediaTitle": "Lake_Palić",
+      "commonsSearchQuery": "Palic Lake Velika terasa",
+      "scores": {
+        "historyAndCulture": 6,
+        "museums": 0,
+        "panoramicsAndPhoto": 9,
+        "natureAndOutdoors": 7,
+        "architectureAndTowns": 8,
+        "foodAndCoffee": 6,
+        "adventureAndSports": 4,
+        "relaxAndSlow": 10,
+        "nightlifeAndVibe": 2,
+        "iconicMustSee": 9,
+        "hiddenGem": 1
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "Parque florido e lago quase vazio.",
+          "summer": "Festival de cinema em julho e noites cheias.",
+          "autumn": "Um passeio romântico, com luz baixa na água.",
+          "winter": "Lago às vezes congelado; muita coisa fechada."
+        }
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 10,
+        "familyKids": 9,
+        "seniors": 10,
+        "budgetTier": "free",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 150,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "afternoon",
+          "sunset"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": "0",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Parque aberto 24h; cafés e aluguéis conforme a estação",
+        "pairWellWithSlugs": [
+          "palic-praia-das-mulheres",
+          "palic-zoo",
+          "palic-vinicola-zvonko-bogdan"
+        ]
+      },
+      "summary": "Estância à beira de um lago raso, com prédios de madeira e torreões do começo do século XX, também de Komor e Jakab. O Grande Terraço, a torre d'água e o parque formam o conjunto.",
+      "practicalTips": "O ônibus 6 liga Subotica a Palić. A água já teve problemas de qualidade: não conte com banho no lago aberto. Alugue bicicleta para dar a volta."
+    },
+    {
+      "slug": "palic-praia-das-mulheres",
+      "name": "Praia das Mulheres",
+      "localName": "Ženski štrand",
+      "city": "Palić",
+      "baseCity": "Subotica",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 8.5,
+      "estimatedTravelMinutesFromBase": 14,
+      "category": "attraction",
+      "isUnesco": false,
+      "lat": 46.0985,
+      "lng": 19.7633,
+      "address": "Margem norte do lago Palić",
+      "wikipediaTitle": null,
+      "commonsSearchQuery": "Zenski strand Palic wooden bathhouse",
+      "scores": {
+        "historyAndCulture": 6,
+        "museums": 0,
+        "panoramicsAndPhoto": 9,
+        "natureAndOutdoors": 5,
+        "architectureAndTowns": 8,
+        "foodAndCoffee": 3,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 8,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 6,
+        "hiddenGem": 3
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "Madeira ornamentada refletida na água calma.",
+          "summer": "Mais movimento; há cobrança na área de banho.",
+          "autumn": "Fotos lindas no fim da tarde.",
+          "winter": "Exterior visível, com vento frio."
+        }
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 9,
+        "familyKids": 6,
+        "seniors": 8,
+        "budgetTier": "free",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 25,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "afternoon",
+          "sunset"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": "0",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Exterior visível o ano todo; estrutura de banho no verão",
+        "pairWellWithSlugs": [
+          "palic-lago-e-grande-terraco",
+          "palic-zoo",
+          "palic-vinicola-zvonko-bogdan"
+        ]
+      },
+      "summary": "Casa de banho de madeira sobre o lago, de 1912, feita na época só para mulheres. É um dos cartões-postais de Palić e hoje abriga um café na temporada.",
+      "practicalTips": "Fica a poucos minutos a pé do Grande Terraço. A melhor foto é da lateral, com o reflexo. No verão pode haver taxa para usar a área de banho."
+    },
+    {
+      "slug": "palic-zoo",
+      "name": "Zoológico de Palić",
+      "localName": "Zoološki vrt Palić",
+      "city": "Palić",
+      "baseCity": "Subotica",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 8.2,
+      "estimatedTravelMinutesFromBase": 14,
+      "category": "attraction",
+      "isUnesco": false,
+      "lat": 46.09896,
+      "lng": 19.74983,
+      "address": "Krfska 4, Palić",
+      "wikipediaTitle": "Palić_Zoo",
+      "commonsSearchQuery": "Palic Zoo",
+      "scores": {
+        "historyAndCulture": 2,
+        "museums": 0,
+        "panoramicsAndPhoto": 3,
+        "natureAndOutdoors": 7,
+        "architectureAndTowns": 2,
+        "foodAndCoffee": 1,
+        "adventureAndSports": 2,
+        "relaxAndSlow": 6,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 5,
+        "hiddenGem": 1
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "Filhotes e jardim florido.",
+          "summer": "Vá cedo; os animais descansam no calor.",
+          "autumn": "Menos gente e boa temperatura.",
+          "winter": "Horário curto, em geral até 16h."
+        }
+      },
+      "travelerFit": {
+        "solo": 4,
+        "couple": 6,
+        "familyKids": 10,
+        "seniors": 7,
+        "budgetTier": "low",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 120,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": "500",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Diariamente; 9h–16h no inverno, mais longo no verão",
+        "pairWellWithSlugs": [
+          "palic-lago-e-grande-terraco",
+          "palic-praia-das-mulheres",
+          "palic-lago-ludas"
+        ]
+      },
+      "summary": "Zoológico de 1949, considerado um dos melhores do país, em meio a um parque com muitas árvores. Bom programa para famílias, a poucos passos do lago.",
+      "practicalTips": "Os preços são de 2024: 500 RSD adulto, 400 criança e 1.200 família. Sem crianças, pode pular e ficar no lago."
+    },
+    {
+      "slug": "palic-vinicola-zvonko-bogdan",
+      "name": "Vinícola Zvonko Bogdan",
+      "localName": "Vinarija Zvonko Bogdan",
+      "city": "Palić",
+      "baseCity": "Subotica",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 10.0,
+      "estimatedTravelMinutesFromBase": 17,
+      "category": "experience",
+      "isUnesco": false,
+      "lat": 46.09105,
+      "lng": 19.77912,
+      "address": "Kanjiški put 45, Palić",
+      "wikipediaTitle": null,
+      "commonsSearchQuery": "Zvonko Bogdan winery Palic",
+      "scores": {
+        "historyAndCulture": 4,
+        "museums": 1,
+        "panoramicsAndPhoto": 7,
+        "natureAndOutdoors": 4,
+        "architectureAndTowns": 8,
+        "foodAndCoffee": 9,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 8,
+        "nightlifeAndVibe": 1,
+        "iconicMustSee": 6,
+        "hiddenGem": 3
+      },
+      "seasonality": {
+        "bestMonths": [
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          4,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "spring": "Vinhas verdes em solo de areia.",
+          "summer": "Degustação climatizada no meio da tarde.",
+          "autumn": "Colheita e melhor clima para visitar.",
+          "winter": "Adega aberta, sem grupos."
+        }
+      },
+      "travelerFit": {
+        "solo": 6,
+        "couple": 10,
+        "familyKids": 2,
+        "seniors": 9,
+        "budgetTier": "medium",
+        "physicalEffort": 1,
+        "needsCar": true,
+        "publicTransportAccess": "limited",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 75,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "afternoon"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": "800",
+        "currency": "RSD",
+        "advanceBooking": "recommended",
+        "openingPattern": "Segunda e terça 8h–16h; quarta a domingo 10h–18h",
+        "pairWellWithSlugs": [
+          "palic-lago-e-grande-terraco",
+          "palic-praia-das-mulheres",
+          "palic-lago-ludas"
+        ]
+      },
+      "summary": "Vinícola aberta em 2008 com prédio inspirado no art nouveau da região, entre vinhas na margem leste do lago. Leva o nome de um cantor popular e está entre as mais premiadas do norte.",
+      "practicalTips": "Visita com três vinhos por 800 RSD, quatro por 1.200 ou seis por 1.700. Tem guia em inglês. Reserve e vá de táxi, se for beber."
+    },
+    {
+      "slug": "palic-lago-ludas",
+      "name": "Lago Ludaš",
+      "localName": "Ludaško jezero",
+      "city": "Hajdukovo",
+      "baseCity": "Subotica",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 14.8,
+      "estimatedTravelMinutesFromBase": 23,
+      "category": "park",
+      "isUnesco": false,
+      "lat": 46.0806,
+      "lng": 19.8236,
+      "address": "Entre Hajdukovo e Šupljak",
+      "wikipediaTitle": "Ludaš_Lake",
+      "commonsSearchQuery": "Ludas Lake Serbia birds",
+      "scores": {
+        "historyAndCulture": 1,
+        "museums": 0,
+        "panoramicsAndPhoto": 7,
+        "natureAndOutdoors": 9,
+        "architectureAndTowns": 0,
+        "foodAndCoffee": 2,
+        "adventureAndSports": 4,
+        "relaxAndSlow": 8,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 2,
+        "hiddenGem": 8
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          3,
+          7,
+          8,
+          11
+        ],
+        "avoidMonths": [
+          1,
+          2,
+          12
+        ],
+        "indoor": false,
+        "weatherSensitivity": "high",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "Migração e canto das aves nos juncos.",
+          "summer": "Vá cedo, com repelente.",
+          "autumn": "Bandos de gansos no fim da tarde.",
+          "winter": "Área exposta e com poucos serviços."
+        }
+      },
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 7,
+        "seniors": 5,
+        "budgetTier": "free",
+        "physicalEffort": 2,
+        "needsCar": true,
+        "publicTransportAccess": "limited",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 90,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "sunset"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": "0",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Área natural aberta; centro de visitantes com horário não confirmado",
+        "pairWellWithSlugs": [
+          "palic-zoo",
+          "palic-vinicola-zvonko-bogdan",
+          "palic-lago-e-grande-terraco"
+        ]
+      },
+      "summary": "Lago raso de estepe cercado por juncos, protegido pela convenção de Ramsar, com mais de 200 espécies de aves. É a versão selvagem e sem multidão de Palić.",
+      "practicalTips": "Leve binóculo e água. A torre de observação e a trilha partem do lado de Hajdukovo. Em Hajdukovo há restaurantes de comida húngara."
+    },
+    {
+      "slug": "sombor-centro",
+      "name": "Centro histórico de Sombor",
+      "localName": "Stari grad Sombor",
+      "city": "Sombor",
+      "baseCity": "Subotica",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 58.2,
+      "estimatedTravelMinutesFromBase": 66,
+      "category": "village",
+      "isUnesco": false,
+      "lat": 45.77275,
+      "lng": 19.11447,
+      "address": "Trg Svetog trojstva, Sombor",
+      "wikipediaTitle": "Sombor",
+      "commonsSearchQuery": "Sombor Zupanija town hall Serbia",
+      "scores": {
+        "historyAndCulture": 8,
+        "museums": 6,
+        "panoramicsAndPhoto": 6,
+        "natureAndOutdoors": 4,
+        "architectureAndTowns": 8,
+        "foodAndCoffee": 5,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 8,
+        "nightlifeAndVibe": 1,
+        "iconicMustSee": 5,
+        "hiddenGem": 8
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "Túneis verdes de lódãos nas ruas.",
+          "summer": "As árvores dão a melhor sombra da planície.",
+          "autumn": "Folhas amarelas e feiras locais.",
+          "winter": "Clima parado; museus são o programa."
+        }
+      },
+      "travelerFit": {
+        "solo": 7,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 8,
+        "budgetTier": "free",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "limited",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 150,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": "0",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Ruas abertas 24h; galerias e museu costumam fechar segunda",
+        "pairWellWithSlugs": [
+          "subotica-prefeitura",
+          "bac-fortaleza",
+          "palic-lago-e-grande-terraco"
+        ]
+      },
+      "summary": "Cidade calma conhecida como a mais verde da Sérvia, com ruas cobertas por lódãos. No prédio da Županija está 'A Batalha de Senta', de Ferenc Eisenhut, uma das maiores pinturas a óleo do país.",
+      "practicalTips": "Veja a praça da Santíssima Trindade, a galeria do pintor Milan Konjović e a Županija, pedindo para ver o quadro. Prove o queijo de Sombor, maturado em pequenos barris."
+    },
+    {
+      "slug": "vrsac-torre",
+      "name": "Torre de Vršac",
+      "localName": "Vršačka kula",
+      "city": "Vršac",
+      "baseCity": "Vršac",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 4.7,
+      "estimatedTravelMinutesFromBase": 12,
+      "category": "viewpoint",
+      "isUnesco": false,
+      "lat": 45.12289,
+      "lng": 21.32546,
+      "address": "Colina de Vršac, 399 m",
+      "wikipediaTitle": null,
+      "commonsSearchQuery": "Vrsac Tower castle hill",
+      "scores": {
+        "historyAndCulture": 7,
+        "museums": 3,
+        "panoramicsAndPhoto": 9,
+        "natureAndOutdoors": 7,
+        "architectureAndTowns": 7,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 4,
+        "relaxAndSlow": 6,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 7,
+        "hiddenGem": 4
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          3,
+          7,
+          8,
+          11
+        ],
+        "avoidMonths": [
+          1,
+          2,
+          12
+        ],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "Encostas verdes e vinhas brotando.",
+          "summer": "Suba cedo; a parte final é exposta.",
+          "autumn": "Vinhedos dourados e festa da uva em setembro.",
+          "winter": "Vento košava muito forte."
+        }
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 8,
+        "familyKids": 7,
+        "seniors": 4,
+        "budgetTier": "low",
+        "physicalEffort": 4,
+        "needsCar": true,
+        "publicTransportAccess": "none",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 75,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "afternoon",
+          "sunset"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": "100",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Fim de semana, 10h–17h; área externa sempre aberta; confirme antes",
+        "pairWellWithSlugs": [
+          "vrsac-centro",
+          "zrenjanin-carska-bara"
+        ]
+      },
+      "summary": "Torre do século XV, de cerca de 20 metros, atribuída ao déspota Đurađ Branković e símbolo da cidade. Do alto se vê a planície do Banato até a Romênia.",
+      "practicalTips": "O ingresso de 100 RSD é de uma fonte de anos atrás, antes do último restauro. Dá para subir de carro até perto ou a pé pela mata. A vista externa já compensa."
+    },
+    {
+      "slug": "vrsac-centro",
+      "name": "Centro de Vršac e Farmácia da Escada",
+      "localName": "Centar Vršca i Apoteka na stepenicama",
+      "city": "Vršac",
+      "baseCity": "Vršac",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.3,
+      "estimatedTravelMinutesFromBase": 4,
+      "category": "attraction",
+      "isUnesco": false,
+      "lat": 45.12231,
+      "lng": 21.29702,
+      "address": "Praça da Vitória e arredores",
+      "wikipediaTitle": "Vršac",
+      "commonsSearchQuery": "Vrsac Serbia town center",
+      "scores": {
+        "historyAndCulture": 7,
+        "museums": 5,
+        "panoramicsAndPhoto": 6,
+        "natureAndOutdoors": 1,
+        "architectureAndTowns": 8,
+        "foodAndCoffee": 6,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 6,
+        "nightlifeAndVibe": 1,
+        "iconicMustSee": 4,
+        "hiddenGem": 6
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "Parque da cidade florido.",
+          "summer": "Pausa nos cafés da praça.",
+          "autumn": "Grožđebal, a festa da colheita, em setembro.",
+          "winter": "Museus e adegas são o programa."
+        }
+      },
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 5,
+        "seniors": 7,
+        "budgetTier": "free",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 90,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": "0",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Ruas abertas 24h; museus com horário próprio",
+        "pairWellWithSlugs": [
+          "vrsac-torre",
+          "zrenjanin-carska-bara"
+        ]
+      },
+      "summary": "Centro com prédios barrocos e neogóticos, o Palácio do Bispo e a igreja de São Geraldo, uma das maiores igrejas católicas do país. A antiga farmácia, de 1784, é hoje um pequeno museu.",
+      "practicalTips": "Fica a cerca de 83 km de Belgrado, mais perto da capital do que de Novi Sad. Prove o vinho branco local, da casta Banat Riesling."
+    }
+  ]
+}

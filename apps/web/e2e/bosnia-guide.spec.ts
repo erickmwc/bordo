@@ -15,10 +15,21 @@ test.describe('Guia da Bósnia v2 + Pontuação 0-100 (Descobrir e Autoplanejado
     const tripId = page.url().match(/\/trips\/([^/?]+)/)?.[1] ?? '';
     expect(tripId).not.toBe('');
 
-    // 1. Abrir Descobrir e validar banner do Guia Completo da Bósnia
+    // 1. Abrir Descobrir e validar banner multi-guias (BA, RS, PL) e paginação
     await page.goto(`/trips/${tripId}/discover`);
     await expect(page.getByTestId('discover-country-guide-banner')).toBeVisible();
+    await expect(page.getByTestId('discover-open-country-guide-BA')).toBeVisible();
+    await expect(page.getByTestId('discover-open-country-guide-RS')).toBeVisible();
+    await expect(page.getByTestId('discover-open-country-guide-PL')).toBeVisible();
+    await expect(page.getByTestId('discover-show-more-btn')).toBeVisible();
     await expect(page.getByTestId('discover-scoring-panel')).toBeVisible();
+
+    // Validar Sérvia (297 lugares) e Polônia (492 lugares)
+    await page.getByTestId('discover-country-select').selectOption('RS');
+    await expect(page.getByTestId('discover-results-count')).toContainText('297');
+    await page.getByTestId('discover-country-select').selectOption('PL');
+    await expect(page.getByTestId('discover-results-count')).toContainText('492');
+    await expect(page.getByTestId('discover-country-guide-banner')).toContainText(/6 regiões/i);
 
     // Filtrar Bósnia e Herzegovina e confirmar 124 lugares
     await page.getByTestId('discover-country-select').selectOption('BA');

@@ -1,0 +1,4409 @@
+{
+  "schemaVersion": "bordo-country-master-v2",
+  "part": "region_places",
+  "countryCode": "RS",
+  "regionId": "belgrade-surrounding",
+  "regionName": "Belgrado e Arredores",
+  "places": [
+    {
+      "slug": "belgrado-subterraneos-da-fortaleza",
+      "name": "Subterrâneos da fortaleza: Poço Romano e bunker",
+      "localName": "Rimski bunar, Vojni bunker, Veliki barutni magacin",
+      "city": "Belgrado",
+      "baseCity": "Belgrado",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 1.2,
+      "estimatedTravelMinutesFromBase": 16,
+      "category": "attraction",
+      "isUnesco": false,
+      "lat": 44.82303,
+      "lng": 20.44769,
+      "address": "Cidade Alta da fortaleza, Kalemegdan",
+      "wikipediaTitle": null,
+      "commonsSearchQuery": "Belgrade Fortress Roman Well",
+      "scores": {
+        "historyAndCulture": 8,
+        "museums": 5,
+        "panoramicsAndPhoto": 3,
+        "natureAndOutdoors": 1,
+        "architectureAndTowns": 7,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 5,
+        "relaxAndSlow": 1,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 6,
+        "hiddenGem": 7
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "spring": "Combine com as muralhas em flor.",
+          "summer": "Frescor embaixo da terra no calor.",
+          "autumn": "Menos fila para os espaços pequenos.",
+          "winter": "Abre das 10h às 17h; leve casaco."
+        }
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 7,
+        "familyKids": 8,
+        "seniors": 4,
+        "budgetTier": "low",
+        "physicalEffort": 4,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 90,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": "450",
+        "currency": "RSD",
+        "advanceBooking": "recommended",
+        "openingPattern": "Terça a domingo, 11h às 19h no verão e 10h às 17h no inverno; fecha às segundas",
+        "pairWellWithSlugs": [
+          "belgrado-zoo",
+          "belgrado-observatorio-popular",
+          "belgrado-mali-kalemegdan"
+        ]
+      },
+      "summary": "O lado escondido da fortaleza: um poço de mais de 50 metros que, apesar do nome, foi feito pelos austríacos em 1717, um bunker da Guerra Fria e um depósito de pólvora cheio de lápides romanas. É uma visita curta e diferente da caminhada nas muralhas.",
+      "practicalTips": "O bilhete conjunto de 450 RSD vale para cinco espaços, incluindo a Torre Nebojša. Grupos precisam avisar com um dia de antecedência. O ponto no mapa é aproximado, perto da estátua do Vencedor."
+    },
+    {
+      "slug": "belgrado-zoo",
+      "name": "Zoológico de Belgrado",
+      "localName": "Beo zoo vrt",
+      "city": "Belgrado",
+      "baseCity": "Belgrado",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 1.2,
+      "estimatedTravelMinutesFromBase": 16,
+      "category": "park",
+      "isUnesco": false,
+      "lat": 44.82583,
+      "lng": 20.45333,
+      "address": "Mali Kalemegdan 8",
+      "wikipediaTitle": "Belgrade_Zoo",
+      "commonsSearchQuery": "Belgrade Zoo Kalemegdan",
+      "scores": {
+        "historyAndCulture": 2,
+        "museums": 1,
+        "panoramicsAndPhoto": 2,
+        "natureAndOutdoors": 6,
+        "architectureAndTowns": 3,
+        "foodAndCoffee": 2,
+        "adventureAndSports": 2,
+        "relaxAndSlow": 5,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 4,
+        "hiddenGem": 1
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "Filhotes e jardins floridos.",
+          "summer": "Vá na abertura, antes do calor.",
+          "autumn": "Tranquilo durante a semana.",
+          "winter": "Muitos bichos ficam recolhidos."
+        }
+      },
+      "travelerFit": {
+        "solo": 4,
+        "couple": 4,
+        "familyKids": 9,
+        "seniors": 6,
+        "budgetTier": "medium",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 120,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": "700",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Todos os dias, das 9h às 18h; no inverno fecha mais cedo",
+        "pairWellWithSlugs": [
+          "belgrado-mali-kalemegdan",
+          "belgrado-subterraneos-da-fortaleza",
+          "belgrado-museu-da-ciencia"
+        ]
+      },
+      "summary": "Zoológico de 1936 encaixado nas muralhas da fortaleza, conhecido pelos leões brancos e pelo jacaré Muja, um dos mais velhos do mundo. É a parada certa para quem viaja com crianças.",
+      "practicalTips": "Crianças de 3 a 15 anos pagam 500 RSD. Há visitantes que criticam o tamanho das jaulas, então decida se combina com você. O terreno tem subidas."
+    },
+    {
+      "slug": "belgrado-observatorio-popular",
+      "name": "Observatório Popular na Torre do Déspota",
+      "localName": "Narodna opservatorija, Despotova kula",
+      "city": "Belgrado",
+      "baseCity": "Belgrado",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 1.2,
+      "estimatedTravelMinutesFromBase": 16,
+      "category": "experience",
+      "isUnesco": false,
+      "lat": 44.82528,
+      "lng": 20.45111,
+      "address": "Torre do Déspota Stefan, Kalemegdan",
+      "wikipediaTitle": "Despot_Stefan_Tower",
+      "commonsSearchQuery": "Despot Stefan Tower Belgrade observatory",
+      "scores": {
+        "historyAndCulture": 4,
+        "museums": 2,
+        "panoramicsAndPhoto": 9,
+        "natureAndOutdoors": 3,
+        "architectureAndTowns": 5,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 2,
+        "relaxAndSlow": 5,
+        "nightlifeAndVibe": 2,
+        "iconicMustSee": 4,
+        "hiddenGem": 8
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "okMonths": [
+          3,
+          11
+        ],
+        "avoidMonths": [
+          1,
+          2,
+          12
+        ],
+        "indoor": false,
+        "weatherSensitivity": "high",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "Noites claras começam a aparecer.",
+          "summer": "Céu de verão e brisa do rio.",
+          "autumn": "Última chance, até o fim de novembro.",
+          "winter": "Costuma parar; confirme antes."
+        }
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 10,
+        "familyKids": 8,
+        "seniors": 4,
+        "budgetTier": "low",
+        "physicalEffort": 3,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 60,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "evening"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": "200",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Sexta e sábado, das 20h às 22h, com céu limpo, até o fim de novembro",
+        "pairWellWithSlugs": [
+          "belgrado-subterraneos-da-fortaleza",
+          "belgrado-mali-kalemegdan",
+          "belgrado-zoo"
+        ]
+      },
+      "summary": "Uma torre medieval onde uma associação de astronomia abre os telescópios ao público. De lá se vê a Lua, os planetas e a cidade acesa sobre os dois rios.",
+      "practicalTips": "Não precisa reservar, mas ligue se houver nuvens. A mesma associação tem um planetário na parte baixa da fortaleza, com sessão aos sábados por cerca de 300 RSD."
+    },
+    {
+      "slug": "belgrado-casa-jevrem-grujic",
+      "name": "Casa de Jevrem Grujić",
+      "localName": "Dom Jevrema Grujića",
+      "city": "Belgrado",
+      "baseCity": "Belgrado",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 1.2,
+      "estimatedTravelMinutesFromBase": 16,
+      "category": "museum",
+      "isUnesco": false,
+      "lat": 44.8142,
+      "lng": 20.4678,
+      "address": "Svetogorska 17",
+      "wikipediaTitle": "Jevrem_Grujić's_House",
+      "commonsSearchQuery": "Jevrem Grujic House Belgrade",
+      "scores": {
+        "historyAndCulture": 8,
+        "museums": 8,
+        "panoramicsAndPhoto": 1,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 8,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 4,
+        "nightlifeAndVibe": 2,
+        "iconicMustSee": 4,
+        "hiddenGem": 9
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "spring": "Programas novos começam em abril.",
+          "summer": "Salas frescas e poucas pessoas.",
+          "autumn": "Chás e noites temáticas.",
+          "winter": "Ótima para uma tarde fria."
+        }
+      },
+      "travelerFit": {
+        "solo": 7,
+        "couple": 8,
+        "familyKids": 4,
+        "seniors": 6,
+        "budgetTier": "medium",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 75,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "afternoon"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": "800",
+        "currency": "RSD",
+        "advanceBooking": "required",
+        "openingPattern": "Visitas em dias e horas marcados; confirme antes",
+        "pairWellWithSlugs": [
+          "belgrado-museu-ivo-andric",
+          "belgrado-igreja-russa",
+          "belgrado-terazije"
+        ]
+      },
+      "summary": "Casarão de 1896 que foi do político Jevrem Grujić, com retratos, objetos da família e salões de época. No porão funcionou em 1967 a primeira discoteca de Belgrado.",
+      "practicalTips": "Só se entra nos programas marcados; pergunte pela sessão em inglês. O preço é uma estimativa."
+    },
+    {
+      "slug": "belgrado-museu-ivo-andric",
+      "name": "Museu de Ivo Andrić",
+      "localName": "Muzej Ive Andrića",
+      "city": "Belgrado",
+      "baseCity": "Belgrado",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 1.4,
+      "estimatedTravelMinutesFromBase": 18,
+      "category": "museum",
+      "isUnesco": false,
+      "lat": 44.8096,
+      "lng": 20.4637,
+      "address": "Andrićev venac 8",
+      "wikipediaTitle": "Museum_of_Ivo_Andrić",
+      "commonsSearchQuery": "Ivo Andric museum Belgrade",
+      "scores": {
+        "historyAndCulture": 7,
+        "museums": 6,
+        "panoramicsAndPhoto": 0,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 3,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 4,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 3,
+        "hiddenGem": 6
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "spring": "Praça em frente fica florida.",
+          "summer": "Pausa curta e fresca.",
+          "autumn": "Leia um conto dele antes de ir.",
+          "winter": "Visita de meia hora, aquecida."
+        }
+      },
+      "travelerFit": {
+        "solo": 7,
+        "couple": 5,
+        "familyKids": 3,
+        "seniors": 6,
+        "budgetTier": "low",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 35,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": "300",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Horário não confirmado; fecha às segundas",
+        "pairWellWithSlugs": [
+          "belgrado-antigo-palacio-real",
+          "belgrado-casa-jevrem-grujic",
+          "belgrado-terazije"
+        ]
+      },
+      "summary": "Apartamento onde viveu o único Nobel de Literatura da antiga Iugoslávia, autor de 'A Ponte sobre o Drina'. O escritório está como ele deixou, com a medalha do prêmio na mostra.",
+      "practicalTips": "Combina com quem vai a Višegrad ou ao Drina. A entrada costuma ser grátis no último sábado do mês. Perto dali, o museu do pintor Paja Jovanović abre de sexta a domingo."
+    },
+    {
+      "slug": "belgrado-museu-vuk-e-dositej",
+      "name": "Museu de Vuk e Dositej",
+      "localName": "Muzej Vuka i Dositeja",
+      "city": "Belgrado",
+      "baseCity": "Belgrado",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.5,
+      "estimatedTravelMinutesFromBase": 6,
+      "category": "museum",
+      "isUnesco": false,
+      "lat": 44.82102,
+      "lng": 20.45888,
+      "address": "Gospodar Jevremova 21, Dorćol",
+      "wikipediaTitle": "Museum_of_Vuk_and_Dositej",
+      "commonsSearchQuery": "Museum of Vuk and Dositej Belgrade",
+      "scores": {
+        "historyAndCulture": 7,
+        "museums": 6,
+        "panoramicsAndPhoto": 0,
+        "natureAndOutdoors": 1,
+        "architectureAndTowns": 8,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 4,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 3,
+        "hiddenGem": 6
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "spring": "Pátio agradável em Dorćol.",
+          "summer": "Casa de paredes grossas, fresca.",
+          "autumn": "Boa para juntar com os cafés do bairro.",
+          "winter": "Pequena e aquecida."
+        }
+      },
+      "travelerFit": {
+        "solo": 6,
+        "couple": 5,
+        "familyKids": 4,
+        "seniors": 6,
+        "budgetTier": "low",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 40,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": "200",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Terça, quarta, sexta e domingo das 10h às 18h; quinta e sábado das 12h às 20h; fecha às segundas",
+        "pairWellWithSlugs": [
+          "belgrado-museu-judaico",
+          "belgrado-museu-da-ciencia",
+          "belgrado-cafe-przionica"
+        ]
+      },
+      "summary": "Uma das raras casas otomanas que sobraram na cidade, do século XVIII, onde funcionou a primeira escola superior da Sérvia. Conta a vida dos homens que criaram o alfabeto e o ensino modernos do país.",
+      "practicalTips": "Boa para entender por que os sérvios usam dois alfabetos. Quarenta minutos bastam. O preço é o último que encontrei, de 2023."
+    },
+    {
+      "slug": "belgrado-museu-judaico",
+      "name": "Museu Histórico Judaico",
+      "localName": "Jevrejski istorijski muzej",
+      "city": "Belgrado",
+      "baseCity": "Belgrado",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.5,
+      "estimatedTravelMinutesFromBase": 6,
+      "category": "museum",
+      "isUnesco": false,
+      "lat": 44.8213,
+      "lng": 20.4569,
+      "address": "Kralja Petra 71a, 1º andar",
+      "wikipediaTitle": "Jewish_Historical_Museum,_Belgrade",
+      "commonsSearchQuery": "Jewish Historical Museum Belgrade",
+      "scores": {
+        "historyAndCulture": 8,
+        "museums": 7,
+        "panoramicsAndPhoto": 0,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 3,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 2,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 3,
+        "hiddenGem": 7
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "spring": "Pouca gente a qualquer hora.",
+          "summer": "Visita curta e fresca.",
+          "autumn": "Junte com a caminhada por Dorćol.",
+          "winter": "Lugar quente e silencioso."
+        }
+      },
+      "travelerFit": {
+        "solo": 7,
+        "couple": 5,
+        "familyKids": 3,
+        "seniors": 5,
+        "budgetTier": "free",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 40,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": "0",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Segunda a sexta, das 10h às 14h; fecha no fim de semana",
+        "pairWellWithSlugs": [
+          "belgrado-sinagoga",
+          "belgrado-museu-vuk-e-dositej",
+          "belgrado-dorcol-platz"
+        ]
+      },
+      "summary": "Museu pequeno e gratuito sobre a comunidade judaica da antiga Iugoslávia, dos sefarditas de Dorćol ao Holocausto. Quase nenhum turista sabe que ele existe.",
+      "practicalTips": "Fica no primeiro andar de um prédio comum: toque a campainha e leve documento. Uma doação é bem-vinda. Perto do Danúbio há o monumento Menorá em Chamas."
+    },
+    {
+      "slug": "belgrado-sinagoga",
+      "name": "Sinagoga Sukkat Shalom",
+      "localName": "Sinagoga Sukat Šalom",
+      "city": "Belgrado",
+      "baseCity": "Belgrado",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.4,
+      "estimatedTravelMinutesFromBase": 5,
+      "category": "church",
+      "isUnesco": false,
+      "lat": 44.81528,
+      "lng": 20.45722,
+      "address": "Maršala Birjuzova 19",
+      "wikipediaTitle": "Belgrade_Synagogue",
+      "commonsSearchQuery": "Belgrade Synagogue Sukkat Shalom",
+      "scores": {
+        "historyAndCulture": 6,
+        "museums": 1,
+        "panoramicsAndPhoto": 1,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 7,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 3,
+        "hiddenGem": 6
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "spring": "Fachada clara no sol da manhã.",
+          "summer": "Pátio tranquilo no centro.",
+          "autumn": "Feriados judaicos mudam as visitas.",
+          "winter": "Visita curta, com hora marcada."
+        }
+      },
+      "travelerFit": {
+        "solo": 6,
+        "couple": 5,
+        "familyKids": 3,
+        "seniors": 5,
+        "budgetTier": "free",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 25,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": "0",
+        "currency": "RSD",
+        "advanceBooking": "required",
+        "openingPattern": "Visita com aviso antes; horário não confirmado",
+        "pairWellWithSlugs": [
+          "belgrado-museu-judaico",
+          "belgrado-mercado-zeleni-venac",
+          "belgrado-terazije"
+        ]
+      },
+      "summary": "A única sinagoga em uso em Belgrado, aberta nos anos 1920 e escondida atrás dos prédios do centro. Sobreviveu à guerra porque os ocupantes usaram o prédio para outro fim.",
+      "practicalTips": "Escreva antes para combinar a visita e leve passaporte, por causa da segurança. Homens cobrem a cabeça."
+    },
+    {
+      "slug": "belgrado-museu-artes-aplicadas",
+      "name": "Museu de Artes Aplicadas",
+      "localName": "Muzej primenjene umetnosti",
+      "city": "Belgrado",
+      "baseCity": "Belgrado",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.3,
+      "estimatedTravelMinutesFromBase": 4,
+      "category": "museum",
+      "isUnesco": false,
+      "lat": 44.81694,
+      "lng": 20.45448,
+      "address": "Vuka Karadžića 18",
+      "wikipediaTitle": "Museum_of_Applied_Arts,_Belgrade",
+      "commonsSearchQuery": "Museum of Applied Art Belgrade",
+      "scores": {
+        "historyAndCulture": 6,
+        "museums": 8,
+        "panoramicsAndPhoto": 0,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 4,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 4,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 3,
+        "hiddenGem": 5
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "spring": "Mostras novas de design.",
+          "summer": "Ar fresco a um passo da Knez Mihailova.",
+          "autumn": "Salão de cerâmica e joias.",
+          "winter": "Boa para dia de chuva ou neve."
+        }
+      },
+      "travelerFit": {
+        "solo": 7,
+        "couple": 6,
+        "familyKids": 3,
+        "seniors": 7,
+        "budgetTier": "low",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 60,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": "400",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Terça a sábado das 11h às 19h; domingo até 18h; fecha às segundas",
+        "pairWellWithSlugs": [
+          "belgrado-museu-casa-manak",
+          "belgrado-cinemateca",
+          "belgrado-terazije"
+        ]
+      },
+      "summary": "Móveis, joias, trajes, cerâmica e fotografia de 2.400 anos, em mais de 37 mil peças que se revezam. É o museu de design da cidade, ao lado da rua principal e sempre vazio.",
+      "practicalTips": "A coleção aparece em mostras que mudam: veja a programação do mês antes de ir. O preço é o último que encontrei, de 2023."
+    },
+    {
+      "slug": "belgrado-museu-casa-manak",
+      "name": "Casa de Manak",
+      "localName": "Manakova kuća",
+      "city": "Belgrado",
+      "baseCity": "Belgrado",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.7,
+      "estimatedTravelMinutesFromBase": 9,
+      "category": "museum",
+      "isUnesco": false,
+      "lat": 44.8137,
+      "lng": 20.4544,
+      "address": "Gavrila Principa 5, Savamala",
+      "wikipediaTitle": "Manak_House",
+      "commonsSearchQuery": "Manak House Belgrade Savamala",
+      "scores": {
+        "historyAndCulture": 7,
+        "museums": 7,
+        "panoramicsAndPhoto": 0,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 8,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 2,
+        "hiddenGem": 8
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "spring": "Rua antiga boa para fotos.",
+          "summer": "Fresca nas horas quentes.",
+          "autumn": "Oficinas de tecelagem costumam voltar.",
+          "winter": "Visita curta no caminho do rio."
+        }
+      },
+      "travelerFit": {
+        "solo": 6,
+        "couple": 5,
+        "familyKids": 4,
+        "seniors": 5,
+        "budgetTier": "low",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 35,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": "200",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Terça a sábado, das 10h às 17h; fecha domingo e segunda",
+        "pairWellWithSlugs": [
+          "belgrado-mercado-zeleni-venac",
+          "belgrado-kc-grad",
+          "belgrado-restaurante-salon-1905"
+        ]
+      },
+      "summary": "Casa de 1830, que resistiu enquanto o bairro mudou em volta. Dentro há trajes bordados e joias do centro dos Bálcãs, reunidos pelo pintor Hristifor Crnilović.",
+      "practicalTips": "Às vezes há aulas de bordado e tear: pergunte na entrada. Junte com uma volta por Savamala. O preço é uma estimativa."
+    },
+    {
+      "slug": "belgrado-cinemateca",
+      "name": "Cinemateca Iugoslava",
+      "localName": "Jugoslovenska kinoteka",
+      "city": "Belgrado",
+      "baseCity": "Belgrado",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.3,
+      "estimatedTravelMinutesFromBase": 4,
+      "category": "experience",
+      "isUnesco": false,
+      "lat": 44.81968,
+      "lng": 20.45593,
+      "address": "Uzun Mirkova 1",
+      "wikipediaTitle": "Yugoslav_Film_Archive",
+      "commonsSearchQuery": "Yugoslav Film Archive Belgrade Kinoteka",
+      "scores": {
+        "historyAndCulture": 6,
+        "museums": 6,
+        "panoramicsAndPhoto": 0,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 6,
+        "foodAndCoffee": 1,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 6,
+        "nightlifeAndVibe": 4,
+        "iconicMustSee": 3,
+        "hiddenGem": 7
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "spring": "Ciclos de cinema na programação.",
+          "summer": "Cinema fresco em noite quente.",
+          "autumn": "Festival de filmes antigos.",
+          "winter": "Filme e café em noite de neve."
+        }
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 8,
+        "familyKids": 4,
+        "seniors": 8,
+        "budgetTier": "low",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 120,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "evening"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": "200",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Prédio das 10h às 20h; sessões à noite, conforme o programa",
+        "pairWellWithSlugs": [
+          "belgrado-museu-artes-aplicadas",
+          "belgrado-filarmonica",
+          "belgrado-mali-kalemegdan"
+        ]
+      },
+      "summary": "Um dos maiores arquivos de filmes do mundo, com sessões diárias de clássicos e um museu pequeno do cinema. Entre os objetos está a bengala de Charles Chaplin.",
+      "practicalTips": "O museu do cinema tem entrada grátis e o ingresso do filme fica perto de 200 RSD. Confira se as legendas são em inglês, porque muitas são só em sérvio."
+    },
+    {
+      "slug": "belgrado-museu-arte-africana",
+      "name": "Museu de Arte Africana",
+      "localName": "Muzej afričke umetnosti",
+      "city": "Belgrado",
+      "baseCity": "Belgrado",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 4.8,
+      "estimatedTravelMinutesFromBase": 20,
+      "category": "museum",
+      "isUnesco": false,
+      "lat": 44.78905,
+      "lng": 20.43497,
+      "address": "Andre Nikolića 14, Senjak",
+      "wikipediaTitle": "Museum_of_African_Art,_Belgrade",
+      "commonsSearchQuery": "Museum of African Art Belgrade",
+      "scores": {
+        "historyAndCulture": 6,
+        "museums": 8,
+        "panoramicsAndPhoto": 0,
+        "natureAndOutdoors": 2,
+        "architectureAndTowns": 3,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 4,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 3,
+        "hiddenGem": 8
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "spring": "Festa Afro no jardim costuma ser em maio ou junho.",
+          "summer": "Bairro verde de Senjak.",
+          "autumn": "Tranquilo e com mostras novas.",
+          "winter": "Visita coberta e aquecida."
+        }
+      },
+      "travelerFit": {
+        "solo": 7,
+        "couple": 6,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "low",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 60,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": "300",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Das 10h às 18h; confirme os dias antes",
+        "pairWellWithSlugs": [
+          "belgrado-parque-topcider",
+          "belgrado-estadio-estrela-vermelha",
+          "belgrado-ponte-de-ada"
+        ]
+      },
+      "summary": "O único museu da região dedicado só à arte da África, com máscaras, tecidos e instrumentos. Nasceu em 1977 da coleção de um embaixador iugoslavo, na época do Movimento dos Não Alinhados.",
+      "practicalTips": "Conta uma história pouco conhecida: a amizade da Iugoslávia com os países africanos. Vá de ônibus ou táxi e junte com o parque Topčider. O preço é o último que encontrei, de 2023."
+    },
+    {
+      "slug": "belgrado-museu-da-ciencia",
+      "name": "Museu da Ciência e da Técnica",
+      "localName": "Muzej nauke i tehnike",
+      "city": "Belgrado",
+      "baseCity": "Belgrado",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 1.0,
+      "estimatedTravelMinutesFromBase": 13,
+      "category": "museum",
+      "isUnesco": false,
+      "lat": 44.82168,
+      "lng": 20.46498,
+      "address": "Skenderbegova 51, Dorćol",
+      "wikipediaTitle": null,
+      "commonsSearchQuery": "Museum of Science and Technology Belgrade",
+      "scores": {
+        "historyAndCulture": 5,
+        "museums": 8,
+        "panoramicsAndPhoto": 0,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 5,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 4,
+        "hiddenGem": 3
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "spring": "Muitas escolas de manhã.",
+          "summer": "Programa certo para fugir do calor.",
+          "autumn": "Fim de semana com famílias.",
+          "winter": "Perfeito para dia frio com crianças."
+        }
+      },
+      "travelerFit": {
+        "solo": 5,
+        "couple": 4,
+        "familyKids": 10,
+        "seniors": 5,
+        "budgetTier": "low",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 90,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": "400",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Terça a domingo, das 10h às 18h; fecha às segundas",
+        "pairWellWithSlugs": [
+          "belgrado-museu-das-ilusoes",
+          "belgrado-dorcol-platz",
+          "belgrado-museu-vuk-e-dositej"
+        ]
+      },
+      "summary": "Instalado na antiga usina termelétrica de Dorćol, tem máquinas, brinquedos antigos, os primeiros computadores do país e uma área onde tudo é para mexer. É o museu mais divertido da cidade para crianças.",
+      "practicalTips": "Reserve uma hora e meia. Quem gosta de engenharia vai querer ver a parte de eletricidade e barcos a vapor. Fica perto dos cafés de Dorćol."
+    },
+    {
+      "slug": "belgrado-museu-das-ilusoes",
+      "name": "Museu das Ilusões",
+      "localName": "Muzej iluzija",
+      "city": "Belgrado",
+      "baseCity": "Belgrado",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.8,
+      "estimatedTravelMinutesFromBase": 10,
+      "category": "museum",
+      "isUnesco": false,
+      "lat": 44.81425,
+      "lng": 20.46221,
+      "address": "Nušićeva 11",
+      "wikipediaTitle": null,
+      "commonsSearchQuery": "Museum of Illusions Belgrade",
+      "scores": {
+        "historyAndCulture": 0,
+        "museums": 5,
+        "panoramicsAndPhoto": 3,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 1,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 2,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 1,
+        "iconicMustSee": 3,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "spring": "Mais calmo de manhã.",
+          "summer": "Ar-condicionado no centro.",
+          "autumn": "Fila no fim de semana.",
+          "winter": "Boa saída para dia de chuva."
+        }
+      },
+      "travelerFit": {
+        "solo": 5,
+        "couple": 7,
+        "familyKids": 9,
+        "seniors": 4,
+        "budgetTier": "medium",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 60,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": "900",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Todos os dias, das 9h às 21h",
+        "pairWellWithSlugs": [
+          "belgrado-terazije",
+          "belgrado-museu-da-ciencia",
+          "belgrado-museu-historico"
+        ]
+      },
+      "summary": "Salas tortas, espelhos e jogos de ótica feitos para tirar foto. É leve, rápido e agrada a crianças e adolescentes.",
+      "practicalTips": "Existe igual em muitas cidades, então pule se já conhece. O ingresso era 750 RSD em 2023; o valor aqui é uma estimativa."
+    },
+    {
+      "slug": "belgrado-museu-historico",
+      "name": "Museu Histórico da Sérvia",
+      "localName": "Istorijski muzej Srbije",
+      "city": "Belgrado",
+      "baseCity": "Belgrado",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 1.0,
+      "estimatedTravelMinutesFromBase": 13,
+      "category": "museum",
+      "isUnesco": false,
+      "lat": 44.8125,
+      "lng": 20.4637,
+      "address": "Trg Nikole Pašića 11",
+      "wikipediaTitle": "Historical_Museum_of_Serbia",
+      "commonsSearchQuery": "Historical Museum of Serbia Belgrade",
+      "scores": {
+        "historyAndCulture": 8,
+        "museums": 8,
+        "panoramicsAndPhoto": 0,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 5,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 3,
+        "hiddenGem": 3
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "spring": "Mostras novas na programação.",
+          "summer": "Salas frescas em frente ao Parlamento.",
+          "autumn": "Bom complemento da visita ao Parlamento.",
+          "winter": "Programa coberto no centro."
+        }
+      },
+      "travelerFit": {
+        "solo": 7,
+        "couple": 6,
+        "familyKids": 5,
+        "seniors": 6,
+        "budgetTier": "low",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 60,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "afternoon"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": "400",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Terça a sábado, das 12h às 20h",
+        "pairWellWithSlugs": [
+          "belgrado-museu-ivo-andric",
+          "belgrado-igreja-russa",
+          "belgrado-terazije"
+        ]
+      },
+      "summary": "Museu nacional de história, em frente ao Parlamento, que trabalha com exposições temporárias sobre reis, guerras e a vida na Iugoslávia. O interesse da visita depende da mostra em cartaz.",
+      "practicalTips": "Veja o que está em cartaz antes de ir. O preço é o último que encontrei, de 2023."
+    },
+    {
+      "slug": "belgrado-estadio-estrela-vermelha",
+      "name": "Estádio e museu do Estrela Vermelha",
+      "localName": "Stadion Rajko Mitić, Marakana",
+      "city": "Belgrado",
+      "baseCity": "Belgrado",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 4.3,
+      "estimatedTravelMinutesFromBase": 20,
+      "category": "experience",
+      "isUnesco": false,
+      "lat": 44.78333,
+      "lng": 20.46472,
+      "address": "Ljutice Bogdana 1a",
+      "wikipediaTitle": "Red_Star_Stadium",
+      "commonsSearchQuery": "Rajko Mitic Stadium Marakana Belgrade",
+      "scores": {
+        "historyAndCulture": 6,
+        "museums": 6,
+        "panoramicsAndPhoto": 5,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 3,
+        "foodAndCoffee": 1,
+        "adventureAndSports": 3,
+        "relaxAndSlow": 2,
+        "nightlifeAndVibe": 5,
+        "iconicMustSee": 7,
+        "hiddenGem": 3
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "spring": "Reta final do campeonato.",
+          "summer": "Sem jogos em junho; a visita continua.",
+          "autumn": "Clássico com o Partizan costuma ser no outono.",
+          "winter": "Jogos param no meio do inverno."
+        }
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 6,
+        "familyKids": 8,
+        "seniors": 5,
+        "budgetTier": "medium",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 60,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": "1200",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Dias úteis das 9h às 16h e fim de semana até 15h; sem visita em dia de jogo",
+        "pairWellWithSlugs": [
+          "belgrado-museu-arte-africana",
+          "belgrado-parque-topcider"
+        ]
+      },
+      "summary": "O 'Marakana' da Sérvia, casa do clube campeão da Europa em 1991. A visita guiada passa pelo museu, pelo túnel dos jogadores e pela beira do gramado.",
+      "practicalTips": "Crianças pagam 600 RSD. O clássico contra o Partizan, cujo estádio fica a poucas quadras, é um dos mais quentes do mundo: compre setor lateral e não use cores de nenhum time."
+    },
+    {
+      "slug": "belgrado-terazije",
+      "name": "Terazije e o Palácio Albanija",
+      "localName": "Terazije, Palata Albanija",
+      "city": "Belgrado",
+      "baseCity": "Belgrado",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.5,
+      "estimatedTravelMinutesFromBase": 6,
+      "category": "attraction",
+      "isUnesco": false,
+      "lat": 44.81506,
+      "lng": 20.4601,
+      "address": "Terazije",
+      "wikipediaTitle": "Palace_Albanija",
+      "commonsSearchQuery": "Terazije Belgrade Palace Albanija",
+      "scores": {
+        "historyAndCulture": 5,
+        "museums": 0,
+        "panoramicsAndPhoto": 5,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 8,
+        "foodAndCoffee": 5,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 4,
+        "iconicMustSee": 6,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "Boa época para reparar nas fachadas.",
+          "summer": "Vá cedo ou à noite.",
+          "autumn": "Luz lateral nos prédios.",
+          "winter": "Luzes e barracas de fim de ano."
+        }
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 6,
+        "familyKids": 5,
+        "seniors": 7,
+        "budgetTier": "free",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 40,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "evening"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": "0",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Aberta 24h",
+        "pairWellWithSlugs": [
+          "belgrado-antigo-palacio-real",
+          "belgrado-museu-das-ilusoes",
+          "belgrado-mercado-zeleni-venac"
+        ]
+      },
+      "summary": "O centro de verdade da cidade, com a fonte de 1860 e o Palácio Albanija, um dos primeiros arranha-céus dos Bálcãs. É uma aula de arquitetura a céu aberto, do art nouveau ao modernismo.",
+      "practicalTips": "Olhe para cima: os melhores detalhes estão nos últimos andares. Do Terazijska terasa, ao lado do Hotel Moskva, há vista até o rio. Desça depois para o mercado Zeleni venac."
+    },
+    {
+      "slug": "belgrado-antigo-palacio-real",
+      "name": "Palácio Velho, Palácio Novo e parque Pionirski",
+      "localName": "Stari dvor i Novi dvor",
+      "city": "Belgrado",
+      "baseCity": "Belgrado",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 1.2,
+      "estimatedTravelMinutesFromBase": 16,
+      "category": "monument",
+      "isUnesco": false,
+      "lat": 44.8109,
+      "lng": 20.4625,
+      "address": "Dragoslava Jovanovića 2",
+      "wikipediaTitle": "Stari_dvor",
+      "commonsSearchQuery": "Stari dvor Old Palace Belgrade",
+      "scores": {
+        "historyAndCulture": 7,
+        "museums": 0,
+        "panoramicsAndPhoto": 5,
+        "natureAndOutdoors": 3,
+        "architectureAndTowns": 9,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 4,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 5,
+        "hiddenGem": 3
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "Jardim com tulipas.",
+          "summer": "Sombra boa no parque.",
+          "autumn": "Folhas douradas em frente à fachada.",
+          "winter": "Luzes de fim de ano na região."
+        }
+      },
+      "travelerFit": {
+        "solo": 7,
+        "couple": 6,
+        "familyKids": 5,
+        "seniors": 7,
+        "budgetTier": "free",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 30,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": "0",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Vista de fora 24h; visitas internas só em dias especiais",
+        "pairWellWithSlugs": [
+          "belgrado-terazije",
+          "belgrado-museu-ivo-andric",
+          "belgrado-estado-maior-bombardeado"
+        ]
+      },
+      "summary": "Os dois palácios da dinastia sérvia frente a frente, hoje prefeitura e presidência. Entre eles fica o pequeno parque Pionirski, bom para uma pausa.",
+      "practicalTips": "No palacete que ficava ao lado, demolido em 1904, foram mortos o rei Alexandre Obrenović e a rainha Draga em 1903. Pergunte no posto de turismo se há visita guiada ao interior."
+    },
+    {
+      "slug": "belgrado-estado-maior-bombardeado",
+      "name": "Antigo Estado-Maior, o prédio bombardeado",
+      "localName": "Generalštab",
+      "city": "Belgrado",
+      "baseCity": "Belgrado",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 1.8,
+      "estimatedTravelMinutesFromBase": 23,
+      "category": "memorial",
+      "isUnesco": false,
+      "lat": 44.80561,
+      "lng": 20.46125,
+      "address": "Kneza Miloša com Nemanjina",
+      "wikipediaTitle": "General_Staff_Building,_Belgrade",
+      "commonsSearchQuery": "Generalstab Belgrade bombed building",
+      "scores": {
+        "historyAndCulture": 8,
+        "museums": 0,
+        "panoramicsAndPhoto": 5,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 8,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 0,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 8,
+        "hiddenGem": 2
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "Boa luz de manhã.",
+          "summer": "Passe rápido, há muito trânsito.",
+          "autumn": "Fim de tarde realça o tijolo.",
+          "winter": "Visto da rua em qualquer clima."
+        }
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 5,
+        "familyKids": 3,
+        "seniors": 7,
+        "budgetTier": "free",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "tram",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 15,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": "0",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Vista da rua 24h; interior fechado",
+        "pairWellWithSlugs": [
+          "belgrado-antigo-palacio-real",
+          "belgrado-padaria-trpkovic",
+          "belgrado-museu-ivo-andric"
+        ]
+      },
+      "summary": "Prédio modernista de Nikola Dobrović atingido pela OTAN em 1999 e mantido aberto, como uma ferida no centro. É a imagem mais direta que a cidade guarda daquela guerra.",
+      "practicalTips": "Um projeto de hotel no lugar foi abandonado no fim de 2025, depois de protestos. Pode fotografar da calçada, mas não os soldados, porque parte do conjunto ainda é do Ministério da Defesa."
+    },
+    {
+      "slug": "belgrado-igreja-russa",
+      "name": "Igreja Russa da Santíssima Trindade",
+      "localName": "Ruska crkva Svete Trojice",
+      "city": "Belgrado",
+      "baseCity": "Belgrado",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 1.6,
+      "estimatedTravelMinutesFromBase": 21,
+      "category": "church",
+      "isUnesco": false,
+      "lat": 44.81096,
+      "lng": 20.46928,
+      "address": "Parque Tašmajdan, atrás de São Marcos",
+      "wikipediaTitle": "Church_of_the_Holy_Trinity,_Belgrade",
+      "commonsSearchQuery": "Russian Church Holy Trinity Belgrade",
+      "scores": {
+        "historyAndCulture": 7,
+        "museums": 0,
+        "panoramicsAndPhoto": 1,
+        "natureAndOutdoors": 2,
+        "architectureAndTowns": 6,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 5,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 3,
+        "hiddenGem": 7
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "spring": "Parque verde em volta.",
+          "summer": "Sombra e silêncio.",
+          "autumn": "Folhas no chão do parque.",
+          "winter": "Velas e canto no frio."
+        }
+      },
+      "travelerFit": {
+        "solo": 6,
+        "couple": 5,
+        "familyKids": 3,
+        "seniors": 7,
+        "budgetTier": "free",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 20,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": "0",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Durante o dia; horário não confirmado",
+        "pairWellWithSlugs": [
+          "belgrado-confeitaria-pelivan",
+          "belgrado-casa-jevrem-grujic",
+          "belgrado-cemiterio-novo"
+        ]
+      },
+      "summary": "Igrejinha branca dos anos 1920, feita pelos russos que fugiram da revolução. Dentro está enterrado o barão Wrangel, último general do Exército Branco.",
+      "practicalTips": "Fica escondida atrás da igreja de São Marcos, que quase todos visitam sem ver esta. Mulheres cobrem a cabeça."
+    },
+    {
+      "slug": "belgrado-cemiterio-novo",
+      "name": "Cemitério Novo, museu ao ar livre",
+      "localName": "Novo groblje",
+      "city": "Belgrado",
+      "baseCity": "Belgrado",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 2.9,
+      "estimatedTravelMinutesFromBase": 18,
+      "category": "memorial",
+      "isUnesco": false,
+      "lat": 44.80944,
+      "lng": 20.48722,
+      "address": "Ruzveltova 50",
+      "wikipediaTitle": "Belgrade_New_Cemetery",
+      "commonsSearchQuery": "Novo groblje Belgrade New Cemetery sculpture",
+      "scores": {
+        "historyAndCulture": 8,
+        "museums": 4,
+        "panoramicsAndPhoto": 3,
+        "natureAndOutdoors": 5,
+        "architectureAndTowns": 8,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 5,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 3,
+        "hiddenGem": 7
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "Árvores antigas em flor.",
+          "summer": "Vá cedo; é grande.",
+          "autumn": "Dia de finados ortodoxo enche de flores.",
+          "winter": "Neve sobre as esculturas."
+        }
+      },
+      "travelerFit": {
+        "solo": 7,
+        "couple": 4,
+        "familyKids": 2,
+        "seniors": 6,
+        "budgetTier": "free",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "tram",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 75,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": "0",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Todos os dias, durante o dia",
+        "pairWellWithSlugs": [
+          "belgrado-museu-historico",
+          "belgrado-drugstore",
+          "belgrado-floresta-zvezdara"
+        ]
+      },
+      "summary": "Aberto em 1886, tem mais de 1.500 esculturas e os túmulos de Ivo Andrić, Danilo Kiš e do primeiro-ministro Zoran Đinđić. Passear aqui é ler a história do país em pedra.",
+      "practicalTips": "Comece pela Alameda dos Grandes. O posto de turismo às vezes organiza visita guiada. Há também o cemitério dos libertadores da cidade, em frente. Mantenha silêncio nas cerimônias."
+    },
+    {
+      "slug": "belgrado-ponte-de-ada",
+      "name": "Ponte da Ada",
+      "localName": "Most na Adi",
+      "city": "Belgrado",
+      "baseCity": "Belgrado",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 6.7,
+      "estimatedTravelMinutesFromBase": 25,
+      "category": "viewpoint",
+      "isUnesco": false,
+      "lat": 44.79506,
+      "lng": 20.42619,
+      "address": "Entre Čukarica e Nova Belgrado",
+      "wikipediaTitle": "Ada_Bridge",
+      "commonsSearchQuery": "Ada Bridge Belgrade night",
+      "scores": {
+        "historyAndCulture": 0,
+        "museums": 0,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 3,
+        "architectureAndTowns": 8,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 3,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 6,
+        "hiddenGem": 2
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "Dá para cruzar de bicicleta.",
+          "summer": "Vá no pôr do sol.",
+          "autumn": "Céu limpo e reflexos no rio.",
+          "winter": "Iluminada nas noites longas."
+        }
+      },
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 5,
+        "seniors": 5,
+        "budgetTier": "free",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 40,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "sunset",
+          "evening"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": "0",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Aberta 24h",
+        "pairWellWithSlugs": [
+          "belgrado-museu-arte-africana",
+          "belgrado-palacio-da-servia"
+        ]
+      },
+      "summary": "Ponte estaiada de 2012, presa a um único mastro de 200 metros em forma de agulha. À noite, iluminada, virou o símbolo da Belgrado moderna.",
+      "practicalTips": "A melhor foto é da ponta da Ada Ciganlija. Há calçada e ciclovia sobre ela, mas os elevadores de acesso podem estar parados. Vai bem com um dia de praia no lago."
+    },
+    {
+      "slug": "belgrado-palacio-da-servia",
+      "name": "Palácio da Sérvia e o brutalismo de Nova Belgrado",
+      "localName": "Palata Srbija, Novi Beograd",
+      "city": "Belgrado",
+      "baseCity": "Belgrado",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 4.1,
+      "estimatedTravelMinutesFromBase": 20,
+      "category": "attraction",
+      "isUnesco": false,
+      "lat": 44.82028,
+      "lng": 20.42778,
+      "address": "Bulevar Mihajla Pupina 2",
+      "wikipediaTitle": "Palace_of_Serbia",
+      "commonsSearchQuery": "Palace of Serbia New Belgrade brutalism",
+      "scores": {
+        "historyAndCulture": 7,
+        "museums": 2,
+        "panoramicsAndPhoto": 5,
+        "natureAndOutdoors": 2,
+        "architectureAndTowns": 9,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 1,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 6,
+        "hiddenGem": 6
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "Gramados verdes e fachada branca.",
+          "summer": "Avenidas largas, sem sombra.",
+          "autumn": "Luz ótima para o concreto.",
+          "winter": "Céu cinza combina com os blocos."
+        }
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 6,
+        "familyKids": 2,
+        "seniors": 4,
+        "budgetTier": "free",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 90,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": "0",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Vista de fora 24h; interior só em datas especiais",
+        "pairWellWithSlugs": [
+          "belgrado-parque-da-amizade",
+          "belgrado-passeio-de-yugo",
+          "belgrado-ponte-de-ada"
+        ]
+      },
+      "summary": "O enorme prédio de 1959 onde funcionava o governo iugoslavo, no meio da cidade planejada de concreto. Em volta estão os 'blokovi', conjuntos que atraem fãs de arquitetura do mundo todo.",
+      "practicalTips": "Siga até os blocos 23 e 61 a 64 para ver os mais famosos, sempre com respeito a quem mora lá. Uma visita guiada ajuda muito a entender. O ônibus é de graça na cidade."
+    },
+    {
+      "slug": "belgrado-mercado-zeleni-venac",
+      "name": "Mercado Zeleni venac",
+      "localName": "Pijaca Zeleni venac",
+      "city": "Belgrado",
+      "baseCity": "Belgrado",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.6,
+      "estimatedTravelMinutesFromBase": 8,
+      "category": "experience",
+      "isUnesco": false,
+      "lat": 44.81382,
+      "lng": 20.4572,
+      "address": "Jug Bogdanova",
+      "wikipediaTitle": "Zeleni_Venac",
+      "commonsSearchQuery": "Zeleni venac market Belgrade",
+      "scores": {
+        "historyAndCulture": 4,
+        "museums": 0,
+        "panoramicsAndPhoto": 1,
+        "natureAndOutdoors": 1,
+        "architectureAndTowns": 5,
+        "foodAndCoffee": 8,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 5,
+        "hiddenGem": 3
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "Morangos e alho novo.",
+          "summer": "Pimentão, pêssego e framboesa.",
+          "autumn": "Época do ajvar, cheia de pimentas.",
+          "winter": "Chucrute, queijo e embutidos."
+        }
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 6,
+        "familyKids": 5,
+        "seniors": 6,
+        "budgetTier": "low",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 40,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": "500",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Todos os dias, das 6h às 19h; melhor de manhã",
+        "pairWellWithSlugs": [
+          "belgrado-terazije",
+          "belgrado-sinagoga",
+          "belgrado-museu-casa-manak"
+        ]
+      },
+      "summary": "O mercado mais antigo da cidade ainda em uso, de 1847, reconhecido pelos telhados quebrados em xadrez. Fica a dois minutos do Hotel Moskva e é onde o centro faz compras.",
+      "practicalTips": "Compre queijo, kajmak e uma bureka para o café da manhã. Leve dinheiro trocado e cuide da bolsa, porque o terminal de ônibus ao lado é cheio."
+    },
+    {
+      "slug": "belgrado-mercado-bajloni",
+      "name": "Mercado Bajloni",
+      "localName": "Pijaca Bajloni, Skadarlija",
+      "city": "Belgrado",
+      "baseCity": "Belgrado",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 1.1,
+      "estimatedTravelMinutesFromBase": 14,
+      "category": "experience",
+      "isUnesco": false,
+      "lat": 44.81868,
+      "lng": 20.46713,
+      "address": "Džordža Vašingtona 55",
+      "wikipediaTitle": null,
+      "commonsSearchQuery": "Bajloni market Belgrade Skadarlija",
+      "scores": {
+        "historyAndCulture": 3,
+        "museums": 0,
+        "panoramicsAndPhoto": 1,
+        "natureAndOutdoors": 1,
+        "architectureAndTowns": 3,
+        "foodAndCoffee": 8,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 4,
+        "nightlifeAndVibe": 4,
+        "iconicMustSee": 4,
+        "hiddenGem": 5
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "Flores e verduras novas.",
+          "summer": "Noites de mercado com música.",
+          "autumn": "Uvas e cogumelos.",
+          "winter": "Menos bancas, mais conservas."
+        }
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "low",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 45,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": "500",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Todos os dias, das 6h às 19h",
+        "pairWellWithSlugs": [
+          "belgrado-dorcol-platz",
+          "belgrado-museu-da-ciencia",
+          "belgrado-cafe-przionica"
+        ]
+      },
+      "summary": "Mercado de bairro no fim da Skadarlija, com produtores, peixaria e barraquinhas. Em algumas noites do ano vira o Mercado Noturno, com comida de rua, cerveja e bandas.",
+      "practicalTips": "O Mercado Noturno não tem dia fixo: procure 'Beogradski noćni market' perto da sua viagem. De manhã, prove pršuta e queijo antes de comprar."
+    },
+    {
+      "slug": "belgrado-feira-de-pulgas-zemun",
+      "name": "Feira de pulgas de Zemun",
+      "localName": "Zemunski buvljak, Najlon pijaca",
+      "city": "Belgrado",
+      "baseCity": "Belgrado",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 12.0,
+      "estimatedTravelMinutesFromBase": 35,
+      "category": "experience",
+      "isUnesco": false,
+      "lat": 44.84562,
+      "lng": 20.37756,
+      "address": "Šajkaška 70, Zemun",
+      "wikipediaTitle": null,
+      "commonsSearchQuery": "flea market Belgrade Zemun",
+      "scores": {
+        "historyAndCulture": 5,
+        "museums": 0,
+        "panoramicsAndPhoto": 1,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 1,
+        "foodAndCoffee": 2,
+        "adventureAndSports": 3,
+        "relaxAndSlow": 2,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 2,
+        "hiddenGem": 9
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "okMonths": [
+          3,
+          11
+        ],
+        "avoidMonths": [
+          1,
+          2,
+          12
+        ],
+        "indoor": false,
+        "weatherSensitivity": "high",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "Melhor época para garimpar.",
+          "summer": "Chegue antes das 8h por causa do calor.",
+          "autumn": "Muita gente e bons achados.",
+          "winter": "Poucos vendedores e lama."
+        }
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 6,
+        "familyKids": 4,
+        "seniors": 4,
+        "budgetTier": "low",
+        "physicalEffort": 3,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 90,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": "500",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Domingo, das 6h às 12h",
+        "pairWellWithSlugs": [
+          "belgrado-cirino-drvce",
+          "belgrado-caiaque-grande-ilha",
+          "belgrado-restaurante-bela-reka"
+        ]
+      },
+      "summary": "Labirinto de bancas no domingo de manhã, com moedas, uniformes, discos, câmeras e louça da Iugoslávia. É o lado mais cru e divertido das compras na cidade.",
+      "practicalTips": "Leve notas pequenas e pechinche com um sorriso. Cuidado com moedas e medalhas 'antigas', porque muitas são cópias. Itens antigos de valor podem ter regra para sair do país."
+    },
+    {
+      "slug": "belgrado-mali-kalemegdan",
+      "name": "Mali Kalemegdan e o pavilhão Cvijeta Zuzorić",
+      "localName": "Mali Kalemegdan, Paviljon Cvijeta Zuzorić",
+      "city": "Belgrado",
+      "baseCity": "Belgrado",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.8,
+      "estimatedTravelMinutesFromBase": 10,
+      "category": "park",
+      "isUnesco": false,
+      "lat": 44.82251,
+      "lng": 20.45401,
+      "address": "Mali Kalemegdan 1",
+      "wikipediaTitle": "Cvijeta_Zuzorić_Art_Pavilion",
+      "commonsSearchQuery": "Cvijeta Zuzoric Art Pavilion Kalemegdan",
+      "scores": {
+        "historyAndCulture": 4,
+        "museums": 4,
+        "panoramicsAndPhoto": 4,
+        "natureAndOutdoors": 5,
+        "architectureAndTowns": 5,
+        "foodAndCoffee": 2,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 7,
+        "nightlifeAndVibe": 1,
+        "iconicMustSee": 3,
+        "hiddenGem": 5
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "Castanheiras floridas.",
+          "summer": "Sombra e bancos.",
+          "autumn": "Salão de arte de outono.",
+          "winter": "Exposições e café quente."
+        }
+      },
+      "travelerFit": {
+        "solo": 7,
+        "couple": 8,
+        "familyKids": 7,
+        "seniors": 8,
+        "budgetTier": "free",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 40,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "afternoon"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": "0",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Parque aberto 24h; pavilhão de terça a domingo, das 12h às 17h",
+        "pairWellWithSlugs": [
+          "belgrado-zoo",
+          "belgrado-cinemateca",
+          "belgrado-subterraneos-da-fortaleza"
+        ]
+      },
+      "summary": "O canto mais calmo do parque da fortaleza, longe dos ônibus de turismo, com um pavilhão de arte de 1928. Tem café, mostras de artistas sérvios e escadarias antigas.",
+      "practicalTips": "Entre por aqui e deixe a fortaleza para o pôr do sol. As mostras costumam ser grátis ou muito baratas."
+    },
+    {
+      "slug": "belgrado-parque-topcider",
+      "name": "Parque Topčider",
+      "localName": "Topčiderski park",
+      "city": "Belgrado",
+      "baseCity": "Belgrado",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 5.3,
+      "estimatedTravelMinutesFromBase": 20,
+      "category": "park",
+      "isUnesco": false,
+      "lat": 44.78028,
+      "lng": 20.44222,
+      "address": "Rakovički put, Topčider",
+      "wikipediaTitle": "Topčider",
+      "commonsSearchQuery": "Topcider Park plane tree Belgrade",
+      "scores": {
+        "historyAndCulture": 6,
+        "museums": 2,
+        "panoramicsAndPhoto": 5,
+        "natureAndOutdoors": 8,
+        "architectureAndTowns": 6,
+        "foodAndCoffee": 2,
+        "adventureAndSports": 2,
+        "relaxAndSlow": 9,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 4,
+        "hiddenGem": 5
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "Gramado cheio de flores.",
+          "summer": "Sombra do plátano gigante.",
+          "autumn": "Um dos melhores outonos da cidade.",
+          "winter": "Trenó e passeio curto."
+        }
+      },
+      "travelerFit": {
+        "solo": 6,
+        "couple": 8,
+        "familyKids": 8,
+        "seniors": 8,
+        "budgetTier": "free",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "tram",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 90,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": "0",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Parque aberto 24h; residência do príncipe Miloš fechada por enquanto",
+        "pairWellWithSlugs": [
+          "belgrado-bosque-kosutnjak",
+          "belgrado-museu-arte-africana",
+          "belgrado-estadio-estrela-vermelha"
+        ]
+      },
+      "summary": "O parque mais antigo de Belgrado, em volta da residência do príncipe Miloš, com um plátano de uns 180 anos e quase oito metros de tronco. É onde as famílias fazem piquenique.",
+      "practicalTips": "A residência estava fechada em dezembro de 2026: confirme se reabriu. O bonde é de graça e para perto. Siga a pé até Košutnjak se tiver mais tempo."
+    },
+    {
+      "slug": "belgrado-bosque-kosutnjak",
+      "name": "Bosque de Košutnjak",
+      "localName": "Košutnjak",
+      "city": "Belgrado",
+      "baseCity": "Belgrado",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 10.9,
+      "estimatedTravelMinutesFromBase": 30,
+      "category": "park",
+      "isUnesco": false,
+      "lat": 44.7644,
+      "lng": 20.4411,
+      "address": "Košutnjak, Rakovica",
+      "wikipediaTitle": "Košutnjak",
+      "commonsSearchQuery": "Kosutnjak forest Belgrade",
+      "scores": {
+        "historyAndCulture": 3,
+        "museums": 0,
+        "panoramicsAndPhoto": 5,
+        "natureAndOutdoors": 9,
+        "architectureAndTowns": 0,
+        "foodAndCoffee": 2,
+        "adventureAndSports": 8,
+        "relaxAndSlow": 8,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 2,
+        "hiddenGem": 5
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "Alho-de-urso e trilhas verdes.",
+          "summer": "Vários graus mais fresco que o centro.",
+          "autumn": "Folhas vermelhas e corrida.",
+          "winter": "Trenó em dia de neve."
+        }
+      },
+      "travelerFit": {
+        "solo": 6,
+        "couple": 7,
+        "familyKids": 9,
+        "seniors": 6,
+        "budgetTier": "free",
+        "physicalEffort": 3,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 150,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": "0",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Aberto 24h",
+        "pairWellWithSlugs": [
+          "belgrado-parque-topcider",
+          "belgrado-museu-arte-africana"
+        ]
+      },
+      "summary": "Antiga reserva de caça dos príncipes, hoje floresta com trilhas, fonte de água, quadras e pista de corrida. Foi aqui que mataram o príncipe Mihailo, em 1868.",
+      "practicalTips": "Comece na fonte Hajdučka česma, onde os moradores enchem garrafas. Vá de dia e baixe o mapa, porque as trilhas se cruzam muito."
+    },
+    {
+      "slug": "belgrado-parque-da-amizade",
+      "name": "Parque da Amizade e Ušće",
+      "localName": "Park prijateljstva, Ušće",
+      "city": "Belgrado",
+      "baseCity": "Belgrado",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 3.4,
+      "estimatedTravelMinutesFromBase": 18,
+      "category": "park",
+      "isUnesco": false,
+      "lat": 44.8201,
+      "lng": 20.4371,
+      "address": "Ušće, Nova Belgrado",
+      "wikipediaTitle": "Park_of_Friendship,_New_Belgrade",
+      "commonsSearchQuery": "Park prijateljstva Usce Belgrade",
+      "scores": {
+        "historyAndCulture": 5,
+        "museums": 0,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 6,
+        "architectureAndTowns": 1,
+        "foodAndCoffee": 2,
+        "adventureAndSports": 5,
+        "relaxAndSlow": 8,
+        "nightlifeAndVibe": 2,
+        "iconicMustSee": 3,
+        "hiddenGem": 5
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "Bom para bicicleta e patins.",
+          "summer": "Shows e festivais grandes.",
+          "autumn": "Pôr do sol atrás da ponte.",
+          "winter": "Vento forte no rio."
+        }
+      },
+      "travelerFit": {
+        "solo": 7,
+        "couple": 8,
+        "familyKids": 9,
+        "seniors": 8,
+        "budgetTier": "free",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 75,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "afternoon",
+          "sunset"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": "0",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Aberto 24h",
+        "pairWellWithSlugs": [
+          "belgrado-palacio-da-servia",
+          "belgrado-caiaque-grande-ilha",
+          "belgrado-cirino-drvce"
+        ]
+      },
+      "summary": "Gramadão onde o Sava encontra o Danúbio, com árvores plantadas por líderes do mundo todo, de Nehru e Fidel à rainha Elizabeth II. Tem pista de skate, quadras e uma vista aberta da fortaleza, do outro lado do rio.",
+      "practicalTips": "Alugue uma bicicleta e siga pela margem até Zemun, tudo plano. É o lugar clássico do belgradense no domingo."
+    },
+    {
+      "slug": "belgrado-floresta-zvezdara",
+      "name": "Floresta de Zvezdara e observatório",
+      "localName": "Zvezdarska šuma, Astronomska opservatorija",
+      "city": "Belgrado",
+      "baseCity": "Belgrado",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 5.8,
+      "estimatedTravelMinutesFromBase": 25,
+      "category": "park",
+      "isUnesco": false,
+      "lat": 44.8041,
+      "lng": 20.5101,
+      "address": "Volgina 7, Zvezdara",
+      "wikipediaTitle": "Zvezdara_Forest",
+      "commonsSearchQuery": "Zvezdara Forest Belgrade observatory",
+      "scores": {
+        "historyAndCulture": 4,
+        "museums": 2,
+        "panoramicsAndPhoto": 6,
+        "natureAndOutdoors": 8,
+        "architectureAndTowns": 4,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 5,
+        "relaxAndSlow": 7,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 2,
+        "hiddenGem": 8
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "Mata verde e muitos pássaros.",
+          "summer": "Refúgio do calor.",
+          "autumn": "Trilhas forradas de folhas.",
+          "winter": "Vista entre os galhos sem folhas."
+        }
+      },
+      "travelerFit": {
+        "solo": 6,
+        "couple": 7,
+        "familyKids": 7,
+        "seniors": 5,
+        "budgetTier": "free",
+        "physicalEffort": 3,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 90,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": "0",
+        "currency": "RSD",
+        "advanceBooking": "recommended",
+        "openingPattern": "Floresta aberta 24h; observatório em geral no primeiro sábado do mês, com aviso antes",
+        "pairWellWithSlugs": [
+          "belgrado-restaurante-mala-zvezdara",
+          "belgrado-cemiterio-novo"
+        ]
+      },
+      "summary": "Mata protegida em uma colina a leste do centro, com 137 hectares e 136 espécies de plantas. No alto fica o Observatório Astronômico, de 1932, com telescópio histórico.",
+      "practicalTips": "A visita ao observatório dura uma hora, às vezes em inglês, e precisa ser marcada. Termine com almoço em uma kafana do bairro."
+    },
+    {
+      "slug": "belgrado-cruzeiro-sava-danubio",
+      "name": "Passeio de barco pelo Sava e Danúbio",
+      "localName": "Krstarenje Savom i Dunavom",
+      "city": "Belgrado",
+      "baseCity": "Belgrado",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.7,
+      "estimatedTravelMinutesFromBase": 9,
+      "category": "experience",
+      "isUnesco": false,
+      "lat": 44.8181,
+      "lng": 20.44985,
+      "address": "Beton hala, Karađorđeva 2-4",
+      "wikipediaTitle": null,
+      "commonsSearchQuery": "Belgrade river cruise Sava Danube",
+      "scores": {
+        "historyAndCulture": 3,
+        "museums": 0,
+        "panoramicsAndPhoto": 10,
+        "natureAndOutdoors": 5,
+        "architectureAndTowns": 5,
+        "foodAndCoffee": 2,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 8,
+        "nightlifeAndVibe": 4,
+        "iconicMustSee": 7,
+        "hiddenGem": 1
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "okMonths": [
+          3,
+          11
+        ],
+        "avoidMonths": [
+          1,
+          2,
+          12
+        ],
+        "indoor": false,
+        "weatherSensitivity": "high",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "Saídas à tarde em abril e maio.",
+          "summer": "Duas saídas no fim do dia; reserve a do pôr do sol.",
+          "autumn": "Luz bonita às 17h em setembro.",
+          "winter": "Poucas saídas; confirme antes."
+        }
+      },
+      "travelerFit": {
+        "solo": 7,
+        "couple": 10,
+        "familyKids": 8,
+        "seniors": 9,
+        "budgetTier": "medium",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 90,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "sunset",
+          "evening"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": "2600",
+        "currency": "RSD",
+        "advanceBooking": "recommended",
+        "openingPattern": "Todos os dias de abril a outubro, no fim da tarde",
+        "pairWellWithSlugs": [
+          "belgrado-passeio-de-yugo",
+          "belgrado-kc-grad",
+          "belgrado-restaurante-langouste"
+        ]
+      },
+      "summary": "Volta de 90 minutos pelos dois rios, passando sob as pontes, pela fortaleza, pela Grande Ilha da Guerra e por Zemun. É o jeito mais descansado de ver a cidade inteira.",
+      "practicalTips": "O preço parte de 22 euros por adulto e 11 por criança. Escolha a saída que pega o pôr do sol. O ponto no mapa é aproximado: confirme o cais no bilhete."
+    },
+    {
+      "slug": "belgrado-caiaque-grande-ilha",
+      "name": "Caiaque em volta da Grande Ilha da Guerra",
+      "localName": "Kajakom oko Velikog ratnog ostrva",
+      "city": "Belgrado",
+      "baseCity": "Belgrado",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 7.0,
+      "estimatedTravelMinutesFromBase": 25,
+      "category": "experience",
+      "isUnesco": false,
+      "lat": 44.8434,
+      "lng": 20.4173,
+      "address": "Saída do calçadão de Zemun",
+      "wikipediaTitle": "Great_War_Island",
+      "commonsSearchQuery": "Great War Island Belgrade kayak",
+      "scores": {
+        "historyAndCulture": 1,
+        "museums": 0,
+        "panoramicsAndPhoto": 9,
+        "natureAndOutdoors": 10,
+        "architectureAndTowns": 0,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 9,
+        "relaxAndSlow": 5,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 5,
+        "hiddenGem": 8
+      },
+      "seasonality": {
+        "bestMonths": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          3,
+          4,
+          10
+        ],
+        "avoidMonths": [
+          1,
+          2,
+          11,
+          12
+        ],
+        "indoor": false,
+        "weatherSensitivity": "high",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "Rio alto entra na mata da ilha.",
+          "summer": "Saída do fim do dia é a melhor.",
+          "autumn": "Garças e menos barcos.",
+          "winter": "Sem passeios."
+        }
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 9,
+        "familyKids": 5,
+        "seniors": 3,
+        "budgetTier": "medium",
+        "physicalEffort": 6,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 150,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "sunset"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": "3500",
+        "currency": "RSD",
+        "advanceBooking": "required",
+        "openingPattern": "Em geral de maio a outubro, com reserva",
+        "pairWellWithSlugs": [
+          "belgrado-parque-da-amizade",
+          "belgrado-feira-de-pulgas-zemun",
+          "belgrado-cirino-drvce"
+        ]
+      },
+      "summary": "Remada guiada por uma ilha selvagem no meio da cidade, onde vivem colônias de garças. Em poucos minutos você troca os prédios por canais e mata alagada.",
+      "practicalTips": "Os passeios duram de duas a três horas; uma agência local cobra 3.500 RSD e sites de reserva cobram mais. Quem nunca remou deve escolher um dia sem vento. O ponto de encontro no mapa é aproximado."
+    },
+    {
+      "slug": "belgrado-passeio-de-yugo",
+      "name": "Passeio em um carro Yugo",
+      "localName": "Yugotour",
+      "city": "Belgrado",
+      "baseCity": "Belgrado",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.7,
+      "estimatedTravelMinutesFromBase": 9,
+      "category": "experience",
+      "isUnesco": false,
+      "lat": 44.8182,
+      "lng": 20.4499,
+      "address": "Karađorđeva 11",
+      "wikipediaTitle": null,
+      "commonsSearchQuery": "Zastava Yugo car Belgrade",
+      "scores": {
+        "historyAndCulture": 8,
+        "museums": 2,
+        "panoramicsAndPhoto": 5,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 8,
+        "foodAndCoffee": 1,
+        "adventureAndSports": 5,
+        "relaxAndSlow": 4,
+        "nightlifeAndVibe": 1,
+        "iconicMustSee": 6,
+        "hiddenGem": 6
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "Vidro aberto e cidade verde.",
+          "summer": "O carro não tem ar-condicionado.",
+          "autumn": "Clima perfeito para o passeio.",
+          "winter": "Aquecedor fraco, mas diversão igual."
+        }
+      },
+      "travelerFit": {
+        "solo": 7,
+        "couple": 9,
+        "familyKids": 6,
+        "seniors": 6,
+        "budgetTier": "high",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 150,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": "5000",
+        "currency": "RSD",
+        "advanceBooking": "required",
+        "openingPattern": "Com reserva, todos os dias",
+        "pairWellWithSlugs": [
+          "belgrado-palacio-da-servia",
+          "belgrado-estado-maior-bombardeado",
+          "belgrado-cruzeiro-sava-danubio"
+        ]
+      },
+      "summary": "Tour em um Zastava dos anos 1980, com motorista que conta a vida na Iugoslávia entre monumentos e blocos de concreto. É história do século XX com humor.",
+      "practicalTips": "Peça o roteiro de arquitetura se já viu o centro. O preço muda com o número de pessoas e o valor aqui é uma estimativa. O ponto no mapa é aproximado."
+    },
+    {
+      "slug": "belgrado-bar-de-rakija",
+      "name": "Rakia Bar, prova de rakija",
+      "localName": "Rakia Bar",
+      "city": "Belgrado",
+      "baseCity": "Belgrado",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.4,
+      "estimatedTravelMinutesFromBase": 5,
+      "category": "experience",
+      "isUnesco": false,
+      "lat": 44.8177,
+      "lng": 20.46008,
+      "address": "Dobračina 5",
+      "wikipediaTitle": null,
+      "commonsSearchQuery": "Serbian rakija tasting",
+      "scores": {
+        "historyAndCulture": 4,
+        "museums": 1,
+        "panoramicsAndPhoto": 0,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 2,
+        "foodAndCoffee": 9,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 5,
+        "nightlifeAndVibe": 8,
+        "iconicMustSee": 5,
+        "hiddenGem": 3
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [
+          6,
+          7,
+          8
+        ],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "spring": "Primeiras mesas fora.",
+          "summer": "Rakija gelada de frutas leves.",
+          "autumn": "Época das destilarias.",
+          "winter": "A de mel aquece a noite."
+        }
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 9,
+        "familyKids": 1,
+        "seniors": 6,
+        "budgetTier": "medium",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 75,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "evening"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": "1500",
+        "currency": "RSD",
+        "advanceBooking": "recommended",
+        "openingPattern": "Os guias divergem: conte com 12h à meia-noite e confirme antes",
+        "pairWellWithSlugs": [
+          "belgrado-teatro-nacional",
+          "belgrado-mercado-bajloni",
+          "belgrado-cervejaria-krafter"
+        ]
+      },
+      "summary": "Bar pequeno com cerca de cem tipos de rakija, a aguardente de frutas dos Bálcãs, de ameixa, marmelo, damasco e mel. A equipe explica e monta a sequência de prova.",
+      "practicalTips": "Beba em goles pequenos, com água e petiscos. A de marmelo, dunja, é a mais fácil para começar. Há garrafas para levar. O custo é uma estimativa de quatro doses."
+    },
+    {
+      "slug": "belgrado-teatro-nacional",
+      "name": "Ópera e balé no Teatro Nacional",
+      "localName": "Narodno pozorište",
+      "city": "Belgrado",
+      "baseCity": "Belgrado",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.4,
+      "estimatedTravelMinutesFromBase": 5,
+      "category": "experience",
+      "isUnesco": false,
+      "lat": 44.81667,
+      "lng": 20.46056,
+      "address": "Praça da República",
+      "wikipediaTitle": "National_Theatre_in_Belgrade",
+      "commonsSearchQuery": "National Theatre Belgrade opera",
+      "scores": {
+        "historyAndCulture": 7,
+        "museums": 1,
+        "panoramicsAndPhoto": 1,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 8,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 6,
+        "nightlifeAndVibe": 6,
+        "iconicMustSee": 6,
+        "hiddenGem": 3
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [
+          9
+        ],
+        "avoidMonths": [
+          7,
+          8
+        ],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "spring": "Fim de temporada com grandes títulos.",
+          "summer": "Fechado para férias em julho e agosto.",
+          "autumn": "A temporada abre em 1º de outubro.",
+          "winter": "O programa perfeito para noite fria."
+        }
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 9,
+        "familyKids": 5,
+        "seniors": 9,
+        "budgetTier": "low",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 180,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "evening"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": "1500",
+        "currency": "RSD",
+        "advanceBooking": "recommended",
+        "openingPattern": "Temporada de outubro a junho; bilheteria das 11h às 15h e das 17h até a sessão",
+        "pairWellWithSlugs": [
+          "belgrado-bar-de-rakija",
+          "belgrado-filarmonica",
+          "belgrado-terazije"
+        ]
+      },
+      "summary": "Ópera e balé em uma sala dourada de 1869, por uma fração do preço de outras capitais. É um dos melhores negócios culturais da Europa.",
+      "practicalTips": "Compre pela internet ou na bilheteria com alguns dias. Roupa arrumada já serve. O preço é uma estimativa e muda com o lugar."
+    },
+    {
+      "slug": "belgrado-filarmonica",
+      "name": "Concertos na Filarmônica e no Kolarac",
+      "localName": "Beogradska filharmonija, Kolarac",
+      "city": "Belgrado",
+      "baseCity": "Belgrado",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.2,
+      "estimatedTravelMinutesFromBase": 3,
+      "category": "experience",
+      "isUnesco": false,
+      "lat": 44.81911,
+      "lng": 20.45631,
+      "address": "Studentski trg",
+      "wikipediaTitle": "Ilija_M._Kolarac_Endowment",
+      "commonsSearchQuery": "Belgrade Philharmonic Kolarac concert hall",
+      "scores": {
+        "historyAndCulture": 5,
+        "museums": 1,
+        "panoramicsAndPhoto": 0,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 4,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 6,
+        "nightlifeAndVibe": 5,
+        "iconicMustSee": 3,
+        "hiddenGem": 5
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [
+          6,
+          9
+        ],
+        "avoidMonths": [
+          7,
+          8
+        ],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "spring": "Concertos quase toda semana.",
+          "summer": "Pausa de verão, com um concerto grande ao ar livre em alguns anos.",
+          "autumn": "Festival BEMUS em outubro.",
+          "winter": "Concertos de Ano-Novo."
+        }
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 8,
+        "familyKids": 3,
+        "seniors": 9,
+        "budgetTier": "low",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 120,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "evening"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": "1200",
+        "currency": "RSD",
+        "advanceBooking": "recommended",
+        "openingPattern": "Conforme o programa, de setembro ou outubro a junho",
+        "pairWellWithSlugs": [
+          "belgrado-cinemateca",
+          "belgrado-teatro-nacional",
+          "belgrado-museu-artes-aplicadas"
+        ]
+      },
+      "summary": "A orquestra da cidade e a sala Kolarac, famosa pela acústica, ficam a poucos passos uma da outra. Há concerto quase toda semana na temporada, com preço baixo.",
+      "practicalTips": "Veja os dois programas antes da viagem, porque os melhores esgotam. O preço é uma estimativa."
+    },
+    {
+      "slug": "belgrado-dorcol-platz",
+      "name": "Dorćol Platz",
+      "localName": "Dorćol Platz",
+      "city": "Belgrado",
+      "baseCity": "Belgrado",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 1.4,
+      "estimatedTravelMinutesFromBase": 18,
+      "category": "experience",
+      "isUnesco": false,
+      "lat": 44.82329,
+      "lng": 20.4676,
+      "address": "Dobračina 59b, Dorćol",
+      "wikipediaTitle": null,
+      "commonsSearchQuery": "Dorcol Belgrade cultural center",
+      "scores": {
+        "historyAndCulture": 2,
+        "museums": 2,
+        "panoramicsAndPhoto": 1,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 3,
+        "foodAndCoffee": 6,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 5,
+        "nightlifeAndVibe": 8,
+        "iconicMustSee": 3,
+        "hiddenGem": 7
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "spring": "Feiras no pátio no fim de semana.",
+          "summer": "Shows ao ar livre.",
+          "autumn": "Mercados de design e comida.",
+          "winter": "Shows no galpão fechado."
+        }
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 8,
+        "familyKids": 5,
+        "seniors": 4,
+        "budgetTier": "low",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 120,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "evening"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": "800",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Todos os dias, das 10h até a madrugada; eventos conforme o programa",
+        "pairWellWithSlugs": [
+          "belgrado-cafe-przionica",
+          "belgrado-mercado-bajloni",
+          "belgrado-museu-da-ciencia"
+        ]
+      },
+      "summary": "Galpões de uma antiga empresa estatal que viraram pátio cultural, com shows, feiras, festivais e bar. É onde a cidade jovem se encontra sem pose de turismo.",
+      "practicalTips": "Veja a agenda da semana antes de ir. No verão, os antigos silos do Danúbio, no Dunavski kej, têm clima parecido e grafites enormes. O custo é uma estimativa de bebida e petisco."
+    },
+    {
+      "slug": "belgrado-kc-grad",
+      "name": "KC Grad e a noite de Savamala",
+      "localName": "Kulturni centar Grad",
+      "city": "Belgrado",
+      "baseCity": "Belgrado",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.9,
+      "estimatedTravelMinutesFromBase": 12,
+      "category": "experience",
+      "isUnesco": false,
+      "lat": 44.81432,
+      "lng": 20.45043,
+      "address": "Braće Krsmanović 4, Savamala",
+      "wikipediaTitle": null,
+      "commonsSearchQuery": "KC Grad Savamala Belgrade",
+      "scores": {
+        "historyAndCulture": 3,
+        "museums": 3,
+        "panoramicsAndPhoto": 1,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 6,
+        "foodAndCoffee": 4,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 4,
+        "nightlifeAndVibe": 9,
+        "iconicMustSee": 4,
+        "hiddenGem": 5
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [
+          6,
+          7,
+          8
+        ],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "spring": "O jardim reabre com o calor.",
+          "summer": "Jardim cheio e dança dentro.",
+          "autumn": "Programação volta a todo vapor.",
+          "winter": "Duas pistas quentes no armazém."
+        }
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 7,
+        "familyKids": 2,
+        "seniors": 3,
+        "budgetTier": "low",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 150,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "evening"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": "1000",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Segunda a quinta das 12h às 23h; sexta e sábado até 4h; domingo a partir das 12h",
+        "pairWellWithSlugs": [
+          "belgrado-museu-casa-manak",
+          "belgrado-restaurante-salon-1905",
+          "belgrado-bar-de-rakija"
+        ]
+      },
+      "summary": "Antigo armazém perto do Sava, um dos lugares que puxaram a onda cultural de Savamala em 2009. De dia tem café e exposições, à noite shows e festas para todos os gostos.",
+      "practicalTips": "Boa alternativa aos clubes flutuantes, sem lista nem mesa reservada. Repare nos murais do bairro no caminho. O custo é uma estimativa de noite."
+    },
+    {
+      "slug": "belgrado-drugstore",
+      "name": "Clube Drugstore",
+      "localName": "Drugstore",
+      "city": "Belgrado",
+      "baseCity": "Belgrado",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 2.8,
+      "estimatedTravelMinutesFromBase": 17,
+      "category": "experience",
+      "isUnesco": false,
+      "lat": 44.8191,
+      "lng": 20.48915,
+      "address": "Bulevar despota Stefana 115",
+      "wikipediaTitle": null,
+      "commonsSearchQuery": "Belgrade techno club nightlife",
+      "scores": {
+        "historyAndCulture": 1,
+        "museums": 0,
+        "panoramicsAndPhoto": 0,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 4,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 2,
+        "relaxAndSlow": 0,
+        "nightlifeAndVibe": 10,
+        "iconicMustSee": 5,
+        "hiddenGem": 5
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [
+          6,
+          9
+        ],
+        "avoidMonths": [
+          7,
+          8
+        ],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "spring": "Ótimos nomes até maio.",
+          "summer": "Agenda diminui; a noite vai para o rio.",
+          "autumn": "A temporada boa começa em outubro.",
+          "winter": "Festas longas até de manhã."
+        }
+      },
+      "travelerFit": {
+        "solo": 7,
+        "couple": 6,
+        "familyKids": 0,
+        "seniors": 0,
+        "budgetTier": "medium",
+        "physicalEffort": 4,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 300,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "evening"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": "2000",
+        "currency": "RSD",
+        "advanceBooking": "recommended",
+        "openingPattern": "Sexta e sábado, das 23h até de manhã, conforme o programa",
+        "pairWellWithSlugs": [
+          "belgrado-kc-grad",
+          "belgrado-cemiterio-novo"
+        ]
+      },
+      "summary": "Clube de techno em um prédio industrial, com luz vermelha e som pesado. Está entre os nomes mais respeitados da noite dos Bálcãs.",
+      "practicalTips": "Ninguém chega antes da 1h. O ingresso fica entre 1.500 e 2.500 RSD e sai mais barato na internet. Volte de táxi por aplicativo."
+    },
+    {
+      "slug": "belgrado-cafe-przionica",
+      "name": "Pržionica, café torrado na hora",
+      "localName": "Pržionica D59B",
+      "city": "Belgrado",
+      "baseCity": "Belgrado",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 1.3,
+      "estimatedTravelMinutesFromBase": 17,
+      "category": "cafe",
+      "isUnesco": false,
+      "lat": 44.82322,
+      "lng": 20.46759,
+      "address": "Dobračina 59, Dorćol",
+      "wikipediaTitle": null,
+      "commonsSearchQuery": "specialty coffee roastery Belgrade",
+      "scores": {
+        "historyAndCulture": 0,
+        "museums": 0,
+        "panoramicsAndPhoto": 0,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 3,
+        "foodAndCoffee": 9,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 7,
+        "nightlifeAndVibe": 1,
+        "iconicMustSee": 3,
+        "hiddenGem": 6
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "spring": "Mesas do lado de fora.",
+          "summer": "Café gelado bem feito.",
+          "autumn": "Grãos novos na torra.",
+          "winter": "Lugar quente e sem fumaça."
+        }
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 7,
+        "familyKids": 4,
+        "seniors": 6,
+        "budgetTier": "low",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 45,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": "350",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Dias úteis das 8h às 20h; fim de semana das 9h às 17h",
+        "pairWellWithSlugs": [
+          "belgrado-dorcol-platz",
+          "belgrado-museu-vuk-e-dositej",
+          "belgrado-mercado-bajloni"
+        ]
+      },
+      "summary": "Uma das casas que começaram a onda do café especial em Belgrado, com torra própria ao lado do Dorćol Platz. É ponto de quem trabalha e mora em Dorćol.",
+      "practicalTips": "Não se fuma dentro, coisa rara na cidade. Compre um pacote de grãos para levar. O custo é uma estimativa."
+    },
+    {
+      "slug": "belgrado-confeitaria-pelivan",
+      "name": "Confeitaria Pelivan",
+      "localName": "Poslastičarnica Pelivan",
+      "city": "Belgrado",
+      "baseCity": "Belgrado",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 1.5,
+      "estimatedTravelMinutesFromBase": 20,
+      "category": "cafe",
+      "isUnesco": false,
+      "lat": 44.80999,
+      "lng": 20.46642,
+      "address": "Bulevar kralja Aleksandra 20",
+      "wikipediaTitle": "Pelivan,_Belgrade",
+      "commonsSearchQuery": "Pelivan pastry shop Belgrade baklava",
+      "scores": {
+        "historyAndCulture": 6,
+        "museums": 0,
+        "panoramicsAndPhoto": 0,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 2,
+        "foodAndCoffee": 9,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 6,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 5,
+        "hiddenGem": 3
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "spring": "Sorvete com o primeiro calor.",
+          "summer": "Fila para o sorvete de baunilha.",
+          "autumn": "Baklava e bebida quente.",
+          "winter": "Balcão de doces em dia de frio."
+        }
+      },
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 10,
+        "seniors": 8,
+        "budgetTier": "low",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 30,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": "450",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Horário não confirmado",
+        "pairWellWithSlugs": [
+          "belgrado-igreja-russa",
+          "belgrado-antigo-palacio-real",
+          "belgrado-casa-jevrem-grujic"
+        ]
+      },
+      "summary": "Doceria ainda com a mesma família, a mais antiga da cidade, famosa pela baklava, pela boza e pelo sorvete de receita própria. O fundador, um lutador, abriu a loja em 1851 com o dinheiro dos prêmios.",
+      "practicalTips": "Prove a baklava com um copo de boza, bebida gelada de milho fermentado. É parada perfeita entre o Parlamento e São Marcos. O custo é uma estimativa."
+    },
+    {
+      "slug": "belgrado-padaria-trpkovic",
+      "name": "Padaria Trpković",
+      "localName": "Pekara Trpković",
+      "city": "Belgrado",
+      "baseCity": "Belgrado",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 2.2,
+      "estimatedTravelMinutesFromBase": 29,
+      "category": "cafe",
+      "isUnesco": false,
+      "lat": 44.80313,
+      "lng": 20.46417,
+      "address": "Nemanjina 32, Slavija",
+      "wikipediaTitle": null,
+      "commonsSearchQuery": "Serbian burek bakery Belgrade",
+      "scores": {
+        "historyAndCulture": 4,
+        "museums": 0,
+        "panoramicsAndPhoto": 0,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 1,
+        "foodAndCoffee": 9,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 2,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 5,
+        "hiddenGem": 3
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "spring": "Burek quente antes de São Sava.",
+          "summer": "Vá cedo; o forno esquenta a loja.",
+          "autumn": "Café da manhã rápido e barato.",
+          "winter": "Fila de manhã mesmo com neve."
+        }
+      },
+      "travelerFit": {
+        "solo": 9,
+        "couple": 6,
+        "familyKids": 9,
+        "seniors": 7,
+        "budgetTier": "low",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "tram",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 20,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": "300",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Segunda a sexta das 6h às 19h; sábado até 16h; domingo não confirmado",
+        "pairWellWithSlugs": [
+          "belgrado-estado-maior-bombardeado",
+          "belgrado-restaurante-iva",
+          "belgrado-antigo-palacio-real"
+        ]
+      },
+      "summary": "Padaria de família com mais de cem anos, citada em toda lista de melhor burek da cidade. A massa é fina, a fila anda rápido e o preço é de bairro.",
+      "practicalTips": "Peça burek de carne ou de queijo por peso, com iogurte. Come-se em pé ou na calçada. Chegue antes das 10h para pegar do forno. O custo é uma estimativa."
+    },
+    {
+      "slug": "belgrado-cirino-drvce",
+      "name": "Ćirino drvce, pljeskavica 24 horas",
+      "localName": "Ćirino drvce",
+      "city": "Belgrado",
+      "baseCity": "Belgrado",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 5.0,
+      "estimatedTravelMinutesFromBase": 22,
+      "category": "restaurant",
+      "isUnesco": false,
+      "lat": 44.83101,
+      "lng": 20.41811,
+      "address": "Bulevar maršala Tolbuhina 11a, Nova Belgrado",
+      "wikipediaTitle": null,
+      "commonsSearchQuery": "pljeskavica Serbian burger grill",
+      "scores": {
+        "historyAndCulture": 1,
+        "museums": 0,
+        "panoramicsAndPhoto": 0,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 0,
+        "foodAndCoffee": 9,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 2,
+        "nightlifeAndVibe": 5,
+        "iconicMustSee": 4,
+        "hiddenGem": 5
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "spring": "Lanche depois do passeio em Zemun.",
+          "summer": "Boa parada tarde da noite.",
+          "autumn": "Fila à noite.",
+          "winter": "Carvão aceso a noite toda."
+        }
+      },
+      "travelerFit": {
+        "solo": 9,
+        "couple": 6,
+        "familyKids": 8,
+        "seniors": 6,
+        "budgetTier": "low",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 30,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "afternoon",
+          "evening"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": "700",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Aberto 24h, todos os dias",
+        "pairWellWithSlugs": [
+          "belgrado-parque-da-amizade",
+          "belgrado-feira-de-pulgas-zemun",
+          "belgrado-palacio-da-servia"
+        ]
+      },
+      "summary": "Lanchonete de esquina que muitos belgradenses defendem como a melhor pljeskavica da cidade. Sai do carvão para o pão quente, com os acompanhamentos que você escolher.",
+      "practicalTips": "Peça com kajmak e urnebes. Uma porção dupla dá para dois. Só aceita dinheiro. O custo é uma estimativa."
+    },
+    {
+      "slug": "belgrado-restaurante-bela-reka",
+      "name": "Restaurante Bela Reka",
+      "localName": "Restoran Bela Reka",
+      "city": "Belgrado",
+      "baseCity": "Belgrado",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 9.0,
+      "estimatedTravelMinutesFromBase": 30,
+      "category": "restaurant",
+      "isUnesco": false,
+      "lat": 44.81366,
+      "lng": 20.39275,
+      "address": "Tošin bunar 179",
+      "wikipediaTitle": null,
+      "commonsSearchQuery": "Serbian traditional food cevapi kajmak",
+      "scores": {
+        "historyAndCulture": 3,
+        "museums": 0,
+        "panoramicsAndPhoto": 0,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 2,
+        "foodAndCoffee": 10,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 5,
+        "nightlifeAndVibe": 3,
+        "iconicMustSee": 5,
+        "hiddenGem": 4
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "spring": "Queijos novos da fazenda.",
+          "summer": "Boa pedida perto do aeroporto.",
+          "autumn": "Carnes assadas e vinho.",
+          "winter": "Pratos fartos para o frio."
+        }
+      },
+      "travelerFit": {
+        "solo": 6,
+        "couple": 8,
+        "familyKids": 8,
+        "seniors": 8,
+        "budgetTier": "medium",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 90,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "afternoon",
+          "evening"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": "2200",
+        "currency": "RSD",
+        "advanceBooking": "recommended",
+        "openingPattern": "Todos os dias, das 8h às 23h45",
+        "pairWellWithSlugs": [
+          "belgrado-palacio-da-servia",
+          "belgrado-cirino-drvce"
+        ]
+      },
+      "summary": "Cozinha sérvia clássica com queijo de ovelha da própria fazenda, nos montes Homolje, premiada pelo Guia Michelin com o selo de boa comida a bom preço. A karađorđeva, bife enrolado com kajmak, vale a corrida de táxi.",
+      "practicalTips": "Fica em Nova Belgrado, no caminho do aeroporto, bom para a primeira ou a última refeição. O custo por pessoa é uma estimativa."
+    },
+    {
+      "slug": "belgrado-restaurante-iva",
+      "name": "Iva New Balkan Cuisine",
+      "localName": "Iva New Balkan Cuisine",
+      "city": "Belgrado",
+      "baseCity": "Belgrado",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 2.6,
+      "estimatedTravelMinutesFromBase": 18,
+      "category": "restaurant",
+      "isUnesco": false,
+      "lat": 44.80111,
+      "lng": 20.46724,
+      "address": "Svetog Save 14, Vračar",
+      "wikipediaTitle": null,
+      "commonsSearchQuery": "new Balkan cuisine Belgrade",
+      "scores": {
+        "historyAndCulture": 2,
+        "museums": 0,
+        "panoramicsAndPhoto": 0,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 2,
+        "foodAndCoffee": 10,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 6,
+        "nightlifeAndVibe": 3,
+        "iconicMustSee": 5,
+        "hiddenGem": 4
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "spring": "Menu muda com as verduras novas.",
+          "summer": "Salão fresco e calmo.",
+          "autumn": "Cogumelos e abóbora no prato.",
+          "winter": "Jantar longo com vinho sérvio."
+        }
+      },
+      "travelerFit": {
+        "solo": 7,
+        "couple": 9,
+        "familyKids": 4,
+        "seniors": 8,
+        "budgetTier": "medium",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "tram",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 100,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "evening"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": "3500",
+        "currency": "RSD",
+        "advanceBooking": "recommended",
+        "openingPattern": "Horário não confirmado",
+        "pairWellWithSlugs": [
+          "belgrado-padaria-trpkovic",
+          "belgrado-restaurante-mala-zvezdara"
+        ]
+      },
+      "summary": "Receitas dos Bálcãs refeitas com técnica moderna e ingredientes de pequenos produtores, a poucos passos de São Sava. Tem o selo do Guia Michelin para boa comida a bom preço.",
+      "practicalTips": "Peça vários pratos para dividir ou o menu da casa. Reserve no fim de semana. O custo por pessoa é uma estimativa."
+    },
+    {
+      "slug": "belgrado-restaurante-salon-1905",
+      "name": "Salon 1905 e o palácio Geozavod",
+      "localName": "Salon 1905, Geozavod",
+      "city": "Belgrado",
+      "baseCity": "Belgrado",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.8,
+      "estimatedTravelMinutesFromBase": 10,
+      "category": "restaurant",
+      "isUnesco": false,
+      "lat": 44.8136,
+      "lng": 20.45173,
+      "address": "Karađorđeva 48, Savamala",
+      "wikipediaTitle": "Belgrade_Cooperative_Bank",
+      "commonsSearchQuery": "Geozavod Belgrade Cooperative building",
+      "scores": {
+        "historyAndCulture": 5,
+        "museums": 0,
+        "panoramicsAndPhoto": 2,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 10,
+        "foodAndCoffee": 9,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 7,
+        "nightlifeAndVibe": 3,
+        "iconicMustSee": 6,
+        "hiddenGem": 3
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "spring": "Menu de primavera.",
+          "summer": "Refúgio elegante do calor.",
+          "autumn": "Menu de outono.",
+          "winter": "Jantar de comemoração."
+        }
+      },
+      "travelerFit": {
+        "solo": 4,
+        "couple": 10,
+        "familyKids": 1,
+        "seniors": 7,
+        "budgetTier": "high",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 150,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "evening"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": "9000",
+        "currency": "RSD",
+        "advanceBooking": "required",
+        "openingPattern": "Horário não confirmado; jantar com reserva",
+        "pairWellWithSlugs": [
+          "belgrado-kc-grad",
+          "belgrado-museu-casa-manak",
+          "belgrado-restaurante-langouste"
+        ]
+      },
+      "summary": "Alta cozinha sérvia dentro do Geozavod, prédio de 1907 com escadaria e vitrais, talvez o mais bonito da cidade. Está entre as maiores notas dos guias do país.",
+      "practicalTips": "Reserve com antecedência e vá arrumado. Se o preço pesar, ao menos veja a fachada, a caminho do rio. O custo por pessoa é uma estimativa."
+    },
+    {
+      "slug": "belgrado-restaurante-langouste",
+      "name": "Langouste, uma estrela Michelin",
+      "localName": "Langouste",
+      "city": "Belgrado",
+      "baseCity": "Belgrado",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.7,
+      "estimatedTravelMinutesFromBase": 9,
+      "category": "restaurant",
+      "isUnesco": false,
+      "lat": 44.8177,
+      "lng": 20.45075,
+      "address": "Kosančićev venac 29",
+      "wikipediaTitle": null,
+      "commonsSearchQuery": "fine dining Belgrade Sava view",
+      "scores": {
+        "historyAndCulture": 1,
+        "museums": 0,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 3,
+        "foodAndCoffee": 10,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 6,
+        "nightlifeAndVibe": 2,
+        "iconicMustSee": 5,
+        "hiddenGem": 2
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "spring": "Vista verde do Sava.",
+          "summer": "Pôr do sol tarde, no meio do jantar.",
+          "autumn": "Produtos da estação no menu.",
+          "winter": "Janelas sobre as luzes do rio."
+        }
+      },
+      "travelerFit": {
+        "solo": 4,
+        "couple": 10,
+        "familyKids": 1,
+        "seniors": 7,
+        "budgetTier": "high",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 150,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "evening"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": "15000",
+        "currency": "RSD",
+        "advanceBooking": "required",
+        "openingPattern": "Segunda a sábado, das 13h à meia-noite; fecha domingo",
+        "pairWellWithSlugs": [
+          "belgrado-restaurante-salon-1905",
+          "belgrado-cruzeiro-sava-danubio"
+        ]
+      },
+      "summary": "Restaurante com estrela Michelin e janelas sobre o rio, na rua mais bonita da cidade velha. O chef junta produtos sérvios com técnica francesa e italiana.",
+      "practicalTips": "Peça mesa na janela, no horário do pôr do sol. O almoço costuma ser mais fácil de reservar. O custo por pessoa é uma estimativa do menu."
+    },
+    {
+      "slug": "belgrado-restaurante-mala-zvezdara",
+      "name": "Mala Zvezdara",
+      "localName": "Mala Zvezdara",
+      "city": "Belgrado",
+      "baseCity": "Belgrado",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 4.9,
+      "estimatedTravelMinutesFromBase": 25,
+      "category": "restaurant",
+      "isUnesco": false,
+      "lat": 44.79271,
+      "lng": 20.50325,
+      "address": "Slobodanke Danke Savić 1",
+      "wikipediaTitle": null,
+      "commonsSearchQuery": "veal under sac Serbian kafana",
+      "scores": {
+        "historyAndCulture": 2,
+        "museums": 0,
+        "panoramicsAndPhoto": 0,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 1,
+        "foodAndCoffee": 9,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 6,
+        "nightlifeAndVibe": 3,
+        "iconicMustSee": 2,
+        "hiddenGem": 8
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "spring": "Vitela nova e salada.",
+          "summer": "Almoço longo de domingo.",
+          "autumn": "Mućkalica e pimentões.",
+          "winter": "Carne de panela e fogo."
+        }
+      },
+      "travelerFit": {
+        "solo": 5,
+        "couple": 7,
+        "familyKids": 8,
+        "seniors": 8,
+        "budgetTier": "medium",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 90,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "afternoon",
+          "evening"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": "1900",
+        "currency": "RSD",
+        "advanceBooking": "recommended",
+        "openingPattern": "Horário não confirmado",
+        "pairWellWithSlugs": [
+          "belgrado-floresta-zvezdara",
+          "belgrado-restaurante-iva"
+        ]
+      },
+      "summary": "Kafana de bairro citada no guia Gault&Millau, com vitela sob o sino, mućkalica e pão caseiro. Longe das ruas turísticas e com clima de casa de família.",
+      "practicalTips": "Encomende a vitela por telefone, porque ela demora horas. Combine com a floresta de Zvezdara. O custo por pessoa é uma estimativa."
+    },
+    {
+      "slug": "belgrado-cervejaria-krafter",
+      "name": "Krafter, cerveja artesanal sérvia",
+      "localName": "Krafter",
+      "city": "Belgrado",
+      "baseCity": "Belgrado",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.7,
+      "estimatedTravelMinutesFromBase": 9,
+      "category": "experience",
+      "isUnesco": false,
+      "lat": 44.82218,
+      "lng": 20.46015,
+      "address": "Strahinjića bana 44, Dorćol",
+      "wikipediaTitle": null,
+      "commonsSearchQuery": "Serbian craft beer Belgrade bar",
+      "scores": {
+        "historyAndCulture": 0,
+        "museums": 0,
+        "panoramicsAndPhoto": 0,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 2,
+        "foodAndCoffee": 6,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 5,
+        "nightlifeAndVibe": 8,
+        "iconicMustSee": 3,
+        "hiddenGem": 4
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "spring": "Mesas na rua mais animada de Dorćol.",
+          "summer": "Cervejas leves e gente na calçada.",
+          "autumn": "Lançamentos de outono.",
+          "winter": "Cervejas escuras, como a de coco."
+        }
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 8,
+        "familyKids": 1,
+        "seniors": 4,
+        "budgetTier": "low",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 90,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "evening"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": "1100",
+        "currency": "RSD",
+        "advanceBooking": "none",
+        "openingPattern": "Todos os dias, das 9h à meia-noite ou 1h",
+        "pairWellWithSlugs": [
+          "belgrado-bar-de-rakija",
+          "belgrado-museu-vuk-e-dositej",
+          "belgrado-dorcol-platz"
+        ]
+      },
+      "summary": "Bar pequeno com torneiras só de cervejarias independentes, a maioria da Sérvia. Fica na rua dos bares elegantes, mas sem formalidade.",
+      "practicalTips": "Peça a régua de prova para experimentar várias. Não serve comida, e fumar em bar fechado é comum na cidade. O custo é uma estimativa de três copos."
+    }
+  ]
+}

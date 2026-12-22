@@ -64,9 +64,9 @@ export default defineConfig({
           },
           {
             urlPattern: ({ url }) => url.pathname.includes('/recommendations/'),
-            handler: 'CacheFirst',
+            handler: 'StaleWhileRevalidate',
             options: {
-              cacheName: 'bordo-recommendations-v1',
+              cacheName: 'bordo-recommendations-v3',
               expiration: {
                 maxEntries: 30,
                 maxAgeSeconds: 60 * 60 * 24 * 180,

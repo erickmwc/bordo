@@ -90,6 +90,7 @@ export function CountryGuideModal({
       <DialogContent
         title={t('discover.guide.bannerTitle', { country: catalog.countryName })}
         description={t('discover.guide.bannerSubtitle', {
+          regionCount: overview.regions.length,
           foodCount: overview.localFoodAndCulture.length,
         })}
         className="max-w-3xl max-h-[88vh] overflow-y-auto"

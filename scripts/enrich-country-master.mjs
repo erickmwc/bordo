@@ -53,6 +53,14 @@ const CURATED_COMMONS_HINTS = {
   'sarajevo-zeljo': ['Cevapi Sarajevo', 'Cevapi'],
   'sarajevo-dzirlo': ['Bosnian coffee', 'Cezve coffee'],
   'sarajevo-zlatna-ribica': ['Sarajevo cafe coffee', 'Ferhadija Sarajevo'],
+  'bajina-basta-rafting-no-drina': ['Drina River Serbia', 'Drina Bajina Basta'],
+  'soko-grad': ['Sokograd Sokobanja', 'Sokobanja fortress'],
+  'tara-estrada-perucac-mitrovac': ['Perucac Lake Tara', 'Tara National Park Serbia'],
+  'zlatibor-kafana-ljubis': ['Zlatibor Serbia', 'Pljeskavica'],
+  'vrnjacka-banja-etno-kuca-gocko': ['Vrnjacka Banja', 'Vrnjacka Banja park'],
+  'pirot-kod-pirocanca': ['Pirot Serbia', 'Pirot fortress'],
+  'kopaonik-restaurante-mecava': ['Kopaonik ski', 'Karadjordjeva snicla'],
+  'sokobanja-restaurante-marko-polo': ['Sokograd', 'Rtanj Serbia'],
 };
 
 function stripHtml(str) {
@@ -71,7 +79,7 @@ function sleep(ms) {
   return new Promise((resolve) => setTimeout(resolve, ms));
 }
 
-async function fetchJson(url, retries = 3) {
+async function fetchJson(url, retries = 4) {
   for (let attempt = 0; attempt < retries; attempt++) {
     try {
       const res = await fetch(url, {
@@ -81,13 +89,13 @@ async function fetchJson(url, retries = 3) {
         },
       });
       if (res.status === 429 || res.status >= 500) {
-        await sleep(600 * (attempt + 1));
+        await sleep(1500 * (attempt + 1));
         continue;
       }
       if (!res.ok) return null;
       return await res.json();
     } catch {
-      await sleep(400 * (attempt + 1));
+      await sleep(500 * (attempt + 1));
     }
   }
   return null;
@@ -418,7 +426,7 @@ async function main() {
   let cachedPhotoCount = 0;
   let missingPhotoCount = 0;
 
-  const enrichedPlaces = await processWithConcurrency(rawPlaces, 5, async (p, idx) => {
+  const enrichedPlaces = await processWithConcurrency(rawPlaces, 3, async (p, idx) => {
     const cached = existingBySlug.get(p.slug);
     let photoUrl = cached?.photoUrl ?? null;
     let photoAuthor = cached?.photoAuthor ?? null;

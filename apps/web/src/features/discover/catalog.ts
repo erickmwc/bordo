@@ -132,7 +132,7 @@ export interface CountryRecommendationCatalog {
 const memoryCache = new Map<SupportedRecommendationCountry, CountryRecommendationCatalog>();
 
 function cacheKey(code: SupportedRecommendationCountry): string {
-  return `rec_catalog_v2:${code}`;
+  return `rec_catalog_v3:${code}`;
 }
 
 function resolveCatalogUrl(code: SupportedRecommendationCountry): string {

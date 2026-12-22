@@ -175,6 +175,7 @@ export function DiscoverPage() {
   const [fameFilter, setFameFilter] = useState<string>('all');
   const [sortBy, setSortBy] = useState<'score' | 'fame'>('score');
   const [searchText, setSearchText] = useState('');
+  const [visibleLimit, setVisibleLimit] = useState(36);
 
   // Perfil de pontuação personalizada (0-100)
   const [showAdvancedProfile, setShowAdvancedProfile] = useState(false);
@@ -482,8 +483,18 @@ export function DiscoverPage() {
     return dest ? `${formatShortDate(dateStr)} — ${dest.name}` : formatShortDate(dateStr);
   };
 
-  const bannerGuideCatalog =
-    activeCountryCatalog?.overview ? activeCountryCatalog : richCatalogs[0] ?? null;
+  useEffect(() => {
+    setVisibleLimit(36);
+  }, [
+    countryFilter,
+    regionFilter,
+    cityFilter,
+    includeDayTrips,
+    categoryFilter,
+    fameFilter,
+    searchText,
+    sortBy,
+  ]);
 
   return (
     <TripShellLayout tripId={tripId} tripTitle={trip?.title ?? 'Viagem'} alertCount={alertCount}>
@@ -539,8 +550,8 @@ export function DiscoverPage() {
           </div>
         </div>
 
-        {/* Banner do Guia Completo do País (quando disponível em formato v2, ex.: Bósnia) */}
-        {bannerGuideCatalog?.overview && (
+        {/* Banner dos Guias Completos dos Países (v2: Bósnia, Sérvia, Polônia...) */}
+        {activeCountryCatalog?.overview ? (
           <div
             className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 rounded-2xl border border-seagreen/35 bg-seagreen-soft/60 px-4 py-3"
             data-testid="discover-country-guide-banner"
@@ -548,41 +559,57 @@ export function DiscoverPage() {
             <div className="space-y-0.5">
               <p className="font-serif text-base font-bold text-ink flex items-center gap-2">
                 <BookOpen className="h-4 w-4 text-seagreen shrink-0" />
-                {t('discover.guide.bannerTitle', { country: bannerGuideCatalog.countryName })}
+                {t('discover.guide.bannerTitle', { country: activeCountryCatalog.countryName })}
               </p>
               <p className="text-xs text-ink-muted">
                 {t('discover.guide.bannerSubtitle', {
-                  foodCount: bannerGuideCatalog.overview.localFoodAndCulture.length,
+                  regionCount: activeCountryCatalog.overview.regions.length,
+                  foodCount: activeCountryCatalog.overview.localFoodAndCulture.length,
                 })}
               </p>
             </div>
-            <div className="flex flex-wrap items-center gap-2 shrink-0">
-              {countryFilter !== bannerGuideCatalog.countryCode && (
+            <Button
+              type="button"
+              size="sm"
+              onClick={() => setGuideCatalog(activeCountryCatalog)}
+              data-testid="discover-open-country-guide-btn"
+              className="shrink-0"
+            >
+              <Compass className="h-3.5 w-3.5" />
+              {t('discover.guide.openButton', { country: activeCountryCatalog.countryName })}
+            </Button>
+          </div>
+        ) : richCatalogs.length > 0 ? (
+          <div
+            className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 rounded-2xl border border-seagreen/35 bg-seagreen-soft/60 px-4 py-3"
+            data-testid="discover-country-guide-banner"
+          >
+            <div className="space-y-0.5">
+              <p className="font-serif text-base font-bold text-ink flex items-center gap-2">
+                <BookOpen className="h-4 w-4 text-seagreen shrink-0" />
+                {t('discover.guide.availableGuidesTitle')}
+              </p>
+              <p className="text-xs text-ink-muted">
+                {t('discover.guide.availableGuidesSubtitle')}
+              </p>
+            </div>
+            <div className="flex flex-wrap items-center gap-1.5 shrink-0">
+              {richCatalogs.map((cat) => (
                 <Button
+                  key={cat.countryCode}
                   type="button"
                   size="sm"
                   variant="secondary"
-                  onClick={() => {
-                    setCountryFilter(bannerGuideCatalog.countryCode);
-                    setRegionFilter('all');
-                    setCityFilter('all');
-                  }}
+                  onClick={() => setGuideCatalog(cat)}
+                  data-testid={`discover-open-country-guide-${cat.countryCode}`}
                 >
-                  Filtrar {bannerGuideCatalog.countryName}
+                  <Compass className="h-3.5 w-3.5" />
+                  {cat.countryName}
                 </Button>
-              )}
-              <Button
-                type="button"
-                size="sm"
-                onClick={() => setGuideCatalog(bannerGuideCatalog)}
-                data-testid="discover-open-country-guide-btn"
-              >
-                <Compass className="h-3.5 w-3.5" />
-                {t('discover.guide.openButton', { country: bannerGuideCatalog.countryName })}
-              </Button>
+              ))}
             </div>
           </div>
-        )}
+        ) : null}
 
         {/* Painel de Pontuação Personalizada (0-100) */}
         <section
@@ -985,21 +1012,37 @@ export function DiscoverPage() {
             </div>
           </div>
         ) : (
-          <div
-            className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"
-            data-testid="discover-cards-grid"
-          >
-            {scoredFilteredPlaces.map((entry) => (
-              <DiscoverPlaceCard
-                key={entry.place.wikidataId}
-                place={entry.place}
-                scoreResult={entry.score}
-                onOpenDetails={() => setDetailTarget(entry)}
-                onAddToItinerary={openAddDayModal}
-                onSendToIdeas={(p) => void persistRecommendationToTrip(p, null)}
-                saving={savingPlace}
-              />
-            ))}
+          <div className="space-y-4">
+            <div
+              className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"
+              data-testid="discover-cards-grid"
+            >
+              {scoredFilteredPlaces.slice(0, visibleLimit).map((entry) => (
+                <DiscoverPlaceCard
+                  key={entry.place.wikidataId}
+                  place={entry.place}
+                  scoreResult={entry.score}
+                  onOpenDetails={() => setDetailTarget(entry)}
+                  onAddToItinerary={openAddDayModal}
+                  onSendToIdeas={(p) => void persistRecommendationToTrip(p, null)}
+                  saving={savingPlace}
+                />
+              ))}
+            </div>
+            {scoredFilteredPlaces.length > visibleLimit && (
+              <div className="flex justify-center pt-1">
+                <Button
+                  type="button"
+                  variant="secondary"
+                  onClick={() => setVisibleLimit((prev) => prev + 36)}
+                  data-testid="discover-show-more-btn"
+                >
+                  {t('discover.showMore', {
+                    remaining: scoredFilteredPlaces.length - visibleLimit,
+                  })}
+                </Button>
+              </div>
+            )}
           </div>
         )}
 
