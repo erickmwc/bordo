@@ -1,201 +1,219 @@
-# Prompt Padronizado de Coleta de Atrações por País (Teste: Bósnia e Herzegovina)
+# Prompt Padronizado de Coleta Completa por País — Padrão v2 (`bordo-country-master-v2`)
 
-Este documento contém:
-1. O **prompt pronto para copiar e colar** para levantar um dossiê completo de atrações, mirantes, museus, gastronomia e bate-voltas da **Bósnia e Herzegovina** (reutilizável para Sérvia, Hungria, Polônia, República Tcheca e futuros países);
-2. O **formato JSON padronizado esperado** pelo **Bordo**, para que todos os países sigam exatamente o mesmo esquema e possam ser importados direto no app (alimentando a aba *Descobrir* e o *Autoplanejador por interesses*).
+Este documento define o padrão atemporal de coleta de países do **Projeto Bordo**, válido para **qualquer mês do ano** e **qualquer perfil de viajante**, alimentando o **sistema de pontuação personalizada (0 a 100 · 0 tokens · 100% offline)**.
 
 ---
 
-## 1. Prompt pronto para copiar e colar (Bósnia e Herzegovina)
+## Como funcionam as imagens (sem você precisar buscar URLs manualmente)
+
+IAs frequentemente inventam ou quebram URLs diretas de imagens (erro 404). Por isso o prompt pede dois campos leves e confiáveis:
+1. `wikipediaTitle`: título exato do artigo na Wikipedia (EN ou PT), ex.: `"Lukomir"`, `"Kravica_(waterfall)"`.
+2. `commonsSearchQuery`: termo curto de busca no Wikimedia Commons caso não exista artigo na Wikipedia (ex.: `"Zuta Tabija Sarajevo"`, `"Bascarsija coffee Sarajevo"`).
+
+Quando você entregar o JSON coletado, um script automático do Bordo consulta a **API gratuita da Wikipedia e do Wikimedia Commons**, valida que cada imagem existe (`HTTP 200`) e preenche automaticamente `photoUrl`, `photoAuthor` e `photoLicense` — sem gastar nada e sem links quebrados.
+
+---
+
+## Como funciona o Sistema de Pontuação (0 a 100)
+
+Para cada lugar, o Bordo cruza os dados coletados com o **perfil do viajante** e o **mês real da viagem**:
+- **Interesses (até 50 pts):** média ponderada das notas `0–10` nas 11 dimensões (`historyAndCulture`, `museums`, `panoramicsAndPhoto`, `natureAndOutdoors`, `architectureAndTowns`, `foodAndCoffee`, `adventureAndSports`, `relaxAndSlow`, `nightlifeAndVibe`, `iconicMustSee`, `hiddenGem`) conforme os interesses marcados.
+- **Época da viagem — mês 1 a 12 (até 25 pts):** `+25` se o mês está em `bestMonths`, `+12` se em `okMonths`, ou penalidade forte (`-40` + alerta visual) se estiver em `avoidMonths`.
+- **Estilo e logística (até 15 pts):** combina `travelerFit` (`solo`, `couple`, `familyKids`, `seniors`), esforço físico (`1–5`), orçamento e se o viajante tem carro (`needsCar`).
+- **Perfil Clássico vs. Joia Escondida (até 10 pts):** equilibra `iconicMustSee` vs. `hiddenGem` conforme a preferência do usuário.
+
+---
+
+## Prompt 1 — Visão Geral Completa do País (1 rodada)
 
 ```text
-Atue como um curador de viagens especialista nos Bálcãs com foco em logística real de campo (distâncias, tempos de visita, mirantes panorâmicos, museus, história, gastronomia local e bate-voltas próximos).
+Atue como um especialista sênior em geografia, logística de viagem e cultura da **Bósnia e Herzegovina (BA)**.
 
-Quero montar uma base estruturada e padronizada em JSON para importar no meu aplicativo de viagem ("Bordo") sobre a **Bósnia e Herzegovina (BA)**, pensando em uma viagem em **abril/maio** (primavera).
+Estou criando um banco de dados completo e atemporal sobre o país inteiro (para qualquer época do ano e qualquer perfil de viajante) que alimentará meu aplicativo de viagens ("Bordo").
 
-### O que você deve cobrir na Bósnia e Herzegovina:
-1. **Cidades-base principais:** Sarajevo (foco principal) e Mostar.
-2. **Atrações dentro das cidades:** monumentos históricos, museus, memoriais, mirantes/panorâmicas, mercados, bairros históricos, igrejas/mesquitas e experiências gastronômicas autênticas (café bósnio, ćevapi, burek).
-3. **Roteiros próximos / Bate-voltas panorâmicos fora da cidade:** lugares imperdíveis a até ~130 km de Sarajevo ou Mostar (ex.: Blagaj Tekija, Počitelj, Cachoeiras de Kravica, Travnik, Jajce, Vila Lukomir, Monte Trebević, Parque Nacional Sutjeska, Konjic/Bunker de Tito).
-4. **Quantidade desejada:** entre **30 e 45 lugares** bem selecionados (sem encher linguiça), equilibrando:
-   - Clássicos imperdíveis (`world_famous`)
-   - Destaques locais (`city_highlight`)
-   - Joias escondidas e mirantes/panorâmicas (`hidden_gem`)
+Quero que você produza a **PARTE 1 — Dossiê Geral do País** em **português do Brasil**, cobrindo:
+1. Dados práticos (moeda, paridade, dinheiro vivo vs. cartão, idiomas, tomadas, chip/roaming fora da UE, segurança, dicas de estrada e transporte público entre cidades).
+2. Clima e sazonalidade **mês a mês (meses 1 a 12)** com temperatura média, chuvas/neve, lotação turística e o que é melhor fazer em cada mês.
+3. Principais festivais, feriados e eventos anuais que afetam a viagem (como Festival de Cinema de Sarajevo, temporada de esqui, saltos da Ponte de Mostar, Ramadã/Bajram).
+4. Mapa das **5 macro-regiões turísticas** do país, com suas cidades-base, quantos dias recomendar por estilo e melhores conexões entre elas.
+5. Guia de gastronomia e experiências típicas do país (pratos, bebidas, cafés, compras típicas e custos médios em BAM e EUR).
 
-### Regras obrigatórias de qualidade:
-- **Zero invenção:** inclua apenas lugares reais e abertos a visitantes. Se não tiver certeza absoluta de um preço ou horário, coloque `null` ou indique como faixa estimada em `notes`.
-- **Coordenadas reais:** forneça `lat` e `lng` decimais precisos (pelo menos 4 casas decimais) do ponto exato da atração.
-- **Tempo realista:** `durationMinutes` deve refletir o tempo médio real de visita (sem contar deslocamento).
-- **Tags de interesse padronizadas:** use APENAS valores desta lista: `["museums", "panoramics", "monuments", "food", "nature_daytrips"]`.
-- **Categorias padronizadas:** use APENAS valores desta lista: `"attraction" | "museum" | "monument" | "park" | "viewpoint" | "church" | "memorial" | "restaurant" | "cafe"`.
-- **Melhor período do dia (`bestTimeOfDay`):** use `"morning" | "afternoon" | "sunset" | "evening" | "any"`.
-- **Bate-voltas:** quando o lugar ficar fora da cidade-base (> 8 km), preencha `isDayTrip: true`, `baseCity` (ex.: `"Sarajevo"` ou `"Mostar"`), `distanceFromBaseKm` e `estimatedDriveMinutes`.
-- **Idioma:** todos os textos (nomes, resumos e dicas práticas) em **português do Brasil**.
-- **Saída:** devolva **SOMENTE um bloco JSON válido** seguindo rigorosamente o modelo abaixo (sem texto antes ou depois).
+### Regras obrigatórias:
+- Zero invenção. Se algum dado variar muito, informe faixa realista.
+- Devolva **SOMENTE um JSON válido** no formato exato abaixo (sem texto antes nem depois).
 
-### Formato JSON obrigatório:
+### Formato JSON obrigatório (Parte 1):
 {
-  "schemaVersion": "bordo-country-guide-v1",
+  "schemaVersion": "bordo-country-master-v2",
+  "part": "overview",
   "countryCode": "BA",
   "countryName": "Bósnia e Herzegovina",
-  "currency": "BAM",
-  "generatedAt": "YYYY-MM-DD",
-  "baseCities": [
+  "currency": {
+    "code": "BAM",
+    "symbol": "KM",
+    "fixedPegToEur": 1.95583,
+    "cashVsCardNotes": "Explicação prática de onde aceitam cartão e onde precisa dinheiro vivo."
+  },
+  "practicalInfo": {
+    "languages": ["Bósnio", "Croata", "Sérvio"],
+    "englishLevel": "Resumo do nível de inglês nas cidades vs. interior",
+    "plugTypes": ["C", "F"],
+    "voltage": "230V / 50Hz",
+    "euRoamingIncluded": false,
+    "esimOrSimTip": "Dica prática de internet móvel",
+    "drivingSide": "right",
+    "borderAndVisaNotes": "Regras para brasileiros (Schengen/fora de Schengen, passaporte)",
+    "safetyNotes": "Segurança urbana, estradas de montanha e atenção a trilhas fora de rotas marcadas",
+    "intercityTransport": "Como funciona trem (Sarajevo-Mostar), ônibus e aluguel de carro"
+  },
+  "monthlyCalendar": [
     {
-      "name": "Sarajevo",
-      "lat": 43.8563,
-      "lng": 18.4131,
-      "recommendedDays": 3,
-      "neighborhoodTips": "Resumo curto de onde se hospedar e como circular."
+      "month": 1,
+      "season": "winter",
+      "avgTempC": { "min": -4, "max": 3 },
+      "crowdLevel": "low",
+      "priceLevel": "low",
+      "overallScore": 6,
+      "highlights": ["Esqui em Jahorina e Bjelašnica", "Museus e cafés históricos em Sarajevo"],
+      "warnings": ["Estradas de montanha com neve", "Vila Lukomir inacessível de carro"],
+      "events": []
     }
   ],
+  "regions": [
+    {
+      "id": "sarajevo-olympic-mountains",
+      "name": "Sarajevo e Montanhas Olímpicas",
+      "baseCities": ["Sarajevo"],
+      "center": { "lat": 43.8563, "lng": 18.4131 },
+      "recommendedDays": { "quick": 2, "ideal": 3, "deep": 5 },
+      "bestMonths": [4, 5, 6, 9, 10, 12, 1, 2],
+      "vibeSummary": "Resumo do perfil da região",
+      "transportFromCapital": "Base principal"
+    }
+  ],
+  "localFoodAndCulture": [
+    {
+      "name": "Ćevapi",
+      "type": "dish",
+      "description": "Descrição curta",
+      "avgPriceBam": "10-14",
+      "whereToTry": "Bairros/cidades típicas"
+    }
+  ]
+}
+```
+
+---
+
+## Prompt 2 — Coleta Detalhada de Lugares por Região (rodar 1 vez por região)
+
+Regiões sugeridas para a **Bósnia e Herzegovina**:
+1. `Sarajevo e Montanhas Olímpicas`
+2. `Herzegovina (Mostar, Blagaj, Počitelj, Kravica, Trebinje, Stolac, Konjic)`
+3. `Bósnia Central (Travnik, Jajce, Visoko, Prokoško Jezero)`
+4. `Noroeste (Banja Luka, Bihać, Parque Nacional Una)`
+5. `Leste e Alpes Dináricos (Sutjeska, Perućica, Višegrad, Tuzla, Srebrenica)`
+
+```text
+Atue como um curador especialista em turismo, geografia e logística real da **Bósnia e Herzegovina (BA)**.
+
+Agora vamos fazer a **PARTE 2 — Catálogo Detalhado de Lugares** para a região:
+👉 **REGIÃO ALVO:** [SUBSTITUA AQUI PELO NOME DA REGIÃO]
+
+Liste entre **18 e 25 lugares reais** dessa região, cobrindo TODOS os perfis e épocas do ano:
+- Atrações icônicas e monumentos;
+- Museus e memoriais históricos;
+- Mirantes, panorâmicas, estradas cênicas e pontos fotográficos;
+- Natureza, cachoeiras, montanhas, lagos, trilhas e estações de esqui (quando houver);
+- Vilas históricas e bate-voltas próximos fora da cidade principal;
+- Gastronomia autêntica, mercados tradicionais, cafés históricos e vida noturna relevante.
+
+### Regras obrigatórias de padronização e pontuação:
+1. **Zero invenção:** apenas lugares reais, com coordenadas decimais precisas (`lat`, `lng` com pelo menos 4 casas).
+2. **Notas de 0 a 10 (`scores`):** seja criterioso e honesto (NÃO dê 9 ou 10 para tudo!). Um museu excelente deve ter `museums: 10`, mas `natureAndOutdoors: 0` e `nightlifeAndVibe: 0`. Um mirante deve ter `panoramicsAndPhoto: 10`, mas `museums: 0`.
+3. **Sazonalidade real (`seasonality`):** preencha os meses de `1` a `12` em `bestMonths`, `okMonths` e `avoidMonths` (a união dos 3 deve cobrir todos os 12 meses, sem repetir mês).
+4. **Categorias válidas (`category`):** `"attraction" | "museum" | "monument" | "park" | "viewpoint" | "church" | "memorial" | "restaurant" | "cafe" | "experience" | "scenic_drive" | "village"`.
+5. **Escopo geográfico:** informe sempre `city`, `baseCity`, `isOutsideBaseCity` (`true` se > 8 km da `baseCity`), `distanceFromBaseKm` e `estimatedTravelMinutesFromBase`.
+6. **Referência para foto grátis (NÃO invente URL de imagem!):** preencha `wikipediaTitle` (título exato na Wikipedia EN ou PT, ou `null`) e `commonsSearchQuery` (termo curto em inglês/local para buscar foto real no Wikimedia Commons, ex.: `"Blagaj Tekija Bosnia"`).
+7. **Idioma:** português do Brasil.
+8. **Saída:** devolva **SOMENTE um JSON válido** no formato exato abaixo (sem comentários nem texto fora do JSON).
+
+### Formato JSON obrigatório (Parte 2):
+{
+  "schemaVersion": "bordo-country-master-v2",
+  "part": "region_places",
+  "countryCode": "BA",
+  "regionId": "slug-da-regiao",
+  "regionName": "Nome da Região",
   "places": [
     {
       "slug": "identificador-unico-sem-acentos",
       "name": "Nome em português (Nome local se ajudar no mapa)",
-      "localName": "Nome oficial local",
-      "city": "Cidade ou vila onde fica",
-      "baseCity": "Sarajevo",
-      "isDayTrip": false,
+      "localName": "Nome local oficial",
+      "city": "Cidade/vila onde fica",
+      "baseCity": "Cidade-base de hospedagem mais próxima",
+      "isOutsideBaseCity": false,
       "distanceFromBaseKm": 1.2,
-      "estimatedDriveMinutes": 10,
+      "estimatedTravelMinutesFromBase": 10,
       "category": "viewpoint",
-      "interests": ["panoramics", "monuments"],
-      "fameTier": "city_highlight",
       "isUnesco": false,
       "lat": 43.8619,
       "lng": 18.4372,
-      "address": "Endereço curto ou referência",
-      "durationMinutes": 60,
-      "bestTimeOfDay": "sunset",
-      "estimatedCost": "0",
-      "currency": "BAM",
-      "summary": "Resumo editorial de 2 a 3 frases explicando por que vale a pena visitar.",
-      "practicalTips": "Dica prática: como chegar, se precisa dinheiro vivo, melhor ângulo, evitar filas.",
-      "wikipediaTitle": "Titulo_do_artigo_na_Wikipedia_EN_ou_PT_para_buscar_foto_gratis",
-      "needsAdvanceBooking": false
+      "address": "Endereço curto ou ponto de referência",
+      "wikipediaTitle": "Titulo_exato_Wikipedia_ou_null",
+      "commonsSearchQuery": "Termo curto para buscar foto no Wikimedia Commons",
+      "scores": {
+        "historyAndCulture": 7,
+        "museums": 0,
+        "panoramicsAndPhoto": 10,
+        "natureAndOutdoors": 4,
+        "architectureAndTowns": 7,
+        "foodAndCoffee": 5,
+        "adventureAndSports": 2,
+        "relaxAndSlow": 8,
+        "nightlifeAndVibe": 3,
+        "iconicMustSee": 8,
+        "hiddenGem": 4
+      },
+      "seasonality": {
+        "bestMonths": [4, 5, 6, 7, 8, 9, 10],
+        "okMonths": [3, 11],
+        "avoidMonths": [12, 1, 2],
+        "indoor": false,
+        "weatherSensitivity": "high",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "Nota curta para primavera",
+          "summer": "Nota curta para verão",
+          "autumn": "Nota curta para outono",
+          "winter": "Nota curta para inverno"
+        }
+      },
+      "travelerFit": {
+        "solo": 9,
+        "couple": 10,
+        "familyKids": 7,
+        "seniors": 5,
+        "budgetTier": "free",
+        "physicalEffort": 3,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 60,
+        "tripBlock": "quick",
+        "bestTimeOfDay": ["sunset"],
+        "crowdingLevel": "medium",
+        "estimatedCost": "0",
+        "currency": "BAM",
+        "advanceBooking": "none",
+        "openingPattern": "Aberto 24h / livre acesso",
+        "pairWellWithSlugs": ["sarajevo-bascarsija", "sarajevo-teleferico-trebevic"]
+      },
+      "summary": "Descrição editorial clara (2 a 3 frases) do que torna este lugar especial.",
+      "practicalTips": "Dicas práticas reais de campo (acesso, melhor ângulo, dinheiro vivo, filas, horários)."
     }
   ]
 }
 ```
-
----
-
-## 2. Exemplo do resultado esperado (padrão ouro para validar a resposta)
-
-Quando você rodar o prompt acima, a resposta esperada deve ficar exatamente nesse padrão (abaixo há 3 exemplos reais da Bósnia — 1 mirante urbano, 1 museu/memorial e 1 bate-volta panorâmico):
-
-```json
-{
-  "schemaVersion": "bordo-country-guide-v1",
-  "countryCode": "BA",
-  "countryName": "Bósnia e Herzegovina",
-  "currency": "BAM",
-  "generatedAt": "2026-12-22",
-  "baseCities": [
-    {
-      "name": "Sarajevo",
-      "lat": 43.8563,
-      "lng": 18.4131,
-      "recommendedDays": 3,
-      "neighborhoodTips": "Hospedar perto de Baščaršija ou Ferhadija permite fazer quase todo o centro histórico a pé."
-    },
-    {
-      "name": "Mostar",
-      "lat": 43.3438,
-      "lng": 17.8078,
-      "recommendedDays": 1,
-      "neighborhoodTips": "Ficar perto da Cidade Velha facilita ver a Ponte Velha cedo pela manhã e à noite, sem multidões de excursão."
-    }
-  ],
-  "places": [
-    {
-      "slug": "sarajevo-bastiao-amarelo-zuta-tabija",
-      "name": "Bastião Amarelo (Žuta Tabija)",
-      "localName": "Žuta Tabija",
-      "city": "Sarajevo",
-      "baseCity": "Sarajevo",
-      "isDayTrip": false,
-      "distanceFromBaseKm": 1.4,
-      "estimatedDriveMinutes": 8,
-      "category": "viewpoint",
-      "interests": ["panoramics", "monuments"],
-      "fameTier": "city_highlight",
-      "isUnesco": false,
-      "lat": 43.8619,
-      "lng": 18.4372,
-      "address": "Jekovac, Sarajevo 71000",
-      "durationMinutes": 60,
-      "bestTimeOfDay": "sunset",
-      "estimatedCost": "0",
-      "currency": "BAM",
-      "summary": "Antigo forte otomano do século XVIII no alto da colina de Vratnik, oferecendo a vista panorâmica mais clássica sobre os telhados e minaretes de Sarajevo.",
-      "practicalTips": "Subida de ~15 minutos a pé desde Baščaršija (ladeira íngreme; táxi barato na ida se preferir). Chegue 30 min antes do pôr do sol para pegar mesa no café ao ar livre.",
-      "wikipediaTitle": "Yellow_Bastion",
-      "needsAdvanceBooking": false
-    },
-    {
-      "slug": "sarajevo-tunel-da-esperanca",
-      "name": "Túnel da Esperança (Tunel Spasa)",
-      "localName": "Tunel Spasa",
-      "city": "Sarajevo",
-      "baseCity": "Sarajevo",
-      "isDayTrip": false,
-      "distanceFromBaseKm": 9.5,
-      "estimatedDriveMinutes": 20,
-      "category": "memorial",
-      "interests": ["museums"],
-      "fameTier": "world_famous",
-      "isUnesco": false,
-      "lat": 43.8197,
-      "lng": 18.3375,
-      "address": "Tuneli 1, Ilidža 71210",
-      "durationMinutes": 90,
-      "bestTimeOfDay": "morning",
-      "estimatedCost": "15",
-      "currency": "BAM",
-      "summary": "Museu histórico construído na casa que abrigou a entrada do túnel subterrâneo de 800 metros usado para abastecer Sarajevo durante o cerco de 1992–1995.",
-      "practicalTips": "Fica próximo ao aeroporto. Dá para ir de bonde até Ilidža + táxi curto, ou direto de táxi do centro. Leve dinheiro vivo em BAM para o ingresso.",
-      "wikipediaTitle": "Sarajevo_Tunnel",
-      "needsAdvanceBooking": false
-    },
-    {
-      "slug": "blagaj-tekija-mosteiro-dervixe",
-      "name": "Mosteiro Dervixe de Blagaj (Blagaj Tekija)",
-      "localName": "Blagaj Tekija",
-      "city": "Blagaj",
-      "baseCity": "Mostar",
-      "isDayTrip": true,
-      "distanceFromBaseKm": 12.5,
-      "estimatedDriveMinutes": 20,
-      "category": "viewpoint",
-      "interests": ["panoramics", "monuments", "nature_daytrips"],
-      "fameTier": "world_famous",
-      "isUnesco": false,
-      "lat": 43.2571,
-      "lng": 17.9035,
-      "address": "Blagaj bb, 88201 Blagaj",
-      "durationMinutes": 90,
-      "bestTimeOfDay": "morning",
-      "estimatedCost": "10",
-      "currency": "BAM",
-      "summary": "Mosteiro sufi do século XVI encravado na base de um paredão de rocha de 200 metros, exatamente onde nasce o rio Buna em águas azul-turquesa saindo de uma caverna.",
-      "practicalTips": "Combine no mesmo bate-volta com Počitelj e Cachoeiras de Kravica. Vá de manhã cedo para fotos limpas sem ônibus de excursão; ombros e joelhos cobertos para entrar na casa.",
-      "wikipediaTitle": "Blagaj",
-      "needsAdvanceBooking": false
-    }
-  ]
-}
-```
-
----
-
-## 3. Como reutilizar para os próximos países
-
-Depois que você validar o resultado da **Bósnia e Herzegovina**, basta trocar no prompt:
-- `Bósnia e Herzegovina (BA)` → `Sérvia (RS)` (moeda `RSD`, bases: Belgrado, Novi Sad)
-- `Bósnia e Herzegovina (BA)` → `Hungria (HU)` (moeda `HUF`, base: Budapeste + bate-voltas Szentendre, Esztergom, Visegrád, Lago Balaton)
-- `Bósnia e Herzegovina (BA)` → `Polônia (PL)` (moeda `PLN`, base: Cracóvia + bate-voltas Wieliczka, Auschwitz-Birkenau, Zakopane/Montanhas Tatra)
-- `Bósnia e Herzegovina (BA)` → `República Tcheca (CZ)` (moeda `CZK`, base: Praga + bate-voltas Kutná Hora, Český Krumlov, Karlovy Vary, Castelo Karlštejn)
-
-Quando você me trouxer o JSON gerado da Bósnia, eu consigo plugar ele direto no catálogo offline do Bordo (buscando automaticamente as fotos reais da Wikimedia Commons usando o campo `wikipediaTitle` — tudo 100% gratuito e offline)!
