@@ -240,16 +240,24 @@ export function detectNetworkAutoDownloadPolicy(): NetworkAutoDownloadPolicy {
       return 'wifi_auto';
     }
   }
-  const nav = typeof navigator !== 'undefined'
-    ? (navigator as Navigator & {
-        connection?: { type?: string; saveData?: boolean };
-      })
-    : null;
+  const nav =
+    typeof navigator !== 'undefined'
+      ? (navigator as Navigator & {
+          connection?: { type?: string; saveData?: boolean };
+        })
+      : null;
   const conn = nav?.connection;
-  if (!conn) return 'ask_unknown';
-  if (conn.saveData) return 'ask_cellular';
-  if (conn.type === 'wifi' || conn.type === 'ethernet') return 'wifi_auto';
-  if (conn.type === 'cellular') return 'ask_cellular';
+  if (conn?.saveData) return 'ask_cellular';
+  if (conn?.type === 'wifi' || conn?.type === 'ethernet') return 'wifi_auto';
+  if (conn?.type === 'cellular') return 'ask_cellular';
+
+  // Computadores/notebooks não têm roaming celular (Chrome/Firefox/Safari desktop não expõem connection.type).
+  // Em celulares/tablets (ex.: Safari no iPhone) sem confirmação de Wi-Fi, sempre perguntamos antes de baixar.
+  const ua = typeof navigator !== 'undefined' ? navigator.userAgent : '';
+  const isMobileDevice = /Android|iPhone|iPad|iPod|Mobi/i.test(ua);
+  if (!isMobileDevice) {
+    return 'wifi_auto';
+  }
   return 'ask_unknown';
 }
 

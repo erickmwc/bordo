@@ -587,6 +587,23 @@ export function DiscoverPage() {
     };
   }, [indexEntries, tripCountryCodes, downloadedMetas]);
 
+  const [downloadingAllMissing, setDownloadingAllMissing] = useState(false);
+
+  const handleDownloadAllMissingTrip = async () => {
+    if (tripOfflineSummary.missing.length === 0 || downloadingAllMissing) return;
+    setDownloadingAllMissing(true);
+    try {
+      for (const entry of tripOfflineSummary.missing) {
+        setDownloadingCountry(entry.name);
+        await downloadCountryPack(entry.code, entry);
+      }
+      await reloadCatalogsState({ allowAutoDownload: false });
+    } finally {
+      setDownloadingCountry(null);
+      setDownloadingAllMissing(false);
+    }
+  };
+
   const handleSelectCountry = async (nextCode: string) => {
     setCountryFilter(nextCode);
     setRegionFilter('all');
@@ -600,10 +617,10 @@ export function DiscoverPage() {
     if (!entry) return;
     if (typeof navigator !== 'undefined' && !navigator.onLine) return;
 
-    setDownloadingCountry(nextCode);
+    setDownloadingCountry(entry.name);
     try {
       await downloadCountryPack(nextCode, entry);
-      await reloadCatalogsState();
+      await reloadCatalogsState({ allowAutoDownload: false });
     } finally {
       setDownloadingCountry(null);
     }
@@ -722,13 +739,30 @@ export function DiscoverPage() {
                     size: formatPackSize(tripOfflineSummary.missingBytes),
                   })}
             </span>
-            <Button
-              type="button"
-              size="sm"
-              onClick={() => setOfflineGuidesOpen(true)}
-            >
-              {t('discover.offlinePacks.openManagerShort')}
-            </Button>
+            <div className="flex flex-wrap items-center gap-1.5">
+              <Button
+                type="button"
+                size="sm"
+                disabled={downloadingAllMissing}
+                onClick={() => void handleDownloadAllMissingTrip()}
+                data-testid="discover-offline-download-now-btn"
+              >
+                <Download className="h-3.5 w-3.5" />
+                {downloadingAllMissing
+                  ? t('discover.offlinePacks.downloading')
+                  : t('discover.offlinePacks.downloadNowShort', {
+                      size: formatPackSize(tripOfflineSummary.missingBytes),
+                    })}
+              </Button>
+              <Button
+                type="button"
+                size="sm"
+                variant="secondary"
+                onClick={() => setOfflineGuidesOpen(true)}
+              >
+                {t('discover.offlinePacks.openManagerShort')}
+              </Button>
+            </div>
           </div>
         )}
 
@@ -1166,6 +1200,49 @@ export function DiscoverPage() {
               />
             ))}
           </div>
+        ) : allPlaces.length === 0 && tripOfflineSummary.missing.length > 0 ? (
+          <Card data-testid="discover-empty-needs-download">
+            <CardContent className="p-6 sm:p-8 text-center max-w-xl mx-auto space-y-4">
+              <div className="mx-auto inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-terracotta/15 text-terracotta">
+                <Download className="h-6 w-6" />
+              </div>
+              <div className="space-y-1.5">
+                <h3 className="font-serif text-xl font-bold text-ink">
+                  {t('discover.offlinePacks.emptyNeedsDownloadTitle')}
+                </h3>
+                <p className="text-sm text-ink-muted">
+                  {t('discover.offlinePacks.emptyNeedsDownloadDesc', {
+                    countries: tripOfflineSummary.missing.map((e) => e.name).join(', '),
+                    size: formatPackSize(tripOfflineSummary.missingBytes),
+                  })}
+                </p>
+              </div>
+              <div className="flex flex-wrap items-center justify-center gap-2 pt-1">
+                <Button
+                  type="button"
+                  size="lg"
+                  disabled={downloadingAllMissing}
+                  onClick={() => void handleDownloadAllMissingTrip()}
+                  data-testid="discover-empty-download-all-btn"
+                >
+                  <Download className="h-4 w-4" />
+                  {downloadingAllMissing
+                    ? t('discover.offlinePacks.downloading')
+                    : t('discover.offlinePacks.downloadTripBtn', {
+                        size: formatPackSize(tripOfflineSummary.missingBytes),
+                      })}
+                </Button>
+                <Button
+                  type="button"
+                  size="lg"
+                  variant="secondary"
+                  onClick={() => setOfflineGuidesOpen(true)}
+                >
+                  {t('discover.offlinePacks.openManagerShort')}
+                </Button>
+              </div>
+            </CardContent>
+          </Card>
         ) : scoredFilteredPlaces.length === 0 ? (
           <EmptyState
             title={t('discover.empty.title')}

@@ -793,8 +793,11 @@
       "manageShort": "Gerenciar",
       "cellularPrompt": "Você está em rede móvel/roaming. Baixar {{countries}} ({{size}}) para usar sem internet?",
       "askDownloadPrompt": "Falta baixar o guia offline de {{countries}} ({{size}}) para usar em modo avião.",
-      "openManagerShort": "Escolher / baixar",
-      "downloadingCountry": "Baixando guia offline de {{country}}…"
+      "openManagerShort": "Escolher",
+      "downloadNowShort": "Baixar agora ({{size}})",
+      "downloadingCountry": "Baixando guia offline de {{country}}…",
+      "emptyNeedsDownloadTitle": "Baixe os guias da sua viagem para explorar offline",
+      "emptyNeedsDownloadDesc": "Protegemos seus dados móveis/roaming: toque abaixo para baixar {{countries}} ({{size}}) com verificação SHA-256 e usar 100% sem internet."
     },
     "empty": {
       "title": "Nenhum lugar encontrado com esses filtros",
