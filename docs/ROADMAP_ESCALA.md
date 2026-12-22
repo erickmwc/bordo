@@ -72,8 +72,9 @@ Este documento organiza, em português simples, o plano estratégico para evolui
 ## Etapa 8 — Multi-usuário, Importação por E-mail e Memórias Pós-Viagem
 **Objetivo:** Recursos avançados para viagens em grupo e lembranças eternas (planejado para depois do ensaio geral e da viagem 2027).
 
-- [ ] **8.1 — Importação automática de reservas por e-mail (zero tokens):**
-  - Endereço exclusivo por viagem (`viagem-xxxx@import.bordo.app`) via Cloudflare Email Routing + `apps/email-worker`;
+- [ ] **8.1 — Importação automática de reservas por e-mail e arquivos (zero tokens):**
+  - **Versão local 100% offline (sem domínio nem servidor):** botão na aba **Reservas** para importar arquivo `.ics` (calendário), `.eml` (e-mail salvo) ou `.pkpass` (cartão de embarque) — o próprio navegador lê JSON-LD `schema.org` / iCalendar e cria a reserva na hora;
+  - **Versão por encaminhamento de e-mail:** endereço exclusivo por viagem (`viagem-xxxx@import.bordo.app`) via Cloudflare Email Routing + `apps/email-worker`;
   - Extração sem IA via JSON-LD `schema.org`, `.ics` e `.pkpass` + fila de confirmação rápida para formatos incomuns;
   - Limpeza automática dos e-mails brutos no servidor após sincronização no aparelho.
 - [ ] **8.2 — Viagens compartilhadas em grupo (PocketBase):**
