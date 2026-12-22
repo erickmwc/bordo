@@ -1,0 +1,101 @@
+import { expect, test } from '@playwright/test';
+
+const SCREENSHOT_DIR =
+  '/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/42103088-2a9c-4786-b5b7-17d6e48d5259/scratch';
+
+test.describe('Guia da Bósnia v2 + Pontuação 0-100 (Descobrir e Autoplanejador)', () => {
+  test('guia completo, 124 lugares da Bósnia, pontuação 0-100 dinâmica por mês/perfil e Autoplanejador', async ({
+    page,
+  }, testInfo) => {
+    const projectName = testInfo.project.name;
+
+    await page.goto('/');
+    await page.getByTestId('home-load-demo-btn').click();
+    await expect(page).toHaveURL(/\/trips\/([^/?]+)/);
+    const tripId = page.url().match(/\/trips\/([^/?]+)/)?.[1] ?? '';
+    expect(tripId).not.toBe('');
+
+    // 1. Abrir Descobrir e validar banner do Guia Completo da Bósnia
+    await page.goto(`/trips/${tripId}/discover`);
+    await expect(page.getByTestId('discover-country-guide-banner')).toBeVisible();
+    await expect(page.getByTestId('discover-scoring-panel')).toBeVisible();
+
+    // Filtrar Bósnia e Herzegovina e confirmar 124 lugares
+    await page.getByTestId('discover-country-select').selectOption('BA');
+    await expect(page.getByTestId('discover-results-count')).toContainText('124');
+
+    // Capturar tela Descobrir Bósnia (claro e escuro)
+    await page.waitForTimeout(600);
+    await page.screenshot({
+      path: `${SCREENSHOT_DIR}/bosnia-discover-${projectName}-light.png`,
+      fullPage: false,
+    });
+
+    await page.getByTestId('theme-toggle').click();
+    await page.waitForTimeout(250);
+    await page.screenshot({
+      path: `${SCREENSHOT_DIR}/bosnia-discover-${projectName}-dark.png`,
+      fullPage: false,
+    });
+    await page.getByTestId('theme-toggle').click();
+
+    // 2. Abrir o Guia Completo da Bósnia e navegar pelas 4 abas
+    await page.getByTestId('discover-open-country-guide-btn').click();
+    await expect(page.getByTestId('country-guide-modal')).toBeVisible();
+    await page.getByTestId('guide-month-5').click();
+    await expect(page.getByTestId('country-guide-modal')).toContainText(/Maio/i);
+    await page.screenshot({
+      path: `${SCREENSHOT_DIR}/bosnia-guide-modal-${projectName}-light.png`,
+      fullPage: false,
+    });
+
+    await page.getByTestId('guide-tab-regions').click();
+    await expect(page.getByTestId('country-guide-modal')).toContainText(/Herzegovina/i);
+    await page.getByTestId('guide-tab-practical').click();
+    await expect(page.getByTestId('country-guide-modal')).toContainText(/BAM/i);
+    await page.getByTestId('guide-tab-food').click();
+    await expect(page.getByTestId('country-guide-modal')).toContainText(/Ćevapi/i);
+
+    await page.keyboard.press('Escape');
+
+    // 3. Testar sensibilidade real da nota 0-100: Lukomir em Janeiro vs Julho com carro
+    await page.getByTestId('discover-search-input').fill('Lukomir');
+    await page.getByTestId('discover-profile-month-select').selectOption('1');
+    const lukomirCard = page.getByTestId('discover-card-sarajevo-lukomir');
+    await expect(lukomirCard).toBeVisible();
+    await expect(lukomirCard).toContainText(/Evitar em jan/i);
+    const janScoreText =
+      (await page.getByTestId('discover-score-badge-sarajevo-lukomir').textContent()) ?? '';
+    const janScore = Number(janScoreText.match(/(\d+)/)?.[1] ?? 100);
+    expect(janScore).toBeLessThanOrEqual(42);
+
+    // Mudar para Julho + marcar Vou de carro -> nota sobe muito!
+    await page.getByTestId('discover-profile-month-select').selectOption('7');
+    await page.getByTestId('discover-toggle-car').click();
+    await page.waitForTimeout(150);
+    const julScoreText =
+      (await page.getByTestId('discover-score-badge-sarajevo-lukomir').textContent()) ?? '';
+    const julScore = Number(julScoreText.match(/(\d+)/)?.[1] ?? 0);
+    expect(julScore).toBeGreaterThanOrEqual(75);
+
+    // Abrir modal de detalhes do lugar e validar composição da nota + dicas práticas
+    await page.getByTestId('discover-details-sarajevo-lukomir').click();
+    await expect(page.getByTestId('discover-place-detail-modal')).toBeVisible();
+    await expect(page.getByTestId('discover-place-detail-modal')).toContainText(/Como chegamos na nota/i);
+    await page.screenshot({
+      path: `${SCREENSHOT_DIR}/bosnia-place-detail-${projectName}-light.png`,
+      fullPage: false,
+    });
+    await page.keyboard.press('Escape');
+
+    // 4. Validar Autoplanejador em Sarajevo exibindo notas 0-100 nas sugestões
+    await page.goto(`/trips/${tripId}?date=2027-04-18`);
+    await page.getByTestId('day-auto-plan-btn').click();
+    await expect(page.getByTestId('auto-plan-modal-body')).toBeVisible();
+    await expect(page.getByTestId('auto-plan-modal-body')).toContainText(/\/100/);
+    await page.screenshot({
+      path: `${SCREENSHOT_DIR}/bosnia-autoplan-${projectName}-light.png`,
+      fullPage: false,
+    });
+  });
+});

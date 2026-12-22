@@ -1,9 +1,13 @@
 import { useLiveQuery } from 'dexie-react-hooks';
 import {
+  AlertTriangle,
   Award,
   BookOpen,
   CalendarPlus,
+  Car,
   Check,
+  Clock,
+  CloudRain,
   Compass,
   ExternalLink,
   Info,
@@ -12,16 +16,27 @@ import {
   Map as MapIcon,
   MapPin,
   Search,
+  SlidersHorizontal,
   Sparkles,
 } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link, useParams, useSearchParams } from 'react-router';
 import {
+  DEFAULT_TRAVELER_PROFILE,
   evaluateTripHealth,
   formatShortDate,
+  getMonthShortLabelPt,
   getTripDates,
+  normalizeToPlaceCategory,
   orderKeyBetween,
+  scorePlaceForTraveler,
+  type DiscoveryStyle,
+  type EffortPreference,
+  type PlaceScoreResult,
+  type ScoringInterest,
+  type TravelerGroupType,
+  type TravelerScoringProfile,
 } from '@bordo/core';
 import { EmptyState } from '@/components/signature/EmptyState';
 import { Badge } from '@/components/ui/badge';
@@ -35,11 +50,14 @@ import { TripShellLayout } from '@/features/itinerary/TripShellLayout';
 import {
   loadAllRecommendations,
   SUPPORTED_RECOMMENDATION_COUNTRIES,
+  type CountryRecommendationCatalog,
   type DiscoverCategory,
   type FameTier,
   type RecommendationPlace,
 } from './catalog';
+import { CountryGuideModal } from './CountryGuideModal';
 import { DiscoverMap } from './DiscoverMap';
+import { PlaceDetailModal } from './PlaceDetailModal';
 
 const CATEGORIES: DiscoverCategory[] = [
   'attraction',
@@ -49,9 +67,26 @@ const CATEGORIES: DiscoverCategory[] = [
   'viewpoint',
   'church',
   'memorial',
+  'experience',
+  'village',
+  'scenic_drive',
+  'restaurant',
+  'cafe',
 ];
 
 const FAME_TIERS: FameTier[] = ['world_famous', 'city_highlight', 'hidden_gem'];
+
+const INTEREST_CHIPS: ScoringInterest[] = [
+  'museums',
+  'panoramics',
+  'monuments',
+  'food',
+  'nature_daytrips',
+  'adventure',
+  'relax',
+];
+
+const MONTH_OPTIONS = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12];
 
 function fameBadgeVariant(tier: FameTier): 'terracotta' | 'seagreen' | 'default' {
   if (tier === 'world_famous') return 'terracotta';
@@ -59,9 +94,29 @@ function fameBadgeVariant(tier: FameTier): 'terracotta' | 'seagreen' | 'default'
   return 'default';
 }
 
+function scoreBadgeVariant(score: PlaceScoreResult): 'seagreen' | 'terracotta' | 'danger' | 'default' {
+  if (score.tier === 'perfect') return 'seagreen';
+  if (score.tier === 'caution') return 'danger';
+  if (score.tier === 'great') return 'terracotta';
+  return 'default';
+}
+
+function formatDurationShort(minutes: number): string {
+  const h = Math.floor(minutes / 60);
+  const m = minutes % 60;
+  if (h === 0) return `${m} min`;
+  if (m === 0) return `${h}h`;
+  return `${h}h${String(m).padStart(2, '0')}`;
+}
+
 function buildGoogleMapsExternalUrl(place: RecommendationPlace): string {
   const query = `${place.name}, ${place.city}`;
   return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`;
+}
+
+interface ScoredDiscoverPlace {
+  place: RecommendationPlace;
+  score: PlaceScoreResult;
 }
 
 export function DiscoverPage() {
@@ -107,20 +162,40 @@ export function DiscoverPage() {
     [tripId],
   );
 
+  const [catalogs, setCatalogs] = useState<CountryRecommendationCatalog[]>([]);
   const [allPlaces, setAllPlaces] = useState<RecommendationPlace[]>([]);
   const [loading, setLoading] = useState(true);
 
   const [viewMode, setViewMode] = useState<'list' | 'map'>('list');
   const [countryFilter, setCountryFilter] = useState<string>('all');
+  const [regionFilter, setRegionFilter] = useState<string>('all');
   const [cityFilter, setCityFilter] = useState<string>(() => searchParams.get('city') || 'all');
   const [categoryFilter, setCategoryFilter] = useState<string>('all');
   const [fameFilter, setFameFilter] = useState<string>('all');
+  const [sortBy, setSortBy] = useState<'score' | 'fame'>('score');
   const [searchText, setSearchText] = useState('');
+
+  // Perfil de pontuação personalizada (0-100)
+  const [showAdvancedProfile, setShowAdvancedProfile] = useState(false);
+  const [profileInterests, setProfileInterests] = useState<ScoringInterest[]>(
+    () => [...DEFAULT_TRAVELER_PROFILE.interests],
+  );
+  const [profileMonth, setProfileMonth] = useState<number | null>(null);
+  const [monthInitialized, setMonthInitialized] = useState(false);
+  const [groupType, setGroupType] = useState<TravelerGroupType>('couple');
+  const [discoveryStyle, setDiscoveryStyle] = useState<DiscoveryStyle>('balanced');
+  const [maxEffort, setMaxEffort] = useState<EffortPreference>('moderate');
+  const [hasCar, setHasCar] = useState(false);
+  const [rainyDayMode, setRainyDayMode] = useState(false);
 
   // Modal escolher dia para adicionar ao roteiro
   const [pendingPlace, setPendingPlace] = useState<RecommendationPlace | null>(null);
   const [chosenDay, setChosenDay] = useState('');
   const [savingPlace, setSavingPlace] = useState(false);
+
+  // Modal detalhes do lugar e Guia Completo do País
+  const [detailTarget, setDetailTarget] = useState<ScoredDiscoverPlace | null>(null);
+  const [guideCatalog, setGuideCatalog] = useState<CountryRecommendationCatalog | null>(null);
 
   // Feedback após adicionar
   const [toastInfo, setToastInfo] = useState<{
@@ -134,14 +209,25 @@ export function DiscoverPage() {
   // Modal de atribuições / licenças
   const [creditsOpen, setCreditsOpen] = useState(false);
 
+  // Inicializar mês do perfil com o mês da viagem (ex.: abril na Bálcãs 2027)
+  useEffect(() => {
+    if (monthInitialized || !trip?.startDate) return;
+    const m = Number(trip.startDate.slice(5, 7));
+    if (m >= 1 && m <= 12) {
+      setProfileMonth(m);
+    }
+    setMonthInitialized(true);
+  }, [trip?.startDate, monthInitialized]);
+
   useEffect(() => {
     let active = true;
     void (async () => {
       setLoading(true);
       try {
-        const catalogs = await loadAllRecommendations();
+        const loaded = await loadAllRecommendations();
         if (!active) return;
-        const merged = catalogs.flatMap((c) => c.places);
+        setCatalogs(loaded);
+        const merged = loaded.flatMap((c) => c.places);
         merged.sort((a, b) => b.fameScore - a.fameScore);
         setAllPlaces(merged);
       } finally {
@@ -169,32 +255,116 @@ export function DiscoverPage() {
     }).alerts.length;
   }, [trip, destinations, reservations, itineraryItems, checklistItems]);
 
-  // Cidades disponíveis nos catálogos (filtradas pelo país se selecionado)
+  const scoringProfile = useMemo<TravelerScoringProfile>(
+    () => ({
+      interests: profileInterests,
+      month: profileMonth,
+      groupType,
+      hasCar,
+      maxEffort,
+      style: discoveryStyle,
+      rainyDayMode,
+    }),
+    [profileInterests, profileMonth, groupType, hasCar, maxEffort, discoveryStyle, rainyDayMode],
+  );
+
+  // Catálogos com guia completo v2 (ex.: Bósnia e Herzegovina)
+  const richCatalogs = useMemo(
+    () => catalogs.filter((c) => Boolean(c.overview)),
+    [catalogs],
+  );
+
+  const activeCountryCatalog = useMemo(() => {
+    if (countryFilter === 'all') return null;
+    return catalogs.find((c) => c.countryCode === countryFilter) ?? null;
+  }, [catalogs, countryFilter]);
+
+  const availableRegions = useMemo(() => {
+    return activeCountryCatalog?.overview?.regions ?? [];
+  }, [activeCountryCatalog]);
+
+  // Cidades disponíveis nos catálogos (filtradas pelo país e região)
   const availableCities = useMemo(() => {
     const counts = new Map<string, number>();
     for (const p of allPlaces) {
       if (countryFilter !== 'all' && p.countryCode !== countryFilter) continue;
+      if (regionFilter !== 'all' && p.regionId !== regionFilter) continue;
       counts.set(p.city, (counts.get(p.city) ?? 0) + 1);
     }
     return Array.from(counts.entries())
       .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
       .map(([city]) => city);
-  }, [allPlaces, countryFilter]);
+  }, [allPlaces, countryFilter, regionFilter]);
 
-  const filteredPlaces = useMemo(() => {
+  const scoredFilteredPlaces = useMemo<ScoredDiscoverPlace[]>(() => {
     const q = searchText.trim().toLowerCase();
-    return allPlaces.filter((p) => {
-      if (countryFilter !== 'all' && p.countryCode !== countryFilter) return false;
-      if (cityFilter !== 'all' && p.city !== cityFilter) return false;
-      if (categoryFilter !== 'all' && p.category !== categoryFilter) return false;
-      if (fameFilter !== 'all' && p.fameTier !== fameFilter) return false;
+    const list: ScoredDiscoverPlace[] = [];
+
+    for (const p of allPlaces) {
+      if (countryFilter !== 'all' && p.countryCode !== countryFilter) continue;
+      if (regionFilter !== 'all' && p.regionId !== regionFilter) continue;
+      if (cityFilter !== 'all' && p.city !== cityFilter) continue;
+      if (categoryFilter !== 'all' && p.category !== categoryFilter) continue;
+      if (fameFilter !== 'all' && p.fameTier !== fameFilter) continue;
       if (q) {
-        const hay = `${p.name} ${p.city} ${p.summary ?? ''}`.toLowerCase();
-        if (!hay.includes(q)) return false;
+        const hay =
+          `${p.name} ${p.localName ?? ''} ${p.city} ${p.baseCity ?? ''} ${p.regionName ?? ''} ${p.summary ?? ''} ${p.practicalTips ?? ''}`.toLowerCase();
+        if (!hay.includes(q)) continue;
       }
-      return true;
-    });
-  }, [allPlaces, countryFilter, cityFilter, categoryFilter, fameFilter, searchText]);
+
+      const score = scorePlaceForTraveler(p, scoringProfile);
+      list.push({ place: p, score });
+    }
+
+    if (sortBy === 'score') {
+      list.sort(
+        (a, b) =>
+          b.score.total - a.score.total ||
+          b.place.fameScore - a.place.fameScore ||
+          a.place.name.localeCompare(b.place.name),
+      );
+    } else {
+      list.sort(
+        (a, b) =>
+          b.place.fameScore - a.place.fameScore ||
+          b.score.total - a.score.total ||
+          a.place.name.localeCompare(b.place.name),
+      );
+    }
+
+    return list;
+  }, [
+    allPlaces,
+    countryFilter,
+    regionFilter,
+    cityFilter,
+    categoryFilter,
+    fameFilter,
+    searchText,
+    scoringProfile,
+    sortBy,
+  ]);
+
+  const filteredPlaces = useMemo(
+    () => scoredFilteredPlaces.map((entry) => entry.place),
+    [scoredFilteredPlaces],
+  );
+
+  const selectedMapScored = useMemo(() => {
+    if (!selectedMapPlace) return null;
+    return (
+      scoredFilteredPlaces.find((e) => e.place.wikidataId === selectedMapPlace.wikidataId) ?? {
+        place: selectedMapPlace,
+        score: scorePlaceForTraveler(selectedMapPlace, scoringProfile),
+      }
+    );
+  }, [selectedMapPlace, scoredFilteredPlaces, scoringProfile]);
+
+  const toggleInterest = (id: ScoringInterest) => {
+    setProfileInterests((prev) =>
+      prev.includes(id) ? prev.filter((item) => item !== id) : [...prev, id],
+    );
+  };
 
   // Reaproveitar ou criar registro em `places` e inserir `itinerary_items`
   const persistRecommendationToTrip = async (
@@ -207,27 +377,34 @@ export function DiscoverPage() {
         .filter((p) => !p.deletedAt && p.wikidataId === rec.wikidataId)
         .first();
 
+      const validCategory = normalizeToPlaceCategory(rec.category);
+
       let placeId = existingPlace?.id ?? null;
       if (!placeId) {
         const created = await createRecord('places', {
           name: rec.name,
           lat: rec.lat,
           lng: rec.lng,
-          address: `${rec.city}, ${t(`discover.countries.${rec.countryCode}`)}`,
+          address:
+            rec.address ?? `${rec.city}, ${t(`discover.countries.${rec.countryCode}`)}`,
           city: rec.city,
           countryCode: rec.countryCode,
-          category: rec.category,
+          category: validCategory,
           source: 'wikidata',
           osmId: null,
           wikidataId: rec.wikidataId,
-          openingHours: null,
+          openingHours: rec.logistics?.openingPattern ?? null,
           website: rec.wikipediaUrl,
           wikipediaSummary: rec.summary,
           photoUrl: rec.photoUrl,
           photoAuthor: rec.photoAuthor,
           photoLicense: rec.photoLicense,
           popularity: rec.fameScore,
-          searchKeys: [rec.name.toLowerCase(), rec.city.toLowerCase()],
+          searchKeys: [
+            rec.name.toLowerCase(),
+            rec.city.toLowerCase(),
+            ...(rec.localName ? [rec.localName.toLowerCase()] : []),
+          ],
         });
         placeId = created.id;
       }
@@ -237,20 +414,24 @@ export function DiscoverPage() {
         .sort((a, b) => (a.orderKey < b.orderKey ? -1 : a.orderKey > b.orderKey ? 1 : 0));
       const lastKey = dayItems[dayItems.length - 1]?.orderKey ?? null;
 
+      const combinedNotes = [rec.summary, rec.practicalTips ? `Dica: ${rec.practicalTips}` : null]
+        .filter(Boolean)
+        .join('\n\n');
+
       await createRecord(
         'itinerary_items',
         {
           tripId,
           date: targetDate,
           orderKey: orderKeyBetween(lastKey, null),
-          type: 'visit',
+          type: rec.category === 'restaurant' || rec.category === 'cafe' ? 'meal' : 'visit',
           placeId,
           title: rec.name,
           startTime: null,
-          durationMinutes: 90,
+          durationMinutes: rec.logistics?.durationMinutes ?? 90,
           cost: null,
           currency: null,
-          notes: rec.summary ?? '',
+          notes: combinedNotes,
           links: rec.wikipediaUrl ? [{ label: 'Wikipedia', url: rec.wikipediaUrl }] : [],
           attachmentIds: [],
           status: 'planned',
@@ -269,6 +450,7 @@ export function DiscoverPage() {
     // Sugerir automaticamente um dia na cidade correspondente da viagem
     const matchingDest = (destinations ?? []).find(
       (d) =>
+        d.name.toLowerCase() === (rec.baseCity ?? rec.city).toLowerCase() ||
         d.name.toLowerCase() === rec.city.toLowerCase() ||
         d.countryCode.toUpperCase() === rec.countryCode.toUpperCase(),
     );
@@ -277,15 +459,18 @@ export function DiscoverPage() {
   };
 
   const getDayLabel = (dateStr: string) => {
-    const dest = (destinations ?? []).find(
-      (d) => dateStr >= d.arrivalDate && dateStr < d.departureDate,
-    ) ?? (destinations ?? []).find((d) => dateStr === d.departureDate);
+    const dest =
+      (destinations ?? []).find((d) => dateStr >= d.arrivalDate && dateStr < d.departureDate) ??
+      (destinations ?? []).find((d) => dateStr === d.departureDate);
     return dest ? `${formatShortDate(dateStr)} — ${dest.name}` : formatShortDate(dateStr);
   };
 
+  const bannerGuideCatalog =
+    activeCountryCatalog?.overview ? activeCountryCatalog : richCatalogs[0] ?? null;
+
   return (
     <TripShellLayout tripId={tripId} tripTitle={trip?.title ?? 'Viagem'} alertCount={alertCount}>
-      <div className="mx-auto w-full max-w-6xl px-4 py-5 sm:px-6 space-y-5">
+      <div className="mx-auto w-full max-w-6xl px-4 py-5 sm:px-6 space-y-4">
         {/* Cabeçalho */}
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
           <div>
@@ -337,6 +522,199 @@ export function DiscoverPage() {
           </div>
         </div>
 
+        {/* Banner do Guia Completo do País (quando disponível em formato v2, ex.: Bósnia) */}
+        {bannerGuideCatalog?.overview && (
+          <div
+            className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 rounded-2xl border border-seagreen/35 bg-seagreen-soft/60 px-4 py-3"
+            data-testid="discover-country-guide-banner"
+          >
+            <div className="space-y-0.5">
+              <p className="font-serif text-base font-bold text-ink flex items-center gap-2">
+                <BookOpen className="h-4 w-4 text-seagreen shrink-0" />
+                {t('discover.guide.bannerTitle', { country: bannerGuideCatalog.countryName })}
+              </p>
+              <p className="text-xs text-ink-muted">
+                {t('discover.guide.bannerSubtitle', {
+                  foodCount: bannerGuideCatalog.overview.localFoodAndCulture.length,
+                })}
+              </p>
+            </div>
+            <div className="flex flex-wrap items-center gap-2 shrink-0">
+              {countryFilter !== bannerGuideCatalog.countryCode && (
+                <Button
+                  type="button"
+                  size="sm"
+                  variant="secondary"
+                  onClick={() => {
+                    setCountryFilter(bannerGuideCatalog.countryCode);
+                    setRegionFilter('all');
+                    setCityFilter('all');
+                  }}
+                >
+                  Filtrar {bannerGuideCatalog.countryName}
+                </Button>
+              )}
+              <Button
+                type="button"
+                size="sm"
+                onClick={() => setGuideCatalog(bannerGuideCatalog)}
+                data-testid="discover-open-country-guide-btn"
+              >
+                <Compass className="h-3.5 w-3.5" />
+                {t('discover.guide.openButton', { country: bannerGuideCatalog.countryName })}
+              </Button>
+            </div>
+          </div>
+        )}
+
+        {/* Painel de Pontuação Personalizada (0-100) */}
+        <section
+          className="rounded-2xl border border-line bg-surface p-3.5 sm:p-4 shadow-[var(--shadow-paper-sm)] space-y-3"
+          data-testid="discover-scoring-panel"
+        >
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h3 className="font-serif text-sm font-bold text-ink flex items-center gap-1.5">
+                <Sparkles className="h-4 w-4 text-terracotta" />
+                {t('discover.profile.title')}
+              </h3>
+              <p className="text-[11px] text-ink-muted">{t('discover.profile.subtitle')}</p>
+            </div>
+
+            <div className="flex flex-wrap items-center gap-2">
+              <Select
+                value={profileMonth === null ? 'any' : String(profileMonth)}
+                onChange={(e) =>
+                  setProfileMonth(e.target.value === 'any' ? null : Number(e.target.value))
+                }
+                aria-label={t('discover.profile.monthLabel')}
+                className="h-9 w-auto min-w-[130px] text-xs"
+                data-testid="discover-profile-month-select"
+              >
+                <option value="any">{t('discover.profile.anyMonth')}</option>
+                {MONTH_OPTIONS.map((m) => (
+                  <option key={m} value={m}>
+                    Mês: {getMonthShortLabelPt(m).toUpperCase()}
+                  </option>
+                ))}
+              </Select>
+
+              <Button
+                type="button"
+                size="sm"
+                variant="secondary"
+                onClick={() => setShowAdvancedProfile((v) => !v)}
+                data-testid="discover-profile-advanced-toggle"
+              >
+                <SlidersHorizontal className="h-3.5 w-3.5" />
+                {showAdvancedProfile
+                  ? t('discover.profile.toggleHide')
+                  : t('discover.profile.toggleShow')}
+              </Button>
+            </div>
+          </div>
+
+          {/* Chips de interesses */}
+          <div className="flex flex-wrap items-center gap-1.5">
+            {INTEREST_CHIPS.map((id) => {
+              const active = profileInterests.includes(id);
+              return (
+                <button
+                  key={id}
+                  type="button"
+                  onClick={() => toggleInterest(id)}
+                  data-testid={`discover-interest-${id}`}
+                  className={`rounded-full border px-3 py-1 text-xs font-medium transition-colors cursor-pointer ${
+                    active
+                      ? 'border-terracotta bg-terracotta text-white'
+                      : 'border-line bg-paper/70 text-ink-muted hover:text-ink hover:border-ink/30'
+                  }`}
+                >
+                  {t(`discover.profile.interests.${id}`)}
+                </button>
+              );
+            })}
+
+            <button
+              type="button"
+              onClick={() => setHasCar((v) => !v)}
+              data-testid="discover-toggle-car"
+              className={`inline-flex items-center gap-1 rounded-full border px-3 py-1 text-xs font-medium transition-colors cursor-pointer ${
+                hasCar
+                  ? 'border-seagreen bg-seagreen text-white'
+                  : 'border-line bg-surface-muted text-ink-muted hover:text-ink'
+              }`}
+            >
+              <Car className="h-3.5 w-3.5" />
+              {t('discover.profile.hasCar')}
+            </button>
+
+            <button
+              type="button"
+              onClick={() => setRainyDayMode((v) => !v)}
+              data-testid="discover-toggle-rain"
+              className={`inline-flex items-center gap-1 rounded-full border px-3 py-1 text-xs font-medium transition-colors cursor-pointer ${
+                rainyDayMode
+                  ? 'border-seagreen bg-seagreen text-white'
+                  : 'border-line bg-surface-muted text-ink-muted hover:text-ink'
+              }`}
+            >
+              <CloudRain className="h-3.5 w-3.5" />
+              {t('discover.profile.rainyDay')}
+            </button>
+          </div>
+
+          {/* Controles avançados (grupo, estilo, esforço físico) */}
+          {showAdvancedProfile && (
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5 pt-2 border-t border-line/70">
+              <label className="space-y-1 text-xs text-ink-muted">
+                <span>{t('discover.profile.groupLabel')}</span>
+                <Select
+                  value={groupType}
+                  onChange={(e) => setGroupType(e.target.value as TravelerGroupType)}
+                  data-testid="discover-group-select"
+                >
+                  {(['solo', 'couple', 'familyKids', 'seniors'] as const).map((g) => (
+                    <option key={g} value={g}>
+                      {t(`discover.profile.groups.${g}`)}
+                    </option>
+                  ))}
+                </Select>
+              </label>
+
+              <label className="space-y-1 text-xs text-ink-muted">
+                <span>{t('discover.profile.styleLabel')}</span>
+                <Select
+                  value={discoveryStyle}
+                  onChange={(e) => setDiscoveryStyle(e.target.value as DiscoveryStyle)}
+                  data-testid="discover-style-select"
+                >
+                  {(['iconic', 'balanced', 'hidden_gems'] as const).map((st) => (
+                    <option key={st} value={st}>
+                      {t(`discover.profile.styles.${st}`)}
+                    </option>
+                  ))}
+                </Select>
+              </label>
+
+              <label className="space-y-1 text-xs text-ink-muted">
+                <span>{t('discover.profile.effortLabel')}</span>
+                <Select
+                  value={maxEffort}
+                  onChange={(e) => setMaxEffort(e.target.value as EffortPreference)}
+                  data-testid="discover-effort-select"
+                >
+                  {(['easy', 'moderate', 'challenging'] as const).map((ef) => (
+                    <option key={ef} value={ef}>
+                      {t(`discover.profile.efforts.${ef}`)}
+                    </option>
+                  ))}
+                </Select>
+              </label>
+            </div>
+          )}
+        </section>
+
         {/* Banner de confirmação ao adicionar ao roteiro ou banco de ideias */}
         {toastInfo && (
           <div
@@ -373,8 +751,8 @@ export function DiscoverPage() {
         )}
 
         {/* Filtros */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-[1.45fr_1fr_1fr_1fr_1fr] gap-2.5">
-          <div className="relative">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-2.5">
+          <div className="relative sm:col-span-2 lg:col-span-2">
             <Search className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-ink-muted" />
             <Input
               value={searchText}
@@ -389,6 +767,7 @@ export function DiscoverPage() {
             value={countryFilter}
             onChange={(e) => {
               setCountryFilter(e.target.value);
+              setRegionFilter('all');
               setCityFilter('all');
             }}
             aria-label={t('discover.allCountries')}
@@ -402,19 +781,38 @@ export function DiscoverPage() {
             ))}
           </Select>
 
-          <Select
-            value={cityFilter}
-            onChange={(e) => setCityFilter(e.target.value)}
-            aria-label={t('discover.allCities')}
-            data-testid="discover-city-select"
-          >
-            <option value="all">{t('discover.allCities')}</option>
-            {availableCities.map((city) => (
-              <option key={city} value={city}>
-                {city}
-              </option>
-            ))}
-          </Select>
+          {availableRegions.length > 0 ? (
+            <Select
+              value={regionFilter}
+              onChange={(e) => {
+                setRegionFilter(e.target.value);
+                setCityFilter('all');
+              }}
+              aria-label={t('discover.allRegions')}
+              data-testid="discover-region-select"
+            >
+              <option value="all">{t('discover.allRegions')}</option>
+              {availableRegions.map((reg) => (
+                <option key={reg.id} value={reg.id}>
+                  {reg.name}
+                </option>
+              ))}
+            </Select>
+          ) : (
+            <Select
+              value={cityFilter}
+              onChange={(e) => setCityFilter(e.target.value)}
+              aria-label={t('discover.allCities')}
+              data-testid="discover-city-select"
+            >
+              <option value="all">{t('discover.allCities')}</option>
+              {availableCities.map((city) => (
+                <option key={city} value={city}>
+                  {city}
+                </option>
+              ))}
+            </Select>
+          )}
 
           <Select
             value={categoryFilter}
@@ -445,30 +843,65 @@ export function DiscoverPage() {
           </Select>
         </div>
 
-        {/* Contador de resultados */}
+        {/* Se o país tiver regiões (ex.: Bósnia), ainda manter seletor de cidade + ordenação */}
         <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-ink-muted">
-          <span data-testid="discover-results-count">
-            {t('discover.resultsCount', { count: filteredPlaces.length })}
-          </span>
-          {(countryFilter !== 'all' ||
-            cityFilter !== 'all' ||
-            categoryFilter !== 'all' ||
-            fameFilter !== 'all' ||
-            searchText) && (
-            <button
-              type="button"
-              onClick={() => {
-                setCountryFilter('all');
-                setCityFilter('all');
-                setCategoryFilter('all');
-                setFameFilter('all');
-                setSearchText('');
-              }}
-              className="text-terracotta hover:underline font-medium cursor-pointer"
+          <div className="flex flex-wrap items-center gap-2.5">
+            <span data-testid="discover-results-count">
+              {t('discover.resultsCount', { count: scoredFilteredPlaces.length })}
+            </span>
+
+            {availableRegions.length > 0 && (
+              <Select
+                value={cityFilter}
+                onChange={(e) => setCityFilter(e.target.value)}
+                aria-label={t('discover.allCities')}
+                className="h-8 w-auto min-w-[140px] text-xs"
+                data-testid="discover-city-select"
+              >
+                <option value="all">{t('discover.allCities')}</option>
+                {availableCities.map((city) => (
+                  <option key={city} value={city}>
+                    {city}
+                  </option>
+                ))}
+              </Select>
+            )}
+          </div>
+
+          <div className="flex flex-wrap items-center gap-2">
+            <Select
+              value={sortBy}
+              onChange={(e) => setSortBy(e.target.value as 'score' | 'fame')}
+              aria-label="Ordenação"
+              className="h-8 w-auto text-xs"
+              data-testid="discover-sort-select"
             >
-              Limpar filtros
-            </button>
-          )}
+              <option value="score">{t('discover.sortByScore')}</option>
+              <option value="fame">{t('discover.sortByFame')}</option>
+            </Select>
+
+            {(countryFilter !== 'all' ||
+              regionFilter !== 'all' ||
+              cityFilter !== 'all' ||
+              categoryFilter !== 'all' ||
+              fameFilter !== 'all' ||
+              searchText) && (
+              <button
+                type="button"
+                onClick={() => {
+                  setCountryFilter('all');
+                  setRegionFilter('all');
+                  setCityFilter('all');
+                  setCategoryFilter('all');
+                  setFameFilter('all');
+                  setSearchText('');
+                }}
+                className="text-terracotta hover:underline font-medium cursor-pointer"
+              >
+                Limpar filtros
+              </button>
+            )}
+          </div>
         </div>
 
         {/* Conteúdo: Lista ou Mapa */}
@@ -481,7 +914,7 @@ export function DiscoverPage() {
               />
             ))}
           </div>
-        ) : filteredPlaces.length === 0 ? (
+        ) : scoredFilteredPlaces.length === 0 ? (
           <EmptyState
             title={t('discover.empty.title')}
             description={t('discover.empty.description')}
@@ -495,9 +928,11 @@ export function DiscoverPage() {
               onSelectPlace={setSelectedMapPlace}
             />
             <div>
-              {selectedMapPlace ? (
+              {selectedMapScored ? (
                 <DiscoverPlaceCard
-                  place={selectedMapPlace}
+                  place={selectedMapScored.place}
+                  scoreResult={selectedMapScored.score}
+                  onOpenDetails={() => setDetailTarget(selectedMapScored)}
                   onAddToItinerary={openAddDayModal}
                   onSendToIdeas={(p) => void persistRecommendationToTrip(p, null)}
                   saving={savingPlace}
@@ -510,7 +945,7 @@ export function DiscoverPage() {
                       Toque em um marcador no mapa
                     </p>
                     <p className="text-xs text-ink-muted">
-                      Veja o resumo, a classificação de fama e adicione direto ao seu roteiro ou banco de ideias.
+                      Veja a nota personalizada, o resumo e adicione direto ao seu roteiro ou banco de ideias.
                     </p>
                   </CardContent>
                 </Card>
@@ -522,10 +957,12 @@ export function DiscoverPage() {
             className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"
             data-testid="discover-cards-grid"
           >
-            {filteredPlaces.map((place) => (
+            {scoredFilteredPlaces.map((entry) => (
               <DiscoverPlaceCard
-                key={place.wikidataId}
-                place={place}
+                key={entry.place.wikidataId}
+                place={entry.place}
+                scoreResult={entry.score}
+                onOpenDetails={() => setDetailTarget(entry)}
                 onAddToItinerary={openAddDayModal}
                 onSendToIdeas={(p) => void persistRecommendationToTrip(p, null)}
                 saving={savingPlace}
@@ -549,6 +986,34 @@ export function DiscoverPage() {
           </button>
         </footer>
       </div>
+
+      {/* Modal Guia Completo do País (Mês a mês, Regiões, Prático, Comida) */}
+      <CountryGuideModal
+        open={guideCatalog !== null}
+        onOpenChange={(isOpen) => {
+          if (!isOpen) setGuideCatalog(null);
+        }}
+        catalog={guideCatalog}
+        initialMonth={profileMonth}
+        onSelectRegion={(cc, regId) => {
+          setCountryFilter(cc);
+          setRegionFilter(regId);
+          setCityFilter('all');
+        }}
+      />
+
+      {/* Modal Detalhes do Lugar + Composição da Nota 0-100 */}
+      <PlaceDetailModal
+        open={detailTarget !== null}
+        onOpenChange={(isOpen) => {
+          if (!isOpen) setDetailTarget(null);
+        }}
+        place={detailTarget?.place ?? null}
+        scoreResult={detailTarget?.score ?? null}
+        onAddToItinerary={openAddDayModal}
+        onSendToIdeas={(p) => void persistRecommendationToTrip(p, null)}
+        saving={savingPlace}
+      />
 
       {/* Modal escolher dia para adicionar ao roteiro */}
       <Dialog
@@ -625,11 +1090,15 @@ export function DiscoverPage() {
 
 function DiscoverPlaceCard({
   place,
+  scoreResult,
+  onOpenDetails,
   onAddToItinerary,
   onSendToIdeas,
   saving,
 }: {
   place: RecommendationPlace;
+  scoreResult: PlaceScoreResult;
+  onOpenDetails: () => void;
   onAddToItinerary: (place: RecommendationPlace) => void;
   onSendToIdeas: (place: RecommendationPlace) => void;
   saving: boolean;
@@ -637,20 +1106,31 @@ function DiscoverPlaceCard({
   const { t } = useTranslation();
   const [imgFailed, setImgFailed] = useState(false);
 
+  const costLabel =
+    place.logistics && place.logistics.estimatedCost && place.logistics.estimatedCost !== '0'
+      ? `${place.logistics.estimatedCost} ${place.logistics.currency || ''}`.trim()
+      : place.logistics
+        ? t('discover.score.free')
+        : null;
+
   return (
     <Card
       className="flex flex-col overflow-hidden h-full"
       data-testid={`discover-card-${place.wikidataId}`}
     >
       {/* Foto ou capa editorial offline */}
-      <div className="relative h-40 w-full bg-surface-muted overflow-hidden border-b border-line">
+      <button
+        type="button"
+        onClick={onOpenDetails}
+        className="relative h-44 w-full bg-surface-muted overflow-hidden border-b border-line text-left cursor-pointer group"
+      >
         {place.photoUrl && !imgFailed ? (
           <img
             src={place.photoUrl}
             alt={place.name}
             loading="lazy"
             onError={() => setImgFailed(true)}
-            className="h-full w-full object-cover"
+            className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
           />
         ) : (
           <div className="flex h-full w-full flex-col items-center justify-center gap-1.5 bg-gradient-to-br from-surface-muted to-paper px-4 text-center">
@@ -659,8 +1139,8 @@ function DiscoverPlaceCard({
           </div>
         )}
 
-        {/* Selos sobre a foto */}
-        <div className="absolute left-2.5 top-2.5 flex flex-wrap gap-1.5">
+        {/* Selos esquerda (fama / UNESCO) */}
+        <div className="absolute left-2.5 top-2.5 flex flex-wrap gap-1.5 max-w-[70%]">
           <Badge variant={fameBadgeVariant(place.fameTier)} className="bg-surface/95 backdrop-blur-xs">
             <Sparkles className="h-3 w-3" />
             {t(`discover.fame.${place.fameTier}`)}
@@ -668,18 +1148,35 @@ function DiscoverPlaceCard({
           {place.isUnesco && (
             <Badge variant="amber" className="bg-surface/95 backdrop-blur-xs">
               <Award className="h-3 w-3" />
-              {t('discover.unescoBadge')}
+              UNESCO
             </Badge>
           )}
         </div>
-      </div>
+
+        {/* Nota personalizada 0-100 no canto superior direito */}
+        <div className="absolute right-2.5 top-2.5">
+          <Badge
+            variant={scoreBadgeVariant(scoreResult)}
+            className="font-bold shadow-sm backdrop-blur-xs"
+            data-testid={`discover-score-badge-${place.wikidataId}`}
+          >
+            {t('discover.score.badge', { score: scoreResult.total })}
+          </Badge>
+        </div>
+      </button>
 
       <CardContent className="p-4 flex-1 flex flex-col justify-between gap-3">
         <div className="space-y-2">
           <div>
-            <h3 className="font-serif text-base font-bold text-ink leading-snug">
-              {place.name}
-            </h3>
+            <button
+              type="button"
+              onClick={onOpenDetails}
+              className="text-left hover:text-terracotta transition-colors cursor-pointer"
+            >
+              <h3 className="font-serif text-base font-bold text-ink leading-snug">
+                {place.name}
+              </h3>
+            </button>
             <div className="mt-1 flex flex-wrap items-center gap-1.5 text-xs text-ink-muted">
               <span className="inline-flex items-center gap-1 font-medium text-ink">
                 <MapPin className="h-3 w-3 text-terracotta" />
@@ -692,17 +1189,61 @@ function DiscoverPlaceCard({
             </div>
           </div>
 
+          {/* Motivos e alertas da nota 0-100 */}
+          {(scoreResult.reasons.length > 0 || scoreResult.warnings.length > 0) && (
+            <div className="flex flex-wrap gap-1">
+              {scoreResult.warnings.map((w) => (
+                <Badge key={w} variant="danger" className="text-[10px]">
+                  <AlertTriangle className="h-2.5 w-2.5" />
+                  {w}
+                </Badge>
+              ))}
+              {scoreResult.reasons.slice(0, 2).map((r) => (
+                <Badge key={r} variant="seagreen" className="text-[10px]">
+                  {r}
+                </Badge>
+              ))}
+            </div>
+          )}
+
           {place.summary && (
-            <p className="text-xs leading-relaxed text-ink-muted line-clamp-4">
+            <p className="text-xs leading-relaxed text-ink-muted line-clamp-3">
               {place.summary}
             </p>
           )}
 
+          {/* Metadados logísticos (duração, custo, distância bate-volta ou sitelinks v1) */}
           <div className="flex flex-wrap items-center gap-2 text-[11px] text-ink-muted">
-            <span className="inline-flex items-center gap-1">
-              <BookOpen className="h-3 w-3" />
-              {t('discover.languagesCount', { count: place.sitelinks })}
-            </span>
+            {place.logistics ? (
+              <>
+                <span className="inline-flex items-center gap-1">
+                  <Clock className="h-3 w-3" />
+                  {formatDurationShort(place.logistics.durationMinutes)}
+                </span>
+                {costLabel && (
+                  <>
+                    <span>·</span>
+                    <span>{costLabel}</span>
+                  </>
+                )}
+                {place.isOutsideBaseCity && place.baseCity && place.distanceFromBaseKm ? (
+                  <>
+                    <span>·</span>
+                    <span>
+                      {t('discover.score.outsideCity', {
+                        km: place.distanceFromBaseKm,
+                        base: place.baseCity,
+                      })}
+                    </span>
+                  </>
+                ) : null}
+              </>
+            ) : (
+              <span className="inline-flex items-center gap-1">
+                <BookOpen className="h-3 w-3" />
+                {t('discover.languagesCount', { count: place.sitelinks })}
+              </span>
+            )}
           </div>
 
           {place.photoAuthor && place.photoLicense && (
@@ -723,17 +1264,29 @@ function DiscoverPlaceCard({
 
         {/* Ações */}
         <div className="space-y-1.5 pt-2 border-t border-line/70">
-          <Button
-            type="button"
-            size="sm"
-            className="w-full"
-            disabled={saving}
-            onClick={() => onAddToItinerary(place)}
-            data-testid={`discover-add-itinerary-${place.wikidataId}`}
-          >
-            <CalendarPlus className="h-3.5 w-3.5" />
-            {t('discover.actions.addToItinerary')}
-          </Button>
+          <div className="grid grid-cols-[1fr_auto] gap-1.5">
+            <Button
+              type="button"
+              size="sm"
+              className="w-full"
+              disabled={saving}
+              onClick={() => onAddToItinerary(place)}
+              data-testid={`discover-add-itinerary-${place.wikidataId}`}
+            >
+              <CalendarPlus className="h-3.5 w-3.5" />
+              {t('discover.actions.addToItinerary')}
+            </Button>
+            <Button
+              type="button"
+              size="sm"
+              variant="secondary"
+              onClick={onOpenDetails}
+              data-testid={`discover-details-${place.wikidataId}`}
+            >
+              <Info className="h-3.5 w-3.5" />
+              {t('discover.score.detailsBtn')}
+            </Button>
+          </div>
           <div className="grid grid-cols-2 gap-1.5">
             <Button
               type="button"

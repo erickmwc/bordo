@@ -584,8 +584,11 @@
     "viewMap": "Mapa",
     "allCountries": "Todos os 5 países",
     "allCities": "Todas as cidades",
+    "allRegions": "Todas as regiões",
     "allCategories": "Todas as categorias",
     "allFame": "Todos os níveis de fama",
+    "sortByScore": "Ordenar: Nota para você (0–100)",
+    "sortByFame": "Ordenar: Mais famosos",
     "searchPlaceholder": "Buscar museu, castelo, parque, cidade…",
     "resultsCount": "{{count}} lugar(es) encontrado(s)",
     "fame": {
@@ -597,10 +600,15 @@
       "attraction": "Atração",
       "museum": "Museu",
       "monument": "Monumento",
-      "park": "Parque",
+      "park": "Parque / Natureza",
       "viewpoint": "Mirante",
-      "church": "Igreja / Templo",
-      "memorial": "Memorial"
+      "church": "Igreja / Mesquita",
+      "memorial": "Memorial",
+      "restaurant": "Restaurante",
+      "cafe": "Café / Bar",
+      "experience": "Experiência",
+      "village": "Vila histórica",
+      "scenic_drive": "Estrada cênica"
     },
     "countries": {
       "BA": "Bósnia e Herzegovina",
@@ -608,6 +616,111 @@
       "HU": "Hungria",
       "PL": "Polônia",
       "CZ": "República Tcheca"
+    },
+    "profile": {
+      "title": "Sua pontuação personalizada (0–100)",
+      "subtitle": "Ajuste seus interesses e o mês da viagem para ver o que mais combina com você — 100% offline e sem IA.",
+      "toggleShow": "Personalizar notas",
+      "toggleHide": "Recolher perfil",
+      "monthLabel": "Mês da viagem",
+      "anyMonth": "Qualquer mês",
+      "groupLabel": "Quem viaja",
+      "groups": {
+        "solo": "Solo",
+        "couple": "Casal",
+        "familyKids": "Família com crianças",
+        "seniors": "Sênior / ritmo calmo"
+      },
+      "styleLabel": "Estilo",
+      "styles": {
+        "iconic": "Clássicos imperdíveis",
+        "balanced": "Equilibrado",
+        "hidden_gems": "Tesouros escondidos"
+      },
+      "effortLabel": "Esforço físico",
+      "efforts": {
+        "easy": "Leve",
+        "moderate": "Moderado",
+        "challenging": "Topa trilhas"
+      },
+      "hasCar": "Vou de carro",
+      "rainyDay": "Dia de chuva",
+      "interests": {
+        "museums": "Museus",
+        "panoramics": "Panorâmicas",
+        "monuments": "Patrimônio",
+        "food": "Gastronomia",
+        "nature_daytrips": "Natureza",
+        "adventure": "Aventura",
+        "relax": "Relaxar"
+      }
+    },
+    "score": {
+      "badge": "{{score}}/100",
+      "breakdownTitle": "Como chegamos na nota {{score}}/100",
+      "interests": "Interesses",
+      "seasonality": "Época do ano",
+      "fit": "Seu perfil",
+      "style": "Estilo",
+      "penalties": "Ajustes práticos",
+      "detailsBtn": "Detalhes e dicas",
+      "openingLabel": "Funcionamento",
+      "costLabel": "Custo estimado",
+      "free": "Gratuito",
+      "durationLabel": "Tempo médio",
+      "bookingLabel": "Reserva",
+      "booking": {
+        "none": "Não precisa reservar",
+        "recommended": "Reserva recomendada",
+        "required": "Reserva obrigatória"
+      },
+      "tipsTitle": "Dicas práticas de quem já foi",
+      "seasonNoteTitle": "Como é nessa estação",
+      "outsideCity": "A {{km}} km de {{base}}",
+      "wheelchair": "Acessível",
+      "needsCar": "Melhor de carro"
+    },
+    "guide": {
+      "openButton": "Guia completo de {{country}}",
+      "bannerTitle": "Guia completo: {{country}}",
+      "bannerSubtitle": "Clima mês a mês, 5 regiões, dinheiro, segurança, transportes e {{foodCount}} sabores e experiências locais.",
+      "tabs": {
+        "calendar": "Mês a mês",
+        "regions": "Regiões",
+        "practical": "Prático e dinheiro",
+        "food": "Comida e cultura"
+      },
+      "crowd": {
+        "low": "Movimento baixo",
+        "medium": "Movimento médio",
+        "high": "Alta temporada"
+      },
+      "price": {
+        "low": "Preços baixos",
+        "medium": "Preços médios",
+        "high": "Preços altos"
+      },
+      "highlights": "Pontos altos",
+      "warnings": "Atenção",
+      "events": "Feriados e eventos",
+      "daysQuick": "Rápido: {{days}}d",
+      "daysIdeal": "Ideal: {{days}}d",
+      "daysDeep": "Profundo: {{days}}d",
+      "filterRegionBtn": "Ver lugares desta região",
+      "currencyTitle": "Moeda e pagamentos",
+      "transportTitle": "Como se locomover entre cidades",
+      "borderTitle": "Fronteira, visto e documentos",
+      "safetyTitle": "Segurança e cuidados",
+      "connectivityTitle": "Chip / eSIM, tomadas e idioma",
+      "foodTypes": {
+        "all": "Tudo",
+        "dish": "Pratos típicos",
+        "dessert": "Doces",
+        "coffee": "Café",
+        "drink": "Bebidas",
+        "shopping": "Compras",
+        "experience": "Experiências"
+      }
     },
     "unescoBadge": "Patrimônio UNESCO",
     "languagesCount": "{{count}} idiomas na Wikipedia",

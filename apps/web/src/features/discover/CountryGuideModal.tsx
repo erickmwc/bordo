@@ -1,0 +1,399 @@
+import {
+  AlertTriangle,
+  Calendar,
+  Compass,
+  CreditCard,
+  Globe,
+  MapPin,
+  ShieldAlert,
+  Sparkles,
+  Thermometer,
+  Train,
+  Utensils,
+} from 'lucide-react';
+import { useMemo, useState } from 'react';
+import { useTranslation } from 'react-i18next';
+import { getMonthShortLabelPt } from '@bordo/core';
+import { Badge } from '@/components/ui/badge';
+import { Button } from '@/components/ui/button';
+import { Dialog, DialogContent } from '@/components/ui/dialog';
+import type {
+  CountryFoodCultureItem,
+  CountryRecommendationCatalog,
+} from './catalog';
+
+const MONTH_FULL_PT = [
+  '',
+  'Janeiro',
+  'Fevereiro',
+  'Março',
+  'Abril',
+  'Maio',
+  'Junho',
+  'Julho',
+  'Agosto',
+  'Setembro',
+  'Outubro',
+  'Novembro',
+  'Dezembro',
+];
+
+const FOOD_TYPES: Array<'all' | CountryFoodCultureItem['type']> = [
+  'all',
+  'dish',
+  'dessert',
+  'coffee',
+  'drink',
+  'shopping',
+  'experience',
+];
+
+export function CountryGuideModal({
+  open,
+  onOpenChange,
+  catalog,
+  initialMonth,
+  onSelectRegion,
+}: {
+  open: boolean;
+  onOpenChange: (open: boolean) => void;
+  catalog: CountryRecommendationCatalog | null;
+  initialMonth: number | null;
+  onSelectRegion: (countryCode: string, regionId: string) => void;
+}) {
+  const { t } = useTranslation();
+  const [tab, setTab] = useState<'calendar' | 'regions' | 'practical' | 'food'>('calendar');
+  const [selectedMonth, setSelectedMonth] = useState<number>(initialMonth ?? 5);
+  const [foodFilter, setFoodFilter] = useState<'all' | CountryFoodCultureItem['type']>('all');
+
+  const overview = catalog?.overview;
+
+  const activeMonthInfo = useMemo(() => {
+    if (!overview) return null;
+    return (
+      overview.monthlyCalendar.find((m) => m.month === selectedMonth) ??
+      overview.monthlyCalendar[0] ??
+      null
+    );
+  }, [overview, selectedMonth]);
+
+  const filteredFood = useMemo(() => {
+    if (!overview) return [];
+    if (foodFilter === 'all') return overview.localFoodAndCulture;
+    return overview.localFoodAndCulture.filter((item) => item.type === foodFilter);
+  }, [overview, foodFilter]);
+
+  if (!catalog || !overview) return null;
+
+  return (
+    <Dialog open={open} onOpenChange={onOpenChange}>
+      <DialogContent
+        title={t('discover.guide.bannerTitle', { country: catalog.countryName })}
+        description={t('discover.guide.bannerSubtitle', {
+          foodCount: overview.localFoodAndCulture.length,
+        })}
+        className="max-w-3xl max-h-[88vh] overflow-y-auto"
+      >
+        <div className="space-y-4" data-testid="country-guide-modal">
+          {/* Abas */}
+          <div className="flex flex-wrap gap-1.5 border-b border-line pb-3">
+            {(
+              [
+                ['calendar', Calendar],
+                ['regions', Compass],
+                ['practical', ShieldAlert],
+                ['food', Utensils],
+              ] as const
+            ).map(([key, Icon]) => (
+              <button
+                key={key}
+                type="button"
+                onClick={() => setTab(key)}
+                data-testid={`guide-tab-${key}`}
+                className={`inline-flex min-h-9 items-center gap-1.5 rounded-xl px-3 text-xs font-medium transition-colors cursor-pointer ${
+                  tab === key
+                    ? 'bg-terracotta text-white shadow-[var(--shadow-paper-sm)]'
+                    : 'bg-surface-muted text-ink-muted hover:text-ink'
+                }`}
+              >
+                <Icon className="h-3.5 w-3.5" />
+                {t(`discover.guide.tabs.${key}`)}
+              </button>
+            ))}
+          </div>
+
+          {/* 1. Mês a mês */}
+          {tab === 'calendar' && activeMonthInfo && (
+            <div className="space-y-4">
+              <div className="grid grid-cols-4 sm:grid-cols-6 gap-1.5">
+                {overview.monthlyCalendar.map((m) => {
+                  const isSelected = m.month === activeMonthInfo.month;
+                  const scoreTone =
+                    m.overallScore >= 8
+                      ? 'text-seagreen'
+                      : m.overallScore >= 6
+                        ? 'text-ink'
+                        : 'text-terracotta';
+                  return (
+                    <button
+                      key={m.month}
+                      type="button"
+                      onClick={() => setSelectedMonth(m.month)}
+                      data-testid={`guide-month-${m.month}`}
+                      className={`rounded-xl border px-2 py-2 text-center transition-colors cursor-pointer ${
+                        isSelected
+                          ? 'border-terracotta bg-terracotta/10 ring-1 ring-terracotta'
+                          : 'border-line bg-paper/60 hover:bg-surface-muted'
+                      }`}
+                    >
+                      <div className="text-[11px] font-semibold uppercase text-ink">
+                        {getMonthShortLabelPt(m.month)}
+                      </div>
+                      <div className={`text-xs font-bold ${scoreTone}`}>{m.overallScore}/10</div>
+                      <div className="text-[10px] text-ink-muted">
+                        {m.avgTempC.min}°/{m.avgTempC.max}°
+                      </div>
+                    </button>
+                  );
+                })}
+              </div>
+
+              <div className="rounded-2xl border border-line bg-paper/70 p-4 space-y-3">
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <h4 className="font-serif text-lg font-bold text-ink">
+                    {MONTH_FULL_PT[activeMonthInfo.month]} · Nota geral {activeMonthInfo.overallScore}/10
+                  </h4>
+                  <div className="flex flex-wrap items-center gap-1.5">
+                    <Badge variant="default">
+                      <Thermometer className="h-3 w-3" />
+                      {activeMonthInfo.avgTempC.min} °C a {activeMonthInfo.avgTempC.max} °C
+                    </Badge>
+                    <Badge
+                      variant={
+                        activeMonthInfo.crowdLevel === 'high'
+                          ? 'terracotta'
+                          : activeMonthInfo.crowdLevel === 'medium'
+                            ? 'amber'
+                            : 'seagreen'
+                      }
+                    >
+                      {t(`discover.guide.crowd.${activeMonthInfo.crowdLevel}`)}
+                    </Badge>
+                    <Badge variant="default">
+                      {t(`discover.guide.price.${activeMonthInfo.priceLevel}`)}
+                    </Badge>
+                  </div>
+                </div>
+
+                {activeMonthInfo.highlights.length > 0 && (
+                  <div className="space-y-1">
+                    <p className="text-xs font-semibold text-seagreen flex items-center gap-1">
+                      <Sparkles className="h-3.5 w-3.5" />
+                      {t('discover.guide.highlights')}
+                    </p>
+                    <ul className="list-disc pl-5 text-xs text-ink space-y-1">
+                      {activeMonthInfo.highlights.map((h) => (
+                        <li key={h}>{h}</li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
+
+                {activeMonthInfo.warnings.length > 0 && (
+                  <div className="space-y-1">
+                    <p className="text-xs font-semibold text-terracotta flex items-center gap-1">
+                      <AlertTriangle className="h-3.5 w-3.5" />
+                      {t('discover.guide.warnings')}
+                    </p>
+                    <ul className="list-disc pl-5 text-xs text-ink-muted space-y-1">
+                      {activeMonthInfo.warnings.map((w) => (
+                        <li key={w}>{w}</li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
+
+                {activeMonthInfo.events.length > 0 && (
+                  <div className="space-y-1">
+                    <p className="text-xs font-semibold text-ink flex items-center gap-1">
+                      <Calendar className="h-3.5 w-3.5" />
+                      {t('discover.guide.events')}
+                    </p>
+                    <ul className="list-disc pl-5 text-xs text-ink-muted space-y-1">
+                      {activeMonthInfo.events.map((ev) => (
+                        <li key={ev}>{ev}</li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
+              </div>
+            </div>
+          )}
+
+          {/* 2. Regiões */}
+          {tab === 'regions' && (
+            <div className="space-y-3">
+              {overview.regions.map((region) => (
+                <div
+                  key={region.id}
+                  className="rounded-2xl border border-line bg-paper/70 p-4 space-y-2.5"
+                >
+                  <div className="flex flex-wrap items-start justify-between gap-2">
+                    <div>
+                      <h4 className="font-serif text-base font-bold text-ink">{region.name}</h4>
+                      <p className="text-xs text-ink-muted flex items-center gap-1 mt-0.5">
+                        <MapPin className="h-3 w-3 text-terracotta" />
+                        Bases: {region.baseCities.join(' · ')}
+                      </p>
+                    </div>
+                    <div className="flex flex-wrap gap-1">
+                      <Badge variant="default">
+                        {t('discover.guide.daysQuick', { days: region.recommendedDays.quick })}
+                      </Badge>
+                      <Badge variant="seagreen">
+                        {t('discover.guide.daysIdeal', { days: region.recommendedDays.ideal })}
+                      </Badge>
+                      <Badge variant="default">
+                        {t('discover.guide.daysDeep', { days: region.recommendedDays.deep })}
+                      </Badge>
+                    </div>
+                  </div>
+
+                  <p className="text-xs leading-relaxed text-ink">{region.vibeSummary}</p>
+                  <p className="text-xs leading-relaxed text-ink-muted">
+                    <strong>Deslocamento:</strong> {region.transportFromCapital}
+                  </p>
+
+                  <div className="flex flex-wrap items-center justify-between gap-2 pt-1">
+                    <span className="text-[11px] text-ink-muted">
+                      Melhores meses:{' '}
+                      <strong className="text-ink">
+                        {region.bestMonths.map((m) => getMonthShortLabelPt(m)).join(', ')}
+                      </strong>
+                    </span>
+                    <Button
+                      type="button"
+                      size="sm"
+                      variant="secondary"
+                      onClick={() => {
+                        onSelectRegion(catalog.countryCode, region.id);
+                        onOpenChange(false);
+                      }}
+                    >
+                      <Compass className="h-3.5 w-3.5" />
+                      {t('discover.guide.filterRegionBtn')}
+                    </Button>
+                  </div>
+                </div>
+              ))}
+            </div>
+          )}
+
+          {/* 3. Prático e dinheiro */}
+          {tab === 'practical' && (
+            <div className="space-y-3 text-xs leading-relaxed">
+              <div className="rounded-2xl border border-line bg-paper/70 p-4 space-y-1.5">
+                <h4 className="font-serif text-sm font-bold text-ink flex items-center gap-1.5">
+                  <CreditCard className="h-4 w-4 text-terracotta" />
+                  {t('discover.guide.currencyTitle')} ({overview.currency.code} /{' '}
+                  {overview.currency.symbol}
+                  {overview.currency.fixedPegToEur
+                    ? ` · 1 EUR = ${overview.currency.fixedPegToEur} ${overview.currency.symbol}`
+                    : ''}
+                  )
+                </h4>
+                <p className="text-ink-muted">{overview.currency.cashVsCardNotes}</p>
+              </div>
+
+              <div className="rounded-2xl border border-line bg-paper/70 p-4 space-y-1.5">
+                <h4 className="font-serif text-sm font-bold text-ink flex items-center gap-1.5">
+                  <Train className="h-4 w-4 text-terracotta" />
+                  {t('discover.guide.transportTitle')}
+                </h4>
+                <p className="text-ink-muted">{overview.practicalInfo.intercityTransport}</p>
+              </div>
+
+              <div className="rounded-2xl border border-line bg-paper/70 p-4 space-y-1.5">
+                <h4 className="font-serif text-sm font-bold text-ink flex items-center gap-1.5">
+                  <Globe className="h-4 w-4 text-terracotta" />
+                  {t('discover.guide.borderTitle')}
+                </h4>
+                <p className="text-ink-muted">{overview.practicalInfo.borderAndVisaNotes}</p>
+              </div>
+
+              <div className="rounded-2xl border border-terracotta/30 bg-terracotta/5 p-4 space-y-1.5">
+                <h4 className="font-serif text-sm font-bold text-ink flex items-center gap-1.5">
+                  <ShieldAlert className="h-4 w-4 text-terracotta" />
+                  {t('discover.guide.safetyTitle')}
+                </h4>
+                <p className="text-ink">{overview.practicalInfo.safetyNotes}</p>
+              </div>
+
+              <div className="rounded-2xl border border-line bg-paper/70 p-4 space-y-1.5">
+                <h4 className="font-serif text-sm font-bold text-ink">
+                  {t('discover.guide.connectivityTitle')}
+                </h4>
+                <p className="text-ink-muted">
+                  <strong>Idiomas:</strong> {overview.practicalInfo.languages.join(', ')} —{' '}
+                  {overview.practicalInfo.englishLevel}
+                </p>
+                <p className="text-ink-muted">
+                  <strong>Tomadas:</strong> Tipo {overview.practicalInfo.plugTypes.join(' / ')} (
+                  {overview.practicalInfo.voltage}) ·{' '}
+                  <strong>Roaming UE:</strong>{' '}
+                  {overview.practicalInfo.euRoamingIncluded ? 'Incluído' : 'Não incluído'}
+                </p>
+                <p className="text-ink-muted">{overview.practicalInfo.esimOrSimTip}</p>
+              </div>
+            </div>
+          )}
+
+          {/* 4. Comida e cultura */}
+          {tab === 'food' && (
+            <div className="space-y-3">
+              <div className="flex flex-wrap gap-1.5">
+                {FOOD_TYPES.map((ft) => (
+                  <button
+                    key={ft}
+                    type="button"
+                    onClick={() => setFoodFilter(ft)}
+                    className={`rounded-full border px-3 py-1 text-xs font-medium transition-colors cursor-pointer ${
+                      foodFilter === ft
+                        ? 'border-terracotta bg-terracotta text-white'
+                        : 'border-line bg-surface-muted text-ink-muted hover:text-ink'
+                    }`}
+                  >
+                    {t(`discover.guide.foodTypes.${ft}`)}
+                  </button>
+                ))}
+              </div>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                {filteredFood.map((item) => {
+                  const priceStr = item.avgPriceBam
+                    ? `${item.avgPriceBam} KM`
+                    : item.avgPriceLocal ?? null;
+                  return (
+                    <div
+                      key={item.name}
+                      className="rounded-2xl border border-line bg-paper/70 p-3.5 space-y-1.5"
+                    >
+                      <div className="flex items-start justify-between gap-2">
+                        <h4 className="font-serif text-sm font-bold text-ink">{item.name}</h4>
+                        {priceStr && <Badge variant="seagreen">{priceStr}</Badge>}
+                      </div>
+                      <p className="text-xs leading-relaxed text-ink-muted">{item.description}</p>
+                      <p className="text-[11px] text-ink">
+                        <strong>Onde provar:</strong> {item.whereToTry}
+                      </p>
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
+          )}
+        </div>
+      </DialogContent>
+    </Dialog>
+  );
+}

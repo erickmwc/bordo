@@ -1,6 +1,16 @@
 import { estimateTravelBetween, haversineKm, type Coordinates } from '../geo/index.js';
 import type { ItineraryItemType, PlaceCategory } from '../schemas/entities.js';
 import { optimizeDayOrder } from './index.js';
+import {
+  DEFAULT_TRAVELER_PROFILE,
+  scorePlaceForTraveler,
+  type PlaceDimensionScores,
+  type PlaceLogistics,
+  type PlaceScoreResult,
+  type PlaceSeasonality,
+  type PlaceTravelerFit,
+  type TravelerScoringProfile,
+} from './scoring.js';
 
 export type TravelerInterest =
   | 'museums'
@@ -127,6 +137,11 @@ export interface CatalogPlaceCandidate {
   photoUrl: string | null;
   photoAuthor: string | null;
   photoLicense: string | null;
+  scores?: PlaceDimensionScores | null;
+  seasonality?: PlaceSeasonality | null;
+  travelerFit?: PlaceTravelerFit | null;
+  logistics?: PlaceLogistics | null;
+  practicalTips?: string | null;
 }
 
 export interface RankedPlaceSuggestion {
@@ -136,6 +151,7 @@ export interface RankedPlaceSuggestion {
   isNearbyDayTrip: boolean;
   interestScore: number;
   matchedInterests: TravelerInterest[];
+  scoreResult?: PlaceScoreResult;
 }
 
 function parseHmToMinutes(hm: string | null): number | null {
@@ -234,6 +250,7 @@ export function findInterestSuggestionsForCity(params: {
   cityCenter: Coordinates;
   catalog: readonly CatalogPlaceCandidate[];
   interests: readonly TravelerInterest[];
+  scoringProfile?: Partial<TravelerScoringProfile>;
   existingCoordinates?: readonly Coordinates[];
   maxInCity?: number;
   maxNearbyDayTrips?: number;
@@ -246,11 +263,18 @@ export function findInterestSuggestionsForCity(params: {
     cityCenter,
     catalog,
     interests,
+    scoringProfile,
     existingCoordinates = [],
     maxInCity = 6,
     maxNearbyDayTrips = 6,
     nearbyMaxKm = 130,
   } = params;
+
+  const effectiveProfile: TravelerScoringProfile = {
+    ...DEFAULT_TRAVELER_PROFILE,
+    ...scoringProfile,
+    interests: scoringProfile?.interests ?? interests,
+  };
 
   const isAlreadyAdded = (lat: number, lng: number) =>
     existingCoordinates.some((c) => haversineKm(c, { lat, lng }) < 0.12);
@@ -269,9 +293,28 @@ export function findInterestSuggestionsForCity(params: {
       interests,
     );
 
-    // Se interesses foram escolhidos, dar preferência forte ao que combina
+    const scoreResult = scorePlaceForTraveler(
+      {
+        category: place.category,
+        fameScore: place.fameScore,
+        isUnesco: place.isUnesco,
+        isOutsideBaseCity: isNearbyDayTrip,
+        distanceFromBaseKm: distKm,
+        scores: place.scores,
+        seasonality: place.seasonality,
+        travelerFit: place.travelerFit,
+        logistics: place.logistics,
+      },
+      effectiveProfile,
+    );
+
+    // Se o catálogo for rico (v2 com 11 dimensões), usa diretamente a nota 0-100;
+    // senão combina pontuação de categoria + fama (compatível com países v1).
     const fameBonus = Math.min(25, place.fameScore / 4) + (place.isUnesco ? 12 : 0);
-    const totalRank = score * 2 + fameBonus - (isNearbyDayTrip ? distKm * 0.08 : 0);
+    const totalRank = place.scores
+      ? scoreResult.total - (isNearbyDayTrip ? distKm * 0.04 : 0)
+      : score * 2 + fameBonus - (isNearbyDayTrip ? distKm * 0.08 : 0);
+
     const estimatedDriveMinutes = Math.max(15, Math.round(((distKm * 1.35) / 60) * 60));
 
     const entry: RankedPlaceSuggestion = {
@@ -281,6 +324,7 @@ export function findInterestSuggestionsForCity(params: {
       isNearbyDayTrip,
       interestScore: Math.round(totalRank),
       matchedInterests: matched,
+      scoreResult,
     };
 
     if (isNearbyDayTrip) {

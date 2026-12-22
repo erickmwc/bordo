@@ -1,4 +1,6 @@
 import {
+  AlertTriangle,
+  Car,
   Check,
   Clock,
   Compass,
@@ -23,6 +25,7 @@ import {
   formatWeekdayShort,
   getTripDates,
   haversineKm,
+  normalizeToPlaceCategory,
   orderKeysBetween,
   type CatalogPlaceCandidate,
   type Destination,
@@ -93,6 +96,7 @@ export function AutoPlanModal({
   const [interests, setInterests] = useState<TravelerInterest[]>(['monuments', 'panoramics']);
   const [includeIdeas, setIncludeIdeas] = useState(true);
   const [applySuggestedTimes, setApplySuggestedTimes] = useState(false);
+  const [hasCar, setHasCar] = useState(false);
   const [selectedCatalogIds, setSelectedCatalogIds] = useState<Set<string>>(new Set());
   const [catalogPlaces, setCatalogPlaces] = useState<CatalogPlaceCandidate[]>([]);
   const [applying, setApplying] = useState(false);
@@ -111,7 +115,7 @@ export function AutoPlanModal({
           name: p.name,
           city: p.city,
           countryCode: p.countryCode,
-          category: p.category,
+          category: normalizeToPlaceCategory(p.category),
           lat: p.lat,
           lng: p.lng,
           fameScore: p.fameScore,
@@ -121,6 +125,11 @@ export function AutoPlanModal({
           photoUrl: p.photoUrl,
           photoAuthor: p.photoAuthor,
           photoLicense: p.photoLicense,
+          scores: p.scores ?? null,
+          seasonality: p.seasonality ?? null,
+          travelerFit: p.travelerFit ?? null,
+          logistics: p.logistics ?? null,
+          practicalTips: p.practicalTips ?? null,
         })),
       );
       setCatalogPlaces(merged);
@@ -206,7 +215,12 @@ export function AutoPlanModal({
     return coords;
   }, [allItems, placesMap]);
 
-  // Sugestões do catálogo offline conforme interesses (dentro da cidade + roteiros próximos / bate-voltas)
+  const tripMonth = useMemo(() => {
+    const raw = Number((selectedDate || '').slice(5, 7));
+    return raw >= 1 && raw <= 12 ? raw : null;
+  }, [selectedDate]);
+
+  // Sugestões do catálogo offline conforme interesses e mês (dentro da cidade + roteiros próximos / bate-voltas)
   const suggestions = useMemo(() => {
     if (!activeDestination || catalogPlaces.length === 0) {
       return { inCity: [], nearbyDayTrips: [] };
@@ -215,12 +229,16 @@ export function AutoPlanModal({
       cityCenter: { lat: activeDestination.lat, lng: activeDestination.lng },
       catalog: catalogPlaces,
       interests,
+      scoringProfile: {
+        month: tripMonth,
+        hasCar,
+      },
       existingCoordinates: existingCoords,
       maxInCity: 5,
       maxNearbyDayTrips: 5,
       nearbyMaxKm: 130,
     });
-  }, [activeDestination, catalogPlaces, interests, existingCoords]);
+  }, [activeDestination, catalogPlaces, interests, tripMonth, hasCar, existingCoords]);
 
   const catalogById = useMemo(() => {
     const map = new Map<string, CatalogPlaceCandidate>();
@@ -282,7 +300,7 @@ export function AutoPlanModal({
         category: rec.category,
         date: null,
         startTime: null,
-        durationMinutes: distFromCity >= 8 ? 150 : 90,
+        durationMinutes: rec.logistics?.durationMinutes ?? (distFromCity >= 8 ? 150 : 90),
         coordinates: { lat: rec.lat, lng: rec.lng },
         distanceFromCityKm: distFromCity,
       });
@@ -375,7 +393,9 @@ export function AutoPlanModal({
               durationMinutes: st.durationMinutes,
               cost: null,
               currency: null,
-              notes: rec.summary ?? '',
+              notes: [rec.summary, rec.practicalTips ? `Dica: ${rec.practicalTips}` : null]
+                .filter(Boolean)
+                .join('\n\n'),
               links: rec.wikipediaUrl ? [{ label: 'Wikipedia', url: rec.wikipediaUrl }] : [],
               attachmentIds: [],
               status: 'planned',
@@ -576,6 +596,19 @@ export function AutoPlanModal({
               />
               <span className="text-ink">{t('autoPlan.fillSuggestedTimes')}</span>
             </label>
+            <label className="inline-flex items-center gap-2 cursor-pointer">
+              <input
+                type="checkbox"
+                checked={hasCar}
+                onChange={(e) => setHasCar(e.target.checked)}
+                data-testid="auto-plan-has-car-checkbox"
+                className="h-4 w-4 accent-seagreen"
+              />
+              <span className="inline-flex items-center gap-1 text-ink">
+                <Car className="h-3.5 w-3.5 text-seagreen" />
+                {t('discover.profile.hasCar')}
+              </span>
+            </label>
           </div>
 
           {/* 4. Sugestões personalizadas (na cidade + bate-voltas panorâmicos próximos fora da cidade) */}
@@ -601,6 +634,7 @@ export function AutoPlanModal({
                   <div className="grid gap-2 sm:grid-cols-2">
                     {suggestions.inCity.map((s) => {
                       const picked = selectedCatalogIds.has(s.place.wikidataId);
+                      const score = s.scoreResult;
                       return (
                         <button
                           key={s.place.wikidataId}
@@ -617,14 +651,39 @@ export function AutoPlanModal({
                           <div className="h-12 w-12 shrink-0 overflow-hidden rounded-lg border border-line bg-surface-muted">
                             <PlacePhoto place={s.place} />
                           </div>
-                          <div className="min-w-0 flex-1">
-                            <p className="text-xs font-semibold text-ink truncate">
-                              {s.place.name}
-                            </p>
+                          <div className="min-w-0 flex-1 space-y-0.5">
+                            <div className="flex items-center gap-1.5">
+                              <p className="text-xs font-semibold text-ink truncate">
+                                {s.place.name}
+                              </p>
+                              {score && (
+                                <Badge
+                                  variant={
+                                    score.tier === 'perfect'
+                                      ? 'seagreen'
+                                      : score.tier === 'caution'
+                                        ? 'danger'
+                                        : 'terracotta'
+                                  }
+                                  className="shrink-0 text-[10px] px-1.5 py-0"
+                                >
+                                  {score.total}/100
+                                </Badge>
+                              )}
+                            </div>
                             <p className="text-[11px] text-ink-muted truncate">
                               {t(`discover.categories.${s.place.category}`)} ·{' '}
                               {formatDistance(s.distanceFromCityKm, distanceUnit)}
+                              {s.place.logistics
+                                ? ` · ${formatMinutesLabel(s.place.logistics.durationMinutes)}`
+                                : ''}
                             </p>
+                            {score && score.warnings.length > 0 && (
+                              <p className="text-[10px] text-danger flex items-center gap-1 truncate">
+                                <AlertTriangle className="h-2.5 w-2.5 shrink-0" />
+                                {score.warnings[0]}
+                              </p>
+                            )}
                           </div>
                           <span
                             className={cn(
@@ -660,6 +719,7 @@ export function AutoPlanModal({
                   <div className="grid gap-2 sm:grid-cols-2">
                     {suggestions.nearbyDayTrips.map((s) => {
                       const picked = selectedCatalogIds.has(s.place.wikidataId);
+                      const score = s.scoreResult;
                       return (
                         <button
                           key={s.place.wikidataId}
@@ -676,14 +736,36 @@ export function AutoPlanModal({
                           <div className="h-12 w-12 shrink-0 overflow-hidden rounded-lg border border-line bg-surface-muted">
                             <PlacePhoto place={s.place} />
                           </div>
-                          <div className="min-w-0 flex-1">
-                            <p className="text-xs font-semibold text-ink truncate">
-                              {s.place.name}
-                            </p>
+                          <div className="min-w-0 flex-1 space-y-0.5">
+                            <div className="flex items-center gap-1.5">
+                              <p className="text-xs font-semibold text-ink truncate">
+                                {s.place.name}
+                              </p>
+                              {score && (
+                                <Badge
+                                  variant={
+                                    score.tier === 'perfect'
+                                      ? 'seagreen'
+                                      : score.tier === 'caution'
+                                        ? 'danger'
+                                        : 'terracotta'
+                                  }
+                                  className="shrink-0 text-[10px] px-1.5 py-0"
+                                >
+                                  {score.total}/100
+                                </Badge>
+                              )}
+                            </div>
                             <p className="text-[11px] text-ink-muted truncate">
                               {s.place.city} · {formatDistance(s.distanceFromCityKm, distanceUnit)} · ~
                               {formatMinutesLabel(s.estimatedDriveMinutes)}
                             </p>
+                            {score && score.warnings.length > 0 && (
+                              <p className="text-[10px] text-danger flex items-center gap-1 truncate">
+                                <AlertTriangle className="h-2.5 w-2.5 shrink-0" />
+                                {score.warnings[0]}
+                              </p>
+                            )}
                           </div>
                           <span
                             className={cn(
