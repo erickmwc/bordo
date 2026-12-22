@@ -36,14 +36,15 @@ Este documento organiza, em português simples, o plano estratégico para evolui
 ## Etapa 6 — Arquitetura de Escala Global ("Pacotes por País sob Demanda")
 **Objetivo:** Permitir crescer de 5 países (1.000 lugares) para **50, 100 ou 195 países (30.000+ lugares)** mantendo o app abrindo em < 1 segundo no celular e sem engordar o download inicial.
 
-- [ ] **6.1 — Índice Global Leve (`countries-index.json`, ~20 KB):**
-  - Gerado automaticamente por script a partir dos países compilados (código, nome, continente, nº de lugares, nº de regiões, versão do pacote, tamanho em KB).
-- [ ] **6.2 — Download Sob Demanda por País (igual aos Mapas Offline):**
-  - Remover o pré-carregamento obrigatório de todos os países de uma vez;
-  - Baixar automaticamente apenas os países presentes na viagem ativa do usuário (ou quando o usuário escolher um país na aba Descobrir / clicar em **"Baixar guia offline"**);
-  - Salvar no Dexie do aparelho com botão para atualizar ou limpar cache de países antigos.
-- [ ] **6.3 — Linha de Produção Contínua de Novos Países:**
-  - Qualquer novo país (ex.: Itália, Japão, Portugal, Argentina, Croácia, Grécia) entra só colocando `data/countries/<CC>/` e rodando `pnpm country:build <CC>` (zero alteração de código no app!).
+- [x] **6.1 — Índice Global Leve (`countries-index.json`, ~2,3 KB):**
+  - Gerado automaticamente por script (`pnpm countries:index` / `pnpm country:build <CC>`) com código, nome, continente, nº de lugares/regiões/obras, tamanho em KB e **hash SHA-256** de integridade.
+- [x] **6.2 — Download Sob Demanda por País (igual aos Mapas Offline):**
+  - Pré-carregamento global dos JSONs removido do Service Worker (precache caiu de ~10,6 MB para ~4,9 MB);
+  - Baixa automaticamente no Wi-Fi apenas os países presentes na viagem ativa (destinos + paradas individuais), perguntando sempre em dados móveis/roaming ou Safari/iOS;
+  - Download atômico com conferência **SHA-256** + pedido de armazenamento persistente (`navigator.storage.persist()`) + selo único **"Pronto para usar sem internet"**;
+  - Modal **"Guias offline"** para baixar, atualizar ou remover países com segurança (mostrando espaço liberado e preservando 100% das paradas e notas do roteiro).
+- [x] **6.3 — Linha de Produção Contínua de Novos Países:**
+  - Qualquer novo país (ex.: Itália, Japão, Portugal, Argentina, Croácia, Grécia) entra só colocando `data/countries/<CC>/` e rodando `pnpm country:build <CC>` (gera `<CC>.json` + atualiza `countries-index.json` automaticamente, zero alteração de código no app!).
 - [ ] **6.4 — Rede de Segurança Mundial:**
   - Manter busca aberta gratuita (OpenStreetMap/Photon + Wikipédia) no botão "+ Adicionar parada" para qualquer cidadezinha do planeta que ainda não tenha guia editorial v2.
 
@@ -92,10 +93,10 @@ Este documento organiza, em português simples, o plano estratégico para evolui
 Lista viva de diferenciais exclusivos selecionados a partir da análise competitiva contra Wanderlog e TripProf (sempre com **custo ~R$ 0** e **zero tokens de IA**):
 
 ### Prioridade 3
-- [ ] **[Prioridade 3 · Esforço Médio] Dia Gêmeo de chuva:**
-  - **O que é:** cada dia já nasce com um plano B. Choveu, um toque troca atrações ao ar livre (mirantes/parques) por museus/espaços fechados e empurra o mirante para outro dia de sol — sem mexer em reservas com hora marcada.
-  - **Por que supera os rivais:** nem Wanderlog nem TripProf ajustam o roteiro automaticamente por clima.
-  - **Como funciona com custo R$ 0:** o Bordo já tem a nota de "dia de chuva" (`goodOnRainyDay` / `rainyDayMode`) e o motor matemático local do Autoplanejar.
+- [x] **[Prioridade 3 · Esforço Médio] Dia Gêmeo de chuva:**
+  - **O que é:** botão **"Choveu? Plano B"** no **Roteiro** e no **Modo Hoje** (100% offline), com seletor **Agora / Tarde / Dia todo**. Valida dias de fechamento (ex.: museus fechados às segundas), protege reservas/ingressos pagos com aviso **"🔒 Mantido · Leve capa"**, nunca lota outro dia (guarda em "Para depois" se não couber), explica cada sugestão coberta em português claro (*"Coberto · a 6 min a pé · aberto até 18h"*), permite recusar/travar em 1 toque e deixa uma faixa fixa persistente **"☔ Plano B de chuva ativo · Voltar ao original"** que sobrevive a fechar o app e preserva edições posteriores.
+  - **Por que supera os rivais:** nem Wanderlog nem TripProf ajustam o roteiro automaticamente por clima nem protegem contra museu fechado.
+  - **Como funciona com custo R$ 0:** motor puro determinístico local (`packages/core/src/optimize/rainyDay.ts`) usando os dados de chuva e horários salvos em cada parada + pacotes offline.
 - [ ] **[Prioridade 3 · Esforço Médio a Alto] Livro de Bordo eterno (HTML único + PDF):**
   - **O que é:** ao fim da viagem, o app gera um arquivo único e bonito (`.html` autocontido com mapa animado, fotos reduzidas, passos e textos do diário) que abre em qualquer navegador daqui a 20 anos — além da versão em PDF pronta para imprimir.
   - **Por que supera os rivais:** o Polarsteps vende livro impresso e o TripProf prende as memórias no servidor deles; aqui a lembrança é um arquivo eterno que pertence ao viajante.

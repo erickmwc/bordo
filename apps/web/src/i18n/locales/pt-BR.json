@@ -763,6 +763,34 @@
       "photoCredit": "Foto: {{author}} ({{license}})"
     },
     "offlineReadyBadge": "Catálogo offline disponível",
+    "offlinePacks": {
+      "button": "Guias offline",
+      "title": "Guias offline por país",
+      "subtitle": "Baixe só os países da sua viagem. Cada pacote passa por verificação de integridade e nunca apaga suas paradas.",
+      "readyBanner": "Pronto para usar sem internet: {{countries}}",
+      "totalSaved": "{{size}} salvos no aparelho",
+      "persistentYes": "armazenamento protegido",
+      "missingTripTitle": "Falta baixar {{count}} país(es) da sua viagem",
+      "downloading": "Baixando…",
+      "downloadTripBtn": "Baixar da viagem ({{size}})",
+      "unsupportedNotice": "Ainda não temos guia offline de {{countries}}; seu roteiro funciona normalmente.",
+      "downloadError": "Não foi possível concluir o download com integridade. Tente novamente no Wi-Fi.",
+      "removedWithStops": "Liberou {{size}}. Suas {{count}} parada(s) continuam intactas no roteiro.",
+      "removedNoStops": "Liberou {{size}} de espaço no aparelho.",
+      "inTripBadge": "Na sua viagem",
+      "savedBadge": "Salvo offline",
+      "updateBadge": "Atualização disponível",
+      "stopsSafeHint": "{{count}} parada(s) no seu roteiro — remover o guia não altera nada nelas.",
+      "downloadBtn": "Baixar",
+      "updateBtn": "Atualizar",
+      "removeBtn": "Remover",
+      "integrityFooter": "Cada guia é verificado por hash SHA-256 antes de substituir o pacote antigo. Remover ou atualizar nunca apaga notas nem paradas do roteiro.",
+      "manageShort": "Gerenciar",
+      "cellularPrompt": "Você está em rede móvel/roaming. Baixar {{countries}} ({{size}}) para usar sem internet?",
+      "askDownloadPrompt": "Falta baixar o guia offline de {{countries}} ({{size}}) para usar em modo avião.",
+      "openManagerShort": "Escolher / baixar",
+      "downloadingCountry": "Baixando guia offline de {{country}}…"
+    },
     "empty": {
       "title": "Nenhum lugar encontrado com esses filtros",
       "description": "Tente limpar a busca ou escolher outra cidade, categoria ou nível de fama."
@@ -873,5 +901,42 @@
     "overflowTitle": "{{count}} parada(s) foram mantidas no Banco de Ideias para não sobrecarregar o ritmo escolhido:",
     "zeroTokensNote": "Motor matemático local · 0 tokens · Reversível com Desfazer (Ctrl+Z)",
     "applyBtn": "Aplicar no roteiro"
+  },
+  "rainyDay": {
+    "button": "Choveu? Plano B",
+    "title": "Dia Gêmeo de chuva · {{date}}",
+    "subtitle": "Troca paradas ao ar livre por opções cobertas validando dias fechados e reservas — 100% offline.",
+    "windowLabel": "Quando está chovendo?",
+    "windows": {
+      "now": "Agora",
+      "afternoon": "Tarde",
+      "full_day": "Dia todo"
+    },
+    "keptSectionTitle": "Mantidas neste dia ({{count}})",
+    "keptRaincoatBadge": "Mantido · Leve capa",
+    "unknownIndoorBadge": "Não sabemos se é coberto",
+    "lockReasons": {
+      "done": "Já concluída",
+      "fixed_time": "Horário marcado",
+      "paid_ticket": "Ingresso pago",
+      "user_locked": "Travada por você",
+      "morning_window": "Antes da chuva",
+      "indoor_already": "Já é coberta"
+    },
+    "unlockBtn": "Destravar",
+    "movesSectionTitle": "Antes → Depois (toque para recusar ou travar)",
+    "noExposedMoves": "Nenhuma parada ao ar livre precisa sair desta janela — você pode incluir opções cobertas abaixo.",
+    "savedForLater": "Para depois (Ideias)",
+    "comesToToday": "vem para este dia",
+    "lockBtn": "Travar esta parada neste dia",
+    "lockShort": "Travar",
+    "accepted": "Trocar",
+    "declined": "Manter",
+    "indoorSuggestionsTitle": "Opções cobertas por perto para este dia",
+    "revertHint": "Faixa fixa permite voltar ao original em 1 toque — mesmo se fechar o app.",
+    "applyBtn": "Aplicar Plano B",
+    "activeBanner": "Plano B de chuva ativo",
+    "revertBtn": "Voltar ao original",
+    "revertedToast": "Roteiro original restaurado (suas edições posteriores foram preservadas)."
   }
 }

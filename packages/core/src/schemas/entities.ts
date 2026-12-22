@@ -121,6 +121,10 @@ export const PlaceSchema = SyncableFieldsSchema.extend({
   photoLicense: z.string().nullable().default(null),
   popularity: z.number().min(0).default(0),
   searchKeys: z.array(z.string()).default([]),
+  /** Snapshot local dos campos de clima (preservados mesmo se o guia do país for removido) */
+  indoor: z.boolean().nullable().optional(),
+  goodOnRainyDay: z.boolean().nullable().optional(),
+  weatherSensitivity: z.enum(['low', 'medium', 'high']).nullable().optional(),
 });
 export type Place = z.infer<typeof PlaceSchema>;
 

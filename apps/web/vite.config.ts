@@ -19,7 +19,7 @@ export default defineConfig({
         'pwa-192.png',
         'pwa-512.png',
         'map-assets/**/*',
-        'recommendations/*.json',
+        'recommendations/countries-index.json',
       ],
       manifest: {
         name: `${APP_CONFIG.name} — Caderno de Viagens`,
@@ -46,7 +46,8 @@ export default defineConfig({
         ],
       },
       workbox: {
-        globPatterns: ['**/*.{js,css,html,svg,png,woff2,json,pbf}'],
+        globPatterns: ['**/*.{js,css,html,svg,png,woff2,pbf}'],
+        globIgnores: ['**/recommendations/[A-Z][A-Z].json'],
         maximumFileSizeToCacheInBytes: 10 * 1024 * 1024,
         navigateFallback: `${basePath}index.html`,
         navigateFallbackDenylist: [/^\/pb/, /^\/tiles/],
@@ -64,11 +65,12 @@ export default defineConfig({
           },
           {
             urlPattern: ({ url }) => url.pathname.includes('/recommendations/'),
-            handler: 'StaleWhileRevalidate',
+            handler: 'NetworkFirst',
             options: {
-              cacheName: 'bordo-recommendations-v4',
+              cacheName: 'bordo-recommendations-v5',
+              networkTimeoutSeconds: 5,
               expiration: {
-                maxEntries: 30,
+                maxEntries: 60,
                 maxAgeSeconds: 60 * 60 * 24 * 180,
               },
             },

@@ -17,6 +17,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { buildCountriesIndex } from './build-countries-index.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -581,6 +582,7 @@ async function main() {
 
   fs.mkdirSync(path.dirname(outPath), { recursive: true });
   fs.writeFileSync(outPath, JSON.stringify(output, null, 2), 'utf8');
+  buildCountriesIndex();
 
   const sizeKb = Math.round(fs.statSync(outPath).size / 1024);
   console.log(`\nConcluído! Salvo em ${outPath} (${sizeKb} KB).`);

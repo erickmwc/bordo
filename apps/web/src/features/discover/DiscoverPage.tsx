@@ -6,9 +6,11 @@ import {
   CalendarPlus,
   Car,
   Check,
+  CheckCircle2,
   Clock,
   CloudRain,
   Compass,
+  Download,
   ExternalLink,
   Info,
   Lightbulb,
@@ -19,7 +21,7 @@ import {
   SlidersHorizontal,
   Sparkles,
 } from 'lucide-react';
-import { useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link, useParams, useSearchParams } from 'react-router';
 import {
@@ -48,15 +50,25 @@ import { db } from '@/db/database';
 import { createRecord } from '@/db/mutations';
 import { TripShellLayout } from '@/features/itinerary/TripShellLayout';
 import {
+  detectNetworkAutoDownloadPolicy,
+  detectTripCountryCodes,
+  downloadCountryPack,
+  formatCountryNamePt,
+  formatPackSize,
+  listDownloadedCountryPacks,
   loadAllRecommendations,
+  loadCountriesIndex,
   SUPPORTED_RECOMMENDATION_COUNTRIES,
+  type CountryIndexEntry,
   type CountryRecommendationCatalog,
   type DiscoverCategory,
+  type DownloadedPackMeta,
   type FameTier,
   type RecommendationPlace,
 } from './catalog';
 import { CountryGuideModal } from './CountryGuideModal';
 import { DiscoverMap } from './DiscoverMap';
+import { OfflineGuidesModal } from './OfflineGuidesModal';
 import { PlaceDetailModal } from './PlaceDetailModal';
 
 const CATEGORIES: DiscoverCategory[] = [
@@ -162,9 +174,17 @@ export function DiscoverPage() {
     [tripId],
   );
 
+  const places = useLiveQuery(() => db.places.filter((p) => !p.deletedAt).toArray(), []);
+
+  const [indexEntries, setIndexEntries] = useState<CountryIndexEntry[]>([]);
+  const [downloadedMetas, setDownloadedMetas] = useState<Map<string, DownloadedPackMeta>>(
+    () => new Map(),
+  );
   const [catalogs, setCatalogs] = useState<CountryRecommendationCatalog[]>([]);
   const [allPlaces, setAllPlaces] = useState<RecommendationPlace[]>([]);
   const [loading, setLoading] = useState(true);
+  const [offlineGuidesOpen, setOfflineGuidesOpen] = useState(false);
+  const [downloadingCountry, setDownloadingCountry] = useState<string | null>(null);
 
   const [viewMode, setViewMode] = useState<'list' | 'map'>('list');
   const [countryFilter, setCountryFilter] = useState<string>('all');
@@ -211,6 +231,52 @@ export function DiscoverPage() {
   // Modal de atribuições / licenças
   const [creditsOpen, setCreditsOpen] = useState(false);
 
+  // Países necessários pela viagem (destinos + paradas individuais!)
+  const { tripCountryCodes, tripStopsByCountry } = useMemo(() => {
+    const placeMap = new Map((places ?? []).map((p) => [p.id, p]));
+    const tripPlaces: typeof places = [];
+    const stopsCount = new Map<string, number>();
+
+    for (const item of itineraryItems ?? []) {
+      if (!item.placeId) continue;
+      const pl = placeMap.get(item.placeId);
+      if (!pl) continue;
+      tripPlaces.push(pl);
+      if (pl.countryCode) {
+        const cc = pl.countryCode.toUpperCase();
+        stopsCount.set(cc, (stopsCount.get(cc) ?? 0) + 1);
+      }
+    }
+
+    return {
+      tripCountryCodes: detectTripCountryCodes(destinations ?? [], tripPlaces),
+      tripStopsByCountry: stopsCount,
+    };
+  }, [destinations, itineraryItems, places]);
+
+  const reloadCatalogsState = useCallback(
+    async (opts?: { allowAutoDownload?: boolean }) => {
+      setLoading(true);
+      try {
+        const idx = await loadCountriesIndex();
+        if (idx) setIndexEntries(idx.countries);
+        const loaded = await loadAllRecommendations({
+          countryCodes: tripCountryCodes.length > 0 ? tripCountryCodes : undefined,
+          allowAutoDownload: opts?.allowAutoDownload,
+        });
+        const metas = await listDownloadedCountryPacks();
+        setDownloadedMetas(metas);
+        setCatalogs(loaded);
+        const merged = loaded.flatMap((c) => c.places);
+        merged.sort((a, b) => b.fameScore - a.fameScore);
+        setAllPlaces(merged);
+      } finally {
+        setLoading(false);
+      }
+    },
+    [tripCountryCodes],
+  );
+
   // Inicializar mês do perfil com o mês da viagem (ex.: abril na Bálcãs 2027)
   useEffect(() => {
     if (monthInitialized || !trip?.startDate) return;
@@ -222,24 +288,8 @@ export function DiscoverPage() {
   }, [trip?.startDate, monthInitialized]);
 
   useEffect(() => {
-    let active = true;
-    void (async () => {
-      setLoading(true);
-      try {
-        const loaded = await loadAllRecommendations();
-        if (!active) return;
-        setCatalogs(loaded);
-        const merged = loaded.flatMap((c) => c.places);
-        merged.sort((a, b) => b.fameScore - a.fameScore);
-        setAllPlaces(merged);
-      } finally {
-        if (active) setLoading(false);
-      }
-    })();
-    return () => {
-      active = false;
-    };
-  }, []);
+    void reloadCatalogsState();
+  }, [reloadCatalogsState]);
 
   const tripDates = useMemo(() => {
     if (!trip) return [];
@@ -423,6 +473,9 @@ export function DiscoverPage() {
             rec.city.toLowerCase(),
             ...(rec.localName ? [rec.localName.toLowerCase()] : []),
           ],
+          indoor: rec.seasonality?.indoor ?? null,
+          goodOnRainyDay: rec.seasonality?.goodOnRainyDay ?? null,
+          weatherSensitivity: rec.seasonality?.weatherSensitivity ?? null,
         });
         placeId = created.id;
       }
@@ -496,6 +549,66 @@ export function DiscoverPage() {
     sortBy,
   ]);
 
+  const countryOptions = useMemo(() => {
+    if (indexEntries.length > 0) {
+      return indexEntries.map((e) => ({
+        code: e.code,
+        name: e.name,
+        downloaded: downloadedMetas.has(e.code),
+        entry: e,
+      }));
+    }
+    return SUPPORTED_RECOMMENDATION_COUNTRIES.map((code) => ({
+      code,
+      name: t(`discover.countries.${code}`),
+      downloaded: downloadedMetas.has(code),
+      entry: null as CountryIndexEntry | null,
+    }));
+  }, [indexEntries, downloadedMetas, t]);
+
+  const tripOfflineSummary = useMemo(() => {
+    const indexMap = new Map(indexEntries.map((e) => [e.code, e]));
+    const available = tripCountryCodes
+      .map((cc) => indexMap.get(cc))
+      .filter((e): e is CountryIndexEntry => Boolean(e));
+    const missing = available.filter((e) => {
+      const m = downloadedMetas.get(e.code);
+      return !m || m.contentHash !== e.contentHash;
+    });
+    const unsupported = tripCountryCodes.filter((cc) => indexEntries.length > 0 && !indexMap.has(cc));
+    const missingBytes = missing.reduce((acc, e) => acc + e.sizeBytes, 0);
+    return {
+      available,
+      missing,
+      unsupported,
+      missingBytes,
+      allReady: available.length > 0 && missing.length === 0,
+      networkPolicy: detectNetworkAutoDownloadPolicy(),
+    };
+  }, [indexEntries, tripCountryCodes, downloadedMetas]);
+
+  const handleSelectCountry = async (nextCode: string) => {
+    setCountryFilter(nextCode);
+    setRegionFilter('all');
+    setCityFilter('all');
+    if (nextCode === 'all') return;
+
+    const alreadyLoaded = catalogs.some((c) => c.countryCode === nextCode);
+    if (alreadyLoaded) return;
+
+    const entry = indexEntries.find((e) => e.code === nextCode) ?? null;
+    if (!entry) return;
+    if (typeof navigator !== 'undefined' && !navigator.onLine) return;
+
+    setDownloadingCountry(nextCode);
+    try {
+      await downloadCountryPack(nextCode, entry);
+      await reloadCatalogsState();
+    } finally {
+      setDownloadingCountry(null);
+    }
+  };
+
   return (
     <TripShellLayout tripId={tripId} tripTitle={trip?.title ?? 'Viagem'} alertCount={alertCount}>
       <div className="mx-auto w-full max-w-6xl px-4 py-5 sm:px-6 space-y-4">
@@ -541,6 +654,26 @@ export function DiscoverPage() {
               type="button"
               variant="secondary"
               size="sm"
+              onClick={() => setOfflineGuidesOpen(true)}
+              data-testid="discover-offline-guides-btn"
+            >
+              {tripOfflineSummary.allReady ? (
+                <CheckCircle2 className="h-3.5 w-3.5 text-seagreen" />
+              ) : (
+                <Download className="h-3.5 w-3.5 text-terracotta" />
+              )}
+              {t('discover.offlinePacks.button')}
+              {tripOfflineSummary.missing.length > 0 && (
+                <Badge variant="amber" className="ml-0.5 px-1.5 py-0 text-[10px]">
+                  {tripOfflineSummary.missing.length}
+                </Badge>
+              )}
+            </Button>
+
+            <Button
+              type="button"
+              variant="secondary"
+              size="sm"
               onClick={() => setCreditsOpen(true)}
               data-testid="discover-credits-btn"
             >
@@ -549,6 +682,69 @@ export function DiscoverPage() {
             </Button>
           </div>
         </div>
+
+        {/* Selo único de prontidão offline OU alerta anti-roaming para baixar sob demanda */}
+        {tripOfflineSummary.allReady && (
+          <div
+            className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-seagreen/30 bg-seagreen-soft/45 px-3.5 py-2 text-xs text-ink"
+            data-testid="discover-offline-ready-pill"
+          >
+            <span className="inline-flex items-center gap-1.5 font-medium">
+              <CheckCircle2 className="h-3.5 w-3.5 text-seagreen shrink-0" />
+              {t('discover.offlinePacks.readyBanner', {
+                countries: tripOfflineSummary.available.map((e) => e.name).join(', '),
+              })}
+            </span>
+            <button
+              type="button"
+              onClick={() => setOfflineGuidesOpen(true)}
+              className="text-seagreen font-semibold hover:underline cursor-pointer"
+            >
+              {t('discover.offlinePacks.manageShort')}
+            </button>
+          </div>
+        )}
+
+        {tripOfflineSummary.missing.length > 0 && (
+          <div
+            className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-amber-500/35 bg-amber-500/10 px-3.5 py-2.5 text-xs text-ink"
+            data-testid="discover-offline-missing-banner"
+          >
+            <span className="inline-flex items-center gap-1.5">
+              <Download className="h-3.5 w-3.5 text-terracotta shrink-0" />
+              {tripOfflineSummary.networkPolicy === 'ask_cellular'
+                ? t('discover.offlinePacks.cellularPrompt', {
+                    countries: tripOfflineSummary.missing.map((e) => e.name).join(', '),
+                    size: formatPackSize(tripOfflineSummary.missingBytes),
+                  })
+                : t('discover.offlinePacks.askDownloadPrompt', {
+                    countries: tripOfflineSummary.missing.map((e) => e.name).join(', '),
+                    size: formatPackSize(tripOfflineSummary.missingBytes),
+                  })}
+            </span>
+            <Button
+              type="button"
+              size="sm"
+              onClick={() => setOfflineGuidesOpen(true)}
+            >
+              {t('discover.offlinePacks.openManagerShort')}
+            </Button>
+          </div>
+        )}
+
+        {tripOfflineSummary.unsupported.length > 0 && (
+          <div className="rounded-xl border border-line bg-surface-muted/60 px-3.5 py-2 text-xs text-ink-muted">
+            {t('discover.offlinePacks.unsupportedNotice', {
+              countries: tripOfflineSummary.unsupported.map(formatCountryNamePt).join(', '),
+            })}
+          </div>
+        )}
+
+        {downloadingCountry && (
+          <div className="rounded-xl border border-line bg-surface px-3.5 py-2 text-xs text-ink-muted">
+            {t('discover.offlinePacks.downloadingCountry', { country: downloadingCountry })}
+          </div>
+        )}
 
         {/* Banner dos Guias Completos dos Países (v2: Bósnia, Sérvia, Polônia...) */}
         {activeCountryCatalog?.overview ? (
@@ -809,18 +1005,15 @@ export function DiscoverPage() {
 
           <Select
             value={countryFilter}
-            onChange={(e) => {
-              setCountryFilter(e.target.value);
-              setRegionFilter('all');
-              setCityFilter('all');
-            }}
+            onChange={(e) => void handleSelectCountry(e.target.value)}
             aria-label={t('discover.allCountries')}
             data-testid="discover-country-select"
           >
             <option value="all">{t('discover.allCountries')}</option>
-            {SUPPORTED_RECOMMENDATION_COUNTRIES.map((code) => (
-              <option key={code} value={code}>
-                {t(`discover.countries.${code}`)}
+            {countryOptions.map((opt) => (
+              <option key={opt.code} value={opt.code}>
+                {opt.name}
+                {!opt.downloaded && indexEntries.length > 0 ? ' (baixar)' : ''}
               </option>
             ))}
           </Select>
@@ -1062,7 +1255,18 @@ export function DiscoverPage() {
         </footer>
       </div>
 
-      {/* Modal Guia Completo do País (Mês a mês, Regiões, Prático, Comida) */}
+      {/* Modal Gerenciar Guias Offline por País */}
+      <OfflineGuidesModal
+        open={offlineGuidesOpen}
+        onOpenChange={setOfflineGuidesOpen}
+        indexEntries={indexEntries}
+        downloadedMetas={downloadedMetas}
+        tripCountryCodes={tripCountryCodes}
+        tripStopsByCountry={tripStopsByCountry}
+        onPacksChanged={() => reloadCatalogsState({ allowAutoDownload: false })}
+      />
+
+      {/* Modal Guia Completo do País (Mês a mês, Regiões, Prático, Comida, Filmes/Livros) */}
       <CountryGuideModal
         open={guideCatalog !== null}
         onOpenChange={(isOpen) => {

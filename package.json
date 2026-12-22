@@ -16,7 +16,8 @@
     "typecheck": "pnpm -r typecheck",
     "android:apk": "node scripts/build-android-apk.mjs",
     "android:apk:debug": "node scripts/build-android-apk.mjs --debug",
-    "country:build": "node scripts/enrich-country-master.mjs"
+    "country:build": "node scripts/enrich-country-master.mjs",
+    "countries:index": "node scripts/build-countries-index.mjs"
   },
   "devDependencies": {
     "@eslint/js": "^9.25.0",

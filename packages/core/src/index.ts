@@ -8,6 +8,7 @@ export * from './geo/index.js';
 export * from './optimize/index.js';
 export * from './optimize/planner.js';
 export * from './optimize/scoring.js';
+export * from './optimize/rainyDay.js';
 export * from './gmaps/index.js';
 export * from './health/index.js';
 export * from './intl/format.js';

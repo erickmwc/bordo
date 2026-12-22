@@ -368,7 +368,7 @@ export function AutoPlanModal({
               source: 'wikidata',
               osmId: null,
               wikidataId: rec.wikidataId,
-              openingHours: null,
+              openingHours: rec.logistics?.openingPattern ?? null,
               website: rec.wikipediaUrl,
               wikipediaSummary: rec.summary,
               photoUrl: rec.photoUrl,
@@ -376,6 +376,9 @@ export function AutoPlanModal({
               photoLicense: rec.photoLicense,
               popularity: rec.fameScore,
               searchKeys: [rec.name.toLowerCase(), rec.city.toLowerCase()],
+              indoor: rec.seasonality?.indoor ?? null,
+              goodOnRainyDay: rec.seasonality?.goodOnRainyDay ?? null,
+              weatherSensitivity: rec.seasonality?.weatherSensitivity ?? null,
             });
             placeId = createdPlace.id;
           }

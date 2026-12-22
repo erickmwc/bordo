@@ -1,4 +1,5 @@
 import { buildBalkans2027DemoTrip, DEMO_PLACE_PHOTOS, nowIso } from '@bordo/core';
+import { warmRecommendationsCache } from '@/features/discover/catalog';
 import { db, ensureLocalDeviceAndProfile } from './database';
 import { notifyOutboxChanged, updateRecord } from './mutations';
 
@@ -145,5 +146,6 @@ export async function loadOrResetDemoTrip(): Promise<string> {
   );
 
   notifyOutboxChanged();
+  void warmRecommendationsCache();
   return dataset.trip.id;
 }

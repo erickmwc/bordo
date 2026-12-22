@@ -28,6 +28,7 @@ import {
   ChevronDown,
   ChevronUp,
   Clock,
+  CloudRain,
   Compass,
   Eraser,
   Lightbulb,
@@ -36,8 +37,10 @@ import {
   Plane,
   Plus,
   Redo2,
+  RotateCcw,
   Route,
   StickyNote,
+  Umbrella,
   Undo2,
   Wand2,
 } from 'lucide-react';
@@ -82,6 +85,8 @@ import { AutoPlanModal } from './AutoPlanModal';
 import { SortableItineraryItemCard, TravelConnector } from './ItineraryItemCard';
 import { ItemDetailDrawer } from './ItemDetailDrawer';
 import { OptimizeDayModal } from './OptimizeDayModal';
+import { RainyDayModal } from './RainyDayModal';
+import { rainyPlanBKey, revertRainyPlanB } from './rainyPlanStore';
 import { DayTimelineView, TripCalendarView } from './TimelineAndCalendarViews';
 import { TripRibbon } from './TripRibbon';
 import { TripShellLayout } from './TripShellLayout';
@@ -234,6 +239,17 @@ export function ItineraryPage() {
   const [optimizeOpen, setOptimizeOpen] = useState(false);
   const [optimizeResult, setOptimizeResult] = useState<DayOptimizationResult | null>(null);
   const [autoPlanOpen, setAutoPlanOpen] = useState(false);
+  const [rainyDayOpen, setRainyDayOpen] = useState(false);
+  const [revertingRainy, setRevertingRainy] = useState(false);
+
+  const activeRainyPlanBRow = useLiveQuery(
+    async () =>
+      tripId && selectedDate
+        ? db.sync_meta.get(rainyPlanBKey(tripId, selectedDate))
+        : undefined,
+    [tripId, selectedDate],
+  );
+  const hasActiveRainyPlanB = Boolean(activeRainyPlanBRow?.value);
 
   // Nota do dia
   const [editingNote, setEditingNote] = useState(false);
@@ -957,7 +973,7 @@ export function ItineraryPage() {
           )}
         </div>
 
-        {/* Atalhos rápidos do dia: Autoplanejar + Otimizar rota + Descobrir na cidade */}
+        {/* Atalhos rápidos do dia: Autoplanejar + Choveu? Plano B + Otimizar rota + Descobrir na cidade */}
         <div className="flex flex-wrap items-center gap-1.5 pt-0.5">
           <Button
             type="button"
@@ -969,6 +985,17 @@ export function ItineraryPage() {
           >
             <Wand2 className="h-3.5 w-3.5" />
             {t('autoPlan.button')}
+          </Button>
+          <Button
+            type="button"
+            size="sm"
+            variant="secondary"
+            onClick={() => setRainyDayOpen(true)}
+            data-testid="day-rainy-plan-btn"
+            className="h-8 text-xs border-seagreen/45 text-seagreen hover:bg-seagreen-soft/50"
+          >
+            <CloudRain className="h-3.5 w-3.5" />
+            {t('rainyDay.button')}
           </Button>
           {dayItems.length >= 2 && (
             <Button
@@ -995,6 +1022,38 @@ export function ItineraryPage() {
             </Button>
           )}
         </div>
+
+        {/* Faixa fixa persistente quando Plano B de chuva está ativo (sobrevive a fechar o app!) */}
+        {hasActiveRainyPlanB && (
+          <div
+            data-testid="rainy-plan-b-active-banner"
+            className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-seagreen/45 bg-seagreen-soft/65 px-3 py-2 text-xs text-ink"
+          >
+            <span className="inline-flex items-center gap-1.5 font-semibold text-ink">
+              <Umbrella className="h-4 w-4 text-seagreen shrink-0" />
+              {t('rainyDay.activeBanner')}
+            </span>
+            <Button
+              type="button"
+              size="sm"
+              variant="secondary"
+              disabled={revertingRainy}
+              onClick={async () => {
+                setRevertingRainy(true);
+                try {
+                  await revertRainyPlanB(trip.id, selectedDate);
+                } finally {
+                  setRevertingRainy(false);
+                }
+              }}
+              data-testid="rainy-plan-b-revert-btn"
+              className="h-8 text-xs"
+            >
+              <RotateCcw className="h-3.5 w-3.5" />
+              {t('rainyDay.revertBtn')}
+            </Button>
+          </div>
+        )}
 
         {/* Nota do dia */}
         {editingNote ? (
@@ -1356,6 +1415,18 @@ export function ItineraryPage() {
         placesMap={placesMap}
         reservations={reservations ?? []}
         distanceUnit={distanceUnit}
+      />
+
+      <RainyDayModal
+        open={rainyDayOpen}
+        onOpenChange={setRainyDayOpen}
+        tripId={trip.id}
+        rainyDate={selectedDate}
+        defaultWindow="full_day"
+        activeDestination={activeDestination}
+        allItems={items ?? []}
+        placesMap={placesMap}
+        reservations={reservations ?? []}
       />
     </TripShellLayout>
   );

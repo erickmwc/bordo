@@ -5,6 +5,7 @@ import {
   Check,
   CheckCircle2,
   Clock,
+  CloudRain,
   Copy,
   FileText,
   MapPin,
@@ -14,6 +15,7 @@ import {
   Square,
   Sun,
   Ticket,
+  Umbrella,
   Wallet,
 } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
@@ -40,6 +42,8 @@ import { CapturePanel } from '@/features/capture/CapturePanel';
 import { gpsTracker, type GpsTrackerSnapshot } from '@/features/capture/gpsTracker';
 import type { TravelerOption } from '@/features/expenses/CurrencyWalletTab';
 import { ExpenseFormModal } from '@/features/expenses/ExpenseModals';
+import { RainyDayModal } from '@/features/itinerary/RainyDayModal';
+import { rainyPlanBKey, revertRainyPlanB } from '@/features/itinerary/rainyPlanStore';
 import { TripShellLayout } from '@/features/itinerary/TripShellLayout';
 import {
   DEFAULT_MANUAL_EUR_RATES,
@@ -212,6 +216,8 @@ export function TodayPage() {
   const realToday = useMemo(() => getTodayIsoDate(), []);
   const [simulatedDate, setSimulatedDate] = useState<string>('');
   const [expenseModalOpen, setExpenseModalOpen] = useState(false);
+  const [rainyDayOpen, setRainyDayOpen] = useState(false);
+  const [revertingRainy, setRevertingRainy] = useState(false);
   const [viewerDoc, setViewerDoc] = useState<TripDocument | null>(null);
   const [copiedCode, setCopiedCode] = useState<string | null>(null);
 
@@ -232,6 +238,15 @@ export function TodayPage() {
     if (realToday < trip.startDate) return trip.startDate;
     return trip.endDate;
   }, [simulatedDate, trip, realToday]);
+
+  const activeRainyPlanBRow = useLiveQuery(
+    async () =>
+      tripId && activeDate
+        ? db.sync_meta.get(rainyPlanBKey(tripId, activeDate))
+        : undefined,
+    [tripId, activeDate],
+  );
+  const hasActiveRainyPlanB = Boolean(activeRainyPlanBRow?.value);
 
   const dayNumber = useMemo(() => {
     const idx = tripDates.indexOf(activeDate);
@@ -461,20 +476,35 @@ export function TodayPage() {
           </div>
         </div>
 
-        {/* Barra de ações rápidas de rua (Gasto agora + Rastreio GPS) */}
-        <div className="grid gap-3 sm:grid-cols-2">
+        {/* Barra de ações rápidas de rua (Gasto agora + Choveu? Plano B + Rastreio GPS) */}
+        <div className="grid gap-3 sm:grid-cols-3">
           <Button
             type="button"
             size="lg"
             onClick={() => setExpenseModalOpen(true)}
             data-testid="today-quick-expense-btn"
-            className="w-full justify-between px-5"
+            className="w-full justify-between px-4"
           >
-            <span className="flex items-center gap-2.5">
-              <Wallet className="h-5 w-5" />
-              <span>{t('today.quickExpense')}</span>
+            <span className="flex items-center gap-2">
+              <Wallet className="h-5 w-5 shrink-0" />
+              <span className="truncate">{t('today.quickExpense')}</span>
             </span>
             <Badge className="bg-white/20 text-white border-0">{suggestedDayCurrency}</Badge>
+          </Button>
+
+          <Button
+            type="button"
+            size="lg"
+            variant="secondary"
+            onClick={() => setRainyDayOpen(true)}
+            data-testid="today-rainy-plan-btn"
+            className="w-full justify-between px-4 border-seagreen/45 text-seagreen hover:bg-seagreen-soft/50"
+          >
+            <span className="flex items-center gap-2">
+              <CloudRain className="h-5 w-5 shrink-0" />
+              <span className="truncate">{t('rainyDay.button')}</span>
+            </span>
+            <Badge variant="seagreen">{t('rainyDay.windows.now')}</Badge>
           </Button>
 
           <Button
@@ -483,11 +513,11 @@ export function TodayPage() {
             variant={isTrackingThisTrip ? 'danger' : 'secondary'}
             onClick={() => void handleToggleTracking()}
             data-testid="today-quick-gps-btn"
-            className="w-full justify-between px-5"
+            className="w-full justify-between px-4"
           >
-            <span className="flex items-center gap-2.5">
-              {isTrackingThisTrip ? <Square className="h-4 w-4" /> : <Play className="h-4 w-4 text-seagreen" />}
-              <span>
+            <span className="flex items-center gap-2">
+              {isTrackingThisTrip ? <Square className="h-4 w-4 shrink-0" /> : <Play className="h-4 w-4 shrink-0 text-seagreen" />}
+              <span className="truncate">
                 {isTrackingThisTrip ? t('capture.stopTracking') : t('capture.startTracking')}
               </span>
             </span>
@@ -496,6 +526,38 @@ export function TodayPage() {
             </Badge>
           </Button>
         </div>
+
+        {/* Faixa fixa persistente quando Plano B de chuva está ativo (sobrevive a fechar o app!) */}
+        {hasActiveRainyPlanB && (
+          <div
+            data-testid="today-rainy-plan-b-banner"
+            className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-seagreen/45 bg-seagreen-soft/65 px-4 py-3 text-sm text-ink shadow-[var(--shadow-paper-sm)]"
+          >
+            <span className="inline-flex items-center gap-2 font-semibold text-ink">
+              <Umbrella className="h-5 w-5 text-seagreen shrink-0" />
+              {t('rainyDay.activeBanner')}
+            </span>
+            <Button
+              type="button"
+              size="sm"
+              variant="secondary"
+              disabled={revertingRainy}
+              onClick={async () => {
+                setRevertingRainy(true);
+                try {
+                  await revertRainyPlanB(trip.id, activeDate);
+                } finally {
+                  setRevertingRainy(false);
+                }
+              }}
+              data-testid="today-rainy-plan-b-revert-btn"
+              className="min-h-10"
+            >
+              <RotateCcw className="h-4 w-4" />
+              {t('rainyDay.revertBtn')}
+            </Button>
+          </div>
+        )}
 
         {/* Grid principal: Próxima Parada + Hospedagem da Noite */}
         <div className="grid gap-4 lg:grid-cols-12">
@@ -897,6 +959,24 @@ export function TodayPage() {
         document={viewerDoc}
         initialBoardingMode={true}
         onClose={() => setViewerDoc(null)}
+      />
+
+      {/* Dia Gêmeo de chuva (100% offline, focado no que ainda vai acontecer hoje) */}
+      <RainyDayModal
+        open={rainyDayOpen}
+        onOpenChange={setRainyDayOpen}
+        tripId={trip.id}
+        rainyDate={activeDate}
+        defaultWindow="now"
+        activeDestination={activeDestination}
+        allItems={itineraryItems ?? []}
+        placesMap={placesMap}
+        reservations={reservations ?? []}
+        anchorCoordinates={
+          latestReferenceCoords
+            ? { lat: latestReferenceCoords.lat, lng: latestReferenceCoords.lng }
+            : null
+        }
       />
     </TripShellLayout>
   );
