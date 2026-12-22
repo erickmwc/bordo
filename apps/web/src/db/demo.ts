@@ -20,10 +20,32 @@ export async function loadOrResetDemoTrip(): Promise<string> {
 
   const dataset = buildBalkans2027DemoTrip(actorId, profile.homeCurrency);
 
+  // Evitar duplicar meios de pagamento já cadastrados com o mesmo nome
+  const existingMethods = await db.payment_methods.filter((pm) => !pm.deletedAt).toArray();
+  const existingMethodByName = new Map(existingMethods.map((m) => [m.name, m]));
+  const methodIdRemap = new Map<string, string>();
+  const methodsToInsert: typeof dataset.paymentMethods = [];
+
+  for (const pm of dataset.paymentMethods) {
+    const existing = existingMethodByName.get(pm.name);
+    if (existing) {
+      methodIdRemap.set(pm.id, existing.id);
+    } else {
+      methodsToInsert.push(pm);
+    }
+  }
+
+  const normalizedExpenses = dataset.expenses.map((exp) =>
+    exp.paymentMethodId && methodIdRemap.has(exp.paymentMethodId)
+      ? { ...exp, paymentMethodId: methodIdRemap.get(exp.paymentMethodId)! }
+      : exp,
+  );
+
   await db.transaction(
     'rw',
     [
       db.trips,
+      db.trip_members,
       db.destinations,
       db.places,
       db.itinerary_items,
@@ -31,10 +53,14 @@ export async function loadOrResetDemoTrip(): Promise<string> {
       db.day_notes,
       db.checklists,
       db.checklist_items,
+      db.payment_methods,
+      db.currency_lots,
+      db.expenses,
       db.outbox,
     ],
     async () => {
       await db.trips.put(dataset.trip);
+      await db.trip_members.bulkPut(dataset.tripMembers);
       await db.destinations.bulkPut(dataset.destinations);
       await db.places.bulkPut(dataset.places);
       await db.itinerary_items.bulkPut(dataset.itineraryItems);
@@ -42,18 +68,27 @@ export async function loadOrResetDemoTrip(): Promise<string> {
       await db.day_notes.bulkPut(dataset.dayNotes);
       await db.checklists.bulkPut(dataset.checklists);
       await db.checklist_items.bulkPut(dataset.checklistItems);
+      if (methodsToInsert.length > 0) {
+        await db.payment_methods.bulkPut(methodsToInsert);
+      }
+      await db.currency_lots.bulkPut(dataset.currencyLots);
+      await db.expenses.bulkPut(normalizedExpenses);
 
       // Enfileirar na outbox caso o usuário esteja logado (ou venha a logar)
       const toOutbox = (
         table:
           | 'trips'
+          | 'trip_members'
           | 'destinations'
           | 'places'
           | 'itinerary_items'
           | 'reservations'
           | 'day_notes'
           | 'checklists'
-          | 'checklist_items',
+          | 'checklist_items'
+          | 'payment_methods'
+          | 'currency_lots'
+          | 'expenses',
         records: Array<{ id: string; fieldUpdatedAt: Record<string, string> }>,
       ) =>
         records.map((rec) => ({
@@ -70,6 +105,7 @@ export async function loadOrResetDemoTrip(): Promise<string> {
 
       await db.outbox.bulkPut([
         ...toOutbox('trips', [dataset.trip]),
+        ...toOutbox('trip_members', dataset.tripMembers),
         ...toOutbox('destinations', dataset.destinations),
         ...toOutbox('places', dataset.places),
         ...toOutbox('itinerary_items', dataset.itineraryItems),
@@ -77,6 +113,9 @@ export async function loadOrResetDemoTrip(): Promise<string> {
         ...toOutbox('day_notes', dataset.dayNotes),
         ...toOutbox('checklists', dataset.checklists),
         ...toOutbox('checklist_items', dataset.checklistItems),
+        ...toOutbox('payment_methods', methodsToInsert),
+        ...toOutbox('currency_lots', dataset.currencyLots),
+        ...toOutbox('expenses', normalizedExpenses),
       ]);
     },
   );

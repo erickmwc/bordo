@@ -38,6 +38,8 @@ export function TripShellLayout({
   const desktopLinks = [
     { to: base, label: t('nav.itinerary'), icon: MapIcon, exact: true },
     { to: `${base}/overview`, label: t('nav.overview'), icon: Activity, badge: alertCount },
+    { to: `${base}/discover`, label: t('nav.discover'), icon: Compass },
+    { to: `${base}/expenses`, label: t('nav.expenses'), icon: Wallet },
     { to: `${base}/reservations`, label: t('nav.reservations'), icon: Ticket },
     { to: `${base}/documents`, label: t('nav.documents'), icon: FileText },
     { to: `${base}/checklists`, label: t('nav.checklists'), icon: CheckSquare },

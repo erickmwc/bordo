@@ -1,6 +1,7 @@
 import Decimal from 'decimal.js';
 import { describe, expect, it } from 'vitest';
 import {
+  buildBalkans2027DemoTrip,
   calculateExchangeCostByPaymentMethod,
   calculateExpenseSplits,
   calculateLotEffectiveRate,
@@ -233,5 +234,24 @@ describe('money — conversão, tarifas, carteira de câmbio e acerto de contas'
     expect(summary).toHaveLength(1);
     expect(new Decimal(summary[0]!.exchangeOverhead).toFixed(2)).toBe('36.00');
     expect(new Decimal(summary[0]!.overheadPercent).toFixed(2)).toBe('6.00');
+  });
+
+  it('viagem demo Bálcãs 2027 inclui meios de pagamento, 1 lote de câmbio e gastos em EUR, HUF, PLN, CZK e RSD', () => {
+    const demo = buildBalkans2027DemoTrip('u1', 'BRL');
+    expect(demo.paymentMethods.length).toBeGreaterThanOrEqual(3);
+    expect(demo.currencyLots).toHaveLength(1);
+    expect(new Decimal(demo.currencyLots[0]!.amountPurchased).toFixed(2)).toBe('500.00');
+    expect(new Decimal(demo.currencyLots[0]!.amountRemaining).toFixed(2)).toBe('455.00');
+
+    const currencies = new Set(demo.expenses.map((e) => e.originalCurrency));
+    expect(currencies.has('EUR')).toBe(true);
+    expect(currencies.has('HUF')).toBe(true);
+    expect(currencies.has('PLN')).toBe(true);
+    expect(currencies.has('CZK')).toBe(true);
+    expect(currencies.has('RSD')).toBe(true);
+
+    expect(demo.expenses.some((e) => e.conversion.status === 'estimated')).toBe(true);
+    expect(demo.expenses.some((e) => e.conversion.rateSource === 'card_statement')).toBe(true);
+    expect(demo.expenses.some((e) => e.conversion.rateSource === 'currency_lot')).toBe(true);
   });
 });

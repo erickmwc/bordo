@@ -14,7 +14,13 @@ export default defineConfig({
     tailwindcss(),
     VitePWA({
       registerType: 'autoUpdate',
-      includeAssets: ['icon.svg', 'pwa-192.png', 'pwa-512.png', 'map-assets/**/*'],
+      includeAssets: [
+        'icon.svg',
+        'pwa-192.png',
+        'pwa-512.png',
+        'map-assets/**/*',
+        'recommendations/*.json',
+      ],
       manifest: {
         name: `${APP_CONFIG.name} — Caderno de Viagens`,
         short_name: APP_CONFIG.name,
@@ -53,6 +59,17 @@ export default defineConfig({
               expiration: {
                 maxEntries: 500,
                 maxAgeSeconds: 60 * 60 * 24 * 365,
+              },
+            },
+          },
+          {
+            urlPattern: ({ url }) => url.pathname.includes('/recommendations/'),
+            handler: 'CacheFirst',
+            options: {
+              cacheName: 'bordo-recommendations-v1',
+              expiration: {
+                maxEntries: 30,
+                maxAgeSeconds: 60 * 60 * 24 * 180,
               },
             },
           },

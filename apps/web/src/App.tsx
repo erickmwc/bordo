@@ -4,13 +4,15 @@ import { ThemeProvider } from './components/theme/ThemeProvider';
 import { ensureLocalDeviceAndProfile } from './db/database';
 import { ChecklistsPage } from './features/checklists/ChecklistsPage';
 import { DesignSystemPage } from './features/design-system/DesignSystemPage';
+import { DiscoverPage } from './features/discover/DiscoverPage';
+import { warmRecommendationsCache } from './features/discover/catalog';
 import { DocumentsPage } from './features/documents/DocumentsPage';
+import { ExpensesPage } from './features/expenses/ExpensesPage';
 import { ItineraryPage } from './features/itinerary/ItineraryPage';
 import { OfflineMapsPage } from './features/offline-maps/OfflineMapsPage';
 import { OverviewPage } from './features/overview/OverviewPage';
 import { ReservationsPage } from './features/reservations/ReservationsPage';
 import { SettingsPage } from './features/settings/SettingsPage';
-import { ComingSoonTripPage } from './features/trips/ComingSoonTripPage';
 import { TripsHomePage } from './features/trips/TripsHomePage';
 import { syncEngine } from './sync/engine';
 
@@ -41,6 +43,7 @@ export function App() {
     void (async () => {
       await ensureLocalDeviceAndProfile();
       await syncEngine.start();
+      void warmRecommendationsCache();
       if (active) setReady(true);
     })();
     return () => {
@@ -70,14 +73,8 @@ export function App() {
           <Route path="/trips/:tripId/documents" element={<DocumentsPage />} />
           <Route path="/trips/:tripId/checklists" element={<ChecklistsPage />} />
           <Route path="/trips/:tripId/offline-maps" element={<OfflineMapsPage />} />
-          <Route
-            path="/trips/:tripId/discover"
-            element={<ComingSoonTripPage section="discover" />}
-          />
-          <Route
-            path="/trips/:tripId/expenses"
-            element={<ComingSoonTripPage section="expenses" />}
-          />
+          <Route path="/trips/:tripId/discover" element={<DiscoverPage />} />
+          <Route path="/trips/:tripId/expenses" element={<ExpensesPage />} />
           <Route path="/design" element={<DesignSystemPage />} />
           <Route path="/settings" element={<SettingsPage />} />
           <Route path="*" element={<Navigate to="/" replace />} />

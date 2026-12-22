@@ -1,20 +1,31 @@
 import { computeBboxWithMargin } from '../geo/index.js';
+import {
+  calculateLotEffectiveRate,
+  confirmExpenseWithStatement,
+  consumeCurrencyLotsWeightedAverage,
+  estimateExpenseConversion,
+} from '../money/index.js';
 import { orderKeysBetween } from '../ordering/index.js';
 import { createSyncMetadata, newId, nowIso } from '../schemas/common.js';
 import type {
   Checklist,
   ChecklistItem,
+  CurrencyLot,
   DayNote,
   Destination,
+  Expense,
   ItineraryItem,
+  PaymentMethod,
   Place,
   PlaceCategory,
   Reservation,
   Trip,
+  TripMember,
 } from '../schemas/entities.js';
 
 export interface DemoTripDataset {
   trip: Trip;
+  tripMembers: TripMember[];
   destinations: Destination[];
   places: Place[];
   itineraryItems: ItineraryItem[];
@@ -22,6 +33,9 @@ export interface DemoTripDataset {
   dayNotes: DayNote[];
   checklists: Checklist[];
   checklistItems: ChecklistItem[];
+  paymentMethods: PaymentMethod[];
+  currencyLots: CurrencyLot[];
+  expenses: Expense[];
 }
 
 interface DemoPlaceSeed {
@@ -949,8 +963,284 @@ export function buildBalkans2027DemoTrip(actorId: string, baseCurrency = 'BRL'):
     orderKey: schengenOrderKeys[idx]!,
   }));
 
+  // Membros da viagem (para divisão de gastos e acerto de contas)
+  const memberOwnerId = actorId;
+  const memberAnaId = `demo-ana-${tripId.slice(-6)}`;
+  const tripMembers: TripMember[] = [
+    {
+      ...createSyncMetadata(
+        actorId,
+        ['tripId', 'userId', 'invitedEmail', 'displayName', 'role', 'status'],
+        ts,
+      ),
+      tripId,
+      userId: memberOwnerId,
+      invitedEmail: null,
+      displayName: 'Você',
+      role: 'owner',
+      status: 'accepted',
+    },
+    {
+      ...createSyncMetadata(
+        actorId,
+        ['tripId', 'userId', 'invitedEmail', 'displayName', 'role', 'status'],
+        ts,
+      ),
+      tripId,
+      userId: memberAnaId,
+      invitedEmail: null,
+      displayName: 'Ana',
+      role: 'editor',
+      status: 'accepted',
+    },
+  ];
+
+  // Meios de pagamento de exemplo
+  const pmCreditId = newId();
+  const pmWiseId = newId();
+  const pmCashEurId = newId();
+
+  const paymentMethods: PaymentMethod[] = [
+    {
+      ...createSyncMetadata(
+        actorId,
+        ['userId', 'name', 'type', 'billingCurrency', 'defaultFeePercent', 'defaultFeeFixed', 'countryCode'],
+        ts,
+        pmCreditId,
+      ),
+      userId: actorId,
+      name: 'Cartão de Crédito (BRL)',
+      type: 'credit_card',
+      billingCurrency: 'BRL',
+      defaultFeePercent: '5.38',
+      defaultFeeFixed: '0',
+      countryCode: 'BR',
+    },
+    {
+      ...createSyncMetadata(
+        actorId,
+        ['userId', 'name', 'type', 'billingCurrency', 'defaultFeePercent', 'defaultFeeFixed', 'countryCode'],
+        ts,
+        pmWiseId,
+      ),
+      userId: actorId,
+      name: 'Cartão Multimoeda (Wise EUR)',
+      type: 'prepaid_multicurrency',
+      billingCurrency: 'EUR',
+      defaultFeePercent: '0.60',
+      defaultFeeFixed: '0',
+      countryCode: 'BR',
+    },
+    {
+      ...createSyncMetadata(
+        actorId,
+        ['userId', 'name', 'type', 'billingCurrency', 'defaultFeePercent', 'defaultFeeFixed', 'countryCode'],
+        ts,
+        pmCashEurId,
+      ),
+      userId: actorId,
+      name: 'Dinheiro vivo (EUR)',
+      type: 'cash',
+      billingCurrency: 'EUR',
+      defaultFeePercent: '0',
+      defaultFeeFixed: '0',
+      countryCode: 'BR',
+    },
+  ];
+
+  // 1 lote de câmbio inicial: 500 EUR comprados por 3.150 BRL (taxa efetiva 6,30)
+  const initialLot: CurrencyLot = {
+    ...createSyncMetadata(
+      actorId,
+      ['userId', 'tripId', 'currency', 'amountPurchased', 'amountRemaining', 'totalPaid', 'paidCurrency', 'effectiveRate', 'purchasedAt', 'notes'],
+      ts,
+    ),
+    userId: memberOwnerId,
+    tripId,
+    currency: 'EUR',
+    amountPurchased: '500.00',
+    amountRemaining: '500.00',
+    totalPaid: '3150.00',
+    paidCurrency: 'BRL',
+    effectiveRate: calculateLotEffectiveRate('3150.00', '500.00'),
+    purchasedAt: '2027-04-05T10:00:00Z',
+    notes: 'Compra antecipada em espécie antes da viagem',
+  };
+
+  // Consumir 45 EUR do lote no gasto em dinheiro vivo de Sarajevo
+  const cashConsumption = consumeCurrencyLotsWeightedAverage(
+    [initialLot],
+    '45.00',
+    'EUR',
+    'BRL',
+    '6.10',
+  );
+  const currencyLots: CurrencyLot[] = cashConsumption.updatedLots;
+
+  const findPlaceId = (fragment: string): string | null =>
+    places.find((p) => p.name.toLowerCase().includes(fragment.toLowerCase()))?.id ?? null;
+
+  const equalSplit = [
+    { memberId: memberOwnerId, mode: 'shares' as const, value: '1' },
+    { memberId: memberAnaId, mode: 'shares' as const, value: '1' },
+  ];
+
+  const expenseFieldNames = [
+    'tripId',
+    'occurredAt',
+    'timeZone',
+    'description',
+    'category',
+    'placeId',
+    'originalAmount',
+    'originalCurrency',
+    'paymentMethodId',
+    'paidBy',
+    'splits',
+    'receiptDocumentId',
+    'conversion',
+  ];
+
+  // Gastos de exemplo em RSD, EUR, HUF, PLN e CZK (estimados + confirmados pela fatura + dinheiro vivo)
+  const rsdConfirmed = confirmExpenseWithStatement('4800', '266.00', 'BRL', '0.053', '5.38', '0');
+  const hufConfirmed = confirmExpenseWithStatement('26000', '416.80', 'BRL', '0.01525', '5.38', '0');
+  const hufEstimated = estimateExpenseConversion({
+    originalAmount: '23000',
+    originalCurrency: 'HUF',
+    billingCurrency: 'EUR',
+    referenceRate: '0.0025',
+    feesPercent: '0.60',
+    feesFixed: '0',
+  });
+  const plnConfirmed = confirmExpenseWithStatement('240', '56.60', 'EUR', '0.233', '0.60', '0');
+  const czkEstimated = estimateExpenseConversion({
+    originalAmount: '1660',
+    originalCurrency: 'CZK',
+    billingCurrency: 'BRL',
+    referenceRate: '0.244',
+    feesPercent: '5.38',
+    feesFixed: '0',
+  });
+  const eurConfirmed = confirmExpenseWithStatement('62', '62.00', 'EUR', '1', '0', '0');
+
+  const expenses: Expense[] = [
+    {
+      ...createSyncMetadata(actorId, expenseFieldNames, ts),
+      tripId,
+      occurredAt: '2027-04-18T20:15:00+02:00',
+      timeZone: 'Europe/Belgrade',
+      description: 'Jantar tradicional em Skadarlija',
+      category: 'food',
+      placeId: findPlaceId('Skadarlija'),
+      originalAmount: '4800',
+      originalCurrency: 'RSD',
+      paymentMethodId: pmCreditId,
+      paidBy: memberOwnerId,
+      splits: equalSplit,
+      receiptDocumentId: null,
+      conversion: rsdConfirmed.conversion,
+    },
+    {
+      ...createSyncMetadata(actorId, expenseFieldNames, ts),
+      tripId,
+      occurredAt: '2027-04-22T12:30:00+02:00',
+      timeZone: 'Europe/Sarajevo',
+      description: 'Café bósnio, burek e lembranças na Baščaršija',
+      category: 'food',
+      placeId: findPlaceId('Baščaršija'),
+      originalAmount: '45.00',
+      originalCurrency: 'EUR',
+      paymentMethodId: pmCashEurId,
+      paidBy: memberOwnerId,
+      splits: equalSplit,
+      receiptDocumentId: null,
+      conversion: cashConsumption.conversion,
+    },
+    {
+      ...createSyncMetadata(actorId, expenseFieldNames, ts),
+      tripId,
+      occurredAt: '2027-04-26T10:15:00+02:00',
+      timeZone: 'Europe/Budapest',
+      description: 'Ingressos Parlamento da Hungria',
+      category: 'activities',
+      placeId: findPlaceId('Parlamento'),
+      originalAmount: '26000',
+      originalCurrency: 'HUF',
+      paymentMethodId: pmCreditId,
+      paidBy: memberOwnerId,
+      splits: equalSplit,
+      receiptDocumentId: null,
+      conversion: hufConfirmed.conversion,
+    },
+    {
+      ...createSyncMetadata(actorId, expenseFieldNames, ts),
+      tripId,
+      occurredAt: '2027-04-27T09:30:00+02:00',
+      timeZone: 'Europe/Budapest',
+      description: 'Termas Széchenyi (2 entradas)',
+      category: 'activities',
+      placeId: findPlaceId('Széchenyi'),
+      originalAmount: '23000',
+      originalCurrency: 'HUF',
+      paymentMethodId: pmWiseId,
+      paidBy: memberAnaId,
+      splits: equalSplit,
+      receiptDocumentId: null,
+      conversion: hufEstimated,
+    },
+    {
+      ...createSyncMetadata(actorId, expenseFieldNames, ts),
+      tripId,
+      occurredAt: '2027-05-02T14:00:00+02:00',
+      timeZone: 'Europe/Warsaw',
+      description: 'Castelo Real de Wawel e almoço na Rynek',
+      category: 'activities',
+      placeId: findPlaceId('Wawel'),
+      originalAmount: '240',
+      originalCurrency: 'PLN',
+      paymentMethodId: pmWiseId,
+      paidBy: memberAnaId,
+      splits: equalSplit,
+      receiptDocumentId: null,
+      conversion: plnConfirmed.conversion,
+    },
+    {
+      ...createSyncMetadata(actorId, expenseFieldNames, ts),
+      tripId,
+      occurredAt: '2027-05-06T11:00:00+02:00',
+      timeZone: 'Europe/Prague',
+      description: 'Castelo de Praga e Biblioteca Clementinum',
+      category: 'activities',
+      placeId: findPlaceId('Castelo de Praga'),
+      originalAmount: '1660',
+      originalCurrency: 'CZK',
+      paymentMethodId: pmCreditId,
+      paidBy: memberOwnerId,
+      splits: equalSplit,
+      receiptDocumentId: null,
+      conversion: czkEstimated,
+    },
+    {
+      ...createSyncMetadata(actorId, expenseFieldNames, ts),
+      tripId,
+      occurredAt: '2027-05-09T18:30:00+02:00',
+      timeZone: 'Europe/Madrid',
+      description: 'Museu do Prado e tapas no Mercado de San Miguel',
+      category: 'food',
+      placeId: findPlaceId('Prado'),
+      originalAmount: '62',
+      originalCurrency: 'EUR',
+      paymentMethodId: pmWiseId,
+      paidBy: memberOwnerId,
+      splits: equalSplit,
+      receiptDocumentId: null,
+      conversion: eurConfirmed.conversion,
+    },
+  ];
+
   return {
     trip,
+    tripMembers,
     destinations,
     places,
     itineraryItems,
@@ -958,5 +1248,8 @@ export function buildBalkans2027DemoTrip(actorId: string, baseCurrency = 'BRL'):
     dayNotes,
     checklists,
     checklistItems,
+    paymentMethods,
+    currencyLots,
+    expenses,
   };
 }

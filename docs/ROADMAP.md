@@ -1,57 +1,57 @@
 # Roadmap — Projeto Bordo (Fases 3, 4 e Pós-Viagem)
 
-As **Fases 0, 1 e 2** já estão implementadas e validadas com testes automatizados.  
+As **Fases 0, 1, 2 e 3** já estão implementadas e validadas com testes automatizados.  
 Este documento detalha as próximas fases em tarefas claras e executáveis para as sessões futuras.
 
 > **Marco importante:** a **Fase 4** (APK Android + captura GPS/fotos) precisa estar pronta **antes de 17/abr/2027**, pois sem a captura durante a viagem não haverá dados para montar o álbum e o atlas depois.
 
 ---
 
-## Fase 3 — Gastos, Câmbio Honesto e Aba Descobrir (5 Países)
+## Fase 3 — Gastos, Câmbio Honesto e Aba Descobrir (5 Países) — Concluída
 
-> **Pré-requisito já pronto no código:** as tabelas Dexie (`payment_methods`, `currency_lots`, `expenses`), as coleções no PocketBase e toda a matemática exata em `decimal.js` (`packages/core/src/money/index.ts`) já estão implementados e testados com Vitest!
+> **Status:** concluída e validada com Vitest, Playwright (390 px e 1440 px, temas claro e escuro) e build PWA para GitHub Pages.
 
 ### Bloco 3A — Gastos e Câmbio Honesto (Seção 6)
-- [ ] **3A.1 — Serviço de cotações de referência offline (Frankfurter API):**
+- [x] **3A.1 — Serviço de cotações de referência offline (Frankfurter API):**
   - Criar `apps/web/src/fx/frankfurter.ts` baixando `https://api.frankfurter.app/latest?base=EUR` uma vez por dia e salvando na tabela `sync_meta` / cache Dexie por data (`YYYY-MM-DD`).
   - Integrar com `resolveReferenceRate` de `@bordo/core` (que já resolve paridade fixa `BAM = 1.95583` por EUR).
   - Criar tela/modal de taxa manual para moedas fora do BCE (como `RSD` na Sérvia).
-- [ ] **3A.2 — Cadastro de Meios de Pagamento (`payment_methods`):**
+- [x] **3A.2 — Cadastro de Meios de Pagamento (`payment_methods`):**
   - Tela/aba dentro de Gastos ou Configurações para cadastrar cartões de crédito, débito, cartões multimoeda (Wise/Nomad) e dinheiro vivo.
   - Exibir sugestões de rótulos por país via `COUNTRY_PAYMENT_HINTS` (BR: `"IOF + spread (%)"`, sempre digitado pelo usuário, nunca fixo no código) e tarifa fixa por transação.
-- [ ] **3A.3 — Carteira de Câmbio (`currency_lots`):**
+- [x] **3A.3 — Carteira de Câmbio (`currency_lots`):**
   - Tela "Carteira de câmbio" para registrar cada compra de moeda antes ou durante a viagem (ex.: `500 EUR` pagos com `3.150 BRL` → taxa efetiva `6,30`).
   - Exibir saldo disponível por moeda e por pessoa + custo médio ponderado (`calculateWeightedAverageLotRate`).
   - Ao lançar um gasto em dinheiro vivo, consumir automaticamente a carteira via `consumeCurrencyLotsWeightedAverage`.
-- [ ] **3A.4 — Lançamento e Conciliação de Gastos (`expenses`):**
+- [x] **3A.4 — Lançamento e Conciliação de Gastos (`expenses`):**
   - Substituir a tela placeholder `ComingSoonTripPage (expenses)` pela tela completa `ExpensesPage.tsx`.
   - Formulário rápido de gasto: valor + moeda original (sugerida pela cidade do dia), descrição, categoria, local opcional, meio de pagamento, quem pagou, divisão (`exact`, `percent`, `shares`) e foto/PDF de recibo (reutilizando `file_blobs` offline).
   - Estimativa imediata na hora do lançamento via `estimateExpenseConversion`.
   - Fluxo **"Confirmar com a fatura"**: o usuário informa o valor final cobrado (`amountCharged`) → chama `confirmExpenseWithStatement` e exibe o selo honesto (ex.: *"Você pagou 2,1% acima da cotação de referência"*).
-- [ ] **3A.5 — Relatórios Financeiros e Acerto de Contas:**
+- [x] **3A.5 — Relatórios Financeiros e Acerto de Contas:**
   - Totais na moeda de casa de cada membro e na moeda base da viagem: por dia, por cidade, por categoria e por pessoa.
   - Comparativo *Orçado × Gasto* (usando os custos estimados nos `itinerary_items` e `reservations`).
   - Quadro **"Custo real do câmbio por cartão"** (`calculateExchangeCostByPaymentMethod`) mostrando qual meio de pagamento compensou mais.
   - Painel **"Acerto de contas"** (`settleBalances`) exibindo o menor número de transferências para zerar o grupo.
-- [ ] **3A.6 — Dados de exemplo de gastos na viagem Bálcãs 2027:**
+- [x] **3A.6 — Dados de exemplo de gastos na viagem Bálcãs 2027:**
   - Estender `packages/core/src/demo/balkans2027.ts` com meios de pagamento de exemplo (cartão de crédito BRL, cartão multimoeda EUR, dinheiro vivo de um lote de câmbio) e gastos de exemplo em `EUR`, `HUF`, `PLN`, `CZK` e `RSD`.
-- [ ] **3A.7 — Testes E2E da Fase 3A:**
+- [x] **3A.7 — Testes E2E da Fase 3A:**
   - Fluxo Playwright: cadastrar lote de câmbio → lançar gasto em `HUF` no cartão e em `EUR` no dinheiro vivo → confirmar fatura e conferir % acima da referência → validar acerto de contas offline.
 
 ### Bloco 3B — Recomendações de Lugares / Aba Descobrir (Seção 7)
-- [ ] **3B.1 — Script gerador offline (`scripts/build-recommendations.mjs`):**
+- [x] **3B.1 — Script gerador offline (`scripts/build-recommendations.mjs`):**
   - Rodar uma única vez no computador ou homelab para os **5 países desta versão**: Bósnia e Herzegovina (`BA`), Sérvia (`RS`), Hungria (`HU`), Polônia (`PL`) e República Tcheca (`CZ`).
   - Consultar Wikidata via SPARQL por atrações, museus, monumentos, parques, mirantes, igrejas e memoriais, com coordenadas, número de sitelinks na Wikipedia e flag Patrimônio Mundial da UNESCO.
   - Buscar resumo da Wikipedia em `pt` (com fallback para `en`) e metadados da foto principal no Wikimedia Commons (URL de miniatura, autor e licença).
   - Calcular **índice de fama** determinístico (sem IA): baseado em `sitelinks` + bônus UNESCO, classificando em *"Famoso no mundo"*, *"Destaque da cidade"* e *"Joia escondida"*.
   - Gerar 5 arquivos compactos `apps/web/public/recommendations/{BA,RS,HU,PL,CZ}.json` cacheados pelo Workbox para acesso 100% offline.
-- [ ] **3B.2 — Tela Viagem › Descobrir (`DiscoverPage.tsx`):**
+- [x] **3B.2 — Tela Viagem › Descobrir (`DiscoverPage.tsx`):**
   - Substituir a tela placeholder `ComingSoonTripPage (discover)` pela aba Descobrir completa (lista + mapa).
   - Filtros por cidade/país da viagem, categoria e nível de fama.
   - Ações em cada cartão: **"Adicionar ao roteiro"** (escolhendo o dia), **"Enviar ao banco de ideias"** e **"Ver no Google Maps"** (link externo sem API nem custo, para consultar avaliações).
   - Rodapé e modal exibindo claramente as atribuições obrigatórias: *Wikidata (CC0)*, *Wikipedia (CC BY-SA)* e autor + licença de cada foto do Wikimedia Commons.
-- [ ] **3B.3 — Testes E2E da Fase 3B:**
-  - Abrir aba Descobrir em modo avião → filtrar por museus em Budapeste → adicionar ao roteiro → verificar que o lugar aparece no dia e no mapa.
+- [x] **3B.3 — Testes E2E da Fase 3B:**
+  - Abrir aba Descobrir em modo avião → filtrar por lugares em Budapeste/Praga → adicionar ao roteiro → verificar que o lugar aparece no dia e no mapa.
 
 ---
 

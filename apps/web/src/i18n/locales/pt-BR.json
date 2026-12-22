@@ -383,8 +383,244 @@
         "feePercentLabel": "IOF + spread (%)"
       },
       "generic": {
+        "feePercentLabel": "Tarifa percentual (%)",
         "feeFixedLabel": "Tarifa fixa por transação"
       }
+    }
+  },
+  "fx": {
+    "title": "Cotações de referência",
+    "subtitle": "Referência diária do Banco Central Europeu (Frankfurter) salva offline no aparelho, com paridade fixa BAM = 1,95583 por EUR e taxas manuais.",
+    "updatedAt": "Atualizado em {{date}}",
+    "cachedOffline": "Usando cache offline ({{date}})",
+    "fallbackRates": "Usando tabela reserva offline",
+    "refresh": "Atualizar cotações",
+    "refreshing": "Atualizando…",
+    "manualRatesTitle": "Taxas manuais (moedas fora do BCE)",
+    "manualRatesHint": "Ex.: Dinar sérvio (RSD). Informe quanto vale 1 EUR nessa moeda.",
+    "currencyCode": "Moeda (3 letras)",
+    "ratePerEur": "Quanto vale 1 EUR",
+    "addManualRate": "Salvar taxa manual",
+    "fixedPegBadge": "Paridade fixa ao EUR",
+    "manualBadge": "Taxa manual",
+    "ecbBadge": "BCE / Frankfurter",
+    "noRateWarning": "Cotação de referência indisponível para {{from}} → {{to}}. Cadastre uma taxa manual em Cotações."
+  },
+  "expenses": {
+    "title": "Gastos e câmbio honesto",
+    "subtitle": "Controle real por meio de pagamento, carteira de câmbio e conciliação transparente com a fatura.",
+    "newExpense": "Novo gasto",
+    "ratesButton": "Cotações",
+    "tabs": {
+      "list": "Lançamentos",
+      "wallet": "Carteira de câmbio",
+      "methods": "Meios de pagamento",
+      "reports": "Relatórios e acerto"
+    },
+    "categories": {
+      "lodging": "Hospedagem",
+      "food": "Alimentação",
+      "transport": "Transporte",
+      "activities": "Passeios e ingressos",
+      "shopping": "Compras",
+      "insurance": "Seguro",
+      "fees": "Tarifas e câmbio",
+      "other": "Outros"
+    },
+    "paymentTypes": {
+      "credit_card": "Cartão de crédito",
+      "debit_card": "Cartão de débito",
+      "prepaid_multicurrency": "Cartão multimoeda (Wise/Nomad)",
+      "cash": "Dinheiro vivo",
+      "other": "Outro"
+    },
+    "status": {
+      "estimated": "Estimado",
+      "confirmed": "Confirmado",
+      "statement": "Confirmado pela fatura",
+      "currencyLot": "Carteira de câmbio",
+      "manual": "Manual"
+    },
+    "splitModes": {
+      "shares": "Por cotas",
+      "percent": "Por percentual (%)",
+      "exact": "Valor exato"
+    },
+    "form": {
+      "title": "Registrar gasto",
+      "editTitle": "Editar gasto",
+      "description": "Descrição",
+      "descriptionPlaceholder": "Ex.: Jantar em Skadarlija, metrô, ingresso…",
+      "originalAmount": "Valor pago na moeda local",
+      "originalCurrency": "Moeda",
+      "occurredAt": "Data e hora",
+      "timeZone": "Fuso horário",
+      "category": "Categoria",
+      "place": "Local (opcional)",
+      "paymentMethod": "Meio de pagamento",
+      "paidBy": "Quem pagou",
+      "splitTitle": "Divisão entre viajantes",
+      "splitMode": "Modo de divisão",
+      "splitEqual": "Dividir igualmente",
+      "receipt": "Recibo (foto ou PDF offline)",
+      "receiptAttached": "Recibo anexado offline",
+      "previewTitle": "Prévia da conversão",
+      "previewEstimated": "Estimativa com referência + tarifas",
+      "previewCashLot": "Abate automático da carteira de câmbio (custo médio ponderado)",
+      "previewShortfall": "Saldo insuficiente na carteira: faltam {{amount}} {{currency}}. O restante será estimado pela cotação de referência.",
+      "previewEffectiveRate": "Taxa efetiva: 1 {{from}} = {{rate}} {{to}}",
+      "previewReferenceRate": "Referência pura: 1 {{from}} = {{rate}} {{to}}",
+      "saveExpense": "Salvar gasto"
+    },
+    "statement": {
+      "button": "Confirmar com a fatura",
+      "editButton": "Ajustar fatura",
+      "title": "Confirmar com o valor da fatura",
+      "subtitle": "Digite o valor real cobrado no extrato ou fatura do cartão para descobrir a taxa efetiva real.",
+      "originalLabel": "Compra original",
+      "amountCharged": "Valor real cobrado ({{currency}})",
+      "effectiveRate": "Taxa efetiva real: 1 {{from}} = {{rate}} {{to}}",
+      "aboveRef": "Você pagou {{pct}}% acima da cotação de referência",
+      "belowRef": "Você pagou {{pct}}% abaixo da cotação de referência",
+      "atRef": "Você pagou exatamente na cotação de referência",
+      "extraCost": "Diferença sobre a referência: {{amount}}",
+      "confirmSave": "Confirmar valor real"
+    },
+    "wallet": {
+      "title": "Carteira de câmbio",
+      "subtitle": "Registre cada compra de moeda antes ou durante a viagem. Gastos em dinheiro vivo abatem automaticamente pelo custo médio ponderado.",
+      "addLot": "Registrar compra de moeda",
+      "emptyTitle": "Nenhuma compra de moeda registrada",
+      "emptyDesc": "Adicione compras de euro, dólar ou moeda local em espécie para acompanhar seu saldo e custo médio real.",
+      "currency": "Moeda comprada",
+      "amountPurchased": "Quantidade comprada",
+      "totalPaid": "Quanto você pagou",
+      "paidCurrency": "Moeda paga",
+      "owner": "Pessoa",
+      "purchasedAt": "Data da compra",
+      "notes": "Observação",
+      "notesPlaceholder": "Ex.: Casa de câmbio, saque no caixa eletrônico…",
+      "effectiveRatePreview": "Taxa efetiva deste lote: 1 {{currency}} = {{rate}} {{paidCurrency}}",
+      "balanceLabel": "Saldo disponível",
+      "avgRateLabel": "Custo médio ponderado",
+      "remainingOf": "Restam {{remaining}} de {{purchased}}",
+      "byPersonTitle": "Saldo por moeda e por pessoa",
+      "lotsHistory": "Lotes registrados"
+    },
+    "methods": {
+      "title": "Meios de pagamento",
+      "subtitle": "Cadastre seus cartões e dinheiro vivo com a moeda de cobrança e as tarifas que o seu banco cobra.",
+      "addMethod": "Novo meio de pagamento",
+      "emptyTitle": "Nenhum meio de pagamento cadastrado",
+      "emptyDesc": "Cadastre seus cartões de crédito, multimoeda ou dinheiro vivo para estimar tarifas e comparar qual compensou mais.",
+      "name": "Nome do cartão ou carteira",
+      "namePlaceholder": "Ex.: Cartão Itaú Visa, Wise EUR, Dinheiro vivo…",
+      "type": "Tipo",
+      "billingCurrency": "Moeda de cobrança",
+      "feeHint": "As tarifas são sempre digitadas por você — nunca fixamos valores de banco ou imposto no aplicativo.",
+      "feeSummary": "{{pct}}% + {{fixed}} fixo"
+    },
+    "reports": {
+      "displayCurrency": "Ver relatórios em",
+      "homeCurrencyOption": "Moeda de casa ({{currency}})",
+      "baseCurrencyOption": "Moeda base da viagem ({{currency}})",
+      "totalSpent": "Total gasto",
+      "confirmedCount": "{{confirmed}} de {{total}} confirmados",
+      "budgetVsActual": "Orçado × Gasto",
+      "budgeted": "Orçado (roteiro + reservas)",
+      "actual": "Gasto real",
+      "difference": "Diferença",
+      "withinBudget": "Dentro do orçamento",
+      "overBudget": "Acima do orçamento",
+      "byDay": "Por dia",
+      "byCity": "Por cidade",
+      "byCategory": "Por categoria",
+      "byPerson": "Por pessoa (quem pagou)",
+      "exchangeCostTitle": "Custo real do câmbio por meio de pagamento",
+      "exchangeCostSubtitle": "Compara o valor realmente cobrado com quanto teria custado na cotação de referência pura — para saber qual cartão compensou mais.",
+      "bestCardBadge": "Mais econômico",
+      "chargedTotal": "Cobrado",
+      "referenceTotal": "Na referência pura",
+      "overheadLabel": "Custo do câmbio",
+      "settlementTitle": "Acerto de contas",
+      "settlementSubtitle": "Menor número de transferências para zerar as contas do grupo na moeda base ({{currency}}).",
+      "allSettled": "Tudo zerado! Nenhuma transferência pendente entre os viajantes.",
+      "paysTo": "{{from}} paga para {{to}}",
+      "netBalance": "Saldo líquido",
+      "addTraveler": "Adicionar viajante",
+      "travelerNamePlaceholder": "Nome do viajante (ex.: Lucas)"
+    },
+    "filters": {
+      "allCategories": "Todas as categorias",
+      "allStatuses": "Todos os status",
+      "allMethods": "Todos os meios",
+      "searchPlaceholder": "Buscar gasto…"
+    },
+    "empty": {
+      "title": "Nenhum gasto lançado nesta viagem",
+      "description": "Comece registrando um café, ingresso ou refeição. O Bordo estima o câmbio na hora e depois compara com a sua fatura real."
+    }
+  },
+  "discover": {
+    "title": "Descobrir lugares",
+    "subtitle": "Guia offline dos 5 países da rota (Wikidata + Wikipedia), com índice de fama transparente e sem IA.",
+    "viewList": "Lista",
+    "viewMap": "Mapa",
+    "allCountries": "Todos os 5 países",
+    "allCities": "Todas as cidades",
+    "allCategories": "Todas as categorias",
+    "allFame": "Todos os níveis de fama",
+    "searchPlaceholder": "Buscar museu, castelo, parque, cidade…",
+    "resultsCount": "{{count}} lugar(es) encontrado(s)",
+    "fame": {
+      "world_famous": "Famoso no mundo",
+      "city_highlight": "Destaque da cidade",
+      "hidden_gem": "Joia escondida"
+    },
+    "categories": {
+      "attraction": "Atração",
+      "museum": "Museu",
+      "monument": "Monumento",
+      "park": "Parque",
+      "viewpoint": "Mirante",
+      "church": "Igreja / Templo",
+      "memorial": "Memorial"
+    },
+    "countries": {
+      "BA": "Bósnia e Herzegovina",
+      "RS": "Sérvia",
+      "HU": "Hungria",
+      "PL": "Polônia",
+      "CZ": "República Tcheca"
+    },
+    "unescoBadge": "Patrimônio UNESCO",
+    "languagesCount": "{{count}} idiomas na Wikipedia",
+    "actions": {
+      "addToItinerary": "Adicionar ao roteiro",
+      "sendToIdeas": "Enviar ao banco de ideias",
+      "viewGoogleMaps": "Ver no Google Maps",
+      "addedToDay": "Adicionado ao dia {{date}}!",
+      "addedToIdeas": "Salvo no banco de ideias!",
+      "openItineraryDay": "Ver no roteiro"
+    },
+    "addModal": {
+      "title": "Adicionar ao roteiro",
+      "chooseDay": "Escolha o dia da viagem",
+      "confirm": "Confirmar no roteiro"
+    },
+    "attribution": {
+      "button": "Fontes e licenças",
+      "title": "Créditos e atribuições dos dados abertos",
+      "footer": "Dados: Wikidata (CC0 1.0) · Resumos: Wikipedia (CC BY-SA 4.0) · Fotos: Wikimedia Commons (autor e licença em cada cartão).",
+      "wikidata": "Wikidata — base estruturada de lugares, coordenadas e sitelinks sob licença CC0 1.0 (Domínio Público).",
+      "wikipedia": "Wikipedia — resumos em português e inglês sob licença Creative Commons Atribuição-CompartilhaIgual 4.0 (CC BY-SA 4.0).",
+      "commons": "Wikimedia Commons — imagens com atribuição individual de autor e licença exibidas em cada cartão.",
+      "photoCredit": "Foto: {{author}} ({{license}})"
+    },
+    "offlineReadyBadge": "Catálogo offline disponível",
+    "empty": {
+      "title": "Nenhum lugar encontrado com esses filtros",
+      "description": "Tente limpar a busca ou escolher outra cidade, categoria ou nível de fama."
     }
   }
 }
