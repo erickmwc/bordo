@@ -29,6 +29,7 @@ import {
   type TripDocument,
 } from '@bordo/core';
 import { DocumentFullscreenViewer } from '@/components/signature/DocumentFullscreenViewer';
+import { PlacePhoto } from '@/components/signature/PlacePhoto';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
@@ -518,54 +519,61 @@ export function TodayPage() {
 
               {nextStop ? (
                 <>
-                  <div className="space-y-1.5">
-                    <h3
-                      className="font-serif text-2xl font-bold text-ink"
-                      data-testid="today-next-stop-title"
-                    >
-                      {nextStop.title}
-                    </h3>
-                    {nextStopPlace?.address && (
-                      <p className="text-sm text-ink-muted flex items-start gap-1.5">
-                        <MapPin className="h-4 w-4 shrink-0 mt-0.5 text-terracotta" />
-                        <span>{nextStopPlace.address}</span>
-                      </p>
+                  <div className="flex flex-col sm:flex-row gap-4 items-start">
+                    {nextStopPlace && (
+                      <div className="h-36 w-full sm:h-28 sm:w-28 shrink-0 overflow-hidden rounded-2xl border border-line bg-surface-muted">
+                        <PlacePhoto place={nextStopPlace} alt={nextStop.title} />
+                      </div>
                     )}
-                    {nextStopEstimate && (
-                      <p
-                        className="text-xs font-medium text-seagreen flex flex-wrap items-center gap-2 pt-1"
-                        data-testid="today-next-stop-distance"
+                    <div className="min-w-0 flex-1 space-y-1.5">
+                      <h3
+                        className="font-serif text-2xl font-bold text-ink"
+                        data-testid="today-next-stop-title"
                       >
-                        <span>
-                          {t(
-                            nextStopEstimate.source === 'gps'
-                              ? 'today.distanceFromGps'
-                              : 'today.distanceFromHotel',
-                            {
-                              distance: formatDistance(
-                                nextStopEstimate.straightLineKm,
-                                distanceUnit,
-                              ),
-                            },
-                          )}
-                        </span>
-                        <span>·</span>
-                        <span>
-                          {nextStopEstimate.recommendedMode === 'walk'
-                            ? t('today.walkMinutes', {
-                                minutes: nextStopEstimate.walkingMinutes,
-                              })
-                            : t('today.driveMinutes', {
-                                minutes: nextStopEstimate.drivingMinutes,
-                              })}
-                        </span>
-                      </p>
-                    )}
-                    {nextStop.notes && (
-                      <p className="rounded-xl bg-surface-muted/70 px-3 py-2 text-xs text-ink-muted">
-                        {nextStop.notes}
-                      </p>
-                    )}
+                        {nextStop.title}
+                      </h3>
+                      {nextStopPlace?.address && (
+                        <p className="text-sm text-ink-muted flex items-start gap-1.5">
+                          <MapPin className="h-4 w-4 shrink-0 mt-0.5 text-terracotta" />
+                          <span>{nextStopPlace.address}</span>
+                        </p>
+                      )}
+                      {nextStopEstimate && (
+                        <p
+                          className="text-xs font-medium text-seagreen flex flex-wrap items-center gap-2 pt-1"
+                          data-testid="today-next-stop-distance"
+                        >
+                          <span>
+                            {t(
+                              nextStopEstimate.source === 'gps'
+                                ? 'today.distanceFromGps'
+                                : 'today.distanceFromHotel',
+                              {
+                                distance: formatDistance(
+                                  nextStopEstimate.straightLineKm,
+                                  distanceUnit,
+                                ),
+                              },
+                            )}
+                          </span>
+                          <span>·</span>
+                          <span>
+                            {nextStopEstimate.recommendedMode === 'walk'
+                              ? t('today.walkMinutes', {
+                                  minutes: nextStopEstimate.walkingMinutes,
+                                })
+                              : t('today.driveMinutes', {
+                                  minutes: nextStopEstimate.drivingMinutes,
+                                })}
+                          </span>
+                        </p>
+                      )}
+                      {nextStop.notes && (
+                        <p className="rounded-xl bg-surface-muted/70 px-3 py-2 text-xs text-ink-muted">
+                          {nextStop.notes}
+                        </p>
+                      )}
+                    </div>
                   </div>
 
                   <div className="flex flex-wrap gap-2.5 pt-1">

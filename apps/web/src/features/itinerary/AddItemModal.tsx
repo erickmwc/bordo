@@ -13,6 +13,7 @@ import {
   type GeocodingResult,
 } from '@/geocoding/search';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
+import { findAndAttachPlacePhoto } from './placePhotoHelper';
 
 export function AddItemModal({
   open,
@@ -119,6 +120,7 @@ export function AddItemModal({
           searchKeys: [res.name.toLowerCase()],
         });
         placeId = created.id;
+        void findAndAttachPlacePhoto(created);
       }
 
       const lastKey = lastOrderKeyForDate(resolvedDate);

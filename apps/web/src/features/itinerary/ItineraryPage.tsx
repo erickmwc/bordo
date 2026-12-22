@@ -28,6 +28,7 @@ import {
   ChevronDown,
   ChevronUp,
   Clock,
+  Compass,
   Eraser,
   Lightbulb,
   List,
@@ -902,8 +903,8 @@ export function ItineraryPage() {
           </DropdownMenu.Root>
         </div>
 
-        {/* Metadados do dia: hospedagem + distância */}
-        <div className="flex flex-wrap items-center gap-2 text-xs">
+        {/* Metadados do dia: hospedagem + distância + progresso + duração */}
+        <div className="flex flex-wrap items-center gap-1.5 text-xs">
           {!isLastDay &&
             (tonightLodging ? (
               <Badge variant="seagreen" className="max-w-full truncate">
@@ -921,12 +922,63 @@ export function ItineraryPage() {
               </Link>
             ))}
 
+          {dayItems.length > 0 && (
+            <Badge variant="default" className="tabular-nums">
+              {t('itinerary.doneProgress', {
+                done: dayItems.filter((i) => i.status === 'done').length,
+                total: dayItems.length,
+              })}
+            </Badge>
+          )}
+
+          {dayItems.reduce((acc, it) => acc + (it.durationMinutes ?? 0), 0) > 0 && (
+            <Badge variant="default" className="tabular-nums">
+              <Clock className="h-3 w-3" />
+              {t('itinerary.totalDuration', {
+                hours: (
+                  dayItems.reduce((acc, it) => acc + (it.durationMinutes ?? 0), 0) / 60
+                )
+                  .toFixed(1)
+                  .replace(/\.0$/, '')
+                  .replace('.', ','),
+              })}
+            </Badge>
+          )}
+
           {dayTotalKm > 0 && (
             <Badge className="tabular-nums">
               {t('itinerary.dayTotalDistance', {
                 distance: formatDistance(dayTotalKm, distanceUnit),
               })}
             </Badge>
+          )}
+        </div>
+
+        {/* Atalhos rápidos do dia: Otimizar rota + Descobrir na cidade */}
+        <div className="flex flex-wrap items-center gap-1.5 pt-0.5">
+          {dayItems.length >= 2 && (
+            <Button
+              type="button"
+              size="sm"
+              variant="secondary"
+              onClick={handlePrepareOptimize}
+              data-testid="day-quick-optimize-btn"
+              className="h-8 text-xs"
+            >
+              <Route className="h-3.5 w-3.5 text-seagreen" />
+              {t('itinerary.optimizeShort')}
+            </Button>
+          )}
+          {activeDestination && (
+            <Button asChild size="sm" variant="ghost" className="h-8 text-xs text-terracotta">
+              <Link
+                to={`/trips/${trip.id}/discover?city=${encodeURIComponent(activeDestination.name)}`}
+                data-testid="day-discover-city-link"
+              >
+                <Compass className="h-3.5 w-3.5" />
+                {t('itinerary.discoverInCity', { city: activeDestination.name })}
+              </Link>
+            </Button>
           )}
         </div>
 

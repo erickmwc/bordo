@@ -1,6 +1,30 @@
-import { buildBalkans2027DemoTrip, nowIso } from '@bordo/core';
+import { buildBalkans2027DemoTrip, DEMO_PLACE_PHOTOS, nowIso } from '@bordo/core';
 import { db, ensureLocalDeviceAndProfile } from './database';
-import { notifyOutboxChanged } from './mutations';
+import { notifyOutboxChanged, updateRecord } from './mutations';
+
+/**
+ * Atualiza lugares da viagem demo já salvos anteriormente no IndexedDB do usuário
+ * que ainda estavam sem `photoUrl`, preenchendo foto e resumo sem apagar edições.
+ */
+export async function backfillDemoPlacePhotos(): Promise<number> {
+  const placesWithoutPhoto = await db.places
+    .filter((p) => !p.deletedAt && !p.photoUrl)
+    .toArray();
+  let updated = 0;
+  for (const place of placesWithoutPhoto) {
+    const info = DEMO_PLACE_PHOTOS[place.name];
+    if (!info) continue;
+    await updateRecord('places', place.id, {
+      photoUrl: info.photoUrl,
+      photoAuthor: info.photoAuthor,
+      photoLicense: info.photoLicense,
+      wikipediaSummary: place.wikipediaSummary ?? info.wikipediaSummary,
+      website: place.website ?? info.website,
+    });
+    updated += 1;
+  }
+  return updated;
+}
 
 /**
  * Carrega (ou recria) a viagem de demonstração "Bálcãs e Europa Central — abr/mai 2027"

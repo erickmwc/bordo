@@ -235,7 +235,28 @@ test.describe('Fase 4 — Modo Hoje, Captura GPS, Passos Automáticos e Fotos EX
       fullPage: true,
     });
 
-    // Restaurar online ao final
+    // Restaurar online ao final e conferir fotos reais no Roteiro (Budapeste 2027-04-26)
     await context.setOffline(false);
+    await page.getByTestId('theme-toggle').click();
+    await page.goto(`/trips/${tripId}?date=2027-04-26`);
+    const parlCard = page
+      .locator('[data-testid^="itinerary-item-"]')
+      .filter({ hasText: 'Parlamento da Hungria' })
+      .first();
+    await expect(parlCard).toBeVisible();
+    await expect(parlCard.locator('img')).toBeVisible();
+
+    // Abrir detalhes do item e confirmar capa fotográfica + controles de foto
+    await parlCard.click();
+    await expect(page.getByTestId('detail-place-photo-section')).toBeVisible();
+    await expect(page.getByTestId('detail-place-photo-section').locator('img')).toBeVisible();
+    await expect(page.getByTestId('detail-upload-photo-btn')).toBeVisible();
+    await expect(page.getByTestId('detail-find-photo-btn')).toBeVisible();
+
+    await page.waitForTimeout(600);
+    await page.screenshot({
+      path: `${SCREENSHOT_DIR}/phase4-roteiro-photos-${projectName}-light.png`,
+      fullPage: false,
+    });
   });
 });

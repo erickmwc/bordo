@@ -1,4 +1,5 @@
 import { computeBboxWithMargin } from '../geo/index.js';
+import { DEMO_PLACE_PHOTOS } from './balkans2027Photos.js';
 import {
   calculateLotEffectiveRate,
   confirmExpenseWithStatement,
@@ -740,10 +741,25 @@ export function buildBalkans2027DemoTrip(actorId: string, baseCurrency = 'BRL'):
     // Lugares da cidade
     for (const pSeed of city.places) {
       const placeId = newId();
+      const photoInfo = DEMO_PLACE_PHOTOS[pSeed.name];
       places.push({
         ...createSyncMetadata(
           actorId,
-          ['name', 'lat', 'lng', 'address', 'city', 'countryCode', 'category', 'source'],
+          [
+            'name',
+            'lat',
+            'lng',
+            'address',
+            'city',
+            'countryCode',
+            'category',
+            'source',
+            'photoUrl',
+            'photoAuthor',
+            'photoLicense',
+            'wikipediaSummary',
+            'website',
+          ],
           ts,
           placeId,
         ),
@@ -754,15 +770,15 @@ export function buildBalkans2027DemoTrip(actorId: string, baseCurrency = 'BRL'):
         city: city.name,
         countryCode: city.countryCode,
         category: pSeed.category,
-        source: 'manual',
+        source: photoInfo ? 'wikidata' : 'manual',
         osmId: null,
         wikidataId: null,
         openingHours: null,
-        website: null,
-        wikipediaSummary: null,
-        photoUrl: null,
-        photoAuthor: null,
-        photoLicense: null,
+        website: photoInfo?.website ?? null,
+        wikipediaSummary: photoInfo?.wikipediaSummary ?? null,
+        photoUrl: photoInfo?.photoUrl ?? null,
+        photoAuthor: photoInfo?.photoAuthor ?? null,
+        photoLicense: photoInfo?.photoLicense ?? null,
         popularity: 50,
         searchKeys: [pSeed.name.toLowerCase(), city.name.toLowerCase()],
       });

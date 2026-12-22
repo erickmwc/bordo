@@ -10,4 +10,5 @@ export * from './gmaps/index.js';
 export * from './health/index.js';
 export * from './intl/format.js';
 export * from './demo/balkans2027.js';
+export * from './demo/balkans2027Photos.js';
 export * from './capture/index.js';

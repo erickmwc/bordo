@@ -2,6 +2,7 @@ import { useEffect, useState, type ReactNode } from 'react';
 import { BrowserRouter, HashRouter, MemoryRouter, Navigate, Route, Routes } from 'react-router';
 import { ThemeProvider } from './components/theme/ThemeProvider';
 import { ensureLocalDeviceAndProfile } from './db/database';
+import { backfillDemoPlacePhotos } from './db/demo';
 import { ChecklistsPage } from './features/checklists/ChecklistsPage';
 import { DesignSystemPage } from './features/design-system/DesignSystemPage';
 import { DiscoverPage } from './features/discover/DiscoverPage';
@@ -43,6 +44,7 @@ export function App() {
     let active = true;
     void (async () => {
       await ensureLocalDeviceAndProfile();
+      await backfillDemoPlacePhotos();
       await syncEngine.start();
       void warmRecommendationsCache();
       if (active) setReady(true);

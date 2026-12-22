@@ -16,7 +16,7 @@ import {
 } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { Link, useParams } from 'react-router';
+import { Link, useParams, useSearchParams } from 'react-router';
 import {
   evaluateTripHealth,
   formatShortDate,
@@ -66,6 +66,7 @@ function buildGoogleMapsExternalUrl(place: RecommendationPlace): string {
 
 export function DiscoverPage() {
   const { tripId = '' } = useParams();
+  const [searchParams] = useSearchParams();
   const { t } = useTranslation();
 
   const trip = useLiveQuery(() => db.trips.get(tripId), [tripId]);
@@ -111,7 +112,7 @@ export function DiscoverPage() {
 
   const [viewMode, setViewMode] = useState<'list' | 'map'>('list');
   const [countryFilter, setCountryFilter] = useState<string>('all');
-  const [cityFilter, setCityFilter] = useState<string>('all');
+  const [cityFilter, setCityFilter] = useState<string>(() => searchParams.get('city') || 'all');
   const [categoryFilter, setCategoryFilter] = useState<string>('all');
   const [fameFilter, setFameFilter] = useState<string>('all');
   const [searchText, setSearchText] = useState('');
