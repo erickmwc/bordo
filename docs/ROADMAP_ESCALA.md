@@ -8,12 +8,13 @@ Este documento organiza, em português simples, o plano estratégico para evolui
 
 - [x] **Fases 0 a 4 concluídas:** Roteiro com fotos e mapa offline, Autoplanejador (0 tokens), Reservas, Documentos offline com brilho máximo, Checklists, Painel de Saúde, Gastos com câmbio honesto e acerto de contas, Modo "Hoje", Captura GPS + Passos automáticos + Fotos EXIF, e APK Android direto.
 - [x] **Motor de Pontuação Personalizada 0–100 (0 tokens / 100% offline):** cruza 11 dimensões de interesse, sazonalidade nos 12 meses, perfil (solo/casal/família/sênior), esforço físico, carro e dia de chuva.
-- [x] **Biblioteca Editorial v2 (`bordo-country-master-v2`) com 100% de fotos verificadas:**
-  - **Bósnia e Herzegovina (`BA`):** 124 lugares · 5 regiões · 23 itens gastronômicos
-  - **Sérvia (`RS`):** 297 lugares · 5 regiões · 24 itens gastronômicos
-  - **Polônia (`PL`):** 492 lugares · 6 regiões · 26 itens gastronômicos
+- [x] **Biblioteca Editorial v2 (`bordo-country-master-v2`) — TODOS os 5 países da rota 2027 com 100% de fotos verificadas:**
   - **Hungria (`HU`):** 702 lugares · 5 regiões · 28 itens gastronômicos · 18 obras culturais (Filmes, livros e música)
-  - *(Total atual v2: **1.615 lugares** com **1.615/1.615 fotos verificadas** + Rep. Tcheca em andamento)*
+  - **República Tcheca (`CZ`):** 649 lugares · 5 regiões · 27 itens gastronômicos · 18 obras culturais
+  - **Bósnia e Herzegovina (`BA`):** 600 lugares · 5 regiões · 28 itens gastronômicos · 20 obras culturais
+  - **Polônia (`PL`):** 492 lugares · 6 regiões · 26 itens gastronômicos
+  - **Sérvia (`RS`):** 297 lugares · 5 regiões · 24 itens gastronômicos
+  - *(Total atual v2: **2.740 lugares** com **2.740/2.740 fotos verificadas — 100%** · 26 regiões · 133 sabores/experiências · 56 obras culturais)*
 
 ---
 
@@ -21,15 +22,15 @@ Este documento organiza, em português simples, o plano estratégico para evolui
 **Objetivo:** Deixar todos os países da viagem de abril/2027 no padrão máximo v2 e inaugurar o diferencial cultural do Bordo.
 
 - [x] **5.1 — Guia completo v2 da Hungria (`HU`):** 702 lugares em documento único `full_country` + 100% fotos verificadas + 18 obras culturais via `pnpm country:build HU`.
-- [ ] **5.2 — Guia completo v2 da República Tcheca (`CZ`):** documento único `full_country` (5 regiões + `culturalMedia`).
-- [ ] **5.3 — Expansão opcional da Bósnia (`BA`):** ampliar Sarajevo (25 → ~70) e Herzegovina/Mostar (25 → ~50) usando lotes temáticos.
+- [x] **5.2 — Guia completo v2 da República Tcheca (`CZ`):** 649 lugares em documento único `full_country` (Praga: 169) + 5 regiões + 100% fotos verificadas + 18 obras culturais via `pnpm country:build CZ`.
+- [x] **5.3 — Expansão completa da Bósnia (`BA`):** ampliada de 124 para 600 lugares (Sarajevo: 152, Mostar: 86) + 5 regiões + 100% fotos verificadas + 20 obras culturais via `pnpm country:build BA`.
 - [ ] **5.4 — Especial "Para entrar no clima: Filmes, Séries, Livros e Música":**
-  - [x] Adicionar seção opcional `culturalMedia` em `overview` e criar **5ª aba no Guia Completo do País** (`CountryGuideModal.tsx`) 100% offline e sem API paga (estreando na Hungria!).
+  - [x] Adicionar seção opcional `culturalMedia` em `overview` e criar **5ª aba no Guia Completo do País** (`CountryGuideModal.tsx`) 100% offline e sem API paga (já ativa em Hungria, República Tcheca e Bósnia!).
   - [ ] Enriquecer cada obra com **capa/pôster automático** (Wikipédia + Open Library para livros + TMDB gratuito opcional para pôsteres de cinema) e botões externos diretos:
     - **Filmes, séries e documentários:** botão **"Onde assistir (JustWatch BR)"** + Trailer;
     - **Livros:** botão **"Ver no Goodreads"**;
     - **Música:** plataforma a definir (ex.: Spotify / YouTube Music).
-  - [ ] Preencher `culturalMedia` também para BA, RS, PL (e CZ já inclui).
+  - [ ] Preencher `culturalMedia` também para RS e PL (HU, CZ e BA já incluem).
 
 ---
 

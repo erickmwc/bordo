@@ -1,6 +1,6 @@
 {
   "schemaVersion": "bordo-countries-index-v1",
-  "generatedAt": "2026-12-22T20:52:52.621Z",
+  "generatedAt": "2026-12-22T21:31:00.892Z",
   "countries": [
     {
       "code": "HU",
@@ -16,6 +16,36 @@
       "sizeKb": 2243,
       "contentHash": "5beaf9385154c29007daef56e77856141ecd4ebde693dc75d2ed23e757315d54",
       "generatedAt": "2026-12-22T19:52:37.299Z"
+    },
+    {
+      "code": "CZ",
+      "name": "República Tcheca",
+      "continent": "Europa",
+      "schemaVersion": "bordo-country-master-v2",
+      "hasFullGuide": true,
+      "placesCount": 649,
+      "regionsCount": 5,
+      "foodCount": 27,
+      "mediaCount": 18,
+      "sizeBytes": 2146738,
+      "sizeKb": 2096,
+      "contentHash": "e53c5c2aa489c25267cd88f8dfd574cca77b54a276317061fbef1bec7c8afa63",
+      "generatedAt": "2026-12-22T21:30:48.068Z"
+    },
+    {
+      "code": "BA",
+      "name": "Bósnia e Herzegovina",
+      "continent": "Europa",
+      "schemaVersion": "bordo-country-master-v2",
+      "hasFullGuide": true,
+      "placesCount": 600,
+      "regionsCount": 5,
+      "foodCount": 28,
+      "mediaCount": 20,
+      "sizeBytes": 2005483,
+      "sizeKb": 1958,
+      "contentHash": "136a8a9fa1478fb6a3c81a472009f5773ed42355fbb96fe7fb43df33803be2e9",
+      "generatedAt": "2026-12-22T21:31:00.797Z"
     },
     {
       "code": "PL",
@@ -46,36 +76,6 @@
       "sizeKb": 993,
       "contentHash": "f01c14bef96e416cb7330345a04576a09a3edb44af452e8c5a4b3ffbe57b9d7e",
       "generatedAt": "2026-12-22T17:32:07.570Z"
-    },
-    {
-      "code": "BA",
-      "name": "Bósnia e Herzegovina",
-      "continent": "Europa",
-      "schemaVersion": "bordo-country-master-v2",
-      "hasFullGuide": true,
-      "placesCount": 124,
-      "regionsCount": 5,
-      "foodCount": 23,
-      "mediaCount": 0,
-      "sizeBytes": 467815,
-      "sizeKb": 457,
-      "contentHash": "d87775a5c3bdf24f21bdfe47f4e410f5edddc3157d9cf720fc9dd43b8f11b9c6",
-      "generatedAt": "2026-12-22T12:52:11.084Z"
-    },
-    {
-      "code": "CZ",
-      "name": "República Tcheca",
-      "continent": "Europa",
-      "schemaVersion": "bordo-country-v1",
-      "hasFullGuide": false,
-      "placesCount": 60,
-      "regionsCount": 0,
-      "foodCount": 0,
-      "mediaCount": 0,
-      "sizeBytes": 64690,
-      "sizeKb": 63,
-      "contentHash": "0f98595e9456f4bc96445fc71996e20e19291028c03f4053f941024c2811b812",
-      "generatedAt": "2026-12-22T01:14:36.240Z"
     }
   ]
 }
