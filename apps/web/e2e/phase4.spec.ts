@@ -258,5 +258,18 @@ test.describe('Fase 4 — Modo Hoje, Captura GPS, Passos Automáticos e Fotos EX
       path: `${SCREENSHOT_DIR}/phase4-roteiro-photos-${projectName}-light.png`,
       fullPage: false,
     });
+
+    // Fechar drawer e testar o Autoplanejador com interesses + roteiros próximos
+    await page.getByTestId('item-detail-drawer').getByRole('button', { name: 'Fechar' }).click();
+    await page.getByTestId('day-auto-plan-btn').click();
+    await expect(page.getByTestId('auto-plan-modal-body')).toBeVisible();
+    await expect(page.getByTestId('auto-plan-preview')).toBeVisible();
+    await page.getByTestId('auto-plan-interest-museums').click();
+    await page.waitForTimeout(300);
+    await page.screenshot({
+      path: `${SCREENSHOT_DIR}/phase4-autoplan-modal-${projectName}-light.png`,
+      fullPage: false,
+    });
+    await page.keyboard.press('Escape');
   });
 });

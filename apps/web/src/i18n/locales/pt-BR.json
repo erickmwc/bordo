@@ -706,5 +706,43 @@
     "unlinkedPhotosTitle": "Outras fotos do dia ({{count}})",
     "emptyStepsTitle": "Nenhum Passo detectado neste dia ainda",
     "emptyStepsDescription": "Ligue o rastreio GPS ao sair para passear — ou clique em \"Simular trilha (teste)\" para experimentar a detecção automática agora."
+  },
+  "autoPlan": {
+    "button": "Autoplanejar",
+    "title": "Autoplanejar roteiro",
+    "subtitle": "Agrupa atrações próximas, soma duração + deslocamentos e prioriza seus interesses — 100% offline e sem gastar tokens.",
+    "scopeLabel": "O que organizar",
+    "scopeCity": "Cidade inteira",
+    "scopeDay": "Só este dia",
+    "paceLabel": "Ritmo dos passeios",
+    "paces": {
+      "relaxed": { "label": "Tranquilo", "hours": "~5h30/dia" },
+      "balanced": { "label": "Equilibrado", "hours": "~7h30/dia" },
+      "intense": { "label": "Intenso", "hours": "~9h30/dia" }
+    },
+    "interestsLabel": "Seus interesses (ajusta prioridades e sugestões)",
+    "interests": {
+      "museums": "Museus e História",
+      "panoramics": "Mirantes e Panorâmicas",
+      "monuments": "Monumentos",
+      "food": "Gastronomia e Cafés",
+      "nature_daytrips": "Natureza e Bate-Voltas"
+    },
+    "includeIdeas": "Incluir lugares do Banco de Ideias desta cidade",
+    "fillSuggestedTimes": "Preencher horários aproximados nas paradas flexíveis",
+    "suggestionsTitle": "Sugestões offline conforme seus interesses",
+    "selectedCount": "{{count}} incluída(s)",
+    "inCitySuggestions": "Dentro de {{city}}",
+    "nearbyDayTripsTitle": "Roteiros próximos / Bate-voltas saindo de {{city}} (até 130 km)",
+    "previewTitle": "Prévia da organização",
+    "comfort": {
+      "light": "Dia leve",
+      "balanced": "Equilibrado",
+      "packed": "Dia corrido"
+    },
+    "freeDay": "Dia livre — marque sugestões acima para preencher ou aproveite sem pressa.",
+    "overflowTitle": "{{count}} parada(s) foram mantidas no Banco de Ideias para não sobrecarregar o ritmo escolhido:",
+    "zeroTokensNote": "Motor matemático local · 0 tokens · Reversível com Desfazer (Ctrl+Z)",
+    "applyBtn": "Aplicar no roteiro"
   }
 }

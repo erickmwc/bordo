@@ -6,6 +6,7 @@ export * from './sync/merge.js';
 export * from './money/index.js';
 export * from './geo/index.js';
 export * from './optimize/index.js';
+export * from './optimize/planner.js';
 export * from './gmaps/index.js';
 export * from './health/index.js';
 export * from './intl/format.js';

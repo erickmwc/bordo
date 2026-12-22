@@ -39,6 +39,7 @@ import {
   Route,
   StickyNote,
   Undo2,
+  Wand2,
 } from 'lucide-react';
 import { motion, useReducedMotion } from 'motion/react';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
@@ -77,6 +78,7 @@ import {
 import { cn } from '@/lib/utils';
 import { TripMap } from '@/map/TripMap';
 import { AddItemModal } from './AddItemModal';
+import { AutoPlanModal } from './AutoPlanModal';
 import { SortableItineraryItemCard, TravelConnector } from './ItineraryItemCard';
 import { ItemDetailDrawer } from './ItemDetailDrawer';
 import { OptimizeDayModal } from './OptimizeDayModal';
@@ -231,6 +233,7 @@ export function ItineraryPage() {
 
   const [optimizeOpen, setOptimizeOpen] = useState(false);
   const [optimizeResult, setOptimizeResult] = useState<DayOptimizationResult | null>(null);
+  const [autoPlanOpen, setAutoPlanOpen] = useState(false);
 
   // Nota do dia
   const [editingNote, setEditingNote] = useState(false);
@@ -954,8 +957,19 @@ export function ItineraryPage() {
           )}
         </div>
 
-        {/* Atalhos rápidos do dia: Otimizar rota + Descobrir na cidade */}
+        {/* Atalhos rápidos do dia: Autoplanejar + Otimizar rota + Descobrir na cidade */}
         <div className="flex flex-wrap items-center gap-1.5 pt-0.5">
+          <Button
+            type="button"
+            size="sm"
+            variant="secondary"
+            onClick={() => setAutoPlanOpen(true)}
+            data-testid="day-auto-plan-btn"
+            className="h-8 text-xs border-terracotta/40 text-terracotta hover:bg-terracotta/10"
+          >
+            <Wand2 className="h-3.5 w-3.5" />
+            {t('autoPlan.button')}
+          </Button>
           {dayItems.length >= 2 && (
             <Button
               type="button"
@@ -1330,6 +1344,18 @@ export function ItineraryPage() {
         itemsById={itemsById}
         distanceUnit={distanceUnit}
         onConfirm={() => void handleConfirmOptimize()}
+      />
+
+      <AutoPlanModal
+        open={autoPlanOpen}
+        onOpenChange={setAutoPlanOpen}
+        tripId={trip.id}
+        selectedDate={selectedDate}
+        activeDestination={activeDestination}
+        allItems={items ?? []}
+        placesMap={placesMap}
+        reservations={reservations ?? []}
+        distanceUnit={distanceUnit}
       />
     </TripShellLayout>
   );
