@@ -25,6 +25,10 @@ Este documento organiza, em português simples, o plano estratégico para evolui
 - [ ] **5.3 — Expansão opcional da Bósnia (`BA`):** ampliar Sarajevo (25 → ~70) e Herzegovina/Mostar (25 → ~50) usando lotes temáticos.
 - [ ] **5.4 — Especial "Para entrar no clima: Filmes, Séries, Livros e Música":**
   - [x] Adicionar seção opcional `culturalMedia` em `overview` e criar **5ª aba no Guia Completo do País** (`CountryGuideModal.tsx`) 100% offline e sem API paga (estreando na Hungria!).
+  - [ ] Enriquecer cada obra com **capa/pôster automático** (Wikipédia + Open Library para livros + TMDB gratuito opcional para pôsteres de cinema) e botões externos diretos:
+    - **Filmes, séries e documentários:** botão **"Onde assistir (JustWatch BR)"** + Trailer;
+    - **Livros:** botão **"Ver no Goodreads"**;
+    - **Música:** plataforma a definir (ex.: Spotify / YouTube Music).
   - [ ] Preencher `culturalMedia` também para BA, RS, PL (e CZ já inclui).
 
 ---
