@@ -1,4 +1,5 @@
 import { haversineKm } from '../geo/index.js';
+import { getLocalDateFromIso } from '../intl/time.js';
 import type { TripPhoto, TripStep } from '../schemas/entities.js';
 
 export interface PhotoMetadataLike {
@@ -31,14 +32,6 @@ export interface PhotoStepMatch {
   timeDiffMinutes: number;
 }
 
-function extractDate(iso: string): string {
-  const match = iso.match(/^(\d{4}-\d{2}-\d{2})/);
-  if (match?.[1]) return match[1];
-  const parsed = new Date(iso);
-  if (Number.isNaN(parsed.getTime())) return '';
-  return parsed.toISOString().slice(0, 10);
-}
-
 function minutesOutsideInterval(takenMs: number, startMs: number, endMs: number): number {
   if (takenMs >= startMs && takenMs <= endMs) return 0;
   if (takenMs < startMs) return (startMs - takenMs) / 60_000;
@@ -69,7 +62,7 @@ export function matchPhotoToStep(
   const takenMs = new Date(photo.takenAt).getTime();
   if (Number.isNaN(takenMs)) return null;
 
-  const photoDate = extractDate(photo.takenAt);
+  const photoDate = getLocalDateFromIso(photo.takenAt);
   const hasGps =
     photo.lat !== null &&
     photo.lng !== null &&

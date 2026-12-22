@@ -1,6 +1,6 @@
 import { estimateTravelBetween, haversineKm, type Coordinates } from '../geo/index.js';
 import type { ItineraryItemType, PlaceCategory } from '../schemas/entities.js';
-import { optimizeDayOrder } from './index.js';
+import { optimizeSegment } from './index.js';
 import {
   DEFAULT_TRAVELER_PROFILE,
   scorePlaceForTraveler,
@@ -30,23 +30,31 @@ export interface PaceConfig {
   bufferMinutes: number;
   /** Horário padrão de início do passeio (em minutos desde 00:00) */
   defaultStartMinutes: number;
+  /** Até que horas ainda se sugere visitar algo sem horário marcado (em minutos desde 00:00) */
+  latestVisitEndMinutes: number;
 }
+
+/** Refeições sem horário marcado podem terminar mais tarde que as visitas */
+const LATEST_MEAL_END_MINUTES = 22 * 60 + 30;
 
 export const PACE_CONFIGS: Record<TripPace, PaceConfig> = {
   relaxed: {
     maxActiveMinutes: 330, // 5h30
     bufferMinutes: 20,
     defaultStartMinutes: 9 * 60 + 30, // 09:30
+    latestVisitEndMinutes: 18 * 60 + 30, // 18:30
   },
   balanced: {
     maxActiveMinutes: 450, // 7h30
     bufferMinutes: 15,
     defaultStartMinutes: 9 * 60, // 09:00
+    latestVisitEndMinutes: 19 * 60, // 19:00
   },
   intense: {
     maxActiveMinutes: 570, // 9h30
     bufferMinutes: 10,
     defaultStartMinutes: 8 * 60 + 30, // 08:30
+    latestVisitEndMinutes: 20 * 60, // 20:00
   },
 };
 
@@ -98,6 +106,8 @@ export interface PlannedStopSchedule {
   travelFromPrevKm: number;
   travelMode: 'walk' | 'drive' | null;
   interestMatch: boolean;
+  /** Dois compromissos com horário marcado que não cabem um depois do outro */
+  conflictsWithPrevious: boolean;
 }
 
 export interface PlannedDayResult {
@@ -364,8 +374,101 @@ function estimateSegmentTravel(a: Coordinates | null, b: Coordinates | null): {
   };
 }
 
+interface SingleDaySchedule {
+  day: PlannedDayResult;
+  /** Paradas sem horário marcado que não cabem no dia sem invadir a noite */
+  unscheduledIds: string[];
+}
+
 /**
- * Calcula a programação (ordem ótima + tempos de visita/deslocamento + horários sugeridos)
+ * Distribui as paradas sem horário marcado nos intervalos livres entre os compromissos fixos,
+ * em ordem de relógio. Em cada intervalo escolhe a parada mais próxima que ainda termina a tempo
+ * de chegar ao próximo compromisso; o que não cabe antes do fim do dia fica de fora.
+ */
+function arrangeStopsByClock(
+  dayStops: readonly PlannerStopInput[],
+  lodging: Coordinates | null,
+  pace: TripPace,
+): { ordered: PlannerStopInput[]; unscheduled: PlannerStopInput[] } {
+  const cfg = PACE_CONFIGS[pace];
+  const startOf = (stop: PlannerStopInput) => parseHmToMinutes(stop.startTime);
+  const fixed = dayStops
+    .filter((s) => startOf(s) !== null)
+    .sort((a, b) => startOf(a)! - startOf(b)!);
+  let pending = dayStops.filter((s) => startOf(s) === null);
+
+  const ordered: PlannerStopInput[] = [];
+  let cursor = cfg.defaultStartMinutes;
+  let position: Coordinates | null = lodging;
+
+  /** Horário de término da sequência, ou `null` se alguma parada estourar o limite. */
+  const simulate = (
+    segment: readonly PlannerStopInput[],
+    next: PlannerStopInput | null,
+  ): number | null => {
+    let time = cursor;
+    let from = position;
+    let isFirstOfDay = ordered.length === 0;
+    for (const stop of segment) {
+      time += estimateSegmentTravel(from, stop.coordinates).minutes;
+      if (!isFirstOfDay) time += cfg.bufferMinutes;
+      time += getEffectiveDurationMinutes(stop);
+      const isMeal =
+        stop.type === 'meal' || stop.category === 'restaurant' || stop.category === 'cafe';
+      if (time > (isMeal ? LATEST_MEAL_END_MINUTES : cfg.latestVisitEndMinutes)) return null;
+      isFirstOfDay = false;
+      from = stop.coordinates ?? from;
+    }
+    if (next) {
+      const travelToNext = estimateSegmentTravel(from, next.coordinates).minutes;
+      if (time + travelToNext + cfg.bufferMinutes > startOf(next)!) return null;
+    }
+    return time;
+  };
+
+  const fillGap = (next: PlannerStopInput | null) => {
+    let segment: PlannerStopInput[] = [];
+    for (;;) {
+      const from = [...segment].reverse().find((s) => s.coordinates)?.coordinates ?? position;
+      const candidates = pending
+        .filter((s) => !segment.includes(s) && simulate([...segment, s], next) !== null)
+        .map((s) => ({
+          stop: s,
+          km: from && s.coordinates ? haversineKm(from, s.coordinates) : Infinity,
+        }));
+      if (candidates.length === 0) break;
+      // Empate (ou parada sem coordenada) preserva a ordem original
+      const best = candidates.reduce((acc, c) => (c.km < acc.km ? c : acc));
+      segment.push(best.stop);
+    }
+
+    // Refina a ordem do trecho com 2-opt, desde que continue cabendo no intervalo
+    const byId = new Map(segment.map((s) => [s.id, s]));
+    const refined = optimizeSegment(segment, position, next?.coordinates ?? null).map(
+      (s) => byId.get(s.id)!,
+    );
+    if (simulate(refined, next) !== null) segment = refined;
+
+    cursor = simulate(segment, next) ?? cursor;
+    pending = pending.filter((s) => !segment.includes(s));
+    ordered.push(...segment);
+    position = [...segment].reverse().find((s) => s.coordinates)?.coordinates ?? position;
+  };
+
+  for (const stop of fixed) {
+    fillGap(stop);
+    ordered.push(stop);
+    // Compromisso de madrugada (voo às 6h) não antecipa o início das visitas do dia
+    cursor = Math.max(cursor, startOf(stop)! + getEffectiveDurationMinutes(stop));
+    position = stop.coordinates ?? position;
+  }
+  fillGap(null);
+
+  return { ordered, unscheduled: pending };
+}
+
+/**
+ * Calcula a programação (ordem + tempos de visita/deslocamento + horários sugeridos)
  * para um único dia.
  */
 function buildSingleDaySchedule(
@@ -375,25 +478,13 @@ function buildSingleDaySchedule(
   pace: TripPace,
   capacityFactor: number,
   interests: readonly TravelerInterest[],
-): PlannedDayResult {
+): SingleDaySchedule {
   const cfg = PACE_CONFIGS[pace];
   const budgetMinutes = Math.round(cfg.maxActiveMinutes * capacityFactor);
-
-  const opt = optimizeDayOrder(
-    dayStops.map((s) => ({
-      id: s.id,
-      coordinates: s.coordinates,
-      startTime: s.startTime,
-    })),
-    lodging,
-  );
-
-  const stopMap = new Map(dayStops.map((s) => [s.id, s]));
-  const ordered = opt.optimizedOrderIds
-    .map((id) => stopMap.get(id))
-    .filter((s): s is PlannerStopInput => Boolean(s));
+  const { ordered, unscheduled } = arrangeStopsByClock(dayStops, lodging, pace);
 
   let cursorMin = cfg.defaultStartMinutes;
+  let previousEndMin = 0;
   let prevCoords: Coordinates | null = lodging;
   let totalVisitMinutes = 0;
   let totalTravelMinutes = 0;
@@ -419,6 +510,13 @@ function buildSingleDaySchedule(
     const fixedStart = parseHmToMinutes(stop.startTime);
     const arrivalMin = cursorMin + travel.minutes + buffer;
     const startMin = fixedStart !== null ? fixedStart : arrivalMin;
+    const prevStop = ordered[i - 1];
+    const conflictsWithPrevious =
+      fixedStart !== null &&
+      prevStop !== undefined &&
+      parseHmToMinutes(prevStop.startTime) !== null &&
+      fixedStart < previousEndMin;
+    previousEndMin = startMin + duration;
     const endMin = startMin + duration;
 
     totalVisitMinutes += duration;
@@ -445,6 +543,7 @@ function buildSingleDaySchedule(
       travelFromPrevKm: i === 0 && !lodging ? 0 : Number(travel.km.toFixed(2)),
       travelMode: i === 0 && !lodging ? null : travel.mode,
       interestMatch: matched.length > 0,
+      conflictsWithPrevious,
     });
   }
 
@@ -454,15 +553,18 @@ function buildSingleDaySchedule(
     ratio <= 0.72 ? 'light' : ratio <= 1.12 ? 'balanced' : 'packed';
 
   return {
-    date,
-    stops: scheduled,
-    totalVisitMinutes,
-    totalTravelMinutes,
-    totalBufferMinutes,
-    totalActiveMinutes,
-    budgetMinutes,
-    totalDistanceKm: Number(totalDistanceKm.toFixed(2)),
-    comfortLevel,
+    day: {
+      date,
+      stops: scheduled,
+      totalVisitMinutes,
+      totalTravelMinutes,
+      totalBufferMinutes,
+      totalActiveMinutes,
+      budgetMinutes,
+      totalDistanceKm: Number(totalDistanceKm.toFixed(2)),
+      comfortLevel,
+    },
+    unscheduledIds: unscheduled.map((s) => s.id),
   };
 }
 
@@ -568,7 +670,8 @@ function groupCentroid(stops: readonly PlannerStopInput[]): Coordinates | null {
  * 3. Prioriza atrações que batem com os `interests` do viajante quando o tempo é limitado.
  * 4. Respeita o orçamento de horas por dia (`pace`: tranquilo / equilibrado / intenso)
  *    somando duração de visita + deslocamentos estimados + folga entre paradas.
- * 5. Ordena cada dia com 2-opt saindo da hospedagem da noite e calcula horários sugeridos.
+ * 5. Encaixa as paradas livres nos intervalos entre os compromissos com horário marcado, sempre
+ *    em ordem de relógio e saindo da hospedagem da noite; o que não cabe vai para `overflowIds`.
  */
 export function autoPlanItinerary(params: {
   days: readonly PlannerDaySlot[];
@@ -604,10 +707,10 @@ export function autoPlanItinerary(params: {
     }
   }
 
-  // Caso de 1 único dia: apenas otimiza ordem, verifica orçamento e calcula horários
+  // Caso de 1 único dia: ordena pelo relógio e devolve o que não cabe antes do fim do dia
   if (days.length === 1) {
     const slot = days[0]!;
-    const dayResult = buildSingleDaySchedule(
+    const { day: dayResult, unscheduledIds } = buildSingleDaySchedule(
       slot.date,
       stops,
       slot.lodgingCoordinates ?? null,
@@ -621,7 +724,7 @@ export function autoPlanItinerary(params: {
       origOrder.length !== nextOrder.length || origOrder.some((id, idx) => id !== nextOrder[idx]);
     return {
       days: [dayResult],
-      overflowIds: [],
+      overflowIds: unscheduledIds,
       originalDistanceKm: Number(originalDistanceKm.toFixed(2)),
       plannedDistanceKm: dayResult.totalDistanceKm,
       savedKm: Number(Math.max(0, originalDistanceKm - dayResult.totalDistanceKm).toFixed(2)),
@@ -700,16 +803,18 @@ export function autoPlanItinerary(params: {
     days.map((d) => [d.date, Math.round(cfg.maxActiveMinutes * (d.capacityFactor ?? 1))]),
   );
 
+  /** Minutos ativos do dia, ou `Infinity` se alguma parada não couber nos intervalos livres. */
   const estimateBucketMinutes = (date: string, list: readonly PlannerStopInput[]): number => {
     const slot = days.find((d) => d.date === date);
-    return buildSingleDaySchedule(
+    const { day, unscheduledIds } = buildSingleDaySchedule(
       date,
       list,
       slot?.lodgingCoordinates ?? null,
       pace,
       slot?.capacityFactor ?? 1,
       interests,
-    ).totalActiveMinutes;
+    );
+    return unscheduledIds.length > 0 ? Infinity : day.totalActiveMinutes;
   };
 
   const overflowPool: PlannerStopInput[] = [];
@@ -791,7 +896,7 @@ export function autoPlanItinerary(params: {
   }
 
   // Quinto: montar resultado final ordenado por dia com horários e distâncias
-  const plannedDays = days.map((d) =>
+  const schedules = days.map((d) =>
     buildSingleDaySchedule(
       d.date,
       dayBuckets.get(d.date) ?? [],
@@ -801,6 +906,8 @@ export function autoPlanItinerary(params: {
       interests,
     ),
   );
+  const plannedDays = schedules.map((s) => s.day);
+  overflowIds.push(...schedules.flatMap((s) => s.unscheduledIds));
 
   const plannedDistanceKm = Number(
     plannedDays.reduce((acc, d) => acc + d.totalDistanceKm, 0).toFixed(2),

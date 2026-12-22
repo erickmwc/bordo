@@ -1,3 +1,5 @@
+import { toLocalIsoString } from '../intl/time.js';
+
 export interface ImportedTrackPoint {
   recordedAt: string;
   lat: number;
@@ -203,8 +205,11 @@ export function generateSimulatedStayTrack(params: {
 
   const hh = String(startHour).padStart(2, '0');
   const baseMs = new Date(`${date}T${hh}:00:00${tzOffset}`).getTime();
+  const [, sign, offsetHours, offsetMins] = tzOffset.match(/^([+-])(\d{2}):(\d{2})$/) ?? [];
+  const tzMinutes =
+    (sign === '-' ? -1 : 1) * (Number(offsetHours ?? 0) * 60 + Number(offsetMins ?? 0));
   const formatAt = (offsetMinutes: number) =>
-    new Date(baseMs + offsetMinutes * 60_000).toISOString();
+    toLocalIsoString(new Date(baseMs + offsetMinutes * 60_000), tzMinutes);
 
   // 1. Aproximação (3 pontos a ~400m -> 220m de distância)
   const points: ImportedTrackPoint[] = [

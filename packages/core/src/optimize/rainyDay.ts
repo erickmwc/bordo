@@ -1,5 +1,6 @@
 import { estimateTravelBetween, haversineKm, type Coordinates } from '../geo/index.js';
 import type { ItineraryItemStatus, ItineraryItemType, PlaceCategory } from '../schemas/entities.js';
+import { checkOpeningForDate, type OpeningCheckResult } from './openingHours.js';
 import {
   DEFAULT_TRAVELER_PROFILE,
   scorePlaceForTraveler,
@@ -9,13 +10,6 @@ import type { CatalogPlaceCandidate } from './planner.js';
 
 export type RainWindow = 'now' | 'afternoon' | 'full_day';
 export type RainExposure = 'indoor_safe' | 'outdoor_exposed' | 'unknown';
-export type OpeningDayStatus = 'open' | 'closed' | 'unknown';
-
-export interface OpeningCheckResult {
-  status: OpeningDayStatus;
-  closingTimeLabel: string | null;
-  note: string;
-}
 
 export interface RainyStopInput {
   id: string;
@@ -82,175 +76,6 @@ export interface RainyDayPlanResult {
   indoorSuggestions: RainyIndoorSuggestion[];
   /** Quantas paradas expostas à chuva foram encontradas no recorte escolhido */
   exposedCount: number;
-}
-
-const WEEKDAY_NAMES_PT = [
-  'domingo',
-  'segunda',
-  'terça',
-  'quarta',
-  'quinta',
-  'sexta',
-  'sábado',
-];
-
-const WEEKDAY_TOKEN_TO_INDEX: Record<string, number> = {
-  dom: 0,
-  domingo: 0,
-  domingos: 0,
-  seg: 1,
-  segunda: 1,
-  segundas: 1,
-  ter: 2,
-  terca: 2,
-  tercas: 2,
-  qua: 3,
-  quarta: 3,
-  quartas: 3,
-  qui: 4,
-  quinta: 4,
-  quintas: 4,
-  sex: 5,
-  sexta: 5,
-  sextas: 5,
-  sab: 6,
-  sabado: 6,
-  sabados: 6,
-};
-
-function stripAccents(input: string): string {
-  return input
-    .normalize('NFD')
-    .replace(/[\u0300-\u036f]/g, '')
-    .toLowerCase();
-}
-
-export function getWeekdayFromDate(dateStr: string): number {
-  const m = dateStr.match(/^(\d{4})-(\d{2})-(\d{2})$/);
-  if (!m) return 0;
-  const d = new Date(Date.UTC(Number(m[1]), Number(m[2]) - 1, Number(m[3]), 12, 0, 0));
-  return d.getUTCDay();
-}
-
-function expandDayRange(startDay: number, endDay: number): Set<number> {
-  const set = new Set<number>();
-  let cur = startDay;
-  for (let i = 0; i < 7; i++) {
-    set.add(cur);
-    if (cur === endDay) break;
-    cur = (cur + 1) % 7;
-  }
-  return set;
-}
-
-/**
- * Valida se um lugar provavelmente está aberto em uma data específica (`YYYY-MM-DD`)
- * a partir do texto de funcionamento (`openingHours` / `openingPattern`), evitando
- * sugerir museus fechados às segundas ou domingos!
- */
-export function checkOpeningForDate(
-  openingPattern: string | null | undefined,
-  dateStr: string,
-): OpeningCheckResult {
-  if (!openingPattern || openingPattern.trim().length < 2) {
-    return {
-      status: 'unknown',
-      closingTimeLabel: null,
-      note: 'Confirme o horário',
-    };
-  }
-
-  const weekday = getWeekdayFromDate(dateStr);
-  const rawNorm = stripAccents(openingPattern);
-
-  // Extrair horário de fechamento mais provável (ex.: "9h-18h", "10:00–17:30", "até 19h")
-  let closingTimeLabel: string | null = null;
-  const rangeTime = rawNorm.match(/\b\d{1,2}(?:[:h]\d{2}|h)?\s*[-–—a]\s*(\d{1,2})(?:[:h](\d{2})|h)\b/);
-  const untilTime = rawNorm.match(/\bate\s+(?:as\s+)?(\d{1,2})(?:[:h](\d{2})|h)\b/);
-  const matchTime = rangeTime || untilTime;
-  if (matchTime) {
-    const hh = matchTime[1];
-    const mm = matchTime[2];
-    closingTimeLabel = mm && mm !== '00' ? `aberto até ${hh}h${mm}` : `aberto até ${hh}h`;
-  }
-
-  // 1. Verificar menções explícitas de fechamento (ex.: "fechado às segundas", "fecha aos domingos")
-  const closedClauseRegex = /(?:fechad[oa]s?|fecha[m]?|encerra[m]?)\s+(?:as?|aos?|em|na|no|nas|nos)?\s*([^.;()]+)/g;
-  let cm: RegExpExecArray | null;
-  while ((cm = closedClauseRegex.exec(rawNorm)) !== null) {
-    const clause = cm[1] ?? '';
-    for (const [token, dayIdx] of Object.entries(WEEKDAY_TOKEN_TO_INDEX)) {
-      const tokenRe = new RegExp(`\\b${token}\\b`);
-      if (tokenRe.test(clause) && dayIdx === weekday) {
-        return {
-          status: 'closed',
-          closingTimeLabel: null,
-          note: `Fechado às ${WEEKDAY_NAMES_PT[weekday]}s`,
-        };
-      }
-    }
-  }
-
-  // 2. Verificar faixas de abertura explícitas (ex.: "ter-dom", "seg-sex", "ter-sab")
-  if (/\btodos os dias\b|\bdiariamente\b|\b24h\b|\bacesso livre\b|\baberto o ano todo\b/.test(rawNorm)) {
-    return {
-      status: 'open',
-      closingTimeLabel,
-      note: closingTimeLabel ?? 'Aberto todos os dias',
-    };
-  }
-
-  const rangeDayRe = /\b(dom(?:ingo)?|seg(?:unda)?|ter(?:ca)?|qua(?:rta)?|qui(?:nta)?|sex(?:ta)?|sab(?:ado)?)\s*[-–—a]\s*(dom(?:ingo)?|seg(?:unda)?|ter(?:ca)?|qua(?:rta)?|qui(?:nta)?|sex(?:ta)?|sab(?:ado)?)\b/g;
-  const openDays = new Set<number>();
-  let rm: RegExpExecArray | null;
-  while ((rm = rangeDayRe.exec(rawNorm)) !== null) {
-    const startIdx = WEEKDAY_TOKEN_TO_INDEX[rm[1] ?? ''];
-    const endIdx = WEEKDAY_TOKEN_TO_INDEX[rm[2] ?? ''];
-    if (startIdx !== undefined && endIdx !== undefined) {
-      for (const d of expandDayRange(startIdx, endIdx)) {
-        openDays.add(d);
-      }
-    }
-  }
-
-  // Também reconhecer menção isolada como "sáb 10h-15h" se já houver faixa
-  if (openDays.size > 0) {
-    for (const [token, dayIdx] of Object.entries(WEEKDAY_TOKEN_TO_INDEX)) {
-      const isolatedRe = new RegExp(`\\b${token}\\b\\s+\\d{1,2}[h:]`);
-      if (isolatedRe.test(rawNorm)) {
-        openDays.add(dayIdx);
-      }
-    }
-
-    if (!openDays.has(weekday)) {
-      return {
-        status: 'closed',
-        closingTimeLabel: null,
-        note: `Possivelmente fechado (${WEEKDAY_NAMES_PT[weekday]})`,
-      };
-    }
-
-    return {
-      status: 'open',
-      closingTimeLabel,
-      note: closingTimeLabel ?? 'Aberto neste dia',
-    };
-  }
-
-  // Se há horário mas sem dias especificados, trata como aberto/indefinido com nota
-  if (closingTimeLabel) {
-    return {
-      status: 'open',
-      closingTimeLabel,
-      note: closingTimeLabel,
-    };
-  }
-
-  return {
-    status: 'unknown',
-    closingTimeLabel: null,
-    note: 'Confirme o horário',
-  };
 }
 
 /**

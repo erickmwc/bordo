@@ -34,7 +34,7 @@ function routeDistanceKm(stops: readonly OptimizableStop[]): number {
  * Vizinho Mais Próximo seguido de refinamento 2-opt, respeitando âncoras opcionalmente
  * antes (`anchorBefore`) e depois (`anchorAfter`) do segmento.
  */
-function optimizeSegment(
+export function optimizeSegment(
   segment: readonly OptimizableStop[],
   anchorBefore: Coordinates | null,
   anchorAfter: Coordinates | null,

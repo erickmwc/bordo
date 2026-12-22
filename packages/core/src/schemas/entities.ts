@@ -357,6 +357,13 @@ export const ExpenseConversionSchema = z.object({
 });
 export type ExpenseConversion = z.infer<typeof ExpenseConversionSchema>;
 
+/** Quanto deste gasto saiu de cada lote de dinheiro vivo (permite devolver o saldo ao apagar/editar) */
+export const LotConsumptionSchema = z.object({
+  lotId: z.string().min(1),
+  amount: DecimalStringSchema,
+});
+export type LotConsumption = z.infer<typeof LotConsumptionSchema>;
+
 export const ExpenseSchema = SyncableFieldsSchema.extend({
   tripId: z.string().min(1),
   occurredAt: z.string().min(1),
@@ -371,6 +378,8 @@ export const ExpenseSchema = SyncableFieldsSchema.extend({
   splits: z.array(ExpenseSplitSchema).default([]),
   receiptDocumentId: z.string().nullable().default(null),
   conversion: ExpenseConversionSchema,
+  /** Ausente em gastos gravados antes desta informação existir */
+  lotConsumptions: z.array(LotConsumptionSchema).optional(),
 });
 export type Expense = z.infer<typeof ExpenseSchema>;
 

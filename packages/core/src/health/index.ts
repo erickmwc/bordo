@@ -1,4 +1,5 @@
 import { addDays, eachDayOfInterval, format, parseISO } from 'date-fns';
+import { compareOrderKeys } from '../ordering/index.js';
 import type {
   ChecklistItem,
   Destination,
@@ -122,7 +123,7 @@ export function evaluateTripHealth(input: TripHealthInput): TripHealthSummary {
   const { trip } = input;
   const destinations = input.destinations
     .filter((d) => !d.deletedAt)
-    .sort((a, b) => a.arrivalDate.localeCompare(b.arrivalDate) || a.orderKey.localeCompare(b.orderKey));
+    .sort((a, b) => a.arrivalDate.localeCompare(b.arrivalDate) || compareOrderKeys(a.orderKey, b.orderKey));
   const reservations = input.reservations.filter((r) => !r.deletedAt);
   const items = input.itineraryItems.filter((i) => !i.deletedAt);
   const checklistItems = input.checklistItems.filter((c) => !c.deletedAt);

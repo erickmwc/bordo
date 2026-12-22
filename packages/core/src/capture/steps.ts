@@ -1,4 +1,5 @@
 import { haversineKm } from '../geo/index.js';
+import { getLocalDateFromIso, getLocalTimeFromIso } from '../intl/time.js';
 import type { ItineraryItem, Place, TrackPoint, TripStep } from '../schemas/entities.js';
 
 export interface StepDetectionOptions {
@@ -47,22 +48,6 @@ export interface TrackPointLike {
 
 function haversineMeters(a: { lat: number; lng: number }, b: { lat: number; lng: number }): number {
   return haversineKm(a, b) * 1000;
-}
-
-function extractIsoDate(iso: string): string {
-  const match = iso.match(/^(\d{4}-\d{2}-\d{2})/);
-  if (match?.[1]) return match[1];
-  const parsed = new Date(iso);
-  if (Number.isNaN(parsed.getTime())) return '1970-01-01';
-  return parsed.toISOString().slice(0, 10);
-}
-
-function extractTimeHm(iso: string): string {
-  const match = iso.match(/T(\d{2}:\d{2})/);
-  if (match?.[1]) return match[1];
-  const parsed = new Date(iso);
-  if (Number.isNaN(parsed.getTime())) return '00:00';
-  return `${String(parsed.getHours()).padStart(2, '0')}:${String(parsed.getMinutes()).padStart(2, '0')}`;
 }
 
 function computeCentroid(points: readonly { lat: number; lng: number }[]): {
@@ -277,7 +262,7 @@ export function detectStepsFromTrackPoints(
 
     if (cluster.length >= minPoints && durationMinutes >= minDurationMinutes) {
       const center = computeCentroid(cluster);
-      const date = extractIsoDate(first.recordedAt);
+      const date = getLocalDateFromIso(first.recordedAt);
       const match = matchNearestPlace(
         center,
         date,
@@ -312,7 +297,7 @@ export function detectStepsFromTrackPoints(
         itineraryItemId: match.itineraryItemId,
         matchedPlaceName: match.matchedPlaceName,
         matchedDistanceMeters: match.matchedDistanceMeters,
-        title: existing?.title || match.matchedPlaceName || `Parada · ${extractTimeHm(first.recordedAt)}`,
+        title: existing?.title || match.matchedPlaceName || `Parada · ${getLocalTimeFromIso(first.recordedAt)}`,
         existingStepId: existing?.id ?? null,
       });
 

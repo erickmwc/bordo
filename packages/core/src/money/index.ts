@@ -5,6 +5,7 @@ import type {
   Expense,
   ExpenseConversion,
   ExpenseSplit,
+  LotConsumption,
   PaymentMethod,
 } from '../schemas/entities.js';
 
@@ -217,6 +218,8 @@ export function calculateWeightedAverageLotRate(
 
 export interface ConsumeLotsResult {
   updatedLots: CurrencyLot[];
+  /** Quanto saiu de cada lote (gravado no gasto para poder devolver depois) */
+  consumptions: LotConsumption[];
   conversion: ExpenseConversion;
   remainingShortfall: string;
 }
@@ -242,6 +245,7 @@ export function consumeCurrencyLotsWeightedAverage(
   if (available.lte(0) || spend.lte(0)) {
     return {
       updatedLots: [...lots],
+      consumptions: [],
       conversion: {
         billingCurrency: paidCurrency.toUpperCase(),
         rateUsed: '0',
@@ -260,6 +264,7 @@ export function consumeCurrencyLotsWeightedAverage(
   const shortfall = spend.minus(consumed);
   const ratio = consumed.div(available);
 
+  const consumptions: LotConsumption[] = [];
   const updatedLots = lots.map((lot) => {
     if (
       lot.currency.toUpperCase() !== currency.toUpperCase() ||
@@ -271,6 +276,7 @@ export function consumeCurrencyLotsWeightedAverage(
     if (rem.lte(0)) return lot;
     const deducted = rem.mul(ratio);
     const nextRem = Decimal.max(new Decimal(0), rem.minus(deducted));
+    consumptions.push({ lotId: lot.id, amount: rem.minus(nextRem).toFixed() });
     return {
       ...lot,
       amountRemaining: nextRem.toFixed(),
@@ -281,6 +287,7 @@ export function consumeCurrencyLotsWeightedAverage(
 
   return {
     updatedLots,
+    consumptions,
     conversion: {
       billingCurrency: paidCurrency.toUpperCase(),
       rateUsed: avgRate.toFixed(),
@@ -296,8 +303,83 @@ export function consumeCurrencyLotsWeightedAverage(
 }
 
 /**
+ * Devolve aos lotes o dinheiro vivo consumido por um gasto que está sendo apagado ou editado.
+ *
+ * Gastos antigos não guardavam de quais lotes saiu o dinheiro. Para eles, o total consumido é
+ * reconstruído pela conversão (valor cobrado ÷ custo médio) e devolvido proporcionalmente ao que
+ * falta em cada lote compatível, sem nunca passar da quantia comprada.
+ */
+export function restoreCurrencyLots(
+  lots: readonly CurrencyLot[],
+  expense: Pick<Expense, 'originalCurrency' | 'paidBy' | 'conversion' | 'lotConsumptions'>,
+): CurrencyLot[] {
+  if (expense.lotConsumptions) {
+    const byLot = new Map(expense.lotConsumptions.map((c) => [c.lotId, new Decimal(c.amount)]));
+    return lots.map((lot) => {
+      const back = byLot.get(lot.id);
+      if (!back) return lot;
+      const next = Decimal.min(lot.amountPurchased, new Decimal(lot.amountRemaining).plus(back));
+      return { ...lot, amountRemaining: next.toFixed() };
+    });
+  }
+
+  if (expense.conversion.rateSource !== 'currency_lot') return [...lots];
+  const rate = new Decimal(expense.conversion.rateUsed);
+  if (rate.lte(0)) return [...lots];
+  const consumed = new Decimal(expense.conversion.amountCharged).div(rate);
+
+  const missingIn = (lot: CurrencyLot): Decimal =>
+    lot.currency.toUpperCase() === expense.originalCurrency.toUpperCase() &&
+    lot.paidCurrency.toUpperCase() === expense.conversion.billingCurrency.toUpperCase() &&
+    lot.userId === expense.paidBy
+      ? Decimal.max(0, new Decimal(lot.amountPurchased).minus(lot.amountRemaining))
+      : new Decimal(0);
+
+  const totalMissing = lots.reduce((acc, lot) => acc.plus(missingIn(lot)), new Decimal(0));
+  if (totalMissing.lte(0)) return [...lots];
+  const ratio = Decimal.min(1, consumed.div(totalMissing));
+
+  return lots.map((lot) => {
+    const missing = missingIn(lot);
+    if (missing.lte(0)) return lot;
+    const next = new Decimal(lot.amountRemaining).plus(missing.mul(ratio));
+    // Divisões deixam resíduos na última casa; 10 casas bastam e evitam "454,9999…"
+    return { ...lot, amountRemaining: next.toDecimalPlaces(10).toFixed() };
+  });
+}
+
+export interface SplitValidation {
+  valid: boolean;
+  /** Soma informada, na mesma unidade do alvo */
+  sum: string;
+  /** Total do gasto (valor exato), 100 (percentual) ou `null` (cotas: qualquer soma positiva) */
+  expected: string | null;
+}
+
+/** Confere se a divisão fecha com o total antes de gravar o gasto (tolerância de 1 centavo). */
+export function validateExpenseSplits(
+  totalAmount: string,
+  splits: readonly ExpenseSplit[],
+): SplitValidation {
+  const sum = splits.reduce((acc, s) => acc.plus(s.value), new Decimal(0));
+  const mode = splits[0]?.mode;
+  if (mode !== 'exact' && mode !== 'percent') {
+    return { valid: splits.length === 0 || sum.gt(0), sum: sum.toFixed(), expected: null };
+  }
+  const expected = mode === 'exact' ? new Decimal(totalAmount) : new Decimal(100);
+  return {
+    valid: sum.minus(expected).abs().lte('0.01'),
+    sum: sum.toFixed(),
+    expected: expected.toFixed(),
+  };
+}
+
+/**
  * Calcula quanto cada membro deve de um valor total (na moeda base da viagem),
  * aceitando divisão por valor exato (`exact`), percentual (`percent`) ou cotas (`shares`).
+ *
+ * As partes sempre somam o total. Valores exatos são digitados na moeda do gasto, mas o total pode
+ * chegar aqui em outra moeda e com outra cotação; por isso valem como proporção.
  */
 export function calculateExpenseSplits(
   totalAmount: string,
@@ -307,31 +389,14 @@ export function calculateExpenseSplits(
   if (splits.length === 0) return {};
 
   const result: Record<string, Decimal> = {};
-  const firstMode = splits[0]?.mode;
 
-  if (firstMode === 'exact') {
+  let weightTotal = new Decimal(0);
+  for (const s of splits) weightTotal = weightTotal.plus(s.value);
+
+  if (weightTotal.gt(0)) {
     for (const s of splits) {
-      const prev = result[s.memberId] ?? new Decimal(0);
-      result[s.memberId] = prev.plus(new Decimal(s.value));
-    }
-  } else if (firstMode === 'percent') {
-    for (const s of splits) {
-      const share = total.mul(new Decimal(s.value)).div(100);
-      const prev = result[s.memberId] ?? new Decimal(0);
-      result[s.memberId] = prev.plus(share);
-    }
-  } else {
-    // shares (cotas)
-    let totalShares = new Decimal(0);
-    for (const s of splits) {
-      totalShares = totalShares.plus(new Decimal(s.value));
-    }
-    if (totalShares.gt(0)) {
-      for (const s of splits) {
-        const share = total.mul(new Decimal(s.value)).div(totalShares);
-        const prev = result[s.memberId] ?? new Decimal(0);
-        result[s.memberId] = prev.plus(share);
-      }
+      const share = total.mul(s.value).div(weightTotal);
+      result[s.memberId] = (result[s.memberId] ?? new Decimal(0)).plus(share);
     }
   }
 
