@@ -24,6 +24,17 @@ test.describe('Guia da Bósnia v2 + Pontuação 0-100 (Descobrir e Autoplanejado
     await page.getByTestId('discover-country-select').selectOption('BA');
     await expect(page.getByTestId('discover-results-count')).toContainText('124');
 
+    // Filtrar cidade-base Sarajevo e confirmar que os 25 lugares (incluindo arredores/bairros) aparecem
+    await page.getByTestId('discover-city-select').selectOption('Sarajevo');
+    await expect(page.getByTestId('discover-results-count')).toContainText('25');
+    await expect(page.getByTestId('discover-include-daytrips-toggle')).toBeVisible();
+    await page.getByTestId('discover-include-daytrips-toggle').click();
+    await expect(page.getByTestId('discover-results-count')).not.toContainText('25');
+    // Voltar para todos da Bósnia
+    await page.getByTestId('discover-include-daytrips-toggle').click();
+    await page.getByTestId('discover-city-select').selectOption('all');
+    await expect(page.getByTestId('discover-results-count')).toContainText('124');
+
     // Capturar tela Descobrir Bósnia (claro e escuro)
     await page.waitForTimeout(600);
     await page.screenshot({

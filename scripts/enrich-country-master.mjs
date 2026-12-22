@@ -135,11 +135,27 @@ async function fetchCommonsFileInfo(fileTitle) {
   };
 }
 
+const WIKI_LANGS_BY_COUNTRY = {
+  BA: ['en', 'bs', 'hr', 'sr', 'sh', 'pt'],
+  RS: ['en', 'sr', 'sh', 'hr', 'bs', 'pt'],
+  PL: ['en', 'pl', 'pt'],
+  HU: ['en', 'hu', 'pt'],
+  CZ: ['en', 'cs', 'pt'],
+};
+
+const COUNTRY_NAME_EN = {
+  BA: 'Bosnia',
+  RS: 'Serbia',
+  PL: 'Poland',
+  HU: 'Hungary',
+  CZ: 'Czech Republic',
+};
+
 /**
  * Busca foto e URL oficial na Wikipédia a partir de um `wikipediaTitle`.
  */
-async function fetchFromWikipedia(wikipediaTitle) {
-  const langs = ['en', 'bs', 'hr', 'sr', 'sh', 'pt'];
+async function fetchFromWikipedia(wikipediaTitle, countryCode = 'BA') {
+  const langs = WIKI_LANGS_BY_COUNTRY[countryCode] || ['en', 'pt'];
   const cleanTitle = wikipediaTitle.trim().replace(/ /g, '_');
 
   for (const lang of langs) {
@@ -260,10 +276,12 @@ function deriveFameScore(place, sitelinks) {
 }
 
 function resolveCanonicalRegion(fileBaseName, regionData, overviewRegions) {
+  const cleanFileBase = fileBaseName.replace(/-(lote|batch|parte)\d+$/i, '');
+
   const byExactId = overviewRegions.find((r) => r.id === regionData.regionId);
   if (byExactId) return byExactId;
 
-  const byFileId = overviewRegions.find((r) => r.id === fileBaseName);
+  const byFileId = overviewRegions.find((r) => r.id === cleanFileBase || r.id === fileBaseName);
   if (byFileId) return byFileId;
 
   const normalizedName = (regionData.regionName || '').toLowerCase();
@@ -275,12 +293,12 @@ function resolveCanonicalRegion(fileBaseName, regionData, overviewRegions) {
   if (byNamePrefix) return byNamePrefix;
 
   return {
-    id: regionData.regionId || fileBaseName,
-    name: regionData.regionName || fileBaseName,
+    id: regionData.regionId || cleanFileBase,
+    name: regionData.regionName || cleanFileBase,
   };
 }
 
-function buildCommonsQueriesForPlace(place) {
+function buildCommonsQueriesForPlace(place, countryCode = 'BA') {
   const queries = [];
   if (CURATED_COMMONS_HINTS[place.slug]) {
     queries.push(...CURATED_COMMONS_HINTS[place.slug]);
@@ -303,9 +321,10 @@ function buildCommonsQueriesForPlace(place) {
   if (place.wikipediaTitle) {
     queries.push(place.wikipediaTitle.replace(/_/g, ' '));
   }
-  // Fallback temático pela cidade
+  // Fallback temático pela cidade + país
+  const countryEn = COUNTRY_NAME_EN[countryCode] || '';
   if (baseCity) {
-    queries.push(`${baseCity} Bosnia`);
+    queries.push(`${baseCity} ${countryEn}`.trim());
   }
   return [...new Set(queries.map((q) => q.trim()).filter(Boolean))];
 }
@@ -345,12 +364,20 @@ async function main() {
     .sort();
 
   const rawPlaces = [];
+  const seenSlugs = new Set();
+  let duplicateSlugs = 0;
+
   for (const file of regionFiles) {
     const fileBase = file.replace(/\.json$/, '');
     const regionData = JSON.parse(fs.readFileSync(path.join(regionsDir, file), 'utf8'));
     const canonicalRegion = resolveCanonicalRegion(fileBase, regionData, overview.regions || []);
 
     for (const p of regionData.places || []) {
+      if (!p.slug || seenSlugs.has(p.slug)) {
+        duplicateSlugs++;
+        continue;
+      }
+      seenSlugs.add(p.slug);
       rawPlaces.push({
         ...p,
         countryCode,
@@ -358,6 +385,10 @@ async function main() {
         regionName: canonicalRegion.name,
       });
     }
+  }
+
+  if (duplicateSlugs > 0) {
+    console.log(`[${countryCode}] Aviso: ${duplicateSlugs} slug(s) duplicado(s) ignorado(s) na fusão dos lotes.`);
   }
 
   const forceRefetch = process.argv.includes('--force');
@@ -378,7 +409,7 @@ async function main() {
   }
 
   console.log(
-    `[${countryCode}] Enriquecendo ${rawPlaces.length} lugares de ${regionFiles.length} regiões ` +
+    `[${countryCode}] Enriquecendo ${rawPlaces.length} lugares de ${regionFiles.length} arquivo(s) ` +
       `(reaproveitando ${existingBySlug.size} fotos já verificadas)...`,
   );
 
@@ -399,7 +430,7 @@ async function main() {
       cachedPhotoCount++;
     } else {
       if (p.wikipediaTitle) {
-        const wiki = await fetchFromWikipedia(p.wikipediaTitle);
+        const wiki = await fetchFromWikipedia(p.wikipediaTitle, countryCode);
         if (wiki) {
           wikipediaUrl = wiki.wikipediaUrl;
           sitelinks = wiki.sitelinks ?? 0;
@@ -413,7 +444,7 @@ async function main() {
       }
 
       if (!photoUrl) {
-        const queries = buildCommonsQueriesForPlace(p);
+        const queries = buildCommonsQueriesForPlace(p, countryCode);
         const commons = await searchCommonsPhoto(queries);
         if (commons) {
           photoUrl = commons.photoUrl;

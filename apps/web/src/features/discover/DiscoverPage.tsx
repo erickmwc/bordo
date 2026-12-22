@@ -170,6 +170,7 @@ export function DiscoverPage() {
   const [countryFilter, setCountryFilter] = useState<string>('all');
   const [regionFilter, setRegionFilter] = useState<string>('all');
   const [cityFilter, setCityFilter] = useState<string>(() => searchParams.get('city') || 'all');
+  const [includeDayTrips, setIncludeDayTrips] = useState(true);
   const [categoryFilter, setCategoryFilter] = useState<string>('all');
   const [fameFilter, setFameFilter] = useState<string>('all');
   const [sortBy, setSortBy] = useState<'score' | 'fame'>('score');
@@ -283,18 +284,29 @@ export function DiscoverPage() {
     return activeCountryCatalog?.overview?.regions ?? [];
   }, [activeCountryCatalog]);
 
-  // Cidades disponíveis nos catálogos (filtradas pelo país e região)
+  // Cidades-base disponíveis nos catálogos (agrupando bairros e arredores na cidade-base)
   const availableCities = useMemo(() => {
     const counts = new Map<string, number>();
     for (const p of allPlaces) {
       if (countryFilter !== 'all' && p.countryCode !== countryFilter) continue;
       if (regionFilter !== 'all' && p.regionId !== regionFilter) continue;
-      counts.set(p.city, (counts.get(p.city) ?? 0) + 1);
+      const key = p.baseCity || p.city;
+      counts.set(key, (counts.get(key) ?? 0) + 1);
     }
     return Array.from(counts.entries())
       .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
-      .map(([city]) => city);
+      .map(([name, count]) => ({ name, count }));
   }, [allPlaces, countryFilter, regionFilter]);
+
+  const selectedCityHasDayTrips = useMemo(() => {
+    if (cityFilter === 'all') return false;
+    return allPlaces.some(
+      (p) =>
+        (countryFilter === 'all' || p.countryCode === countryFilter) &&
+        ((p.baseCity || p.city) === cityFilter || p.city === cityFilter) &&
+        p.isOutsideBaseCity,
+    );
+  }, [allPlaces, countryFilter, cityFilter]);
 
   const scoredFilteredPlaces = useMemo<ScoredDiscoverPlace[]>(() => {
     const q = searchText.trim().toLowerCase();
@@ -303,7 +315,11 @@ export function DiscoverPage() {
     for (const p of allPlaces) {
       if (countryFilter !== 'all' && p.countryCode !== countryFilter) continue;
       if (regionFilter !== 'all' && p.regionId !== regionFilter) continue;
-      if (cityFilter !== 'all' && p.city !== cityFilter) continue;
+      if (cityFilter !== 'all') {
+        const matchesBase = (p.baseCity || p.city) === cityFilter || p.city === cityFilter;
+        if (!matchesBase) continue;
+        if (!includeDayTrips && p.isOutsideBaseCity) continue;
+      }
       if (categoryFilter !== 'all' && p.category !== categoryFilter) continue;
       if (fameFilter !== 'all' && p.fameTier !== fameFilter) continue;
       if (q) {
@@ -338,6 +354,7 @@ export function DiscoverPage() {
     countryFilter,
     regionFilter,
     cityFilter,
+    includeDayTrips,
     categoryFilter,
     fameFilter,
     searchText,
@@ -807,8 +824,8 @@ export function DiscoverPage() {
             >
               <option value="all">{t('discover.allCities')}</option>
               {availableCities.map((city) => (
-                <option key={city} value={city}>
-                  {city}
+                <option key={city.name} value={city.name}>
+                  {city.name} ({city.count})
                 </option>
               ))}
             </Select>
@@ -855,16 +872,31 @@ export function DiscoverPage() {
                 value={cityFilter}
                 onChange={(e) => setCityFilter(e.target.value)}
                 aria-label={t('discover.allCities')}
-                className="h-8 w-auto min-w-[140px] text-xs"
+                className="h-8 w-auto min-w-[160px] text-xs"
                 data-testid="discover-city-select"
               >
                 <option value="all">{t('discover.allCities')}</option>
                 {availableCities.map((city) => (
-                  <option key={city} value={city}>
-                    {city}
+                  <option key={city.name} value={city.name}>
+                    {city.name} ({city.count})
                   </option>
                 ))}
               </Select>
+            )}
+
+            {selectedCityHasDayTrips && (
+              <label
+                className="inline-flex items-center gap-1.5 rounded-full border border-line bg-surface px-2.5 py-1 text-xs text-ink cursor-pointer"
+                data-testid="discover-include-daytrips-toggle"
+              >
+                <input
+                  type="checkbox"
+                  checked={includeDayTrips}
+                  onChange={(e) => setIncludeDayTrips(e.target.checked)}
+                  className="h-3.5 w-3.5 accent-terracotta"
+                />
+                <span>{t('discover.includeDayTrips')}</span>
+              </label>
             )}
           </div>
 
