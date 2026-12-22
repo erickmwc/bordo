@@ -26,12 +26,31 @@ test.describe('Guia da Bósnia v2 + Pontuação 0-100 (Descobrir e Autoplanejado
     await expect(page.getByTestId('discover-show-more-btn')).toBeVisible();
     await expect(page.getByTestId('discover-scoring-panel')).toBeVisible();
 
-    // Validar Sérvia (297), Polônia (492), Hungria (702 + mídia) e República Tcheca (649 + mídia!)
+    // Validar Sérvia (297 + mídia), Polônia (492 + mídia), Hungria (702 + mídia) e República Tcheca (649 + mídia!)
     await page.getByTestId('discover-country-select').selectOption('RS');
     await expect(page.getByTestId('discover-results-count')).toContainText('297');
+    await page.getByTestId('discover-open-country-guide-btn').click();
+    await page.getByTestId('guide-tab-media').click();
+    await expect(page.getByTestId('guide-media-panel')).toContainText(/Underground/i);
+    await expect(page.getByTestId('media-justwatch-link').first()).toBeVisible();
+    await expect(page.getByTestId('media-goodreads-link').first()).toBeVisible();
+    await expect(page.getByTestId('media-spotify-link').first()).toBeVisible();
+    await expect(page.getByTestId('media-ytmusic-link').first()).toBeVisible();
+    await page.keyboard.press('Escape');
+
     await page.getByTestId('discover-country-select').selectOption('PL');
     await expect(page.getByTestId('discover-results-count')).toContainText('492');
     await expect(page.getByTestId('discover-country-guide-banner')).toContainText(/6 regiões/i);
+    await page.getByTestId('discover-open-country-guide-btn').click();
+    await page.getByTestId('guide-tab-media').click();
+    await expect(page.getByTestId('guide-media-panel')).toContainText(/O Pianista/i);
+    await page.waitForTimeout(400);
+    await page.screenshot({
+      path: `${SCREENSHOT_DIR}/poland-media-tab-${projectName}-light.png`,
+      fullPage: false,
+    });
+    await page.keyboard.press('Escape');
+
     await page.getByTestId('discover-country-select').selectOption('HU');
     await expect(page.getByTestId('discover-results-count')).toContainText('702');
     await page.getByTestId('discover-country-select').selectOption('CZ');
@@ -40,6 +59,19 @@ test.describe('Guia da Bósnia v2 + Pontuação 0-100 (Descobrir e Autoplanejado
     await expect(page.getByTestId('guide-tab-media')).toBeVisible();
     await page.getByTestId('guide-tab-media').click();
     await expect(page.getByTestId('guide-media-panel')).toContainText(/Amadeus/i);
+    await expect(page.getByTestId('media-justwatch-link').first()).toHaveAttribute(
+      'href',
+      /justwatch\.com\/br\/busca/,
+    );
+    await expect(page.getByTestId('media-trailer-link').first()).toHaveAttribute(
+      'href',
+      /youtube\.com\/results/,
+    );
+    await expect(page.getByTestId('media-goodreads-link').first()).toHaveAttribute(
+      'href',
+      /goodreads\.com\/search/,
+    );
+    await page.waitForTimeout(400);
     await page.screenshot({
       path: `${SCREENSHOT_DIR}/czech-media-tab-${projectName}-light.png`,
       fullPage: false,

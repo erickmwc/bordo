@@ -101,6 +101,8 @@ export interface CountryCulturalMediaItem {
   relatedPlaces?: string[];
   whyWatchOrRead: string;
   contentWarning?: string | null;
+  coverUrl?: string | null;
+  coverSource?: string | null;
 }
 
 export interface CountryMasterOverview {

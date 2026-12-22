@@ -8,29 +8,29 @@ Este documento organiza, em português simples, o plano estratégico para evolui
 
 - [x] **Fases 0 a 4 concluídas:** Roteiro com fotos e mapa offline, Autoplanejador (0 tokens), Reservas, Documentos offline com brilho máximo, Checklists, Painel de Saúde, Gastos com câmbio honesto e acerto de contas, Modo "Hoje", Captura GPS + Passos automáticos + Fotos EXIF, e APK Android direto.
 - [x] **Motor de Pontuação Personalizada 0–100 (0 tokens / 100% offline):** cruza 11 dimensões de interesse, sazonalidade nos 12 meses, perfil (solo/casal/família/sênior), esforço físico, carro e dia de chuva.
-- [x] **Biblioteca Editorial v2 (`bordo-country-master-v2`) — TODOS os 5 países da rota 2027 com 100% de fotos verificadas:**
-  - **Hungria (`HU`):** 702 lugares · 5 regiões · 28 itens gastronômicos · 18 obras culturais (Filmes, livros e música)
-  - **República Tcheca (`CZ`):** 649 lugares · 5 regiões · 27 itens gastronômicos · 18 obras culturais
-  - **Bósnia e Herzegovina (`BA`):** 600 lugares · 5 regiões · 28 itens gastronômicos · 20 obras culturais
-  - **Polônia (`PL`):** 492 lugares · 6 regiões · 26 itens gastronômicos
-  - **Sérvia (`RS`):** 297 lugares · 5 regiões · 24 itens gastronômicos
-  - *(Total atual v2: **2.740 lugares** com **2.740/2.740 fotos verificadas — 100%** · 26 regiões · 133 sabores/experiências · 56 obras culturais)*
+- [x] **Biblioteca Editorial v2 (`bordo-country-master-v2`) — TODOS os 5 países da rota 2027 com 100% de fotos e capas verificadas:**
+  - **Hungria (`HU`):** 702 lugares · 5 regiões · 28 itens gastronômicos · 18 obras culturais (18/18 capas)
+  - **República Tcheca (`CZ`):** 649 lugares · 5 regiões · 27 itens gastronômicos · 18 obras culturais (18/18 capas)
+  - **Bósnia e Herzegovina (`BA`):** 600 lugares · 5 regiões · 28 itens gastronômicos · 20 obras culturais (20/20 capas)
+  - **Polônia (`PL`):** 492 lugares · 6 regiões · 26 itens gastronômicos · 18 obras culturais (18/18 capas)
+  - **Sérvia (`RS`):** 297 lugares · 5 regiões · 24 itens gastronômicos · 18 obras culturais (18/18 capas)
+  - *(Total atual v2: **2.740 lugares** com **2.740/2.740 fotos verificadas — 100%** · 26 regiões · 133 sabores/experiências · **92 obras culturais com 92/92 capas/pôsteres verificados**)*
 
 ---
 
-## Etapa 5 — Fechar os 5 Países da Rota 2027 + Especial "Filmes, Séries e Livros"
+## Etapa 5 — Fechar os 5 Países da Rota 2027 + Especial "Filmes, Séries e Livros" (Concluída!)
 **Objetivo:** Deixar todos os países da viagem de abril/2027 no padrão máximo v2 e inaugurar o diferencial cultural do Bordo.
 
 - [x] **5.1 — Guia completo v2 da Hungria (`HU`):** 702 lugares em documento único `full_country` + 100% fotos verificadas + 18 obras culturais via `pnpm country:build HU`.
 - [x] **5.2 — Guia completo v2 da República Tcheca (`CZ`):** 649 lugares em documento único `full_country` (Praga: 169) + 5 regiões + 100% fotos verificadas + 18 obras culturais via `pnpm country:build CZ`.
 - [x] **5.3 — Expansão completa da Bósnia (`BA`):** ampliada de 124 para 600 lugares (Sarajevo: 152, Mostar: 86) + 5 regiões + 100% fotos verificadas + 20 obras culturais via `pnpm country:build BA`.
-- [ ] **5.4 — Especial "Para entrar no clima: Filmes, Séries, Livros e Música":**
-  - [x] Adicionar seção opcional `culturalMedia` em `overview` e criar **5ª aba no Guia Completo do País** (`CountryGuideModal.tsx`) 100% offline e sem API paga (já ativa em Hungria, República Tcheca e Bósnia!).
-  - [ ] Enriquecer cada obra com **capa/pôster automático** (Wikipédia + Open Library para livros + TMDB gratuito opcional para pôsteres de cinema) e botões externos diretos:
-    - **Filmes, séries e documentários:** botão **"Onde assistir (JustWatch BR)"** + Trailer;
-    - **Livros:** botão **"Ver no Goodreads"**;
-    - **Música:** plataforma a definir (ex.: Spotify / YouTube Music).
-  - [ ] Preencher `culturalMedia` também para RS e PL (HU, CZ e BA já incluem).
+- [x] **5.4 — Especial "Para entrar no clima: Filmes, Séries, Livros e Música":**
+  - [x] Seção `culturalMedia` e **5ª aba no Guia Completo do País** (`CountryGuideModal.tsx`) 100% offline e sem API paga;
+  - [x] Enriquecimento automático de **capa/pôster** no script de build (Wikipédia + Open Library para livros + TMDB gratuito opcional via `TMDB_API_KEY`) com **92/92 obras com capa verificada** e botões externos diretos:
+    - **Filmes, séries e documentários:** **"Onde assistir (JustWatch BR)"** + **"Trailer"**;
+    - **Livros:** **"Ver no Goodreads"**;
+    - **Música:** **"Spotify"** + **"YouTube Music"**.
+  - [x] Preenchido `culturalMedia` completo em **todos os 5 países** (`HU`, `CZ`, `BA`, `PL` e `RS`).
 
 ---
 

@@ -585,6 +585,257 @@ async function main() {
     };
   });
 
+function normalizeMatchText(str) {
+  return String(str || '')
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9\s]/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function significantTokens(str) {
+  return normalizeMatchText(str)
+    .split(' ')
+    .filter((w) => w.length >= 4 && !['film', 'movie', 'book', 'novel', 'album', 'music', 'series', 'sobre', 'para', 'como', 'entre', 'com'].includes(w));
+}
+
+function cleanWikiThumbUrl(url) {
+  if (!url) return null;
+  return url.split('?')[0];
+}
+
+async function fetchTmdbPoster(item) {
+  const apiKey = process.env.TMDB_API_KEY;
+  if (!apiKey) return null;
+  const mediaType = item.type === 'series' ? 'tv' : 'movie';
+  const queries = [...new Set([item.originalTitle, item.title].filter(Boolean))];
+  const yearNum = Number(item.year);
+
+  for (const q of queries) {
+    const url =
+      `https://api.themoviedb.org/3/search/${mediaType}?api_key=${encodeURIComponent(apiKey)}` +
+      `&query=${encodeURIComponent(q)}` +
+      (Number.isFinite(yearNum) && yearNum > 1900 ? `&year=${yearNum}` : '');
+    const data = await fetchJson(url);
+    const hit = (data?.results || []).find((r) => r.poster_path);
+    if (hit?.poster_path) {
+      return {
+        coverUrl: `https://image.tmdb.org/t/p/w500${hit.poster_path}`,
+        coverSource: 'tmdb',
+      };
+    }
+  }
+  return null;
+}
+
+async function fetchOpenLibraryBookCover(item) {
+  const authorLast = (item.creator || '')
+    .replace(/\([^)]*\)/g, '')
+    .trim()
+    .split(/\s+/)
+    .pop();
+  const titles = [...new Set([item.originalTitle, item.title].filter(Boolean))];
+
+  const attempts = [];
+  for (const t of titles) {
+    if (authorLast && authorLast.length >= 3) {
+      attempts.push({ title: t, author: authorLast });
+    }
+    attempts.push({ title: t, author: '' });
+  }
+
+  for (const att of attempts) {
+    const params = new URLSearchParams({ title: att.title, limit: '5' });
+    if (att.author) params.set('author', att.author);
+    const data = await fetchJson(`https://openlibrary.org/search.json?${params.toString()}`);
+    const docs = data?.docs || [];
+    const authorNorm = normalizeMatchText(authorLast || '');
+
+    const best =
+      docs.find(
+        (d) =>
+          d.cover_i &&
+          (!authorNorm ||
+            (Array.isArray(d.author_name) &&
+              d.author_name.some((a) => normalizeMatchText(a).includes(authorNorm)))),
+      ) ||
+      docs.find((d) => d.cover_i);
+
+    if (best?.cover_i) {
+      return {
+        coverUrl: `https://covers.openlibrary.org/b/id/${best.cover_i}-M.jpg`,
+        coverSource: 'openlibrary',
+      };
+    }
+    await sleep(120);
+  }
+  return null;
+}
+
+async function fetchWikipediaMediaCover(item, countryCode) {
+  const langs = [...new Set(['en', 'pt', ...(WIKI_LANGS_BY_COUNTRY[countryCode] || [])])].slice(0, 4);
+  const orig = (item.originalTitle || '').trim();
+  const title = (item.title || '').trim();
+  const creator = (item.creator || '').replace(/\([^)]*\)/g, '').trim();
+  const year = item.year ? String(item.year).match(/\d{4}/)?.[0] ?? '' : '';
+
+  const queriesByLang = (lang) => {
+    const typeHint =
+      item.type === 'film' || item.type === 'documentary'
+        ? lang === 'pt'
+          ? 'filme'
+          : 'film'
+        : item.type === 'series'
+          ? lang === 'pt'
+            ? 'série'
+            : 'TV series'
+          : item.type === 'book'
+            ? lang === 'pt'
+              ? 'livro'
+              : 'novel'
+            : lang === 'pt'
+              ? 'álbum música'
+              : 'album music';
+
+    const list = [];
+    if (orig) {
+      if (year) list.push(`"${orig}" ${year} ${typeHint}`);
+      if (creator) list.push(`"${orig}" ${creator}`);
+      list.push(`${orig} ${typeHint}`);
+    }
+    if (title && title !== orig) {
+      if (year) list.push(`"${title}" ${year} ${typeHint}`);
+      if (creator) list.push(`"${title}" ${creator}`);
+      list.push(`${title} ${typeHint}`);
+    }
+    if (item.type === 'music' && creator) {
+      list.push(creator);
+    }
+    return [...new Set(list.map((q) => q.trim()).filter((q) => q.length >= 3))];
+  };
+
+  const expectedTokens = [
+    ...significantTokens(orig),
+    ...significantTokens(title),
+    ...significantTokens(creator),
+  ];
+
+  for (const lang of langs) {
+    const queries = queriesByLang(lang).slice(0, 3);
+    for (const q of queries) {
+      const searchUrl =
+        `https://${lang}.wikipedia.org/w/api.php?action=query&format=json&origin=*` +
+        `&list=search&srlimit=3&srsearch=${encodeURIComponent(q)}`;
+      const searchData = await fetchJson(searchUrl);
+      const hits = searchData?.query?.search || [];
+
+      for (const hit of hits) {
+        if (!hit?.title) continue;
+        const combined = normalizeMatchText(`${hit.title} ${stripHtml(hit.snippet) || ''}`);
+        const matchesExpected =
+          expectedTokens.length === 0 || expectedTokens.some((tok) => combined.includes(tok));
+        if (!matchesExpected) continue;
+
+        const pageUrl =
+          `https://${lang}.wikipedia.org/w/api.php?action=query&format=json&origin=*` +
+          `&redirects=1&titles=${encodeURIComponent(hit.title)}` +
+          `&prop=pageimages&piprop=thumbnail|name&pithumbsize=500&pilicense=any`;
+        const pageData = await fetchJson(pageUrl);
+        const page = Object.values(pageData?.query?.pages || {})[0];
+        if (!page?.thumbnail?.source) continue;
+        if (page.pageimage && BAD_FILE_RE.test(page.pageimage)) continue;
+
+        return {
+          coverUrl: cleanWikiThumbUrl(page.thumbnail.source),
+          coverSource: 'wikipedia',
+        };
+      }
+      await sleep(100);
+    }
+  }
+  return null;
+}
+
+async function enrichSingleCulturalMedia(item, countryCode) {
+  const isVideo = item.type === 'film' || item.type === 'series' || item.type === 'documentary';
+
+  if (isVideo) {
+    const tmdb = await fetchTmdbPoster(item);
+    if (tmdb) return tmdb;
+    const wiki = await fetchWikipediaMediaCover(item, countryCode);
+    if (wiki) return wiki;
+  } else if (item.type === 'book') {
+    const ol = await fetchOpenLibraryBookCover(item);
+    if (ol) return ol;
+    const wiki = await fetchWikipediaMediaCover(item, countryCode);
+    if (wiki) return wiki;
+  } else {
+    const wiki = await fetchWikipediaMediaCover(item, countryCode);
+    if (wiki) return wiki;
+  }
+
+  // Fallback limpo via Wikimedia Commons (artista, autor ou lugar relacionado)
+  const fallbackQueries = [
+    item.creator ? `${item.creator}` : null,
+    item.originalTitle ? `${item.originalTitle}` : null,
+    item.relatedPlaces?.[0] ? `${item.relatedPlaces[0]} ${COUNTRY_NAME_EN[countryCode] || ''}` : null,
+  ].filter(Boolean);
+
+  const commons = await searchCommonsPhoto(fallbackQueries);
+  if (commons?.photoUrl) {
+    return {
+      coverUrl: commons.photoUrl,
+      coverSource: 'commons',
+    };
+  }
+  return { coverUrl: null, coverSource: null };
+}
+
+  // Enriquecer obras culturais (Filmes, Séries, Livros, Música) com capas/pôsteres verificados
+  const forceMediaRefetch = forceRefetch || process.argv.includes('--force-media');
+  const existingMediaByTitle = new Map();
+  if (!forceMediaRefetch && fs.existsSync(outPath)) {
+    try {
+      const prev = JSON.parse(fs.readFileSync(outPath, 'utf8'));
+      for (const em of prev?.overview?.culturalMedia || []) {
+        if (em?.title && em?.coverUrl) {
+          existingMediaByTitle.set(em.title, em);
+        }
+      }
+    } catch {
+      // ignora
+    }
+  }
+
+  let enrichedMedia = [];
+  if (Array.isArray(overview.culturalMedia) && overview.culturalMedia.length > 0) {
+    console.log(
+      `[${countryCode}] Enriquecendo ${overview.culturalMedia.length} obra(s) culturais com capas/pôsteres...`,
+    );
+    enrichedMedia = await processWithConcurrency(overview.culturalMedia, 2, async (item) => {
+      const cached = existingMediaByTitle.get(item.title);
+      if (cached?.coverUrl) {
+        return {
+          ...item,
+          coverUrl: cached.coverUrl,
+          coverSource: cached.coverSource ?? null,
+        };
+      }
+      const cover = await enrichSingleCulturalMedia(item, countryCode);
+      return {
+        ...item,
+        coverUrl: cover.coverUrl,
+        coverSource: cover.coverSource,
+      };
+    });
+    const coveredCount = enrichedMedia.filter((m) => Boolean(m.coverUrl)).length;
+    console.log(
+      `[${countryCode}] Capas culturais: ${coveredCount}/${enrichedMedia.length} com capa/pôster.`,
+    );
+  }
+
   // Ordenar por fama/ícone decrescente como ordem base padrão
   enrichedPlaces.sort((a, b) => b.fameScore - a.fameScore || a.name.localeCompare(b.name));
 
@@ -604,9 +855,7 @@ async function main() {
       monthlyCalendar: overview.monthlyCalendar,
       regions: overview.regions,
       localFoodAndCulture: overview.localFoodAndCulture,
-      ...(Array.isArray(overview.culturalMedia) && overview.culturalMedia.length > 0
-        ? { culturalMedia: overview.culturalMedia }
-        : {}),
+      ...(enrichedMedia.length > 0 ? { culturalMedia: enrichedMedia } : {}),
     },
     places: enrichedPlaces,
   };

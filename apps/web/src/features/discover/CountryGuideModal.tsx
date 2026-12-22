@@ -5,14 +5,18 @@ import {
   Clapperboard,
   Compass,
   CreditCard,
+  ExternalLink,
   Film,
   Globe,
+  Headphones,
   MapPin,
   Music,
+  Play,
   ShieldAlert,
   Sparkles,
   Thermometer,
   Train,
+  Tv,
   Utensils,
 } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
@@ -464,64 +468,173 @@ export function CountryGuideModal({
                       ? t(`discover.guide.mediaTypes.${item.type}`)
                       : item.type;
 
+                  const isVideo =
+                    item.type === 'film' ||
+                    item.type === 'series' ||
+                    item.type === 'documentary';
+                  const isBook = item.type === 'book';
+                  const isMusic = item.type === 'music';
+
+                  const searchTitle = item.title.trim();
+                  const searchOriginalOrTitle = (item.originalTitle || item.title).trim();
+                  const creatorClean = (item.creator || '').trim();
+                  const justWatchUrl = `https://www.justwatch.com/br/busca?q=${encodeURIComponent(
+                    searchTitle,
+                  )}`;
+                  const trailerUrl = `https://www.youtube.com/results?search_query=${encodeURIComponent(
+                    [searchTitle, item.year, 'trailer'].filter(Boolean).join(' '),
+                  )}`;
+                  const goodreadsUrl = `https://www.goodreads.com/search?q=${encodeURIComponent(
+                    [searchOriginalOrTitle, creatorClean].filter(Boolean).join(' '),
+                  )}`;
+                  const spotifyUrl = `https://open.spotify.com/search/${encodeURIComponent(
+                    [searchOriginalOrTitle, creatorClean].filter(Boolean).join(' '),
+                  )}`;
+                  const ytMusicUrl = `https://music.youtube.com/search?q=${encodeURIComponent(
+                    [searchOriginalOrTitle, creatorClean].filter(Boolean).join(' '),
+                  )}`;
+
                   return (
                     <div
                       key={`${item.type}-${item.title}`}
-                      className="rounded-2xl border border-line bg-paper/70 p-3.5 space-y-2"
+                      className="rounded-2xl border border-line bg-paper/70 p-3.5 flex flex-col justify-between gap-2.5"
                     >
-                      <div className="flex items-start justify-between gap-2">
-                        <div className="space-y-0.5">
-                          <h4 className="font-serif text-sm font-bold text-ink leading-snug">
-                            {item.title}
-                            {item.year ? (
-                              <span className="font-sans text-xs font-normal text-ink-muted">
-                                {' '}
-                                ({item.year})
-                              </span>
-                            ) : null}
-                          </h4>
-                          {item.originalTitle && item.originalTitle !== item.title && (
-                            <p className="text-[11px] italic text-ink-muted">
-                              {item.originalTitle}
-                            </p>
-                          )}
-                          {item.creator && (
-                            <p className="text-[11px] font-medium text-ink-muted">{item.creator}</p>
-                          )}
+                      <div className="space-y-2.5">
+                        <div className="flex items-start gap-3">
+                          <MediaCoverThumb
+                            coverUrl={item.coverUrl}
+                            title={item.title}
+                            isSquare={isMusic}
+                            FallbackIcon={TypeIcon}
+                          />
+
+                          <div className="min-w-0 flex-1 space-y-1">
+                            <div className="flex items-start justify-between gap-1.5">
+                              <h4 className="font-serif text-sm font-bold text-ink leading-snug">
+                                {item.title}
+                                {item.year ? (
+                                  <span className="font-sans text-xs font-normal text-ink-muted">
+                                    {' '}
+                                    ({item.year})
+                                  </span>
+                                ) : null}
+                              </h4>
+                              <Badge variant="seagreen" className="shrink-0 text-[10px]">
+                                <TypeIcon className="h-3 w-3" />
+                                {typeLabel}
+                              </Badge>
+                            </div>
+                            {item.originalTitle && item.originalTitle !== item.title && (
+                              <p className="text-[11px] italic text-ink-muted truncate">
+                                {item.originalTitle}
+                              </p>
+                            )}
+                            {item.creator && (
+                              <p className="text-[11px] font-medium text-ink-muted">
+                                {item.creator}
+                              </p>
+                            )}
+                          </div>
                         </div>
-                        <Badge variant="seagreen" className="shrink-0">
-                          <TypeIcon className="h-3 w-3" />
-                          {typeLabel}
-                        </Badge>
+
+                        <p className="text-xs leading-relaxed text-ink">{item.whyWatchOrRead}</p>
+
+                        {item.relatedPlaces && item.relatedPlaces.length > 0 && (
+                          <div className="flex flex-wrap items-center gap-1 pt-0.5">
+                            <span className="text-[10px] font-semibold text-ink-muted">
+                              {t('discover.guide.relatedPlaces')}
+                            </span>
+                            {item.relatedPlaces.map((rp) => (
+                              <span
+                                key={rp}
+                                className="rounded-md bg-surface-muted px-1.5 py-0.5 text-[10px] text-ink"
+                              >
+                                {rp}
+                              </span>
+                            ))}
+                          </div>
+                        )}
+
+                        {item.contentWarning && (
+                          <p className="text-[11px] text-terracotta flex items-start gap-1">
+                            <AlertTriangle className="h-3 w-3 shrink-0 mt-0.5" />
+                            <span>
+                              <strong>{t('discover.guide.contentWarning')}</strong>{' '}
+                              {item.contentWarning}
+                            </span>
+                          </p>
+                        )}
                       </div>
 
-                      <p className="text-xs leading-relaxed text-ink">{item.whyWatchOrRead}</p>
-
-                      {item.relatedPlaces && item.relatedPlaces.length > 0 && (
-                        <div className="flex flex-wrap items-center gap-1 pt-0.5">
-                          <span className="text-[10px] font-semibold text-ink-muted">
-                            {t('discover.guide.relatedPlaces')}
-                          </span>
-                          {item.relatedPlaces.map((rp) => (
-                            <span
-                              key={rp}
-                              className="rounded-md bg-surface-muted px-1.5 py-0.5 text-[10px] text-ink"
+                      {/* Botões externos diretos por tipo de obra */}
+                      <div className="flex flex-wrap items-center gap-1.5 pt-2 border-t border-line/70">
+                        {isVideo && (
+                          <>
+                            <a
+                              href={justWatchUrl}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              data-testid="media-justwatch-link"
+                              className="inline-flex min-h-8 items-center gap-1.5 rounded-lg border border-terracotta/40 bg-terracotta/10 px-2.5 py-1 text-[11px] font-semibold text-terracotta hover:bg-terracotta/20 transition-colors"
                             >
-                              {rp}
-                            </span>
-                          ))}
-                        </div>
-                      )}
+                              <Tv className="h-3 w-3 shrink-0" />
+                              {t('discover.guide.watchOnJustWatch')}
+                              <ExternalLink className="h-2.5 w-2.5 shrink-0 opacity-75" />
+                            </a>
+                            <a
+                              href={trailerUrl}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              data-testid="media-trailer-link"
+                              className="inline-flex min-h-8 items-center gap-1 rounded-lg border border-line bg-surface px-2.5 py-1 text-[11px] font-medium text-ink hover:bg-surface-muted transition-colors"
+                            >
+                              <Play className="h-3 w-3 shrink-0 text-terracotta" />
+                              {t('discover.guide.watchTrailer')}
+                            </a>
+                          </>
+                        )}
 
-                      {item.contentWarning && (
-                        <p className="text-[11px] text-terracotta flex items-start gap-1">
-                          <AlertTriangle className="h-3 w-3 shrink-0 mt-0.5" />
-                          <span>
-                            <strong>{t('discover.guide.contentWarning')}</strong>{' '}
-                            {item.contentWarning}
-                          </span>
-                        </p>
-                      )}
+                        {isBook && (
+                          <a
+                            href={goodreadsUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            data-testid="media-goodreads-link"
+                            className="inline-flex min-h-8 items-center gap-1.5 rounded-lg border border-seagreen/40 bg-seagreen-soft/60 px-2.5 py-1 text-[11px] font-semibold text-seagreen hover:bg-seagreen-soft transition-colors"
+                          >
+                            <BookOpen className="h-3 w-3 shrink-0" />
+                            {t('discover.guide.viewOnGoodreads')}
+                            <ExternalLink className="h-2.5 w-2.5 shrink-0 opacity-75" />
+                          </a>
+                        )}
+
+                        {isMusic && (
+                          <>
+                            <a
+                              href={spotifyUrl}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              data-testid="media-spotify-link"
+                              className="inline-flex min-h-8 items-center gap-1.5 rounded-lg border border-seagreen/40 bg-seagreen-soft/60 px-2.5 py-1 text-[11px] font-semibold text-seagreen hover:bg-seagreen-soft transition-colors"
+                            >
+                              <Headphones className="h-3 w-3 shrink-0" />
+                              {t('discover.guide.listenSpotify')}
+                              <ExternalLink className="h-2.5 w-2.5 shrink-0 opacity-75" />
+                            </a>
+                            <a
+                              href={ytMusicUrl}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              data-testid="media-ytmusic-link"
+                              className="inline-flex min-h-8 items-center gap-1.5 rounded-lg border border-line bg-surface px-2.5 py-1 text-[11px] font-medium text-ink hover:bg-surface-muted transition-colors"
+                            >
+                              <Play className="h-3 w-3 shrink-0 text-terracotta" />
+                              {t('discover.guide.listenYouTubeMusic')}
+                              <ExternalLink className="h-2.5 w-2.5 shrink-0 opacity-75" />
+                            </a>
+                          </>
+                        )}
+                      </div>
                     </div>
                   );
                 })}
@@ -531,5 +644,40 @@ export function CountryGuideModal({
         </div>
       </DialogContent>
     </Dialog>
+  );
+}
+
+function MediaCoverThumb({
+  coverUrl,
+  title,
+  isSquare,
+  FallbackIcon,
+}: {
+  coverUrl?: string | null;
+  title: string;
+  isSquare: boolean;
+  FallbackIcon: typeof Film;
+}) {
+  const [failed, setFailed] = useState(false);
+
+  return (
+    <div
+      className={`shrink-0 overflow-hidden rounded-xl border border-line bg-surface-muted flex items-center justify-center ${
+        isSquare ? 'h-20 w-20' : 'h-24 w-16'
+      }`}
+    >
+      {coverUrl && !failed ? (
+        <img
+          src={coverUrl}
+          alt={title}
+          loading="lazy"
+          referrerPolicy="no-referrer"
+          onError={() => setFailed(true)}
+          className="h-full w-full object-cover"
+        />
+      ) : (
+        <FallbackIcon className="h-6 w-6 text-ink-muted/60" />
+      )}
+    </div>
   );
 }
