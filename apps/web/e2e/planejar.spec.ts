@@ -76,6 +76,26 @@ test.describe('Autoplanejar, filtros, previsão e gestos', () => {
     await expect(deleteButtons(page)).toHaveCount(before);
   });
 
+  test('refazer do zero solta as paradas sem horário e um desfazer devolve', async ({ page }) => {
+    const tripId = await openDemoTrip(page);
+    await page.goto(`/trips/${tripId}?date=${DAY}`);
+    const synagogue = page.getByRole('button', { name: /^Excluir Sinagoga da Rua Dohány/ });
+    await expect(deleteButtons(page).first()).toBeVisible();
+    const before = await deleteButtons(page).count();
+    await page.getByTestId('day-auto-plan-btn').click();
+    await expect(page.getByTestId('auto-plan-apply-btn')).toBeEnabled();
+    await page.getByTestId('auto-plan-start-over-checkbox').check();
+    await expect.poll(() => planStops(page).count()).toBeGreaterThan(2);
+    // Nenhum trecho do plano novo atravessa a cidade
+    await expect(page.getByTestId('auto-plan-far-notice')).toHaveCount(0);
+    const planned = await planStops(page).count();
+    await page.getByTestId('auto-plan-apply-btn').click();
+    await expect(deleteButtons(page)).toHaveCount(planned);
+    await page.getByTestId('toast-undo-btn').click();
+    await expect(deleteButtons(page)).toHaveCount(before);
+    await expect(synagogue.or(page.getByText('Sinagoga da Rua Dohány')).first()).toBeVisible();
+  });
+
   test('viajar com a mãe tira esqui e aventura, e clássicos encolhem a lista', async ({
     page,
   }, testInfo) => {

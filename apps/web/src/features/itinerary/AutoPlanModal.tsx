@@ -1,5 +1,6 @@
 import {
   AlertTriangle,
+  Bus,
   Check,
   Clock,
   Footprints,
@@ -26,6 +27,7 @@ import {
   isHiddenGem,
   matchesPreferences,
   orderKeysBetween,
+  planValueForSuggestion,
   preferencesToScoringProfile,
   scorePlaceForTraveler,
   themesToInterests,
@@ -57,7 +59,7 @@ import { cn } from '@/lib/utils';
 
 const CATALOG_PREFIX = 'catalog:';
 /** O que a pessoa já guardou passa na frente de uma sugestão nova parecida */
-const IDEA_BONUS = 30;
+const IDEA_BONUS = 15;
 /** Joias pedidas pela pessoa passam na frente dos lugares comuns */
 const GEM_BONUS = 25;
 /** Nota de uma ideia que não está no guia (lugar criado à mão) */
@@ -66,7 +68,13 @@ const UNRATED_IDEA_VALUE = 60;
 const SAME_PLACE_KM = 0.03;
 /** Sugestões automáticas ficam perto da base; bate-volta longo só entra se a pessoa escolher */
 const AUTO_FILL_MAX_KM = 25;
+/** Até onde um lugar ainda pertence a esta cidade-base (bate-volta) */
+const REACH_KM = 130;
 const SUGGESTIONS_SHOWN = 6;
+/** Quem viaja com mais calma caminha menos entre uma parada e outra */
+const EASY_WALK_KM = 1.1;
+/** Trecho entre paradas a partir do qual vale oferecer para refazer o dia */
+const FAR_APART_KM = 2.5;
 
 const PACE_OPTIONS: TripPace[] = ['relaxed', 'balanced', 'intense'];
 
@@ -164,6 +172,7 @@ function catalogStop(
     date: null,
     startTime: null,
     durationMinutes: rec.logistics?.durationMinutes ?? (km >= 8 ? 150 : null),
+    bestTimeOfDay: rec.logistics?.bestTimeOfDay ?? null,
     coordinates: { lat: rec.lat, lng: rec.lng },
     distanceFromCityKm: km,
   };
@@ -200,6 +209,8 @@ export function AutoPlanModal({
   const [includeIdeas, setIncludeIdeas] = useState(true);
   const [applySuggestedTimes, setApplySuggestedTimes] = useState(false);
   const [selectedCatalogIds, setSelectedCatalogIds] = useState<Set<string>>(new Set());
+  /** Desmonta os dias escolhidos (menos o que tem horário) e escolhe tudo de novo */
+  const [startOver, setStartOver] = useState(false);
   /** Sugestões automáticas recusadas: o planejador põe a próxima melhor no lugar */
   const [rejectedIds, setRejectedIds] = useState<Set<string>>(new Set());
   const [catalogPlaces, setCatalogPlaces] = useState<CatalogPlaceCandidate[] | null>(null);
@@ -210,6 +221,7 @@ export function AutoPlanModal({
     if (!open) return;
     setSelectedCatalogIds(new Set());
     setRejectedIds(new Set());
+    setStartOver(false);
     setScope('day');
     setPrefsOpen(false);
     let active = true;
@@ -326,13 +338,20 @@ export function AutoPlanModal({
     return findInterestSuggestionsForCity({
       cityCenter: { lat: activeDestination.lat, lng: activeDestination.lng },
       catalog: catalogPlaces.filter(
-        (place) => matchesPreferences(place, planPrefs, tripMonth) && !alreadyInTrip(place),
+        (place) =>
+          // O dia precisa de almoço mesmo quando os temas marcados são outros
+          matchesPreferences(
+            place,
+            place.category === 'restaurant' ? { ...planPrefs, liked: [] } : planPrefs,
+            tripMonth,
+          ) && !alreadyInTrip(place),
       ),
       interests,
       scoringProfile,
-      maxInCity: 80,
+      // Sem corte: restaurantes e vizinhos de bairros afastados têm nota menor, mas completam o dia
+      maxInCity: Infinity,
       maxNearbyDayTrips: 40,
-      nearbyMaxKm: 130,
+      nearbyMaxKm: REACH_KM,
     });
   }, [activeDestination, catalogPlaces, planPrefs, tripMonth, alreadyInTrip, interests, scoringProfile]);
 
@@ -342,10 +361,40 @@ export function AutoPlanModal({
     [activeDestination],
   );
 
+  // Paradas que "refazer do zero" solta: as sem horário, ainda não feitas, com lugar no mapa
+  const releasableIds = useMemo(
+    () =>
+      new Set(
+        allItems
+          .filter((item) => {
+            const place = item.placeId ? placesMap.get(item.placeId) : undefined;
+            return (
+              item.date !== null &&
+              targetDateSet.has(item.date) &&
+              !item.startTime &&
+              item.status !== 'done' &&
+              place !== undefined &&
+              cityCenter !== null &&
+              haversineKm(cityCenter, place) <= REACH_KM &&
+              ['visit', 'meal', 'activity'].includes(item.type)
+            );
+          })
+          .map((item) => item.id),
+      ),
+    [allItems, placesMap, targetDateSet, cityCenter],
+  );
+  const releasedIds = useMemo(
+    () => (startOver ? releasableIds : new Set<string>()),
+    [startOver, releasableIds],
+  );
+
   // Paradas obrigatórias: o que já está nos dias escolhidos + o que a pessoa marcou à mão
   const plannerStops = useMemo<PlannerStopInput[]>(() => {
     const planned = sortByOrderKey(
-      allItems.filter((item) => item.date !== null && targetDateSet.has(item.date)),
+      allItems.filter(
+        (item) =>
+          item.date !== null && targetDateSet.has(item.date) && !releasedIds.has(item.id),
+      ),
     ).map((item): PlannerStopInput => {
       const place = item.placeId ? placesMap.get(item.placeId) ?? null : null;
       return {
@@ -365,23 +414,28 @@ export function AutoPlanModal({
       return rec ? [{ ...catalogStop(rec, cityCenter), pinned: true }] : [];
     });
     return [...planned, ...picked];
-  }, [allItems, placesMap, targetDateSet, cityCenter, selectedCatalogIds, catalogById]);
+  }, [allItems, placesMap, targetDateSet, releasedIds, cityCenter, selectedCatalogIds, catalogById]);
 
   // O que pode completar o tempo livre: ideias guardadas primeiro, depois o guia offline
   const fillCandidates = useMemo<PlannerFillCandidate[]>(() => {
     const list: PlannerFillCandidate[] = [];
-    if (includeIdeas && cityCenter) {
+    if (cityCenter) {
       for (const item of allItems) {
         const place = item.placeId ? placesMap.get(item.placeId) : undefined;
-        if (item.date !== null || !place || rejectedIds.has(item.id)) continue;
+        const released = releasedIds.has(item.id);
+        const isIdea = includeIdeas && item.date === null;
+        if (!place || (!released && !isIdea) || rejectedIds.has(item.id)) continue;
         const km = haversineKm(cityCenter, place);
-        if (km > 130) continue;
+        if (km > REACH_KM) continue;
         const rec = place.wikidataId ? catalogById.get(place.wikidataId) : undefined;
-        const score = rec
-          ? scorePlaceForTraveler(
-              { ...rec, isOutsideBaseCity: km >= 8, distanceFromBaseKm: km },
-              scoringProfile,
-            ).total
+        const value = rec
+          ? planValueForSuggestion({
+              place: rec,
+              interestScore: scorePlaceForTraveler(
+                { ...rec, isOutsideBaseCity: km >= 8, distanceFromBaseKm: km },
+                scoringProfile,
+              ).total,
+            })
           : UNRATED_IDEA_VALUE;
         list.push({
           id: item.id,
@@ -393,7 +447,8 @@ export function AutoPlanModal({
           durationMinutes: item.durationMinutes ?? rec?.logistics?.durationMinutes ?? null,
           coordinates: { lat: place.lat, lng: place.lng },
           distanceFromCityKm: km,
-          value: score + IDEA_BONUS,
+          bestTimeOfDay: rec?.logistics?.bestTimeOfDay ?? null,
+          value: value + (released ? 0 : IDEA_BONUS),
           theme: rec ? classifyPlaceThemes(rec)[0] ?? null : null,
           openingPattern: place.openingHours ?? rec?.logistics?.openingPattern ?? null,
         });
@@ -411,7 +466,7 @@ export function AutoPlanModal({
         }
         list.push({
           ...catalogStop(rec, cityCenter),
-          value: entry.interestScore + (wantsGems && isHiddenGem(rec) ? GEM_BONUS : 0),
+          value: planValueForSuggestion(entry) + (wantsGems && isHiddenGem(rec) ? GEM_BONUS : 0),
           theme: classifyPlaceThemes(rec)[0] ?? null,
           openingPattern: rec.logistics?.openingPattern ?? null,
         });
@@ -430,12 +485,18 @@ export function AutoPlanModal({
     suggestions,
     selectedCatalogIds,
     wantsGems,
+    releasedIds,
   ]);
 
   const stopTitleMap = useMemo(
-    () => new Map([...plannerStops, ...fillCandidates].map((s) => [s.id, s.title])),
-    [plannerStops, fillCandidates],
+    () =>
+      new Map(
+        [...allItems, ...plannerStops, ...fillCandidates].map((s) => [s.id, s.title] as const),
+      ),
+    [allItems, plannerStops, fillCandidates],
   );
+
+  const easyWalk = prefs.party === 'seniors' || prefs.effort === 'easy';
 
   // Rodar o Autoplanejador em tempo real (instantâneo, 0 tokens!)
   const plan = useMemo(
@@ -446,10 +507,26 @@ export function AutoPlanModal({
         pace,
         interests,
         fillCandidates,
+        maxWalkKm: easyWalk ? EASY_WALK_KM : undefined,
       }),
-    [targetDaySlots, plannerStops, pace, interests, fillCandidates],
+    [targetDaySlots, plannerStops, pace, interests, fillCandidates, easyWalk],
   );
-  const filledIds = useMemo(() => new Set(plan.filledIds), [plan.filledIds]);
+  /** Só o que é novo no dia: parada solta que voltou não conta */
+  const filledIds = useMemo(
+    () => new Set(plan.filledIds.filter((id) => !releasedIds.has(id))),
+    [plan.filledIds, releasedIds],
+  );
+  /** Paradas soltas que o novo plano não aproveitou: vão para o Banco de Ideias */
+  const droppedIds = useMemo(() => {
+    const kept = new Set(plan.days.flatMap((day) => day.stops.map((st) => st.id)));
+    return [...releasedIds].filter((id) => !kept.has(id));
+  }, [plan.days, releasedIds]);
+  const leftoverIds = [...plan.overflowIds, ...droppedIds];
+  const farApart =
+    !startOver &&
+    releasableIds.size > 0 &&
+    // Só entre paradas: hotel longe não se resolve trocando os lugares
+    plan.days.some((day) => day.stops.some((st, i) => i > 0 && st.travelFromPrevKm > FAR_APART_KM));
 
   /** Quantos lugares entram no roteiro ao aplicar (sugestões, ideias e escolhas à mão) */
   const addedCount = plan.days
@@ -459,11 +536,12 @@ export function AutoPlanModal({
   const canApply =
     !loading &&
     (plan.changed ||
+      droppedIds.length > 0 ||
       selectedCatalogIds.size > 0 ||
       (applySuggestedTimes && plan.days.some((day) => day.stops.length > 0)));
   const hasGuide =
     Boolean(activeDestination) &&
-    (catalogPlaces ?? []).some((p) => cityCenter && haversineKm(cityCenter, p) <= 130);
+    (catalogPlaces ?? []).some((p) => cityCenter && haversineKm(cityCenter, p) <= REACH_KM);
   const hasSuggestions = suggestions.inCity.length + suggestions.nearbyDayTrips.length > 0;
 
   // Fora da lista: o que o plano já usa sozinho. Escolhidos à mão ficam, para poder desmarcar.
@@ -555,7 +633,7 @@ export function AutoPlanModal({
       }
 
       // Itens excedentes vão para o fim do Banco de Ideias
-      const { overflowIds } = plan;
+      const overflowIds = leftoverIds;
       const lastIdeaKey = sortByOrderKey(
         allItems.filter((i) => i.date === null && !overflowIds.includes(i.id)),
       ).at(-1)?.orderKey;
@@ -697,6 +775,11 @@ export function AutoPlanModal({
           <div className="grid grid-cols-1 gap-x-4 gap-y-1 text-xs sm:grid-cols-2">
             {(
               [
+                ...(releasableIds.size > 0
+                  ? ([
+                      ['startOver', startOver, setStartOver, 'auto-plan-start-over-checkbox'],
+                    ] as const)
+                  : []),
                 ['fillFreeTime', fillFreeTime, setFillFreeTime, 'auto-plan-fill-free-checkbox'],
                 ['includeIdeas', includeIdeas, setIncludeIdeas, 'auto-plan-ideas-checkbox'],
                 [
@@ -748,6 +831,23 @@ export function AutoPlanModal({
               >
                 {t(hasGuide ? 'autoPlan.noMatches' : 'autoPlan.noCatalog')}
               </p>
+            )}
+            {farApart && (
+              <div
+                className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-amber/40 bg-amber-soft/60 px-3.5 py-2.5 text-xs text-ink"
+                data-testid="auto-plan-far-notice"
+              >
+                <span className="min-w-0 flex-1 basis-48">{t('autoPlan.farApart')}</span>
+                <Button
+                  type="button"
+                  size="sm"
+                  variant="secondary"
+                  onClick={() => setStartOver(true)}
+                  data-testid="auto-plan-start-over-btn"
+                >
+                  {t('autoPlan.startOverBtn')}
+                </Button>
+              </div>
             )}
             {rejectedIds.size > 0 && (
               <p className="flex flex-wrap items-center gap-2 text-xs text-ink-muted">
@@ -814,7 +914,11 @@ export function AutoPlanModal({
                           <li key={st.id} className="space-y-0.5">
                             {idx > 0 && st.travelFromPrevMinutes > 0 && (
                               <div className="flex items-center gap-1 pl-5 text-[10px] text-ink-muted">
-                                <Footprints className="h-2.5 w-2.5 text-seagreen" />
+                                {st.travelMode === 'walk' ? (
+                                  <Footprints className="h-2.5 w-2.5 text-seagreen" />
+                                ) : (
+                                  <Bus className="h-2.5 w-2.5 text-terracotta" />
+                                )}
                                 <span>
                                   {formatDistance(st.travelFromPrevKm, distanceUnit)} · ~
                                   {st.travelFromPrevMinutes} min
@@ -881,14 +985,14 @@ export function AutoPlanModal({
               })}
             </div>
 
-            {plan.overflowIds.length > 0 && (
+            {leftoverIds.length > 0 && (
               <div className="rounded-xl border border-amber/40 bg-amber-soft/60 px-3.5 py-2.5 text-xs text-ink">
                 <p className="font-semibold flex items-center gap-1.5">
                   <MapPin className="h-3.5 w-3.5 text-amber" />
-                  {t('autoPlan.overflowTitle', { count: plan.overflowIds.length })}
+                  {t('autoPlan.overflowTitle', { count: leftoverIds.length })}
                 </p>
                 <p className="mt-1 text-ink-muted">
-                  {plan.overflowIds.map((id) => stopTitleMap.get(id) ?? id).join(' · ')}
+                  {leftoverIds.map((id) => stopTitleMap.get(id) ?? id).join(' · ')}
                 </p>
               </div>
             )}

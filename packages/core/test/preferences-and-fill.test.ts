@@ -6,6 +6,7 @@ import {
   classifyPlaceThemes,
   cycleThemePreference,
   DEFAULT_TRAVELER_PREFERENCES,
+  haversineKm,
   isHiddenGem,
   matchesPreferences,
   parseTravelerPreferences,
@@ -202,5 +203,54 @@ describe('Autoplanejar preenche o tempo livre', () => {
     expect(relaxed.overflowIds.length).toBeGreaterThan(0);
     expect(relaxed.filledIds).toEqual([]);
     expect(plan('intense', stops).overflowIds).toEqual([]);
+  });
+
+  it('não atravessa a cidade para completar o dia de uma parada afastada', () => {
+    const km = (a: PlannerStopInput, b: PlannerStopInput) =>
+      haversineKm(a.coordinates!, b.coordinates!);
+    const faraway: PlannerStopInput = {
+      id: 'obuda',
+      title: 'Restaurante em Óbuda',
+      type: 'meal',
+      category: 'restaurant',
+      date: '2027-04-20',
+      startTime: null,
+      durationMinutes: 100,
+      coordinates: { lat: 47.541, lng: 19.045 },
+    };
+    const near = candidates.slice(0, 3).map((c, i) => ({
+      ...c,
+      id: `perto${i}`,
+      value: 45,
+      durationMinutes: 90,
+      coordinates: { lat: 47.54 + i * 0.002, lng: 19.043 },
+    }));
+    const result = plan('balanced', [faraway], [...candidates, ...near]);
+    expect([...result.filledIds].sort()).toEqual(['perto0', 'perto1', 'perto2']);
+
+    // Dia vazio: tudo no mesmo bairro, o de maior valor
+    const empty = plan('balanced', [], [...candidates, ...near]);
+    const all = new Map(candidates.map((c) => [c.id, c]));
+    const stops = empty.days[0]!.stops.map((s) => all.get(s.id)!);
+    expect(stops.length).toBeGreaterThanOrEqual(4);
+    for (const a of stops) for (const b of stops) expect(km(a, b)).toBeLessThan(2.5);
+  });
+
+  it('põe o almoço no meio do dia e deixa programa noturno para a pessoa escolher', () => {
+    const lunch = {
+      ...candidates[3]!,
+      id: 'almoco',
+      type: 'meal' as const,
+      category: 'restaurant' as const,
+      value: 60,
+    };
+    const cruise = { ...candidates[0]!, id: 'noite', value: 120, bestTimeOfDay: ['evening'] };
+    const result = plan('balanced', [], [...candidates, lunch, cruise]);
+    const meal = result.days[0]!.stops.find((s) => s.id === 'almoco')!;
+    expect(meal.suggestedStartTime >= '11:30' && meal.suggestedStartTime <= '14:00').toBe(true);
+    expect(result.filledIds).not.toContain('noite');
+    const chosen = plan('balanced', [{ ...cruise, pinned: true }]);
+    const night = chosen.days[0]!.stops.find((s) => s.id === 'noite')!;
+    expect(night.suggestedStartTime >= '17:30').toBe(true);
   });
 });

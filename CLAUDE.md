@@ -28,7 +28,7 @@ Este arquivo orienta automaticamente o **Claude Code** (e qualquer assistente) a
 - **Mapas offline prontos:** `scripts/build-offline-maps.mjs` recorta as cidades-base dos guias na publicação (renovados todo mês) e o app baixa os arquivos de `/offline-maps/`, sem servidor próprio.
 - **Gosto e limites de quem viaja:** `packages/core/src/optimize/themes.ts` (temas, evitar, esforço, joias escondidas), guardados por viagem em `sync_meta` (`traveler_prefs:`) e usados no Descobrir, no Autoplanejar e no Plano B.
 - **Joias escondidas:** só lugares com `gem.why`, vindos de `regions/hidden-gems*.json` (curadoria separada; prompts em `docs/prompts/`). Nunca derivar joia de `scores.hiddenGem`.
-- **Autoplanejar:** completa o tempo livre até o ritmo escolhido (`fillCandidates` em `planner.ts`), com ideias guardadas e lugares do guia; um só desfazer.
+- **Autoplanejar:** completa o tempo livre até o ritmo escolhido (`fillCandidates` em `planner.ts`), com ideias guardadas e lugares do guia; um só desfazer. Cada dia fica num bairro só (`DEFAULT_MAX_WALK_KM`), com almoço quando o guia tem restaurante por perto; tempo livre é melhor que atravessar a cidade. `Refazer do zero` solta as paradas sem horário.
 - **Previsão do tempo:** `apps/web/src/weather/` consulta o Open-Meteo (grátis, sem chave, 16 dias), guarda a última resposta no aparelho e mostra a média do mês do guia para datas distantes.
 - **Diferenciais concluídos:** **Dia Gêmeo de Chuva** (P3) no Roteiro e Modo Hoje, 100% offline, com faixa fixa persistente `Plano B de chuva ativo · Voltar ao original`.
 
