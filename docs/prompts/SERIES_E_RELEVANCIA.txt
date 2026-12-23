@@ -1,0 +1,219 @@
+Você vai pesquisar SÉRIES para um aplicativo de viagens e dar uma nota de relevância a cada obra cultural dos guias, para o viajante saber o que ver primeiro. Use a busca na internet: não responda de memória.
+
+Trabalhe UM PAÍS POR RESPOSTA, nesta ordem: Sérvia (RS), Bósnia e Herzegovina (BA), Hungria (HU), Tchéquia (CZ), Polônia (PL). Comece agora pela Sérvia. Quando eu escrever "próximo", faça o seguinte.
+
+PARA QUEM É
+Adultos brasileiros curiosos, que viajam em abril e maio e querem chegar entendendo o país. Uma série que explica a história do lugar vale muito mais do que um drama que apenas se passa na cidade. Exemplo de acerto: "The Death of Yugoslavia" (BBC, 1995), que já temos na Sérvia e na Bósnia.
+
+========== PARTE A: SÉRIES NOVAS ==========
+
+Procure de 2 a 4 séries por país. Se só existir 1 realmente boa, entregue 1 e diga isso. Não complete número com série fraca.
+
+Procure nesta ordem:
+1. Séries documentais sobre a história do país ou da região (BBC, Arte, PBS, emissoras públicas locais).
+2. Séries de ficção baseadas em fatos ou em períodos históricos do país.
+3. Séries locais importantes, que os moradores conhecem e citam.
+4. Outras séries em que o país é parte essencial da história. Só ter sido filmada lá não basta.
+
+Cada série precisa passar em todos estes testes:
+- É série ou minissérie, com 2 episódios ou mais. Filme e documentário único não entram.
+- Título original, ano de estreia, criador e número de episódios confirmados em pelo menos 2 fontes independentes que você abriu.
+- Você consegue dizer, em uma frase concreta, o que ela ajuda a entender na viagem.
+- Não está na lista JÁ TEMOS daquele país.
+- Existe algum jeito legal de assistir, ou é tão importante que vale incluir mesmo sendo difícil de achar. Neste caso, avise.
+
+A mesma série pode servir a dois países, se for importante para os dois.
+
+ONDE ASSISTIR
+Confira a disponibilidade no Brasil no JustWatch Brasil e no serviço oficial. Informe também se há legenda em português ou, na falta dela, em inglês. Se não conseguir confirmar, escreva null. Nunca indique cópia pirata.
+
+========== PARTE B: NOTA DE RELEVÂNCIA ==========
+
+Dê nota a TODAS as obras do país: as da lista JÁ TEMOS e as séries novas. São quatro notas:
+- "history" (0 a 40): quanto ajuda a entender a história e a sociedade do país. 35 ou mais só para obra que explica um período decisivo; 20 se ele é apenas pano de fundo; 5 se quase não aparece.
+- "places" (0 a 25): quanto se liga a lugares que o viajante pode visitar.
+- "importance" (0 a 20): prêmios, reconhecimento da crítica e peso na cultura do país.
+- "ease" (0 a 15): facilidade para um brasileiro ver, ler ou ouvir antes da viagem (disponibilidade, idioma, duração). Se não confirmou, dê no máximo 7.
+
+"total" é a soma exata das quatro. O grupo sai do total:
+- 75 ou mais: "essential" (Essencial)
+- 55 a 74: "worthwhile" (Vale a pena)
+- menos de 55: "if_time" (Se sobrar tempo)
+
+Seja exigente e use a escala inteira. Espere de 3 a 5 obras em "essential" por país. Se passar disso, revise as notas, não os limites. Fama mundial não compensa pouca ligação com o país. Avalie a obra para AQUELE país: a mesma obra pode ter notas diferentes em dois países.
+
+"watchOrder" é a ordem sugerida, de 1 até o número de obras do país, sem repetir: primeiro todas as "essential", depois "worthwhile", depois "if_time". Dentro de cada grupo, siga a nota. Só mude se uma obra ajudar a entender a outra, e explique em "orderReason".
+
+========== HONESTIDADE ==========
+- Não invente título, ano, prêmio, criador, episódio, link ou disponibilidade. Campo não confirmado = null.
+- Só coloque em "sources" páginas que você abriu.
+- Em "relatedPlaces", só lugares que aparecem ou são tratados na obra. Se não souber, [].
+- Se achar erro em alguma obra da lista JÁ TEMOS (ano, título, tipo), não corrija em silêncio: registre em "corrections", com a fonte.
+
+TEXTO
+Português do Brasil, simples e direto. "whyWatchOrRead" tem 2 ou 3 frases: o que a obra conta e o que ela faz entender na viagem. Sem "imperdível", "fascinante" ou "emocionante". Não revele o final. "relevanceReason" tem uma frase.
+
+========== FORMATO DA RESPOSTA ==========
+Responda com UM bloco de JSON válido por país, sem comentários dentro dele. Depois do bloco, escreva até 5 linhas: séries que quase entraram e por que ficaram fora, e o que não conseguiu confirmar.
+
+{
+  "schema": "bordo-media-relevance-v1",
+  "countryCode": "RS",
+  "checkedAt": "AAAA-MM-DD",
+  "newSeries": [
+    {
+      "title": "Título usado no Brasil, ou o original se não houver",
+      "originalTitle": "Título original",
+      "type": "series",
+      "year": 2000,
+      "creator": "Criador, diretor ou emissora",
+      "episodes": 6,
+      "episodeMinutes": 50,
+      "relatedPlaces": ["Belgrado"],
+      "whyWatchOrRead": "...",
+      "contentWarning": "... ou null",
+      "whereToWatchBR": "Nome do serviço, ou null",
+      "subtitles": "pt, en ou null",
+      "sources": ["https://...", "https://..."]
+    }
+  ],
+  "relevance": [
+    {
+      "originalTitle": "copiado exatamente da lista JÁ TEMOS ou de newSeries",
+      "type": "series",
+      "year": 1995,
+      "history": 0,
+      "places": 0,
+      "importance": 0,
+      "ease": 0,
+      "total": 0,
+      "tier": "essential | worthwhile | if_time",
+      "watchOrder": 1,
+      "relevanceReason": "...",
+      "orderReason": null
+    }
+  ],
+  "corrections": [
+    { "originalTitle": "...", "field": "year", "current": "...", "correct": "...", "source": "https://..." }
+  ]
+}
+
+ANTES DE ENVIAR, CONFIRA
+1. "relevance" tem todas as obras do país na lista JÁ TEMOS, mais as séries novas, sem faltar nem repetir.
+2. "originalTitle", "type" e "year" estão idênticos aos da lista.
+3. Todas as somas e todos os grupos estão certos.
+4. "watchOrder" vai de 1 até o total de obras, sem buraco.
+5. Cada série nova tem pelo menos 2 fontes abertas.
+
+LUGARES QUE COSTUMAM ESTAR NO ROTEIRO
+- Sérvia (RS): Belgrado, Novi Sad, Niš, Zlatibor/Tara
+- Bósnia e Herzegovina (BA): Sarajevo, Mostar, Travnik, Višegrad, Srebrenica
+- Hungria (HU): Budapeste, Eger, Danúbio
+- Tchéquia (CZ): Praga, Brno, Český Krumlov
+- Polônia (PL): Cracóvia, Varsóvia, Gdansk, Breslávia
+
+========== JÁ TEMOS (tipo | título original | ano | título no app) ==========
+
+--- RS · SÉRVIA (19 obras) ---
+series | The Death of Yugoslavia | 1995 | The Death of Yugoslavia
+film | Podzemlje | 1995 | Underground — Mentiras de Guerra
+film | Crna mačka, beli mačor | 1998 | Gato Preto, Gato Branco
+film | Ko to tamo peva | 1980 | Quem Está Cantando Aí?
+film | Maratonci trče počasni krug | 1982 | A Família Maraton
+film | Klopka | 2007 | A Armadilha
+film | Krugovi | 2013 | Círculos
+film | Montevideo, Bog te video! | 2010 | Montevideo, Deus Te Abençoe!
+film | Lepa sela lepo gore | 1996 | Lindo Vilarejo, Bonito Fogo
+documentary | Druga strana svega | 2017 | O Outro Lado de Tudo
+book | Hazarski rečnik | 1984 | Dicionário Kazar
+book | Grobnica za Borisa Davidoviča | 1976 | Uma Tumba para Boris Davidovich
+book | Seobe | 1929 | Migrações
+book | My Inventions: The Autobiography of Nikola Tesla | 1919 | Minhas Invenções: A Autobiografia de Nikola Tesla
+book | Kuća sećanja i zaborava | 2014 | A Casa da Memória e do Esquecimento
+book | Serbia: The History Behind the Name | 2002 | Serbia: The History Behind the Name
+music | Underground — Original Soundtrack | 1995 | Underground (Trilha Sonora) e Ederlezi
+music | Boban Marković Orkestar | 2003 | Live in Guča / Balkan Brass
+music | S' vetrom uz lice | 1986 | S' vetrom uz lice
+
+--- BA · BÓSNIA E HERZEGOVINA (21 obras) ---
+series | The Death of Yugoslavia | 1995 | The Death of Yugoslavia
+film | Ničija zemlja | 2001 | Terra de Ninguém
+film | Quo Vadis, Aida? | 2020 | Quo Vadis, Aida?
+film | Grbavica | 2006 | Grbavica (Em Segredo)
+film | Otac na službenom putu | 1985 | Quando Papai Saiu em Viagem de Negócios
+film | Dom za vešanje | 1988 | Tempo dos Ciganos
+film | Epizoda u životu berača željeza | 2013 | Um Episódio na Vida de um Catador de Ferro-Velho
+film | Scream for Me Sarajevo | 2017 | Scream for Me Sarajevo
+film | Valter brani Sarajevo | 1972 | Valter Defende Sarajevo
+film | Bitka na Neretvi | 1969 | A Batalha do Neretva
+book | Na Drini ćuprija | 1945 | A Ponte sobre o Drina
+book | Travnička hronika | 1945 | Crônica de Travnik
+book | Derviš i smrt | 1966 | A Morte e o Dervixe
+book | Zlatin dnevnik | 1993 | O Diário de Zlata
+book | The Cellist of Sarajevo | 2008 | O Violoncelista de Sarajevo
+book | Sarajevski Marlboro | 1994 | Sarajevo Marlboro
+music | Mostar Sevdah Reunion | 1999 | Mostar Sevdah Reunion
+music | Amulette | 2011 | Amulette
+music | Singer of Tales | 2020 | Singer of Tales
+music | Modra rijeka | 1978 | Modra rijeka
+music | Kad bi' bio bijelo dugme | 1974 | Kad bi' bio bijelo dugme
+
+--- HU · HUNGRIA (18 obras) ---
+film | Saul fia | 2015 | O Filho de Saul
+film | Mephisto | 1981 | Mephisto
+film | Kontroll | 2003 | Kontroll
+film | Testről és lélekről | 2017 | Corpo e Alma
+film | The Grand Budapest Hotel | 2014 | O Grande Hotel Budapeste
+film | Sunshine | 1999 | Sunshine: O Despertar de um Século
+film | A tanú | 1969 | A Testemunha
+film | Werckmeister harmóniák | 2000 | Harmonias de Werckmeister
+film | Szabadság, szerelem | 2006 | Filhos da Glória (Children of Glory)
+book | Sorstalanság | 1975 | Sem Destino
+book | A Pál utcai fiúk | 1907 | Os Meninos da Rua Paulo
+book | A gyertyák csonkig égnek | 1942 | As Brasas
+book | Sátántangó | 1985 | Satantango
+book | Az ajtó | 1987 | A Porta
+book | Egri csillagok | 1901 | Estrelas de Eger
+music | Magyar rapszódiák | 1853 | Rapsódias Húngaras
+music | A kékszakállú herceg vára | 1918 | O Castelo do Barba-Azul
+music | The Bartók Album | 1999 | Muzsikás: The Bartók Album
+
+--- CZ · TCHÉQUIA (18 obras) ---
+film | Amadeus | 1984 | Amadeus
+film | Kolja | 1996 | Kolya, Uma Lição de Amor
+film | Ostře sledované vlaky | 1966 | Trens Estreitamente Vigiados
+film | Sedmikrásky | 1966 | As Pequenas Margaridas
+film | Anthropoid | 2016 | Operação Anthropoid
+book | Nesnesitelná lehkost bytí | 1984 | A Insustentável Leveza do Ser
+book | Der Process | 1925 | O Processo
+book | Die Verwandlung | 1915 | A Metamorfose
+book | Osudy dobrého vojáka Švejka za světové války | 1921 | As Aventuras do Bom Soldado Švejk
+book | Babička | 1855 | A Avó
+book | Obsluhoval jsem anglického krále | 1971 | Eu Que Servi o Rei da Inglaterra
+book | Válka s mloky | 1936 | A Guerra das Salamandras
+film | Spalovač mrtvol | 1969 | O Cremador
+film | Tři oříšky pro Popelku | 1973 | Três Avelãs para Cinderela
+film | Obchod na korze | 1965 | A Loja da Rua Principal
+music | Má vlast (Vltava) | 1882 | Má vlast, com O Moldava
+music | Symfonie č. 9 e moll Z nového světa | 1893 | Sinfonia nº 9, Do Novo Mundo
+music | Příhody lišky Bystroušky | 1924 | A Raposinha Esperta
+
+--- PL · POLÔNIA (18 obras) ---
+film | The Pianist | 2002 | O Pianista
+film | Schindler's List | 1993 | A Lista de Schindler
+film | Ida | 2013 | Ida
+film | Zimna wojna | 2018 | Guerra Fria
+film | Trzy kolory: Biały | 1994 | A Igualdade é Branca
+film | Popiół i diament | 1958 | Cinzas e Diamantes
+film | Człowiek z marmuru | 1977 | O Homem de Mármore
+film | The Zone of Interest | 2023 | Zona de Interesse
+series | Dekalog | 1989 | Decálogo
+book | Prowadź swój pług przez kości umarłych | 2009 | Sobre os Ossos dos Mortos
+book | Bieguni | 2007 | Os Vagantes
+book | Zniewolony umysł | 1953 | A Mente Cativa
+book | Sklepy cynamonowe | 1934 | Lojas de Canela
+book | Widok z ziarnkiem piasku | 1996 | Poemas / Vista com Grão de Areia
+book | Solaris | 1961 | Solaris
+music | Nocturnes & Polonaises | 1830 | Noturnos e Polonaises
+music | Symfonia pieśni żałosnych | 1976 | Sinfonia nº 3 — Sinfonia das Canções Tristes
+music | Astigmatic | 1966 | Astigmatic
