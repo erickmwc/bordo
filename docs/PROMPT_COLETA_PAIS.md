@@ -35,7 +35,7 @@ Todos os arquivos da mesma região ficam na pasta `data/countries/<CC>/regions/`
 
 As joias **não saem dos lotes gerais**: lá, a nota `hiddenGem` acabava marcando museus e atrações tradicionais, e o app não a usa mais. Cada país tem uma rodada só para isso, com poucos lugares e critérios rígidos.
 
-- Prompts prontos: `docs/prompts/POLONIA_JOIAS.txt` e `docs/prompts/SERVIA_JOIAS_E_COMPLEMENTO.txt` (use como modelo para outro país, trocando regiões, moeda e a lista JÁ TEMOS).
+- Prompts prontos: `docs/prompts/POLONIA_JOIAS.txt` e `docs/prompts/SERVIA_JOIAS_E_COMPLEMENTO.txt` e, para um estado do Brasil, `docs/prompts/ALAGOAS_COMPLETO.txt` (guia `BR-AL`: `AL` sozinho é a Albânia) (use como modelo para outro país, trocando regiões, moeda e a lista JÁ TEMOS).
 - Salve a resposta em `data/countries/<CC>/regions/hidden-gems.json` (`"part": "hidden_gems"`), com `gem.why` e `gem.sources` em cada lugar e `regionId` por lugar.
 - Confira cada fonte e cada coordenada antes de publicar.
 

@@ -1,0 +1,280 @@
+Você vai montar o guia completo do estado de ALAGOAS (Brasil) para um aplicativo de viagens que funciona sem internet. Pesquise na web de verdade: não responda de memória. Se você não tem busca na internet agora, pare e me avise.
+
+No Brasil, o guia é POR ESTADO, não pelo país inteiro. Este é só Alagoas. Use sempre "countryCode": "BR" e "stateCode": "AL".
+
+COMO VAMOS TRABALHAR
+São 7 partes, UMA POR RESPOSTA. Faça agora só a Parte 1. Quando eu escrever "próximo", faça a seguinte.
+
+- PARTE 1: visão geral do estado (clima, dinheiro, transporte, segurança, comida, história)
+- PARTE 2: filmes, séries, livros e música, com nota e ordem para assistir
+- PARTE 3: lugares de Maceió e das lagoas (até 60)
+- PARTE 4: lugares da Costa dos Corais (até 45)
+- PARTE 5: lugares do Litoral Sul e de Penedo com a foz do São Francisco (até 55)
+- PARTE 6: lugares dos cânions e sertão, da Zona da Mata e do Agreste (até 65)
+- PARTE 7: JOIAS ESCONDIDAS do estado inteiro (até 18)
+
+Esses números são TETO, não meta. Prefiro 30 lugares certos a 60 com invenção. Se não couber numa resposta, pare no fim de um item e continue quando eu escrever "continue".
+
+ENTREGA: um arquivo JSON por parte, se você consegue criar arquivos (AL-parte1.json, AL-parte2.json...). Se não, um único bloco de código. JSON completo e válido, sem comentários e sem reticências. Fora do JSON, escreva só até 8 linhas: o que não conseguiu confirmar, o que recusou e por quê.
+
+PARA QUEM É
+Adultos brasileiros curiosos, às vezes viajando com uma pessoa mais velha. Gostam de praia, comida, história, artesanato e cidade pequena. Não querem trilha pesada nem roteiro só de foto. O guia vale para o ano inteiro e deve servir também para casal, família com criança e quem viaja só. Muita gente chega sem carro: diga sempre como ir.
+
+Alagoas não é só praia. O sertão, o rio São Francisco, os quilombos, os artesãos e a cana-de-açúcar precisam aparecer com o mesmo cuidado que o litoral.
+
+========== HONESTIDADE (vale mais que a quantidade) ==========
+- Não invente nome, coordenada, horário, preço, telefone, prêmio nem link. Não confirmou: null, ou "confirmar antes de ir" nos textos.
+- Coordenadas do lugar exato, com pelo menos 4 casas decimais. Latitude e longitude de Alagoas são NEGATIVAS (perto de -8.8 a -10.5 e -35.1 a -38.3). Em praia, use o ponto de acesso ou de embarque, não o meio do mar. Se só achou a rua ou o bairro, diga isso em "practicalTips".
+- Só entra lugar com sinal de funcionamento ou acesso nos últimos 12 meses.
+- Preço e regra mudam: escreva o ano da informação no texto ("em 2026, custava...").
+- Os exemplos que cito neste texto são PISTAS para pesquisar, não fatos confirmados. Se algum estiver errado, fechado ou fora do estado, diga.
+- Fontes que rendem: prefeituras, Secretaria de Turismo de Alagoas, ICMBio, Iphan, universidades (Ufal, Uneal), imprensa local e quem mora lá. Site de agência e texto de IA não bastam sozinhos.
+
+========== O QUE É PRÓPRIO DE ALAGOAS ==========
+
+1. MARÉ. Piscina natural, croa, passeio de jangada e algumas travessias só funcionam na maré baixa. Todo lugar assim precisa do campo "tide" preenchido (veja o formato). Informe a altura máxima de maré só com fonte: as fontes divergem, então prefira ICMBio, prefeitura ou associação de jangadeiros. Explique na Parte 1 como ler a tábua de maré em 3 frases simples. Não escreva horário fixo para passeio que depende da maré.
+
+2. REGRAS AMBIENTAIS. A Costa dos Corais é área protegida, com zonas de visita, limite de embarcações e condutores autorizados. Diga como reconhecer passeio autorizado, o que é proibido (pisar em coral, dar comida a peixe) e se há piscina fechada à visita. Não indique operador irregular. O mesmo vale para a observação do peixe-boi e das tartarugas.
+
+3. CHUVA. O calendário do litoral é diferente do sertão: pesquise os dois. Diga em quais meses chove mais em cada região, quando o mar fica turvo e quando o calor do sertão pesa. Não copie o clima de outro estado do Nordeste.
+
+4. ESTAÇÕES DO HEMISFÉRIO SUL. Nos campos, "summer" é dezembro a fevereiro, "autumn" é março a maio, "winter" é junho a agosto e "spring" é setembro a novembro.
+
+5. BAIRROS QUE AFUNDARAM EM MACEIÓ. A mineração de sal-gema levou à retirada de moradores em áreas de Pinheiro, Mutange, Bebedouro, Bom Parto e parte do Farol. Não indique lugar em área isolada. Museu, igreja ou festa que ficava lá pode ter fechado ou mudado: confira o endereço atual. Conte essa história na Parte 1, com respeito aos moradores, sem transformar em atração.
+
+6. DIVISA. O rio São Francisco separa Alagoas de Sergipe, e passeios vendidos em Piranhas podem terminar ou embarcar do outro lado (Grota do Angico e Cânion do Xingó são os casos mais comuns). Pode incluir até 8 lugares de Sergipe e 3 de Pernambuco, se forem bate-volta natural de uma cidade-base alagoana. Neles, "stateCode" é "SE" ou "PE", e a dica diz de onde sai o passeio.
+
+7. DISTÂNCIA E ESTRADA. Tempo real de carro, não linha reta. Informe van, ônibus, transfer ou aplicativo quando existir, e diga quando não existir. Avise sobre estrada de terra, balsa e trecho ruim à noite.
+
+8. BUGUE, QUADRICICLO E LANCHA. Só passeio permitido no local. Avise sobre solavanco, para quem tem problema de coluna, gestante e pessoa idosa.
+
+9. RESPEITO. Quilombo, terreiro, aldeia indígena, comunidade de pescadores e casa de artesão não são cenário. Só inclua se recebem visita, e diga como combinar, o que comprar e se pode fotografar. Religião de matriz africana é tratada como religião.
+
+10. UNESCO. "isUnesco": true só para sítio na lista do Patrimônio Mundial, conferido no site da UNESCO. Título de Cidade Criativa, tombamento do Iphan e Patrimônio do Mercosul NÃO contam: cite no texto.
+
+========== REGIÕES (use o id exato em "regionId") ==========
+- "maceio-lagoas": Maceió e Lagoas (Maceió, Marechal Deodoro, Praia do Francês, Santa Luzia do Norte, Pilar, Rio Largo, Paripueira). Base: Maceió
+- "costa-dos-corais": Costa dos Corais (Barra de Santo Antônio, Passo de Camaragibe, São Miguel dos Milagres, Porto de Pedras, Japaratinga, Maragogi, Porto Calvo). Bases: São Miguel dos Milagres, Maragogi
+- "litoral-sul": Litoral Sul (Barra de São Miguel, Roteiro, Jequiá da Praia, Coruripe, Feliz Deserto). Bases: Barra de São Miguel, Coruripe
+- "penedo-foz-sao-francisco": Penedo e Foz do São Francisco (Penedo, Piaçabuçu, Igreja Nova, Porto Real do Colégio, Traipu). Base: Penedo
+- "canions-sertao": Cânions do São Francisco e Sertão (Piranhas, Olho d'Água do Casado, Delmiro Gouveia, Água Branca, Pão de Açúcar com a Ilha do Ferro, Santana do Ipanema). Bases: Piranhas, Delmiro Gouveia
+- "quilombos-zona-da-mata": Quilombos e Zona da Mata (União dos Palmares, Viçosa, Murici, Atalaia, Capela). Base: União dos Palmares
+- "agreste": Agreste (Arapiraca, Palmeira dos Índios, Quebrangulo, Lagoa da Canoa). Base: Arapiraca
+
+"baseCity" é a cidade onde a pessoa dormiria, sempre com a mesma grafia. Pode criar outra base, se fizer sentido. Não junte cidades de regiões diferentes na mesma base.
+
+========== ESFORÇO FÍSICO ("physicalEffort", de 1 a 10) ==========
+O aplicativo esconde lugares conforme esta nota, então ela precisa ser honesta. Quem escolhe "leve" vê só de 1 a 3; quem escolhe "moderado", até 5.
+- 1: plano, sombra ou ar-condicionado, quase sem andar
+- 2: até 1 km a pé em calçada, poucos degraus
+- 3: praia com caminhada curta na areia, ladeira leve, barco com embarque fácil
+- 4: embarque pela água, com jangada baixa; até 2 km na areia ou no sol; calçamento irregular com ladeira
+- 5: escadaria longa, 2 a 4 km com sol forte, bugue com solavanco
+- 6 e 7: trilha com subida, pedra ou calor de caatinga por mais de 1 hora
+- 8 a 10: trilha pesada, escalada, dia inteiro de esforço
+Some 1 ponto se não houver sombra nem lugar para sentar. A partir de 4, "practicalTips" diz o que cansa e se há jeito mais leve. "seniors" e "wheelchairFriendly" consideram degrau, areia, embarque, banheiro e calor. Praia com esteira ou cadeira anfíbia: diga o nome do projeto e os dias.
+
+========== PARTE 1: VISÃO GERAL ==========
+Preencha o objeto "overview" do FORMATO 1.
+- "monthlyCalendar": 12 meses. Em "highlights" e "warnings", separe litoral e sertão quando forem diferentes. Em "events", festas com data de verdade: festas de padroeiro (Bom Jesus dos Navegantes em Penedo), São João, 20 de novembro na Serra da Barriga, festivais e o Réveillon, com o efeito no preço. Se a data muda todo ano, diga como ela é definida.
+- "regions": as 7 acima, com o que dá para fazer em viagem rápida, ideal e longa.
+- "practicalInfo": aqui o leitor é brasileiro. Em "borderAndVisaNotes", escreva sobre documentos para voo e hospedagem, criança viajando e uma frase para estrangeiros. Em "esimOrSimTip", o sinal de celular por operadora e onde ele some. Em "safetyNotes", golpe, bairro, mar, sol, ouriço, água-viva e estrada, sem alarmismo e com telefone de emergência.
+- "localFoodAndCulture": 24 a 30 itens. Cubra lagoa (sururu, maçunim), mar, sertão, doces, bebidas, artesanato para comprar (filé, bordado boa-noite, renda, barro, madeira da Ilha do Ferro) e tradições (guerreiro, coco de roda). Diga onde provar ou comprar de quem faz.
+- "historyTimeline": 10 a 14 marcos, em ordem, com um lugar que se pode visitar ligado a cada um. Pistas: povos indígenas (Caetés, Xucuru-Kariri, Kariri-Xocó), ocupação holandesa e Porto Calvo, Quilombo dos Palmares, a emancipação de Pernambuco em 1817, engenhos e usinas de açúcar, Delmiro Gouveia e a Pedra, Lampião e 1938, a Quebra de Xangô de 1912, sal-gema e os bairros afetados. Onde houver discussão entre historiadores, diga.
+
+========== PARTE 2: FILMES, SÉRIES, LIVROS E MÚSICA ==========
+De 16 a 22 obras que ajudem a entender Alagoas: filme, documentário, série, livro e música. Use o FORMATO 2.
+
+- A obra precisa se passar em Alagoas, tratar do estado ou ser de artista alagoano com ligação clara com o lugar. Só ter sido filmada lá não basta para nota alta.
+- Séries: procure de 2 a 4, com 2 episódios ou mais, incluindo documentais e da TV pública. Se só existir 1 boa, entregue 1 e avise. Novela entra no máximo uma, se a ligação for forte, com o total de capítulos em "episodes".
+- Pistas para conferir: Graciliano Ramos (Vidas Secas, São Bernardo, Infância, Memórias do Cárcere) e os filmes baseados nele; Jorge de Lima; Lêdo Ivo; Nise da Silveira; Palmares no cinema (Ganga Zumba, Quilombo); Cacá Diegues; o cangaço no São Francisco; Djavan; Hermeto Pascoal; mestres de guerreiro e coco; documentários sobre os bairros afundados.
+- Diferencie sempre o lugar da HISTÓRIA do lugar da FILMAGEM. Um filme que se passa em Alagoas pode ter sido rodado em outro estado: diga.
+- Em "originalTitle", repita o título, já que a obra é brasileira.
+
+Quatro notas para cada obra:
+- "history" (0 a 40): quanto ajuda a entender a história e a sociedade de Alagoas. 35 ou mais só para obra que explica um período decisivo; 20 se ele é pano de fundo; 5 se quase não aparece.
+- "places" (0 a 25): quanto se liga a lugares que dá para visitar no estado.
+- "importance" (0 a 20): prêmios, crítica e peso na cultura.
+- "ease" (0 a 15): facilidade de achar hoje no Brasil e duração. 11 a 15 se confirmou serviço ou edição à venda; 5 a 10 se existe, mas é difícil; 0 a 4 se não achou.
+"total" é a soma exata. "tier": 75 ou mais é "essential"; 55 a 74 é "worthwhile"; menos de 55 é "if_time". Seja exigente: de 3 a 5 essenciais.
+"order" vai de 1 até o total de obras, sem repetir: primeiro as essenciais, depois as que valem a pena, depois as outras; dentro do grupo, pela nota. Só mude se uma obra ajudar a entender a outra.
+"availability": confira no JustWatch Brasil, no serviço oficial, na editora ou na livraria. Escreva em "br" o nome do serviço, sem preço. Procurou e não achou: "br": null. Não conseguiu procurar: "availability": null. Nunca indique cópia pirata.
+
+========== PARTES 3 A 6: LUGARES ==========
+Use o FORMATO 3, com "part": "region_places".
+
+Cubra, em cada região: praias (cada uma com o que a diferencia), piscinas naturais, rios e lagoas, mirantes, centros históricos, igrejas, museus, casas de escritores, memoriais, mercados e feiras, artesãos que recebem, restaurantes e bares de morador, cafés e doces, passeios de barco, trilhas curtas, vilas e estradas bonitas.
+- Comida é no máximo 1 em cada 4 lugares. Praias parecidas entram juntas ou ficam fora.
+- Diga onde a praia é boa para banho, para criança e onde o mar é forte.
+- Para cada região, inclua o que fazer em dia de chuva e à noite.
+- Hotel, pousada, shopping e clube de praia só entram se forem a única porta de acesso a algo que vale a visita. Aí, diga se cobra entrada.
+- Lugar que só abre com combinação, festa de um dia ou casa com programação: "autoSuggest": false. O aplicativo não o coloca sozinho no roteiro. Passeio que depende da maré continua true, com "tide" preenchido.
+- Se achar uma joia escondida de verdade, guarde para a Parte 7. Não repita lugar entre partes.
+
+========== PARTE 7: JOIAS ESCONDIDAS ==========
+Use o FORMATO 3, com "part": "hidden_gems", mais o campo "gem". Poucas e muito boas: até 18 no estado, no máximo 4 por região e 4 do mesmo tipo. Pelo menos 3 em cada 4 com esforço de 1 a 3.
+
+É o lugar que um morador de bom gosto mostraria a um amigo, e que o turista comum vai embora sem saber que existe. A pessoa sai com uma história para contar. Pouco visitado e sem graça NÃO é joia.
+
+Só entra se passar nos CINCO testes:
+1. Fora do óbvio: não está entre as principais atrações no TripAdvisor, nas agências ou nos roteiros de "o que fazer em 5 dias".
+2. Tem algo próprio, que você diz em uma frase concreta, sem usar "autêntico", "encantador", "charmoso", "paradisíaco" ou "imperdível".
+3. Tem quem confirme: 2 fontes independentes que você abriu, pelo menos 1 de Alagoas.
+4. Dá para visitar hoje, com acesso legal e seguro.
+5. Vale o desvio para quem tem poucos dias.
+
+NÃO SÃO JOIAS: praia vazia só porque está vazia, piscina natural vendida por agência, igreja matriz, museu municipal comum, restaurante da moda, qualquer lugar das Partes 3 a 6.
+ONDE PROCURAR: ateliês de mestres reconhecidos como Patrimônio Vivo; povoados de bordadeira, barro e madeira; casa de farinha, engenho e alambique que recebem; sede de guerreiro ou coco com ensaio aberto; feira de cidade pequena; comida feita em casa por morador; travessia de canoa; estação de trem, vila operária e usina antiga com visita permitida; sítio arqueológico com guia; banho de rio de morador.
+Antes do JSON, mostre uma tabela curta (nome, cidade, por que é joia, esforço) e 3 a 5 lugares recusados, com o motivo.
+Se expor o lugar puder prejudicar a comunidade ou a natureza, deixe fora e me conte.
+
+========== TEXTO ==========
+Português do Brasil, simples e concreto. "summary": 2 ou 3 frases com o que é, o que se vê ou faz e por que marca. "practicalTips": como chegar, quando ir, o que pedir ou levar, sem repetir o resumo. Não copie frases de sites. Não use adjetivo de propaganda.
+
+========== FORMATO 1 (Parte 1; valores são só exemplo) ==========
+{
+  "schemaVersion": "bordo-country-master-v2",
+  "part": "overview",
+  "countryCode": "BR",
+  "stateCode": "AL",
+  "countryName": "Alagoas",
+  "checkedAt": "AAAA-MM-DD",
+  "overview": {
+    "currency": { "code": "BRL", "symbol": "R$", "fixedPegToEur": null, "cashVsCardNotes": "Pix, cartão, onde só aceitam dinheiro e onde não há caixa eletrônico" },
+    "practicalInfo": {
+      "languages": ["Português"],
+      "englishLevel": "...",
+      "plugTypes": ["N"],
+      "voltage": "confirmar",
+      "euRoamingIncluded": false,
+      "esimOrSimTip": "...",
+      "drivingSide": "right",
+      "borderAndVisaNotes": "...",
+      "safetyNotes": "...",
+      "intercityTransport": "...",
+      "tideGuide": "Como ler a tábua de maré e onde consultar a oficial"
+    },
+    "monthlyCalendar": [
+      { "month": 1, "season": "summer", "avgTempC": { "min": 0, "max": 0 }, "crowdLevel": "high", "priceLevel": "high", "overallScore": 0, "highlights": ["Litoral: ...", "Sertão: ..."], "warnings": ["..."], "events": ["..."] }
+    ],
+    "regions": [
+      { "id": "maceio-lagoas", "name": "Maceió e Lagoas", "baseCities": ["Maceió"], "center": { "lat": -9.0000, "lng": -35.0000 }, "recommendedDays": { "quick": 0, "ideal": 0, "deep": 0 }, "bestMonths": [1], "vibeSummary": "...", "transportFromCapital": "..." }
+    ],
+    "localFoodAndCulture": [
+      { "name": "...", "type": "dish", "description": "...", "avgPriceLocal": "20-40 BRL", "whereToTry": "..." }
+    ],
+    "historyTimeline": [
+      { "period": "1597 a 1695", "title": "...", "summary": "2 ou 3 frases", "whereToSee": "Lugar e cidade", "sources": ["https://..."] }
+    ]
+  },
+  "sources": ["https://..."]
+}
+
+========== FORMATO 2 (Parte 2) ==========
+{
+  "schemaVersion": "bordo-country-master-v2",
+  "part": "cultural_media",
+  "countryCode": "BR",
+  "stateCode": "AL",
+  "checkedAt": "AAAA-MM-DD",
+  "culturalMedia": [
+    {
+      "title": "...",
+      "originalTitle": "...",
+      "type": "film",
+      "year": 1963,
+      "creator": "Direção, autoria ou artista",
+      "episodes": null,
+      "episodeMinutes": null,
+      "relatedPlaces": ["Cidade ou lugar tratado na obra"],
+      "filmedIn": ["Cidade, estado"],
+      "whyWatchOrRead": "2 ou 3 frases: o que conta e o que faz entender na viagem, sem revelar o final",
+      "contentWarning": null,
+      "relevance": { "history": 0, "places": 0, "importance": 0, "ease": 0, "total": 0, "tier": "essential", "order": 1, "reason": "Uma frase" },
+      "availability": { "br": "Nome do serviço, editora ou null", "checkedAt": "AAAA-MM-DD" },
+      "sources": ["https://...", "https://..."]
+    }
+  ]
+}
+
+========== FORMATO 3 (Partes 3 a 7) ==========
+{
+  "schemaVersion": "bordo-country-master-v2",
+  "part": "region_places",
+  "countryCode": "BR",
+  "stateCode": "AL",
+  "checkedAt": "AAAA-MM-DD",
+  "places": [
+    {
+      "slug": "maragogi-nome-do-lugar",
+      "name": "Nome usado no turismo",
+      "localName": "Nome usado por quem mora lá",
+      "stateCode": "AL",
+      "regionId": "costa-dos-corais",
+      "city": "Município ou povoado",
+      "baseCity": "Maragogi",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 1.2,
+      "estimatedTravelMinutesFromBase": 10,
+      "category": "attraction",
+      "isUnesco": false,
+      "lat": -9.0000,
+      "lng": -35.0000,
+      "address": "Endereço, ponto de acesso ou referência",
+      "wikipediaTitle": null,
+      "commonsSearchQuery": "termo curto para achar foto deste lugar exato no Wikimedia Commons",
+      "gem": null,
+      "summary": "...",
+      "practicalTips": "...",
+      "scores": {
+        "historyAndCulture": 0, "museums": 0, "panoramicsAndPhoto": 0, "natureAndOutdoors": 0,
+        "architectureAndTowns": 0, "foodAndCoffee": 0, "adventureAndSports": 0, "relaxAndSlow": 0,
+        "nightlifeAndVibe": 0, "iconicMustSee": 0, "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [1, 2, 9, 10, 11, 12], "okMonths": [3, 4, 8], "avoidMonths": [5, 6, 7],
+        "indoor": false, "weatherSensitivity": "high", "goodOnRainyDay": false,
+        "seasonalNotes": { "summer": "dez a fev", "autumn": "mar a mai", "winter": "jun a ago", "spring": "set a nov" }
+      },
+      "tide": { "dependsOnTide": true, "maxHeightM": null, "note": "Regra de saída e quem define", "source": "https://..." },
+      "travelerFit": {
+        "solo": 0, "couple": 0, "familyKids": 0, "seniors": 0,
+        "budgetTier": "medium", "physicalEffort": 4, "needsCar": false,
+        "publicTransportAccess": "limited", "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 180, "tripBlock": "half_day", "bestTimeOfDay": ["morning"],
+        "crowdingLevel": "high", "estimatedCost": "0", "currency": "BRL",
+        "advanceBooking": "recommended", "autoSuggest": true,
+        "openingPattern": "Todos os dias, conforme a maré",
+        "pairWellWithSlugs": []
+      },
+      "sources": ["https://...", "https://..."]
+    }
+  ]
+}
+Lugar que não depende da maré: "tide": null. Na Parte 7, "gem" é { "why": "1 ou 2 frases: o que só existe ali e por que o turista não chega", "sources": ["https://fonte-de-alagoas", "https://segunda-fonte"] }.
+
+VALORES PERMITIDOS
+- slug: minúsculas sem acento, números e hífens, começando pela cidade. Único em todas as partes.
+- category: "attraction", "museum", "monument", "park", "viewpoint", "church", "memorial", "restaurant", "cafe", "experience", "scenic_drive" ou "village". Praia é "park"; piscina natural e passeio de barco são "experience"; ateliê de artesão é "experience".
+- type (obras): "film", "series", "documentary", "book" ou "music". type (comida e cultura): "dish", "drink", "dessert", "coffee", "experience" ou "shopping".
+- scores, solo, couple, familyKids e seniors: inteiros de 0 a 10. Use a escala inteira: "iconicMustSee" 9 ou 10 só para até 10 lugares no estado.
+- bestMonths + okMonths + avoidMonths: juntos têm os 12 meses, sem repetir.
+- weatherSensitivity, crowdingLevel, crowdLevel e priceLevel: "low", "medium" ou "high". budgetTier: "free", "low", "medium" ou "high".
+- needsCar: true só se não der para ir de transporte público, transfer, passeio ou aplicativo.
+- publicTransportAccess: "walking", "tram", "bus", "limited" ou "none".
+- tripBlock: "quick", "half_day" ou "full_day". bestTimeOfDay: "morning", "afternoon", "sunset" ou "evening". advanceBooking: "none", "recommended" ou "required".
+- openingPattern: dias por extenso e horários ("Terça a domingo, 9h às 17h; fechado às segundas"). Sem horário: "Aberto 24 horas" ou "Confirmar antes de ir".
+- estimatedCost: só o valor ou a faixa, sem moeda ("0" se for grátis).
+- pairWellWithSlugs: só slugs que você já criou.
+
+ANTES DE ENVIAR CADA PARTE, CONFIRA
+1. O JSON abre sem erro e tem todos os campos.
+2. As coordenadas são negativas e caem no lugar certo, em terra.
+3. "regionId" existe, os 12 meses estão completos e nenhum slug se repete, nem de partes anteriores.
+4. Tudo que depende da maré tem "tide". Tudo que exige combinação tem "autoSuggest": false.
+5. As notas de esforço seguem a tabela.
+6. Você abriu cada link de "sources".
+7. Na Parte 2, somas, grupos e ordem estão certos.
+Se algo falhar, corrija ou retire. Comece agora pela Parte 1.
