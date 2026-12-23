@@ -139,11 +139,19 @@ async function fetchJson(url, retries = 4) {
         },
       });
       if (res.status === 429 || res.status >= 500) {
-        await sleep(1500 * (attempt + 1));
+        // O site diz quantos segundos esperar; insistir antes só gera nova recusa
+        const waitSeconds = Math.min(65, Number(res.headers.get('retry-after')) || 0);
+        await sleep(Math.max(1500 * (attempt + 1), waitSeconds * 1000));
         continue;
       }
       if (!res.ok) return null;
-      return await res.json();
+      const body = await res.json();
+      // A busca do Commons responde 200 com erro dentro quando está ocupada
+      if (/too-busy|ratelimited/.test(body?.error?.code ?? '')) {
+        await sleep(5000 * (attempt + 1));
+        continue;
+      }
+      return body;
     } catch {
       await sleep(500 * (attempt + 1));
     }
@@ -540,6 +548,13 @@ async function main() {
       `(reaproveitando ${existingBySlug.size} fotos já verificadas)...`,
   );
 
+  // Fotos e capas escolhidas à mão: `null` quer dizer "procurei e nenhuma serve", sem busca automática
+  const curatedPath = path.join(countryDir, 'photos.json');
+  const curated = fs.existsSync(curatedPath)
+    ? JSON.parse(fs.readFileSync(curatedPath, 'utf8'))
+    : { places: {}, media: {} };
+
+  let curatedPhotoCount = 0;
   let wikiPhotoCount = 0;
   let commonsPhotoCount = 0;
   let cachedPhotoCount = 0;
@@ -553,7 +568,14 @@ async function main() {
     let wikipediaUrl = cached?.wikipediaUrl ?? null;
     let sitelinks = cached?.sitelinks ?? 0;
 
-    if (photoUrl) {
+    const chosen = curated.places[p.slug];
+    if (chosen !== undefined) {
+      photoUrl = chosen?.photoUrl ?? null;
+      photoAuthor = chosen?.photoAuthor ?? null;
+      photoLicense = chosen?.photoLicense ?? null;
+      if (photoUrl) curatedPhotoCount++;
+      else missingPhotoCount++;
+    } else if (photoUrl) {
       cachedPhotoCount++;
     } else {
       if (p.wikipediaTitle) {
@@ -864,6 +886,10 @@ async function enrichSingleCulturalMedia(item, countryCode) {
       `[${guideCode}] Enriquecendo ${overview.culturalMedia.length} obra(s) culturais com capas/pôsteres...`,
     );
     enrichedMedia = await processWithConcurrency(overview.culturalMedia, 2, async (item) => {
+      const chosen = curated.media[mediaKey(item)];
+      if (chosen !== undefined) {
+        return { ...item, coverUrl: chosen?.coverUrl ?? null, coverSource: chosen?.coverSource ?? null };
+      }
       const cached = existingMediaByTitle.get(mediaKey(item));
       if (cached?.coverUrl) {
         return {
@@ -917,10 +943,10 @@ async function enrichSingleCulturalMedia(item, countryCode) {
 
   const sizeKb = Math.round(fs.statSync(outPath).size / 1024);
   console.log(`\nConcluído! Salvo em ${outPath} (${sizeKb} KB).`);
-  const withPhoto = cachedPhotoCount + wikiPhotoCount + commonsPhotoCount;
+  const withPhoto = curatedPhotoCount + cachedPhotoCount + wikiPhotoCount + commonsPhotoCount;
   console.log(
     `Resumo de fotos: ${withPhoto}/${enrichedPlaces.length} com foto ` +
-      `(Cache: ${cachedPhotoCount}, Wikipedia: ${wikiPhotoCount}, Commons: ${commonsPhotoCount}, Sem foto: ${missingPhotoCount})`,
+      `(Escolhidas: ${curatedPhotoCount}, Cache: ${cachedPhotoCount}, Wikipedia: ${wikiPhotoCount}, Commons: ${commonsPhotoCount}, Sem foto: ${missingPhotoCount})`,
   );
   if (missingPhotoCount > 0) {
     console.log(
