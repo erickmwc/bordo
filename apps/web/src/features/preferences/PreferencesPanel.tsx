@@ -115,6 +115,11 @@ export function PreferencesPanel({
         onChange={(popularity) => void onUpdate((current) => ({ ...current, popularity }))}
         testId="pref-popularity"
       />
+      {prefs.popularity === 'hidden_gems' && (
+        <p className="-mt-2 text-xs text-ink-muted" data-testid="pref-gems-note">
+          {t('preferences.gemsNote')}
+        </p>
+      )}
 
       <div className="space-y-2.5">
         <div>

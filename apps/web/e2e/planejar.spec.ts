@@ -76,7 +76,7 @@ test.describe('Autoplanejar, filtros, previsão e gestos', () => {
     await expect(deleteButtons(page)).toHaveCount(before);
   });
 
-  test('viajar com a mãe tira esqui e aventura, e joias escondidas encolhem a lista', async ({
+  test('viajar com a mãe tira esqui e aventura, e clássicos encolhem a lista', async ({
     page,
   }, testInfo) => {
     const tripId = await openDemoTrip(page);
@@ -96,11 +96,13 @@ test.describe('Autoplanejar, filtros, previsão e gestos', () => {
     await expect(count).not.toContainText('600');
     const calm = await total();
     await page.getByTestId('pref-popularity-hidden_gems').click();
-    await expect.poll(total).toBeLessThan(calm);
-    const gems = await total();
-    expect(gems).toBeGreaterThan(0);
+    await expect(page.getByTestId('pref-gems-note')).toBeVisible();
+    await page.getByTestId('pref-popularity-classics').click();
+    await expect.poll(total).toBeGreaterThan(0);
+    const classics = await total();
+    expect(classics).toBeLessThan(calm);
     await page.getByTestId('pref-theme-art').click();
-    await expect.poll(total).toBeLessThan(gems);
+    await expect.poll(total).toBeLessThan(classics);
     await page.getByTestId('discover-scoring-panel').scrollIntoViewIfNeeded();
     await page.screenshot({
       path: `${SCREENSHOT_DIR}/filtros-${testInfo.project.name}-light.png`,
@@ -116,7 +118,13 @@ test.describe('Autoplanejar, filtros, previsão e gestos', () => {
     // A escolha fica guardada na viagem e vale no Autoplanejar
     await page.goto(`/trips/${tripId}?date=${DAY}`);
     await page.getByTestId('day-auto-plan-btn').click();
-    await expect(page.getByTestId('preferences-summary')).toContainText(/joias/i);
+    await expect(page.getByTestId('preferences-summary')).toContainText(/clássicos/i);
+    // Joias são poucas: pedir só elas não pode deixar o dia vazio
+    await page.getByTestId('auto-plan-preferences-toggle').click();
+    await page.getByTestId('pref-popularity-hidden_gems').click();
+    await page.getByTestId('pref-theme-art').click();
+    await page.getByTestId('pref-theme-art').click();
+    await expect.poll(() => planStops(page).count()).toBeGreaterThan(1);
   });
 
   test('guardar ideia avisa na tela e leva ao Banco de Ideias', async ({ page }, testInfo) => {

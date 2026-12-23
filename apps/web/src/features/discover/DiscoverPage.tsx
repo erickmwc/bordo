@@ -53,6 +53,7 @@ import { TripShellLayout } from '@/features/itinerary/TripShellLayout';
 import { PreferencesPanel, PreferencesSummary } from '@/features/preferences/PreferencesPanel';
 import { useTravelerPreferences } from '@/features/preferences/preferencesStore';
 import {
+  displayFameTier,
   detectNetworkAutoDownloadPolicy,
   detectTripCountryCodes,
   downloadCountryPack,
@@ -1378,9 +1379,9 @@ function DiscoverPlaceCard({
 
         {/* Selos esquerda (fama / UNESCO) */}
         <div className="absolute left-2.5 top-2.5 flex flex-wrap gap-1.5 max-w-[70%]">
-          <Badge variant={fameBadgeVariant(place.fameTier)} className="bg-surface/95 backdrop-blur-xs">
+          <Badge variant={fameBadgeVariant(displayFameTier(place))} className="bg-surface/95 backdrop-blur-xs">
             <Sparkles className="h-3 w-3" />
-            {t(`discover.fame.${place.fameTier}`)}
+            {t(`discover.fame.${displayFameTier(place)}`)}
           </Badge>
           {place.isUnesco && (
             <Badge variant="amber" className="bg-surface/95 backdrop-blur-xs">

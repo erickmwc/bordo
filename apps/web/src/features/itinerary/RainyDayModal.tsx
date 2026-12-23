@@ -153,7 +153,7 @@ export function RainyDayModal({
   // O Plano B também respeita o que a pessoa evita e os limites de esforço dela
   const allowedCatalog = useMemo(() => {
     const month = Number(rainyDate.slice(5, 7)) || null;
-    const limits = { ...prefs, setting: 'any' as const };
+    const limits = { ...prefs, setting: 'any' as const, popularity: 'any' as const };
     return catalogPlaces.filter((place) => respectsLimits(place, limits, month));
   }, [catalogPlaces, prefs, rainyDate]);
 

@@ -11,6 +11,7 @@ import {
   MapPin,
   Sparkles,
   Ticket,
+  Gem,
 } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { getMonthShortLabelPt, type PlaceScoreResult } from '@bordo/core';
@@ -102,6 +103,18 @@ export function PlaceDetailModal({
           {/* Resumo + endereço */}
           {place.summary && (
             <p className="text-sm leading-relaxed text-ink">{place.summary}</p>
+          )}
+          {place.gem?.why && (
+            <div
+              className="rounded-2xl border border-amber/40 bg-amber-soft/60 px-3.5 py-3 text-sm text-ink"
+              data-testid="discover-gem-why"
+            >
+              <p className="flex items-center gap-1.5 font-semibold">
+                <Gem className="h-4 w-4 text-amber" />
+                {t('discover.gemWhy')}
+              </p>
+              <p className="mt-1 leading-relaxed">{place.gem.why}</p>
+            </div>
           )}
           {place.address && (
             <p className="text-xs text-ink-muted flex items-center gap-1.5">

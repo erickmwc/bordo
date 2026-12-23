@@ -6,6 +6,7 @@ import {
   classifyPlaceThemes,
   cycleThemePreference,
   DEFAULT_TRAVELER_PREFERENCES,
+  isHiddenGem,
   matchesPreferences,
   parseTravelerPreferences,
   PLACE_THEMES,
@@ -86,11 +87,21 @@ describe('Preferências de quem viaja', () => {
     expect(matched.length).toBeLessThan(guide.length / 3);
   });
 
-  it('joias escondidas nunca trazem um lugar mundialmente famoso', () => {
-    const prefs = { ...DEFAULT_TRAVELER_PREFERENCES, popularity: 'hidden_gems' as const };
+  it('joia é só o que passou pela curadoria; nota alta de "tesouro" não basta', () => {
+    const museum = { category: 'museum', name: 'Museu municipal', fameTier: 'hidden_gem' };
+    expect(isHiddenGem(museum)).toBe(false);
+    expect(isHiddenGem({ ...museum, gem: { why: 'Oficina viva que quase ninguém visita.' } })).toBe(
+      true,
+    );
+    // Todo lugar marcado como joia no guia traz o motivo, e o contrário também vale
+    for (const place of guide) expect(place.fameTier === 'hidden_gem').toBe(isHiddenGem(place));
+  });
+
+  it('clássicos deixam de fora os lugares menores', () => {
+    const prefs = { ...DEFAULT_TRAVELER_PREFERENCES, popularity: 'classics' as const };
     const matched = guide.filter((p) => matchesPreferences(p, prefs));
     expect(matched.length).toBeGreaterThan(500);
-    expect(matched.some((p) => p.fameTier === 'world_famous')).toBe(false);
+    expect(matched.length).toBeLessThan(guide.length);
   });
 
   it('um toque quer, dois evita, três volta ao neutro', () => {

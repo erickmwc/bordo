@@ -1,6 +1,12 @@
 import type { PlaceCategory } from '../schemas/entities.js';
 import { evaluateInterestMatch, type TravelerInterest } from './planner.js';
-import { classifyPlaceThemes, type PlaceTheme, type ThemedPlace } from './themes.js';
+import {
+  classifyPlaceThemes,
+  isHiddenGem,
+  type HiddenGemInfo,
+  type PlaceTheme,
+  type ThemedPlace,
+} from './themes.js';
 
 export type ScoringInterest = TravelerInterest | 'adventure' | 'relax';
 
@@ -72,6 +78,7 @@ export interface ScorablePlace {
   localName?: string | null;
   summary?: string | null;
   fameScore?: number;
+  gem?: HiddenGemInfo | null;
   isUnesco?: boolean;
   isOutsideBaseCity?: boolean;
   distanceFromBaseKm?: number;
@@ -432,14 +439,14 @@ export function scorePlaceForTraveler(
   let stylePts = 6;
   if (place.scores) {
     const iconic = clamp(place.scores.iconicMustSee, 0, 10);
-    const hidden = clamp(place.scores.hiddenGem, 0, 10);
+    const isGem = isHiddenGem(place);
     if (profile.style === 'iconic') {
       stylePts = Math.round(clamp(iconic + (place.isUnesco ? 1.5 : 0), 0, 10));
     } else if (profile.style === 'hidden_gems') {
-      stylePts = Math.round(clamp(hidden * 0.85 + (hidden >= 7 ? 1.5 : 0), 0, 10));
-      if (hidden >= 7) reasons.push('Tesouro menos óbvio');
+      stylePts = Math.round(isGem ? 10 : 3);
+      if (isGem) reasons.push('Joia escondida');
     } else {
-      stylePts = Math.round(clamp(iconic * 0.65 + hidden * 0.35 + (place.isUnesco ? 1 : 0), 0, 10));
+      stylePts = Math.round(clamp(iconic * 0.65 + (isGem ? 4 : 1.5) + (place.isUnesco ? 1 : 0), 0, 10));
     }
   } else if (place.isUnesco) {
     stylePts = 9;

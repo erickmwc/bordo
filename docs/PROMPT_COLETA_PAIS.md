@@ -21,13 +21,23 @@ Todos os arquivos da mesma região ficam na pasta `data/countries/<CC>/regions/`
    Fortalezas, praças históricas, pontes, ruas famosas, bairros históricos, palácios, igrejas/catedrais/mesquitas/sinagogas, monumentos UNESCO e marcos arquitetônicos.
 2. **Lote 2 — Museus, Galerias, Memoriais, Mirantes, Parques e Bate-Voltas Próximos (25 lugares):**
    Todos os museus relevantes (história, arte, guerra, ciência, casas-museu), galerias, memoriais, mirantes/panorâmicas, parques urbanos, lagos, trilhas, montanhas, vilas próximas e estradas cênicas até ~90 km.
-3. **Lote 3 — Gastronomia, Cafés, Mercados, Bares, Vida Noturna, Experiências e Joias Escondidas (22–25 lugares):**
-   Restaurantes tradicionais icônicos, cafés históricos, confeitarias, mercados municipais, bares/cervejarias/casas de música, passeios de barco/teleférico/termas, feiras de artesanato e cantos menos óbvios adorados por locais.
+3. **Lote 3 — Gastronomia, Cafés, Mercados, Bares, Vida Noturna, Experiências (22–25 lugares):**
+   Restaurantes tradicionais icônicos, cafés históricos, confeitarias, mercados municipais, bares/cervejarias/casas de música, passeios de barco/teleférico/termas, feiras de artesanato.
 
 ## Os 2 Lotes Temáticos (Regiões do Interior)
 
 1. **Lote A — Cidades Históricas, Monumentos, Museus, Mosteiros/Castelos e Vilas (25 lugares)**
 2. **Lote B — Natureza, Parques, Cachoeiras, Mirantes, Estradas Cênicas, Gastronomia Local, Vinícolas e Experiências (25 lugares)**
+
+---
+
+## Joias Escondidas (pesquisa separada, depois dos lotes)
+
+As joias **não saem dos lotes gerais**: lá, a nota `hiddenGem` acabava marcando museus e atrações tradicionais, e o app não a usa mais. Cada país tem uma rodada só para isso, com poucos lugares e critérios rígidos.
+
+- Prompts prontos: `docs/prompts/POLONIA_JOIAS.txt` e `docs/prompts/SERVIA_JOIAS_E_COMPLEMENTO.txt` (use como modelo para outro país, trocando regiões, moeda e a lista JÁ TEMOS).
+- Salve a resposta em `data/countries/<CC>/regions/hidden-gems.json` (`"part": "hidden_gems"`), com `gem.why` e `gem.sources` em cada lugar e `regionId` por lugar.
+- Confira cada fonte e cada coordenada antes de publicar.
 
 ---
 

@@ -2,6 +2,7 @@ import { estimateTravelBetween, haversineKm, type Coordinates } from '../geo/ind
 import type { ItineraryItemType, PlaceCategory } from '../schemas/entities.js';
 import { optimizeSegment } from './index.js';
 import { checkOpeningForDate } from './openingHours.js';
+import type { HiddenGemInfo } from './themes.js';
 import {
   DEFAULT_TRAVELER_PROFILE,
   scorePlaceForTraveler,
@@ -167,6 +168,7 @@ export interface CatalogPlaceCandidate {
   lng: number;
   fameScore: number;
   fameTier?: string;
+  gem?: HiddenGemInfo | null;
   isUnesco?: boolean;
   summary: string | null;
   wikipediaUrl: string | null;
@@ -334,6 +336,7 @@ export function findInterestSuggestionsForCity(params: {
         name: place.name,
         localName: place.localName,
         summary: place.summary,
+        gem: place.gem,
         category: place.category,
         fameScore: place.fameScore,
         isUnesco: place.isUnesco,

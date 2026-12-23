@@ -41,12 +41,21 @@ const DOMINANT_THEMES: ReadonlySet<PlaceTheme> = new Set([
   'caves',
 ]);
 
+/** Preenchido apenas pela pesquisa de joias de cada país (`data/countries/<CC>/regions/hidden-gems*.json`). */
+export interface HiddenGemInfo {
+  /** O que torna o lugar especial e pouco óbvio, em uma ou duas frases */
+  why: string;
+  sources?: readonly string[];
+}
+
 export interface ThemedPlace {
   category: string;
   name?: string;
   localName?: string | null;
   summary?: string | null;
   fameTier?: string;
+  /** Só existe em joias da curadoria dedicada (ver `isHiddenGem`) */
+  gem?: HiddenGemInfo | null;
   isUnesco?: boolean;
   scores?: PlaceDimensionScores | null;
   seasonality?: PlaceSeasonality | null;
@@ -325,10 +334,22 @@ export function cycleThemePreference(
 const EFFORT_CEILING: Record<EffortLimit, number> = { any: Infinity, easy: 3, moderate: 5 };
 const DURATION_CEILING: Record<DurationFilter, number> = { any: Infinity, quick: 90, half_day: 240 };
 
-/** Lugar pouco óbvio: joia escondida no guia, ou nota alta de "tesouro" sem fama mundial. */
+/**
+ * Joia escondida: só o que passou pela curadoria dedicada do país. As notas `scores.hiddenGem` dos
+ * levantamentos gerais marcavam museus e atrações tradicionais, então não contam.
+ */
 export function isHiddenGem(place: ThemedPlace): boolean {
-  if (place.fameTier === 'world_famous') return false;
-  return place.fameTier === 'hidden_gem' || (place.scores?.hiddenGem ?? 0) >= 7;
+  return Boolean(place.gem?.why);
+}
+
+/** Clássico: famoso no mundo, ou parada que os guias da cidade recomendam. */
+function isClassic(place: ThemedPlace): boolean {
+  if (isHiddenGem(place)) return false;
+  return (
+    place.isUnesco === true ||
+    place.fameTier === 'world_famous' ||
+    (place.scores?.iconicMustSee ?? 5) >= 5
+  );
 }
 
 /** O lugar tem algo que a pessoa pediu para evitar? */
@@ -375,7 +396,7 @@ export function respectsLimits(
   }
   if (prefs.unescoOnly && !place.isUnesco) return false;
   if (prefs.popularity === 'hidden_gems' && !isHiddenGem(place)) return false;
-  if (prefs.popularity === 'classics' && isHiddenGem(place)) return false;
+  if (prefs.popularity === 'classics' && !isClassic(place)) return false;
   return true;
 }
 

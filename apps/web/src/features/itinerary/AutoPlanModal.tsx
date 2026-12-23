@@ -23,6 +23,7 @@ import {
   formatWeekdayShort,
   getTripDates,
   haversineKm,
+  isHiddenGem,
   matchesPreferences,
   orderKeysBetween,
   preferencesToScoringProfile,
@@ -57,6 +58,8 @@ import { cn } from '@/lib/utils';
 const CATALOG_PREFIX = 'catalog:';
 /** O que a pessoa já guardou passa na frente de uma sugestão nova parecida */
 const IDEA_BONUS = 30;
+/** Joias pedidas pela pessoa passam na frente dos lugares comuns */
+const GEM_BONUS = 25;
 /** Nota de uma ideia que não está no guia (lugar criado à mão) */
 const UNRATED_IDEA_VALUE = 60;
 /** Mesmo ponto no mapa = mesmo lugar, ainda que cadastrado de outra forma */
@@ -310,13 +313,20 @@ export function AutoPlanModal({
     [catalogPlaces],
   );
 
+  // Joias são poucas: com elas marcadas o plano as põe na frente, sem deixar o dia vazio
+  const wantsGems = prefs.popularity === 'hidden_gems';
+  const planPrefs = useMemo(
+    () => (wantsGems ? { ...prefs, popularity: 'any' as const } : prefs),
+    [prefs, wantsGems],
+  );
+
   // Lugares do guia que passam nos filtros da pessoa, do melhor para o pior
   const suggestions = useMemo(() => {
     if (!activeDestination || !catalogPlaces) return { inCity: [], nearbyDayTrips: [] };
     return findInterestSuggestionsForCity({
       cityCenter: { lat: activeDestination.lat, lng: activeDestination.lng },
       catalog: catalogPlaces.filter(
-        (place) => matchesPreferences(place, prefs, tripMonth) && !alreadyInTrip(place),
+        (place) => matchesPreferences(place, planPrefs, tripMonth) && !alreadyInTrip(place),
       ),
       interests,
       scoringProfile,
@@ -324,7 +334,7 @@ export function AutoPlanModal({
       maxNearbyDayTrips: 40,
       nearbyMaxKm: 130,
     });
-  }, [activeDestination, catalogPlaces, prefs, tripMonth, alreadyInTrip, interests, scoringProfile]);
+  }, [activeDestination, catalogPlaces, planPrefs, tripMonth, alreadyInTrip, interests, scoringProfile]);
 
   const cityCenter = useMemo(
     () =>
@@ -401,7 +411,7 @@ export function AutoPlanModal({
         }
         list.push({
           ...catalogStop(rec, cityCenter),
-          value: entry.interestScore,
+          value: entry.interestScore + (wantsGems && isHiddenGem(rec) ? GEM_BONUS : 0),
           theme: classifyPlaceThemes(rec)[0] ?? null,
           openingPattern: rec.logistics?.openingPattern ?? null,
         });
@@ -419,6 +429,7 @@ export function AutoPlanModal({
     scoringProfile,
     suggestions,
     selectedCatalogIds,
+    wantsGems,
   ]);
 
   const stopTitleMap = useMemo(

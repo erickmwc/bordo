@@ -23,6 +23,7 @@ export function toCatalogCandidates(
       lng: p.lng,
       fameScore: p.fameScore,
       fameTier: p.fameTier,
+      gem: p.gem ?? null,
       isUnesco: p.isUnesco,
       summary: p.summary,
       wikipediaUrl: p.wikipediaUrl,
