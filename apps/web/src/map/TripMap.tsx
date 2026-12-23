@@ -5,6 +5,7 @@ import { useTranslation } from 'react-i18next';
 import MapGL, { Layer, Marker, NavigationControl, Source, type MapRef } from 'react-map-gl/maplibre';
 import {
   getDayColorHex,
+  sortByOrderKey,
   type Destination,
   type ItineraryItem,
   type Place,
@@ -13,6 +14,7 @@ import {
 import { useTheme } from '@/components/theme/ThemeProvider';
 import { cn } from '@/lib/utils';
 import { resolveMapProvider } from './styles';
+import { useMapLongPress } from './useLongPress';
 import { useOfflineMapSource } from './useOfflineMapSource';
 
 export type MapFilterMode = 'day' | 'city' | 'trip';
@@ -47,7 +49,7 @@ export function TripMap({
   const { t } = useTranslation();
   const { resolvedTheme } = useTheme();
   const mapRef = useRef<MapRef | null>(null);
-  const longPressTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const longPressHandlers = useMapLongPress(onMapLongPress);
 
   const [filterMode, setFilterMode] = useState<MapFilterMode>('day');
 
@@ -79,7 +81,8 @@ export function TripMap({
   const visibleStops = useMemo(() => {
     const dayIndexMap = new Map(tripDates.map((d, idx) => [d, idx]));
 
-    const filtered = items.filter((item) => {
+    // O banco devolve as paradas em ordem interna: sem ordenar, os números não batem com a lista
+    const filtered = sortByOrderKey(items).filter((item) => {
       if (!item.placeId || !item.date) return false;
       const place = placesMap.get(item.placeId);
       if (!place) return false;
@@ -230,23 +233,7 @@ export function TripMap({
         initialViewState={initialCenter}
         mapStyle={mapProvider.style}
         style={{ width: '100%', height: '100%' }}
-        onContextMenu={(e) => {
-          e.preventDefault();
-          onMapLongPress?.({ lat: e.lngLat.lat, lng: e.lngLat.lng });
-        }}
-        onTouchStart={(e) => {
-          if (!onMapLongPress) return;
-          const lngLat = e.lngLat;
-          longPressTimerRef.current = setTimeout(() => {
-            onMapLongPress({ lat: lngLat.lat, lng: lngLat.lng });
-          }, 600);
-        }}
-        onTouchMove={() => {
-          if (longPressTimerRef.current) clearTimeout(longPressTimerRef.current);
-        }}
-        onTouchEnd={() => {
-          if (longPressTimerRef.current) clearTimeout(longPressTimerRef.current);
-        }}
+        {...longPressHandlers}
       >
         <NavigationControl position="bottom-right" showCompass />
 

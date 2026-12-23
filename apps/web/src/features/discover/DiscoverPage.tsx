@@ -26,20 +26,21 @@ import { useTranslation } from 'react-i18next';
 import { Link, useParams, useSearchParams } from 'react-router';
 import {
   buildGoogleMapsPlaceUrl,
-  DEFAULT_TRAVELER_PROFILE,
+  classifyPlaceThemes,
+  countActivePreferences,
+  DEFAULT_TRAVELER_PREFERENCES,
   evaluateTripHealth,
   formatShortDate,
   getMonthShortLabelPt,
   getTripDates,
+  matchesPreferences,
   normalizeToPlaceCategory,
   orderKeyBetween,
+  preferencesToScoringProfile,
+  respectsLimits,
   scorePlaceForTraveler,
-  type DiscoveryStyle,
-  type EffortPreference,
+  type PlaceTheme,
   type PlaceScoreResult,
-  type ScoringInterest,
-  type TravelerGroupType,
-  type TravelerScoringProfile,
 } from '@bordo/core';
 import { EmptyState } from '@/components/signature/EmptyState';
 import { Badge } from '@/components/ui/badge';
@@ -50,7 +51,10 @@ import { Input, Select } from '@/components/ui/input';
 import { db } from '@/db/database';
 import { createRecord } from '@/db/mutations';
 import { TripShellLayout } from '@/features/itinerary/TripShellLayout';
+import { PreferencesPanel, PreferencesSummary } from '@/features/preferences/PreferencesPanel';
+import { useTravelerPreferences } from '@/features/preferences/preferencesStore';
 import {
+  displayFameTier,
   detectNetworkAutoDownloadPolicy,
   detectTripCountryCodes,
   downloadCountryPack,
@@ -62,7 +66,6 @@ import {
   SUPPORTED_RECOMMENDATION_COUNTRIES,
   type CountryIndexEntry,
   type CountryRecommendationCatalog,
-  type DiscoverCategory,
   type DownloadedPackMeta,
   type FameTier,
   type RecommendationPlace,
@@ -71,33 +74,6 @@ import { CountryGuideModal } from './CountryGuideModal';
 import { DiscoverMap } from './DiscoverMap';
 import { OfflineGuidesModal } from './OfflineGuidesModal';
 import { PlaceDetailModal } from './PlaceDetailModal';
-
-const CATEGORIES: DiscoverCategory[] = [
-  'attraction',
-  'museum',
-  'monument',
-  'park',
-  'viewpoint',
-  'church',
-  'memorial',
-  'experience',
-  'village',
-  'scenic_drive',
-  'restaurant',
-  'cafe',
-];
-
-const FAME_TIERS: FameTier[] = ['world_famous', 'city_highlight', 'hidden_gem'];
-
-const INTEREST_CHIPS: ScoringInterest[] = [
-  'museums',
-  'panoramics',
-  'monuments',
-  'food',
-  'nature_daytrips',
-  'adventure',
-  'relax',
-];
 
 const MONTH_OPTIONS = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12];
 
@@ -187,23 +163,15 @@ export function DiscoverPage() {
   const [regionFilter, setRegionFilter] = useState<string>('all');
   const [cityFilter, setCityFilter] = useState<string>(() => searchParams.get('city') || 'all');
   const [includeDayTrips, setIncludeDayTrips] = useState(true);
-  const [categoryFilter, setCategoryFilter] = useState<string>('all');
-  const [fameFilter, setFameFilter] = useState<string>('all');
   const [sortBy, setSortBy] = useState<'score' | 'fame'>('score');
   const [searchText, setSearchText] = useState('');
   const [visibleLimit, setVisibleLimit] = useState(36);
 
-  // Perfil de pontuação personalizada (0-100)
-  const [showAdvancedProfile, setShowAdvancedProfile] = useState(false);
-  const [profileInterests, setProfileInterests] = useState<ScoringInterest[]>(
-    () => [...DEFAULT_TRAVELER_PROFILE.interests],
-  );
+  // Gosto e limites de quem viaja (salvos na viagem e usados também no Autoplanejar)
+  const { prefs, update: updatePrefs } = useTravelerPreferences(tripId);
+  const [showPreferences, setShowPreferences] = useState(false);
   const [profileMonth, setProfileMonth] = useState<number | null>(null);
   const [monthInitialized, setMonthInitialized] = useState(false);
-  const [groupType, setGroupType] = useState<TravelerGroupType>('couple');
-  const [discoveryStyle, setDiscoveryStyle] = useState<DiscoveryStyle>('balanced');
-  const [maxEffort, setMaxEffort] = useState<EffortPreference>('moderate');
-  const [hasCar, setHasCar] = useState(false);
   const [rainyDayMode, setRainyDayMode] = useState(false);
 
   // Modal escolher dia para adicionar ao roteiro
@@ -220,6 +188,12 @@ export function DiscoverPage() {
     placeName: string;
     date: string | null;
   } | null>(null);
+
+  useEffect(() => {
+    if (!toastInfo) return;
+    const timer = setTimeout(() => setToastInfo(null), 8000);
+    return () => clearTimeout(timer);
+  }, [toastInfo]);
 
   // Seleção no mapa
   const [selectedMapPlace, setSelectedMapPlace] = useState<RecommendationPlace | null>(null);
@@ -303,17 +277,9 @@ export function DiscoverPage() {
     }).alerts.length;
   }, [trip, destinations, reservations, itineraryItems, checklistItems]);
 
-  const scoringProfile = useMemo<TravelerScoringProfile>(
-    () => ({
-      interests: profileInterests,
-      month: profileMonth,
-      groupType,
-      hasCar,
-      maxEffort,
-      style: discoveryStyle,
-      rainyDayMode,
-    }),
-    [profileInterests, profileMonth, groupType, hasCar, maxEffort, discoveryStyle, rainyDayMode],
+  const scoringProfile = useMemo(
+    () => preferencesToScoringProfile(prefs, profileMonth, rainyDayMode),
+    [prefs, profileMonth, rainyDayMode],
   );
 
   // Catálogos com guia completo v2 (ex.: Bósnia e Herzegovina)
@@ -355,29 +321,39 @@ export function DiscoverPage() {
     );
   }, [allPlaces, countryFilter, cityFilter]);
 
-  const scoredFilteredPlaces = useMemo<ScoredDiscoverPlace[]>(() => {
+  // 1. Onde e o quê a pessoa está procurando (país, cidade, texto)
+  const locatedPlaces = useMemo(() => {
     const q = searchText.trim().toLowerCase();
-    const list: ScoredDiscoverPlace[] = [];
-
-    for (const p of allPlaces) {
-      if (countryFilter !== 'all' && p.countryCode !== countryFilter) continue;
-      if (regionFilter !== 'all' && p.regionId !== regionFilter) continue;
+    return allPlaces.filter((p) => {
+      if (countryFilter !== 'all' && p.countryCode !== countryFilter) return false;
+      if (regionFilter !== 'all' && p.regionId !== regionFilter) return false;
       if (cityFilter !== 'all') {
         const matchesBase = (p.baseCity || p.city) === cityFilter || p.city === cityFilter;
-        if (!matchesBase) continue;
-        if (!includeDayTrips && p.isOutsideBaseCity) continue;
+        if (!matchesBase) return false;
+        if (!includeDayTrips && p.isOutsideBaseCity) return false;
       }
-      if (categoryFilter !== 'all' && p.category !== categoryFilter) continue;
-      if (fameFilter !== 'all' && p.fameTier !== fameFilter) continue;
-      if (q) {
-        const hay =
-          `${p.name} ${p.localName ?? ''} ${p.city} ${p.baseCity ?? ''} ${p.regionName ?? ''} ${p.summary ?? ''} ${p.practicalTips ?? ''}`.toLowerCase();
-        if (!hay.includes(q)) continue;
-      }
+      if (!q) return true;
+      return `${p.name} ${p.localName ?? ''} ${p.city} ${p.baseCity ?? ''} ${p.regionName ?? ''} ${p.summary ?? ''} ${p.practicalTips ?? ''}`
+        .toLowerCase()
+        .includes(q);
+    });
+  }, [allPlaces, countryFilter, regionFilter, cityFilter, includeDayTrips, searchText]);
 
-      const score = scorePlaceForTraveler(p, scoringProfile);
-      list.push({ place: p, score });
+  // Quantos lugares cada tema renderia agora, para a pessoa não marcar um tema vazio
+  const themeCounts = useMemo(() => {
+    const counts = new Map<PlaceTheme, number>();
+    for (const p of locatedPlaces) {
+      if (!respectsLimits(p, prefs, profileMonth)) continue;
+      for (const theme of classifyPlaceThemes(p)) counts.set(theme, (counts.get(theme) ?? 0) + 1);
     }
+    return counts;
+  }, [locatedPlaces, prefs, profileMonth]);
+
+  // 2. O que combina com quem viaja, com a nota de cada lugar
+  const scoredFilteredPlaces = useMemo<ScoredDiscoverPlace[]>(() => {
+    const list = locatedPlaces
+      .filter((p) => matchesPreferences(p, prefs, profileMonth))
+      .map((place) => ({ place, score: scorePlaceForTraveler(place, scoringProfile) }));
 
     if (sortBy === 'score') {
       list.sort(
@@ -396,18 +372,7 @@ export function DiscoverPage() {
     }
 
     return list;
-  }, [
-    allPlaces,
-    countryFilter,
-    regionFilter,
-    cityFilter,
-    includeDayTrips,
-    categoryFilter,
-    fameFilter,
-    searchText,
-    scoringProfile,
-    sortBy,
-  ]);
+  }, [locatedPlaces, prefs, profileMonth, scoringProfile, sortBy]);
 
   const filteredPlaces = useMemo(
     () => scoredFilteredPlaces.map((entry) => entry.place),
@@ -424,11 +389,16 @@ export function DiscoverPage() {
     );
   }, [selectedMapPlace, scoredFilteredPlaces, scoringProfile]);
 
-  const toggleInterest = (id: ScoringInterest) => {
-    setProfileInterests((prev) =>
-      prev.includes(id) ? prev.filter((item) => item !== id) : [...prev, id],
-    );
-  };
+  // Onde cada lugar do guia já está nesta viagem: dia marcado ou Banco de Ideias (null)
+  const savedDates = useMemo(() => {
+    const guideIds = new Map((places ?? []).map((p) => [p.id, p.wikidataId]));
+    const result = new Map<string, string | null>();
+    for (const item of itineraryItems ?? []) {
+      const guideId = item.placeId ? guideIds.get(item.placeId) : null;
+      if (guideId && !result.get(guideId)) result.set(guideId, item.date);
+    }
+    return result;
+  }, [places, itineraryItems]);
 
   // Reaproveitar ou criar registro em `places` e inserir `itinerary_items`
   const persistRecommendationToTrip = async (
@@ -509,6 +479,7 @@ export function DiscoverPage() {
 
       setToastInfo({ placeName: rec.name, date: targetDate });
       setPendingPlace(null);
+      setDetailTarget(null);
     } finally {
       setSavingPlace(false);
     }
@@ -540,8 +511,7 @@ export function DiscoverPage() {
     regionFilter,
     cityFilter,
     includeDayTrips,
-    categoryFilter,
-    fameFilter,
+    prefs,
     searchText,
     sortBy,
   ]);
@@ -838,80 +808,63 @@ export function DiscoverPage() {
           </div>
         ) : null}
 
-        {/* Painel de Pontuação Personalizada (0-100) */}
+        {/* Filtros de quem viaja: com quem, o que quer, o que não quer e os limites */}
         <section
           className="rounded-2xl border border-line bg-surface p-3.5 sm:p-4 shadow-[var(--shadow-paper-sm)] space-y-3"
           data-testid="discover-scoring-panel"
         >
           <div className="flex flex-wrap items-center justify-between gap-2">
-            <div>
-              <h3 className="font-serif text-sm font-bold text-ink flex items-center gap-1.5">
+            <div className="min-w-0">
+              <h3 className="font-serif text-base font-bold text-ink flex items-center gap-1.5">
                 <Sparkles className="h-4 w-4 text-terracotta" />
-                {t('discover.profile.title')}
+                {t('preferences.title')}
               </h3>
-              <p className="text-[11px] text-ink-muted">{t('discover.profile.subtitle')}</p>
+              <p className="text-[11px] text-ink-muted">{t('preferences.subtitle')}</p>
             </div>
-
-            <div className="flex flex-wrap items-center gap-2">
-              <Select
-                value={profileMonth === null ? 'any' : String(profileMonth)}
-                onChange={(e) =>
-                  setProfileMonth(e.target.value === 'any' ? null : Number(e.target.value))
-                }
-                aria-label={t('discover.profile.monthLabel')}
-                className="h-9 w-auto min-w-[130px] text-xs"
-                data-testid="discover-profile-month-select"
-              >
-                <option value="any">{t('discover.profile.anyMonth')}</option>
-                {MONTH_OPTIONS.map((m) => (
-                  <option key={m} value={m}>
-                    {t('discover.profile.month')}: {getMonthShortLabelPt(m).toUpperCase()}
-                  </option>
-                ))}
-              </Select>
-
-              <Button
-                type="button"
-                size="sm"
-                variant="secondary"
-                onClick={() => setShowAdvancedProfile((v) => !v)}
-                data-testid="discover-profile-advanced-toggle"
-              >
-                <SlidersHorizontal className="h-3.5 w-3.5" />
-                {showAdvancedProfile
-                  ? t('discover.profile.toggleHide')
-                  : t('discover.profile.toggleShow')}
-              </Button>
-            </div>
+            <Button
+              type="button"
+              size="sm"
+              variant={showPreferences ? 'secondary' : 'primary'}
+              aria-expanded={showPreferences}
+              onClick={() => setShowPreferences((v) => !v)}
+              data-testid="discover-preferences-toggle"
+            >
+              <SlidersHorizontal className="h-3.5 w-3.5" />
+              {t(showPreferences ? 'preferences.close' : 'preferences.open')}
+            </Button>
           </div>
 
-          {/* Chips de interesses */}
-          <div className="flex flex-wrap items-center gap-1.5">
-            {INTEREST_CHIPS.map((id) => {
-              const active = profileInterests.includes(id);
-              return (
-                <button
-                  key={id}
-                  type="button"
-                  onClick={() => toggleInterest(id)}
-                  data-testid={`discover-interest-${id}`}
-                  className={`rounded-full border px-3 py-1 text-xs font-medium transition-colors cursor-pointer ${
-                    active
-                      ? 'border-terracotta bg-terracotta text-white'
-                      : 'border-line bg-paper/70 text-ink-muted hover:text-ink hover:border-ink/30'
-                  }`}
-                >
-                  {t(`discover.profile.interests.${id}`)}
-                </button>
-              );
-            })}
+          {showPreferences ? (
+            <PreferencesPanel prefs={prefs} onUpdate={updatePrefs} themeCounts={themeCounts} />
+          ) : (
+            <PreferencesSummary prefs={prefs} />
+          )}
+
+          <div className="flex flex-wrap items-center gap-1.5 border-t border-line/70 pt-3">
+            <Select
+              value={profileMonth === null ? 'any' : String(profileMonth)}
+              onChange={(e) =>
+                setProfileMonth(e.target.value === 'any' ? null : Number(e.target.value))
+              }
+              aria-label={t('discover.profile.monthLabel')}
+              className="h-9 w-auto min-w-[130px] text-xs"
+              data-testid="discover-profile-month-select"
+            >
+              <option value="any">{t('discover.profile.anyMonth')}</option>
+              {MONTH_OPTIONS.map((m) => (
+                <option key={m} value={m}>
+                  {t('discover.profile.month')}: {getMonthShortLabelPt(m).toUpperCase()}
+                </option>
+              ))}
+            </Select>
 
             <button
               type="button"
-              onClick={() => setHasCar((v) => !v)}
+              aria-pressed={prefs.hasCar}
+              onClick={() => void updatePrefs((c) => ({ ...c, hasCar: !c.hasCar }))}
               data-testid="discover-toggle-car"
-              className={`inline-flex items-center gap-1 rounded-full border px-3 py-1 text-xs font-medium transition-colors cursor-pointer ${
-                hasCar
+              className={`inline-flex min-h-9 items-center gap-1 rounded-full border px-3 text-xs font-medium transition-colors cursor-pointer ${
+                prefs.hasCar
                   ? 'border-seagreen bg-seagreen text-white'
                   : 'border-line bg-surface-muted text-ink-muted hover:text-ink'
               }`}
@@ -922,9 +875,10 @@ export function DiscoverPage() {
 
             <button
               type="button"
+              aria-pressed={rainyDayMode}
               onClick={() => setRainyDayMode((v) => !v)}
               data-testid="discover-toggle-rain"
-              className={`inline-flex items-center gap-1 rounded-full border px-3 py-1 text-xs font-medium transition-colors cursor-pointer ${
+              className={`inline-flex min-h-9 items-center gap-1 rounded-full border px-3 text-xs font-medium transition-colors cursor-pointer ${
                 rainyDayMode
                   ? 'border-seagreen bg-seagreen text-white'
                   : 'border-line bg-surface-muted text-ink-muted hover:text-ink'
@@ -934,62 +888,13 @@ export function DiscoverPage() {
               {t('discover.profile.rainyDay')}
             </button>
           </div>
-
-          {/* Controles avançados (grupo, estilo, esforço físico) */}
-          {showAdvancedProfile && (
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5 pt-2 border-t border-line/70">
-              <label className="space-y-1 text-xs text-ink-muted">
-                <span>{t('discover.profile.groupLabel')}</span>
-                <Select
-                  value={groupType}
-                  onChange={(e) => setGroupType(e.target.value as TravelerGroupType)}
-                  data-testid="discover-group-select"
-                >
-                  {(['solo', 'couple', 'familyKids', 'seniors'] as const).map((g) => (
-                    <option key={g} value={g}>
-                      {t(`discover.profile.groups.${g}`)}
-                    </option>
-                  ))}
-                </Select>
-              </label>
-
-              <label className="space-y-1 text-xs text-ink-muted">
-                <span>{t('discover.profile.styleLabel')}</span>
-                <Select
-                  value={discoveryStyle}
-                  onChange={(e) => setDiscoveryStyle(e.target.value as DiscoveryStyle)}
-                  data-testid="discover-style-select"
-                >
-                  {(['iconic', 'balanced', 'hidden_gems'] as const).map((st) => (
-                    <option key={st} value={st}>
-                      {t(`discover.profile.styles.${st}`)}
-                    </option>
-                  ))}
-                </Select>
-              </label>
-
-              <label className="space-y-1 text-xs text-ink-muted">
-                <span>{t('discover.profile.effortLabel')}</span>
-                <Select
-                  value={maxEffort}
-                  onChange={(e) => setMaxEffort(e.target.value as EffortPreference)}
-                  data-testid="discover-effort-select"
-                >
-                  {(['easy', 'moderate', 'challenging'] as const).map((ef) => (
-                    <option key={ef} value={ef}>
-                      {t(`discover.profile.efforts.${ef}`)}
-                    </option>
-                  ))}
-                </Select>
-              </label>
-            </div>
-          )}
         </section>
 
-        {/* Banner de confirmação ao adicionar ao roteiro ou banco de ideias */}
+        {/* Confirmação flutuante: os cartões ficam longe do topo e um aviso lá em cima não era visto */}
         {toastInfo && (
           <div
-            className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-seagreen/40 bg-seagreen-soft px-4 py-3 text-sm text-ink"
+            role="status"
+            className="fixed inset-x-3 bottom-20 z-[60] mx-auto flex max-w-xl flex-wrap items-center justify-between gap-2 rounded-2xl border border-seagreen/40 bg-surface-elevated px-4 py-3 text-sm text-ink shadow-[var(--shadow-paper-lg)] lg:bottom-6"
             data-testid="discover-added-toast"
           >
             <div className="flex items-center gap-2 font-medium">
@@ -1007,11 +912,11 @@ export function DiscoverPage() {
                   to={
                     toastInfo.date
                       ? `/trips/${tripId}?date=${toastInfo.date}`
-                      : `/trips/${tripId}`
+                      : `/trips/${tripId}?ideas=1`
                   }
                   data-testid="discover-open-itinerary-link"
                 >
-                  {t('discover.actions.openItineraryDay')}
+                  {t(toastInfo.date ? 'discover.actions.openItineraryDay' : 'discover.actions.openIdeas')}
                 </Link>
               </Button>
               <Button type="button" size="sm" variant="ghost" onClick={() => setToastInfo(null)}>
@@ -1022,7 +927,7 @@ export function DiscoverPage() {
         )}
 
         {/* Filtros */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-2.5">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5">
           <div className="relative sm:col-span-2 lg:col-span-2">
             <Search className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-ink-muted" />
             <Input
@@ -1082,33 +987,6 @@ export function DiscoverPage() {
             </Select>
           )}
 
-          <Select
-            value={categoryFilter}
-            onChange={(e) => setCategoryFilter(e.target.value)}
-            aria-label={t('discover.allCategories')}
-            data-testid="discover-category-select"
-          >
-            <option value="all">{t('discover.allCategories')}</option>
-            {CATEGORIES.map((cat) => (
-              <option key={cat} value={cat}>
-                {t(`discover.categories.${cat}`)}
-              </option>
-            ))}
-          </Select>
-
-          <Select
-            value={fameFilter}
-            onChange={(e) => setFameFilter(e.target.value)}
-            aria-label={t('discover.allFame')}
-            data-testid="discover-fame-select"
-          >
-            <option value="all">{t('discover.allFame')}</option>
-            {FAME_TIERS.map((tier) => (
-              <option key={tier} value={tier}>
-                {t(`discover.fame.${tier}`)}
-              </option>
-            ))}
-          </Select>
         </div>
 
         {/* Se o país tiver regiões (ex.: Bósnia), ainda manter seletor de cidade + ordenação */}
@@ -1166,8 +1044,7 @@ export function DiscoverPage() {
             {(countryFilter !== 'all' ||
               regionFilter !== 'all' ||
               cityFilter !== 'all' ||
-              categoryFilter !== 'all' ||
-              fameFilter !== 'all' ||
+              countActivePreferences(prefs) > 0 ||
               searchText) && (
               <button
                 type="button"
@@ -1175,9 +1052,8 @@ export function DiscoverPage() {
                   setCountryFilter('all');
                   setRegionFilter('all');
                   setCityFilter('all');
-                  setCategoryFilter('all');
-                  setFameFilter('all');
                   setSearchText('');
+                  void updatePrefs(() => DEFAULT_TRAVELER_PREFERENCES);
                 }}
                 className="text-terracotta hover:underline font-medium cursor-pointer"
               >
@@ -1261,6 +1137,7 @@ export function DiscoverPage() {
                   onOpenDetails={() => setDetailTarget(selectedMapScored)}
                   onAddToItinerary={openAddDayModal}
                   onSendToIdeas={(p) => void persistRecommendationToTrip(p, null)}
+                  savedDate={savedDates.get(selectedMapScored.place.wikidataId)}
                   saving={savingPlace}
                 />
               ) : (
@@ -1292,6 +1169,7 @@ export function DiscoverPage() {
                   onOpenDetails={() => setDetailTarget(entry)}
                   onAddToItinerary={openAddDayModal}
                   onSendToIdeas={(p) => void persistRecommendationToTrip(p, null)}
+                  savedDate={savedDates.get(entry.place.wikidataId)}
                   saving={savingPlace}
                 />
               ))}
@@ -1365,6 +1243,7 @@ export function DiscoverPage() {
         scoreResult={detailTarget?.score ?? null}
         onAddToItinerary={openAddDayModal}
         onSendToIdeas={(p) => void persistRecommendationToTrip(p, null)}
+        alreadySaved={detailTarget ? savedDates.has(detailTarget.place.wikidataId) : false}
         saving={savingPlace}
       />
 
@@ -1447,6 +1326,7 @@ function DiscoverPlaceCard({
   onOpenDetails,
   onAddToItinerary,
   onSendToIdeas,
+  savedDate,
   saving,
 }: {
   place: RecommendationPlace;
@@ -1454,6 +1334,8 @@ function DiscoverPlaceCard({
   onOpenDetails: () => void;
   onAddToItinerary: (place: RecommendationPlace) => void;
   onSendToIdeas: (place: RecommendationPlace) => void;
+  /** Dia em que o lugar já está, `null` se está nas ideias, `undefined` se não foi salvo */
+  savedDate: string | null | undefined;
   saving: boolean;
 }) {
   const { t } = useTranslation();
@@ -1494,9 +1376,9 @@ function DiscoverPlaceCard({
 
         {/* Selos esquerda (fama / UNESCO) */}
         <div className="absolute left-2.5 top-2.5 flex flex-wrap gap-1.5 max-w-[70%]">
-          <Badge variant={fameBadgeVariant(place.fameTier)} className="bg-surface/95 backdrop-blur-xs">
+          <Badge variant={fameBadgeVariant(displayFameTier(place))} className="bg-surface/95 backdrop-blur-xs">
             <Sparkles className="h-3 w-3" />
-            {t(`discover.fame.${place.fameTier}`)}
+            {t(`discover.fame.${displayFameTier(place)}`)}
           </Badge>
           {place.isUnesco && (
             <Badge variant="amber" className="bg-surface/95 backdrop-blur-xs">
@@ -1645,12 +1527,21 @@ function DiscoverPlaceCard({
               type="button"
               size="sm"
               variant="secondary"
-              disabled={saving}
+              disabled={saving || savedDate !== undefined}
               onClick={() => onSendToIdeas(place)}
+              title={t('discover.actions.saveIdeaHint')}
               data-testid={`discover-add-ideas-${place.wikidataId}`}
             >
-              <Lightbulb className="h-3.5 w-3.5" />
-              {t('discover.ideasShort')}
+              {savedDate === undefined ? (
+                <Lightbulb className="h-3.5 w-3.5" />
+              ) : (
+                <Check className="h-3.5 w-3.5 text-seagreen" />
+              )}
+              {savedDate === undefined
+                ? t('discover.actions.saveIdea')
+                : savedDate === null
+                  ? t('discover.actions.savedIdea')
+                  : t('discover.actions.inItinerary', { date: formatShortDate(savedDate) })}
             </Button>
             <Button asChild size="sm" variant="ghost">
               <a

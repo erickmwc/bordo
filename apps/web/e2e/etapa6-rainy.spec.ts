@@ -48,6 +48,8 @@ test.describe('Etapa 6 (Guias Offline Sob Demanda) + Dia Gêmeo de Chuva', () =>
     await page.goto(`/trips/${tripId}?date=2027-04-22`);
     await expect(page.getByTestId('day-rainy-plan-btn')).toBeVisible();
 
+    // As telas só abrem sem internet depois que o app terminou de se guardar no aparelho
+    await page.waitForFunction(() => navigator.serviceWorker.controller !== null);
     await context.setOffline(true);
 
     await page.getByTestId('day-rainy-plan-btn').click();

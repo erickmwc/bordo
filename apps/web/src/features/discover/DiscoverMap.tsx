@@ -7,7 +7,7 @@ import { useTheme } from '@/components/theme/ThemeProvider';
 import { cn } from '@/lib/utils';
 import { resolveMapProvider } from '@/map/styles';
 import { useOnlineStatus } from '@/map/useOfflineMapSource';
-import type { FameTier, RecommendationPlace } from './catalog';
+import { displayFameTier, type FameTier, type RecommendationPlace } from './catalog';
 
 function famePinColor(tier: FameTier): string {
   switch (tier) {
@@ -128,7 +128,7 @@ export function DiscoverMap({
                   'flex items-center justify-center rounded-full border-2 border-surface text-white shadow-md transition-transform cursor-pointer',
                   isSelected ? 'h-9 w-9 scale-115 ring-4 ring-terracotta/30' : 'h-7 w-7 hover:scale-110',
                 )}
-                style={{ backgroundColor: famePinColor(place.fameTier) }}
+                style={{ backgroundColor: famePinColor(displayFameTier(place)) }}
               >
                 {place.isUnesco ? (
                   <Award className="h-3.5 w-3.5" />

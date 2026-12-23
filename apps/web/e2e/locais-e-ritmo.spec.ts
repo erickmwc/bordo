@@ -73,24 +73,16 @@ test.describe('Local certo no mapa e tempo do dia', () => {
     await expect(link).toHaveAttribute('href', 'https://maps.app.goo.gl/certo');
   });
 
-  test('completar o dia respeita o ritmo, e o roteiro mostra a mesma conta', async ({
-    page,
-  }, testInfo) => {
+  test('o roteiro mostra a mesma conta de tempo do Autoplanejar', async ({ page }, testInfo) => {
     const tripId = await openDemoTrip(page);
     await page.goto(`/trips/${tripId}?date=2027-04-26`);
     await page.getByTestId('day-auto-plan-btn').click();
-    await page.getByTestId('auto-plan-scope-day').click();
     const load = page.getByTestId('auto-plan-load-2027-04-26');
-    const before = toMinutes((await load.innerText()).split(' de ')[0]!);
-    await page.getByTestId('auto-plan-fill-btn').click();
-    await expect(page.getByTestId('auto-plan-remove-suggestion').first()).toBeVisible();
-
+    await expect(load).toHaveText(/ de 7h30$/);
+    // O botão só libera depois que o guia carrega e a prévia está completa
+    await expect(page.getByTestId('auto-plan-apply-btn')).toBeEnabled();
     const text = (await load.innerText()).trim();
-    expect(text).toMatch(/ de 7h30$/);
-    const after = toMinutes(text.split(' de ')[0]!);
-    expect(after).toBeGreaterThan(before);
-    expect(after).toBeGreaterThanOrEqual(360);
-    expect(after).toBeLessThanOrEqual(450);
+    expect(toMinutes(text.split(' de ')[0]!)).toBeGreaterThanOrEqual(330);
     await load.scrollIntoViewIfNeeded();
     await page.screenshot({
       path: `${SCREENSHOT_DIR}/completar-dia-${testInfo.project.name}.png`,

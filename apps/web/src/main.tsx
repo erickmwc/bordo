@@ -15,18 +15,28 @@ if (
   (window.location.protocol === 'http:' || window.location.protocol === 'https:') &&
   !(window as unknown as { __BORDO_STANDALONE__?: boolean }).__BORDO_STANDALONE__
 ) {
+  // Marca lida por `public/sw-upgrade.js`: esta versão sabe avisar que há atualização
+  if ('caches' in window) void caches.open('bordo-avisa-atualizacao').catch(() => {});
+
   // Uma versão baixada na visita anterior entra ao abrir; durante o uso, só se a pessoa quiser:
   // recarregar sozinho apagaria um formulário pela metade.
+  const applyUpdate = () => {
+    // O registro só recarrega sozinho a partir da segunda visita; aqui vale sempre
+    navigator.serviceWorker.addEventListener('controllerchange', () => window.location.reload(), {
+      once: true,
+    });
+    void updateApp(true);
+  };
   const updateApp = registerSW({
     immediate: true,
     onNeedRefresh() {
       if (performance.now() < STARTUP_WINDOW_MS && !navigator.userActivation?.hasBeenActive) {
-        void updateApp(true);
+        applyUpdate();
         return;
       }
       showToast(i18n.t('app.updateReady'), null, {
         label: i18n.t('app.updateNow'),
-        run: () => void updateApp(true),
+        run: applyUpdate,
       });
     },
   });

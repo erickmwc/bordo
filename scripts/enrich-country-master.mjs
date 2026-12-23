@@ -315,10 +315,10 @@ async function searchCommonsPhoto(queries) {
 
 function deriveFameTier(place) {
   const iconic = place.scores?.iconicMustSee ?? 5;
-  const hidden = place.scores?.hiddenGem ?? 0;
+  // Joia só existe com a curadoria dedicada; a nota `scores.hiddenGem` não basta
+  if (place.gem) return 'hidden_gem';
   if (place.isUnesco || iconic >= 8) return 'world_famous';
-  if (iconic >= 5 || hidden < 6) return 'city_highlight';
-  return 'hidden_gem';
+  return 'city_highlight';
 }
 
 function deriveFameScore(place, sitelinks) {
@@ -375,7 +375,8 @@ function buildCommonsQueriesForPlace(place, countryCode = 'BA') {
   }
   // Fallback temático pela cidade + país
   const countryEn = COUNTRY_NAME_EN[countryCode] || '';
-  if (baseCity) {
+  // Joia sem foto é melhor que joia com a foto genérica da cidade
+  if (baseCity && !place.gem) {
     queries.push(`${baseCity} ${countryEn}`.trim());
   }
   return [...new Set(queries.map((q) => q.trim()).filter(Boolean))];
@@ -395,6 +396,10 @@ async function processWithConcurrency(items, concurrency, worker) {
   const workers = Array.from({ length: Math.min(concurrency, items.length) }, () => runWorker());
   await Promise.all(workers);
   return results;
+}
+
+function isGemFile(file) {
+  return file.startsWith('hidden-gems');
 }
 
 async function main() {
@@ -446,15 +451,26 @@ async function main() {
     const regionFiles = fs
       .readdirSync(regionsDir)
       .filter((f) => f.endsWith('.json'))
-      .sort();
+      // Joias primeiro: se o mesmo lugar também veio em outro lote, vale a ficha da curadoria
+      .sort((a, b) => Number(isGemFile(b)) - Number(isGemFile(a)) || a.localeCompare(b));
 
     for (const file of regionFiles) {
       sourceCount++;
       const fileBase = file.replace(/\.json$/, '');
       const regionData = JSON.parse(fs.readFileSync(path.join(regionsDir, file), 'utf8'));
-      const canonicalRegion = resolveCanonicalRegion(fileBase, regionData, overview.regions || []);
+      const isGems = regionData.part === 'hidden_gems';
+      if (isGems !== isGemFile(file)) {
+        throw new Error(`${file}: joias precisam de "part": "hidden_gems" e nome "hidden-gems*.json"`);
+      }
 
       for (const p of regionData.places || []) {
+        // Lotes que cobrem o país inteiro trazem a região em cada lugar
+        const canonicalRegion = resolveCanonicalRegion(
+          fileBase,
+          p.regionId ? { regionId: p.regionId } : regionData,
+          overview.regions || [],
+        );
+        if (isGems && !p.gem?.why) throw new Error(`${file}: "${p.slug}" sem "gem.why"`);
         if (!p.slug || seenSlugs.has(p.slug)) {
           duplicateSlugs++;
           continue;
@@ -462,6 +478,7 @@ async function main() {
         seenSlugs.add(p.slug);
         rawPlaces.push({
           ...p,
+          gem: isGems ? { why: p.gem.why, sources: p.gem.sources ?? [] } : null,
           countryCode,
           regionId: canonicalRegion.id,
           regionName: canonicalRegion.name,
@@ -570,6 +587,7 @@ async function main() {
       isUnesco: Boolean(p.isUnesco),
       fameScore: deriveFameScore(p, sitelinks),
       fameTier: deriveFameTier(p),
+      ...(p.gem ? { gem: p.gem } : {}),
       summary: p.summary ?? null,
       summaryLang: 'pt',
       practicalTips: p.practicalTips ?? null,

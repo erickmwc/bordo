@@ -1,5 +1,6 @@
 import type {
   Destination,
+  HiddenGemInfo,
   Place,
   PlaceDimensionScores,
   PlaceLogistics,
@@ -151,6 +152,8 @@ export interface RecommendationPlace {
   isUnesco: boolean;
   fameScore: number;
   fameTier: FameTier;
+  /** Só nas joias da curadoria dedicada do país */
+  gem?: HiddenGemInfo | null;
   summary: string | null;
   summaryLang: 'pt' | 'en' | null;
   practicalTips?: string | null;
@@ -162,6 +165,12 @@ export interface RecommendationPlace {
   seasonality?: PlaceSeasonality | null;
   travelerFit?: PlaceTravelerFit | null;
   logistics?: PlaceLogistics | null;
+}
+
+/** Selo do lugar. Guia baixado antes da nova curadoria ainda traz "joias" que não eram joias. */
+export function displayFameTier(place: Pick<RecommendationPlace, 'fameTier' | 'gem'>): FameTier {
+  if (place.gem?.why) return 'hidden_gem';
+  return place.fameTier === 'hidden_gem' ? 'city_highlight' : place.fameTier;
 }
 
 export interface CountryRecommendationCatalog {

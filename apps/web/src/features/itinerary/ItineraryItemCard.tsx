@@ -11,6 +11,7 @@ import {
   Sparkles,
   StickyNote,
   TrainFront,
+  Trash2,
   Utensils,
 } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
@@ -75,6 +76,8 @@ export function SortableItineraryItemCard({
   onToggleBatch,
   onSelect,
   onToggleDone,
+  onDelete,
+  showDoneCheck,
 }: {
   item: ItineraryItem;
   place: Place | null;
@@ -86,6 +89,9 @@ export function SortableItineraryItemCard({
   onToggleBatch: (id: string) => void;
   onSelect: (id: string) => void;
   onToggleDone: (item: ItineraryItem) => void;
+  onDelete: (item: ItineraryItem) => void;
+  /** "Já fiz" só faz sentido com a viagem em andamento; antes, o espaço é do planejamento */
+  showDoneCheck: boolean;
 }) {
   const { t } = useTranslation();
   const { attributes, listeners, setNodeRef, transform, transition, isDragging } = useSortable({
@@ -192,12 +198,29 @@ export function SortableItineraryItemCard({
             </div>
 
             {!multiSelectMode && (
-              <StampCheckButton
-                checked={isDone}
-                onToggle={() => onToggleDone(item)}
-                label={t('itinerary.actions.markDone')}
-                className="h-7 w-7 shrink-0"
-              />
+              <div className="flex shrink-0 items-center gap-1">
+                <button
+                  type="button"
+                  onClick={(e) => {
+                    e.stopPropagation();
+                    onDelete(item);
+                  }}
+                  aria-label={t('itinerary.deleteItem', { title: item.title })}
+                  title={t('common.delete')}
+                  data-testid={`itinerary-item-delete-${item.id}`}
+                  className="-mt-1.5 inline-flex h-9 w-9 items-center justify-center rounded-lg text-ink-muted hover:bg-danger-soft hover:text-danger cursor-pointer"
+                >
+                  <Trash2 className="h-4 w-4" />
+                </button>
+                {(showDoneCheck || isDone) && (
+                  <StampCheckButton
+                    checked={isDone}
+                    onToggle={() => onToggleDone(item)}
+                    label={t('itinerary.actions.markDone')}
+                    className="h-7 w-7 shrink-0"
+                  />
+                )}
+              </div>
             )}
           </div>
 

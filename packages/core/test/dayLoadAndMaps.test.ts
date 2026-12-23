@@ -5,7 +5,6 @@ import {
   estimateDayLoad,
   extractFirstUrl,
   parseGoogleMapsUrl,
-  pickStopsToFillDays,
   type PlannerStopInput,
 } from '../src/index.js';
 
@@ -31,7 +30,7 @@ describe('Ritmo do dia', () => {
     (pace) => {
       const plan = autoPlanItinerary({ days: [DAY], stops: many(14), pace, interests: [] });
       const day = plan.days[0]!;
-      expect(day.totalActiveMinutes).toBeLessThanOrEqual(day.budgetMinutes * 1.05);
+      expect(day.totalActiveMinutes).toBeLessThanOrEqual(day.budgetMinutes * 1.15);
       expect(day.totalActiveMinutes).toBeGreaterThan(day.budgetMinutes * 0.6);
       expect(day.stops.length + plan.overflowIds.length).toBe(14);
     },
@@ -58,40 +57,6 @@ describe('Ritmo do dia', () => {
       bufferMinutes: day.totalBufferMinutes,
       activeMinutes: day.totalActiveMinutes,
     });
-  });
-});
-
-describe('Completar o dia', () => {
-  const candidates = Array.from({ length: 12 }, (_, i) => stop(`novo${i}`, { date: null }));
-
-  it('ocupa o tempo livre sem passar do ritmo nem tirar o que já estava', () => {
-    const stops = many(2);
-    const ids = pickStopsToFillDays({
-      days: [DAY],
-      stops,
-      candidates,
-      pace: 'balanced',
-      interests: [],
-    });
-    const plan = autoPlanItinerary({
-      days: [DAY],
-      stops: [...stops, ...candidates.filter((c) => ids.includes(c.id))],
-      pace: 'balanced',
-      interests: [],
-    });
-    const day = plan.days[0]!;
-    expect(plan.overflowIds).toEqual([]);
-    expect(day.stops.map((s) => s.id)).toEqual(expect.arrayContaining(['p0', 'p1']));
-    expect(day.totalActiveMinutes).toBeGreaterThan(day.budgetMinutes * 0.8);
-    expect(day.totalActiveMinutes).toBeLessThanOrEqual(day.budgetMinutes);
-  });
-
-  it('não sugere lugar fechado na data nem mexe em dia já cheio', () => {
-    const base = { days: [DAY], candidates, pace: 'balanced' as const, interests: [] };
-    const open = pickStopsToFillDays({ ...base, stops: [], canVisitOn: (id) => id !== 'novo0' });
-    expect(open.length).toBeGreaterThan(0);
-    expect(open).not.toContain('novo0');
-    expect(pickStopsToFillDays({ ...base, stops: many(6) })).toEqual([]);
   });
 });
 

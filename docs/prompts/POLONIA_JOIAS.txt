@@ -1,0 +1,147 @@
+Você vai fazer a curadoria de JOIAS ESCONDIDAS da POLÔNIA para um aplicativo de viagens. Só joias escondidas: os lugares conhecidos eu já tenho.
+
+Quero POUCAS e muito boas: no máximo 24 no país inteiro, 6 por região.
+
+PARA QUEM É
+Adultos curiosos viajando com uma pessoa mais velha. Gostam de museu, comida, cidade e ar livre leve. Não esquiam nem fazem trilha pesada. Pelo menos 3 em cada 4 lugares precisam ter esforço físico de 1 a 3 (numa escala de 1 a 10). A viagem deve ser entre abril e maio, mas a ficha vale para o ano inteiro.
+
+O QUE É UMA JOIA ESCONDIDA
+
+É o lugar que um morador de bom gosto mostraria a um amigo, e que o turista comum vai embora sem saber que existe. O visitante precisa sair com uma história para contar. Um lugar pouco visitado, mas sem graça, NÃO é joia.
+
+Só entra se passar nos CINCO testes:
+1. Fora do óbvio: não está entre as principais atrações da cidade no TripAdvisor, GetYourGuide, Lonely Planet ou nos roteiros de "o que fazer em 2 dias".
+2. Tem algo próprio: uma história, uma pessoa, um ofício, um ambiente, um sabor ou uma vista que não se encontra igual em outro lugar. Você consegue dizer o que é em uma frase concreta, sem usar "autêntico", "encantador", "charmoso" ou "imperdível".
+3. Tem quem confirme: pelo menos 2 fontes independentes que você abriu, sendo pelo menos 1 local (imprensa, blog, fórum ou guia na língua do país). Textos que se copiam contam como uma só.
+4. Dá para visitar hoje: há sinal de funcionamento ou acesso nos últimos 12 meses (site, rede social, avaliação recente, notícia). Lugar com acesso ilegal ou perigoso não entra.
+5. Vale o desvio: justifica o tempo de quem tem poucos dias na região.
+
+NÃO SÃO JOIAS (não inclua, mesmo que alguma lista na internet chame de "hidden gem"):
+- museu tradicional, municipal, regional ou nacional; galeria de arte grande;
+- igreja, catedral, mosteiro, castelo, palácio, fortaleza ou praça principal, só porque recebe menos gente;
+- Patrimônio da UNESCO, monumento famoso, mirante de cartão-postal, parque central;
+- restaurante "típico" voltado a turista, rede, shopping, bar instagramável da moda;
+- qualquer lugar da lista JÁ TEMOS, no fim deste texto.
+Exceção rara: um museu ou uma igreja só entra se for uma experiência fora do comum (por exemplo, coleção na casa do próprio dono, que recebe as visitas) e se "gem.why" deixar isso evidente. No máximo 2 no país inteiro.
+
+ONDE PROCURAR
+- oficinas de artesãos ainda em atividade, ateliês abertos, lojas de um ofício só;
+- pátios internos, passagens, escadarias, vilas operárias, bairros que mudaram de vida;
+- lugares de comida onde os moradores vão: cozinha caseira, padaria de um produto só, feira de bairro, casa de família que recebe visitantes;
+- cafés, bares e casas de música pequenos e com história;
+- vilarejos com um costume vivo, festas pequenas, casas pintadas, produtores que recebem;
+- natureza curta e sem multidão: nascente, lago, trecho de rio, jardim esquecido, balsa manual;
+- curiosidades: ruína industrial aberta ao público, arquitetura estranha, coleção excêntrica, transporte antigo ainda em uso.
+Fontes que costumam render: imprensa local, blogs de moradores, fóruns e Reddit do país, Atlas Obscura, Slow Food, rotas de artesanato, sites de turismo das cidades pequenas.
+
+DISTRIBUIÇÃO
+Comece por Cracóvia e arredores, depois Varsóvia, Wrocław, Gdańsk, Poznań e o Leste. Cada lugar deve ficar a até 90 minutos da cidade-base; mais longe, só se for excepcional. No máximo 5 do mesmo tipo (5 lugares de comida, por exemplo).
+
+REGIÕES (use o id exato em "regionId")
+- "warsaw-masovia" (Varsóvia e Mazóvia). Cidades-base já usadas: Varsóvia, Łódź
+- "krakow-lesser-poland-tatras" (Cracóvia, Pequena Polônia e Montanhas Tatra). Cidades-base já usadas: Cracóvia, Zakopane
+- "gdansk-pomerania-baltic" (Gdańsk, Pomerânia e Costa do Báltico). Cidades-base já usadas: Gdańsk, Szczecin, Toruń
+- "wroclaw-lower-silesia" (Wrocław e Baixa Silésia). Cidades-base já usadas: Wrocław, Karpacz, Kłodzko
+- "poznan-greater-poland-kuyavia" (Poznań, Grande Polônia e Rota dos Piast). Cidades-base já usadas: Poznań, Bydgoszcz, Gniezno
+- "eastern-poland-masuria-podlasie-lublin" (Leste e Lagos da Masúria: Lublin, Zamość, Białowieża e Masúria). Cidades-base já usadas: Sanok, Białystok, Lublin, Mikołajki, Zamość
+
+HONESTIDADE (mais importante que a quantidade)
+- Pesquise na internet de verdade antes de responder. Não escreva de memória. Se você não tem acesso à internet agora, pare e me avise.
+- A quantidade é um teto, não uma meta. Se só 11 passarem nos cinco testes, entregue 11. Nunca complete a lista com lugares medianos.
+- Não invente nome, coordenada, horário, preço nem link. O que não conseguir confirmar vai como null (ou, nos textos, "confirmar antes de ir").
+- Coordenadas do lugar exato, com pelo menos 4 casas decimais. Se só souber a rua ou o bairro, diga isso em "practicalTips".
+- Textos em português do Brasil, simples e concretos. Nomes locais com a grafia original.
+
+COMO RESPONDER
+1. Primeiro, uma tabela curta para eu avaliar: nome, cidade, por que é joia (uma frase) e esforço físico. Abaixo dela, cite 3 a 5 lugares que você considerou e recusou, com o motivo.
+2. Depois, um único bloco de código com o JSON completo e válido, sem comentários e sem reticências. Se não couber numa resposta, pare no fim de um lugar e continue quando eu escrever "continue".
+
+FORMATO DO JSON (os valores são só exemplo)
+{
+  "schemaVersion": "bordo-country-master-v2",
+  "part": "hidden_gems",
+  "countryCode": "PL",
+  "places": [
+    {
+      "slug": "cracovia-nome-do-lugar",
+      "name": "Nome em português",
+      "localName": "Nome original",
+      "regionId": "um dos ids de REGIÕES",
+      "city": "Cidade, bairro ou vila onde fica",
+      "baseCity": "Cidade-base onde a pessoa dormiria",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 1.2,
+      "estimatedTravelMinutesFromBase": 15,
+      "category": "experience",
+      "isUnesco": false,
+      "lat": 0.0000,
+      "lng": 0.0000,
+      "address": "Endereço ou referência",
+      "wikipediaTitle": null,
+      "commonsSearchQuery": "termo curto para achar foto deste lugar exato no Wikimedia Commons",
+      "gem": {
+        "why": "1 ou 2 frases concretas: o que tem ali que não tem em outro lugar, e por que o turista comum não chega.",
+        "sources": ["https://fonte-local-que-voce-abriu", "https://segunda-fonte-independente"]
+      },
+      "summary": "2 a 3 frases: o que é, o que se vê ou faz, por que marca.",
+      "practicalTips": "Como chegar, como entrar, se precisa avisar antes, o que pedir. Sem repetir o resumo.",
+      "scores": {
+        "historyAndCulture": 0, "museums": 0, "panoramicsAndPhoto": 0, "natureAndOutdoors": 0,
+        "architectureAndTowns": 0, "foodAndCoffee": 0, "adventureAndSports": 0, "relaxAndSlow": 0,
+        "nightlifeAndVibe": 0, "iconicMustSee": 0, "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [4, 5, 6, 9, 10], "okMonths": [3, 7, 8, 11], "avoidMonths": [1, 2, 12],
+        "indoor": false, "weatherSensitivity": "medium", "goodOnRainyDay": false,
+        "seasonalNotes": { "spring": "", "summer": "", "autumn": "", "winter": "" }
+      },
+      "travelerFit": {
+        "solo": 0, "couple": 0, "familyKids": 0, "seniors": 0,
+        "budgetTier": "low", "physicalEffort": 2, "needsCar": false,
+        "publicTransportAccess": "walking", "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 60, "tripBlock": "quick", "bestTimeOfDay": ["morning"],
+        "crowdingLevel": "low", "estimatedCost": "0", "currency": "PLN",
+        "advanceBooking": "none", "openingPattern": "Terça a domingo, 10h às 18h; fecha às segundas",
+        "pairWellWithSlugs": []
+      }
+    }
+  ]
+}
+
+VALORES PERMITIDOS
+- slug: letras minúsculas sem acento, números e hífens, começando pela cidade. Único.
+- category: "attraction", "museum", "monument", "park", "viewpoint", "church", "memorial", "restaurant", "cafe", "experience", "scenic_drive" ou "village".
+- scores, solo, couple, familyKids e seniors: inteiros de 0 a 10, honestos. "seniors" considera escada, piso, distância a pé e lugar para sentar.
+- bestMonths + okMonths + avoidMonths: juntos têm os 12 meses, sem repetir.
+- weatherSensitivity: "low", "medium" ou "high". budgetTier: "free", "low", "medium" ou "high".
+- physicalEffort: 1 (plano) a 10 (montanha pesada). needsCar: true só se não der para ir de transporte público ou táxi.
+- publicTransportAccess: "walking", "metro", "tram", "bus", "limited" ou "none".
+- tripBlock: "quick", "half_day" ou "full_day". crowdingLevel: "low", "medium" ou "high".
+- bestTimeOfDay: lista com "morning", "afternoon", "sunset" ou "evening". advanceBooking: "none", "recommended" ou "required".
+- openingPattern: em português, com os dias por extenso e os horários. Sem horário: "Aberto 24 horas" ou "Confirmar antes de ir".
+- estimatedCost: texto só com o valor ou a faixa ("0" quando é grátis), sem a moeda.
+
+ANTES DE RESPONDER, CONFIRA CADA LUGAR
+Passou nos cinco testes? Não está em JÁ TEMOS, nem com outro nome? As fontes foram abertas por você? As coordenadas caem no lugar certo? Os 12 meses estão completos? Se alguma resposta for não, corrija ou retire.
+
+JÁ TEMOS (não repetir; isto também mostra o nível do que já é conhecido demais)
+- Cracóvia: Basílica de Santa Maria e altar de Veit Stoss; Colina de Wawel: castelo e catedral; Fábrica de Oskar Schindler; Kazimierz, o bairro judeu; Memorial e Museu Auschwitz-Birkenau; Mina de Sal de Wieliczka; Rynek Główny e Mercado dos Tecidos (Sukiennice); Barbacã, Portão de São Floriano e Planty; Museu Czartoryski: Dama com Arminho; Rua Szeroka: Sinagoga Velha e Remuh; Mina de sal de Bochnia; Galeria do Mercado dos Tecidos; Basílica dos Franciscanos e seus vitrais; Dragão de Wawel e bulevares do Vístula; Subsolo da Praça (Podziemia Rynku); Collegium Maius, a universidade de Copérnico; Praça dos Heróis do Gueto e Farmácia da Águia; Babia Góra, a rainha dos Beskides; Energylandia, parque de diversões; Krynica-Zdrój e a passarela nas árvores; Museu Nacional de Cracóvia, prédio principal; Parque Nacional de Ojców e Castelo Pieskowa Skała; Monte Kościuszko; Antigo campo de Płaszów; Kopiec Krakusa: pôr do sol sobre a cidade; Nowa Huta, a cidade-modelo comunista; Santuário de Kalwaria Zebrzydowska; Wadowice, casa natal de João Paulo II; Zalipie, a aldeia pintada; Museu Vivo do Obwarzanek; MOCAK, Museu de Arte Contemporânea; Abadia de Tyniec; Deserto de Błędów; Museu da Aviação Polonesa; Museu Manggha de arte japonesa; Stary Sącz, praça de pedras e convento; Tarnów, a pérola do Renascimento; Lago Zakrzówek; Igreja de madeira de Lipnica Murowana; Igreja de madeira de Sękowa; Zapiekanka e bares da Plac Nowy; Café Jama Michalika; Castelo de Nowy Wiśnicz; Abrigos nucleares de Nowa Huta; Biecz, a pequena Carcassonne; Skansen de Nowy Sącz e Cidade Galícia; Museu e oficina de vitrais; Abadia de Mogiła e Monte Wanda; Forum Przestrzenie, bar no antigo hotel; Mercado Stary Kleparz; Bar Mleczny Pod Temidą; Lanckorona, vila de casas de madeira; Ruínas do castelo de Tenczyn; Gruta Wierzchowska Górna; Skansen de Wygiełzów
+- Gdańsk: Castelo de Malbork; Museu da Segunda Guerra Mundial; Basílica de Santa Maria de Gdańsk; Dunas móveis do Parque Nacional Słowiński; Península de Hel: praias e vila de pescadores; Rota Real: rua Długa, Długi Targ e Fonte de Netuno; Centro Europeu da Solidariedade; Guindaste medieval Żuraw e cais do Motława; Península de Westerplatte; Píer de Sopot e rua Monte Cassino; Canal de Elbląg, o barco que anda na grama; Prefeitura da Cidade Principal e sua torre; Catedral e Parque de Oliwa; Museu Nacional: o Juízo Final de Memling; Memorial e Museu Stutthof; Porto de Gdynia: ORP Błyskawica e Dar Pomorza; Museu Marítimo e navio Sołdek; Rua Mariacka e Café Drukarnia; Ilha dos Celeiros e margem do Motława; Corte de Artus e Casa Uphagen; Frombork: a catedral de Copérnico; Jastarnia, Chałupy e o kitesurf da baía; Vida noturna no estaleiro: Elektryków e 100cznia; Museu dos Correios Poloneses; Falésia de Orłowo e trilha do litoral; Fokarium: as focas-cinzentas de Hel; Museu do Âmbar no Grande Moinho; Elbląg, a cidade velha reinventada; Kartuzy, o mosteiro em forma de caixão; Krynica Morska e a restinga do Vístula; Ustka, porto e praia; Fortaleza Wisłoujście; Catedral de Pelplin e a Bíblia de Gutenberg; Castelo de Gniew; Ópera da Floresta, Sopot; Bar Mleczny Neptun; Dunas e farol de Czołpino; Museu da Emigração; Farol de Rozewie e falésia de Jastrzębia Góra; Kluki, aldeia dos eslovíncios; Aquário de Gdynia; Kamienna Góra e modernismo de Gdynia; Puck, a cidadezinha da baía; Praias de Brzeźno e Jelitkowo; Skansen cassubiano de Wdzydze; Szymbark, a casa de cabeça para baixo; Estrada da Cassúbia: lagos e torre de Wieżyca; Murais gigantes de Zaspa; Zoológico de Gdańsk, em Oliwa; Farol de Nowy Port; Castelo teutônico de Bytów; Wrzeszcz, o bairro de Günter Grass; Darłowo e o castelo dos duques; Monte Gradowa e Hevelianum; Focas de Mewia Łacha; Museu da Defesa da Costa, Hel; Farol Stilo e praia selvagem de Osetnik; Wejherowo e as capelas da Calvária; Museu da Marinha, Gdynia
+- Varsóvia: Castelo Real de Varsóvia (Zamek Królewski); Museu do Levante de Varsóvia (Muzeum Powstania Warszawskiego); Cidade Velha e Praça do Mercado (Stare Miasto); Palácio da Cultura e Ciência: terraço do 30º andar; Parque Łazienki e Palácio na Ilha; Mirante Highline, Varso Tower; Museu POLIN da História dos Judeus Poloneses; Rota Real: Krakowskie Przedmieście e Nowy Świat; Museu Nacional de Varsóvia; Rota da memória do Gueto: Umschlagplatz e Miła 18; Barbacã, Cidade Nova e parque de fontes; Estádio Nacional e mirante; Łowicz e o skansen de Maurzyce; Cidadela e Museu do Exército Polonês; Jardim Saxão e Túmulo do Soldado Desconhecido; Palácio de Wilanów; Museu de Arte Moderna (MSN); Płock: catedral e Museu da Art Nouveau; Casa natal de Chopin em Żelazowa Wola; Cemitério Powązki (Stare Powązki); Confeitaria Zagoździński e seus pączki; Fortaleza de Modlin; Memorial de Treblinka; Pułtusk, a pequena Veneza da Mazóvia; Casa natal de Marie Curie; Cemitério Judaico da rua Okopowa; Museu da História da Polônia; Zoológico e Vila Żabiński; Nocny Market, a feira noturna; Sinagoga Nożyk e rua Próżna; Chocolateria E. Wedel; Parque Nacional Kampinos: trilhas de Granica; Bar Mleczny Prasowy; Bulevares do Vístula (Bulwary Wiślane); Centro de Ciências Copérnico (Centrum Nauki Kopernik); Museu de Varsóvia, na praça da Sereia; Museu do Neon (Neon Muzeum); Bairro Praga e Museu da Vodka (Koneser); Décimo Pavilhão da Cidadela; Konstancin-Jeziorna e a tężnia; Żyrardów, cidade fabril do linho; Instituto Histórico Judaico e o Arquivo Ringelblum; Jardim Botânico de Powsin; Skansen de Sierpc; Fábrica Norblin; Museu Ferroviário Stacja Muzeum; Celas da Gestapo na Avenida Szucha; Jardim no telhado da Biblioteca da Universidade (BUW); Museu da Vida no Comunismo; Castelo de Czersk; Palácio de Nieborów e jardim romântico de Arkadia; Hala Mirowska e a feira de rua; Memorial e cemitério de Palmiry; Elektrownia Powiśle; Hala Koszyki, mercado gastronômico; Monte do Levante de Varsóvia; Bares dos Pawilony, Nowy Świat; Fotoplastikon de Varsóvia; Saska Kępa e parque Skaryszewski; Museu do Romantismo em Opinogóra; Rio Świder e vilas de madeira de Otwock
+- Toruń: Cidade medieval de Toruń e castelo teutônico; Torre Inclinada e muralhas do Vístula; Casa de Nicolau Copérnico; Museu Vivo do Pão de Mel; Catedral de São João e o sino Tuba Dei; Chełmno, a cidade dos namorados; Ruínas do castelo teutônico de Toruń; Celeiros de Grudziądz; Castelo de Golub-Dobrzyń
+- Białystok: Floresta de Białowieża: reserva integral; Reserva dos Bisões de Białowieża; Augustów e seu canal; Estrada do Czar: alces nos pântanos do Biebrza; Palácio Branicki e centro de Białystok; Mosteiro de Wigry; Kruszyniany, a aldeia dos tártaros; Fortaleza de Osowiec; Monte das Cruzes de Grabarka; Museu da Memória da Sibéria; Tykocin e a Grande Sinagoga; Parque de Suwałki e lago Hańcza; Supraśl: mosteiro e Museu dos Ícones; Białystok: Zamenhof e a mesa da Podláquia; Parque Nacional do Narew; Terra das Venezianas Abertas; Tykocin: castelo do rei e praça barroca; Bohoniki, a aldeia dos tártaros; Igreja do Espírito Santo, Białystok; Catedral ortodoxa de Hajnówka; Studzieniczna, capela na água; Museu da Cultura Popular da Podláquia; Skansen Kurpie de Nowogród
+- Wrocław: Igreja da Paz de Świdnica; Praça do Mercado, Prefeitura Gótica e os anões; Castelo Książ e terraços; Salão do Centenário e Fonte Multimídia; Palácio de Moszna, 99 torres; Parque Mużakowski, na fronteira alemã; Universidade: Aula Leopoldina e Torre Matemática; Igreja da Paz de Jawor; Ostrów Tumski, a ilha da catedral; Panorama de Racławice; Zoológico de Wrocław e Afrykarium; Cidade subterrânea de Osówka (Projeto Riese); Abadia de Lubiąż; Prefeitura Velha e Piwnica Świdnicka; Memorial Gross-Rosen; Monte Ślęża, a montanha sagrada; Castelo de Brzeg, o Wawel da Silésia; Castelo Grodziec, em um vulcão extinto; Mina Velha de Wałbrzych; Basílica de Santa Edwiges, Trzebnica; Pátio dos neons e bares da Pasaż Niepolda; Sinagoga da Cegonha Branca e Bairro dos Quatro Templos; Hydropolis, o centro da água; Mercado Hala Targowa; Bar Mleczny Miś; Bolesławiec: a cidade da cerâmica azul; Centro de História Zajezdnia; Jardim Japonês e Parque Szczytnicki; Museu Nacional de Wrocław; Palácio Real: museu da cidade; Ponte das Penitentes, Catedral de Maria Madalena; Torre da Basílica de Santa Isabel; Arboreto de Wojsławice; Castelo de Bolków e ruína de Świny; Castelo Grodno e lago Bystrzyckie; Jardim Botânico da Universidade; Pavilhão das Quatro Cúpulas; Opole e o skansen de Bierkowice; Estufa de palmeiras da princesa Daisy; Legnica e a igreja de Legnickie Pole; Ilha Słodowa e margens do Oder; Rota das cervejas artesanais; Sky Tower e Kolejkowo; Abadia de Henryków; Antigo Cemitério Judaico; Lagoas de Milicz e Vale do Barycz; Museu de Arquitetura; Nadodrze, bairro de ateliês e murais
+- Zakopane: Lago Morskie Oko; Teleférico e pico Kasprowy Wierch; Vale Strążyska e o pico Giewont; Passeio de balsa pelo desfiladeiro do Dunajec; Gubałówka e o funicular; Termas de Bukowina Tatrzańska; Trilha e mirante Trzy Korony; Krupówki e Villa Koliba: o estilo de Zakopane; Castelo Dunajec em Niedzica; Rysy, o teto da Polônia; Trampolim de esqui Wielka Krokiew; Vale dos Cinco Lagos; Vale Kościeliska e Gruta Gelada; Igreja de madeira de Dębno; Chochołów: aldeia de madeira e termas; Clareira Rusinowa Polana; Vale Chochołowska e campos de croco; Ruínas do castelo de Czorsztyn; Szczawnica e o desfiladeiro Homole; Estrada panorâmica do Passo Łapszanka; Skansen da Orava, Zubrzyca Górna
+- Karpacz: Śnieżka, o pico dos Karkonosze; Igreja viking de Wang; Castelo Czocha; Cachoeira Kamieńczyk; Szrenica e Śnieżne Kotły; Castelo Chojnik; Cieplice, a estância mais antiga da Silésia; Jelenia Góra: praça e Igreja da Graça; Świeradów-Zdrój e Sky Walk; Laguinhos Coloridos de Wieściszowice; Abadia de Krzeszów; Parque de Miniaturas de Kowary; Vale dos Palácios e Jardins; Cachoeira Szklarka; Lwówek Śląski e a Suíça de Lwówek; Estrada dos Sudetos e Curva da Morte; Hala Izerska e o céu mais escuro da região; Góry Sokole: Sokolik e Krzyżna Góra; Represa e ponte de Pilchowice; Bukowiec, parque romântico e museu do vale
+- Lublin: Castelo de Lublin e Capela da Santíssima Trindade; Cidade Velha de Lublin e Portão Grodzka; Kazimierz Dolny e o desfiladeiro Korzeniowy Dół; Memorial de Majdanek; Sandomierz, cidade na colina; Memorial de Sobibór; Túneis de giz de Chełm; Nałęczów, água e chocolate; Parque Nacional da Polésia; Palácio Zamoyski de Kozłówka; Castelo de Janowiec e balsa do Vístula; Haras de Janów Podlaski; Puławy, o primeiro museu da Polônia; Basílica dos Dominicanos; Torre Trinitária e catedral de Lublin; Włodawa, cidade de três culturas; Yeshivá dos Sábios de Lublin; Museu ao Ar Livre da Aldeia de Lublin; Restaurante judaico Mandragora; Krakowskie Przedmieście e Centro das Culturas; Jardim Saxão de Lublin; Wojciechów, vila dos ferreiros
+- Poznań: Catedral de Gniezno e as Portas de Bronze; Mercado Velho, Prefeitura e os bodinhos; Catedral de Poznań e Ostrów Tumski; Castelo Imperial e Centro Enigma; Basílica de Licheń; Prefeitura de Poznań por dentro; Castelo e Arboreto de Kórnik; Igreja Fara e seu órgão; Cristo Rei de Świebodzin; Museu do Croissant de São Martinho; Lago Malta e trenzinho Maltanka; Palácio de Rogalin e carvalhos milenares; Museu Nacional de Poznań; Café Rogal Świętomarciński; Bunkers e morcegos de Międzyrzecz; Łagów, castelo entre dois lagos; Castelo Real e Museu de Artes Aplicadas; Junho de 1956 e o Bairro Imperial; Kalisz, a cidade mais antiga da Polônia; Parque Nacional da Grande Polônia e Lago Góreckie; Porta Posnania e o mural da Śródka; Wolsztyn, os últimos trens a vapor; Castelo de Gołuchów e bisões; Stary Browar, a cervejaria que virou galeria; Rydzyna e o castelo do rei Leszczyński; Fort VII, memorial aos mortos; Moinhos de vento de Osieczna; Palácio de caça de Antonin; Parque Cidadela; Parque Nacional da Foz do Warta; Mina de sal de Kłodawa; Śródka e o mural em 3D; Bar Mleczny Apetyt; Museu dos Blindados; Museu dos Instrumentos Musicais; Jeżyce: mercado, cafés e bares; Museu da Insurreição da Grande Polônia; Novo Zoo de Poznań; Termas Maltańskie; Basílica da Montanha Santa, Gostyń; Crateras de meteorito de Morasko; Pyra Bar e as batatas de Poznań; Abadia de Ląd; Lago Rusałka e Parque Sołacki; Castelo e torre de Szamotuły; Reserva arqueológica Genius Loci; Fortaleza dos Piast em Zawodzie; Palácio de Śmiełów; Palácio maçônico de Dobrzyca; Rua Taczaka: cafés de dia, bares à noite; Lago Strzeszyńskie
+- Mikołajki: Mikołajki e passeio de barco pelos lagos; Toca do Lobo, o quartel de Hitler; Rio Krutynia de caiaque ou canoa; Święta Lipka e o órgão com figuras móveis; Giżycko: Fortaleza Boyen e ponte giratória; Castelo de Lidzbark Warmiński; Olsztyn, capital dos lagos; Viadutos de Stańczyki; Campo de batalha de Grunwald; Bunkers de Mamerki; Skansen de Olsztynek; Sztynort, palácio e porto de veleiros; Castelo de Ryn; Wojnowo, vila dos velhos crentes; Santuário de Gietrzwałd; Giżycko: ponte giratória e torre d'água; Reszel, castelo e pontes góticas; Casa do guarda-florestal de Pranie; Parque de Animais de Kadzidłowo; Pirâmide de Rapa
+- Sanok: Połonina Wetlińska, a crista dos Bieszczady; Castelo de Łańcut; Igreja gótica de madeira de Haczów; Tarnica, o teto dos Bieszczady; Barragem e teleférico de Solina; Przemyśl, castelo e fortaleza; Skansen de Sanok; Castelo de Sanok: ícones e Beksiński; Trenzinho florestal dos Bieszczady; Igreja de madeira de Smolnik; Krosno, cidade do vidro; Leżajsk e o órgão dos bernardinos; Turzańsk e Komańcza, igrejas dos lemkos; Castelo de Krasiczyn; Połonina Caryńska; Bóbrka, onde nasceu a indústria do petróleo; Igreja de madeira de Chotyniec; Igreja de Todos os Santos, Blizne; Bisões de Muczne; Lesko, sinagoga e cemitério judaico; Rzeszów e seus porões; Castelo Kamieniec e as rochas Prządki; Lagos de Duszatyn; Arboreto de Bolestraszyce; Kalwaria Pacławska
+- Gniezno: Biskupin, a aldeia da Idade do Ferro; Torre dos Ratos e Lago Gopło; Strzelno: colunas românicas e rotunda; Rota dos Piast de carro; Ilha de Ostrów Lednicki; Miniaturas da Rota dos Piast, Pobiedziska; Museu das Origens do Estado Polonês; Parque Etnográfico de Dziekanowice; Trenzinho de Żnin e Museu Ferroviário de Wenecja; Depósito de locomotivas de Gniezno; Palácio de Czerniejewo
+- Zamość: Zamość, a cidade ideal da Renascença; Igreja de madeira de Radruż; Memorial de Bełżec; Roztocze: Zwierzyniec e lagoas Echo; Szczebrzeszyn e o Vale dos Desfiladeiros; Fortificações e Arsenal de Zamość; Zamość: sinagoga e Rotunda; Krasnobród, praia e santuário; Cachoeirinhas do rio Tanew
+- Kłodzko: Szczeliniec Wielki, a montanha labirinto; Mina de Ouro de Złoty Stok; Fortaleza de Kłodzko e labirintos; Błędne Skały, o labirinto de pedra; Capela dos Crânios de Czermna; Lądek-Zdrój e o banho Wojciech; Śnieżnik e a nova torre; Ząbkowice Śląskie, a cidade Frankenstein; Fortaleza de Srebrna Góra; Caverna do Urso em Kletno; Palácio de Marianna, Kamieniec Ząbkowicki; Polanica-Zdrój, a estância mais bonita do vale; Museu do Papel, Duszniki-Zdrój; Wielka Sowa, a Grande Coruja; Paczków, a Carcassonne polonesa; Estrada das Cem Curvas e Wambierzyce; Międzygórze: cachoeira e casas tirolesas; Basílica de Wambierzyce e presépio mecânico; Bystrzyca Kłodzka, a cidade na encosta
+- Łódź: Rua Piotrkowska e OFF Piotrkowska, Łódź; Estação Radegast; Uniejów: termas e castelo; EC1, a usina que virou museu de ciência; Manufaktura e Palácio Poznański, Łódź; Orientarium e Zoológico de Łódź; Cemitério Judaico de Łódź; Łęczyca e a colegiada românica de Tum; Museu do Cinema, Łódź; Museu Central Têxtil e a Fábrica Branca; Księży Młyn e Palácio Herbst, Łódź; Fontes Azuis e Skansen do rio Pilica; Palmiarnia de Łódź e parque Źródliska; Abadia cisterciense de Sulejów
+- Szczecin: Parque Nacional Wolin: falésias e bisões; Filarmônica de Szczecin; Szczecin: castelo dos duques e terraços do Oder; Floresta Torta de Gryfino; Kołobrzeg: farol, píer e spas; Międzyzdroje, píer e calçada da fama; Farol de Niechorze e ruína de Trzęsacz; Túneis subterrâneos de Szczecin; Świnoujście: farol, fortes e praia larga; Catedral de Kamień Pomorski; Lago Turquesa e lançador V3, Wapnica
+- Bydgoszcz: Torres de salmoura de Ciechocinek; Ilha dos Moinhos e celeiros de Bydgoszcz; Praça velha, catedral e Ópera de Bydgoszcz; Moinhos Rother; Canal de Bydgoszcz e barca Lemara; Inowrocław, cidade do sal; Exploseum, a fábrica secreta de explosivos; Museu do Sabão e da História da Sujeira; Torre d'Água de Bydgoszcz; Aqueduto de Fojutowo e floresta Tuchola; Parque Myślęcinek; Vale da Morte, Fordon; Palácio de Lubostroń; Skansen de Osiek nad Notecią

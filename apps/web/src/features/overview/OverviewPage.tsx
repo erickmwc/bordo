@@ -20,6 +20,8 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/com
 import { db } from '@/db/database';
 import { TripShellLayout } from '@/features/itinerary/TripShellLayout';
 import { findPackForDestination } from '@/map/offlinePacks';
+import { useTripWeather } from '@/weather/useTripWeather';
+import { TripWeatherCard } from '@/weather/WeatherViews';
 
 export function OverviewPage() {
   const { tripId = '' } = useParams();
@@ -101,6 +103,8 @@ export function OverviewPage() {
       missingCities,
     };
   }, [sortedDests, offlinePacks]);
+
+  const weather = useTripWeather(trip, destinations);
 
   const handleFixAlert = (alert: HealthAlert) => {
     if (alert.action.kind === 'open_reservations') {
@@ -216,6 +220,8 @@ export function OverviewPage() {
             </CardContent>
           </Card>
         </div>
+
+        <TripWeatherCard tripId={trip.id} weather={weather} />
 
         {/* Painel de Saúde do Roteiro */}
         <Card>
