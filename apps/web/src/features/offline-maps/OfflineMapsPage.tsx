@@ -31,6 +31,7 @@ import {
   findPublishedCityMap,
   loadOfflineMapsIndex,
   OfflineMapError,
+  type OfflineMapErrorReason,
   removeOfflinePack,
   type OfflineMapsIndex,
 } from '@/map/offlinePacks';
@@ -140,20 +141,21 @@ export function OfflineMapsPage() {
     });
   }, [trip, sortedDests, reservations, items, checklistItems]);
 
+  /** Devolve o motivo da falha, ou `null` se baixou. */
   const runDownload = async (
     key: string,
     download: (onProgress: (percent: number) => void) => Promise<void>,
-  ): Promise<boolean> => {
+  ): Promise<OfflineMapErrorReason | 'unknown' | null> => {
     setErrorMsg(null);
     setBusyKey(key);
     setProgressByKey((prev) => ({ ...prev, [key]: 0 }));
     try {
       await download((pct) => setProgressByKey((prev) => ({ ...prev, [key]: pct })));
-      return true;
+      return null;
     } catch (err) {
       const reason = err instanceof OfflineMapError ? err.reason : 'unknown';
       setErrorMsg(t(`offlineMaps.errors.${reason}`));
-      return false;
+      return reason;
     } finally {
       setBusyKey(null);
     }
@@ -177,14 +179,16 @@ export function OfflineMapsPage() {
     );
 
   const canDownload = (city: (typeof cities)[number]) =>
-    city.published !== null || TILES_SERVICE_URL !== null;
+    mapsIndex !== undefined && (city.published !== null || TILES_SERVICE_URL !== null);
   const pendingCities = cities.filter((city) => !city.pack && canDownload(city));
-  const canDownloadWorld = Boolean(mapsIndex?.world) || TILES_SERVICE_URL !== null;
+  const canDownloadWorld =
+    mapsIndex !== undefined && (Boolean(mapsIndex?.world) || TILES_SERVICE_URL !== null);
 
   const handleDownloadAll = async () => {
     for (const city of pendingCities) {
+      const failure = await handleDownloadCity(city);
       // Sem conexão ou sem espaço, as próximas falhariam igual
-      if (!(await handleDownloadCity(city))) return;
+      if (failure === 'connection' || failure === 'noSpace') return;
     }
   };
 
@@ -258,7 +262,10 @@ export function OfflineMapsPage() {
                 <Globe className="h-5 w-5 text-seagreen" />
                 <div>
                   <CardTitle className="text-base">{t('offlineMaps.worldBase')}</CardTitle>
-                  <CardDescription>{t('offlineMaps.worldBaseDesc')}</CardDescription>
+                  <CardDescription>
+                    {t('offlineMaps.worldBaseDesc')}
+                    {mapsIndex?.world && !worldPack && ` ${formatBytes(mapsIndex.world.sizeBytes)}.`}
+                  </CardDescription>
                 </div>
               </div>
               <div className="flex items-center gap-2">
@@ -327,9 +334,11 @@ export function OfflineMapsPage() {
                           })
                         : canDownload(city)
                           ? t('offlineMaps.customInfo')
-                          : mapsIndex
-                            ? t('offlineMaps.cityUnavailable')
-                            : t('offlineMaps.nothingPublished')}
+                          : mapsIndex === undefined
+                            ? t('common.loading')
+                            : mapsIndex
+                              ? t('offlineMaps.cityUnavailable')
+                              : t('offlineMaps.nothingPublished')}
                     </p>
                   )}
 

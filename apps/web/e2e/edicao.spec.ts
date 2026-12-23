@@ -191,4 +191,17 @@ test.describe('Editar, excluir com aviso e cópia de segurança', () => {
     await page.getByTestId('wizard-city-search').fill('Xyzópolis');
     await expect(page.getByTestId('city-not-found')).toBeVisible();
   });
+
+  test('perder a internet logo após abrir não impede de navegar', async ({ browser }) => {
+    // Sem Service Worker, como nos primeiros segundos da primeira visita
+    const context = await browser.newContext({ serviceWorkers: 'block' });
+    const page = await context.newPage();
+    await page.goto('/');
+    await expect(page.getByTestId('home-load-demo-btn')).toBeVisible();
+    await page.waitForLoadState('networkidle');
+    await context.setOffline(true);
+    await page.getByTestId('nav-settings').click();
+    await expect(page.getByTestId('export-zip-btn')).toBeVisible();
+    await context.close();
+  });
 });

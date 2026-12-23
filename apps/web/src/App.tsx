@@ -11,45 +11,43 @@ import { warmRecommendationsCache } from './features/discover/catalog';
 import { TripsHomePage } from './features/trips/TripsHomePage';
 import { syncEngine } from './sync/engine';
 
-// Cada tela é um arquivo à parte: o app abre lendo só o necessário. O Service Worker guarda todas
-// na primeira visita, então elas continuam abrindo sem internet.
-const ItineraryPage = lazy(() =>
-  import('./features/itinerary/ItineraryPage').then((m) => ({ default: m.ItineraryPage })),
-);
-const TodayPage = lazy(() =>
-  import('./features/today/TodayPage').then((m) => ({ default: m.TodayPage })),
-);
-const OverviewPage = lazy(() =>
-  import('./features/overview/OverviewPage').then((m) => ({ default: m.OverviewPage })),
-);
-const ReservationsPage = lazy(() =>
-  import('./features/reservations/ReservationsPage').then((m) => ({
-    default: m.ReservationsPage,
-  })),
-);
-const DocumentsPage = lazy(() =>
-  import('./features/documents/DocumentsPage').then((m) => ({ default: m.DocumentsPage })),
-);
-const ChecklistsPage = lazy(() =>
-  import('./features/checklists/ChecklistsPage').then((m) => ({ default: m.ChecklistsPage })),
-);
-const OfflineMapsPage = lazy(() =>
-  import('./features/offline-maps/OfflineMapsPage').then((m) => ({ default: m.OfflineMapsPage })),
-);
-const DiscoverPage = lazy(() =>
-  import('./features/discover/DiscoverPage').then((m) => ({ default: m.DiscoverPage })),
-);
-const ExpensesPage = lazy(() =>
-  import('./features/expenses/ExpensesPage').then((m) => ({ default: m.ExpensesPage })),
-);
-const SettingsPage = lazy(() =>
-  import('./features/settings/SettingsPage').then((m) => ({ default: m.SettingsPage })),
-);
+// Cada tela é um arquivo à parte: o app abre lendo só o necessário e busca as demais em seguida.
+const loadPage = {
+  Itinerary: () => import('./features/itinerary/ItineraryPage'),
+  Today: () => import('./features/today/TodayPage'),
+  Overview: () => import('./features/overview/OverviewPage'),
+  Reservations: () => import('./features/reservations/ReservationsPage'),
+  Documents: () => import('./features/documents/DocumentsPage'),
+  Checklists: () => import('./features/checklists/ChecklistsPage'),
+  OfflineMaps: () => import('./features/offline-maps/OfflineMapsPage'),
+  Discover: () => import('./features/discover/DiscoverPage'),
+  Expenses: () => import('./features/expenses/ExpensesPage'),
+  Settings: () => import('./features/settings/SettingsPage'),
+};
+
+const ItineraryPage = lazy(() => loadPage.Itinerary().then((m) => ({ default: m.ItineraryPage })));
+const TodayPage = lazy(() => loadPage.Today().then((m) => ({ default: m.TodayPage })));
+const OverviewPage = lazy(() => loadPage.Overview().then((m) => ({ default: m.OverviewPage })));
+const ReservationsPage = lazy(() => loadPage.Reservations().then((m) => ({ default: m.ReservationsPage })));
+const DocumentsPage = lazy(() => loadPage.Documents().then((m) => ({ default: m.DocumentsPage })));
+const ChecklistsPage = lazy(() => loadPage.Checklists().then((m) => ({ default: m.ChecklistsPage })));
+const OfflineMapsPage = lazy(() => loadPage.OfflineMaps().then((m) => ({ default: m.OfflineMapsPage })));
+const DiscoverPage = lazy(() => loadPage.Discover().then((m) => ({ default: m.DiscoverPage })));
+const ExpensesPage = lazy(() => loadPage.Expenses().then((m) => ({ default: m.ExpensesPage })));
+const SettingsPage = lazy(() => loadPage.Settings().then((m) => ({ default: m.SettingsPage })));
 const DesignSystemPage = lazy(() =>
   import('./features/design-system/DesignSystemPage').then((m) => ({
     default: m.DesignSystemPage,
   })),
 );
+
+/**
+ * Deixa todas as telas na memória logo após abrir. O Service Worker também as guarda, mas na
+ * primeira visita ele demora: sem isto, perder a internet nesse intervalo travaria a navegação.
+ */
+async function preloadPages(): Promise<void> {
+  await Promise.all(Object.values(loadPage).map((load) => load()));
+}
 
 function AppRouter({ children }: { children: ReactNode }) {
   const isStandalone =
@@ -87,13 +85,13 @@ async function runStartupTasks(texts: {
   notificationTitle: string;
   notificationMessage: string;
 }): Promise<void> {
-  const { gpsTracker } = await import('./features/capture/gpsTracker');
   const results = await Promise.allSettled([
+    preloadPages(),
     backfillDemoPlacePhotos(),
     purgeDeletedFiles(),
     protectLocalData(),
     warmRecommendationsCache(),
-    gpsTracker.resume(texts),
+    import('./features/capture/gpsTracker').then((m) => m.gpsTracker.resume(texts)),
   ]);
   for (const result of results) {
     if (result.status === 'rejected') console.warn('[bordo] tarefa de abertura', result.reason);
