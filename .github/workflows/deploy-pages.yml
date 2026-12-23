@@ -134,5 +134,11 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: apps/web/dist
+          # Nome por tentativa: repetir a etapa não pode esbarrar no pacote da tentativa anterior
+          name: github-pages-${{ github.run_attempt }}
+      # O GitHub às vezes demora alguns segundos para enxergar o pacote recém-enviado
+      - run: sleep 15
       - id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}
