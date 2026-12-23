@@ -49,8 +49,9 @@ export default defineConfig({
         // Já na primeira visita as telas passam a vir do cache, mesmo se a conexão cair
         clientsClaim: true,
         cleanupOutdatedCaches: true,
+        importScripts: ['sw-upgrade.js'],
         globPatterns: ['**/*.{js,css,html,svg,png,woff2,pbf}'],
-        globIgnores: ['**/recommendations/[A-Z][A-Z].json'],
+        globIgnores: ['**/recommendations/[A-Z][A-Z].json', 'sw-upgrade.js'],
         maximumFileSizeToCacheInBytes: 10 * 1024 * 1024,
         navigateFallback: `${basePath}index.html`,
         navigateFallbackDenylist: [/^\/pb/, /^\/tiles/],
