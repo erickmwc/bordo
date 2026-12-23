@@ -198,6 +198,7 @@ const WIKI_LANGS_BY_COUNTRY = {
   PL: ['en', 'pl', 'pt'],
   HU: ['en', 'hu', 'pt'],
   CZ: ['en', 'cs', 'pt'],
+  PT: ['pt', 'en'],
 };
 
 const COUNTRY_NAME_EN = {
@@ -206,6 +207,7 @@ const COUNTRY_NAME_EN = {
   PL: 'Poland',
   HU: 'Hungary',
   CZ: 'Czech Republic',
+  PT: 'Portugal',
 };
 
 /**

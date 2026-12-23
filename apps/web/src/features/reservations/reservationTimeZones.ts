@@ -9,6 +9,8 @@ export const COMMON_TIMEZONES = [
   'Europe/Madrid',
   'America/Sao_Paulo',
   'Europe/Lisbon',
+  'Atlantic/Madeira',
+  'Atlantic/Azores',
   'UTC',
 ];
 
@@ -23,9 +25,18 @@ const ZONE_BY_COUNTRY: Record<string, string> = {
   PT: 'Europe/Lisbon',
 };
 
+/** Os Açores ficam uma hora atrás do resto de Portugal */
+const AZORES_EAST_LIMIT_LNG = -24;
+
+/** Fuso da cidade; `null` quando o país não está na lista. */
+export function timeZoneOf(place: Pick<Destination, 'countryCode' | 'lng'>): string | null {
+  if (place.countryCode === 'PT' && place.lng < AZORES_EAST_LIMIT_LNG) return 'Atlantic/Azores';
+  return ZONE_BY_COUNTRY[place.countryCode] ?? null;
+}
+
 /** Fuso da cidade da viagem naquele dia, para já vir preenchido no formulário. */
 export function suggestTimeZone(destinations: readonly Destination[], date: string): string {
   const match =
     destinations.find((d) => date >= d.arrivalDate && date <= d.departureDate) ?? destinations[0];
-  return ZONE_BY_COUNTRY[match?.countryCode ?? ''] ?? 'Europe/Prague';
+  return (match && timeZoneOf(match)) ?? 'Europe/Prague';
 }

@@ -502,7 +502,7 @@ export function CountryGuideModal({
                       const searchOriginalOrTitle = (item.originalTitle || item.title).trim();
                       const creatorClean = (item.creator || '').trim();
                       const justWatchUrl = `https://www.justwatch.com/br/busca?q=${encodeURIComponent(
-                        searchTitle,
+                        item.searchTitle ?? searchTitle,
                       )}`;
                       const trailerUrl = `https://www.youtube.com/results?search_query=${encodeURIComponent(
                         [searchTitle, item.year, 'trailer'].filter(Boolean).join(' '),

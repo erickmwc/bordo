@@ -42,7 +42,7 @@ test.describe('Guia da Bósnia v2 + Pontuação 0-100 (Descobrir e Autoplanejado
     await expect(page.getByTestId('discover-country-guide-banner')).toContainText(/6 regiões/i);
     await page.getByTestId('discover-open-country-guide-btn').click();
     await page.getByTestId('guide-tab-media').click();
-    await expect(page.getByTestId('guide-media-panel')).toContainText(/O Pianista/i);
+    await expect(page.getByTestId('guide-media-panel')).toContainText(/1\. O Pianista/i);
     await page.waitForTimeout(400);
     await page.screenshot({
       path: `${SCREENSHOT_DIR}/poland-media-tab-${projectName}-light.png`,

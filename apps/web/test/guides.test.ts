@@ -2,6 +2,7 @@ import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { canAutoSuggest, checkOpeningForDate } from '@bordo/core';
 import { describe, expect, it } from 'vitest';
+import { timeZoneOf } from '@/features/reservations/reservationTimeZones';
 import type { CountryRecommendationCatalog } from '@/features/discover/catalog';
 
 const load = (country: string) =>
@@ -16,8 +17,8 @@ describe.each(['HU', 'CZ', 'BA', 'PL', 'RS'])('Obras culturais de %s', (country)
   const media = load(country).overview?.culturalMedia ?? [];
   const rated = media.flatMap((m) => (m.relevance ? [m.relevance] : []));
 
-  it('têm nota em todas ou em nenhuma, com soma, grupo e ordem coerentes', () => {
-    expect([0, media.length]).toContain(rated.length);
+  it('têm nota em todas, com soma, grupo e ordem coerentes', () => {
+    expect(rated).toHaveLength(media.length);
     for (const r of rated) {
       expect(r.history + r.places + r.importance + r.ease).toBe(r.total);
       expect(r.tier).toBe(r.total >= 75 ? 'essential' : r.total >= 55 ? 'worthwhile' : 'if_time');
@@ -50,5 +51,29 @@ describe('Lugares da Sérvia que dependem de data ou combinação', () => {
   it('festa da Páscoa não aparece como aberta todo domingo', () => {
     const pattern = find('Svetsko prvenstvo').logistics!.openingPattern;
     expect(checkOpeningForDate(pattern, '2027-04-18').status).toBe('unknown');
+  });
+});
+
+describe('Guia de Portugal', () => {
+  const guide = load('PT');
+
+  it('tem lugares nas 7 regiões, sem repetir', () => {
+    expect(new Set(guide.places.map((p) => p.regionId))).toEqual(
+      new Set(guide.overview!.regions.map((r) => r.id)),
+    );
+    expect(new Set(guide.places.map((p) => p.slug)).size).toBe(guide.places.length);
+  });
+
+  it('lê os horários: ilha com ferry o ano todo e museu fechado na segunda', () => {
+    const opening = (slug: string) =>
+      guide.places.find((p) => p.slug === slug)!.logistics!.openingPattern;
+    expect(checkOpeningForDate(opening('olhao-ilha-culatra'), '2027-05-05').status).not.toBe('closed');
+    expect(checkOpeningForDate(opening('lisboa-mosteiro-jeronimos'), '2027-05-03').status).toBe('closed');
+  });
+
+  it('usa o relógio dos Açores só nos Açores', () => {
+    expect(timeZoneOf({ countryCode: 'PT', lng: -25.67 })).toBe('Atlantic/Azores');
+    expect(timeZoneOf({ countryCode: 'PT', lng: -16.91 })).toBe('Europe/Lisbon');
+    expect(timeZoneOf({ countryCode: 'PT', lng: -9.14 })).toBe('Europe/Lisbon');
   });
 });

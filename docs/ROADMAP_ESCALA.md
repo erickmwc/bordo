@@ -9,12 +9,13 @@ Este documento organiza, em português simples, o plano estratégico para evolui
 - [x] **Fases 0 a 4 concluídas:** Roteiro com fotos e mapa offline, Autoplanejador (0 tokens), Reservas, Documentos offline com brilho máximo, Checklists, Painel de Saúde, Gastos com câmbio honesto e acerto de contas, Modo "Hoje", Captura GPS + Passos automáticos + Fotos EXIF, e APK Android direto.
 - [x] **Motor de Pontuação Personalizada 0–100 (0 tokens / 100% offline):** cruza 11 dimensões de interesse, sazonalidade nos 12 meses, perfil (solo/casal/família/sênior), esforço físico, carro e dia de chuva.
 - [x] **Biblioteca Editorial v2 (`bordo-country-master-v2`) — TODOS os 5 países da rota 2027 com 100% de fotos e capas verificadas:**
-  - **Hungria (`HU`):** 702 lugares · 5 regiões · 28 itens gastronômicos · 18 obras culturais (18/18 capas)
-  - **República Tcheca (`CZ`):** 649 lugares · 5 regiões · 27 itens gastronômicos · 18 obras culturais (18/18 capas)
+  - **Hungria (`HU`):** 702 lugares · 5 regiões · 28 itens gastronômicos · 22 obras culturais (18/22 capas)
+  - **República Tcheca (`CZ`):** 649 lugares · 5 regiões · 27 itens gastronômicos · 22 obras culturais (18/22 capas)
   - **Bósnia e Herzegovina (`BA`):** 600 lugares · 5 regiões · 28 itens gastronômicos · 25 obras culturais (20/25 capas)
-  - **Polônia (`PL`):** 492 lugares · 6 regiões · 26 itens gastronômicos · 18 obras culturais (18/18 capas)
+  - **Polônia (`PL`):** 492 lugares · 6 regiões · 26 itens gastronômicos · 22 obras culturais (18/22 capas)
   - **Sérvia (`RS`):** 339 lugares (18 joias escondidas) · 5 regiões · 24 itens gastronômicos · 23 obras culturais (18/23 capas)
-  - *(Total atual v2: **2.782 lugares**, **2.740 com foto verificada** (faltam os 42 novos da Sérvia) · 26 regiões · 133 sabores/experiências · **102 obras culturais, 92 com capa/pôster**)*
+  - **Portugal (`PT`, fora da rota 2027):** 669 lugares · 7 regiões (com Madeira e Açores) · 28 itens gastronômicos · 24 obras culturais, ainda sem fotos, capas nem ordem para assistir
+  - *(Total atual v2: **3.451 lugares**, **2.740 com foto verificada** (faltam os 42 novos da Sérvia e os 669 de Portugal) · 33 regiões · 161 sabores/experiências · **138 obras culturais, 92 com capa/pôster**)*
 
 ---
 
@@ -26,13 +27,13 @@ Este documento organiza, em português simples, o plano estratégico para evolui
 - [x] **5.3 — Expansão completa da Bósnia (`BA`):** ampliada de 124 para 600 lugares (Sarajevo: 152, Mostar: 86) + 5 regiões + 100% fotos verificadas + 20 obras culturais via `pnpm country:build BA`.
 - [x] **5.4 — Especial "Para entrar no clima: Filmes, Séries, Livros e Música":**
   - [x] Seção `culturalMedia` e **5ª aba no Guia Completo do País** (`CountryGuideModal.tsx`) 100% offline e sem API paga;
-  - [x] Enriquecimento automático de **capa/pôster** no script de build (Wikipédia + Open Library para livros + TMDB gratuito opcional via `TMDB_API_KEY`) com **92/102 obras com capa verificada** e botões externos diretos:
+  - [x] Enriquecimento automático de **capa/pôster** no script de build (Wikipédia + Open Library para livros + TMDB gratuito opcional via `TMDB_API_KEY`) com **92/138 obras com capa verificada** e botões externos diretos:
     - **Filmes, séries e documentários:** **"Onde assistir (JustWatch BR)"** + **"Trailer"**;
     - **Livros:** **"Ver no Goodreads"**;
     - **Música:** **"Spotify"** + **"YouTube Music"**.
   - [x] Preenchido `culturalMedia` completo em **todos os 5 países** (`HU`, `CZ`, `BA`, `PL` e `RS`).
 
-- [ ] **5.5 — Séries e ordem para assistir:** 2 a 4 séries por país e nota editorial 0–100 (história 40, ligação com os lugares 25, importância cultural 20, facilidade 15) em três grupos: Essencial, Vale a pena e Se sobrar tempo. **Prontos: RS e BA. Faltam HU, CZ e PL.**
+- [x] **5.5 — Séries e ordem para assistir:** 2 a 4 séries por país e nota editorial 0–100 (história 40, ligação com os lugares 25, importância cultural 20, facilidade 15) em três grupos: Essencial, Vale a pena e Se sobrar tempo. Pronto nos 5 países da rota (falta PT); faltam as capas das 20 séries novas.
 
 ---
 

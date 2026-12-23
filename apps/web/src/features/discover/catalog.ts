@@ -10,7 +10,7 @@ import type {
 import { db } from '@/db/database';
 
 /** Lista de fallback caso o índice ainda não tenha sido carregado (novos países vêm dinamicamente de countries-index.json) */
-export const SUPPORTED_RECOMMENDATION_COUNTRIES = ['BA', 'RS', 'HU', 'PL', 'CZ'] as const;
+export const SUPPORTED_RECOMMENDATION_COUNTRIES = ['BA', 'RS', 'HU', 'PL', 'CZ', 'PT'] as const;
 export type SupportedRecommendationCountry = string;
 
 export type DiscoverCategory =
@@ -104,6 +104,8 @@ export interface CountryCulturalMediaItem {
   contentWarning?: string | null;
   coverUrl?: string | null;
   coverSource?: string | null;
+  /** Nome a buscar no JustWatch, quando o catálogo de lá não usa o título em português */
+  searchTitle?: string | null;
   episodes?: number | null;
   episodeMinutes?: number | null;
   relevance?: CulturalMediaRelevance | null;

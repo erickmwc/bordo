@@ -123,6 +123,20 @@ test.describe('Local certo no mapa e tempo do dia', () => {
     await page.screenshot({ path: `${SCREENSHOT_DIR}/obras-escuro-${testInfo.project.name}.png` });
   });
 
+  test('Portugal abre no Descobrir e no guia', async ({ page }, testInfo) => {
+    const tripId = await openDemoTrip(page);
+    await page.goto(`/trips/${tripId}/discover`);
+    await page.getByTestId('discover-country-select').selectOption('PT');
+    await expect(page.getByTestId('discover-results-count')).toContainText('669');
+    await page.waitForTimeout(300);
+    await page.screenshot({ path: `${SCREENSHOT_DIR}/portugal-${testInfo.project.name}.png` });
+    await page.getByTestId('discover-open-country-guide-btn').click();
+    await expect(page.getByRole('dialog')).toContainText('Guia completo: Portugal');
+    await page.getByTestId('guide-tab-media').click();
+    await expect(page.getByTestId('guide-media-panel')).toContainText('Capitães de Abril');
+    await expect(page.getByTestId('media-order-hint')).toHaveCount(0);
+  });
+
   test('a série da BBC sobre a Iugoslávia está nos guias da Sérvia e da Bósnia', async ({
     request,
   }) => {

@@ -62,19 +62,10 @@ import {
   getReservationMapsUrl,
   openReservationLocation,
 } from '@/features/reservations/reservationLocation';
+import { timeZoneOf } from '@/features/reservations/reservationTimeZones';
 import { openExternalNavigation } from '@/map/navigation';
 import { useTripWeather } from '@/weather/useTripWeather';
 import { DayWeatherLine } from '@/weather/WeatherViews';
-
-const COUNTRY_TIMEZONES: Record<string, string> = {
-  RS: 'Europe/Belgrade',
-  BA: 'Europe/Sarajevo',
-  HU: 'Europe/Budapest',
-  PL: 'Europe/Warsaw',
-  CZ: 'Europe/Prague',
-  ES: 'Europe/Madrid',
-  BR: 'America/Sao_Paulo',
-};
 
 const INITIAL_FX_SNAPSHOT: FxRatesSnapshot = {
   source: 'fallback',
@@ -382,9 +373,8 @@ export function TodayPage() {
 
   const knownCurrencies = useMemo(() => getAllKnownCurrencyCodes(fxSnapshot), [fxSnapshot]);
   const suggestedDayCurrency = suggestCurrencyForCountry(activeDestination?.countryCode, 'EUR');
-  const suggestedDayTimeZone = activeDestination?.countryCode
-    ? COUNTRY_TIMEZONES[activeDestination.countryCode] ?? 'Europe/Budapest'
-    : 'Europe/Budapest';
+  const suggestedDayTimeZone =
+    (activeDestination && timeZoneOf(activeDestination)) ?? 'Europe/Budapest';
 
   const isTrackingThisTrip = trackerState.active && trackerState.tripId === tripId;
   const distanceUnit = profile?.distanceUnit ?? 'km';
