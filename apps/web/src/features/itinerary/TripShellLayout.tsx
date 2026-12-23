@@ -8,15 +8,17 @@ import {
   FileText,
   Map as MapIcon,
   MoreHorizontal,
+  Pencil,
   Sun,
   Ticket,
   Wallet,
 } from 'lucide-react';
-import type { ReactNode } from 'react';
+import { useState, type ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link, useLocation } from 'react-router';
 import { AppHeader } from '@/components/layout/AppShell';
 import { Badge } from '@/components/ui/badge';
+import { EditTripModal } from '@/features/trips/EditTripModal';
 import { cn } from '@/lib/utils';
 
 export function TripShellLayout({
@@ -34,6 +36,7 @@ export function TripShellLayout({
 }) {
   const { t } = useTranslation();
   const location = useLocation();
+  const [editOpen, setEditOpen] = useState(false);
   const base = `/trips/${tripId}`;
 
   const desktopLinks = [
@@ -68,10 +71,21 @@ export function TripShellLayout({
           <h1 className="truncate font-serif text-base sm:text-lg font-bold text-ink">
             {tripTitle}
           </h1>
+          <button
+            type="button"
+            onClick={() => setEditOpen(true)}
+            aria-label={t('trips.edit.title')}
+            title={t('trips.edit.title')}
+            data-testid="edit-trip-btn"
+            className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-xl text-ink-muted hover:bg-surface-muted hover:text-ink cursor-pointer"
+          >
+            <Pencil className="h-4 w-4" />
+          </button>
+          <EditTripModal tripId={tripId} open={editOpen} onOpenChange={setEditOpen} />
         </div>
 
         {/* Navegação de abas da viagem no Desktop */}
-        <nav className="hidden lg:flex items-center gap-1" aria-label="Seções da viagem">
+        <nav className="hidden lg:flex items-center gap-1" aria-label={t('nav.tripSections')}>
           {desktopLinks.map((item) => {
             const Icon = item.icon;
             const active = isActive(item.to, item.exact);
@@ -106,7 +120,7 @@ export function TripShellLayout({
 
       {/* Barra inferior no celular: Hoje, Roteiro, Gastos, Documentos, Mais */}
       <nav
-        aria-label="Navegação inferior"
+        aria-label={t('nav.bottom')}
         className="lg:hidden fixed inset-x-0 bottom-0 z-40 flex h-16 items-center justify-around border-t border-line bg-surface/95 px-1 backdrop-blur-md pb-[env(safe-area-inset-bottom)]"
       >
         <Link

@@ -2,11 +2,14 @@ import { Capacitor } from '@capacitor/core';
 import { Directory, Filesystem } from '@capacitor/filesystem';
 import { FileSource, PMTiles, Protocol } from 'pmtiles';
 import maplibregl from 'maplibre-gl';
+import { writeNativeFile } from './saveFile';
 
 const OPFS_FOLDER = 'bordo-pmtiles';
 
 let protocolInstance: Protocol | null = null;
-const registeredArchives = new Map<string, PMTiles>();
+/** Endereço virtual de cada arquivo já aberto, por caminho local */
+const mountedUrls = new Map<string, string>();
+let mountCounter = 0;
 
 /**
  * Registra o protocolo `pmtiles://` no MapLibre uma única vez.
@@ -29,14 +32,12 @@ async function getOpfsFolder(): Promise<FileSystemDirectoryHandle> {
  * com fallback transparente para memória/Blob caso OPFS não esteja disponível.
  */
 export async function saveOfflinePackFile(fileName: string, blob: Blob): Promise<string> {
+  // Um arquivo regravado precisa ser reaberto, senão o mapa lê o conteúdo antigo
+  for (const path of mountedUrls.keys()) {
+    if (path.endsWith(`/${fileName}`)) mountedUrls.delete(path);
+  }
   if (Capacitor.isNativePlatform()) {
-    const base64 = await blobToBase64(blob);
-    await Filesystem.writeFile({
-      path: `${OPFS_FOLDER}/${fileName}`,
-      data: base64,
-      directory: Directory.Data,
-      recursive: true,
-    });
+    await writeNativeFile(`${OPFS_FOLDER}/${fileName}`, blob, Directory.Data);
     return `cap://${OPFS_FOLDER}/${fileName}`;
   }
 
@@ -88,7 +89,7 @@ export async function loadOfflinePackFile(localPath: string): Promise<File | nul
 }
 
 export async function deleteOfflinePackFile(localPath: string): Promise<void> {
-  registeredArchives.delete(localPath);
+  mountedUrls.delete(localPath);
   if (localPath.startsWith('opfs://')) {
     const fileName = localPath.split('/').pop();
     if (!fileName) return;
@@ -117,42 +118,20 @@ export async function deleteOfflinePackFile(localPath: string): Promise<void> {
  * Abre e registra um arquivo `.pmtiles` local no protocolo `pmtiles://` do MapLibre
  * utilizando `PMTiles` + `FileSource` (100% offline, leitura por byte-range local).
  */
-export async function mountLocalPMTilesArchive(
-  packKey: string,
-  localPath: string,
-): Promise<string | null> {
+export async function mountLocalPMTilesArchive(localPath: string): Promise<string | null> {
   const protocol = ensurePMTilesProtocol();
-  const virtualUrl = `https://bordo.offline/${packKey}.pmtiles`;
-
-  if (registeredArchives.has(virtualUrl)) {
-    return `pmtiles://${virtualUrl}`;
-  }
+  const known = mountedUrls.get(localPath);
+  if (known) return `pmtiles://${known}`;
 
   const file = await loadOfflinePackFile(localPath);
   if (!file) return null;
 
+  mountCounter += 1;
+  const virtualUrl = `https://bordo.offline/${mountCounter}.pmtiles`;
   const source = new FileSource(file);
-  const keyAwareSource = {
-    getKey: () => virtualUrl,
-    getBytes: source.getBytes.bind(source),
-  };
-  const keyedArchive = new PMTiles(keyAwareSource);
-  protocol.add(keyedArchive);
-  registeredArchives.set(virtualUrl, keyedArchive);
-
+  protocol.add(new PMTiles({ getKey: () => virtualUrl, getBytes: source.getBytes.bind(source) }));
+  mountedUrls.set(localPath, virtualUrl);
   return `pmtiles://${virtualUrl}`;
-}
-
-function blobToBase64(blob: Blob): Promise<string> {
-  return new Promise((resolve, reject) => {
-    const reader = new FileReader();
-    reader.onloadend = () => {
-      const res = String(reader.result || '');
-      resolve(res.includes(',') ? res.split(',')[1]! : res);
-    };
-    reader.onerror = reject;
-    reader.readAsDataURL(blob);
-  });
 }
 
 function base64ToUint8Array(b64: string): Uint8Array {

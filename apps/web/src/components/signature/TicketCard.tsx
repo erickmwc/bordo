@@ -5,6 +5,7 @@ import {
   Car,
   Check,
   Copy,
+  Pencil,
   Plane,
   Ticket,
   TrainFront,
@@ -39,11 +40,13 @@ function formatIsoTime(iso: string): { date: string; time: string } {
 
 export function TicketCard({
   reservation,
+  onEdit,
   onDelete,
   className,
 }: {
   reservation: Reservation;
-  onDelete?: (id: string) => void;
+  onEdit?: () => void;
+  onDelete?: () => void;
   className?: string;
 }) {
   const { t } = useTranslation();
@@ -149,16 +152,31 @@ export function TicketCard({
           )}
         </div>
 
-        {onDelete && (
-          <button
-            type="button"
-            onClick={() => onDelete(reservation.id)}
-            aria-label={t('common.delete')}
-            className="inline-flex min-h-9 items-center justify-center gap-1.5 rounded-lg border border-line bg-surface px-2.5 text-xs text-danger hover:bg-danger-soft cursor-pointer"
-          >
-            <Trash2 className="h-3.5 w-3.5" />
-            <span>{t('common.delete')}</span>
-          </button>
+        {(onEdit || onDelete) && (
+          <div className="flex shrink-0 flex-col gap-1.5">
+            {onEdit && (
+              <button
+                type="button"
+                onClick={onEdit}
+                data-testid={`edit-reservation-${reservation.id}`}
+                className="inline-flex min-h-9 items-center justify-center gap-1.5 rounded-lg border border-line bg-surface px-2.5 text-xs text-ink hover:bg-surface-muted cursor-pointer"
+              >
+                <Pencil className="h-3.5 w-3.5" />
+                <span>{t('common.edit')}</span>
+              </button>
+            )}
+            {onDelete && (
+              <button
+                type="button"
+                onClick={onDelete}
+                data-testid={`delete-reservation-${reservation.id}`}
+                className="inline-flex min-h-9 items-center justify-center gap-1.5 rounded-lg border border-line bg-surface px-2.5 text-xs text-danger hover:bg-danger-soft cursor-pointer"
+              >
+                <Trash2 className="h-3.5 w-3.5" />
+                <span>{t('common.delete')}</span>
+              </button>
+            )}
+          </div>
         )}
       </div>
     </article>

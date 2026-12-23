@@ -1,4 +1,5 @@
 import { BedDouble, Clock } from 'lucide-react';
+import { useTranslation } from 'react-i18next';
 import {
   findDestinationForDate,
   formatShortDate,
@@ -20,6 +21,7 @@ export function DayTimelineView({
   dayColor: string;
   onSelectItem: (id: string) => void;
 }) {
+  const { t } = useTranslation();
   const timed = items.filter((i) => Boolean(i.startTime));
   const untimed = items.filter((i) => !i.startTime);
 
@@ -28,7 +30,7 @@ export function DayTimelineView({
       {untimed.length > 0 && (
         <div className="rounded-xl border border-dashed border-line-strong bg-surface-muted/40 p-3">
           <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-ink-muted">
-            Sem horário fixo ({untimed.length})
+            {t('itinerary.untimed')} ({untimed.length})
           </p>
           <div className="flex flex-wrap gap-2">
             {untimed.map((item) => (
@@ -106,6 +108,7 @@ export function TripCalendarView({
   colorSeed: number;
   onSelectDay: (date: string) => void;
 }) {
+  const { t } = useTranslation();
   return (
     <div
       className="grid gap-3 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 p-4 overflow-y-auto thin-scrollbar h-full"
@@ -136,7 +139,7 @@ export function TripCalendarView({
                   style={{ backgroundColor: color }}
                 />
                 <span className="tabular-nums text-xs font-bold text-ink">
-                  Dia {idx + 1} · {formatShortDate(date)}
+                  {t('itinerary.dayNumber', { number: idx + 1 })} · {formatShortDate(date)}
                 </span>
               </div>
               <span className="text-[11px] uppercase text-ink-muted">
@@ -146,7 +149,7 @@ export function TripCalendarView({
 
             <div className="mt-2 flex items-center justify-between gap-1 text-xs">
               <span className="font-serif font-semibold text-ink truncate">
-                {dest?.name ?? 'Em trânsito'}
+                {dest?.name ?? t('itinerary.inTransit')}
               </span>
               {!isLastDay && (
                 <BedDouble
@@ -160,7 +163,7 @@ export function TripCalendarView({
 
             <ul className="mt-2.5 flex-1 space-y-1 text-xs text-ink-muted">
               {dayItems.length === 0 ? (
-                <li className="italic opacity-70">Sem paradas ainda</li>
+                <li className="italic opacity-70">{t('itinerary.noStops')}</li>
               ) : (
                 dayItems.slice(0, 4).map((it) => (
                   <li key={it.id} className="truncate text-ink">
@@ -177,7 +180,7 @@ export function TripCalendarView({
               )}
               {dayItems.length > 4 && (
                 <li className="text-[11px] font-medium text-terracotta">
-                  +{dayItems.length - 4} mais
+                  {t('itinerary.moreStops', { count: dayItems.length - 4 })}
                 </li>
               )}
             </ul>

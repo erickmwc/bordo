@@ -8,16 +8,21 @@ import {
   Sparkles,
   X,
 } from 'lucide-react';
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import {
   calculateExpenseSplits,
   confirmExpenseWithStatement,
   consumeCurrencyLotsWeightedAverage,
   estimateExpenseConversion,
+  formatAmountForInput,
   formatMoney,
   newId,
   nowIso,
+  parseAmountInput,
+  parseRateInput,
+  restoreCurrencyLots,
+  validateExpenseSplits,
   type CurrencyLot,
   type Destination,
   type Expense,
@@ -25,15 +30,17 @@ import {
   type ExpenseConversion,
   type ExpenseSplit,
   type ExpenseSplitMode,
+  type LotConsumption,
   type PaymentMethod,
   type Place,
 } from '@bordo/core';
+import { AmountInput } from '@/components/ui/amount-input';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Dialog, DialogContent } from '@/components/ui/dialog';
 import { Input, Select } from '@/components/ui/input';
 import { db } from '@/db/database';
-import { batchUpdateRecords, createRecord, updateRecord } from '@/db/mutations';
+import { commitOperations, createRecord, updateRecord } from '@/db/mutations';
 import {
   convertAmountWithTable,
   getReferenceRateString,
@@ -41,6 +48,7 @@ import {
   type FxRatesSnapshot,
 } from '@/fx/frankfurter';
 import type { TravelerOption } from './CurrencyWalletTab';
+import { buildLotBalanceOperations, rescaleToTotal, splitEvenly } from './expenseOperations';
 
 const EXPENSE_CATEGORIES: ExpenseCategory[] = [
   'food',
@@ -132,14 +140,20 @@ export function ExpenseFormModal({
   const [splitValues, setSplitValues] = useState<Record<string, string>>({});
   const [receiptFile, setReceiptFile] = useState<File | null>(null);
   const [saving, setSaving] = useState(false);
+  const initializedRef = useRef(false);
 
-  // Inicializar campos ao abrir o modal
+  // Inicializar campos só ao abrir: os dados abaixo mudam sozinhos e não podem apagar o que foi digitado
   useEffect(() => {
-    if (!open) return;
+    if (!open) {
+      initializedRef.current = false;
+      return;
+    }
+    if (initializedRef.current) return;
+    initializedRef.current = true;
 
     if (editingExpense) {
       setDescription(editingExpense.description);
-      setOriginalAmount(editingExpense.originalAmount);
+      setOriginalAmount(formatAmountForInput(editingExpense.originalAmount));
       setOriginalCurrency(editingExpense.originalCurrency);
       setOccurredAtLocal(editingExpense.occurredAt.slice(0, 16));
       setTimeZone(editingExpense.timeZone || 'UTC');
@@ -150,10 +164,14 @@ export function ExpenseFormModal({
       const mode = editingExpense.splits[0]?.mode ?? 'shares';
       setSplitMode(mode);
       const map: Record<string, string> = {};
-      for (const tr of travelers) {
-        const found = editingExpense.splits.find((s) => s.memberId === tr.id);
-        map[tr.id] = found ? found.value : '0';
-      }
+      const stored = travelers.map(
+        (tr) => editingExpense.splits.find((s) => s.memberId === tr.id)?.value ?? '0',
+      );
+      const values =
+        mode === 'exact' ? rescaleToTotal(stored, editingExpense.originalAmount) : stored;
+      travelers.forEach((tr, i) => {
+        map[tr.id] = formatAmountForInput(values[i]);
+      });
       setSplitValues(map);
       setReceiptFile(null);
       return;
@@ -214,11 +232,30 @@ export function ExpenseFormModal({
     [paymentMethods, paymentMethodId],
   );
 
+  const parsedAmount = parseAmountInput(originalAmount);
+  const amount = parsedAmount && new Decimal(parsedAmount).gt(0) ? parsedAmount : null;
+
+  // Editar só a descrição, a foto ou a divisão não pode recalcular o câmbio nem mexer na carteira
+  const keepsConversion =
+    editingExpense !== null &&
+    amount === editingExpense.originalAmount &&
+    originalCurrency.toUpperCase() === editingExpense.originalCurrency &&
+    (paymentMethodId || null) === editingExpense.paymentMethodId &&
+    (paidBy === editingExpense.paidBy ||
+      editingExpense.conversion.rateSource !== 'currency_lot');
+
+  // Carteira como estaria sem o gasto em edição: o dinheiro dele volta antes do novo cálculo
+  const baseLots = useMemo(
+    () =>
+      editingExpense ? restoreCurrencyLots(currencyLots, editingExpense) : currencyLots,
+    [currencyLots, editingExpense],
+  );
+
   // Lotes disponíveis para dinheiro vivo
   const matchingCashLots = useMemo(() => {
     if (selectedMethod?.type !== 'cash') return [];
     const cur = originalCurrency.toUpperCase();
-    const byOwner = currencyLots.filter(
+    const byOwner = baseLots.filter(
       (l) =>
         !l.deletedAt &&
         l.currency.toUpperCase() === cur &&
@@ -226,57 +263,45 @@ export function ExpenseFormModal({
         new Decimal(l.amountRemaining).gt(0),
     );
     if (byOwner.length > 0) return byOwner;
-    return currencyLots.filter(
+    return baseLots.filter(
       (l) =>
         !l.deletedAt &&
         l.currency.toUpperCase() === cur &&
         new Decimal(l.amountRemaining).gt(0),
     );
-  }, [selectedMethod, currencyLots, originalCurrency, paidBy]);
+  }, [selectedMethod, baseLots, originalCurrency, paidBy]);
 
   // Prévia da conversão em tempo real (100% decimal.js)
   const conversionPreview = useMemo<{
     conversion: ExpenseConversion | null;
-    cashUpdatedLots: CurrencyLot[] | null;
+    lotsAfter: CurrencyLot[];
+    lotConsumptions: LotConsumption[];
     cashShortfall: string | null;
     usedCashLot: boolean;
     missingRate: boolean;
   }>(() => {
-    const cleanAmt = originalAmount.replace(',', '.').trim();
-    if (!cleanAmt) {
+    const empty = {
+      conversion: null,
+      lotsAfter: baseLots,
+      lotConsumptions: [],
+      cashShortfall: null,
+      usedCashLot: false,
+      missingRate: false,
+    };
+    if (!amount) return empty;
+    if (editingExpense && keepsConversion) {
       return {
-        conversion: null,
-        cashUpdatedLots: null,
-        cashShortfall: null,
-        usedCashLot: false,
-        missingRate: false,
+        ...empty,
+        conversion: editingExpense.conversion,
+        lotsAfter: currencyLots,
+        lotConsumptions: editingExpense.lotConsumptions ?? [],
+        usedCashLot: editingExpense.conversion.rateSource === 'currency_lot',
       };
     }
+    const amountDec = new Decimal(amount);
 
-    let amountDec: Decimal;
-    try {
-      amountDec = new Decimal(cleanAmt);
-      if (!amountDec.isFinite() || amountDec.lte(0)) {
-        return {
-          conversion: null,
-          cashUpdatedLots: null,
-          cashShortfall: null,
-          usedCashLot: false,
-          missingRate: false,
-        };
-      }
-    } catch {
-      return {
-        conversion: null,
-        cashUpdatedLots: null,
-        cashShortfall: null,
-        usedCashLot: false,
-        missingRate: false,
-      };
-    }
-
-    // Caso 1: Dinheiro vivo com lotes na carteira (somente na criação ou ao re-calcular)
-    if (!editingExpense && selectedMethod?.type === 'cash' && matchingCashLots.length > 0) {
+    // Caso 1: Dinheiro vivo com lotes na carteira
+    if (selectedMethod?.type === 'cash' && matchingCashLots.length > 0) {
       const lotPaidCurrency = matchingCashLots[0]!.paidCurrency;
       const refRate = getReferenceRateString(originalCurrency, lotPaidCurrency, fxSnapshot.table);
       const consumed = consumeCurrencyLotsWeightedAverage(
@@ -286,6 +311,8 @@ export function ExpenseFormModal({
         lotPaidCurrency,
         refRate,
       );
+      const consumedById = new Map(consumed.updatedLots.map((lot) => [lot.id, lot]));
+      const lotsAfter = baseLots.map((lot) => consumedById.get(lot.id) ?? lot);
 
       const shortfallDec = new Decimal(consumed.remainingShortfall);
       if (shortfallDec.gt(0) && refRate) {
@@ -299,7 +326,8 @@ export function ExpenseFormModal({
             amountCharged: totalCharged.toFixed(),
             rateUsed: blendedRate.toFixed(),
           },
-          cashUpdatedLots: consumed.updatedLots,
+          lotsAfter,
+          lotConsumptions: consumed.consumptions,
           cashShortfall: consumed.remainingShortfall,
           usedCashLot: true,
           missingRate: false,
@@ -308,7 +336,8 @@ export function ExpenseFormModal({
 
       return {
         conversion: consumed.conversion,
-        cashUpdatedLots: consumed.updatedLots,
+        lotsAfter,
+        lotConsumptions: consumed.consumptions,
         cashShortfall: shortfallDec.gt(0) ? consumed.remainingShortfall : null,
         usedCashLot: true,
         missingRate: false,
@@ -319,15 +348,7 @@ export function ExpenseFormModal({
     const billingCurrency = selectedMethod?.billingCurrency ?? homeCurrency;
     const refRate = getReferenceRateString(originalCurrency, billingCurrency, fxSnapshot.table);
 
-    if (!refRate) {
-      return {
-        conversion: null,
-        cashUpdatedLots: null,
-        cashShortfall: null,
-        usedCashLot: false,
-        missingRate: true,
-      };
-    }
+    if (!refRate) return { ...empty, missingRate: true };
 
     const estimated = estimateExpenseConversion({
       originalAmount: amountDec.toFixed(),
@@ -338,21 +359,18 @@ export function ExpenseFormModal({
       feesFixed: selectedMethod?.defaultFeeFixed ?? '0',
     });
 
-    return {
-      conversion: estimated,
-      cashUpdatedLots: null,
-      cashShortfall: null,
-      usedCashLot: false,
-      missingRate: false,
-    };
+    return { ...empty, conversion: estimated };
   }, [
-    originalAmount,
+    amount,
     originalCurrency,
     selectedMethod,
     matchingCashLots,
+    baseLots,
+    currencyLots,
     fxSnapshot.table,
     homeCurrency,
     editingExpense,
+    keepsConversion,
   ]);
 
   // Valor estimado na moeda base da viagem (para prévia da divisão)
@@ -372,53 +390,47 @@ export function ExpenseFormModal({
   // Ajustar valores padrão quando usuário muda o modo de divisão
   const handleSplitModeChange = (nextMode: ExpenseSplitMode) => {
     setSplitMode(nextMode);
-    const count = Math.max(1, travelers.length);
-    const next: Record<string, string> = {};
-    if (nextMode === 'shares') {
-      for (const tr of travelers) next[tr.id] = '1';
-    } else if (nextMode === 'percent') {
-      const pct = new Decimal(100).div(count).toDecimalPlaces(2).toFixed();
-      for (const tr of travelers) next[tr.id] = pct;
-    } else {
-      const baseTotal = previewBaseAmount ?? new Decimal(0);
-      const each = baseTotal.div(count).toDecimalPlaces(2).toFixed();
-      for (const tr of travelers) next[tr.id] = each;
-    }
-    setSplitValues(next);
+    const values =
+      nextMode === 'shares'
+        ? travelers.map(() => '1')
+        : splitEvenly(nextMode === 'percent' ? '100' : (amount ?? '0'), travelers.length);
+    setSplitValues(
+      Object.fromEntries(travelers.map((tr, i) => [tr.id, formatAmountForInput(values[i])])),
+    );
   };
 
   const handleEqualizeSplits = () => {
     handleSplitModeChange(splitMode);
   };
 
-  const splitPreviewByMember = useMemo(() => {
-    if (!previewBaseAmount || travelers.length === 0) return {};
-    const splits: ExpenseSplit[] = travelers.map((tr) => ({
-      memberId: tr.id,
-      mode: splitMode,
-      value: (splitValues[tr.id] ?? '0').replace(',', '.') || '0',
-    }));
-    try {
-      return calculateExpenseSplits(previewBaseAmount.toFixed(), splits);
-    } catch {
-      return {};
-    }
-  }, [previewBaseAmount, travelers, splitMode, splitValues]);
+  // Cotas e percentuais aceitam decimais livres; valores exatos seguem a leitura de dinheiro
+  const splits = useMemo<ExpenseSplit[] | null>(() => {
+    const parse = splitMode === 'exact' ? parseAmountInput : parseRateInput;
+    const parsed = travelers.map((tr) => parse(splitValues[tr.id]?.trim() || '0'));
+    if (parsed.includes(null)) return null;
+    return travelers
+      .map((tr, i) => ({ memberId: tr.id, mode: splitMode, value: parsed[i]! }))
+      .filter((split) => new Decimal(split.value).gt(0));
+  }, [travelers, splitMode, splitValues]);
+
+  const splitCheck =
+    splits && amount && splits.length > 0 ? validateExpenseSplits(amount, splits) : null;
+  const splitsValid = travelers.length === 0 || splitCheck?.valid === true;
+
+  const splitPreviewByMember = useMemo<Record<string, string>>(
+    () =>
+      previewBaseAmount && splits
+        ? calculateExpenseSplits(previewBaseAmount.toFixed(), splits)
+        : {},
+    [previewBaseAmount, splits],
+  );
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (!description.trim() || !conversionPreview.conversion) return;
+    if (!description.trim() || !amount || !conversionPreview.conversion) return;
+    if (!splits || !splitsValid) return;
     setSaving(true);
     try {
-      const cleanAmt = new Decimal(originalAmount.replace(',', '.').trim()).toFixed();
-      const splits: ExpenseSplit[] = travelers
-        .map((tr) => {
-          const raw = (splitValues[tr.id] ?? '0').replace(',', '.').trim();
-          const val = raw ? new Decimal(raw).toFixed() : '0';
-          return { memberId: tr.id, mode: splitMode, value: val };
-        })
-        .filter((s) => new Decimal(s.value).gt(0));
-
       let receiptDocumentId = editingExpense?.receiptDocumentId ?? null;
       if (receiptFile) {
         const blobId = newId();
@@ -435,7 +447,7 @@ export function ExpenseFormModal({
           tripId,
           personName: travelers.find((tr) => tr.id === paidBy)?.name ?? null,
           type: 'other',
-          title: `Recibo: ${description.trim()}`,
+          title: t('expenses.form.receiptTitle', { description: description.trim() }),
           fileName: receiptFile.name,
           mimeType: receiptFile.type || 'application/octet-stream',
           fileSize: receiptFile.size,
@@ -449,73 +461,31 @@ export function ExpenseFormModal({
 
       const occurredAtIso = occurredAtLocal.length === 16 ? `${occurredAtLocal}:00` : occurredAtLocal;
 
-      if (editingExpense) {
-        const keepConfirmed =
-          editingExpense.conversion.status === 'confirmed' &&
-          editingExpense.originalAmount === cleanAmt &&
-          editingExpense.originalCurrency === originalCurrency &&
-          editingExpense.paymentMethodId === (paymentMethodId || null);
-
-        await updateRecord(
-          'expenses',
-          editingExpense.id,
-          {
-            description: description.trim(),
-            originalAmount: cleanAmt,
-            originalCurrency: originalCurrency.toUpperCase(),
-            occurredAt: occurredAtIso,
-            timeZone,
-            category,
-            placeId: placeId || null,
-            paymentMethodId: paymentMethodId || null,
-            paidBy: paidBy || travelers[0]?.id || 'local-user',
-            splits,
-            receiptDocumentId,
-            conversion: keepConfirmed ? editingExpense.conversion : conversionPreview.conversion,
-          },
-          { recordUndo: true, undoLabel: 'update-expense' },
-        );
-      } else {
-        await createRecord(
-          'expenses',
-          {
-            tripId,
-            occurredAt: occurredAtIso,
-            timeZone,
-            description: description.trim(),
-            category,
-            placeId: placeId || null,
-            originalAmount: cleanAmt,
-            originalCurrency: originalCurrency.toUpperCase(),
-            paymentMethodId: paymentMethodId || null,
-            paidBy: paidBy || travelers[0]?.id || 'local-user',
-            splits,
-            receiptDocumentId,
-            conversion: conversionPreview.conversion,
-          },
-          { recordUndo: true, undoLabel: 'create-expense' },
-        );
-
-        // Abater automaticamente os lotes consumidos quando pago em dinheiro vivo
-        if (conversionPreview.usedCashLot && conversionPreview.cashUpdatedLots) {
-          const lotUpdates = conversionPreview.cashUpdatedLots
-            .map((updated) => {
-              const prev = matchingCashLots.find((l) => l.id === updated.id);
-              if (!prev || prev.amountRemaining === updated.amountRemaining) return null;
-              return {
-                id: updated.id,
-                changes: { amountRemaining: updated.amountRemaining },
-              };
-            })
-            .filter((x): x is { id: string; changes: { amountRemaining: string } } => x !== null);
-
-          if (lotUpdates.length > 0) {
-            await batchUpdateRecords('currency_lots', lotUpdates, {
-              recordUndo: false,
-            });
-          }
-        }
-      }
+      const data = {
+        description: description.trim(),
+        originalAmount: amount,
+        originalCurrency: originalCurrency.toUpperCase(),
+        occurredAt: occurredAtIso,
+        timeZone,
+        category,
+        placeId: placeId || null,
+        paymentMethodId: paymentMethodId || null,
+        paidBy: paidBy || travelers[0]?.id || 'local-user',
+        splits,
+        receiptDocumentId,
+        conversion: conversionPreview.conversion,
+        // Gasto antigo mantido como está continua sem esta informação (ver `restoreCurrencyLots`)
+        ...(keepsConversion ? {} : { lotConsumptions: conversionPreview.lotConsumptions }),
+      };
+      await commitOperations(
+        [
+          editingExpense
+            ? { kind: 'update', table: 'expenses', id: editingExpense.id, changes: data }
+            : { kind: 'create', table: 'expenses', data: { tripId, ...data } },
+          ...buildLotBalanceOperations(currencyLots, conversionPreview.lotsAfter),
+        ],
+        { recordUndo: true, undoLabel: editingExpense ? 'update-expense' : 'create-expense' },
+      );
 
       onOpenChange(false);
     } finally {
@@ -536,13 +506,12 @@ export function ExpenseFormModal({
               <label className="text-xs font-medium text-ink-muted" htmlFor="exp-amount">
                 {t('expenses.form.originalAmount')}
               </label>
-              <Input
+              <AmountInput
                 id="exp-amount"
                 required
-                inputMode="decimal"
                 value={originalAmount}
-                onChange={(e) => setOriginalAmount(e.target.value)}
-                placeholder="100.00"
+                currency={originalCurrency}
+                onValueChange={setOriginalAmount}
                 data-testid="expense-amount-input"
               />
             </div>
@@ -777,7 +746,7 @@ export function ExpenseFormModal({
                   <option value="shares">{t('expenses.splitModes.shares')}</option>
                   <option value="percent">{t('expenses.splitModes.percent')}</option>
                   <option value="exact">
-                    {t('expenses.splitModes.exact')} ({tripBaseCurrency})
+                    {t('expenses.splitModes.exact')} ({originalCurrency})
                   </option>
                 </Select>
                 <Button type="button" size="sm" variant="ghost" onClick={handleEqualizeSplits}>
@@ -803,7 +772,7 @@ export function ExpenseFormModal({
                           setSplitValues((prev) => ({ ...prev, [tr.id]: e.target.value }))
                         }
                         className="min-h-9 h-9 w-24 text-right tabular-nums"
-                        aria-label={`Parte de ${tr.name}`}
+                        aria-label={t('expenses.form.splitPartOf', { name: tr.name })}
                         data-testid={`expense-split-${tr.id}`}
                       />
                       <span className="w-24 text-right text-xs text-ink-muted tabular-nums">
@@ -814,6 +783,23 @@ export function ExpenseFormModal({
                 );
               })}
             </div>
+
+            {amount && !splitsValid && (
+              <p className="text-xs font-medium text-danger" data-testid="expense-split-error">
+                {!splitCheck
+                  ? t('expenses.form.splitInvalid')
+                  : splitCheck.expected === null
+                    ? t('expenses.form.splitInvalid')
+                    : splitMode === 'percent'
+                      ? t('expenses.form.splitPercentMismatch', {
+                          sum: formatAmountForInput(splitCheck.sum),
+                        })
+                      : t('expenses.form.splitExactMismatch', {
+                          sum: formatMoney(splitCheck.sum, originalCurrency),
+                          total: formatMoney(amount, originalCurrency),
+                        })}
+              </p>
+            )}
           </div>
 
           {/* Anexo de recibo offline */}
@@ -844,7 +830,9 @@ export function ExpenseFormModal({
             </Button>
             <Button
               type="submit"
-              disabled={saving || !description.trim() || !conversionPreview.conversion}
+              disabled={
+                saving || !description.trim() || !conversionPreview.conversion || !splitsValid
+              }
               data-testid="expense-submit-btn"
             >
               {t('expenses.form.saveExpense')}
@@ -872,29 +860,25 @@ export function ConfirmStatementModal({
   useEffect(() => {
     if (open && expense) {
       setAmountCharged(
-        new Decimal(expense.conversion.amountCharged).toDecimalPlaces(2).toFixed(2),
+        formatAmountForInput(
+          new Decimal(expense.conversion.amountCharged).toDecimalPlaces(2).toFixed(2),
+        ),
       );
     }
   }, [open, expense]);
 
   const preview = useMemo(() => {
     if (!expense) return null;
-    const clean = amountCharged.replace(',', '.').trim();
-    if (!clean) return null;
-    try {
-      const dec = new Decimal(clean);
-      if (!dec.isFinite() || dec.lte(0)) return null;
-      return confirmExpenseWithStatement(
-        expense.originalAmount,
-        dec.toFixed(),
-        expense.conversion.billingCurrency,
-        expense.conversion.referenceRate,
-        expense.conversion.feesPercent,
-        expense.conversion.feesFixed,
-      );
-    } catch {
-      return null;
-    }
+    const charged = parseAmountInput(amountCharged);
+    if (!charged || new Decimal(charged).lte(0)) return null;
+    return confirmExpenseWithStatement(
+      expense.originalAmount,
+      charged,
+      expense.conversion.billingCurrency,
+      expense.conversion.referenceRate,
+      expense.conversion.feesPercent,
+      expense.conversion.feesFixed,
+    );
   }, [expense, amountCharged]);
 
   if (!expense) return null;
@@ -940,12 +924,12 @@ export function ConfirmStatementModal({
                 currency: expense.conversion.billingCurrency,
               })}
             </label>
-            <Input
+            <AmountInput
               id="stmt-charged"
               required
-              inputMode="decimal"
               value={amountCharged}
-              onChange={(e) => setAmountCharged(e.target.value)}
+              currency={expense.conversion.billingCurrency}
+              onValueChange={setAmountCharged}
               data-testid="statement-amount-input"
             />
           </div>
@@ -1029,7 +1013,8 @@ export function ReceiptViewerModal({
 }) {
   const [url, setUrl] = useState<string | null>(null);
   const [mimeType, setMimeType] = useState<string>('');
-  const [title, setTitle] = useState<string>('Recibo');
+  const { t } = useTranslation();
+  const [title, setTitle] = useState('');
 
   useEffect(() => {
     let activeUrl: string | null = null;
@@ -1064,13 +1049,13 @@ export function ReceiptViewerModal({
     >
       <div className="flex items-center justify-between gap-2 pb-3 text-white">
         <span className="font-serif text-base font-semibold truncate">{title}</span>
-        <Button type="button" size="icon" variant="secondary" onClick={onClose}>
+        <Button type="button" size="icon" variant="secondary" onClick={onClose} aria-label={t('common.close')}>
           <X className="h-4 w-4" />
         </Button>
       </div>
       <div className="flex-1 min-h-0 flex items-center justify-center rounded-2xl bg-surface overflow-hidden">
         {!url ? (
-          <p className="text-sm text-ink-muted">Carregando recibo offline…</p>
+          <p className="text-sm text-ink-muted">{t('common.loading')}</p>
         ) : mimeType.includes('pdf') ? (
           <iframe src={url} title={title} className="h-full w-full border-0" />
         ) : (

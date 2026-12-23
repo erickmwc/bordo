@@ -1,17 +1,20 @@
-import PocketBase from 'pocketbase';
+import PocketBase, { ClientResponseError } from 'pocketbase';
 import {
   mergeRecordFieldByField,
+  newId,
   nowIso,
   SYNCABLE_TABLES,
   type SyncableFields,
   type SyncTableName,
 } from '@bordo/core';
+import { POCKETBASE_URL } from '@/config/services';
 import {
   db,
   setActiveAuthenticatedUser,
   type OutboxEntry,
 } from '../db/database';
-import { onOutboxChanged } from '../db/mutations';
+import { dropUnusedOutbox } from '../db/maintenance';
+import { onOutboxChanged, shouldSkipSync } from '../db/mutations';
 
 export type SyncStatus = 'saved_local' | 'syncing' | 'synced' | 'offline';
 
@@ -25,12 +28,6 @@ export interface SyncStateSnapshot {
   lastSyncedAt: string | null;
   lastError: string | null;
 }
-
-const DEFAULT_PB_URL =
-  import.meta.env.VITE_POCKETBASE_URL?.trim() ||
-  (typeof window !== 'undefined' && window.location.origin
-    ? `${window.location.origin}/pb`
-    : 'http://127.0.0.1:8090');
 
 const COLLECTION_MAP: Record<SyncTableName, string> = {
   users: 'bordo_profiles',
@@ -62,14 +59,16 @@ interface PBRecordEnvelope {
   deletedAt: string | null;
   fieldUpdatedAt: Record<string, string>;
   payload: Record<string, unknown>;
-  updated?: string;
+  /** Carimbo do servidor, usado como cursor (o relógio dos aparelhos pode estar errado) */
+  serverUpdatedAt?: string;
 }
 
 type Listener = (state: SyncStateSnapshot) => void;
 
 class BordoSyncEngine {
   readonly pb: PocketBase;
-  readonly serverUrl: string;
+  /** `null` quando o app não tem servidor: tudo fica só no aparelho e o login não é oferecido */
+  readonly serverUrl = POCKETBASE_URL;
   private listeners = new Set<Listener>();
   private state: SyncStateSnapshot;
   private syncInFlight = false;
@@ -77,9 +76,8 @@ class BordoSyncEngine {
   private unsubscribers: Array<() => Promise<void>> = [];
   private started = false;
 
-  constructor(url = DEFAULT_PB_URL) {
-    this.serverUrl = url;
-    this.pb = new PocketBase(url);
+  constructor() {
+    this.pb = new PocketBase(this.serverUrl ?? undefined);
     this.pb.autoCancellation(false);
 
     const online = typeof navigator !== 'undefined' ? navigator.onLine : true;
@@ -113,6 +111,7 @@ class BordoSyncEngine {
   async start(): Promise<void> {
     if (this.started) return;
     this.started = true;
+    await dropUnusedOutbox(this.pb.authStore.isValid);
 
     const pending = await db.outbox.count();
     const lastMeta = await db.sync_meta.get('last_synced_at');
@@ -189,6 +188,7 @@ class BordoSyncEngine {
     const authData = await this.pb.collection('users').authWithPassword(email, password);
     const userId = authData.record.id;
     await setActiveAuthenticatedUser(userId);
+    await this.resetCursors();
 
     this.updateState({
       isAuthenticated: true,
@@ -201,6 +201,11 @@ class BordoSyncEngine {
     await this.enqueueExistingLocalRecordsForUpload(userId);
     await this.syncNow();
     await this.subscribeRealtime();
+  }
+
+  /** Outra conta (ou um servidor refeito) precisa ser lida desde o início. */
+  private async resetCursors(): Promise<void> {
+    await db.sync_meta.filter((m) => m.key.startsWith('cursor_')).delete();
   }
 
   async signOut(): Promise<void> {
@@ -221,7 +226,7 @@ class BordoSyncEngine {
       const table = db.table(tableName);
       const rows = (await table.toArray()) as Array<Record<string, unknown>>;
       for (const row of rows) {
-        if (tableName === 'documents' && row['localOnly'] === true) continue;
+        if (shouldSkipSync(tableName, row)) continue;
         const id = row['id'] as string;
         // Se foi criado no modo local (ownerId = device-*), migrar ownerId para o userId autenticado
         if (tableName === 'trips' && typeof row['ownerId'] === 'string' && row['ownerId'].startsWith('device-')) {
@@ -235,7 +240,7 @@ class BordoSyncEngine {
           .first();
         if (!alreadyQueued) {
           await db.outbox.put({
-            id: `${tableName}:${id}:${Date.now()}`,
+            id: newId(),
             table: tableName,
             recordId: id,
             op: 'upsert',
@@ -305,81 +310,82 @@ class BordoSyncEngine {
       grouped.set(key, arr);
     }
 
-    for (const [, batch] of grouped.entries()) {
-      const first = batch[0]!;
-      const colName = COLLECTION_MAP[first.table];
-      const localRecord = (await db.table(first.table).get(first.recordId)) as
-        | SyncableFields
-        | undefined;
-
-      if (!localRecord) {
-        await db.outbox.bulkDelete(batch.map((b) => b.id));
-        continue;
-      }
-
-      if (
-        first.table === 'documents' &&
-        (localRecord as unknown as Record<string, unknown>)['localOnly'] === true
-      ) {
-        await db.outbox.bulkDelete(batch.map((b) => b.id));
-        continue;
-      }
-
-      const remoteId = first.table === 'users' ? userId : first.recordId;
-
-      // 1. Verificar se já existe no servidor para fazer merge campo-a-campo antes de gravar
-      let remoteEnvelope: PBRecordEnvelope | null = null;
+    for (const batch of grouped.values()) {
       try {
-        remoteEnvelope = (await this.pb
-          .collection(colName)
-          .getOne(remoteId)) as unknown as PBRecordEnvelope;
-      } catch {
-        remoteEnvelope = null;
+        await this.pushRecord(batch, userId);
+      } catch (err) {
+        // Sem conexão ou sessão expirada: os próximos falhariam igual
+        if (!(err instanceof ClientResponseError) || err.status === 0 || err.status === 401) {
+          throw err;
+        }
+        // O servidor recusou este registro: ele fica na fila sem impedir os demais
+        await db.outbox
+          .where('id')
+          .anyOf(batch.map((b) => b.id))
+          .modify((entry) => {
+            entry.retryCount += 1;
+            entry.lastError = err.message;
+          });
       }
+    }
+  }
 
-      let recordToPush: SyncableFields = localRecord;
-      if (remoteEnvelope?.payload) {
-        const remoteRecord = {
+  private async pushRecord(batch: OutboxEntry[], userId: string): Promise<void> {
+    const first = batch[0]!;
+    const colName = COLLECTION_MAP[first.table];
+    const table = db.table<SyncableFields, string>(first.table);
+    const finish = () => db.outbox.bulkDelete(batch.map((b) => b.id));
+
+    const localRecord = await table.get(first.recordId);
+    if (
+      !localRecord ||
+      shouldSkipSync(first.table, localRecord as unknown as Record<string, unknown>)
+    ) {
+      await finish();
+      return;
+    }
+
+    const remoteId = first.table === 'users' ? userId : first.recordId;
+
+    // Se já existe no servidor, juntar campo a campo antes de gravar
+    let remoteEnvelope: PBRecordEnvelope | null = null;
+    try {
+      remoteEnvelope = await this.pb.collection(colName).getOne<PBRecordEnvelope>(remoteId);
+    } catch (err) {
+      // Só "não encontrado" significa registro novo; outra falha não pode virar sobrescrita
+      if (!(err instanceof ClientResponseError) || err.status !== 404) throw err;
+    }
+
+    const recordToPush = remoteEnvelope?.payload
+      ? await this.mergeIntoLocal(first.table, {
           ...(remoteEnvelope.payload as unknown as SyncableFields),
           id: localRecord.id,
-        };
-        const { merged, changedLocally } = mergeRecordFieldByField(localRecord, remoteRecord);
-        recordToPush = merged;
-        if (changedLocally) {
-          await db.table(first.table).put(merged);
-        }
-      }
+        })
+      : localRecord;
 
-      const envelopeBody: Record<string, unknown> = {
-        id: remoteId,
-        ownerId: userId,
-        createdAt: recordToPush.createdAt,
-        updatedAt: recordToPush.updatedAt,
-        updatedBy: recordToPush.updatedBy,
-        deletedAt: recordToPush.deletedAt ?? '',
-        fieldUpdatedAt: recordToPush.fieldUpdatedAt ?? {},
-        payload: recordToPush,
-      };
+    const envelopeBody: Record<string, unknown> = {
+      id: remoteId,
+      ownerId: userId,
+      createdAt: recordToPush.createdAt,
+      updatedAt: recordToPush.updatedAt,
+      updatedBy: recordToPush.updatedBy,
+      deletedAt: recordToPush.deletedAt ?? '',
+      fieldUpdatedAt: recordToPush.fieldUpdatedAt ?? {},
+      payload: recordToPush,
+    };
 
-      // Campos indexáveis auxiliares
-      const recObj = recordToPush as unknown as Record<string, unknown>;
-      if (typeof recObj['tripId'] === 'string') envelopeBody['tripId'] = recObj['tripId'];
-      if (typeof recObj['date'] === 'string') envelopeBody['date'] = recObj['date'];
-      if (typeof recObj['title'] === 'string') envelopeBody['title'] = recObj['title'];
-      if (typeof recObj['name'] === 'string') envelopeBody['name'] = recObj['name'];
-      if (typeof recObj['type'] === 'string') envelopeBody['type'] = recObj['type'];
-      if (typeof recObj['checklistId'] === 'string')
-        envelopeBody['checklistId'] = recObj['checklistId'];
-      if (typeof recObj['userId'] === 'string') envelopeBody['userId'] = recObj['userId'];
-
-      if (remoteEnvelope) {
-        await this.pb.collection(colName).update(remoteId, envelopeBody);
-      } else {
-        await this.pb.collection(colName).create(envelopeBody);
-      }
-
-      await db.outbox.bulkDelete(batch.map((b) => b.id));
+    // Campos indexáveis auxiliares
+    const recObj = recordToPush as unknown as Record<string, unknown>;
+    for (const field of ['tripId', 'date', 'title', 'name', 'type', 'checklistId', 'userId']) {
+      if (typeof recObj[field] === 'string') envelopeBody[field] = recObj[field];
     }
+
+    if (remoteEnvelope) {
+      await this.pb.collection(colName).update(remoteId, envelopeBody);
+    } else {
+      await this.pb.collection(colName).create(envelopeBody);
+    }
+    await finish();
   }
 
   private async pullAllIncremental(): Promise<void> {
@@ -389,20 +395,15 @@ class BordoSyncEngine {
       const cursorMeta = await db.sync_meta.get(cursorKey);
       const lastUpdated = cursorMeta?.value ?? '';
 
-      const filter = lastUpdated ? `updatedAt > "${lastUpdated}"` : '';
-      const remoteList = (await this.pb.collection(colName).getFullList({
-        filter,
-        sort: 'updatedAt',
-      })) as unknown as PBRecordEnvelope[];
+      // ">=": dois registros podem ter o mesmo carimbo; reaplicar um já visto não muda nada
+      const remoteList = await this.pb.collection(colName).getFullList<PBRecordEnvelope>({
+        filter: lastUpdated ? `serverUpdatedAt >= "${lastUpdated}"` : '',
+        sort: 'serverUpdatedAt',
+      });
 
-      let latestCursor = lastUpdated;
-      for (const env of remoteList) {
-        await this.applyRemoteEnvelope(tableName, env);
-        if (env.updatedAt && env.updatedAt > latestCursor) {
-          latestCursor = env.updatedAt;
-        }
-      }
+      for (const env of remoteList) await this.applyRemoteEnvelope(tableName, env);
 
+      const latestCursor = remoteList[remoteList.length - 1]?.serverUpdatedAt;
       if (latestCursor && latestCursor !== lastUpdated) {
         await db.sync_meta.put({ key: cursorKey, value: latestCursor });
       }
@@ -414,19 +415,28 @@ class BordoSyncEngine {
     env: PBRecordEnvelope,
   ): Promise<void> {
     if (!env.payload) return;
-    const remoteRecord = env.payload as unknown as SyncableFields;
-    const table = db.table(tableName);
-    const localRecord = (await table.get(remoteRecord.id)) as SyncableFields | undefined;
+    await this.mergeIntoLocal(tableName, env.payload as unknown as SyncableFields);
+  }
 
-    if (!localRecord) {
-      await table.put(remoteRecord);
-      return;
-    }
-
-    const { merged, changedLocally } = mergeRecordFieldByField(localRecord, remoteRecord);
-    if (changedLocally) {
-      await table.put(merged);
-    }
+  /**
+   * Junta a versão remota à local dentro de uma transação, relendo a local: uma edição feita
+   * durante a ida e volta ao servidor não pode ser perdida.
+   */
+  private async mergeIntoLocal(
+    tableName: SyncTableName,
+    remote: SyncableFields,
+  ): Promise<SyncableFields> {
+    const table = db.table<SyncableFields, string>(tableName);
+    return db.transaction('rw', table, async () => {
+      const local = await table.get(remote.id);
+      if (!local) {
+        await table.put(remote);
+        return remote;
+      }
+      const { merged, changedLocally } = mergeRecordFieldByField(local, remote);
+      if (changedLocally) await table.put(merged);
+      return merged;
+    });
   }
 
   private async subscribeRealtime(): Promise<void> {

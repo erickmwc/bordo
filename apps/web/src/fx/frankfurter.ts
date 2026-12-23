@@ -2,6 +2,8 @@ import Decimal from 'decimal.js';
 import {
   COUNTRY_DEFAULT_CURRENCY,
   FIXED_EUR_PEGS,
+  getTodayLocalDate,
+  parseRateInput,
   resolveReferenceRate,
   type ReferenceRatesTable,
 } from '@bordo/core';
@@ -57,10 +59,6 @@ export interface FxRatesSnapshot {
   table: ReferenceRatesTable;
 }
 
-export function getTodayIsoDate(): string {
-  return new Date().toISOString().slice(0, 10);
-}
-
 function buildCombinedTable(
   ecbRates: Record<string, string>,
   manualRates: Record<string, string>,
@@ -96,9 +94,8 @@ export async function saveManualRate(
   if (!/^[A-Z]{3}$/.test(code)) {
     throw new Error('Código de moeda inválido (use 3 letras, ex.: RSD)');
   }
-  const normalized = ratePerEur.trim().replace(',', '.');
-  const dec = new Decimal(normalized);
-  if (!dec.isFinite() || dec.lte(0)) {
+  const dec = new Decimal(parseRateInput(ratePerEur) ?? 0);
+  if (dec.lte(0)) {
     throw new Error('A cotação deve ser maior que zero');
   }
 
@@ -152,7 +149,7 @@ export async function loadFxRatesSnapshot(): Promise<FxRatesSnapshot> {
 
   return {
     source: 'fallback',
-    date: getTodayIsoDate(),
+    date: getTodayLocalDate(),
     fetchedOn: null,
     ecbRates: { ...FALLBACK_EUR_RATES },
     manualRates,
@@ -165,7 +162,7 @@ export async function loadFxRatesSnapshot(): Promise<FxRatesSnapshot> {
  * persistindo no Dexie por data (`fx_rates:YYYY-MM-DD`) e em `fx_rates:latest`.
  */
 export async function syncDailyFrankfurterRates(force = false): Promise<FxRatesSnapshot> {
-  const today = getTodayIsoDate();
+  const today = getTodayLocalDate();
   const current = await loadFxRatesSnapshot();
 
   if (!force && current.source === 'frankfurter' && current.fetchedOn === today) {

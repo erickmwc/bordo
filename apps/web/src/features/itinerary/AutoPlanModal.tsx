@@ -27,6 +27,7 @@ import {
   haversineKm,
   normalizeToPlaceCategory,
   orderKeysBetween,
+  sortByOrderKey,
   type CatalogPlaceCandidate,
   type Destination,
   type DistanceUnit,
@@ -38,12 +39,13 @@ import {
   type TravelerInterest,
   type TripPace,
 } from '@bordo/core';
+import { showToast } from '@/components/feedback/feedback';
 import { PlacePhoto } from '@/components/signature/PlacePhoto';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Dialog, DialogContent } from '@/components/ui/dialog';
 import { db } from '@/db/database';
-import { batchUpdateRecords, createRecord } from '@/db/mutations';
+import { commitOperations, createRecord, undoManager, type Operation } from '@/db/mutations';
 import { loadAllRecommendations } from '@/features/discover/catalog';
 import { cn } from '@/lib/utils';
 
@@ -342,7 +344,7 @@ export function AutoPlanModal({
     setApplying(true);
     try {
       // 1. Criar itens novos vindos das sugestões selecionadas do catálogo offline
-      const catalogToRealItemId = new Map<string, string>();
+      const operations: Operation[] = [];
       for (const day of plan.days) {
         const dayOrderKeys = orderKeysBetween(null, null, Math.max(1, day.stops.length));
         for (let idx = 0; idx < day.stops.length; idx += 1) {
@@ -383,9 +385,10 @@ export function AutoPlanModal({
             placeId = createdPlace.id;
           }
 
-          const createdItem = await createRecord(
-            'itinerary_items',
-            {
+          operations.push({
+            kind: 'create',
+            table: 'itinerary_items',
+            data: {
               tripId,
               date: day.date,
               orderKey: dayOrderKeys[idx]!,
@@ -396,21 +399,20 @@ export function AutoPlanModal({
               durationMinutes: st.durationMinutes,
               cost: null,
               currency: null,
-              notes: [rec.summary, rec.practicalTips ? `Dica: ${rec.practicalTips}` : null]
+              notes: [rec.summary, rec.practicalTips ? t('autoPlan.tip', { tip: rec.practicalTips }) : null]
                 .filter(Boolean)
                 .join('\n\n'),
               links: rec.wikipediaUrl ? [{ label: 'Wikipedia', url: rec.wikipediaUrl }] : [],
               attachmentIds: [],
               status: 'planned',
             },
-            { recordUndo: true, undoLabel: 'auto_plan_add' },
-          );
-          catalogToRealItemId.set(st.id, createdItem.id);
+          });
         }
       }
 
       // 2. Atualizar em lote todos os itens existentes (nova data, nova ordem, horário opcional)
-      const updates: Array<{ id: string; changes: Partial<ItineraryItem> }> = [];
+      const updateItem = (id: string, changes: Partial<ItineraryItem>) =>
+        operations.push({ kind: 'update', table: 'itinerary_items', id, changes });
       const itemMap = new Map(allItems.map((i) => [i.id, i]));
 
       for (const day of plan.days) {
@@ -424,38 +426,30 @@ export function AutoPlanModal({
             : applySuggestedTimes
               ? st.suggestedStartTime
               : orig.startTime;
-          updates.push({
-            id: st.id,
-            changes: {
-              date: day.date,
-              orderKey: keys[idx]!,
-              startTime: nextStartTime,
-            },
+          updateItem(st.id, {
+            date: day.date,
+            orderKey: keys[idx]!,
+            startTime: nextStartTime,
           });
         });
       }
 
-      // Itens excedentes voltam para o Banco de Ideias
-      if (plan.overflowIds.length > 0) {
-        const overflowKeys = orderKeysBetween(null, null, plan.overflowIds.length);
-        plan.overflowIds.forEach((id, idx) => {
-          if (id.startsWith('catalog:')) return;
-          updates.push({
-            id,
-            changes: {
-              date: null,
-              orderKey: overflowKeys[idx]!,
-            },
-          });
-        });
-      }
+      // Itens excedentes vão para o fim do Banco de Ideias
+      const overflowIds = plan.overflowIds.filter((id) => !id.startsWith('catalog:'));
+      const lastIdeaKey = sortByOrderKey(
+        allItems.filter((i) => i.date === null && !overflowIds.includes(i.id)),
+      ).at(-1)?.orderKey;
+      const overflowKeys = orderKeysBetween(lastIdeaKey ?? null, null, overflowIds.length);
+      overflowIds.forEach((id, idx) =>
+        updateItem(id, { date: null, orderKey: overflowKeys[idx]! }),
+      );
 
-      if (updates.length > 0) {
-        await batchUpdateRecords('itinerary_items', updates, {
-          recordUndo: true,
-          undoLabel: 'auto_plan_itinerary',
-        });
-      }
+      // Uma única ação, para um só "Desfazer" devolver o roteiro como estava
+      await commitOperations(operations, {
+        recordUndo: true,
+        undoLabel: 'auto_plan_itinerary',
+      });
+      showToast(t('autoPlan.applied'), undoManager.peekUndoId());
 
       onOpenChange(false);
     } finally {
@@ -831,9 +825,13 @@ export function AutoPlanModal({
                         </p>
                         <p className="text-[11px] text-ink-muted tabular-nums flex items-center gap-1.5">
                           <Clock className="h-3 w-3" />
-                          {formatMinutesLabel(day.totalVisitMinutes)} visita
+                          {t('autoPlan.visitTime', {
+                            time: formatMinutesLabel(day.totalVisitMinutes),
+                          })}
                           {day.totalTravelMinutes > 0 &&
-                            ` + ${formatMinutesLabel(day.totalTravelMinutes)} desloc.`}
+                            ` + ${t('autoPlan.travelTime', {
+                              time: formatMinutesLabel(day.totalTravelMinutes),
+                            })}`}
                         </p>
                       </div>
                       <Badge variant={comfortVariant} className="text-[10px]">
@@ -857,6 +855,12 @@ export function AutoPlanModal({
                                   {st.travelFromPrevMinutes} min
                                 </span>
                               </div>
+                            )}
+                            {st.conflictsWithPrevious && (
+                              <p className="flex items-center gap-1 pl-5 text-[10px] font-medium text-danger">
+                                <AlertTriangle className="h-2.5 w-2.5" />
+                                {t('autoPlan.timeConflict')}
+                              </p>
                             )}
                             <div className="flex items-center justify-between gap-2 rounded-lg bg-paper/80 px-2.5 py-1.5 text-xs">
                               <div className="flex items-center gap-1.5 min-w-0">

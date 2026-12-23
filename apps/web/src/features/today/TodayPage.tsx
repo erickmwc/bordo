@@ -29,6 +29,9 @@ import {
   getTripDates,
   type ItineraryItem,
   type TripDocument,
+  compareOrderKeys,
+  getLocalDateFromIso,
+  getTodayLocalDate,
 } from '@bordo/core';
 import { DocumentFullscreenViewer } from '@/components/signature/DocumentFullscreenViewer';
 import { PlacePhoto } from '@/components/signature/PlacePhoto';
@@ -44,12 +47,12 @@ import type { TravelerOption } from '@/features/expenses/CurrencyWalletTab';
 import { ExpenseFormModal } from '@/features/expenses/ExpenseModals';
 import { RainyDayModal } from '@/features/itinerary/RainyDayModal';
 import { rainyPlanBKey, revertRainyPlanB } from '@/features/itinerary/rainyPlanStore';
+import { useToday } from '@/lib/useToday';
 import { TripShellLayout } from '@/features/itinerary/TripShellLayout';
 import {
   DEFAULT_MANUAL_EUR_RATES,
   FALLBACK_EUR_RATES,
   getAllKnownCurrencyCodes,
-  getTodayIsoDate,
   loadFxRatesSnapshot,
   suggestCurrencyForCountry,
   syncDailyFrankfurterRates,
@@ -69,7 +72,7 @@ const COUNTRY_TIMEZONES: Record<string, string> = {
 
 const INITIAL_FX_SNAPSHOT: FxRatesSnapshot = {
   source: 'fallback',
-  date: getTodayIsoDate(),
+  date: getTodayLocalDate(),
   fetchedOn: null,
   ecbRates: { ...FALLBACK_EUR_RATES },
   manualRates: { ...DEFAULT_MANUAL_EUR_RATES },
@@ -193,9 +196,8 @@ export function TodayPage() {
 
   // Recolher pontos gravados nativamente enquanto o WebView estava suspenso no Android
   useEffect(() => {
-    if (!tripId) return;
-    void gpsTracker.drainNativeLocationLog(tripId);
-  }, [tripId]);
+    void gpsTracker.drainNativeLocationLog();
+  }, []);
 
   // Cotações offline para o modal rápido de gasto
   const [fxSnapshot, setFxSnapshot] = useState<FxRatesSnapshot>(INITIAL_FX_SNAPSHOT);
@@ -213,7 +215,7 @@ export function TodayPage() {
   }, []);
 
   // Data real vs. "Simular data"
-  const realToday = useMemo(() => getTodayIsoDate(), []);
+  const realToday = useToday();
   const [simulatedDate, setSimulatedDate] = useState<string>('');
   const [expenseModalOpen, setExpenseModalOpen] = useState(false);
   const [rainyDayOpen, setRainyDayOpen] = useState(false);
@@ -269,7 +271,7 @@ export function TodayPage() {
     () =>
       (itineraryItems ?? [])
         .filter((item) => item.date === activeDate)
-        .sort((a, b) => a.orderKey.localeCompare(b.orderKey)),
+        .sort((a, b) => compareOrderKeys(a.orderKey, b.orderKey)),
     [itineraryItems, activeDate],
   );
 
@@ -326,7 +328,7 @@ export function TodayPage() {
         source: 'gps' as const,
       };
     }
-    const dayPoints = (trackPoints ?? []).filter((p) => p.recordedAt.startsWith(activeDate));
+    const dayPoints = (trackPoints ?? []).filter((p) => getLocalDateFromIso(p.recordedAt) === activeDate);
     const lastPt = dayPoints[dayPoints.length - 1] ?? (trackPoints ?? [])[(trackPoints ?? []).length - 1];
     if (lastPt) {
       return { lat: lastPt.lat, lng: lastPt.lng, source: 'gps' as const };
@@ -364,11 +366,11 @@ export function TodayPage() {
     if (tripMembers && tripMembers.length > 0) {
       return tripMembers.map((m) => ({
         id: m.userId ?? m.id,
-        name: m.displayName || m.invitedEmail || 'Viajante',
+        name: m.displayName || m.invitedEmail || t('expenses.unknownTraveler'),
       }));
     }
-    return [{ id: trip?.ownerId ?? 'local-user', name: profile?.name ?? 'Você' }];
-  }, [tripMembers, trip?.ownerId, profile?.name]);
+    return [{ id: trip?.ownerId ?? 'local-user', name: profile?.name ?? t('common.you') }];
+  }, [tripMembers, trip?.ownerId, profile?.name, t]);
 
   const knownCurrencies = useMemo(() => getAllKnownCurrencyCodes(fxSnapshot), [fxSnapshot]);
   const suggestedDayCurrency = suggestCurrencyForCountry(activeDestination?.countryCode, 'EUR');
@@ -865,7 +867,7 @@ export function TodayPage() {
                       )}
                       {res.confirmationCode && (
                         <p className="text-xs font-mono text-ink">
-                          {t('reservations.fields.code')}: {res.confirmationCode}
+                          {t('reservations.fields.confirmationCode')}: {res.confirmationCode}
                         </p>
                       )}
                       {linkedDoc && (

@@ -3,7 +3,6 @@ import {
   APP_CONFIG,
   createSyncMetadata,
   newId,
-  nowIso,
   type Checklist,
   type ChecklistItem,
   type CurrencyLot,
@@ -129,8 +128,8 @@ export class BordoDatabase extends Dexie {
 
 export const db = new BordoDatabase();
 
-const LOCAL_DEVICE_KEY = 'local_device_id';
-const ACTIVE_USER_KEY = 'active_user_id';
+export const LOCAL_DEVICE_KEY = 'local_device_id';
+export const ACTIVE_USER_KEY = 'active_user_id';
 const PROFILE_ID = 'local-primary-profile';
 
 /**
@@ -152,7 +151,9 @@ export async function ensureLocalDeviceAndProfile(): Promise<{
 
   let profile = await db.users.get(PROFILE_ID);
   if (!profile) {
-    const ts = nowIso();
+    // Perfil de fábrica com data mínima: ao entrar na conta em um aparelho novo, qualquer
+    // preferência já salva no servidor vence estes valores padrão.
+    const ts = new Date(0).toISOString();
     profile = {
       ...createSyncMetadata(
         actorId,

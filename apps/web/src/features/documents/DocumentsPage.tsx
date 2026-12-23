@@ -4,6 +4,7 @@ import {
   FileText,
   Image as ImageIcon,
   Lock,
+  Pencil,
   Plus,
   Trash2,
   Upload,
@@ -19,6 +20,7 @@ import {
   type DocumentType,
   type TripDocument,
 } from '@bordo/core';
+import { deleteWithFeedback } from '@/components/feedback/feedback';
 import { DocumentFullscreenViewer } from '@/components/signature/DocumentFullscreenViewer';
 import { EmptyState } from '@/components/signature/EmptyState';
 import { Badge } from '@/components/ui/badge';
@@ -27,7 +29,8 @@ import { Card, CardContent } from '@/components/ui/card';
 import { Dialog, DialogContent } from '@/components/ui/dialog';
 import { Input, Select } from '@/components/ui/input';
 import { db } from '@/db/database';
-import { createRecord, softDeleteRecord } from '@/db/mutations';
+import { protectLocalData } from '@/db/maintenance';
+import { createRecord, updateRecord } from '@/db/mutations';
 import { TripShellLayout } from '@/features/itinerary/TripShellLayout';
 
 const DOC_TYPES: DocumentType[] = [
@@ -93,6 +96,8 @@ export function DocumentsPage() {
   );
 
   const [uploadOpen, setUploadOpen] = useState(false);
+  // Documento em edição: só os dados mudam, o arquivo continua o mesmo
+  const [editingDoc, setEditingDoc] = useState<TripDocument | null>(null);
   const [title, setTitle] = useState('');
   const [personName, setPersonName] = useState('');
   const [type, setType] = useState<DocumentType>('voucher');
@@ -115,51 +120,77 @@ export function DocumentsPage() {
     });
   }, [trip, destinations, reservations, items, checklistItems]);
 
-  const handleUpload = async (e: React.FormEvent) => {
+  const openForm = (doc: TripDocument | null) => {
+    setEditingDoc(doc);
+    setTitle(doc?.title ?? '');
+    setPersonName(doc?.personName ?? '');
+    setType(doc?.type ?? 'voucher');
+    setExpiresAt(doc?.expiresAt ?? '');
+    setLocalOnly(doc?.localOnly ?? false);
+    setSelectedFile(null);
+    setUploadOpen(true);
+  };
+
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (!selectedFile) return;
+    if (!editingDoc && !selectedFile) return;
     setUploading(true);
     try {
-      const blobId = newId();
-      await db.file_blobs.put({
-        id: blobId,
-        mimeType: selectedFile.type || 'application/octet-stream',
-        fileName: selectedFile.name,
-        size: selectedFile.size,
-        data: selectedFile,
-        localOnly,
-        createdAt: nowIso(),
-      });
-
-      await createRecord('documents', {
-        tripId,
+      const data = {
         personName: personName.trim() || null,
         type,
-        title: title.trim() || selectedFile.name,
-        fileName: selectedFile.name,
-        mimeType: selectedFile.type || 'application/octet-stream',
-        fileSize: selectedFile.size,
-        blobId,
-        remoteFile: null,
+        title: title.trim(),
         localOnly,
         expiresAt: expiresAt || null,
-      });
-
-      setTitle('');
-      setPersonName('');
-      setExpiresAt('');
-      setLocalOnly(false);
-      setSelectedFile(null);
+      };
+      if (editingDoc) {
+        await updateRecord('documents', editingDoc.id, data, {
+          recordUndo: true,
+          undoLabel: 'edit_document',
+        });
+      } else if (selectedFile) {
+        const mimeType = selectedFile.type || 'application/octet-stream';
+        const blobId = newId();
+        await db.file_blobs.put({
+          id: blobId,
+          mimeType,
+          fileName: selectedFile.name,
+          size: selectedFile.size,
+          data: selectedFile,
+          localOnly,
+          createdAt: nowIso(),
+        });
+        await createRecord('documents', {
+          tripId,
+          fileName: selectedFile.name,
+          mimeType,
+          fileSize: selectedFile.size,
+          blobId,
+          remoteFile: null,
+          ...data,
+        });
+        void protectLocalData();
+      }
       setUploadOpen(false);
     } finally {
       setUploading(false);
     }
   };
 
-  const handleDelete = async (doc: TripDocument) => {
-    await softDeleteRecord('documents', doc.id);
-    await db.file_blobs.delete(doc.blobId);
-  };
+  // O arquivo só sai do aparelho na próxima abertura do app, para o "Desfazer" funcionar
+  const handleDelete = (doc: TripDocument) =>
+    deleteWithFeedback(
+      { kind: 'delete', table: 'documents', id: doc.id },
+      {
+        undoLabel: 'delete_document',
+        toast: t('documents.deleted'),
+        confirm: {
+          title: t('documents.deleteConfirm.title', { title: doc.title }),
+          description: t('documents.deleteConfirm.description'),
+          confirmLabel: t('common.delete'),
+        },
+      },
+    );
 
   if (!trip) return null;
 
@@ -173,7 +204,7 @@ export function DocumentsPage() {
             </h2>
             <p className="mt-1 text-sm text-ink-muted">{t('documents.subtitle')}</p>
           </div>
-          <Button onClick={() => setUploadOpen(true)} data-testid="upload-doc-btn">
+          <Button onClick={() => openForm(null)} data-testid="upload-doc-btn">
             <Plus className="h-4 w-4" />
             {t('documents.upload')}
           </Button>
@@ -185,7 +216,7 @@ export function DocumentsPage() {
             description={t('documents.empty.description')}
             illustration="luggage"
             action={
-              <Button onClick={() => setUploadOpen(true)}>
+              <Button onClick={() => openForm(null)}>
                 <Upload className="h-4 w-4" />
                 {t('documents.upload')}
               </Button>
@@ -225,7 +256,9 @@ export function DocumentsPage() {
                       )}
                       {doc.expiresAt && (
                         <p className="mt-0.5 tabular-nums text-[11px] text-ink-muted">
-                          Validade: {doc.expiresAt}
+                          {t('documents.expiresOn', {
+                            date: doc.expiresAt.split('-').reverse().join('/'),
+                          })}
                         </p>
                       )}
                     </div>
@@ -238,16 +271,28 @@ export function DocumentsPage() {
                         data-testid={`open-doc-${doc.id}`}
                       >
                         <Eye className="h-3.5 w-3.5" />
-                        Abrir offline
+                        {t('documents.openOffline')}
                       </Button>
-                      <button
-                        type="button"
-                        onClick={() => void handleDelete(doc)}
-                        aria-label={t('common.delete')}
-                        className="inline-flex h-9 w-9 items-center justify-center rounded-lg text-ink-muted hover:bg-danger-soft hover:text-danger cursor-pointer"
-                      >
-                        <Trash2 className="h-4 w-4" />
-                      </button>
+                      <div className="flex">
+                        <button
+                          type="button"
+                          onClick={() => openForm(doc)}
+                          aria-label={t('common.edit')}
+                          data-testid={`edit-doc-${doc.id}`}
+                          className="inline-flex h-9 w-9 items-center justify-center rounded-lg text-ink-muted hover:bg-surface-muted hover:text-ink cursor-pointer"
+                        >
+                          <Pencil className="h-4 w-4" />
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() => void handleDelete(doc)}
+                          aria-label={t('common.delete')}
+                          data-testid={`delete-doc-${doc.id}`}
+                          className="inline-flex h-9 w-9 items-center justify-center rounded-lg text-ink-muted hover:bg-danger-soft hover:text-danger cursor-pointer"
+                        >
+                          <Trash2 className="h-4 w-4" />
+                        </button>
+                      </div>
                     </div>
                   </CardContent>
                 </Card>
@@ -259,24 +304,26 @@ export function DocumentsPage() {
 
       {/* Modal de upload */}
       <Dialog open={uploadOpen} onOpenChange={setUploadOpen}>
-        <DialogContent title={t('documents.upload')}>
-          <form onSubmit={(e) => void handleUpload(e)} className="space-y-3.5">
-            <div>
-              <label className="mb-1 block text-xs font-medium text-ink-muted">
-                {t('documents.fields.file')}
-              </label>
-              <Input
-                type="file"
-                accept="application/pdf,image/*"
-                required
-                data-testid="doc-file-input"
-                onChange={(e) => {
-                  const file = e.target.files?.[0] ?? null;
-                  setSelectedFile(file);
-                  if (file && !title) setTitle(file.name.replace(/\.[^.]+$/, ''));
-                }}
-              />
-            </div>
+        <DialogContent title={t(editingDoc ? 'documents.edit' : 'documents.upload')}>
+          <form onSubmit={(e) => void handleSubmit(e)} className="space-y-3.5">
+            {!editingDoc && (
+              <div>
+                <label className="mb-1 block text-xs font-medium text-ink-muted">
+                  {t('documents.fields.file')}
+                </label>
+                <Input
+                  type="file"
+                  accept="application/pdf,image/*"
+                  required
+                  data-testid="doc-file-input"
+                  onChange={(e) => {
+                    const file = e.target.files?.[0] ?? null;
+                    setSelectedFile(file);
+                    if (file && !title) setTitle(file.name.replace(/\.[^.]+$/, ''));
+                  }}
+                />
+              </div>
+            )}
 
             <div>
               <label className="mb-1 block text-xs font-medium text-ink-muted">
@@ -286,7 +333,7 @@ export function DocumentsPage() {
                 required
                 value={title}
                 onChange={(e) => setTitle(e.target.value)}
-                placeholder="Ex.: Apólice Seguro Viagem Schengen"
+                placeholder={t('documents.placeholders.title')}
                 data-testid="doc-title-input"
               />
             </div>
@@ -315,7 +362,7 @@ export function DocumentsPage() {
                 <Input
                   value={personName}
                   onChange={(e) => setPersonName(e.target.value)}
-                  placeholder="Ex.: Erick"
+                  placeholder={t('documents.placeholders.person')}
                 />
               </div>
             </div>
@@ -345,7 +392,7 @@ export function DocumentsPage() {
               <Button type="button" variant="secondary" onClick={() => setUploadOpen(false)}>
                 {t('common.cancel')}
               </Button>
-              <Button type="submit" disabled={uploading || !selectedFile} data-testid="doc-submit-btn">
+              <Button type="submit" disabled={uploading || (!editingDoc && !selectedFile)} data-testid="doc-submit-btn">
                 {t('common.save')}
               </Button>
             </div>

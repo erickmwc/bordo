@@ -4,32 +4,35 @@ import {
   DownloadCloud,
   Globe,
   HardDrive,
-  RefreshCw,
   Trash2,
   WifiOff,
 } from 'lucide-react';
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { useParams } from 'react-router';
 import {
   evaluateTripHealth,
   formatBytes,
-  type Destination,
   type OfflinePack,
   type Place,
 } from '@bordo/core';
+import { confirmAction } from '@/components/feedback/feedback';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
+import { TILES_SERVICE_URL } from '@/config/services';
 import { db } from '@/db/database';
 import { TripShellLayout } from '@/features/itinerary/TripShellLayout';
 import {
   computeDestinationOfflineBbox,
   downloadCityOfflinePack,
   downloadWorldBasePack,
-  estimateCityPackSize,
-  getTilesServiceUrl,
+  findPackForDestination,
+  findPublishedCityMap,
+  loadOfflineMapsIndex,
+  OfflineMapError,
   removeOfflinePack,
+  type OfflineMapsIndex,
 } from '@/map/offlinePacks';
 
 export function OfflineMapsPage() {
@@ -78,10 +81,19 @@ export function OfflineMapsPage() {
     db.offline_packs.filter((p) => !p.deletedAt).toArray(),
   );
 
-  const [estimates, setEstimates] = useState<Record<string, number>>({});
+  // undefined = ainda consultando a lista de mapas publicados
+  const [mapsIndex, setMapsIndex] = useState<OfflineMapsIndex | null | undefined>(undefined);
   const [progressByKey, setProgressByKey] = useState<Record<string, number>>({});
   const [busyKey, setBusyKey] = useState<string | null>(null);
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
+
+  useEffect(() => {
+    let active = true;
+    void loadOfflineMapsIndex().then((index) => active && setMapsIndex(index));
+    return () => {
+      active = false;
+    };
+  }, []);
 
   const sortedDests = useMemo(
     () => [...(destinations ?? [])].sort((a, b) => a.arrivalDate.localeCompare(b.arrivalDate)),
@@ -94,13 +106,15 @@ export function OfflineMapsPage() {
     return m;
   }, [allPlaces]);
 
-  const packByDestId = useMemo(() => {
-    const m = new Map<string, OfflinePack>();
-    for (const p of offlinePacks ?? []) {
-      if (p.destinationId) m.set(p.destinationId, p);
-    }
-    return m;
-  }, [offlinePacks]);
+  const cities = useMemo(
+    () =>
+      sortedDests.map((dest) => ({
+        dest,
+        pack: findPackForDestination(offlinePacks ?? [], dest),
+        published: findPublishedCityMap(mapsIndex ?? null, dest),
+      })),
+    [sortedDests, offlinePacks, mapsIndex],
+  );
 
   const worldPack = useMemo(
     () => (offlinePacks ?? []).find((p) => p.isWorldBase) ?? null,
@@ -126,88 +140,66 @@ export function OfflineMapsPage() {
     });
   }, [trip, sortedDests, reservations, items, checklistItems]);
 
-  const handleEstimate = async (dest: Destination) => {
+  const runDownload = async (
+    key: string,
+    download: (onProgress: (percent: number) => void) => Promise<void>,
+  ): Promise<boolean> => {
     setErrorMsg(null);
-    setBusyKey(`est:${dest.id}`);
+    setBusyKey(key);
+    setProgressByKey((prev) => ({ ...prev, [key]: 0 }));
     try {
-      const bbox = computeDestinationOfflineBbox(
-        dest,
-        items ?? [],
-        placesMap,
-        reservations ?? [],
-      );
-      const res = await estimateCityPackSize(bbox, 14);
-      setEstimates((prev) => ({ ...prev, [dest.id]: res.estimatedBytes }));
+      await download((pct) => setProgressByKey((prev) => ({ ...prev, [key]: pct })));
+      return true;
     } catch (err) {
-      setErrorMsg(
-        err instanceof Error
-          ? err.message
-          : t('offlineMaps.serviceUnavailable', { url: getTilesServiceUrl() }),
-      );
+      const reason = err instanceof OfflineMapError ? err.reason : 'unknown';
+      setErrorMsg(t(`offlineMaps.errors.${reason}`));
+      return false;
     } finally {
       setBusyKey(null);
     }
   };
 
-  const handleDownloadCity = async (dest: Destination) => {
-    setErrorMsg(null);
-    setBusyKey(dest.id);
-    setProgressByKey((p) => ({ ...p, [dest.id]: 5 }));
-    try {
-      const bbox = computeDestinationOfflineBbox(
-        dest,
-        items ?? [],
-        placesMap,
-        reservations ?? [],
-      );
-      await downloadCityOfflinePack({
+  const handleDownloadCity = ({ dest, published }: (typeof cities)[number]) =>
+    runDownload(dest.id, (onProgress) =>
+      downloadCityOfflinePack({
         tripId,
         destination: dest,
-        bbox,
-        maxzoom: 14,
-        onProgress: (pct) => setProgressByKey((p) => ({ ...p, [dest.id]: pct })),
-      });
-    } catch (err) {
-      setErrorMsg(
-        err instanceof Error
-          ? err.message
-          : t('offlineMaps.serviceUnavailable', { url: getTilesServiceUrl() }),
-      );
-    } finally {
-      setBusyKey(null);
-    }
-  };
+        published,
+        baseVersion: mapsIndex?.baseVersion ?? '',
+        customBbox: computeDestinationOfflineBbox(dest, items ?? [], placesMap, reservations ?? []),
+        onProgress,
+      }),
+    );
 
-  const handleDownloadWorld = async () => {
-    setErrorMsg(null);
-    setBusyKey('world');
-    setProgressByKey((p) => ({ ...p, world: 5 }));
-    try {
-      await downloadWorldBasePack((pct) => setProgressByKey((p) => ({ ...p, world: pct })));
-    } catch (err) {
-      setErrorMsg(
-        err instanceof Error
-          ? err.message
-          : t('offlineMaps.serviceUnavailable', { url: getTilesServiceUrl() }),
-      );
-    } finally {
-      setBusyKey(null);
-    }
-  };
+  const handleDownloadWorld = () =>
+    runDownload('world', (onProgress) =>
+      downloadWorldBasePack(mapsIndex ?? null, t('offlineMaps.worldBase'), onProgress),
+    );
+
+  const canDownload = (city: (typeof cities)[number]) =>
+    city.published !== null || TILES_SERVICE_URL !== null;
+  const pendingCities = cities.filter((city) => !city.pack && canDownload(city));
+  const canDownloadWorld = Boolean(mapsIndex?.world) || TILES_SERVICE_URL !== null;
 
   const handleDownloadAll = async () => {
-    for (const dest of sortedDests) {
-      const existing = packByDestId.get(dest.id);
-      if (existing?.status === 'ready') continue;
-      await handleDownloadCity(dest);
+    for (const city of pendingCities) {
+      // Sem conexão ou sem espaço, as próximas falhariam igual
+      if (!(await handleDownloadCity(city))) return;
     }
+  };
+
+  const handleRemove = async (pack: OfflinePack) => {
+    const accepted = await confirmAction({
+      title: t('offlineMaps.removeConfirm.title', { name: pack.name }),
+      description: t('offlineMaps.removeConfirm.description'),
+      confirmLabel: t('offlineMaps.remove'),
+    });
+    if (accepted) await removeOfflinePack(pack.id);
   };
 
   if (!trip) return null;
 
-  const readyCitiesCount = sortedDests.filter(
-    (d) => packByDestId.get(d.id)?.status === 'ready',
-  ).length;
+  const readyCitiesCount = cities.filter((city) => city.pack).length;
 
   return (
     <TripShellLayout tripId={trip.id} tripTitle={trip.title} alertCount={health?.alerts.length ?? 0}>
@@ -226,7 +218,7 @@ export function OfflineMapsPage() {
             </Badge>
             <Button
               variant="seagreen"
-              disabled={busyKey !== null || readyCitiesCount === sortedDests.length}
+              disabled={busyKey !== null || pendingCities.length === 0}
               onClick={() => void handleDownloadAll()}
               data-testid="download-all-cities-btn"
             >
@@ -247,9 +239,7 @@ export function OfflineMapsPage() {
                   total: sortedDests.length,
                 })}
               </p>
-              <p className="text-xs text-ink-muted">
-                Serviço de recorte PMTiles: <code>{getTilesServiceUrl()}</code>
-              </p>
+              <p className="text-xs text-ink-muted">{t('offlineMaps.readinessHint')}</p>
             </div>
           </div>
         </div>
@@ -281,7 +271,8 @@ export function OfflineMapsPage() {
                     <Button
                       size="sm"
                       variant="outline"
-                      onClick={() => void removeOfflinePack(worldPack.id)}
+                      onClick={() => void handleRemove(worldPack)}
+                      aria-label={t('offlineMaps.remove')}
                     >
                       <Trash2 className="h-3.5 w-3.5" />
                     </Button>
@@ -290,7 +281,7 @@ export function OfflineMapsPage() {
                   <Button
                     size="sm"
                     variant="secondary"
-                    disabled={busyKey !== null}
+                    disabled={busyKey !== null || !canDownloadWorld}
                     onClick={() => void handleDownloadWorld()}
                     data-testid="download-world-btn"
                   >
@@ -307,30 +298,17 @@ export function OfflineMapsPage() {
 
         {/* Lista de cidades da viagem */}
         <div className="grid gap-4 sm:grid-cols-2">
-          {sortedDests.map((dest) => {
-            const pack = packByDestId.get(dest.id);
-            const isReady = pack?.status === 'ready';
+          {cities.map((city) => {
+            const { dest, pack, published } = city;
             const isDownloading = busyKey === dest.id;
             const pct = progressByKey[dest.id] ?? 0;
-            const estBytes = estimates[dest.id];
-            const bbox = computeDestinationOfflineBbox(
-              dest,
-              items ?? [],
-              placesMap,
-              reservations ?? [],
-            );
 
             return (
               <Card key={dest.id} data-testid={`offline-city-card-${dest.name}`}>
                 <CardContent className="p-4 space-y-3">
                   <div className="flex items-start justify-between gap-2">
-                    <div>
-                      <h3 className="font-serif text-lg font-bold text-ink">{dest.name}</h3>
-                      <p className="tabular-nums text-[11px] font-mono text-ink-muted">
-                        bbox (+3 km): {bbox.map((n) => n.toFixed(2)).join(', ')}
-                      </p>
-                    </div>
-                    {isReady ? (
+                    <h3 className="font-serif text-lg font-bold text-ink">{dest.name}</h3>
+                    {pack ? (
                       <Badge variant="seagreen" data-testid={`offline-ready-${dest.name}`}>
                         <CheckCircle2 className="h-3 w-3" />
                         {t('offlineMaps.ready')} · {formatBytes(pack.sizeBytes)}
@@ -340,12 +318,18 @@ export function OfflineMapsPage() {
                     )}
                   </div>
 
-                  {estBytes !== undefined && !isReady && (
-                    <p className="tabular-nums text-xs font-medium text-ink">
-                      {t('offlineMaps.estimatedSize', {
-                        city: dest.name,
-                        size: formatBytes(estBytes),
-                      })}
+                  {!pack && mapsIndex !== undefined && (
+                    <p className="text-xs text-ink-muted" data-testid={`offline-info-${dest.name}`}>
+                      {published
+                        ? t('offlineMaps.publishedInfo', {
+                            area: published.name,
+                            size: formatBytes(published.sizeBytes),
+                          })
+                        : canDownload(city)
+                          ? t('offlineMaps.customInfo')
+                          : mapsIndex
+                            ? t('offlineMaps.cityUnavailable')
+                            : t('offlineMaps.nothingPublished')}
                     </p>
                   )}
 
@@ -364,33 +348,21 @@ export function OfflineMapsPage() {
                   )}
 
                   <div className="flex flex-wrap items-center gap-2 pt-1">
-                    {!isReady && (
-                      <Button
-                        size="sm"
-                        variant="secondary"
-                        disabled={busyKey !== null}
-                        onClick={() => void handleEstimate(dest)}
-                        data-testid={`estimate-city-${dest.name}`}
-                      >
-                        <RefreshCw className="h-3.5 w-3.5" />
-                        {t('offlineMaps.estimateSize')}
-                      </Button>
-                    )}
                     <Button
                       size="sm"
-                      variant={isReady ? 'secondary' : 'primary'}
-                      disabled={busyKey !== null}
-                      onClick={() => void handleDownloadCity(dest)}
+                      variant={pack ? 'secondary' : 'primary'}
+                      disabled={busyKey !== null || !canDownload(city)}
+                      onClick={() => void handleDownloadCity(city)}
                       data-testid={`download-city-${dest.name}`}
                     >
                       <DownloadCloud className="h-3.5 w-3.5" />
-                      {isReady ? t('offlineMaps.redownload') : t('offlineMaps.download')}
+                      {pack ? t('offlineMaps.redownload') : t('offlineMaps.download')}
                     </Button>
-                    {isReady && pack && (
+                    {pack && (
                       <Button
                         size="sm"
                         variant="outline"
-                        onClick={() => void removeOfflinePack(pack.id)}
+                        onClick={() => void handleRemove(pack)}
                         data-testid={`remove-city-${dest.name}`}
                       >
                         <Trash2 className="h-3.5 w-3.5 text-danger" />

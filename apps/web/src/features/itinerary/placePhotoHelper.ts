@@ -1,5 +1,6 @@
 import { haversineKm, newId, nowIso, type Place } from '@bordo/core';
 import { db } from '@/db/database';
+import i18n from '@/i18n';
 import { updateRecord } from '@/db/mutations';
 import { loadAllRecommendations } from '@/features/discover/catalog';
 
@@ -39,7 +40,7 @@ export async function saveLocalPlacePhoto(placeId: string, file: File): Promise<
   const blobPhotoUrl = `blob:${blobId}`;
   await updateRecord('places', placeId, {
     photoUrl: blobPhotoUrl,
-    photoAuthor: 'Foto do viajante',
+    photoAuthor: i18n.t('capture.travelerPhoto'),
     photoLicense: null,
   });
   return blobPhotoUrl;

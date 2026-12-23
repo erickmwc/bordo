@@ -22,9 +22,11 @@ import {
   evaluateTripHealth,
   formatMoney,
   formatShortDate,
+  getTodayLocalDate,
   type Expense,
   type ExpenseCategory,
 } from '@bordo/core';
+import { deleteWithFeedback } from '@/components/feedback/feedback';
 import { EmptyState } from '@/components/signature/EmptyState';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
@@ -32,13 +34,11 @@ import { Card, CardContent } from '@/components/ui/card';
 import { Input, Select } from '@/components/ui/input';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { db } from '@/db/database';
-import { softDeleteRecord } from '@/db/mutations';
 import { TripShellLayout } from '@/features/itinerary/TripShellLayout';
 import {
   FALLBACK_EUR_RATES,
   DEFAULT_MANUAL_EUR_RATES,
   getAllKnownCurrencyCodes,
-  getTodayIsoDate,
   loadFxRatesSnapshot,
   syncDailyFrankfurterRates,
   type FxRatesSnapshot,
@@ -49,13 +49,14 @@ import {
   ExpenseFormModal,
   ReceiptViewerModal,
 } from './ExpenseModals';
+import { buildDeleteExpenseOperations } from './expenseOperations';
 import { ExpensesReportsTab } from './ExpensesReportsTab';
 import { FxRatesModal } from './FxRatesModal';
 import { PaymentMethodsTab } from './PaymentMethodsTab';
 
 const INITIAL_FX_SNAPSHOT: FxRatesSnapshot = {
   source: 'fallback',
-  date: getTodayIsoDate(),
+  date: getTodayLocalDate(),
   fetchedOn: null,
   ecbRates: { ...FALLBACK_EUR_RATES },
   manualRates: { ...DEFAULT_MANUAL_EUR_RATES },
@@ -224,11 +225,11 @@ export function ExpensesPage() {
     if (tripMembers && tripMembers.length > 0) {
       return tripMembers.map((m) => ({
         id: m.userId ?? m.id,
-        name: m.displayName || m.invitedEmail || 'Viajante',
+        name: m.displayName || m.invitedEmail || t('expenses.unknownTraveler'),
       }));
     }
-    return [{ id: trip?.ownerId ?? 'local-user', name: profile?.name ?? 'Você' }];
-  }, [tripMembers, trip?.ownerId, profile?.name]);
+    return [{ id: trip?.ownerId ?? 'local-user', name: profile?.name ?? t('common.you') }];
+  }, [tripMembers, trip?.ownerId, profile?.name, t]);
 
   const travelerNameMap = useMemo(
     () => new Map(travelers.map((tr) => [tr.id, tr.name])),
@@ -439,7 +440,7 @@ export function ExpensesPage() {
                             <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-xs text-ink-muted">
                               <span>{formatShortDate(exp.occurredAt.slice(0, 10))}</span>
                               <span>·</span>
-                              <span>{travelerNameMap.get(exp.paidBy) ?? 'Viajante'}</span>
+                              <span>{travelerNameMap.get(exp.paidBy) ?? t('expenses.unknownTraveler')}</span>
                               {method && (
                                 <>
                                   <span>·</span>
@@ -506,7 +507,7 @@ export function ExpensesPage() {
                                 onClick={() => setReceiptDocId(exp.receiptDocumentId)}
                               >
                                 <Paperclip className="h-3.5 w-3.5" />
-                                Recibo
+                                {t('expenses.receiptShort')}
                               </Button>
                             )}
                           </div>
@@ -545,9 +546,24 @@ export function ExpensesPage() {
                               size="icon"
                               variant="ghost"
                               onClick={() =>
-                                void softDeleteRecord('expenses', exp.id, {
-                                  undoLabel: 'delete-expense',
-                                })
+                                void deleteWithFeedback(
+                                  buildDeleteExpenseOperations(exp, currencyLots ?? []),
+                                  {
+                                    undoLabel: 'delete-expense',
+                                    toast: t('expenses.deleted'),
+                                    confirm: {
+                                      title: t('expenses.deleteConfirm.title', {
+                                        description: exp.description,
+                                      }),
+                                      description: t(
+                                        isLot
+                                          ? 'expenses.deleteConfirm.descriptionCash'
+                                          : 'expenses.deleteConfirm.description',
+                                      ),
+                                      confirmLabel: t('common.delete'),
+                                    },
+                                  },
+                                )
                               }
                               aria-label={t('common.delete')}
                             >
@@ -617,7 +633,7 @@ export function ExpensesPage() {
         open={expenseModalOpen}
         onOpenChange={setExpenseModalOpen}
         tripId={tripId}
-        tripStartDate={trip?.startDate ?? getTodayIsoDate()}
+        tripStartDate={trip?.startDate ?? getTodayLocalDate()}
         tripBaseCurrency={baseCurrency}
         homeCurrency={homeCurrency}
         destinations={destinations ?? []}

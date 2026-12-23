@@ -1,23 +1,20 @@
-import { useLiveQuery } from 'dexie-react-hooks';
 import { WifiOff } from 'lucide-react';
 import 'maplibre-gl/dist/maplibre-gl.css';
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef } from 'react';
 import { useTranslation } from 'react-i18next';
 import MapGL, { Layer, Marker, NavigationControl, Source, type MapRef } from 'react-map-gl/maplibre';
 import {
-  isPointInBbox,
+  compareInstants,
   type Destination,
   type TrackPoint,
   type TripPhoto,
   type TripStep,
 } from '@bordo/core';
 import { useTheme } from '@/components/theme/ThemeProvider';
-import { db } from '@/db/database';
 import { resolveMapProvider } from '@/map/styles';
-import { ensurePMTilesProtocol, mountLocalPMTilesArchive } from '@/storage/offlineFiles';
+import { useOfflineMapSource } from '@/map/useOfflineMapSource';
 
 export function CaptureMap({
-  tripId,
   activeDestination,
   trackPoints,
   steps,
@@ -25,7 +22,6 @@ export function CaptureMap({
   selectedStepId,
   onSelectStep,
 }: {
-  tripId: string;
   activeDestination: Destination | null;
   trackPoints: TrackPoint[];
   steps: TripStep[];
@@ -36,70 +32,23 @@ export function CaptureMap({
   const { t } = useTranslation();
   const { resolvedTheme } = useTheme();
   const mapRef = useRef<MapRef | null>(null);
-  const [isOnline, setIsOnline] = useState<boolean>(() =>
-    typeof navigator !== 'undefined' ? navigator.onLine : true,
-  );
-  const [mountedOfflineUrl, setMountedOfflineUrl] = useState<string | null>(null);
 
-  useEffect(() => {
-    ensurePMTilesProtocol();
-    const onOnline = () => setIsOnline(true);
-    const onOffline = () => setIsOnline(false);
-    window.addEventListener('online', onOnline);
-    window.addEventListener('offline', onOffline);
-    return () => {
-      window.removeEventListener('online', onOnline);
-      window.removeEventListener('offline', onOffline);
-    };
-  }, []);
-
-  const offlinePacks = useLiveQuery(
-    () =>
-      db.offline_packs
-        .filter((p) => !p.deletedAt && p.status === 'ready' && (p.tripId === tripId || p.isWorldBase))
-        .toArray(),
-    [tripId],
-  );
-
-  useEffect(() => {
-    let cancelled = false;
-    void (async () => {
-      if (isOnline || !offlinePacks || offlinePacks.length === 0) {
-        setMountedOfflineUrl(null);
-        return;
-      }
-      const cityPack = activeDestination
-        ? offlinePacks.find(
-            (p) =>
-              !p.isWorldBase &&
-              (p.destinationId === activeDestination.id ||
-                isPointInBbox({ lat: activeDestination.lat, lng: activeDestination.lng }, p.bbox)),
-          )
-        : undefined;
-      const chosen = cityPack ?? offlinePacks.find((p) => !p.isWorldBase) ?? offlinePacks[0];
-      if (!chosen?.localPath) return;
-      const url = await mountLocalPMTilesArchive(chosen.id, chosen.localPath);
-      if (!cancelled && url) setMountedOfflineUrl(url);
-    })();
-    return () => {
-      cancelled = true;
-    };
-  }, [isOnline, offlinePacks, activeDestination]);
+  const { isOnline, offlinePmtilesUrl } = useOfflineMapSource(activeDestination);
 
   const mapProvider = useMemo(
     () =>
       resolveMapProvider({
         theme: resolvedTheme,
         isOnline,
-        offlinePmtilesUrl: mountedOfflineUrl,
+        offlinePmtilesUrl,
       }),
-    [resolvedTheme, isOnline, mountedOfflineUrl],
+    [resolvedTheme, isOnline, offlinePmtilesUrl],
   );
 
   const sortedTrack = useMemo(
     () =>
       [...trackPoints].sort(
-        (a, b) => new Date(a.recordedAt).getTime() - new Date(b.recordedAt).getTime(),
+        (a, b) => compareInstants(a.recordedAt, b.recordedAt),
       ),
     [trackPoints],
   );

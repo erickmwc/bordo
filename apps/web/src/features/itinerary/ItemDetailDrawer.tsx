@@ -11,11 +11,17 @@ import {
 } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { formatShortDate, orderKeyBetween, type ItineraryItem, type Place } from '@bordo/core';
+import {
+  formatAmountForInput,
+  formatShortDate,
+  orderKeyBetween,
+  parseAmountInput, type ItineraryItem, type Place } from '@bordo/core';
 import { PlacePhoto, useResolvedPlacePhotoUrl } from '@/components/signature/PlacePhoto';
+import { deleteWithFeedback } from '@/components/feedback/feedback';
+import { AmountInput } from '@/components/ui/amount-input';
 import { Button } from '@/components/ui/button';
 import { Input, Select, Textarea } from '@/components/ui/input';
-import { createRecord, softDeleteRecord, updateRecord } from '@/db/mutations';
+import { createRecord, updateRecord } from '@/db/mutations';
 import { openExternalNavigation } from '@/map/navigation';
 import { clearPlacePhoto, findAndAttachPlacePhoto, saveLocalPlacePhoto } from './placePhotoHelper';
 
@@ -58,7 +64,7 @@ export function ItemDetailDrawer({
     setDate(item.date ?? '__ideas__');
     setStartTime(item.startTime ?? '');
     setDuration(item.durationMinutes ? String(item.durationMinutes) : '');
-    setCost(item.cost ?? '');
+    setCost(formatAmountForInput(item.cost));
     setCurrency(item.currency ?? '');
     setNotes(item.notes ?? '');
     setStatus(item.status);
@@ -70,8 +76,8 @@ export function ItemDetailDrawer({
 
   const handleSave = async (e: React.FormEvent) => {
     e.preventDefault();
-    const cleanCost = cost.trim().replace(',', '.');
-    const validCost = /^\d+(\.\d+)?$/.test(cleanCost) ? cleanCost : null;
+    const validCost = cost.trim() ? parseAmountInput(cost) : null;
+    if (cost.trim() && !validCost) return;
     await updateRecord(
       'itinerary_items',
       item.id,
@@ -100,7 +106,7 @@ export function ItemDetailDrawer({
         orderKey: orderKeyBetween(item.orderKey, null),
         type: item.type,
         placeId: item.placeId,
-        title: `${item.title} (cópia)`,
+        title: t('itinerary.copyOf', { title: item.title }),
         startTime: item.startTime,
         durationMinutes: item.durationMinutes,
         cost: item.cost,
@@ -116,10 +122,10 @@ export function ItemDetailDrawer({
   };
 
   const handleDelete = async () => {
-    await softDeleteRecord('itinerary_items', item.id, {
-      recordUndo: true,
-      undoLabel: 'delete_item',
-    });
+    await deleteWithFeedback(
+      { kind: 'delete', table: 'itinerary_items', id: item.id },
+      { undoLabel: 'delete_item', toast: t('itinerary.itemDeleted', { title: item.title }) },
+    );
     onClose();
   };
 
@@ -287,7 +293,7 @@ export function ItemDetailDrawer({
           )}
 
           <div>
-            <label className="mb-1 block text-xs font-medium text-ink-muted">Título</label>
+            <label className="mb-1 block text-xs font-medium text-ink-muted">{t('itinerary.addModal.titleField')}</label>
             <Input
               value={title}
               onChange={(e) => setTitle(e.target.value)}
@@ -313,7 +319,7 @@ export function ItemDetailDrawer({
               </Select>
             </div>
             <div>
-              <label className="mb-1 block text-xs font-medium text-ink-muted">Status</label>
+              <label className="mb-1 block text-xs font-medium text-ink-muted">{t('itinerary.statusLabel')}</label>
               <Select
                 value={status}
                 onChange={(e) => setStatus(e.target.value as ItineraryItem['status'])}
@@ -337,7 +343,7 @@ export function ItemDetailDrawer({
               <option value="__ideas__">{t('itinerary.ideaBank')}</option>
               {tripDates.map((d, idx) => (
                 <option key={d} value={d}>
-                  Dia {idx + 1} — {formatShortDate(d)} ({d})
+                  {t('itinerary.dayNumber', { number: idx + 1 })} — {formatShortDate(d)} ({d})
                 </option>
               ))}
             </Select>
@@ -372,7 +378,7 @@ export function ItemDetailDrawer({
               <label className="mb-1 block text-xs font-medium text-ink-muted">
                 {t('itinerary.addModal.cost')}
               </label>
-              <Input value={cost} onChange={(e) => setCost(e.target.value)} placeholder="0.00" />
+              <AmountInput value={cost} currency={currency} onValueChange={setCost} />
             </div>
             <div>
               <label className="mb-1 block text-xs font-medium text-ink-muted">

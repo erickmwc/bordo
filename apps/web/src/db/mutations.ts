@@ -26,7 +26,7 @@ import {
   type TripStep,
   type UserProfile,
 } from '@bordo/core';
-import { db, getCurrentActorId, type OutboxEntry } from './database';
+import { ACTIVE_USER_KEY, db, getCurrentActorId, type OutboxEntry } from './database';
 
 export interface TableEntityMap {
   users: UserProfile;
@@ -104,16 +104,15 @@ class UndoManager {
     return this.redoStack.length;
   }
 
+  /** Id da última ação, para que um aviso "Desfazer" só desfaça a ação que anunciou. */
+  peekUndoId(): string | null {
+    return this.undoStack[this.undoStack.length - 1]?.id ?? null;
+  }
+
   async undo(): Promise<boolean> {
     const tx = this.undoStack.pop();
     if (!tx) return false;
-    const actorId = await getCurrentActorId();
-    const ts = nowIso();
-
-    for (let i = tx.ops.length - 1; i >= 0; i--) {
-      const op = tx.ops[i]!;
-      await applyUndoState(op.table, op.recordId, op.before, actorId, ts);
-    }
+    await applyUndoOperations([...tx.ops].reverse(), 'undo');
     this.redoStack.push(tx);
     this.emit();
     notifyOutboxChanged();
@@ -123,12 +122,7 @@ class UndoManager {
   async redo(): Promise<boolean> {
     const tx = this.redoStack.pop();
     if (!tx) return false;
-    const actorId = await getCurrentActorId();
-    const ts = nowIso();
-
-    for (const op of tx.ops) {
-      await applyUndoState(op.table, op.recordId, op.after, actorId, ts);
-    }
+    await applyUndoOperations(tx.ops, 'redo');
     this.undoStack.push(tx);
     this.emit();
     notifyOutboxChanged();
@@ -159,10 +153,16 @@ function getTable(tableName: SyncTableName): Table<SyncableFields, string> {
   return db.table(tableName) as unknown as Table<SyncableFields, string>;
 }
 
-function shouldSkipSync(tableName: SyncTableName, record: Record<string, unknown>): boolean {
+/** O que nunca sai do aparelho: mapas baixados e documentos "só neste aparelho". */
+export function shouldSkipSync(tableName: SyncTableName, record: Record<string, unknown>): boolean {
   if (tableName === 'offline_packs') return true;
   if (tableName === 'documents' && record['localOnly'] === true) return true;
   return false;
+}
+
+/** Sem conta conectada não há para onde enviar: no login, `syncEngine` enfileira tudo que existe. */
+export async function hasSyncAccount(): Promise<boolean> {
+  return Boolean(await db.sync_meta.get(ACTIVE_USER_KEY));
 }
 
 async function enqueueOutbox(
@@ -172,6 +172,7 @@ async function enqueueOutbox(
   patch: Record<string, unknown>,
   fieldUpdatedAt: Record<string, string>,
 ): Promise<void> {
+  if (!(await hasSyncAccount())) return;
   const entry: OutboxEntry = {
     id: newId(),
     table,
@@ -186,231 +187,196 @@ async function enqueueOutbox(
   await db.outbox.put(entry);
 }
 
-async function applyUndoState(
-  tableName: SyncTableName,
-  recordId: string,
-  targetState: Record<string, unknown> | null,
-  actorId: string,
-  ts: string,
-): Promise<void> {
-  const table = getTable(tableName);
-  const current = (await table.get(recordId)) as Record<string, unknown> | undefined;
-
-  if (targetState === null) {
-    // Reverter uma criação marcando deletedAt
-    if (current) {
-      const { next, patch, touchedFieldTimestamps } = buildFieldPatch(
-        current as unknown as SyncableFields,
-        { deletedAt: ts } as Partial<SyncableFields>,
-        actorId,
-        ts,
-      );
-      await table.put(next);
-      if (!shouldSkipSync(tableName, next as unknown as Record<string, unknown>)) {
-        await enqueueOutbox(tableName, recordId, 'delete', patch, touchedFieldTimestamps);
-      }
-    }
-    return;
-  }
-
-  const targetWithFreshTs: Record<string, unknown> = {
-    ...targetState,
-    updatedAt: ts,
-    updatedBy: actorId,
-  };
-  const fieldUpdatedAt: Record<string, string> = {};
-  for (const k of Object.keys(targetState)) {
-    if (!['id', 'createdAt', 'updatedAt', 'updatedBy', 'fieldUpdatedAt'].includes(k)) {
-      fieldUpdatedAt[k] = ts;
-    }
-  }
-  targetWithFreshTs['fieldUpdatedAt'] = fieldUpdatedAt;
-
-  await table.put(targetWithFreshTs as unknown as SyncableFields);
-  if (!shouldSkipSync(tableName, targetWithFreshTs)) {
-    await enqueueOutbox(tableName, recordId, 'upsert', targetWithFreshTs, fieldUpdatedAt);
-  }
-}
-
 /**
- * Cria um novo registro no Dexie e enfileira na outbox.
+ * Desfaz/refaz tocando só os campos que a ação alterou: o que foi editado depois em outros campos
+ * do mesmo registro é preservado.
  */
-export async function createRecord<K extends SyncTableName>(
-  tableName: K,
-  data: Omit<TableEntityMap[K], keyof SyncableFields> & { id?: string },
-  options?: { recordUndo?: boolean; undoLabel?: string },
-): Promise<TableEntityMap[K]> {
+async function applyUndoOperations(
+  ops: readonly UndoOperation[],
+  direction: 'undo' | 'redo',
+): Promise<void> {
   const actorId = await getCurrentActorId();
   const ts = nowIso();
-  const fieldNames = Object.keys(data).filter((k) => k !== 'id');
-  const meta = createSyncMetadata(actorId, fieldNames, ts, data.id ?? newId());
-  const fullRecord = {
-    ...meta,
-    ...data,
-    id: meta.id,
-  } as unknown as TableEntityMap[K];
+  await inWriteTransaction(
+    ops.map((op) => op.table),
+    async () => {
+      for (const op of ops) {
+        const current = await getTable(op.table).get(op.recordId);
+        if (!current) continue;
+        const target = direction === 'undo' ? op.before : op.after;
+        const origin = direction === 'undo' ? op.after : op.before;
 
-  const table = getTable(tableName);
-  await db.transaction('rw', [table, db.outbox], async () => {
-    await table.put(fullRecord);
-    if (!shouldSkipSync(tableName, fullRecord as unknown as Record<string, unknown>)) {
-      await enqueueOutbox(
-        tableName,
-        fullRecord.id,
-        'upsert',
-        fullRecord as unknown as Record<string, unknown>,
-        fullRecord.fieldUpdatedAt,
-      );
-    }
-  });
+        const changes: Record<string, unknown> = {};
+        if (target === null || origin === null) {
+          // Desfazer uma criação apaga; refazer uma criação traz de volta
+          changes['deletedAt'] = target === null ? ts : null;
+        } else {
+          for (const key of new Set([...Object.keys(target), ...Object.keys(origin)])) {
+            if (JSON.stringify(target[key]) !== JSON.stringify(origin[key])) {
+              // Campo opcional que não existia antes da ação volta a ficar vazio
+              changes[key] = target[key] ?? null;
+            }
+          }
+        }
+        await writeChanges(op.table, current, changes as Partial<SyncableFields>, actorId, ts);
+      }
+    },
+  );
+}
 
-  if (options?.recordUndo) {
-    undoManager.push({
-      id: newId(),
-      label: options.undoLabel ?? 'create',
-      ops: [
-        {
-          label: options.undoLabel ?? 'create',
-          table: tableName,
-          recordId: fullRecord.id,
-          before: null,
-          after: fullRecord as unknown as Record<string, unknown>,
-        },
-      ],
-    });
+function inWriteTransaction<T>(tables: SyncTableName[], run: () => Promise<T>): Promise<T> {
+  const unique = [...new Set(tables)].map((name) => db.table(name));
+  return db.transaction('rw', [...unique, db.outbox, db.sync_meta], run);
+}
+
+/** Grava o patch campo a campo e o enfileira para sincronização. Exige transação aberta. */
+async function writeChanges(
+  tableName: SyncTableName,
+  existing: SyncableFields,
+  changes: Partial<SyncableFields>,
+  actorId: string,
+  ts: string,
+): Promise<SyncableFields | null> {
+  const { next, patch, touchedFieldTimestamps } = buildFieldPatch(existing, changes, actorId, ts);
+  if (Object.keys(patch).length === 0) return null;
+  await getTable(tableName).put(next);
+  if (!shouldSkipSync(tableName, next as unknown as Record<string, unknown>)) {
+    const op = patch.deletedAt ? 'delete' : 'upsert';
+    await enqueueOutbox(
+      tableName,
+      existing.id,
+      op,
+      patch as Record<string, unknown>,
+      touchedFieldTimestamps,
+    );
   }
+  return next;
+}
 
-  notifyOutboxChanged();
-  return fullRecord;
+type CreateData<K extends SyncTableName> = Omit<TableEntityMap[K], keyof SyncableFields> & {
+  id?: string;
+};
+
+export type Operation = {
+  [K in SyncTableName]:
+    | { kind: 'create'; table: K; data: CreateData<K> }
+    | { kind: 'update'; table: K; id: string; changes: Partial<TableEntityMap[K]> }
+    | { kind: 'delete'; table: K; id: string };
+}[SyncTableName];
+
+interface MutationOptions {
+  recordUndo?: boolean;
+  undoLabel?: string;
 }
 
 /**
- * Atualiza parcialmente um registro no Dexie gravando apenas o patch na outbox.
+ * Aplica várias alterações, inclusive em tabelas diferentes, como uma única ação: ou tudo é
+ * gravado ou nada é, e um só "Desfazer" reverte o conjunto. Devolve o estado final de cada
+ * operação (`null` se o registro não existe ou nada mudou).
  */
+export async function commitOperations(
+  operations: readonly Operation[],
+  options?: MutationOptions,
+): Promise<Array<SyncableFields | null>> {
+  if (operations.length === 0) return [];
+  const actorId = await getCurrentActorId();
+  const ts = nowIso();
+  const label = options?.undoLabel ?? operations[0]!.kind;
+  const undoOps: UndoOperation[] = [];
+  const results: Array<SyncableFields | null> = [];
+
+  await inWriteTransaction(
+    operations.map((op) => op.table),
+    async () => {
+      for (const op of operations) {
+        const table = getTable(op.table);
+        let before: SyncableFields | null = null;
+        let after: SyncableFields | null;
+
+        if (op.kind === 'create') {
+          const fieldNames = Object.keys(op.data).filter((k) => k !== 'id');
+          const meta = createSyncMetadata(actorId, fieldNames, ts, op.data.id ?? newId());
+          after = { ...meta, ...op.data, id: meta.id };
+          await table.put(after);
+          const row = after as unknown as Record<string, unknown>;
+          if (!shouldSkipSync(op.table, row)) {
+            await enqueueOutbox(op.table, after.id, 'upsert', row, after.fieldUpdatedAt);
+          }
+        } else {
+          before = (await table.get(op.id)) ?? null;
+          const changes: Partial<SyncableFields> =
+            op.kind === 'delete' ? { deletedAt: ts } : op.changes;
+          after = before ? await writeChanges(op.table, before, changes, actorId, ts) : null;
+        }
+
+        results.push(after);
+        if (after) {
+          undoOps.push({
+            label,
+            table: op.table,
+            recordId: after.id,
+            before: before as unknown as Record<string, unknown> | null,
+            after: after as unknown as Record<string, unknown>,
+          });
+        }
+      }
+    },
+  );
+
+  if (options?.recordUndo && undoOps.length > 0) {
+    undoManager.push({ id: newId(), label, ops: undoOps });
+  }
+  notifyOutboxChanged();
+  return results;
+}
+
+/** Cria um novo registro no Dexie. */
+export async function createRecord<K extends SyncTableName>(
+  tableName: K,
+  data: CreateData<K>,
+  options?: MutationOptions,
+): Promise<TableEntityMap[K]> {
+  const op = { kind: 'create', table: tableName, data } as unknown as Operation;
+  const [created] = await commitOperations([op], options);
+  return created as TableEntityMap[K];
+}
+
+/** Atualiza parcialmente um registro. Devolve o registro atual, ou `null` se ele não existe. */
 export async function updateRecord<K extends SyncTableName>(
   tableName: K,
   recordId: string,
   changes: Partial<TableEntityMap[K]>,
-  options?: { recordUndo?: boolean; undoLabel?: string },
+  options?: MutationOptions,
 ): Promise<TableEntityMap[K] | null> {
-  const table = getTable(tableName);
-  const existing = (await table.get(recordId)) as TableEntityMap[K] | undefined;
-  if (!existing) return null;
-
-  const actorId = await getCurrentActorId();
-  const ts = nowIso();
-  const { next, patch, touchedFieldTimestamps } = buildFieldPatch(
-    existing,
-    changes,
-    actorId,
-    ts,
-  );
-
-  if (Object.keys(patch).length === 0) {
-    return existing;
-  }
-
-  await db.transaction('rw', [table, db.outbox], async () => {
-    await table.put(next);
-    if (!shouldSkipSync(tableName, next as unknown as Record<string, unknown>)) {
-      await enqueueOutbox(
-        tableName,
-        recordId,
-        'upsert',
-        patch as Record<string, unknown>,
-        touchedFieldTimestamps,
-      );
-    }
-  });
-
-  if (options?.recordUndo) {
-    undoManager.push({
-      id: newId(),
-      label: options.undoLabel ?? 'update',
-      ops: [
-        {
-          label: options.undoLabel ?? 'update',
-          table: tableName,
-          recordId,
-          before: existing as unknown as Record<string, unknown>,
-          after: next as unknown as Record<string, unknown>,
-        },
-      ],
-    });
-  }
-
-  notifyOutboxChanged();
-  return next;
+  const op = { kind: 'update', table: tableName, id: recordId, changes } as unknown as Operation;
+  const [updated] = await commitOperations([op], options);
+  const current = updated ?? (await getTable(tableName).get(recordId)) ?? null;
+  return current as TableEntityMap[K] | null;
 }
 
-/**
- * Executa múltiplas atualizações em uma única transação atômica com 1 entrada no Undo/Redo
- * (ideal para otimização do dia ou movimentação em lote).
- */
+/** Atualiza vários registros de uma tabela com 1 entrada no Desfazer/Refazer. */
 export async function batchUpdateRecords<K extends SyncTableName>(
   tableName: K,
   updates: Array<{ id: string; changes: Partial<TableEntityMap[K]> }>,
-  options?: { recordUndo?: boolean; undoLabel?: string },
+  options?: MutationOptions,
 ): Promise<void> {
-  const table = getTable(tableName);
-  const actorId = await getCurrentActorId();
-  const ts = nowIso();
-  const undoOps: UndoOperation[] = [];
-
-  await db.transaction('rw', [table, db.outbox], async () => {
-    for (const item of updates) {
-      const existing = (await table.get(item.id)) as TableEntityMap[K] | undefined;
-      if (!existing) continue;
-      const { next, patch, touchedFieldTimestamps } = buildFieldPatch(
-        existing,
-        item.changes,
-        actorId,
-        ts,
-      );
-      if (Object.keys(patch).length === 0) continue;
-      await table.put(next);
-      if (!shouldSkipSync(tableName, next as unknown as Record<string, unknown>)) {
-        await enqueueOutbox(
-          tableName,
-          item.id,
-          'upsert',
-          patch as Record<string, unknown>,
-          touchedFieldTimestamps,
-        );
-      }
-      undoOps.push({
-        label: options?.undoLabel ?? 'batch',
-        table: tableName,
-        recordId: item.id,
-        before: existing as unknown as Record<string, unknown>,
-        after: next as unknown as Record<string, unknown>,
-      });
-    }
-  });
-
-  if (options?.recordUndo && undoOps.length > 0) {
-    undoManager.push({
-      id: newId(),
-      label: options.undoLabel ?? 'batch',
-      ops: undoOps,
-    });
-  }
-
-  notifyOutboxChanged();
+  await commitOperations(
+    updates.map(
+      ({ id, changes }) =>
+        ({ kind: 'update', table: tableName, id, changes }) as unknown as Operation,
+    ),
+    options,
+  );
 }
 
-/**
- * Exclusão lógica (deletedAt = nowIso) com suporte a Undo/Redo e outbox.
- */
+/** Exclusão lógica (`deletedAt`) com suporte a Desfazer. */
 export async function softDeleteRecord<K extends SyncTableName>(
   tableName: K,
   recordId: string,
-  options?: { recordUndo?: boolean; undoLabel?: string },
+  options?: MutationOptions,
 ): Promise<void> {
-  await updateRecord(
-    tableName,
-    recordId,
-    { deletedAt: nowIso() } as Partial<TableEntityMap[K]>,
-    { recordUndo: options?.recordUndo ?? true, undoLabel: options?.undoLabel ?? 'delete' },
-  );
+  await commitOperations([{ kind: 'delete', table: tableName, id: recordId } as Operation], {
+    recordUndo: options?.recordUndo ?? true,
+    undoLabel: options?.undoLabel ?? 'delete',
+  });
 }

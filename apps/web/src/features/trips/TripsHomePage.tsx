@@ -18,6 +18,7 @@ import { Button } from '@/components/ui/button';
 import { Skeleton } from '@/components/ui/skeleton';
 import { db } from '@/db/database';
 import { loadOrResetDemoTrip } from '@/db/demo';
+import { useToday } from '@/lib/useToday';
 import { NewTripWizardModal } from './NewTripWizardModal';
 
 function classifyTrip(trip: Trip, todayStr: string): 'ongoing' | 'upcoming' | 'past' {
@@ -41,7 +42,7 @@ export function TripsHomePage() {
     db.destinations.filter((d) => !d.deletedAt).toArray(),
   );
 
-  const todayStr = new Date().toISOString().slice(0, 10);
+  const todayStr = useToday();
 
   const destsByTrip = useMemo(() => {
     const map = new Map<string, Destination[]>();

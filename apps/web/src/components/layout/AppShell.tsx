@@ -1,4 +1,4 @@
-import { Compass, Moon, Palette, Settings, Sun } from 'lucide-react';
+import { Compass, Moon, Settings, Sun } from 'lucide-react';
 import type { ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link, useLocation } from 'react-router';
@@ -32,7 +32,7 @@ export function AppHeader({ compact = false }: { compact?: boolean }) {
           </span>
         </Link>
 
-        <nav className="hidden md:flex items-center gap-1" aria-label="Navegação principal">
+        <nav className="hidden md:flex items-center gap-1" aria-label={t('nav.main')}>
           <Link
             to="/"
             className={cn(
@@ -43,18 +43,6 @@ export function AppHeader({ compact = false }: { compact?: boolean }) {
             )}
           >
             {t('nav.trips')}
-          </Link>
-          <Link
-            to="/design"
-            className={cn(
-              'inline-flex min-h-9 items-center gap-1.5 rounded-lg px-3 text-sm font-medium transition-colors',
-              location.pathname === '/design'
-                ? 'bg-surface-muted text-ink'
-                : 'text-ink-muted hover:bg-surface-muted/60 hover:text-ink',
-            )}
-          >
-            <Palette className="h-3.5 w-3.5" />
-            {t('nav.designSystem')}
           </Link>
         </nav>
       </div>

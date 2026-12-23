@@ -6,6 +6,7 @@ import {
   type Place,
   type PlaceCategory,
 } from '@bordo/core';
+import { TILES_SERVICE_URL } from '@/config/services';
 import { db, getCurrentActorId } from '@/db/database';
 import { createRecord } from '@/db/mutations';
 
@@ -23,17 +24,12 @@ export interface GeocodingResult {
   fromCache: boolean;
 }
 
-const TILES_SERVICE_URL =
-  import.meta.env.VITE_TILES_SERVICE_URL?.trim() ||
-  (typeof window !== 'undefined' && window.location.origin
-    ? `${window.location.origin}/tiles`
-    : 'http://127.0.0.1:8787');
 const APP_CONTACT = import.meta.env.VITE_APP_CONTACT?.trim() || 'contato@bordo.local';
 
 // Controle global de taxa: no máximo 1 requisição externa por segundo (política Nominatim/Photon)
 let lastExternalRequestAt = 0;
 
-async function throttleOnePerSecond(): Promise<void> {
+export async function throttleOnePerSecond(): Promise<void> {
   const now = Date.now();
   const elapsed = now - lastExternalRequestAt;
   if (elapsed < 1050) {
@@ -42,7 +38,7 @@ async function throttleOnePerSecond(): Promise<void> {
   lastExternalRequestAt = Date.now();
 }
 
-function normalizeQuery(q: string): string {
+export function normalizeQuery(q: string): string {
   return q
     .normalize('NFD')
     .replace(/[\u0300-\u036f]/g, '')
@@ -207,15 +203,17 @@ interface PhotonFeature {
   };
 }
 
-async function searchPhoton(
+export async function searchPhoton(
   query: string,
   biasLat?: number,
   biasLng?: number,
   limit = 8,
+  osmTags: readonly string[] = [],
 ): Promise<GeocodingResult[]> {
   const url = new URL('https://photon.komoot.io/api/');
   url.searchParams.set('q', query);
   url.searchParams.set('limit', String(limit));
+  for (const tag of osmTags) url.searchParams.append('osm_tag', tag);
   if (biasLat !== undefined && biasLng !== undefined) {
     url.searchParams.set('lat', String(biasLat));
     url.searchParams.set('lon', String(biasLng));
@@ -301,6 +299,9 @@ async function searchNominatim(query: string, limit = 6): Promise<GeocodingResul
   }));
 }
 
+/** Link curto (`maps.app.goo.gl`) que não deu para abrir: o navegador não deixa o app segui-lo. */
+export class ShortLinkError extends Error {}
+
 /**
  * Interpreta um link do Google Maps (incluindo expansão de links curtos `maps.app.goo.gl`
  * via `services/tiles` GET /resolve?url=), cria/salva o Place no cache e devolve-o.
@@ -310,13 +311,14 @@ export async function resolveAndSaveGoogleMapsPlace(rawUrl: string): Promise<Pla
   if (!parsed) return null;
 
   if (parsed.isShortLink) {
+    if (!TILES_SERVICE_URL) throw new ShortLinkError();
     const endpoint = `${TILES_SERVICE_URL}/resolve?url=${encodeURIComponent(parsed.originalUrl)}`;
-    const res = await fetch(endpoint);
-    if (!res.ok) return null;
-    const json = (await res.json()) as { resolvedUrl?: string };
-    if (!json.resolvedUrl) return null;
-    parsed = parseGoogleMapsUrl(json.resolvedUrl);
-    if (!parsed || parsed.isShortLink) return null;
+    const res = await fetch(endpoint).catch(() => null);
+    const json = res?.ok
+      ? ((await res.json().catch(() => null)) as { resolvedUrl?: string } | null)
+      : null;
+    parsed = json?.resolvedUrl ? parseGoogleMapsUrl(json.resolvedUrl) : null;
+    if (!parsed || parsed.isShortLink) throw new ShortLinkError();
   }
 
   if (parsed.lat === null || parsed.lng === null) {

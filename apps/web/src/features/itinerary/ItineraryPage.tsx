@@ -59,6 +59,7 @@ import {
   getTripDates,
   haversineKm,
   optimizeDayOrder,
+  compareOrderKeys,
   orderKeyBetween,
   orderKeysBetween,
   sortByOrderKey,
@@ -305,7 +306,7 @@ export function ItineraryPage() {
   const sortedDestinations = useMemo(
     () =>
       [...(destinations ?? [])].sort(
-        (a, b) => a.arrivalDate.localeCompare(b.arrivalDate) || a.orderKey.localeCompare(b.orderKey),
+        (a, b) => a.arrivalDate.localeCompare(b.arrivalDate) || compareOrderKeys(a.orderKey, b.orderKey),
       ),
     [destinations],
   );
@@ -660,8 +661,8 @@ export function ItineraryPage() {
     return (
       <div className="p-8 max-w-lg mx-auto">
         <EmptyState
-          title="Viagem não encontrada"
-          description="Ela pode ter sido excluída ou ainda não sincronizada neste aparelho."
+          title={t('trips.notFound.title')}
+          description={t('trips.notFound.description')}
           action={
             <Button asChild>
               <Link to="/">{t('nav.trips')}</Link>
@@ -819,11 +820,11 @@ export function ItineraryPage() {
             onChange={(e) => setBatchTargetDate(e.target.value)}
             className="min-h-9 flex-1 text-xs"
           >
-            <option value="">Escolher dia…</option>
+            <option value="">{t('itinerary.chooseDay')}</option>
             <option value="__ideas__">{t('itinerary.ideaBank')}</option>
             {tripDates.map((d, idx) => (
               <option key={d} value={d}>
-                Dia {idx + 1} · {formatShortDate(d)}
+                {t('itinerary.dayNumber', { number: idx + 1 })} · {formatShortDate(d)}
               </option>
             ))}
           </Select>
@@ -832,7 +833,7 @@ export function ItineraryPage() {
             disabled={selectedBatchIds.size === 0 || !batchTargetDate}
             onClick={() => void handleBatchMove()}
           >
-            Mover
+            {t('itinerary.move')}
           </Button>
           <Button
             size="sm"
@@ -857,12 +858,12 @@ export function ItineraryPage() {
                 style={{ backgroundColor: selectedDayColor }}
               />
               <span className="tabular-nums text-xs font-semibold uppercase tracking-wide text-ink-muted">
-                Dia {selectedDayIndex + 1} · {formatWeekdayShort(selectedDate)},{' '}
+                {t('itinerary.dayNumber', { number: selectedDayIndex + 1 })} · {formatWeekdayShort(selectedDate)},{' '}
                 {formatShortDate(selectedDate)}
               </span>
             </div>
             <h2 className="mt-0.5 font-serif text-xl font-bold text-ink truncate">
-              {activeDestination?.name ?? 'Dia da viagem'}
+              {activeDestination?.name ?? t('itinerary.tripDay')}
             </h2>
           </div>
 
@@ -872,7 +873,7 @@ export function ItineraryPage() {
               <button
                 type="button"
                 data-testid="day-menu-btn"
-                aria-label="Opções do dia"
+                aria-label={t('itinerary.dayOptions')}
                 className="inline-flex h-9 w-9 items-center justify-center rounded-xl border border-line bg-surface-elevated text-ink-muted hover:bg-surface-muted hover:text-ink cursor-pointer"
               >
                 <MoreVertical className="h-4 w-4" />
@@ -1061,13 +1062,13 @@ export function ItineraryPage() {
             <Input
               value={noteTitle}
               onChange={(e) => setNoteTitle(e.target.value)}
-              placeholder="Título da nota (opcional)"
+              placeholder={t('itinerary.noteTitlePlaceholder')}
               className="min-h-9 text-xs"
             />
             <Textarea
               value={noteText}
               onChange={(e) => setNoteText(e.target.value)}
-              placeholder="Lembretes, câmbio, horário de trem…"
+              placeholder={t('itinerary.noteTextPlaceholder')}
               className="min-h-20 text-xs"
             />
             <div className="flex justify-end gap-1.5">
@@ -1288,7 +1289,7 @@ export function ItineraryPage() {
                 <div
                   role="separator"
                   aria-orientation="vertical"
-                  aria-label="Redimensionar painel do roteiro"
+                  aria-label={t('itinerary.resizePanel')}
                   onMouseDown={startResize}
                   className="w-1.5 shrink-0 cursor-col-resize bg-transparent hover:bg-terracotta/40 transition-colors"
                 />
@@ -1298,7 +1299,6 @@ export function ItineraryPage() {
             {/* Mapa (direita no desktop, fundo tela cheia no celular) */}
             <div className="relative flex-1 min-h-0">
               <TripMap
-                tripId={trip.id}
                 selectedDate={selectedDate}
                 tripDates={tripDates}
                 colorSeed={trip.colorSeed}
@@ -1344,7 +1344,7 @@ export function ItineraryPage() {
                   type="button"
                   onClick={cycleSheetStage}
                   data-testid="bottom-sheet-handle"
-                  aria-label="Alternar altura do painel do roteiro"
+                  aria-label={t('itinerary.togglePanelHeight')}
                   className="flex shrink-0 flex-col items-center gap-1 py-2.5 px-4 cursor-pointer"
                 >
                   <span className="h-1.5 w-12 rounded-full bg-line-strong" />

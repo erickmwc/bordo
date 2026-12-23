@@ -1,25 +1,21 @@
 import { useLiveQuery } from 'dexie-react-hooks';
-import { MapPin, Plus, Search, Trash2 } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { computeBboxWithMargin, orderKeysBetween } from '@bordo/core';
+import { newId } from '@bordo/core';
 import { Button } from '@/components/ui/button';
 import { Dialog, DialogContent } from '@/components/ui/dialog';
 import { Input, Select } from '@/components/ui/input';
 import { db, getCurrentActorId } from '@/db/database';
-import { createRecord } from '@/db/mutations';
-import { searchPlaces, type GeocodingResult } from '@/geocoding/search';
-
-interface DraftCity {
-  name: string;
-  countryCode: string;
-  lat: number;
-  lng: number;
-  arrivalDate: string;
-  departureDate: string;
-}
-
-const CURRENCIES = ['BRL', 'EUR', 'USD', 'GBP', 'CHF', 'HUF', 'PLN', 'CZK', 'RSD', 'BAM'];
+import { protectLocalData } from '@/db/maintenance';
+import { commitOperations, type Operation } from '@/db/mutations';
+import { CityListEditor } from './CityListEditor';
+import {
+  buildCityOperations,
+  isTripDraftValid,
+  TRIP_CURRENCIES,
+  validateTripDates,
+  type DraftCity,
+} from './tripDraft';
 
 export function NewTripWizardModal({
   open,
@@ -35,15 +31,12 @@ export function NewTripWizardModal({
 
   const [step, setStep] = useState<1 | 2 | 3>(1);
   const [title, setTitle] = useState('');
-  const [startDate, setStartDate] = useState('2027-04-17');
-  const [endDate, setEndDate] = useState('2027-04-24');
+  const [startDate, setStartDate] = useState('');
+  const [endDate, setEndDate] = useState('');
   const [baseCurrency, setBaseCurrency] = useState('BRL');
-  const [travelers, setTravelers] = useState('Você');
+  const [travelers, setTravelers] = useState(() => t('common.you'));
 
   const [cities, setCities] = useState<DraftCity[]>([]);
-  const [cityQuery, setCityQuery] = useState('');
-  const [citySuggestions, setCitySuggestions] = useState<GeocodingResult[]>([]);
-  const [searching, setSearching] = useState(false);
   const [creating, setCreating] = useState(false);
 
   useEffect(() => {
@@ -52,92 +45,64 @@ export function NewTripWizardModal({
     }
   }, [profile?.homeCurrency]);
 
-  useEffect(() => {
-    if (cityQuery.trim().length < 2) {
-      setCitySuggestions([]);
-      return;
-    }
-    const timer = setTimeout(() => {
-      setSearching(true);
-      void searchPlaces(cityQuery, { limit: 5 })
-        .then(setCitySuggestions)
-        .finally(() => setSearching(false));
-    }, 400);
-    return () => clearTimeout(timer);
-  }, [cityQuery]);
-
-  const addCity = (city: DraftCity) => {
-    setCities((prev) => [...prev, city]);
-    setCityQuery('');
-    setCitySuggestions([]);
-  };
-
-  const handleAddManualCity = () => {
-    const trimmed = cityQuery.trim();
-    if (!trimmed) return;
-    addCity({
-      name: trimmed,
-      countryCode: 'XX',
-      lat: 48.2082,
-      lng: 16.3738,
-      arrivalDate: cities.length === 0 ? startDate : cities[cities.length - 1]!.departureDate,
-      departureDate: endDate,
-    });
-  };
+  const datesError = validateTripDates(startDate, endDate);
+  const draft = { title, startDate, endDate, baseCurrency, cities };
 
   const handleCreate = async () => {
-    if (!title.trim()) return;
+    if (!isTripDraftValid(draft)) return;
     setCreating(true);
     try {
       const actorId = await getCurrentActorId();
-      const trip = await createRecord('trips', {
-        title: title.trim(),
-        coverImage: null,
-        startDate,
-        endDate: endDate >= startDate ? endDate : startDate,
-        baseCurrency,
-        colorSeed: Math.floor(Math.random() * 10),
-        ownerId: actorId,
-        isDemo: false,
-      });
-
-      const orderKeys = cities.length > 0 ? orderKeysBetween(null, null, cities.length) : [];
-      for (let i = 0; i < cities.length; i++) {
-        const c = cities[i]!;
-        await createRecord('destinations', {
-          tripId: trip.id,
-          name: c.name,
-          countryCode: c.countryCode.slice(0, 2).toUpperCase() || 'XX',
-          lat: c.lat,
-          lng: c.lng,
-          bbox: computeBboxWithMargin([{ lat: c.lat, lng: c.lng }], 3),
-          arrivalDate: c.arrivalDate || startDate,
-          departureDate: c.departureDate || endDate,
-          orderKey: orderKeys[i]!,
-        });
-      }
-
+      const tripId = newId();
       const memberNames = travelers
         .split(',')
-        .map((s) => s.trim())
+        .map((name) => name.trim())
         .filter(Boolean);
-      for (let i = 0; i < memberNames.length; i++) {
-        await createRecord('trip_members', {
-          tripId: trip.id,
-          userId: i === 0 ? actorId : null,
-          invitedEmail: null,
-          displayName: memberNames[i]!,
-          role: i === 0 ? 'owner' : 'editor',
-          status: 'accepted',
-        });
-      }
+      await commitOperations(
+        [
+          {
+            kind: 'create',
+            table: 'trips',
+            data: {
+              id: tripId,
+              title: title.trim(),
+              coverImage: null,
+              startDate,
+              endDate,
+              baseCurrency,
+              colorSeed: Math.floor(Math.random() * 10),
+              ownerId: actorId,
+              isDemo: false,
+            },
+          },
+          ...buildCityOperations(tripId, [], cities),
+          ...memberNames.map(
+            (displayName, i): Operation => ({
+              kind: 'create',
+              table: 'trip_members',
+              data: {
+                tripId,
+                userId: i === 0 ? actorId : null,
+                invitedEmail: null,
+                displayName,
+                role: i === 0 ? 'owner' : 'editor',
+                status: 'accepted',
+              },
+            }),
+          ),
+        ],
+        { recordUndo: false },
+      );
+      void protectLocalData();
 
       // Resetar estado e abrir a nova viagem
       setTitle('');
+      setStartDate('');
+      setEndDate('');
       setCities([]);
       setStep(1);
       onOpenChange(false);
-      onCreated(trip.id);
+      onCreated(tripId);
     } finally {
       setCreating(false);
     }
@@ -184,7 +149,11 @@ export function NewTripWizardModal({
                 <Input
                   type="date"
                   value={startDate}
-                  onChange={(e) => setStartDate(e.target.value)}
+                  onChange={(e) => {
+                    const next = e.target.value;
+                    setStartDate(next);
+                    if (next && (!endDate || endDate < next)) setEndDate(next);
+                  }}
                   data-testid="wizard-start-date"
                 />
               </div>
@@ -202,9 +171,13 @@ export function NewTripWizardModal({
               </div>
             </div>
 
+            {datesError === 'endBeforeStart' && (
+              <p className="text-xs text-danger">{t(`trips.wizard.errors.${datesError}`)}</p>
+            )}
+
             <div className="flex justify-end pt-2">
               <Button
-                disabled={!title.trim()}
+                disabled={!title.trim() || datesError !== null}
                 onClick={() => setStep(2)}
                 data-testid="wizard-next-1"
               >
@@ -216,117 +189,21 @@ export function NewTripWizardModal({
 
         {step === 2 && (
           <div className="space-y-4">
-            <div>
-              <label className="mb-1 block text-xs font-medium text-ink-muted">
-                {t('trips.wizard.addCityLabel')}
-              </label>
-              <div className="flex gap-2">
-                <div className="relative flex-1">
-                  <Search className="pointer-events-none absolute left-3 top-3.5 h-4 w-4 text-ink-muted" />
-                  <Input
-                    value={cityQuery}
-                    onChange={(e) => setCityQuery(e.target.value)}
-                    placeholder={t('trips.wizard.addCityPlaceholder')}
-                    className="pl-9"
-                    data-testid="wizard-city-search"
-                  />
-                </div>
-                <Button type="button" variant="secondary" onClick={handleAddManualCity}>
-                  <Plus className="h-4 w-4" />
-                </Button>
-              </div>
-
-              {searching && (
-                <p className="mt-2 text-xs text-ink-muted">{t('itinerary.addModal.searching')}</p>
-              )}
-
-              {citySuggestions.length > 0 && (
-                <ul className="mt-2 max-h-44 overflow-y-auto rounded-xl border border-line bg-surface-elevated divide-y divide-line">
-                  {citySuggestions.map((s, idx) => (
-                    <li key={`${s.name}-${idx}`}>
-                      <button
-                        type="button"
-                        onClick={() =>
-                          addCity({
-                            name: s.city || s.name,
-                            countryCode: s.countryCode || 'XX',
-                            lat: s.lat,
-                            lng: s.lng,
-                            arrivalDate:
-                              cities.length === 0
-                                ? startDate
-                                : cities[cities.length - 1]!.departureDate,
-                            departureDate: endDate,
-                          })
-                        }
-                        className="flex w-full items-center gap-2 px-3 py-2.5 text-left text-sm hover:bg-surface-muted cursor-pointer"
-                      >
-                        <MapPin className="h-4 w-4 shrink-0 text-terracotta" />
-                        <div className="min-w-0">
-                          <p className="truncate font-medium text-ink">{s.name}</p>
-                          {s.address && (
-                            <p className="truncate text-xs text-ink-muted">{s.address}</p>
-                          )}
-                        </div>
-                      </button>
-                    </li>
-                  ))}
-                </ul>
-              )}
-            </div>
-
-            {cities.length > 0 && (
-              <div className="space-y-2">
-                {cities.map((c, idx) => (
-                  <div
-                    key={`${c.name}-${idx}`}
-                    className="rounded-xl border border-line bg-surface-muted/50 p-3 space-y-2"
-                  >
-                    <div className="flex items-center justify-between">
-                      <span className="font-medium text-sm text-ink">{c.name}</span>
-                      <button
-                        type="button"
-                        onClick={() => setCities((prev) => prev.filter((_, i) => i !== idx))}
-                        className="text-ink-muted hover:text-danger cursor-pointer"
-                        aria-label={t('common.delete')}
-                      >
-                        <Trash2 className="h-4 w-4" />
-                      </button>
-                    </div>
-                    <div className="grid grid-cols-2 gap-2">
-                      <Input
-                        type="date"
-                        value={c.arrivalDate}
-                        onChange={(e) =>
-                          setCities((prev) =>
-                            prev.map((item, i) =>
-                              i === idx ? { ...item, arrivalDate: e.target.value } : item,
-                            ),
-                          )
-                        }
-                      />
-                      <Input
-                        type="date"
-                        value={c.departureDate}
-                        onChange={(e) =>
-                          setCities((prev) =>
-                            prev.map((item, i) =>
-                              i === idx ? { ...item, departureDate: e.target.value } : item,
-                            ),
-                          )
-                        }
-                      />
-                    </div>
-                  </div>
-                ))}
-              </div>
-            )}
+            <CityListEditor
+              cities={cities}
+              startDate={startDate}
+              endDate={endDate}
+              onChange={setCities}
+            />
 
             <div className="flex justify-between pt-2">
               <Button variant="secondary" onClick={() => setStep(1)}>
                 {t('common.back')}
               </Button>
-              <Button onClick={() => setStep(3)} data-testid="wizard-next-2">
+              <Button
+                onClick={() => setStep(3)}
+                disabled={!isTripDraftValid(draft)}
+                data-testid="wizard-next-2">
                 {t('common.next')}
               </Button>
             </div>
@@ -354,7 +231,7 @@ export function NewTripWizardModal({
                 value={baseCurrency}
                 onChange={(e) => setBaseCurrency(e.target.value)}
               >
-                {CURRENCIES.map((code) => (
+                {TRIP_CURRENCIES.map((code) => (
                   <option key={code} value={code}>
                     {code}
                   </option>

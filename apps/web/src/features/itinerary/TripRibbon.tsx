@@ -1,6 +1,7 @@
 import { useDroppable } from '@dnd-kit/core';
 import { AlertCircle, BedDouble } from 'lucide-react';
 import { useEffect, useRef } from 'react';
+import { useTranslation } from 'react-i18next';
 import {
   findDestinationForDate,
   formatShortDate,
@@ -31,6 +32,7 @@ function RibbonStamp({
   onSelect: () => void;
   enableDrop: boolean;
 }) {
+  const { t } = useTranslation();
   const { setNodeRef, isOver } = useDroppable({
     id: `day-drop:${day.date}`,
     disabled: !enableDrop,
@@ -65,10 +67,10 @@ function RibbonStamp({
         {day.hasAlert ? (
           <AlertCircle
             className="h-3.5 w-3.5 shrink-0 text-danger"
-            aria-label="Alerta neste dia"
+            aria-label={t('itinerary.dayAlert')}
           />
         ) : day.hasLodging ? (
-          <BedDouble className="h-3 w-3 shrink-0 text-seagreen" aria-label="Com hospedagem" />
+          <BedDouble className="h-3 w-3 shrink-0 text-seagreen" aria-label={t('itinerary.dayHasLodging')} />
         ) : null}
       </div>
 
@@ -105,6 +107,7 @@ export function TripRibbon({
   colorSeed: number;
   enableDrop?: boolean;
 }) {
+  const { t } = useTranslation();
   const scrollerRef = useRef<HTMLDivElement | null>(null);
 
   const alertDates = new Set<string>();
@@ -127,7 +130,7 @@ export function TripRibbon({
     <div
       className="border-b border-line bg-paper/95 backdrop-blur-sm"
       role="navigation"
-      aria-label="Fita da viagem"
+      aria-label={t('itinerary.ribbon')}
     >
       <div
         ref={scrollerRef}

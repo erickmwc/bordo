@@ -157,7 +157,8 @@ export function PlaceDetailModal({
             </div>
             {scoreResult.breakdown.penalties > 0 && (
               <p className="text-[11px] text-terracotta">
-                {t('discover.score.penalties')}: −{scoreResult.breakdown.penalties} pts (época, carro ou esforço físico)
+                {t('discover.score.penalties')}: −{scoreResult.breakdown.penalties}{' '}
+                {t('discover.score.penaltiesHint')}
               </p>
             )}
           </div>
@@ -267,7 +268,7 @@ export function PlaceDetailModal({
               }}
             >
               <Lightbulb className="h-3.5 w-3.5" />
-              Ideias
+              {t('discover.ideasShort')}
             </Button>
             <Button
               type="button"

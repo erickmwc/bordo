@@ -1,13 +1,16 @@
-import Decimal from 'decimal.js';
 import { Banknote, CreditCard, Globe2, Pencil, Plus, Trash2, Wallet } from 'lucide-react';
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import {
   COUNTRY_PAYMENT_HINTS,
+  formatAmountForInput,
   formatMoney,
+  parseAmountInput,
+  parseRateInput,
   type PaymentMethod,
   type PaymentMethodType,
 } from '@bordo/core';
+import { deleteWithFeedback } from '@/components/feedback/feedback';
 import { EmptyState } from '@/components/signature/EmptyState';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
@@ -15,7 +18,7 @@ import { Card, CardContent } from '@/components/ui/card';
 import { Dialog, DialogContent } from '@/components/ui/dialog';
 import { Input, Select } from '@/components/ui/input';
 import { getCurrentActorId } from '@/db/database';
-import { createRecord, softDeleteRecord, updateRecord } from '@/db/mutations';
+import { createRecord, updateRecord } from '@/db/mutations';
 
 const PAYMENT_TYPES: PaymentMethodType[] = [
   'credit_card',
@@ -59,6 +62,7 @@ export function PaymentMethodsTab({
   const [billingCurrency, setBillingCurrency] = useState(homeCurrency);
   const [feePercent, setFeePercent] = useState('0');
   const [feeFixed, setFeeFixed] = useState('0');
+  const [feeError, setFeeError] = useState(false);
   const [saving, setSaving] = useState(false);
 
   const hint = COUNTRY_PAYMENT_HINTS[userCountry.toUpperCase()];
@@ -76,6 +80,7 @@ export function PaymentMethodsTab({
     setBillingCurrency(homeCurrency);
     setFeePercent('0');
     setFeeFixed('0');
+    setFeeError(false);
     setModalOpen(true);
   };
 
@@ -84,18 +89,24 @@ export function PaymentMethodsTab({
     setName(pm.name);
     setType(pm.type);
     setBillingCurrency(pm.billingCurrency);
-    setFeePercent(pm.defaultFeePercent);
-    setFeeFixed(pm.defaultFeeFixed);
+    setFeePercent(pm.defaultFeePercent.replace('.', ','));
+    setFeeFixed(formatAmountForInput(pm.defaultFeeFixed));
+    setFeeError(false);
     setModalOpen(true);
   };
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    const normalizedPct = parseRateInput(feePercent || '0');
+    const normalizedFixed = parseAmountInput(feeFixed || '0');
+    if (!normalizedPct || !normalizedFixed) {
+      setFeeError(true);
+      return;
+    }
     if (!name.trim()) return;
+    setFeeError(false);
     setSaving(true);
     try {
-      const normalizedPct = new Decimal((feePercent || '0').replace(',', '.')).toFixed();
-      const normalizedFixed = new Decimal((feeFixed || '0').replace(',', '.')).toFixed();
 
       if (editing) {
         await updateRecord(
@@ -214,10 +225,20 @@ export function PaymentMethodsTab({
                       variant="ghost"
                       size="sm"
                       onClick={() =>
-                        void softDeleteRecord('payment_methods', pm.id, {
-                          undoLabel: 'delete-payment-method',
-                        })
+                        void deleteWithFeedback(
+                          { kind: 'delete', table: 'payment_methods', id: pm.id },
+                          {
+                            undoLabel: 'delete-payment-method',
+                            toast: t('expenses.methods.deleted', { name: pm.name }),
+                            confirm: {
+                              title: t('expenses.methods.deleteConfirm.title', { name: pm.name }),
+                              description: t('expenses.methods.deleteConfirm.description'),
+                              confirmLabel: t('common.delete'),
+                            },
+                          },
+                        )
                       }
+                      aria-label={t('common.delete')}
                     >
                       <Trash2 className="h-3.5 w-3.5 text-danger" />
                     </Button>
@@ -316,6 +337,10 @@ export function PaymentMethodsTab({
                 />
               </div>
             </div>
+
+            {feeError && (
+              <p className="text-xs text-danger">{t('expenses.methods.feeInvalid')}</p>
+            )}
 
             <div className="flex justify-end gap-2 pt-2">
               <Button type="button" variant="ghost" onClick={() => setModalOpen(false)}>

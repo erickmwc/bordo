@@ -1,16 +1,26 @@
 #!/usr/bin/env node
 /**
- * Gera um arquivo HTML único e autocontido a partir de `apps/web/dist`
+ * Gera um arquivo HTML único e autocontido
  * para abrir o aplicativo Bordo diretamente no navegador ou no painel de artefatos
  * sem precisar de servidor local.
  */
-import { readFileSync, writeFileSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
+import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+// Um arquivo só não pode buscar as telas separadas: compila tudo em um único JavaScript, à parte
+// de `apps/web/dist`.
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const DIST = path.resolve(__dirname, '../apps/web/dist');
-const OUT = process.argv[2] || path.resolve(__dirname, '../apps/web/dist/bordo-standalone.html');
+const WEB = path.resolve(__dirname, '../apps/web');
+const DIST = path.join(WEB, 'dist-standalone');
+const OUT = process.argv[2] || path.join(WEB, 'dist/bordo-standalone.html');
+
+execFileSync('pnpm', ['exec', 'vite', 'build', '--outDir', DIST, '--emptyOutDir'], {
+  cwd: WEB,
+  stdio: 'inherit',
+  env: { ...process.env, BORDO_SINGLE_FILE: '1', VITE_BASE_PATH: '/' },
+});
 
 const indexHtml = readFileSync(path.join(DIST, 'index.html'), 'utf-8');
 const cssMatch = indexHtml.match(/href="(\/assets\/[^"]+\.css)"/);
@@ -51,5 +61,7 @@ const standaloneHtml = `<!doctype html>
 </html>
 `;
 
+rmSync(DIST, { recursive: true, force: true });
+mkdirSync(path.dirname(OUT), { recursive: true });
 writeFileSync(OUT, standaloneHtml, 'utf-8');
 console.log(`Arquivo HTML autocontido gerado em ${OUT} (${(standaloneHtml.length / 1024 / 1024).toFixed(2)} MB)`);

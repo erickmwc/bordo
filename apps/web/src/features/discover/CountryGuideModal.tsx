@@ -31,22 +31,6 @@ import type {
   CountryRecommendationCatalog,
 } from './catalog';
 
-const MONTH_FULL_PT = [
-  '',
-  'Janeiro',
-  'Fevereiro',
-  'Março',
-  'Abril',
-  'Maio',
-  'Junho',
-  'Julho',
-  'Agosto',
-  'Setembro',
-  'Outubro',
-  'Novembro',
-  'Dezembro',
-];
-
 const FOOD_TYPES: Array<'all' | CountryFoodCultureItem['type']> = [
   'all',
   'dish',
@@ -197,7 +181,8 @@ export function CountryGuideModal({
               <div className="rounded-2xl border border-line bg-paper/70 p-4 space-y-3">
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <h4 className="font-serif text-lg font-bold text-ink">
-                    {MONTH_FULL_PT[activeMonthInfo.month]} · Nota geral {activeMonthInfo.overallScore}/10
+                    {t(`discover.guide.months.${activeMonthInfo.month}`)} ·{' '}
+                    {t('discover.guide.overallScore', { score: activeMonthInfo.overallScore })}
                   </h4>
                   <div className="flex flex-wrap items-center gap-1.5">
                     <Badge variant="default">
@@ -279,7 +264,7 @@ export function CountryGuideModal({
                       <h4 className="font-serif text-base font-bold text-ink">{region.name}</h4>
                       <p className="text-xs text-ink-muted flex items-center gap-1 mt-0.5">
                         <MapPin className="h-3 w-3 text-terracotta" />
-                        Bases: {region.baseCities.join(' · ')}
+                        {t('discover.guide.bases')}: {region.baseCities.join(' · ')}
                       </p>
                     </div>
                     <div className="flex flex-wrap gap-1">
@@ -297,12 +282,12 @@ export function CountryGuideModal({
 
                   <p className="text-xs leading-relaxed text-ink">{region.vibeSummary}</p>
                   <p className="text-xs leading-relaxed text-ink-muted">
-                    <strong>Deslocamento:</strong> {region.transportFromCapital}
+                    <strong>{t('discover.guide.transport')}:</strong> {region.transportFromCapital}
                   </p>
 
                   <div className="flex flex-wrap items-center justify-between gap-2 pt-1">
                     <span className="text-[11px] text-ink-muted">
-                      Melhores meses:{' '}
+                      {t('discover.guide.bestMonths')}:{' '}
                       <strong className="text-ink">
                         {region.bestMonths.map((m) => getMonthShortLabelPt(m)).join(', ')}
                       </strong>
@@ -370,14 +355,18 @@ export function CountryGuideModal({
                   {t('discover.guide.connectivityTitle')}
                 </h4>
                 <p className="text-ink-muted">
-                  <strong>Idiomas:</strong> {overview.practicalInfo.languages.join(', ')} —{' '}
+                  <strong>{t('discover.guide.languages')}:</strong> {overview.practicalInfo.languages.join(', ')} —{' '}
                   {overview.practicalInfo.englishLevel}
                 </p>
                 <p className="text-ink-muted">
-                  <strong>Tomadas:</strong> Tipo {overview.practicalInfo.plugTypes.join(' / ')} (
+                  <strong>{t('discover.guide.plugs')}:</strong> {overview.practicalInfo.plugTypes.join(' / ')} (
                   {overview.practicalInfo.voltage}) ·{' '}
-                  <strong>Roaming UE:</strong>{' '}
-                  {overview.practicalInfo.euRoamingIncluded ? 'Incluído' : 'Não incluído'}
+                  <strong>{t('discover.guide.euRoaming')}:</strong>{' '}
+                  {t(
+                    overview.practicalInfo.euRoamingIncluded
+                      ? 'discover.guide.included'
+                      : 'discover.guide.notIncluded',
+                  )}
                 </p>
                 <p className="text-ink-muted">{overview.practicalInfo.esimOrSimTip}</p>
               </div>
@@ -420,7 +409,7 @@ export function CountryGuideModal({
                       </div>
                       <p className="text-xs leading-relaxed text-ink-muted">{item.description}</p>
                       <p className="text-[11px] text-ink">
-                        <strong>Onde provar:</strong> {item.whereToTry}
+                        <strong>{t('discover.guide.whereToTry')}:</strong> {item.whereToTry}
                       </p>
                     </div>
                   );

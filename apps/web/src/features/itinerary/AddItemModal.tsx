@@ -1,8 +1,9 @@
 import { Link2, MapPin, Plus, Search } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { formatShortDate, orderKeyBetween, type ItineraryItem } from '@bordo/core';
+import { formatShortDate, orderKeyBetween, parseAmountInput, type ItineraryItem } from '@bordo/core';
 import { Badge } from '@/components/ui/badge';
+import { AmountInput } from '@/components/ui/amount-input';
 import { Button } from '@/components/ui/button';
 import { Dialog, DialogContent } from '@/components/ui/dialog';
 import { Input, Select, Textarea } from '@/components/ui/input';
@@ -10,6 +11,7 @@ import { createRecord } from '@/db/mutations';
 import {
   resolveAndSaveGoogleMapsPlace,
   searchPlaces,
+  ShortLinkError,
   type GeocodingResult,
 } from '@/geocoding/search';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
@@ -194,8 +196,14 @@ export function AddItemModal({
       );
       setGmapsUrl('');
       onOpenChange(false);
-    } catch {
-      setLinkError(t('itinerary.addModal.linkError'));
+    } catch (err) {
+      setLinkError(
+        t(
+          err instanceof ShortLinkError
+            ? 'itinerary.addModal.shortLinkError'
+            : 'itinerary.addModal.linkError',
+        ),
+      );
     } finally {
       setParsingLink(false);
     }
@@ -203,7 +211,8 @@ export function AddItemModal({
 
   const handleAddFreeItem = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (!title.trim()) return;
+    const validCost = cost.trim() ? parseAmountInput(cost) : null;
+    if (!title.trim() || (cost.trim() && !validCost)) return;
     setSaving(true);
     try {
       let placeId: string | null = null;
@@ -232,8 +241,6 @@ export function AddItemModal({
       }
 
       const lastKey = lastOrderKeyForDate(resolvedDate);
-      const cleanCost = cost.trim().replace(',', '.');
-      const validCost = /^\d+(\.\d+)?$/.test(cleanCost) ? cleanCost : null;
 
       await createRecord(
         'itinerary_items',
@@ -282,7 +289,7 @@ export function AddItemModal({
             <option value="__ideas__">{t('itinerary.ideaBank')}</option>
             {tripDates.map((d, idx) => (
               <option key={d} value={d}>
-                Dia {idx + 1} — {formatShortDate(d)} ({d})
+                {t('itinerary.dayNumber', { number: idx + 1 })} — {formatShortDate(d)} ({d})
               </option>
             ))}
           </Select>
@@ -349,7 +356,7 @@ export function AddItemModal({
               ))}
               {!searching && query.trim().length >= 2 && results.length === 0 && (
                 <p className="p-4 text-center text-xs text-ink-muted">
-                  Nenhum lugar encontrado. Tente outro termo ou crie um item livre.
+                  {t('itinerary.addModal.noResults')}
                 </p>
               )}
             </div>
@@ -389,7 +396,7 @@ export function AddItemModal({
                   required
                   value={title}
                   onChange={(e) => setTitle(e.target.value)}
-                  placeholder="Ex.: Café da manhã na padaria local"
+                  placeholder={t('itinerary.addModal.titlePlaceholder')}
                   data-testid="free-item-title-input"
                 />
               </div>
@@ -438,11 +445,7 @@ export function AddItemModal({
                   <label className="mb-1 block text-xs font-medium text-ink-muted">
                     {t('itinerary.addModal.cost')}
                   </label>
-                  <Input
-                    value={cost}
-                    onChange={(e) => setCost(e.target.value)}
-                    placeholder="0.00"
-                  />
+                  <AmountInput value={cost} currency={currency} onValueChange={setCost} />
                 </div>
                 <div>
                   <label className="mb-1 block text-xs font-medium text-ink-muted">

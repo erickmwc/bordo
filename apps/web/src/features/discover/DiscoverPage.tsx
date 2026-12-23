@@ -868,7 +868,7 @@ export function DiscoverPage() {
                 <option value="any">{t('discover.profile.anyMonth')}</option>
                 {MONTH_OPTIONS.map((m) => (
                   <option key={m} value={m}>
-                    Mês: {getMonthShortLabelPt(m).toUpperCase()}
+                    {t('discover.profile.month')}: {getMonthShortLabelPt(m).toUpperCase()}
                   </option>
                 ))}
               </Select>
@@ -1158,7 +1158,7 @@ export function DiscoverPage() {
             <Select
               value={sortBy}
               onChange={(e) => setSortBy(e.target.value as 'score' | 'fame')}
-              aria-label="Ordenação"
+              aria-label={t('discover.sortLabel')}
               className="h-8 w-auto text-xs"
               data-testid="discover-sort-select"
             >
@@ -1184,7 +1184,7 @@ export function DiscoverPage() {
                 }}
                 className="text-terracotta hover:underline font-medium cursor-pointer"
               >
-                Limpar filtros
+                {t('discover.clearFilters')}
               </button>
             )}
           </div>
@@ -1271,10 +1271,10 @@ export function DiscoverPage() {
                   <CardContent className="p-5 text-center space-y-2">
                     <Compass className="h-8 w-8 text-terracotta mx-auto" />
                     <p className="font-serif text-base font-semibold text-ink">
-                      Toque em um marcador no mapa
+                      {t('discover.mapHint.title')}
                     </p>
                     <p className="text-xs text-ink-muted">
-                      Veja a nota personalizada, o resumo e adicione direto ao seu roteiro ou banco de ideias.
+                      {t('discover.mapHint.description')}
                     </p>
                   </CardContent>
                 </Card>
@@ -1653,7 +1653,7 @@ function DiscoverPlaceCard({
               data-testid={`discover-add-ideas-${place.wikidataId}`}
             >
               <Lightbulb className="h-3.5 w-3.5" />
-              Ideias
+              {t('discover.ideasShort')}
             </Button>
             <Button asChild size="sm" variant="ghost">
               <a

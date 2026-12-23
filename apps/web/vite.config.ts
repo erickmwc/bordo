@@ -13,7 +13,7 @@ export default defineConfig({
     react(),
     tailwindcss(),
     VitePWA({
-      registerType: 'autoUpdate',
+      registerType: 'prompt',
       includeAssets: [
         'icon.svg',
         'pwa-192.png',
@@ -46,6 +46,9 @@ export default defineConfig({
         ],
       },
       workbox: {
+        // Já na primeira visita as telas passam a vir do cache, mesmo se a conexão cair
+        clientsClaim: true,
+        cleanupOutdatedCaches: true,
         globPatterns: ['**/*.{js,css,html,svg,png,woff2,pbf}'],
         globIgnores: ['**/recommendations/[A-Z][A-Z].json'],
         maximumFileSizeToCacheInBytes: 10 * 1024 * 1024,
@@ -79,6 +82,12 @@ export default defineConfig({
       },
     }),
   ],
+  build: {
+    rollupOptions: {
+      // Só para `scripts/build-standalone-html.mjs`, que gera uma prévia em um arquivo único
+      output: { inlineDynamicImports: process.env.BORDO_SINGLE_FILE === '1' },
+    },
+  },
   resolve: {
     alias: {
       '@': path.resolve(__dirname, './src'),

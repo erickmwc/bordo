@@ -1,12 +1,12 @@
 import { Award, Compass, WifiOff } from 'lucide-react';
 import 'maplibre-gl/dist/maplibre-gl.css';
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef } from 'react';
 import { useTranslation } from 'react-i18next';
 import MapGL, { Marker, NavigationControl, type MapRef } from 'react-map-gl/maplibre';
 import { useTheme } from '@/components/theme/ThemeProvider';
 import { cn } from '@/lib/utils';
 import { resolveMapProvider } from '@/map/styles';
-import { ensurePMTilesProtocol } from '@/storage/offlineFiles';
+import { useOnlineStatus } from '@/map/useOfflineMapSource';
 import type { FameTier, RecommendationPlace } from './catalog';
 
 function famePinColor(tier: FameTier): string {
@@ -34,21 +34,7 @@ export function DiscoverMap({
   const { t } = useTranslation();
   const { resolvedTheme } = useTheme();
   const mapRef = useRef<MapRef | null>(null);
-  const [isOnline, setIsOnline] = useState<boolean>(() =>
-    typeof navigator !== 'undefined' ? navigator.onLine : true,
-  );
-
-  useEffect(() => {
-    ensurePMTilesProtocol();
-    const onOnline = () => setIsOnline(true);
-    const onOffline = () => setIsOnline(false);
-    window.addEventListener('online', onOnline);
-    window.addEventListener('offline', onOffline);
-    return () => {
-      window.removeEventListener('online', onOnline);
-      window.removeEventListener('offline', onOffline);
-    };
-  }, []);
+  const isOnline = useOnlineStatus();
 
   const mapProvider = useMemo(
     () =>

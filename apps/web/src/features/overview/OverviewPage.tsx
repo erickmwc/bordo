@@ -19,6 +19,7 @@ import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { db } from '@/db/database';
 import { TripShellLayout } from '@/features/itinerary/TripShellLayout';
+import { findPackForDestination } from '@/map/offlinePacks';
 
 export function OverviewPage() {
   const { tripId = '' } = useParams();
@@ -62,12 +63,8 @@ export function OverviewPage() {
         .toArray(),
     [tripId],
   );
-  const offlinePacks = useLiveQuery(
-    () =>
-      db.offline_packs
-        .filter((p) => !p.deletedAt && p.tripId === tripId && p.status === 'ready')
-        .toArray(),
-    [tripId],
+  const offlinePacks = useLiveQuery(() =>
+    db.offline_packs.filter((p) => !p.deletedAt).toArray(),
   );
 
   const sortedDests = useMemo(
@@ -95,11 +92,11 @@ export function OverviewPage() {
   }, [trip, destinations, sortedDests, reservations, items, checklistItems]);
 
   const offlineReadiness = useMemo(() => {
-    const readyDestIds = new Set((offlinePacks ?? []).map((p) => p.destinationId));
-    const readyCities = sortedDests.filter((d) => readyDestIds.has(d.id));
-    const missingCities = sortedDests.filter((d) => !readyDestIds.has(d.id));
+    const missingCities = sortedDests.filter(
+      (d) => !findPackForDestination(offlinePacks ?? [], d),
+    );
     return {
-      readyCount: readyCities.length,
+      readyCount: sortedDests.length - missingCities.length,
       totalCount: sortedDests.length,
       missingCities,
     };
@@ -153,7 +150,7 @@ export function OverviewPage() {
             <CardHeader className="pb-2">
               <CardDescription className="flex items-center gap-1.5">
                 <BedDouble className="h-4 w-4 text-seagreen" />
-                Hospedagens
+                {t('overview.lodging')}
               </CardDescription>
               <CardTitle className="tabular-nums text-2xl">
                 {t('overview.nightsCovered', {
@@ -164,8 +161,8 @@ export function OverviewPage() {
             </CardHeader>
             <CardContent className="text-xs text-ink-muted">
               {health.coveredNights === health.totalNights
-                ? 'Todas as noites da viagem estão cobertas.'
-                : `${health.totalNights - health.coveredNights} noite(s) ainda sem reserva.`}
+                ? t('overview.allNightsCovered')
+                : t('overview.nightsMissing', { count: health.totalNights - health.coveredNights })}
             </CardContent>
           </Card>
 
@@ -173,14 +170,14 @@ export function OverviewPage() {
             <CardHeader className="pb-2">
               <CardDescription className="flex items-center gap-1.5">
                 <MapPin className="h-4 w-4 text-terracotta" />
-                Cidades no roteiro
+                {t('overview.cities')}
               </CardDescription>
               <CardTitle className="tabular-nums text-2xl">
                 {t('overview.citiesCount', { count: health.cityCount })}
               </CardTitle>
             </CardHeader>
             <CardContent className="text-xs text-ink-muted line-clamp-2">
-              {sortedDests.map((d) => d.name).join(' → ') || 'Nenhuma cidade cadastrada'}
+              {sortedDests.map((d) => d.name).join(' → ') || t('overview.noCities')}
             </CardContent>
           </Card>
 
@@ -230,12 +227,12 @@ export function OverviewPage() {
               </CardTitle>
               <div className="flex items-center gap-2">
                 {health.errorCount > 0 && (
-                  <Badge variant="danger">{health.errorCount} crítico(s)</Badge>
+                  <Badge variant="danger">{t('overview.criticalCount', { count: health.errorCount })}</Badge>
                 )}
                 {health.warningCount > 0 && (
-                  <Badge variant="amber">{health.warningCount} aviso(s)</Badge>
+                  <Badge variant="amber">{t('overview.warningCount', { count: health.warningCount })}</Badge>
                 )}
-                {health.alerts.length === 0 && <Badge variant="seagreen">100% saudável</Badge>}
+                {health.alerts.length === 0 && <Badge variant="seagreen">{t('overview.healthyBadge')}</Badge>}
               </div>
             </div>
           </CardHeader>

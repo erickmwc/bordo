@@ -5,54 +5,27 @@ import { useTranslation } from 'react-i18next';
 import { useParams } from 'react-router';
 import {
   evaluateTripHealth,
+  newId,
   orderKeyBetween,
   orderKeysBetween,
   sortByOrderKey,
   type ChecklistItem,
   type ChecklistTemplateSource,
 } from '@bordo/core';
+import { deleteWithFeedback } from '@/components/feedback/feedback';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Input } from '@/components/ui/input';
 import { db } from '@/db/database';
-import { createRecord, softDeleteRecord, updateRecord } from '@/db/mutations';
+import { commitOperations, createRecord, updateRecord, type Operation } from '@/db/mutations';
 import { TripShellLayout } from '@/features/itinerary/TripShellLayout';
 
-const TEMPLATES: Record<
-  Exclude<ChecklistTemplateSource, 'custom'>,
-  { title: string; items: Array<{ text: string; required: boolean }> }
-> = {
-  schengen: {
-    title: 'Documentos para o espaço Schengen',
-    items: [
-      { text: 'Passaporte válido (mínimo 3 meses após a volta)', required: true },
-      { text: 'Seguro viagem com cobertura mínima de € 30.000', required: true },
-      { text: 'Comprovante de hospedagem de todas as noites', required: true },
-      { text: 'Passagem aérea de volta confirmada', required: true },
-      { text: 'Comprovação financeira (cartões e extrato/limite)', required: true },
-    ],
-  },
-  luggage: {
-    title: 'Mala',
-    items: [
-      { text: 'Adaptador universal de tomada (padrão europeu tipo C/F)', required: false },
-      { text: 'Power bank carregado na bagagem de mão', required: false },
-      { text: 'Casaco corta-vento / camada leve de chuva', required: false },
-      { text: 'Tênis confortável já amaciado para caminhar', required: false },
-      { text: 'Remédios de uso pessoal com receita', required: false },
-    ],
-  },
-  before_leaving: {
-    title: 'Antes de sair de casa',
-    items: [
-      { text: 'Baixar mapas offline de todas as cidades no app', required: false },
-      { text: 'Avisar bancos / ativar aviso viagem nos cartões', required: false },
-      { text: 'Fazer check-in online e salvar cartão de embarque em Documentos', required: false },
-      { text: 'Ativar eSIM ou chip internacional', required: false },
-      { text: 'Exportar backup ZIP do caderno da viagem', required: false },
-    ],
-  },
+/** Os textos de cada modelo ficam no i18n; aqui, só se os itens são obrigatórios. */
+const TEMPLATES: Record<Exclude<ChecklistTemplateSource, 'custom'>, { required: boolean }> = {
+  schengen: { required: true },
+  luggage: { required: false },
+  before_leaving: { required: false },
 };
 
 export function ChecklistsPage() {
@@ -138,29 +111,42 @@ export function ChecklistsPage() {
   }, [trip, destinations, reservations, items, checklistItems]);
 
   const handleCreateFromTemplate = async (key: Exclude<ChecklistTemplateSource, 'custom'>) => {
-    const tpl = TEMPLATES[key];
+    const texts = t(`checklists.templateContent.${key}.items`, { returnObjects: true }) as string[];
     const lastListKey = sortedLists[sortedLists.length - 1]?.orderKey ?? null;
-    const createdList = await createRecord('checklists', {
-      tripId,
-      title: tpl.title,
-      templateSource: key,
-      orderKey: orderKeyBetween(lastListKey, null),
-    });
-
-    const keys = orderKeysBetween(null, null, tpl.items.length);
-    for (let i = 0; i < tpl.items.length; i++) {
-      const it = tpl.items[i]!;
-      await createRecord('checklist_items', {
-        tripId,
-        checklistId: createdList.id,
-        text: it.text,
-        assignee: null,
-        dueDate: null,
-        done: false,
-        isRequiredDocument: it.required,
-        orderKey: keys[i]!,
-      });
-    }
+    const checklistId = newId();
+    const keys = orderKeysBetween(null, null, texts.length);
+    await commitOperations(
+      [
+        {
+          kind: 'create',
+          table: 'checklists',
+          data: {
+            id: checklistId,
+            tripId,
+            title: t(`checklists.templateContent.${key}.title`),
+            templateSource: key,
+            orderKey: orderKeyBetween(lastListKey, null),
+          },
+        },
+        ...texts.map(
+          (text, i): Operation => ({
+            kind: 'create',
+            table: 'checklist_items',
+            data: {
+              tripId,
+              checklistId,
+              text,
+              assignee: null,
+              dueDate: null,
+              done: false,
+              isRequiredDocument: TEMPLATES[key].required,
+              orderKey: keys[i]!,
+            },
+          }),
+        ),
+      ],
+      { recordUndo: true, undoLabel: 'create_checklist' },
+    );
   };
 
   const handleCreateCustomList = async (e: React.FormEvent) => {
@@ -237,7 +223,7 @@ export function ChecklistsPage() {
               <Input
                 value={newListTitle}
                 onChange={(e) => setNewListTitle(e.target.value)}
-                placeholder="Nome de uma nova lista personalizada…"
+                placeholder={t('checklists.customPlaceholder')}
               />
               <Button type="submit" disabled={!newListTitle.trim()}>
                 {t('checklists.newList')}
@@ -267,7 +253,29 @@ export function ChecklistsPage() {
                       </Badge>
                       <button
                         type="button"
-                        onClick={() => void softDeleteRecord('checklists', list.id)}
+                        onClick={() =>
+                          void deleteWithFeedback(
+                            [
+                              { kind: 'delete', table: 'checklists', id: list.id },
+                              ...listItems.map((it) => ({
+                                kind: 'delete' as const,
+                                table: 'checklist_items' as const,
+                                id: it.id,
+                              })),
+                            ],
+                            {
+                              undoLabel: 'delete_checklist',
+                              toast: t('checklists.listDeleted'),
+                              confirm: {
+                                title: t('checklists.deleteConfirm.title', { title: list.title }),
+                                description: t('checklists.deleteConfirm.description', {
+                                  count: listItems.length,
+                                }),
+                                confirmLabel: t('common.delete'),
+                              },
+                            },
+                          )
+                        }
                         aria-label={t('common.delete')}
                         className="text-ink-muted hover:text-danger cursor-pointer"
                       >
@@ -308,12 +316,12 @@ export function ChecklistsPage() {
                               {it.text}
                             </p>
                             <div className="mt-0.5 flex flex-wrap items-center gap-2 text-[11px] text-ink-muted">
-                              {it.assignee && <span>Responsável: {it.assignee}</span>}
-                              {it.dueDate && <span className="tabular-nums">Prazo: {it.dueDate}</span>}
+                              {it.assignee && <span>{t('checklists.assignee', { name: it.assignee })}</span>}
+                              {it.dueDate && <span className="tabular-nums">{t('checklists.due', { date: it.dueDate.split('-').reverse().join('/') })}</span>}
                               {it.isRequiredDocument && !it.done && (
                                 <span className="inline-flex items-center gap-0.5 text-amber font-medium">
                                   <ShieldAlert className="h-3 w-3" />
-                                  Obrigatório
+                                  {t('checklists.required')}
                                 </span>
                               )}
                             </div>
@@ -321,7 +329,12 @@ export function ChecklistsPage() {
                         </label>
                         <button
                           type="button"
-                          onClick={() => void softDeleteRecord('checklist_items', it.id)}
+                          onClick={() =>
+                            void deleteWithFeedback(
+                              { kind: 'delete', table: 'checklist_items', id: it.id },
+                              { undoLabel: 'delete_item', toast: t('checklists.itemDeleted') },
+                            )
+                          }
                           aria-label={t('common.delete')}
                           className="text-ink-muted hover:text-danger cursor-pointer"
                         >

@@ -155,7 +155,7 @@ export function ExpensesReportsTab({
       const dest = destinations.find(
         (d) => dateStr >= d.arrivalDate && dateStr <= d.departureDate,
       );
-      return dest?.name ?? 'Outras cidades';
+      return dest?.name ?? t('expenses.reports.otherCities');
     };
 
     for (const exp of expenses) {
@@ -337,7 +337,7 @@ export function ExpensesReportsTab({
                 {new Intl.NumberFormat('pt-BR', { maximumFractionDigits: 1 }).format(
                   totals.pctUsed,
                 )}
-                % utilizado
+                {t('expenses.reports.percentUsed')}
               </span>
               <span>
                 {t('expenses.reports.difference')}:{' '}
@@ -362,7 +362,7 @@ export function ExpensesReportsTab({
         <CardContent>
           {exchangeCosts.length === 0 ? (
             <p className="text-sm text-ink-muted">
-              Nenhum gasto com cotação de referência registrada ainda.
+              {t('expenses.reports.noReference')}
             </p>
           ) : (
             <div className="space-y-2.5">
@@ -393,8 +393,8 @@ export function ExpensesReportsTab({
                           {formatMoney(row.totalCharged, row.billingCurrency)}
                         </strong>{' '}
                         · {t('expenses.reports.referenceTotal')}:{' '}
-                        {formatMoney(row.totalAtReference, row.billingCurrency)} ({row.expenseCount}{' '}
-                        gasto(s))
+                        {formatMoney(row.totalAtReference, row.billingCurrency)} (
+                        {t('expenses.reports.expenseCount', { count: row.expenseCount })})
                       </p>
                     </div>
 

@@ -3,6 +3,7 @@ import { RefreshCw, Trash2, Plus } from 'lucide-react';
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { FIXED_EUR_PEGS } from '@bordo/core';
+import { confirmAction } from '@/components/feedback/feedback';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Dialog, DialogContent } from '@/components/ui/dialog';
@@ -45,14 +46,20 @@ export function FxRatesModal({
       await onRatesChanged();
       setCode('');
       setRateValue('');
-    } catch (err) {
-      setError(err instanceof Error ? err.message : 'Erro ao salvar taxa');
+    } catch {
+      setError(t('fx.manualInvalid'));
     } finally {
       setSaving(false);
     }
   };
 
   const handleDeleteManual = async (currency: string) => {
+    const accepted = await confirmAction({
+      title: t('fx.deleteConfirm.title', { currency }),
+      description: t('fx.deleteConfirm.description', { currency }),
+      confirmLabel: t('common.delete'),
+    });
+    if (!accepted) return;
     await deleteManualRate(currency);
     await onRatesChanged();
   };
@@ -81,7 +88,7 @@ export function FxRatesModal({
                   ? t('fx.updatedAt', { date: snapshot.date })
                   : t('fx.fallbackRates')}
               </Badge>
-              <span>Base: 1 EUR</span>
+              <span>{t('fx.base')}</span>
             </div>
             <Button
               type="button"
@@ -143,7 +150,7 @@ export function FxRatesModal({
                       variant="ghost"
                       size="icon"
                       onClick={() => void handleDeleteManual(cur)}
-                      aria-label={`Remover taxa manual de ${cur}`}
+                      aria-label={t('fx.deleteConfirm.title', { currency: cur })}
                     >
                       <Trash2 className="h-4 w-4 text-ink-muted" />
                     </Button>

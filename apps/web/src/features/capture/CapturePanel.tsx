@@ -15,9 +15,12 @@ import {
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import {
+  compareInstants,
   computeTrackDistanceKm,
   detectStepsFromTrackPoints,
   generateSimulatedStayTrack,
+  getLocalDateFromIso,
+  getLocalTimeFromIso,
   parseTrackImport,
   reconcilePhotosWithSteps,
   type Destination,
@@ -27,24 +30,17 @@ import {
   type TripPhoto,
   type TripStep,
 } from '@bordo/core';
+import { deleteWithFeedback } from '@/components/feedback/feedback';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import { Input, Select, Textarea } from '@/components/ui/input';
 import { db } from '@/db/database';
-import { createRecord, softDeleteRecord, updateRecord } from '@/db/mutations';
+import { createRecord, updateRecord, type Operation } from '@/db/mutations';
 import { openExternalNavigation } from '@/map/navigation';
 import { CaptureMap } from './CaptureMap';
 import { importPhotosWithExif } from './exifImport';
 import { saveImportedTrackPoints, type GpsTrackerSnapshot } from './gpsTracker';
-
-function formatHm(iso: string): string {
-  const match = iso.match(/T(\d{2}:\d{2})/);
-  if (match?.[1]) return match[1];
-  const d = new Date(iso);
-  if (Number.isNaN(d.getTime())) return '--:--';
-  return `${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}`;
-}
 
 function formatDurationMinutes(startedAt: string, endedAt: string): number {
   const diff = new Date(endedAt).getTime() - new Date(startedAt).getTime();
@@ -62,7 +58,7 @@ function PhotoCard({
   steps: TripStep[];
   onSaveCaption: (photoId: string, caption: string) => Promise<void>;
   onChangeStep: (photoId: string, stepId: string | null) => Promise<void>;
-  onDelete: (photo: TripPhoto) => Promise<void>;
+  onDelete: (photo: TripPhoto) => Promise<boolean>;
 }) {
   const { t } = useTranslation();
   const [thumbUrl, setThumbUrl] = useState<string | null>(null);
@@ -115,11 +111,11 @@ function PhotoCard({
           <div className="flex flex-wrap items-center gap-1.5 text-xs text-ink-muted">
             <span className="font-medium text-ink truncate max-w-[180px]">{photo.fileName}</span>
             <Badge variant="default" className="text-[10px]">
-              {formatHm(photo.takenAt)}
+              {getLocalTimeFromIso(photo.takenAt)}
             </Badge>
             {photo.lat !== null && photo.lng !== null && (
               <Badge variant="seagreen" className="text-[10px]">
-                EXIF GPS
+                {t('capture.photoWithGps')}
               </Badge>
             )}
           </div>
@@ -167,7 +163,7 @@ function PhotoCard({
               <option value="">{t('capture.unlinkedPhoto')}</option>
               {steps.map((s) => (
                 <option key={s.id} value={s.id}>
-                  {s.title} ({formatHm(s.startedAt)})
+                  {s.title} ({getLocalTimeFromIso(s.startedAt)})
                 </option>
               ))}
             </Select>
@@ -198,10 +194,10 @@ function StepJournalCard({
   selected: boolean;
   onSelect: () => void;
   onSaveStep: (stepId: string, title: string, note: string) => Promise<void>;
-  onDeleteStep: (stepId: string) => Promise<void>;
+  onDeleteStep: (stepId: string) => Promise<boolean>;
   onSavePhotoCaption: (photoId: string, caption: string) => Promise<void>;
   onChangePhotoStep: (photoId: string, stepId: string | null) => Promise<void>;
-  onDeletePhoto: (photo: TripPhoto) => Promise<void>;
+  onDeletePhoto: (photo: TripPhoto) => Promise<boolean>;
 }) {
   const { t } = useTranslation();
   const [title, setTitle] = useState(step.title);
@@ -248,7 +244,8 @@ function StepJournalCard({
               <p className="text-xs text-ink-muted tabular-nums flex flex-wrap items-center gap-2 mt-0.5">
                 <span className="inline-flex items-center gap-1">
                   <Clock className="h-3 w-3" />
-                  {formatHm(step.startedAt)}–{formatHm(step.endedAt)} ({duration} min)
+                  {getLocalTimeFromIso(step.startedAt)}–{getLocalTimeFromIso(step.endedAt)} (
+                  {t('common.minutes', { count: duration })})
                 </span>
                 <span className="inline-flex items-center gap-1">
                   <MapPin className="h-3 w-3" />
@@ -369,14 +366,14 @@ export function CapturePanel({
   const [selectedStepId, setSelectedStepId] = useState<string | null>(null);
 
   const dayTrackPoints = useMemo(
-    () => trackPoints.filter((p) => p.recordedAt.startsWith(activeDate)),
+    () => trackPoints.filter((p) => getLocalDateFromIso(p.recordedAt) === activeDate),
     [trackPoints, activeDate],
   );
   const daySteps = useMemo(
     () =>
       steps
         .filter((s) => s.date === activeDate)
-        .sort((a, b) => a.startedAt.localeCompare(b.startedAt)),
+        .sort((a, b) => compareInstants(a.startedAt, b.startedAt)),
     [steps, activeDate],
   );
   const dayPhotos = useMemo(
@@ -384,10 +381,10 @@ export function CapturePanel({
       photos
         .filter(
           (ph) =>
-            ph.takenAt.startsWith(activeDate) ||
+            getLocalDateFromIso(ph.takenAt) === activeDate ||
             (ph.stepId !== null && daySteps.some((s) => s.id === ph.stepId)),
         )
-        .sort((a, b) => a.takenAt.localeCompare(b.takenAt)),
+        .sort((a, b) => compareInstants(a.takenAt, b.takenAt)),
     [photos, activeDate, daySteps],
   );
 
@@ -543,13 +540,21 @@ export function CapturePanel({
     await updateRecord('steps', stepId, { title, note });
   };
 
-  const handleDeleteStep = async (stepId: string) => {
-    await softDeleteRecord('steps', stepId);
-    const linkedPhotos = photos.filter((ph) => ph.stepId === stepId);
-    for (const ph of linkedPhotos) {
-      await updateRecord('photos', ph.id, { stepId: null });
-    }
-  };
+  const handleDeleteStep = (stepId: string) =>
+    deleteWithFeedback(
+      [
+        { kind: 'delete', table: 'steps', id: stepId },
+        ...photos
+          .filter((ph) => ph.stepId === stepId)
+          .map((ph): Operation => ({
+            kind: 'update',
+            table: 'photos',
+            id: ph.id,
+            changes: { stepId: null },
+          })),
+      ],
+      { undoLabel: 'delete_step', toast: t('capture.stepDeleted') },
+    );
 
   const handleSavePhotoCaption = async (photoId: string, caption: string) => {
     await updateRecord('photos', photoId, { caption });
@@ -559,10 +564,19 @@ export function CapturePanel({
     await updateRecord('photos', photoId, { stepId });
   };
 
-  const handleDeletePhoto = async (photo: TripPhoto) => {
-    await softDeleteRecord('photos', photo.id);
-    await db.file_blobs.delete(photo.blobId);
-  };
+  const handleDeletePhoto = (photo: TripPhoto) =>
+    deleteWithFeedback(
+      { kind: 'delete', table: 'photos', id: photo.id },
+      {
+        undoLabel: 'delete_photo',
+        toast: t('capture.photoDeleted'),
+        confirm: {
+          title: t('capture.deletePhotoConfirm.title'),
+          description: t('capture.deletePhotoConfirm.description'),
+          confirmLabel: t('common.delete'),
+        },
+      },
+    );
 
   const unlinkedDayPhotos = useMemo(
     () => dayPhotos.filter((ph) => !ph.stepId || !daySteps.some((s) => s.id === ph.stepId)),
@@ -613,12 +627,14 @@ export function CapturePanel({
                   {t('capture.lastFix', {
                     lat: trackerState.lastPosition.lat.toFixed(4),
                     lng: trackerState.lastPosition.lng.toFixed(4),
-                    time: formatHm(trackerState.lastPosition.recordedAt),
+                    time: getLocalTimeFromIso(trackerState.lastPosition.recordedAt),
                   })}
                 </p>
               )}
               {trackerState.error && (
-                <p className="text-xs text-danger">{trackerState.error}</p>
+                <p className="text-xs text-danger">
+                  {t(`capture.gpsErrors.${trackerState.error}`)}
+                </p>
               )}
             </div>
 
@@ -726,7 +742,6 @@ export function CapturePanel({
       {/* Mini-mapa da trilha e passos do dia */}
       {(dayTrackPoints.length > 0 || daySteps.length > 0 || dayPhotos.some((p) => p.lat !== null)) && (
         <CaptureMap
-          tripId={tripId}
           activeDestination={activeDestination}
           trackPoints={dayTrackPoints}
           steps={daySteps}

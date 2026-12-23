@@ -7,15 +7,19 @@ import {
   calculateWeightedAverageLotRate,
   formatMoney,
   formatShortDate,
+  getTodayLocalDate,
+  parseAmountInput,
   type CurrencyLot,
 } from '@bordo/core';
+import { deleteWithFeedback } from '@/components/feedback/feedback';
 import { EmptyState } from '@/components/signature/EmptyState';
+import { AmountInput } from '@/components/ui/amount-input';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import { Dialog, DialogContent } from '@/components/ui/dialog';
 import { Input, Select } from '@/components/ui/input';
-import { createRecord, softDeleteRecord } from '@/db/mutations';
+import { createRecord } from '@/db/mutations';
 
 export interface TravelerOption {
   id: string;
@@ -43,7 +47,7 @@ export function CurrencyWalletTab({
   const [totalPaid, setTotalPaid] = useState('');
   const [paidCurrency, setPaidCurrency] = useState(homeCurrency);
   const [ownerId, setOwnerId] = useState(travelers[0]?.id ?? '');
-  const [purchasedAt, setPurchasedAt] = useState(() => new Date().toISOString().slice(0, 10));
+  const [purchasedAt, setPurchasedAt] = useState(() => getTodayLocalDate());
   const [notes, setNotes] = useState('');
   const [saving, setSaving] = useState(false);
 
@@ -75,26 +79,19 @@ export function CurrencyWalletTab({
       );
       return {
         ...group,
-        ownerName: travelerNameMap.get(group.userId) ?? 'Viajante',
+        ownerName: travelerNameMap.get(group.userId) ?? t('expenses.unknownTraveler'),
         totalRemaining: summary.totalRemaining,
         weightedAverageRate: summary.weightedAverageRate,
       };
     });
-  }, [lots, travelerNameMap]);
+  }, [lots, travelerNameMap, t]);
 
   // Prévia em tempo real da taxa efetiva do novo lote
-  const previewRate = useMemo(() => {
-    try {
-      const amt = amountPurchased.replace(',', '.').trim();
-      const paid = totalPaid.replace(',', '.').trim();
-      if (!amt || !paid) return null;
-      const aDec = new Decimal(amt);
-      const pDec = new Decimal(paid);
-      if (aDec.lte(0) || pDec.lte(0)) return null;
-      return calculateLotEffectiveRate(pDec.toFixed(), aDec.toFixed());
-    } catch {
-      return null;
-    }
+  const newLot = useMemo(() => {
+    const amt = parseAmountInput(amountPurchased);
+    const paid = parseAmountInput(totalPaid);
+    if (!amt || !paid || new Decimal(amt).lte(0) || new Decimal(paid).lte(0)) return null;
+    return { amt, paid, rate: calculateLotEffectiveRate(paid, amt) };
   }, [amountPurchased, totalPaid]);
 
   const openModal = () => {
@@ -103,18 +100,17 @@ export function CurrencyWalletTab({
     setTotalPaid('');
     setPaidCurrency(homeCurrency);
     setOwnerId(travelers[0]?.id ?? '');
-    setPurchasedAt(new Date().toISOString().slice(0, 10));
+    setPurchasedAt(getTodayLocalDate());
     setNotes('');
     setModalOpen(true);
   };
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (!previewRate) return;
+    if (!newLot) return;
     setSaving(true);
     try {
-      const amt = new Decimal(amountPurchased.replace(',', '.').trim()).toFixed();
-      const paid = new Decimal(totalPaid.replace(',', '.').trim()).toFixed();
+      const { amt, paid, rate } = newLot;
       const chosenOwner = ownerId || travelers[0]?.id || 'local-user';
 
       await createRecord(
@@ -127,7 +123,7 @@ export function CurrencyWalletTab({
           amountRemaining: amt,
           totalPaid: paid,
           paidCurrency: paidCurrency.toUpperCase(),
-          effectiveRate: previewRate,
+          effectiveRate: rate,
           purchasedAt: `${purchasedAt}T12:00:00Z`,
           notes: notes.trim(),
         },
@@ -252,7 +248,7 @@ export function CurrencyWalletTab({
                           </Badge>
                         </div>
                         <div className="flex flex-wrap items-center gap-2 text-xs text-ink-muted">
-                          <span>{travelerNameMap.get(lot.userId) ?? 'Viajante'}</span>
+                          <span>{travelerNameMap.get(lot.userId) ?? t('expenses.unknownTraveler')}</span>
                           <span>·</span>
                           <span>{formatShortDate(lot.purchasedAt.slice(0, 10))}</span>
                           {lot.notes && (
@@ -285,9 +281,18 @@ export function CurrencyWalletTab({
                           variant="ghost"
                           size="icon"
                           onClick={() =>
-                            void softDeleteRecord('currency_lots', lot.id, {
-                              undoLabel: 'delete-currency-lot',
-                            })
+                            void deleteWithFeedback(
+                              { kind: 'delete', table: 'currency_lots', id: lot.id },
+                              {
+                                undoLabel: 'delete-currency-lot',
+                                toast: t('expenses.wallet.lotDeleted'),
+                                confirm: {
+                                  title: t('expenses.wallet.deleteConfirm.title'),
+                                  description: t('expenses.wallet.deleteConfirm.description'),
+                                  confirmLabel: t('common.delete'),
+                                },
+                              },
+                            )
                           }
                           aria-label={t('common.delete')}
                         >
@@ -315,13 +320,12 @@ export function CurrencyWalletTab({
                 <label className="text-xs font-medium text-ink-muted" htmlFor="lot-amount">
                   {t('expenses.wallet.amountPurchased')}
                 </label>
-                <Input
+                <AmountInput
                   id="lot-amount"
                   required
-                  inputMode="decimal"
                   value={amountPurchased}
-                  onChange={(e) => setAmountPurchased(e.target.value)}
-                  placeholder="500"
+                  currency={currency}
+                  onValueChange={setAmountPurchased}
                   data-testid="lot-amount-input"
                 />
               </div>
@@ -350,13 +354,12 @@ export function CurrencyWalletTab({
                 <label className="text-xs font-medium text-ink-muted" htmlFor="lot-paid">
                   {t('expenses.wallet.totalPaid')}
                 </label>
-                <Input
+                <AmountInput
                   id="lot-paid"
                   required
-                  inputMode="decimal"
                   value={totalPaid}
-                  onChange={(e) => setTotalPaid(e.target.value)}
-                  placeholder="3150"
+                  currency={paidCurrency}
+                  onValueChange={setTotalPaid}
                   data-testid="lot-paid-input"
                 />
               </div>
@@ -380,14 +383,14 @@ export function CurrencyWalletTab({
               </div>
             </div>
 
-            {previewRate && (
+            {newLot && (
               <div
                 className="rounded-xl border border-seagreen/30 bg-seagreen-soft/60 px-3.5 py-2.5 text-sm font-medium text-ink tabular-nums"
                 data-testid="lot-effective-rate-preview"
               >
                 {t('expenses.wallet.effectiveRatePreview', {
                   currency,
-                  rate: formatRate(previewRate),
+                  rate: formatRate(newLot.rate),
                   paidCurrency,
                 })}
               </div>
@@ -443,7 +446,7 @@ export function CurrencyWalletTab({
               <Button type="button" variant="ghost" onClick={() => setModalOpen(false)}>
                 {t('common.cancel')}
               </Button>
-              <Button type="submit" disabled={saving || !previewRate} data-testid="lot-submit-btn">
+              <Button type="submit" disabled={saving || !newLot} data-testid="lot-submit-btn">
                 {t('common.save')}
               </Button>
             </div>

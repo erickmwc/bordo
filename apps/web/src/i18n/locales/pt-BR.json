@@ -1,7 +1,10 @@
 {
   "app": {
     "tagline": "Seu caderno de bordo offline para planejar e viver cada viagem.",
-    "skipToContent": "Ir para o conteúdo principal"
+    "skipToContent": "Ir para o conteúdo principal",
+    "opening": "Abrindo o caderno…",
+    "updateReady": "Há uma versão nova do Bordo.",
+    "updateNow": "Atualizar"
   },
   "nav": {
     "trips": "Minhas viagens",
@@ -16,7 +19,9 @@
     "expenses": "Gastos",
     "more": "Mais",
     "settings": "Configurações",
-    "designSystem": "Design System"
+    "tripSections": "Seções da viagem",
+    "main": "Navegação principal",
+    "bottom": "Navegação inferior"
   },
   "sync": {
     "saved_local": "Salvo no aparelho",
@@ -47,7 +52,12 @@
     "copied": "Copiado!",
     "openExternal": "Abrir no mapa",
     "comingSoonPhase3": "Disponível na Fase 3",
-    "comingSoonDesc": "Esta área será ativada na próxima etapa do roadmap (gastos multimoeda e guia de lugares offline)."
+    "comingSoonDesc": "Esta área será ativada na próxima etapa do roadmap (gastos multimoeda e guia de lugares offline).",
+    "amountPlaceholder": "Ex.: 1.250,00",
+    "amountInvalid": "Não entendi esse valor. Use, por exemplo, 1.250,00.",
+    "amountUnderstood": "Entendido como {{amount}}",
+    "you": "Você",
+    "minutes": "{{count}} min"
   },
   "theme": {
     "label": "Aparência",
@@ -90,12 +100,52 @@
       "baseCurrency": "Moeda base da viagem",
       "addCityLabel": "Buscar cidade para adicionar",
       "addCityPlaceholder": "Digite o nome da cidade (ex.: Budapeste, Praga…)",
-      "manualCityName": "Ou adicione manualmente o nome da cidade",
       "arrival": "Chegada",
       "departure": "Saída",
       "travelersLabel": "Quem vai viajar (separado por vírgula)",
       "travelersPlaceholder": "Ex.: Você, Ana",
-      "create": "Criar caderno da viagem"
+      "create": "Criar caderno da viagem",
+      "cityNotFound": "Não encontrei essa cidade. Confira o nome (tente também em inglês ou no idioma local).",
+      "cityNotFoundOffline": "Sem internet, só encontro cidades dos guias baixados. Conecte para buscar outras.",
+      "removeCity": "Tirar {{name}} da viagem",
+      "errors": {
+        "datesMissing": "Preencha as datas de ida e volta.",
+        "endBeforeStart": "A volta não pode ser antes da ida.",
+        "cityDatesMissing": "Preencha a chegada e a saída.",
+        "cityEndBeforeStart": "A saída não pode ser antes da chegada.",
+        "cityOutsideTrip": "Estas datas estão fora do período da viagem."
+      },
+      "citySearchFailed": "A busca de cidades não respondeu. Confira a conexão e tente de novo em instantes."
+    },
+    "edit": {
+      "title": "Editar viagem",
+      "saved": "Viagem atualizada.",
+      "moveTogether": "Ao mudar o início, mover junto a volta, as cidades, as paradas e as notas do dia",
+      "reservationsStay": "As reservas ficam como estão: ajuste-as na aba Reservas se remarcar.",
+      "outsideHint_one": "{{count}} parada ficaria fora das novas datas.",
+      "outsideHint_other": "{{count}} paradas ficariam fora das novas datas.",
+      "outsideConfirm": {
+        "title_one": "{{count}} parada fica fora das novas datas",
+        "title_other": "{{count}} paradas ficam fora das novas datas",
+        "description": "Nada se perde: elas vão para o Banco de Ideias e você escolhe o novo dia depois.",
+        "accept": "Salvar mesmo assim"
+      },
+      "cities": "Cidades",
+      "people": "Quem vai",
+      "addPerson": "Adicionar pessoa",
+      "personName": "Nome da pessoa",
+      "removePerson": "Tirar {{name}} da viagem",
+      "personInUse": "Quem criou a viagem ou já aparece em gastos não pode ser retirado.",
+      "deleteTrip": "Excluir viagem",
+      "deleted": "“{{title}}” foi excluída.",
+      "deleteConfirm": {
+        "title": "Excluir a viagem “{{title}}”?",
+        "description": "Roteiro, reservas, documentos, gastos e fotos dela deixam de aparecer. Logo depois ainda dá para desfazer."
+      }
+    },
+    "notFound": {
+      "title": "Viagem não encontrada",
+      "description": "Ela pode ter sido excluída ou ainda não está neste aparelho."
     }
   },
   "itinerary": {
@@ -173,7 +223,11 @@
       "duration": "Duração (min)",
       "cost": "Custo estimado",
       "currency": "Moeda",
-      "notes": "Notas"
+      "notes": "Notas",
+      "shortLinkError": "Este é um link curto, que o app não consegue abrir. Abra-o no navegador e cole aqui o endereço completo que aparece na barra (começa com google.com/maps).",
+      "titleField": "Título",
+      "noResults": "Nenhum lugar encontrado. Tente outro termo ou crie um item livre.",
+      "titlePlaceholder": "Ex.: Café da manhã na padaria local"
     },
     "optimizeModal": {
       "title": "Otimizar ordem de {{date}}",
@@ -188,7 +242,26 @@
       "title": "Dia livre no caderno",
       "description": "Adicione uma parada, cole um link do Google Maps, toque longo no mapa ou arraste algo do Banco de Ideias."
     },
-    "shortcuts": "Atalhos: ←/→ troca dia · N nova parada · / busca · Ctrl+Z desfaz"
+    "shortcuts": "Atalhos: ←/→ troca dia · N nova parada · / busca · Ctrl+Z desfaz",
+    "itemDeleted": "“{{title}}” saiu do roteiro.",
+    "dayNumber": "Dia {{number}}",
+    "copyOf": "{{title}} (cópia)",
+    "statusLabel": "Situação",
+    "chooseDay": "Escolher dia…",
+    "move": "Mover",
+    "tripDay": "Dia da viagem",
+    "dayOptions": "Opções do dia",
+    "noteTitlePlaceholder": "Título da nota (opcional)",
+    "noteTextPlaceholder": "Lembretes, câmbio, horário de trem…",
+    "resizePanel": "Redimensionar painel do roteiro",
+    "togglePanelHeight": "Alternar altura do painel do roteiro",
+    "untimed": "Sem horário fixo",
+    "inTransit": "Em trânsito",
+    "noStops": "Sem paradas ainda",
+    "moreStops": "+{{count}} mais",
+    "dayAlert": "Alerta neste dia",
+    "dayHasLodging": "Com hospedagem",
+    "ribbon": "Fita da viagem"
   },
   "map": {
     "filterDay": "Só este dia",
@@ -215,7 +288,18 @@
       "allReady": "Todas as {{total}} cidades estão baixadas e prontas sem sinal!",
       "missingList": "Falta baixar: {{cities}}",
       "downloadAll": "Baixar tudo"
-    }
+    },
+    "lodging": "Hospedagens",
+    "cities": "Cidades no roteiro",
+    "noCities": "Nenhuma cidade cadastrada",
+    "allNightsCovered": "Todas as noites da viagem estão cobertas.",
+    "nightsMissing_one": "{{count}} noite ainda sem reserva.",
+    "nightsMissing_other": "{{count}} noites ainda sem reserva.",
+    "criticalCount_one": "{{count}} crítico",
+    "criticalCount_other": "{{count}} críticos",
+    "warningCount_one": "{{count}} aviso",
+    "warningCount_other": "{{count}} avisos",
+    "healthyBadge": "100% saudável"
   },
   "health": {
     "alerts": {
@@ -282,11 +366,29 @@
       "gateOrPlatform": "Portão / Plataforma / Assento",
       "price": "Preço",
       "currency": "Moeda",
-      "notes": "Observações"
+      "notes": "Observações",
+      "document": "Documento anexado (opcional)"
     },
     "empty": {
       "title": "Nenhuma reserva cadastrada ainda",
       "description": "Adicione hotéis, voos, trens ou ônibus para gerar seus bilhetes picotados e validar a saúde da viagem."
+    },
+    "all": "Todas",
+    "editReservation": "Editar reserva",
+    "deleted": "Reserva excluída.",
+    "endBeforeStart": "O fim não pode ser antes do início.",
+    "deleteConfirm": {
+      "title": "Excluir a reserva “{{provider}}”?",
+      "description": "O código de confirmação e os horários saem do app. Isso não cancela a reserva com a empresa."
+    },
+    "placeholders": {
+      "code": "Ex.: PRG-8421",
+      "lodging": "Ex.: Hotel Boutique Praga",
+      "provider": "Ex.: Iberia IB3141",
+      "origin": "Ex.: Praga",
+      "destination": "Ex.: Madri",
+      "gate": "Ex.: Portão B4",
+      "address": "Rua e número"
     }
   },
   "documents": {
@@ -317,6 +419,18 @@
     "empty": {
       "title": "Cofre de documentos vazio",
       "description": "Suba passaportes, apólice de seguro Schengen, reservas em PDF ou cartões de embarque para acesso imediato offline."
+    },
+    "edit": "Editar documento",
+    "deleted": "Documento excluído.",
+    "expiresOn": "Validade: {{date}}",
+    "openOffline": "Abrir offline",
+    "placeholders": {
+      "title": "Ex.: Apólice Seguro Viagem Schengen",
+      "person": "Ex.: Ana"
+    },
+    "deleteConfirm": {
+      "title": "Excluir “{{title}}”?",
+      "description": "O arquivo guardado neste aparelho também será apagado."
     }
   },
   "checklists": {
@@ -332,28 +446,83 @@
     "addItemPlaceholder": "Adicionar item à lista…",
     "assigneePlaceholder": "Responsável",
     "requiredDoc": "Documento obrigatório (alerta na saúde)",
-    "progress": "{{done}} de {{total}} feitos"
+    "progress": "{{done}} de {{total}} feitos",
+    "listDeleted": "Lista apagada.",
+    "itemDeleted": "Item apagado.",
+    "assignee": "Responsável: {{name}}",
+    "due": "Prazo: {{date}}",
+    "required": "Obrigatório",
+    "deleteConfirm": {
+      "title": "Apagar a lista “{{title}}”?",
+      "description": "Os {{count}} itens dela também serão apagados."
+    },
+    "customPlaceholder": "Nome de uma nova lista personalizada…",
+    "templateContent": {
+      "schengen": {
+        "title": "Documentos para o espaço Schengen",
+        "items": [
+          "Passaporte válido (mínimo 3 meses após a volta)",
+          "Seguro viagem com cobertura mínima de € 30.000",
+          "Comprovante de hospedagem de todas as noites",
+          "Passagem aérea de volta confirmada",
+          "Comprovação financeira (cartões e extrato/limite)"
+        ]
+      },
+      "luggage": {
+        "title": "Mala",
+        "items": [
+          "Adaptador universal de tomada (padrão europeu tipo C/F)",
+          "Power bank carregado na bagagem de mão",
+          "Casaco corta-vento / camada leve de chuva",
+          "Tênis confortável já amaciado para caminhar",
+          "Remédios de uso pessoal com receita"
+        ]
+      },
+      "before_leaving": {
+        "title": "Antes de sair de casa",
+        "items": [
+          "Baixar mapas offline de todas as cidades no app",
+          "Avisar bancos / ativar aviso viagem nos cartões",
+          "Fazer check-in online e salvar cartão de embarque em Documentos",
+          "Ativar eSIM ou chip internacional",
+          "Salvar uma cópia de segurança (ZIP) em Configurações"
+        ]
+      }
+    }
   },
   "offlineMaps": {
     "title": "Mapas offline",
-    "subtitle": "Baixe os recortes de cada cidade (com margem de 3 km) para navegar nas ruas sem internet.",
-    "worldBase": "Mapa-múndi leve (visão geral z0–z6)",
-    "worldBaseDesc": "Baixado uma única vez para enxergar continentes, fronteiras e rotas entre cidades offline.",
-    "estimateSize": "Calcular tamanho",
+    "subtitle": "Baixe no Wi-Fi o mapa de cada cidade para ver as ruas sem internet durante a viagem.",
+    "worldBase": "Mapa-múndi leve",
+    "worldBaseDesc": "Mostra países, fronteiras e grandes cidades. Usado quando você está sem internet fora das cidades baixadas.",
     "download": "Baixar mapa",
     "redownload": "Atualizar",
     "remove": "Apagar do aparelho",
     "ready": "Pronto offline",
     "downloading": "Baixando {{progress}}%",
     "notDownloaded": "Não baixado",
-    "error": "Erro ao baixar",
-    "estimatedSize": "{{city}}: {{size}}",
     "storageTotal": "Espaço ocupado no aparelho: {{size}}",
-    "serviceUnavailable": "Serviço de tiles offline indisponível no momento ({{url}}). Confira se services/tiles está rodando."
+    "readinessHint": "Sem internet, o Bordo abre sozinho o mapa da cidade do dia.",
+    "publishedInfo": "Mapa pronto: {{area}} e arredores · {{size}}",
+    "customInfo": "O recorte desta cidade é preparado na hora do download.",
+    "cityUnavailable": "Ainda não há mapa pronto para esta cidade. Com internet, o mapa funciona normalmente.",
+    "nothingPublished": "Não consegui consultar os mapas prontos. Conecte à internet e abra esta tela de novo.",
+    "removeConfirm": {
+      "title": "Apagar o mapa de {{name}}?",
+      "description": "Sem ele, o mapa desta região só abre com internet. Dá para baixar de novo depois."
+    },
+    "errors": {
+      "connection": "A conexão caiu durante o download. Tente de novo em uma rede estável.",
+      "unavailable": "Este mapa não está disponível agora. Tente de novo mais tarde.",
+      "corrupted": "O arquivo chegou incompleto e foi descartado. Tente baixar de novo.",
+      "noSpace": "Falta espaço no aparelho para este mapa. Libere espaço e tente de novo.",
+      "unknown": "Não foi possível salvar o mapa neste aparelho."
+    },
+    "noneDownloaded": "Nenhum mapa baixado ainda. Abra uma viagem e entre em “Mapas offline” para baixar as cidades."
   },
   "settings": {
     "title": "Configurações",
-    "subtitle": "Preferências pessoais, sincronização com PocketBase, mapas offline e backup completo.",
+    "subtitle": "Preferências, mapas offline e cópia de segurança dos seus dados.",
     "account": {
       "title": "Conta e sincronização",
       "localModeTitle": "Modo local (sem login)",
@@ -365,7 +534,14 @@
       "signUp": "Criar conta",
       "signOut": "Sair da conta",
       "loggedAs": "Conectado como {{email}}",
-      "serverUrl": "Servidor: {{url}}"
+      "serverUrl": "Servidor: {{url}}",
+      "passwordHint": "Mínimo de 8 caracteres",
+      "emailPlaceholder": "voce@exemplo.com",
+      "errors": {
+        "offline": "Não consegui falar com o servidor. Confira a conexão.",
+        "signin": "E-mail ou senha não conferem.",
+        "signup": "Não foi possível criar a conta. Confira o e-mail (talvez já tenha cadastro) e use uma senha de 8 caracteres ou mais."
+      }
     },
     "preferences": {
       "title": "Preferências de viagem",
@@ -383,10 +559,27 @@
       "loaded": "Viagem de demonstração pronta em Minhas viagens!"
     },
     "backup": {
-      "title": "Exportar tudo (Backup ZIP)",
-      "description": "Baixa um arquivo .ZIP contendo todas as suas viagens em JSON e todos os documentos/PDFs anexados.",
-      "exportButton": "Exportar arquivo ZIP",
-      "exporting": "Montando ZIP…"
+      "title": "Cópia de segurança (backup)",
+      "description": "Gera um arquivo ZIP com todas as viagens, documentos e fotos. Guarde-o fora deste aparelho (e-mail, nuvem ou computador). Os mapas não entram na cópia.",
+      "exportButton": "Salvar cópia (ZIP)",
+      "exporting": "Montando ZIP…",
+      "lastBackup": "Última cópia: {{date}}.",
+      "neverBackedUp": "Você ainda não fez nenhuma cópia neste aparelho.",
+      "savedAt": "Cópia salva em {{path}}.",
+      "exportFailed": "Não foi possível gerar a cópia. Confira o espaço livre no aparelho e tente de novo.",
+      "restoreButton": "Restaurar uma cópia",
+      "restoring": "Lendo o arquivo…",
+      "restored": "Cópia restaurada. Suas viagens já estão em Minhas viagens.",
+      "restoreConfirm": {
+        "title": "Trocar os dados deste aparelho pelos da cópia?",
+        "description": "Cópia de {{date}} · Viagens: {{trips}} · Documentos: {{documents}} · Fotos: {{photos}}. Tudo o que está no app agora será substituído, sem como desfazer.",
+        "accept": "Substituir pelos dados da cópia"
+      },
+      "restoreErrors": {
+        "invalid": "Este arquivo não é uma cópia do Bordo ou está danificado. Nada foi alterado.",
+        "newer": "Esta cópia foi feita por uma versão mais nova do Bordo. Atualize o app e tente de novo.",
+        "failed": "Não foi possível restaurar. Seus dados atuais continuam como estavam."
+      }
     }
   },
   "design": {
@@ -420,7 +613,13 @@
     "fixedPegBadge": "Paridade fixa ao EUR",
     "manualBadge": "Taxa manual",
     "ecbBadge": "BCE / Frankfurter",
-    "noRateWarning": "Cotação de referência indisponível para {{from}} → {{to}}. Cadastre uma taxa manual em Cotações."
+    "noRateWarning": "Cotação de referência indisponível para {{from}} → {{to}}. Cadastre uma taxa manual em Cotações.",
+    "manualInvalid": "Confira a moeda (3 letras, ex.: RSD) e a cotação (número maior que zero).",
+    "deleteConfirm": {
+      "title": "Apagar a taxa manual de {{currency}}?",
+      "description": "Novos gastos em {{currency}} podem ficar sem conversão até você cadastrar outra taxa. Os já lançados não mudam."
+    },
+    "base": "Base: 1 EUR"
   },
   "expenses": {
     "title": "Gastos e câmbio honesto",
@@ -486,7 +685,12 @@
       "previewShortfall": "Saldo insuficiente na carteira: faltam {{amount}} {{currency}}. O restante será estimado pela cotação de referência.",
       "previewEffectiveRate": "Taxa efetiva: 1 {{from}} = {{rate}} {{to}}",
       "previewReferenceRate": "Referência pura: 1 {{from}} = {{rate}} {{to}}",
-      "saveExpense": "Salvar gasto"
+      "saveExpense": "Salvar gasto",
+      "receiptTitle": "Recibo: {{description}}",
+      "splitPartOf": "Parte de {{name}}",
+      "splitInvalid": "Confira a divisão: digite só números e pelo menos uma parte maior que zero.",
+      "splitPercentMismatch": "Os percentuais somam {{sum}}%. Eles precisam somar 100%.",
+      "splitExactMismatch": "As partes somam {{sum}}, mas o gasto é de {{total}}."
     },
     "statement": {
       "button": "Confirmar com a fatura",
@@ -521,7 +725,12 @@
       "avgRateLabel": "Custo médio ponderado",
       "remainingOf": "Restam {{remaining}} de {{purchased}}",
       "byPersonTitle": "Saldo por moeda e por pessoa",
-      "lotsHistory": "Lotes registrados"
+      "lotsHistory": "Lotes registrados",
+      "lotDeleted": "Compra de moeda apagada.",
+      "deleteConfirm": {
+        "title": "Apagar esta compra de moeda?",
+        "description": "O saldo que ainda resta nela sai da carteira. Os gastos já pagos com esse dinheiro não mudam."
+      }
     },
     "methods": {
       "title": "Meios de pagamento",
@@ -534,7 +743,13 @@
       "type": "Tipo",
       "billingCurrency": "Moeda de cobrança",
       "feeHint": "As tarifas são sempre digitadas por você — nunca fixamos valores de banco ou imposto no aplicativo.",
-      "feeSummary": "{{pct}}% + {{fixed}} fixo"
+      "feeSummary": "{{pct}}% + {{fixed}} fixo",
+      "deleted": "“{{name}}” apagado.",
+      "deleteConfirm": {
+        "title": "Apagar “{{name}}”?",
+        "description": "Os gastos já lançados com ele continuam na lista, mas sem o nome do meio de pagamento."
+      },
+      "feeInvalid": "Não entendi a tarifa. Use, por exemplo, 5,38."
     },
     "reports": {
       "displayCurrency": "Ver relatórios em",
@@ -564,7 +779,12 @@
       "paysTo": "{{from}} paga para {{to}}",
       "netBalance": "Saldo líquido",
       "addTraveler": "Adicionar viajante",
-      "travelerNamePlaceholder": "Nome do viajante (ex.: Lucas)"
+      "travelerNamePlaceholder": "Nome do viajante (ex.: Lucas)",
+      "otherCities": "Outras cidades",
+      "percentUsed": "% utilizado",
+      "noReference": "Nenhum gasto com cotação de referência registrada ainda.",
+      "expenseCount_one": "{{count}} gasto",
+      "expenseCount_other": "{{count}} gastos"
     },
     "filters": {
       "allCategories": "Todas as categorias",
@@ -575,6 +795,14 @@
     "empty": {
       "title": "Nenhum gasto lançado nesta viagem",
       "description": "Comece registrando um café, ingresso ou refeição. O Bordo estima o câmbio na hora e depois compara com a sua fatura real."
+    },
+    "deleted": "Gasto apagado.",
+    "receiptShort": "Recibo",
+    "unknownTraveler": "Viajante",
+    "deleteConfirm": {
+      "title": "Apagar o gasto “{{description}}”?",
+      "description": "Ele sai da lista, dos relatórios e do acerto de contas.",
+      "descriptionCash": "Ele sai dos relatórios e do acerto de contas, e o dinheiro volta para a carteira de câmbio."
     }
   },
   "discover": {
@@ -654,7 +882,8 @@
         "nature_daytrips": "Natureza",
         "adventure": "Aventura",
         "relax": "Relaxar"
-      }
+      },
+      "month": "Mês"
     },
     "score": {
       "badge": "{{score}}/100",
@@ -679,7 +908,8 @@
       "seasonNoteTitle": "Como é nessa estação",
       "outsideCity": "A {{km}} km de {{base}}",
       "wheelchair": "Acessível",
-      "needsCar": "Melhor de carro"
+      "needsCar": "Melhor de carro",
+      "penaltiesHint": "pts (época, carro ou esforço físico)"
     },
     "showMore": "Mostrar mais ({{remaining}} restantes)",
     "guide": {
@@ -741,6 +971,30 @@
         "documentary": "Documentários",
         "book": "Livros",
         "music": "Música"
+      },
+      "overallScore": "Nota geral {{score}}/10",
+      "bases": "Bases",
+      "transport": "Deslocamento",
+      "bestMonths": "Melhores meses",
+      "languages": "Idiomas",
+      "plugs": "Tomadas",
+      "euRoaming": "Roaming UE",
+      "included": "Incluído",
+      "notIncluded": "Não incluído",
+      "whereToTry": "Onde provar",
+      "months": {
+        "1": "Janeiro",
+        "2": "Fevereiro",
+        "3": "Março",
+        "4": "Abril",
+        "5": "Maio",
+        "6": "Junho",
+        "7": "Julho",
+        "8": "Agosto",
+        "9": "Setembro",
+        "10": "Outubro",
+        "11": "Novembro",
+        "12": "Dezembro"
       }
     },
     "unescoBadge": "Patrimônio UNESCO",
@@ -797,11 +1051,24 @@
       "downloadNowShort": "Baixar agora ({{size}})",
       "downloadingCountry": "Baixando guia offline de {{country}}…",
       "emptyNeedsDownloadTitle": "Baixe os guias da sua viagem para explorar offline",
-      "emptyNeedsDownloadDesc": "Protegemos seus dados móveis/roaming: toque abaixo para baixar {{countries}} ({{size}}) com verificação SHA-256 e usar 100% sem internet."
+      "emptyNeedsDownloadDesc": "Protegemos seus dados móveis/roaming: toque abaixo para baixar {{countries}} ({{size}}) com verificação SHA-256 e usar 100% sem internet.",
+      "placesCount_one": "{{count}} lugar",
+      "placesCount_other": "{{count}} lugares",
+      "regionsCount_one": "{{count}} região",
+      "regionsCount_other": "{{count}} regiões",
+      "mediaCount_one": "{{count}} obra cultural",
+      "mediaCount_other": "{{count}} obras culturais"
     },
     "empty": {
       "title": "Nenhum lugar encontrado com esses filtros",
       "description": "Tente limpar a busca ou escolher outra cidade, categoria ou nível de fama."
+    },
+    "sortLabel": "Ordenação",
+    "clearFilters": "Limpar filtros",
+    "ideasShort": "Ideias",
+    "mapHint": {
+      "title": "Toque em um marcador no mapa",
+      "description": "Veja a nota personalizada, o resumo e adicione direto ao seu roteiro ou banco de ideias."
     }
   },
   "today": {
@@ -870,7 +1137,21 @@
     "unlinkedPhoto": "Sem passo vinculado",
     "unlinkedPhotosTitle": "Outras fotos do dia ({{count}})",
     "emptyStepsTitle": "Nenhum Passo detectado neste dia ainda",
-    "emptyStepsDescription": "Ligue o rastreio GPS ao sair para passear — ou clique em \"Simular trilha (teste)\" para experimentar a detecção automática agora."
+    "emptyStepsDescription": "Ligue o rastreio GPS ao sair para passear — ou clique em \"Simular trilha (teste)\" para experimentar a detecção automática agora.",
+    "stepDeleted": "Passo apagado.",
+    "photoDeleted": "Foto apagada.",
+    "deletePhotoConfirm": {
+      "title": "Apagar esta foto do diário?",
+      "description": "Ela sai do Bordo. A foto original na galeria do celular não é alterada."
+    },
+    "gpsErrors": {
+      "denied": "O Bordo não tem permissão para usar a localização. Libere nas configurações do aparelho ou do navegador.",
+      "waiting": "Aguardando sinal de localização…",
+      "unsupported": "Este navegador não tem GPS. Importe um arquivo GPX/JSON ou use a simulação.",
+      "failed": "Não foi possível obter a localização no aparelho."
+    },
+    "photoWithGps": "Com local",
+    "travelerPhoto": "Foto do viajante"
   },
   "autoPlan": {
     "button": "Autoplanejar",
@@ -881,9 +1162,18 @@
     "scopeDay": "Só este dia",
     "paceLabel": "Ritmo dos passeios",
     "paces": {
-      "relaxed": { "label": "Tranquilo", "hours": "~5h30/dia" },
-      "balanced": { "label": "Equilibrado", "hours": "~7h30/dia" },
-      "intense": { "label": "Intenso", "hours": "~9h30/dia" }
+      "relaxed": {
+        "label": "Tranquilo",
+        "hours": "~5h30/dia"
+      },
+      "balanced": {
+        "label": "Equilibrado",
+        "hours": "~7h30/dia"
+      },
+      "intense": {
+        "label": "Intenso",
+        "hours": "~9h30/dia"
+      }
     },
     "interestsLabel": "Seus interesses (ajusta prioridades e sugestões)",
     "interests": {
@@ -908,7 +1198,12 @@
     "freeDay": "Dia livre — marque sugestões acima para preencher ou aproveite sem pressa.",
     "overflowTitle": "{{count}} parada(s) foram mantidas no Banco de Ideias para não sobrecarregar o ritmo escolhido:",
     "zeroTokensNote": "Motor matemático local · 0 tokens · Reversível com Desfazer (Ctrl+Z)",
-    "applyBtn": "Aplicar no roteiro"
+    "applyBtn": "Aplicar no roteiro",
+    "tip": "Dica: {{tip}}",
+    "applied": "Roteiro reorganizado.",
+    "timeConflict": "Horário marcado bate com a parada anterior",
+    "visitTime": "{{time}} de visita",
+    "travelTime": "{{time}} de deslocamento"
   },
   "rainyDay": {
     "button": "Choveu? Plano B",
@@ -946,5 +1241,11 @@
     "activeBanner": "Plano B de chuva ativo",
     "revertBtn": "Voltar ao original",
     "revertedToast": "Roteiro original restaurado (suas edições posteriores foram preservadas)."
+  },
+  "crash": {
+    "title": "Algo deu errado ao abrir esta tela",
+    "description": "Seus dados continuam guardados neste aparelho. Tente abrir de novo; se o erro voltar, salve uma cópia dos dados antes de qualquer outra coisa.",
+    "reopen": "Abrir de novo",
+    "backup": "Salvar cópia dos dados"
   }
 }

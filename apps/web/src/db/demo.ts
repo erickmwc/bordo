@@ -1,7 +1,7 @@
 import { buildBalkans2027DemoTrip, DEMO_PLACE_PHOTOS, nowIso } from '@bordo/core';
 import { warmRecommendationsCache } from '@/features/discover/catalog';
 import { db, ensureLocalDeviceAndProfile } from './database';
-import { notifyOutboxChanged, updateRecord } from './mutations';
+import { hasSyncAccount, notifyOutboxChanged, updateRecord } from './mutations';
 
 /**
  * Atualiza lugares da viagem demo já salvos anteriormente no IndexedDB do usuário
@@ -66,6 +66,7 @@ export async function loadOrResetDemoTrip(): Promise<string> {
       : exp,
   );
 
+  const syncing = await hasSyncAccount();
   await db.transaction(
     'rw',
     [
@@ -99,7 +100,8 @@ export async function loadOrResetDemoTrip(): Promise<string> {
       await db.currency_lots.bulkPut(dataset.currencyLots);
       await db.expenses.bulkPut(normalizedExpenses);
 
-      // Enfileirar na outbox caso o usuário esteja logado (ou venha a logar)
+      // Sem conta conectada não há fila; no login, tudo que existe é enfileirado
+      if (!syncing) return;
       const toOutbox = (
         table:
           | 'trips'

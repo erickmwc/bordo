@@ -1,4 +1,3 @@
-import { useLiveQuery } from 'dexie-react-hooks';
 import { BedDouble, Layers, WifiOff } from 'lucide-react';
 import 'maplibre-gl/dist/maplibre-gl.css';
 import { useEffect, useMemo, useRef, useState } from 'react';
@@ -6,22 +5,19 @@ import { useTranslation } from 'react-i18next';
 import MapGL, { Layer, Marker, NavigationControl, Source, type MapRef } from 'react-map-gl/maplibre';
 import {
   getDayColorHex,
-  isPointInBbox,
   type Destination,
   type ItineraryItem,
   type Place,
   type Reservation,
 } from '@bordo/core';
 import { useTheme } from '@/components/theme/ThemeProvider';
-import { db } from '@/db/database';
 import { cn } from '@/lib/utils';
-import { ensurePMTilesProtocol, mountLocalPMTilesArchive } from '@/storage/offlineFiles';
 import { resolveMapProvider } from './styles';
+import { useOfflineMapSource } from './useOfflineMapSource';
 
 export type MapFilterMode = 'day' | 'city' | 'trip';
 
 export interface TripMapProps {
-  tripId: string;
   selectedDate: string;
   tripDates: string[];
   colorSeed: number;
@@ -36,7 +32,6 @@ export interface TripMapProps {
 }
 
 export function TripMap({
-  tripId,
   selectedDate,
   tripDates,
   colorSeed,
@@ -55,31 +50,6 @@ export function TripMap({
   const longPressTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   const [filterMode, setFilterMode] = useState<MapFilterMode>('day');
-  const [isOnline, setIsOnline] = useState<boolean>(() =>
-    typeof navigator !== 'undefined' ? navigator.onLine : true,
-  );
-  const [mountedOfflineUrl, setMountedOfflineUrl] = useState<string | null>(null);
-  const [offlineCityName, setOfflineCityName] = useState<string | null>(null);
-
-  useEffect(() => {
-    ensurePMTilesProtocol();
-    const onOnline = () => setIsOnline(true);
-    const onOffline = () => setIsOnline(false);
-    window.addEventListener('online', onOnline);
-    window.addEventListener('offline', onOffline);
-    return () => {
-      window.removeEventListener('online', onOnline);
-      window.removeEventListener('offline', onOffline);
-    };
-  }, []);
-
-  const offlinePacks = useLiveQuery(
-    () =>
-      db.offline_packs
-        .filter((p) => !p.deletedAt && p.status === 'ready' && (p.tripId === tripId || p.isWorldBase))
-        .toArray(),
-    [tripId],
-  );
 
   // Cidade ativa no dia selecionado
   const activeDestination = useMemo(() => {
@@ -93,47 +63,16 @@ export function TripMap({
     );
   }, [destinations, selectedDate]);
 
-  // Montar automaticamente o pacote offline PMTiles da cidade ativa (ou mapa-múndi) quando sem conexão
-  useEffect(() => {
-    let cancelled = false;
-    void (async () => {
-      if (isOnline || !offlinePacks || offlinePacks.length === 0) {
-        setMountedOfflineUrl(null);
-        setOfflineCityName(null);
-        return;
-      }
-
-      const cityPack = activeDestination
-        ? offlinePacks.find(
-            (p) =>
-              !p.isWorldBase &&
-              (p.destinationId === activeDestination.id ||
-                isPointInBbox({ lat: activeDestination.lat, lng: activeDestination.lng }, p.bbox)),
-          )
-        : undefined;
-
-      const chosen = cityPack ?? offlinePacks.find((p) => !p.isWorldBase) ?? offlinePacks[0];
-      if (!chosen?.localPath) return;
-
-      const url = await mountLocalPMTilesArchive(chosen.id, chosen.localPath);
-      if (!cancelled && url) {
-        setMountedOfflineUrl(url);
-        setOfflineCityName(chosen.isWorldBase ? null : chosen.name);
-      }
-    })();
-    return () => {
-      cancelled = true;
-    };
-  }, [isOnline, offlinePacks, activeDestination]);
+  const { isOnline, offlinePmtilesUrl, offlineCityName } = useOfflineMapSource(activeDestination);
 
   const mapProvider = useMemo(
     () =>
       resolveMapProvider({
         theme: resolvedTheme,
         isOnline,
-        offlinePmtilesUrl: mountedOfflineUrl,
+        offlinePmtilesUrl,
       }),
-    [resolvedTheme, isOnline, mountedOfflineUrl],
+    [resolvedTheme, isOnline, offlinePmtilesUrl],
   );
 
   // Filtrar itens visíveis conforme modo (dia / cidade / viagem inteira)

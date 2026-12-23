@@ -273,9 +273,9 @@ export function OfflineGuidesModal({
                     </div>
 
                     <p className="text-xs text-ink-muted">
-                      {entry.placesCount} lugares
-                      {entry.regionsCount > 0 ? ` · ${entry.regionsCount} regiões` : ''}
-                      {entry.mediaCount > 0 ? ` · ${entry.mediaCount} obras culturais` : ''} ·{' '}
+                      {t('discover.offlinePacks.placesCount', { count: entry.placesCount })}
+                      {entry.regionsCount > 0 ? ` · ${t('discover.offlinePacks.regionsCount', { count: entry.regionsCount })}` : ''}
+                      {entry.mediaCount > 0 ? ` · ${t('discover.offlinePacks.mediaCount', { count: entry.mediaCount })}` : ''} ·{' '}
                       <span className="font-medium text-ink">{formatPackSize(entry.sizeBytes)}</span>
                     </p>
 

@@ -3,6 +3,7 @@ import {
   matchPhotoToStep,
   newId,
   nowIso,
+  toLocalIsoString,
   type PhotoExifSource,
   type TripPhoto,
   type TripStep,
@@ -17,25 +18,24 @@ export interface ParsedPhotoExif {
   exifSource: PhotoExifSource;
 }
 
-function normalizeExifDate(raw: unknown): string | null {
-  if (raw instanceof Date && !Number.isNaN(raw.getTime())) {
-    return raw.toISOString();
-  }
-  if (typeof raw === 'string' && raw.trim() !== '') {
-    // Formato padrão EXIF: "YYYY:MM:DD HH:MM:SS"
-    const exifMatch = raw
-      .trim()
-      .match(/^(\d{4}):(\d{2}):(\d{2})[ T](\d{2}):(\d{2}):(\d{2})(.*)$/);
-    if (exifMatch) {
-      const [, y, m, d, hh, mm, ss, tz] = exifMatch;
-      const suffix = tz && /[+-]\d{2}:\d{2}|Z/.test(tz.trim()) ? tz.trim() : 'Z';
-      const parsed = new Date(`${y}-${m}-${d}T${hh}:${mm}:${ss}${suffix}`);
-      if (!Number.isNaN(parsed.getTime())) return parsed.toISOString();
-    }
-    const parsed = new Date(raw);
-    if (!Number.isNaN(parsed.getTime())) return parsed.toISOString();
-  }
-  return null;
+/**
+ * O EXIF guarda a hora que o relógio da câmera mostrava. O fuso só vem em celulares mais novos
+ * (`OffsetTimeOriginal`); sem ele, vale o fuso deste aparelho, mas a hora de parede é preservada.
+ */
+export function normalizeExifDate(raw: unknown, offset: unknown): string | null {
+  const parsed =
+    raw instanceof Date
+      ? raw
+      : new Date(String(raw ?? '').trim().replace(/^(\d{4}):(\d{2}):(\d{2})[ T]/, '$1-$2-$3T'));
+  if (Number.isNaN(parsed.getTime())) return null;
+  const local = toLocalIsoString(parsed);
+  return typeof offset === 'string' && /^[+-]\d{2}:\d{2}$/.test(offset.trim())
+    ? `${local.slice(0, 23)}${offset.trim()}`
+    : local;
+}
+
+function middayOf(date: string): string {
+  return toLocalIsoString(new Date(`${date}T12:00:00`));
 }
 
 /**
@@ -83,18 +83,18 @@ export async function readPhotoExifLocally(
     }
 
     const exifIso =
-      normalizeExifDate(parsed?.['DateTimeOriginal']) ??
-      normalizeExifDate(parsed?.['CreateDate']) ??
-      normalizeExifDate(parsed?.['ModifyDate']);
+      normalizeExifDate(parsed?.['DateTimeOriginal'], parsed?.['OffsetTimeOriginal']) ??
+      normalizeExifDate(parsed?.['CreateDate'], parsed?.['OffsetTimeDigitized']) ??
+      normalizeExifDate(parsed?.['ModifyDate'], parsed?.['OffsetTime']);
 
     if (exifIso || (lat !== null && lng !== null)) {
       const takenAt =
         exifIso ??
         (fallbackDate
-          ? `${fallbackDate}T12:00:00.000Z`
+          ? middayOf(fallbackDate)
           : file.lastModified
-            ? new Date(file.lastModified).toISOString()
-            : nowIso());
+            ? toLocalIsoString(new Date(file.lastModified))
+            : toLocalIsoString(new Date()));
       return {
         takenAt,
         lat,
@@ -107,10 +107,10 @@ export async function readPhotoExifLocally(
   }
 
   const takenAt = fallbackDate
-    ? `${fallbackDate}T12:00:00.000Z`
+    ? middayOf(fallbackDate)
     : file.lastModified
-      ? new Date(file.lastModified).toISOString()
-      : nowIso();
+      ? toLocalIsoString(new Date(file.lastModified))
+      : toLocalIsoString(new Date());
 
   return {
     takenAt,
