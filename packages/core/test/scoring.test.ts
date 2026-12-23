@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import {
   DEFAULT_TRAVELER_PROFILE,
   findInterestSuggestionsForCity,
+  monthToSeason,
   normalizeToPlaceCategory,
   scorePlaceForTraveler,
   type CatalogPlaceCandidate,
@@ -232,5 +233,21 @@ describe('Motor de pontuação personalizada 0-100 (zero IA)', () => {
     expect(res.inCity[0]?.scoreResult?.total).toBeGreaterThan(75);
     expect(res.nearbyDayTrips[0]?.place.wikidataId).toBe('sarajevo-lukomir');
     expect(res.nearbyDayTrips[0]?.scoreResult?.seasonStatus).toBe('avoid');
+  });
+
+  it('usa a estação do hemisfério do lugar', () => {
+    expect([1, 4, 7, 10].map((m) => monthToSeason(m, 47.5))).toEqual([
+      'winter',
+      'spring',
+      'summer',
+      'autumn',
+    ]);
+    expect([12, 1, 4, 7, 10].map((m) => monthToSeason(m, -9.6))).toEqual([
+      'summer',
+      'summer',
+      'autumn',
+      'winter',
+      'spring',
+    ]);
   });
 });

@@ -61,7 +61,7 @@ function slugify(text) {
 /** Cidades-base de todos os guias, das que têm mais atrações para as que têm menos. */
 async function listCities() {
   const byCity = new Map();
-  const files = (await readdir(GUIDES_DIR)).filter((f) => /^[A-Z]{2}\.json$/.test(f));
+  const files = (await readdir(GUIDES_DIR)).filter((f) => /^[A-Z]{2}(-[A-Z]{2})?\.json$/.test(f));
   for (const file of files) {
     const guide = JSON.parse(await readFile(path.join(GUIDES_DIR, file), 'utf-8'));
     for (const place of guide.places) {

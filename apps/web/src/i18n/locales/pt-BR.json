@@ -878,7 +878,17 @@
       "HU": "Hungria",
       "PL": "Polônia",
       "CZ": "República Tcheca",
-      "PT": "Portugal"
+      "PT": "Portugal",
+      "BR": "Brasil",
+      "BR-AL": "Alagoas"
+    },
+    "notes": {
+      "tide": "Maré: {{note}}",
+      "tip": "Dica: {{tip}}"
+    },
+    "tide": {
+      "badge": "Depende da maré",
+      "maxHeight": "Depende da maré: até {{height}} m"
     },
     "profile": {
       "monthLabel": "Mês da viagem",
@@ -899,6 +909,7 @@
       "openingLabel": "Funcionamento",
       "costLabel": "Custo estimado",
       "free": "Gratuito",
+      "costUnknown": "Preço a confirmar",
       "durationLabel": "Tempo médio",
       "bookingLabel": "Reserva",
       "booking": {
@@ -926,6 +937,7 @@
         "regions": "Regiões",
         "practical": "Prático e dinheiro",
         "food": "Comida e cultura",
+        "history": "História",
         "media": "Filmes, séries, livros e música"
       },
       "crowd": {
@@ -948,6 +960,8 @@
       "currencyTitle": "Moeda e pagamentos",
       "transportTitle": "Como se locomover entre cidades",
       "borderTitle": "Fronteira, visto e documentos",
+      "tideTitle": "Como ler a maré",
+      "whereToSee": "Onde ver",
       "safetyTitle": "Segurança e cuidados",
       "connectivityTitle": "Chip / eSIM, tomadas e idioma",
       "foodTypes": {
@@ -1003,7 +1017,7 @@
       "mediaTiers": {
         "essential": {
           "title": "Essencial",
-          "hint": "Comece por aqui para entender o país."
+          "hint": "Comece por aqui para entender o destino."
         },
         "worthwhile": {
           "title": "Vale a pena",
@@ -1219,7 +1233,6 @@
     "overflowTitle": "{{count}} parada(s) vão para o Banco de Ideias:",
     "zeroTokensNote": "Motor matemático local · 0 tokens · Reversível com Desfazer (Ctrl+Z)",
     "applyBtn": "Aplicar no roteiro",
-    "tip": "Dica: {{tip}}",
     "applied": "Roteiro reorganizado.",
     "timeConflict": "Horário marcado bate com a parada anterior",
     "visitTime": "{{time}} de visita",

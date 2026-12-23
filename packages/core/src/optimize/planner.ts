@@ -11,6 +11,7 @@ import {
   type PlaceScoreResult,
   type PlaceSeasonality,
   type PlaceTravelerFit,
+  type PlaceTide,
   type TravelerScoringProfile,
 } from './scoring.js';
 
@@ -201,6 +202,7 @@ export interface CatalogPlaceCandidate {
   travelerFit?: PlaceTravelerFit | null;
   logistics?: PlaceLogistics | null;
   practicalTips?: string | null;
+  tide?: PlaceTide | null;
 }
 
 export interface RankedPlaceSuggestion {

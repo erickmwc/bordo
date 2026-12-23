@@ -36,7 +36,7 @@ import { Dialog, DialogContent } from '@/components/ui/dialog';
 import { db } from '@/db/database';
 import { batchUpdateRecords, createRecord } from '@/db/mutations';
 import { loadDownloadedRecommendations } from '@/features/discover/catalog';
-import { toCatalogCandidates } from '@/features/discover/catalogCandidates';
+import { guideNotes, toCatalogCandidates } from '@/features/discover/catalogCandidates';
 import { useTravelerPreferences } from '@/features/preferences/preferencesStore';
 import { cn } from '@/lib/utils';
 import { saveRainyPlanBSnapshot, type RainyPlanBSnapshot } from './rainyPlanStore';
@@ -341,9 +341,7 @@ export function RainyDayModal({
             durationMinutes: rec.logistics?.durationMinutes ?? 90,
             cost: null,
             currency: null,
-            notes: [rec.summary, rec.practicalTips ? `Dica: ${rec.practicalTips}` : null]
-              .filter(Boolean)
-              .join('\n\n'),
+            notes: guideNotes(rec, t),
             links: rec.wikipediaUrl ? [{ label: 'Wikipedia', url: rec.wikipediaUrl }] : [],
             attachmentIds: [],
             status: 'planned',

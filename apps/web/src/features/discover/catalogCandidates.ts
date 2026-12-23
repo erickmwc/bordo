@@ -2,7 +2,9 @@ import {
   newId,
   normalizeToPlaceCategory,
   type CatalogPlaceCandidate,
+  type PlaceLogistics,
 } from '@bordo/core';
+import type { TFunction } from 'i18next';
 import type { db as database } from '@/db/database';
 import type { Operation } from '@/db/mutations';
 import type { CountryRecommendationCatalog } from './catalog';
@@ -36,8 +38,30 @@ export function toCatalogCandidates(
       travelerFit: p.travelerFit ?? null,
       logistics: p.logistics ?? null,
       practicalTips: p.practicalTips ?? null,
+      tide: p.tide ?? null,
     })),
   );
+}
+
+/** `null` no guia é preço não confirmado, e não entrada gratuita. */
+export function formatCostLabel(logistics: PlaceLogistics, t: TFunction): string {
+  if (logistics.estimatedCost === null) return t('discover.score.costUnknown');
+  if (!logistics.estimatedCost || logistics.estimatedCost === '0') return t('discover.score.free');
+  return `${logistics.estimatedCost} ${logistics.currency || ''}`.trim();
+}
+
+/** Anotação da parada criada a partir do guia: resumo, aviso de maré e dica. */
+export function guideNotes(
+  rec: Pick<CatalogPlaceCandidate, 'summary' | 'practicalTips' | 'tide'>,
+  t: TFunction,
+): string {
+  return [
+    rec.summary,
+    rec.tide ? t('discover.notes.tide', { note: rec.tide.note }) : null,
+    rec.practicalTips ? t('discover.notes.tip', { tip: rec.practicalTips }) : null,
+  ]
+    .filter(Boolean)
+    .join('\n\n');
 }
 
 /**

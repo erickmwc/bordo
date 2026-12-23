@@ -54,7 +54,7 @@ import { Dialog, DialogContent } from '@/components/ui/dialog';
 import { db } from '@/db/database';
 import { commitOperations, undoManager, type Operation } from '@/db/mutations';
 import { loadAllRecommendations } from '@/features/discover/catalog';
-import { placeForCandidate, toCatalogCandidates } from '@/features/discover/catalogCandidates';
+import { guideNotes, placeForCandidate, toCatalogCandidates } from '@/features/discover/catalogCandidates';
 import { PreferencesPanel, PreferencesSummary } from '@/features/preferences/PreferencesPanel';
 import { useTravelerPreferences } from '@/features/preferences/preferencesStore';
 import { cn } from '@/lib/utils';
@@ -541,12 +541,7 @@ export function AutoPlanModal({
             title: rec.name,
             cost: null,
             currency: null,
-            notes: [
-              rec.summary,
-              rec.practicalTips ? t('autoPlan.tip', { tip: rec.practicalTips }) : null,
-            ]
-              .filter(Boolean)
-              .join('\n\n'),
+            notes: guideNotes(rec, t),
             links: rec.wikipediaUrl ? [{ label: 'Wikipedia', url: rec.wikipediaUrl }] : [],
             attachmentIds: [],
             status: 'planned',

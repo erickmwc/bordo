@@ -54,7 +54,7 @@ export function buildCountriesIndex() {
 
   const files = fs
     .readdirSync(REC_DIR)
-    .filter((f) => /^[A-Z]{2}\.json$/.test(f))
+    .filter((f) => /^[A-Z]{2}(-[A-Z]{2})?\.json$/.test(f))
     .sort();
 
   const countries = [];
@@ -64,7 +64,9 @@ export function buildCountriesIndex() {
     const rawBuffer = fs.readFileSync(filePath);
     const rawText = rawBuffer.toString('utf8');
     const data = JSON.parse(rawText);
-    const code = String(data.countryCode || file.slice(0, 2)).toUpperCase();
+    const countryCode = String(data.countryCode || file.slice(0, 2)).toUpperCase();
+    // Guia de um estado ("BR-AL"): o app o escolhe pela posição da cidade, não só pelo país
+    const code = String(data.guideCode || countryCode).toUpperCase();
     const contentHash = crypto.createHash('sha256').update(rawBuffer).digest('hex');
 
     const overview = data.overview ?? null;
@@ -74,8 +76,9 @@ export function buildCountriesIndex() {
 
     countries.push({
       code,
+      ...(data.guideCode ? { countryCode, bounds: data.bounds } : {}),
       name: data.countryName || code,
-      continent: CONTINENT_BY_COUNTRY[code] || 'Mundo',
+      continent: CONTINENT_BY_COUNTRY[countryCode] || 'Mundo',
       schemaVersion: data.schemaVersion || 'bordo-country-v1',
       hasFullGuide,
       placesCount: Array.isArray(data.places) ? data.places.length : 0,

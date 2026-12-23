@@ -1,6 +1,6 @@
 {
   "schemaVersion": "bordo-countries-index-v1",
-  "generatedAt": "2026-12-23T18:38:41.910Z",
+  "generatedAt": "2026-12-23T22:37:33.184Z",
   "countries": [
     {
       "code": "HU",
@@ -91,6 +91,28 @@
       "sizeKb": 1160,
       "contentHash": "17fd58ce43299b3b3357509ed9ce7044a3398864f807600cf942f9a28f5d5475",
       "generatedAt": "2026-12-23T18:14:03.476Z"
+    },
+    {
+      "code": "BR-AL",
+      "countryCode": "BR",
+      "bounds": {
+        "south": -10.51,
+        "west": -38.3,
+        "north": -8.8,
+        "east": -35.07
+      },
+      "name": "Alagoas",
+      "continent": "América do Sul",
+      "schemaVersion": "bordo-country-master-v2",
+      "hasFullGuide": true,
+      "placesCount": 161,
+      "regionsCount": 7,
+      "foodCount": 28,
+      "mediaCount": 21,
+      "sizeBytes": 602957,
+      "sizeKb": 589,
+      "contentHash": "d52fc03d7d9b7e53fc6d2136316482f9f48c2d2c1eed97776e68ca031de78a5a",
+      "generatedAt": "2026-12-23T22:37:33.083Z"
     }
   ]
 }

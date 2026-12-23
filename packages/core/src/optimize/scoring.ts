@@ -59,12 +59,22 @@ export interface PlaceTravelerFit {
   wheelchairFriendly: boolean;
 }
 
+/** Lugar que só funciona, ou só vale a visita, conforme a maré */
+export interface PlaceTide {
+  dependsOnTide: boolean;
+  /** Altura máxima da maré baixa, em metros; `null` quando não há limite divulgado */
+  maxHeightM: number | null;
+  note: string;
+  source?: string | null;
+}
+
 export interface PlaceLogistics {
   durationMinutes: number;
   tripBlock: 'quick' | 'half_day' | 'full_day' | 'evening';
   bestTimeOfDay: string[];
   crowdingLevel: 'low' | 'medium' | 'high';
-  estimatedCost: string;
+  /** "0" = grátis; `null` = preço não confirmado */
+  estimatedCost: string | null;
   currency: string;
   advanceBooking: 'none' | 'recommended' | 'required';
   openingPattern: string;
@@ -75,6 +85,8 @@ export interface PlaceLogistics {
 
 export interface ScorablePlace {
   category: string;
+  /** Define a estação do ano em cada hemisfério */
+  lat?: number;
   /** Nome e resumo refinam os temas do lugar (ver `classifyPlaceThemes`) */
   name?: string;
   localName?: string | null;
@@ -147,11 +159,12 @@ const MONTH_SHORT_PT = [
   'dez',
 ];
 
-export function monthToNorthernSeason(month: number): SeasonKey {
-  if (month === 3 || month === 4 || month === 5) return 'spring';
-  if (month === 6 || month === 7 || month === 8) return 'summer';
-  if (month === 9 || month === 10 || month === 11) return 'autumn';
-  return 'winter';
+const NORTHERN_SEASONS: readonly SeasonKey[] = ['winter', 'spring', 'summer', 'autumn'];
+
+/** Estação do mês no lugar: ao sul do equador (latitude negativa), dezembro é verão. */
+export function monthToSeason(month: number, lat = 0): SeasonKey {
+  const quarter = Math.floor((month % 12) / 3);
+  return NORTHERN_SEASONS[(quarter + (lat < 0 ? 2 : 0)) % 4]!;
 }
 
 export function getMonthShortLabelPt(month: number): string {
@@ -357,7 +370,7 @@ export function scorePlaceForTraveler(
     if (profile.month !== null && profile.month >= 1 && profile.month <= 12) {
       const m = profile.month;
       const monthLabel = getMonthShortLabelPt(m);
-      const seasonKey = monthToNorthernSeason(m);
+      const seasonKey = monthToSeason(m, place.lat);
       seasonNote = sea.seasonalNotes?.[seasonKey] ?? null;
 
       if (sea.bestMonths.includes(m)) {

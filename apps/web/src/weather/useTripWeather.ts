@@ -9,7 +9,7 @@ import {
   type Trip,
 } from '@bordo/core';
 import { db } from '@/db/database';
-import { getLocalCountryPack } from '@/features/discover/catalog';
+import { getLocalGuideFor } from '@/features/discover/catalog';
 import { shiftDate } from '@/features/trips/tripDraft';
 import { useToday } from '@/lib/useToday';
 import { forecastKey, readForecast, refreshForecast } from './openMeteo';
@@ -108,20 +108,16 @@ export function useTripWeather(
     return new Map(rows.flatMap((row) => (row ? [[row.key, readForecast(row.value)] as const] : [])));
   }, [reachable]);
 
-  const countryCodes = useMemo(
-    () => [...new Set(sortedCities.map((c) => c.countryCode.toUpperCase()))].sort().join(','),
-    [sortedCities],
-  );
   const typicalByMonth = useLiveQuery(async () => {
     const result = new Map<string, { min: number; max: number }>();
-    for (const code of countryCodes.split(',').filter(Boolean)) {
-      const pack = await getLocalCountryPack(code);
-      for (const month of pack?.overview?.monthlyCalendar ?? []) {
-        result.set(`${code}:${month.month}`, month.avgTempC);
+    for (const city of sortedCities) {
+      const guide = await getLocalGuideFor(city);
+      for (const month of guide?.overview?.monthlyCalendar ?? []) {
+        result.set(`${city.id}:${month.month}`, month.avgTempC);
       }
     }
     return result;
-  }, [countryCodes]);
+  }, [sortedCities]);
 
   const days = useMemo<TripDayWeather[]>(
     () =>
@@ -142,9 +138,7 @@ export function useTripWeather(
                 ? 'improved'
                 : null,
           typical: destination
-            ? (typicalByMonth?.get(
-                `${destination.countryCode.toUpperCase()}:${Number(date.slice(5, 7))}`,
-              ) ?? null)
+            ? (typicalByMonth?.get(`${destination.id}:${Number(date.slice(5, 7))}`) ?? null)
             : null,
         };
       }),

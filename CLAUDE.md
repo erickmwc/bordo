@@ -22,12 +22,14 @@ Este arquivo orienta automaticamente o **Claude Code** (e qualquer assistente) a
 
 ## Estado atual (atualizado em dez/2026)
 - **Fases 0 a 4:** concluídas (roteiro, mapa offline, reservas, documentos brilho máximo, checklists, saúde, gastos/câmbio honesto/carteira, Modo Hoje, GPS + Passos + Fotos EXIF, APK Android).
-- **Etapa 5:** concluída — todos os **5 países da rota 2027** (`HU`: 702, `CZ`: 649, `BA`: 600, `PL`: 492, `RS`: 339) + `PT` (fora da rota): 669 = **3.451 lugares, 2.740 com foto verificada (faltam as dos 42 lugares novos da Sérvia e todas as de Portugal)** + **138 obras culturais (92 com capa/pôster; faltam as 24 de Portugal, a de *The Death of Yugoslavia* e as das 20 séries novas)** + links JustWatch BR, Trailer, Goodreads, Spotify e YouTube Music.
+- **Etapa 5:** concluída — todos os **5 países da rota 2027** (`HU`: 702, `CZ`: 649, `BA`: 600, `PL`: 492, `RS`: 339) + `PT` (fora da rota): 669 + `BR-AL` (Alagoas): 161 = **3.612 lugares, 2.740 com foto verificada (faltam as dos 42 lugares novos da Sérvia e todas as de Portugal e de Alagoas)** + **159 obras culturais (92 com capa/pôster; faltam as 24 de Portugal, as 21 de Alagoas, a de *The Death of Yugoslavia* e as das 20 séries novas)** + links JustWatch BR, Trailer, Goodreads, Spotify e YouTube Music.
 - **Etapa 6 (6.1, 6.2, 6.3):** concluída — índice leve `apps/web/public/recommendations/countries-index.json` (~2,3 KB) com hashes SHA-256, pacotes sob demanda por país (proteção anti-roaming no celular/Safari), modal `Guias offline`.
 - **Edição e segurança dos dados:** editar/excluir viagens, cidades, reservas e documentos; cópia de segurança com restauração (Configurações).
+- **Brasil, um guia por estado:** código `BR-<UF>` (`BR-AL`; `AL` sozinho é a Albânia). Os lugares guardam `countryCode: "BR"` + `guideCode`, e o app escolhe o guia pela posição da cidade (`guideCodesForPoint` e `bounds` no índice). Para filtrar ou comparar guias, use `guideCodeOf`, nunca `countryCode`. As estações seguem o hemisfério (`monthToSeason`).
+- **Maré:** `tide` no lugar (selo, limite e aviso na anotação da parada, via `guideNotes`) e `practicalInfo.tideGuide`. O Autoplanejar ainda não calcula a hora da maré. `historyTimeline` vira a aba História do guia.
 - **Mapas offline prontos:** `scripts/build-offline-maps.mjs` recorta as cidades-base dos guias na publicação (renovados todo mês) e o app baixa os arquivos de `/offline-maps/`, sem servidor próprio.
 - **Local certo e tempo do dia:** reservas com link do Google Maps e do Airbnb/Booking e posição exata (`reservationLocation.ts`; o centro da cidade é só um quebra-galho); links do Maps sempre por `buildGoogleMapsPlaceUrl`. O tempo do dia (visitas + deslocamentos + folgas) vem de `estimateDayLoad` tanto no Autoplanejar quanto no Roteiro.
-- **Obras com ordem para assistir:** `relevance` (nota 0–100, grupo e ordem) e `availability` (onde achar no Brasil, sem preço, com a data da consulta) em `culturalMedia`; prontas nos 5 países da rota; **falta `PT`** (prompt em `docs/prompts/SERIES_E_RELEVANCIA.txt`).
+- **Obras com ordem para assistir:** `relevance` (nota 0–100, grupo e ordem) e `availability` (onde achar no Brasil, sem preço, com a data da consulta) em `culturalMedia`; prontas nos 5 países da rota e em Alagoas; **falta `PT`** (prompt em `docs/prompts/SERIES_E_RELEVANCIA.txt`).
 - **Sugestão automática:** `logistics.autoSuggest: false` marca visita combinada, evento e casa com programação; `canAutoSuggest` (`themes.ts`) deixa esses lugares e os de temporada curta fora do Autoplanejar e do Plano B. Continuam no Descobrir.
 - **Gosto e limites de quem viaja:** `packages/core/src/optimize/themes.ts` (temas, evitar, esforço, joias escondidas), guardados por viagem em `sync_meta` (`traveler_prefs:`) e usados no Descobrir, no Autoplanejar e no Plano B.
 - **Joias escondidas:** só lugares com `gem.why`, vindos de `regions/hidden-gems*.json` (curadoria separada; prompts em `docs/prompts/`). Nunca derivar joia de `scores.hiddenGem`.
@@ -45,7 +47,7 @@ pnpm test                                                 # Vitest (core, tiles 
 VITE_BASE_PATH=/bordo/ pnpm --filter @bordo/web build     # validar build do GitHub Pages
 pnpm build                                                # build completo do monorepo
 pnpm --filter @bordo/web exec playwright test             # testes E2E (desktop 1440px + mobile 390px)
-pnpm country:build <CC>                                   # compilar/enriquecer país (ex.: HU, CZ, BA, PL, RS) + atualiza countries-index.json; `--offline` não busca fotos
+pnpm country:build <CC>                                   # compilar/enriquecer país (ex.: HU, CZ, BA, PL, RS, BR-AL) + atualiza countries-index.json; `--offline` não busca fotos
 pnpm maps:build --out offline-maps                         # recortar os mapas offline das cidades (precisa do go-pmtiles)
 pnpm countries:index                                      # regenerar apenas countries-index.json
 ```

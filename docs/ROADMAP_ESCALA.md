@@ -15,7 +15,8 @@ Este documento organiza, em português simples, o plano estratégico para evolui
   - **Polônia (`PL`):** 492 lugares · 6 regiões · 26 itens gastronômicos · 22 obras culturais (18/22 capas)
   - **Sérvia (`RS`):** 339 lugares (18 joias escondidas) · 5 regiões · 24 itens gastronômicos · 23 obras culturais (18/23 capas)
   - **Portugal (`PT`, fora da rota 2027):** 669 lugares · 7 regiões (com Madeira e Açores) · 28 itens gastronômicos · 24 obras culturais, ainda sem fotos, capas nem ordem para assistir
-  - *(Total atual v2: **3.451 lugares**, **2.740 com foto verificada** (faltam os 42 novos da Sérvia e os 669 de Portugal) · 33 regiões · 161 sabores/experiências · **138 obras culturais, 92 com capa/pôster**)*
+  - **Alagoas (`BR-AL`, primeiro guia por estado do Brasil):** 161 lugares (9 joias) · 7 regiões · 28 itens gastronômicos · 21 obras culturais com ordem para assistir · 13 marcos de história · 16 lugares com aviso de maré; ainda sem fotos nem capas
+  - *(Total atual v2: **3.612 lugares**, **2.740 com foto verificada** (faltam os 42 novos da Sérvia, os 669 de Portugal e os 161 de Alagoas) · 40 regiões · 189 sabores/experiências · **159 obras culturais, 92 com capa/pôster**)*
 
 ---
 
@@ -33,7 +34,7 @@ Este documento organiza, em português simples, o plano estratégico para evolui
     - **Música:** **"Spotify"** + **"YouTube Music"**.
   - [x] Preenchido `culturalMedia` completo em **todos os 5 países** (`HU`, `CZ`, `BA`, `PL` e `RS`).
 
-- [x] **5.5 — Séries e ordem para assistir:** 2 a 4 séries por país e nota editorial 0–100 (história 40, ligação com os lugares 25, importância cultural 20, facilidade 15) em três grupos: Essencial, Vale a pena e Se sobrar tempo. Pronto nos 5 países da rota (falta PT); faltam as capas das 20 séries novas.
+- [x] **5.5 — Séries e ordem para assistir:** 2 a 4 séries por país e nota editorial 0–100 (história 40, ligação com os lugares 25, importância cultural 20, facilidade 15) em três grupos: Essencial, Vale a pena e Se sobrar tempo. Pronto nos 5 países da rota e em Alagoas (falta PT); faltam as capas das 20 séries novas.
 
 ---
 
@@ -48,7 +49,7 @@ Este documento organiza, em português simples, o plano estratégico para evolui
   - Download atômico com conferência **SHA-256** + pedido de armazenamento persistente (`navigator.storage.persist()`) + selo único **"Pronto para usar sem internet"**;
   - Modal **"Guias offline"** para baixar, atualizar ou remover países com segurança (mostrando espaço liberado e preservando 100% das paradas e notas do roteiro).
 - [x] **6.3 — Linha de Produção Contínua de Novos Países:**
-  - Qualquer novo país (ex.: Itália, Japão, Portugal, Argentina, Croácia, Grécia) entra só colocando `data/countries/<CC>/` e rodando `pnpm country:build <CC>` (gera `<CC>.json` + atualiza `countries-index.json` automaticamente, zero alteração de código no app!).
+  - Qualquer novo país (ex.: Itália, Japão, Portugal, Argentina, Croácia, Grécia) entra só colocando `data/countries/<CC>/` e rodando `pnpm country:build <CC>` (gera `<CC>.json` + atualiza `countries-index.json` automaticamente, zero alteração de código no app!). No Brasil, cada estado é um guia: `data/countries/BR-<UF>/` e `pnpm country:build BR-<UF>`; o app o escolhe pela posição da cidade.
   - **Regra obrigatória para todos os próximos prompts de países:** a seção `culturalMedia` deve incluir **séries** (`type: "series"`) além de filmes, documentários, livros e música (mínimo sugerido: 2–4 séries relevantes passadas ou filmadas no país, além dos filmes, livros e álbuns/artistas).
 - [ ] **6.4 — Rede de Segurança Mundial:**
   - Manter busca aberta gratuita (OpenStreetMap/Photon + Wikipédia) no botão "+ Adicionar parada" para qualquer cidadezinha do planeta que ainda não tenha guia editorial v2.

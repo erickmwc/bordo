@@ -20,6 +20,7 @@ import {
   Search,
   SlidersHorizontal,
   Sparkles,
+  Waves,
 } from 'lucide-react';
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
@@ -59,6 +60,8 @@ import {
   detectTripCountryCodes,
   downloadCountryPack,
   formatCountryNamePt,
+  guideCodeOf,
+  guideCodesForPoint,
   formatPackSize,
   listDownloadedCountryPacks,
   loadAllRecommendations,
@@ -70,6 +73,7 @@ import {
   type FameTier,
   type RecommendationPlace,
 } from './catalog';
+import { formatCostLabel, guideNotes } from './catalogCandidates';
 import { CountryGuideModal } from './CountryGuideModal';
 import { DiscoverMap } from './DiscoverMap';
 import { OfflineGuidesModal } from './OfflineGuidesModal';
@@ -202,7 +206,7 @@ export function DiscoverPage() {
   const [creditsOpen, setCreditsOpen] = useState(false);
 
   // Países necessários pela viagem (destinos + paradas individuais!)
-  const { tripCountryCodes, tripStopsByCountry } = useMemo(() => {
+  const { tripCodesKey, tripStopsByCountry } = useMemo(() => {
     const placeMap = new Map((places ?? []).map((p) => [p.id, p]));
     const tripPlaces: typeof places = [];
     const stopsCount = new Map<string, number>();
@@ -213,16 +217,22 @@ export function DiscoverPage() {
       if (!pl) continue;
       tripPlaces.push(pl);
       if (pl.countryCode) {
-        const cc = pl.countryCode.toUpperCase();
-        stopsCount.set(cc, (stopsCount.get(cc) ?? 0) + 1);
+        for (const code of guideCodesForPoint(
+          { countryCode: pl.countryCode, lat: pl.lat, lng: pl.lng },
+          indexEntries,
+        )) {
+          stopsCount.set(code, (stopsCount.get(code) ?? 0) + 1);
+        }
       }
     }
 
     return {
-      tripCountryCodes: detectTripCountryCodes(destinations ?? [], tripPlaces),
+      tripCodesKey: detectTripCountryCodes(destinations ?? [], tripPlaces, indexEntries).join(','),
       tripStopsByCountry: stopsCount,
     };
-  }, [destinations, itineraryItems, places]);
+  }, [destinations, itineraryItems, places, indexEntries]);
+  // Só muda quando os guias da viagem mudam: recarregar o índice não pode recomeçar a carga
+  const tripCountryCodes = useMemo(() => tripCodesKey.split(',').filter(Boolean), [tripCodesKey]);
 
   const reloadCatalogsState = useCallback(
     async (opts?: { allowAutoDownload?: boolean }) => {
@@ -290,7 +300,7 @@ export function DiscoverPage() {
 
   const activeCountryCatalog = useMemo(() => {
     if (countryFilter === 'all') return null;
-    return catalogs.find((c) => c.countryCode === countryFilter) ?? null;
+    return catalogs.find((c) => guideCodeOf(c) === countryFilter) ?? null;
   }, [catalogs, countryFilter]);
 
   const availableRegions = useMemo(() => {
@@ -301,7 +311,7 @@ export function DiscoverPage() {
   const availableCities = useMemo(() => {
     const counts = new Map<string, number>();
     for (const p of allPlaces) {
-      if (countryFilter !== 'all' && p.countryCode !== countryFilter) continue;
+      if (countryFilter !== 'all' && guideCodeOf(p) !== countryFilter) continue;
       if (regionFilter !== 'all' && p.regionId !== regionFilter) continue;
       const key = p.baseCity || p.city;
       counts.set(key, (counts.get(key) ?? 0) + 1);
@@ -315,7 +325,7 @@ export function DiscoverPage() {
     if (cityFilter === 'all') return false;
     return allPlaces.some(
       (p) =>
-        (countryFilter === 'all' || p.countryCode === countryFilter) &&
+        (countryFilter === 'all' || guideCodeOf(p) === countryFilter) &&
         ((p.baseCity || p.city) === cityFilter || p.city === cityFilter) &&
         p.isOutsideBaseCity,
     );
@@ -325,7 +335,7 @@ export function DiscoverPage() {
   const locatedPlaces = useMemo(() => {
     const q = searchText.trim().toLowerCase();
     return allPlaces.filter((p) => {
-      if (countryFilter !== 'all' && p.countryCode !== countryFilter) return false;
+      if (countryFilter !== 'all' && guideCodeOf(p) !== countryFilter) return false;
       if (regionFilter !== 'all' && p.regionId !== regionFilter) return false;
       if (cityFilter !== 'all') {
         const matchesBase = (p.baseCity || p.city) === cityFilter || p.city === cityFilter;
@@ -452,10 +462,6 @@ export function DiscoverPage() {
         .sort((a, b) => (a.orderKey < b.orderKey ? -1 : a.orderKey > b.orderKey ? 1 : 0));
       const lastKey = dayItems[dayItems.length - 1]?.orderKey ?? null;
 
-      const combinedNotes = [rec.summary, rec.practicalTips ? `Dica: ${rec.practicalTips}` : null]
-        .filter(Boolean)
-        .join('\n\n');
-
       await createRecord(
         'itinerary_items',
         {
@@ -469,7 +475,7 @@ export function DiscoverPage() {
           durationMinutes: rec.logistics?.durationMinutes ?? 90,
           cost: null,
           currency: null,
-          notes: combinedNotes,
+          notes: guideNotes(rec, t),
           links: rec.wikipediaUrl ? [{ label: 'Wikipedia', url: rec.wikipediaUrl }] : [],
           attachmentIds: [],
           status: 'planned',
@@ -577,7 +583,7 @@ export function DiscoverPage() {
     setCityFilter('all');
     if (nextCode === 'all') return;
 
-    const alreadyLoaded = catalogs.some((c) => c.countryCode === nextCode);
+    const alreadyLoaded = catalogs.some((c) => guideCodeOf(c) === nextCode);
     if (alreadyLoaded) return;
 
     const entry = indexEntries.find((e) => e.code === nextCode) ?? null;
@@ -793,12 +799,12 @@ export function DiscoverPage() {
             <div className="flex flex-wrap items-center gap-1.5 shrink-0">
               {richCatalogs.map((cat) => (
                 <Button
-                  key={cat.countryCode}
+                  key={guideCodeOf(cat)}
                   type="button"
                   size="sm"
                   variant="secondary"
                   onClick={() => setGuideCatalog(cat)}
-                  data-testid={`discover-open-country-guide-${cat.countryCode}`}
+                  data-testid={`discover-open-country-guide-${guideCodeOf(cat)}`}
                 >
                   <Compass className="h-3.5 w-3.5" />
                   {cat.countryName}
@@ -1341,12 +1347,7 @@ function DiscoverPlaceCard({
   const { t } = useTranslation();
   const [imgFailed, setImgFailed] = useState(false);
 
-  const costLabel =
-    place.logistics && place.logistics.estimatedCost && place.logistics.estimatedCost !== '0'
-      ? `${place.logistics.estimatedCost} ${place.logistics.currency || ''}`.trim()
-      : place.logistics
-        ? t('discover.score.free')
-        : null;
+  const costLabel = place.logistics ? formatCostLabel(place.logistics, t) : null;
 
   return (
     <Card
@@ -1422,6 +1423,12 @@ function DiscoverPlaceCard({
               <span>·</span>
               <span>{t(`discover.categories.${place.category}`)}</span>
             </div>
+            {place.tide && (
+              <Badge variant="amber" className="mt-1.5 text-[10px]">
+                <Waves className="h-2.5 w-2.5" />
+                {t('discover.tide.badge')}
+              </Badge>
+            )}
           </div>
 
           {/* Motivos e alertas da nota 0-100 */}

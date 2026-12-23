@@ -137,6 +137,74 @@ test.describe('Local certo no mapa e tempo do dia', () => {
     await expect(page.getByTestId('media-order-hint')).toHaveCount(0);
   });
 
+  test('viagem a Maceió usa o guia de Alagoas, com maré e história', async ({ page }, testInfo) => {
+    const shot = (name: string) =>
+      page.screenshot({ path: `${SCREENSHOT_DIR}/alagoas-${name}-${testInfo.project.name}.png` });
+    const demoId = await openDemoTrip(page);
+    await page.goto(`/trips/${demoId}/discover`);
+    await page.getByTestId('discover-country-select').selectOption('BR-AL');
+    await expect(page.getByTestId('discover-results-count')).toContainText('161');
+
+    // A cidade vem do guia baixado, sem internet
+    await page.goto('/');
+    await page.getByTestId('new-trip-btn').first().click();
+    await page.getByTestId('wizard-title-input').fill('Alagoas');
+    await page.getByTestId('wizard-start-date').fill('2027-01-11');
+    await page.getByTestId('wizard-end-date').fill('2027-01-14');
+    await page.getByTestId('wizard-next-1').click();
+    await page.getByTestId('wizard-city-search').fill('Maceió');
+    await page.getByTestId('city-result').first().click();
+    await expect(page.getByTestId('city-row-Maceió')).toBeVisible();
+    await page.getByTestId('wizard-next-2').click();
+    await page.getByTestId('wizard-create-btn').click();
+    await expect(page).toHaveURL(/\/trips\/(?!$)/);
+    await expect.poll(() => page.url()).not.toContain(demoId);
+    const tripId = page.url().match(/\/trips\/([^/?]+)/)![1]!;
+
+    await page.goto(`/trips/${tripId}/discover`);
+    await expect(page.getByTestId('discover-offline-ready-pill')).toContainText('Alagoas');
+    await page.getByTestId('discover-country-select').selectOption('BR-AL');
+    await expect(page.getByTestId('discover-results-count')).toContainText('161');
+    await page.getByTestId('discover-open-country-guide-btn').click();
+    await expect(page.getByRole('dialog')).toContainText('Guia completo: Alagoas');
+    await page.getByTestId('guide-tab-practical').click();
+    await expect(page.getByTestId('guide-tide')).toContainText('Porto de Maceió');
+    await page.getByTestId('guide-tide').scrollIntoViewIfNeeded();
+    await shot('mare');
+    await page.getByTestId('guide-tab-history').click();
+    await expect(page.getByTestId('guide-history-panel').locator('li')).toHaveCount(13);
+    await shot('historia');
+    await page.getByTestId('guide-tab-media').click();
+    await expect(page.getByTestId('guide-media-panel').locator('h4').first()).toContainText(
+      '1. Angola Janga',
+    );
+    await page.keyboard.press('Escape');
+
+    await page.getByTestId('discover-search-input').fill('Galés');
+    const pool = 'maragogi-piscinas-naturais-das-gales';
+    await expect(page.getByTestId(`discover-card-${pool}`)).toContainText('Depende da maré');
+    await page.getByTestId(`discover-details-${pool}`).click();
+    const tide = page.getByTestId('place-tide');
+    await expect(tide).toContainText('até 0,6 m');
+    // Janeiro é verão em Alagoas
+    await expect(page.getByTestId('discover-place-detail-modal')).toContainText('Como é nessa estação');
+    await tide.scrollIntoViewIfNeeded();
+    await shot('piscina');
+    await page.keyboard.press('Escape');
+    await page.getByTestId(`discover-add-ideas-${pool}`).click();
+    await expect(page.getByTestId('discover-added-toast')).toBeVisible();
+
+    await page.goto(`/trips/${tripId}?date=2027-01-12`);
+    await page.getByTestId('day-auto-plan-btn').click();
+    await expect(page.getByTestId('auto-plan-apply-btn')).toBeEnabled();
+    await expect(
+      page.getByTestId('auto-plan-day-2027-01-12').locator('ol > li').nth(1),
+    ).toBeVisible();
+    await shot('autoplanejar');
+    await page.getByTestId('auto-plan-apply-btn').click();
+    await expect(page.getByTestId('auto-plan-modal-body')).toHaveCount(0);
+  });
+
   test('a série da BBC sobre a Iugoslávia está nos guias da Sérvia e da Bósnia', async ({
     request,
   }) => {

@@ -12,6 +12,7 @@ import {
   Sparkles,
   Ticket,
   Gem,
+  Waves,
 } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { buildGoogleMapsPlaceUrl, getMonthShortLabelPt, type PlaceScoreResult } from '@bordo/core';
@@ -19,6 +20,7 @@ import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Dialog, DialogContent } from '@/components/ui/dialog';
 import type { RecommendationPlace } from './catalog';
+import { formatCostLabel } from './catalogCandidates';
 
 function formatMinutesLabel(minutes: number): string {
   const h = Math.floor(minutes / 60);
@@ -53,10 +55,7 @@ export function PlaceDetailModal({
   if (!place || !scoreResult) return null;
 
   const gmapsUrl = buildGoogleMapsPlaceUrl(place);
-  const costLabel =
-    !place.logistics?.estimatedCost || place.logistics.estimatedCost === '0'
-      ? t('discover.score.free')
-      : `${place.logistics.estimatedCost} ${place.logistics.currency || ''}`.trim();
+  const costLabel = place.logistics ? formatCostLabel(place.logistics, t) : null;
 
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
@@ -250,6 +249,23 @@ export function PlaceDetailModal({
                   )}
                 </div>
               </div>
+            </div>
+          )}
+
+          {place.tide && (
+            <div
+              className="rounded-2xl border border-amber/40 bg-amber-soft/60 p-3.5 space-y-1 text-xs"
+              data-testid="place-tide"
+            >
+              <p className="flex items-center gap-1.5 font-semibold text-ink">
+                <Waves className="h-3.5 w-3.5 text-amber" />
+                {place.tide.maxHeightM === null
+                  ? t('discover.tide.badge')
+                  : t('discover.tide.maxHeight', {
+                      height: place.tide.maxHeightM.toLocaleString('pt-BR'),
+                    })}
+              </p>
+              <p className="leading-relaxed text-ink">{place.tide.note}</p>
             </div>
           )}
 

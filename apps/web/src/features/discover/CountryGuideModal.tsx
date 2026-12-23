@@ -9,6 +9,7 @@ import {
   Film,
   Globe,
   Headphones,
+  Landmark,
   MapPin,
   Music,
   Play,
@@ -18,6 +19,7 @@ import {
   Train,
   Tv,
   Utensils,
+  Waves,
 } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
@@ -25,11 +27,14 @@ import { getMonthShortLabelPt } from '@bordo/core';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Dialog, DialogContent } from '@/components/ui/dialog';
-import type {
-  CountryCulturalMediaItem,
-  CountryFoodCultureItem,
-  CountryRecommendationCatalog,
+import {
+  guideCodeOf,
+  type CountryCulturalMediaItem,
+  type CountryFoodCultureItem,
+  type CountryRecommendationCatalog,
 } from './catalog';
+
+type GuideTab = 'calendar' | 'regions' | 'practical' | 'food' | 'history' | 'media';
 
 const FOOD_TYPES: Array<'all' | CountryFoodCultureItem['type']> = [
   'all',
@@ -60,12 +65,10 @@ export function CountryGuideModal({
   onOpenChange: (open: boolean) => void;
   catalog: CountryRecommendationCatalog | null;
   initialMonth: number | null;
-  onSelectRegion: (countryCode: string, regionId: string) => void;
+  onSelectRegion: (guideCode: string, regionId: string) => void;
 }) {
   const { t } = useTranslation();
-  const [tab, setTab] = useState<'calendar' | 'regions' | 'practical' | 'food' | 'media'>(
-    'calendar',
-  );
+  const [tab, setTab] = useState<GuideTab>('calendar');
   const [selectedMonth, setSelectedMonth] = useState<number>(initialMonth ?? 5);
   const [foodFilter, setFoodFilter] = useState<'all' | CountryFoodCultureItem['type']>('all');
   const [mediaFilter, setMediaFilter] = useState<string>('all');
@@ -75,14 +78,19 @@ export function CountryGuideModal({
     () => overview?.culturalMedia ?? [],
     [overview?.culturalMedia],
   );
+  const history = overview?.historyTimeline ?? [];
+  const historyCount = history.length;
 
-  // Ao trocar de país no modal, evitar ficar preso na aba media se o outro país ainda não tiver
+  // Ao trocar de país no modal, evitar ficar preso numa aba que o outro guia não tem
   useEffect(() => {
-    if (tab === 'media' && culturalMedia.length === 0) {
+    if (
+      (tab === 'media' && culturalMedia.length === 0) ||
+      (tab === 'history' && historyCount === 0)
+    ) {
       setTab('calendar');
     }
     setMediaFilter('all');
-  }, [catalog?.countryCode, culturalMedia.length, tab]);
+  }, [catalog, culturalMedia.length, historyCount, tab]);
 
   const activeMonthInfo = useMemo(() => {
     if (!overview) return null;
@@ -120,13 +128,12 @@ export function CountryGuideModal({
 
   if (!catalog || !overview) return null;
 
-  const tabs: Array<
-    readonly ['calendar' | 'regions' | 'practical' | 'food' | 'media', typeof Calendar]
-  > = [
+  const tabs: Array<readonly [GuideTab, typeof Calendar]> = [
     ['calendar', Calendar],
     ['regions', Compass],
     ['practical', ShieldAlert],
     ['food', Utensils],
+    ...(historyCount > 0 ? ([['history', Landmark]] as const) : []),
     ...(culturalMedia.length > 0 ? ([['media', Clapperboard]] as const) : []),
   ];
 
@@ -316,7 +323,7 @@ export function CountryGuideModal({
                       size="sm"
                       variant="secondary"
                       onClick={() => {
-                        onSelectRegion(catalog.countryCode, region.id);
+                        onSelectRegion(guideCodeOf(catalog), region.id);
                         onOpenChange(false);
                       }}
                     >
@@ -366,8 +373,23 @@ export function CountryGuideModal({
                   <ShieldAlert className="h-4 w-4 text-terracotta" />
                   {t('discover.guide.safetyTitle')}
                 </h4>
-                <p className="text-ink">{overview.practicalInfo.safetyNotes}</p>
+                <p className="whitespace-pre-line text-ink">{overview.practicalInfo.safetyNotes}</p>
               </div>
+
+              {overview.practicalInfo.tideGuide && (
+                <div
+                  className="rounded-2xl border border-line bg-paper/70 p-4 space-y-1.5"
+                  data-testid="guide-tide"
+                >
+                  <h4 className="font-serif text-sm font-bold text-ink flex items-center gap-1.5">
+                    <Waves className="h-4 w-4 text-terracotta" />
+                    {t('discover.guide.tideTitle')}
+                  </h4>
+                  <p className="whitespace-pre-line text-ink-muted">
+                    {overview.practicalInfo.tideGuide}
+                  </p>
+                </div>
+              )}
 
               <div className="rounded-2xl border border-line bg-paper/70 p-4 space-y-1.5">
                 <h4 className="font-serif text-sm font-bold text-ink">
@@ -381,11 +403,16 @@ export function CountryGuideModal({
                 <p className="text-ink-muted">
                   <strong>{t('discover.guide.plugs')}:</strong>{' '}
                   {overview.practicalInfo.plugTypes.join(' / ')} ({overview.practicalInfo.voltage})
-                  · <strong>{t('discover.guide.euRoaming')}:</strong>{' '}
-                  {t(
-                    overview.practicalInfo.euRoamingIncluded
-                      ? 'discover.guide.included'
-                      : 'discover.guide.notIncluded',
+                  {catalog.countryCode !== 'BR' && (
+                    <>
+                      {' '}
+                      · <strong>{t('discover.guide.euRoaming')}:</strong>{' '}
+                      {t(
+                        overview.practicalInfo.euRoamingIncluded
+                          ? 'discover.guide.included'
+                          : 'discover.guide.notIncluded',
+                      )}
+                    </>
                   )}
                 </p>
                 <p className="text-ink-muted">{overview.practicalInfo.esimOrSimTip}</p>
@@ -438,7 +465,31 @@ export function CountryGuideModal({
             </div>
           )}
 
-          {/* 5. Filmes, livros e música (Para entrar no clima) */}
+          {/* 5. História em ordem, com o que dá para visitar */}
+          {tab === 'history' && (
+            <ol className="space-y-3" data-testid="guide-history-panel">
+              {history.map((item) => (
+                <li
+                  key={`${item.period}-${item.title}`}
+                  className="rounded-2xl border border-line bg-paper/70 p-4 space-y-1.5"
+                >
+                  <p className="text-[11px] font-semibold text-terracotta">{item.period}</p>
+                  <h4 className="font-serif text-base font-bold text-ink">{item.title}</h4>
+                  <p className="text-xs leading-relaxed text-ink">{item.summary}</p>
+                  {item.whereToSee && (
+                    <p className="text-xs text-ink-muted flex items-start gap-1">
+                      <MapPin className="h-3 w-3 mt-0.5 shrink-0 text-terracotta" />
+                      <span>
+                        <strong>{t('discover.guide.whereToSee')}:</strong> {item.whereToSee}
+                      </span>
+                    </p>
+                  )}
+                </li>
+              ))}
+            </ol>
+          )}
+
+          {/* 6. Filmes, livros e música (Para entrar no clima) */}
           {tab === 'media' && culturalMedia.length > 0 && (
             <div className="space-y-3" data-testid="guide-media-panel">
               <p className="text-xs text-ink-muted">{t('discover.guide.mediaSubtitle')}</p>

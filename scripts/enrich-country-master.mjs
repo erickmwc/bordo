@@ -12,6 +12,7 @@
  *
  * Uso:
  *   node scripts/enrich-country-master.mjs BA
+ *   node scripts/enrich-country-master.mjs BR-AL   (no Brasil, um guia por estado)
  */
 
 import fs from 'node:fs';
@@ -199,6 +200,7 @@ const WIKI_LANGS_BY_COUNTRY = {
   HU: ['en', 'hu', 'pt'],
   CZ: ['en', 'cs', 'pt'],
   PT: ['pt', 'en'],
+  BR: ['pt', 'en'],
 };
 
 const COUNTRY_NAME_EN = {
@@ -208,6 +210,7 @@ const COUNTRY_NAME_EN = {
   HU: 'Hungary',
   CZ: 'Czech Republic',
   PT: 'Portugal',
+  BR: 'Brazil',
 };
 
 /**
@@ -405,20 +408,37 @@ async function processWithConcurrency(items, concurrency, worker) {
   return results;
 }
 
+/** Área do guia de um estado, para o app saber quais cidades da viagem ele atende */
+function computeBounds(places) {
+  const round = (value) => Number(value.toFixed(2));
+  const lats = places.map((p) => p.lat);
+  const lngs = places.map((p) => p.lng);
+  const margin = 0.1;
+  return {
+    south: round(Math.min(...lats) - margin),
+    west: round(Math.min(...lngs) - margin),
+    north: round(Math.max(...lats) + margin),
+    east: round(Math.max(...lngs) + margin),
+  };
+}
+
 function isGemFile(file) {
   return file.startsWith('hidden-gems');
 }
 
 async function main() {
-  const countryCode = (process.argv[2] || 'BA').toUpperCase();
-  const countryDir = path.join(ROOT, 'data', 'countries', countryCode);
+  // "BR-AL" é o guia de um estado: o arquivo leva o código inteiro e os lugares, só o país
+  const guideCode = (process.argv[2] || 'BA').toUpperCase();
+  const countryCode = guideCode.slice(0, 2);
+  const isRegional = guideCode !== countryCode;
+  const countryDir = path.join(ROOT, 'data', 'countries', guideCode);
   const fullPath = path.join(countryDir, 'full.json');
   const overviewPath = path.join(countryDir, 'overview.json');
   const regionsDir = path.join(countryDir, 'regions');
-  const outPath = path.join(ROOT, 'apps', 'web', 'public', 'recommendations', `${countryCode}.json`);
+  const outPath = path.join(ROOT, 'apps', 'web', 'public', 'recommendations', `${guideCode}.json`);
 
   let overview = null;
-  let countryName = countryCode;
+  let countryName = guideCode;
   const rawPlaces = [];
   const seenSlugs = new Set();
   let duplicateSlugs = 0;
@@ -427,7 +447,7 @@ async function main() {
   if (fs.existsSync(fullPath)) {
     const fullDoc = JSON.parse(fs.readFileSync(fullPath, 'utf8'));
     overview = fullDoc.overview || fullDoc;
-    countryName = fullDoc.countryName || overview.countryName || countryCode;
+    countryName = fullDoc.countryName || overview.countryName || guideCode;
     sourceCount++;
     const regionsList = overview.regions || [];
     for (const p of fullDoc.places || []) {
@@ -448,7 +468,7 @@ async function main() {
     }
   } else if (fs.existsSync(overviewPath)) {
     overview = JSON.parse(fs.readFileSync(overviewPath, 'utf8'));
-    countryName = overview.countryName || countryCode;
+    countryName = overview.countryName || guideCode;
   } else {
     console.error(`Arquivo não encontrado: ${fullPath} nem ${overviewPath}`);
     process.exit(1);
@@ -495,7 +515,7 @@ async function main() {
   }
 
   if (duplicateSlugs > 0) {
-    console.log(`[${countryCode}] Aviso: ${duplicateSlugs} slug(s) duplicado(s) ignorado(s) na fusão dos lotes.`);
+    console.log(`[${guideCode}] Aviso: ${duplicateSlugs} slug(s) duplicado(s) ignorado(s) na fusão dos lotes.`);
   }
 
   const forceRefetch = process.argv.includes('--force');
@@ -516,7 +536,7 @@ async function main() {
   }
 
   console.log(
-    `[${countryCode}] Enriquecendo ${rawPlaces.length} lugares de ${sourceCount} arquivo(s) ` +
+    `[${guideCode}] Enriquecendo ${rawPlaces.length} lugares de ${sourceCount} arquivo(s) ` +
       `(reaproveitando ${existingBySlug.size} fotos já verificadas)...`,
   );
 
@@ -580,6 +600,7 @@ async function main() {
       city: p.city,
       baseCity: p.baseCity ?? p.city,
       countryCode,
+      ...(isRegional ? { guideCode } : {}),
       regionId: p.regionId,
       regionName: p.regionName,
       isOutsideBaseCity: Boolean(p.isOutsideBaseCity),
@@ -607,6 +628,7 @@ async function main() {
       seasonality: p.seasonality,
       travelerFit: p.travelerFit,
       logistics: p.logistics,
+      ...(p.tide?.dependsOnTide ? { tide: p.tide } : {}),
     };
   });
 
@@ -839,7 +861,7 @@ async function enrichSingleCulturalMedia(item, countryCode) {
   let enrichedMedia = [];
   if (Array.isArray(overview.culturalMedia) && overview.culturalMedia.length > 0) {
     console.log(
-      `[${countryCode}] Enriquecendo ${overview.culturalMedia.length} obra(s) culturais com capas/pôsteres...`,
+      `[${guideCode}] Enriquecendo ${overview.culturalMedia.length} obra(s) culturais com capas/pôsteres...`,
     );
     enrichedMedia = await processWithConcurrency(overview.culturalMedia, 2, async (item) => {
       const cached = existingMediaByTitle.get(mediaKey(item));
@@ -859,7 +881,7 @@ async function enrichSingleCulturalMedia(item, countryCode) {
     });
     const coveredCount = enrichedMedia.filter((m) => Boolean(m.coverUrl)).length;
     console.log(
-      `[${countryCode}] Capas culturais: ${coveredCount}/${enrichedMedia.length} com capa/pôster.`,
+      `[${guideCode}] Capas culturais: ${coveredCount}/${enrichedMedia.length} com capa/pôster.`,
     );
   }
 
@@ -869,6 +891,7 @@ async function enrichSingleCulturalMedia(item, countryCode) {
   const output = {
     schemaVersion: 'bordo-country-master-v2',
     countryCode,
+    ...(isRegional ? { guideCode, bounds: computeBounds(enrichedPlaces) } : {}),
     countryName,
     generatedAt: new Date().toISOString(),
     attributions: {
@@ -883,6 +906,7 @@ async function enrichSingleCulturalMedia(item, countryCode) {
       regions: overview.regions,
       localFoodAndCulture: overview.localFoodAndCulture,
       ...(enrichedMedia.length > 0 ? { culturalMedia: enrichedMedia } : {}),
+      ...(overview.historyTimeline?.length > 0 ? { historyTimeline: overview.historyTimeline } : {}),
     },
     places: enrichedPlaces,
   };

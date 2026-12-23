@@ -82,7 +82,7 @@ const NAME_PATTERNS: ReadonlyArray<[PlaceTheme, RegExp]> = [
   ['religious', /\b(igrejas?|catedral|basilica|mosteiro|convento|mesquitas?|sinagogas?|capela|abadia|santuario)\b/],
   ['wine_beer', /\b(vinhos?|vinicola|vinhas?|vinhedo|adegas?|cervejaria|cervejas?)\b/],
   ['markets', /\b(mercado|feira|bazar)\b/],
-  ['water', /\b(lagos?|cachoeiras?|cascatas?|praia|barco|cruzeiro|balsa|nascentes?|represa|rio|ilhas?)\b/],
+  ['water', /\b(lagos?|lagoas?|piscinas? natura(?:l|is)|cachoeiras?|cascatas?|praia|barco|cruzeiro|balsa|nascentes?|represa|rio|ilhas?)\b/],
   ['viewpoints', /\b(mirantes?|teleferico|panoramic[ao]|torre|passarela|funicular)\b/],
   ['family_fun', /\b(zoo|zoologico|aquario|tropicarium|parque de diversoes|trem das criancas|planetario|mini hungria)\b/],
   ['shows', /\b(opera|teatro|filarmonica|concertos?|sala de concertos)\b/],

@@ -5,12 +5,13 @@ import type {
   PlaceDimensionScores,
   PlaceLogistics,
   PlaceSeasonality,
+  PlaceTide,
   PlaceTravelerFit,
 } from '@bordo/core';
 import { db } from '@/db/database';
 
 /** Lista de fallback caso o índice ainda não tenha sido carregado (novos países vêm dinamicamente de countries-index.json) */
-export const SUPPORTED_RECOMMENDATION_COUNTRIES = ['BA', 'RS', 'HU', 'PL', 'CZ', 'PT'] as const;
+export const SUPPORTED_RECOMMENDATION_COUNTRIES = ['BA', 'RS', 'HU', 'PL', 'CZ', 'PT', 'BR-AL'] as const;
 export type SupportedRecommendationCountry = string;
 
 export type DiscoverCategory =
@@ -29,8 +30,20 @@ export type DiscoverCategory =
 
 export type FameTier = 'world_famous' | 'city_highlight' | 'hidden_gem';
 
+/** Área atendida pelo guia de um estado */
+export interface GuideBounds {
+  south: number;
+  west: number;
+  north: number;
+  east: number;
+}
+
 export interface CountryIndexEntry {
+  /** País ("HU") ou, no Brasil, o estado ("BR-AL") */
   code: string;
+  /** Só nos guias de um estado: o país e a área que eles atendem */
+  countryCode?: string;
+  bounds?: GuideBounds;
   name: string;
   continent: string;
   schemaVersion: string;
@@ -89,7 +102,7 @@ export interface CountryFoodCultureItem {
   type: 'dish' | 'dessert' | 'coffee' | 'drink' | 'shopping' | 'experience';
   description: string;
   avgPriceBam?: string;
-  avgPriceLocal?: string;
+  avgPriceLocal?: string | null;
   whereToTry: string;
 }
 
@@ -147,11 +160,22 @@ export interface CountryMasterOverview {
     borderAndVisaNotes: string;
     safetyNotes: string;
     intercityTransport: string;
+    /** Como ler a tábua de maré, em guias de litoral */
+    tideGuide?: string | null;
   };
   monthlyCalendar: CountryMonthlyInfo[];
   regions: CountryRegionInfo[];
   localFoodAndCulture: CountryFoodCultureItem[];
   culturalMedia?: CountryCulturalMediaItem[];
+  historyTimeline?: CountryHistoryItem[];
+}
+
+export interface CountryHistoryItem {
+  period: string;
+  title: string;
+  summary: string;
+  whereToSee?: string | null;
+  sources?: string[];
 }
 
 export interface RecommendationPlace {
@@ -162,6 +186,8 @@ export interface RecommendationPlace {
   city: string;
   baseCity?: string;
   countryCode: SupportedRecommendationCountry;
+  /** Só nos guias de um estado ("BR-AL"); ver `guideCodeOf` */
+  guideCode?: string;
   regionId?: string;
   regionName?: string;
   isOutsideBaseCity?: boolean;
@@ -188,6 +214,7 @@ export interface RecommendationPlace {
   seasonality?: PlaceSeasonality | null;
   travelerFit?: PlaceTravelerFit | null;
   logistics?: PlaceLogistics | null;
+  tide?: PlaceTide | null;
 }
 
 /** Selo do lugar. Guia baixado antes da nova curadoria ainda traz "joias" que não eram joias. */
@@ -199,6 +226,8 @@ export function displayFameTier(place: Pick<RecommendationPlace, 'fameTier' | 'g
 export interface CountryRecommendationCatalog {
   schemaVersion?: 'bordo-country-master-v2';
   countryCode: SupportedRecommendationCountry;
+  guideCode?: string;
+  bounds?: GuideBounds;
   countryName: string;
   generatedAt: string;
   attributions: {
@@ -208,6 +237,34 @@ export interface CountryRecommendationCatalog {
   };
   overview?: CountryMasterOverview;
   places: RecommendationPlace[];
+}
+
+/** Código do guia a que um lugar ou catálogo pertence: o do estado, quando há, ou o do país. */
+export function guideCodeOf(item: { countryCode: string; guideCode?: string | null }): string {
+  return item.guideCode ?? item.countryCode;
+}
+
+function isInsideBounds(point: { lat: number; lng: number }, b: GuideBounds): boolean {
+  return (
+    point.lat >= b.south && point.lat <= b.north && point.lng >= b.west && point.lng <= b.east
+  );
+}
+
+type LocatedInCountry = Pick<Destination, 'countryCode' | 'lat' | 'lng'>;
+
+/**
+ * Guias que atendem um ponto da viagem: o do país ou, onde os guias são por estado, o da área em
+ * que ele está. Sem nenhum guia, devolve o próprio país, que a tela mostra como "ainda sem guia".
+ */
+export function guideCodesForPoint(
+  point: LocatedInCountry,
+  guides: readonly Pick<CountryIndexEntry, 'code' | 'countryCode' | 'bounds'>[],
+): string[] {
+  const country = point.countryCode.trim().toUpperCase();
+  const regional = guides.filter(
+    (g) => g.countryCode === country && g.bounds && isInsideBounds(point, g.bounds),
+  );
+  return regional.length > 0 ? regional.map((g) => g.code) : [country];
 }
 
 const INDEX_META_KEY = 'rec_countries_index_v1';
@@ -528,25 +585,35 @@ export async function removeCountryPack(code: string): Promise<void> {
 }
 
 /**
- * Detecta TODOS os países necessários para uma viagem olhando tanto os destinos principais
+ * Detecta TODOS os guias necessários para uma viagem olhando tanto os destinos principais
  * quanto as paradas individuais (ex.: bate-volta de Budapeste a Bratislava exige SK!).
  */
 export function detectTripCountryCodes(
-  destinations: readonly Pick<Destination, 'countryCode'>[],
-  places: readonly Pick<Place, 'countryCode'>[],
+  destinations: readonly LocatedInCountry[],
+  places: readonly Pick<Place, 'countryCode' | 'lat' | 'lng'>[],
+  guides: readonly CountryIndexEntry[],
 ): string[] {
   const codes = new Set<string>();
-  for (const d of destinations) {
-    if (d.countryCode && d.countryCode.trim().length === 2) {
-      codes.add(d.countryCode.trim().toUpperCase());
-    }
-  }
-  for (const p of places) {
-    if (p.countryCode && p.countryCode.trim().length === 2) {
-      codes.add(p.countryCode.trim().toUpperCase());
-    }
+  for (const { countryCode, lat, lng } of [...destinations, ...places]) {
+    if (countryCode?.trim().length !== 2) continue;
+    for (const code of guideCodesForPoint({ countryCode, lat, lng }, guides)) codes.add(code);
   }
   return Array.from(codes);
+}
+
+/** Guia já baixado que atende a cidade, sem usar a rede. */
+export async function getLocalGuideFor(
+  city: LocatedInCountry,
+): Promise<CountryRecommendationCatalog | null> {
+  const country = city.countryCode.trim().toUpperCase();
+  const national = await getLocalCountryPack(country);
+  if (national) return national;
+  for (const code of (await listDownloadedCountryPacks()).keys()) {
+    if (!code.startsWith(`${country}-`)) continue;
+    const pack = await getLocalCountryPack(code);
+    if (pack?.bounds && isInsideBounds(city, pack.bounds)) return pack;
+  }
+  return null;
 }
 
 /**
@@ -659,7 +726,7 @@ export async function warmRecommendationsCache(): Promise<void> {
       getRemovedCountryPacks(),
     ]);
 
-    const tripCodes = detectTripCountryCodes(destinations, places);
+    const tripCodes = detectTripCountryCodes(destinations, places, index?.countries ?? []);
     if (tripCodes.length === 0) {
       return;
     }

@@ -1,9 +1,17 @@
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { canAutoSuggest, checkOpeningForDate } from '@bordo/core';
+import { canAutoSuggest, checkOpeningForDate, classifyPlaceThemes } from '@bordo/core';
+import type { TFunction } from 'i18next';
 import { describe, expect, it } from 'vitest';
 import { timeZoneOf } from '@/features/reservations/reservationTimeZones';
-import type { CountryRecommendationCatalog } from '@/features/discover/catalog';
+import {
+  detectTripCountryCodes,
+  guideCodeOf,
+  guideCodesForPoint,
+  type CountriesIndexDocument,
+  type CountryRecommendationCatalog,
+} from '@/features/discover/catalog';
+import { formatCostLabel, guideNotes } from '@/features/discover/catalogCandidates';
 
 const load = (country: string) =>
   JSON.parse(
@@ -13,7 +21,7 @@ const load = (country: string) =>
     ),
   ) as CountryRecommendationCatalog;
 
-describe.each(['HU', 'CZ', 'BA', 'PL', 'RS'])('Obras culturais de %s', (country) => {
+describe.each(['HU', 'CZ', 'BA', 'PL', 'RS', 'BR-AL'])('Obras culturais de %s', (country) => {
   const media = load(country).overview?.culturalMedia ?? [];
   const rated = media.flatMap((m) => (m.relevance ? [m.relevance] : []));
 
@@ -75,5 +83,64 @@ describe('Guia de Portugal', () => {
     expect(timeZoneOf({ countryCode: 'PT', lng: -25.67 })).toBe('Atlantic/Azores');
     expect(timeZoneOf({ countryCode: 'PT', lng: -16.91 })).toBe('Europe/Lisbon');
     expect(timeZoneOf({ countryCode: 'PT', lng: -9.14 })).toBe('Europe/Lisbon');
+  });
+});
+
+describe('Guia de Alagoas, um estado do Brasil', () => {
+  const guide = load('BR-AL');
+  const index = JSON.parse(
+    readFileSync(
+      fileURLToPath(new URL('../public/recommendations/countries-index.json', import.meta.url)),
+      'utf8',
+    ),
+  ) as CountriesIndexDocument;
+  const maceio = { countryCode: 'BR', lat: -9.6658, lng: -35.735 };
+  const curitiba = { countryCode: 'BR', lat: -25.43, lng: -49.27 };
+  const budapest = { countryCode: 'HU', lat: 47.5, lng: 19.04 };
+
+  it('tem lugares nas 7 regiões, sem repetir, e só com pares que existem', () => {
+    expect(new Set(guide.places.map((p) => p.regionId))).toEqual(
+      new Set(guide.overview!.regions.map((r) => r.id)),
+    );
+    const slugs = new Set(guide.places.map((p) => p.slug));
+    expect(slugs.size).toBe(guide.places.length);
+    const pairs = guide.places.flatMap((p) => p.logistics!.pairWellWithSlugs);
+    expect(pairs.filter((slug) => !slugs.has(slug))).toEqual([]);
+  });
+
+  it('é escolhido pela posição da cidade; o resto do Brasil segue sem guia', () => {
+    expect(guideCodesForPoint(maceio, index.countries)).toEqual(['BR-AL']);
+    expect(guideCodesForPoint(curitiba, index.countries)).toEqual(['BR']);
+    expect(detectTripCountryCodes([budapest, maceio], [curitiba], index.countries)).toEqual([
+      'HU',
+      'BR-AL',
+      'BR',
+    ]);
+  });
+
+  it('os lugares guardam o país com 2 letras, como o banco exige', () => {
+    expect(guide.places.every((p) => p.countryCode === 'BR' && guideCodeOf(p) === 'BR-AL')).toBe(
+      true,
+    );
+  });
+
+  it('avisa da maré nas piscinas naturais, também na anotação da parada', () => {
+    const pools = guide.places.filter((p) => p.slug!.includes('piscinas'));
+    expect(pools.length).toBeGreaterThanOrEqual(5);
+    for (const p of pools) {
+      expect(p.tide?.dependsOnTide).toBe(true);
+      expect(classifyPlaceThemes(p)).toContain('water');
+    }
+    const t = ((key: string, values: Record<string, string>) =>
+      `${key}|${Object.values(values).join()}`) as unknown as TFunction;
+    expect(guideNotes(pools[0]!, t)).toContain(`discover.notes.tide|${pools[0]!.tide!.note}`);
+  });
+
+  it('preço não confirmado não vira gratuito', () => {
+    const t = ((key: string) => key) as unknown as TFunction;
+    const cost = (slug: string) =>
+      formatCostLabel(guide.places.find((p) => p.slug === slug)!.logistics!, t);
+    expect(cost('feliz-deserto-artesas-da-taboa')).toBe('discover.score.costUnknown');
+    expect(cost('maceio-igreja-do-o-e-alto-de-ipioca')).toBe('discover.score.free');
   });
 });
