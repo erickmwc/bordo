@@ -25,6 +25,7 @@ import {
   getTripDates,
   haversineKm,
   isHiddenGem,
+  isSamePlace,
   matchesPreferences,
   orderKeysBetween,
   planValueForSuggestion,
@@ -64,8 +65,6 @@ const IDEA_BONUS = 15;
 const GEM_BONUS = 25;
 /** Nota de uma ideia que não está no guia (lugar criado à mão) */
 const UNRATED_IDEA_VALUE = 60;
-/** Mesmo ponto no mapa = mesmo lugar, ainda que cadastrado de outra forma */
-const SAME_PLACE_KM = 0.03;
 /** Sugestões automáticas ficam perto da base; bate-volta longo só entra se a pessoa escolher */
 const AUTO_FILL_MAX_KM = 25;
 /** Até onde um lugar ainda pertence a esta cidade-base (bate-volta) */
@@ -305,7 +304,10 @@ export function AutoPlanModal({
     const ids = new Set(places.map((p) => p.wikidataId).filter(Boolean));
     return (candidate: CatalogPlaceCandidate) =>
       ids.has(candidate.wikidataId) ||
-      places.some((p) => haversineKm(p, candidate) < SAME_PLACE_KM);
+      // Os do guia já se reconhecem pelo código; nome e posição valem para os cadastrados à mão
+      places.some((p) =>
+        p.wikidataId ? haversineKm(p, candidate) < 0.03 : isSamePlace(p, candidate),
+      );
   }, [allItems, placesMap]);
 
   const tripMonth = useMemo(() => {

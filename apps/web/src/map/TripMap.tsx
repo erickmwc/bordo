@@ -5,6 +5,7 @@ import { useTranslation } from 'react-i18next';
 import MapGL, { Layer, Marker, NavigationControl, Source, type MapRef } from 'react-map-gl/maplibre';
 import {
   getDayColorHex,
+  sortByOrderKey,
   type Destination,
   type ItineraryItem,
   type Place,
@@ -80,7 +81,8 @@ export function TripMap({
   const visibleStops = useMemo(() => {
     const dayIndexMap = new Map(tripDates.map((d, idx) => [d, idx]));
 
-    const filtered = items.filter((item) => {
+    // O banco devolve as paradas em ordem interna: sem ordenar, os números não batem com a lista
+    const filtered = sortByOrderKey(items).filter((item) => {
       if (!item.placeId || !item.date) return false;
       const place = placesMap.get(item.placeId);
       if (!place) return false;

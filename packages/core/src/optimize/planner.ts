@@ -50,6 +50,12 @@ const MAX_IDLE_MINUTES = 20;
 /** Passeio que só vale à noite (cruzeiro iluminado, concerto) não entra de dia */
 const EARLIEST_EVENING_MINUTES = 17 * 60 + 30;
 
+/** Dez minutos de espera incomodam como uns 600 m a pé */
+const IDLE_COST_KM_PER_MINUTE = 0.06;
+const LATE_LUNCH_COST_KM = 3;
+/** Até aqui, testar todas as ordens é instantâneo */
+const MAX_EXACT_STOPS = 9;
+
 function isEveningOnly(stop: PlannerStopInput): boolean {
   const times = stop.bestTimeOfDay ?? [];
   return times.length > 0 && times.every((time) => time === 'evening' || time === 'sunset');
@@ -435,6 +441,7 @@ function arrangeStopsByClock(
   dayStops: readonly PlannerStopInput[],
   lodging: Coordinates | null,
   pace: TripPace,
+  exact: boolean,
 ): { ordered: PlannerStopInput[]; unscheduled: PlannerStopInput[] } {
   const cfg = PACE_CONFIGS[pace];
   const startOf = (stop: PlannerStopInput) => parseHmToMinutes(stop.startTime);
@@ -489,6 +496,64 @@ function arrangeStopsByClock(
     );
   };
 
+  /**
+   * Menor caminho entre todas as ordens possíveis do trecho que cabem no relógio. Esperar um lugar
+   * abrir e almoçar tarde contam como caminhada extra. `null` se nenhuma ordem couber.
+   */
+  const shortestOrder = (
+    segment: readonly PlannerStopInput[],
+    next: PlannerStopInput | null,
+  ): PlannerStopInput[] | null => {
+    let best: PlannerStopInput[] | null = null;
+    let bestCost = Infinity;
+    const kmFrom = (from: Coordinates, stop: PlannerStopInput) =>
+      stop.coordinates ? haversineKm(from, stop.coordinates) : 0;
+    const visit = (
+      done: PlannerStopInput[],
+      rest: readonly PlannerStopInput[],
+      from: Coordinates | null,
+      time: number,
+      cost: number,
+    ) => {
+      if (cost >= bestCost - 1e-9) return;
+      if (rest.length === 0) {
+        const lastLeg =
+          from && next?.coordinates ? haversineKm(from, next.coordinates) : 0;
+        if (cost + lastLeg >= bestCost - 1e-9 || simulate(done, next) === null) return;
+        best = done;
+        bestCost = cost + lastLeg;
+        return;
+      }
+      // Vizinhos primeiro: um bom caminho achado cedo dispensa testar quase todo o resto
+      const nearestFirst = from
+        ? [...rest].sort((a, b) => kmFrom(from, a) - kmFrom(from, b))
+        : rest;
+      // O que falta visitar ainda custa pelo menos a distância até o mais afastado
+      if (from && cost + kmFrom(from, nearestFirst.at(-1)!) >= bestCost - 1e-9) return;
+      for (const stop of nearestFirst) {
+        const isFirstOfDay = ordered.length === 0 && done.length === 0;
+        const arrival =
+          time +
+          estimateSegmentTravel(from, stop.coordinates).minutes +
+          (isFirstOfDay ? 0 : cfg.bufferMinutes);
+        const start = Math.max(arrival, earliestStart(stop));
+        const lateLunch = stop.category === 'restaurant' && start > LATEST_LUNCH_START_MINUTES;
+        visit(
+          [...done, stop],
+          rest.filter((s) => s !== stop),
+          stop.coordinates ?? from,
+          start + getEffectiveDurationMinutes(stop),
+          cost +
+            (from && stop.coordinates ? haversineKm(from, stop.coordinates) : 0) +
+            (start - arrival) * IDLE_COST_KM_PER_MINUTE +
+            (lateLunch ? LATE_LUNCH_COST_KM : 0),
+        );
+      }
+    };
+    visit([], segment, position, cursor, 0);
+    return best;
+  };
+
   const fillGap = (next: PlannerStopInput | null) => {
     let segment: PlannerStopInput[] = [];
     for (;;) {
@@ -528,6 +593,9 @@ function arrangeStopsByClock(
     if (simulate(refined, next) !== null && (lunchOnTime(refined) || !lunchOnTime(segment))) {
       segment = refined;
     }
+    if (exact && segment.length <= MAX_EXACT_STOPS) {
+      segment = shortestOrder(segment, next) ?? segment;
+    }
 
     cursor = simulate(segment, next) ?? cursor;
     pending = pending.filter((s) => !segment.includes(s));
@@ -558,10 +626,12 @@ function buildSingleDaySchedule(
   pace: TripPace,
   capacityFactor: number,
   interests: readonly TravelerInterest[],
+  /** Procura a melhor ordem entre todas; mais lento, só para o resultado final */
+  exact = false,
 ): SingleDaySchedule {
   const cfg = PACE_CONFIGS[pace];
   const budgetMinutes = Math.round(cfg.maxActiveMinutes * capacityFactor);
-  const { ordered, unscheduled } = arrangeStopsByClock(dayStops, lodging, pace);
+  const { ordered, unscheduled } = arrangeStopsByClock(dayStops, lodging, pace, exact);
 
   let cursorMin = cfg.defaultStartMinutes;
   let previousEndMin = 0;
@@ -761,6 +831,8 @@ const FILL_FREE_CENTER_KM = 0.8;
 const FILL_REPEATED_THEME_PENALTY = 10;
 /** Com duas visitas no dia, um restaurante no caminho ganha estes pontos: o dia precisa de almoço */
 const FILL_LUNCH_BONUS = 40;
+/** Almoço que alonga o dia mais que isto não está no caminho */
+const MAX_LUNCH_DETOUR_KM = 0.8;
 /** Abaixo disso é melhor deixar o tempo livre do que sugerir algo fraco */
 const FILL_MIN_VALUE = 25;
 /** Quantos lugares são testados como centro do dia */
@@ -815,11 +887,21 @@ function fillFreeTime(params: {
   dayBudgetMap: ReadonlyMap<string, number>;
   candidates: readonly PlannerFillCandidate[];
   estimateMinutes: (date: string, list: readonly PlannerStopInput[]) => number;
+  /** Quilômetros do dia já na melhor ordem */
+  routeKm: (date: string, list: readonly PlannerStopInput[]) => number;
   maxWalkKm: number;
   bufferMinutes: number;
 }): string[] {
-  const { days, dayBuckets, dayBudgetMap, candidates, estimateMinutes, maxWalkKm, bufferMinutes } =
-    params;
+  const {
+    days,
+    dayBuckets,
+    dayBudgetMap,
+    candidates,
+    estimateMinutes,
+    routeKm,
+    maxWalkKm,
+    bufferMinutes,
+  } = params;
   const used = new Set<string>();
   const filled: string[] = [];
   const themeOf = new Map(candidates.map((c) => [c.id, c.theme ?? null]));
@@ -876,6 +958,31 @@ function fillFreeTime(params: {
     }
   };
 
+  /** `growZone`, trocando o restaurante que obriga a ir e voltar por outro no caminho (ou nenhum). */
+  const growOnTheWay = (
+    date: string,
+    zone: readonly PlannerStopInput[],
+    others: readonly PlannerStopInput[],
+    pool: readonly PlannerFillCandidate[],
+    fits: (list: readonly PlannerStopInput[]) => boolean,
+  ): PlannerFillCandidate[] => {
+    let open = pool;
+    for (;;) {
+      const { picks } = growZone(zone, others, open, fits);
+      const lunch = picks.find((p) => p.category === 'restaurant');
+      if (!lunch) return picks;
+      const all = [...others, ...zone, ...picks];
+      const detour =
+        routeKm(date, all) -
+        routeKm(
+          date,
+          all.filter((s) => s !== lunch),
+        );
+      if (detour <= MAX_LUNCH_DETOUR_KM) return picks;
+      open = open.filter((c) => c !== lunch);
+    }
+  };
+
   // Dias já começados escolhem primeiro: eles dependem do que há em volta das paradas deles
   const hasPlace = (day: PlannerDaySlot) =>
     (dayBuckets.get(day.date) ?? []).some((s) => s.coordinates);
@@ -903,7 +1010,9 @@ function fillFreeTime(params: {
     const fitsExactly = (list: readonly PlannerStopInput[]) =>
       estimateMinutes(day.date, list) <= budget;
 
-    if (hasPlace(day)) commit(growZone(bucket(), [], available(), fitsExactly).picks);
+    if (hasPlace(day)) {
+      commit(growOnTheWay(day.date, bucket(), [], available(), fitsExactly));
+    }
 
     const startMinutes = estimateMinutes(day.date, bucket());
     if (startMinutes > budget * SECOND_ZONE_BELOW) continue;
@@ -947,9 +1056,33 @@ function fillFreeTime(params: {
     if (!best || !fitsExactly([...existing, best.seed])) continue;
     const { seed } = best;
     const others = pool.filter((c) => c !== seed);
-    commit([seed, ...growZone([seed], existing, others, fitsExactly).picks]);
+    commit([seed, ...growOnTheWay(day.date, [seed], existing, others, fitsExactly)]);
   }
   return filled;
+}
+
+/** Mesmo ponto no mapa = mesmo lugar, ainda que com outro nome */
+const SAME_SPOT_KM = 0.03;
+/** Com nomes parecidos, a posição digitada à mão pode variar isto */
+const SAME_NAME_KM = 0.15;
+
+function nameWords(name: string): Set<string> {
+  const plain = name.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
+  return new Set(plain.split(/[^\p{L}\p{N}]+/u).filter((word) => word.length > 3));
+}
+
+/** Um lugar cadastrado à mão e um do guia são o mesmo? ("Mercado Central" e "Grande Mercado Central") */
+export function isSamePlace(
+  a: Coordinates & { name: string },
+  b: Coordinates & { name: string },
+): boolean {
+  const km = haversineKm(a, b);
+  if (km < SAME_SPOT_KM) return true;
+  if (km > SAME_NAME_KM) return false;
+  const wordsB = nameWords(b.name);
+  const wordsA = nameWords(a.name);
+  const shared = [...wordsA].filter((word) => wordsB.has(word)).length;
+  return shared >= 2 || (shared > 0 && shared === Math.min(wordsA.size, wordsB.size));
 }
 
 /**
@@ -1084,6 +1217,19 @@ export function autoPlanItinerary(params: {
     days.map((d) => [d.date, Math.round(cfg.maxActiveMinutes * (d.capacityFactor ?? 1))]),
   );
 
+  const routeKm = (date: string, list: readonly PlannerStopInput[]): number => {
+    const slot = days.find((d) => d.date === date);
+    return buildSingleDaySchedule(
+      date,
+      list,
+      slot?.lodgingCoordinates ?? null,
+      pace,
+      slot?.capacityFactor ?? 1,
+      interests,
+      true,
+    ).day.totalDistanceKm;
+  };
+
   /** Minutos ativos do dia, ou `Infinity` se alguma parada não couber nos intervalos livres. */
   const estimateBucketMinutes = (date: string, list: readonly PlannerStopInput[]): number => {
     const slot = days.find((d) => d.date === date);
@@ -1186,6 +1332,7 @@ export function autoPlanItinerary(params: {
     // Se nem o que a pessoa já tinha coube, não há tempo livre para preencher
     candidates: overflowIds.length > 0 ? [] : fillCandidates,
     estimateMinutes: estimateBucketMinutes,
+    routeKm,
     maxWalkKm: maxWalkKm ?? DEFAULT_MAX_WALK_KM,
     bufferMinutes: cfg.bufferMinutes,
   });
@@ -1199,6 +1346,7 @@ export function autoPlanItinerary(params: {
       pace,
       d.capacityFactor ?? 1,
       interests,
+      true,
     ),
   );
   const plannedDays = schedules.map((s) => s.day);

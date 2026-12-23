@@ -96,6 +96,35 @@ test.describe('Autoplanejar, filtros, previsão e gestos', () => {
     await expect(synagogue.or(page.getByText('Sinagoga da Rua Dohány')).first()).toBeVisible();
   });
 
+  test('os números do mapa seguem a ordem da lista em todos os dias da cidade', async ({ page }) => {
+    const tripId = await openDemoTrip(page);
+    await page.goto(`/trips/${tripId}?date=${DAY}`);
+    await page.getByTestId('day-auto-plan-btn').click();
+    await page.getByTestId('auto-plan-scope-city').click();
+    await page.getByTestId('auto-plan-start-over-checkbox').check();
+    await expect(page.getByTestId('auto-plan-apply-btn')).toBeEnabled();
+    await page.getByTestId('auto-plan-apply-btn').click();
+    await expect(page.getByTestId('auto-plan-modal-body')).toHaveCount(0);
+
+    for (const day of ['2027-04-26', '2027-04-27', '2027-04-28', '2027-04-29']) {
+      await page.goto(`/trips/${tripId}?date=${day}`);
+      await expect(deleteButtons(page).first()).toBeVisible();
+      const listed = await deleteButtons(page).evaluateAll((buttons) =>
+        buttons.map((b) => b.getAttribute('data-testid')!.replace('itinerary-item-delete-', '')),
+      );
+      expect(listed.length).toBeGreaterThan(2);
+      const pins = page.locator('[data-testid^="map-pin-"]');
+      await expect(pins).toHaveCount(listed.length);
+      const onMap = await pins.evaluateAll((els) =>
+        els
+          .map((el) => ({ n: Number(el.textContent), id: el.getAttribute('data-testid')!.slice(8) }))
+          .sort((a, b) => a.n - b.n)
+          .map((pin) => pin.id),
+      );
+      expect(onMap).toEqual(listed);
+    }
+  });
+
   test('viajar com a mãe tira esqui e aventura, e clássicos encolhem a lista', async ({
     page,
   }, testInfo) => {

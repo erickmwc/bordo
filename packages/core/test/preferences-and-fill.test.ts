@@ -8,6 +8,7 @@ import {
   DEFAULT_TRAVELER_PREFERENCES,
   haversineKm,
   isHiddenGem,
+  isSamePlace,
   matchesPreferences,
   parseTravelerPreferences,
   PLACE_THEMES,
@@ -252,5 +253,27 @@ describe('Autoplanejar preenche o tempo livre', () => {
     const chosen = plan('balanced', [{ ...cruise, pinned: true }]);
     const night = chosen.days[0]!.stops.find((s) => s.id === 'noite')!;
     expect(night.suggestedStartTime >= '17:30').toBe(true);
+  });
+
+  it('a ordem do dia é a mais curta, sem ir e voltar', () => {
+    // Em linha, mas embaralhados: a única ordem sem volta é a da rua
+    const street = [4, 0, 5, 2, 1, 3].map((pos) => ({
+      ...candidates[0]!,
+      id: `rua${pos}`,
+      durationMinutes: 45,
+      date: '2027-04-20',
+      coordinates: { lat: 47.5, lng: 19.05 + pos * 0.006 },
+    }));
+    const order = plan('balanced', street, []).days[0]!.stops.map((s) => s.id);
+    const expected = ['rua0', 'rua1', 'rua2', 'rua3', 'rua4', 'rua5'];
+    expect([expected, [...expected].reverse()]).toContainEqual(order);
+  });
+
+  it('reconhece o mesmo lugar cadastrado à mão com outro nome', () => {
+    const typed = { name: 'Mercado Central (Nagyvásárcsarnok)', lat: 47.487, lng: 19.0585 };
+    const guide = { name: 'Grande Mercado Central', lat: 47.48659, lng: 19.05895 };
+    expect(isSamePlace(typed, guide)).toBe(true);
+    expect(isSamePlace(typed, { ...guide, name: 'Bálna Budapest' })).toBe(false);
+    expect(isSamePlace(typed, { ...guide, lat: 47.5 })).toBe(false);
   });
 });
