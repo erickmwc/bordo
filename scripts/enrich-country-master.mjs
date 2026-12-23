@@ -120,10 +120,15 @@ function stripHtml(str) {
 }
 
 function sleep(ms) {
+  if (process.argv.includes('--offline')) return Promise.resolve();
   return new Promise((resolve) => setTimeout(resolve, ms));
 }
 
+/** `--offline`: monta o guia sem buscar fotos novas (elas entram na próxima vez com internet) */
+const OFFLINE = process.argv.includes('--offline');
+
 async function fetchJson(url, retries = 4) {
+  if (OFFLINE) return null;
   for (let attempt = 0; attempt < retries; attempt++) {
     try {
       const res = await fetch(url, {
@@ -813,13 +818,15 @@ async function enrichSingleCulturalMedia(item, countryCode) {
 
   // Enriquecer obras culturais (Filmes, Séries, Livros, Música) com capas/pôsteres verificados
   const forceMediaRefetch = forceRefetch || process.argv.includes('--force-media');
+  // Título em português pode ser corrigido depois; a obra é a mesma
+  const mediaKey = (m) => `${m.type}|${m.originalTitle || m.title}`;
   const existingMediaByTitle = new Map();
   if (!forceMediaRefetch && fs.existsSync(outPath)) {
     try {
       const prev = JSON.parse(fs.readFileSync(outPath, 'utf8'));
       for (const em of prev?.overview?.culturalMedia || []) {
         if (em?.title && em?.coverUrl) {
-          existingMediaByTitle.set(em.title, em);
+          existingMediaByTitle.set(mediaKey(em), em);
         }
       }
     } catch {
@@ -833,7 +840,7 @@ async function enrichSingleCulturalMedia(item, countryCode) {
       `[${countryCode}] Enriquecendo ${overview.culturalMedia.length} obra(s) culturais com capas/pôsteres...`,
     );
     enrichedMedia = await processWithConcurrency(overview.culturalMedia, 2, async (item) => {
-      const cached = existingMediaByTitle.get(item.title);
+      const cached = existingMediaByTitle.get(mediaKey(item));
       if (cached?.coverUrl) {
         return {
           ...item,

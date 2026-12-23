@@ -93,6 +93,36 @@ test.describe('Local certo no mapa e tempo do dia', () => {
     await expect(page.getByTestId('day-load-badge')).toContainText(text);
   });
 
+  test('guia da Sérvia mostra a ordem das obras e as joias com aviso', async ({ page }, testInfo) => {
+    const tripId = await openDemoTrip(page);
+    await page.goto(`/trips/${tripId}/discover`);
+    await page.getByTestId('discover-country-select').selectOption('RS');
+    await page.getByTestId('discover-open-country-guide-btn').click();
+    await page.getByTestId('guide-tab-media').click();
+    const panel = page.getByTestId('guide-media-panel');
+    await expect(panel.locator('h4').first()).toContainText('1. The Death of Yugoslavia');
+    await expect(page.getByTestId('media-tier-essential')).toBeVisible();
+    await page.screenshot({ path: `${SCREENSHOT_DIR}/obras-${testInfo.project.name}.png` });
+    await panel.getByRole('button', { name: 'Séries' }).click();
+    await expect(panel.locator('h4')).toHaveCount(5);
+    await panel.getByText('Srbija u Velikom ratu').scrollIntoViewIfNeeded();
+    await page.screenshot({ path: `${SCREENSHOT_DIR}/series-${testInfo.project.name}.png` });
+    await page.keyboard.press('Escape');
+
+    await page.getByTestId('discover-search-input').fill('Trem Azul');
+    await page.getByTestId('discover-details-belgrado-trem-azul-de-tito').click();
+    await expect(page.getByTestId('discover-gem-why')).toBeVisible();
+    await page.getByTestId('place-needs-planning').scrollIntoViewIfNeeded();
+    await page.screenshot({ path: `${SCREENSHOT_DIR}/joia-${testInfo.project.name}.png` });
+    await page.keyboard.press('Escape');
+
+    await page.getByTestId('theme-toggle').click();
+    await page.getByTestId('discover-open-country-guide-btn').click();
+    await page.getByTestId('guide-tab-media').click();
+    await expect(page.getByTestId('media-tier-essential')).toBeVisible();
+    await page.screenshot({ path: `${SCREENSHOT_DIR}/obras-escuro-${testInfo.project.name}.png` });
+  });
+
   test('a série da BBC sobre a Iugoslávia está nos guias da Sérvia e da Bósnia', async ({
     request,
   }) => {

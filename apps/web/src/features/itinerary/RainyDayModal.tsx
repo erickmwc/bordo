@@ -13,6 +13,7 @@ import {
 import { useEffect, useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import {
+  canAutoSuggest,
   buildRainyDayPlan,
   formatShortDate,
   getTripDates,
@@ -154,7 +155,9 @@ export function RainyDayModal({
   const allowedCatalog = useMemo(() => {
     const month = Number(rainyDate.slice(5, 7)) || null;
     const limits = { ...prefs, setting: 'any' as const, popularity: 'any' as const };
-    return catalogPlaces.filter((place) => respectsLimits(place, limits, month));
+    return catalogPlaces.filter(
+      (place) => respectsLimits(place, limits, month) && canAutoSuggest(place, month),
+    );
   }, [catalogPlaces, prefs, rainyDate]);
 
   const plan = useMemo(

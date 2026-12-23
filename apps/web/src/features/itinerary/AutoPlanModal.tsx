@@ -17,6 +17,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import {
   autoPlanItinerary,
+  canAutoSuggest,
   classifyPlaceThemes,
   findInterestSuggestionsForCity,
   formatDistance,
@@ -412,6 +413,7 @@ export function AutoPlanModal({
         const rec = entry.place;
         if (
           entry.distanceFromCityKm > AUTO_FILL_MAX_KM ||
+          !canAutoSuggest(rec, tripMonth) ||
           selectedCatalogIds.has(rec.wikidataId) ||
           rejectedIds.has(`${CATALOG_PREFIX}${rec.wikidataId}`)
         ) {
@@ -437,6 +439,7 @@ export function AutoPlanModal({
     scoringProfile,
     suggestions,
     selectedCatalogIds,
+    tripMonth,
     wantsGems,
     releasedIds,
   ]);

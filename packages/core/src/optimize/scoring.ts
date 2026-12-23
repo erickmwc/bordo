@@ -68,6 +68,8 @@ export interface PlaceLogistics {
   currency: string;
   advanceBooking: 'none' | 'recommended' | 'required';
   openingPattern: string;
+  /** `false`: visita combinada, evento ou programação. Só entra no roteiro se a pessoa escolher. */
+  autoSuggest?: boolean;
   pairWellWithSlugs: string[];
 }
 

@@ -25,9 +25,9 @@ test.describe('Guia da Bósnia v2 + Pontuação 0-100 (Descobrir e Autoplanejado
     await expect(page.getByTestId('discover-show-more-btn')).toBeVisible();
     await expect(page.getByTestId('discover-scoring-panel')).toBeVisible();
 
-    // Validar Sérvia (297 + mídia), Polônia (492 + mídia), Hungria (702 + mídia) e República Tcheca (649 + mídia!)
+    // Validar Sérvia (339 + mídia), Polônia (492 + mídia), Hungria (702 + mídia) e República Tcheca (649 + mídia!)
     await page.getByTestId('discover-country-select').selectOption('RS');
-    await expect(page.getByTestId('discover-results-count')).toContainText('297');
+    await expect(page.getByTestId('discover-results-count')).toContainText('339');
     await page.getByTestId('discover-open-country-guide-btn').click();
     await page.getByTestId('guide-tab-media').click();
     await expect(page.getByTestId('guide-media-panel')).toContainText(/Underground/i);

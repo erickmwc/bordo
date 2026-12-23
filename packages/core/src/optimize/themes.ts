@@ -483,3 +483,19 @@ export function preferencesToScoringProfile(
     rainyDayMode,
   };
 }
+
+/** Fora destes meses o lugar não tem o que mostrar (colheita, festa anual). */
+const SHORT_SEASON_AVOID_MONTHS = 8;
+
+/**
+ * O app pode sugerir este lugar sozinho neste mês? Visita combinada, evento e lugar de temporada
+ * curtíssima ficam no Descobrir, para a pessoa escolher.
+ */
+export function canAutoSuggest(
+  place: { logistics?: PlaceLogistics | null; seasonality?: PlaceSeasonality | null },
+  month: number | null,
+): boolean {
+  if (place.logistics?.autoSuggest === false) return false;
+  const avoid = place.seasonality?.avoidMonths ?? [];
+  return month === null || avoid.length < SHORT_SEASON_AVOID_MONTHS || !avoid.includes(month);
+}

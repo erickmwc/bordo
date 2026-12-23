@@ -104,6 +104,27 @@ export interface CountryCulturalMediaItem {
   contentWarning?: string | null;
   coverUrl?: string | null;
   coverSource?: string | null;
+  episodes?: number | null;
+  episodeMinutes?: number | null;
+  relevance?: CulturalMediaRelevance | null;
+  /** Onde achar no Brasil; `br: null` = procurado e não encontrado */
+  availability?: { br: string | null; checkedAt: string } | null;
+}
+
+/** Nota editorial 0–100 da obra para quem vai ao país */
+export interface CulturalMediaRelevance {
+  /** 0–40 */
+  history: number;
+  /** 0–25 */
+  places: number;
+  /** 0–20 */
+  importance: number;
+  /** 0–15 */
+  ease: number;
+  total: number;
+  tier: 'essential' | 'worthwhile' | 'if_time';
+  order: number;
+  reason: string;
 }
 
 export interface CountryMasterOverview {

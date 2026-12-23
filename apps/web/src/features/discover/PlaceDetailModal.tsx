@@ -230,6 +230,11 @@ export function PlaceDetailModal({
                   <Ticket className="h-3.5 w-3.5 text-ink-muted shrink-0" />
                   {t(`discover.score.booking.${place.logistics.advanceBooking}`)}
                 </p>
+                {place.logistics.autoSuggest === false && (
+                  <p className="text-ink" data-testid="place-needs-planning">
+                    {t('discover.score.needsPlanning')}
+                  </p>
+                )}
                 <div className="flex flex-wrap gap-1.5 pt-0.5">
                   {place.travelerFit?.needsCar && (
                     <Badge variant="amber">

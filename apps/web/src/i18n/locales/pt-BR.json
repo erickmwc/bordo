@@ -910,7 +910,8 @@
       "outsideCity": "A {{km}} km de {{base}}",
       "wheelchair": "Acessível",
       "needsCar": "Melhor de carro",
-      "penaltiesHint": "pts (época, carro ou esforço físico)"
+      "penaltiesHint": "pts (época, carro ou esforço físico)",
+      "needsPlanning": "Combine ou confira a data antes: o Autoplanejar não inclui este lugar sozinho."
     },
     "showMore": "Mostrar mais ({{remaining}} restantes)",
     "guide": {
@@ -924,7 +925,7 @@
         "regions": "Regiões",
         "practical": "Prático e dinheiro",
         "food": "Comida e cultura",
-        "media": "Filmes, livros e música"
+        "media": "Filmes, séries, livros e música"
       },
       "crowd": {
         "low": "Movimento baixo",
@@ -996,7 +997,28 @@
         "10": "Outubro",
         "11": "Novembro",
         "12": "Dezembro"
-      }
+      },
+      "mediaOrderHint": "Os números são a ordem sugerida para antes da viagem. A nota (0 a 100) soma história, ligação com os lugares, importância da obra e facilidade de encontrar.",
+      "mediaTiers": {
+        "essential": {
+          "title": "Essencial",
+          "hint": "Comece por aqui para entender o país."
+        },
+        "worthwhile": {
+          "title": "Vale a pena",
+          "hint": "Para se aprofundar em um período ou em um lugar."
+        },
+        "if_time": {
+          "title": "Se sobrar tempo",
+          "hint": "Boas obras, com menos ligação com a viagem."
+        }
+      },
+      "mediaScore": "Relevância {{score}}/100",
+      "episodes": "{{count}} episódios",
+      "episodesWithMinutes": "{{count}} episódios de ~{{minutes}} min",
+      "whereToFind": "Onde achar no Brasil:",
+      "notFoundInBrazil": "não encontramos",
+      "checkedAt": "(consulta de {{date}})"
     },
     "unescoBadge": "Patrimônio UNESCO",
     "languagesCount": "{{count}} idiomas na Wikipedia",

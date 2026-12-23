@@ -52,9 +52,11 @@ As joias **não saem dos lotes gerais**: lá, a nota `hiddenGem` acabava marcand
 7. **Fotos grátis (NÃO invente URL!):** preencha `wikipediaTitle` (título exato na Wikipedia EN ou local, ou `null`) e **SEMPRE** preencha `commonsSearchQuery` (termo curto em inglês/local para Wikimedia Commons).
 8. **Cidade-base consistente (`baseCity`):** use o nome limpo da cidade-base (ex.: `"Sarajevo"`, `"Belgrado"`, `"Cracóvia"`), mesmo quando `city` for um bairro ou vila próxima (ex.: `"Ilidža (Butmir)"`). O Bordo agrupa automaticamente pela `baseCity`.
 9. **Preço local:** na Parte 1 (`localFoodAndCulture`), use `avgPriceLocal` com moeda (ex.: `"600-1.100 RSD"`, `"25-45 PLN"`). Na Parte 2 (`logistics`), informe `estimatedCost` + `currency` (`"BAM"`, `"RSD"`, `"PLN"`, `"HUF"`, `"CZK"`).
-10. **Obras culturais (`culturalMedia` — incluir séries também!):** todo país novo deve incluir 16 a 22 obras curadas em `overview.culturalMedia` cobrindo **filmes (`film`), séries (`series` — pelo menos 2 a 4 séries passadas ou filmadas no país!), documentários (`documentary`), livros (`book`) e música (`music`)**, com `title`, `originalTitle`, `type`, `year`, `creator`, `relatedPlaces`, `whyWatchOrRead` e `contentWarning`. O script `pnpm country:build <CC>` busca automaticamente capas/pôsteres (Wikipédia + Open Library + TMDB opcional) e gera os botões JustWatch BR, Trailer, Goodreads, Spotify e YouTube Music.
+10. **Obras culturais (`culturalMedia` — incluir séries também!):** todo país novo deve incluir 16 a 22 obras curadas em `overview.culturalMedia` cobrindo **filmes (`film`), séries (`series` — pelo menos 2 a 4 séries passadas ou filmadas no país!), documentários (`documentary`), livros (`book`) e música (`music`)**, com `title`, `originalTitle`, `type`, `year`, `creator`, `relatedPlaces`, `whyWatchOrRead` e `contentWarning`. Séries levam `episodes` e `episodeMinutes`. A nota (`relevance`) e onde achar no Brasil (`availability`) seguem `docs/prompts/SERIES_E_RELEVANCIA.txt`. O script `pnpm country:build <CC>` busca automaticamente capas/pôsteres (Wikipédia + Open Library + TMDB opcional) e gera os botões JustWatch BR, Trailer, Goodreads, Spotify e YouTube Music.
 
 ---
+
+**Lugares que não devem ser sugeridos sozinhos** (visita só com combinação, festa de um dia, casa com programação): `logistics.autoSuggest: false`.
 
 ## Como compilar qualquer país no Bordo
 
