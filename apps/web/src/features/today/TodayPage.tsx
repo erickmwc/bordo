@@ -59,6 +59,8 @@ import {
   type FxRatesSnapshot,
 } from '@/fx/frankfurter';
 import { openExternalNavigation } from '@/map/navigation';
+import { useTripWeather } from '@/weather/useTripWeather';
+import { DayWeatherLine } from '@/weather/WeatherViews';
 
 const COUNTRY_TIMEZONES: Record<string, string> = {
   RS: 'Europe/Belgrade',
@@ -362,6 +364,8 @@ export function TodayPage() {
     }).alerts.length;
   }, [trip, destinations, reservations, itineraryItems, checklistItems]);
 
+  const weather = useTripWeather(trip, destinations);
+
   const travelers = useMemo<TravelerOption[]>(() => {
     if (tripMembers && tripMembers.length > 0) {
       return tripMembers.map((m) => ({
@@ -477,6 +481,11 @@ export function TodayPage() {
             )}
           </div>
         </div>
+
+        <DayWeatherLine
+          weather={weather.byDate.get(activeDate)}
+          onOpenPlanB={() => setRainyDayOpen(true)}
+        />
 
         {/* Barra de ações rápidas de rua (Gasto agora + Choveu? Plano B + Rastreio GPS) */}
         <div className="grid gap-3 sm:grid-cols-3">

@@ -16,8 +16,8 @@ import {
   buildRainyDayPlan,
   formatShortDate,
   getTripDates,
-  normalizeToPlaceCategory,
   orderKeyBetween,
+  respectsLimits,
   type CatalogPlaceCandidate,
   type Coordinates,
   type Destination,
@@ -35,6 +35,8 @@ import { Dialog, DialogContent } from '@/components/ui/dialog';
 import { db } from '@/db/database';
 import { batchUpdateRecords, createRecord } from '@/db/mutations';
 import { loadDownloadedRecommendations } from '@/features/discover/catalog';
+import { toCatalogCandidates } from '@/features/discover/catalogCandidates';
+import { useTravelerPreferences } from '@/features/preferences/preferencesStore';
 import { cn } from '@/lib/utils';
 import { saveRainyPlanBSnapshot, type RainyPlanBSnapshot } from './rainyPlanStore';
 
@@ -65,6 +67,7 @@ export function RainyDayModal({
 }) {
   const { t } = useTranslation();
 
+  const { prefs } = useTravelerPreferences(tripId);
   const [windowMode, setWindowMode] = useState<RainWindow>(defaultWindow);
   const [userLockedIds, setUserLockedIds] = useState<Set<string>>(new Set());
   const [declinedMoveIds, setDeclinedMoveIds] = useState<Set<string>>(new Set());
@@ -84,30 +87,7 @@ export function RainyDayModal({
     void (async () => {
       const catalogs = await loadDownloadedRecommendations();
       if (!active) return;
-      const merged: CatalogPlaceCandidate[] = catalogs.flatMap((cat) =>
-        cat.places.map((p) => ({
-          wikidataId: p.wikidataId,
-          name: p.name,
-          city: p.city,
-          countryCode: p.countryCode,
-          category: normalizeToPlaceCategory(p.category),
-          lat: p.lat,
-          lng: p.lng,
-          fameScore: p.fameScore,
-          isUnesco: p.isUnesco,
-          summary: p.summary,
-          wikipediaUrl: p.wikipediaUrl,
-          photoUrl: p.photoUrl,
-          photoAuthor: p.photoAuthor,
-          photoLicense: p.photoLicense,
-          scores: p.scores ?? null,
-          seasonality: p.seasonality ?? null,
-          travelerFit: p.travelerFit ?? null,
-          logistics: p.logistics ?? null,
-          practicalTips: p.practicalTips ?? null,
-        })),
-      );
-      setCatalogPlaces(merged);
+      setCatalogPlaces(toCatalogCandidates(catalogs));
     })();
     return () => {
       active = false;
@@ -170,6 +150,13 @@ export function RainyDayModal({
     return list;
   }, [allItems, cityDateSet, placesMap, catalogByWikidata, reservationDates]);
 
+  // O Plano B também respeita o que a pessoa evita e os limites de esforço dela
+  const allowedCatalog = useMemo(() => {
+    const month = Number(rainyDate.slice(5, 7)) || null;
+    const limits = { ...prefs, setting: 'any' as const };
+    return catalogPlaces.filter((place) => respectsLimits(place, limits, month));
+  }, [catalogPlaces, prefs, rainyDate]);
+
   const plan = useMemo(
     () =>
       buildRainyDayPlan({
@@ -177,7 +164,7 @@ export function RainyDayModal({
         window: windowMode,
         cityDays,
         allCityStops,
-        catalog: catalogPlaces,
+        catalog: allowedCatalog,
         userLockedIds: Array.from(userLockedIds),
         anchorCoordinates:
           anchorCoordinates ??
@@ -189,7 +176,7 @@ export function RainyDayModal({
       windowMode,
       cityDays,
       allCityStops,
-      catalogPlaces,
+      allowedCatalog,
       userLockedIds,
       anchorCoordinates,
       activeDestination,

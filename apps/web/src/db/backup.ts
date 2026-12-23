@@ -13,7 +13,7 @@ const BACKUP_TABLES = SYNCABLE_TABLES.filter((name) => name !== 'offline_packs')
  * O que vai no backup do `sync_meta`: só o que o viajante digitou ou decidiu. Cursores, conta e
  * identidade do aparelho não podem migrar para outro, e os guias dos países são baixados de novo.
  */
-const PORTABLE_META_PREFIXES = ['fx_', 'rainy_plan_b:'];
+const PORTABLE_META_PREFIXES = ['fx_', 'rainy_plan_b:', 'traveler_prefs:'];
 
 interface BackupFileEntry {
   id: string;

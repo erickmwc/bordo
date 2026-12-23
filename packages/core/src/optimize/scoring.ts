@@ -1,5 +1,6 @@
 import type { PlaceCategory } from '../schemas/entities.js';
 import { evaluateInterestMatch, type TravelerInterest } from './planner.js';
+import { classifyPlaceThemes, type PlaceTheme, type ThemedPlace } from './themes.js';
 
 export type ScoringInterest = TravelerInterest | 'adventure' | 'relax';
 
@@ -66,6 +67,10 @@ export interface PlaceLogistics {
 
 export interface ScorablePlace {
   category: string;
+  /** Nome e resumo refinam os temas do lugar (ver `classifyPlaceThemes`) */
+  name?: string;
+  localName?: string | null;
+  summary?: string | null;
   fameScore?: number;
   isUnesco?: boolean;
   isOutsideBaseCity?: boolean;
@@ -78,6 +83,8 @@ export interface ScorablePlace {
 
 export interface TravelerScoringProfile {
   interests: readonly ScoringInterest[];
+  /** Temas que a pessoa quer ver; quando há algum, valem no lugar dos interesses amplos */
+  likedThemes?: readonly PlaceTheme[];
   /** Mês da viagem (1 = jan ... 12 = dez) ou null para visão geral anual */
   month: number | null;
   groupType: TravelerGroupType;
@@ -201,11 +208,54 @@ function computeSingleInterestScore(
   }
 }
 
+const THEME_DIMENSION: Record<PlaceTheme, keyof PlaceDimensionScores> = {
+  art: 'museums',
+  history: 'historyAndCulture',
+  castles: 'historyAndCulture',
+  religious: 'historyAndCulture',
+  war_memory: 'historyAndCulture',
+  old_towns: 'architectureAndTowns',
+  architecture: 'architectureAndTowns',
+  viewpoints: 'panoramicsAndPhoto',
+  gardens_nature: 'natureAndOutdoors',
+  water: 'natureAndOutdoors',
+  caves: 'natureAndOutdoors',
+  hiking: 'natureAndOutdoors',
+  adventure: 'adventureAndSports',
+  winter_sports: 'adventureAndSports',
+  restaurants: 'foodAndCoffee',
+  cafes: 'foodAndCoffee',
+  wine_beer: 'foodAndCoffee',
+  markets: 'foodAndCoffee',
+  thermal: 'relaxAndSlow',
+  shows: 'nightlifeAndVibe',
+  nightlife: 'nightlifeAndVibe',
+  family_fun: 'relaxAndSlow',
+};
+
+/** 0-50 pts: ter um tema desejado já vale bastante; a nota do guia naquele tema desempata. */
+function computeThemePoints(
+  place: ThemedPlace,
+  scores: PlaceDimensionScores,
+  liked: readonly PlaceTheme[],
+): number {
+  const matched = classifyPlaceThemes(place).filter((theme) => liked.includes(theme));
+  if (matched.length === 0) {
+    return Math.round(Math.max(...liked.map((theme) => scores[THEME_DIMENSION[theme]])) * 2);
+  }
+  const best = Math.max(...matched.map((theme) => scores[THEME_DIMENSION[theme]]));
+  return Math.round(clamp(28 + best * 2 + (matched.length - 1) * 2, 0, 50));
+}
+
 function computeInterestPoints(
   place: ScorablePlace,
-  interests: readonly ScoringInterest[],
+  profile: TravelerScoringProfile,
   reasons: string[],
 ): number {
+  const interests = profile.interests;
+  if (place.scores && profile.likedThemes && profile.likedThemes.length > 0) {
+    return computeThemePoints(place, place.scores, profile.likedThemes);
+  }
   if (place.scores) {
     const s = place.scores;
     if (interests.length === 0) {
@@ -285,7 +335,7 @@ export function scorePlaceForTraveler(
   const warnings: string[] = [];
 
   // 1. Interesses (0-50 pts)
-  const interestPts = computeInterestPoints(place, profile.interests, reasons);
+  const interestPts = computeInterestPoints(place, profile, reasons);
 
   // 2. Sazonalidade do mês (0-25 pts) + modo dia de chuva
   let seasonPts = 18;

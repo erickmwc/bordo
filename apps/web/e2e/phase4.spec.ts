@@ -264,7 +264,8 @@ test.describe('Fase 4 — Modo Hoje, Captura GPS, Passos Automáticos e Fotos EX
     await page.getByTestId('day-auto-plan-btn').click();
     await expect(page.getByTestId('auto-plan-modal-body')).toBeVisible();
     await expect(page.getByTestId('auto-plan-preview')).toBeVisible();
-    await page.getByTestId('auto-plan-interest-museums').click();
+    await page.getByTestId('auto-plan-preferences-toggle').click();
+    await page.getByTestId('pref-theme-art').click();
     await page.waitForTimeout(300);
     await page.screenshot({
       path: `${SCREENSHOT_DIR}/phase4-autoplan-modal-${projectName}-light.png`,

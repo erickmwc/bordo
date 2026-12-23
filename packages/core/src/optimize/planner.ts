@@ -1,6 +1,7 @@
 import { estimateTravelBetween, haversineKm, type Coordinates } from '../geo/index.js';
 import type { ItineraryItemType, PlaceCategory } from '../schemas/entities.js';
 import { optimizeSegment } from './index.js';
+import { checkOpeningForDate } from './openingHours.js';
 import {
   DEFAULT_TRAVELER_PROFILE,
   scorePlaceForTraveler,
@@ -36,6 +37,15 @@ export interface PaceConfig {
 
 /** Refeições sem horário marcado podem terminar mais tarde que as visitas */
 const LATEST_MEAL_END_MINUTES = 22 * 60 + 30;
+/** Restaurante sem horário marcado não entra antes disso (ninguém almoça às 9h) */
+const EARLIEST_RESTAURANT_MINUTES = 11 * 60 + 30;
+
+/** Espera tolerada até o restaurante abrir; mais que isso, outra parada vai antes */
+const MAX_IDLE_MINUTES = 20;
+
+function earliestStart(stop: PlannerStopInput): number {
+  return stop.category === 'restaurant' ? EARLIEST_RESTAURANT_MINUTES : 0;
+}
 
 export const PACE_CONFIGS: Record<TripPace, PaceConfig> = {
   relaxed: {
@@ -87,6 +97,18 @@ export interface PlannerStopInput {
   coordinates: Coordinates | null;
   /** Distância opcional em km ao centro da cidade base (para identificar bate-voltas) */
   distanceFromCityKm?: number;
+  /** Escolhida à mão nesta sessão: é a última a sair quando o dia não comporta tudo */
+  pinned?: boolean;
+}
+
+/** Lugar que pode preencher o tempo livre (ideia guardada ou sugestão do guia offline). */
+export interface PlannerFillCandidate extends PlannerStopInput {
+  /** Quanto vale a pena para esta pessoa (nota 0-100, com bônus para o que ela já guardou) */
+  value: number;
+  /** Tema principal, para o dia não virar cinco museus seguidos */
+  theme?: string | null;
+  /** Texto do funcionamento no guia; fechado no dia = não entra */
+  openingPattern?: string | null;
 }
 
 export interface PlannerDaySlot {
@@ -126,6 +148,8 @@ export interface AutoPlanResult {
   days: PlannedDayResult[];
   /** IDs que não couberam com conforto dentro do ritmo escolhido (ficam no Banco de Ideias) */
   overflowIds: string[];
+  /** IDs de `fillCandidates` que entraram no tempo livre */
+  filledIds: string[];
   originalDistanceKm: number;
   plannedDistanceKm: number;
   savedKm: number;
@@ -135,12 +159,14 @@ export interface AutoPlanResult {
 export interface CatalogPlaceCandidate {
   wikidataId: string;
   name: string;
+  localName?: string | null;
   city: string;
   countryCode: string;
   category: PlaceCategory;
   lat: number;
   lng: number;
   fameScore: number;
+  fameTier?: string;
   isUnesco?: boolean;
   summary: string | null;
   wikipediaUrl: string | null;
@@ -305,6 +331,9 @@ export function findInterestSuggestionsForCity(params: {
 
     const scoreResult = scorePlaceForTraveler(
       {
+        name: place.name,
+        localName: place.localName,
+        summary: place.summary,
         category: place.category,
         fameScore: place.fameScore,
         isUnesco: place.isUnesco,
@@ -412,7 +441,7 @@ function arrangeStopsByClock(
     for (const stop of segment) {
       time += estimateSegmentTravel(from, stop.coordinates).minutes;
       if (!isFirstOfDay) time += cfg.bufferMinutes;
-      time += getEffectiveDurationMinutes(stop);
+      time = Math.max(time, earliestStart(stop)) + getEffectiveDurationMinutes(stop);
       const isMeal =
         stop.type === 'meal' || stop.category === 'restaurant' || stop.category === 'cafe';
       if (time > (isMeal ? LATEST_MEAL_END_MINUTES : cfg.latestVisitEndMinutes)) return null;
@@ -435,10 +464,13 @@ function arrangeStopsByClock(
         .map((s) => ({
           stop: s,
           km: from && s.coordinates ? haversineKm(from, s.coordinates) : Infinity,
+          waits: (simulate(segment, null) ?? cursor) < earliestStart(s) - MAX_IDLE_MINUTES,
         }));
       if (candidates.length === 0) break;
       // Empate (ou parada sem coordenada) preserva a ordem original
-      const best = candidates.reduce((acc, c) => (c.km < acc.km ? c : acc));
+      const best = candidates.reduce((acc, c) =>
+        c.waits !== acc.waits ? (acc.waits ? c : acc) : c.km < acc.km ? c : acc,
+      );
       segment.push(best.stop);
     }
 
@@ -508,7 +540,7 @@ function buildSingleDaySchedule(
     totalBufferMinutes += buffer;
 
     const fixedStart = parseHmToMinutes(stop.startTime);
-    const arrivalMin = cursorMin + travel.minutes + buffer;
+    const arrivalMin = Math.max(cursorMin + travel.minutes + buffer, earliestStart(stop));
     const startMin = fixedStart !== null ? fixedStart : arrivalMin;
     const prevStop = ordered[i - 1];
     const conflictsWithPrevious =
@@ -663,6 +695,82 @@ function groupCentroid(stops: readonly PlannerStopInput[]): Coordinates | null {
   };
 }
 
+/** Pontos perdidos por quilômetro entre o candidato e o miolo do dia, até o teto. */
+const FILL_PENALTY_PER_KM = 4;
+const FILL_MAX_DISTANCE_PENALTY = 45;
+/** Pontos perdidos por parada do mesmo tema já no dia */
+const FILL_REPEATED_THEME_PENALTY = 12;
+/** Abaixo disso é melhor deixar o tempo livre do que sugerir algo fraco ou longe */
+const FILL_MIN_VALUE = 25;
+
+function isEatery(category: PlaceCategory | null | undefined): boolean {
+  return category === 'restaurant' || category === 'cafe';
+}
+
+/**
+ * Preenche os dias, um lugar por vez, com o candidato que mais vale a pena: nota para a pessoa,
+ * perto do que já está no dia, sem repetir tema e aberto naquela data. Nunca mexe no que já estava
+ * planejado nem passa do ritmo escolhido. Altera `dayBuckets` e devolve os IDs usados.
+ */
+function fillFreeTime(params: {
+  days: readonly PlannerDaySlot[];
+  dayBuckets: Map<string, PlannerStopInput[]>;
+  dayBudgetMap: ReadonlyMap<string, number>;
+  candidates: readonly PlannerFillCandidate[];
+  estimateMinutes: (date: string, list: readonly PlannerStopInput[]) => number;
+}): string[] {
+  const { days, dayBuckets, dayBudgetMap, candidates, estimateMinutes } = params;
+  const filled: string[] = [];
+  const used = new Set<string>();
+  const themeOf = new Map(candidates.map((c) => [c.id, c.theme ?? null]));
+  // Uma parada por dia a cada volta, para os melhores lugares não ficarem todos no primeiro dia
+  let openDays = [...days];
+
+  while (openDays.length > 0) {
+    const stillOpen: PlannerDaySlot[] = [];
+    for (const day of openDays) {
+      const bucket = dayBuckets.get(day.date) ?? [];
+      const budget = dayBudgetMap.get(day.date) ?? 0;
+      const center = groupCentroid(bucket) ?? day.lodgingCoordinates ?? null;
+      const ranked = candidates
+        .filter(
+          (c) =>
+            !used.has(c.id) &&
+            // No máximo um restaurante e um café por dia
+            !(isEatery(c.category) && bucket.some((s) => s.category === c.category)) &&
+            checkOpeningForDate(c.openingPattern, day.date).status !== 'closed',
+        )
+        .map((candidate) => {
+          const km =
+            center && candidate.coordinates ? haversineKm(center, candidate.coordinates) : 0;
+          const repeated = candidate.theme
+            ? bucket.filter((s) => themeOf.get(s.id) === candidate.theme).length
+            : 0;
+          return {
+            candidate,
+            value:
+              candidate.value -
+              Math.min(FILL_MAX_DISTANCE_PENALTY, km * FILL_PENALTY_PER_KM) -
+              repeated * FILL_REPEATED_THEME_PENALTY,
+          };
+        })
+        .filter((entry) => entry.value >= FILL_MIN_VALUE)
+        .sort((a, b) => b.value - a.value || a.candidate.id.localeCompare(b.candidate.id));
+
+      const pick = ranked.find(
+        ({ candidate }) => estimateMinutes(day.date, [...bucket, candidate]) <= budget,
+      );
+      if (!pick) continue;
+      used.add(pick.candidate.id);
+      filled.push(pick.candidate.id);
+      dayBuckets.set(day.date, [...bucket, pick.candidate]);
+      stillOpen.push(day);
+    }
+    openDays = stillOpen;
+  }
+  return filled;
+}
+
 /**
  * Autoplanejador determinístico (0 tokens, 100% offline) para um dia ou múltiplos dias de uma cidade:
  * 1. Mantém fixas as paradas que têm `startTime` nos seus dias originais.
@@ -672,18 +780,22 @@ function groupCentroid(stops: readonly PlannerStopInput[]): Coordinates | null {
  *    somando duração de visita + deslocamentos estimados + folga entre paradas.
  * 5. Encaixa as paradas livres nos intervalos entre os compromissos com horário marcado, sempre
  *    em ordem de relógio e saindo da hospedagem da noite; o que não cabe vai para `overflowIds`.
+ * 6. Completa o tempo que sobrar com `fillCandidates`, até o ritmo escolhido.
  */
 export function autoPlanItinerary(params: {
   days: readonly PlannerDaySlot[];
   stops: readonly PlannerStopInput[];
   pace: TripPace;
   interests: readonly TravelerInterest[];
+  /** Lugares para completar os dias até o ritmo escolhido. Sem eles, só reorganiza. */
+  fillCandidates?: readonly PlannerFillCandidate[];
 }): AutoPlanResult {
-  const { days, stops, pace, interests } = params;
+  const { days, stops, pace, interests, fillCandidates = [] } = params;
   if (days.length === 0) {
     return {
       days: [],
       overflowIds: stops.map((s) => s.id),
+      filledIds: [],
       originalDistanceKm: 0,
       plannedDistanceKm: 0,
       savedKm: 0,
@@ -707,32 +819,7 @@ export function autoPlanItinerary(params: {
     }
   }
 
-  // Caso de 1 único dia: ordena pelo relógio e devolve o que não cabe antes do fim do dia
-  if (days.length === 1) {
-    const slot = days[0]!;
-    const { day: dayResult, unscheduledIds } = buildSingleDaySchedule(
-      slot.date,
-      stops,
-      slot.lodgingCoordinates ?? null,
-      pace,
-      slot.capacityFactor ?? 1,
-      interests,
-    );
-    const origOrder = stops.filter((s) => s.date === slot.date).map((s) => s.id);
-    const nextOrder = dayResult.stops.map((s) => s.id);
-    const changed =
-      origOrder.length !== nextOrder.length || origOrder.some((id, idx) => id !== nextOrder[idx]);
-    return {
-      days: [dayResult],
-      overflowIds: unscheduledIds,
-      originalDistanceKm: Number(originalDistanceKm.toFixed(2)),
-      plannedDistanceKm: dayResult.totalDistanceKm,
-      savedKm: Number(Math.max(0, originalDistanceKm - dayResult.totalDistanceKm).toFixed(2)),
-      changed,
-    };
-  }
-
-  // Multi-dia: separar paradas fixas (com startTime em algum dos dias) das flexíveis
+  // Separar paradas fixas (com startTime em algum dos dias) das flexíveis
   const fixedByDay = new Map<string, PlannerStopInput[]>();
   for (const d of days) fixedByDay.set(d.date, []);
 
@@ -830,6 +917,7 @@ export function autoPlanItinerary(params: {
 
     // Ordenar flexíveis por relevância para os interesses (mais relevantes ficam no dia)
     flex.sort((a, b) => {
+      if (Boolean(a.pinned) !== Boolean(b.pinned)) return a.pinned ? -1 : 1;
       const sa = evaluateInterestMatch(
         { category: a.category, type: a.type, distanceFromCityKm: a.distanceFromCityKm },
         interests,
@@ -855,6 +943,7 @@ export function autoPlanItinerary(params: {
 
   // Quarto: tentar realocar excedentes em dias que ainda tenham espaço (priorizando interesse + proximidade)
   overflowPool.sort((a, b) => {
+    if (Boolean(a.pinned) !== Boolean(b.pinned)) return a.pinned ? -1 : 1;
     const sa = evaluateInterestMatch(
       { category: a.category, type: a.type, distanceFromCityKm: a.distanceFromCityKm },
       interests,
@@ -895,7 +984,17 @@ export function autoPlanItinerary(params: {
     }
   }
 
-  // Quinto: montar resultado final ordenado por dia com horários e distâncias
+  // Quinto: completar o tempo livre de cada dia até o ritmo escolhido
+  const filledIds = fillFreeTime({
+    days,
+    dayBuckets,
+    dayBudgetMap,
+    // Se nem o que a pessoa já tinha coube, não há tempo livre para preencher
+    candidates: overflowIds.length > 0 ? [] : fillCandidates,
+    estimateMinutes: estimateBucketMinutes,
+  });
+
+  // Sexto: montar resultado final ordenado por dia com horários e distâncias
   const schedules = days.map((d) =>
     buildSingleDaySchedule(
       d.date,
@@ -932,6 +1031,7 @@ export function autoPlanItinerary(params: {
   return {
     days: plannedDays,
     overflowIds,
+    filledIds,
     originalDistanceKm: Number(originalDistanceKm.toFixed(2)),
     plannedDistanceKm,
     savedKm: Number(Math.max(0, originalDistanceKm - plannedDistanceKm).toFixed(2)),

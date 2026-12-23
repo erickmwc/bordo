@@ -40,11 +40,11 @@ import {
   RotateCcw,
   Route,
   StickyNote,
+  Trash2,
   Umbrella,
   Undo2,
   Wand2,
 } from 'lucide-react';
-import { motion, useReducedMotion } from 'motion/react';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link, useParams, useSearchParams } from 'react-router';
@@ -79,8 +79,12 @@ import {
   undoManager,
   updateRecord,
 } from '@/db/mutations';
+import { deleteWithFeedback } from '@/components/feedback/feedback';
 import { cn } from '@/lib/utils';
+import { useToday } from '@/lib/useToday';
 import { TripMap } from '@/map/TripMap';
+import { useTripWeather } from '@/weather/useTripWeather';
+import { DayWeatherLine } from '@/weather/WeatherViews';
 import { AddItemModal } from './AddItemModal';
 import { AutoPlanModal } from './AutoPlanModal';
 import { SortableItineraryItemCard, TravelConnector } from './ItineraryItemCard';
@@ -91,8 +95,8 @@ import { rainyPlanBKey, revertRainyPlanB } from './rainyPlanStore';
 import { DayTimelineView, TripCalendarView } from './TimelineAndCalendarViews';
 import { TripRibbon } from './TripRibbon';
 import { TripShellLayout } from './TripShellLayout';
+import { useDraggableSheet } from './useDraggableSheet';
 
-type SheetStage = 'collapsed' | 'half' | 'full';
 type ViewMode = 'list' | 'timeline' | 'calendar';
 
 function IdeaBankDropZone({
@@ -124,6 +128,7 @@ function IdeaBankDropZone({
       <button
         type="button"
         onClick={onToggle}
+        aria-expanded={expanded}
         data-testid="idea-bank-toggle"
         className="flex min-h-11 w-full items-center justify-between gap-2 px-3.5 py-2 text-left cursor-pointer"
       >
@@ -150,7 +155,6 @@ export function ItineraryPage() {
   const { tripId = '' } = useParams();
   const [searchParams, setSearchParams] = useSearchParams();
   const { t } = useTranslation();
-  const reducedMotion = useReducedMotion();
 
   // Leituras 100% locais (Dexie useLiveQuery)
   const profile = useLiveQuery(() => db.users.get('local-primary-profile'));
@@ -211,7 +215,8 @@ export function ItineraryPage() {
   const [selectedDate, setSelectedDate] = useState<string>('');
   const [viewMode, setViewMode] = useState<ViewMode>('list');
   const [selectedItemId, setSelectedItemId] = useState<string | null>(null);
-  const [ideaBankOpen, setIdeaBankOpen] = useState(false);
+  // `?ideas=1`: veio do Descobrir para ver o que acabou de guardar
+  const [ideaBankOpen, setIdeaBankOpen] = useState(() => searchParams.get('ideas') === '1');
 
   // Detectar layout desktop (>= 1024px) para nunca montar 2 árvores dnd-kit duplicadas
   const [isDesktop, setIsDesktop] = useState<boolean>(() =>
@@ -230,7 +235,13 @@ export function ItineraryPage() {
   const resizingRef = useRef(false);
 
   // Painel deslizante mobile (3 alturas)
-  const [sheetStage, setSheetStage] = useState<SheetStage>('half');
+  const sheetVisible = !isDesktop && viewMode !== 'calendar' && Boolean(trip);
+  const sheet = useDraggableSheet(sheetVisible);
+
+  // "Já fiz" aparece do primeiro dia da viagem em diante
+  const today = useToday();
+  const tripStarted = Boolean(trip && today >= trip.startDate);
+  const weather = useTripWeather(trip, destinations);
 
   // Modais e ações
   const [addModalOpen, setAddModalOpen] = useState(false);
@@ -678,16 +689,28 @@ export function ItineraryPage() {
   const selectedItem = selectedItemId ? itemsById.get(selectedItemId) ?? null : null;
   const draggedItem = activeDragId ? itemsById.get(activeDragId) ?? null : null;
 
-  const cycleSheetStage = () => {
-    setSheetStage((prev) => (prev === 'collapsed' ? 'half' : prev === 'half' ? 'full' : 'collapsed'));
-  };
-
   const sheetHeightClass =
-    sheetStage === 'collapsed'
+    sheet.stage === 'collapsed'
       ? 'h-24'
-      : sheetStage === 'half'
+      : sheet.stage === 'half'
         ? 'h-[52dvh]'
         : 'h-[calc(100dvh-11.5rem)]';
+
+  const handleDeleteItem = (item: ItineraryItem) =>
+    void deleteWithFeedback(
+      { kind: 'delete', table: 'itinerary_items', id: item.id },
+      { undoLabel: 'delete_item', toast: t('itinerary.itemDeleted', { title: item.title }) },
+    );
+
+  const handleBatchDelete = async () => {
+    const ids = [...selectedBatchIds];
+    await deleteWithFeedback(
+      ids.map((id) => ({ kind: 'delete' as const, table: 'itinerary_items' as const, id })),
+      { undoLabel: 'batch_delete', toast: t('itinerary.batchDeleted', { count: ids.length }) },
+    );
+    setSelectedBatchIds(new Set());
+    setMultiSelectMode(false);
+  };
 
   // Conteúdo da coluna de roteiro (reutilizado no painel esquerdo desktop e no BottomSheet mobile)
   const renderDayPanelContent = () => (
@@ -794,6 +817,8 @@ export function ItineraryPage() {
                     })
                   }
                   onSelect={(id) => setSelectedItemId(id)}
+                      onDelete={handleDeleteItem}
+                      showDoneCheck={tripStarted}
                   onToggleDone={(item) =>
                     void updateRecord(
                       'itinerary_items',
@@ -834,6 +859,16 @@ export function ItineraryPage() {
             onClick={() => void handleBatchMove()}
           >
             {t('itinerary.move')}
+          </Button>
+          <Button
+            size="sm"
+            variant="danger"
+            disabled={selectedBatchIds.size === 0}
+            onClick={() => void handleBatchDelete()}
+            data-testid="batch-delete-btn"
+          >
+            <Trash2 className="h-3.5 w-3.5" />
+            {t('itinerary.deleteSelected')}
           </Button>
           <Button
             size="sm"
@@ -944,10 +979,12 @@ export function ItineraryPage() {
 
           {dayItems.length > 0 && (
             <Badge variant="default" className="tabular-nums">
-              {t('itinerary.doneProgress', {
-                done: dayItems.filter((i) => i.status === 'done').length,
-                total: dayItems.length,
-              })}
+              {tripStarted
+                ? t('itinerary.doneProgress', {
+                    done: dayItems.filter((i) => i.status === 'done').length,
+                    total: dayItems.length,
+                  })
+                : t('itinerary.stopsCount', { count: dayItems.length })}
             </Badge>
           )}
 
@@ -973,6 +1010,11 @@ export function ItineraryPage() {
             </Badge>
           )}
         </div>
+
+        <DayWeatherLine
+          weather={weather.byDate.get(selectedDate)}
+          onOpenPlanB={() => setRainyDayOpen(true)}
+        />
 
         {/* Atalhos rápidos do dia: Autoplanejar + Choveu? Plano B + Otimizar rota + Descobrir na cidade */}
         <div className="flex flex-wrap items-center gap-1.5 pt-0.5">
@@ -1183,6 +1225,8 @@ export function ItineraryPage() {
                         })
                       }
                       onSelect={(id) => setSelectedItemId(id)}
+                      onDelete={handleDeleteItem}
+                      showDoneCheck={tripStarted}
                       onToggleDone={(item) =>
                         void updateRecord(
                           'itinerary_items',
@@ -1330,22 +1374,26 @@ export function ItineraryPage() {
 
             {/* Celular (< 1024px): Painel deslizante embaixo com 3 alturas (recolhido, meio, cheio) */}
             {!isDesktop && (
-              <motion.section
-                layout={!reducedMotion}
-                transition={{ type: 'spring', stiffness: 360, damping: 32 }}
+              <section
+                ref={sheet.sheetRef}
                 data-testid="mobile-bottom-sheet"
-                data-sheet-stage={sheetStage}
+                data-sheet-stage={sheet.stage}
+                style={sheet.dragHeight === null ? undefined : { height: sheet.dragHeight }}
                 className={cn(
-                  'fixed inset-x-0 bottom-16 z-30 flex flex-col rounded-t-3xl border-t border-line bg-paper shadow-[var(--shadow-paper-lg)] transition-[height] duration-200',
+                  'fixed inset-x-0 bottom-16 z-30 flex flex-col rounded-t-3xl border-t border-line bg-paper shadow-[var(--shadow-paper-lg)]',
+                  // Durante o arraste o painel segue o dedo, sem animação atrasando
+                  sheet.dragHeight === null &&
+                    'transition-[height] duration-200 motion-reduce:transition-none',
                   sheetHeightClass,
                 )}
               >
                 <button
                   type="button"
-                  onClick={cycleSheetStage}
+                  ref={sheet.handleRef}
+                  onClick={sheet.onHandleClick}
                   data-testid="bottom-sheet-handle"
                   aria-label={t('itinerary.togglePanelHeight')}
-                  className="flex shrink-0 flex-col items-center gap-1 py-2.5 px-4 cursor-pointer"
+                  className="flex shrink-0 touch-none select-none flex-col items-center gap-1.5 pb-3 pt-2.5 px-4 cursor-grab active:cursor-grabbing"
                 >
                   <span className="h-1.5 w-12 rounded-full bg-line-strong" />
                   <div className="flex w-full items-center justify-between text-xs text-ink-muted">
@@ -1358,12 +1406,15 @@ export function ItineraryPage() {
                   </div>
                 </button>
 
-                {sheetStage !== 'collapsed' && (
-                  <div className="flex-1 min-h-0 overflow-y-auto thin-scrollbar">
+                {(sheet.stage !== 'collapsed' || sheet.dragHeight !== null) && (
+                  <div
+                    ref={sheet.contentRef}
+                    className="flex-1 min-h-0 overflow-y-auto overscroll-contain thin-scrollbar"
+                  >
                     {renderDayPanelContent()}
                   </div>
                 )}
-              </motion.section>
+              </section>
             )}
           </div>
         )}

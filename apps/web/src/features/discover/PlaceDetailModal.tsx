@@ -34,6 +34,7 @@ export function PlaceDetailModal({
   scoreResult,
   onAddToItinerary,
   onSendToIdeas,
+  alreadySaved,
   saving,
 }: {
   open: boolean;
@@ -42,6 +43,8 @@ export function PlaceDetailModal({
   scoreResult: PlaceScoreResult | null;
   onAddToItinerary: (place: RecommendationPlace) => void;
   onSendToIdeas: (place: RecommendationPlace) => void;
+  /** Já está no roteiro ou no Banco de Ideias */
+  alreadySaved: boolean;
   saving: boolean;
 }) {
   const { t } = useTranslation();
@@ -261,14 +264,15 @@ export function PlaceDetailModal({
               type="button"
               size="sm"
               variant="secondary"
-              disabled={saving}
+              disabled={saving || alreadySaved}
+              title={t('discover.actions.saveIdeaHint')}
               onClick={() => {
                 onSendToIdeas(place);
                 onOpenChange(false);
               }}
             >
               <Lightbulb className="h-3.5 w-3.5" />
-              {t('discover.ideasShort')}
+              {t(alreadySaved ? 'discover.actions.savedIdea' : 'discover.actions.saveIdea')}
             </Button>
             <Button
               type="button"

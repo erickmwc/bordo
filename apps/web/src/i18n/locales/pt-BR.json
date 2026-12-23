@@ -151,7 +151,7 @@
   "itinerary": {
     "ideaBank": "Banco de ideias",
     "ideaBankSubtitle": "Lugares sem dia definido — arraste para qualquer dia do roteiro",
-    "ideaBankEmpty": "Arraste ideias para cá ou salve lugares para encaixar depois.",
+    "ideaBankEmpty": "Guarde lugares em Descobrir com “Guardar ideia” ou arraste paradas para cá.",
     "addItem": "Adicionar parada",
     "addNote": "Nota do dia",
     "optimizeDay": "Otimizar ordem do dia",
@@ -254,14 +254,18 @@
     "noteTitlePlaceholder": "Título da nota (opcional)",
     "noteTextPlaceholder": "Lembretes, câmbio, horário de trem…",
     "resizePanel": "Redimensionar painel do roteiro",
-    "togglePanelHeight": "Alternar altura do painel do roteiro",
+    "togglePanelHeight": "Arraste ou toque para mudar a altura do roteiro",
     "untimed": "Sem horário fixo",
     "inTransit": "Em trânsito",
     "noStops": "Sem paradas ainda",
     "moreStops": "+{{count}} mais",
     "dayAlert": "Alerta neste dia",
     "dayHasLodging": "Com hospedagem",
-    "ribbon": "Fita da viagem"
+    "ribbon": "Fita da viagem",
+    "deleteItem": "Tirar {{title}} do roteiro",
+    "deleteSelected": "Excluir",
+    "batchDeleted_one": "{{count}} parada saiu do roteiro.",
+    "batchDeleted_other": "{{count}} paradas saíram do roteiro."
   },
   "map": {
     "filterDay": "Só este dia",
@@ -814,8 +818,6 @@
     "allCities": "Todas as cidades",
     "allRegions": "Todas as regiões",
     "includeDayTrips": "Incluir bate-voltas e arredores",
-    "allCategories": "Todas as categorias",
-    "allFame": "Todos os níveis de fama",
     "sortByScore": "Ordenar: Nota para você (0–100)",
     "sortByFame": "Ordenar: Mais famosos",
     "searchPlaceholder": "Buscar museu, castelo, parque, cidade…",
@@ -847,42 +849,10 @@
       "CZ": "República Tcheca"
     },
     "profile": {
-      "title": "Sua pontuação personalizada (0–100)",
-      "subtitle": "Ajuste seus interesses e o mês da viagem para ver o que mais combina com você — 100% offline e sem IA.",
-      "toggleShow": "Personalizar notas",
-      "toggleHide": "Recolher perfil",
       "monthLabel": "Mês da viagem",
       "anyMonth": "Qualquer mês",
-      "groupLabel": "Quem viaja",
-      "groups": {
-        "solo": "Solo",
-        "couple": "Casal",
-        "familyKids": "Família com crianças",
-        "seniors": "Sênior / ritmo calmo"
-      },
-      "styleLabel": "Estilo",
-      "styles": {
-        "iconic": "Clássicos imperdíveis",
-        "balanced": "Equilibrado",
-        "hidden_gems": "Tesouros escondidos"
-      },
-      "effortLabel": "Esforço físico",
-      "efforts": {
-        "easy": "Leve",
-        "moderate": "Moderado",
-        "challenging": "Topa trilhas"
-      },
       "hasCar": "Vou de carro",
       "rainyDay": "Dia de chuva",
-      "interests": {
-        "museums": "Museus",
-        "panoramics": "Panorâmicas",
-        "monuments": "Patrimônio",
-        "food": "Gastronomia",
-        "nature_daytrips": "Natureza",
-        "adventure": "Aventura",
-        "relax": "Relaxar"
-      },
       "month": "Mês"
     },
     "score": {
@@ -1004,8 +974,13 @@
       "sendToIdeas": "Enviar ao banco de ideias",
       "viewGoogleMaps": "Ver no Google Maps",
       "addedToDay": "Adicionado ao dia {{date}}!",
-      "addedToIdeas": "Salvo no banco de ideias!",
-      "openItineraryDay": "Ver no roteiro"
+      "addedToIdeas": "guardado no Banco de Ideias, sem dia definido.",
+      "openItineraryDay": "Ver no roteiro",
+      "saveIdea": "Guardar ideia",
+      "savedIdea": "Nas ideias",
+      "saveIdeaHint": "Guarda no Banco de Ideias do roteiro, sem dia definido",
+      "openIdeas": "Ver ideias",
+      "inItinerary": "No roteiro: {{date}}"
     },
     "addModal": {
       "title": "Adicionar ao roteiro",
@@ -1065,7 +1040,6 @@
     },
     "sortLabel": "Ordenação",
     "clearFilters": "Limpar filtros",
-    "ideasShort": "Ideias",
     "mapHint": {
       "title": "Toque em um marcador no mapa",
       "description": "Veja a nota personalizada, o resumo e adicione direto ao seu roteiro ou banco de ideias."
@@ -1156,7 +1130,7 @@
   "autoPlan": {
     "button": "Autoplanejar",
     "title": "Autoplanejar roteiro",
-    "subtitle": "Agrupa atrações próximas, soma duração + deslocamentos e prioriza seus interesses — 100% offline e sem gastar tokens.",
+    "subtitle": "Monta o dia por você até completar o ritmo escolhido. Confira a prévia, troque o que não quiser e aplique.",
     "scopeLabel": "O que organizar",
     "scopeCity": "Cidade inteira",
     "scopeDay": "Só este dia",
@@ -1175,27 +1149,19 @@
         "hours": "~9h30/dia"
       }
     },
-    "interestsLabel": "Seus interesses (ajusta prioridades e sugestões)",
-    "interests": {
-      "museums": "Museus e História",
-      "panoramics": "Mirantes e Panorâmicas",
-      "monuments": "Monumentos",
-      "food": "Gastronomia e Cafés",
-      "nature_daytrips": "Natureza e Bate-Voltas"
-    },
-    "includeIdeas": "Incluir lugares do Banco de Ideias desta cidade",
+    "includeIdeas": "Usar lugares do Banco de Ideias",
     "fillSuggestedTimes": "Preencher horários aproximados nas paradas flexíveis",
-    "suggestionsTitle": "Sugestões offline conforme seus interesses",
+    "suggestionsTitle": "Quer garantir algum lugar?",
     "selectedCount": "{{count}} incluída(s)",
     "inCitySuggestions": "Dentro de {{city}}",
     "nearbyDayTripsTitle": "Roteiros próximos / Bate-voltas saindo de {{city}} (até 130 km)",
-    "previewTitle": "Prévia da organização",
+    "previewTitle": "Seu roteiro",
     "comfort": {
       "light": "Dia leve",
       "balanced": "Equilibrado",
       "packed": "Dia corrido"
     },
-    "freeDay": "Dia livre — marque sugestões acima para preencher ou aproveite sem pressa.",
+    "freeDay": "Nada para encaixar aqui. Ajuste os filtros ou marque um lugar abaixo.",
     "overflowTitle": "{{count}} parada(s) foram mantidas no Banco de Ideias para não sobrecarregar o ritmo escolhido:",
     "zeroTokensNote": "Motor matemático local · 0 tokens · Reversível com Desfazer (Ctrl+Z)",
     "applyBtn": "Aplicar no roteiro",
@@ -1203,7 +1169,22 @@
     "applied": "Roteiro reorganizado.",
     "timeConflict": "Horário marcado bate com a parada anterior",
     "visitTime": "{{time}} de visita",
-    "travelTime": "{{time}} de deslocamento"
+    "travelTime": "{{time}} de deslocamento",
+    "fillFreeTime": "Completar o tempo livre com sugestões do guia",
+    "newBadge": "Novo",
+    "ideaBadge": "Das ideias",
+    "swap": "Trocar {{title}} por outra sugestão",
+    "swapped": "{{count}} sugestão(ões) trocada(s)",
+    "restoreSwapped": "Trazer de volta",
+    "dayLoad": "{{used}} de {{budget}}",
+    "applyWithCount_one": "Aplicar (+{{count}} lugar)",
+    "applyWithCount_other": "Aplicar (+{{count}} lugares)",
+    "nothingToApply": "Não há nada para mudar: o dia já está completo e na melhor ordem.",
+    "noCatalog": "O guia offline deste país ainda não foi baixado, então só dá para reorganizar o que você já tem. Baixe em Descobrir.",
+    "noMatches": "Nenhum lugar por perto passa nos seus filtros. Afrouxe algum para receber sugestões.",
+    "appliedAdded_one": "Roteiro pronto: {{count}} lugar novo.",
+    "appliedAdded_other": "Roteiro pronto: {{count}} lugares novos.",
+    "loading": "Montando seu roteiro…"
   },
   "rainyDay": {
     "button": "Choveu? Plano B",
@@ -1247,5 +1228,137 @@
     "description": "Seus dados continuam guardados neste aparelho. Tente abrir de novo; se o erro voltar, salve uma cópia dos dados antes de qualquer outra coisa.",
     "reopen": "Abrir de novo",
     "backup": "Salvar cópia dos dados"
+  },
+  "preferences": {
+    "title": "O que combina com vocês",
+    "subtitle": "Vale para o Descobrir, o Autoplanejar e o Plano B desta viagem.",
+    "open": "Ajustar filtros",
+    "close": "Fechar filtros",
+    "partyLabel": "Quem viaja",
+    "party": {
+      "solo": "Só eu",
+      "couple": "Casal ou amigos",
+      "seniors": "Com mãe, pai ou avós",
+      "familyKids": "Com crianças"
+    },
+    "popularityLabel": "Tipo de lugar",
+    "popularity": {
+      "any": "Misturar tudo",
+      "classics": "Clássicos",
+      "hidden_gems": "Joias escondidas"
+    },
+    "themesLabel": "O que vocês querem ver?",
+    "legendLike": "1 toque: quero",
+    "legendAvoid": "2 toques: não quero",
+    "legendNeutral": "3 toques: tanto faz",
+    "states": {
+      "liked": "quero ver",
+      "avoided": "não quero",
+      "neutral": "tanto faz"
+    },
+    "groups": {
+      "culture": "Cultura e história",
+      "town": "Cidade e vistas",
+      "light_nature": "Natureza leve",
+      "active": "Aventura e esforço",
+      "flavors": "Sabores",
+      "leisure": "Lazer"
+    },
+    "themes": {
+      "art": "Arte",
+      "history": "Museus e história",
+      "castles": "Castelos e palácios",
+      "religious": "Igrejas e templos",
+      "war_memory": "Guerras e memória",
+      "old_towns": "Centros históricos e vilas",
+      "architecture": "Arquitetura",
+      "viewpoints": "Mirantes",
+      "gardens_nature": "Parques e natureza",
+      "water": "Rios, lagos e barcos",
+      "caves": "Cavernas e minas",
+      "hiking": "Trilhas e subidas",
+      "adventure": "Aventura radical",
+      "winter_sports": "Esqui e neve",
+      "restaurants": "Restaurantes",
+      "cafes": "Cafés e doces",
+      "wine_beer": "Vinho e cerveja",
+      "markets": "Mercados e feiras",
+      "thermal": "Termas e spas",
+      "shows": "Teatro e música",
+      "nightlife": "Bares e noite",
+      "family_fun": "Zoos e diversão"
+    },
+    "showLimits": "Mais limites",
+    "hideLimits": "Menos limites",
+    "reset": "Limpar",
+    "effortLabel": "Esforço físico",
+    "effort": {
+      "any": "Tanto faz",
+      "easy": "Só leve",
+      "moderate": "Até moderado"
+    },
+    "durationLabel": "Tempo de visita",
+    "duration": {
+      "any": "Tanto faz",
+      "quick": "Até 1h30",
+      "half_day": "Até 4h"
+    },
+    "budgetLabel": "Preço",
+    "budget": {
+      "any": "Tanto faz",
+      "free": "Só grátis",
+      "low": "Até barato"
+    },
+    "settingLabel": "Ambiente",
+    "setting": {
+      "any": "Tanto faz",
+      "indoor": "Coberto",
+      "outdoor": "Ao ar livre"
+    },
+    "hideCarOnly": "Dá para ir sem carro",
+    "accessibleOnly": "Acessível para cadeira de rodas",
+    "avoidCrowds": "Fugir de multidão",
+    "inSeasonOnly": "Só o que vale no mês da viagem",
+    "unescoOnly": "Patrimônio UNESCO"
+  },
+  "weather": {
+    "title": "Tempo na viagem",
+    "kinds": {
+      "clear": "Céu limpo",
+      "partly_cloudy": "Sol entre nuvens",
+      "cloudy": "Nublado",
+      "fog": "Neblina",
+      "drizzle": "Garoa",
+      "rain": "Chuva",
+      "snow": "Neve",
+      "storm": "Temporal"
+    },
+    "rainChance": "{{chance}} de chuva",
+    "typical": "Em {{month}} costuma fazer de {{min}}° a {{max}}°",
+    "monthAverage": "média do mês",
+    "alerts": {
+      "rain": "Chuva provável neste dia.",
+      "storm": "Temporal previsto neste dia.",
+      "snow": "Neve prevista neste dia.",
+      "heat": "Calor forte: evite o sol do meio-dia.",
+      "cold": "Frio intenso: leve agasalho pesado.",
+      "wind": "Vento forte: confira mirantes e barcos."
+    },
+    "changedToWet": "A previsão mudou: agora deve chover neste dia.",
+    "changedToDry": "A previsão melhorou: não deve mais chover.",
+    "change": {
+      "worsened": "Piorou",
+      "improved": "Melhorou"
+    },
+    "seePlanB": "Ver plano B",
+    "wetDays_one": "{{count}} dia com chuva prevista.",
+    "wetDays_other": "{{count}} dias com chuva prevista.",
+    "allDry": "Sem chuva forte nos dias já previstos.",
+    "notYet": "A previsão real começa em {{date}}, 15 dias antes. Até lá, veja a média do mês.",
+    "waiting": "A previsão aparece assim que houver internet.",
+    "failed": "Não deu para buscar a previsão agora. Tente de novo em alguns minutos.",
+    "refresh": "Atualizar",
+    "updatedAt": "Atualizado em {{when}}",
+    "source": "Previsão: Open-Meteo (CC BY 4.0)"
   }
 }
