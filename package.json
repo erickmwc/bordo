@@ -8,15 +8,16 @@
     "dev": "pnpm --filter @bordo/web dev",
     "dev:tiles": "pnpm --filter @bordo/tiles dev",
     "build": "pnpm -r build",
-    "test": "pnpm --filter @bordo/core test && pnpm --filter @bordo/tiles test",
+    "test": "pnpm -r test",
     "test:e2e": "pnpm --filter @bordo/web test:e2e",
     "lint": "eslint .",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
-    "typecheck": "pnpm -r typecheck",
+    "typecheck": "pnpm --filter @bordo/core build && pnpm -r typecheck",
     "android:apk": "node scripts/build-android-apk.mjs",
     "android:apk:debug": "node scripts/build-android-apk.mjs --debug",
     "country:build": "node scripts/enrich-country-master.mjs",
+    "maps:build": "node scripts/build-offline-maps.mjs",
     "countries:index": "node scripts/build-countries-index.mjs"
   },
   "devDependencies": {
