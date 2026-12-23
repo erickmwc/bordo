@@ -1,7 +1,6 @@
 import { expect, test } from '@playwright/test';
+import { SCREENSHOT_DIR } from './support';
 
-const SCREENSHOT_DIR =
-  '/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/42103088-2a9c-4786-b5b7-17d6e48d5259/scratch';
 
 test.describe('Etapa 6 (Guias Offline Sob Demanda) + Dia Gêmeo de Chuva', () => {
   test('gerencia pacotes por país com SHA-256 sem quebrar paradas e executa Dia Gêmeo de Chuva 100% offline', async ({

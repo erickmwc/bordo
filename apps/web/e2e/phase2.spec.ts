@@ -1,7 +1,6 @@
 import { expect, test } from '@playwright/test';
+import { publishTestMap, SCREENSHOT_DIR } from './support';
 
-const SCREENSHOT_DIR =
-  '/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/b37b909c-5d5f-4dfb-85eb-632dd624e0f8/scratch';
 
 // PDF mínimo válido (1 página com texto "Bordo Voucher Offline")
 const MINIMAL_PDF_BUFFER = Buffer.from(
@@ -73,14 +72,11 @@ test.describe('Fase 2 — Saúde, Reservas, Documentos Offline, Checklists e Map
     await page.getByTestId('doc-submit-btn').click();
     await expect(page.getByText('Voucher Callas House Budapeste')).toBeVisible();
 
-    // 5. Mapas Offline: baixar pacote REAL de Budapeste via services/tiles (go-pmtiles)
+    // 5. Mapas Offline: baixar pacote REAL de Budapeste publicado com o site
     if (projectName === 'desktop-1440') {
+      await publishTestMap(page);
       await page.goto(`/trips/${tripId}/offline-maps`);
       await expect(page.getByTestId('offline-city-card-Budapeste')).toBeVisible();
-
-      // Estimar tamanho via dry-run
-      await page.getByTestId('estimate-city-Budapeste').click();
-      await expect(page.getByText(/Budapeste:\s*\d/i)).toBeVisible({ timeout: 25_000 });
 
       // Baixar pacote .pmtiles real de Budapeste para o OPFS
       await page.getByTestId('download-city-Budapeste').click();

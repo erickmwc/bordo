@@ -1,60 +1,138 @@
-name: Publicar Bordo no GitHub Pages
+name: Testar e publicar o Bordo
 
 on:
   push:
     branches: ['main']
+  pull_request:
+  # Uma vez por mês, para renovar os mapas offline com as ruas atuais do OpenStreetMap
+  schedule:
+    - cron: '17 4 3 * *'
   workflow_dispatch:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
-
-concurrency:
-  group: pages
-  cancel-in-progress: false
 
 jobs:
-  build:
+  # Nada é publicado se algum destes passos falhar
+  check:
+    name: Conferir código e testes
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-
-      - name: Instalar pnpm
-        uses: pnpm/action-setup@v4
-
-      - name: Configurar Node.js 22
-        uses: actions/setup-node@v4
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
         with:
           node-version: 22
           cache: 'pnpm'
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm typecheck
+      - run: pnpm lint
+      - run: pnpm test
 
-      - name: Instalar dependências
-        run: pnpm install --frozen-lockfile
+  e2e:
+    name: Usar o app no navegador (computador e celular)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: 'pnpm'
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm --filter @bordo/core build
+      - run: pnpm --filter @bordo/web build
+      - run: pnpm --filter @bordo/web exec playwright install --with-deps chromium
+      - run: pnpm test:e2e
+      - name: Guardar telas dos testes que falharam
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: telas-dos-testes
+          path: apps/web/test-results
+          retention-days: 7
 
-      - name: Compilar @bordo/core e @bordo/web para GitHub Pages
+  maps:
+    name: Preparar mapas offline
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    # Mapas são um extra: um problema na origem deles não segura a publicação do app
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+      - name: Mês atual
+        id: month
+        run: echo "value=$(date +%Y-%m)" >> "$GITHUB_OUTPUT"
+      - name: Reaproveitar os mapas deste mês
+        id: cache
+        uses: actions/cache@v4
+        with:
+          path: offline-maps
+          key: offline-maps-${{ steps.month.outputs.value }}-${{ hashFiles('scripts/build-offline-maps.mjs', 'apps/web/public/recommendations/countries-index.json') }}
+      - uses: actions/setup-go@v5
+        if: steps.cache.outputs.cache-hit != 'true'
+        with:
+          go-version: stable
+          cache: false
+      - name: Recortar as cidades dos guias
+        if: steps.cache.outputs.cache-hit != 'true'
+        run: |
+          go install github.com/protomaps/go-pmtiles@v1.31.2
+          PMTILES_BIN="$(go env GOPATH)/bin/go-pmtiles" \
+            node scripts/build-offline-maps.mjs --out offline-maps
+
+  deploy:
+    name: Publicar no GitHub Pages
+    needs: [check, e2e, maps]
+    # Exige os testes; os mapas podem ter falhado
+    if: >-
+      !cancelled() && needs.check.result == 'success' && needs.e2e.result == 'success' &&
+      github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: 'pnpm'
+      - run: pnpm install --frozen-lockfile
+      - name: Compilar para o endereço do GitHub Pages
         env:
           VITE_BASE_PATH: /bordo/
         run: |
           pnpm --filter @bordo/core build
           pnpm --filter @bordo/web build
-
-      - name: Configurar GitHub Pages
-        uses: actions/configure-pages@v5
-
-      - name: Enviar artefato do site
-        uses: actions/upload-pages-artifact@v3
+      # Sem os mapas deste mês, publica os últimos que ficaram prontos
+      - name: Buscar os mapas offline
+        uses: actions/cache/restore@v4
+        with:
+          path: offline-maps
+          key: offline-maps-atual
+          restore-keys: offline-maps-
+      - name: Juntar os mapas ao site
+        run: |
+          if [ -f offline-maps/index.json ]; then
+            cp -r offline-maps apps/web/dist/offline-maps
+          else
+            echo "::warning::Site publicado sem mapas offline prontos"
+          fi
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
         with:
           path: apps/web/dist
-
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    runs-on: ubuntu-latest
-    needs: build
-    steps:
-      - name: Publicar no GitHub Pages
-        id: deployment
+      - id: deployment
         uses: actions/deploy-pages@v4

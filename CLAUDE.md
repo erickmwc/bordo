@@ -10,7 +10,8 @@ Este arquivo orienta automaticamente o **Claude Code** (e qualquer assistente) a
 2. **Zero IA / Zero tokens / Zero API paga no app:** motores de pontuação 0–100, autoplanejador, Dia Gêmeo de chuva, detecção de passos GPS e câmbio são algoritmos puros determinísticos em `packages/core`.
 3. **i18n centralizado:** todos os textos visíveis na interface ficam em `apps/web/src/i18n/locales/pt-BR.json`.
 4. **Identidade visual "Caderno de Bordo":** tema claro padrão (`#F6F1E7`) + tema escuro (`#0F2A33`), acentos `terracotta` e `seagreen` (nunca `forest`), badges apenas `"default" | "terracotta" | "seagreen" | "amber" | "danger"`.
-5. **Deploy automático:** cada `git push` na branch `main` publica automaticamente em `https://erickmwc.github.io/bordo/` via GitHub Actions (`.github/workflows/`).
+5. **Deploy automático:** cada `git push` na branch `main` roda testes (tipos, lint, Vitest e Playwright) e, só se tudo passar, publica em `https://erickmwc.github.io/bordo/` via GitHub Actions (`.github/workflows/deploy-pages.yml`).
+6. **Dados do viajante:** toda alteração passa por `commitOperations` (`apps/web/src/db/mutations.ts`), que grava tudo ou nada e dá um único desfazer. Para excluir, use `deleteWithFeedback` (`components/feedback/feedback.ts`), com confirmação quando for difícil refazer. Valores digitados passam por `parseAmountInput` e datas de "hoje" por `getTodayLocalDate` (nunca `toISOString().slice(0, 10)`).
 
 ## Onde ler o estado atual antes de mexer no código
 - `docs/ROADMAP_ESCALA.md` — **roadmap principal ativo** (Etapas 5–8 + Diferenciais Priorizados P3–P5).
@@ -23,6 +24,8 @@ Este arquivo orienta automaticamente o **Claude Code** (e qualquer assistente) a
 - **Fases 0 a 4:** concluídas (roteiro, mapa offline, reservas, documentos brilho máximo, checklists, saúde, gastos/câmbio honesto/carteira, Modo Hoje, GPS + Passos + Fotos EXIF, APK Android).
 - **Etapa 5:** concluída — todos os **5 países da rota 2027** (`HU`: 702, `CZ`: 649, `BA`: 600, `PL`: 492, `RS`: 297) = **2.740 lugares com 2.740/2.740 fotos verificadas** + **92 obras culturais com 92/92 capas/pôsteres** + links JustWatch BR, Trailer, Goodreads, Spotify e YouTube Music.
 - **Etapa 6 (6.1, 6.2, 6.3):** concluída — índice leve `apps/web/public/recommendations/countries-index.json` (~2,3 KB) com hashes SHA-256, pacotes sob demanda por país (proteção anti-roaming no celular/Safari), modal `Guias offline`.
+- **Edição e segurança dos dados:** editar/excluir viagens, cidades, reservas e documentos; cópia de segurança com restauração (Configurações).
+- **Mapas offline prontos:** `scripts/build-offline-maps.mjs` recorta as cidades-base dos guias na publicação (renovados todo mês) e o app baixa os arquivos de `/offline-maps/`, sem servidor próprio.
 - **Diferenciais concluídos:** **Dia Gêmeo de Chuva** (P3) no Roteiro e Modo Hoje, 100% offline, com faixa fixa persistente `Plano B de chuva ativo · Voltar ao original`.
 
 ## Comandos essenciais
@@ -31,11 +34,12 @@ pnpm install                                              # instalar dependênci
 pnpm dev                                                  # rodar app web local
 pnpm lint                                                 # ESLint (deve passar com 0 erros)
 pnpm typecheck                                            # TypeScript nos 4 pacotes
-pnpm test                                                 # Vitest (@bordo/core + @bordo/tiles)
+pnpm test                                                 # Vitest (core, tiles e web)
 VITE_BASE_PATH=/bordo/ pnpm --filter @bordo/web build     # validar build do GitHub Pages
 pnpm build                                                # build completo do monorepo
 pnpm --filter @bordo/web exec playwright test             # testes E2E (desktop 1440px + mobile 390px)
 pnpm country:build <CC>                                   # compilar/enriquecer país (ex.: HU, CZ, BA, PL, RS) + atualiza countries-index.json
+pnpm maps:build --out offline-maps                         # recortar os mapas offline das cidades (precisa do go-pmtiles)
 pnpm countries:index                                      # regenerar apenas countries-index.json
 ```
 

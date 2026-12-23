@@ -1,7 +1,6 @@
 import { expect, test } from '@playwright/test';
+import { HAS_SERVER, SCREENSHOT_DIR } from './support';
 
-const SCREENSHOT_DIR =
-  '/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/b37b909c-5d5f-4dfb-85eb-632dd624e0f8/scratch';
 
 test.describe('Fase 1 — Roteiro, Mapa, Drag&Drop entre dias, Ctrl+Z, Offline e Convergência', () => {
   test('carrega viagem demo, arrasta item para outro dia (atualizando lista e mapa), Ctrl+Z desfaz e edita em modo avião', async ({
@@ -98,6 +97,7 @@ test.describe('Fase 1 — Roteiro, Mapa, Drag&Drop entre dias, Ctrl+Z, Offline e
   test('dois navegadores logados na mesma conta convergem após editar offline e reconectar', async ({
     browser,
   }, testInfo) => {
+    test.skip(!HAS_SERVER, 'Precisa do PocketBase no ar (E2E_WITH_SERVER=1)');
     test.skip(testInfo.project.name !== 'desktop-1440', 'Teste de convergência roda uma vez em desktop');
 
     const ctxA = await browser.newContext({ viewport: { width: 1440, height: 900 } });

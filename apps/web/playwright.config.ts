@@ -1,5 +1,8 @@
 import { defineConfig } from '@playwright/test';
 
+const externalUrl = process.env.E2E_BASE_URL;
+const localUrl = 'http://127.0.0.1:4173';
+
 export default defineConfig({
   testDir: './e2e',
   timeout: 45_000,
@@ -9,10 +12,11 @@ export default defineConfig({
   fullyParallel: false,
   retries: 0,
   use: {
-    baseURL: process.env.E2E_BASE_URL || 'http://127.0.0.1:4173',
-    trace: 'on-first-retry',
+    baseURL: externalUrl || localUrl,
+    trace: 'retain-on-failure',
     launchOptions: {
-      executablePath: '/usr/bin/google-chrome',
+      // Vazio = Chromium do próprio Playwright (`playwright install chromium`)
+      executablePath: process.env.E2E_CHROME_PATH || undefined,
       args: [
         '--no-sandbox',
         '--disable-setuid-sandbox',
@@ -22,6 +26,14 @@ export default defineConfig({
       ],
     },
   },
+  // Serve o que já foi compilado em `dist` (rode `pnpm build` antes)
+  webServer: externalUrl
+    ? undefined
+    : {
+        command: 'pnpm exec vite preview --host 127.0.0.1 --port 4173 --strictPort',
+        url: localUrl,
+        reuseExistingServer: true,
+      },
   projects: [
     {
       name: 'desktop-1440',

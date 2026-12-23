@@ -89,7 +89,9 @@ Dica: clique em **"Carregar viagem de exemplo (Bálcãs 2027)"** na tela inicial
 ### Como rodar os testes e verificações
 Na pasta raiz do projeto:
 ```bash
-pnpm test       # Testes unitários (moedas, câmbio, otimização, regras de saúde, tiles)
+pnpm test       # Testes unitários (moedas, câmbio, otimização, regras de saúde, tiles, backup e edição)
+pnpm build && pnpm test:e2e   # App no navegador (na 1ª vez: pnpm --filter @bordo/web exec playwright install chromium)
+                              # Com o PocketBase no ar, E2E_WITH_SERVER=1 inclui conta e sincronização
 pnpm lint       # Verificação de qualidade do código
 pnpm build      # Compilação completa (Web + PWA + Core + Tiles)
 ```

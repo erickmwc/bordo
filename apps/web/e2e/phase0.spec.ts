@@ -1,7 +1,6 @@
 import { expect, test } from '@playwright/test';
+import { HAS_SERVER, SCREENSHOT_DIR } from './support';
 
-const SCREENSHOT_DIR =
-  '/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/b37b909c-5d5f-4dfb-85eb-632dd624e0f8/scratch';
 
 test.describe('Fase 0 — Fundação, Tema, Conta PocketBase e PWA Offline', () => {
   test('abre /design, alterna tema, cria conta no PocketBase e funciona offline após recarregar', async ({
@@ -34,7 +33,7 @@ test.describe('Fase 0 — Fundação, Tema, Conta PocketBase e PWA Offline', () 
     await expect(page).toHaveURL(/\/settings$/);
 
     // Criar conta real no PocketBase (apenas no projeto desktop para evitar duplicação desnecessária)
-    if (projectName === 'desktop-1440') {
+    if (HAS_SERVER && projectName === 'desktop-1440') {
       const uniqueEmail = `fase0-${Date.now()}@bordo.local`;
       await page.getByTestId('auth-mode-signup').click();
       await page.getByTestId('auth-name-input').fill('Erick Teste');

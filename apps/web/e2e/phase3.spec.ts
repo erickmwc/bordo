@@ -1,7 +1,6 @@
 import { expect, test } from '@playwright/test';
+import { SCREENSHOT_DIR } from './support';
 
-const SCREENSHOT_DIR =
-  '/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/b1bcae29-cf35-43c2-a0c5-0b1ae0f1bb59/scratch';
 
 test.describe('Fase 3 — Gastos, Câmbio Honesto e Aba Descobrir Offline', () => {
   test('lote de câmbio, gasto HUF no cartão + EUR no dinheiro vivo, conciliação com fatura, acerto e Descobrir offline', async ({

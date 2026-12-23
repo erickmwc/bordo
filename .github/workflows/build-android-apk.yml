@@ -43,6 +43,12 @@ jobs:
       - name: Instalar dependências
         run: pnpm install --frozen-lockfile
 
+      - name: Conferir código e testes
+        run: |
+          pnpm typecheck
+          pnpm lint
+          pnpm test
+
       - name: Preparar keystore (opcional, somente no modo release)
         if: ${{ inputs.build_type == 'release' }}
         env:

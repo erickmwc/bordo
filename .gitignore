@@ -24,6 +24,10 @@ cache/
 services/tiles/cache/
 services/tiles/data/
 
+# Mapas offline prontos (gerados na publicação)
+/offline-maps/
+/offline-maps.novo/
+
 # Playwright
 playwright-report/
 test-results/

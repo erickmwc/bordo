@@ -1,7 +1,6 @@
 import { expect, test } from '@playwright/test';
+import { mockPlacePhotos, SCREENSHOT_DIR } from './support';
 
-const SCREENSHOT_DIR =
-  '/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/42103088-2a9c-4786-b5b7-17d6e48d5259/scratch';
 
 /**
  * Constrói um arquivo JPEG mínimo válido contendo um segmento EXIF APP1 real
@@ -134,6 +133,7 @@ test.describe('Fase 4 — Modo Hoje, Captura GPS, Passos Automáticos e Fotos EX
     const projectName = testInfo.project.name;
 
     // 1. Carregar viagem demo Bálcãs 2027
+    await mockPlacePhotos(page);
     await page.goto('/');
     await page.getByTestId('home-load-demo-btn').click();
     await expect(page).toHaveURL(/\/trips\/([^/?]+)/);
@@ -198,7 +198,7 @@ test.describe('Fase 4 — Modo Hoje, Captura GPS, Passos Automáticos e Fotos EX
     const stepPhotosBlock = parliamentStepCard.locator('[data-testid^="step-photos-"]');
     await expect(stepPhotosBlock).toBeVisible();
     await expect(stepPhotosBlock).toContainText('parlamento-budapeste.jpg');
-    await expect(stepPhotosBlock).toContainText('EXIF GPS');
+    await expect(stepPhotosBlock).toContainText('Com local');
 
     // Salvar legenda de diário na foto encaixada
     const captionInput = stepPhotosBlock.locator('[data-testid^="photo-caption-input-"]').first();

@@ -1,7 +1,6 @@
 import { expect, test } from '@playwright/test';
+import { SCREENSHOT_DIR } from './support';
 
-const SCREENSHOT_DIR =
-  '/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/42103088-2a9c-4786-b5b7-17d6e48d5259/scratch';
 
 test.describe('Guia da Bósnia v2 + Pontuação 0-100 (Descobrir e Autoplanejador)', () => {
   test('guia completo, 124 lugares da Bósnia, pontuação 0-100 dinâmica por mês/perfil e Autoplanejador', async ({
