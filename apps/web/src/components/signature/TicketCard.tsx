@@ -5,6 +5,8 @@ import {
   Car,
   Check,
   Copy,
+  ExternalLink,
+  MapPin,
   Pencil,
   Plane,
   Ticket,
@@ -42,11 +44,16 @@ export function TicketCard({
   reservation,
   onEdit,
   onDelete,
+  mapsUrl,
+  approximateLocation = false,
   className,
 }: {
   reservation: Reservation;
   onEdit?: () => void;
   onDelete?: () => void;
+  mapsUrl?: string | null;
+  /** A posição é só o centro da cidade */
+  approximateLocation?: boolean;
   className?: string;
 }) {
   const { t } = useTranslation();
@@ -124,6 +131,34 @@ export function TicketCard({
         {reservation.notes && (
           <p className="mt-2.5 text-xs text-ink-muted italic">{reservation.notes}</p>
         )}
+
+        {approximateLocation && (
+          <p className="mt-2.5 flex items-start gap-1.5 text-xs text-ink-muted">
+            <MapPin className="h-3.5 w-3.5 shrink-0 text-amber" />
+            {t('reservations.location.approximateCard')}
+          </p>
+        )}
+
+        {(mapsUrl || reservation.bookingUrl) && (
+          <div className="mt-3 flex flex-wrap gap-2">
+            {mapsUrl && (
+              <ExternalButton
+                href={mapsUrl}
+                icon={MapPin}
+                label={t('common.openGoogleMaps')}
+                testId={`reservation-maps-${reservation.id}`}
+              />
+            )}
+            {reservation.bookingUrl && (
+              <ExternalButton
+                href={reservation.bookingUrl}
+                icon={ExternalLink}
+                label={t('reservations.openBooking')}
+                testId={`reservation-booking-${reservation.id}`}
+              />
+            )}
+          </div>
+        )}
       </div>
 
       {/* Canhoto destacável com recorte picotado */}
@@ -180,5 +215,30 @@ export function TicketCard({
         )}
       </div>
     </article>
+  );
+}
+
+function ExternalButton({
+  href,
+  icon: Icon,
+  label,
+  testId,
+}: {
+  href: string;
+  icon: typeof MapPin;
+  label: string;
+  testId: string;
+}) {
+  return (
+    <a
+      href={href}
+      target="_blank"
+      rel="noopener noreferrer"
+      data-testid={testId}
+      className="inline-flex min-h-9 items-center gap-1.5 rounded-lg border border-line bg-surface px-3 text-xs font-medium text-ink hover:bg-surface-muted"
+    >
+      <Icon className="h-3.5 w-3.5 text-terracotta" />
+      {label}
+    </a>
   );
 }

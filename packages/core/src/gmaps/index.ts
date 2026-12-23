@@ -12,6 +12,62 @@ const SHORT_LINK_HOSTS = new Set([
   'g.co',
 ]);
 
+/** `google.com`, `google.com.br`, `google.co.uk`... e subdomínios; nunca `google.algo-falso.com`. */
+const GOOGLE_HOST = /^(?:[a-z0-9-]+\.)*google\.(?:com|[a-z]{2}|com?\.[a-z]{2})$/;
+
+/**
+ * Primeiro endereço http(s) de um texto. Ao compartilhar pelo celular, Maps e Airbnb mandam o nome
+ * do lugar junto com o link.
+ */
+export function extractFirstUrl(text: string): string | null {
+  const match = text.match(/https?:\/\/[^\s<>"]+/i)?.[0].replace(/[).,;]+$/, '');
+  if (!match) return null;
+  try {
+    return new URL(match).toString();
+  } catch {
+    return null;
+  }
+}
+
+/**
+ * Link que abre a ficha do lugar no Google Maps. Buscar por nome + endereço cai no lugar certo;
+ * só as coordenadas abririam um pino solto, e as dos guias podem ser aproximadas.
+ */
+export function buildGoogleMapsPlaceUrl(place: {
+  name: string;
+  localName?: string | null;
+  address?: string | null;
+  city?: string | null;
+  lat: number;
+  lng: number;
+  source?: string;
+  website?: string | null;
+  mapsUrl?: string | null;
+}): string {
+  const saved = place.mapsUrl ?? (place.source === 'google_link' ? place.website : null);
+  if (saved && parseGoogleMapsUrl(saved)) return saved;
+
+  // Ponto marcado à mão no mapa: o nome foi inventado pelo viajante, só a posição vale
+  const query =
+    place.address || place.city
+      ? joinAddress([place.localName || place.name, place.address, place.city])
+      : `${place.lat},${place.lng}`;
+  return buildGoogleMapsSearchUrl(query);
+}
+
+export function buildGoogleMapsSearchUrl(query: string): string {
+  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`;
+}
+
+/** Junta as partes com vírgula, sem repetir a que já aparece nas anteriores. */
+export function joinAddress(parts: ReadonlyArray<string | null | undefined>): string {
+  return parts.reduce<string>((acc, part) => {
+    const text = part?.trim();
+    if (!text || acc.toLowerCase().includes(text.toLowerCase())) return acc;
+    return acc ? `${acc}, ${text}` : text;
+  }, '');
+}
+
 function isValidLatLng(lat: number, lng: number): boolean {
   return (
     Number.isFinite(lat) &&
@@ -51,13 +107,8 @@ export function parseGoogleMapsUrl(input: string): ParsedGoogleMapsLink | null {
   }
 
   const host = url.hostname.toLowerCase();
-  const isGoogleMapsHost =
-    host === 'maps.google.com' ||
-    host.endsWith('.google.com') ||
-    host.includes('.google.') ||
-    SHORT_LINK_HOSTS.has(host);
-
-  if (!isGoogleMapsHost) return null;
+  if (url.protocol !== 'https:' && url.protocol !== 'http:') return null;
+  if (!GOOGLE_HOST.test(host) && !SHORT_LINK_HOSTS.has(host)) return null;
 
   const isShortLink =
     host === 'maps.app.goo.gl' ||

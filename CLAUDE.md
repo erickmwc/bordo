@@ -22,10 +22,12 @@ Este arquivo orienta automaticamente o **Claude Code** (e qualquer assistente) a
 
 ## Estado atual (atualizado em dez/2026)
 - **Fases 0 a 4:** concluídas (roteiro, mapa offline, reservas, documentos brilho máximo, checklists, saúde, gastos/câmbio honesto/carteira, Modo Hoje, GPS + Passos + Fotos EXIF, APK Android).
-- **Etapa 5:** concluída — todos os **5 países da rota 2027** (`HU`: 702, `CZ`: 649, `BA`: 600, `PL`: 492, `RS`: 297) = **2.740 lugares com 2.740/2.740 fotos verificadas** + **92 obras culturais com 92/92 capas/pôsteres** + links JustWatch BR, Trailer, Goodreads, Spotify e YouTube Music.
+- **Etapa 5:** concluída — todos os **5 países da rota 2027** (`HU`: 702, `CZ`: 649, `BA`: 600, `PL`: 492, `RS`: 297) = **2.740 lugares com 2.740/2.740 fotos verificadas** + **94 obras culturais (92 com capa/pôster; falta a de *The Death of Yugoslavia* em RS e BA)** + links JustWatch BR, Trailer, Goodreads, Spotify e YouTube Music.
 - **Etapa 6 (6.1, 6.2, 6.3):** concluída — índice leve `apps/web/public/recommendations/countries-index.json` (~2,3 KB) com hashes SHA-256, pacotes sob demanda por país (proteção anti-roaming no celular/Safari), modal `Guias offline`.
 - **Edição e segurança dos dados:** editar/excluir viagens, cidades, reservas e documentos; cópia de segurança com restauração (Configurações).
 - **Mapas offline prontos:** `scripts/build-offline-maps.mjs` recorta as cidades-base dos guias na publicação (renovados todo mês) e o app baixa os arquivos de `/offline-maps/`, sem servidor próprio.
+- **Local certo e tempo do dia:** reservas com link do Google Maps e do Airbnb/Booking e posição exata (`reservationLocation.ts`; o centro da cidade é só um quebra-galho); links do Maps sempre por `buildGoogleMapsPlaceUrl`. O tempo do dia (visitas + deslocamentos + folgas) vem de `estimateDayLoad` tanto no Autoplanejar quanto no Roteiro, e "Completar o dia" usa `pickStopsToFillDays`.
+- **Próximo passo (pedido do dono):** mais séries nos guias (2 a 4 por país) e nota de relevância das obras (Essencial / Vale a pena / Se sobrar tempo).
 - **Diferenciais concluídos:** **Dia Gêmeo de Chuva** (P3) no Roteiro e Modo Hoje, 100% offline, com faixa fixa persistente `Plano B de chuva ativo · Voltar ao original`.
 
 ## Comandos essenciais

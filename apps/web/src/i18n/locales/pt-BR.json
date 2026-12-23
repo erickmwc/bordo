@@ -57,7 +57,8 @@
     "amountInvalid": "Não entendi esse valor. Use, por exemplo, 1.250,00.",
     "amountUnderstood": "Entendido como {{amount}}",
     "you": "Você",
-    "minutes": "{{count}} min"
+    "minutes": "{{count}} min",
+    "openGoogleMaps": "Abrir no Google Maps"
   },
   "theme": {
     "label": "Aparência",
@@ -161,7 +162,7 @@
     "dayTotalDistance": "{{distance}} no dia",
     "stopsCount": "{{count}} parada(s)",
     "doneProgress": "{{done}}/{{total}} concluídas",
-    "totalDuration": "~{{hours}}h planejadas",
+    "totalDuration": "~{{time}} planejadas",
     "discoverInCity": "Descobrir em {{city}}",
     "optimizeShort": "Otimizar rota",
     "photo": {
@@ -261,7 +262,16 @@
     "moreStops": "+{{count}} mais",
     "dayAlert": "Alerta neste dia",
     "dayHasLodging": "Com hospedagem",
-    "ribbon": "Fita da viagem"
+    "ribbon": "Fita da viagem",
+    "dayLoad": "~{{time}} de {{budget}}",
+    "dayLoadHint": "Visitas + deslocamentos + folgas, comparado ao ritmo escolhido no Autoplanejar",
+    "placeLink": {
+      "toggle": "Abriu o lugar errado?",
+      "label": "Cole o link certo do Google Maps",
+      "save": "Usar este link",
+      "saved": "Pronto. O link e a posição no mapa foram corrigidos.",
+      "savedLinkOnly": "Link guardado: “Abrir no Google Maps” já usa ele. Como ele não informa a posição, o pino no mapa do Bordo ficou onde estava."
+    }
   },
   "map": {
     "filterDay": "Só este dia",
@@ -367,7 +377,9 @@
       "price": "Preço",
       "currency": "Moeda",
       "notes": "Observações",
-      "document": "Documento anexado (opcional)"
+      "document": "Documento anexado (opcional)",
+      "mapsUrl": "Link do Google Maps",
+      "bookingUrl": "Link da reserva (Airbnb, Booking...)"
     },
     "empty": {
       "title": "Nenhuma reserva cadastrada ainda",
@@ -388,7 +400,25 @@
       "origin": "Ex.: Praga",
       "destination": "Ex.: Madri",
       "gate": "Ex.: Portão B4",
-      "address": "Rua e número"
+      "address": "Rua e número",
+      "mapsUrl": "Cole aqui o link do lugar",
+      "bookingUrl": "Cole aqui o link do anúncio ou da reserva"
+    },
+    "openBooking": "Abrir reserva",
+    "location": {
+      "exact": "Posição exata definida.",
+      "approximate": "Posição aproximada: por enquanto, o centro da cidade.",
+      "approximateCard": "Posição aproximada (centro da cidade). Edite para indicar o local certo.",
+      "searchAddress": "Localizar pelo endereço",
+      "pickOnMap": "Marcar no mapa",
+      "hideMap": "Esconder mapa",
+      "pickHint": "Toque no mapa para marcar o ponto e arraste para ajustar.",
+      "linkWithoutPosition": "O link foi aceito e vai abrir normalmente, mas não informa a posição ao app. Marque o ponto no mapa.",
+      "checkResult": "Confira se o ponto está certo; se não, arraste.",
+      "addressNotFound": "Não encontrei esse endereço. Marque o ponto no mapa.",
+      "searchFailed": "A busca não respondeu. Tente de novo ou marque o ponto no mapa.",
+      "invalidMapsLink": "Este não parece ser um link do Google Maps.",
+      "invalidLink": "Este não parece ser um link. Ele começa com https://"
     }
   },
   "documents": {
@@ -1164,15 +1194,15 @@
     "paces": {
       "relaxed": {
         "label": "Tranquilo",
-        "hours": "~5h30/dia"
+        "hours": "até 5h30/dia"
       },
       "balanced": {
         "label": "Equilibrado",
-        "hours": "~7h30/dia"
+        "hours": "até 7h30/dia"
       },
       "intense": {
         "label": "Intenso",
-        "hours": "~9h30/dia"
+        "hours": "até 9h30/dia"
       }
     },
     "interestsLabel": "Seus interesses (ajusta prioridades e sugestões)",
@@ -1203,7 +1233,17 @@
     "applied": "Roteiro reorganizado.",
     "timeConflict": "Horário marcado bate com a parada anterior",
     "visitTime": "{{time}} de visita",
-    "travelTime": "{{time}} de deslocamento"
+    "travelTime": "{{time}} de deslocamento",
+    "dayLoad": "{{time}} de {{budget}}",
+    "bufferTime": "{{time}} de folga",
+    "shorterDay": "Dia mais curto por causa da chegada ou da viagem",
+    "fillDay": "Completar o dia",
+    "fillDays": "Completar os dias",
+    "fillHint": "Sugere lugares próximos para o tempo livre. Nada muda no roteiro até você aplicar.",
+    "filled_one": "{{count}} lugar sugerido. Confira abaixo e retire o que não quiser.",
+    "filled_other": "{{count}} lugares sugeridos. Confira abaixo e retire o que não quiser.",
+    "filledNone": "Não encontrei mais lugares próximos que caibam no ritmo escolhido.",
+    "removeSuggestion": "Retirar {{name}}"
   },
   "rainyDay": {
     "button": "Choveu? Plano B",

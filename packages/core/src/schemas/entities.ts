@@ -32,6 +32,8 @@ export const TripSchema = SyncableFieldsSchema.extend({
   colorSeed: z.number().int().default(0),
   ownerId: z.string().min(1),
   isDemo: z.boolean().default(false),
+  /** Ritmo escolhido no Autoplanejador: define quantas horas cabem em um dia */
+  pace: z.enum(['relaxed', 'balanced', 'intense']).optional(),
 });
 export type Trip = z.infer<typeof TripSchema>;
 
@@ -121,6 +123,10 @@ export const PlaceSchema = SyncableFieldsSchema.extend({
   photoLicense: z.string().nullable().default(null),
   popularity: z.number().min(0).default(0),
   searchKeys: z.array(z.string()).default([]),
+  /** Nome no idioma do lugar: é como o Google Maps o encontra melhor */
+  localName: z.string().nullable().optional(),
+  /** Link do Google Maps informado pelo viajante (vale mais que a busca pelo nome) */
+  mapsUrl: z.string().nullable().optional(),
   /** Snapshot local dos campos de clima (preservados mesmo se o guia do país for removido) */
   indoor: z.boolean().nullable().optional(),
   goodOnRainyDay: z.boolean().nullable().optional(),
@@ -210,6 +216,10 @@ export const ReservationSchema = SyncableFieldsSchema.extend({
   price: DecimalStringSchema.nullable().default(null),
   currency: CurrencyCodeSchema.nullable().default(null),
   documentId: z.string().nullable().default(null),
+  /** Link do Google Maps do local */
+  mapsUrl: z.string().nullable().optional(),
+  /** Página da reserva (Airbnb, Booking, companhia...) */
+  bookingUrl: z.string().nullable().optional(),
   notes: z.string().default(''),
   parsedBy: ReservationParsedBySchema.default('manual'),
 });

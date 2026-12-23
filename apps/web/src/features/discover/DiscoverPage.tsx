@@ -25,6 +25,7 @@ import { useCallback, useEffect, useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link, useParams, useSearchParams } from 'react-router';
 import {
+  buildGoogleMapsPlaceUrl,
   DEFAULT_TRAVELER_PROFILE,
   evaluateTripHealth,
   formatShortDate,
@@ -119,11 +120,6 @@ function formatDurationShort(minutes: number): string {
   if (h === 0) return `${m} min`;
   if (m === 0) return `${h}h`;
   return `${h}h${String(m).padStart(2, '0')}`;
-}
-
-function buildGoogleMapsExternalUrl(place: RecommendationPlace): string {
-  const query = `${place.name}, ${place.city}`;
-  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`;
 }
 
 interface ScoredDiscoverPlace {
@@ -453,6 +449,7 @@ export function DiscoverPage() {
           name: rec.name,
           lat: rec.lat,
           lng: rec.lng,
+          localName: rec.localName ?? null,
           address:
             rec.address ?? `${rec.city}, ${t(`discover.countries.${rec.countryCode}`)}`,
           city: rec.city,
@@ -1657,7 +1654,7 @@ function DiscoverPlaceCard({
             </Button>
             <Button asChild size="sm" variant="ghost">
               <a
-                href={buildGoogleMapsExternalUrl(place)}
+                href={buildGoogleMapsPlaceUrl(place)}
                 target="_blank"
                 rel="noopener noreferrer"
                 data-testid={`discover-gmaps-${place.wikidataId}`}

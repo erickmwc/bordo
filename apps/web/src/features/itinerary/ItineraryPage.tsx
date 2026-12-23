@@ -56,6 +56,8 @@ import {
   formatWeekdayShort,
   getDayColorHex,
   getLodgingNights,
+  estimateDayLoad,
+  getDayBudgetMinutes,
   getTripDates,
   haversineKm,
   optimizeDayOrder,
@@ -83,6 +85,7 @@ import { cn } from '@/lib/utils';
 import { TripMap } from '@/map/TripMap';
 import { AddItemModal } from './AddItemModal';
 import { AutoPlanModal } from './AutoPlanModal';
+import { buildDaySlot, formatDayTotal, toPlannerStop } from './dayLoad';
 import { SortableItineraryItemCard, TravelConnector } from './ItineraryItemCard';
 import { ItemDetailDrawer } from './ItemDetailDrawer';
 import { OptimizeDayModal } from './OptimizeDayModal';
@@ -332,7 +335,7 @@ export function ItineraryPage() {
   }, [items]);
 
   const ideaItems = itemsByDate.get('__ideas__') ?? [];
-  const dayItems = itemsByDate.get(selectedDate) ?? [];
+  const dayItems = useMemo(() => itemsByDate.get(selectedDate) ?? [], [itemsByDate, selectedDate]);
   const selectedDayIndex = Math.max(0, tripDates.indexOf(selectedDate));
   const selectedDayColor = getDayColorHex(selectedDayIndex, trip?.colorSeed ?? 0);
 
@@ -385,6 +388,20 @@ export function ItineraryPage() {
     () => (dayNotes ?? []).find((n) => n.date === selectedDate) ?? null,
     [dayNotes, selectedDate],
   );
+
+  // Mesma conta da prévia do Autoplanejar: visitas + deslocamentos + folgas
+  const dayLoad = useMemo(() => {
+    if (dayItems.length === 0) return null;
+    const pace = trip?.pace ?? 'balanced';
+    const slot = buildDaySlot(selectedDate, activeDestination, reservations ?? []);
+    const stops = dayItems.map((it) =>
+      toPlannerStop(it, it.placeId ? (placesMap.get(it.placeId) ?? null) : null, activeDestination),
+    );
+    return {
+      ...estimateDayLoad(stops, slot.lodgingCoordinates ?? null, pace),
+      budgetMinutes: getDayBudgetMinutes(pace, slot.capacityFactor),
+    };
+  }, [dayItems, trip?.pace, selectedDate, activeDestination, reservations, placesMap]);
 
   // Distância total do dia
   const dayTotalKm = useMemo(() => {
@@ -951,17 +968,20 @@ export function ItineraryPage() {
             </Badge>
           )}
 
-          {dayItems.reduce((acc, it) => acc + (it.durationMinutes ?? 0), 0) > 0 && (
-            <Badge variant="default" className="tabular-nums">
+          {dayLoad && (
+            <Badge
+              variant="default"
+              className="tabular-nums"
+              title={t('itinerary.dayLoadHint')}
+              data-testid="day-load-badge"
+            >
               <Clock className="h-3 w-3" />
-              {t('itinerary.totalDuration', {
-                hours: (
-                  dayItems.reduce((acc, it) => acc + (it.durationMinutes ?? 0), 0) / 60
-                )
-                  .toFixed(1)
-                  .replace(/\.0$/, '')
-                  .replace('.', ','),
-              })}
+              {trip.pace
+                ? t('itinerary.dayLoad', {
+                    time: formatDayTotal(dayLoad.activeMinutes),
+                    budget: formatDayTotal(dayLoad.budgetMinutes),
+                  })
+                : t('itinerary.totalDuration', { time: formatDayTotal(dayLoad.activeMinutes) })}
             </Badge>
           )}
 
@@ -1406,7 +1426,9 @@ export function ItineraryPage() {
       />
 
       <AutoPlanModal
+        key={trip.pace}
         open={autoPlanOpen}
+        savedPace={trip.pace}
         onOpenChange={setAutoPlanOpen}
         tripId={trip.id}
         selectedDate={selectedDate}

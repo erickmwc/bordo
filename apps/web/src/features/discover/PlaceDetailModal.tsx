@@ -13,7 +13,7 @@ import {
   Ticket,
 } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
-import { getMonthShortLabelPt, type PlaceScoreResult } from '@bordo/core';
+import { buildGoogleMapsPlaceUrl, getMonthShortLabelPt, type PlaceScoreResult } from '@bordo/core';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Dialog, DialogContent } from '@/components/ui/dialog';
@@ -48,7 +48,7 @@ export function PlaceDetailModal({
 
   if (!place || !scoreResult) return null;
 
-  const gmapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${place.name}, ${place.city}`)}`;
+  const gmapsUrl = buildGoogleMapsPlaceUrl(place);
   const costLabel =
     !place.logistics?.estimatedCost || place.logistics.estimatedCost === '0'
       ? t('discover.score.free')

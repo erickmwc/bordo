@@ -15,6 +15,7 @@ import {
   ReservationFormModal,
   type ReservationPrefill,
 } from './ReservationFormModal';
+import { getExactLocation, getReservationMapsUrl } from './reservationLocation';
 
 export function ReservationsPage() {
   const { tripId = '' } = useParams();
@@ -199,6 +200,10 @@ export function ReservationsPage() {
               <TicketCard
                 key={res.id}
                 reservation={res}
+                mapsUrl={getReservationMapsUrl(res, destinations ?? [])}
+                approximateLocation={
+                  res.type === 'lodging' && !getExactLocation(res, destinations ?? [])
+                }
                 onEdit={() => setForm({ reservation: res, prefill: {} })}
                 onDelete={() => void handleDelete(res)}
               />

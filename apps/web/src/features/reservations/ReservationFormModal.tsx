@@ -4,6 +4,8 @@ import { useTranslation } from 'react-i18next';
 import {
   formatAmountForInput,
   parseAmountInput,
+  extractFirstUrl,
+  type Coordinates,
   type Destination,
   type Reservation,
   type ReservationType,
@@ -15,6 +17,9 @@ import { Dialog, DialogContent } from '@/components/ui/dialog';
 import { Field } from '@/components/ui/field';
 import { Input, Select, Textarea } from '@/components/ui/input';
 import { commitOperations } from '@/db/mutations';
+import { readGoogleMapsLink } from '@/geocoding/search';
+import { ReservationLocationFields } from './ReservationLocationFields';
+import { getExactLocation } from './reservationLocation';
 import { COMMON_TIMEZONES, suggestTimeZone } from './reservationTimeZones';
 
 export const RESERVATION_TYPES: ReservationType[] = [
@@ -60,6 +65,8 @@ function buildInitialFields(
       currency: reservation.currency ?? 'EUR',
       notes: reservation.notes,
       documentId: reservation.documentId ?? '',
+      mapsText: reservation.mapsUrl ?? '',
+      bookingText: reservation.bookingUrl ?? '',
     };
   }
   const date = /^\d{4}-\d{2}-\d{2}$/.test(prefill.date ?? '') ? prefill.date! : '';
@@ -81,6 +88,8 @@ function buildInitialFields(
     currency: 'EUR',
     notes: '',
     documentId: '',
+    mapsText: '',
+    bookingText: '',
   };
 }
 
@@ -123,6 +132,9 @@ function ReservationForm({
   const [fields, setFields] = useState(() =>
     buildInitialFields(reservation, prefill, destinations),
   );
+  const [location, setLocation] = useState<Coordinates | null>(() =>
+    reservation ? getExactLocation(reservation, destinations) : null,
+  );
   const [saving, setSaving] = useState(false);
   const set = (changes: Partial<typeof fields>) => setFields((prev) => ({ ...prev, ...changes }));
 
@@ -136,10 +148,18 @@ function ReservationForm({
     fields.startTimeZone === fields.endTimeZone &&
     fields.endAt < fields.startAt;
 
+  const mapsUrl = readGoogleMapsLink(fields.mapsText);
+  const mapsInvalid = !isTransport && fields.mapsText.trim() !== '' && !mapsUrl;
+  const bookingUrl = extractFirstUrl(fields.bookingText);
+  const bookingInvalid = fields.bookingText.trim() !== '' && !bookingUrl;
+  const findCity = (name: string | null | undefined) =>
+    destinations.find((d) => d.name.toLowerCase() === name?.trim().toLowerCase()) ?? null;
+  const isInvalid = endBeforeStart || priceInvalid || mapsInvalid || bookingInvalid;
+
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!fields.provider.trim() || !fields.startAt || !fields.endAt) return;
-    if (endBeforeStart || priceInvalid) return;
+    if (isInvalid) return;
 
     const text = (value: string) => value.trim() || null;
     const city = isTransport
@@ -149,8 +169,13 @@ function ReservationForm({
     const placeChanged =
       destinationName !== (reservation?.destinationName ?? null) ||
       city !== (reservation?.city ?? null);
-    // Cidade conhecida: herda as coordenadas para virar pino no mapa
-    const matched = destinations.find((d) => d.name.toLowerCase() === city?.toLowerCase());
+    // Sem posição exata, o centro da cidade serve só para a reserva aparecer no mapa
+    const position = (isTransport ? null : location) ?? findCity(city);
+    const positionChanged =
+      placeChanged ||
+      (!isTransport &&
+        (position?.lat !== reservation?.destinationLat ||
+          position?.lng !== reservation?.destinationLng));
 
     const data = {
       type: fields.type,
@@ -169,10 +194,12 @@ function ReservationForm({
       currency: price ? fields.currency.toUpperCase() : null,
       notes: fields.notes.trim(),
       documentId: fields.documentId || null,
-      ...(placeChanged
+      mapsUrl: isTransport ? null : mapsUrl,
+      bookingUrl,
+      ...(positionChanged
         ? {
-            destinationLat: matched?.lat ?? null,
-            destinationLng: matched?.lng ?? null,
+            destinationLat: position?.lat ?? null,
+            destinationLng: position?.lng ?? null,
             placeId: null,
           }
         : {}),
@@ -325,7 +352,11 @@ function ReservationForm({
           <Field label={t('reservations.fields.city')}>
             <Input
               value={fields.city}
-              onChange={(e) => set({ city: e.target.value })}
+              onChange={(e) => {
+                set({ city: e.target.value });
+                // Outra cidade: a posição marcada antes deixa de valer
+                if (!mapsUrl) setLocation(null);
+              }}
               placeholder={t('reservations.placeholders.origin')}
               data-testid="res-city-input"
             />
@@ -339,6 +370,30 @@ function ReservationForm({
           </Field>
         </div>
       )}
+
+      {!isTransport && (
+        <ReservationLocationFields
+          mapsText={fields.mapsText}
+          location={location}
+          address={fields.address}
+          cityName={fields.city}
+          city={findCity(fields.city)}
+          onMapsTextChange={(mapsText) => set({ mapsText })}
+          onLocationChange={setLocation}
+        />
+      )}
+
+      <Field
+        label={t('reservations.fields.bookingUrl')}
+        error={bookingInvalid ? t('reservations.location.invalidLink') : null}
+      >
+        <Input
+          value={fields.bookingText}
+          onChange={(e) => set({ bookingText: e.target.value })}
+          placeholder={t('reservations.placeholders.bookingUrl')}
+          data-testid="res-booking-input"
+        />
+      </Field>
 
       <div className="grid gap-3 sm:grid-cols-2">
         <Field label={t('reservations.fields.price')}>
@@ -382,7 +437,7 @@ function ReservationForm({
         </Button>
         <Button
           type="submit"
-          disabled={saving || endBeforeStart || priceInvalid}
+          disabled={saving || isInvalid}
           data-testid="res-submit-btn"
         >
           {t('common.save')}

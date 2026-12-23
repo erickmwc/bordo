@@ -1,6 +1,8 @@
+import { Capacitor, CapacitorHttp } from '@capacitor/core';
 import {
   APP_CONFIG,
   createSyncMetadata,
+  extractFirstUrl,
   nowIso,
   parseGoogleMapsUrl,
   type Place,
@@ -302,28 +304,55 @@ async function searchNominatim(query: string, limit = 6): Promise<GeocodingResul
 /** Link curto (`maps.app.goo.gl`) que não deu para abrir: o navegador não deixa o app segui-lo. */
 export class ShortLinkError extends Error {}
 
+/** Link do Google Maps contido no texto, ou `null` se não houver. */
+export function readGoogleMapsLink(text: string): string | null {
+  const url = extractFirstUrl(text);
+  return url && parseGoogleMapsUrl(url) ? url : null;
+}
+
+/** Link final de um link curto, ou `null` se não der para segui-lo neste aparelho. */
+async function followShortLink(url: string): Promise<string | null> {
+  if (Capacitor.isNativePlatform()) {
+    // No app Android a requisição é nativa: não há a trava do navegador
+    const res = await CapacitorHttp.get({ url }).catch(() => null);
+    if (!res?.url) return null;
+    // Na Europa o Google pode interpor a tela de cookies, com o destino em `continue`
+    return new URL(res.url).searchParams.get('continue') ?? res.url;
+  }
+  if (!TILES_SERVICE_URL) return null;
+  const res = await fetch(`${TILES_SERVICE_URL}/resolve?url=${encodeURIComponent(url)}`).catch(
+    () => null,
+  );
+  const json = res?.ok
+    ? ((await res.json().catch(() => null)) as { resolvedUrl?: string } | null)
+    : null;
+  return json?.resolvedUrl ?? null;
+}
+
 /**
- * Interpreta um link do Google Maps (incluindo expansão de links curtos `maps.app.goo.gl`
- * via `services/tiles` GET /resolve?url=), cria/salva o Place no cache e devolve-o.
+ * Nome e posição de um link do Google Maps, ou `null` se ele não trouxer a posição.
+ * Lança `ShortLinkError` quando é um link curto que não dá para abrir aqui.
  */
-export async function resolveAndSaveGoogleMapsPlace(rawUrl: string): Promise<Place | null> {
-  let parsed = parseGoogleMapsUrl(rawUrl);
-  if (!parsed) return null;
+export async function resolveGoogleMapsLink(
+  text: string,
+): Promise<{ name: string | null; lat: number; lng: number; originalUrl: string } | null> {
+  const url = extractFirstUrl(text);
+  let parsed = url ? parseGoogleMapsUrl(url) : null;
+  if (!url || !parsed) return null;
 
   if (parsed.isShortLink) {
-    if (!TILES_SERVICE_URL) throw new ShortLinkError();
-    const endpoint = `${TILES_SERVICE_URL}/resolve?url=${encodeURIComponent(parsed.originalUrl)}`;
-    const res = await fetch(endpoint).catch(() => null);
-    const json = res?.ok
-      ? ((await res.json().catch(() => null)) as { resolvedUrl?: string } | null)
-      : null;
-    parsed = json?.resolvedUrl ? parseGoogleMapsUrl(json.resolvedUrl) : null;
+    const finalUrl = await followShortLink(url);
+    parsed = finalUrl ? parseGoogleMapsUrl(finalUrl) : null;
     if (!parsed || parsed.isShortLink) throw new ShortLinkError();
   }
+  if (parsed.lat === null || parsed.lng === null) return null;
+  return { name: parsed.name, lat: parsed.lat, lng: parsed.lng, originalUrl: url };
+}
 
-  if (parsed.lat === null || parsed.lng === null) {
-    return null;
-  }
+/** Cria o lugar de um link do Google Maps e o devolve; `null` se o link não trouxer a posição. */
+export async function resolveAndSaveGoogleMapsPlace(rawUrl: string): Promise<Place | null> {
+  const parsed = await resolveGoogleMapsLink(rawUrl);
+  if (!parsed) return null;
 
   const name = parsed.name || `Local (${parsed.lat.toFixed(4)}, ${parsed.lng.toFixed(4)})`;
   return createRecord('places', {

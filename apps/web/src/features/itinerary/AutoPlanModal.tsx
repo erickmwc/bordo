@@ -14,21 +14,26 @@ import {
   Trees,
   Utensils,
   Wand2,
+  X,
 } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import {
   autoPlanItinerary,
+  checkOpeningForDate,
   findInterestSuggestionsForCity,
   formatDistance,
   formatShortDate,
   formatWeekdayShort,
+  getDayBudgetMinutes,
   getTripDates,
   haversineKm,
   normalizeToPlaceCategory,
   orderKeysBetween,
+  pickStopsToFillDays,
   sortByOrderKey,
   type CatalogPlaceCandidate,
+  type Coordinates,
   type Destination,
   type DistanceUnit,
   type ItineraryItem,
@@ -48,6 +53,7 @@ import { db } from '@/db/database';
 import { commitOperations, createRecord, undoManager, type Operation } from '@/db/mutations';
 import { loadAllRecommendations } from '@/features/discover/catalog';
 import { cn } from '@/lib/utils';
+import { buildDaySlot, formatDayTotal, formatMinutesLabel, toPlannerStop } from './dayLoad';
 
 const INTEREST_OPTIONS: Array<{
   id: TravelerInterest;
@@ -62,18 +68,31 @@ const INTEREST_OPTIONS: Array<{
 
 const PACE_OPTIONS: TripPace[] = ['relaxed', 'balanced', 'intense'];
 
-function formatMinutesLabel(minutes: number): string {
-  const h = Math.floor(minutes / 60);
-  const m = minutes % 60;
-  if (h === 0) return `${m} min`;
-  if (m === 0) return `${h}h`;
-  return `${h}h${String(m).padStart(2, '0')}`;
+const CATALOG_PREFIX = 'catalog:';
+
+function catalogToStop(
+  place: CatalogPlaceCandidate,
+  cityCenter: Coordinates | null,
+): PlannerStopInput {
+  const distanceFromCityKm = cityCenter ? haversineKm(cityCenter, place) : 0;
+  return {
+    id: `${CATALOG_PREFIX}${place.wikidataId}`,
+    title: place.name,
+    type: 'visit',
+    category: place.category,
+    date: null,
+    startTime: null,
+    durationMinutes: place.logistics?.durationMinutes ?? (distanceFromCityKm >= 8 ? 150 : 90),
+    coordinates: { lat: place.lat, lng: place.lng },
+    distanceFromCityKm,
+  };
 }
 
 export function AutoPlanModal({
   open,
   onOpenChange,
   tripId,
+  savedPace,
   selectedDate,
   activeDestination,
   allItems,
@@ -84,6 +103,8 @@ export function AutoPlanModal({
   open: boolean;
   onOpenChange: (open: boolean) => void;
   tripId: string;
+  /** Ritmo usado da última vez nesta viagem */
+  savedPace: TripPace | undefined;
   selectedDate: string;
   activeDestination: Destination | null;
   allItems: ItineraryItem[];
@@ -94,7 +115,7 @@ export function AutoPlanModal({
   const { t } = useTranslation();
 
   const [scope, setScope] = useState<'city' | 'day'>('city');
-  const [pace, setPace] = useState<TripPace>('balanced');
+  const [pace, setPace] = useState<TripPace>(savedPace ?? 'balanced');
   const [interests, setInterests] = useState<TravelerInterest[]>(['monuments', 'panoramics']);
   const [includeIdeas, setIncludeIdeas] = useState(true);
   const [applySuggestedTimes, setApplySuggestedTimes] = useState(false);
@@ -102,11 +123,13 @@ export function AutoPlanModal({
   const [selectedCatalogIds, setSelectedCatalogIds] = useState<Set<string>>(new Set());
   const [catalogPlaces, setCatalogPlaces] = useState<CatalogPlaceCandidate[]>([]);
   const [applying, setApplying] = useState(false);
+  const [fillMessage, setFillMessage] = useState<string | null>(null);
 
   // Carregar catálogo offline de recomendações ao abrir o modal
   useEffect(() => {
     if (!open) return;
     setSelectedCatalogIds(new Set());
+    setFillMessage(null);
     let active = true;
     void (async () => {
       const catalogs = await loadAllRecommendations();
@@ -132,6 +155,8 @@ export function AutoPlanModal({
           travelerFit: p.travelerFit ?? null,
           logistics: p.logistics ?? null,
           practicalTips: p.practicalTips ?? null,
+          localName: p.localName ?? null,
+          address: p.address ?? null,
         })),
       );
       setCatalogPlaces(merged);
@@ -158,47 +183,13 @@ export function AutoPlanModal({
 
   // Dias alvo conforme escopo (dia atual vs. todos os dias da cidade ativa)
   const targetDaySlots = useMemo<PlannerDaySlot[]>(() => {
-    const lodgings = reservations.filter((r) => r.type === 'lodging');
-    const transports = reservations.filter(
-      (r) => r.type === 'flight' || r.type === 'train' || r.type === 'bus',
-    );
-
-    const findLodgingCoords = (date: string) => {
-      const lodg =
-        lodgings.find((r) => r.startAt.slice(0, 10) <= date && r.endAt.slice(0, 10) > date) ??
-        lodgings.find((r) => r.startAt.slice(0, 10) <= date && r.endAt.slice(0, 10) >= date);
-      if (lodg?.destinationLat != null && lodg?.destinationLng != null) {
-        return { lat: lodg.destinationLat, lng: lodg.destinationLng };
-      }
-      return null;
-    };
-
     if (scope === 'day' || !activeDestination) {
-      const hasTransport = transports.some((tr) => tr.startAt.slice(0, 10) === selectedDate);
-      return [
-        {
-          date: selectedDate,
-          capacityFactor: hasTransport ? 0.7 : 1,
-          lodgingCoordinates: findLodgingCoords(selectedDate),
-        },
-      ];
+      return [buildDaySlot(selectedDate, activeDestination, reservations)];
     }
-
     const cityDates = getTripDates(activeDestination.arrivalDate, activeDestination.departureDate);
-    // Excluir o dia de partida caso a cidade tenha mais de 1 dia e haja deslocamento para próxima cidade
-    const effectiveDates =
-      cityDates.length > 1 ? cityDates.slice(0, cityDates.length - 1) : cityDates;
-
-    return effectiveDates.map((d, idx) => {
-      const isArrival = idx === 0 && cityDates.length > 2;
-      const hasTransport = transports.some((tr) => tr.startAt.slice(0, 10) === d);
-      const capacityFactor = hasTransport ? 0.65 : isArrival ? 0.75 : 1;
-      return {
-        date: d,
-        capacityFactor,
-        lodgingCoordinates: findLodgingCoords(d),
-      };
-    });
+    // O dia da partida já é da próxima cidade
+    const effectiveDates = cityDates.length > 1 ? cityDates.slice(0, -1) : cityDates;
+    return effectiveDates.map((date) => buildDaySlot(date, activeDestination, reservations));
   }, [scope, activeDestination, selectedDate, reservations]);
 
   const targetDateSet = useMemo(
@@ -223,7 +214,7 @@ export function AutoPlanModal({
   }, [selectedDate]);
 
   // Sugestões do catálogo offline conforme interesses e mês (dentro da cidade + roteiros próximos / bate-voltas)
-  const suggestions = useMemo(() => {
+  const allSuggestions = useMemo(() => {
     if (!activeDestination || catalogPlaces.length === 0) {
       return { inCity: [], nearbyDayTrips: [] };
     }
@@ -236,18 +227,29 @@ export function AutoPlanModal({
         hasCar,
       },
       existingCoordinates: existingCoords,
-      maxInCity: 5,
+      maxInCity: 60,
       maxNearbyDayTrips: 5,
       nearbyMaxKm: 130,
     });
   }, [activeDestination, catalogPlaces, interests, tripMonth, hasCar, existingCoords]);
 
+  // Mostra as melhores e tudo o que já foi escolhido, para dar para retirar
+  const suggestions = useMemo(
+    () => ({
+      ...allSuggestions,
+      inCity: allSuggestions.inCity.filter(
+        (s, idx) => idx < 5 || selectedCatalogIds.has(s.place.wikidataId),
+      ),
+    }),
+    [allSuggestions, selectedCatalogIds],
+  );
+
   const catalogById = useMemo(() => {
     const map = new Map<string, CatalogPlaceCandidate>();
-    for (const r of suggestions.inCity) map.set(r.place.wikidataId, r.place);
-    for (const r of suggestions.nearbyDayTrips) map.set(r.place.wikidataId, r.place);
+    for (const r of allSuggestions.inCity) map.set(r.place.wikidataId, r.place);
+    for (const r of allSuggestions.nearbyDayTrips) map.set(r.place.wikidataId, r.place);
     return map;
-  }, [suggestions]);
+  }, [allSuggestions]);
 
   // Montar lista de paradas para o planejador
   const plannerStops = useMemo<PlannerStopInput[]>(() => {
@@ -270,42 +272,14 @@ export function AutoPlanModal({
 
       if (!inTargetDays && !isCityIdea) continue;
 
-      const distFromCity =
-        place && cityCenter
-          ? haversineKm(cityCenter, { lat: place.lat, lng: place.lng })
-          : 0;
-
-      list.push({
-        id: item.id,
-        title: item.title,
-        type: item.type,
-        category: place?.category ?? null,
-        date: item.date,
-        startTime: item.startTime,
-        durationMinutes: item.durationMinutes,
-        coordinates: place ? { lat: place.lat, lng: place.lng } : null,
-        distanceFromCityKm: distFromCity,
-      });
+      list.push(toPlannerStop(item, place, cityCenter));
     }
 
     // Incluir sugestões do catálogo selecionadas pelo usuário
     for (const wikidataId of selectedCatalogIds) {
       const rec = catalogById.get(wikidataId);
       if (!rec) continue;
-      const distFromCity = cityCenter
-        ? haversineKm(cityCenter, { lat: rec.lat, lng: rec.lng })
-        : 0;
-      list.push({
-        id: `catalog:${rec.wikidataId}`,
-        title: rec.name,
-        type: 'visit',
-        category: rec.category,
-        date: null,
-        startTime: null,
-        durationMinutes: rec.logistics?.durationMinutes ?? (distFromCity >= 8 ? 150 : 90),
-        coordinates: { lat: rec.lat, lng: rec.lng },
-        distanceFromCityKm: distFromCity,
-      });
+      list.push(catalogToStop(rec, cityCenter));
     }
 
     return list;
@@ -319,6 +293,43 @@ export function AutoPlanModal({
     selectedCatalogIds,
     catalogById,
   ]);
+
+  /** Marca sugestões próximas até ocupar o tempo livre; o viajante confere antes de aplicar. */
+  const handleFillDays = () => {
+    const anchors = [
+      ...targetDaySlots.map((d) => d.lodgingCoordinates),
+      ...plannerStops.map((s) => s.coordinates),
+    ].filter((c) => c != null);
+    const kmToPlans = (place: CatalogPlaceCandidate) =>
+      anchors.length > 0 ? Math.min(...anchors.map((a) => haversineKm(a, place))) : 0;
+
+    const candidates = allSuggestions.inCity
+      .filter((s) => s.scoreResult?.tier !== 'caution' && !selectedCatalogIds.has(s.place.wikidataId))
+      // Perto do que já está no plano vale mais que uma nota um pouco maior do outro lado da cidade
+      .map((s) => ({ place: s.place, rank: s.interestScore - kmToPlans(s.place) * 5 }))
+      .sort((a, b) => b.rank - a.rank)
+      .map((s) => catalogToStop(s.place, activeDestination));
+
+    const picked = pickStopsToFillDays({
+      days: targetDaySlots,
+      stops: plannerStops,
+      candidates,
+      pace,
+      interests,
+      canVisitOn: (id, date) => {
+        const pattern = catalogById.get(id.slice(CATALOG_PREFIX.length))?.logistics?.openingPattern;
+        return checkOpeningForDate(pattern, date).status !== 'closed';
+      },
+    });
+    setSelectedCatalogIds(
+      (prev) => new Set([...prev, ...picked.map((id) => id.slice(CATALOG_PREFIX.length))]),
+    );
+    setFillMessage(
+      picked.length > 0
+        ? t('autoPlan.filled', { count: picked.length })
+        : t('autoPlan.filledNone'),
+    );
+  };
 
   const stopTitleMap = useMemo(
     () => new Map(plannerStops.map((s) => [s.id, s.title])),
@@ -345,12 +356,15 @@ export function AutoPlanModal({
     try {
       // 1. Criar itens novos vindos das sugestões selecionadas do catálogo offline
       const operations: Operation[] = [];
+      if (pace !== savedPace) {
+        operations.push({ kind: 'update', table: 'trips', id: tripId, changes: { pace } });
+      }
       for (const day of plan.days) {
         const dayOrderKeys = orderKeysBetween(null, null, Math.max(1, day.stops.length));
         for (let idx = 0; idx < day.stops.length; idx += 1) {
           const st = day.stops[idx]!;
-          if (!st.id.startsWith('catalog:')) continue;
-          const wikidataId = st.id.slice('catalog:'.length);
+          if (!st.id.startsWith(CATALOG_PREFIX)) continue;
+          const wikidataId = st.id.slice(CATALOG_PREFIX.length);
           const rec = catalogById.get(wikidataId);
           if (!rec) continue;
 
@@ -363,7 +377,8 @@ export function AutoPlanModal({
               name: rec.name,
               lat: rec.lat,
               lng: rec.lng,
-              address: `${rec.city}`,
+              localName: rec.localName ?? null,
+              address: rec.address ?? rec.city,
               city: rec.city,
               countryCode: rec.countryCode,
               category: rec.category,
@@ -418,7 +433,7 @@ export function AutoPlanModal({
       for (const day of plan.days) {
         const keys = orderKeysBetween(null, null, Math.max(1, day.stops.length));
         day.stops.forEach((st, idx) => {
-          if (st.id.startsWith('catalog:')) return;
+          if (st.id.startsWith(CATALOG_PREFIX)) return;
           const orig = itemMap.get(st.id);
           if (!orig) return;
           const nextStartTime = orig.startTime
@@ -435,7 +450,7 @@ export function AutoPlanModal({
       }
 
       // Itens excedentes vão para o fim do Banco de Ideias
-      const overflowIds = plan.overflowIds.filter((id) => !id.startsWith('catalog:'));
+      const overflowIds = plan.overflowIds.filter((id) => !id.startsWith(CATALOG_PREFIX));
       const lastIdeaKey = sortByOrderKey(
         allItems.filter((i) => i.date === null && !overflowIds.includes(i.id)),
       ).at(-1)?.orderKey;
@@ -469,7 +484,7 @@ export function AutoPlanModal({
           data-testid="auto-plan-modal-body"
         >
           {/* 1. Escopo e Ritmo */}
-          <div className="grid gap-3 sm:grid-cols-2">
+          <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
             <div className="space-y-1.5">
               <p className="text-xs font-semibold uppercase tracking-wide text-ink-muted">
                 {t('autoPlan.scopeLabel')}
@@ -628,7 +643,7 @@ export function AutoPlanModal({
                   <p className="text-[11px] font-medium text-ink-muted">
                     {t('autoPlan.inCitySuggestions', { city: activeDestination?.name ?? '' })}
                   </p>
-                  <div className="grid gap-2 sm:grid-cols-2">
+                  <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
                     {suggestions.inCity.map((s) => {
                       const picked = selectedCatalogIds.has(s.place.wikidataId);
                       const score = s.scoreResult;
@@ -713,7 +728,7 @@ export function AutoPlanModal({
                     <Mountain className="h-3.5 w-3.5 text-seagreen" />
                     {t('autoPlan.nearbyDayTripsTitle', { city: activeDestination?.name ?? '' })}
                   </p>
-                  <div className="grid gap-2 sm:grid-cols-2">
+                  <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
                     {suggestions.nearbyDayTrips.map((s) => {
                       const picked = selectedCatalogIds.has(s.place.wikidataId);
                       const score = s.scoreResult;
@@ -804,7 +819,24 @@ export function AutoPlanModal({
               </div>
             </div>
 
-            <div className="grid gap-3 sm:grid-cols-2">
+            <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5">
+              <Button
+                type="button"
+                size="sm"
+                variant="seagreen"
+                disabled={allSuggestions.inCity.length === 0}
+                onClick={handleFillDays}
+                data-testid="auto-plan-fill-btn"
+              >
+                <Sparkles className="h-3.5 w-3.5" />
+                {t(plan.days.length > 1 ? 'autoPlan.fillDays' : 'autoPlan.fillDay')}
+              </Button>
+              <p className="flex-1 basis-48 text-xs text-ink-muted" role="status">
+                {fillMessage ?? t('autoPlan.fillHint')}
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
               {plan.days.map((day) => {
                 const comfortVariant =
                   day.comfortLevel === 'packed'
@@ -823,16 +855,31 @@ export function AutoPlanModal({
                         <p className="font-serif text-sm font-bold text-ink">
                           {formatWeekdayShort(day.date)}, {formatShortDate(day.date)}
                         </p>
-                        <p className="text-[11px] text-ink-muted tabular-nums flex items-center gap-1.5">
+                        <p
+                          className="flex items-center gap-1.5 text-xs font-semibold tabular-nums text-ink"
+                          data-testid={`auto-plan-load-${day.date}`}
+                        >
                           <Clock className="h-3 w-3" />
-                          {t('autoPlan.visitTime', {
-                            time: formatMinutesLabel(day.totalVisitMinutes),
+                          {t('autoPlan.dayLoad', {
+                            time: formatDayTotal(day.totalActiveMinutes),
+                            budget: formatDayTotal(day.budgetMinutes),
                           })}
-                          {day.totalTravelMinutes > 0 &&
-                            ` + ${t('autoPlan.travelTime', {
-                              time: formatMinutesLabel(day.totalTravelMinutes),
-                            })}`}
                         </p>
+                        {day.stops.length > 0 && (
+                          <p className="text-[11px] text-ink-muted tabular-nums">
+                            {[
+                              ['autoPlan.visitTime', day.totalVisitMinutes] as const,
+                              ['autoPlan.travelTime', day.totalTravelMinutes] as const,
+                              ['autoPlan.bufferTime', day.totalBufferMinutes] as const,
+                            ]
+                              .filter(([, minutes]) => minutes > 0)
+                              .map(([key, minutes]) => t(key, { time: formatMinutesLabel(minutes) }))
+                              .join(' + ')}
+                          </p>
+                        )}
+                        {day.budgetMinutes < getDayBudgetMinutes(pace) && (
+                          <p className="text-[11px] text-ink-muted">{t('autoPlan.shorterDay')}</p>
+                        )}
                       </div>
                       <Badge variant={comfortVariant} className="text-[10px]">
                         {t(`autoPlan.comfort.${day.comfortLevel}`)}
@@ -877,6 +924,21 @@ export function AutoPlanModal({
                               <span className="tabular-nums shrink-0 text-[10px] text-ink-muted">
                                 {st.suggestedStartTime} ({st.durationMinutes}m)
                               </span>
+                              {st.id.startsWith(CATALOG_PREFIX) && (
+                                <button
+                                  type="button"
+                                  onClick={() =>
+                                    toggleCatalogSuggestion(st.id.slice(CATALOG_PREFIX.length))
+                                  }
+                                  aria-label={t('autoPlan.removeSuggestion', {
+                                    name: stopTitleMap.get(st.id),
+                                  })}
+                                  data-testid="auto-plan-remove-suggestion"
+                                  className="-my-1.5 -mr-2 inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg text-ink-muted hover:text-danger cursor-pointer"
+                                >
+                                  <X className="h-3.5 w-3.5" />
+                                </button>
+                              )}
                             </div>
                           </li>
                         ))}

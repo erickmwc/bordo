@@ -58,6 +58,10 @@ import {
   syncDailyFrankfurterRates,
   type FxRatesSnapshot,
 } from '@/fx/frankfurter';
+import {
+  getReservationMapsUrl,
+  openReservationLocation,
+} from '@/features/reservations/reservationLocation';
 import { openExternalNavigation } from '@/map/navigation';
 
 const COUNTRY_TIMEZONES: Record<string, string> = {
@@ -799,20 +803,12 @@ export function TodayPage() {
                 )}
               </div>
 
-              {nightlyLodging &&
-                nightlyLodging.destinationLat !== null &&
-                nightlyLodging.destinationLng !== null && (
+              {nightlyLodging && getReservationMapsUrl(nightlyLodging, destinations ?? []) && (
                   <Button
                     type="button"
                     size="lg"
                     variant="secondary"
-                    onClick={() =>
-                      openExternalNavigation(
-                        nightlyLodging.destinationLat!,
-                        nightlyLodging.destinationLng!,
-                        nightlyLodging.provider,
-                      )
-                    }
+                    onClick={() => openReservationLocation(nightlyLodging, destinations ?? [])}
                     data-testid="today-lodging-go-btn"
                     className="w-full"
                   >

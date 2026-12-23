@@ -12,6 +12,7 @@ import {
 import { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import {
+  buildGoogleMapsPlaceUrl,
   formatAmountForInput,
   formatShortDate,
   orderKeyBetween,
@@ -23,6 +24,7 @@ import { Button } from '@/components/ui/button';
 import { Input, Select, Textarea } from '@/components/ui/input';
 import { createRecord, updateRecord } from '@/db/mutations';
 import { openExternalNavigation } from '@/map/navigation';
+import { PlaceLinkFix } from './PlaceLinkFix';
 import { clearPlacePhoto, findAndAttachPlacePhoto, saveLocalPlacePhoto } from './placePhotoHelper';
 
 /**
@@ -422,15 +424,17 @@ export function ItemDetailDrawer({
                   {t('itinerary.actions.go')}
                 </Button>
                 <a
-                  href={`https://www.google.com/maps/search/?api=1&query=${place.lat},${place.lng}`}
+                  href={buildGoogleMapsPlaceUrl(place)}
+                  data-testid="detail-open-gmaps"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex min-h-9 items-center gap-1 rounded-lg border border-line bg-surface px-3 text-xs font-medium text-ink hover:bg-surface-muted"
                 >
                   <ExternalLink className="h-3.5 w-3.5" />
-                  Google Maps
+                  {t('common.openGoogleMaps')}
                 </a>
               </div>
+              <PlaceLinkFix key={place.id} place={place} />
             </div>
           )}
 
