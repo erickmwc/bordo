@@ -2,18 +2,22 @@ import { defineConfig } from '@playwright/test';
 
 const externalUrl = process.env.E2E_BASE_URL;
 const localUrl = 'http://127.0.0.1:4173';
+const appHost = new URL(externalUrl || localUrl).hostname;
 
 export default defineConfig({
   testDir: './e2e',
-  timeout: 45_000,
+  // Folga para máquinas lentas, como a do GitHub Actions: os roteiros mais longos passam de 45 s lá
+  timeout: 150_000,
   expect: {
-    timeout: 10_000,
+    timeout: 20_000,
   },
   fullyParallel: false,
   retries: 0,
   use: {
     baseURL: externalUrl || localUrl,
-    trace: 'retain-on-failure',
+    // Gravar todos os testes os deixa bem mais lentos. Para investigar: `--trace on`
+    trace: 'off',
+    screenshot: 'only-on-failure',
     launchOptions: {
       // Vazio = Chromium do próprio Playwright (`playwright install chromium`)
       executablePath: process.env.E2E_CHROME_PATH || undefined,
@@ -23,6 +27,8 @@ export default defineConfig({
         '--disable-dev-shm-usage',
         '--use-gl=angle',
         '--use-angle=swiftshader',
+        // Só o próprio app responde: mapas, fotos e câmbio da internet não podem mudar o resultado
+        `--host-resolver-rules=MAP * ~NOTFOUND, EXCLUDE ${appHost}, EXCLUDE localhost, EXCLUDE 127.0.0.1`,
       ],
     },
   },
