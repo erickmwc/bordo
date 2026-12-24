@@ -1432,5 +1432,86 @@
     "refresh": "Atualizar",
     "updatedAt": "Atualizado em {{when}}",
     "source": "Previsão: Open-Meteo (CC BY 4.0)"
+  },
+  "book": {
+    "title": "Livro de Bordo",
+    "subtitle": "Sua viagem em um arquivo só, com textos e fotos. Abre em qualquer navegador, mesmo sem internet, e é seu para sempre.",
+    "card": {
+      "description": "Junte passos, fotos e textos em um arquivo único para guardar e enviar.",
+      "open": "Montar o livro"
+    },
+    "privacy": "Tudo é montado neste aparelho. Documentos, reservas, códigos e gastos nunca entram, e as fotos vão sem a localização gravada pela câmera.",
+    "fields": {
+      "title": "Título",
+      "dedication": "Dedicatória (opcional)",
+      "dedicationPlaceholder": "Ex.: Para a vó Lúcia, que queria ver o Danúbio."
+    },
+    "days": {
+      "title": "O que entra no livro",
+      "hint": "Desmarque um dia para tirá-lo. Abra o dia para escolher as fotos e a capa.",
+      "include": "Incluir {{day}}",
+      "open": "Escolher fotos e textos de {{day}}",
+      "steps_one": "{{count}} passo",
+      "steps_other": "{{count}} passos",
+      "stops_one": "{{count}} parada feita",
+      "stops_other": "{{count}} paradas feitas",
+      "photos_one": "{{count}} foto",
+      "photos_other": "{{count}} fotos",
+      "photosPartial": "{{kept}} de {{total}} fotos",
+      "note": "nota do dia",
+      "includeNote": "Incluir a nota deste dia",
+      "photosHint": "Toque em uma foto para tirá-la do livro ou trazê-la de volta.",
+      "photoIn": "No livro: {{name}}",
+      "photoOut": "Fora do livro: {{name}}",
+      "cover": "Capa",
+      "setCover": "Usar na capa"
+    },
+    "empty": {
+      "title": "Ainda não há o que contar",
+      "description": "O livro usa o que você viveu: passos do GPS, fotos importadas, paradas marcadas como feitas e notas dos dias que já passaram. Tudo isso fica no Modo Hoje e no Roteiro.",
+      "action": "Abrir o Modo Hoje"
+    },
+    "nothingSelected": "Marque pelo menos um dia para montar o livro.",
+    "estimate_one": "{{count}} foto · cerca de {{size}}",
+    "estimate_other": "{{count}} fotos · cerca de {{size}}",
+    "missingPhotos_one": "{{count}} foto está em outro aparelho e não entra no livro.",
+    "missingPhotos_other": "{{count}} fotos estão em outro aparelho e não entram no livro.",
+    "outsidePhotos_one": "{{count}} foto tem data fora da viagem e não entra no livro.",
+    "outsidePhotos_other": "{{count}} fotos têm data fora da viagem e não entram no livro.",
+    "build": "Montar o livro",
+    "building": "Preparando as fotos: {{done}} de {{total}}",
+    "finishing": "Juntando tudo…",
+    "failed": "Não foi possível montar o livro. Talvez falte espaço no aparelho: tire algumas fotos e tente de novo.",
+    "ready": "Livro pronto · {{size}}",
+    "unreadable_one": "{{count}} foto ficou de fora porque este navegador não abre o formato: {{names}}.",
+    "unreadable_other": "{{count}} fotos ficaram de fora porque este navegador não abre o formato: {{names}}.",
+    "save": "Salvar arquivo",
+    "savedAt": "Livro salvo em {{path}}.",
+    "saveFailed": "Não foi possível salvar o livro. Confira o espaço livre no aparelho.",
+    "preview": "Prévia do livro",
+    "page": {
+      "kicker": "Livro de bordo",
+      "contents": "Capítulos",
+      "dayNumber": "Dia {{number}}",
+      "onTheRoad": "Pelo caminho",
+      "visited": "Por onde passamos",
+      "alsoVisited": "Também passamos por",
+      "morePhotos": "Mais fotos do dia",
+      "photoAlt": "Foto: {{context}}",
+      "stats": {
+        "days_one": "dia registrado",
+        "days_other": "dias registrados",
+        "countries_one": "país",
+        "countries_other": "países",
+        "cities_one": "cidade",
+        "cities_other": "cidades",
+        "steps_one": "parada",
+        "steps_other": "paradas",
+        "photos_one": "foto",
+        "photos_other": "fotos",
+        "distance": "registrados pelo GPS"
+      },
+      "madeWith": "Feito com o {{appName}} em {{date}}"
+    }
   }
 }

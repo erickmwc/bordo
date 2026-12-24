@@ -22,6 +22,7 @@ const loadPage = {
   OfflineMaps: () => import('./features/offline-maps/OfflineMapsPage'),
   Discover: () => import('./features/discover/DiscoverPage'),
   Expenses: () => import('./features/expenses/ExpensesPage'),
+  Book: () => import('./features/book/TripBookPage'),
   Settings: () => import('./features/settings/SettingsPage'),
 };
 
@@ -34,6 +35,7 @@ const ChecklistsPage = lazy(() => loadPage.Checklists().then((m) => ({ default: 
 const OfflineMapsPage = lazy(() => loadPage.OfflineMaps().then((m) => ({ default: m.OfflineMapsPage })));
 const DiscoverPage = lazy(() => loadPage.Discover().then((m) => ({ default: m.DiscoverPage })));
 const ExpensesPage = lazy(() => loadPage.Expenses().then((m) => ({ default: m.ExpensesPage })));
+const TripBookPage = lazy(() => loadPage.Book().then((m) => ({ default: m.TripBookPage })));
 const SettingsPage = lazy(() => loadPage.Settings().then((m) => ({ default: m.SettingsPage })));
 const DesignSystemPage = lazy(() =>
   import('./features/design-system/DesignSystemPage').then((m) => ({
@@ -144,6 +146,7 @@ export function App() {
               <Route path="/trips/:tripId/offline-maps" element={<OfflineMapsPage />} />
               <Route path="/trips/:tripId/discover" element={<DiscoverPage />} />
               <Route path="/trips/:tripId/expenses" element={<ExpensesPage />} />
+              <Route path="/trips/:tripId/book" element={<TripBookPage />} />
               <Route path="/design" element={<DesignSystemPage />} />
               <Route path="/settings" element={<SettingsPage />} />
               <Route path="*" element={<Navigate to="/" replace />} />

@@ -4,6 +4,7 @@ import {
   AlertTriangle,
   ArrowRight,
   BedDouble,
+  BookOpen,
   CheckCircle2,
   DownloadCloud,
   MapPin,
@@ -294,6 +295,21 @@ export function OverviewPage() {
                 })}
               </ul>
             )}
+          </CardContent>
+        </Card>
+
+        <Card data-testid="book-card">
+          <CardContent className="flex flex-col gap-4 pt-5 sm:flex-row sm:items-center sm:justify-between">
+            <div>
+              <CardTitle className="flex items-center gap-2">
+                <BookOpen className="h-5 w-5 text-terracotta" />
+                {t('book.title')}
+              </CardTitle>
+              <CardDescription className="mt-1">{t('book.card.description')}</CardDescription>
+            </div>
+            <Button variant="secondary" asChild className="shrink-0">
+              <Link to={`/trips/${trip.id}/book`}>{t('book.card.open')}</Link>
+            </Button>
           </CardContent>
         </Card>
       </div>

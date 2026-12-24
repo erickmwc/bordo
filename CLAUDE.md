@@ -36,6 +36,7 @@ Este arquivo orienta automaticamente o **Claude Code** (e qualquer assistente) a
 - **Joias escondidas:** só lugares com `gem.why`, vindos de `regions/hidden-gems*.json` (curadoria separada; prompts em `docs/prompts/`). Nunca derivar joia de `scores.hiddenGem`.
 - **Autoplanejar:** completa o tempo livre até o ritmo escolhido (`fillCandidates` em `planner.ts`), com ideias guardadas e lugares do guia; um só desfazer. Cada dia fica num bairro só (`DEFAULT_MAX_WALK_KM`), com almoço quando o guia tem restaurante por perto; tempo livre é melhor que atravessar a cidade. `Refazer do zero` solta as paradas sem horário.
 - **Previsão do tempo:** `apps/web/src/weather/` consulta o Open-Meteo (grátis, sem chave, 16 dias), guarda a última resposta no aparelho e mostra a média do mês do guia para datas distantes.
+- **Livro de Bordo (Etapa 1 de 4):** `packages/core/src/book/` decide o que entra (só o vivido) e desenha o HTML; `apps/web/src/features/book/` reduz as fotos e monta o arquivo. O livro não tem script nem busca nada de fora (CSP `default-src 'none'`), todo texto digitado passa por `escapeHtml`, e reservas, documentos e gastos nunca são lidos. Escolhas em `sync_meta` (`trip_book:`). Faltam mapa animado, PDF e acabamento (ver `ROADMAP_ESCALA.md`).
 - **Diferenciais concluídos:** **Dia Gêmeo de Chuva** (P3) no Roteiro e Modo Hoje, 100% offline, com faixa fixa persistente `Plano B de chuva ativo · Voltar ao original`.
 
 ## Comandos essenciais

@@ -1,0 +1,144 @@
+import { readFileSync } from 'node:fs';
+import { pathToFileURL } from 'node:url';
+import { expect, test, type Page } from '@playwright/test';
+import { mockPlacePhotos, SCREENSHOT_DIR } from './support';
+
+const CAMERA_MARK = 'LOCALIZACAO-DA-CAMERA';
+
+/** Foto grande de verdade, com um bloco de metadados da câmera que não pode chegar ao livro. */
+async function cameraPhoto(page: Page, width: number, height: number, hue: number): Promise<Buffer> {
+  const base64 = await page.evaluate(
+    ([w, h, color]) => {
+      const canvas = document.createElement('canvas');
+      canvas.width = w!;
+      canvas.height = h!;
+      const ctx = canvas.getContext('2d')!;
+      const sky = ctx.createLinearGradient(0, 0, 0, h!);
+      sky.addColorStop(0, `hsl(${color} 60% 70%)`);
+      sky.addColorStop(1, `hsl(${color} 45% 30%)`);
+      ctx.fillStyle = sky;
+      ctx.fillRect(0, 0, w!, h!);
+      return canvas.toDataURL('image/jpeg', 0.9).split(',')[1]!;
+    },
+    [width, height, hue],
+  );
+  const jpeg = Buffer.from(base64, 'base64');
+  const payload = Buffer.from(`Exif\0\0${CAMERA_MARK}`);
+  const header = Buffer.from([0xff, 0xe1, 0, payload.length + 2]);
+  return Buffer.concat([jpeg.subarray(0, 2), header, payload, jpeg.subarray(2)]);
+}
+
+test.describe('Livro de Bordo', () => {
+  test('viagem sem nada vivido explica de onde vem o livro', async ({ page }) => {
+    await mockPlacePhotos(page);
+    await page.goto('/');
+    await page.getByTestId('home-load-demo-btn').click();
+    await expect(page).toHaveURL(/\/trips\//);
+    const tripUrl = new URL(page.url()).pathname;
+    await page.goto(`${tripUrl}/overview`);
+    await page.getByTestId('book-card').getByRole('link').click();
+    await expect(page.getByTestId('book-empty')).toBeVisible();
+  });
+
+  test('monta em modo avião, salva e abre fora do app sem buscar nada', async ({
+    page,
+    context,
+    browser,
+  }, testInfo) => {
+    const project = testInfo.project.name;
+    await mockPlacePhotos(page);
+    await page.goto('/');
+    await page.getByTestId('home-load-demo-btn').click();
+    await expect(page).toHaveURL(/\/trips\//);
+    const tripUrl = new URL(page.url()).pathname;
+
+    // Um dia vivido em Budapeste: passo com texto, duas fotos e um arquivo que não é foto
+    await page.goto(`${tripUrl}/today`);
+    await page.getByTestId('today-simulate-date-input').fill('2027-04-26');
+    await page.getByTestId('simulate-track-btn').click();
+    const stepCard = page.locator('[data-testid^="captured-step-"]').first();
+    await expect(stepCard).toContainText('Parlamento da Hungria');
+    await stepCard
+      .locator('[data-testid^="step-note-input-"]')
+      .fill('Vista do rio <b>linda</b>.\nVoltaríamos.');
+    await stepCard.locator('[data-testid^="step-save-btn-"]').click();
+    await expect(stepCard.locator('[data-testid^="step-save-btn-"]')).toContainText('Salvo');
+    await page.getByTestId('import-photos-file-input').setInputFiles([
+      { name: 'danubio.jpg', mimeType: 'image/jpeg', buffer: await cameraPhoto(page, 4000, 3000, 200) },
+      { name: 'cupula.jpg', mimeType: 'image/jpeg', buffer: await cameraPhoto(page, 3000, 4000, 20) },
+      { name: 'formato-estranho.heic', mimeType: 'image/heic', buffer: Buffer.from('não é imagem') },
+    ]);
+    await expect(page.locator('[data-testid^="captured-photo-"]')).toHaveCount(3);
+    const caption = page.locator('[data-testid^="captured-photo-"]', { hasText: 'danubio.jpg' });
+    await caption.locator('input').fill('O Danúbio pela manhã');
+    await caption.getByRole('button', { name: 'Salvar' }).click();
+    await expect(caption.getByRole('button', { name: 'Salvo!' })).toBeVisible();
+
+    await context.setOffline(true);
+    await page.locator('a[href$="/overview"]:visible').or(page.getByTestId('mobile-nav-more')).first().click();
+    if (project.startsWith('mobile')) await page.locator('a[href$="/overview"]:visible').click();
+    await page.getByTestId('book-card').getByRole('link').click();
+
+    await page.getByTestId('book-title-input').fill('Nossa viagem à Hungria & além');
+    await page.getByTestId('book-dedication-input').fill('Para a vó Lúcia.');
+    await page.getByTestId('book-day-open-2027-04-26').click();
+    await expect(page.locator('[data-testid^="book-photo-"]')).toHaveCount(3);
+    await expect(page.locator('[data-testid^="book-photo-"]').last()).toContainText('formato-estranho');
+    await page.waitForTimeout(300);
+    await page.screenshot({ path: `${SCREENSHOT_DIR}/livro-escolhas-${project}.png`, fullPage: true });
+
+    await page.getByTestId('book-build-btn').click();
+    await expect(page.getByTestId('book-ready')).toBeVisible();
+    await expect(page.getByTestId('book-unreadable')).toContainText('formato-estranho.heic');
+    const preview = page.frameLocator('[data-testid="book-preview"]');
+    await expect(preview.getByRole('heading', { level: 1 })).toHaveText('Nossa viagem à Hungria & além');
+
+    await page.getByTestId('theme-toggle').click();
+    await page.waitForTimeout(300);
+    await page.screenshot({ path: `${SCREENSHOT_DIR}/livro-pronto-${project}-escuro.png`, fullPage: true });
+
+    const download = page.waitForEvent('download');
+    await page.getByTestId('book-save-btn').click();
+    const file = await download;
+    expect(file.suggestedFilename()).toBe('livro-de-bordo-nossa-viagem-a-hungria-alem.html');
+    const path = testInfo.outputPath(file.suggestedFilename());
+    await file.saveAs(path);
+
+    // Privacidade: nem reservas, nem localização da câmera
+    const html = readFileSync(path, 'utf-8');
+    expect(html).not.toContain('Callas House');
+    const images = [...html.matchAll(/data:image\/jpeg;base64,([^"]+)/g)].map((m) =>
+      Buffer.from(m[1]!, 'base64'),
+    );
+    expect(images).toHaveLength(3); // a capa repete uma das duas fotos
+    for (const image of images) expect(image.includes(CAMERA_MARK)).toBe(false);
+
+    // Outro navegador, sem o app, sem internet e sem JavaScript
+    const reader = await browser.newContext({
+      javaScriptEnabled: false,
+      offline: true,
+      viewport: page.viewportSize(),
+    });
+    const book = await reader.newPage();
+    const requests: string[] = [];
+    book.on('request', (r) => {
+      if (!r.url().startsWith('data:')) requests.push(r.url());
+    });
+    await book.goto(pathToFileURL(path).href);
+    await expect(book.getByRole('heading', { name: 'Parlamento da Hungria' })).toBeVisible();
+    await expect(book.getByText('Vista do rio <b>linda</b>.')).toBeVisible();
+    await expect(book.getByText('O Danúbio pela manhã')).toBeVisible();
+    await expect(book.getByText('Para a vó Lúcia.')).toBeVisible();
+    const photo = book.locator('.photos img').first();
+    await expect(photo).toHaveAttribute('width', /^(1280|960)$/);
+    expect((await photo.boundingBox())!.width).toBeGreaterThan(100);
+    expect(requests).toHaveLength(1);
+    await book.screenshot({ path: `${SCREENSHOT_DIR}/livro-arquivo-${project}.png`, fullPage: true });
+    await reader.close();
+
+    // As escolhas continuam lá ao voltar
+    await context.setOffline(false);
+    await page.goto(`${tripUrl}/book`);
+    await expect(page.getByTestId('book-dedication-input')).toHaveValue('Para a vó Lúcia.');
+  });
+});

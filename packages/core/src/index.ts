@@ -20,3 +20,4 @@ export * from './intl/time.js';
 export * from './demo/balkans2027.js';
 export * from './demo/balkans2027Photos.js';
 export * from './capture/index.js';
+export * from './book/index.js';

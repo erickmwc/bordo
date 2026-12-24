@@ -4,7 +4,7 @@ import { Directory, Filesystem } from '@capacitor/filesystem';
 /** Múltiplo de 3 bytes, para que os pedaços em base64 possam ser concatenados. */
 const NATIVE_CHUNK_BYTES = 3 * 512 * 1024;
 
-function blobToBase64(blob: Blob): Promise<string> {
+export function blobToBase64(blob: Blob): Promise<string> {
   return new Promise((resolve, reject) => {
     const reader = new FileReader();
     reader.onload = () => {

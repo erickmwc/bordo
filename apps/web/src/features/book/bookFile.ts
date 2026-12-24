@@ -1,0 +1,126 @@
+import frauncesLatin from '@fontsource-variable/fraunces/files/fraunces-latin-wght-normal.woff2?url';
+import frauncesLatinExt from '@fontsource-variable/fraunces/files/fraunces-latin-ext-wght-normal.woff2?url';
+import interLatin from '@fontsource-variable/inter/files/inter-latin-wght-normal.woff2?url';
+import interLatinExt from '@fontsource-variable/inter/files/inter-latin-ext-wght-normal.woff2?url';
+import {
+  APP_CONFIG,
+  buildTripBook,
+  getTodayLocalDate,
+  photosOfBookDay,
+  renderTripBook,
+  type BookSettings,
+  type BookSource,
+  type BookText,
+} from '@bordo/core';
+import { db } from '@/db/database';
+import { blobToBase64 } from '@/storage/saveFile';
+import { shrinkPhoto } from './bookPhotos';
+
+const LATIN_RANGE =
+  'U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122';
+/** Letras de tcheco, polonês, húngaro e sérvio (ř, ł, ő, č…) */
+const LATIN_EXT_RANGE = 'U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1EFF,U+20A0-20AB,U+20AD-20C0';
+
+const BOOK_FONTS = [
+  { family: 'Bordo Serif', url: frauncesLatin, range: LATIN_RANGE },
+  { family: 'Bordo Serif', url: frauncesLatinExt, range: LATIN_EXT_RANGE },
+  { family: 'Bordo Sans', url: interLatin, range: LATIN_RANGE },
+  { family: 'Bordo Sans', url: interLatinExt, range: LATIN_EXT_RANGE },
+];
+
+/** As letras já vêm guardadas com o app. Se faltarem, o livro usa as do aparelho de quem lê. */
+async function loadFontCss(): Promise<string> {
+  const faces = await Promise.all(
+    BOOK_FONTS.map(async ({ family, url, range }) => {
+      try {
+        const res = await fetch(url);
+        if (!res.ok) return '';
+        const data = await blobToBase64(await res.blob());
+        return `@font-face{font-family:'${family}';font-weight:100 900;font-display:swap;src:url(data:font/woff2;base64,${data}) format('woff2');unicode-range:${range}}`;
+      } catch {
+        return '';
+      }
+    }),
+  );
+  return faces.join('\n');
+}
+
+export function bookFileName(title: string): string {
+  const slug = title
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-|-$/g, '')
+    .slice(0, 60)
+    .replace(/-$/, '');
+  return slug ? `livro-de-bordo-${slug}.html` : 'livro-de-bordo.html';
+}
+
+export interface BookFile {
+  blob: Blob;
+  fileName: string;
+  /** Fotos que este navegador não conseguiu abrir e ficaram de fora */
+  unreadablePhotos: string[];
+}
+
+/**
+ * Monta o arquivo único do livro no próprio aparelho. Uma foto por vez: abrir todas juntas
+ * derrubaria o app em celulares simples.
+ */
+export async function createBookFile(params: {
+  source: BookSource;
+  settings: BookSettings;
+  text: BookText;
+  signal: AbortSignal;
+  onProgress: (done: number, total: number) => void;
+}): Promise<BookFile> {
+  const { source, settings, text, signal, onProgress } = params;
+  const photoById = new Map(source.photos.map((p) => [p.id, p]));
+  const wanted = buildTripBook(source, settings)
+    .chapters.flatMap((c) => c.days)
+    .flatMap(photosOfBookDay);
+
+  const encoded = new Map<string, Blob>();
+  const photoSizes = new Map<string, { width: number; height: number }>();
+  const unreadable = new Set<string>();
+  for (const [index, { id }] of wanted.entries()) {
+    onProgress(index, wanted.length);
+    const entry = await db.file_blobs.get(photoById.get(id)!.blobId);
+    signal.throwIfAborted();
+    try {
+      if (!entry) throw new Error('Arquivo da foto não encontrado');
+      const { blob, width, height } = await shrinkPhoto(entry.data);
+      photoSizes.set(id, { width, height });
+      // Dentro de um Blob, o texto pode sair da memória e ir para o disco
+      encoded.set(id, new Blob(['data:image/jpeg;base64,', await blobToBase64(blob)]));
+    } catch {
+      unreadable.add(id);
+    }
+    signal.throwIfAborted();
+  }
+  onProgress(wanted.length, wanted.length);
+
+  // Refeito sem as fotos que não abriram, para a capa e os números continuarem certos
+  const book = buildTripBook(
+    { ...source, photos: source.photos.filter((p) => !unreadable.has(p.id)) },
+    settings,
+  );
+  const parts = renderTripBook(book, {
+    text,
+    locale: APP_CONFIG.defaultLocale,
+    fontCss: await loadFontCss(),
+    photoSizes,
+    generatedOn: getTodayLocalDate(),
+  });
+  signal.throwIfAborted();
+
+  return {
+    blob: new Blob(
+      parts.map((part) => (typeof part === 'string' ? part : encoded.get(part.photoId)!)),
+      { type: 'text/html;charset=utf-8' },
+    ),
+    fileName: bookFileName(book.title),
+    unreadablePhotos: [...unreadable].map((id) => photoById.get(id)!.fileName),
+  };
+}

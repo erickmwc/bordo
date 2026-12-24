@@ -87,7 +87,7 @@ Este documento organiza, em português simples, o plano estratégico para evolui
 - [ ] **8.2 — Viagens compartilhadas em grupo (PocketBase):**
   - Convite por link/e-mail com papéis (`owner`, `editor`, `viewer`, `follower`) e sincronização apenas de dados leves + PDFs (fotos ficam locais ou no Drive do usuário).
 - [ ] **8.3 — Experiências memoráveis de viagem:**
-  - **Álbum / Livro da Viagem em PDF** (trilha GPS + passos + fotos EXIF + diário);
+  - **Álbum / Livro da Viagem em PDF:** virou o **Livro de Bordo eterno** (Prioridade 3, em etapas);
   - **Atlas Pessoal Acumulativo** (mapa-múndi com todos os países e km percorridos);
   - **Medidor de cansaço do dia**, **Cartão de deslocamento entre cidades**, **Cofre de emergência offline** e **Planejado × Vivido**;
   - **Novos idiomas** (`en`, `es`) sobre a base `i18next` já pronta.
@@ -107,7 +107,11 @@ Lista viva de diferenciais exclusivos selecionados a partir da análise competit
 - [ ] **[Prioridade 3 · Esforço Médio a Alto] Livro de Bordo eterno (HTML único + PDF):**
   - **O que é:** ao fim da viagem, o app gera um arquivo único e bonito (`.html` autocontido com mapa animado, fotos reduzidas, passos e textos do diário) que abre em qualquer navegador daqui a 20 anos — além da versão em PDF pronta para imprimir.
   - **Por que supera os rivais:** o Polarsteps vende livro impresso e o TripProf prende as memórias no servidor deles; aqui a lembrança é um arquivo eterno que pertence ao viajante.
-  - **Como funciona com custo R$ 0:** tudo é montado localmente no aparelho com as fotos já reduzidas; nada sobe para servidor.
+  - **Como funciona com custo R$ 0:** tudo é montado localmente no aparelho, que reduz as fotos uma a uma; nada sobe para servidor.
+  - [x] **Etapa 1 — Livro básico:** tela `Livro de Bordo` (pela Visão geral), escolha de dias, notas, fotos e capa, prévia e arquivo `.html` único com capa, números, capítulos por cidade, passos, textos e fotos.
+  - [ ] **Etapa 2 — Mapa animado:** rota entre as cidades sobre o contorno dos países, desenhada dentro do arquivo, sempre offline.
+  - [ ] **Etapa 3 — PDF:** páginas A4 com fotos maiores, no navegador e no APK (precisa de uma ponte com a impressão do Android).
+  - [ ] **Etapa 4 — Acabamento:** mapa de ruas por cidade, trilha do GPS opcional e destaque no fim da viagem.
 
 ### Prioridade 4
 - [ ] **[Prioridade 4 · Esforço Baixo] Prova do Modo Avião:**
