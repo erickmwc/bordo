@@ -22,7 +22,7 @@ import {
   Sparkles,
   Waves,
 } from 'lucide-react';
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link, useParams, useSearchParams } from 'react-router';
 import {
@@ -66,6 +66,7 @@ import {
   listDownloadedCountryPacks,
   loadAllRecommendations,
   loadCountriesIndex,
+  loadDownloadedRecommendations,
   SUPPORTED_RECOMMENDATION_COUNTRIES,
   type CountryIndexEntry,
   type CountryRecommendationCatalog,
@@ -234,17 +235,23 @@ export function DiscoverPage() {
   // Só muda quando os guias da viagem mudam: recarregar o índice não pode recomeçar a carga
   const tripCountryCodes = useMemo(() => tripCodesKey.split(',').filter(Boolean), [tripCodesKey]);
 
+  const latestRead = useRef(0);
   const reloadCatalogsState = useCallback(
     async (opts?: { allowAutoDownload?: boolean }) => {
       setLoading(true);
       try {
         const idx = await loadCountriesIndex();
         if (idx) setIndexEntries(idx.countries);
-        const loaded = await loadAllRecommendations({
+        await loadAllRecommendations({
           countryCodes: tripCountryCodes.length > 0 ? tripCountryCodes : undefined,
           allowAutoDownload: opts?.allowAutoDownload,
         });
+        // Cargas podem se cruzar (a da viagem e a do país escolhido): vale o que está no aparelho
+        // agora, lido por último, e não a lista de quando cada carga começou
+        const read = (latestRead.current += 1);
         const metas = await listDownloadedCountryPacks();
+        const loaded = await loadDownloadedRecommendations();
+        if (read !== latestRead.current) return;
         setDownloadedMetas(metas);
         setCatalogs(loaded);
         const merged = loaded.flatMap((c) => c.places);
@@ -586,9 +593,11 @@ export function DiscoverPage() {
     const alreadyLoaded = catalogs.some((c) => guideCodeOf(c) === nextCode);
     if (alreadyLoaded) return;
 
-    const entry = indexEntries.find((e) => e.code === nextCode) ?? null;
-    if (!entry) return;
     if (typeof navigator !== 'undefined' && !navigator.onLine) return;
+    // A tela já lista os países antes de o índice chegar: nesse caso, espera por ele
+    const guides = indexEntries.length > 0 ? indexEntries : (await loadCountriesIndex())?.countries;
+    const entry = guides?.find((e) => e.code === nextCode);
+    if (!entry) return;
 
     setDownloadingCountry(entry.name);
     try {

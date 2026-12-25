@@ -8,6 +8,30 @@ async function openDemoTrip(page: Page): Promise<string> {
   return page.url().match(/\/trips\/([^/?]+)/)![1]!;
 }
 
+/** Guia que a pessoa removeu: o app só volta a baixar quando ela pede. */
+async function markGuideRemoved(page: Page, code: string): Promise<void> {
+  await page.evaluate(
+    (guide) =>
+      new Promise<void>((resolve, reject) => {
+        const open = indexedDB.open('bordo_local_db');
+        open.onerror = () => reject(open.error);
+        open.onsuccess = () => {
+          const tx = open.result.transaction('sync_meta', 'readwrite');
+          tx.objectStore('sync_meta').put({
+            key: 'discover_removed_country_packs_v1',
+            value: JSON.stringify([guide]),
+          });
+          tx.onerror = () => reject(tx.error);
+          tx.oncomplete = () => {
+            open.result.close();
+            resolve();
+          };
+        };
+      }),
+    code,
+  );
+}
+
 const toMinutes = (label: string) => {
   const [, h = '0', m = '0'] = label.match(/(?:(\d+)h)?(\d+)?/) ?? [];
   return Number(h) * 60 + Number(m);
@@ -135,6 +159,50 @@ test.describe('Local certo no mapa e tempo do dia', () => {
     await page.getByTestId('guide-tab-media').click();
     await expect(page.getByTestId('guide-media-panel')).toContainText('Capitães de Abril');
     await expect(page.getByTestId('media-order-hint')).toHaveCount(0);
+  });
+
+  test.describe('com internet lenta', () => {
+    // Pelo service worker os pedidos não passariam pelo atraso simulado
+    test.use({ serviceWorkers: 'block' });
+
+    test('escolher o país antes de a lista de guias chegar', async ({ page }) => {
+      const tripId = await openDemoTrip(page);
+      await markGuideRemoved(page, 'PT');
+      let release = () => {};
+      const held = new Promise<void>((resolve) => (release = resolve));
+      await page.route('**/countries-index.json', async (route) => {
+        await held;
+        await route.continue();
+      });
+      await page.goto(`/trips/${tripId}/discover`);
+      await page.getByTestId('discover-country-select').selectOption('PT');
+      await page.waitForTimeout(300);
+      release();
+      await expect(page.getByTestId('discover-results-count')).toContainText('669');
+    });
+
+    test('guia da viagem que chega depois não apaga o país escolhido', async ({ page }) => {
+      let release = () => {};
+      const held = new Promise<void>((resolve) => (release = resolve));
+      await page.route('**/recommendations/HU.json', async (route) => {
+        await held;
+        await route.continue();
+      });
+      const tripId = await openDemoTrip(page);
+      await markGuideRemoved(page, 'PT');
+      await page.goto(`/trips/${tripId}/discover`);
+      const select = page.getByTestId('discover-country-select');
+      const count = page.getByTestId('discover-results-count');
+      await expect(select.locator('option[value="PT"]')).toContainText('(baixar)');
+      await select.selectOption('PT');
+      await expect(count).toContainText('669');
+
+      release();
+      await expect(select.locator('option[value="HU"]')).not.toContainText('(baixar)');
+      await expect(count).toContainText('669');
+      await select.selectOption('HU');
+      await expect(count).toContainText('702');
+    });
   });
 
   test('viagem a Maceió usa o guia de Alagoas, com maré e história', async ({ page }, testInfo) => {
