@@ -506,6 +506,11 @@ describe('Livro de Bordo — mapa de ruas da cidade', () => {
     }
     expect(view.center.lat).toBeCloseTo(44.81, 1);
     expect(view.center.lng).toBeCloseTo(20.46, 1);
+    const [northWest, southEast] = view.corners;
+    expect(northWest.lat).toBeGreaterThan(44.82);
+    expect(southEast.lat).toBeLessThan(44.8);
+    expect(northWest.lng).toBeLessThan(20.45);
+    expect(southEast.lng).toBeGreaterThan(20.47);
   });
 
   it('deixa um bate-volta distante fora do mapa, sem perder a cidade', () => {

@@ -69,6 +69,7 @@ main{max-width:60rem;margin:0 auto;padding:0 1.5rem}
 .stops{margin-top:2rem}
 .stops h4{font-size:1.1rem;margin-bottom:.4rem}
 .stops ul{margin:0;padding-left:1.2rem}
+.stops .numbered{list-style:none;padding:0}
 .more-photos{margin-top:2rem;font-size:1.1rem}
 .photos{display:flex;flex-wrap:wrap;align-items:flex-start;gap:.75rem;margin-top:1.25rem}
 .row{display:contents}

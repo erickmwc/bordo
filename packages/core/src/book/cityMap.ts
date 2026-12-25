@@ -23,8 +23,9 @@ export interface CityMapView {
   trail: string;
   /** Número de cada passo e parada do capítulo que aparece no mapa */
   numbers: ReadonlyMap<string, number>;
-  /** Lugares marcados, para escolher um mapa que cubra todos */
+  /** Lugares marcados, e os cantos da imagem, para escolher um mapa que cubra a área */
   places: Coordinates[];
+  corners: [Coordinates, Coordinates];
 }
 
 export const CITY_MAP_HEIGHT = 400;
@@ -167,5 +168,15 @@ export function planCityMap(chapter: BookChapter): CityMapView | null {
     trail: trailPath,
     numbers,
     places: places.map((p) => p.location),
+    corners: [
+      unprojectFromWorld([
+        centerX - MAP_WIDTH / 2 / scale,
+        centerY - CITY_MAP_HEIGHT / 2 / scale,
+      ]),
+      unprojectFromWorld([
+        centerX + MAP_WIDTH / 2 / scale,
+        centerY + CITY_MAP_HEIGHT / 2 / scale,
+      ]),
+    ],
   };
 }

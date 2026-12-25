@@ -204,7 +204,7 @@ export function renderTripBook(book: TripBook, options: BookRenderOptions): Book
     if (day.stops.length > 0) {
       const heading = label(day.steps.length > 0 ? 'alsoVisited' : 'visited');
       add(
-        `<div class="stops"><h4>${heading}</h4><ul>`,
+        `<div class="stops"><h4>${heading}</h4><ul${numbers ? ' class="numbered"' : ''}>`,
         ...day.stops.map((stop) => `<li>${pin(stop.id)}${escapeHtml(stop.title)}</li>`),
         '</ul></div>',
       );

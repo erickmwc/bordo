@@ -1,4 +1,9 @@
-import { isPointInBbox, type CityMapView } from '@bordo/core';
+import {
+  isPointInBbox,
+  type CityMapView,
+  type Coordinates,
+  type OfflinePack,
+} from '@bordo/core';
 import { db } from '@/db/database';
 import { buildProtomapsStyle, resolveMapProvider } from '@/map/styles';
 import { mountLocalPMTilesArchive } from '@/storage/offlineFiles';
@@ -76,48 +81,56 @@ async function drawMap(
 }
 
 /**
- * Ruas de uma cidade para o livro: primeiro o mapa já baixado, que não gasta internet; sem ele, o
- * mapa da internet. Nulo quando nenhum dos dois está disponível.
+ * Ruas de uma cidade para o livro: primeiro o mapa já baixado, que não gasta internet, se cobrir a
+ * imagem toda; depois o da internet; por fim, um baixado que cubra os lugares mas deixe borda vazia.
+ * Nulo quando nenhum está disponível.
  */
 export async function renderStreetMap(
   view: CityMapView,
   pixelRatio: number,
   signal: AbortSignal,
 ): Promise<StreetMapImage | null> {
-  const packs = await db.offline_packs
-    .filter(
-      (p) =>
-        !p.deletedAt &&
-        p.status === 'ready' &&
-        !p.isWorldBase &&
-        view.places.every((place) => isPointInBbox(place, p.bbox)),
-    )
-    .toArray();
-  for (const { localPath } of packs) {
+  const attempt = async (style: MapStyle, credit: string): Promise<StreetMapImage | null> => {
     try {
-      const url = localPath ? await mountLocalPMTilesArchive(localPath) : null;
-      if (!url) continue;
-      const blob = await drawMap(withoutShops(buildProtomapsStyle(url, 'light', 'pmtiles')), view, pixelRatio, signal);
-      return { blob, credit: '© OpenStreetMap · Protomaps' };
+      return { blob: await drawMap(withoutShops(style), view, pixelRatio, signal), credit };
     } catch (err) {
       signal.throwIfAborted();
-      console.warn('[bordo] mapa baixado não abriu para o livro', err);
+      console.warn('[bordo] mapa de ruas não abriu para o livro', err);
+      return null;
     }
-  }
-  if (!navigator.onLine) return null;
-  try {
-    const provider = resolveMapProvider({ theme: 'light', isOnline: true });
-    const blob = await drawMap(withoutShops(provider.style), view, pixelRatio, signal);
-    return {
-      blob,
-      credit:
-        provider.kind === 'protomaps'
-          ? '© OpenStreetMap · Protomaps'
-          : '© OpenStreetMap · OpenMapTiles · OpenFreeMap',
-    };
-  } catch (err) {
-    signal.throwIfAborted();
-    console.warn('[bordo] mapa da internet não abriu para o livro', err);
+  };
+  const fromPacks = async (packs: readonly OfflinePack[]): Promise<StreetMapImage | null> => {
+    for (const { localPath } of packs) {
+      const url = localPath ? await mountLocalPMTilesArchive(localPath).catch(() => null) : null;
+      const image =
+        url &&
+        (await attempt(buildProtomapsStyle(url, 'light', 'pmtiles'), '© OpenStreetMap · Protomaps'));
+      if (image) return image;
+    }
     return null;
-  }
+  };
+  const fromInternet = async (): Promise<StreetMapImage | null> => {
+    if (!navigator.onLine) return null;
+    const { kind, style } = resolveMapProvider({ theme: 'light', isOnline: true });
+    return attempt(
+      style,
+      kind === 'protomaps'
+        ? '© OpenStreetMap · Protomaps'
+        : '© OpenStreetMap · OpenMapTiles · OpenFreeMap',
+    );
+  };
+
+  const covers = (pack: OfflinePack, points: readonly Coordinates[]) =>
+    points.every((point) => isPointInBbox(point, pack.bbox));
+  const packs = await db.offline_packs
+    .filter(
+      (p) => !p.deletedAt && p.status === 'ready' && !p.isWorldBase && covers(p, view.places),
+    )
+    .toArray();
+  const complete = packs.filter((p) => covers(p, view.corners));
+  return (
+    (await fromPacks(complete)) ??
+    (await fromInternet()) ??
+    (await fromPacks(packs.filter((p) => !complete.includes(p))))
+  );
 }
