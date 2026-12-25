@@ -4,7 +4,7 @@ Este documento define o padrão definitivo e atemporal de coleta de países do *
 
 ---
 
-> **Modelo mais novo para um país inteiro:** `docs/prompts/AUSTRIA_COMPLETO.txt` (13 partes, uma por resposta, com joias, ordem para assistir e horários no formato que o app lê). Para outro país, troque as regiões, a moeda, as pistas e a seção do que é próprio do lugar.
+> **Modelo mais novo para um país inteiro:** `docs/prompts/AUSTRIA_COMPLETO.txt` (5 partes, uma por resposta, com joias, ordem para assistir e horários no formato que o app lê). Para outro país, troque as regiões, a moeda, as pistas e a seção do que é próprio do lugar.
 
 ---
 
