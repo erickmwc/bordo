@@ -4,6 +4,10 @@ Este documento define o padrão definitivo e atemporal de coleta de países do *
 
 ---
 
+> **Modelo mais novo para um país inteiro:** `docs/prompts/AUSTRIA_COMPLETO.txt` (13 partes, uma por resposta, com joias, ordem para assistir e horários no formato que o app lê). Para outro país, troque as regiões, a moeda, as pistas e a seção do que é próprio do lugar.
+
+---
+
 ## Por que usar Lotes Temáticos (Caminho A)?
 
 Uma única resposta de IA consegue gerar com altíssima profundidade cerca de **25 lugares completos** por vez (com 11 notas, clima dos 12 meses, perfil, horários e dicas de campo). Para atingir **60 a 75+ lugares nas capitais/grandes polos** e **40 a 50+ lugares nas regiões do interior** (~250 a 380 lugares por país, nível guia definitivo):

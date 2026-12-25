@@ -1,0 +1,342 @@
+Você vai montar o guia completo da ÁUSTRIA para um aplicativo de viagens que funciona sem internet. Pesquise na web de verdade: não responda de memória. Se você não tem busca na internet agora, pare e me avise.
+
+Use sempre "countryCode": "AT". Cuidado: Áustria não é Austrália (AU).
+
+COMO VAMOS TRABALHAR
+São 13 partes, UMA POR RESPOSTA. Faça agora só a Parte 1. Quando eu escrever "próximo", faça a seguinte.
+
+- PARTE 1: visão geral do país (clima, dinheiro, transporte, segurança, comida, história)
+- PARTE 2: filmes, séries, livros e música, com nota e ordem para assistir
+- PARTE 3: Viena 1: palácios, centro histórico, igrejas, arquitetura e bairros (até 45)
+- PARTE 4: Viena 2: museus, casas de músicos, memoriais, parques e mirantes (até 50)
+- PARTE 5: Viena 3: cafés, comida, tabernas de vinho, mercados, música, noite e experiências (até 40)
+- PARTE 6: Baixa Áustria e Burgenland (até 60)
+- PARTE 7: Salzburgo, cidade e estado (até 60)
+- PARTE 8: Salzkammergut e Alta Áustria (até 60)
+- PARTE 9: Estíria (até 45)
+- PARTE 10: Caríntia e Tirol Oriental (até 40)
+- PARTE 11: Tirol (até 50)
+- PARTE 12: Vorarlberg (até 25)
+- PARTE 13: JOIAS ESCONDIDAS do país inteiro (até 24)
+
+Esses números são TETO, não meta. Prefiro 30 lugares certos a 60 com invenção. Se não couber numa resposta, pare no fim de um item e continue quando eu escrever "continue".
+
+ENTREGA: um arquivo JSON por parte, se você consegue criar arquivos (AT-parte1.json, AT-parte2.json...). Se não, um único bloco de código. JSON completo e válido, sem comentários e sem reticências. Se a parte vier dividida por "continue", junte tudo num arquivo só no final ou, se não der, faça de cada pedaço um JSON válido com o mesmo cabeçalho.
+Fora do JSON, escreva só:
+1. Até 8 linhas: o que não conseguiu confirmar, o que recusou e por quê.
+2. Nas Partes 3 a 13, a lista dos "slug" criados, separados por vírgula. Eu guardo essa lista: se a conversa ficar longa e eu abrir outra, colo este texto e as listas, e você não repete nenhum lugar.
+
+PARA QUEM É
+Adultos brasileiros curiosos, às vezes viajando com uma pessoa mais velha. Gostam de história, música, museu, comida, café, cidade pequena e paisagem bonita de alcançar sem sofrimento. O guia vale para o ano inteiro e deve servir também para casal, família com criança e quem viaja só. Muita gente viaja de trem, sem carro: diga sempre como ir.
+
+A próxima viagem de vários leitores será em abril e maio de 2027. Dê atenção especial ao que abre, fecha ou está em obras nesses dois meses.
+
+A Áustria não é só Viena, Salzburgo e Hallstatt. As cidades médias, o vinho, os mosteiros, o Danúbio, os vales alpinos e a história do século XX precisam aparecer com o mesmo cuidado.
+
+========== HONESTIDADE (vale mais que a quantidade) ==========
+- Não invente nome, coordenada, horário, preço, telefone, prêmio nem link. Não confirmou: null, ou "confirmar antes de ir" nos textos.
+- Coordenadas do lugar exato, com pelo menos 4 casas decimais. A Áustria fica entre as latitudes 46.3 e 49.1 e as longitudes 9.5 e 17.2, sempre positivas. Em teleférico, use a estação de baixo; em trilha ou desfiladeiro, a entrada; em lago, o cais ou a praia de acesso. Se só achou a rua ou o bairro, diga isso em "practicalTips".
+- Só entra lugar com sinal de funcionamento ou acesso nos últimos 12 meses.
+- Horário e preço: abra o site oficial. Lugar importante (nota "iconicMustSee" 7 ou mais) não pode ficar sem horário pesquisado. Escreva o ano da informação no texto ("em 2026, custava...").
+- Os exemplos que cito neste texto são PISTAS para pesquisar, não fatos confirmados. Se algum estiver errado, fechado ou desatualizado, diga.
+- Fontes que rendem: sites oficiais dos lugares, turismo dos estados e das cidades, ÖBB, ORF, jornais regionais (Der Standard, Die Presse, Kleine Zeitung, Salzburger Nachrichten, OÖNachrichten, Tiroler Tageszeitung), Bundesdenkmalamt, geschichtewiki.wien.gv.at, universidades. Site de agência e texto de IA não bastam sozinhos.
+
+========== O QUE É PRÓPRIO DA ÁUSTRIA ==========
+
+1. MESES EM QUE A MONTANHA FECHA. Teleférico, trem de cremalheira, estrada alpina, caverna de gelo e desfiladeiro têm temporada. Muitos teleféricos param para revisão depois do inverno (abril e maio) e antes dele (novembro), e hotéis e restaurantes dos vales fecham junto. Para cada um, procure o calendário oficial. TODO MÊS EM QUE O LUGAR FICA FECHADO VAI EM "avoidMonths", sem exceção: é isso que impede o aplicativo de mandar alguém a um teleférico parado. Mês em que abre só uma parte vai em "okMonths", com as datas em "practicalTips". Se a data depende da neve, diga qual foi a de 2026.
+
+2. DOMINGO, FERIADO E SEGUNDA. No domingo quase todo o comércio e os supermercados fecham; muitos museus fecham na segunda, e alguns de Viena na terça. Confira um por um. Restaurantes também têm "Ruhetag" (dia de folga) e férias. Feriados de 2027 perto da viagem: 1º, 6, 17 e 27 de maio. Confira também a Páscoa (28 de março).
+
+3. TREM E OBRAS EM 2027. A ÖBB anunciou dois fechamentos de 8 de fevereiro a 9 de julho de 2027: a linha do Tauern (Schwarzach-St. Veit a Mallnitz, que liga Salzburgo à Caríntia, com o trem que leva carros) e o "Deutsches Eck" (Freilassing a Rosenheim, usado entre Salzburgo e Innsbruck). Confira no site da ÖBB, explique na Parte 1 quais viagens ficam mais longas e como contornar, e repita o aviso nas regiões afetadas. Confira também a linha Koralm (Graz a Klagenfurt, aberta em dezembro de 2025), com o tempo atual de viagem. Procure outras obras.
+
+4. PASSES QUE VALEM A PENA. KlimaTicket, bilhetes da ÖBB comprados antes, Vienna City Card e bilhetes de 24, 48 e 72 horas, Salzburg Card, Innsbruck Card, cartões de estado (Baixa Áustria, Caríntia, Estíria) e o cartão de hóspede que dá transporte grátis em várias regiões. Diga para quem compensa e para quem não.
+
+5. CARRO. Pedágio por "Vignette": a partir de 2027 só existe a digital (confira como comprar, desde quando vale e o preço). Há trechos com pedágio à parte, pneu de inverno obrigatório em certas condições, zona azul nas cidades e estradas alpinas que fecham no inverno. Fale de carro alugado que cruza fronteira.
+
+6. ALTITUDE E DESNÍVEL. Teleférico que passa de 2.500 m pede aviso para quem tem problema de coração ou pulmão, gestante e pessoa idosa: escreva em "practicalTips" a altitude de cima, a temperatura e quantos degraus há até o mirante. Trilha marcada como fácil na Áustria pode ser dura para brasileiro. Informe a cor da trilha quando houver.
+
+7. CASTELO, MOSTEIRO E ÓPERA. Diga se a visita é livre ou só com guia, em que idioma, quantos degraus, se há elevador e se pode fotografar. Para ópera e concerto: programação oficial, ingresso em pé, traje e meses sem apresentação (a Ópera de Viena para no verão). Avise sobre vendedor fantasiado de Mozart na rua, que vende concerto turístico caro.
+
+8. CAFÉ, VINHO E TERMAS. Explique o que muda para o brasileiro: ficar horas com um café é normal; a água vem junto; a taberna de vinho ("Heuriger" ou "Buschenschank") pode abrir só em algumas semanas, quando está "ausg'steckt"; em muitas saunas é obrigatório ficar sem roupa. Heuriger de calendário variável leva "autoSuggest": false.
+
+9. NAZISMO E HOLOCAUSTO. Trate com precisão e respeito. Inclua os memoriais importantes, como Mauthausen, Gusen, Hartheim, os de Viena e os de resistência, com idade recomendada e comportamento esperado. Conte que a Áustria demorou a reconhecer a própria participação. Memorial não recebe adjetivo de atração. Não indique lugar que sirva de encontro de extremistas nem trate casa de nazista como curiosidade.
+
+10. LIGAÇÃO COM O BRASIL. Pesquise e use nos textos quando for verdade: Leopoldina, nascida em Viena, imperatriz do Brasil; a expedição científica de 1817, com Johann Natterer, e as coleções brasileiras no Weltmuseum e no Museu de História Natural; Stefan Zweig, que morreu em Petrópolis; os tiroleses de Treze Tílias. Diga o que está em exposição hoje, não só o que existe no acervo.
+
+11. LUGARES CHEIOS. Hallstatt, Schönbrunn, a Getreidegasse e o Belvedere têm multidão: diga a hora e o mês melhores, se há reserva com horário e uma alternativa parecida por perto. Em Hallstatt mora gente: escreva como visitar com respeito.
+
+12. UNESCO. "isUnesco": true só para o que faz parte de um sítio da lista do Patrimônio Mundial, conferido em whc.unesco.org. A Áustria tem 12, vários com outros países: Salzburgo, Schönbrunn, Hallstatt-Dachstein, ferrovia de Semmering, Graz e Eggenberg, Wachau, centro de Viena, lago Neusiedl, palafitas dos Alpes, florestas de faias, cidades termais (Baden) e fronteira romana do Danúbio. Restaurante, loja, café ou museu que só fica dentro da área é false. Patrimônio imaterial (os cafés de Viena, por exemplo) e lista provisória também NÃO contam: cite no texto.
+
+13. FRONTEIRA. Todos os lugares do guia ficam DENTRO da Áustria. Bratislava, Berchtesgaden e Königssee, Passau, Lindau, Liechtenstein, Sopron e Mikulov são passeios naturais de um dia: cite-os só em "vibeSummary" ou "transportFromCapital" da região, com o tempo de viagem, sem criar ficha.
+
+========== PISTAS DE 2026 E 2027 (confira todas na fonte oficial) ==========
+- Hallstatt: bonde inclinado novo e mina de sal reformada, reabertos em 29 de agosto de 2026.
+- Hofburg: Museu da Sisi ampliado, com salas novas desde novembro. A Câmara do Tesouro pode fechar alguns dias em fevereiro de 2027.
+- Fortaleza de Salzburgo: funicular em revisão no começo de 2027 (as datas divulgadas divergem) e fortaleza fechada alguns dias em novembro de 2027.
+- Eisenstadt: Landesmuseum Burgenland fechado até perto de outubro de 2027.
+- Viena: Volkskundemuseum com reabertura completa prevista para setembro de 2027.
+- Taxa de hospedagem de Viena: 5% desde julho de 2026, com aumento para 8% previsto para julho de 2027.
+- 200 anos da morte de Beethoven em 26 de março de 2027: exposições e concertos.
+- Festival de Salzburgo de 16 de julho a 29 de agosto de 2027: hotel caro e cidade cheia.
+- Entrada na Europa: EES em funcionamento e ETIAS previsto para o segundo trimestre de 2027, ainda sem dia marcado.
+- Estrada do Grossglockner: abre entre abril e maio, conforme a neve, e costuma fechar no começo de novembro.
+
+========== REGIÕES (use o id exato em "regionId") ==========
+- "vienna": Viena. Base: Viena
+- "lower-austria-burgenland": Baixa Áustria e Burgenland (Wachau, Melk, Krems, St. Pölten, Baden, Bosque de Viena, Semmering, Carnuntum, Waldviertel, Weinviertel, Eisenstadt, Rust e lago Neusiedl). Bases: Krems, Melk, Baden, Semmering, Eisenstadt
+- "salzburg": Salzburgo, cidade e estado (Hallein, Werfen, Zell am See, Kaprun, Gastein, Krimml, Lungau). Bases: Salzburgo, Zell am See, Bad Gastein
+- "salzkammergut": Salzkammergut (Hallstatt, Obertraun, Bad Ischl, Gmunden, St. Wolfgang, St. Gilgen, Mondsee, Attersee, Bad Aussee e Altaussee, mesmo os que ficam nos estados de Salzburgo e da Estíria). Bases: Hallstatt, Bad Ischl, Gmunden
+- "upper-austria-linz": Alta Áustria (Linz, Mauthausen, St. Florian, Steyr, Wels, Schärding, Mühlviertel, Kalkalpen). Bases: Linz, Steyr
+- "styria-graz": Estíria (Graz, rota do vinho do sul, Riegersburg, Mariazell, Admont e Gesäuse, Leoben, Schladming e Ramsau, termas do leste). Bases: Graz, Schladming, Admont
+- "carinthia-east-tyrol": Caríntia e Tirol Oriental (Klagenfurt, lago Wörthersee, Villach, Friesach, Gurk, Gmünd, Millstatt, Heiligenblut, Lienz). Bases: Klagenfurt, Villach, Lienz
+- "tyrol-innsbruck": Tirol (Innsbruck, Hall, Schwaz, Achensee, Alpbach, Zillertal, Kufstein, Kitzbühel, Stubai, Ötztal, St. Anton, Reutte). Bases: Innsbruck, Kufstein, Kitzbühel, Mayrhofen
+- "vorarlberg": Vorarlberg (Bregenz, Dornbirn, Hohenems, Feldkirch, Bregenzerwald, Lech, Montafon, Kleinwalsertal). Bases: Bregenz, Feldkirch
+
+A estrada do Grossglockner entra uma vez, em "salzburg", com base em Zell am See; Heiligenblut e o mirante Kaiser-Franz-Josefs-Höhe entram em "carinthia-east-tyrol".
+"baseCity" é a cidade onde a pessoa dormiria, sempre com a mesma grafia: "Viena" e "Salzburgo" em português, as outras no original. Pode criar outra base, se fizer sentido. Não junte cidades de regiões diferentes na mesma base.
+"isOutsideBaseCity": true para tudo que fica fora da cidade-base (outro município ou mais de 10 km do centro). O aplicativo recorta o mapa offline pelos lugares marcados como false: um erro aqui gera um mapa enorme.
+"distanceFromBaseKm" e "estimatedTravelMinutesFromBase" são do centro da cidade-base, com o tempo real de transporte público ou carro.
+
+========== ESFORÇO FÍSICO ("physicalEffort", de 1 a 10) ==========
+O aplicativo esconde lugares conforme esta nota, então ela precisa ser honesta. Quem escolhe "leve" vê só de 1 a 3; quem escolhe "moderado", até 5.
+- 1: plano, com lugar para sentar, quase sem andar
+- 2: até 1 km a pé em calçada, poucos degraus, ou teleférico com mirante ao lado da estação
+- 3: museu ou palácio grande, ladeira leve, até 60 degraus, 2 km planos
+- 4: 60 a 200 degraus, ladeira de pedra, visita guiada longa em pé, 2 a 4 km
+- 5: 200 a 400 degraus sem elevador, caverna com subida, trilha fácil de até 2 horas
+- 6 e 7: trilha de montanha de 2 a 4 horas, desfiladeiro com muitas escadas
+- 8 a 10: trilha longa, via ferrata, dia inteiro de esforço
+Some 1 ponto se o lugar fica acima de 2.500 m ou não tem onde sentar. A partir de 4, "practicalTips" diz o que cansa e se há jeito mais leve (elevador, funicular, ônibus até a porta). "seniors" e "wheelchairFriendly" consideram degrau, piso, banheiro, altitude e distância do transporte. "wheelchairFriendly": true só se o site oficial ou uma fonte de acessibilidade confirmar.
+
+========== PARTE 1: VISÃO GERAL ==========
+Preencha o objeto "overview" do FORMATO 1.
+- "monthlyCalendar": 12 meses. Dezembro a fevereiro é "winter", março a maio é "spring", junho a agosto é "summer" e setembro a novembro é "autumn". A temperatura é a de Viena; em "highlights" e "warnings", separe cidades e Alpes quando forem diferentes. Em "events", festas com data de verdade: bailes de Viena (janeiro e fevereiro), Páscoa, Wiener Festwochen, festivais de Salzburgo e de Bregenz, descida do gado (setembro), vinho novo, Krampus (início de dezembro) e mercados de Natal, com o efeito no preço. Se a data muda todo ano, diga como é definida.
+- "regions": as 9 acima, com o que dá para fazer em viagem rápida, ideal e longa, e o tempo de trem desde Viena.
+- "practicalInfo": o leitor é brasileiro, com passaporte brasileiro. Em "borderAndVisaNotes", escreva sobre os 90 dias no Espaço Schengen, validade do passaporte, seguro, EES, ETIAS e as checagens temporárias nas fronteiras. Em "languages" e "englishLevel", inclua 8 palavras úteis e o cumprimento local ("Grüß Gott", "Servus"). Em "safetyNotes", furto, golpe do concerto, multa por falta de bilhete, montanha (tempo que muda, avalanche, sinal de socorro), água da torneira potável e telefones: 112, 133, 144, 122 e 140 (resgate em montanha).
+- "currency": gorjeta, onde só aceitam dinheiro, cartão de débito e crédito, imposto devolvido a turista (tax free) com o valor mínimo.
+- "localFoodAndCulture": 26 a 30 itens. Cubra pratos de Viena e dos estados (não só schnitzel), linguiça de rua, sopas, doces, os tipos de café, vinhos brancos e tintos, cidra e aguardente, óleo de semente de abóbora, queijos do Bregenzerwald, artesanato para comprar e tradições (Heuriger, baile, Perchten, fanfarra). Diga onde provar ou comprar de quem faz, e o que o vegetariano pede.
+- "historyTimeline": 14 a 18 marcos, em ordem, com um lugar que se pode visitar ligado a cada um. Pistas: Hallstatt e o sal; Carnuntum e os romanos; Babenberg e 996; Habsburgo; cerco turco de 1529 e de 1683; Contrarreforma e barroco; Maria Teresa; Mozart; Congresso de Viena; 1848; Império Austro-Húngaro; Viena de 1900 (Klimt, Freud, Otto Wagner) e o antissemitismo de Karl Lueger; 1914 a 1918; Viena Vermelha; guerra civil de 1934 e austrofascismo; anexação de 1938; campos e deportações; ocupação dos quatro aliados até 1955; neutralidade; caso Waldheim; União Europeia em 1995. Onde houver discussão entre historiadores, diga.
+
+========== PARTE 2: FILMES, SÉRIES, LIVROS E MÚSICA ==========
+De 20 a 24 obras que ajudem a entender a Áustria: filme, documentário, série, livro e música. Use o FORMATO 2.
+
+- A obra precisa se passar na Áustria, tratar do país ou ser de artista austríaco com ligação clara com o lugar. Só ter sido filmada lá não basta para nota alta.
+- Séries: de 3 a 5, com 2 episódios ou mais, incluindo pelo menos 1 documental sobre a história do país e 1 que os austríacos conheçam e citem. Se não achar tantas boas, entregue menos e avise.
+- Livros: prefira os que têm tradução brasileira, e diga a editora.
+- Pistas para conferir. Filmes: O Terceiro Homem, A Noviça Rebelde, Sissi, Amadeus, Antes do Amanhecer, A Professora de Piano, Os Falsários, A Dama Dourada, Corsage, Museum Hours. Séries: Vienna Blood, Freud, A Imperatriz, Der Pass, Maria Theresia, Braunschlag, Kottan ermittelt, Ein echter Wiener geht nicht unter, Alpensaga. Livros: Zweig (O Mundo que Eu Vi), Joseph Roth (Marcha de Radetzky), Schnitzler, Freud, Musil, Thomas Bernhard, Ingeborg Bachmann, Jelinek, Handke, Marlen Haushofer, Robert Seethaler, Edmund de Waal, Carl Schorske. Música: Mozart, Haydn, Beethoven em Viena, Schubert, os Strauss, Mahler, Schönberg, Falco, Hubert von Goisern.
+- Diferencie sempre o lugar da HISTÓRIA do lugar da FILMAGEM. Amadeus se passa em Viena e foi rodado em boa parte em Praga; a Viena de A Imperatriz foi quase toda gravada fora da Áustria. Diga quando for assim.
+- "title" é o título usado no Brasil; "originalTitle", o original, com a grafia exata. O aplicativo acha a capa por ele.
+- Em clássicos muito vistos, diga também o que a obra errou ou adoçou.
+
+Quatro notas para cada obra:
+- "history" (0 a 40): quanto ajuda a entender a história e a sociedade da Áustria. 35 ou mais só para obra que explica um período decisivo; 20 se ele é pano de fundo; 5 se quase não aparece.
+- "places" (0 a 25): quanto se liga a lugares que dá para visitar no país.
+- "importance" (0 a 20): prêmios, crítica e peso na cultura.
+- "ease" (0 a 15): facilidade de achar hoje no Brasil e duração. 11 a 15 se confirmou serviço ou edição à venda; 5 a 10 se existe, mas é difícil; 0 a 4 se não achou.
+"total" é a soma exata. "tier": 75 ou mais é "essential"; 55 a 74 é "worthwhile"; menos de 55 é "if_time". Seja exigente: de 3 a 5 essenciais. Fama mundial não compensa pouca ligação com o país.
+"order" vai de 1 até o total de obras, sem repetir: primeiro as essenciais, depois as que valem a pena, depois as outras; dentro do grupo, pela nota. Só mude a ordem dentro do grupo, se uma obra ajudar a entender a outra.
+"availability": confira no JustWatch Brasil, no serviço oficial, na editora ou na livraria. Escreva em "br" o nome do serviço, sem preço, e se tem legenda em português. Procurou e não achou: "br": null. Não conseguiu procurar: "availability": null. Nunca indique cópia pirata.
+
+========== PARTES 3 A 12: LUGARES ==========
+Use o FORMATO 3, com "part": "region_places".
+
+Cubra, em cada região: centros históricos, castelos e palácios, mosteiros e igrejas, museus grandes e pequenos, casas de músicos, escritores e artistas, arquitetura moderna, memoriais, mirantes, teleféricos e trens de montanha, lagos com cais e praia, desfiladeiros, cavernas e minas, parques e trilhas curtas, vinícolas e tabernas, mercados, cafés e restaurantes de morador, termas, música ao vivo, vilas e estradas bonitas.
+- Fora de Viena, comida é no máximo 1 em cada 5 lugares.
+- Vales, lagos e igrejas parecidos entram juntos ou ficam fora: diga o que cada um tem de diferente.
+- Para cada região, inclua o que fazer em dia de chuva, à noite, com criança e com uma pessoa que anda pouco.
+- Lugar grande com partes de bilhete separado (Hofburg, Schönbrunn, Belvedere): uma ficha por parte que mereça visita própria, dizendo qual bilhete cobre o quê. Não faça ficha para portão, fonte ou sala.
+- Esqui: no máximo 2 fichas por região alpina, só para estações de referência.
+- Mercado de Natal: uma ficha para cada um dos melhores, no máximo 8 no país, com os meses fora da época em "avoidMonths".
+- Hotel, shopping e loja só entram se a visita valer por si (café histórico, arquitetura).
+- Lugar que só abre com combinação, festa, apresentação ou casa com programação (ópera, concerto, teatro, Escola Espanhola): "autoSuggest": false. O aplicativo não o coloca sozinho no roteiro. Se há visita guiada diária ao prédio, faça a ficha da visita, com true.
+- Se achar uma joia escondida de verdade, guarde para a Parte 13. Não repita lugar entre partes, nem com outro nome.
+- "name": em português, começando pelo tipo do lugar quando ajudar (Palácio, Castelo, Mosteiro, Igreja, Museu, Memorial, Teleférico, Lago, Termas, Mina de sal, Mercado, Vinícola). O aplicativo separa os lugares por tema usando essas palavras.
+
+VIENA, para não repetir entre as Partes 3, 4 e 5
+- Parte 3: Hofburg e suas partes, Schönbrunn, Belvedere (o palácio e a arte juntos), Santo Estêvão e outras igrejas, Ringstrasse, Parlamento, prefeitura, Biblioteca Nacional, Otto Wagner, Karl-Marx-Hof, Hundertwasser, pátios e bairros (Spittelberg, Josefstadt, Leopoldstadt, Grinzing).
+- Parte 4: os demais museus, casas de Mozart, Beethoven, Haydn, Schubert e Freud, cemitério central, memoriais e lugares judaicos, Prater e roda-gigante, Danúbio, vinhedos com vista e bate-voltas de bonde.
+- Parte 5: cafés, confeitarias, restaurantes de morador, linguiça de rua, tabernas de vinho, mercados, bares, casas de música, bailes, compras de ofício e experiências.
+
+========== PARTE 13: JOIAS ESCONDIDAS ==========
+Use o FORMATO 3, com "part": "hidden_gems", mais o campo "gem". Poucas e muito boas: até 24 no país, no máximo 5 em Viena, 3 por outra região e 5 do mesmo tipo. Pelo menos 3 em cada 4 com esforço de 1 a 3.
+
+É o lugar que um morador de bom gosto mostraria a um amigo, e que o turista comum vai embora sem saber que existe. A pessoa sai com uma história para contar. Pouco visitado e sem graça NÃO é joia.
+
+Só entra se passar nos CINCO testes:
+1. Fora do óbvio: não está entre as principais atrações no TripAdvisor, no GetYourGuide, no Lonely Planet ou nos roteiros de "o que fazer em 3 dias".
+2. Tem algo próprio, que você diz em uma frase concreta, sem usar "autêntico", "encantador", "charmoso", "pitoresco" ou "imperdível".
+3. Tem quem confirme: 2 fontes independentes que você abriu, pelo menos 1 austríaca. Textos que se copiam contam como uma só.
+4. Dá para visitar hoje, com acesso legal e seguro.
+5. Vale o desvio para quem tem poucos dias.
+
+NÃO SÃO JOIAS: museu municipal comum, igreja matriz, castelo só porque recebe menos gente, mirante de cartão-postal, restaurante da moda, os lugares que toda lista de "hidden gems de Viena" repete (Hundertwasserhaus, Cemitério dos Sem Nome, Museu do Terceiro Homem), qualquer lugar das Partes 3 a 12.
+ONDE PROCURAR: oficinas de um ofício só ainda em atividade; pátios, passagens e vilas operárias; coleção na casa do dono; cinema, piscina ou café de bairro com história; produtor de vinho, queijo, cidra, sal ou vidro que recebe; costume vivo de vale pequeno; capela com arte inesperada; arquitetura em madeira do Vorarlberg; ferrovia local ainda em uso; ruína industrial aberta; banho de lago de morador.
+Antes do JSON, mostre uma tabela curta (nome, cidade, por que é joia, esforço) e 3 a 5 lugares recusados, com o motivo.
+Se expor o lugar puder prejudicar moradores ou a natureza, deixe fora e me conte.
+
+========== TEXTO ==========
+Português do Brasil, simples e concreto. Nomes locais com a grafia original (ä, ö, ü, ß). "summary": 2 ou 3 frases com o que é, o que se vê ou faz e por que marca. "practicalTips": como chegar (linha e parada), quando ir, o que pedir ou reservar, sem repetir o resumo. Não copie frases de sites. Não use adjetivo de propaganda.
+
+========== FORMATO 1 (Parte 1; valores são só exemplo) ==========
+{
+  "schemaVersion": "bordo-country-master-v2",
+  "part": "overview",
+  "countryCode": "AT",
+  "countryName": "Áustria",
+  "checkedAt": "AAAA-MM-DD",
+  "overview": {
+    "currency": { "code": "EUR", "symbol": "€", "fixedPegToEur": null, "cashVsCardNotes": "..." },
+    "practicalInfo": {
+      "languages": ["Alemão"],
+      "englishLevel": "...",
+      "plugTypes": ["C", "F"],
+      "voltage": "230V / 50Hz",
+      "euRoamingIncluded": true,
+      "esimOrSimTip": "...",
+      "drivingSide": "right",
+      "borderAndVisaNotes": "...",
+      "safetyNotes": "...",
+      "intercityTransport": "Trem, passes, obras de 2027, ônibus e carro"
+    },
+    "monthlyCalendar": [
+      { "month": 1, "season": "winter", "avgTempC": { "min": 0, "max": 0 }, "crowdLevel": "medium", "priceLevel": "medium", "overallScore": 0, "highlights": ["Cidades: ...", "Alpes: ..."], "warnings": ["..."], "events": ["..."] }
+    ],
+    "regions": [
+      { "id": "vienna", "name": "Viena", "baseCities": ["Viena"], "center": { "lat": 48.0000, "lng": 16.0000 }, "recommendedDays": { "quick": 0, "ideal": 0, "deep": 0 }, "bestMonths": [4], "vibeSummary": "... Rápido (2 dias): ... Ideal (4 dias): ... Profundo (7 dias): ...", "transportFromCapital": "..." }
+    ],
+    "localFoodAndCulture": [
+      { "name": "...", "type": "dish", "description": "...", "avgPriceLocal": "15-20 EUR", "whereToTry": "..." }
+    ],
+    "historyTimeline": [
+      { "period": "1683", "title": "...", "summary": "2 ou 3 frases", "whereToSee": "Lugar e cidade", "sources": ["https://..."] }
+    ]
+  },
+  "sources": ["https://..."]
+}
+
+========== FORMATO 2 (Parte 2) ==========
+{
+  "schemaVersion": "bordo-country-master-v2",
+  "part": "cultural_media",
+  "countryCode": "AT",
+  "checkedAt": "AAAA-MM-DD",
+  "culturalMedia": [
+    {
+      "title": "...",
+      "originalTitle": "...",
+      "type": "film",
+      "year": 1949,
+      "creator": "Direção, autoria ou artista",
+      "episodes": null,
+      "episodeMinutes": null,
+      "relatedPlaces": ["Cidade ou lugar tratado na obra"],
+      "filmedIn": ["Cidade, país"],
+      "whyWatchOrRead": "2 ou 3 frases: o que conta e o que faz entender na viagem, sem revelar o final",
+      "contentWarning": null,
+      "relevance": { "history": 0, "places": 0, "importance": 0, "ease": 0, "total": 0, "tier": "if_time", "order": 1, "reason": "Uma frase" },
+      "availability": { "br": "Nome do serviço, editora ou null", "checkedAt": "AAAA-MM-DD" },
+      "sources": ["https://...", "https://..."]
+    }
+  ]
+}
+
+========== FORMATO 3 (Partes 3 a 13) ==========
+{
+  "schemaVersion": "bordo-country-master-v2",
+  "part": "region_places",
+  "countryCode": "AT",
+  "checkedAt": "AAAA-MM-DD",
+  "places": [
+    {
+      "slug": "innsbruck-nome-do-lugar",
+      "name": "Nome em português",
+      "localName": "Nome original em alemão",
+      "regionId": "tyrol-innsbruck",
+      "city": "Cidade, distrito ou vila",
+      "baseCity": "Innsbruck",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 1.2,
+      "estimatedTravelMinutesFromBase": 10,
+      "category": "attraction",
+      "isUnesco": false,
+      "lat": 47.0000,
+      "lng": 11.0000,
+      "address": "Endereço, estação ou ponto de acesso",
+      "wikipediaTitle": null,
+      "wikipediaLang": null,
+      "commonsSearchQuery": "termo curto para achar foto deste lugar exato no Wikimedia Commons",
+      "commonsFile": null,
+      "gem": null,
+      "summary": "...",
+      "practicalTips": "...",
+      "scores": {
+        "historyAndCulture": 0, "museums": 0, "panoramicsAndPhoto": 0, "natureAndOutdoors": 0,
+        "architectureAndTowns": 0, "foodAndCoffee": 0, "adventureAndSports": 0, "relaxAndSlow": 0,
+        "nightlifeAndVibe": 0, "iconicMustSee": 0, "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [6, 7, 8, 9], "okMonths": [1, 2, 3, 10, 12], "avoidMonths": [4, 5, 11],
+        "indoor": false, "weatherSensitivity": "high", "goodOnRainyDay": false,
+        "seasonalNotes": { "spring": "mar a mai", "summer": "jun a ago", "autumn": "set a nov", "winter": "dez a fev" }
+      },
+      "travelerFit": {
+        "solo": 0, "couple": 0, "familyKids": 0, "seniors": 0,
+        "budgetTier": "medium", "physicalEffort": 2, "needsCar": false,
+        "publicTransportAccess": "bus", "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 120, "tripBlock": "half_day", "bestTimeOfDay": ["morning"],
+        "crowdingLevel": "medium", "estimatedCost": null, "currency": "EUR",
+        "advanceBooking": "none", "autoSuggest": true,
+        "openingPattern": "Dezembro a março: todos os dias, 9h às 16h; junho a outubro: todos os dias, 9h às 17h; fechado em abril, maio e novembro",
+        "pairWellWithSlugs": []
+      },
+      "sources": ["https://...", "https://..."]
+    }
+  ]
+}
+Na Parte 13, "gem" é { "why": "1 ou 2 frases: o que só existe ali e por que o turista não chega", "sources": ["https://fonte-austriaca", "https://segunda-fonte"] }.
+
+FOTOS (não invente)
+- "wikipediaTitle": título exato do artigo SOBRE ESTE LUGAR, em inglês ou, se não houver, em alemão. "wikipediaLang": "en" ou "de". Não use o artigo da cidade para um lugar dentro dela. Sem artigo próprio: null nos dois.
+- "commonsFile": nome exato de uma foto que você abriu no Wikimedia Commons e que mostra este lugar ("File:Nome da foto.jpg"). Não abriu: null.
+- "commonsSearchQuery" é sempre preenchido, com o nome em alemão e a cidade.
+
+HORÁRIOS ("openingPattern")
+O aplicativo lê este texto para saber se o lugar abre no dia. Use só estes modelos, sem comentário entre eles:
+- "Todos os dias, 9h às 17h30"
+- "Terça a domingo, 10h às 18h; fechado às segundas"
+- "Todos os dias, 10h às 18h; quinta até 21h"
+- "Segunda a sexta, 8h às 18h; sábado, 8h às 13h; fechado aos domingos"
+- "Abril a outubro: todos os dias, 9h às 17h; fechado de novembro a março"
+- "Maio a outubro: todos os dias, 9h às 17h; novembro a abril: sábado e domingo, 10h às 16h"
+- "Dezembro a março: todos os dias, 9h às 16h; junho a outubro: todos os dias, 9h às 17h; fechado em abril, maio e novembro"
+- "Aberto 24 horas" (praça, rua, vila, lago)
+- "Confirmar antes de ir" (só depois de procurar e não achar)
+Escreva os meses por inteiro. Data exata de abertura, última entrada e feriado vão em "practicalTips". Os meses fechados aqui precisam ser os mesmos de "avoidMonths".
+
+VALORES PERMITIDOS
+- slug: minúsculas sem acento, números e hífens, começando pela cidade (ä vira a, ö vira o, ü vira u, ß vira ss). Único em todas as partes.
+- category: "attraction", "museum", "monument", "park", "viewpoint", "church", "memorial", "restaurant", "cafe", "experience", "scenic_drive" ou "village". Castelo e palácio são "attraction", ou "museum" se a visita é o acervo; teleférico é "viewpoint"; lago, desfiladeiro e trilha são "park"; caverna, mina, termas, barco, ópera e taberna de vinho são "experience". "memorial" é só para vítimas, guerra e perseguição; casa de músico é "museum".
+- type (obras): "film", "series", "documentary", "book" ou "music". type (comida e cultura): "dish", "drink", "dessert", "coffee", "experience" ou "shopping".
+- scores, solo, couple, familyKids e seniors: inteiros de 0 a 10. Use a escala inteira. "iconicMustSee": 9 ou 10 para até 12 lugares no país e 8 para até 30.
+- bestMonths + okMonths + avoidMonths: juntos têm os 12 meses, sem repetir. Museu aberto o ano todo não tem mês em "avoidMonths".
+- weatherSensitivity, crowdingLevel, crowdLevel e priceLevel: "low", "medium" ou "high". budgetTier: "free", "low", "medium" ou "high".
+- overallScore: inteiro de 0 a 10.
+- needsCar: true só se não der para ir de transporte público, transfer ou passeio.
+- publicTransportAccess: "walking", "metro", "tram", "bus", "limited" ou "none". Trem com caminhada curta é "bus"; poucos horários por dia é "limited".
+- tripBlock: "quick", "half_day" ou "full_day". bestTimeOfDay: "morning", "afternoon", "sunset" ou "evening". advanceBooking: "none", "recommended" ou "required".
+- estimatedCost: preço de um adulto, só o valor ou a faixa, sem moeda. "0" só se for grátis de verdade; null se não confirmou.
+- pairWellWithSlugs: até 3, só slugs que você já criou, a menos de 30 minutos.
+
+ANTES DE ENVIAR CADA PARTE, CONFIRA
+1. O JSON abre sem erro e tem todos os campos.
+2. As coordenadas caem no lugar certo, dentro da Áustria, e nenhuma é repetida em dois lugares.
+3. "regionId" existe, os 12 meses estão completos e nenhum slug se repete, nem de partes anteriores.
+4. Todo lugar com temporada tem os meses fechados em "avoidMonths" e no "openingPattern", iguais nos dois.
+5. Tudo que exige combinação ou depende de programação tem "autoSuggest": false.
+6. As notas de esforço seguem a tabela, com degraus e altitude no texto a partir de 4.
+7. "isUnesco": true só para partes dos 12 sítios.
+8. Você abriu cada link de "sources".
+9. Na Parte 2, somas, grupos e ordem estão certos.
+Se algo falhar, corrija ou retire. Comece agora pela Parte 1.
