@@ -7,6 +7,7 @@ import {
   buildTripBook,
   getTodayLocalDate,
   photosOfBookDay,
+  printedPhotoSides,
   renderTripBook,
   type BookSettings,
   type BookSource,
@@ -15,7 +16,13 @@ import {
 } from '@bordo/core';
 import { db } from '@/db/database';
 import { blobToBase64 } from '@/storage/saveFile';
-import { shrinkPhoto } from './bookPhotos';
+import {
+  BOOK_PHOTO_MAX_SIDE,
+  measurePhoto,
+  PRINT_COVER_MAX_SIDE,
+  PRINT_DPI,
+  shrinkPhoto,
+} from './bookPhotos';
 
 const LATIN_RANGE =
   'U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122';
@@ -68,7 +75,11 @@ export function bookFileName(title: string): string {
   return slug ? `livro-de-bordo-${slug}.html` : 'livro-de-bordo.html';
 }
 
+/** `screen` é o arquivo para guardar; `print` leva as fotos no tamanho em que vão para o papel. */
+export type BookFormat = 'screen' | 'print';
+
 export interface BookFile {
+  format: BookFormat;
   blob: Blob;
   fileName: string;
   /** Fotos que este navegador não conseguiu abrir e ficaram de fora */
@@ -84,29 +95,57 @@ export interface BookFile {
 export async function createBookFile(params: {
   source: BookSource;
   settings: BookSettings;
+  format: BookFormat;
   text: BookText;
   signal: AbortSignal;
   onProgress: (done: number, total: number) => void;
 }): Promise<BookFile> {
-  const { source, settings, text, signal, onProgress } = params;
+  const { source, settings, format, text, signal, onProgress } = params;
   const photoById = new Map(source.photos.map((p) => [p.id, p]));
-  const wanted = buildTripBook(source, settings)
-    .chapters.flatMap((c) => c.days)
-    .flatMap(photosOfBookDay);
+  const draft = buildTripBook(source, settings);
+  const wanted = draft.chapters.flatMap((c) => c.days).flatMap(photosOfBookDay);
+  const originalOf = async (id: string): Promise<Blob> => {
+    const entry = await db.file_blobs.get(photoById.get(id)!.blobId);
+    signal.throwIfAborted();
+    if (!entry) throw new Error('Arquivo da foto não encontrado');
+    return entry.data;
+  };
+  // Dentro de um Blob, o texto pode sair da memória e ir para o disco
+  const encode = async (photo: Blob) =>
+    new Blob(['data:image/jpeg;base64,', await blobToBase64(photo)]);
 
   const encoded = new Map<string, Blob>();
   const photoSizes = new Map<string, { width: number; height: number }>();
   const unreadable = new Set<string>();
+  onProgress(0, wanted.length);
+  if (format === 'print') {
+    // O tamanho no papel depende das fotos vizinhas: é preciso medir todas antes de reduzir
+    for (const { id } of wanted) {
+      try {
+        photoSizes.set(id, await measurePhoto(await originalOf(id)));
+      } catch {
+        signal.throwIfAborted();
+        unreadable.add(id);
+      }
+    }
+  }
+  const withoutUnreadable = () =>
+    buildTripBook(
+      { ...source, photos: source.photos.filter((p) => !unreadable.has(p.id)) },
+      settings,
+    );
+  const printedSides =
+    format === 'print' ? printedPhotoSides(withoutUnreadable(), photoSizes) : null;
   for (const [index, { id }] of wanted.entries()) {
     onProgress(index, wanted.length);
-    const entry = await db.file_blobs.get(photoById.get(id)!.blobId);
-    signal.throwIfAborted();
+    if (unreadable.has(id)) continue;
     try {
-      if (!entry) throw new Error('Arquivo da foto não encontrado');
-      const { blob, width, height } = await shrinkPhoto(entry.data);
+      const maxSide = printedSides
+        ? Math.ceil((printedSides.get(id)! / 25.4) * PRINT_DPI)
+        : BOOK_PHOTO_MAX_SIDE;
+      const { blob, width, height } = await shrinkPhoto(await originalOf(id), maxSide);
       photoSizes.set(id, { width, height });
-      // Dentro de um Blob, o texto pode sair da memória e ir para o disco
-      encoded.set(id, new Blob(['data:image/jpeg;base64,', await blobToBase64(blob)]));
+      encoded.set(id, await encode(blob));
     } catch {
       unreadable.add(id);
     }
@@ -115,10 +154,13 @@ export async function createBookFile(params: {
   onProgress(wanted.length, wanted.length);
 
   // Refeito sem as fotos que não abriram, para a capa e os números continuarem certos
-  const book = buildTripBook(
-    { ...source, photos: source.photos.filter((p) => !unreadable.has(p.id)) },
-    settings,
-  );
+  const book = withoutUnreadable();
+  const cover =
+    format === 'print' && book.coverPhotoId
+      ? await encode(
+          (await shrinkPhoto(await originalOf(book.coverPhotoId), PRINT_COVER_MAX_SIDE)).blob,
+        )
+      : null;
   const world = await loadWorld();
   const parts = renderTripBook(book, {
     text,
@@ -131,8 +173,12 @@ export async function createBookFile(params: {
   signal.throwIfAborted();
 
   return {
+    format,
     blob: new Blob(
-      parts.map((part) => (typeof part === 'string' ? part : encoded.get(part.photoId)!)),
+      parts.map((part) => {
+        if (typeof part === 'string') return part;
+        return part.cover && cover ? cover : encoded.get(part.photoId)!;
+      }),
       { type: 'text/html;charset=utf-8' },
     ),
     fileName: bookFileName(book.title),

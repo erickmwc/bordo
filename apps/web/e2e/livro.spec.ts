@@ -1,4 +1,4 @@
-import { readFileSync } from 'node:fs';
+import { readFileSync, writeFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 import { expect, test, type Page } from '@playwright/test';
 import { mockPlacePhotos, SCREENSHOT_DIR } from './support';
@@ -140,6 +140,36 @@ test.describe('Livro de Bordo', () => {
     expect(requests).toHaveLength(1);
     await book.screenshot({ path: `${SCREENSHOT_DIR}/livro-arquivo-${project}.png`, fullPage: true });
     await reader.close();
+
+    // Versão para imprimir, ainda em modo avião
+    await page.getByTestId('book-build-print-btn').click();
+    await expect(page.getByTestId('book-print-btn')).toBeEnabled();
+    await expect(page).toHaveTitle('livro-de-bordo-nossa-viagem-a-hungria-alem');
+    const printHtml = await page.getByTestId('book-preview').evaluate(async (frame) => {
+      const { contentWindow, src } = frame as HTMLIFrameElement;
+      contentWindow!.print = () => document.body.setAttribute('data-printed', src);
+      return (await fetch(src)).text();
+    });
+    await page.getByTestId('book-print-btn').click();
+    await expect(page.locator('body')).toHaveAttribute('data-printed', /^blob:/);
+    await page.screenshot({ path: `${SCREENSHOT_DIR}/livro-imprimir-${project}.png`, fullPage: true });
+
+    const printPath = testInfo.outputPath('imprimir.html');
+    writeFileSync(printPath, printHtml);
+    const paper = await browser.newPage();
+    await paper.goto(pathToFileURL(printPath).href);
+    const pdf = (await paper.pdf({ preferCSSPageSize: true })).toString('latin1');
+    expect(pdf.match(/\/Type \/Page\b/g)!.length).toBeGreaterThanOrEqual(4);
+    expect(new Set(pdf.match(/\/MediaBox \[[^\]]+\]/g))).toEqual(
+      new Set(['/MediaBox [0 0 594.95996 841.91998]']),
+    );
+    // A capa e as duas fotos do dia
+    expect(pdf.match(/\/Subtype \/Image\b/g)).toHaveLength(3);
+    await paper.emulateMedia({ media: 'print' });
+    for (const row of await paper.locator('.row').all()) {
+      await expect(row).toHaveCSS('break-inside', 'avoid');
+    }
+    await paper.close();
 
     // As escolhas continuam lá ao voltar
     await context.setOffline(false);

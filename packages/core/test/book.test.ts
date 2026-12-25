@@ -6,7 +6,9 @@ import {
   createSyncMetadata,
   DEFAULT_BOOK_SETTINGS,
   parseBookSettings,
+  printedPhotoSides,
   renderTripBook,
+  splitPhotoRows,
   type BookChapter,
   type BookSettings,
   type BookSource,
@@ -417,5 +419,44 @@ describe('Livro de Bordo — mapa da rota', () => {
 
   it('sem nenhuma cidade conhecida, não há mapa', () => {
     expect(buildRouteMap([chapter(null)], twoCountries)).toBeNull();
+  });
+});
+
+describe('Livro de Bordo — impressão em A4', () => {
+  const photos = (count: number) =>
+    Array.from({ length: count }, (_, i) => ({ id: `f${i}`, caption: '', time: '10:00' }));
+  const landscape = { width: 4000, height: 3000 };
+  const portrait = { width: 3000, height: 4000 };
+  const sizesOf = (sizes: Array<typeof landscape>) =>
+    new Map(sizes.map((size, i) => [`f${i}`, size]));
+
+  it('reparte as fotos em linhas sem perder nem trocar a ordem', () => {
+    for (const count of [0, 1, 2, 3, 5, 17]) {
+      const sizes = sizesOf(
+        Array.from({ length: count }, (_, i) => (i % 3 ? landscape : portrait)),
+      );
+      const rows = splitPhotoRows(photos(count), sizes);
+      expect(rows.flat().map((p) => p.id)).toEqual(photos(count).map((p) => p.id));
+      expect(rows.every((row) => row.length >= 1 && row.length <= 4)).toBe(true);
+    }
+    expect(splitPhotoRows(photos(2), sizesOf([landscape, landscape]))).toHaveLength(1);
+    expect(splitPhotoRows(photos(3), sizesOf([portrait, portrait, portrait]))).toHaveLength(1);
+  });
+
+  it('calcula o tamanho no papel: a foto sozinha sai maior que a dividida', () => {
+    const source1 = (count: number) =>
+      buildTripBook(
+        source({
+          steps: [step('p1')],
+          photos: photos(count).map((p) => photo(p.id, { stepId: 'p1' })),
+        }),
+        settings(),
+      );
+    const alone = printedPhotoSides(source1(1), sizesOf([landscape])).get('f0')!;
+    const shared = printedPhotoSides(source1(2), sizesOf([landscape, landscape])).get('f0')!;
+    expect(alone).toBeGreaterThan(shared);
+    expect(shared).toBeCloseTo(87, 0);
+    // Em pé, o lado maior é a altura, e nunca passa do limite da linha
+    expect(printedPhotoSides(source1(1), sizesOf([portrait])).get('f0')).toBeLessThanOrEqual(110);
   });
 });

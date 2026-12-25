@@ -1,3 +1,5 @@
+import { PRINT_ROW_GAP_MM, PRINT_ROW_MAX_HEIGHT_MM } from './photoRows.js';
+
 /**
  * Visual "Caderno de Bordo" do livro. Só CSS básico e estável, sem variáveis do app: este texto
  * vai dentro do arquivo e precisa continuar legível em navegadores que ainda não existem.
@@ -57,6 +59,7 @@ main{max-width:60rem;margin:0 auto;padding:0 1.5rem}
 .stops ul{margin:0;padding-left:1.2rem}
 .more-photos{margin-top:2rem;font-size:1.1rem}
 .photos{display:flex;flex-wrap:wrap;align-items:flex-start;gap:.75rem;margin-top:1.25rem}
+.row{display:contents}
 .photos figure{margin:0;flex:var(--r) 1 calc(var(--r)*13rem);max-width:min(100%,calc(var(--r)*34rem))}
 .photos img{width:100%;height:auto;border-radius:.4rem;background:#e4dccb}
 figcaption{margin-top:.4rem;font-size:.88rem;line-height:1.45;color:#4b5d64}
@@ -81,5 +84,37 @@ footer{margin-top:6rem;padding:2rem 1.5rem 3rem;text-align:center;font-size:.85r
 @keyframes show-a{from{opacity:0;transform:scale(.4)}}
 @keyframes show-b{from{opacity:0;transform:scale(.4)}}
 @media (max-width:40rem){.route{margin-left:-1.5rem;margin-right:-1.5rem}.route svg{border-radius:0}body{font-size:16px}.step{padding-left:1rem}.photos figure{flex-basis:calc(var(--r)*9rem)}}
-@media print{.route{break-inside:avoid}.cover{min-height:100vh}h2,h3,h4,.time{break-after:avoid}figure{break-inside:avoid}.chapter{break-before:page;padding-top:0}}
+@page{size:A4 portrait;margin:18mm 16mm 20mm;@bottom-center{content:counter(page);font:9pt 'Bordo Sans',sans-serif;color:#4b5d64}}
+@page:first{margin:0;@bottom-center{content:none}}
+@media print{
+body{background:#fff;font-size:10.5pt;line-height:1.55;orphans:3;widows:3}
+main{max-width:none;padding:0}
+.cover,.route svg,.stop rect{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.cover{height:100vh;min-height:0;break-after:page}
+.cover-text{max-width:none;padding:22mm 16mm}
+.cover h1{font-size:40pt}
+.dedication{margin:0 auto;padding-top:80mm;font-size:15pt;break-after:page}
+.stats{margin:0 0 10mm;padding:6mm 0;break-inside:avoid}
+.route{max-width:120mm;margin:0 auto 8mm;break-inside:avoid}
+.route input,.route .replay{display:none}
+.route svg{border-radius:.6rem}
+.contents li{break-inside:avoid}
+.contents h2{break-after:avoid}
+.contents a{padding:2.2mm 0}
+.chapter{break-before:page;padding-top:0}
+.chapter h2{font-size:30pt}
+.chapter>header,.day>header,.day h3,.step h4,.stops h4,.more-photos,.time{break-after:avoid;break-inside:avoid}
+.day{margin-top:9mm}
+.day h3{font-size:17pt}
+.note{max-width:none}
+.step{margin-top:6mm;padding-left:4mm}
+.step h4{font-size:13pt}
+.stops{margin-top:6mm}
+.stops li{break-inside:avoid}
+.photos{display:block;margin-top:4mm}
+.row{display:flex;align-items:flex-start;gap:${PRINT_ROW_GAP_MM}mm;max-width:calc(var(--sum)*${PRINT_ROW_MAX_HEIGHT_MM}mm);margin-bottom:${PRINT_ROW_GAP_MM}mm;break-inside:avoid}
+.photos figure{flex:var(--r) 1 0;min-width:0;max-width:none}
+.photos img{border-radius:1mm}
+footer{margin-top:12mm;padding:0;break-inside:avoid}
+}
 `;

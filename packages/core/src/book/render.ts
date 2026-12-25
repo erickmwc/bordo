@@ -8,13 +8,14 @@ import {
   type RouteMap,
   type WorldTopology,
 } from './map.js';
+import { photoRatio, splitPhotoRows, type PhotoSizes } from './photoRows.js';
 import { BOOK_CSS } from './styles.js';
 
 /** Textos do livro, resolvidos por quem chama (o app usa `book.page.*` do pt-BR.json). */
 export type BookText = (key: string, params?: Record<string, string | number>) => string;
 
 /** O arquivo sai em pedaços para as fotos nunca virarem um texto gigante na memória do celular. */
-export type BookPart = string | { photoId: string };
+export type BookPart = string | { photoId: string; cover?: boolean };
 
 export interface BookRenderOptions {
   text: BookText;
@@ -22,7 +23,7 @@ export interface BookRenderOptions {
   /** Regras `@font-face` com as letras embutidas em base64 */
   fontCss: string;
   /** Largura e altura de cada foto reduzida */
-  photoSizes: ReadonlyMap<string, { width: number; height: number }>;
+  photoSizes: PhotoSizes;
   /** Contornos dos países; sem eles o livro sai sem o mapa da rota */
   world: WorldTopology | null;
   /** YYYY-MM-DD */
@@ -72,7 +73,9 @@ function countryName(code: string, locale: string): string {
 /**
  * O mapa pronto é o estado normal do desenho; a animação é só CSS por cima. Onde ela não existir
  * (impressão, navegador antigo), a rota aparece inteira. Dois botões iguais se revezam, e
- * cada estado tem animações com nomes próprios, porque trocar o nome da animação é o que a faz recomeçar sem JavaScript.
+ * cada
+ * estado tem animações com nomes próprios, porque trocar o nome é o que a faz recomeçar sem
+ * JavaScript.
  */
 function renderRouteMap(
   map: RouteMap,
@@ -124,15 +127,20 @@ export function renderTripBook(book: TripBook, options: BookRenderOptions): Book
   const addPhotos = (photos: readonly BookPhoto[], context: string) => {
     if (photos.length === 0) return;
     add('<div class="photos">');
-    for (const photo of photos) {
-      const { width, height } = photoSizes.get(photo.id) ?? { width: 4, height: 3 };
-      const ratio = Number((width / height).toFixed(4));
-      const alt = photo.caption || text('photoAlt', { context });
-      add(
-        `<figure style="--r:${ratio}"><img width="${width}" height="${height}" decoding="async" alt="${escapeHtml(alt)}" src="`,
-        { photoId: photo.id },
-        `">${photo.caption ? `<figcaption>${escapeHtml(photo.caption)}</figcaption>` : ''}</figure>`,
-      );
+    for (const row of splitPhotoRows(photos, photoSizes)) {
+      const ratios = row.map((photo) => Number(photoRatio(photo.id, photoSizes).toFixed(4)));
+      // As linhas só existem no papel; na tela, as fotos se ajeitam pela largura disponível
+      add(`<div class="row" style="--sum:${ratios.reduce((sum, r) => sum + r, 0).toFixed(4)}">`);
+      row.forEach((photo, i) => {
+        const { width, height } = photoSizes.get(photo.id) ?? { width: 4, height: 3 };
+        const alt = photo.caption || text('photoAlt', { context });
+        add(
+          `<figure style="--r:${ratios[i]}"><img width="${width}" height="${height}" decoding="async" alt="${escapeHtml(alt)}" src="`,
+          { photoId: photo.id },
+          `">${photo.caption ? `<figcaption>${escapeHtml(photo.caption)}</figcaption>` : ''}</figure>`,
+        );
+      });
+      add('</div>');
     }
     add('</div>');
   };
@@ -196,7 +204,9 @@ export function renderTripBook(book: TripBook, options: BookRenderOptions): Book
     `<title>${title}</title>\n<style>${options.fontCss}${BOOK_CSS}</style>\n</head>\n<body>\n`,
     `<header class="cover${book.coverPhotoId ? ' has-photo' : ''}">`,
   );
-  if (book.coverPhotoId) add('<img alt="" src="', { photoId: book.coverPhotoId }, '">');
+  if (book.coverPhotoId) {
+    add('<img alt="" src="', { photoId: book.coverPhotoId, cover: true }, '">');
+  }
   add(
     `<div class="cover-text"><p class="eyebrow">${label('kicker')}</p><h1>${title}</h1><p>${escapeHtml(period)}</p></div></header>\n<main>\n`,
   );

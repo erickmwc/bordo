@@ -110,7 +110,7 @@ Lista viva de diferenciais exclusivos selecionados a partir da análise competit
   - **Como funciona com custo R$ 0:** tudo é montado localmente no aparelho, que reduz as fotos uma a uma; nada sobe para servidor.
   - [x] **Etapa 1 — Livro básico:** tela `Livro de Bordo` (pela Visão geral), escolha de dias, notas, fotos e capa, prévia e arquivo `.html` único com capa, números, capítulos por cidade, passos, textos e fotos.
   - [x] **Etapa 2 — Mapa animado:** rota entre as cidades sobre o contorno dos países, desenhada dentro do arquivo, sempre offline.
-  - [ ] **Etapa 3 — PDF:** páginas A4 com fotos maiores, no navegador e no APK (precisa de uma ponte com a impressão do Android).
+  - [x] **Etapa 3 — PDF:** páginas A4 numeradas, fotos nítidas para papel e nunca cortadas, pela impressão do navegador e, no APK, pela do Android (`BookPrinterPlugin.java`).
   - [ ] **Etapa 4 — Acabamento:** mapa de ruas por cidade, trilha do GPS opcional e destaque no fim da viagem.
 
 ### Prioridade 4

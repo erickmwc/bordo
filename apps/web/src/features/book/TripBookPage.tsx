@@ -1,4 +1,4 @@
-import { BookOpen, Download, ShieldCheck } from 'lucide-react';
+import { BookOpen, Download, Printer, ShieldCheck } from 'lucide-react';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link, useParams } from 'react-router';
@@ -17,8 +17,9 @@ import { Input, Textarea } from '@/components/ui/input';
 import { TripShellLayout } from '@/features/itinerary/TripShellLayout';
 import { saveFileForUser } from '@/storage/saveFile';
 import { BookDayPicker } from './BookDayPicker';
-import { createBookFile, type BookFile } from './bookFile';
+import { createBookFile, type BookFile, type BookFormat } from './bookFile';
 import { estimateBookBytes } from './bookPhotos';
+import { printBook } from './bookPrint';
 import { useBookSettings, useBookSource } from './bookStore';
 
 type Status =
@@ -60,6 +61,9 @@ function BookEditor({
   // A tela manda enquanto está aberta: reler o banco a cada tecla faria o cursor pular
   const [settings, setSettings] = useState(savedSettings);
   const [status, setStatus] = useState<Status>({ kind: 'idle' });
+  /** Imprimir antes de a prévia abrir sairia em branco */
+  const [loadedUrl, setLoadedUrl] = useState<string | null>(null);
+  const previewRef = useRef<HTMLIFrameElement>(null);
   const [saveNotice, setSaveNotice] = useState<{ text: string; isError: boolean } | null>(null);
   const abortRef = useRef<AbortController | null>(null);
 
@@ -68,6 +72,19 @@ function BookEditor({
     if (!readyUrl) return;
     return () => URL.revokeObjectURL(readyUrl);
   }, [readyUrl]);
+  // O navegador usa o título da página como nome do PDF
+  const printName =
+    status.kind === 'ready' && status.file.format === 'print'
+      ? status.file.fileName.replace(/\.html$/, '')
+      : null;
+  useEffect(() => {
+    if (!printName) return;
+    const previous = document.title;
+    document.title = printName;
+    return () => {
+      document.title = previous;
+    };
+  }, [printName]);
   useEffect(() => () => abortRef.current?.abort(), []);
 
   const days = useMemo(() => collectBookDays(source), [source]);
@@ -99,7 +116,7 @@ function BookEditor({
     setStatus({ kind: 'idle' });
   };
 
-  const build = async () => {
+  const build = async (format: BookFormat) => {
     const controller = new AbortController();
     abortRef.current = controller;
     setSaveNotice(null);
@@ -108,6 +125,7 @@ function BookEditor({
       const file = await createBookFile({
         source,
         settings,
+        format,
         text: (key, params) => t(`book.page.${key}`, params ?? {}),
         signal: controller.signal,
         onProgress: (done, total) => setStatus({ kind: 'building', done, total }),
@@ -128,6 +146,28 @@ function BookEditor({
       setSaveNotice({ text: t('book.saveFailed'), isError: true });
     }
   };
+
+  const print = async (file: BookFile) => {
+    setSaveNotice(null);
+    try {
+      await printBook(file, previewRef.current!);
+    } catch (err) {
+      console.error('[bordo] imprimir livro', err);
+      setSaveNotice({ text: t('book.printFailed'), isError: true });
+    }
+  };
+
+  const buildButton = (format: BookFormat, variant: 'primary' | 'secondary') => (
+    <Button
+      variant={variant}
+      onClick={() => void build(format)}
+      disabled={book.chapters.length === 0}
+      data-testid={format === 'screen' ? 'book-build-btn' : 'book-build-print-btn'}
+    >
+      {format === 'screen' ? <BookOpen className="h-4 w-4" /> : <Printer className="h-4 w-4" />}
+      {t(format === 'screen' ? 'book.build' : 'book.buildPrint')}
+    </Button>
+  );
 
   return (
     <div className="mx-auto w-full max-w-5xl space-y-6 px-4 py-6 sm:px-6">
@@ -224,14 +264,34 @@ function BookEditor({
               ) : status.kind === 'ready' ? (
                 <div className="space-y-3">
                   <div className="flex flex-wrap items-center gap-3">
-                    <Button onClick={() => void save(status.file)} data-testid="book-save-btn">
-                      <Download className="h-4 w-4" />
-                      {t('book.save')}
-                    </Button>
+                    {status.file.format === 'screen' ? (
+                      <Button onClick={() => void save(status.file)} data-testid="book-save-btn">
+                        <Download className="h-4 w-4" />
+                        {t('book.save')}
+                      </Button>
+                    ) : (
+                      <Button
+                        onClick={() => void print(status.file)}
+                        disabled={loadedUrl !== status.url}
+                        data-testid="book-print-btn"
+                      >
+                        <Printer className="h-4 w-4" />
+                        {t('book.print')}
+                      </Button>
+                    )}
+                    {buildButton(
+                      status.file.format === 'screen' ? 'print' : 'screen',
+                      'secondary',
+                    )}
                     <span className="text-sm text-ink" role="status" data-testid="book-ready">
-                      {t('book.ready', { size: formatBytes(status.file.blob.size) })}
+                      {status.file.format === 'screen'
+                        ? t('book.ready', { size: formatBytes(status.file.blob.size) })
+                        : t('book.printReady')}
                     </span>
                   </div>
+                  {status.file.format === 'print' && (
+                    <p className="text-sm text-ink-muted">{t('book.printHint')}</p>
+                  )}
                   {status.file.unreadablePhotos.length > 0 && (
                     <p className="text-sm text-danger" data-testid="book-unreadable">
                       {t('book.unreadable', {
@@ -246,14 +306,8 @@ function BookEditor({
                 </div>
               ) : (
                 <div className="flex flex-wrap items-center gap-3">
-                  <Button
-                    onClick={() => void build()}
-                    disabled={book.chapters.length === 0}
-                    data-testid="book-build-btn"
-                  >
-                    <BookOpen className="h-4 w-4" />
-                    {t('book.build')}
-                  </Button>
+                  {buildButton('screen', 'primary')}
+                  {buildButton('print', 'secondary')}
                   <span className="text-sm text-ink-muted" data-testid="book-estimate">
                     {book.chapters.length === 0
                       ? t('book.nothingSelected')
@@ -281,11 +335,14 @@ function BookEditor({
           </Card>
 
           {status.kind === 'ready' && (
-            // Sem permissão para scripts: a prévia é só leitura, igual ao arquivo salvo
+            // Sem permissão para scripts: a prévia é só leitura, igual ao arquivo salvo. A tela de
+            // impressão conta como "modal"
             <iframe
+              ref={previewRef}
+              onLoad={() => setLoadedUrl(status.url)}
               src={status.url}
               title={t('book.preview')}
-              sandbox="allow-same-origin"
+              sandbox="allow-same-origin allow-modals"
               data-testid="book-preview"
               className="h-[75vh] w-full rounded-2xl border border-line bg-white"
             />
