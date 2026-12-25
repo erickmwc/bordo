@@ -66,6 +66,17 @@ function project(lng: number, lat: number): Point {
   return [(lng + 180) / 360, 0.5 - Math.log((1 + sin) / (1 - sin)) / (4 * Math.PI)];
 }
 
+export function projectToWorld({ lat, lng }: Coordinates): Point {
+  return project(lng, lat);
+}
+
+export function unprojectFromWorld([x, y]: Point): Coordinates {
+  return {
+    lat: (Math.atan(Math.sinh(Math.PI * (1 - 2 * y))) * 180) / Math.PI,
+    lng: x * 360 - 180,
+  };
+}
+
 /** Uma rota Brasil–Japão pelo Pacífico não pode atravessar o mapa inteiro: gira no maior vazio. */
 function startLongitude(lngs: readonly number[]): number {
   const sorted = [...lngs].sort((a, b) => a - b);

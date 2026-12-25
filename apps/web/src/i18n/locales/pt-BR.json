@@ -1438,7 +1438,16 @@
     "subtitle": "Sua viagem em um arquivo só, com textos e fotos. Abre em qualquer navegador, mesmo sem internet, e é seu para sempre.",
     "card": {
       "description": "Junte passos, fotos e textos em um arquivo único para guardar e enviar.",
-      "open": "Montar o livro"
+      "open": "Montar o livro",
+      "endedTitle": "A viagem acabou, a lembrança fica",
+      "endedDescription": "Seu Livro de Bordo já pode ser montado: passos, fotos e textos em um arquivo único, para guardar, enviar ou imprimir."
+    },
+    "maps": {
+      "title": "Mapas de rua",
+      "hint": "Marcam os lugares do livro em cada cidade, o que pode incluir onde você se hospedou. Usam o mapa já baixado ou, sem ele, a internet.",
+      "cityMaps": "Mostrar o mapa de ruas de cada cidade",
+      "trail": "Desenhar também o caminho gravado pelo GPS",
+      "missing": "Sem mapa de ruas: {{cities}}. Conecte à internet ou baixe o mapa offline da cidade, e monte de novo."
     },
     "privacy": "Tudo é montado neste aparelho. Documentos, reservas, códigos e gastos nunca entram, e as fotos vão sem a localização gravada pela câmera.",
     "fields": {
@@ -1506,6 +1515,8 @@
       "mapWhole": "Mostrar a rota inteira",
       "mapReplay": "Ver a rota se desenhar",
       "mapCredit": "Contornos: Natural Earth",
+      "cityMapAlt": "Mapa de ruas de {{city}} com os lugares numerados do capítulo",
+      "cityMapCaption": "Os números são os dos lugares deste capítulo. Mapa: {{credit}}",
       "morePhotos": "Mais fotos do dia",
       "photoAlt": "Foto: {{context}}",
       "stats": {

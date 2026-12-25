@@ -1,7 +1,7 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 import { expect, test, type Page } from '@playwright/test';
-import { mockPlacePhotos, SCREENSHOT_DIR } from './support';
+import { mockPlacePhotos, publishTestMap, SCREENSHOT_DIR } from './support';
 
 const CAMERA_MARK = 'LOCALIZACAO-DA-CAMERA';
 
@@ -29,6 +29,9 @@ async function cameraPhoto(page: Page, width: number, height: number, hue: numbe
 }
 
 test.describe('Livro de Bordo', () => {
+  // O mapa de ruas da internet não pode decidir o resultado dos testes
+  test.beforeEach(({ page }) => page.route(/tiles\.openfreemap\.org/, (route) => route.abort()));
+
   test('viagem sem nada vivido explica de onde vem o livro', async ({ page }) => {
     await mockPlacePhotos(page);
     await page.goto('/');
@@ -92,6 +95,8 @@ test.describe('Livro de Bordo', () => {
     await page.getByTestId('book-build-btn').click();
     await expect(page.getByTestId('book-ready')).toBeVisible();
     await expect(page.getByTestId('book-unreadable')).toContainText('formato-estranho.heic');
+    // Sem internet e sem mapa baixado, o livro sai do mesmo jeito e a tela explica o que faltou
+    await expect(page.getByTestId('book-cities-without-map')).toContainText('Budapeste');
     const preview = page.frameLocator('[data-testid="book-preview"]');
     await expect(preview.getByRole('heading', { level: 1 })).toHaveText('Nossa viagem à Hungria & além');
 
@@ -236,5 +241,104 @@ test.describe('Livro de Bordo', () => {
     await book.emulateMedia({ media: 'print' });
     expect(await drawn()).toBe(1);
     await reader.close();
+  });
+
+  test('o mapa de ruas usa o mapa baixado, sem internet, e a trilha só entra se pedida', async ({
+    page,
+    context,
+  }, testInfo) => {
+    await mockPlacePhotos(page);
+    await publishTestMap(page);
+    await page.goto('/');
+    await page.getByTestId('home-load-demo-btn').click();
+    await expect(page).toHaveURL(/\/trips\//);
+    const tripUrl = new URL(page.url()).pathname;
+    await page.goto(`${tripUrl}/offline-maps`);
+    await page.getByTestId('download-city-Budapeste').click();
+    await expect(page.getByTestId('offline-ready-Budapeste')).toBeVisible();
+
+    await page.goto(`${tripUrl}/today`);
+    await page.getByTestId('today-simulate-date-input').fill('2027-04-26');
+    const nextStop = page.getByTestId('today-next-stop-title');
+    await expect(nextStop).toContainText('Parlamento da Hungria');
+    await page.getByTestId('simulate-track-btn').click();
+    await expect(page.locator('[data-testid^="captured-step-"]').first()).toBeVisible();
+    await page.getByTestId('today-next-stop-done-btn').click();
+    await expect(nextStop).not.toContainText('Parlamento da Hungria');
+    const second = await nextStop.innerText();
+    await page.getByTestId('today-next-stop-done-btn').click();
+    await expect(nextStop.filter({ hasText: second })).toHaveCount(0);
+
+    await page.goto(`${tripUrl}/book`);
+    await expect(page.getByTestId('book-city-maps')).toBeChecked();
+    await expect(page.getByTestId('book-show-trail')).not.toBeChecked();
+    await context.setOffline(true);
+    await page.getByTestId('book-build-btn').click();
+    await expect(page.getByTestId('book-ready')).toBeVisible();
+    await expect(page.getByTestId('book-cities-without-map')).toHaveCount(0);
+
+    const preview = page.frameLocator('[data-testid="book-preview"]');
+    const streets = preview.locator('.city-map');
+    await expect(streets.getByRole('img', { name: /Mapa de ruas de Budapeste/ })).toHaveAttribute(
+      'width',
+      '600',
+    );
+    await expect(streets).toContainText('OpenStreetMap');
+    await expect(streets.locator('.trail')).toHaveCount(0);
+    const pinCount = await streets.locator('.place').count();
+    expect(pinCount).toBeGreaterThanOrEqual(2);
+    await expect(preview.locator('.pin').first()).toHaveText('1');
+    // Ruas de verdade, e não um fundo liso
+    const colors = await streets.locator('img').evaluate(async (node) => {
+      const image = node as HTMLImageElement;
+      await image.decode();
+      const canvas = document.createElement('canvas');
+      canvas.width = image.naturalWidth;
+      canvas.height = image.naturalHeight;
+      const pen = canvas.getContext('2d')!;
+      pen.drawImage(image, 0, 0);
+      const { data } = pen.getImageData(0, 0, canvas.width, canvas.height);
+      const seen = new Set<number>();
+      for (let i = 0; i < data.length; i += 4) {
+        seen.add(((data[i]! >> 4) << 8) | ((data[i + 1]! >> 4) << 4) | (data[i + 2]! >> 4));
+      }
+      return { width: canvas.width, count: seen.size };
+    });
+    expect(colors.width).toBe(1200);
+    expect(colors.count).toBeGreaterThan(20);
+
+    await page.getByTestId('book-show-trail').check();
+    await page.getByTestId('book-build-btn').click();
+    await expect(streets.locator('.trail')).toHaveCount(1);
+    await streets.locator('img').evaluate((image) => (image as HTMLImageElement).decode());
+    await page.waitForTimeout(500);
+    await streets.screenshot({ path: `${SCREENSHOT_DIR}/livro-ruas-${testInfo.project.name}.png` });
+
+    await page.getByTestId('book-city-maps').uncheck();
+    await expect(page.getByTestId('book-show-trail')).toHaveCount(0);
+    await page.getByTestId('book-build-btn').click();
+    await expect(page.getByTestId('book-ready')).toBeVisible();
+    await expect(streets).toHaveCount(0);
+  });
+
+  test('quando a viagem acaba, o livro ganha destaque', async ({ page }, testInfo) => {
+    await mockPlacePhotos(page);
+    await page.clock.setFixedTime(new Date('2027-05-20T12:00:00'));
+    await page.goto('/');
+    await page.getByTestId('home-load-demo-btn').click();
+    await expect(page).toHaveURL(/\/trips\//);
+    const tripUrl = new URL(page.url()).pathname;
+    for (const screen of ['today', 'overview']) {
+      await page.goto(`${tripUrl}/${screen}`);
+      const card = page.getByTestId('book-card');
+      await expect(card).toHaveCount(1);
+      await expect(card).toHaveAttribute('data-highlighted', 'true');
+      await expect(card).toBeInViewport();
+      await page.screenshot({
+        path: `${SCREENSHOT_DIR}/livro-convite-${screen}-${testInfo.project.name}.png`,
+      });
+    }
+    await page.getByTestId('book-card').getByRole('link').click();
+    await expect(page).toHaveURL(/\/book$/);
   });
 });

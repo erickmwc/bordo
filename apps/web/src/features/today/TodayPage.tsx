@@ -47,7 +47,8 @@ import type { TravelerOption } from '@/features/expenses/CurrencyWalletTab';
 import { ExpenseFormModal } from '@/features/expenses/ExpenseModals';
 import { RainyDayModal } from '@/features/itinerary/RainyDayModal';
 import { rainyPlanBKey, revertRainyPlanB } from '@/features/itinerary/rainyPlanStore';
-import { useToday } from '@/lib/useToday';
+import { useIsTripOver, useToday } from '@/lib/useToday';
+import { BookInviteCard } from '@/features/book/BookInviteCard';
 import { TripShellLayout } from '@/features/itinerary/TripShellLayout';
 import {
   DEFAULT_MANUAL_EUR_RATES,
@@ -92,6 +93,7 @@ export function TodayPage() {
 
   const profile = useLiveQuery(() => db.users.get('local-primary-profile'));
   const trip = useLiveQuery(() => db.trips.get(tripId), [tripId]);
+  const isTripOver = useIsTripOver(trip);
   const tripMembers = useLiveQuery(
     () =>
       db.trip_members
@@ -415,6 +417,8 @@ export function TodayPage() {
   return (
     <TripShellLayout tripId={trip.id} tripTitle={trip.title} alertCount={alertCount}>
       <div className="mx-auto w-full max-w-5xl px-4 py-5 sm:px-6 space-y-6">
+        {isTripOver && <BookInviteCard trip={trip} highlighted />}
+
         {/* Cabeçalho do Modo Hoje + Seletor Simular Data */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
           <div className="space-y-1">

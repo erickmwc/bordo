@@ -48,6 +48,18 @@ main{max-width:60rem;margin:0 auto;padding:0 1.5rem}
 .chapter{padding-top:5rem}
 .chapter>header{padding-bottom:1.25rem;border-bottom:3px solid #d9643a}
 .chapter h2{font-size:clamp(2rem,6vw,3.25rem)}
+.city-map{max-width:44rem;margin:2rem 0 0}
+.city-map div{position:relative}
+.city-map img{width:100%;height:auto;border-radius:.6rem;background:#e4dccb}
+.city-map svg{position:absolute;inset:0;width:100%;height:100%;overflow:hidden}
+.trail,.trail-edge{fill:none;stroke-linejoin:round;stroke-linecap:round}
+.trail-edge{stroke:#fffdf8;stroke-width:5;stroke-opacity:.8}
+.trail{stroke:#a8431f;stroke-width:2.4}
+.leader{stroke:#1f7a6f;stroke-width:1.5}
+.spot{fill:#1f7a6f}
+.place{fill:#1f7a6f;stroke:#fffdf8;stroke-width:1.8}
+.place-number{fill:#fffdf8;font-size:15px;font-weight:700;text-anchor:middle}
+.pin{display:inline-block;min-width:1.7em;margin-right:.15em;padding:0 .4em;border-radius:1em;background:#1f7a6f;color:#fffdf8;font:700 .8rem/1.7 'Bordo Sans',system-ui,sans-serif;text-align:center;vertical-align:.12em}
 .day{margin-top:3rem}
 .day h3{font-size:1.6rem;margin-bottom:.9rem}
 .note{max-width:42rem}
@@ -83,13 +95,13 @@ footer{margin-top:6rem;padding:2rem 1.5rem 3rem;text-align:center;font-size:.85r
 @keyframes show-s{from{opacity:0;transform:scale(.4)}}
 @keyframes show-a{from{opacity:0;transform:scale(.4)}}
 @keyframes show-b{from{opacity:0;transform:scale(.4)}}
-@media (max-width:40rem){.route{margin-left:-1.5rem;margin-right:-1.5rem}.route svg{border-radius:0}body{font-size:16px}.step{padding-left:1rem}.photos figure{flex-basis:calc(var(--r)*9rem)}}
+@media (max-width:40rem){.route{margin-left:-1.5rem;margin-right:-1.5rem}.route svg{border-radius:0}.city-map{margin-left:-1.5rem;margin-right:-1.5rem}.city-map img{border-radius:0}.city-map figcaption{padding:0 1.5rem}body{font-size:16px}.step{padding-left:1rem}.photos figure{flex-basis:calc(var(--r)*9rem)}}
 @page{size:A4 portrait;margin:18mm 16mm 20mm;@bottom-center{content:counter(page);font:9pt 'Bordo Sans',sans-serif;color:#4b5d64}}
 @page:first{margin:0;@bottom-center{content:none}}
 @media print{
 body{background:#fff;font-size:10.5pt;line-height:1.55;orphans:3;widows:3}
 main{max-width:none;padding:0}
-.cover,.route svg,.stop rect{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.cover,.route svg,.stop rect,.city-map svg,.pin{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .cover{height:100vh;min-height:0;break-after:page}
 .cover-text{max-width:none;padding:22mm 16mm}
 .cover h1{font-size:40pt}
@@ -104,6 +116,8 @@ main{max-width:none;padding:0}
 .chapter{break-before:page;padding-top:0}
 .chapter h2{font-size:30pt}
 .chapter>header,.day>header,.day h3,.step h4,.stops h4,.more-photos,.time{break-after:avoid;break-inside:avoid}
+.city-map{max-width:150mm;margin:6mm 0 0;break-inside:avoid}
+.pin{font-size:8pt}
 .day{margin-top:9mm}
 .day h3{font-size:17pt}
 .note{max-width:none}

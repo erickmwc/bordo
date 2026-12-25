@@ -7,6 +7,7 @@ import {
   collectBookDays,
   formatBytes,
   photosOfBookDay,
+  planCityMap,
   type BookSettings,
   type BookSource,
 } from '@bordo/core';
@@ -98,8 +99,9 @@ function BookEditor({
           .flatMap((c) => c.days)
           .flatMap(photosOfBookDay)
           .map((p) => photosById.get(p.id)!.fileSize),
+        settings.cityMaps ? book.chapters.filter((c) => planCityMap(c)).length : 0,
       ),
-    [book, photosById],
+    [book, photosById, settings.cityMaps],
   );
 
   const change = (changes: Partial<BookSettings>) => {
@@ -238,6 +240,37 @@ function BookEditor({
           </Card>
 
           <Card>
+            <CardHeader>
+              <CardTitle>{t('book.maps.title')}</CardTitle>
+              <CardDescription>{t('book.maps.hint')}</CardDescription>
+            </CardHeader>
+            <CardContent className="space-y-1">
+              <label className="flex min-h-11 cursor-pointer items-center gap-3 text-sm text-ink">
+                <input
+                  type="checkbox"
+                  checked={settings.cityMaps}
+                  onChange={(e) => change({ cityMaps: e.target.checked })}
+                  className="h-5 w-5 shrink-0 accent-terracotta"
+                  data-testid="book-city-maps"
+                />
+                {t('book.maps.cityMaps')}
+              </label>
+              {settings.cityMaps && source.trackPoints.some((p) => !p.deletedAt) && (
+                <label className="flex min-h-11 cursor-pointer items-center gap-3 text-sm text-ink">
+                  <input
+                    type="checkbox"
+                    checked={settings.showTrail}
+                    onChange={(e) => change({ showTrail: e.target.checked })}
+                    className="h-5 w-5 shrink-0 accent-terracotta"
+                    data-testid="book-show-trail"
+                  />
+                  {t('book.maps.trail')}
+                </label>
+              )}
+            </CardContent>
+          </Card>
+
+          <Card>
             <CardContent className="space-y-4 pt-5">
               <p className="flex items-start gap-2.5 text-sm text-ink-muted">
                 <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-seagreen" />
@@ -298,6 +331,11 @@ function BookEditor({
                         count: status.file.unreadablePhotos.length,
                         names: status.file.unreadablePhotos.join(', '),
                       })}
+                    </p>
+                  )}
+                  {status.file.citiesWithoutMap.length > 0 && (
+                    <p className="text-sm text-ink-muted" data-testid="book-cities-without-map">
+                      {t('book.maps.missing', { cities: status.file.citiesWithoutMap.join(', ') })}
                     </p>
                   )}
                   {status.file.mapMissing && (

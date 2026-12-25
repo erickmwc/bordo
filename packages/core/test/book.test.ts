@@ -6,6 +6,7 @@ import {
   createSyncMetadata,
   DEFAULT_BOOK_SETTINGS,
   parseBookSettings,
+  planCityMap,
   printedPhotoSides,
   renderTripBook,
   splitPhotoRows,
@@ -15,6 +16,7 @@ import {
   type DayNote,
   type Destination,
   type ItineraryItem,
+  type Place,
   type TrackPoint,
   type Trip,
   type TripPhoto,
@@ -141,6 +143,7 @@ const source = (changes: Partial<BookSource> = {}): BookSource => ({
   steps: [],
   photos: [],
   items: [],
+  places: [],
   trackPoints: [],
   today: '2027-05-30',
   ...changes,
@@ -161,6 +164,7 @@ function renderAsText(
     fontCss: '',
     photoSizes: new Map(),
     world,
+    cityMaps: new Map(),
     generatedOn: '2027-05-30',
   })
     .map((part) => (typeof part === 'string' ? part : `[foto:${part.photoId}]`))
@@ -181,7 +185,7 @@ describe('Livro de Bordo — o que entra', () => {
       }),
     );
     expect(days.map((d) => d.date)).toEqual(['2027-04-17', '2027-04-18']);
-    expect(days[1]).toMatchObject({ dayNumber: 2, stops: ['Museu'] });
+    expect(days[1]).toMatchObject({ dayNumber: 2, stops: [{ title: 'Museu' }] });
   });
 
   it('não repete a parada feita que já virou passo', () => {
@@ -195,7 +199,7 @@ describe('Livro de Bordo — o que entra', () => {
         ],
       }),
     );
-    expect(day!.stops).toEqual(['Café']);
+    expect(day!.stops.map((s) => s.title)).toEqual(['Café']);
   });
 
   it('põe a foto no passo dela, na ordem da câmera, e solta quando o passo foi apagado', () => {
@@ -346,6 +350,7 @@ const chapter = (cityName: string | null, lat = 0, lng = 0): BookChapter => ({
   cityName,
   countryCode: cityName && 'RS',
   location: cityName ? { lat, lng } : null,
+  trail: [],
   days: [],
 });
 
@@ -458,5 +463,123 @@ describe('Livro de Bordo — impressão em A4', () => {
     expect(shared).toBeCloseTo(87, 0);
     // Em pé, o lado maior é a altura, e nunca passa do limite da linha
     expect(printedPhotoSides(source1(1), sizesOf([portrait])).get('f0')).toBeLessThanOrEqual(110);
+  });
+});
+
+describe('Livro de Bordo — mapa de ruas da cidade', () => {
+  const place = (id: string, lat: number, lng: number) => ({ ...meta(id), lat, lng }) as Place;
+  const chapterOf = (changes: Partial<BookSource>, choices: Partial<BookSettings> = {}) =>
+    buildTripBook(source({ destinations: [belgrado], ...changes }), settings(choices)).chapters[0]!;
+
+  it('numera os lugares na ordem do capítulo e repete o número ao voltar ao mesmo lugar', () => {
+    const view = planCityMap(
+      chapterOf({
+        steps: [
+          step('hotel', { title: 'Hotel', centerLat: 44.815, centerLng: 20.46 }),
+          step('forte', { startedAt: '2027-04-18T12:00:00.000+02:00' }),
+          step('volta', {
+            title: 'Hotel',
+            centerLat: 44.8155,
+            centerLng: 20.4605,
+            startedAt: '2027-04-18T20:00:00.000+02:00',
+          }),
+        ],
+        items: [
+          item('museu', { status: 'done', placeId: 'm' }),
+          item('sem-lugar', { status: 'done' }),
+        ],
+        places: [place('m', 44.8, 20.47)],
+      }),
+    )!;
+    expect([...view.numbers]).toEqual([
+      ['hotel', 1],
+      ['forte', 2],
+      ['volta', 1],
+      ['museu', 3],
+    ]);
+    expect(view.pins).toHaveLength(3);
+    for (const pin of view.pins) {
+      expect(pin.x).toBeGreaterThan(0);
+      expect(pin.x).toBeLessThan(view.width);
+      expect(pin.y).toBeGreaterThan(0);
+      expect(pin.y).toBeLessThan(view.height);
+    }
+    expect(view.center.lat).toBeCloseTo(44.81, 1);
+    expect(view.center.lng).toBeCloseTo(20.46, 1);
+  });
+
+  it('deixa um bate-volta distante fora do mapa, sem perder a cidade', () => {
+    const view = planCityMap(
+      chapterOf({
+        steps: [
+          step('a'),
+          step('b', { title: 'Praça', centerLat: 44.816 }),
+          step('longe', { title: 'Novi Sad', centerLat: 45.25, centerLng: 19.85 }),
+        ],
+      }),
+    )!;
+    expect(view.numbers.has('longe')).toBe(false);
+    expect(view.zoom).toBeGreaterThan(12);
+  });
+
+  it('separa os números de lugares vizinhos', () => {
+    const view = planCityMap(
+      chapterOf({
+        steps: Array.from({ length: 12 }, (_, i) =>
+          step(`v${i}`, { title: `Loja ${i}`, centerLat: 44.82 + i * 0.0003 }),
+        ).concat(step('outro', { title: 'Ponte', centerLat: 44.78 })),
+      }),
+    )!;
+    for (const a of view.pins) {
+      for (const b of view.pins) {
+        if (a === b) continue;
+        expect(Math.hypot(a.labelX - b.labelX, a.labelY - b.labelY)).toBeGreaterThan(20);
+      }
+    }
+  });
+
+  it('só leva a trilha do GPS quando a pessoa pede, e a parte onde o sinal sumiu', () => {
+    const trackPoints = [44.81, 44.812, 44.814, 44.9, 44.902].map((lat, i) => ({
+      ...meta(`t${i}`),
+      tripId: TRIP_ID,
+      recordedAt: `2027-04-18T10:0${i}:00.000+02:00`,
+      lat,
+      lng: 20.46,
+      accuracyMeters: null,
+      altitudeMeters: null,
+      speedMps: null,
+      source: 'gps' as const,
+    }));
+    const steps = [step('a')];
+    expect(planCityMap(chapterOf({ steps, trackPoints }))!.trail).toBe('');
+    const trail = planCityMap(chapterOf({ steps, trackPoints }, { showTrail: true }))!.trail;
+    expect(trail.match(/M/g)).toHaveLength(2);
+  });
+
+  it('sem nenhum lugar conhecido, não há mapa', () => {
+    expect(planCityMap(chapterOf({ photos: [photo('a')] }))).toBeNull();
+  });
+
+  it('põe no livro os números do mapa, e nenhum número quando ele falta', () => {
+    const book = buildTripBook(
+      source({ steps: [step('a', { title: '<i>Forte</i>' })] }),
+      settings(),
+    );
+    const view = planCityMap(book.chapters[0]!)!;
+    const render = (cityMaps: Map<number, { view: typeof view; credit: string }>) =>
+      renderTripBook(book, {
+        text: (key) => key,
+        locale: 'pt-BR',
+        fontCss: '',
+        photoSizes: new Map(),
+        world: null,
+        cityMaps,
+        generatedOn: '2027-05-01',
+      });
+    const parts = render(new Map([[0, { view, credit: '© <OSM>' }]]));
+    expect(parts).toContainEqual({ cityMapOf: 0 });
+    const html = parts.filter((p) => typeof p === 'string').join('');
+    expect(html).toContain('<b class="pin">1</b> &lt;i&gt;Forte');
+    expect(render(new Map()).join('')).not.toContain('class="pin"');
   });
 });

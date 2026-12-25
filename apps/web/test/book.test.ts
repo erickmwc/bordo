@@ -27,7 +27,7 @@ describe('livro de bordo', () => {
 
   it('estima pelo tamanho reduzido, não pelo original', () => {
     const twoHundredCameraPhotos = Array.from({ length: 200 }, () => 6 * 1024 * 1024);
-    expect(estimateBookBytes(twoHundredCameraPhotos)).toBeLessThan(80 * 1024 * 1024);
+    expect(estimateBookBytes(twoHundredCameraPhotos, 5)).toBeLessThan(80 * 1024 * 1024);
   });
 
   it('desenha a rota de 2027 com os contornos de verdade, leve o bastante para o arquivo', () => {
@@ -43,6 +43,7 @@ describe('livro de bordo', () => {
         cityName,
         countryCode: null,
         location: { lat, lng },
+        trail: [],
         days: [],
       })),
       JSON.parse(world) as WorldTopology,

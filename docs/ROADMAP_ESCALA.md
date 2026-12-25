@@ -104,14 +104,14 @@ Lista viva de diferenciais exclusivos selecionados a partir da análise competit
   - **O que é:** botão **"Choveu? Plano B"** no **Roteiro** e no **Modo Hoje** (100% offline), com seletor **Agora / Tarde / Dia todo**. Valida dias de fechamento (ex.: museus fechados às segundas), protege reservas/ingressos pagos com aviso **"🔒 Mantido · Leve capa"**, nunca lota outro dia (guarda em "Para depois" se não couber), explica cada sugestão coberta em português claro (*"Coberto · a 6 min a pé · aberto até 18h"*), permite recusar/travar em 1 toque e deixa uma faixa fixa persistente **"☔ Plano B de chuva ativo · Voltar ao original"** que sobrevive a fechar o app e preserva edições posteriores.
   - **Por que supera os rivais:** nem Wanderlog nem TripProf ajustam o roteiro automaticamente por clima nem protegem contra museu fechado.
   - **Como funciona com custo R$ 0:** motor puro determinístico local (`packages/core/src/optimize/rainyDay.ts`) usando os dados de chuva e horários salvos em cada parada + pacotes offline.
-- [ ] **[Prioridade 3 · Esforço Médio a Alto] Livro de Bordo eterno (HTML único + PDF):**
+- [x] **[Prioridade 3 · Esforço Médio a Alto] Livro de Bordo eterno (HTML único + PDF):**
   - **O que é:** ao fim da viagem, o app gera um arquivo único e bonito (`.html` autocontido com mapa animado, fotos reduzidas, passos e textos do diário) que abre em qualquer navegador daqui a 20 anos — além da versão em PDF pronta para imprimir.
   - **Por que supera os rivais:** o Polarsteps vende livro impresso e o TripProf prende as memórias no servidor deles; aqui a lembrança é um arquivo eterno que pertence ao viajante.
   - **Como funciona com custo R$ 0:** tudo é montado localmente no aparelho, que reduz as fotos uma a uma; nada sobe para servidor.
   - [x] **Etapa 1 — Livro básico:** tela `Livro de Bordo` (pela Visão geral), escolha de dias, notas, fotos e capa, prévia e arquivo `.html` único com capa, números, capítulos por cidade, passos, textos e fotos.
   - [x] **Etapa 2 — Mapa animado:** rota entre as cidades sobre o contorno dos países, desenhada dentro do arquivo, sempre offline.
   - [x] **Etapa 3 — PDF:** páginas A4 numeradas, fotos nítidas para papel e nunca cortadas, pela impressão do navegador e, no APK, pela do Android (`BookPrinterPlugin.java`).
-  - [ ] **Etapa 4 — Acabamento:** mapa de ruas por cidade, trilha do GPS opcional e destaque no fim da viagem.
+  - [x] **Etapa 4 — Acabamento:** mapa de ruas por cidade com os lugares numerados (do mapa baixado ou da internet), trilha do GPS opcional, desligada por padrão, e destaque no Hoje e na Visão geral quando a viagem acaba.
 
 ### Prioridade 4
 - [ ] **[Prioridade 4 · Esforço Baixo] Prova do Modo Avião:**

@@ -53,6 +53,8 @@ export function useBookSource(tripId: string): {
       db.itinerary_items.where(ofTrip).toArray(),
       db.track_points.where(ofTrip).toArray(),
     ]);
+    const placeIds = new Set(items.map((i) => i.placeId).filter((id) => id !== null));
+    const places = await db.places.where('id').anyOf([...placeIds]).toArray();
     const storedFiles = new Set(
       await db.file_blobs
         .where('id')
@@ -61,7 +63,7 @@ export function useBookSource(tripId: string): {
     );
     const available = photos.filter((p) => storedFiles.has(p.blobId));
     return {
-      base: { trip, destinations, dayNotes, steps, photos: available, items, trackPoints },
+      base: { trip, destinations, dayNotes, steps, photos: available, items, places, trackPoints },
       missingPhotoCount: photos.length - available.length,
     };
   }, [tripId]);

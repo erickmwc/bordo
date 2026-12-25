@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { getTodayLocalDate } from '@bordo/core';
+import { getTodayLocalDate, type Trip } from '@bordo/core';
 
 /** Dia de hoje no relógio do aparelho; vira sozinho à meia-noite mesmo com o app aberto. */
 export function useToday(): string {
@@ -15,4 +15,9 @@ export function useToday(): string {
     };
   }, []);
   return today;
+}
+
+export function useIsTripOver(trip: Trip | null | undefined): boolean {
+  const today = useToday();
+  return Boolean(trip && today > trip.endDate);
 }

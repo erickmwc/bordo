@@ -9,6 +9,7 @@ export const PRINT_COVER_MAX_SIDE = 3000;
 const TYPICAL_PHOTO_BYTES = 250 * 1024;
 /** O texto base64 ocupa um terço a mais que o arquivo */
 const BASE64_GROWTH = 4 / 3;
+const CITY_MAP_BYTES = 200 * 1024;
 const BOOK_BASE_BYTES = 300 * 1024;
 
 export interface BookPhotoFile {
@@ -30,10 +31,13 @@ export function fitWithin(
   };
 }
 
-export function estimateBookBytes(originalPhotoSizes: readonly number[]): number {
+export function estimateBookBytes(
+  originalPhotoSizes: readonly number[],
+  cityMapCount: number,
+): number {
   return originalPhotoSizes.reduce(
     (sum, size) => sum + Math.min(size, TYPICAL_PHOTO_BYTES) * BASE64_GROWTH,
-    BOOK_BASE_BYTES,
+    BOOK_BASE_BYTES + cityMapCount * CITY_MAP_BYTES * BASE64_GROWTH,
   );
 }
 

@@ -1,5 +1,6 @@
 import { formatDistance } from '../intl/format.js';
 import type { BookChapter, BookDay, BookPhoto, TripBook } from './build.js';
+import { CITY_PIN_RADIUS, type CityMapView } from './cityMap.js';
 import {
   buildRouteMap,
   MAP_LABEL_SIZE,
@@ -15,7 +16,11 @@ import { BOOK_CSS } from './styles.js';
 export type BookText = (key: string, params?: Record<string, string | number>) => string;
 
 /** O arquivo sai em pedaços para as fotos nunca virarem um texto gigante na memória do celular. */
-export type BookPart = string | { photoId: string; cover?: boolean };
+export type BookPart = 
+  | string
+  | { photoId: string; cover?: boolean }
+  /** Imagem das ruas da cidade deste capítulo */
+  | { cityMapOf: number };
 
 export interface BookRenderOptions {
   text: BookText;
@@ -26,6 +31,8 @@ export interface BookRenderOptions {
   photoSizes: PhotoSizes;
   /** Contornos dos países; sem eles o livro sai sem o mapa da rota */
   world: WorldTopology | null;
+  /** Mapas de ruas prontos, pela posição do capítulo; os que faltam ficam de fora */
+  cityMaps: ReadonlyMap<number, { view: CityMapView; credit: string }>;
   /** YYYY-MM-DD */
   generatedOn: string;
 }
@@ -145,7 +152,33 @@ export function renderTripBook(book: TripBook, options: BookRenderOptions): Book
     add('</div>');
   };
 
-  const addDay = (day: BookDay) => {
+  const addCityMap = (index: number, chapter: BookChapter) => {
+    const map = options.cityMaps.get(index);
+    if (!map) return;
+    const { width, height, pins, trail } = map.view;
+    const city = chapter.cityName ?? text('onTheRoad');
+    add(
+      `<figure class="city-map"><div><img width="${width}" height="${height}" decoding="async" alt="${label('cityMapAlt', { city })}" src="`,
+      { cityMapOf: index },
+      `"><svg viewBox="0 0 ${width} ${height}" aria-hidden="true">`,
+      trail ? `<path class="trail-edge" d="${trail}"/><path class="trail" d="${trail}"/>` : '',
+      ...pins
+        .filter((p) => Math.hypot(p.x - p.labelX, p.y - p.labelY) > 3)
+        .map(
+          (p) =>
+            `<path class="leader" d="M${p.x} ${p.y}L${p.labelX} ${p.labelY}"/><circle class="spot" cx="${p.x}" cy="${p.y}" r="2.5"/>`,
+        ),
+      ...pins.map(
+        (p) =>
+          `<circle class="place" cx="${p.labelX}" cy="${p.labelY}" r="${CITY_PIN_RADIUS}"/><text class="place-number" x="${p.labelX}" y="${(p.labelY + 5.2).toFixed(1)}">${p.number}</text>`,
+      ),
+      `</svg></div><figcaption>${label('cityMapCaption', { credit: map.credit })}</figcaption></figure>`,
+    );
+  };
+
+  const addDay = (day: BookDay, numbers: ReadonlyMap<string, number> | undefined) => {
+    const pin = (id: string) =>
+      numbers?.has(id) ? `<b class="pin">${numbers.get(id)!}</b> ` : '';
     const date = formatBookDate(day.date, locale, {
       weekday: 'long',
       day: 'numeric',
@@ -162,7 +195,7 @@ export function renderTripBook(book: TripBook, options: BookRenderOptions): Book
       const time =
         step.startTime === step.endTime ? step.startTime : `${step.startTime}–${step.endTime}`;
       add(
-        `<article class="step"><p class="time">${escapeHtml(time)}</p><h4>${escapeHtml(step.title)}</h4>`,
+        `<article class="step"><p class="time">${escapeHtml(time)}</p><h4>${pin(step.id)}${escapeHtml(step.title)}</h4>`,
         step.note ? `<div class="note">${paragraphs(step.note)}</div>` : '',
       );
       addPhotos(step.photos, step.title);
@@ -172,7 +205,7 @@ export function renderTripBook(book: TripBook, options: BookRenderOptions): Book
       const heading = label(day.steps.length > 0 ? 'alsoVisited' : 'visited');
       add(
         `<div class="stops"><h4>${heading}</h4><ul>`,
-        ...day.stops.map((stop) => `<li>${escapeHtml(stop)}</li>`),
+        ...day.stops.map((stop) => `<li>${pin(stop.id)}${escapeHtml(stop.title)}</li>`),
         '</ul></div>',
       );
     }
@@ -253,7 +286,9 @@ export function renderTripBook(book: TripBook, options: BookRenderOptions): Book
       `<section class="chapter" id="c${i + 1}"><header><p class="eyebrow">${escapeHtml([country, chapterDates(chapter)].filter(Boolean).join(' · '))}</p>`,
       `<h2>${escapeHtml(chapterName(chapter))}</h2></header>`,
     );
-    chapter.days.forEach(addDay);
+    addCityMap(i, chapter);
+    const numbers = options.cityMaps.get(i)?.view.numbers;
+    chapter.days.forEach((day) => addDay(day, numbers));
     add('</section>\n');
   });
 

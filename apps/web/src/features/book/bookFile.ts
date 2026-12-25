@@ -7,11 +7,13 @@ import {
   buildTripBook,
   getTodayLocalDate,
   photosOfBookDay,
+  planCityMap,
   printedPhotoSides,
   renderTripBook,
   type BookSettings,
   type BookSource,
   type BookText,
+  type CityMapView,
   type WorldTopology,
 } from '@bordo/core';
 import { db } from '@/db/database';
@@ -23,6 +25,7 @@ import {
   PRINT_DPI,
   shrinkPhoto,
 } from './bookPhotos';
+import { renderStreetMap } from './streetMap';
 
 const LATIN_RANGE =
   'U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122';
@@ -78,6 +81,9 @@ export function bookFileName(title: string): string {
 /** `screen` é o arquivo para guardar; `print` leva as fotos no tamanho em que vão para o papel. */
 export type BookFormat = 'screen' | 'print';
 
+/** Pontos por pixel do mapa de ruas: nítido na tela do celular e no papel (300 dpi). */
+const MAP_PIXEL_RATIO = { screen: 2, print: 3.5 };
+
 export interface BookFile {
   format: BookFormat;
   blob: Blob;
@@ -86,6 +92,8 @@ export interface BookFile {
   unreadablePhotos: string[];
   /** Os contornos dos países ainda não estavam neste aparelho */
   mapMissing: boolean;
+  /** Cidades sem mapa de ruas, por falta de internet e de mapa baixado */
+  citiesWithoutMap: string[];
 }
 
 /**
@@ -161,6 +169,18 @@ export async function createBookFile(params: {
           (await shrinkPhoto(await originalOf(book.coverPhotoId), PRINT_COVER_MAX_SIDE)).blob,
         )
       : null;
+  const cityMaps = new Map<number, { view: CityMapView; credit: string; image: Blob }>();
+  const citiesWithoutMap = new Set<string>();
+  if (settings.cityMaps) {
+    for (const [index, chapter] of book.chapters.entries()) {
+      const view = planCityMap(chapter);
+      if (!view) continue;
+      const map = await renderStreetMap(view, MAP_PIXEL_RATIO[format], signal);
+      if (map) cityMaps.set(index, { view, credit: map.credit, image: await encode(map.blob) });
+      else citiesWithoutMap.add(chapter.cityName ?? text('onTheRoad'));
+    }
+  }
+
   const world = await loadWorld();
   const parts = renderTripBook(book, {
     text,
@@ -168,6 +188,7 @@ export async function createBookFile(params: {
     fontCss: await loadFontCss(),
     photoSizes,
     world,
+    cityMaps,
     generatedOn: getTodayLocalDate(),
   });
   signal.throwIfAborted();
@@ -177,6 +198,7 @@ export async function createBookFile(params: {
     blob: new Blob(
       parts.map((part) => {
         if (typeof part === 'string') return part;
+        if ('cityMapOf' in part) return cityMaps.get(part.cityMapOf)!.image;
         return part.cover && cover ? cover : encoded.get(part.photoId)!;
       }),
       { type: 'text/html;charset=utf-8' },
@@ -184,5 +206,6 @@ export async function createBookFile(params: {
     fileName: bookFileName(book.title),
     unreadablePhotos: [...unreadable].map((id) => photoById.get(id)!.fileName),
     mapMissing: !world,
+    citiesWithoutMap: [...citiesWithoutMap],
   };
 }

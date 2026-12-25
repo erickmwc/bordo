@@ -4,7 +4,6 @@ import {
   AlertTriangle,
   ArrowRight,
   BedDouble,
-  BookOpen,
   CheckCircle2,
   DownloadCloud,
   MapPin,
@@ -19,7 +18,9 @@ import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { db } from '@/db/database';
+import { BookInviteCard } from '@/features/book/BookInviteCard';
 import { TripShellLayout } from '@/features/itinerary/TripShellLayout';
+import { useIsTripOver } from '@/lib/useToday';
 import { findPackForDestination } from '@/map/offlinePacks';
 import { useTripWeather } from '@/weather/useTripWeather';
 import { TripWeatherCard } from '@/weather/WeatherViews';
@@ -106,6 +107,7 @@ export function OverviewPage() {
   }, [sortedDests, offlinePacks]);
 
   const weather = useTripWeather(trip, destinations);
+  const isTripOver = useIsTripOver(trip);
 
   const handleFixAlert = (alert: HealthAlert) => {
     if (alert.action.kind === 'open_reservations') {
@@ -148,6 +150,8 @@ export function OverviewPage() {
             <Link to={`/trips/${trip.id}`}>{t('nav.itinerary')}</Link>
           </Button>
         </div>
+
+        {isTripOver && <BookInviteCard trip={trip} highlighted />}
 
         {/* Cartões de resumo + Selo de Prontidão Offline */}
         <div className="grid gap-4 md:grid-cols-3">
@@ -298,20 +302,7 @@ export function OverviewPage() {
           </CardContent>
         </Card>
 
-        <Card data-testid="book-card">
-          <CardContent className="flex flex-col gap-4 pt-5 sm:flex-row sm:items-center sm:justify-between">
-            <div>
-              <CardTitle className="flex items-center gap-2">
-                <BookOpen className="h-5 w-5 text-terracotta" />
-                {t('book.title')}
-              </CardTitle>
-              <CardDescription className="mt-1">{t('book.card.description')}</CardDescription>
-            </div>
-            <Button variant="secondary" asChild className="shrink-0">
-              <Link to={`/trips/${trip.id}/book`}>{t('book.card.open')}</Link>
-            </Button>
-          </CardContent>
-        </Card>
+        {!isTripOver && <BookInviteCard trip={trip} highlighted={false} />}
       </div>
     </TripShellLayout>
   );

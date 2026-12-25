@@ -7,6 +7,7 @@ import type {
   DayNote,
   Destination,
   ItineraryItem,
+  Place,
   TrackPoint,
   Trip,
   TripPhoto,
@@ -24,6 +25,10 @@ const BookSettingsSchema = z.object({
   excludedPhotoIds: z.array(z.string()).catch([]),
   /** Dias que entram sem a nota: muitas são lembretes do planejamento, não diário */
   hiddenNoteDates: z.array(DateStringSchema).catch([]),
+  /** Mapa de ruas com os lugares de cada cidade */
+  cityMaps: z.boolean().catch(true),
+  /** Caminho do GPS no mapa de ruas. Só entra se a pessoa pedir: mostra cada rua por onde passou */
+  showTrail: z.boolean().catch(false),
 });
 export type BookSettings = z.infer<typeof BookSettingsSchema>;
 
@@ -47,6 +52,8 @@ export interface BookSource {
   /** Só as fotos cujo arquivo está neste aparelho */
   photos: readonly TripPhoto[];
   items: readonly ItineraryItem[];
+  /** Lugares do roteiro, para marcar no mapa as paradas feitas */
+  places: readonly Place[];
   trackPoints: readonly TrackPoint[];
   /** YYYY-MM-DD no relógio do aparelho */
   today: string;
@@ -64,7 +71,14 @@ export interface BookStep {
   note: string;
   startTime: string;
   endTime: string;
+  location: Coordinates;
   photos: BookPhoto[];
+}
+
+export interface BookStop {
+  id: string;
+  title: string;
+  location: Coordinates | null;
 }
 
 export interface BookDay {
@@ -76,7 +90,7 @@ export interface BookDay {
   note: string;
   steps: BookStep[];
   /** Paradas marcadas como feitas que nenhum passo registrou */
-  stops: string[];
+  stops: BookStop[];
   /** Fotos do dia sem passo */
   photos: BookPhoto[];
 }
@@ -87,6 +101,8 @@ export interface BookChapter {
   countryCode: string | null;
   /** Centro da cidade, para o mapa da rota */
   location: Coordinates | null;
+  /** Trechos do GPS nestes dias; vazio quando o viajante não pediu a trilha */
+  trail: Coordinates[][];
   days: BookDay[];
 }
 
@@ -185,6 +201,7 @@ export function collectBookDays(source: BookSource): BookDay[] {
     ),
     (i) => i.date!,
   );
+  const placeById = new Map(source.places.map((p) => [p.id, p]));
   const notesByDate = groupBy(source.dayNotes.filter(isActive), (n) => n.date);
 
   const dates = new Set([
@@ -206,7 +223,14 @@ export function collectBookDays(source: BookSource): BookDay[] {
     const stops = (doneByDate.get(date) ?? [])
       .filter((i) => !recordedItems.has(i.id) && !(i.placeId && recordedPlaces.has(i.placeId)))
       .sort((a, b) => (a.orderKey < b.orderKey ? -1 : 1))
-      .map((i) => i.title);
+      .map((i) => {
+        const place = i.placeId ? placeById.get(i.placeId) : undefined;
+        return {
+          id: i.id,
+          title: i.title,
+          location: place ? { lat: place.lat, lng: place.lng } : null,
+        };
+      });
     const notes = notesByDate.get(date) ?? [];
     const title = notes.map((n) => n.title?.trim()).find(Boolean) ?? '';
     const note = notes
@@ -236,6 +260,7 @@ export function collectBookDays(source: BookSource): BookDay[] {
         note: s.note.trim(),
         startTime: getLocalTimeFromIso(s.startedAt),
         endTime: getLocalTimeFromIso(s.endedAt),
+        location: { lat: s.centerLat, lng: s.centerLng },
         photos: (photosByStep.get(s.id) ?? []).map(toBookPhoto),
       })),
       stops,
@@ -249,11 +274,12 @@ export function photosOfBookDay(day: BookDay): BookPhoto[] {
   return [...day.steps.flatMap((s) => s.photos), ...day.photos];
 }
 
-function recordedDistanceKm(
+/** Caminho gravado nestes dias, partido onde o GPS ficou desligado ou houve voo. */
+function recordedTrail(
   trackPoints: readonly TrackPoint[],
   dates: ReadonlySet<string>,
   includeSimulated: boolean,
-): number {
+): Coordinates[][] {
   const points = trackPoints
     .filter(
       (p) =>
@@ -262,12 +288,20 @@ function recordedDistanceKm(
         dates.has(getLocalDateFromIso(p.recordedAt)),
     )
     .sort((a, b) => compareInstants(a.recordedAt, b.recordedAt));
-  let total = 0;
-  for (let i = 1; i < points.length; i += 1) {
-    const km = haversineKm(points[i - 1]!, points[i]!);
-    if (km <= MAX_RECORDED_JUMP_KM) total += km;
+  const segments: Coordinates[][] = [];
+  for (const { lat, lng } of points) {
+    const segment = segments.at(-1);
+    const point = { lat, lng };
+    if (segment && haversineKm(segment.at(-1)!, point) <= MAX_RECORDED_JUMP_KM) segment.push(point);
+    else segments.push([point]);
   }
-  return total;
+  return segments;
+}
+
+function trailLengthKm(segments: readonly Coordinates[][]): number {
+  return segments
+    .flatMap((points) => points.slice(1).map((point, i) => haversineKm(points[i]!, point)))
+    .reduce((sum, km) => sum + km, 0);
 }
 
 /** Monta o livro com as escolhas do viajante. Os números contam só o que ficou nele. */
@@ -298,11 +332,18 @@ export function buildTripBook(source: BookSource, settings: BookSettings): TripB
         cityName: day.destination?.name ?? null,
         countryCode: day.destination?.countryCode ?? null,
         location: day.destination ? { lat: day.destination.lat, lng: day.destination.lng } : null,
+        trail: [],
         days: [],
       });
       openChapterId = id;
     }
     chapters.at(-1)!.days.push(day);
+  }
+
+  const trailOf = (dates: readonly BookDay[]) =>
+    recordedTrail(source.trackPoints, new Set(dates.map((d) => d.date)), source.trip.isDemo);
+  if (settings.showTrail) {
+    for (const chapter of chapters) chapter.trail = trailOf(chapter.days);
   }
 
   const photoIds = days.flatMap(photosOfBookDay).map((p) => p.id);
@@ -330,11 +371,7 @@ export function buildTripBook(source: BookSource, settings: BookSettings): TripB
       countries: countries.size,
       steps: days.reduce((sum, day) => sum + day.steps.length + day.stops.length, 0),
       photos: photoIds.length,
-      distanceKm: recordedDistanceKm(
-        source.trackPoints,
-        new Set(days.map((d) => d.date)),
-        source.trip.isDemo,
-      ),
+      distanceKm: trailLengthKm(trailOf(days)),
     },
   };
 }
