@@ -240,6 +240,9 @@ function BookEditor({
                       })}
                     </p>
                   )}
+                  {status.file.mapMissing && (
+                    <p className="text-sm text-ink-muted">{t('book.mapMissing')}</p>
+                  )}
                 </div>
               ) : (
                 <div className="flex flex-wrap items-center gap-3">

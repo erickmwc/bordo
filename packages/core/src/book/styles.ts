@@ -23,9 +23,24 @@ main{max-width:60rem;margin:0 auto;padding:0 1.5rem}
 .stats{display:flex;flex-wrap:wrap;gap:1.25rem 2.5rem;list-style:none;margin:3.5rem 0;padding:1.75rem 0;border:solid #cfc4ae;border-width:1px 0}
 .stats strong{display:block;font:700 2rem/1.1 'Bordo Serif',Georgia,serif;color:#1f7a6f}
 .stats span{font-size:.88rem;color:#4b5d64}
+.route{position:relative;max-width:44rem;margin:0 auto 4rem;view-timeline-name:--route}
+.route svg{display:block;width:100%;height:auto;border-radius:.6rem;background:#cfe0e0}
+.route input{position:absolute;bottom:1rem;left:50%;width:1px;height:1px;margin:0;opacity:0}
+.land{fill:#fffdf8;stroke:#cfc4ae;stroke-width:1;stroke-linejoin:round;fill-rule:evenodd}
+.land.visited{fill:#f4d5c5;stroke:#d9a58c}
+.leg{fill:none;stroke:#a8431f;stroke-width:3.5;stroke-linecap:round;stroke-dasharray:1}
+.stop{transform-box:view-box}
+.stop rect{fill:#1c2a30;stroke:#fffdf8;stroke-width:2}
+.number{fill:#fffdf8;font-size:15px;font-weight:700;text-anchor:middle}
+.name{fill:#1c2a30;font-weight:650;paint-order:stroke;stroke:#fffdf8;stroke-width:5px;stroke-linejoin:round}
+.replay{display:none;width:max-content;margin:.9rem auto 0;padding:.55rem 1.1rem;border:1px solid #a8431f;border-radius:2rem;color:#a8431f;font-size:.92rem;font-weight:600;cursor:pointer}
+.replay:hover{background:#a8431f;color:#fffdf8}
+.route figcaption{text-align:center;font-size:.78rem}
 .contents h2{font-size:1.5rem;margin-bottom:1rem}
 .contents ol{list-style:none;margin:0;padding:0}
 .contents a{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:.7rem 0;border-bottom:1px solid #e4dccb;color:inherit;text-decoration:none}
+.contents b{flex-shrink:0;min-width:1.6rem;font-variant-numeric:tabular-nums;color:#a8431f}
+.contents a span{flex:1}
 .contents a:hover span,.contents a:focus-visible span{color:#a8431f;text-decoration:underline}
 .contents small{flex-shrink:0;color:#4b5d64}
 .chapter{padding-top:5rem}
@@ -46,6 +61,25 @@ main{max-width:60rem;margin:0 auto;padding:0 1.5rem}
 .photos img{width:100%;height:auto;border-radius:.4rem;background:#e4dccb}
 figcaption{margin-top:.4rem;font-size:.88rem;line-height:1.45;color:#4b5d64}
 footer{margin-top:6rem;padding:2rem 1.5rem 3rem;text-align:center;font-size:.85rem;color:#4b5d64}
-@media (max-width:40rem){body{font-size:16px}.step{padding-left:1rem}.photos figure{flex-basis:calc(var(--r)*9rem)}}
-@media print{.cover{min-height:100vh}h2,h3,h4,.time{break-after:avoid}figure{break-inside:avoid}.chapter{break-before:page;padding-top:0}}
+@media screen and (prefers-reduced-motion:no-preference){
+#r0:checked~[for=r1],#r2:checked~[for=r1],#r1:checked~[for=r2]{display:block}
+.route input:focus-visible~.replay{outline:3px solid #2a9d8f;outline-offset:2px}
+@supports (animation-timeline:view()) and (animation-range:contain 0% contain 50%){
+#r0:checked~svg .leg{animation:draw-s 1s linear both;animation-timeline:--route;animation-range:contain calc(var(--i)/var(--n)*55%) contain calc((var(--i) + 1)/var(--n)*55%)}
+#r0:checked~svg .stop[style]{animation:show-s 1s linear both;animation-timeline:--route;animation-range:contain calc(var(--i)/var(--n)*55%) contain calc((var(--i) + .2)/var(--n)*55%)}
+}
+#r1:checked~svg .leg{animation:draw-a var(--t) ease-in-out calc(var(--i)*var(--t)) both}
+#r2:checked~svg .leg{animation:draw-b var(--t) ease-in-out calc(var(--i)*var(--t)) both}
+#r1:checked~svg .stop[style]{animation:show-a .3s ease-out calc(var(--i)*var(--t)) both}
+#r2:checked~svg .stop[style]{animation:show-b .3s ease-out calc(var(--i)*var(--t)) both}
+}
+.route{--t:min(1.3s,calc(12s/var(--n)))}
+@keyframes draw-s{from{stroke-dashoffset:1;opacity:0}1%{opacity:1}to{stroke-dashoffset:0}}
+@keyframes draw-a{from{stroke-dashoffset:1;opacity:0}1%{opacity:1}to{stroke-dashoffset:0}}
+@keyframes draw-b{from{stroke-dashoffset:1;opacity:0}1%{opacity:1}to{stroke-dashoffset:0}}
+@keyframes show-s{from{opacity:0;transform:scale(.4)}}
+@keyframes show-a{from{opacity:0;transform:scale(.4)}}
+@keyframes show-b{from{opacity:0;transform:scale(.4)}}
+@media (max-width:40rem){.route{margin-left:-1.5rem;margin-right:-1.5rem}.route svg{border-radius:0}body{font-size:16px}.step{padding-left:1rem}.photos figure{flex-basis:calc(var(--r)*9rem)}}
+@media print{.route{break-inside:avoid}.cover{min-height:100vh}h2,h3,h4,.time{break-after:avoid}figure{break-inside:avoid}.chapter{break-before:page;padding-top:0}}
 `;

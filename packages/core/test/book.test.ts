@@ -1,11 +1,13 @@
 import { describe, expect, it } from 'vitest';
 import {
+  buildRouteMap,
   buildTripBook,
   collectBookDays,
   createSyncMetadata,
   DEFAULT_BOOK_SETTINGS,
   parseBookSettings,
   renderTripBook,
+  type BookChapter,
   type BookSettings,
   type BookSource,
   type DayNote,
@@ -15,6 +17,7 @@ import {
   type Trip,
   type TripPhoto,
   type TripStep,
+  type WorldTopology,
 } from '../src/index.js';
 
 const TRIP_ID = 'viagem';
@@ -146,12 +149,16 @@ const settings = (changes: Partial<BookSettings> = {}): BookSettings => ({
   ...changes,
 });
 
-function renderAsText(book: ReturnType<typeof buildTripBook>): string {
+function renderAsText(
+  book: ReturnType<typeof buildTripBook>,
+  world: WorldTopology | null = null,
+): string {
   return renderTripBook(book, {
     text: (key, params) => `${key}${params ? JSON.stringify(params) : ''}`,
     locale: 'pt-BR',
     fontCss: '',
     photoSizes: new Map(),
+    world,
     generatedOn: '2027-05-30',
   })
     .map((part) => (typeof part === 'string' ? part : `[foto:${part.photoId}]`))
@@ -312,5 +319,103 @@ describe('Livro de Bordo — arquivo', () => {
     expect(html).toContain("default-src 'none'");
     expect(html).toContain('<p>Linha 1<br>Linha 2</p><p>Outro parágrafo</p>');
     expect(html).not.toMatch(/<script|https?:\/\/|<link/);
+  });
+});
+
+/** Dois países quadrados, lado a lado, com a fronteira em comum no meridiano 20. */
+const twoCountries: WorldTopology = {
+  transform: { scale: [1, 1], translate: [0, 0] },
+  arcs: [
+    [[20, 40], [0, 15]],
+    [[20, 55], [-15, 0], [0, -15], [15, 0]],
+    [[20, 55], [15, 0], [0, -15], [-15, 0]],
+  ],
+  objects: {
+    countries: {
+      geometries: [
+        { type: 'Polygon', arcs: [[0, 1]] },
+        { type: 'MultiPolygon', arcs: [[[0, 2]]] },
+      ],
+    },
+  },
+};
+
+const chapter = (cityName: string | null, lat = 0, lng = 0): BookChapter => ({
+  cityName,
+  countryCode: cityName && 'RS',
+  location: cityName ? { lat, lng } : null,
+  days: [],
+});
+
+describe('Livro de Bordo — mapa da rota', () => {
+  it('liga as cidades na ordem do livro e junta as visitas repetidas', () => {
+    const map = buildRouteMap(
+      [
+        chapter('Praga', 50, 14.4),
+        chapter(null),
+        chapter('Viena', 48.2, 16.4),
+        chapter('Praga', 50, 14.4),
+      ],
+      twoCountries,
+    )!;
+    expect(map.stops.map((s) => [s.name, s.chapters])).toEqual([
+      ['Praga', [1, 4]],
+      ['Viena', [3]],
+    ]);
+    expect(map.legs.map((l) => [l.from, l.to])).toEqual([[0, 1], [1, 0]]);
+    // Ida e volta em curvas diferentes
+    expect(map.legs[0]!.path).not.toBe(map.legs[1]!.path);
+    for (const stop of map.stops) {
+      expect(stop.x).toBeGreaterThan(0);
+      expect(stop.x).toBeLessThan(map.width);
+      expect(stop.y).toBeGreaterThan(0);
+      expect(stop.y).toBeLessThan(map.height);
+    }
+    // Norte em cima, leste à direita
+    expect(map.stops[0]!.y).toBeLessThan(map.stops[1]!.y);
+    expect(map.stops[0]!.x).toBeLessThan(map.stops[1]!.x);
+  });
+
+  it('pinta o país visitado, mesmo com a cidade caindo um pouco no mar', () => {
+    const inland = buildRouteMap([chapter('A', 47, 18)], twoCountries)!;
+    expect(inland.visited).toMatch(/^M/);
+    expect(inland.land).toMatch(/^M/);
+    const coast = buildRouteMap([chapter('A', 47, 4.8)], twoCountries)!;
+    expect(coast.visited).toMatch(/^M/);
+    const openSea = buildRouteMap([chapter('A', 47, 2)], twoCountries)!;
+    expect(openSea.visited).toBe('');
+  });
+
+  it('cruza o Pacífico pelo lado curto', () => {
+    const map = buildRouteMap([chapter('Tóquio', 35, 140), chapter('Los Angeles', 34, -118)], twoCountries)!;
+    expect(map.stops[1]!.x).toBeGreaterThan(map.stops[0]!.x);
+  });
+
+  it('nunca escreve um nome por cima de outra cidade', () => {
+    const near = Array.from({ length: 9 }, (_, i) =>
+      chapter(`Cidade vizinha ${i}`, 48 + Math.floor(i / 3) * 0.12, 16 + (i % 3) * 0.2),
+    );
+    const map = buildRouteMap(near, twoCountries)!;
+    expect(map.stops).toHaveLength(9);
+    expect(map.stops.filter((s) => s.label === null).length).toBeGreaterThan(0);
+  });
+
+  it('entra no livro com o nome tratado como texto, e o livro existe sem ele', () => {
+    const book = buildTripBook(
+      source({
+        destinations: [city('c', { name: '<b>Belgrado</b>' }), budapeste],
+        steps: [step('p1'), step('p2', { date: '2027-04-22' })],
+      }),
+      settings(),
+    );
+    const html = renderAsText(book, twoCountries);
+    expect(html).toContain('class="leg"');
+    expect(html).not.toContain('<b>Belgrado');
+    expect(html).not.toMatch(/<script|https?:\/\/|NaN|Infinity/);
+    expect(renderAsText(book)).not.toContain('<svg');
+  });
+
+  it('sem nenhuma cidade conhecida, não há mapa', () => {
+    expect(buildRouteMap([chapter(null)], twoCountries)).toBeNull();
   });
 });

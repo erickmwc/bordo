@@ -1,4 +1,6 @@
+import world from 'world-atlas/countries-50m.json?raw';
 import { beforeEach, describe, expect, it } from 'vitest';
+import { buildRouteMap, type WorldTopology } from '@bordo/core';
 import { exportFullBackupZip, readBackupZip } from '@/db/backup';
 import { db } from '@/db/database';
 import { bookFileName } from '@/features/book/bookFile';
@@ -26,6 +28,29 @@ describe('livro de bordo', () => {
   it('estima pelo tamanho reduzido, não pelo original', () => {
     const twoHundredCameraPhotos = Array.from({ length: 200 }, () => 6 * 1024 * 1024);
     expect(estimateBookBytes(twoHundredCameraPhotos)).toBeLessThan(80 * 1024 * 1024);
+  });
+
+  it('desenha a rota de 2027 com os contornos de verdade, leve o bastante para o arquivo', () => {
+    const route = [
+      ['Belgrado', 44.81, 20.46],
+      ['Sarajevo', 43.86, 18.41],
+      ['Budapeste', 47.5, 19.05],
+      ['Cracóvia', 50.06, 19.94],
+      ['Praga', 50.08, 14.43],
+    ] as const;
+    const map = buildRouteMap(
+      route.map(([cityName, lat, lng]) => ({
+        cityName,
+        countryCode: null,
+        location: { lat, lng },
+        days: [],
+      })),
+      JSON.parse(world) as WorldTopology,
+    )!;
+    expect(map.stops.every((s) => s.label)).toBe(true);
+    expect(map.legs).toHaveLength(4);
+    expect(map.visited.length).toBeGreaterThan(1000);
+    expect(map.land.length + map.visited.length).toBeLessThan(60_000);
   });
 
   it('guarda as escolhas do livro na cópia de segurança', async () => {

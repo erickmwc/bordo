@@ -109,7 +109,7 @@ Lista viva de diferenciais exclusivos selecionados a partir da análise competit
   - **Por que supera os rivais:** o Polarsteps vende livro impresso e o TripProf prende as memórias no servidor deles; aqui a lembrança é um arquivo eterno que pertence ao viajante.
   - **Como funciona com custo R$ 0:** tudo é montado localmente no aparelho, que reduz as fotos uma a uma; nada sobe para servidor.
   - [x] **Etapa 1 — Livro básico:** tela `Livro de Bordo` (pela Visão geral), escolha de dias, notas, fotos e capa, prévia e arquivo `.html` único com capa, números, capítulos por cidade, passos, textos e fotos.
-  - [ ] **Etapa 2 — Mapa animado:** rota entre as cidades sobre o contorno dos países, desenhada dentro do arquivo, sempre offline.
+  - [x] **Etapa 2 — Mapa animado:** rota entre as cidades sobre o contorno dos países, desenhada dentro do arquivo, sempre offline.
   - [ ] **Etapa 3 — PDF:** páginas A4 com fotos maiores, no navegador e no APK (precisa de uma ponte com a impressão do Android).
   - [ ] **Etapa 4 — Acabamento:** mapa de ruas por cidade, trilha do GPS opcional e destaque no fim da viagem.
 

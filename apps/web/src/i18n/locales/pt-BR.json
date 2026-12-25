@@ -1485,6 +1485,7 @@
     "ready": "Livro pronto · {{size}}",
     "unreadable_one": "{{count}} foto ficou de fora porque este navegador não abre o formato: {{names}}.",
     "unreadable_other": "{{count}} fotos ficaram de fora porque este navegador não abre o formato: {{names}}.",
+    "mapMissing": "O mapa da rota ficou de fora porque ainda não foi baixado neste aparelho. Abra o app com internet e monte de novo.",
     "save": "Salvar arquivo",
     "savedAt": "Livro salvo em {{path}}.",
     "saveFailed": "Não foi possível salvar o livro. Confira o espaço livre no aparelho.",
@@ -1496,6 +1497,10 @@
       "onTheRoad": "Pelo caminho",
       "visited": "Por onde passamos",
       "alsoVisited": "Também passamos por",
+      "mapAlt": "Mapa da rota: {{route}}",
+      "mapWhole": "Mostrar a rota inteira",
+      "mapReplay": "Ver a rota se desenhar",
+      "mapCredit": "Contornos: Natural Earth",
       "morePhotos": "Mais fotos do dia",
       "photoAlt": "Foto: {{context}}",
       "stats": {

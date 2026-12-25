@@ -55,6 +55,8 @@ test.describe('Livro de Bordo', () => {
     // Um dia vivido em Budapeste: passo com texto, duas fotos e um arquivo que não é foto
     await page.goto(`${tripUrl}/today`);
     await page.getByTestId('today-simulate-date-input').fill('2027-04-26');
+    // A simulação usa a próxima parada: só vale depois que o dia carregou
+    await expect(page.getByTestId('today-next-stop-title')).toContainText('Parlamento da Hungria');
     await page.getByTestId('simulate-track-btn').click();
     const stepCard = page.locator('[data-testid^="captured-step-"]').first();
     await expect(stepCard).toContainText('Parlamento da Hungria');
@@ -95,6 +97,9 @@ test.describe('Livro de Bordo', () => {
 
     await page.getByTestId('theme-toggle').click();
     await page.waitForTimeout(300);
+    // Uma cidade só: mapa sem rota nem botão
+    await expect(preview.getByRole('img', { name: 'Mapa da rota: Budapeste' })).toBeVisible();
+    await expect(preview.locator('.replay')).toHaveCount(0);
     await page.screenshot({ path: `${SCREENSHOT_DIR}/livro-pronto-${project}-escuro.png`, fullPage: true });
 
     const download = page.waitForEvent('download');
@@ -140,5 +145,66 @@ test.describe('Livro de Bordo', () => {
     await context.setOffline(false);
     await page.goto(`${tripUrl}/book`);
     await expect(page.getByTestId('book-dedication-input')).toHaveValue('Para a vó Lúcia.');
+  });
+
+  test('o mapa desenha a rota ao rolar e pelo botão, sem JavaScript', async ({
+    page,
+    browser,
+  }, testInfo) => {
+    await mockPlacePhotos(page);
+    await page.goto('/');
+    await page.getByTestId('home-load-demo-btn').click();
+    await expect(page).toHaveURL(/\/trips\//);
+    const tripUrl = new URL(page.url()).pathname;
+    await page.goto(`${tripUrl}/today`);
+    for (const [date, city] of [
+      ['2027-04-18', 'Belgrado'],
+      ['2027-04-26', 'Budapeste'],
+      ['2027-05-06', 'Praga'],
+    ] as const) {
+      await page.getByTestId('today-simulate-date-input').fill(date);
+      await expect(page.getByTestId('today-active-city-badge')).toContainText(city);
+      await page.getByTestId('simulate-track-btn').click();
+      await expect(page.locator('[data-testid^="captured-step-"]').first()).toBeVisible();
+    }
+
+    await page.goto(`${tripUrl}/book`);
+    await page.getByTestId('book-build-btn').click();
+    await expect(page.getByTestId('book-ready')).toBeVisible();
+    const download = page.waitForEvent('download');
+    await page.getByTestId('book-save-btn').click();
+    const path = testInfo.outputPath('livro.html');
+    await (await download).saveAs(path);
+
+    const reader = await browser.newContext({
+      javaScriptEnabled: false,
+      offline: true,
+      viewport: page.viewportSize(),
+    });
+    const book = await reader.newPage();
+    await book.goto(pathToFileURL(path).href);
+    const map = book.getByRole('img', { name: 'Mapa da rota: Belgrado, Budapeste, Praga' });
+    const lastLeg = map.locator('.leg').last();
+    const drawn = () =>
+      lastLeg.evaluate((leg) => 1 - Number.parseFloat(getComputedStyle(leg).strokeDashoffset));
+
+    await expect(map.locator('.leg')).toHaveCount(2);
+    await expect.poll(drawn).toBe(0);
+    await book.locator('.contents').scrollIntoViewIfNeeded();
+    await book.locator('#c1').scrollIntoViewIfNeeded();
+    await expect.poll(drawn).toBe(1);
+
+    for (let press = 0; press < 2; press += 1) {
+      await book.locator('.replay:visible').click();
+      expect(await drawn()).toBeLessThan(0.5);
+      await expect.poll(drawn).toBe(1);
+    }
+    await map.screenshot({ path: `${SCREENSHOT_DIR}/livro-mapa-${testInfo.project.name}.png` });
+
+    // Impresso, o mapa sai com a rota inteira
+    await book.evaluate(() => window.scrollTo(0, 0));
+    await book.emulateMedia({ media: 'print' });
+    expect(await drawn()).toBe(1);
+    await reader.close();
   });
 });

@@ -11,6 +11,7 @@ import {
   type BookSettings,
   type BookSource,
   type BookText,
+  type WorldTopology,
 } from '@bordo/core';
 import { db } from '@/db/database';
 import { blobToBase64 } from '@/storage/saveFile';
@@ -45,6 +46,16 @@ async function loadFontCss(): Promise<string> {
   return faces.join('\n');
 }
 
+/** Vem como texto: tipar um JSON deste tamanho deixaria a compilação lenta. */
+async function loadWorld(): Promise<WorldTopology | null> {
+  try {
+    const { default: raw } = await import('world-atlas/countries-50m.json?raw');
+    return JSON.parse(raw) as WorldTopology;
+  } catch {
+    return null;
+  }
+}
+
 export function bookFileName(title: string): string {
   const slug = title
     .normalize('NFD')
@@ -62,6 +73,8 @@ export interface BookFile {
   fileName: string;
   /** Fotos que este navegador não conseguiu abrir e ficaram de fora */
   unreadablePhotos: string[];
+  /** Os contornos dos países ainda não estavam neste aparelho */
+  mapMissing: boolean;
 }
 
 /**
@@ -106,11 +119,13 @@ export async function createBookFile(params: {
     { ...source, photos: source.photos.filter((p) => !unreadable.has(p.id)) },
     settings,
   );
+  const world = await loadWorld();
   const parts = renderTripBook(book, {
     text,
     locale: APP_CONFIG.defaultLocale,
     fontCss: await loadFontCss(),
     photoSizes,
+    world,
     generatedOn: getTodayLocalDate(),
   });
   signal.throwIfAborted();
@@ -122,5 +137,6 @@ export async function createBookFile(params: {
     ),
     fileName: bookFileName(book.title),
     unreadablePhotos: [...unreadable].map((id) => photoById.get(id)!.fileName),
+    mapMissing: !world,
   };
 }

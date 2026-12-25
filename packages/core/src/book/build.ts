@@ -85,6 +85,8 @@ export interface BookChapter {
   /** Nulo quando o dia não cai em nenhuma cidade da viagem */
   cityName: string | null;
   countryCode: string | null;
+  /** Centro da cidade, para o mapa da rota */
+  location: Coordinates | null;
   days: BookDay[];
 }
 
@@ -295,6 +297,7 @@ export function buildTripBook(source: BookSource, settings: BookSettings): TripB
       chapters.push({
         cityName: day.destination?.name ?? null,
         countryCode: day.destination?.countryCode ?? null,
+        location: day.destination ? { lat: day.destination.lat, lng: day.destination.lng } : null,
         days: [],
       });
       openChapterId = id;

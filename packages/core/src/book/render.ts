@@ -1,5 +1,13 @@
 import { formatDistance } from '../intl/format.js';
 import type { BookChapter, BookDay, BookPhoto, TripBook } from './build.js';
+import {
+  buildRouteMap,
+  MAP_LABEL_SIZE,
+  MAP_MARKER_RADIUS,
+  markerWidth,
+  type RouteMap,
+  type WorldTopology,
+} from './map.js';
 import { BOOK_CSS } from './styles.js';
 
 /** Textos do livro, resolvidos por quem chama (o app usa `book.page.*` do pt-BR.json). */
@@ -15,6 +23,8 @@ export interface BookRenderOptions {
   fontCss: string;
   /** Largura e altura de cada foto reduzida */
   photoSizes: ReadonlyMap<string, { width: number; height: number }>;
+  /** Contornos dos países; sem eles o livro sai sem o mapa da rota */
+  world: WorldTopology | null;
   /** YYYY-MM-DD */
   generatedOn: string;
 }
@@ -57,6 +67,51 @@ function countryName(code: string, locale: string): string {
   } catch {
     return code;
   }
+}
+
+/**
+ * O mapa pronto é o estado normal do desenho; a animação é só CSS por cima. Onde ela não existir
+ * (impressão, navegador antigo), a rota aparece inteira. Dois botões iguais se revezam, e
+ * cada estado tem animações com nomes próprios, porque trocar o nome da animação é o que a faz recomeçar sem JavaScript.
+ */
+function renderRouteMap(
+  map: RouteMap,
+  label: (key: string, params?: Record<string, string | number>) => string,
+): string {
+  const arrivalOf = (stop: number) => map.legs.findIndex((leg) => leg.to === stop);
+  const route = map.stops.map((s) => s.name).join(', ');
+  const animated = map.legs.length > 0;
+  return [
+    `<figure class="route" style="--n:${Math.max(1, map.legs.length)}">`,
+    animated
+      ? `<input type="radio" name="route" id="r0" checked aria-label="${label('mapWhole')}"><input type="radio" name="route" id="r1"><input type="radio" name="route" id="r2">`
+      : '',
+    `<svg viewBox="0 0 ${map.width} ${map.height}" role="img" aria-label="${label('mapAlt', { route })}">`,
+    `<path class="land" d="${map.land}"/><path class="land visited" d="${map.visited}"/>`,
+    ...map.legs.map(
+      (leg, i) => `<path class="leg" pathLength="1" style="--i:${i}" d="${leg.path}"/>`,
+    ),
+    ...map.stops.map((stop, index) => {
+      const width = markerWidth(stop);
+      const arrival = arrivalOf(index);
+      // A cidade de partida já está no mapa quando a rota começa
+      const starts = index === 0 || arrival < 0;
+      return (
+        `<g class="stop"${starts ? '' : ` style="--i:${arrival + 0.8};transform-origin:${stop.x}px ${stop.y}px"`}>` +
+        `<rect x="${(stop.x - width / 2).toFixed(1)}" y="${(stop.y - MAP_MARKER_RADIUS).toFixed(1)}" width="${width}" height="${MAP_MARKER_RADIUS * 2}" rx="${MAP_MARKER_RADIUS}"/>` +
+        `<text class="number" x="${stop.x}" y="${(stop.y + 5.2).toFixed(1)}">${stop.chapters.join('·')}</text>` +
+        (stop.label
+          ? `<text class="name" font-size="${MAP_LABEL_SIZE}" text-anchor="${stop.label.anchor}" x="${stop.label.x}" y="${stop.label.y}">${escapeHtml(stop.name)}</text>`
+          : '') +
+        '</g>'
+      );
+    }),
+    '</svg>',
+    animated
+      ? `<label class="replay" for="r1">${label('mapReplay')}</label><label class="replay" for="r2">${label('mapReplay')}</label>`
+      : '',
+    `<figcaption>${label('mapCredit')}</figcaption></figure>\n`,
+  ].join('');
 }
 
 export function renderTripBook(book: TripBook, options: BookRenderOptions): BookPart[] {
@@ -169,11 +224,14 @@ export function renderTripBook(book: TripBook, options: BookRenderOptions): Book
     '</ul>\n',
   );
 
+  const map = options.world && buildRouteMap(book.chapters, options.world);
+  if (map) add(renderRouteMap(map, label));
+
   if (book.chapters.length > 1) {
     add(`<nav class="contents"><h2>${label('contents')}</h2><ol>`);
     book.chapters.forEach((chapter, i) =>
       add(
-        `<li><a href="#c${i + 1}"><span>${escapeHtml(chapterName(chapter))}</span><small>${escapeHtml(chapterDates(chapter))}</small></a></li>`,
+        `<li><a href="#c${i + 1}"><b>${i + 1}</b><span>${escapeHtml(chapterName(chapter))}</span><small>${escapeHtml(chapterDates(chapter))}</small></a></li>`,
       ),
     );
     add('</ol></nav>\n');
