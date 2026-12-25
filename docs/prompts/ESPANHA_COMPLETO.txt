@@ -1,0 +1,365 @@
+Você vai montar o guia completo da ESPANHA para um aplicativo de viagens que funciona sem internet. Pesquise na web de verdade: não responda de memória. Se você não tem busca na internet agora, pare e me avise.
+
+Use sempre "countryCode": "ES", também nas Baleares, nas Canárias, em Ceuta e em Melilha.
+
+COMO VAMOS TRABALHAR
+São 6 partes, uma de cada vez. Faça agora só a Parte 1. Quando eu escrever "próximo", faça a seguinte.
+
+- PARTE 1: visão geral do país (clima, dinheiro, transporte, segurança, comida, história) e filmes, séries, livros e música, com nota e ordem para assistir
+- PARTE 2, CENTRO: Madri, Castela e Leão, Castela-Mancha e Estremadura
+- PARTE 3, LESTE: Catalunha, Aragão, Comunidade Valenciana, Múrcia e Baleares
+- PARTE 4, SUL: Andaluzia, Ceuta e Melilha
+- PARTE 5, NORTE: Galícia, Astúrias, Cantábria, País Basco, Navarra e La Rioja
+- PARTE 6: Canárias e as JOIAS ESCONDIDAS do país inteiro
+
+NÃO HÁ LIMITE DE LUGARES. Quero o guia mais completo possível: entra todo lugar que passar na régua de qualidade. Cada parte pode ocupar várias respostas: pare no fim de um lugar, e eu escrevo "continue" até a parte acabar.
+
+========== QUANTIDADE COM QUALIDADE ==========
+COMO VARRER CADA REGIÃO
+1. Antes das fichas, liste as províncias (ou ilhas) da região e as cidades e vilas que merecem visita. Não deixe nenhuma sem olhar, nem Teruel, Zamora, Jaén, Cuenca, Badajoz ou Albacete.
+2. Em cada uma, procure por todos os tipos de lugar da lista de cobertura (mais abaixo), um tipo de cada vez, também no idioma local.
+3. Comece pelos lugares mais importantes. Se eu parar no meio, o principal já veio.
+4. Terminou? Faça uma segunda volta só com o que costuma faltar: cidades médias, lugares cobertos para dia de chuva, comida de morador, natureza de acesso fácil e museus pequenos muito bons.
+5. A região só acaba quando duas buscas novas seguidas não trouxerem nada que passe na régua. Aí escreva "REGIÃO COMPLETA".
+
+RÉGUA DE QUALIDADE (os quatro pontos são obrigatórios)
+1. Quem está na cidade com meio dia livre ficaria satisfeito de ter ido, e você diz o motivo em uma frase concreta.
+2. Tem algo que os outros lugares da mesma cidade não têm. Entre cinco igrejas parecidas, entram só as que se diferenciam.
+3. Existe, funciona e recebe visitante, com fonte que você abriu.
+4. A ficha sai completa: coordenada certa, horário pesquisado, dica útil e notas honestas.
+Se não passa, fica de fora. Não encha com estátua, fonte, portão, praça comum, loja de rede ou restaurante sem nada próprio. A última ficha precisa ter o mesmo cuidado da primeira: se perceber que está escrevendo no automático, pare e espere o meu "continue".
+
+========== ENTREGA ==========
+Arquivos JSON, se você consegue criar arquivos. Se não, um bloco de código para cada arquivo.
+- Parte 1: ES-visao-geral.json (FORMATO 1) e ES-obras.json (FORMATO 2)
+- Partes 2 a 6: arquivos por região, com o id da região no nome
+- Joias: ES-joias.json, sempre separado
+Faça uma região de cada vez, em blocos de 25 a 40 lugares. Cada bloco é um arquivo próprio, completo e válido, com o mesmo cabeçalho e um número no fim do nome (ES-madrid-1.json, ES-madrid-2.json...). JSON sem comentários e sem reticências.
+Fora do JSON, escreva só, em cada resposta:
+1. Até 8 linhas: o que não conseguiu confirmar, o que recusou e por quê.
+2. Nas Partes 2 a 6, a lista dos "slug" criados, separados por vírgula. Eu guardo essa lista: se a conversa ficar longa e eu abrir outra, colo este texto e as listas, e você não repete nenhum lugar.
+3. O andamento: o que já varreu, o que falta na região e quantos lugares já fez.
+
+PARA QUEM É
+Adultos brasileiros curiosos, às vezes viajando com uma pessoa mais velha. Gostam de história, arte, comida, praia, cidade pequena, festa popular e paisagem bonita de alcançar sem sofrimento. O guia vale para o ano inteiro e deve servir também para casal, família com criança e quem viaja só. Muita gente viaja de trem, sem carro: diga sempre como ir.
+
+A Espanha não é só Madri, Barcelona e Sevilha, nem só praia e flamenco. O interior vazio, o norte verde, as línguas próprias, a herança muçulmana e judaica, a Guerra Civil e as ilhas menores precisam aparecer com o mesmo cuidado.
+
+========== HONESTIDADE (vale mais que a quantidade) ==========
+- Não invente nome, coordenada, horário, preço, telefone, prêmio nem link. Não confirmou: null, ou "confirmar antes de ir" nos textos.
+- Coordenadas do lugar exato, com pelo menos 4 casas decimais. A Espanha fica entre as latitudes 27.6 e 43.8, sempre positivas. ATENÇÃO à longitude: é NEGATIVA em quase todo o país (Madri -3.7, Sevilha -6.0, Canárias -13 a -18) e POSITIVA só no extremo leste (Barcelona 2.2, Baleares 1.2 a 4.4, partes de Aragão, Castellón e norte de Alicante). Um sinal trocado põe o lugar no mar. Em praia, use o acesso; em teleférico, a estação de baixo; em trilha ou desfiladeiro, a entrada. Se só achou a rua ou o bairro, diga isso em "practicalTips".
+- Só entra lugar com sinal de funcionamento ou acesso nos últimos 12 meses.
+- Horário e preço: abra o site oficial. Lugar importante (nota "iconicMustSee" 7 ou mais) não pode ficar sem horário pesquisado. Escreva o ano da informação no texto ("em 2026, custava...").
+- Os exemplos que cito neste texto são PISTAS para pesquisar, não fatos confirmados. Se algum estiver errado, fechado ou desatualizado, diga.
+- Fontes que rendem: sites oficiais dos lugares, turismo das comunidades, províncias e cidades, Patrimonio Nacional, Ministério da Cultura, Renfe e Adif, parques nacionais (MITECO), IGN, imprensa nacional e regional (El País, La Vanguardia, La Voz de Galicia, Diario de Sevilla, Heraldo de Aragón, Canarias7), universidades. Site de agência, loja de ingresso e texto de IA não bastam sozinhos.
+
+========== O QUE É PRÓPRIO DA ESPANHA ==========
+
+1. HORÁRIO ESPANHOL. Almoço das 13h30 às 16h, jantar a partir das 20h30 ou 21h; muita igreja, museu e loja de cidade pequena fecha no meio da tarde. Muitos museus fecham na segunda e no domingo à tarde. Em agosto, restaurante de cidade grande tira férias. Confira um por um.
+
+2. INGRESSO COM HORA. Alhambra (nominal, com passaporte), Sagrada Família, Park Güell, Alcázar de Sevilha, Palácio Real, Caminito del Rey, cavernas pintadas, ilhas Cíes, pico do Teide e outros esgotam. Diga com quantos dias reservar, em que site oficial, o que o bilhete cobre e o que fazer se esgotar. Informe horário gratuito, quando houver. Avise sobre sites que imitam o oficial e cobram mais.
+
+3. CALOR, CHUVA E MAR. Os climas são muito diferentes: interior com verão de 40 °C e inverno frio; Mediterrâneo; norte chuvoso e fresco; Canárias amenas o ano todo. No sul e no interior, ruína, cidade e trilha sem sombra ficam ruins em julho e agosto: ponha esses meses em "avoidMonths" ou "okMonths", conforme o caso, e indique o horário fresco. Fale de incêndio florestal, DANA (chuva forte no Mediterrâneo no outono), bandeiras de praia e água-viva.
+
+4. O QUE FECHA PARTE DO ANO. Praias e ilhas com barco, teleférico, parque aquático, casa rural, caverna e passeio têm temporada. TODO MÊS EM QUE O LUGAR FICA FECHADO VAI EM "avoidMonths", sem exceção: é isso que impede o aplicativo de mandar alguém a um lugar fechado. Mês em que abre só uma parte vai em "okMonths", com as datas em "practicalTips".
+
+5. MARÉ. No Cantábrico e no Atlântico, alguns lugares só funcionam na maré baixa: praia das Catedrais, flysch de Zumaia, certas praias e cavernas. Eles precisam do campo "tide" preenchido (veja o formato). Na praia das Catedrais, confira também em que meses é preciso autorização. Explique na Parte 1, em 3 frases, como ler a tábua de maré.
+
+6. TREM, AVIÃO E FERRY. Explique AVE, Avlo, Ouigo e Iryo, trens regionais, Cercanías e Rodalies, bagagem, revista antes do embarque e quando comprar. A linha Madri a Sevilha e Málaga teve interrupção e reabriu em 17 de dezembro de 2026 com menos trens: confira a situação e outras obras de 2027. Diga onde o ônibus é melhor que o trem. Para ilhas, avião e ferry entre elas.
+
+7. CARRO. Zonas de baixas emissões nas cidades, centro histórico com câmera e multa, pedágios que acabaram e os que restam, estacionamento azul e verde, luz de emergência V16 obrigatória nos carros espanhóis desde 2026 (o alugado deve ter: conferir ao retirar), Permissão Internacional para Dirigir. Diga em que regiões o carro faz diferença.
+
+8. LÍNGUAS. Catalão (chamado de valenciano em Valência), galego, basco e aranês são línguas, não dialetos. "localName" usa o nome oficial na língua do lugar, com o espanhol entre parênteses quando for diferente e útil. Inclua o cumprimento de cada região.
+
+9. HISTÓRIA DIFÍCIL. Trate com precisão e respeito a expulsão de judeus e mouriscos, a Inquisição, a conquista da América e a escravidão, a Guerra Civil, a ditadura de Franco, o exílio, o terrorismo do ETA e os atentados de 2004 e 2017. Inclua os lugares de memória importantes (Gernika, Belchite, Cuelgamuros, valas e museus), com o estado atual da visita. Diga quem construiu o quê e onde ainda há disputa. Não use "descobrimento" nem "Reconquista" como se fossem termos neutros. Memorial não recebe adjetivo de atração.
+
+10. TOUROS, FESTAS E FLAMENCO. Praça de touros pode entrar como arquitetura ou museu; corrida não entra como passeio. Festa popular (Semana Santa, Fallas, San Fermín, Feria de Abril, castells, Tomatina) entra com data, regra e respeito a quem participa, com "autoSuggest": false. Flamenco: separe a casa de show para turista, a peña de aficionados e o festival.
+
+11. EXCESSO DE TURISMO. Há protestos de moradores em Barcelona, Maiorca, Canárias, Málaga e outras cidades. Diga a hora e o mês melhores, uma alternativa parecida por perto e como visitar com respeito. Não indique apartamento turístico. Explique a taxa de hospedagem onde existe.
+
+12. UNESCO. "isUnesco": true só para o que faz parte de um sítio da lista do Patrimônio Mundial, conferido em whc.unesco.org. A Espanha tinha 50 em julho de 2026: baixe a lista e use-a também para conferir se não esqueceu nenhum. Restaurante, loja ou museu que só fica dentro da área é false. Patrimônio imaterial (flamenco, castells, pátios de Córdoba), reserva da biosfera, geoparque, Cidade Criativa e lista provisória NÃO contam: cite no texto. Nas igrejas, cavernas e obras listadas em grupo, confira se aquela faz parte.
+
+13. LIGAÇÃO COM O BRASIL. Pesquise e use nos textos quando for verdade: Tordesilhas e o tratado de 1494; o Arquivo das Índias; Palos de la Frontera e Vicente Yáñez Pinzón; a união das coroas de 1580 a 1640; José de Anchieta, nascido em La Laguna, em Tenerife; a emigração da Galícia; João Cabral de Melo Neto e Sevilha. Diga o que dá para ver hoje.
+
+14. FRONTEIRA E FUSO. Todos os lugares do guia ficam na Espanha. Gibraltar, Andorra, o País Basco francês, o norte de Portugal e Tânger são passeios naturais: cite-os só em "vibeSummary" ou "transportFromCapital" da região, com o tempo de viagem e o documento exigido, sem criar ficha. As Canárias têm 1 HORA A MENOS que o resto do país: diga isso na Parte 1 e na região.
+
+========== PISTAS DE 2026 E 2027 (confira todas na fonte oficial) ==========
+- Semana Santa de 21 a 28 de março de 2027. Feria de Abril de Sevilha de 13 a 18 de abril (luzes na noite de 12). Feria del Caballo de Jerez antecipada para 24 de abril a 1º de maio. Pátios de Córdoba de 3 a 16 de maio.
+- 2027 é Ano Santo em Santiago de Compostela: a Porta Santa abre em 31 de dezembro de 2026 e fica aberta o ano todo. Caminho, cidade e hotéis mais cheios, sobretudo perto de 25 de julho.
+- Eclipse total do Sol em 2 de agosto de 2027, por volta das 10h45, visto por completo em Ceuta, em Melilha, em quase toda a província de Cádis, em boa parte de Málaga e no extremo sul de Granada e Almería. Hotel esgotado e estrada cheia: use os dados do IGN.
+- Sagrada Família: torre de Jesus Cristo inaugurada em junho de 2026; a obra continua na fachada da Glória e o interior da torre ainda não tinha data para visita.
+- Barcelona: a parte municipal da taxa de hospedagem vai a 6 euros por pessoa e noite em 1º de abril de 2027, somada à taxa catalã.
+- Museus: em Madri, Sorolla (ampliação aberta, casa ainda fechada) e palácio de El Capricho (abertura prevista para 2027); em Valência, l'Almoina fechada até o fim de 2027; em Barcelona, Museu Tàpies fechado nos três últimos meses de 2027; em Zaragoza, Pablo Gargallo com reabertura em 2027.
+- Teide: desde janeiro de 2026, as trilhas até o pico cobram taxa de quem não mora em Tenerife.
+- Entrada na Europa: EES em funcionamento e ETIAS previsto para o segundo trimestre de 2027, ainda sem dia marcado.
+
+========== REGIÕES (use o id exato em "regionId") ==========
+- "madrid": Comunidade de Madri (Madri, Alcalá de Henares, El Escorial, Aranjuez, Chinchón, serra). Base: Madri
+- "castile-leon": Castela e Leão (as 9 províncias). Bases: Salamanca, Segóvia, Ávila, Valladolid, Burgos, León, Sória, Zamora, Palência
+- "castile-la-mancha-extremadura": Castela-Mancha e Estremadura (as 7 províncias). Bases: Toledo, Cuenca, Almagro, Albacete, Cáceres, Mérida, Trujillo
+- "catalonia": Catalunha (as 4 províncias, com Costa Brava, Pireneus e delta do Ebro). Bases: Barcelona, Girona, Tarragona, Lleida, Cadaqués, Vielha
+- "aragon": Aragão (as 3 províncias). Bases: Zaragoza, Huesca, Jaca, Teruel, Albarracín
+- "valencia-murcia": Comunidade Valenciana e Múrcia (as 4 províncias). Bases: Valência, Alicante, Peñíscola, Elche, Múrcia, Cartagena
+- "balearic-islands": Baleares (Maiorca, Menorca, Ibiza, Formentera, Cabrera). Bases: Palma, Sóller, Ciutadella, Maó, Ibiza, Formentera
+- "andalusia-west": Andaluzia Ocidental (Sevilha, Córdoba, Cádis, Huelva) e Ceuta. Bases: Sevilha, Córdoba, Cádis, Jerez de la Frontera, Tarifa, Huelva, Aracena, Ceuta
+- "andalusia-east": Andaluzia Oriental (Granada, Málaga, Jaén, Almería) e Melilha. Bases: Granada, Málaga, Ronda, Nerja, Úbeda, Almería, Melilha
+- "galicia": Galícia (as 4 províncias). Bases: Santiago de Compostela, A Coruña, Vigo, Pontevedra, Lugo, Ourense, Ribadeo
+- "asturias-cantabria": Astúrias e Cantábria. Bases: Oviedo, Gijón, Llanes, Cangas de Onís, Santander, Santillana del Mar, Potes
+- "basque-navarre-rioja": País Basco, Navarra e La Rioja (as 5 províncias). Bases: Bilbao, San Sebastián, Vitoria-Gasteiz, Pamplona, Olite, Logroño, Haro
+- "canary-islands": Canárias (as 8 ilhas habitadas). Bases: Santa Cruz de Tenerife, Puerto de la Cruz, Costa Adeje, Las Palmas de Gran Canaria, Maspalomas, Arrecife, Corralejo, Santa Cruz de La Palma, San Sebastián de La Gomera, Valverde
+
+"baseCity" é a cidade onde a pessoa dormiria, sempre com a grafia da lista acima. Pode criar outra base, se fizer sentido. Não junte cidades de regiões ou ilhas diferentes na mesma base.
+"isOutsideBaseCity": true para tudo que fica fora da cidade-base (outro município ou mais de 10 km do centro). O aplicativo recorta o mapa offline pelos lugares marcados como false: um erro aqui gera um mapa enorme.
+"distanceFromBaseKm" e "estimatedTravelMinutesFromBase" são do centro da cidade-base, com o tempo real de transporte público ou carro.
+
+========== ESFORÇO FÍSICO ("physicalEffort", de 1 a 10) ==========
+O aplicativo esconde lugares conforme esta nota, então ela precisa ser honesta. Quem escolhe "leve" vê só de 1 a 3; quem escolhe "moderado", até 5.
+- 1: plano, com lugar para sentar, quase sem andar
+- 2: até 1 km a pé em calçada, poucos degraus, ou teleférico com mirante ao lado da estação
+- 3: museu ou palácio grande, ladeira leve, até 60 degraus, praia com caminhada curta, 2 km planos
+- 4: 60 a 200 degraus, bairro em ladeira, visita guiada longa em pé, 2 a 4 km
+- 5: 200 a 400 degraus sem elevador, caverna com subida, trilha fácil de até 2 horas
+- 6 e 7: trilha de 2 a 4 horas, passarela longa em desfiladeiro, etapa curta do Caminho
+- 8 a 10: trilha longa, montanha, dia inteiro de esforço
+Some 1 ponto se não há sombra no calor, se fica acima de 2.500 m (Teide, Sierra Nevada) ou se não tem onde sentar. A partir de 4, "practicalTips" diz o que cansa e se há jeito mais leve (elevador, funicular, ônibus até a porta). "seniors" e "wheelchairFriendly" consideram degrau, piso, banheiro, altitude e distância do transporte. "wheelchairFriendly": true só se o site oficial ou uma fonte de acessibilidade confirmar.
+
+========== PARTE 1, PRIMEIRO ARQUIVO: VISÃO GERAL ==========
+Preencha o objeto "overview" do FORMATO 1.
+- "monthlyCalendar": 12 meses. Dezembro a fevereiro é "winter", março a maio é "spring", junho a agosto é "summer" e setembro a novembro é "autumn". A temperatura é a de Madri; em "highlights" e "warnings", separe interior, sul, Mediterrâneo, norte e Canárias quando forem diferentes. Em "events", festas com data de verdade, com o efeito no preço. Se a data muda todo ano, diga como é definida. Inclua feriados nacionais e avise que cada comunidade e cidade tem os seus.
+- "regions": as 13 acima, com o que dá para fazer em viagem rápida, ideal e longa, e o tempo de trem, avião ou ônibus desde Madri.
+- "practicalInfo": o leitor é brasileiro, com passaporte brasileiro. Em "borderAndVisaNotes", escreva sobre os 90 dias no Espaço Schengen, validade do passaporte, seguro, o que a imigração espanhola costuma pedir (hospedagem ou carta-convite, dinheiro por dia, passagem de volta, com os valores oficiais atuais), EES e ETIAS. Em "languages" e "englishLevel", inclua 8 palavras úteis e 8 falsos amigos entre espanhol e português. Em "safetyNotes", furto em Barcelona, Madri e praias, golpes, calor, mar, água da torneira por região e telefones: 112, 091, 092 e 016 (violência contra a mulher).
+- "currency": gorjeta (o que é normal lá), onde só aceitam dinheiro, cartão de débito e crédito, imposto devolvido a turista (tax free) com o valor mínimo.
+- "localFoodAndCulture": sem limite, com pelo menos 3 itens de cada região. Cubra pratos (não só paella e tortilla), tapas e pintxos e como pedir, presunto e seus selos, queijos, frutos do mar, doces, café e suas variações, vinhos por região, xerez, cidra, cava e vermute, azeite, artesanato para comprar e tradições. Diga onde provar ou comprar de quem faz, o que é invenção para turista e o que o vegetariano pede.
+- "historyTimeline": 18 a 24 marcos, em ordem, com um lugar que se pode visitar ligado a cada um. Pistas: Atapuerca e as cavernas pintadas; iberos, celtas, fenícios e Tartesso; Roma (Mérida, Tarragona, Segóvia); visigodos; 711 e al-Andalus; Córdoba dos califas; reinos cristãos e Caminho de Santiago; as três culturas de Toledo; reino násrida; 1492; Carlos I e Filipe II; prata e arte do Século de Ouro; Sevilha e as Índias; guerra de sucessão e 1714; 1808 e Goya; Cádis em 1812; perda de Cuba em 1898; modernismo catalão; Segunda República; Guerra Civil; ditadura; transição e Constituição de 1978; 23 de fevereiro de 1981; 1992; fim do ETA; referendo catalão de 2017. Onde houver discussão entre historiadores, diga.
+
+========== PARTE 1, SEGUNDO ARQUIVO: FILMES, SÉRIES, LIVROS E MÚSICA ==========
+De 28 a 36 obras que ajudem a entender a Espanha: filme, documentário, série, livro e música. Use o FORMATO 2.
+
+- A obra precisa se passar na Espanha, tratar do país ou ser de artista espanhol com ligação clara com o lugar. Só ter sido filmada lá não basta para nota alta.
+- Séries: de 5 a 8, com 2 episódios ou mais, incluindo pelo menos 1 documental sobre a história do país e 1 que os espanhóis conheçam e citem. Se não achar tantas boas, entregue menos e avise.
+- Cubra o país inteiro: pelo menos 1 obra ligada a cada uma destas áreas: Madri, Catalunha, Andaluzia, Galícia, País Basco, Castela e ilhas.
+- Livros: prefira os que têm tradução brasileira, e diga a editora.
+- Pistas para conferir. Filmes: O Labirinto do Fauno, O Espírito da Colmeia, Viridiana, Bem-Vindo, Mr. Marshall!, Os Santos Inocentes, Tudo Sobre Minha Mãe, Volver, Mães Paralelas, Mar Adentro, A Língua das Mariposas, Ocho apellidos vascos, Alcarràs, As Bestas, Vicky Cristina Barcelona. Documentário: O Silêncio dos Outros. Séries: Cuéntame cómo pasó, Isabel, O Ministério do Tempo, Pátria, Fariña, A Catedral do Mar, Antidisturbios, La Casa de Papel, A Peste. Livros: Dom Quixote, Lazarilho de Tormes, Lorca, Unamuno, Antonio Machado, Mercè Rodoreda, Carmen Laforet, Cela, Orwell (Homenagem à Catalunha), Javier Cercas, Almudena Grandes, Fernando Aramburu, Manuel Rivas, Zafón, Javier Marías. Música: Falla, Albéniz, Rodrigo, Paco de Lucía, Camarón, Enrique Morente, Serrat, Lluís Llach, Rosalía, Mecano, Carlos Núñez.
+- Diferencie sempre o lugar da HISTÓRIA do lugar da FILMAGEM. Faroeste rodado em Almería e série de fantasia filmada em castelo espanhol não explicam a Espanha: podem virar dica na ficha do lugar. Diga quando a história e a filmagem não coincidem.
+- "title" é o título usado no Brasil; "originalTitle", o original, com a grafia exata. O aplicativo acha a capa por ele.
+- Em clássicos muito vistos, diga também o que a obra errou ou adoçou.
+
+Quatro notas para cada obra:
+- "history" (0 a 40): quanto ajuda a entender a história e a sociedade da Espanha. 35 ou mais só para obra que explica um período decisivo; 20 se ele é pano de fundo; 5 se quase não aparece.
+- "places" (0 a 25): quanto se liga a lugares que dá para visitar no país.
+- "importance" (0 a 20): prêmios, crítica e peso na cultura.
+- "ease" (0 a 15): facilidade de achar hoje no Brasil e duração. 11 a 15 se confirmou serviço ou edição à venda; 5 a 10 se existe, mas é difícil; 0 a 4 se não achou.
+"total" é a soma exata. "tier": 75 ou mais é "essential"; 55 a 74 é "worthwhile"; menos de 55 é "if_time". Seja exigente: de 5 a 8 essenciais. Fama mundial não compensa pouca ligação com o país.
+"order" vai de 1 até o total de obras, sem repetir: primeiro as essenciais, depois as que valem a pena, depois as outras; dentro do grupo, pela nota. Só mude a ordem dentro do grupo, se uma obra ajudar a entender a outra.
+"availability": confira no JustWatch Brasil, no serviço oficial, na editora ou na livraria. Escreva em "br" o nome do serviço, sem preço, e se tem legenda em português. Procurou e não achou: "br": null. Não conseguiu procurar: "availability": null. Nunca indique cópia pirata.
+
+========== PARTES 2 A 6: LUGARES ==========
+Use o FORMATO 3, com "part": "region_places".
+
+LISTA DE COBERTURA, em cada região: centros históricos e bairros, castelos e palácios, catedrais, mosteiros, igrejas, mesquitas e sinagogas, sítios arqueológicos e cavernas pintadas, museus grandes e pequenos, casas de artistas e escritores, arquitetura moderna, memoriais, mirantes, praias (cada uma com o que a diferencia), ilhas, parques nacionais e naturais, desfiladeiros, jardins, trilhas curtas e trechos do Caminho, vias verdes, vinícolas, bodegas de xerez e sidrerias, fábricas de queijo, presunto e azeite, mercados, bares de tapas e pintxos, restaurantes e cafés de morador, termas, música ao vivo, vilas e estradas bonitas.
+- Fora das capitais, comida é cerca de 1 em cada 5 lugares.
+- Praias, vilas brancas e igrejas românicas parecidas entram juntas ou ficam fora: diga o que cada uma tem de diferente.
+- Para cada região, inclua o que fazer em dia de chuva, à noite, com criança e com uma pessoa que anda pouco.
+- Lugar grande com partes de bilhete separado (Alhambra, Montjuïc, Cidade das Artes): uma ficha por parte que mereça visita própria, dizendo qual bilhete cobre o quê. Não faça ficha para portão, fonte ou sala.
+- Esqui: só as estações de referência (Sierra Nevada, Baqueira Beret, Formigal e poucas mais).
+- Festa popular: uma ficha para as que valem uma viagem, com os outros meses em "avoidMonths".
+- Hotel, shopping e loja só entram se a visita valer por si. Parador entra quando o prédio histórico pode ser visitado por quem não é hóspede.
+- Lugar que só abre com combinação, festa, apresentação ou casa com programação (flamenco, ópera, concerto, teatro, jogo de futebol): "autoSuggest": false. O aplicativo não o coloca sozinho no roteiro. Se há visita guiada diária ao prédio, faça a ficha da visita, com true.
+- Se achar uma joia escondida de verdade, guarde para o arquivo de joias, na Parte 6. Não repita lugar entre partes, nem com outro nome.
+- "name": em português, começando pelo tipo do lugar quando ajudar (Palácio, Castelo, Mosteiro, Igreja, Mesquita, Sinagoga, Museu, Memorial, Praia, Ilha, Teleférico, Caverna, Termas, Mercado, Vinícola). O aplicativo separa os lugares por tema usando essas palavras.
+
+MADRI, BARCELONA, SEVILHA, GRANADA, VALÊNCIA E BILBAO merecem três voltas cada, para não repetir nem esquecer nada
+- Primeira: palácios, igrejas, arquitetura, praças e bairros.
+- Segunda: museus, casas de artistas, memoriais, parques, praias e mirantes.
+- Terceira: mercados, tapas, restaurantes de morador, cafés, bares, música, noite e experiências.
+
+========== PARTE 6, DEPOIS DAS CANÁRIAS: JOIAS ESCONDIDAS ==========
+Use o FORMATO 3, com "part": "hidden_gems", mais o campo "gem". Também não há limite, mas os testes são duros: espere poucas por região e não afrouxe para aumentar a lista. Varie os tipos. Pelo menos 3 em cada 4 com esforço de 1 a 3.
+
+É o lugar que um morador de bom gosto mostraria a um amigo, e que o turista comum vai embora sem saber que existe. A pessoa sai com uma história para contar. Pouco visitado e sem graça NÃO é joia.
+
+Só entra se passar nos CINCO testes:
+1. Fora do óbvio: não está entre as principais atrações no TripAdvisor, no GetYourGuide, no Lonely Planet ou nos roteiros de "o que fazer em 3 dias".
+2. Tem algo próprio, que você diz em uma frase concreta, sem usar "autêntico", "encantador", "charmoso", "pitoresco" ou "imperdível".
+3. Tem quem confirme: 2 fontes independentes que você abriu, pelo menos 1 espanhola. Textos que se copiam contam como uma só.
+4. Dá para visitar hoje, com acesso legal e seguro.
+5. Vale o desvio para quem tem poucos dias.
+
+NÃO SÃO JOIAS: museu municipal comum, igreja matriz, castelo só porque recebe menos gente, mirante de cartão-postal, restaurante da moda, os lugares que toda lista de "joias escondidas" repete (templo de Debod, bunkers do Carmel, Setenil, Albarracín, Cudillero), qualquer lugar já incluído nos outros arquivos.
+ONDE PROCURAR: oficinas de um ofício só ainda em atividade (sino, espada, cerâmica, guitarra, alpargata); conventos que vendem doces pela roda; pátios, casas e jardins de morador; bodega de bairro com vinho de barril; coleção na casa do dono; cinema, piscina ou bar com história; produtor de queijo, sal, conserva, açafrão ou cidra que recebe; moinho e salina ainda em uso; costume vivo de vila pequena; igreja românica ou pré-românica com a chave na casa do vizinho; ruína industrial ou mina aberta; trem local; piscina natural de rio ou de lava.
+Antes do JSON, mostre uma tabela curta (nome, cidade, por que é joia, esforço) e 3 a 5 lugares recusados, com o motivo.
+Se expor o lugar puder prejudicar moradores ou a natureza, deixe fora e me conte.
+
+========== TEXTO ==========
+Português do Brasil, simples e concreto. Nomes locais com a grafia original (ñ, ç, acentos, l·l). "summary": 2 ou 3 frases com o que é, o que se vê ou faz e por que marca. "practicalTips": como chegar (linha e parada), quando ir, o que pedir ou reservar, sem repetir o resumo. Não copie frases de sites. Não use adjetivo de propaganda.
+
+========== FORMATO 1 (visão geral; valores são só exemplo) ==========
+{
+  "schemaVersion": "bordo-country-master-v2",
+  "part": "overview",
+  "countryCode": "ES",
+  "countryName": "Espanha",
+  "checkedAt": "AAAA-MM-DD",
+  "overview": {
+    "currency": { "code": "EUR", "symbol": "€", "fixedPegToEur": null, "cashVsCardNotes": "..." },
+    "practicalInfo": {
+      "languages": ["Espanhol", "Catalão", "Galego", "Basco"],
+      "englishLevel": "...",
+      "plugTypes": ["C", "F"],
+      "voltage": "230V / 50Hz",
+      "euRoamingIncluded": true,
+      "esimOrSimTip": "...",
+      "drivingSide": "right",
+      "borderAndVisaNotes": "...",
+      "safetyNotes": "...",
+      "intercityTransport": "Trem, ônibus, avião, ferry, carro e obras de 2027",
+      "tideGuide": "Como ler a tábua de maré e onde consultar a oficial"
+    },
+    "monthlyCalendar": [
+      { "month": 1, "season": "winter", "avgTempC": { "min": 0, "max": 0 }, "crowdLevel": "medium", "priceLevel": "medium", "overallScore": 0, "highlights": ["Sul: ...", "Norte: ...", "Canárias: ..."], "warnings": ["..."], "events": ["..."] }
+    ],
+    "regions": [
+      { "id": "madrid", "name": "Madri", "baseCities": ["Madri"], "center": { "lat": 40.0000, "lng": -3.0000 }, "recommendedDays": { "quick": 0, "ideal": 0, "deep": 0 }, "bestMonths": [4], "vibeSummary": "... Rápido (2 dias): ... Ideal (4 dias): ... Profundo (7 dias): ...", "transportFromCapital": "..." }
+    ],
+    "localFoodAndCulture": [
+      { "name": "...", "type": "dish", "description": "...", "avgPriceLocal": "12-18 EUR", "whereToTry": "..." }
+    ],
+    "historyTimeline": [
+      { "period": "1492", "title": "...", "summary": "2 ou 3 frases", "whereToSee": "Lugar e cidade", "sources": ["https://..."] }
+    ]
+  },
+  "sources": ["https://..."]
+}
+
+========== FORMATO 2 (obras) ==========
+{
+  "schemaVersion": "bordo-country-master-v2",
+  "part": "cultural_media",
+  "countryCode": "ES",
+  "checkedAt": "AAAA-MM-DD",
+  "culturalMedia": [
+    {
+      "title": "...",
+      "originalTitle": "...",
+      "type": "film",
+      "year": 1973,
+      "creator": "Direção, autoria ou artista",
+      "episodes": null,
+      "episodeMinutes": null,
+      "relatedPlaces": ["Cidade ou lugar tratado na obra"],
+      "filmedIn": ["Cidade, país"],
+      "whyWatchOrRead": "2 ou 3 frases: o que conta e o que faz entender na viagem, sem revelar o final",
+      "contentWarning": null,
+      "relevance": { "history": 0, "places": 0, "importance": 0, "ease": 0, "total": 0, "tier": "if_time", "order": 1, "reason": "Uma frase" },
+      "availability": { "br": "Nome do serviço, editora ou null", "checkedAt": "AAAA-MM-DD" },
+      "sources": ["https://...", "https://..."]
+    }
+  ]
+}
+
+========== FORMATO 3 (lugares e joias) ==========
+{
+  "schemaVersion": "bordo-country-master-v2",
+  "part": "region_places",
+  "countryCode": "ES",
+  "checkedAt": "AAAA-MM-DD",
+  "places": [
+    {
+      "slug": "ribadeo-nome-do-lugar",
+      "name": "Nome em português",
+      "localName": "Nome oficial na língua do lugar",
+      "regionId": "galicia",
+      "city": "Cidade, bairro ou vila",
+      "baseCity": "Ribadeo",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 1.2,
+      "estimatedTravelMinutesFromBase": 10,
+      "category": "attraction",
+      "isUnesco": false,
+      "lat": 43.0000,
+      "lng": -7.0000,
+      "address": "Endereço, estação ou ponto de acesso",
+      "wikipediaTitle": null,
+      "wikipediaLang": null,
+      "commonsSearchQuery": "termo curto para achar foto deste lugar exato no Wikimedia Commons",
+      "commonsFile": null,
+      "gem": null,
+      "summary": "...",
+      "practicalTips": "...",
+      "scores": {
+        "historyAndCulture": 0, "museums": 0, "panoramicsAndPhoto": 0, "natureAndOutdoors": 0,
+        "architectureAndTowns": 0, "foodAndCoffee": 0, "adventureAndSports": 0, "relaxAndSlow": 0,
+        "nightlifeAndVibe": 0, "iconicMustSee": 0, "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [5, 6, 9, 10], "okMonths": [4, 7, 8], "avoidMonths": [1, 2, 3, 11, 12],
+        "indoor": false, "weatherSensitivity": "high", "goodOnRainyDay": false,
+        "seasonalNotes": { "spring": "mar a mai", "summer": "jun a ago", "autumn": "set a nov", "winter": "dez a fev" }
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 0, "couple": 0, "familyKids": 0, "seniors": 0,
+        "budgetTier": "medium", "physicalEffort": 2, "needsCar": false,
+        "publicTransportAccess": "bus", "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 120, "tripBlock": "half_day", "bestTimeOfDay": ["morning"],
+        "crowdingLevel": "medium", "estimatedCost": null, "currency": "EUR",
+        "advanceBooking": "none", "autoSuggest": true,
+        "openingPattern": "Abril a outubro: todos os dias, 10h às 19h (pausa das 14h às 16h); fechado de novembro a março",
+        "pairWellWithSlugs": []
+      },
+      "sources": ["https://...", "https://..."]
+    }
+  ]
+}
+No arquivo de joias, "part" é "hidden_gems" e "gem" é { "why": "1 ou 2 frases: o que só existe ali e por que o turista não chega", "sources": ["https://fonte-espanhola", "https://segunda-fonte"] }.
+Lugar que depende da maré: "tide" é { "dependsOnTide": true, "maxHeightM": null, "note": "Quando ir e quem define", "source": "https://..." }. Nos outros, null.
+
+FOTOS (não invente)
+- "wikipediaTitle": título exato do artigo SOBRE ESTE LUGAR, em inglês ou, se não houver, em espanhol. "wikipediaLang": "en" ou "es". Não use o artigo da cidade para um lugar dentro dela. Sem artigo próprio: null nos dois.
+- "commonsFile": nome exato de uma foto que você abriu no Wikimedia Commons e que mostra este lugar ("File:Nome da foto.jpg"). Não abriu: null.
+- "commonsSearchQuery" é sempre preenchido, com o nome local e a cidade.
+
+HORÁRIOS ("openingPattern")
+O aplicativo lê este texto para saber se o lugar abre no dia. Use só estes modelos, sem outros comentários:
+- "Todos os dias, 9h às 17h30"
+- "Terça a domingo, 10h às 18h; fechado às segundas"
+- "Todos os dias, 10h às 18h; quinta até 21h"
+- "Terça a sábado, 10h às 20h (pausa das 14h às 16h); domingo, 10h às 14h; fechado às segundas" (a pausa sempre entre parênteses)
+- "Todos os dias, 13h às 23h30 (pausa das 16h às 20h)" (restaurante)
+- "Segunda a sexta, 8h às 18h; sábado, 8h às 13h; fechado aos domingos"
+- "Abril a outubro: todos os dias, 9h às 17h; fechado de novembro a março"
+- "Maio a outubro: todos os dias, 9h às 17h; novembro a abril: sábado e domingo, 10h às 16h"
+- "Abril a setembro: terça a domingo, 10h às 20h; outubro a março: terça a domingo, 10h às 18h; fechado às segundas"
+- "Todos os dias, conforme a maré"
+- "Aberto 24 horas" (praça, rua, vila, praia)
+- "Confirmar antes de ir" (só depois de procurar e não achar)
+Escreva os meses por inteiro. Data exata de abertura, última entrada, horário gratuito e feriado vão em "practicalTips". Os meses fechados aqui precisam ser os mesmos de "avoidMonths".
+
+VALORES PERMITIDOS
+- slug: minúsculas sem acento, números e hífens, começando pela cidade (ñ vira n, ç vira c). Único em todas as partes.
+- category: "attraction", "museum", "monument", "park", "viewpoint", "church", "memorial", "restaurant", "cafe", "experience", "scenic_drive" ou "village". Castelo e palácio são "attraction", ou "museum" se a visita é o acervo; teleférico é "viewpoint"; praia, desfiladeiro e trilha são "park"; caverna, mina, termas, barco, flamenco, vinícola e festa são "experience"; bar de tapas é "restaurant"; mesquita e sinagoga são "church". "memorial" é só para vítimas, guerra e perseguição; casa de artista é "museum".
+- type (obras): "film", "series", "documentary", "book" ou "music". type (comida e cultura): "dish", "drink", "dessert", "coffee", "experience" ou "shopping".
+- scores, solo, couple, familyKids e seniors: inteiros de 0 a 10. Use a escala inteira. "iconicMustSee": 9 ou 10 para até 25 lugares no país e 8 para até 70: a nota perde o sentido se todos forem imperdíveis.
+- bestMonths + okMonths + avoidMonths: juntos têm os 12 meses, sem repetir. Museu aberto o ano todo não tem mês em "avoidMonths".
+- weatherSensitivity, crowdingLevel, crowdLevel e priceLevel: "low", "medium" ou "high". budgetTier: "free", "low", "medium" ou "high".
+- overallScore: inteiro de 0 a 10.
+- needsCar: true só se não der para ir de transporte público, transfer ou passeio.
+- publicTransportAccess: "walking", "metro", "tram", "bus", "limited" ou "none". Trem com caminhada curta é "bus"; poucos horários por dia é "limited".
+- tripBlock: "quick", "half_day" ou "full_day". bestTimeOfDay: "morning", "afternoon", "sunset" ou "evening". advanceBooking: "none", "recommended" ou "required".
+- estimatedCost: preço de um adulto, só o valor ou a faixa, sem moeda. "0" só se for grátis de verdade; null se não confirmou.
+- pairWellWithSlugs: até 3, só slugs que você já criou, a menos de 30 minutos.
+
+ANTES DE ENVIAR CADA PARTE, CONFIRA
+1. O JSON abre sem erro e tem todos os campos.
+2. As coordenadas caem no lugar certo, dentro da Espanha, com o sinal certo na longitude, e nenhuma é repetida em dois lugares.
+3. "regionId" existe, os 12 meses estão completos e nenhum slug se repete, nem de partes anteriores.
+4. Todo lugar com temporada tem os meses fechados em "avoidMonths" e no "openingPattern", iguais nos dois.
+5. Tudo que depende da maré tem "tide". Tudo que exige combinação ou depende de programação tem "autoSuggest": false.
+6. As notas de esforço seguem a tabela, com degraus, calor e altitude no texto a partir de 4.
+7. "isUnesco": true só para partes dos sítios da lista.
+8. Você abriu cada link de "sources".
+9. Nas obras, somas, grupos e ordem estão certos.
+10. A região foi varrida até o fim, província por província.
+Se algo falhar, corrija ou retire. Comece agora pela Parte 1.

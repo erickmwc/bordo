@@ -6,23 +6,40 @@ COMO VAMOS TRABALHAR
 São 5 partes, UMA POR RESPOSTA. Faça agora só a Parte 1. Quando eu escrever "próximo", faça a seguinte.
 
 - PARTE 1: visão geral do país (clima, dinheiro, transporte, segurança, comida, história) e filmes, séries, livros e música, com nota e ordem para assistir
-- PARTE 2: Viena (até 120 lugares)
-- PARTE 3: Baixa Áustria e Burgenland (até 55), Salzkammergut e Alta Áustria (até 60)
-- PARTE 4: Salzburgo (até 55), Estíria (até 45), Caríntia e Tirol Oriental (até 35)
-- PARTE 5: Tirol (até 50), Vorarlberg (até 25) e as JOIAS ESCONDIDAS do país inteiro (até 24)
+- PARTE 2: Viena
+- PARTE 3: Baixa Áustria e Burgenland, Salzkammergut e Alta Áustria
+- PARTE 4: Salzburgo, Estíria, Caríntia e Tirol Oriental
+- PARTE 5: Tirol, Vorarlberg e as JOIAS ESCONDIDAS do país inteiro
 
-Esses números são TETO, não meta. Prefiro 30 lugares certos a 60 com invenção. Se não couber numa resposta, pare no fim de um item e continue quando eu escrever "continue".
+NÃO HÁ LIMITE DE LUGARES. Quero o guia mais completo possível: entra todo lugar que passar na régua de qualidade. Cada parte pode ocupar várias respostas: pare no fim de um lugar, e eu escrevo "continue" até a parte acabar.
 
-ENTREGA: arquivos JSON, se você consegue criar arquivos. Se não, um bloco de código para cada arquivo.
+========== QUANTIDADE COM QUALIDADE ==========
+COMO VARRER CADA REGIÃO
+1. Antes das fichas, liste os distritos e vales da região e as cidades e vilas que merecem visita. Não deixe nenhum sem olhar, nem os menos turísticos.
+2. Em cada um, procure por todos os tipos de lugar da lista de cobertura (mais abaixo), um tipo de cada vez, também no idioma local.
+3. Comece pelos lugares mais importantes. Se eu parar no meio, o principal já veio.
+4. Terminou? Faça uma segunda volta só com o que costuma faltar: cidades médias, lugares cobertos para dia de chuva, comida de morador, natureza de acesso fácil e museus pequenos muito bons.
+5. A região só acaba quando duas buscas novas seguidas não trouxerem nada que passe na régua. Aí escreva "REGIÃO COMPLETA".
+
+RÉGUA DE QUALIDADE (os quatro pontos são obrigatórios)
+1. Quem está na cidade com meio dia livre ficaria satisfeito de ter ido, e você diz o motivo em uma frase concreta.
+2. Tem algo que os outros lugares da mesma cidade não têm. Entre cinco igrejas parecidas, entram só as que se diferenciam.
+3. Existe, funciona e recebe visitante, com fonte que você abriu.
+4. A ficha sai completa: coordenada certa, horário pesquisado, dica útil e notas honestas.
+Se não passa, fica de fora. Não encha com estátua, fonte, portão, praça comum, loja de rede ou restaurante sem nada próprio. A última ficha precisa ter o mesmo cuidado da primeira: se perceber que está escrevendo no automático, pare e espere o meu "continue".
+
+========== ENTREGA ==========
+Arquivos JSON, se você consegue criar arquivos. Se não, um bloco de código para cada arquivo.
 - Parte 1: AT-visao-geral.json (FORMATO 1) e AT-obras.json (FORMATO 2)
 - Parte 2: AT-viena.json
 - Parte 3: AT-leste-e-norte.json
 - Parte 4: AT-centro-e-sul.json
 - Parte 5: AT-oeste.json e AT-joias.json, sempre separados
-As partes são grandes: pesquise e escreva uma região de cada vez, com o mesmo cuidado do começo ao fim. JSON completo e válido, sem comentários e sem reticências. Se a parte vier dividida por "continue", junte tudo num arquivo só no final ou, se não der, faça de cada pedaço um JSON válido com o mesmo cabeçalho.
-Fora do JSON, escreva só:
+Faça uma região de cada vez, em blocos de 25 a 40 lugares. Cada bloco é um arquivo próprio, completo e válido, com o mesmo cabeçalho e um número no fim do nome (AT-viena-1.json, AT-viena-2.json...). JSON sem comentários e sem reticências.
+Fora do JSON, escreva só, em cada resposta:
 1. Até 8 linhas: o que não conseguiu confirmar, o que recusou e por quê.
 2. Nas Partes 2 a 5, a lista dos "slug" criados, separados por vírgula. Eu guardo essa lista: se a conversa ficar longa e eu abrir outra, colo este texto e as listas, e você não repete nenhum lugar.
+3. O andamento: o que já varreu, o que falta na região e quantos lugares já fez.
 
 PARA QUEM É
 Adultos brasileiros curiosos, às vezes viajando com uma pessoa mais velha. Gostam de história, música, museu, comida, café, cidade pequena e paisagem bonita de alcançar sem sofrimento. O guia vale para o ano inteiro e deve servir também para casal, família com criança e quem viaja só. Muita gente viaja de trem, sem carro: diga sempre como ir.
@@ -139,7 +156,7 @@ Quatro notas para cada obra:
 Use o FORMATO 3, com "part": "region_places".
 
 Cubra, em cada região: centros históricos, castelos e palácios, mosteiros e igrejas, museus grandes e pequenos, casas de músicos, escritores e artistas, arquitetura moderna, memoriais, mirantes, teleféricos e trens de montanha, lagos com cais e praia, desfiladeiros, cavernas e minas, parques e trilhas curtas, vinícolas e tabernas, mercados, cafés e restaurantes de morador, termas, música ao vivo, vilas e estradas bonitas.
-- Fora de Viena, comida é no máximo 1 em cada 5 lugares.
+- Fora de Viena, comida é cerca de 1 em cada 5 lugares.
 - Vales, lagos e igrejas parecidos entram juntos ou ficam fora: diga o que cada um tem de diferente.
 - Para cada região, inclua o que fazer em dia de chuva, à noite, com criança e com uma pessoa que anda pouco.
 - Lugar grande com partes de bilhete separado (Hofburg, Schönbrunn, Belvedere): uma ficha por parte que mereça visita própria, dizendo qual bilhete cobre o quê. Não faça ficha para portão, fonte ou sala.
@@ -151,12 +168,12 @@ Cubra, em cada região: centros históricos, castelos e palácios, mosteiros e i
 - "name": em português, começando pelo tipo do lugar quando ajudar (Palácio, Castelo, Mosteiro, Igreja, Museu, Memorial, Teleférico, Lago, Termas, Mina de sal, Mercado, Vinícola). O aplicativo separa os lugares por tema usando essas palavras.
 
 VIENA (Parte 2), dividida em três blocos para não repetir nem esquecer nada
-- Palácios, igrejas e bairros (até 40): Hofburg e suas partes, Schönbrunn, Belvedere (o palácio e a arte juntos), Santo Estêvão e outras igrejas, Ringstrasse, Parlamento, prefeitura, Biblioteca Nacional, Otto Wagner, Karl-Marx-Hof, Hundertwasser, pátios e bairros (Spittelberg, Josefstadt, Leopoldstadt, Grinzing).
-- Museus, memoriais e ar livre (até 45): os demais museus, casas de Mozart, Beethoven, Haydn, Schubert e Freud, cemitério central, memoriais e lugares judaicos, Prater e roda-gigante, Danúbio, vinhedos com vista e bate-voltas de bonde.
-- Comida, música e noite (até 35): cafés, confeitarias, restaurantes de morador, linguiça de rua, tabernas de vinho, mercados, bares, casas de música, bailes, compras de ofício e experiências.
+- Palácios, igrejas e bairros: Hofburg e suas partes, Schönbrunn, Belvedere (o palácio e a arte juntos), Santo Estêvão e outras igrejas, Ringstrasse, Parlamento, prefeitura, Biblioteca Nacional, Otto Wagner, Karl-Marx-Hof, Hundertwasser, pátios e bairros (Spittelberg, Josefstadt, Leopoldstadt, Grinzing).
+- Museus, memoriais e ar livre: os demais museus, casas de Mozart, Beethoven, Haydn, Schubert e Freud, cemitério central, memoriais e lugares judaicos, Prater e roda-gigante, Danúbio, vinhedos com vista e bate-voltas de bonde.
+- Comida, música e noite: cafés, confeitarias, restaurantes de morador, linguiça de rua, tabernas de vinho, mercados, bares, casas de música, bailes, compras de ofício e experiências.
 
 ========== PARTE 5, SEGUNDO ARQUIVO: JOIAS ESCONDIDAS ==========
-Use o FORMATO 3, com "part": "hidden_gems", mais o campo "gem". Poucas e muito boas: até 24 no país, no máximo 5 em Viena, 3 por outra região e 5 do mesmo tipo. Pelo menos 3 em cada 4 com esforço de 1 a 3.
+Use o FORMATO 3, com "part": "hidden_gems", mais o campo "gem". Também não há limite, mas os testes são duros: espere poucas por região e não afrouxe para aumentar a lista. Varie os tipos. Pelo menos 3 em cada 4 com esforço de 1 a 3.
 
 É o lugar que um morador de bom gosto mostraria a um amigo, e que o turista comum vai embora sem saber que existe. A pessoa sai com uma história para contar. Pouco visitado e sem graça NÃO é joia.
 
