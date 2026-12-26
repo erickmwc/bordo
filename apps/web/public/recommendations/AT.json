@@ -2,7 +2,7 @@
   "schemaVersion": "bordo-country-master-v2",
   "countryCode": "AT",
   "countryName": "Áustria",
-  "generatedAt": "2026-12-26T11:57:04.414Z",
+  "generatedAt": "2026-12-26T11:57:18.278Z",
   "attributions": {
     "wikidata": "Wikidata (CC0 1.0)",
     "wikipedia": "Wikipedia (CC BY-SA 4.0)",
@@ -2552,6 +2552,107 @@
           "salzburgo-catedral",
           "salzburgo-domquartier",
           "salzburgo-fortaleza-hohensalzburg"
+        ]
+      }
+    },
+    {
+      "wikidataId": "melk-barco-pela-wachau",
+      "slug": "melk-barco-pela-wachau",
+      "name": "Barco pela Wachau, de Melk a Krems",
+      "localName": "DDSG Wachau",
+      "city": "Melk",
+      "baseCity": "Melk",
+      "countryCode": "AT",
+      "regionId": "lower-austria-burgenland",
+      "regionName": "Baixa Áustria e Burgenland",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.8,
+      "estimatedTravelMinutesFromBase": 10,
+      "category": "experience",
+      "lat": 48.23271,
+      "lng": 15.33161,
+      "address": "Schiffstation Melk, 3390 Melk",
+      "sitelinks": 50,
+      "isUnesco": true,
+      "fameScore": 96,
+      "fameTier": "world_famous",
+      "summary": "Passeio pelos 36 quilômetros mais bonitos do Danúbio austríaco, entre vinhedos em degraus, ruínas e vilas. Descer o rio, de Melk para Krems, leva menos de duas horas; subir leva três.",
+      "summaryLang": "pt",
+      "practicalTips": "Em 2027 vai de 20 de março a 1º de novembro, com mais saídas de 24 de abril a 3 de outubro. Passagens desde 25,50 €. Vá num sentido e volte de trem ou de ônibus. Pode-se descer em Spitz ou Dürnstein. O horário acima é a faixa do dia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wachau",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Wachau_%282%29.JPG/960px-Wachau_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photoAuthor": "C.Stadler/Bwag",
+      "photoLicense": "CC BY-SA 4.0",
+      "scores": {
+        "historyAndCulture": 0,
+        "museums": 0,
+        "panoramicsAndPhoto": 9,
+        "natureAndOutdoors": 7,
+        "architectureAndTowns": 0,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 9,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 8,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          7,
+          8
+        ],
+        "avoidMonths": [
+          1,
+          2,
+          3,
+          11,
+          12
+        ],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "Damasqueiros em flor por uns dez dias entre março e abril",
+          "summer": "Convés cheio e sol forte: chapéu e lugar cedo",
+          "autumn": "Encostas amarelas e festa do vinho novo",
+          "winter": "Barcos parados; o trem e o ônibus fazem o vale"
+        }
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 9,
+        "familyKids": 7,
+        "seniors": 9,
+        "budgetTier": "medium",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 105,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": "25.50",
+        "currency": "EUR",
+        "advanceBooking": "recommended",
+        "autoSuggest": true,
+        "openingPattern": "Abril a outubro: todos os dias, 10h às 17h; fechado de novembro a março",
+        "pairWellWithSlugs": [
+          "melk-mosteiro",
+          "melk-jardim-do-mosteiro",
+          "schollach-castelo-schallaburg"
         ]
       }
     },
@@ -5756,103 +5857,103 @@
       }
     },
     {
-      "wikidataId": "melk-barco-pela-wachau",
-      "slug": "melk-barco-pela-wachau",
-      "name": "Barco pela Wachau, de Melk a Krems",
-      "localName": "DDSG Wachau",
-      "city": "Melk",
-      "baseCity": "Melk",
+      "wikidataId": "innsbruck-teleferico-nordkette",
+      "slug": "innsbruck-teleferico-nordkette",
+      "name": "Teleférico Nordkette e Hafelekar",
+      "localName": "Nordkettenbahnen, Seegrube und Hafelekar",
+      "city": "Innsbruck",
+      "baseCity": "Innsbruck",
       "countryCode": "AT",
-      "regionId": "lower-austria-burgenland",
-      "regionName": "Baixa Áustria e Burgenland",
+      "regionId": "tyrol-innsbruck",
+      "regionName": "Tirol",
       "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0.8,
-      "estimatedTravelMinutesFromBase": 10,
-      "category": "experience",
-      "lat": 48.23271,
-      "lng": 15.33161,
-      "address": "Schiffstation Melk, 3390 Melk",
-      "sitelinks": 0,
-      "isUnesco": true,
-      "fameScore": 76,
+      "distanceFromBaseKm": 0.5,
+      "estimatedTravelMinutesFromBase": 6,
+      "category": "viewpoint",
+      "lat": 47.27115,
+      "lng": 11.39531,
+      "address": "Estação Congress, Rennweg 3, 6020 Innsbruck",
+      "sitelinks": 13,
+      "isUnesco": false,
+      "fameScore": 77,
       "fameTier": "world_famous",
-      "summary": "Passeio pelos 36 quilômetros mais bonitos do Danúbio austríaco, entre vinhedos em degraus, ruínas e vilas. Descer o rio, de Melk para Krems, leva menos de duas horas; subir leva três.",
+      "summary": "Em 30 minutos se vai do centro da cidade a mais de 2.200 metros, trocando duas vezes de teleférico. De um lado fica Innsbruck inteira; do outro, só montanha selvagem.",
       "summaryLang": "pt",
-      "practicalTips": "Em 2027 vai de 20 de março a 1º de novembro, com mais saídas de 24 de abril a 3 de outubro. Passagens desde 25,50 €. Vá num sentido e volte de trem ou de ônibus. Pode-se descer em Spitz ou Dürnstein. O horário acima é a faixa do dia.",
-      "wikipediaUrl": null,
-      "photoUrl": null,
-      "photoAuthor": null,
-      "photoLicense": null,
+      "practicalTips": "O que cansa é o trecho final de uns 15 minutos em subida de pedra até a cruz do Hafelekar, a 2.334 m; o jeito leve é parar na Seegrube, a 1.905 m, com terraço ao lado da estação. Em 2026 custava 56 €. Não anda no alto de 26 a 30 de abril de 2027 nem em parte de novembro.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nordkette",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Mandlspitze.jpg/960px-Mandlspitze.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photoAuthor": "Tirolerbergwelten",
+      "photoLicense": "CC BY-SA 3.0",
       "scores": {
         "historyAndCulture": 0,
         "museums": 0,
-        "panoramicsAndPhoto": 9,
-        "natureAndOutdoors": 7,
+        "panoramicsAndPhoto": 10,
+        "natureAndOutdoors": 9,
         "architectureAndTowns": 0,
         "foodAndCoffee": 0,
-        "adventureAndSports": 0,
-        "relaxAndSlow": 9,
+        "adventureAndSports": 5,
+        "relaxAndSlow": 5,
         "nightlifeAndVibe": 0,
         "iconicMustSee": 8,
         "hiddenGem": 0
       },
       "seasonality": {
         "bestMonths": [
-          4,
-          5,
           6,
+          7,
+          8,
           9,
           10
         ],
         "okMonths": [
-          7,
-          8
-        ],
-        "avoidMonths": [
           1,
           2,
           3,
-          11,
+          4,
+          5,
           12
         ],
+        "avoidMonths": [
+          11
+        ],
         "indoor": false,
-        "weatherSensitivity": "medium",
+        "weatherSensitivity": "high",
         "goodOnRainyDay": false,
         "seasonalNotes": {
-          "spring": "Damasqueiros em flor por uns dez dias entre março e abril",
-          "summer": "Convés cheio e sol forte: chapéu e lugar cedo",
-          "autumn": "Encostas amarelas e festa do vinho novo",
-          "winter": "Barcos parados; o trem e o ônibus fazem o vale"
+          "spring": "Só o trecho de baixo na última semana de abril",
+          "summer": "Suba às 9h, antes das nuvens da tarde",
+          "autumn": "Céu firme até meados de outubro",
+          "winter": "Neve funda e vista até a Itália"
         }
       },
       "travelerFit": {
-        "solo": 8,
+        "solo": 9,
         "couple": 9,
-        "familyKids": 7,
-        "seniors": 9,
-        "budgetTier": "medium",
-        "physicalEffort": 1,
+        "familyKids": 8,
+        "seniors": 6,
+        "budgetTier": "high",
+        "physicalEffort": 4,
         "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": true
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
       },
       "logistics": {
-        "durationMinutes": 105,
-        "tripBlock": "quick",
+        "durationMinutes": 180,
+        "tripBlock": "half_day",
         "bestTimeOfDay": [
           "morning",
           "afternoon"
         ],
         "crowdingLevel": "high",
-        "estimatedCost": "25.50",
+        "estimatedCost": "56",
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
-        "openingPattern": "Abril a outubro: todos os dias, 10h às 17h; fechado de novembro a março",
+        "openingPattern": "Dezembro a outubro: todos os dias, 8h30 às 17h; fechado em novembro",
         "pairWellWithSlugs": [
-          "melk-mosteiro",
-          "melk-jardim-do-mosteiro",
-          "schollach-castelo-schallaburg"
+          "innsbruck-zoologico-alpenzoo",
+          "innsbruck-jardim-hofgarten",
+          "innsbruck-catedral-de-sao-tiago"
         ]
       }
     },
@@ -6855,6 +6956,105 @@
           "kufstein-rua-romerhofgasse",
           "kufstein-vidraria-riedel",
           "kufstein-orgao-dos-herois"
+        ]
+      }
+    },
+    {
+      "wikidataId": "kaprun-kitzsteinhorn",
+      "slug": "kaprun-kitzsteinhorn",
+      "name": "Geleira Kitzsteinhorn, Topo de Salzburgo",
+      "localName": "Gipfelwelt 3000, Kitzsteinhorn",
+      "city": "Kaprun",
+      "baseCity": "Zell am See",
+      "countryCode": "AT",
+      "regionId": "salzburg",
+      "regionName": "Salzburgo",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 15.2,
+      "estimatedTravelMinutesFromBase": 35,
+      "category": "viewpoint",
+      "lat": 47.2296,
+      "lng": 12.72636,
+      "address": "Kesselfallstraße 60, 5710 Kaprun",
+      "sitelinks": 26,
+      "isUnesco": false,
+      "fameScore": 76,
+      "fameTier": "city_highlight",
+      "summary": "Três teleféricos levam de 911 m a 3.029 m, o ponto mais alto da província a que se chega sem caminhar. No alto há plataformas, um túnel com exposição do parque nacional e cinema.",
+      "summaryLang": "pt",
+      "practicalTips": "O que cansa: o ar fino a 3.029 m e 5 a 10 °C abaixo de zero mesmo na primavera. Jeito mais leve: ir devagar, sentar na estação do meio, a 2.450 m, e usar elevador no topo. As plataformas são sem barreiras e abrem das 9h às 15h30; o teleférico de baixo começa às 8h15 no inverno. Leve casaco, óculos escuros e protetor. Custa 72,80 € de abril a dezembro (2026). Quem tem coração ou pulmão fraco deve falar com o médico antes.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kitzsteinhorn",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Kitzsteinhorn3.jpg/960px-Kitzsteinhorn3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photoAuthor": "Spiderfox",
+      "photoLicense": "CC BY 3.0",
+      "scores": {
+        "historyAndCulture": 0,
+        "museums": 0,
+        "panoramicsAndPhoto": 10,
+        "natureAndOutdoors": 9,
+        "architectureAndTowns": 0,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 0,
+        "nightlifeAndVibe": 7,
+        "iconicMustSee": 7,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          6,
+          7,
+          8,
+          9,
+          12
+        ],
+        "okMonths": [
+          4,
+          5,
+          10,
+          11
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "high",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "Neve funda até maio: o branco dói na vista",
+          "summer": "Praia de neve na geleira em julho e agosto",
+          "autumn": "Primeiras pistas do país abrem em outubro",
+          "winter": "Fecha em dia de risco de avalanche ou vento forte"
+        }
+      },
+      "travelerFit": {
+        "solo": 9,
+        "couple": 9,
+        "familyKids": 8,
+        "seniors": 6,
+        "budgetTier": "high",
+        "physicalEffort": 4,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 270,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": "72.80",
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Todos os dias, 9h às 15h30",
+        "pairWellWithSlugs": [
+          "kaprun-reservatorios-de-alta-montanha",
+          "kaprun-garganta-sigmund-thun",
+          "kaprun-restaurante-dorfstadl"
         ]
       }
     },
@@ -12459,6 +12659,107 @@
       }
     },
     {
+      "wikidataId": "schladming-teleferico-planai",
+      "slug": "schladming-teleferico-planai",
+      "name": "Teleférico da Planai",
+      "localName": "Planai-Hochwurzen-Bahnen",
+      "city": "Schladming",
+      "baseCity": "Schladming",
+      "countryCode": "AT",
+      "regionId": "styria-graz",
+      "regionName": "Estíria",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.7,
+      "estimatedTravelMinutesFromBase": 9,
+      "category": "viewpoint",
+      "lat": 47.39298,
+      "lng": 13.6941,
+      "address": "Coburgstraße 52, 8970 Schladming",
+      "sitelinks": 11,
+      "isUnesco": false,
+      "fameScore": 67,
+      "fameTier": "city_highlight",
+      "summary": "Montanha de esqui de Schladming, com cabines que saem da beira do centro até 1.830 m. No verão vira trilha de família e pista de bicicleta; no inverno, faz parte de uma rede de 120 km de pistas.",
+      "summaryLang": "pt",
+      "practicalTips": "No verão de 2027 abre de 14 de maio a 19 de setembro, das 9h às 17h, por 32 €. O site da região a lista como acessível. No fim de janeiro, a corrida noturna Nightrace lota a cidade. A 10 minutos a pé da estação. O inverno vai até 4 de abril de 2027.",
+      "wikipediaUrl": "https://de.wikipedia.org/wiki/Planai",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Planai_from_N.jpg/960px-Planai_from_N.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photoAuthor": "Ewald Gabardi",
+      "photoLicense": "CC BY-SA 3.0",
+      "scores": {
+        "historyAndCulture": 0,
+        "museums": 0,
+        "panoramicsAndPhoto": 9,
+        "natureAndOutdoors": 8,
+        "architectureAndTowns": 0,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 9,
+        "relaxAndSlow": 5,
+        "nightlifeAndVibe": 4,
+        "iconicMustSee": 7,
+        "hiddenGem": 1
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          6,
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          5,
+          12
+        ],
+        "avoidMonths": [
+          4,
+          10,
+          11
+        ],
+        "indoor": false,
+        "weatherSensitivity": "high",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "Verão começa em 14 de maio de 2027",
+          "summer": "Trilha das crianças e bicicleta de descida",
+          "autumn": "Última subida em 19 de setembro",
+          "winter": "Pista da corrida noturna de janeiro"
+        }
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 8,
+        "familyKids": 9,
+        "seniors": 7,
+        "budgetTier": "medium",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 210,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": "32",
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Janeiro a março e dezembro: todos os dias, 8h15 às 16h15; maio a setembro: todos os dias, 9h às 17h; fechado em abril, outubro e novembro",
+        "pairWellWithSlugs": [
+          "schladming-centro",
+          "ramsau-teleferico-dachstein",
+          "schladming-cafe-niederl"
+        ]
+      }
+    },
+    {
       "wikidataId": "linz-morro-postlingberg",
       "slug": "linz-morro-postlingberg",
       "name": "Morro Pöstlingberg e o bonde de montanha",
@@ -12753,6 +13054,105 @@
           "hall-in-tirol-centro-antigo",
           "volders-igreja-de-sao-carlos",
           "hall-in-tirol-taberna-goldener-lowe"
+        ]
+      }
+    },
+    {
+      "wikidataId": "st-anton-am-arlberg-teleferico-valluga",
+      "slug": "st-anton-am-arlberg-teleferico-valluga",
+      "name": "Teleféricos Galzig e Valluga",
+      "localName": "Galzigbahn, Vallugabahn",
+      "city": "St. Anton am Arlberg",
+      "baseCity": "St. Anton",
+      "countryCode": "AT",
+      "regionId": "tyrol-innsbruck",
+      "regionName": "Tirol",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 0.5,
+      "estimatedTravelMinutesFromBase": 6,
+      "category": "viewpoint",
+      "lat": 47.1281,
+      "lng": 10.26302,
+      "address": "Kandaharweg 9, 6580 St. Anton am Arlberg",
+      "sitelinks": 10,
+      "isUnesco": false,
+      "fameScore": 66,
+      "fameTier": "city_highlight",
+      "summary": "A roda-gigante de vidro da estação embaixo levanta as cabines até a altura da plataforma. Duas trocas depois se chega à Valluga, a 2.811 metros, com vista de cinco países.",
+      "summaryLang": "pt",
+      "practicalTips": "É a referência de esqui do oeste, junto com Kitzbühel: temporada de 2 de dezembro de 2026 a 18 de abril de 2027. O verão custou a partir de 39 € em 2026. No inverno a Galzig abre às 8h45, e a cabine da Valluga vai das 8h55 às 16h, se o tempo deixar. A última cabine leva poucas pessoas. No alto faz perto de 5 °C em agosto; coração, pulmão e gravidez pedem conversa com o médico.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Valluga",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Valluga_alpe_erlach.jpg/960px-Valluga_alpe_erlach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photoAuthor": "StreetPiet",
+      "photoLicense": "CC BY-SA 3.0",
+      "scores": {
+        "historyAndCulture": 0,
+        "museums": 0,
+        "panoramicsAndPhoto": 10,
+        "natureAndOutdoors": 9,
+        "architectureAndTowns": 5,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 8,
+        "relaxAndSlow": 0,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 7,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          4,
+          12
+        ],
+        "avoidMonths": [
+          5,
+          6,
+          10,
+          11
+        ],
+        "indoor": false,
+        "weatherSensitivity": "high",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "Esqui até 18 de abril; depois tudo para",
+          "summer": "Aberto de 3 de julho a 4 de outubro (2026)",
+          "autumn": "Só os primeiros dias de outubro",
+          "winter": "Ski Arlberg, a maior área ligada do país"
+        }
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 8,
+        "familyKids": 5,
+        "seniors": 5,
+        "budgetTier": "high",
+        "physicalEffort": 3,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 180,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": "39",
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Janeiro a abril e dezembro: todos os dias, 8h45 às 16h15; julho a setembro: todos os dias, 8h15 às 16h30; fechado em maio, junho, outubro e novembro",
+        "pairWellWithSlugs": [
+          "st-anton-am-arlberg-museu"
         ]
       }
     },
@@ -13556,6 +13956,107 @@
       }
     },
     {
+      "wikidataId": "reichenau-teleferico-da-rax",
+      "slug": "reichenau-teleferico-da-rax",
+      "name": "Teleférico da Rax",
+      "localName": "Rax-Seilbahn",
+      "city": "Reichenau an der Rax",
+      "baseCity": "Semmering",
+      "countryCode": "AT",
+      "regionId": "lower-austria-burgenland",
+      "regionName": "Baixa Áustria e Burgenland",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 11.6,
+      "estimatedTravelMinutesFromBase": 30,
+      "category": "viewpoint",
+      "lat": 47.71542,
+      "lng": 15.804,
+      "address": "Hirschwang 47, 2651 Reichenau an der Rax",
+      "sitelinks": 17,
+      "isUnesco": false,
+      "fameScore": 65,
+      "fameTier": "city_highlight",
+      "summary": "Primeiro teleférico da Áustria, de 1926, sobe em 8 minutos a um planalto de 1.545 metros. Do alto, meia hora de caminho quase plano leva à cabana Ottohaus, com vista para o Schneeberg.",
+      "summaryLang": "pt",
+      "practicalTips": "Trem até Payerbach-Reichenau e ônibus até a porta, uns 70 a 90 minutos de Viena. Custa 39 € ida e volta (2026). Em agosto fecha mais tarde. Leve casaco em qualquer mês: o vento manda. Fecha para revisão de novo em novembro.",
+      "wikipediaUrl": "https://de.wikipedia.org/wiki/Rax",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Raxmassiv.JPG/960px-Raxmassiv.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photoAuthor": "C.Stadler/Bwag",
+      "photoLicense": "CC BY-SA 4.0",
+      "scores": {
+        "historyAndCulture": 0,
+        "museums": 0,
+        "panoramicsAndPhoto": 9,
+        "natureAndOutdoors": 10,
+        "architectureAndTowns": 0,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 6,
+        "relaxAndSlow": 0,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 6,
+        "hiddenGem": 3
+      },
+      "seasonality": {
+        "bestMonths": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "avoidMonths": [
+          11
+        ],
+        "indoor": false,
+        "weatherSensitivity": "high",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "Parado de 5 a 23 de abril de 2027 para revisão; neve no alto até maio",
+          "summer": "Quinze graus a menos que em Viena",
+          "autumn": "Planalto cor de ferrugem e ar limpo",
+          "winter": "Caminhos batidos para raquete de neve"
+        }
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 8,
+        "familyKids": 8,
+        "seniors": 7,
+        "budgetTier": "medium",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 240,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": "39",
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Janeiro a março, junho a outubro e dezembro: todos os dias, 9h às 16h30; abril: domingo, 9h às 17h; maio: todos os dias, 8h30 às 17h; fechado em novembro",
+        "pairWellWithSlugs": [
+          "reichenau-garganta-hollental",
+          "puchberg-trem-do-schneeberg",
+          "breitenstein-viaduto-kalte-rinne"
+        ]
+      }
+    },
+    {
       "wikidataId": "solden-estrada-timmelsjoch",
       "slug": "solden-estrada-timmelsjoch",
       "name": "Estrada alpina do Timmelsjoch",
@@ -13854,107 +14355,6 @@
           "ramsau-garganta-silberkarklamm",
           "schladming-teleferico-planai",
           "ramsau-taberna-stockerwirt"
-        ]
-      }
-    },
-    {
-      "wikidataId": "innsbruck-teleferico-nordkette",
-      "slug": "innsbruck-teleferico-nordkette",
-      "name": "Teleférico Nordkette e Hafelekar",
-      "localName": "Nordkettenbahnen, Seegrube und Hafelekar",
-      "city": "Innsbruck",
-      "baseCity": "Innsbruck",
-      "countryCode": "AT",
-      "regionId": "tyrol-innsbruck",
-      "regionName": "Tirol",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0.5,
-      "estimatedTravelMinutesFromBase": 6,
-      "category": "viewpoint",
-      "lat": 47.27115,
-      "lng": 11.39531,
-      "address": "Estação Congress, Rennweg 3, 6020 Innsbruck",
-      "sitelinks": 0,
-      "isUnesco": false,
-      "fameScore": 64,
-      "fameTier": "world_famous",
-      "summary": "Em 30 minutos se vai do centro da cidade a mais de 2.200 metros, trocando duas vezes de teleférico. De um lado fica Innsbruck inteira; do outro, só montanha selvagem.",
-      "summaryLang": "pt",
-      "practicalTips": "O que cansa é o trecho final de uns 15 minutos em subida de pedra até a cruz do Hafelekar, a 2.334 m; o jeito leve é parar na Seegrube, a 1.905 m, com terraço ao lado da estação. Em 2026 custava 56 €. Não anda no alto de 26 a 30 de abril de 2027 nem em parte de novembro.",
-      "wikipediaUrl": null,
-      "photoUrl": null,
-      "photoAuthor": null,
-      "photoLicense": null,
-      "scores": {
-        "historyAndCulture": 0,
-        "museums": 0,
-        "panoramicsAndPhoto": 10,
-        "natureAndOutdoors": 9,
-        "architectureAndTowns": 0,
-        "foodAndCoffee": 0,
-        "adventureAndSports": 5,
-        "relaxAndSlow": 5,
-        "nightlifeAndVibe": 0,
-        "iconicMustSee": 8,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          6,
-          7,
-          8,
-          9,
-          10
-        ],
-        "okMonths": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          12
-        ],
-        "avoidMonths": [
-          11
-        ],
-        "indoor": false,
-        "weatherSensitivity": "high",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {
-          "spring": "Só o trecho de baixo na última semana de abril",
-          "summer": "Suba às 9h, antes das nuvens da tarde",
-          "autumn": "Céu firme até meados de outubro",
-          "winter": "Neve funda e vista até a Itália"
-        }
-      },
-      "travelerFit": {
-        "solo": 9,
-        "couple": 9,
-        "familyKids": 8,
-        "seniors": 6,
-        "budgetTier": "high",
-        "physicalEffort": 4,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 180,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "high",
-        "estimatedCost": "56",
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "Dezembro a outubro: todos os dias, 8h30 às 17h; fechado em novembro",
-        "pairWellWithSlugs": [
-          "innsbruck-zoologico-alpenzoo",
-          "innsbruck-jardim-hofgarten",
-          "innsbruck-catedral-de-sao-tiago"
         ]
       }
     },
@@ -15057,6 +15457,105 @@
           "bregenz-vorarlberg-museum",
           "bregenz-passeio-do-lago",
           "bregenz-barco-no-lago-de-constanca"
+        ]
+      }
+    },
+    {
+      "wikidataId": "neustift-plataforma-top-of-tyrol",
+      "slug": "neustift-plataforma-top-of-tyrol",
+      "name": "Plataforma Top of Tyrol na geleira Stubai",
+      "localName": "Top of Tyrol, Stubaier Gletscher",
+      "city": "Neustift im Stubaital",
+      "baseCity": "Innsbruck",
+      "countryCode": "AT",
+      "regionId": "tyrol-innsbruck",
+      "regionName": "Tirol",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 44.5,
+      "estimatedTravelMinutesFromBase": 80,
+      "category": "viewpoint",
+      "lat": 47.00805,
+      "lng": 11.15199,
+      "address": "Mutterbergalm, 6167 Neustift im Stubaital",
+      "sitelinks": 5,
+      "isUnesco": false,
+      "fameScore": 61,
+      "fameTier": "city_highlight",
+      "summary": "Uma grade de aço presa na rocha a 3.210 metros mostra 109 picos de mais de 3.000 metros. A geleira do Stubai fica embaixo dos pés, menor a cada ano.",
+      "summaryLang": "pt",
+      "practicalTips": "Duas cabines sobem em 20 minutos e faltam 7 a pé, com escada de metal. O que cansa é o ar rarefeito, com frio perto de 0 °C até no verão; o jeito leve é ficar no restaurante da estação. Problema de coração, pulmão ou gravidez: fale com o médico antes. A última subida é às 15h45. O verão de 2026 foi de 20 de junho a 27 de setembro, e o esqui volta em meados de outubro: confirme as pausas de maio, junho e começo de outubro.",
+      "wikipediaUrl": "https://de.wikipedia.org/wiki/Stubaier_Gletscher",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Schaufelspitze_links%2C_Stubaier_Wildspitze_rechts.jpg/960px-Schaufelspitze_links%2C_Stubaier_Wildspitze_rechts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photoAuthor": "32-Fuß-Freak",
+      "photoLicense": "CC BY-SA 4.0",
+      "scores": {
+        "historyAndCulture": 0,
+        "museums": 0,
+        "panoramicsAndPhoto": 10,
+        "natureAndOutdoors": 9,
+        "architectureAndTowns": 0,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 6,
+        "relaxAndSlow": 0,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 7,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [
+          4
+        ],
+        "avoidMonths": [
+          5,
+          6
+        ],
+        "indoor": false,
+        "weatherSensitivity": "high",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "Esqui na geleira até maio, se houver neve",
+          "summer": "Abre no fim de junho; suba no primeiro horário",
+          "autumn": "Neve nova em setembro, vista limpa",
+          "winter": "Vale o passe de esqui para subir"
+        }
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 8,
+        "familyKids": 5,
+        "seniors": 4,
+        "budgetTier": "high",
+        "physicalEffort": 4,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 240,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": "40.70",
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Janeiro a abril e julho a dezembro: todos os dias, 8h30 às 16h30; fechado em maio e junho",
+        "pairWellWithSlugs": [
+          "neustift-cachoeira-grawa",
+          "solden-007-elements"
         ]
       }
     },
@@ -20465,6 +20964,107 @@
       }
     },
     {
+      "wikidataId": "tropolach-teleferico-nassfeld",
+      "slug": "tropolach-teleferico-nassfeld",
+      "name": "Teleférico Millennium-Express do Nassfeld",
+      "localName": "Millennium-Express, Nassfeld",
+      "city": "Tröpolach, Hermagor",
+      "baseCity": "Villach",
+      "countryCode": "AT",
+      "regionId": "carinthia-east-tyrol",
+      "regionName": "Caríntia e Tirol Oriental",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 56.3,
+      "estimatedTravelMinutesFromBase": 75,
+      "category": "viewpoint",
+      "lat": 46.61156,
+      "lng": 13.27952,
+      "address": "Tröpolach 156, 9631 Tröpolach",
+      "sitelinks": 9,
+      "isUnesco": false,
+      "fameScore": 57,
+      "fameTier": "city_highlight",
+      "summary": "Cabine de 6 km em três trechos, do vale do Gail até 1.919 metros, na linha da fronteira com a Itália. No inverno dá acesso a 110 km de pistas; no verão, a trilhas de marmota e almoço italiano do outro lado.",
+      "summaryLang": "pt",
+      "practicalTips": "No verão custa 26 € ida e volta (2026). Leve documento para passar a fronteira. O site da região a lista como acessível. Trem até Hermagor e ônibus até Tröpolach. Em maio e outubro abre só em alguns dias.",
+      "wikipediaUrl": "https://de.wikipedia.org/wiki/Nassfeld",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Passo_Pramollo1.JPG/960px-Passo_Pramollo1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photoAuthor": "Diego Cruciat",
+      "photoLicense": "CC BY-SA 3.0",
+      "scores": {
+        "historyAndCulture": 0,
+        "museums": 0,
+        "panoramicsAndPhoto": 9,
+        "natureAndOutdoors": 8,
+        "architectureAndTowns": 0,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 9,
+        "relaxAndSlow": 5,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 6,
+        "hiddenGem": 2
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          9,
+          12
+        ],
+        "okMonths": [
+          6
+        ],
+        "avoidMonths": [
+          4,
+          5,
+          10,
+          11
+        ],
+        "indoor": false,
+        "weatherSensitivity": "high",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "Esqui até perto da Páscoa; depois tudo para",
+          "summer": "Diário de 13 de junho a 26 de setembro de 2027",
+          "autumn": "Só alguns dias e outra cabine em outubro",
+          "winter": "A maior área de esqui da Caríntia"
+        }
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 8,
+        "familyKids": 9,
+        "seniors": 6,
+        "budgetTier": "high",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 240,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": "26",
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Dezembro a março: todos os dias, 8h30 às 16h30; junho a setembro: todos os dias, 9h às 16h30; fechado em abril, maio, outubro e novembro",
+        "pairWellWithSlugs": [
+          "weissensee-lago-techendorf",
+          "hermagor-garganta-garnitzenklamm",
+          "hermagor-restaurante-barenwirt"
+        ]
+      }
+    },
+    {
       "wikidataId": "innsbruck-teleferico-patscherkofel",
       "slug": "innsbruck-teleferico-patscherkofel",
       "name": "Teleférico Patscherkofel em Igls",
@@ -21368,105 +21968,6 @@
       }
     },
     {
-      "wikidataId": "kaprun-kitzsteinhorn",
-      "slug": "kaprun-kitzsteinhorn",
-      "name": "Geleira Kitzsteinhorn, Topo de Salzburgo",
-      "localName": "Gipfelwelt 3000, Kitzsteinhorn",
-      "city": "Kaprun",
-      "baseCity": "Zell am See",
-      "countryCode": "AT",
-      "regionId": "salzburg",
-      "regionName": "Salzburgo",
-      "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 15.2,
-      "estimatedTravelMinutesFromBase": 35,
-      "category": "viewpoint",
-      "lat": 47.2296,
-      "lng": 12.72636,
-      "address": "Kesselfallstraße 60, 5710 Kaprun",
-      "sitelinks": 0,
-      "isUnesco": false,
-      "fameScore": 56,
-      "fameTier": "city_highlight",
-      "summary": "Três teleféricos levam de 911 m a 3.029 m, o ponto mais alto da província a que se chega sem caminhar. No alto há plataformas, um túnel com exposição do parque nacional e cinema.",
-      "summaryLang": "pt",
-      "practicalTips": "O que cansa: o ar fino a 3.029 m e 5 a 10 °C abaixo de zero mesmo na primavera. Jeito mais leve: ir devagar, sentar na estação do meio, a 2.450 m, e usar elevador no topo. As plataformas são sem barreiras e abrem das 9h às 15h30; o teleférico de baixo começa às 8h15 no inverno. Leve casaco, óculos escuros e protetor. Custa 72,80 € de abril a dezembro (2026). Quem tem coração ou pulmão fraco deve falar com o médico antes.",
-      "wikipediaUrl": null,
-      "photoUrl": null,
-      "photoAuthor": null,
-      "photoLicense": null,
-      "scores": {
-        "historyAndCulture": 0,
-        "museums": 0,
-        "panoramicsAndPhoto": 10,
-        "natureAndOutdoors": 9,
-        "architectureAndTowns": 0,
-        "foodAndCoffee": 0,
-        "adventureAndSports": 0,
-        "relaxAndSlow": 0,
-        "nightlifeAndVibe": 7,
-        "iconicMustSee": 7,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          3,
-          6,
-          7,
-          8,
-          9,
-          12
-        ],
-        "okMonths": [
-          4,
-          5,
-          10,
-          11
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "high",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {
-          "spring": "Neve funda até maio: o branco dói na vista",
-          "summer": "Praia de neve na geleira em julho e agosto",
-          "autumn": "Primeiras pistas do país abrem em outubro",
-          "winter": "Fecha em dia de risco de avalanche ou vento forte"
-        }
-      },
-      "travelerFit": {
-        "solo": 9,
-        "couple": 9,
-        "familyKids": 8,
-        "seniors": 6,
-        "budgetTier": "high",
-        "physicalEffort": 4,
-        "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": true
-      },
-      "logistics": {
-        "durationMinutes": 270,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning"
-        ],
-        "crowdingLevel": "high",
-        "estimatedCost": "72.80",
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "Todos os dias, 9h às 15h30",
-        "pairWellWithSlugs": [
-          "kaprun-reservatorios-de-alta-montanha",
-          "kaprun-garganta-sigmund-thun",
-          "kaprun-restaurante-dorfstadl"
-        ]
-      }
-    },
-    {
       "wikidataId": "koflach-haras-de-piber",
       "slug": "koflach-haras-de-piber",
       "name": "Haras de Piber dos cavalos lipizzanos",
@@ -22266,105 +22767,6 @@
       }
     },
     {
-      "wikidataId": "neustift-plataforma-top-of-tyrol",
-      "slug": "neustift-plataforma-top-of-tyrol",
-      "name": "Plataforma Top of Tyrol na geleira Stubai",
-      "localName": "Top of Tyrol, Stubaier Gletscher",
-      "city": "Neustift im Stubaital",
-      "baseCity": "Innsbruck",
-      "countryCode": "AT",
-      "regionId": "tyrol-innsbruck",
-      "regionName": "Tirol",
-      "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 44.5,
-      "estimatedTravelMinutesFromBase": 80,
-      "category": "viewpoint",
-      "lat": 47.00805,
-      "lng": 11.15199,
-      "address": "Mutterbergalm, 6167 Neustift im Stubaital",
-      "sitelinks": 0,
-      "isUnesco": false,
-      "fameScore": 56,
-      "fameTier": "city_highlight",
-      "summary": "Uma grade de aço presa na rocha a 3.210 metros mostra 109 picos de mais de 3.000 metros. A geleira do Stubai fica embaixo dos pés, menor a cada ano.",
-      "summaryLang": "pt",
-      "practicalTips": "Duas cabines sobem em 20 minutos e faltam 7 a pé, com escada de metal. O que cansa é o ar rarefeito, com frio perto de 0 °C até no verão; o jeito leve é ficar no restaurante da estação. Problema de coração, pulmão ou gravidez: fale com o médico antes. A última subida é às 15h45. O verão de 2026 foi de 20 de junho a 27 de setembro, e o esqui volta em meados de outubro: confirme as pausas de maio, junho e começo de outubro.",
-      "wikipediaUrl": null,
-      "photoUrl": null,
-      "photoAuthor": null,
-      "photoLicense": null,
-      "scores": {
-        "historyAndCulture": 0,
-        "museums": 0,
-        "panoramicsAndPhoto": 10,
-        "natureAndOutdoors": 9,
-        "architectureAndTowns": 0,
-        "foodAndCoffee": 0,
-        "adventureAndSports": 6,
-        "relaxAndSlow": 0,
-        "nightlifeAndVibe": 0,
-        "iconicMustSee": 7,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          3,
-          7,
-          8,
-          9,
-          10,
-          11,
-          12
-        ],
-        "okMonths": [
-          4
-        ],
-        "avoidMonths": [
-          5,
-          6
-        ],
-        "indoor": false,
-        "weatherSensitivity": "high",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {
-          "spring": "Esqui na geleira até maio, se houver neve",
-          "summer": "Abre no fim de junho; suba no primeiro horário",
-          "autumn": "Neve nova em setembro, vista limpa",
-          "winter": "Vale o passe de esqui para subir"
-        }
-      },
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 5,
-        "seniors": 4,
-        "budgetTier": "high",
-        "physicalEffort": 4,
-        "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 240,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning"
-        ],
-        "crowdingLevel": "medium",
-        "estimatedCost": "40.70",
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "Janeiro a abril e julho a dezembro: todos os dias, 8h30 às 16h30; fechado em maio e junho",
-        "pairWellWithSlugs": [
-          "neustift-cachoeira-grawa",
-          "solden-007-elements"
-        ]
-      }
-    },
-    {
       "wikidataId": "steyr-praca-e-casa-bummerlhaus",
       "slug": "steyr-praca-e-casa-bummerlhaus",
       "name": "Praça de Steyr e a casa Bummerlhaus",
@@ -22665,107 +23067,6 @@
       }
     },
     {
-      "wikidataId": "schladming-teleferico-planai",
-      "slug": "schladming-teleferico-planai",
-      "name": "Teleférico da Planai",
-      "localName": "Planai-Hochwurzen-Bahnen",
-      "city": "Schladming",
-      "baseCity": "Schladming",
-      "countryCode": "AT",
-      "regionId": "styria-graz",
-      "regionName": "Estíria",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0.7,
-      "estimatedTravelMinutesFromBase": 9,
-      "category": "viewpoint",
-      "lat": 47.39298,
-      "lng": 13.6941,
-      "address": "Coburgstraße 52, 8970 Schladming",
-      "sitelinks": 0,
-      "isUnesco": false,
-      "fameScore": 56,
-      "fameTier": "city_highlight",
-      "summary": "Montanha de esqui de Schladming, com cabines que saem da beira do centro até 1.830 m. No verão vira trilha de família e pista de bicicleta; no inverno, faz parte de uma rede de 120 km de pistas.",
-      "summaryLang": "pt",
-      "practicalTips": "No verão de 2027 abre de 14 de maio a 19 de setembro, das 9h às 17h, por 32 €. O site da região a lista como acessível. No fim de janeiro, a corrida noturna Nightrace lota a cidade. A 10 minutos a pé da estação. O inverno vai até 4 de abril de 2027.",
-      "wikipediaUrl": null,
-      "photoUrl": null,
-      "photoAuthor": null,
-      "photoLicense": null,
-      "scores": {
-        "historyAndCulture": 0,
-        "museums": 0,
-        "panoramicsAndPhoto": 9,
-        "natureAndOutdoors": 8,
-        "architectureAndTowns": 0,
-        "foodAndCoffee": 0,
-        "adventureAndSports": 9,
-        "relaxAndSlow": 5,
-        "nightlifeAndVibe": 4,
-        "iconicMustSee": 7,
-        "hiddenGem": 1
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          3,
-          6,
-          7,
-          8,
-          9
-        ],
-        "okMonths": [
-          5,
-          12
-        ],
-        "avoidMonths": [
-          4,
-          10,
-          11
-        ],
-        "indoor": false,
-        "weatherSensitivity": "high",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {
-          "spring": "Verão começa em 14 de maio de 2027",
-          "summer": "Trilha das crianças e bicicleta de descida",
-          "autumn": "Última subida em 19 de setembro",
-          "winter": "Pista da corrida noturna de janeiro"
-        }
-      },
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 9,
-        "seniors": 7,
-        "budgetTier": "medium",
-        "physicalEffort": 2,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": true
-      },
-      "logistics": {
-        "durationMinutes": 210,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "high",
-        "estimatedCost": "32",
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "Janeiro a março e dezembro: todos os dias, 8h15 às 16h15; maio a setembro: todos os dias, 9h às 17h; fechado em abril, outubro e novembro",
-        "pairWellWithSlugs": [
-          "schladming-centro",
-          "ramsau-teleferico-dachstein",
-          "schladming-cafe-niederl"
-        ]
-      }
-    },
-    {
       "wikidataId": "st-radegund-teleferico-schockl",
       "slug": "st-radegund-teleferico-schockl",
       "name": "Teleférico do Schöckl",
@@ -22862,105 +23163,6 @@
           "arzberg-caverna-grasslhohle",
           "graz-basilica-de-mariatrost",
           "semriach-caverna-lurgrotte"
-        ]
-      }
-    },
-    {
-      "wikidataId": "st-anton-am-arlberg-teleferico-valluga",
-      "slug": "st-anton-am-arlberg-teleferico-valluga",
-      "name": "Teleféricos Galzig e Valluga",
-      "localName": "Galzigbahn, Vallugabahn",
-      "city": "St. Anton am Arlberg",
-      "baseCity": "St. Anton",
-      "countryCode": "AT",
-      "regionId": "tyrol-innsbruck",
-      "regionName": "Tirol",
-      "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 0.5,
-      "estimatedTravelMinutesFromBase": 6,
-      "category": "viewpoint",
-      "lat": 47.1281,
-      "lng": 10.26302,
-      "address": "Kandaharweg 9, 6580 St. Anton am Arlberg",
-      "sitelinks": 0,
-      "isUnesco": false,
-      "fameScore": 56,
-      "fameTier": "city_highlight",
-      "summary": "A roda-gigante de vidro da estação embaixo levanta as cabines até a altura da plataforma. Duas trocas depois se chega à Valluga, a 2.811 metros, com vista de cinco países.",
-      "summaryLang": "pt",
-      "practicalTips": "É a referência de esqui do oeste, junto com Kitzbühel: temporada de 2 de dezembro de 2026 a 18 de abril de 2027. O verão custou a partir de 39 € em 2026. No inverno a Galzig abre às 8h45, e a cabine da Valluga vai das 8h55 às 16h, se o tempo deixar. A última cabine leva poucas pessoas. No alto faz perto de 5 °C em agosto; coração, pulmão e gravidez pedem conversa com o médico.",
-      "wikipediaUrl": null,
-      "photoUrl": null,
-      "photoAuthor": null,
-      "photoLicense": null,
-      "scores": {
-        "historyAndCulture": 0,
-        "museums": 0,
-        "panoramicsAndPhoto": 10,
-        "natureAndOutdoors": 9,
-        "architectureAndTowns": 5,
-        "foodAndCoffee": 0,
-        "adventureAndSports": 8,
-        "relaxAndSlow": 0,
-        "nightlifeAndVibe": 0,
-        "iconicMustSee": 7,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          3,
-          7,
-          8,
-          9
-        ],
-        "okMonths": [
-          4,
-          12
-        ],
-        "avoidMonths": [
-          5,
-          6,
-          10,
-          11
-        ],
-        "indoor": false,
-        "weatherSensitivity": "high",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {
-          "spring": "Esqui até 18 de abril; depois tudo para",
-          "summer": "Aberto de 3 de julho a 4 de outubro (2026)",
-          "autumn": "Só os primeiros dias de outubro",
-          "winter": "Ski Arlberg, a maior área ligada do país"
-        }
-      },
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 5,
-        "seniors": 5,
-        "budgetTier": "high",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 180,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "high",
-        "estimatedCost": "39",
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "Janeiro a abril e dezembro: todos os dias, 8h45 às 16h15; julho a setembro: todos os dias, 8h15 às 16h30; fechado em maio, junho, outubro e novembro",
-        "pairWellWithSlugs": [
-          "st-anton-am-arlberg-museu"
         ]
       }
     },
@@ -23854,6 +24056,106 @@
           "reutte-ruina-e-museu-de-ehrenberg",
           "reutte-casa-verde",
           "heiterwang-barco-no-plansee"
+        ]
+      }
+    },
+    {
+      "wikidataId": "jenbach-trem-a-vapor-achenseebahn",
+      "slug": "jenbach-trem-a-vapor-achenseebahn",
+      "name": "Trem de cremalheira Achenseebahn",
+      "localName": "Achenseebahn",
+      "city": "Jenbach",
+      "baseCity": "Innsbruck",
+      "countryCode": "AT",
+      "regionId": "tyrol-innsbruck",
+      "regionName": "Tirol",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 41.8,
+      "estimatedTravelMinutesFromBase": 30,
+      "category": "experience",
+      "lat": 47.38947,
+      "lng": 11.7804,
+      "address": "Bahnhof Jenbach, 6200 Jenbach",
+      "sitelinks": 7,
+      "isUnesco": false,
+      "fameScore": 55,
+      "fameTier": "city_highlight",
+      "summary": "Locomotiva a vapor de 1889 empurra dois vagões abertos encosta acima, em quase 7 quilômetros, do vale do Inn até o lago Achensee. São as máquinas de cremalheira mais antigas do mundo ainda em serviço normal.",
+      "summaryLang": "pt",
+      "practicalTips": "Ida e volta custava 47,50 € em 2026, ou 72 € com o barco. O trem chega ao cais e o barco espera. A tabela de 2027 ainda não saiu: confirme. Fuligem suja roupa clara. A estação fica ao lado da de trem de Jenbach.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Achensee_railway_line",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Achenseebahn_Jenbach.jpg/960px-Achenseebahn_Jenbach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photoAuthor": "Herbert Ortner, Vienna, Austria",
+      "photoLicense": "CC BY 2.5",
+      "scores": {
+        "historyAndCulture": 8,
+        "museums": 0,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 7,
+        "architectureAndTowns": 0,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 3,
+        "relaxAndSlow": 6,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 6,
+        "hiddenGem": 3
+      },
+      "seasonality": {
+        "bestMonths": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "okMonths": [],
+        "avoidMonths": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "Primeira viagem em 1º de maio (2026)",
+          "summer": "Vagão aberto, bom no calor de julho",
+          "autumn": "Últimas subidas até 24 de outubro",
+          "winter": "Parada, menos um trem especial em dezembro"
+        }
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 8,
+        "familyKids": 10,
+        "seniors": 8,
+        "budgetTier": "high",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 120,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": "47.50",
+        "currency": "EUR",
+        "advanceBooking": "recommended",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "maurach-barco-no-lago-achensee",
+          "stans-castelo-de-tratzberg",
+          "stans-garganta-wolfsklamm"
         ]
       }
     },
@@ -27056,6 +27358,107 @@
       }
     },
     {
+      "wikidataId": "bad-gastein-stubnerkogel",
+      "slug": "bad-gastein-stubnerkogel",
+      "name": "Teleférico Stubnerkogel e ponte suspensa",
+      "localName": "Stubnerkogelbahn",
+      "city": "Bad Gastein",
+      "baseCity": "Bad Gastein",
+      "countryCode": "AT",
+      "regionId": "salzburg",
+      "regionName": "Salzburgo",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.7,
+      "estimatedTravelMinutesFromBase": 9,
+      "category": "viewpoint",
+      "lat": 47.11034,
+      "lng": 13.13084,
+      "address": "Stubnerkogelstraße 23, 5640 Bad Gastein",
+      "sitelinks": 4,
+      "isUnesco": false,
+      "fameScore": 52,
+      "fameTier": "city_highlight",
+      "summary": "Teleférico que sai ao lado da estação de trem e chega a 2.230 m. No alto há uma ponte suspensa de 140 m e uma passarela presa na rocha.",
+      "summaryLang": "pt",
+      "practicalTips": "O que cansa é a altitude, sem trilha obrigatória: ponte e mirante ficam a 5 minutos da estação. Faz uns 12 °C a menos que embaixo. Custa 39,50 € ida e volta, ou 26 € depois do meio-dia (verão de 2026). Em 2026 funcionou de 22 de maio a 11 de outubro; no inverno, de dezembro ao começo de abril.",
+      "wikipediaUrl": "https://de.wikipedia.org/wiki/Stubnerkogel",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Kreuzkogel%2C_Sportgastein_17.JPG/960px-Kreuzkogel%2C_Sportgastein_17.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photoAuthor": "Wald1siedel",
+      "photoLicense": "CC BY-SA 4.0",
+      "scores": {
+        "historyAndCulture": 0,
+        "museums": 0,
+        "panoramicsAndPhoto": 10,
+        "natureAndOutdoors": 8,
+        "architectureAndTowns": 0,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 0,
+        "nightlifeAndVibe": 7,
+        "iconicMustSee": 6,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          6,
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          12
+        ],
+        "avoidMonths": [
+          4,
+          5,
+          10,
+          11
+        ],
+        "indoor": false,
+        "weatherSensitivity": "high",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "Para entre o fim do inverno e 22 de maio",
+          "summer": "Vista até o Grossglockner nas manhãs sem nuvem",
+          "autumn": "Setembro tem ar limpo; fecha perto de 11 de outubro",
+          "winter": "Pista de esqui grande e ponte aberta a pedestres"
+        }
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 8,
+        "familyKids": 7,
+        "seniors": 7,
+        "budgetTier": "high",
+        "physicalEffort": 3,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 150,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": "39.50",
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Janeiro a março, junho a setembro e dezembro: todos os dias, 8h30 às 16h; fechado em abril, maio, outubro e novembro",
+        "pairWellWithSlugs": [
+          "bad-gastein-cachoeira-e-centro-belle-epoque",
+          "bad-gastein-termas-felsentherme",
+          "bad-gastein-cafe-schuh"
+        ]
+      }
+    },
+    {
       "wikidataId": "bad-blumau-termas-de-hundertwasser",
       "slug": "bad-blumau-termas-de-hundertwasser",
       "name": "Termas Rogner, de Hundertwasser",
@@ -28251,6 +28654,107 @@
         "pairWellWithSlugs": [
           "heiligenblut-igreja-e-vila",
           "heiligenblut-lavagem-de-ouro"
+        ]
+      }
+    },
+    {
+      "wikidataId": "heiterwang-barco-no-plansee",
+      "slug": "heiterwang-barco-no-plansee",
+      "name": "Barco pelos lagos Heiterwanger See e Plansee",
+      "localName": "Schifffahrt Heiterwanger See und Plansee",
+      "city": "Heiterwang",
+      "baseCity": "Reutte",
+      "countryCode": "AT",
+      "regionId": "tyrol-innsbruck",
+      "regionName": "Tirol",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 6.3,
+      "estimatedTravelMinutesFromBase": 20,
+      "category": "experience",
+      "lat": 47.45539,
+      "lng": 10.75944,
+      "address": "Fischer am See 1, 6611 Heiterwang",
+      "sitelinks": 10,
+      "isUnesco": false,
+      "fameScore": 50,
+      "fameTier": "city_highlight",
+      "summary": "Dois lagos fundos de água verde ligados por um canal estreito, por onde o barco passa rente ao mato. Quase não há casa nas margens.",
+      "summaryLang": "pt",
+      "practicalTips": "A volta completa leva duas horas, com paradas para descer. A passagem se compra a bordo, com dinheiro; o preço não está na página. O horário fica no hotel Fischer am See, no cais. Trem até Heiterwang e 30 minutos a pé.",
+      "wikipediaUrl": "https://de.wikipedia.org/wiki/Plansee_(Tirol)",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Aerial_image_of_Plansee_%28view_from_the_east%29.jpg/960px-Aerial_image_of_Plansee_%28view_from_the_east%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photoAuthor": "Carsten Steger",
+      "photoLicense": "CC BY-SA 4.0",
+      "scores": {
+        "historyAndCulture": 0,
+        "museums": 0,
+        "panoramicsAndPhoto": 9,
+        "natureAndOutdoors": 9,
+        "architectureAndTowns": 0,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 9,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 5,
+        "hiddenGem": 4
+      },
+      "seasonality": {
+        "bestMonths": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          5,
+          10
+        ],
+        "avoidMonths": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "Primeiros barcos em meados de maio",
+          "summer": "Leve roupa de banho para as paradas",
+          "autumn": "Último barco em meados de outubro",
+          "winter": "Sem barco; caminhada na margem gelada"
+        }
+      },
+      "travelerFit": {
+        "solo": 7,
+        "couple": 9,
+        "familyKids": 7,
+        "seniors": 9,
+        "budgetTier": "low",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "limited",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 130,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "reutte-ponte-highline179",
+          "reutte-ruina-e-museu-de-ehrenberg",
+          "reutte-casa-verde"
         ]
       }
     },
@@ -31357,6 +31861,106 @@
       }
     },
     {
+      "wikidataId": "viena-igreja-dos-minoritas",
+      "slug": "viena-igreja-dos-minoritas",
+      "name": "Igreja dos Minoritas e a Santa Ceia em mosaico",
+      "localName": "Minoritenkirche",
+      "city": "Viena",
+      "baseCity": "Viena",
+      "countryCode": "AT",
+      "regionId": "vienna",
+      "regionName": "Viena",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.9,
+      "estimatedTravelMinutesFromBase": 12,
+      "category": "church",
+      "lat": 48.2095,
+      "lng": 16.36382,
+      "address": "Minoritenplatz 2a, 1010 Wien",
+      "sitelinks": 4,
+      "isUnesco": true,
+      "fameScore": 48,
+      "fameTier": "world_famous",
+      "summary": "Igreja gótica começada em 1276 que guarda uma cópia em mosaico da Santa Ceia de Leonardo, do tamanho do original, com cerca de 20 toneladas. Foi encomendada por Napoleão e acabou comprada pela corte austríaca.",
+      "summaryLang": "pt",
+      "practicalTips": "Metrô U3 Herrengasse, 3 minutos. O mosaico está na parede norte, à esquerda. Combine com o Café Central, na rua ao lado. Horário não confirmado em fonte oficial.",
+      "wikipediaUrl": "https://de.wikipedia.org/wiki/Minoritenkirche",
+      "photoUrl": null,
+      "photoAuthor": null,
+      "photoLicense": null,
+      "scores": {
+        "historyAndCulture": 7,
+        "museums": 0,
+        "panoramicsAndPhoto": 0,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 7,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 0,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 4,
+        "hiddenGem": 5
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          9,
+          10,
+          11
+        ],
+        "okMonths": [
+          6,
+          7,
+          8,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "spring": "A praça em frente fica livre das barracas e boa para fotografar a torre cortada",
+          "summer": "Nave gótica fresca, a dois minutos do Volksgarten",
+          "autumn": "O mosaico da Última Ceia aparece melhor com luz fraca lá fora",
+          "winter": "Mercado de Natal pequeno em frente"
+        }
+      },
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 5,
+        "seniors": 8,
+        "budgetTier": "free",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "metro",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 25,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": "0",
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "viena-cafe-central",
+          "viena-burgtheater",
+          "viena-volksgarten"
+        ]
+      }
+    },
+    {
       "wikidataId": "altaussee-lago-altausseer-see",
       "slug": "altaussee-lago-altausseer-see",
       "name": "Lago Altausseer See",
@@ -33855,107 +34459,6 @@
       }
     },
     {
-      "wikidataId": "reichenau-teleferico-da-rax",
-      "slug": "reichenau-teleferico-da-rax",
-      "name": "Teleférico da Rax",
-      "localName": "Rax-Seilbahn",
-      "city": "Reichenau an der Rax",
-      "baseCity": "Semmering",
-      "countryCode": "AT",
-      "regionId": "lower-austria-burgenland",
-      "regionName": "Baixa Áustria e Burgenland",
-      "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 11.6,
-      "estimatedTravelMinutesFromBase": 30,
-      "category": "viewpoint",
-      "lat": 47.71542,
-      "lng": 15.804,
-      "address": "Hirschwang 47, 2651 Reichenau an der Rax",
-      "sitelinks": 0,
-      "isUnesco": false,
-      "fameScore": 48,
-      "fameTier": "city_highlight",
-      "summary": "Primeiro teleférico da Áustria, de 1926, sobe em 8 minutos a um planalto de 1.545 metros. Do alto, meia hora de caminho quase plano leva à cabana Ottohaus, com vista para o Schneeberg.",
-      "summaryLang": "pt",
-      "practicalTips": "Trem até Payerbach-Reichenau e ônibus até a porta, uns 70 a 90 minutos de Viena. Custa 39 € ida e volta (2026). Em agosto fecha mais tarde. Leve casaco em qualquer mês: o vento manda. Fecha para revisão de novo em novembro.",
-      "wikipediaUrl": null,
-      "photoUrl": null,
-      "photoAuthor": null,
-      "photoLicense": null,
-      "scores": {
-        "historyAndCulture": 0,
-        "museums": 0,
-        "panoramicsAndPhoto": 9,
-        "natureAndOutdoors": 10,
-        "architectureAndTowns": 0,
-        "foodAndCoffee": 0,
-        "adventureAndSports": 6,
-        "relaxAndSlow": 0,
-        "nightlifeAndVibe": 0,
-        "iconicMustSee": 6,
-        "hiddenGem": 3
-      },
-      "seasonality": {
-        "bestMonths": [
-          5,
-          6,
-          7,
-          8,
-          9,
-          10
-        ],
-        "okMonths": [
-          1,
-          2,
-          3,
-          4,
-          12
-        ],
-        "avoidMonths": [
-          11
-        ],
-        "indoor": false,
-        "weatherSensitivity": "high",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {
-          "spring": "Parado de 5 a 23 de abril de 2027 para revisão; neve no alto até maio",
-          "summer": "Quinze graus a menos que em Viena",
-          "autumn": "Planalto cor de ferrugem e ar limpo",
-          "winter": "Caminhos batidos para raquete de neve"
-        }
-      },
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 8,
-        "seniors": 7,
-        "budgetTier": "medium",
-        "physicalEffort": 2,
-        "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 240,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "medium",
-        "estimatedCost": "39",
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "Janeiro a março, junho a outubro e dezembro: todos os dias, 9h às 16h30; abril: domingo, 9h às 17h; maio: todos os dias, 8h30 às 17h; fechado em novembro",
-        "pairWellWithSlugs": [
-          "reichenau-garganta-hollental",
-          "puchberg-trem-do-schneeberg",
-          "breitenstein-viaduto-kalte-rinne"
-        ]
-      }
-    },
-    {
       "wikidataId": "gmunden-teleferico-grunberg",
       "slug": "gmunden-teleferico-grunberg",
       "name": "Teleférico Grünberg e torre na copa das árvores",
@@ -34053,208 +34556,6 @@
           "gmunden-passeio-de-barco-traunsee",
           "gmunden-museu-k-hof",
           "gmunden-confeitaria-grellinger"
-        ]
-      }
-    },
-    {
-      "wikidataId": "tropolach-teleferico-nassfeld",
-      "slug": "tropolach-teleferico-nassfeld",
-      "name": "Teleférico Millennium-Express do Nassfeld",
-      "localName": "Millennium-Express, Nassfeld",
-      "city": "Tröpolach, Hermagor",
-      "baseCity": "Villach",
-      "countryCode": "AT",
-      "regionId": "carinthia-east-tyrol",
-      "regionName": "Caríntia e Tirol Oriental",
-      "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 56.3,
-      "estimatedTravelMinutesFromBase": 75,
-      "category": "viewpoint",
-      "lat": 46.61156,
-      "lng": 13.27952,
-      "address": "Tröpolach 156, 9631 Tröpolach",
-      "sitelinks": 0,
-      "isUnesco": false,
-      "fameScore": 48,
-      "fameTier": "city_highlight",
-      "summary": "Cabine de 6 km em três trechos, do vale do Gail até 1.919 metros, na linha da fronteira com a Itália. No inverno dá acesso a 110 km de pistas; no verão, a trilhas de marmota e almoço italiano do outro lado.",
-      "summaryLang": "pt",
-      "practicalTips": "No verão custa 26 € ida e volta (2026). Leve documento para passar a fronteira. O site da região a lista como acessível. Trem até Hermagor e ônibus até Tröpolach. Em maio e outubro abre só em alguns dias.",
-      "wikipediaUrl": null,
-      "photoUrl": null,
-      "photoAuthor": null,
-      "photoLicense": null,
-      "scores": {
-        "historyAndCulture": 0,
-        "museums": 0,
-        "panoramicsAndPhoto": 9,
-        "natureAndOutdoors": 8,
-        "architectureAndTowns": 0,
-        "foodAndCoffee": 0,
-        "adventureAndSports": 9,
-        "relaxAndSlow": 5,
-        "nightlifeAndVibe": 0,
-        "iconicMustSee": 6,
-        "hiddenGem": 2
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          3,
-          7,
-          8,
-          9,
-          12
-        ],
-        "okMonths": [
-          6
-        ],
-        "avoidMonths": [
-          4,
-          5,
-          10,
-          11
-        ],
-        "indoor": false,
-        "weatherSensitivity": "high",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {
-          "spring": "Esqui até perto da Páscoa; depois tudo para",
-          "summer": "Diário de 13 de junho a 26 de setembro de 2027",
-          "autumn": "Só alguns dias e outra cabine em outubro",
-          "winter": "A maior área de esqui da Caríntia"
-        }
-      },
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 9,
-        "seniors": 6,
-        "budgetTier": "high",
-        "physicalEffort": 2,
-        "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": true
-      },
-      "logistics": {
-        "durationMinutes": 240,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "high",
-        "estimatedCost": "26",
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "Dezembro a março: todos os dias, 8h30 às 16h30; junho a setembro: todos os dias, 9h às 16h30; fechado em abril, maio, outubro e novembro",
-        "pairWellWithSlugs": [
-          "weissensee-lago-techendorf",
-          "hermagor-garganta-garnitzenklamm",
-          "hermagor-restaurante-barenwirt"
-        ]
-      }
-    },
-    {
-      "wikidataId": "bad-gastein-stubnerkogel",
-      "slug": "bad-gastein-stubnerkogel",
-      "name": "Teleférico Stubnerkogel e ponte suspensa",
-      "localName": "Stubnerkogelbahn",
-      "city": "Bad Gastein",
-      "baseCity": "Bad Gastein",
-      "countryCode": "AT",
-      "regionId": "salzburg",
-      "regionName": "Salzburgo",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0.7,
-      "estimatedTravelMinutesFromBase": 9,
-      "category": "viewpoint",
-      "lat": 47.11034,
-      "lng": 13.13084,
-      "address": "Stubnerkogelstraße 23, 5640 Bad Gastein",
-      "sitelinks": 0,
-      "isUnesco": false,
-      "fameScore": 48,
-      "fameTier": "city_highlight",
-      "summary": "Teleférico que sai ao lado da estação de trem e chega a 2.230 m. No alto há uma ponte suspensa de 140 m e uma passarela presa na rocha.",
-      "summaryLang": "pt",
-      "practicalTips": "O que cansa é a altitude, sem trilha obrigatória: ponte e mirante ficam a 5 minutos da estação. Faz uns 12 °C a menos que embaixo. Custa 39,50 € ida e volta, ou 26 € depois do meio-dia (verão de 2026). Em 2026 funcionou de 22 de maio a 11 de outubro; no inverno, de dezembro ao começo de abril.",
-      "wikipediaUrl": null,
-      "photoUrl": null,
-      "photoAuthor": null,
-      "photoLicense": null,
-      "scores": {
-        "historyAndCulture": 0,
-        "museums": 0,
-        "panoramicsAndPhoto": 10,
-        "natureAndOutdoors": 8,
-        "architectureAndTowns": 0,
-        "foodAndCoffee": 0,
-        "adventureAndSports": 0,
-        "relaxAndSlow": 0,
-        "nightlifeAndVibe": 7,
-        "iconicMustSee": 6,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          3,
-          6,
-          7,
-          8,
-          9
-        ],
-        "okMonths": [
-          12
-        ],
-        "avoidMonths": [
-          4,
-          5,
-          10,
-          11
-        ],
-        "indoor": false,
-        "weatherSensitivity": "high",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {
-          "spring": "Para entre o fim do inverno e 22 de maio",
-          "summer": "Vista até o Grossglockner nas manhãs sem nuvem",
-          "autumn": "Setembro tem ar limpo; fecha perto de 11 de outubro",
-          "winter": "Pista de esqui grande e ponte aberta a pedestres"
-        }
-      },
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 7,
-        "seniors": 7,
-        "budgetTier": "high",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 150,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "medium",
-        "estimatedCost": "39.50",
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "Janeiro a março, junho a setembro e dezembro: todos os dias, 8h30 às 16h; fechado em abril, maio, outubro e novembro",
-        "pairWellWithSlugs": [
-          "bad-gastein-cachoeira-e-centro-belle-epoque",
-          "bad-gastein-termas-felsentherme",
-          "bad-gastein-cafe-schuh"
         ]
       }
     },
@@ -34657,106 +34958,6 @@
           "innsbruck-centro-antigo",
           "innsbruck-museu-telhado-de-ouro",
           "innsbruck-cafe-katzung"
-        ]
-      }
-    },
-    {
-      "wikidataId": "jenbach-trem-a-vapor-achenseebahn",
-      "slug": "jenbach-trem-a-vapor-achenseebahn",
-      "name": "Trem de cremalheira Achenseebahn",
-      "localName": "Achenseebahn",
-      "city": "Jenbach",
-      "baseCity": "Innsbruck",
-      "countryCode": "AT",
-      "regionId": "tyrol-innsbruck",
-      "regionName": "Tirol",
-      "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 41.8,
-      "estimatedTravelMinutesFromBase": 30,
-      "category": "experience",
-      "lat": 47.38947,
-      "lng": 11.7804,
-      "address": "Bahnhof Jenbach, 6200 Jenbach",
-      "sitelinks": 0,
-      "isUnesco": false,
-      "fameScore": 48,
-      "fameTier": "city_highlight",
-      "summary": "Locomotiva a vapor de 1889 empurra dois vagões abertos encosta acima, em quase 7 quilômetros, do vale do Inn até o lago Achensee. São as máquinas de cremalheira mais antigas do mundo ainda em serviço normal.",
-      "summaryLang": "pt",
-      "practicalTips": "Ida e volta custava 47,50 € em 2026, ou 72 € com o barco. O trem chega ao cais e o barco espera. A tabela de 2027 ainda não saiu: confirme. Fuligem suja roupa clara. A estação fica ao lado da de trem de Jenbach.",
-      "wikipediaUrl": null,
-      "photoUrl": null,
-      "photoAuthor": null,
-      "photoLicense": null,
-      "scores": {
-        "historyAndCulture": 8,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 7,
-        "architectureAndTowns": 0,
-        "foodAndCoffee": 0,
-        "adventureAndSports": 3,
-        "relaxAndSlow": 6,
-        "nightlifeAndVibe": 0,
-        "iconicMustSee": 6,
-        "hiddenGem": 3
-      },
-      "seasonality": {
-        "bestMonths": [
-          5,
-          6,
-          7,
-          8,
-          9,
-          10
-        ],
-        "okMonths": [],
-        "avoidMonths": [
-          1,
-          2,
-          3,
-          4,
-          11,
-          12
-        ],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {
-          "spring": "Primeira viagem em 1º de maio (2026)",
-          "summer": "Vagão aberto, bom no calor de julho",
-          "autumn": "Últimas subidas até 24 de outubro",
-          "winter": "Parada, menos um trem especial em dezembro"
-        }
-      },
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 10,
-        "seniors": 8,
-        "budgetTier": "high",
-        "physicalEffort": 1,
-        "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 120,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "medium",
-        "estimatedCost": "47.50",
-        "currency": "EUR",
-        "advanceBooking": "recommended",
-        "autoSuggest": true,
-        "openingPattern": "Confirmar antes de ir",
-        "pairWellWithSlugs": [
-          "maurach-barco-no-lago-achensee",
-          "stans-castelo-de-tratzberg",
-          "stans-garganta-wolfsklamm"
         ]
       }
     },
@@ -35655,6 +35856,207 @@
           "viena-museu-judenplatz",
           "viena-cafe-hawelka",
           "viena-cafe-braunerhof"
+        ]
+      }
+    },
+    {
+      "wikidataId": "schoppernau-teleferico-diedamskopf",
+      "slug": "schoppernau-teleferico-diedamskopf",
+      "name": "Teleférico Diedamskopf",
+      "localName": "Bergbahnen Diedamskopf",
+      "city": "Schoppernau",
+      "baseCity": "Bregenz",
+      "countryCode": "AT",
+      "regionId": "vorarlberg",
+      "regionName": "Vorarlberg",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 37.1,
+      "estimatedTravelMinutesFromBase": 90,
+      "category": "viewpoint",
+      "lat": 47.31732,
+      "lng": 10.0085,
+      "address": "Talstation Diedamskopfbahn, 6886 Schoppernau",
+      "sitelinks": 7,
+      "isUnesco": false,
+      "fameScore": 47,
+      "fameTier": "city_highlight",
+      "summary": "Duas cabines sobem até quase 2.090 metros, no fundo do Bregenzerwald. Dali se contam cerca de 300 picos, da Zugspitze à Suíça.",
+      "summaryLang": "pt",
+      "practicalTips": "A estação do alto tem restaurante com terraço; o pico fica 10 minutos acima, por caminho em subida. A página lida só traz o inverno de 2026/27: para o verão, confirme. Ônibus de Bezau.",
+      "wikipediaUrl": "https://de.wikipedia.org/wiki/Diedamskopf",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Mittagsfluh_Diedamskopf_Au_from_West.JPG/960px-Mittagsfluh_Diedamskopf_Au_from_West.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photoAuthor": "Kauk0r",
+      "photoLicense": "CC BY-SA 3.0",
+      "scores": {
+        "historyAndCulture": 0,
+        "museums": 0,
+        "panoramicsAndPhoto": 10,
+        "natureAndOutdoors": 9,
+        "architectureAndTowns": 0,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 7,
+        "relaxAndSlow": 6,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 5,
+        "hiddenGem": 3
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          4,
+          6,
+          10,
+          12
+        ],
+        "avoidMonths": [
+          5,
+          11
+        ],
+        "indoor": false,
+        "weatherSensitivity": "high",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "Esqui até 4 de abril; depois, revisão",
+          "summer": "Pôr do sol em algumas noites",
+          "autumn": "Trezentos picos no ar seco",
+          "winter": "Das 8h45 às 16h30, desde 12 de dezembro"
+        }
+      },
+      "travelerFit": {
+        "solo": 7,
+        "couple": 8,
+        "familyKids": 7,
+        "seniors": 7,
+        "budgetTier": "medium",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 180,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "schrocken-lago-korbersee",
+          "damuls-igreja-de-sao-nicolau",
+          "bezau-trem-waelderbahnle"
+        ]
+      }
+    },
+    {
+      "wikidataId": "mayrhofen-trem-a-vapor-zillertalbahn",
+      "slug": "mayrhofen-trem-a-vapor-zillertalbahn",
+      "name": "Trem do vale do Ziller",
+      "localName": "Zillertalbahn",
+      "city": "Mayrhofen",
+      "baseCity": "Mayrhofen",
+      "countryCode": "AT",
+      "regionId": "tyrol-innsbruck",
+      "regionName": "Tirol",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.4,
+      "estimatedTravelMinutesFromBase": 5,
+      "category": "experience",
+      "lat": 47.16934,
+      "lng": 11.86237,
+      "address": "Bahnhof Mayrhofen, 6290 Mayrhofen",
+      "sitelinks": 7,
+      "isUnesco": false,
+      "fameScore": 47,
+      "fameTier": "city_highlight",
+      "summary": "Locomotiva a vapor em trilho estreito, por 32 quilômetros de vale plano entre vacas e campanários, de Jenbach a Mayrhofen em uma hora e meia. É o passeio de trem mais antigo do vale.",
+      "summaryLang": "pt",
+      "practicalTips": "Em 2026 o vapor andou de 2 de junho a 24 de setembro, de terça a quinta, por 35,20 € ida e volta. A tabela de 2027 não saiu. Fora disso, o trem comum faz o mesmo caminho por bem menos. Há vagão com bar.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zillertal_Railway",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Zillertalbahn_VS7_Jenbach_2010.jpg/960px-Zillertalbahn_VS7_Jenbach_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photoAuthor": "Herbert Ortner",
+      "photoLicense": "CC BY 3.0",
+      "scores": {
+        "historyAndCulture": 7,
+        "museums": 0,
+        "panoramicsAndPhoto": 7,
+        "natureAndOutdoors": 6,
+        "architectureAndTowns": 0,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 8,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 5,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "okMonths": [],
+        "avoidMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          10,
+          11,
+          12
+        ],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "Em maio só o trem comum, a diesel",
+          "summer": "Vapor de terça a quinta, uma vez por dia",
+          "autumn": "Último vapor perto de 24 de setembro",
+          "winter": "Trem comum o ano todo, a cada 30 minutos"
+        }
+      },
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 10,
+        "seniors": 8,
+        "budgetTier": "medium",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 190,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": "35.20",
+        "currency": "EUR",
+        "advanceBooking": "recommended",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "mayrhofen-queijaria-erlebnissennerei",
+          "mayrhofen-restaurante-kramerwirt",
+          "mayrhofen-telefericos-penken-e-ahorn"
         ]
       }
     },
@@ -37660,6 +38062,107 @@
       }
     },
     {
+      "wikidataId": "taxenbach-garganta-kitzlochklamm",
+      "slug": "taxenbach-garganta-kitzlochklamm",
+      "name": "Garganta Kitzlochklamm",
+      "localName": "Kitzlochklamm",
+      "city": "Taxenbach",
+      "baseCity": "Zell am See",
+      "countryCode": "AT",
+      "regionId": "salzburg",
+      "regionName": "Salzburgo",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 18.2,
+      "estimatedTravelMinutesFromBase": 25,
+      "category": "park",
+      "lat": 47.28882,
+      "lng": 12.97567,
+      "address": "Kitzlochklammweg, 5660 Taxenbach",
+      "sitelinks": 4,
+      "isUnesco": false,
+      "fameScore": 44,
+      "fameTier": "city_highlight",
+      "summary": "Garganta onde a água do vale de Rauris despenca até o Salzach, com escadas, túneis e passarelas. Tem uma gruta de eremita no caminho.",
+      "summaryLang": "pt",
+      "practicalTips": "O que cansa: centenas de degraus em 1 hora de volta. Jeito mais leve: ir só até a primeira passarela. Custa 11 €, só em dinheiro (2026). Fica a 15 minutos a pé da estação de Taxenbach.",
+      "wikipediaUrl": "https://de.wikipedia.org/wiki/Kitzlochklamm",
+      "photoUrl": null,
+      "photoAuthor": null,
+      "photoLicense": null,
+      "scores": {
+        "historyAndCulture": 0,
+        "museums": 0,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 9,
+        "architectureAndTowns": 0,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 0,
+        "nightlifeAndVibe": 6,
+        "iconicMustSee": 5,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "okMonths": [
+          5
+        ],
+        "avoidMonths": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "indoor": false,
+        "weatherSensitivity": "high",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "Em 2027 só abre em 17 de maio, com muita água",
+          "summer": "Som da água encobre a conversa; ar fresco",
+          "autumn": "Horário curto até 26 de outubro",
+          "winter": "Fechada até 16 de maio de 2027"
+        }
+      },
+      "travelerFit": {
+        "solo": 7,
+        "couple": 8,
+        "familyKids": 7,
+        "seniors": 4,
+        "budgetTier": "medium",
+        "physicalEffort": 5,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 90,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": "11",
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Maio a setembro: todos os dias, 8h às 18h; outubro: todos os dias, 9h às 16h; fechado de novembro a abril",
+        "pairWellWithSlugs": [
+          "rauris-museu-do-vale",
+          "dorfgastein-caverna-entrische-kirche",
+          "goldegg-castelo-e-lago"
+        ]
+      }
+    },
+    {
       "wikidataId": "ferlach-garganta-tscheppaschlucht",
       "slug": "ferlach-garganta-tscheppaschlucht",
       "name": "Garganta Tscheppaschlucht",
@@ -37954,106 +38457,6 @@
           "villach-centro-antigo",
           "villach-museu-da-cidade",
           "villach-confeitaria-bernold"
-        ]
-      }
-    },
-    {
-      "wikidataId": "viena-igreja-dos-minoritas",
-      "slug": "viena-igreja-dos-minoritas",
-      "name": "Igreja dos Minoritas e a Santa Ceia em mosaico",
-      "localName": "Minoritenkirche",
-      "city": "Viena",
-      "baseCity": "Viena",
-      "countryCode": "AT",
-      "regionId": "vienna",
-      "regionName": "Viena",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0.9,
-      "estimatedTravelMinutesFromBase": 12,
-      "category": "church",
-      "lat": 48.2095,
-      "lng": 16.36382,
-      "address": "Minoritenplatz 2a, 1010 Wien",
-      "sitelinks": 0,
-      "isUnesco": true,
-      "fameScore": 44,
-      "fameTier": "world_famous",
-      "summary": "Igreja gótica começada em 1276 que guarda uma cópia em mosaico da Santa Ceia de Leonardo, do tamanho do original, com cerca de 20 toneladas. Foi encomendada por Napoleão e acabou comprada pela corte austríaca.",
-      "summaryLang": "pt",
-      "practicalTips": "Metrô U3 Herrengasse, 3 minutos. O mosaico está na parede norte, à esquerda. Combine com o Café Central, na rua ao lado. Horário não confirmado em fonte oficial.",
-      "wikipediaUrl": null,
-      "photoUrl": null,
-      "photoAuthor": null,
-      "photoLicense": null,
-      "scores": {
-        "historyAndCulture": 7,
-        "museums": 0,
-        "panoramicsAndPhoto": 0,
-        "natureAndOutdoors": 0,
-        "architectureAndTowns": 7,
-        "foodAndCoffee": 0,
-        "adventureAndSports": 0,
-        "relaxAndSlow": 0,
-        "nightlifeAndVibe": 0,
-        "iconicMustSee": 4,
-        "hiddenGem": 5
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          9,
-          10,
-          11
-        ],
-        "okMonths": [
-          6,
-          7,
-          8,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": true,
-        "weatherSensitivity": "low",
-        "goodOnRainyDay": true,
-        "seasonalNotes": {
-          "spring": "A praça em frente fica livre das barracas e boa para fotografar a torre cortada",
-          "summer": "Nave gótica fresca, a dois minutos do Volksgarten",
-          "autumn": "O mosaico da Última Ceia aparece melhor com luz fraca lá fora",
-          "winter": "Mercado de Natal pequeno em frente"
-        }
-      },
-      "travelerFit": {
-        "solo": 7,
-        "couple": 7,
-        "familyKids": 5,
-        "seniors": 8,
-        "budgetTier": "free",
-        "physicalEffort": 1,
-        "needsCar": false,
-        "publicTransportAccess": "metro",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 25,
-        "tripBlock": "quick",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "low",
-        "estimatedCost": "0",
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "Confirmar antes de ir",
-        "pairWellWithSlugs": [
-          "viena-cafe-central",
-          "viena-burgtheater",
-          "viena-volksgarten"
         ]
       }
     },
@@ -38956,6 +39359,107 @@
       }
     },
     {
+      "wikidataId": "bergheim-basilica-de-maria-plain",
+      "slug": "bergheim-basilica-de-maria-plain",
+      "name": "Basílica de Maria Plain",
+      "localName": "Wallfahrtsbasilika Maria Plain",
+      "city": "Bergheim",
+      "baseCity": "Salzburgo",
+      "countryCode": "AT",
+      "regionId": "salzburg",
+      "regionName": "Salzburgo",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 5.7,
+      "estimatedTravelMinutesFromBase": 30,
+      "category": "church",
+      "lat": 47.83854,
+      "lng": 13.03973,
+      "address": "Plainbergweg 38, 5101 Bergheim",
+      "sitelinks": 3,
+      "isUnesco": false,
+      "fameScore": 43,
+      "fameTier": "city_highlight",
+      "summary": "Igreja de peregrinos de 1674 no alto de uma colina, com duas torres claras. Do adro se vê Salzburgo com a fortaleza e as montanhas atrás.",
+      "summaryLang": "pt",
+      "practicalTips": "O que cansa são 20 minutos de subida pela via-sacra, a pé desde a parada do trem local em Bergheim ou Itzling. Jeito mais leve: táxi até a porta. Tem casa de comida ao lado.",
+      "wikipediaUrl": "https://de.wikipedia.org/wiki/Maria_Plain",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Bergheim_-_Maria_Plain%2C_Gesamtansicht.JPG/960px-Bergheim_-_Maria_Plain%2C_Gesamtansicht.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photoAuthor": "C.Stadler/Bwag",
+      "photoLicense": "CC BY-SA 4.0",
+      "scores": {
+        "historyAndCulture": 7,
+        "museums": 0,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 7,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 7,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 5,
+        "hiddenGem": 3
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "spring": "Campos verdes e a cidade ao fundo em maio",
+          "summer": "Fim de tarde claro até depois das 21h na praça da igreja",
+          "autumn": "Procissões de paróquias vizinhas em setembro",
+          "winter": "Fecha quando escurece, por volta das 16h30"
+        }
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 8,
+        "familyKids": 5,
+        "seniors": 6,
+        "budgetTier": "free",
+        "physicalEffort": 3,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 75,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon",
+          "sunset"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": "0",
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Todos os dias, 7h às 19h",
+        "pairWellWithSlugs": [
+          "salzburgo-cervejaria-augustiner-braustubl",
+          "salzburgo-memorial-da-eutanasia",
+          "salzburgo-feira-schranne"
+        ]
+      }
+    },
+    {
       "wikidataId": "golling-cachoeira",
       "slug": "golling-cachoeira",
       "name": "Cachoeira de Golling",
@@ -39550,6 +40054,106 @@
         "autoSuggest": true,
         "openingPattern": "Confirmar antes de ir",
         "pairWellWithSlugs": []
+      }
+    },
+    {
+      "wikidataId": "salzburgo-haus-der-natur",
+      "slug": "salzburgo-haus-der-natur",
+      "name": "Casa da Natureza",
+      "localName": "Haus der Natur",
+      "city": "Salzburgo",
+      "baseCity": "Salzburgo",
+      "countryCode": "AT",
+      "regionId": "salzburg",
+      "regionName": "Salzburgo",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.6,
+      "estimatedTravelMinutesFromBase": 8,
+      "category": "museum",
+      "lat": 47.80164,
+      "lng": 13.03931,
+      "address": "Museumsplatz 5, 5020 Salzburg",
+      "sitelinks": 2,
+      "isUnesco": false,
+      "fameScore": 42,
+      "fameTier": "city_highlight",
+      "summary": "Museu de ciência com aquário, répteis, dinossauros, espaço e salas para mexer. É o lugar da cidade onde crianças ficam mais tempo.",
+      "summaryLang": "pt",
+      "practicalTips": "Custa 16 € (2026). Última entrada às 16h30. O aquário fica no térreo. Há café. Segunda também abre.",
+      "wikipediaUrl": "https://de.wikipedia.org/wiki/Haus_der_Natur_Salzburg",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Haus_der_Natur_Salzburg_2009.jpg/960px-Haus_der_Natur_Salzburg_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photoAuthor": "MatthiasKabel",
+      "photoLicense": "CC BY-SA 3.0",
+      "scores": {
+        "historyAndCulture": 3,
+        "museums": 8,
+        "panoramicsAndPhoto": 0,
+        "natureAndOutdoors": 6,
+        "architectureAndTowns": 0,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 0,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 5,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "spring": "Salva a tarde de chuva com crianças na Páscoa",
+          "summer": "Aquário fresco e escuro em dia quente",
+          "autumn": "Escolas de manhã; à tarde fica livre",
+          "winter": "Cheio no feriado do fim do ano; fecha em 25 de dezembro"
+        }
+      },
+      "travelerFit": {
+        "solo": 7,
+        "couple": 6,
+        "familyKids": 10,
+        "seniors": 8,
+        "budgetTier": "medium",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 150,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": "16",
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Todos os dias, 9h às 17h",
+        "pairWellWithSlugs": [
+          "salzburgo-elevador-e-passeio-do-monchsberg",
+          "salzburgo-museu-do-brinquedo",
+          "salzburgo-balkan-grill"
+        ]
       }
     },
     {
@@ -41064,6 +41668,106 @@
       }
     },
     {
+      "wikidataId": "fulpmes-bonde-stubaitalbahn",
+      "slug": "fulpmes-bonde-stubaitalbahn",
+      "name": "Bonde do vale do Stubai",
+      "localName": "Stubaitalbahn, STB",
+      "city": "Fulpmes",
+      "baseCity": "Innsbruck",
+      "countryCode": "AT",
+      "regionId": "tyrol-innsbruck",
+      "regionName": "Tirol",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 16.8,
+      "estimatedTravelMinutesFromBase": 60,
+      "category": "experience",
+      "lat": 47.15561,
+      "lng": 11.35242,
+      "address": "Bahnhof Fulpmes, 6166 Fulpmes",
+      "sitelinks": 9,
+      "isUnesco": false,
+      "fameScore": 41,
+      "fameTier": "city_highlight",
+      "summary": "Linha de bitola estreita de 1904 que sai da rua principal de Innsbruck e, uma hora depois, está no meio de pastos e lariços. Passa por cima do vale em curvas fechadas.",
+      "summaryLang": "pt",
+      "practicalTips": "É transporte comum, com bilhete de ônibus, e serve para quem quer ver montanha sentado. Desça em Fulpmes, vila de ferreiros, para um café, e volte no seguinte. Sai da estação central.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stubaitalbahn",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/STB_Telfer_Wiesen_2.jpg/960px-STB_Telfer_Wiesen_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photoAuthor": "dario88, alterations Herbert Ortner",
+      "photoLicense": "CC BY 2.5",
+      "scores": {
+        "historyAndCulture": 5,
+        "museums": 0,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 6,
+        "architectureAndTowns": 0,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 9,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 4,
+        "hiddenGem": 6
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "Lariços brotando perto de Telfes",
+          "summer": "Janela aberta entre os pastos",
+          "autumn": "Prados de lariço amarelos em outubro",
+          "winter": "Neve nos campos, vagão aquecido"
+        }
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 8,
+        "familyKids": 9,
+        "seniors": 9,
+        "budgetTier": "low",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 140,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "mieders-teleferico-serles",
+          "innsbruck-teleferico-patscherkofel",
+          "innsbruck-pista-de-salto-bergisel"
+        ]
+      }
+    },
+    {
       "wikidataId": "muggendorf-cachoeiras-myrafalle",
       "slug": "muggendorf-cachoeiras-myrafalle",
       "name": "Cachoeiras Myrafälle",
@@ -42555,208 +43259,6 @@
       }
     },
     {
-      "wikidataId": "heiterwang-barco-no-plansee",
-      "slug": "heiterwang-barco-no-plansee",
-      "name": "Barco pelos lagos Heiterwanger See e Plansee",
-      "localName": "Schifffahrt Heiterwanger See und Plansee",
-      "city": "Heiterwang",
-      "baseCity": "Reutte",
-      "countryCode": "AT",
-      "regionId": "tyrol-innsbruck",
-      "regionName": "Tirol",
-      "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 6.3,
-      "estimatedTravelMinutesFromBase": 20,
-      "category": "experience",
-      "lat": 47.45539,
-      "lng": 10.75944,
-      "address": "Fischer am See 1, 6611 Heiterwang",
-      "sitelinks": 0,
-      "isUnesco": false,
-      "fameScore": 40,
-      "fameTier": "city_highlight",
-      "summary": "Dois lagos fundos de água verde ligados por um canal estreito, por onde o barco passa rente ao mato. Quase não há casa nas margens.",
-      "summaryLang": "pt",
-      "practicalTips": "A volta completa leva duas horas, com paradas para descer. A passagem se compra a bordo, com dinheiro; o preço não está na página. O horário fica no hotel Fischer am See, no cais. Trem até Heiterwang e 30 minutos a pé.",
-      "wikipediaUrl": null,
-      "photoUrl": null,
-      "photoAuthor": null,
-      "photoLicense": null,
-      "scores": {
-        "historyAndCulture": 0,
-        "museums": 0,
-        "panoramicsAndPhoto": 9,
-        "natureAndOutdoors": 9,
-        "architectureAndTowns": 0,
-        "foodAndCoffee": 0,
-        "adventureAndSports": 0,
-        "relaxAndSlow": 9,
-        "nightlifeAndVibe": 0,
-        "iconicMustSee": 5,
-        "hiddenGem": 4
-      },
-      "seasonality": {
-        "bestMonths": [
-          6,
-          7,
-          8,
-          9
-        ],
-        "okMonths": [
-          5,
-          10
-        ],
-        "avoidMonths": [
-          1,
-          2,
-          3,
-          4,
-          11,
-          12
-        ],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {
-          "spring": "Primeiros barcos em meados de maio",
-          "summer": "Leve roupa de banho para as paradas",
-          "autumn": "Último barco em meados de outubro",
-          "winter": "Sem barco; caminhada na margem gelada"
-        }
-      },
-      "travelerFit": {
-        "solo": 7,
-        "couple": 9,
-        "familyKids": 7,
-        "seniors": 9,
-        "budgetTier": "low",
-        "physicalEffort": 1,
-        "needsCar": false,
-        "publicTransportAccess": "limited",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 130,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "medium",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "Confirmar antes de ir",
-        "pairWellWithSlugs": [
-          "reutte-ponte-highline179",
-          "reutte-ruina-e-museu-de-ehrenberg",
-          "reutte-casa-verde"
-        ]
-      }
-    },
-    {
-      "wikidataId": "bergheim-basilica-de-maria-plain",
-      "slug": "bergheim-basilica-de-maria-plain",
-      "name": "Basílica de Maria Plain",
-      "localName": "Wallfahrtsbasilika Maria Plain",
-      "city": "Bergheim",
-      "baseCity": "Salzburgo",
-      "countryCode": "AT",
-      "regionId": "salzburg",
-      "regionName": "Salzburgo",
-      "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 5.7,
-      "estimatedTravelMinutesFromBase": 30,
-      "category": "church",
-      "lat": 47.83854,
-      "lng": 13.03973,
-      "address": "Plainbergweg 38, 5101 Bergheim",
-      "sitelinks": 0,
-      "isUnesco": false,
-      "fameScore": 40,
-      "fameTier": "city_highlight",
-      "summary": "Igreja de peregrinos de 1674 no alto de uma colina, com duas torres claras. Do adro se vê Salzburgo com a fortaleza e as montanhas atrás.",
-      "summaryLang": "pt",
-      "practicalTips": "O que cansa são 20 minutos de subida pela via-sacra, a pé desde a parada do trem local em Bergheim ou Itzling. Jeito mais leve: táxi até a porta. Tem casa de comida ao lado.",
-      "wikipediaUrl": null,
-      "photoUrl": null,
-      "photoAuthor": null,
-      "photoLicense": null,
-      "scores": {
-        "historyAndCulture": 7,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 0,
-        "architectureAndTowns": 7,
-        "foodAndCoffee": 0,
-        "adventureAndSports": 0,
-        "relaxAndSlow": 7,
-        "nightlifeAndVibe": 0,
-        "iconicMustSee": 5,
-        "hiddenGem": 3
-      },
-      "seasonality": {
-        "bestMonths": [
-          4,
-          5,
-          6,
-          9,
-          10
-        ],
-        "okMonths": [
-          1,
-          2,
-          3,
-          7,
-          8,
-          11,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": true,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": true,
-        "seasonalNotes": {
-          "spring": "Campos verdes e a cidade ao fundo em maio",
-          "summer": "Fim de tarde claro até depois das 21h na praça da igreja",
-          "autumn": "Procissões de paróquias vizinhas em setembro",
-          "winter": "Fecha quando escurece, por volta das 16h30"
-        }
-      },
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 5,
-        "seniors": 6,
-        "budgetTier": "free",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 75,
-        "tripBlock": "quick",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon",
-          "sunset"
-        ],
-        "crowdingLevel": "low",
-        "estimatedCost": "0",
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "Todos os dias, 7h às 19h",
-        "pairWellWithSlugs": [
-          "salzburgo-cervejaria-augustiner-braustubl",
-          "salzburgo-memorial-da-eutanasia",
-          "salzburgo-feira-schranne"
-        ]
-      }
-    },
-    {
       "wikidataId": "maria-taferl-basilica",
       "slug": "maria-taferl-basilica",
       "name": "Basílica de Maria Taferl",
@@ -43355,106 +43857,6 @@
           "graz-taberna-glockl-brau",
           "graz-catedral",
           "graz-hauptplatz-e-centro-historico"
-        ]
-      }
-    },
-    {
-      "wikidataId": "salzburgo-haus-der-natur",
-      "slug": "salzburgo-haus-der-natur",
-      "name": "Casa da Natureza",
-      "localName": "Haus der Natur",
-      "city": "Salzburgo",
-      "baseCity": "Salzburgo",
-      "countryCode": "AT",
-      "regionId": "salzburg",
-      "regionName": "Salzburgo",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0.6,
-      "estimatedTravelMinutesFromBase": 8,
-      "category": "museum",
-      "lat": 47.80164,
-      "lng": 13.03931,
-      "address": "Museumsplatz 5, 5020 Salzburg",
-      "sitelinks": 0,
-      "isUnesco": false,
-      "fameScore": 40,
-      "fameTier": "city_highlight",
-      "summary": "Museu de ciência com aquário, répteis, dinossauros, espaço e salas para mexer. É o lugar da cidade onde crianças ficam mais tempo.",
-      "summaryLang": "pt",
-      "practicalTips": "Custa 16 € (2026). Última entrada às 16h30. O aquário fica no térreo. Há café. Segunda também abre.",
-      "wikipediaUrl": null,
-      "photoUrl": null,
-      "photoAuthor": null,
-      "photoLicense": null,
-      "scores": {
-        "historyAndCulture": 3,
-        "museums": 8,
-        "panoramicsAndPhoto": 0,
-        "natureAndOutdoors": 6,
-        "architectureAndTowns": 0,
-        "foodAndCoffee": 0,
-        "adventureAndSports": 0,
-        "relaxAndSlow": 0,
-        "nightlifeAndVibe": 0,
-        "iconicMustSee": 5,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          3,
-          10,
-          11,
-          12
-        ],
-        "okMonths": [
-          4,
-          5,
-          6,
-          7,
-          8,
-          9
-        ],
-        "avoidMonths": [],
-        "indoor": true,
-        "weatherSensitivity": "low",
-        "goodOnRainyDay": true,
-        "seasonalNotes": {
-          "spring": "Salva a tarde de chuva com crianças na Páscoa",
-          "summer": "Aquário fresco e escuro em dia quente",
-          "autumn": "Escolas de manhã; à tarde fica livre",
-          "winter": "Cheio no feriado do fim do ano; fecha em 25 de dezembro"
-        }
-      },
-      "travelerFit": {
-        "solo": 7,
-        "couple": 6,
-        "familyKids": 10,
-        "seniors": 8,
-        "budgetTier": "medium",
-        "physicalEffort": 2,
-        "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 150,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "medium",
-        "estimatedCost": "16",
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "Todos os dias, 9h às 17h",
-        "pairWellWithSlugs": [
-          "salzburgo-elevador-e-passeio-do-monchsberg",
-          "salzburgo-museu-do-brinquedo",
-          "salzburgo-balkan-grill"
         ]
       }
     },
@@ -45251,107 +45653,6 @@
           "lienz-centro-e-hauptplatz",
           "lienz-treno-osttirodler",
           "lienz-castelo-de-bruck"
-        ]
-      }
-    },
-    {
-      "wikidataId": "taxenbach-garganta-kitzlochklamm",
-      "slug": "taxenbach-garganta-kitzlochklamm",
-      "name": "Garganta Kitzlochklamm",
-      "localName": "Kitzlochklamm",
-      "city": "Taxenbach",
-      "baseCity": "Zell am See",
-      "countryCode": "AT",
-      "regionId": "salzburg",
-      "regionName": "Salzburgo",
-      "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 18.2,
-      "estimatedTravelMinutesFromBase": 25,
-      "category": "park",
-      "lat": 47.28882,
-      "lng": 12.97567,
-      "address": "Kitzlochklammweg, 5660 Taxenbach",
-      "sitelinks": 0,
-      "isUnesco": false,
-      "fameScore": 40,
-      "fameTier": "city_highlight",
-      "summary": "Garganta onde a água do vale de Rauris despenca até o Salzach, com escadas, túneis e passarelas. Tem uma gruta de eremita no caminho.",
-      "summaryLang": "pt",
-      "practicalTips": "O que cansa: centenas de degraus em 1 hora de volta. Jeito mais leve: ir só até a primeira passarela. Custa 11 €, só em dinheiro (2026). Fica a 15 minutos a pé da estação de Taxenbach.",
-      "wikipediaUrl": null,
-      "photoUrl": null,
-      "photoAuthor": null,
-      "photoLicense": null,
-      "scores": {
-        "historyAndCulture": 0,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 9,
-        "architectureAndTowns": 0,
-        "foodAndCoffee": 0,
-        "adventureAndSports": 0,
-        "relaxAndSlow": 0,
-        "nightlifeAndVibe": 6,
-        "iconicMustSee": 5,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          6,
-          7,
-          8,
-          9,
-          10
-        ],
-        "okMonths": [
-          5
-        ],
-        "avoidMonths": [
-          1,
-          2,
-          3,
-          4,
-          11,
-          12
-        ],
-        "indoor": false,
-        "weatherSensitivity": "high",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {
-          "spring": "Em 2027 só abre em 17 de maio, com muita água",
-          "summer": "Som da água encobre a conversa; ar fresco",
-          "autumn": "Horário curto até 26 de outubro",
-          "winter": "Fechada até 16 de maio de 2027"
-        }
-      },
-      "travelerFit": {
-        "solo": 7,
-        "couple": 8,
-        "familyKids": 7,
-        "seniors": 4,
-        "budgetTier": "medium",
-        "physicalEffort": 5,
-        "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 90,
-        "tripBlock": "quick",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "medium",
-        "estimatedCost": "11",
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "Maio a setembro: todos os dias, 8h às 18h; outubro: todos os dias, 9h às 16h; fechado de novembro a abril",
-        "pairWellWithSlugs": [
-          "rauris-museu-do-vale",
-          "dorfgastein-caverna-entrische-kirche",
-          "goldegg-castelo-e-lago"
         ]
       }
     },
@@ -50639,107 +50940,6 @@
       }
     },
     {
-      "wikidataId": "schoppernau-teleferico-diedamskopf",
-      "slug": "schoppernau-teleferico-diedamskopf",
-      "name": "Teleférico Diedamskopf",
-      "localName": "Bergbahnen Diedamskopf",
-      "city": "Schoppernau",
-      "baseCity": "Bregenz",
-      "countryCode": "AT",
-      "regionId": "vorarlberg",
-      "regionName": "Vorarlberg",
-      "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 37.1,
-      "estimatedTravelMinutesFromBase": 90,
-      "category": "viewpoint",
-      "lat": 47.31732,
-      "lng": 10.0085,
-      "address": "Talstation Diedamskopfbahn, 6886 Schoppernau",
-      "sitelinks": 0,
-      "isUnesco": false,
-      "fameScore": 40,
-      "fameTier": "city_highlight",
-      "summary": "Duas cabines sobem até quase 2.090 metros, no fundo do Bregenzerwald. Dali se contam cerca de 300 picos, da Zugspitze à Suíça.",
-      "summaryLang": "pt",
-      "practicalTips": "A estação do alto tem restaurante com terraço; o pico fica 10 minutos acima, por caminho em subida. A página lida só traz o inverno de 2026/27: para o verão, confirme. Ônibus de Bezau.",
-      "wikipediaUrl": null,
-      "photoUrl": null,
-      "photoAuthor": null,
-      "photoLicense": null,
-      "scores": {
-        "historyAndCulture": 0,
-        "museums": 0,
-        "panoramicsAndPhoto": 10,
-        "natureAndOutdoors": 9,
-        "architectureAndTowns": 0,
-        "foodAndCoffee": 0,
-        "adventureAndSports": 7,
-        "relaxAndSlow": 6,
-        "nightlifeAndVibe": 0,
-        "iconicMustSee": 5,
-        "hiddenGem": 3
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          3,
-          7,
-          8,
-          9
-        ],
-        "okMonths": [
-          4,
-          6,
-          10,
-          12
-        ],
-        "avoidMonths": [
-          5,
-          11
-        ],
-        "indoor": false,
-        "weatherSensitivity": "high",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {
-          "spring": "Esqui até 4 de abril; depois, revisão",
-          "summer": "Pôr do sol em algumas noites",
-          "autumn": "Trezentos picos no ar seco",
-          "winter": "Das 8h45 às 16h30, desde 12 de dezembro"
-        }
-      },
-      "travelerFit": {
-        "solo": 7,
-        "couple": 8,
-        "familyKids": 7,
-        "seniors": 7,
-        "budgetTier": "medium",
-        "physicalEffort": 2,
-        "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 180,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "low",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "Confirmar antes de ir",
-        "pairWellWithSlugs": [
-          "schrocken-lago-korbersee",
-          "damuls-igreja-de-sao-nicolau",
-          "bezau-trem-waelderbahnle"
-        ]
-      }
-    },
-    {
       "wikidataId": "ebensee-teleferico-feuerkogel",
       "slug": "ebensee-teleferico-feuerkogel",
       "name": "Teleférico do Feuerkogel",
@@ -52041,106 +52241,6 @@
       }
     },
     {
-      "wikidataId": "mayrhofen-trem-a-vapor-zillertalbahn",
-      "slug": "mayrhofen-trem-a-vapor-zillertalbahn",
-      "name": "Trem do vale do Ziller",
-      "localName": "Zillertalbahn",
-      "city": "Mayrhofen",
-      "baseCity": "Mayrhofen",
-      "countryCode": "AT",
-      "regionId": "tyrol-innsbruck",
-      "regionName": "Tirol",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0.4,
-      "estimatedTravelMinutesFromBase": 5,
-      "category": "experience",
-      "lat": 47.16934,
-      "lng": 11.86237,
-      "address": "Bahnhof Mayrhofen, 6290 Mayrhofen",
-      "sitelinks": 0,
-      "isUnesco": false,
-      "fameScore": 40,
-      "fameTier": "city_highlight",
-      "summary": "Locomotiva a vapor em trilho estreito, por 32 quilômetros de vale plano entre vacas e campanários, de Jenbach a Mayrhofen em uma hora e meia. É o passeio de trem mais antigo do vale.",
-      "summaryLang": "pt",
-      "practicalTips": "Em 2026 o vapor andou de 2 de junho a 24 de setembro, de terça a quinta, por 35,20 € ida e volta. A tabela de 2027 não saiu. Fora disso, o trem comum faz o mesmo caminho por bem menos. Há vagão com bar.",
-      "wikipediaUrl": null,
-      "photoUrl": null,
-      "photoAuthor": null,
-      "photoLicense": null,
-      "scores": {
-        "historyAndCulture": 7,
-        "museums": 0,
-        "panoramicsAndPhoto": 7,
-        "natureAndOutdoors": 6,
-        "architectureAndTowns": 0,
-        "foodAndCoffee": 0,
-        "adventureAndSports": 0,
-        "relaxAndSlow": 8,
-        "nightlifeAndVibe": 0,
-        "iconicMustSee": 5,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          6,
-          7,
-          8,
-          9
-        ],
-        "okMonths": [],
-        "avoidMonths": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          10,
-          11,
-          12
-        ],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {
-          "spring": "Em maio só o trem comum, a diesel",
-          "summer": "Vapor de terça a quinta, uma vez por dia",
-          "autumn": "Último vapor perto de 24 de setembro",
-          "winter": "Trem comum o ano todo, a cada 30 minutos"
-        }
-      },
-      "travelerFit": {
-        "solo": 7,
-        "couple": 7,
-        "familyKids": 10,
-        "seniors": 8,
-        "budgetTier": "medium",
-        "physicalEffort": 1,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 190,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "medium",
-        "estimatedCost": "35.20",
-        "currency": "EUR",
-        "advanceBooking": "recommended",
-        "autoSuggest": true,
-        "openingPattern": "Confirmar antes de ir",
-        "pairWellWithSlugs": [
-          "mayrhofen-queijaria-erlebnissennerei",
-          "mayrhofen-restaurante-kramerwirt",
-          "mayrhofen-telefericos-penken-e-ahorn"
-        ]
-      }
-    },
-    {
       "wikidataId": "rainbach-trem-puxado-a-cavalo",
       "slug": "rainbach-trem-puxado-a-cavalo",
       "name": "Trem puxado a cavalo em Kerschbaum",
@@ -53335,6 +53435,105 @@
           "hittisau-museu-das-mulheres",
           "lingenau-adega-de-queijos",
           "andelsbuch-loja-kasehaus"
+        ]
+      }
+    },
+    {
+      "wikidataId": "zell-am-see-trem-pinzgauer-lokalbahn",
+      "slug": "zell-am-see-trem-pinzgauer-lokalbahn",
+      "name": "Trem de bitola estreita do Pinzgau",
+      "localName": "Pinzgauer Lokalbahn",
+      "city": "Zell am See",
+      "baseCity": "Zell am See",
+      "countryCode": "AT",
+      "regionId": "salzburg",
+      "regionName": "Salzburgo",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.4,
+      "estimatedTravelMinutesFromBase": 5,
+      "category": "experience",
+      "lat": 47.32076,
+      "lng": 12.79659,
+      "address": "Bahnhofplatz, 5700 Zell am See",
+      "sitelinks": 7,
+      "isUnesco": false,
+      "fameScore": 39,
+      "fameTier": "city_highlight",
+      "summary": "Trem pequeno de 1898 que segue o rio Salzach entre as montanhas, com paradas em cada vila. Vale como passeio e como transporte.",
+      "summaryLang": "pt",
+      "practicalTips": "Sai de hora em hora da estação de Zell. Por estragos de enchente, vai só até Mittersill; dali a Krimml há ônibus com o mesmo bilhete. O vapor de 2026 saiu às quintas, de 14 de maio a 3 de setembro; reserve por telefone. Primeira e última saída: veja na estação.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pinzgauer_Lokalbahn",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/PLB_Vs81_Bramberg_2010.jpg/960px-PLB_Vs81_Bramberg_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photoAuthor": "Herbert Ortner",
+      "photoLicense": "CC BY 3.0",
+      "scores": {
+        "historyAndCulture": 6,
+        "museums": 0,
+        "panoramicsAndPhoto": 7,
+        "natureAndOutdoors": 6,
+        "architectureAndTowns": 0,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 8,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 4,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          4,
+          10,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "spring": "Vale florido e neve nos dois lados em maio",
+          "summer": "Trem a vapor às quintas, com reserva",
+          "autumn": "Plantações de milho amarelas até Mittersill",
+          "winter": "Janelas embaçadas e vale branco"
+        }
+      },
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 9,
+        "seniors": 8,
+        "budgetTier": "low",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 180,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "zell-am-see-centro-e-orla",
+          "zell-am-see-igreja-sao-hipolito",
+          "zell-am-see-taberna-steinerwirt"
         ]
       }
     },
@@ -55133,6 +55332,107 @@
         "openingPattern": "Confirmar antes de ir",
         "pairWellWithSlugs": [
           "st-radegund-teleferico-schockl"
+        ]
+      }
+    },
+    {
+      "wikidataId": "flattach-geleira-molltal",
+      "slug": "flattach-geleira-molltal",
+      "name": "Geleira do Mölltal",
+      "localName": "Mölltaler Gletscher",
+      "city": "Flattach",
+      "baseCity": "Lienz",
+      "countryCode": "AT",
+      "regionId": "carinthia-east-tyrol",
+      "regionName": "Caríntia e Tirol Oriental",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 35.4,
+      "estimatedTravelMinutesFromBase": 75,
+      "category": "viewpoint",
+      "lat": 46.98036,
+      "lng": 13.05147,
+      "address": "Innerfragant 46, 9831 Flattach",
+      "sitelinks": 3,
+      "isUnesco": false,
+      "fameScore": 35,
+      "fameTier": "city_highlight",
+      "summary": "Um trem dentro da montanha e depois cabines levam a mais de 2.700 metros, única geleira de esqui da Caríntia. Dali se veem dezenas de picos acima de 3.000 metros.",
+      "summaryLang": "pt",
+      "practicalTips": "O que mais pesa é a altitude, perto de 2.800 m, com frio de até menos 15 no inverno: quem tem problema de coração ou pulmão e gestantes devem falar com o médico. A página não diz quantos degraus há. De 6 de novembro de 2026 a 30 de maio de 2027, das 8h às 16h30, se houver neve. Verão a confirmar.",
+      "wikipediaUrl": "https://de.wikipedia.org/wiki/M%C3%B6lltaler_Gletscher",
+      "photoUrl": null,
+      "photoAuthor": null,
+      "photoLicense": null,
+      "scores": {
+        "historyAndCulture": 0,
+        "museums": 0,
+        "panoramicsAndPhoto": 9,
+        "natureAndOutdoors": 8,
+        "architectureAndTowns": 0,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 9,
+        "relaxAndSlow": 0,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 4,
+        "hiddenGem": 2
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "okMonths": [
+          5,
+          7,
+          8,
+          9,
+          10
+        ],
+        "avoidMonths": [
+          6
+        ],
+        "indoor": false,
+        "weatherSensitivity": "high",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "spring": "Esqui aberto até 30 de maio de 2027",
+          "summer": "Confirme as datas: a neve encolhe a cada ano",
+          "autumn": "Primeira neve de esqui em novembro",
+          "winter": "Metro subterrâneo até a neve garantida"
+        }
+      },
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 3,
+        "budgetTier": "high",
+        "physicalEffort": 3,
+        "needsCar": false,
+        "publicTransportAccess": "limited",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 240,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "flattach-garganta-raggaschlucht",
+          "bad-gastein-vale-de-sportgastein",
+          "bad-gastein-galeria-termal-heilstollen"
         ]
       }
     },
@@ -58445,6 +58745,106 @@
       }
     },
     {
+      "wikidataId": "mauterndorf-trem-taurachbahn",
+      "slug": "mauterndorf-trem-taurachbahn",
+      "name": "Trem a vapor Taurachbahn",
+      "localName": "Taurachbahn",
+      "city": "Mauterndorf",
+      "baseCity": "Tamsweg",
+      "countryCode": "AT",
+      "regionId": "salzburg",
+      "regionName": "Salzburgo",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 12.5,
+      "estimatedTravelMinutesFromBase": 20,
+      "category": "experience",
+      "lat": 47.13031,
+      "lng": 13.68406,
+      "address": "Bahnhofstraße 153, 5570 Mauterndorf",
+      "sitelinks": 1,
+      "isUnesco": false,
+      "fameScore": 33,
+      "fameTier": "city_highlight",
+      "summary": "Trem a vapor de bitola estreita tocado por voluntários, de Mauterndorf a St. Andrä, a 1.100 m de altura. É uma das ferrovias desse tipo mais altas do país.",
+      "summaryLang": "pt",
+      "practicalTips": "Funciona de meados de junho a meados de setembro, sábados e domingos à tarde; em julho e agosto também de manhã, e às sextas no meio do verão. O calendário de 2027 não estava na página oficial. Leve dinheiro.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Taurach_Railway",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Taurachbahn2.jpg/960px-Taurachbahn2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photoAuthor": "Herbert Ortner, Vienna, Austria",
+      "photoLicense": "CC BY 4.0",
+      "scores": {
+        "historyAndCulture": 6,
+        "museums": 0,
+        "panoramicsAndPhoto": 6,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 0,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 8,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 4,
+        "hiddenGem": 3
+      },
+      "seasonality": {
+        "bestMonths": [
+          7,
+          8
+        ],
+        "okMonths": [
+          6,
+          9
+        ],
+        "avoidMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          10,
+          11,
+          12
+        ],
+        "indoor": true,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "spring": "Parado; voluntários consertam os vagões",
+          "summer": "Sábados e domingos à tarde, e mais horários em julho e agosto",
+          "autumn": "Últimas saídas em meados de setembro",
+          "winter": "Parado; só a estação de madeira para ver"
+        }
+      },
+      "travelerFit": {
+        "solo": 6,
+        "couple": 7,
+        "familyKids": 9,
+        "seniors": 9,
+        "budgetTier": "medium",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 120,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "afternoon"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": false,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "mauterndorf-castelo",
+          "unternberg-castelo-moosham",
+          "mariapfarr-igreja-e-museu-noite-feliz"
+        ]
+      }
+    },
+    {
       "wikidataId": "viena-bar-zum-schwarzen-kameel",
       "slug": "viena-bar-zum-schwarzen-kameel",
       "name": "Zum Schwarzen Kameel",
@@ -59437,106 +59837,6 @@
           "innsbruck-teleferico-patscherkofel",
           "innsbruck-pista-de-salto-bergisel",
           "innsbruck-taberna-bierstindl"
-        ]
-      }
-    },
-    {
-      "wikidataId": "fulpmes-bonde-stubaitalbahn",
-      "slug": "fulpmes-bonde-stubaitalbahn",
-      "name": "Bonde do vale do Stubai",
-      "localName": "Stubaitalbahn, STB",
-      "city": "Fulpmes",
-      "baseCity": "Innsbruck",
-      "countryCode": "AT",
-      "regionId": "tyrol-innsbruck",
-      "regionName": "Tirol",
-      "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 16.8,
-      "estimatedTravelMinutesFromBase": 60,
-      "category": "experience",
-      "lat": 47.15561,
-      "lng": 11.35242,
-      "address": "Bahnhof Fulpmes, 6166 Fulpmes",
-      "sitelinks": 0,
-      "isUnesco": false,
-      "fameScore": 32,
-      "fameTier": "city_highlight",
-      "summary": "Linha de bitola estreita de 1904 que sai da rua principal de Innsbruck e, uma hora depois, está no meio de pastos e lariços. Passa por cima do vale em curvas fechadas.",
-      "summaryLang": "pt",
-      "practicalTips": "É transporte comum, com bilhete de ônibus, e serve para quem quer ver montanha sentado. Desça em Fulpmes, vila de ferreiros, para um café, e volte no seguinte. Sai da estação central.",
-      "wikipediaUrl": null,
-      "photoUrl": null,
-      "photoAuthor": null,
-      "photoLicense": null,
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 6,
-        "architectureAndTowns": 0,
-        "foodAndCoffee": 0,
-        "adventureAndSports": 0,
-        "relaxAndSlow": 9,
-        "nightlifeAndVibe": 0,
-        "iconicMustSee": 4,
-        "hiddenGem": 6
-      },
-      "seasonality": {
-        "bestMonths": [
-          4,
-          5,
-          6,
-          7,
-          8,
-          9,
-          10
-        ],
-        "okMonths": [
-          1,
-          2,
-          3,
-          11,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {
-          "spring": "Lariços brotando perto de Telfes",
-          "summer": "Janela aberta entre os pastos",
-          "autumn": "Prados de lariço amarelos em outubro",
-          "winter": "Neve nos campos, vagão aquecido"
-        }
-      },
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 9,
-        "seniors": 9,
-        "budgetTier": "low",
-        "physicalEffort": 1,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 140,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "low",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "Confirmar antes de ir",
-        "pairWellWithSlugs": [
-          "mieders-teleferico-serles",
-          "innsbruck-teleferico-patscherkofel",
-          "innsbruck-pista-de-salto-bergisel"
         ]
       }
     },
@@ -63422,107 +63722,6 @@
         "openingPattern": "Confirmar antes de ir",
         "pairWellWithSlugs": [
           "landeck-castelo"
-        ]
-      }
-    },
-    {
-      "wikidataId": "flattach-geleira-molltal",
-      "slug": "flattach-geleira-molltal",
-      "name": "Geleira do Mölltal",
-      "localName": "Mölltaler Gletscher",
-      "city": "Flattach",
-      "baseCity": "Lienz",
-      "countryCode": "AT",
-      "regionId": "carinthia-east-tyrol",
-      "regionName": "Caríntia e Tirol Oriental",
-      "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 35.4,
-      "estimatedTravelMinutesFromBase": 75,
-      "category": "viewpoint",
-      "lat": 46.98036,
-      "lng": 13.05147,
-      "address": "Innerfragant 46, 9831 Flattach",
-      "sitelinks": 0,
-      "isUnesco": false,
-      "fameScore": 32,
-      "fameTier": "city_highlight",
-      "summary": "Um trem dentro da montanha e depois cabines levam a mais de 2.700 metros, única geleira de esqui da Caríntia. Dali se veem dezenas de picos acima de 3.000 metros.",
-      "summaryLang": "pt",
-      "practicalTips": "O que mais pesa é a altitude, perto de 2.800 m, com frio de até menos 15 no inverno: quem tem problema de coração ou pulmão e gestantes devem falar com o médico. A página não diz quantos degraus há. De 6 de novembro de 2026 a 30 de maio de 2027, das 8h às 16h30, se houver neve. Verão a confirmar.",
-      "wikipediaUrl": null,
-      "photoUrl": null,
-      "photoAuthor": null,
-      "photoLicense": null,
-      "scores": {
-        "historyAndCulture": 0,
-        "museums": 0,
-        "panoramicsAndPhoto": 9,
-        "natureAndOutdoors": 8,
-        "architectureAndTowns": 0,
-        "foodAndCoffee": 0,
-        "adventureAndSports": 9,
-        "relaxAndSlow": 0,
-        "nightlifeAndVibe": 0,
-        "iconicMustSee": 4,
-        "hiddenGem": 2
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          3,
-          4,
-          11,
-          12
-        ],
-        "okMonths": [
-          5,
-          7,
-          8,
-          9,
-          10
-        ],
-        "avoidMonths": [
-          6
-        ],
-        "indoor": false,
-        "weatherSensitivity": "high",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {
-          "spring": "Esqui aberto até 30 de maio de 2027",
-          "summer": "Confirme as datas: a neve encolhe a cada ano",
-          "autumn": "Primeira neve de esqui em novembro",
-          "winter": "Metro subterrâneo até a neve garantida"
-        }
-      },
-      "travelerFit": {
-        "solo": 7,
-        "couple": 7,
-        "familyKids": 6,
-        "seniors": 3,
-        "budgetTier": "high",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "limited",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 240,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "medium",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "Confirmar antes de ir",
-        "pairWellWithSlugs": [
-          "flattach-garganta-raggaschlucht",
-          "bad-gastein-vale-de-sportgastein",
-          "bad-gastein-galeria-termal-heilstollen"
         ]
       }
     },
@@ -74329,205 +74528,6 @@
       }
     },
     {
-      "wikidataId": "mauterndorf-trem-taurachbahn",
-      "slug": "mauterndorf-trem-taurachbahn",
-      "name": "Trem a vapor Taurachbahn",
-      "localName": "Taurachbahn",
-      "city": "Mauterndorf",
-      "baseCity": "Tamsweg",
-      "countryCode": "AT",
-      "regionId": "salzburg",
-      "regionName": "Salzburgo",
-      "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 12.5,
-      "estimatedTravelMinutesFromBase": 20,
-      "category": "experience",
-      "lat": 47.13031,
-      "lng": 13.68406,
-      "address": "Bahnhofstraße 153, 5570 Mauterndorf",
-      "sitelinks": 0,
-      "isUnesco": false,
-      "fameScore": 32,
-      "fameTier": "city_highlight",
-      "summary": "Trem a vapor de bitola estreita tocado por voluntários, de Mauterndorf a St. Andrä, a 1.100 m de altura. É uma das ferrovias desse tipo mais altas do país.",
-      "summaryLang": "pt",
-      "practicalTips": "Funciona de meados de junho a meados de setembro, sábados e domingos à tarde; em julho e agosto também de manhã, e às sextas no meio do verão. O calendário de 2027 não estava na página oficial. Leve dinheiro.",
-      "wikipediaUrl": null,
-      "photoUrl": null,
-      "photoAuthor": null,
-      "photoLicense": null,
-      "scores": {
-        "historyAndCulture": 6,
-        "museums": 0,
-        "panoramicsAndPhoto": 6,
-        "natureAndOutdoors": 0,
-        "architectureAndTowns": 0,
-        "foodAndCoffee": 0,
-        "adventureAndSports": 0,
-        "relaxAndSlow": 8,
-        "nightlifeAndVibe": 0,
-        "iconicMustSee": 4,
-        "hiddenGem": 3
-      },
-      "seasonality": {
-        "bestMonths": [
-          7,
-          8
-        ],
-        "okMonths": [
-          6,
-          9
-        ],
-        "avoidMonths": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          10,
-          11,
-          12
-        ],
-        "indoor": true,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": true,
-        "seasonalNotes": {
-          "spring": "Parado; voluntários consertam os vagões",
-          "summer": "Sábados e domingos à tarde, e mais horários em julho e agosto",
-          "autumn": "Últimas saídas em meados de setembro",
-          "winter": "Parado; só a estação de madeira para ver"
-        }
-      },
-      "travelerFit": {
-        "solo": 6,
-        "couple": 7,
-        "familyKids": 9,
-        "seniors": 9,
-        "budgetTier": "medium",
-        "physicalEffort": 1,
-        "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 120,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "afternoon"
-        ],
-        "crowdingLevel": "low",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": false,
-        "openingPattern": "Confirmar antes de ir",
-        "pairWellWithSlugs": [
-          "mauterndorf-castelo",
-          "unternberg-castelo-moosham",
-          "mariapfarr-igreja-e-museu-noite-feliz"
-        ]
-      }
-    },
-    {
-      "wikidataId": "zell-am-see-trem-pinzgauer-lokalbahn",
-      "slug": "zell-am-see-trem-pinzgauer-lokalbahn",
-      "name": "Trem de bitola estreita do Pinzgau",
-      "localName": "Pinzgauer Lokalbahn",
-      "city": "Zell am See",
-      "baseCity": "Zell am See",
-      "countryCode": "AT",
-      "regionId": "salzburg",
-      "regionName": "Salzburgo",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0.4,
-      "estimatedTravelMinutesFromBase": 5,
-      "category": "experience",
-      "lat": 47.32076,
-      "lng": 12.79659,
-      "address": "Bahnhofplatz, 5700 Zell am See",
-      "sitelinks": 0,
-      "isUnesco": false,
-      "fameScore": 32,
-      "fameTier": "city_highlight",
-      "summary": "Trem pequeno de 1898 que segue o rio Salzach entre as montanhas, com paradas em cada vila. Vale como passeio e como transporte.",
-      "summaryLang": "pt",
-      "practicalTips": "Sai de hora em hora da estação de Zell. Por estragos de enchente, vai só até Mittersill; dali a Krimml há ônibus com o mesmo bilhete. O vapor de 2026 saiu às quintas, de 14 de maio a 3 de setembro; reserve por telefone. Primeira e última saída: veja na estação.",
-      "wikipediaUrl": null,
-      "photoUrl": null,
-      "photoAuthor": null,
-      "photoLicense": null,
-      "scores": {
-        "historyAndCulture": 6,
-        "museums": 0,
-        "panoramicsAndPhoto": 7,
-        "natureAndOutdoors": 6,
-        "architectureAndTowns": 0,
-        "foodAndCoffee": 0,
-        "adventureAndSports": 0,
-        "relaxAndSlow": 8,
-        "nightlifeAndVibe": 0,
-        "iconicMustSee": 4,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          5,
-          6,
-          7,
-          8,
-          9
-        ],
-        "okMonths": [
-          1,
-          2,
-          3,
-          4,
-          10,
-          11,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": true,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": true,
-        "seasonalNotes": {
-          "spring": "Vale florido e neve nos dois lados em maio",
-          "summer": "Trem a vapor às quintas, com reserva",
-          "autumn": "Plantações de milho amarelas até Mittersill",
-          "winter": "Janelas embaçadas e vale branco"
-        }
-      },
-      "travelerFit": {
-        "solo": 7,
-        "couple": 7,
-        "familyKids": 9,
-        "seniors": 8,
-        "budgetTier": "low",
-        "physicalEffort": 1,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 180,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning"
-        ],
-        "crowdingLevel": "medium",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "Confirmar antes de ir",
-        "pairWellWithSlugs": [
-          "zell-am-see-centro-e-orla",
-          "zell-am-see-igreja-sao-hipolito",
-          "zell-am-see-taberna-steinerwirt"
-        ]
-      }
-    },
-    {
       "wikidataId": "lienz-treno-osttirodler",
       "slug": "lienz-treno-osttirodler",
       "name": "Trenó de trilho Osttirodler",
@@ -76734,6 +76734,106 @@
         "pairWellWithSlugs": [
           "viena-museus-do-globo-e-do-esperanto",
           "viena-piscina-na-encosta-krapfenwaldlbad"
+        ]
+      }
+    },
+    {
+      "wikidataId": "bad-gastein-galeria-termal-heilstollen",
+      "slug": "bad-gastein-galeria-termal-heilstollen",
+      "name": "Galeria termal Heilstollen",
+      "localName": "Gasteiner Heilstollen",
+      "city": "Bad Gastein",
+      "baseCity": "Bad Gastein",
+      "countryCode": "AT",
+      "regionId": "salzburg",
+      "regionName": "Salzburgo",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 6.2,
+      "estimatedTravelMinutesFromBase": 20,
+      "category": "experience",
+      "lat": 47.08007,
+      "lng": 13.09714,
+      "address": "Heilstollenstraße 19, 5645 Böckstein",
+      "sitelinks": 2,
+      "isUnesco": false,
+      "fameScore": 26,
+      "fameTier": "city_highlight",
+      "summary": "Túnel aberto na busca por ouro nos anos 1940 que virou lugar de tratamento: até 41 °C, ar úmido e gás radônio natural. O trem leva os pacientes 2 km montanha adentro.",
+      "summaryLang": "pt",
+      "practicalTips": "É tratamento de saúde, com consulta médica antes; não é passeio para todos. Não serve para grávidas nem para quem tem problema de coração sem ordem médica. Em 2026 abriu de 12 de janeiro a 20 de novembro, de segunda a sexta.",
+      "wikipediaUrl": "https://de.wikipedia.org/wiki/Paselstollen",
+      "photoUrl": null,
+      "photoAuthor": null,
+      "photoLicense": null,
+      "scores": {
+        "historyAndCulture": 5,
+        "museums": 0,
+        "panoramicsAndPhoto": 0,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 0,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 5,
+        "nightlifeAndVibe": 4,
+        "iconicMustSee": 3,
+        "hiddenGem": 3
+      },
+      "seasonality": {
+        "bestMonths": [
+          2,
+          3,
+          4,
+          5,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          6,
+          7,
+          8,
+          11
+        ],
+        "avoidMonths": [
+          12
+        ],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "spring": "Dias de entrada especial em algumas semanas da primavera",
+          "summer": "Quente demais para quem já sofre com calor",
+          "autumn": "Agenda mais livre em outubro",
+          "winter": "Fecha de fim de novembro a meados de janeiro"
+        }
+      },
+      "travelerFit": {
+        "solo": 5,
+        "couple": 5,
+        "familyKids": 1,
+        "seniors": 4,
+        "budgetTier": "high",
+        "physicalEffort": 3,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 180,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "required",
+        "autoSuggest": false,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "bad-gastein-museu-da-mineracao-altbockstein",
+          "bad-gastein-vale-de-sportgastein",
+          "bad-gastein-stubnerkogel"
         ]
       }
     },
@@ -81020,106 +81120,6 @@
         "openingPattern": "Confirmar antes de ir",
         "pairWellWithSlugs": [
           "holzgau-ponte-suspensa"
-        ]
-      }
-    },
-    {
-      "wikidataId": "bad-gastein-galeria-termal-heilstollen",
-      "slug": "bad-gastein-galeria-termal-heilstollen",
-      "name": "Galeria termal Heilstollen",
-      "localName": "Gasteiner Heilstollen",
-      "city": "Bad Gastein",
-      "baseCity": "Bad Gastein",
-      "countryCode": "AT",
-      "regionId": "salzburg",
-      "regionName": "Salzburgo",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 6.2,
-      "estimatedTravelMinutesFromBase": 20,
-      "category": "experience",
-      "lat": 47.08007,
-      "lng": 13.09714,
-      "address": "Heilstollenstraße 19, 5645 Böckstein",
-      "sitelinks": 0,
-      "isUnesco": false,
-      "fameScore": 24,
-      "fameTier": "city_highlight",
-      "summary": "Túnel aberto na busca por ouro nos anos 1940 que virou lugar de tratamento: até 41 °C, ar úmido e gás radônio natural. O trem leva os pacientes 2 km montanha adentro.",
-      "summaryLang": "pt",
-      "practicalTips": "É tratamento de saúde, com consulta médica antes; não é passeio para todos. Não serve para grávidas nem para quem tem problema de coração sem ordem médica. Em 2026 abriu de 12 de janeiro a 20 de novembro, de segunda a sexta.",
-      "wikipediaUrl": null,
-      "photoUrl": null,
-      "photoAuthor": null,
-      "photoLicense": null,
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 0,
-        "panoramicsAndPhoto": 0,
-        "natureAndOutdoors": 0,
-        "architectureAndTowns": 0,
-        "foodAndCoffee": 0,
-        "adventureAndSports": 0,
-        "relaxAndSlow": 5,
-        "nightlifeAndVibe": 4,
-        "iconicMustSee": 3,
-        "hiddenGem": 3
-      },
-      "seasonality": {
-        "bestMonths": [
-          2,
-          3,
-          4,
-          5,
-          9,
-          10
-        ],
-        "okMonths": [
-          1,
-          6,
-          7,
-          8,
-          11
-        ],
-        "avoidMonths": [
-          12
-        ],
-        "indoor": true,
-        "weatherSensitivity": "low",
-        "goodOnRainyDay": true,
-        "seasonalNotes": {
-          "spring": "Dias de entrada especial em algumas semanas da primavera",
-          "summer": "Quente demais para quem já sofre com calor",
-          "autumn": "Agenda mais livre em outubro",
-          "winter": "Fecha de fim de novembro a meados de janeiro"
-        }
-      },
-      "travelerFit": {
-        "solo": 5,
-        "couple": 5,
-        "familyKids": 1,
-        "seniors": 4,
-        "budgetTier": "high",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 180,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning"
-        ],
-        "crowdingLevel": "low",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "required",
-        "autoSuggest": false,
-        "openingPattern": "Confirmar antes de ir",
-        "pairWellWithSlugs": [
-          "bad-gastein-museu-da-mineracao-altbockstein",
-          "bad-gastein-vale-de-sportgastein",
-          "bad-gastein-stubnerkogel"
         ]
       }
     },
