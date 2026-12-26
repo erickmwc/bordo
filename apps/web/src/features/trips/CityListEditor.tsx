@@ -3,7 +3,8 @@ import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Field } from '@/components/ui/field';
 import { Input } from '@/components/ui/input';
-import { searchCities, type CityResult } from '@/geocoding/cities';
+import { searchCities } from '@/geocoding/cities';
+import type { CityResult } from '@/geocoding/guideCities';
 import { nextCityDates, validateCityDates, type DraftCity } from './tripDraft';
 
 /** Busca, lista e datas das cidades, usada ao criar e ao editar a viagem. */

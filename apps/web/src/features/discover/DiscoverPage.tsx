@@ -51,6 +51,7 @@ import { Dialog, DialogContent } from '@/components/ui/dialog';
 import { Input, Select } from '@/components/ui/input';
 import { db } from '@/db/database';
 import { createRecord } from '@/db/mutations';
+import { guideCityFor } from '@/geocoding/guideCities';
 import { TripShellLayout } from '@/features/itinerary/TripShellLayout';
 import { PreferencesPanel, PreferencesSummary } from '@/features/preferences/PreferencesPanel';
 import { useTravelerPreferences } from '@/features/preferences/preferencesStore';
@@ -328,6 +329,21 @@ export function DiscoverPage() {
       .map(([name, count]) => ({ name, count }));
   }, [allPlaces, countryFilter, regionFilter]);
 
+  // O link "Descobrir em…" traz o nome salvo na viagem, que pode não ser o do guia. Espera o guia
+  // chegar e só mexe enquanto a pessoa não escolheu outra cidade.
+  const requestedCity = searchParams.get('city');
+  useEffect(() => {
+    if (!requestedCity || cityFilter !== requestedCity) return;
+    if (allPlaces.some((p) => (p.baseCity || p.city) === requestedCity)) return;
+    const destination = destinations?.find((d) => d.name === requestedCity);
+    const guideCity = destination && guideCityFor(destination, allPlaces);
+    if (guideCity) setCityFilter(guideCity);
+  }, [requestedCity, cityFilter, allPlaces, destinations]);
+
+  // Cidade pedida que nenhum guia do aparelho tem: a tela precisa dizer isso, e não "Todas"
+  const cityIsMissing =
+    cityFilter !== 'all' && !availableCities.some((city) => city.name === cityFilter);
+
   const selectedCityHasDayTrips = useMemo(() => {
     if (cityFilter === 'all') return false;
     return allPlaces.some(
@@ -566,6 +582,14 @@ export function DiscoverPage() {
       networkPolicy: detectNetworkAutoDownloadPolicy(),
     };
   }, [indexEntries, tripCountryCodes, downloadedMetas]);
+
+  // Outros guias baixados não ajudam quando falta justamente o da cidade pedida
+  const missingCity = cityIsMissing ? destinations?.find((d) => d.name === cityFilter) : undefined;
+  const cityGuideIsMissing =
+    missingCity !== undefined &&
+    guideCodesForPoint(missingCity, indexEntries).some((code) =>
+      tripOfflineSummary.missing.some((e) => e.code === code),
+    );
 
   const [downloadingAllMissing, setDownloadingAllMissing] = useState(false);
 
@@ -994,6 +1018,7 @@ export function DiscoverPage() {
               data-testid="discover-city-select"
             >
               <option value="all">{t('discover.allCities')}</option>
+              {cityIsMissing && <option value={cityFilter}>{cityFilter}</option>}
               {availableCities.map((city) => (
                 <option key={city.name} value={city.name}>
                   {city.name} ({city.count})
@@ -1020,6 +1045,7 @@ export function DiscoverPage() {
                 data-testid="discover-city-select"
               >
                 <option value="all">{t('discover.allCities')}</option>
+                {cityIsMissing && <option value={cityFilter}>{cityFilter}</option>}
                 {availableCities.map((city) => (
                   <option key={city.name} value={city.name}>
                     {city.name} ({city.count})
@@ -1088,7 +1114,8 @@ export function DiscoverPage() {
               />
             ))}
           </div>
-        ) : allPlaces.length === 0 && tripOfflineSummary.missing.length > 0 ? (
+        ) : (allPlaces.length === 0 || cityGuideIsMissing) &&
+          tripOfflineSummary.missing.length > 0 ? (
           <Card data-testid="discover-empty-needs-download">
             <CardContent className="p-6 sm:p-8 text-center max-w-xl mx-auto space-y-4">
               <div className="mx-auto inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-terracotta/15 text-terracotta">

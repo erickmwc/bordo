@@ -32,12 +32,80 @@ async function markGuideRemoved(page: Page, code: string): Promise<void> {
   );
 }
 
+/** Como fica a cidade escolhida na busca online antes de o guia chegar: com o nome local. */
+async function renameCity(page: Page, from: string, to: string): Promise<void> {
+  await page.evaluate(
+    ([oldName, newName]) =>
+      new Promise<void>((resolve, reject) => {
+        const open = indexedDB.open('bordo_local_db');
+        open.onerror = () => reject(open.error);
+        open.onsuccess = () => {
+          const tx = open.result.transaction('destinations', 'readwrite');
+          const store = tx.objectStore('destinations');
+          const all = store.getAll();
+          all.onsuccess = () => {
+            for (const row of all.result) {
+              if (row.name === oldName) store.put({ ...row, name: newName });
+            }
+          };
+          tx.onerror = () => reject(tx.error);
+          tx.oncomplete = () => {
+            open.result.close();
+            resolve();
+          };
+        };
+      }),
+    [from, to],
+  );
+}
+
 const toMinutes = (label: string) => {
   const [, h = '0', m = '0'] = label.match(/(?:(\d+)h)?(\d+)?/) ?? [];
   return Number(h) * 60 + Number(m);
 };
 
 test.describe('Local certo no mapa e tempo do dia', () => {
+  test('Descobrir em uma cidade salva com o nome local mostra o guia dela', async ({
+    page,
+  }, testInfo) => {
+    const tripId = await openDemoTrip(page);
+    await renameCity(page, 'Budapeste', 'Budapest');
+    await page.goto(`/trips/${tripId}?date=2027-04-27`);
+    await page.getByTestId('day-discover-city-link').click();
+    await expect(page).toHaveURL(/city=Budapest$/);
+    await expect(page.getByTestId('discover-city-select')).toHaveValue('Budapeste');
+    await expect(page.getByTestId('discover-results-count')).toContainText('152');
+    await page.screenshot({
+      path: `${SCREENSHOT_DIR}/descobrir-cidade-${testInfo.project.name}.png`,
+    });
+  });
+
+  test('cidade cujo guia não está no aparelho oferece o download', async ({ page }) => {
+    const tripId = await openDemoTrip(page);
+    await markGuideRemoved(page, 'HU');
+    await page.route('**/recommendations/HU.json', (route) => route.abort());
+    await page.goto(`/trips/${tripId}/discover`);
+    await page.getByTestId('discover-offline-guides-btn').waitFor();
+    await page.evaluate(
+      () =>
+        new Promise<void>((resolve) => {
+          const open = indexedDB.open('bordo_local_db');
+          open.onsuccess = () => {
+            const tx = open.result.transaction('sync_meta', 'readwrite');
+            tx.objectStore('sync_meta').delete('rec_pack_data_v1:HU');
+            tx.objectStore('sync_meta').delete('rec_pack_meta_v1:HU');
+            tx.oncomplete = () => {
+              open.result.close();
+              resolve();
+            };
+          };
+        }),
+    );
+    await page.goto(`/trips/${tripId}/discover?city=Budapeste`);
+    await expect(page.getByTestId('discover-empty-needs-download')).toBeVisible();
+    await expect(page.getByTestId('discover-city-select')).toHaveValue('Budapeste');
+  });
+
   test('reserva com link do Maps e do Airbnb guarda a posição exata', async ({
     page,
   }, testInfo) => {

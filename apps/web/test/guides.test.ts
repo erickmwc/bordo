@@ -11,6 +11,7 @@ import {
   type CountriesIndexDocument,
   type CountryRecommendationCatalog,
 } from '@/features/discover/catalog';
+import { guideCityFor } from '@/geocoding/guideCities';
 import { formatCostLabel, guideNotes } from '@/features/discover/catalogCandidates';
 
 const load = (country: string) =>
@@ -142,5 +143,27 @@ describe('Guia de Alagoas, um estado do Brasil', () => {
       formatCostLabel(guide.places.find((p) => p.slug === slug)!.logistics!, t);
     expect(cost('feliz-deserto-artesas-da-taboa')).toBe('discover.score.costUnknown');
     expect(cost('maceio-igreja-do-o-e-alto-de-ipioca')).toBe('discover.score.free');
+  });
+});
+
+describe('Cidade da viagem no guia', () => {
+  it.each([
+    ['HU', 'Budapest', 47.4979, 19.0402, 'Budapeste'],
+    ['CZ', 'Praha', 50.0875, 14.4213, 'Praga'],
+    ['RS', 'Београд', 44.8178, 20.4569, 'Belgrado'],
+    ['PL', 'Kraków', 50.0619, 19.9369, 'Cracóvia'],
+    ['BR-AL', 'maceio', -9.6658, -35.735, 'Maceió'],
+  ])('%s: %s é encontrada mesmo com outro nome', (guide, name, lat, lng, expected) => {
+    const destination = { name, countryCode: guide.slice(0, 2), lat, lng };
+    expect(guideCityFor(destination, load(guide).places)).toBe(expected);
+  });
+
+  it('não troca uma cidade sem guia por outra distante ou de outro país', () => {
+    const places = load('HU').places;
+    const madrid = { name: 'Madri', countryCode: 'ES', lat: 40.4168, lng: -3.7038 };
+    const vienna = { name: 'Viena', countryCode: 'AT', lat: 47.4979, lng: 19.0402 };
+    expect(guideCityFor(madrid, places)).toBeNull();
+    expect(guideCityFor(vienna, places)).toBeNull();
+    expect(guideCityFor({ ...madrid, countryCode: 'HU' }, places)).toBeNull();
   });
 });

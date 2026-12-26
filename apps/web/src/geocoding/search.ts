@@ -11,6 +11,7 @@ import {
 import { TILES_SERVICE_URL } from '@/config/services';
 import { db, getCurrentActorId } from '@/db/database';
 import { createRecord } from '@/db/mutations';
+import { normalizeQuery } from './guideCities';
 
 export interface GeocodingResult {
   id?: string;
@@ -38,14 +39,6 @@ export async function throttleOnePerSecond(): Promise<void> {
     await new Promise((resolve) => setTimeout(resolve, 1050 - elapsed));
   }
   lastExternalRequestAt = Date.now();
-}
-
-export function normalizeQuery(q: string): string {
-  return q
-    .normalize('NFD')
-    .replace(/[\u0300-\u036f]/g, '')
-    .toLowerCase()
-    .trim();
 }
 
 function mapOsmToCategory(osmKey?: string, osmValue?: string): PlaceCategory {
