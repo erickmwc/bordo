@@ -66,3 +66,7 @@ As joias **não saem dos lotes gerais**: lá, a nota `hiddenGem` acabava marcand
 # 3. Rode o enriquecedor automático de fotos + compilador offline:
 pnpm country:build RS   # ou BA, PL, HU, CZ
 ```
+
+**País grande entregue em partes** (como a Espanha): salve cada região em `regions/<id-da-região>.json` e rode o `country:build` a cada entrega. As regiões do `overview.json` ainda sem lugares ficam fora do pacote do app e entram sozinhas quando os lugares chegarem.
+
+**`wikipediaLang`:** quando o lugar traz `wikipediaTitle`, informe também o idioma do artigo (`"en"`, `"de"`, `"es"`…). O título só é procurado naquele idioma.

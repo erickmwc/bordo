@@ -21,7 +21,7 @@ const load = (country: string) =>
     ),
   ) as CountryRecommendationCatalog;
 
-describe.each(['HU', 'CZ', 'BA', 'PL', 'RS', 'BR-AL'])('Obras culturais de %s', (country) => {
+describe.each(['HU', 'CZ', 'BA', 'PL', 'RS', 'AT', 'ES', 'BR-AL'])('Obras culturais de %s', (country) => {
   const media = load(country).overview?.culturalMedia ?? [];
   const rated = media.flatMap((m) => (m.relevance ? [m.relevance] : []));
 
@@ -83,6 +83,47 @@ describe('Guia de Portugal', () => {
     expect(timeZoneOf({ countryCode: 'PT', lng: -25.67 })).toBe('Atlantic/Azores');
     expect(timeZoneOf({ countryCode: 'PT', lng: -16.91 })).toBe('Europe/Lisbon');
     expect(timeZoneOf({ countryCode: 'PT', lng: -9.14 })).toBe('Europe/Lisbon');
+  });
+});
+
+describe.each([
+  ['AT', 9],
+  ['ES', 7],
+])('Guia de %s', (country, regionCount) => {
+  const guide = load(country);
+
+  it('só mostra regiões que têm lugares, e só pares que existem', () => {
+    const regionIds = guide.overview!.regions.map((r) => r.id);
+    expect(regionIds).toHaveLength(regionCount);
+    expect(new Set(guide.places.map((p) => p.regionId))).toEqual(new Set(regionIds));
+    const slugs = new Set(guide.places.map((p) => p.slug));
+    expect(slugs.size).toBe(guide.places.length);
+    const pairs = guide.places.flatMap((p) => p.logistics!.pairWellWithSlugs);
+    expect(pairs.filter((slug) => !slugs.has(slug))).toEqual([]);
+  });
+
+  it('tem os 12 meses do ano em cada lugar', () => {
+    for (const p of guide.places) {
+      const { bestMonths, okMonths, avoidMonths } = p.seasonality!;
+      expect([...bestMonths, ...okMonths, ...avoidMonths].sort((a, b) => a - b)).toEqual([
+        1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12,
+      ]);
+    }
+  });
+});
+
+describe('Áustria e Espanha: relógio e joias', () => {
+  it('usa o relógio das Canárias só nas Canárias', () => {
+    expect(timeZoneOf({ countryCode: 'AT', lng: 16.37 })).toBe('Europe/Vienna');
+    expect(timeZoneOf({ countryCode: 'ES', lng: -16.25 })).toBe('Atlantic/Canary');
+    expect(timeZoneOf({ countryCode: 'ES', lng: -9.27 })).toBe('Europe/Madrid');
+    expect(timeZoneOf({ countryCode: 'ES', lng: 2.17 })).toBe('Europe/Madrid');
+  });
+
+  it('as 23 joias da Áustria vêm da curadoria, com motivo e fontes', () => {
+    const gems = load('AT').places.filter((p) => p.gem);
+    expect(gems).toHaveLength(23);
+    expect(gems.every((p) => p.gem!.why && (p.gem!.sources?.length ?? 0) >= 2)).toBe(true);
   });
 });
 

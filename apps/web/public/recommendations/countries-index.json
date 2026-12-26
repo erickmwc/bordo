@@ -1,7 +1,37 @@
 {
   "schemaVersion": "bordo-countries-index-v1",
-  "generatedAt": "2026-12-23T23:29:34.169Z",
+  "generatedAt": "2026-12-26T11:39:00.102Z",
   "countries": [
+    {
+      "code": "ES",
+      "name": "Espanha",
+      "continent": "Europa",
+      "schemaVersion": "bordo-country-master-v2",
+      "hasFullGuide": true,
+      "placesCount": 1761,
+      "regionsCount": 7,
+      "foodCount": 62,
+      "mediaCount": 36,
+      "sizeBytes": 5427762,
+      "sizeKb": 5301,
+      "contentHash": "027ef1b20cd1a86d56cf75282845d20f10fa37f3d85515f620bdba65bede7204",
+      "generatedAt": "2026-12-26T11:38:59.877Z"
+    },
+    {
+      "code": "AT",
+      "name": "Áustria",
+      "continent": "Europa",
+      "schemaVersion": "bordo-country-master-v2",
+      "hasFullGuide": true,
+      "placesCount": 904,
+      "regionsCount": 9,
+      "foodCount": 30,
+      "mediaCount": 24,
+      "sizeBytes": 2930453,
+      "sizeKb": 2862,
+      "contentHash": "49f8fe77d27ca147c7b0e2f3d53ddaa4d3fbf4a411e8252beb5af54d2ffdb09d",
+      "generatedAt": "2026-12-26T11:38:59.544Z"
+    },
     {
       "code": "HU",
       "name": "Hungria",

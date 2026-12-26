@@ -6,7 +6,9 @@ export const COMMON_TIMEZONES = [
   'Europe/Budapest',
   'Europe/Warsaw',
   'Europe/Prague',
+  'Europe/Vienna',
   'Europe/Madrid',
+  'Atlantic/Canary',
   'America/Sao_Paulo',
   'Europe/Lisbon',
   'Atlantic/Madeira',
@@ -20,6 +22,7 @@ const ZONE_BY_COUNTRY: Record<string, string> = {
   HU: 'Europe/Budapest',
   PL: 'Europe/Warsaw',
   CZ: 'Europe/Prague',
+  AT: 'Europe/Vienna',
   ES: 'Europe/Madrid',
   BR: 'America/Sao_Paulo',
   PT: 'Europe/Lisbon',
@@ -27,10 +30,13 @@ const ZONE_BY_COUNTRY: Record<string, string> = {
 
 /** Os Açores ficam uma hora atrás do resto de Portugal */
 const AZORES_EAST_LIMIT_LNG = -24;
+/** As Canárias ficam uma hora atrás do resto da Espanha, que acaba em -9,3 */
+const CANARIES_EAST_LIMIT_LNG = -13;
 
 /** Fuso da cidade; `null` quando o país não está na lista. */
 export function timeZoneOf(place: Pick<Destination, 'countryCode' | 'lng'>): string | null {
   if (place.countryCode === 'PT' && place.lng < AZORES_EAST_LIMIT_LNG) return 'Atlantic/Azores';
+  if (place.countryCode === 'ES' && place.lng < CANARIES_EAST_LIMIT_LNG) return 'Atlantic/Canary';
   return ZONE_BY_COUNTRY[place.countryCode] ?? null;
 }
 
