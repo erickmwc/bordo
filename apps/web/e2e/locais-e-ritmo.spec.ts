@@ -32,6 +32,26 @@ async function markGuideRemoved(page: Page, code: string): Promise<void> {
   );
 }
 
+/** Aparelho que nunca recebeu a lista de guias. */
+async function forgetGuidesIndex(page: Page): Promise<void> {
+  await page.evaluate(
+    () =>
+      new Promise<void>((resolve, reject) => {
+        const open = indexedDB.open('bordo_local_db');
+        open.onerror = () => reject(open.error);
+        open.onsuccess = () => {
+          const tx = open.result.transaction('sync_meta', 'readwrite');
+          tx.objectStore('sync_meta').delete('rec_countries_index_v1');
+          tx.onerror = () => reject(tx.error);
+          tx.oncomplete = () => {
+            open.result.close();
+            resolve();
+          };
+        };
+      }),
+  );
+}
+
 /** Como fica a cidade escolhida na busca online antes de o guia chegar: com o nome local. */
 async function renameCity(page: Page, from: string, to: string): Promise<void> {
   await page.evaluate(
@@ -266,6 +286,44 @@ test.describe('Local certo no mapa e tempo do dia', () => {
       await page.waitForTimeout(300);
       release();
       await expect(page.getByTestId('discover-results-count')).toContainText('669');
+    });
+
+    test('país escolhido abre mesmo se a lista de guias não chegar', async ({ page }) => {
+      const tripId = await openDemoTrip(page);
+      await markGuideRemoved(page, 'PT');
+      await forgetGuidesIndex(page);
+      await page.route('**/countries-index.json', (route) => route.abort());
+      await page.goto(`/trips/${tripId}/discover`);
+      await page.getByTestId('discover-country-select').selectOption('PT');
+      await expect(page.getByTestId('discover-results-count')).toContainText('669');
+    });
+
+    test('download que falha avisa e deixa tentar de novo', async ({ page }, testInfo) => {
+      const tripId = await openDemoTrip(page);
+      await markGuideRemoved(page, 'PT');
+      let online = false;
+      await page.route('**/recommendations/PT.json', (route) =>
+        online ? route.continue() : route.abort(),
+      );
+      await page.goto(`/trips/${tripId}/discover`);
+      await page.getByTestId('discover-country-select').selectOption('PT');
+      await expect(page.getByTestId('toast')).toContainText('Portugal');
+      const missing = page.getByTestId('discover-country-needs-download');
+      await expect(missing).toContainText('Portugal');
+      await missing.scrollIntoViewIfNeeded();
+      await page.screenshot({
+        path: `${SCREENSHOT_DIR}/guia-falhou-${testInfo.project.name}.png`,
+      });
+      await page.getByTestId('theme-toggle').click();
+      await missing.scrollIntoViewIfNeeded();
+      await page.screenshot({
+        path: `${SCREENSHOT_DIR}/guia-falhou-escuro-${testInfo.project.name}.png`,
+      });
+
+      online = true;
+      await page.getByTestId('discover-country-download-btn').click();
+      await expect(page.getByTestId('discover-results-count')).toContainText('669');
+      await expect(missing).toHaveCount(0);
     });
 
     test('guia da viagem que chega depois não apaga o país escolhido', async ({ page }) => {

@@ -44,6 +44,7 @@ import {
   type PlaceScoreResult,
 } from '@bordo/core';
 import { EmptyState } from '@/components/signature/EmptyState';
+import { showToast } from '@/components/feedback/feedback';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
@@ -62,6 +63,7 @@ import {
   downloadCountryPack,
   formatCountryNamePt,
   guideCodeOf,
+  getLocalCountryPack,
   guideCodesForPoint,
   formatPackSize,
   listDownloadedCountryPacks,
@@ -562,6 +564,8 @@ export function DiscoverPage() {
     }));
   }, [indexEntries, downloadedMetas, t]);
 
+  const countryName = (code: string) => countryOptions.find((o) => o.code === code)?.name ?? code;
+
   const tripOfflineSummary = useMemo(() => {
     const indexMap = new Map(indexEntries.map((e) => [e.code, e]));
     const available = tripCountryCodes
@@ -608,28 +612,32 @@ export function DiscoverPage() {
     }
   };
 
+  const selectedGuideIsMissing = countryFilter !== 'all' && !activeCountryCatalog;
+
+  const downloadSelectedCountry = async (code: string) => {
+    const name = countryName(code);
+    setDownloadingCountry(name);
+    try {
+      // Sem passar a entrada da lista: ela pode nem ter chegado, e o download busca a sua. Logo ao
+      // abrir a tela, o guia também pode já estar no aparelho e só não ter sido lido ainda.
+      if (!(await getLocalCountryPack(code))) await downloadCountryPack(code);
+      await reloadCatalogsState({ allowAutoDownload: false });
+    } catch {
+      showToast(t('discover.offlinePacks.countryDownloadFailed', { country: name }));
+    } finally {
+      // Se a pessoa já escolheu outro país, o aviso na tela é o dele
+      setDownloadingCountry((current) => (current === name ? null : current));
+    }
+  };
+
   const handleSelectCountry = async (nextCode: string) => {
     setCountryFilter(nextCode);
     setRegionFilter('all');
     setCityFilter('all');
     if (nextCode === 'all') return;
 
-    const alreadyLoaded = catalogs.some((c) => guideCodeOf(c) === nextCode);
-    if (alreadyLoaded) return;
-
-    if (typeof navigator !== 'undefined' && !navigator.onLine) return;
-    // A tela já lista os países antes de o índice chegar: nesse caso, espera por ele
-    const guides = indexEntries.length > 0 ? indexEntries : (await loadCountriesIndex())?.countries;
-    const entry = guides?.find((e) => e.code === nextCode);
-    if (!entry) return;
-
-    setDownloadingCountry(entry.name);
-    try {
-      await downloadCountryPack(nextCode, entry);
-      await reloadCatalogsState({ allowAutoDownload: false });
-    } finally {
-      setDownloadingCountry(null);
-    }
+    if (catalogs.some((c) => guideCodeOf(c) === nextCode)) return;
+    await downloadSelectedCountry(nextCode);
   };
 
   return (
@@ -1105,7 +1113,7 @@ export function DiscoverPage() {
         </div>
 
         {/* Conteúdo: Lista ou Mapa */}
-        {loading ? (
+        {loading || (selectedGuideIsMissing && downloadingCountry) ? (
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
             {[1, 2, 3, 4, 5, 6].map((n) => (
               <div
@@ -1113,6 +1121,27 @@ export function DiscoverPage() {
                 className="h-72 animate-pulse rounded-2xl border border-line bg-surface-muted/60"
               />
             ))}
+          </div>
+        ) : selectedGuideIsMissing ? (
+          <div data-testid="discover-country-needs-download">
+            <EmptyState
+              title={t('discover.offlinePacks.countryMissingTitle', {
+                country: countryName(countryFilter),
+              })}
+              description={t('discover.offlinePacks.countryMissingDesc')}
+              illustration="compass"
+              action={
+                <Button
+                  type="button"
+                  size="lg"
+                  onClick={() => void downloadSelectedCountry(countryFilter)}
+                  data-testid="discover-country-download-btn"
+                >
+                  <Download className="h-4 w-4" />
+                  {t('discover.offlinePacks.countryDownloadBtn')}
+                </Button>
+              }
+            />
           </div>
         ) : (allPlaces.length === 0 || cityGuideIsMissing) &&
           tripOfflineSummary.missing.length > 0 ? (
