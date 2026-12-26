@@ -208,6 +208,8 @@ const WIKI_LANGS_BY_COUNTRY = {
   HU: ['en', 'hu', 'pt'],
   CZ: ['en', 'cs', 'pt'],
   PT: ['pt', 'en'],
+  AT: ['en', 'de', 'pt'],
+  ES: ['en', 'es', 'ca', 'pt'],
   BR: ['pt', 'en'],
 };
 
@@ -218,14 +220,17 @@ const COUNTRY_NAME_EN = {
   HU: 'Hungary',
   CZ: 'Czech Republic',
   PT: 'Portugal',
+  AT: 'Austria',
+  ES: 'Spain',
   BR: 'Brazil',
 };
 
 /**
  * Busca foto e URL oficial na Wikipédia a partir de um `wikipediaTitle`.
  */
-async function fetchFromWikipedia(wikipediaTitle, countryCode = 'BA') {
-  const langs = WIKI_LANGS_BY_COUNTRY[countryCode] || ['en', 'pt'];
+async function fetchFromWikipedia(wikipediaTitle, countryCode = 'BA', wikipediaLang = null) {
+  // Com o idioma informado, o título só vale lá: em outro idioma pode ser outro assunto
+  const langs = wikipediaLang ? [wikipediaLang] : WIKI_LANGS_BY_COUNTRY[countryCode] || ['en', 'pt'];
   const cleanTitle = wikipediaTitle.trim().replace(/ /g, '_');
 
   for (const lang of langs) {
@@ -573,13 +578,15 @@ async function main() {
       photoUrl = chosen?.photoUrl ?? null;
       photoAuthor = chosen?.photoAuthor ?? null;
       photoLicense = chosen?.photoLicense ?? null;
+      wikipediaUrl = chosen?.wikipediaUrl ?? wikipediaUrl;
+      sitelinks = chosen?.sitelinks ?? sitelinks;
       if (photoUrl) curatedPhotoCount++;
       else missingPhotoCount++;
     } else if (photoUrl) {
       cachedPhotoCount++;
     } else {
       if (p.wikipediaTitle) {
-        const wiki = await fetchFromWikipedia(p.wikipediaTitle, countryCode);
+        const wiki = await fetchFromWikipedia(p.wikipediaTitle, countryCode, p.wikipediaLang);
         if (wiki) {
           wikipediaUrl = wiki.wikipediaUrl;
           sitelinks = wiki.sitelinks ?? 0;
@@ -911,6 +918,17 @@ async function enrichSingleCulturalMedia(item, countryCode) {
     );
   }
 
+  // Guia em construção: região sem nenhum lugar ainda fica de fora, para não abrir vazia no app
+  const regionIdsWithPlaces = new Set(rawPlaces.map((p) => p.regionId));
+  const regions = (overview.regions || []).filter((r) => regionIdsWithPlaces.has(r.id));
+  const pendingRegions = (overview.regions || []).filter((r) => !regionIdsWithPlaces.has(r.id));
+  if (pendingRegions.length > 0) {
+    console.log(
+      `[${guideCode}] Aviso: ${pendingRegions.length} região(ões) ainda sem lugares, fora do pacote: ` +
+        pendingRegions.map((r) => r.name).join(', '),
+    );
+  }
+
   // Ordenar por fama/ícone decrescente como ordem base padrão
   enrichedPlaces.sort((a, b) => b.fameScore - a.fameScore || a.name.localeCompare(b.name));
 
@@ -929,7 +947,7 @@ async function enrichSingleCulturalMedia(item, countryCode) {
       currency: overview.currency,
       practicalInfo: overview.practicalInfo,
       monthlyCalendar: overview.monthlyCalendar,
-      regions: overview.regions,
+      regions,
       localFoodAndCulture: overview.localFoodAndCulture,
       ...(enrichedMedia.length > 0 ? { culturalMedia: enrichedMedia } : {}),
       ...(overview.historyTimeline?.length > 0 ? { historyTimeline: overview.historyTimeline } : {}),

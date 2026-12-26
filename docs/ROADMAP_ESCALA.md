@@ -15,8 +15,10 @@ Este documento organiza, em português simples, o plano estratégico para evolui
   - **Polônia (`PL`):** 492 lugares · 6 regiões · 26 itens gastronômicos · 22 obras culturais (18/22 capas)
   - **Sérvia (`RS`):** 339 lugares (18 joias escondidas) · 5 regiões · 24 itens gastronômicos · 23 obras culturais (18/23 capas)
   - **Portugal (`PT`, fora da rota 2027):** 669 lugares · 7 regiões (com Madeira e Açores) · 28 itens gastronômicos · 24 obras culturais, ainda sem fotos, capas nem ordem para assistir
+  - **Áustria (`AT`, fora da rota 2027):** 904 lugares (23 joias) · 9 regiões · 30 itens gastronômicos · 24 obras culturais com ordem (21 capas) · 18 marcos de história · 387 fotos
+  - **Espanha (`ES`, em construção):** 1.761 lugares em 7 das 13 regiões · 62 itens gastronômicos · 36 obras culturais com ordem (33 capas) · 24 marcos de história · 696 fotos. Faltam as duas Andaluzias, Galícia, Astúrias e Cantábria, País Basco/Navarra/La Rioja, Canárias e as joias
   - **Alagoas (`BR-AL`, primeiro guia por estado do Brasil):** 161 lugares (9 joias) · 7 regiões · 28 itens gastronômicos · 21 obras culturais com ordem para assistir · 13 marcos de história · 16 lugares com aviso de maré · 89 fotos e 14 capas escolhidas em `photos.json`
-  - *(Total atual v2: **3.612 lugares**, **2.829 com foto** (faltam os 42 novos da Sérvia, os 669 de Portugal e 72 de Alagoas) · 40 regiões · 189 sabores/experiências · **159 obras culturais, 106 com capa/pôster**)*
+  - *(Total atual v2: **6.277 lugares**, **3.912 com foto** · 56 regiões · **219 obras culturais, 160 com capa/pôster**)*
 
 ---
 
