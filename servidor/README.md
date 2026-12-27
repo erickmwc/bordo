@@ -53,7 +53,7 @@ bordo tunel
 4. De volta ao painel, em **Public Hostname**, adicione: subdomínio `bordo`, seu domínio, tipo **HTTP** e endereço `caddy:8080`.
 5. **Teste:** no celular, **fora do Wi-Fi**, abra `https://bordo.SEU-DOMINIO/status.json`. Deve aparecer a situação do servidor.
 
-**Já tem um túnel em outro container?** Não precisa criar outro. Rode `bordo rede` e, no túnel que já existe, adicione uma rota **Published application** do tipo **HTTP** com o endereço que o comando mostrar (como `192.168.0.10:8080`).
+**Já tem um túnel em outro container?** Não precisa criar outro. Rode `bordo rede` e, no túnel que já existe, adicione uma rota **Published application** do tipo **HTTP** com o endereço que o comando mostrar (como `192.168.0.10:8080`). Se o container do túnel tiver firewall no Proxmox, libere nele a saída (`out`, `ACCEPT`, `tcp`) para esse endereço e porta, acima das regras `DROP`.
 
 ## 4. Ligar a cópia no OneDrive
 

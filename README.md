@@ -2,7 +2,8 @@
 
 Planejador, guia editorial offline e diário de viagens **100% local-first**, **zero IA / zero tokens** e **zero API paga**.
 
-- **App no ar (GitHub Pages):** https://erickmwc.github.io/bordo/
+- **Site oficial (mini servidor):** https://bordo.painel.central.nom.br
+- **Reserva (GitHub Pages):** https://erickmwc.github.io/bordo/
 
 ---
 

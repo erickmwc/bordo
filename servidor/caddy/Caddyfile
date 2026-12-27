@@ -107,7 +107,8 @@
 		@programa path /assets/*
 		@resto not path /assets/*
 		header @programa Cache-Control "public, max-age=31536000, immutable"
-		header @resto Cache-Control no-cache
+		# `private`: sem ele, a Cloudflare trocaria por 4 horas, e a versão nova demoraria a aparecer
+		header @resto Cache-Control "private, no-cache"
 		header /recommendations/* Access-Control-Allow-Origin *
 		encode zstd gzip
 		file_server

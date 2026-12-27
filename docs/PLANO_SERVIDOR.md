@@ -1,6 +1,6 @@
 # Plano — Site oficial no mini servidor, código no GitHub, tudo copiado no OneDrive
 
-> **Situação (27/12/2026):** etapas 0, 1 e 3 prontas; servidor instalado e funcionando em casa. O site oficial passa a ser `https://bordo.painel.central.nom.br`, pelo túnel que já existia. Falta ele entrar no ar e as viagens serem levadas para lá (etapas 2 e 4).
+> **Situação (27/12/2026):** etapas 0 a 3 prontas. O site oficial está no ar em `https://bordo.painel.central.nom.br`, pelo túnel que já existia. Falta levar as viagens para lá (etapa 4).
 > Substitui a Parte 2 do [SETUP.md](./SETUP.md), escrita antes dos guias e dos mapas prontos.
 
 ## 1. Resumo
@@ -139,7 +139,7 @@ Cada etapa pode ir ao ar sozinha e tem volta.
 |---|---|---|---|
 | **0** ✅ | Copiar os 2.740 endereços de foto para `photos.json`; o que a busca achar daqui em diante também vai para lá | Claude | Recompilar sem a versão anterior dá as mesmas fotos (conferido nos 9 guias) |
 | **1** ✅ | Pasta `servidor/` com Docker Compose, publicador, cópia, atualização e guia de instalação | Claude | Roda inteiro num teste, na nuvem |
-| **2** | Criar o container ✅, baixar fotos e mapas ✅ e ligar o endereço no túnel | Os dois | `status.json` abre no celular, fora do Wi-Fi |
+| **2** ✅ | Criar o container, baixar fotos e mapas e ligar o endereço no túnel | Os dois | `status.json` abre no celular, fora do Wi-Fi |
 | **3** ✅ | Ligar o backup no OneDrive | Você, com passo a passo | Uma restauração completa funciona |
 | **4** | Site oficial no servidor; você leva as viagens pela cópia de segurança do app e passa a usar só ele | Os dois | O site abre no celular, fora do Wi-Fi, com as viagens lá |
 | **5** | *(Opcional)* Sincronizar viagens entre aparelhos | Os dois | Dois aparelhos com a mesma viagem, e backup testado |

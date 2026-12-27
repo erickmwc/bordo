@@ -64,7 +64,8 @@ docker run --rm --user 1000:1000 -v "$BORDO_DADOS/publico:/p" -v "$RAIZ/apps/web
 for _ in $(seq 30); do [ "$(codigo "$URL/")" = 200 ] && break; sleep 1; done
 conferir 'página inicial' tela "$(curl -s "$URL/")"
 conferir 'endereço de uma tela abre o app' tela "$(curl -s "$URL/viagens/abc/roteiro")"
-conferir 'a página sempre confere se há versão nova' no-cache "$(cabecalho cache-control "$URL/viagens/abc/roteiro")"
+conferir 'a página sempre confere se há versão nova' 'private, no-cache' "$(cabecalho cache-control "$URL/viagens/abc/roteiro")"
+conferir 'e o aviso de versão nova também' 'private, no-cache' "$(cabecalho cache-control "$URL/sw.js")"
 conferir 'programa do app fica guardado' 'public, max-age=31536000, immutable' "$(cabecalho cache-control "$URL/assets/app-1.js")"
 conferir 'programa que falta não vira página' 404 "$(codigo "$URL/assets/velho.js")"
 conferir 'guia pelo endereço do app' "$esperado" "$(curl -s "$URL/recommendations/HU.json" | sha256sum | cut -d' ' -f1)"
