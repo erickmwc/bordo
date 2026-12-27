@@ -4,7 +4,7 @@
  * desligado, a cópia sai quando ele voltar. `BACKUP_AGORA=1` ignora o horário.
  */
 import { existsSync } from 'node:fs';
-import { mkdir, rm } from 'node:fs/promises';
+import { mkdir, rm, stat } from 'node:fs/promises';
 import path from 'node:path';
 import { DATA, listFiles, readJson, sha256Of, STATE, writeJson } from './comum.mjs';
 import { BACKUP_PATHS, isBackupConfigured, restic } from './restic.mjs';
@@ -32,22 +32,37 @@ async function backUp() {
   }
   // Remove só travas abandonadas (queda de energia no meio de uma cópia)
   await restic(['unlock']);
-  await restic(['backup', '--host', 'bordo', '--exclude', path.join(STATE, 'versao.txt'), ...BACKUP_PATHS.filter((p) => existsSync(p))]);
+  await restic([
+    ...['backup', '--host', 'bordo', '--exclude', path.join(STATE, 'versao.txt')],
+    // Arquivo ainda sendo gravado: some no meio da cópia, e o restic acusaria erro
+    ...['--exclude', '*.parcial'],
+    ...BACKUP_PATHS.filter((p) => existsSync(p)),
+  ]);
   await restic([
     ...['forget', '--host', 'bordo', '--group-by', 'host', '--prune'],
     ...['--keep-daily', '7', '--keep-weekly', '4', '--keep-monthly', '6'],
   ]);
 }
 
+/** Arquivos que já estavam prontos quando a cópia começou: só esses precisam estar nela. */
+async function listCopied(dir, startedAt) {
+  const files = [];
+  for (const name of await listFiles(dir)) {
+    const file = path.join(dir, name);
+    if (name.endsWith('.parcial')) continue;
+    const info = await stat(file).catch(() => null);
+    if (info && info.mtimeMs < startedAt) files.push(file);
+  }
+  return files;
+}
+
 /** Traz de volta alguns arquivos e compara com os originais; confere também parte do depósito. */
-async function testRestore() {
+async function testRestore(startedAt) {
   const target = path.join(DATA, 'cache/teste');
   await rm(target, { recursive: true, force: true });
-  const photosDir = path.join(DATA, 'publico/fotos');
-  const guidesDir = path.join(DATA, 'publico/guias');
   const files = [
-    ...sample(await listFiles(photosDir), 5).map((f) => path.join(photosDir, f)),
-    ...sample(await listFiles(guidesDir), 1).map((f) => path.join(guidesDir, f)),
+    ...sample(await listCopied(path.join(DATA, 'publico/fotos'), startedAt), 5),
+    ...sample(await listCopied(path.join(DATA, 'publico/guias'), startedAt), 1),
   ];
   if (files.length === 0) throw new Error('nada para testar');
   // Um arquivo por vez: assim o caminho é exato, e não um padrão de busca (nomes com [ ] ou *)
@@ -72,13 +87,14 @@ if (!isBackupConfigured()) {
 }
 
 if (force || backupIsDue(state.lastSuccessAt, new Date())) {
+  const lastStartedAt = new Date().toISOString();
   await backUp();
-  state = { ...state, lastSuccessAt: new Date().toISOString() };
+  state = { ...state, lastStartedAt, lastSuccessAt: new Date().toISOString() };
   await writeJson(STATE_FILE, state);
   console.log('✓ Cópia enviada ao OneDrive');
 }
 if (state.lastSuccessAt && (force || testIsDue(state.lastTestAt, new Date()))) {
-  const count = await testRestore();
+  const count = await testRestore(Date.parse(state.lastStartedAt ?? state.lastSuccessAt));
   await writeJson(STATE_FILE, { ...state, lastTestAt: new Date().toISOString() });
   console.log(`✓ Teste de restauração: ${count} arquivos voltaram iguais`);
 }

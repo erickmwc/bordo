@@ -1,6 +1,6 @@
 # Plano — Código no GitHub, armazenamento no mini servidor, backup no OneDrive
 
-> **Situação (27/12/2026):** etapas 0 e 1 prontas. Falta instalar no mini servidor (etapa 2, passo a passo em [servidor/README.md](../servidor/README.md)). O app ainda não usa o servidor.
+> **Situação (27/12/2026):** etapas 0, 1 e 3 prontas. Na etapa 2, o servidor está instalado e funcionando em casa; falta o endereço na internet (parte 3 de [servidor/README.md](../servidor/README.md)). O app ainda não usa o servidor.
 > Substitui a Parte 2 do [SETUP.md](./SETUP.md), escrita antes dos guias e dos mapas prontos.
 
 ## 1. Resumo
@@ -137,7 +137,7 @@ Cada etapa pode ir ao ar sozinha e tem volta.
 | **0** ✅ | Copiar os 2.740 endereços de foto para `photos.json`; o que a busca achar daqui em diante também vai para lá | Claude | Recompilar sem a versão anterior dá as mesmas fotos (conferido nos 9 guias) |
 | **1** ✅ | Pasta `servidor/` com Docker Compose, publicador, cópia, atualização e guia de instalação | Claude | Roda inteiro num teste, na nuvem |
 | **2** | Criar o container, ligar o túnel e baixar fotos e mapas | Você, com passo a passo | `status.json` abre no celular, fora do Wi-Fi |
-| **3** | Ligar o backup no OneDrive | Você, com passo a passo | Uma restauração completa funciona |
+| **3** ✅ | Ligar o backup no OneDrive | Você, com passo a passo | Uma restauração completa funciona |
 | **4** | App passa a usar o servidor; depois de 2 semanas estáveis, os mapas saem do site e os guias prontos saem do GitHub | Claude | Testes passam com o servidor ligado **e** desligado |
 | **5** | *(Opcional)* Sincronizar viagens entre aparelhos | Os dois | Dois aparelhos com a mesma viagem, e backup testado |
 

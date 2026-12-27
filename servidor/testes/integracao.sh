@@ -58,6 +58,7 @@ conferir 'publicador não enxerga os segredos' '' "$("$BORDO" compose exec -T pu
 echo "— Cópia de segurança"
 printf '[onedrive]\ntype = local\n' | docker run --rm -i --user 1000:1000 -v "$BORDO_DADOS/segredos:/s" \
   --entrypoint sh bordo-tarefas -c 'cat > /s/rclone.conf'
+touch "$BORDO_DADOS/publico/fotos/.parcial"
 "$BORDO" copiar
 "$BORDO" copiar
 conferir 'nada legível no destino' '' \
@@ -66,6 +67,8 @@ conferir 'nada legível no destino' '' \
 echo "— Conferência"
 "$BORDO" restaurar | tee "$BORDO_DADOS/saida.txt"
 grep -q 'Diferentes dos atuais: 0' "$BORDO_DADOS/saida.txt"
+conferir 'download pela metade fica fora da cópia' '' "$(find "$BORDO_DADOS/restaurado" -name '*.parcial')"
+rm "$BORDO_DADOS/publico/fotos/.parcial"
 
 echo "— Servidor perdido: um novo, vazio, no lugar"
 resumo() { (cd "$BORDO_DADOS/publico" && find fotos -type f -print0 | sort -z | xargs -0 sha256sum); }
