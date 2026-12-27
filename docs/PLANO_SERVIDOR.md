@@ -17,7 +17,7 @@ O PC pode ficar desligado. O **mini servidor precisa ficar ligado**; se cair, o 
 
 | Conteúdo | Tamanho | Onde está | Problema |
 |---|---|---|---|
-| Código | ~2 MB | GitHub | Nenhum |
+| Código | ~5 MB | GitHub | Nenhum |
 | Textos-fonte dos guias (`data/countries`) | 18 MB | GitHub | Nenhum |
 | Guias prontos (`recommendations/*.json`) | 20 MB | GitHub e site | Cópia gerada, regravada inteira a cada mudança |
 | Mapas offline (275 cidades + mapa-múndi) | 817 MB | Só no site publicado | **Perto do limite** |
@@ -167,4 +167,4 @@ A etapa 5 exige um cuidado: hoje a configuração do PocketBase deixa **qualquer
 - [Termos da Cloudflare para imagens e arquivos grandes](https://www.cloudflare.com/service-specific-terms-application-services)
 - [rclone com OneDrive](https://rclone.org/onedrive)
 - [Tailscale Funnel](https://tailscale.com/docs/features/tailscale-funnel)
-- [Limite de miniaturas da Wikimedia](https://phabricator.wikimedia.org/T414048)
+- [Limite de miniaturas da Wikimedia](https://phabricator.wikimedia.org/T409450)
