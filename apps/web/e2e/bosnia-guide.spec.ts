@@ -168,4 +168,42 @@ test.describe('Guia da Bósnia v2 + Pontuação 0-100 (Descobrir e Autoplanejado
       fullPage: false,
     });
   });
+
+  test('a faixa dos guias cabe em qualquer largura, mesmo com mais países', async ({ page }) => {
+    await page.goto('/');
+    await page.getByTestId('home-load-demo-btn').click();
+    await expect(page).toHaveURL(/\/trips\/([^/?]+)/);
+    const tripId = page.url().match(/\/trips\/([^/?]+)/)?.[1] ?? '';
+    await page.goto(`/trips/${tripId}/discover`);
+
+    const banner = page.getByTestId('discover-country-guide-banner');
+    await expect(page.getByTestId('discover-open-country-guide-RS')).toBeVisible();
+
+    const expectBannerToFit = async (label: string) => {
+      for (const width of [390, 640, 1024, 1200, 1440]) {
+        await page.setViewportSize({ width, height: 900 });
+        const { textWidth, overflow } = await banner.evaluate((el) => {
+          const rights = [...el.querySelectorAll('button')].map(
+            (button) => button.getBoundingClientRect().right,
+          );
+          return {
+            textWidth: el.firstElementChild?.getBoundingClientRect().width ?? 0,
+            overflow: Math.max(...rights) - el.getBoundingClientRect().right,
+          };
+        });
+        expect(overflow, `${label}, ${width}px: botão fora da faixa`).toBeLessThanOrEqual(0);
+        expect(textWidth, `${label}, ${width}px: texto espremido`).toBeGreaterThanOrEqual(300);
+      }
+    };
+
+    await expectBannerToFit('guias de hoje');
+
+    // Simula o app com o triplo de guias
+    await banner.evaluate((el) => {
+      const list = el.lastElementChild;
+      const buttons = [...(list?.children ?? [])];
+      for (const button of [...buttons, ...buttons]) list?.append(button.cloneNode(true));
+    });
+    await expectBannerToFit('com mais guias');
+  });
 });

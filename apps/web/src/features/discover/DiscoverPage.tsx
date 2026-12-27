@@ -824,11 +824,12 @@ export function DiscoverPage() {
             </Button>
           </div>
         ) : richCatalogs.length > 0 ? (
+          // Os botões só ficam ao lado do texto quando cabem todos; senão descem e quebram de linha
           <div
-            className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 rounded-2xl border border-seagreen/35 bg-seagreen-soft/60 px-4 py-3"
+            className="flex flex-wrap items-center gap-3 rounded-2xl border border-seagreen/35 bg-seagreen-soft/60 px-4 py-3"
             data-testid="discover-country-guide-banner"
           >
-            <div className="space-y-0.5">
+            <div className="min-w-0 flex-[1_1_20rem] space-y-0.5">
               <p className="font-serif text-base font-bold text-ink flex items-center gap-2">
                 <BookOpen className="h-4 w-4 text-seagreen shrink-0" />
                 {t('discover.guide.availableGuidesTitle')}
@@ -837,7 +838,7 @@ export function DiscoverPage() {
                 {t('discover.guide.availableGuidesSubtitle')}
               </p>
             </div>
-            <div className="flex flex-wrap items-center gap-1.5 shrink-0">
+            <div className="flex flex-wrap items-center gap-1.5">
               {richCatalogs.map((cat) => (
                 <Button
                   key={guideCodeOf(cat)}
