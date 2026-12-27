@@ -154,6 +154,11 @@ bordo recuperar   servidor novo: traz tudo de volta do OneDrive
 FIM
 }
 
+if [ "$(id -u)" != 0 ] && [ "${1:-ajuda}" != ajuda ]; then
+  echo "Rode como administrador (root), no console do container." >&2
+  exit 1
+fi
+
 case "${1:-ajuda}" in
   instalar | tunel | onedrive | copiar | restaurar | recuperar | atualizar | situacao | ajuda) "$1" ;;
   registros) precisa_instalado; compose logs -f --tail 50 ;;

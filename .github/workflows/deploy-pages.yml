@@ -60,8 +60,9 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
-      - run: servidor/testes/integracao.sh
-      - run: servidor/testes/atualizacao.sh
+      # Como no servidor de verdade, a instalação é feita pelo administrador
+      - run: sudo servidor/testes/integracao.sh
+      - run: sudo servidor/testes/atualizacao.sh
 
   # O mini servidor busca esta ramificação a cada 10 minutos: só entra nela o que passou nos testes
   server-release:
