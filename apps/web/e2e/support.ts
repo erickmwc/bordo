@@ -14,9 +14,12 @@ const PIXEL = Buffer.from(
   'base64',
 );
 
-/** As fotos vêm da Wikimedia ou da cópia do servidor (`/fotos`): o teste não depende de nenhuma. */
+/**
+ * As fotos vêm da Wikimedia ou da cópia do servidor (`/fotos`): o teste não depende de nenhuma.
+ * Vale no contexto, não só na página, porque as de `/fotos` são pedidas pelo service worker.
+ */
 export async function mockPlacePhotos(page: Page): Promise<void> {
-  await page.route(/wikimedia\.org|\/fotos\/commons\//, (route) =>
+  await page.context().route(/wikimedia\.org|\/fotos\/commons\//, (route) =>
     route.fulfill({ body: PIXEL, contentType: 'image/png' }),
   );
 }
