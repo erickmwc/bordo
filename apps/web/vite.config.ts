@@ -54,8 +54,24 @@ export default defineConfig({
         globIgnores: ['**/recommendations/[A-Z][A-Z]*.json', 'sw-upgrade.js'],
         maximumFileSizeToCacheInBytes: 10 * 1024 * 1024,
         navigateFallback: `${basePath}index.html`,
-        navigateFallbackDenylist: [/^\/pb/, /^\/tiles/],
+        navigateFallbackDenylist: [
+          /^\/pb/,
+          /^\/tiles/,
+          /^\/(fotos|guias|mapas|offline-maps)\//,
+          /^\/status\.json$/,
+        ],
         runtimeCaching: [
+          {
+            // Fotos já vistas continuam aparecendo em modo avião. Só as do nosso servidor: as da
+            // Wikimedia chegam sem dizer o tamanho, e o navegador reservaria muito mais espaço
+            urlPattern: ({ url, sameOrigin }) => sameOrigin && url.pathname.startsWith('/fotos/'),
+            handler: 'CacheFirst',
+            options: {
+              cacheName: 'bordo-fotos-v1',
+              cacheableResponse: { statuses: [200] },
+              expiration: { maxEntries: 600, purgeOnQuotaError: true },
+            },
+          },
           {
             urlPattern: ({ url }) => url.pathname.includes('/map-assets/'),
             handler: 'CacheFirst',

@@ -16,6 +16,7 @@ import {
 } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { buildGoogleMapsPlaceUrl, getMonthShortLabelPt, type PlaceScoreResult } from '@bordo/core';
+import { photoSrc } from '@/config/services';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Dialog, DialogContent } from '@/components/ui/dialog';
@@ -69,7 +70,7 @@ export function PlaceDetailModal({
           {place.photoUrl && (
             <div className="relative overflow-hidden rounded-xl border border-line bg-surface-muted h-52 sm:h-60">
               <img
-                src={place.photoUrl}
+                src={photoSrc(place.photoUrl)}
                 alt={place.name}
                 className="h-full w-full object-cover"
               />

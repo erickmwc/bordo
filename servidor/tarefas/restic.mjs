@@ -11,10 +11,12 @@ const RCLONE_CONFIG = path.join(SECRETS, 'rclone.conf');
 export const BACKUP_PATHS = [
   path.join(DATA, 'publico/fotos'),
   path.join(DATA, 'publico/guias'),
+  path.join(DATA, 'publico/site'),
   path.join(DATA, 'estado'),
   SECRETS,
   path.join(DATA, 'privado'),
-  path.join(REPO, 'data'),
+  // O código inteiro, com todo o histórico (`.git`)
+  REPO,
 ];
 
 export const isBackupConfigured = () => existsSync(PASSWORD_FILE) && existsSync(RCLONE_CONFIG);

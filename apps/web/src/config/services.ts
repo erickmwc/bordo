@@ -1,4 +1,5 @@
 import { Capacitor } from '@capacitor/core';
+import { mirroredPhotoUrl } from '@bordo/core';
 
 /**
  * Endereços dos servidores opcionais do Bordo.
@@ -29,3 +30,13 @@ export const OFFLINE_MAPS_BASE_URL =
   (Capacitor.isNativePlatform()
     ? `${PUBLIC_SITE_URL}/offline-maps`
     : `${import.meta.env.BASE_URL}offline-maps`);
+
+/**
+ * Cópia das fotos dos guias. Só o site do nosso servidor tem uma (`/fotos`); no GitHub Pages e no
+ * APK, em branco, as fotos vêm da Wikimedia.
+ */
+export const PHOTOS_BASE_URL = import.meta.env.VITE_FOTOS_URL?.trim() || null;
+
+export function photoSrc(url: string): string {
+  return mirroredPhotoUrl(url, PHOTOS_BASE_URL);
+}

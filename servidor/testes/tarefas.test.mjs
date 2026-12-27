@@ -1,15 +1,19 @@
 import assert from 'node:assert/strict';
+import { execFile } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { mkdir, mkdtemp, readFile, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { test } from 'node:test';
+import { promisify } from 'node:util';
+import { mirroredPhotoUrl } from '../../packages/core/src/photos/mirror.ts';
 import { backupIsDue, testIsDue } from '../tarefas/agenda.mjs';
 import { listFiles } from '../tarefas/comum.mjs';
 import { collectPhotos, downloadPhotos, photoPath } from '../tarefas/fotos.mjs';
 import { publishGuides, readGuides } from '../tarefas/guias.mjs';
 import { mapsAreDue, publishMaps } from '../tarefas/mapas.mjs';
+import { publishSite } from '../tarefas/site.mjs';
 
 const REAL_GUIDES = path.resolve(
   path.dirname(fileURLToPath(import.meta.url)),
@@ -178,4 +182,58 @@ test('agenda: uma cópia por dia depois das 3h, um teste por mês', () => {
   assert.equal(backupIsDue(at(1, 3).toISOString(), at(2, 14)), true);
   assert.equal(testIsDue(at(1, 3).toISOString(), at(31, 3)), false);
   assert.equal(testIsDue(at(1, 3).toISOString(), new Date(2028, 0, 1)), true);
+});
+
+test('foto: o app pede exatamente o caminho em que o servidor a guarda', async () => {
+  for (const [saved, url] of collectPhotos(await readGuides(REAL_GUIDES))) {
+    assert.equal(decodeURIComponent(mirroredPhotoUrl(url, '/fotos')), `/fotos/${saved}`);
+  }
+});
+
+const VERSION = 'a'.repeat(40);
+async function sitePackage(files) {
+  const dir = await tempDir();
+  for (const [name, text] of Object.entries(files)) {
+    await mkdir(path.dirname(path.join(dir, name)), { recursive: true });
+    await writeFile(path.join(dir, name), text);
+  }
+  const { stdout } = await promisify(execFile)('tar', ['-czf', '-', '-C', dir, '.'], {
+    encoding: 'buffer',
+  });
+  return stdout;
+}
+
+test('site: publica a versão certa, não baixa de novo e recusa pacote com defeito', async () => {
+  const dir = await tempDir();
+  const target = path.join(dir, 'site');
+  const good = await sitePackage({
+    'index.html': 'tela',
+    'sw.js': '',
+    'recommendations/countries-index.json': '{}',
+  });
+  const incomplete = await sitePackage({ 'index.html': 'quebrado' });
+  const asked = [];
+  const publish = (version, response) =>
+    publishSite({
+      version,
+      origin: 'https://exemplo/',
+      targetDir: target,
+      stateFile: path.join(dir, 'site.json'),
+      fetchImpl: async (url) => {
+        asked.push(url);
+        return response;
+      },
+    });
+
+  assert.equal((await publish(VERSION, new Response(good))).changed, true);
+  assert.equal((await publish(VERSION, new Response(good))).changed, false);
+  assert.deepEqual(asked, [`https://exemplo/site-${VERSION}.tar.gz`]);
+
+  const next = 'b'.repeat(40);
+  await assert.rejects(publish(next, new Response('', { status: 404 })), /404/);
+  await assert.rejects(publish(next, new Response(good.subarray(0, 60))));
+  await assert.rejects(publish(next, new Response(incomplete)), /incompleto/);
+  await assert.rejects(publish('../x', new Response(good)), /desconhecida/);
+  assert.equal(await readFile(path.join(target, 'index.html'), 'utf8'), 'tela');
+  assert.deepEqual((await listFiles(dir)).filter((f) => f.endsWith('.parcial')), []);
 });

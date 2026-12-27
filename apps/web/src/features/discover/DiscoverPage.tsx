@@ -45,6 +45,7 @@ import {
 } from '@bordo/core';
 import { EmptyState } from '@/components/signature/EmptyState';
 import { showToast } from '@/components/feedback/feedback';
+import { photoSrc } from '@/config/services';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
@@ -1428,7 +1429,7 @@ function DiscoverPlaceCard({
       >
         {place.photoUrl && !imgFailed ? (
           <img
-            src={place.photoUrl}
+            src={photoSrc(place.photoUrl)}
             alt={place.name}
             loading="lazy"
             onError={() => setImgFailed(true)}

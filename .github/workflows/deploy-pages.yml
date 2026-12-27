@@ -43,9 +43,19 @@ jobs:
           cache: 'pnpm'
       - run: pnpm install --frozen-lockfile
       - run: pnpm --filter @bordo/core build
+      # Este é o site oficial, do mini servidor: o que passa nos testes é o que vai para ele
       - run: pnpm --filter @bordo/web build
+        env:
+          VITE_FOTOS_URL: /fotos
       - run: pnpm --filter @bordo/web exec playwright install --with-deps chromium
       - run: pnpm test:e2e
+      - run: tar -czf site.tar.gz -C apps/web/dist .
+      - uses: actions/upload-artifact@v4
+        with:
+          name: site
+          path: site.tar.gz
+          compression-level: 0
+          retention-days: 7
       - name: Guardar telas dos testes que falharam
         if: failure()
         uses: actions/upload-artifact@v4
@@ -78,6 +88,22 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+      - uses: actions/download-artifact@v4
+        with:
+          name: site
+      # Antes da ramificação: quando o servidor vir a versão nova, o site dela já está lá
+      - name: Guardar o site compilado
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view site >/dev/null 2>&1 ||
+            gh release create site --prerelease --target "$GITHUB_SHA" --title 'Site compilado' \
+              --notes 'Pacotes que o mini servidor baixa sozinho. Ficam só os 10 últimos.'
+          mv site.tar.gz "site-$GITHUB_SHA.tar.gz"
+          gh release upload site "site-$GITHUB_SHA.tar.gz" --clobber
+          gh release view site --json assets \
+            --jq '.assets | sort_by(.createdAt) | reverse | .[10:][].name' |
+            while read -r nome; do gh release delete-asset site "$nome" --yes; done
       - name: Avançar a ramificação "publicado"
         run: |
           if git fetch origin publicado && git merge-base --is-ancestor HEAD FETCH_HEAD; then

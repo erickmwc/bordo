@@ -1,24 +1,48 @@
-# Entrega somente leitura de /publico. O HTTPS é feito pelo túnel.
+# Entrega somente leitura do site e dos arquivos do app. O HTTPS é feito pelo túnel.
 {
 	auto_https off
 	persist_config off
+	admin unix//tmp/caddy-admin.sock
 }
 
-:8080 {
-	root * /publico
-
+# Arquivos abertos também para o app em outro endereço (APK e a reserva no GitHub)
+(aberto) {
 	header {
-		-Server
-		X-Content-Type-Options nosniff
 		Content-Security-Policy "default-src 'none'; sandbox"
-		# Conteúdo público: o site (outro endereço) e o APK precisam poder ler
 		Access-Control-Allow-Origin *
 		Access-Control-Expose-Headers "Content-Length, Content-Range, ETag"
 		Cross-Origin-Resource-Policy cross-origin
 	}
+}
 
-	@preflight method OPTIONS
+(mapas) {
+	# O nome do arquivo muda quando o mapa muda: o aparelho pode guardar para sempre
+	@indice path /index.json
+	@mapa not path /index.json
+	header @mapa Cache-Control "public, max-age=31536000, immutable"
+	header @indice Cache-Control no-cache
+	file_server
+}
+
+:8080 {
+	# Endereço original da foto, ainda codificado como chegou (acentos, espaços)
+	map {uri} {foto_original} {
+		~^/fotos(/commons/.+)$ "${1}"
+		default ""
+	}
+
+	root * /publico
+	header {
+		-Server
+		X-Content-Type-Options nosniff
+	}
+
+	@preflight {
+		method OPTIONS
+		path /guias/* /fotos/* /mapas/* /offline-maps/* /recommendations/* /status.json
+	}
 	handle @preflight {
+		import aberto
 		header Access-Control-Allow-Methods "GET, HEAD, OPTIONS"
 		header Access-Control-Allow-Headers "Range, If-None-Match, Cache-Control"
 		header Access-Control-Max-Age 86400
@@ -30,25 +54,66 @@
 		respond 405
 	}
 
-	# O nome do arquivo muda quando o conteúdo muda: o aparelho pode guardar para sempre
-	@fixos path /fotos/* /mapas/*.pmtiles
-	handle @fixos {
-		header Cache-Control "public, max-age=31536000, immutable"
-		file_server
+	# O app procura os mapas aqui, como no site do GitHub
+	handle_path /offline-maps/* {
+		import aberto
+		root * /publico/mapas
+		import mapas
+	}
+	handle_path /mapas/* {
+		import aberto
+		root * /publico/mapas
+		import mapas
 	}
 
-	@variaveis path /guias/*.json /mapas/index.json /status.json
+	handle /fotos/* {
+		import aberto
+		# Foto ainda não baixada: a pessoa vê a original
+		@falta {
+			not file
+			not vars {foto_original} ""
+		}
+		handle @falta {
+			header Cache-Control no-store
+			redir https://upload.wikimedia.org/wikipedia{foto_original} 302
+		}
+		handle {
+			header Cache-Control "public, max-age=31536000, immutable"
+			file_server
+		}
+	}
+
+	@variaveis path /guias/*.json /status.json
 	handle @variaveis {
+		import aberto
 		header Cache-Control no-cache
 		encode zstd gzip
 		file_server
 	}
 
-	handle {
+	@fechado path /guias /guias/* /fotos /mapas /offline-maps
+	handle @fechado {
 		respond 404
 	}
 
-	# Um erro nunca pode ficar guardado como se fosse a foto
+	# O site. Endereço sem extensão é uma tela do app, e quem abre a tela é o próprio app
+	handle {
+		root * /publico/site
+		@tela {
+			not file
+			not path_regexp \.[A-Za-z0-9]+$
+		}
+		rewrite @tela /index.html
+		@programa path /assets/*
+		@resto not path /assets/*
+		header @programa Cache-Control "public, max-age=31536000, immutable"
+		header @resto Cache-Control no-cache
+		header /recommendations/* Access-Control-Allow-Origin *
+		encode zstd gzip
+		file_server
+	}
+
+	# Um erro nunca pode ficar guardado como se fosse o arquivo
 	handle_errors {
 		header Cache-Control no-store
 		header Access-Control-Allow-Origin *

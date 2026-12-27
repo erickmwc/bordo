@@ -10,6 +10,7 @@ import {
 } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import type { Place, PlaceCategory } from '@bordo/core';
+import { photoSrc } from '@/config/services';
 import { db } from '@/db/database';
 import { cn } from '@/lib/utils';
 
@@ -36,7 +37,7 @@ const CATEGORY_ICONS: Record<PlaceCategory, typeof Camera> = {
  */
 export function useResolvedPlacePhotoUrl(photoUrl: string | null | undefined): string | null {
   const [resolvedUrl, setResolvedUrl] = useState<string | null>(() =>
-    photoUrl && !photoUrl.startsWith('blob:') ? photoUrl : null,
+    photoUrl && !photoUrl.startsWith('blob:') ? photoSrc(photoUrl) : null,
   );
 
   useEffect(() => {
@@ -46,7 +47,7 @@ export function useResolvedPlacePhotoUrl(photoUrl: string | null | undefined): s
     }
 
     if (!photoUrl.startsWith('blob:')) {
-      setResolvedUrl(photoUrl);
+      setResolvedUrl(photoSrc(photoUrl));
       return;
     }
 
