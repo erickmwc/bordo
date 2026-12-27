@@ -532,58 +532,43 @@ async function main() {
   }
 
   const forceRefetch = process.argv.includes('--force');
-  const existingBySlug = new Map();
-  if (!forceRefetch && fs.existsSync(outPath)) {
-    try {
-      const prev = JSON.parse(fs.readFileSync(outPath, 'utf8'));
-      if (prev?.schemaVersion === 'bordo-country-master-v2' && Array.isArray(prev.places)) {
-        for (const ep of prev.places) {
-          if (ep.slug && ep.photoUrl) {
-            existingBySlug.set(ep.slug, ep);
-          }
-        }
-      }
-    } catch {
-      // ignora cache anterior inválido
-    }
-  }
-
   console.log(
-    `[${guideCode}] Enriquecendo ${rawPlaces.length} lugares de ${sourceCount} arquivo(s) ` +
-      `(reaproveitando ${existingBySlug.size} fotos já verificadas)...`,
+    `[${guideCode}] Enriquecendo ${rawPlaces.length} lugares de ${sourceCount} arquivo(s)...`,
   );
 
-  // Fotos e capas escolhidas à mão: `null` quer dizer "procurei e nenhuma serve", sem busca automática
+  // Único registro das fotos e capas. `null` quer dizer "procurei e nenhuma serve", sem busca
+  // automática. O que a busca acha entra aqui com `auto: true`, e só `--force` a refaz: o guia
+  // compilado nunca é a única cópia de um endereço.
   const curatedPath = path.join(countryDir, 'photos.json');
   const curated = fs.existsSync(curatedPath)
     ? JSON.parse(fs.readFileSync(curatedPath, 'utf8'))
     : { places: {}, media: {} };
 
+  curated.places ??= {};
+  curated.media ??= {};
+  let foundCount = 0;
+
   let curatedPhotoCount = 0;
   let wikiPhotoCount = 0;
   let commonsPhotoCount = 0;
-  let cachedPhotoCount = 0;
   let missingPhotoCount = 0;
 
   const enrichedPlaces = await processWithConcurrency(rawPlaces, 3, async (p, idx) => {
-    const cached = existingBySlug.get(p.slug);
-    let photoUrl = cached?.photoUrl ?? null;
-    let photoAuthor = cached?.photoAuthor ?? null;
-    let photoLicense = cached?.photoLicense ?? null;
-    let wikipediaUrl = cached?.wikipediaUrl ?? null;
-    let sitelinks = cached?.sitelinks ?? 0;
+    let photoUrl = null;
+    let photoAuthor = null;
+    let photoLicense = null;
+    let wikipediaUrl = null;
+    let sitelinks = 0;
 
     const chosen = curated.places[p.slug];
-    if (chosen !== undefined) {
+    if (chosen !== undefined && !(forceRefetch && chosen?.auto)) {
       photoUrl = chosen?.photoUrl ?? null;
       photoAuthor = chosen?.photoAuthor ?? null;
       photoLicense = chosen?.photoLicense ?? null;
-      wikipediaUrl = chosen?.wikipediaUrl ?? wikipediaUrl;
-      sitelinks = chosen?.sitelinks ?? sitelinks;
+      wikipediaUrl = chosen?.wikipediaUrl ?? null;
+      sitelinks = chosen?.sitelinks ?? 0;
       if (photoUrl) curatedPhotoCount++;
       else missingPhotoCount++;
-    } else if (photoUrl) {
-      cachedPhotoCount++;
     } else {
       if (p.wikipediaTitle) {
         const wiki = await fetchFromWikipedia(p.wikipediaTitle, countryCode, p.wikipediaLang);
@@ -611,12 +596,24 @@ async function main() {
           missingPhotoCount++;
         }
       }
+
+      if (photoUrl) {
+        curated.places[p.slug] = {
+          photoUrl,
+          photoAuthor,
+          photoLicense,
+          wikipediaUrl,
+          sitelinks,
+          auto: true,
+        };
+        foundCount++;
+      }
     }
 
     if ((idx + 1) % 25 === 0 || idx === rawPlaces.length - 1) {
       console.log(
         `  Progresso: ${idx + 1}/${rawPlaces.length} ` +
-          `(Cache: ${cachedPhotoCount}, Wiki: ${wikiPhotoCount}, Commons: ${commonsPhotoCount}, Sem foto: ${missingPhotoCount})`,
+          `(Registradas: ${curatedPhotoCount}, Wiki: ${wikiPhotoCount}, Commons: ${commonsPhotoCount}, Sem foto: ${missingPhotoCount})`,
       );
     }
 
@@ -873,20 +870,6 @@ async function enrichSingleCulturalMedia(item, countryCode) {
   const forceMediaRefetch = forceRefetch || process.argv.includes('--force-media');
   // Título em português pode ser corrigido depois; a obra é a mesma
   const mediaKey = (m) => `${m.type}|${m.originalTitle || m.title}`;
-  const existingMediaByTitle = new Map();
-  if (!forceMediaRefetch && fs.existsSync(outPath)) {
-    try {
-      const prev = JSON.parse(fs.readFileSync(outPath, 'utf8'));
-      for (const em of prev?.overview?.culturalMedia || []) {
-        if (em?.title && em?.coverUrl) {
-          existingMediaByTitle.set(mediaKey(em), em);
-        }
-      }
-    } catch {
-      // ignora
-    }
-  }
-
   let enrichedMedia = [];
   if (Array.isArray(overview.culturalMedia) && overview.culturalMedia.length > 0) {
     console.log(
@@ -894,18 +877,14 @@ async function enrichSingleCulturalMedia(item, countryCode) {
     );
     enrichedMedia = await processWithConcurrency(overview.culturalMedia, 2, async (item) => {
       const chosen = curated.media[mediaKey(item)];
-      if (chosen !== undefined) {
+      if (chosen !== undefined && !(forceMediaRefetch && chosen?.auto)) {
         return { ...item, coverUrl: chosen?.coverUrl ?? null, coverSource: chosen?.coverSource ?? null };
       }
-      const cached = existingMediaByTitle.get(mediaKey(item));
-      if (cached?.coverUrl) {
-        return {
-          ...item,
-          coverUrl: cached.coverUrl,
-          coverSource: cached.coverSource ?? null,
-        };
-      }
       const cover = await enrichSingleCulturalMedia(item, countryCode);
+      if (cover.coverUrl) {
+        curated.media[mediaKey(item)] = { ...cover, auto: true };
+        foundCount++;
+      }
       return {
         ...item,
         coverUrl: cover.coverUrl,
@@ -916,6 +895,12 @@ async function enrichSingleCulturalMedia(item, countryCode) {
     console.log(
       `[${guideCode}] Capas culturais: ${coveredCount}/${enrichedMedia.length} com capa/pôster.`,
     );
+  }
+
+  // Antes do guia: se algo falhar daqui em diante, as fotos achadas já estão guardadas
+  if (foundCount > 0) {
+    fs.writeFileSync(curatedPath, `${JSON.stringify(curated, null, 1)}\n`, 'utf8');
+    console.log(`[${guideCode}] ${foundCount} foto(s) e capa(s) novas registradas em ${curatedPath}.`);
   }
 
   // Guia em construção: região sem nenhum lugar ainda fica de fora, para não abrir vazia no app
@@ -961,10 +946,10 @@ async function enrichSingleCulturalMedia(item, countryCode) {
 
   const sizeKb = Math.round(fs.statSync(outPath).size / 1024);
   console.log(`\nConcluído! Salvo em ${outPath} (${sizeKb} KB).`);
-  const withPhoto = curatedPhotoCount + cachedPhotoCount + wikiPhotoCount + commonsPhotoCount;
+  const withPhoto = curatedPhotoCount + wikiPhotoCount + commonsPhotoCount;
   console.log(
     `Resumo de fotos: ${withPhoto}/${enrichedPlaces.length} com foto ` +
-      `(Escolhidas: ${curatedPhotoCount}, Cache: ${cachedPhotoCount}, Wikipedia: ${wikiPhotoCount}, Commons: ${commonsPhotoCount}, Sem foto: ${missingPhotoCount})`,
+      `(Registradas: ${curatedPhotoCount}, Wikipedia: ${wikiPhotoCount}, Commons: ${commonsPhotoCount}, Sem foto: ${missingPhotoCount})`,
   );
   if (missingPhotoCount > 0) {
     console.log(
