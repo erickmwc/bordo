@@ -5,7 +5,7 @@
  * (OpenStreetMap, licença ODbL). O celular baixa cada cidade como um arquivo comum, sem servidor.
  *
  * Uso: node scripts/build-offline-maps.mjs --out <pasta> [--source <url|arquivo.pmtiles>]
- *        [--only <país ou cidade>] [--dry-run]
+ *        [--only <país ou cidade>] [--budget-mb <MB>] [--dry-run]
  *
  * Precisa do `pmtiles` (go-pmtiles) no PATH ou em PMTILES_BIN. A pasta de saída só é trocada no
  * fim, com tudo pronto: se algo falhar, os mapas anteriores continuam lá.
@@ -29,7 +29,7 @@ const WORLD_MAX_ZOOM = 6;
 /** Folga em volta das atrações, para hotéis e estações na borda da cidade */
 const MARGIN_KM = 4;
 /** O GitHub Pages aceita sites de até 1 GB; sobra espaço para o app e os guias */
-const TOTAL_BUDGET_BYTES = 800 * 1024 * 1024;
+const DEFAULT_BUDGET_MB = 800;
 const PARALLEL_EXTRACTIONS = 4;
 /** Com menos que isto prontos, algo está errado na origem: melhor manter os mapas anteriores */
 const MIN_SUCCESS_RATIO = 0.8;
@@ -39,9 +39,12 @@ const { values: args } = parseArgs({
     out: { type: 'string' },
     source: { type: 'string' },
     only: { type: 'string' },
+    'budget-mb': { type: 'string', default: String(DEFAULT_BUDGET_MB) },
     'dry-run': { type: 'boolean', default: false },
   },
 });
+const TOTAL_BUDGET_BYTES = Number(args['budget-mb']) * 1024 * 1024;
+if (!(TOTAL_BUDGET_BYTES > 0)) throw new Error('--budget-mb precisa ser um número maior que zero');
 
 function median(values) {
   const sorted = [...values].sort((a, b) => a - b);

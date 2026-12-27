@@ -54,6 +54,37 @@ jobs:
           path: apps/web/test-results
           retention-days: 7
 
+  server:
+    name: Ligar o mini servidor num teste
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: servidor/testes/integracao.sh
+      - run: servidor/testes/atualizacao.sh
+
+  # O mini servidor busca esta ramificação a cada 10 minutos: só entra nela o que passou nos testes
+  server-release:
+    name: Liberar para o mini servidor
+    needs: [check, e2e, server]
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency:
+      group: publicado
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Avançar a ramificação "publicado"
+        run: |
+          if git fetch origin publicado && git merge-base --is-ancestor HEAD FETCH_HEAD; then
+            echo 'O servidor já tem esta versão ou uma mais nova'
+          else
+            git push origin HEAD:refs/heads/publicado
+          fi
+
   maps:
     name: Preparar mapas offline
     if: github.event_name != 'pull_request'

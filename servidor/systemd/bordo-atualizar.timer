@@ -1,0 +1,9 @@
+[Unit]
+Description=Atualiza o servidor do Bordo a cada 10 minutos
+
+[Timer]
+OnBootSec=2min
+OnUnitInactiveSec=10min
+
+[Install]
+WantedBy=timers.target

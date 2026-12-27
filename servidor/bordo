@@ -1,0 +1,145 @@
+#!/usr/bin/env bash
+# Comando único do servidor do Bordo. Rode `bordo ajuda` para ver as opções.
+set -euo pipefail
+
+REPO="$(cd "$(dirname "$(readlink -f "${BASH_SOURCE[0]}")")/.." && pwd)"
+DADOS="${BORDO_DADOS:-/srv/bordo}"
+AMBIENTE="$DADOS/segredos/ambiente"
+DONO=1000:1000
+
+compose() {
+  BORDO_DADOS="$DADOS" docker compose --env-file "$AMBIENTE" -f "$REPO/servidor/compose.yml" "$@"
+}
+
+# definir CHAVE valor: grava no arquivo de ambiente, trocando a linha anterior
+definir() {
+  local novo
+  novo="$(mktemp "$DADOS/segredos/.ambiente.XXXXXX")"
+  grep -v "^$1=" "$AMBIENTE" >"$novo" || true
+  printf '%s=%s\n' "$1" "$2" >>"$novo"
+  chown "$DONO" "$novo"
+  mv "$novo" "$AMBIENTE"
+}
+
+precisa_instalado() {
+  [ -f "$AMBIENTE" ] || { echo "Rode antes: bordo instalar" >&2; exit 1; }
+}
+
+instalar() {
+  docker compose version >/dev/null 2>&1 || { echo "Instale o Docker antes (veja servidor/README.md)" >&2; exit 1; }
+  mkdir -p "$DADOS"/{publico,estado,segredos,cache,restaurado}
+  if [ ! -f "$AMBIENTE" ]; then
+    printf 'TZ=America/Sao_Paulo\n' >"$AMBIENTE"
+  fi
+  local senha="$DADOS/segredos/senha-backup.txt" senha_nova=
+  if [ ! -f "$senha" ]; then
+    head -c 24 /dev/urandom | base64 | tr '+/' '-_' >"$senha"
+    senha_nova=1
+  fi
+  chown "$DONO" "$DADOS"/{publico,estado,segredos,cache,restaurado} "$DADOS"/segredos/*
+  chmod 755 "$DADOS"
+  chmod 700 "$DADOS/segredos"
+  chmod 600 "$DADOS"/segredos/*
+  git -C "$REPO" rev-parse HEAD >"$DADOS/estado/versao.txt"
+
+  compose up -d --build --remove-orphans
+
+  if [ -z "${BORDO_SEM_AGENDA:-}" ]; then
+    ln -sf "$REPO/servidor/bordo" /usr/local/bin/bordo
+    cp "$REPO"/servidor/systemd/bordo-atualizar.* /etc/systemd/system/
+    systemctl daemon-reload
+    systemctl enable --now bordo-atualizar.timer
+  fi
+  echo "✓ Servidor ligado."
+  if [ -n "$senha_nova" ]; then
+    echo
+    echo "GUARDE ESTA SENHA fora do servidor (gerenciador de senhas ou papel)."
+    echo "Sem ela, ninguém consegue abrir a cópia do OneDrive:"
+    echo
+    echo "    $(cat "$senha")"
+    echo
+  fi
+}
+
+tunel() {
+  precisa_instalado
+  local chave
+  read -rsp "Cole a chave (token) do túnel da Cloudflare e tecle Enter: " chave
+  echo
+  # O painel mostra o comando inteiro; aproveita só a chave
+  chave="${chave##* }"
+  [[ "$chave" =~ ^[A-Za-z0-9_=-]{50,}$ ]] || { echo "Isso não parece uma chave de túnel." >&2; exit 1; }
+  definir TUNNEL_TOKEN "$chave"
+  definir COMPOSE_PROFILES tunel
+  compose up -d
+  echo "✓ Túnel ligado. Confira no painel da Cloudflare se ele aparece como saudável."
+}
+
+onedrive() {
+  precisa_instalado
+  compose run --rm --entrypoint rclone -e RCLONE_CONFIG=/dados/segredos/rclone.conf backup config
+  compose run --rm --entrypoint rclone -e RCLONE_CONFIG=/dados/segredos/rclone.conf backup lsd onedrive: >/dev/null ||
+    { echo "✗ Não consegui abrir o OneDrive. O nome precisa ser exatamente: onedrive" >&2; exit 1; }
+  echo "✓ OneDrive ligado. Enviando a primeira cópia..."
+  copiar
+}
+
+copiar() {
+  precisa_instalado
+  compose run --rm --entrypoint node -e BACKUP_AGORA=1 backup /repo/servidor/tarefas/backup.mjs
+}
+
+restaurar() {
+  precisa_instalado
+  compose run --rm --entrypoint node backup /repo/servidor/tarefas/restaurar.mjs
+}
+
+# Chamado a cada 10 minutos pelo systemd. Só recebe o que passou nos testes do GitHub.
+atualizar() {
+  precisa_instalado
+  local antes depois
+  antes="$(git -C "$REPO" rev-parse HEAD)"
+  git -C "$REPO" fetch --quiet --depth 1 origin publicado
+  depois="$(git -C "$REPO" rev-parse FETCH_HEAD)"
+  [ "$antes" != "$depois" ] || return 0
+
+  echo "→ Atualizando de ${antes:0:7} para ${depois:0:7}"
+  git -C "$REPO" reset --quiet --hard "$depois"
+  if ! compose up -d --build --remove-orphans; then
+    echo "✗ A versão nova não subiu; voltando para ${antes:0:7}" >&2
+    git -C "$REPO" reset --quiet --hard "$antes"
+    compose up -d --build --remove-orphans
+    exit 1
+  fi
+  echo "$depois" >"$DADOS/estado/versao.txt"
+  echo "✓ Atualizado"
+}
+
+situacao() {
+  precisa_instalado
+  compose ps
+  echo
+  cat "$DADOS/publico/status.json" 2>/dev/null || echo "Ainda preparando a primeira publicação."
+}
+
+ajuda() {
+  cat <<'FIM'
+bordo situacao    o que está ligado, quantas fotos e mapas, data da última cópia
+bordo registros   mensagens dos programas (Ctrl+C para sair)
+bordo copiar      envia agora uma cópia ao OneDrive e testa a restauração
+bordo restaurar   traz a última cópia para /srv/bordo/restaurado e compara
+bordo atualizar   busca agora a versão nova no GitHub (já é automático)
+bordo instalar    primeira instalação (pode rodar de novo sem perder nada)
+bordo tunel       liga o endereço da internet (Cloudflare)
+bordo onedrive    liga a cópia no OneDrive
+FIM
+}
+
+case "${1:-ajuda}" in
+  instalar | tunel | onedrive | copiar | restaurar | atualizar | situacao | ajuda) "$1" ;;
+  registros) precisa_instalado; compose logs -f --tail 50 ;;
+  compose) precisa_instalado; shift; compose "$@" ;;
+  *) ajuda; exit 1 ;;
+esac
+# O `atualizar` troca este arquivo enquanto ele roda: não ler mais nada depois daqui
+exit

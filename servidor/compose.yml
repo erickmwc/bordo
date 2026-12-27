@@ -1,0 +1,77 @@
+# Container do Bordo: entrega guias, fotos e mapas, e manda a cópia de segurança ao OneDrive.
+# Use pelo comando `bordo` (servidor/bordo), que já informa a pasta de dados e as chaves.
+name: bordo
+
+x-comum: &comum
+  restart: unless-stopped
+  cap_drop: [ALL]
+  security_opt: ['no-new-privileges:true']
+  logging:
+    driver: json-file
+    options: { max-size: 10m, max-file: '3' }
+
+x-tarefas: &tarefas
+  <<: *comum
+  build: ./tarefas
+  image: bordo-tarefas
+  init: true
+  read_only: true
+  tmpfs: ['/tmp']
+  # Usuário comum, dono de /srv/bordo (criado pelo `bordo instalar`)
+  user: '1000:1000'
+
+services:
+  caddy:
+    <<: *comum
+    image: caddy:2.11.9-alpine
+    # --watch: uma mudança no Caddyfile vale sem reiniciar
+    command: caddy run --config /etc/caddy/Caddyfile --adapter caddyfile --watch
+    user: '1000:1000'
+    read_only: true
+    environment:
+      XDG_CONFIG_HOME: /tmp
+      XDG_DATA_HOME: /tmp
+    tmpfs: ['/tmp']
+    volumes:
+      - ./caddy:/etc/caddy:ro
+      - ${BORDO_DADOS:?}/publico:/publico:ro
+    # Só o próprio container Proxmox enxerga esta porta; a internet chega pelo túnel
+    ports: ['127.0.0.1:${BORDO_PORTA:-8080}:8080']
+
+  publicador:
+    <<: *tarefas
+    command: ['publicar.mjs', '300']
+    environment:
+      TZ: ${TZ:-America/Sao_Paulo}
+      BORDO_PULAR: ${BORDO_PULAR:-}
+      MAPAS_ORIGEM: ${MAPAS_ORIGEM:-}
+      MAPAS_SOMENTE: ${MAPAS_SOMENTE:-}
+    # Sem acesso a segredos/: quem conversa com a internet não vê as chaves
+    volumes:
+      - ..:/repo:ro
+      - ${BORDO_DADOS:?}/publico:/dados/publico
+      - ${BORDO_DADOS:?}/estado:/dados/estado
+
+  backup:
+    <<: *tarefas
+    command: ['backup.mjs', '1800']
+    # O restic agrupa as cópias pelo nome da máquina
+    hostname: bordo
+    stop_grace_period: 1m
+    environment:
+      TZ: ${TZ:-America/Sao_Paulo}
+      BACKUP_DESTINO: ${BACKUP_DESTINO:-rclone:onedrive:Bordo/backup}
+    volumes:
+      - ..:/repo:ro
+      - ${BORDO_DADOS:?}:/dados
+
+  # Só liga quando há chave do túnel (COMPOSE_PROFILES=tunel, escrito pelo `bordo tunel`)
+  cloudflared:
+    <<: *comum
+    image: cloudflare/cloudflared:2026.12.2
+    profiles: [tunel]
+    command: tunnel --no-autoupdate run
+    read_only: true
+    environment:
+      TUNNEL_TOKEN: ${TUNNEL_TOKEN:-}
+    depends_on: [caddy]

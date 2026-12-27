@@ -1,0 +1,69 @@
+/**
+ * Uma volta do publicador: guias, mapas e fotos, do repositório para /dados/publico.
+ * Cada parte falha sozinha, e o resultado sai em `status.json`.
+ */
+import { readFile } from 'node:fs/promises';
+import path from 'node:path';
+import { PUBLIC, readJson, REPO, STATE, writeJson } from './comum.mjs';
+import { collectPhotos, downloadPhotos } from './fotos.mjs';
+import { publishGuides, readGuides } from './guias.mjs';
+import { freeBytes, publishMaps } from './mapas.mjs';
+
+const PHOTOS_BUDGET_MS = 20 * 60 * 1000;
+const GUIDES_SOURCE = path.join(REPO, 'apps/web/public/recommendations');
+const STATUS_FILE = path.join(PUBLIC, 'status.json');
+
+// Para testes e manutenção: BORDO_PULAR=fotos,mapas
+const skipped = new Set((process.env.BORDO_PULAR ?? '').split(',').filter(Boolean));
+const status = await readJson(STATUS_FILE, {});
+
+async function writeStatus() {
+  const backup = await readJson(path.join(STATE, 'backup.json'), {});
+  const commit = await readFile(path.join(STATE, 'versao.txt'), 'utf8').catch(() => '');
+  await writeJson(STATUS_FILE, {
+    ...status,
+    atualizadoEm: new Date().toISOString(),
+    versao: commit.trim().slice(0, 7) || null,
+    espacoLivreGb: Number(((await freeBytes(PUBLIC)) / 1024 ** 3).toFixed(1)),
+    // Só datas e contagens: esta página é pública
+    backup: { ultimo: backup.lastSuccessAt ?? null, testeDeRestauracao: backup.lastTestAt ?? null },
+  });
+}
+
+async function step(name, work) {
+  if (!skipped.has(name)) {
+    try {
+      status[name] = { ok: true, ...(await work()) };
+    } catch (err) {
+      console.error(`✗ ${name}: ${err.stderr?.trim() || err.message}`);
+      status[name] = { ...status[name], ok: false };
+      process.exitCode = 1;
+    }
+  }
+  await writeStatus();
+}
+
+await step('guias', async () => {
+  const { changed, ...summary } = await publishGuides(GUIDES_SOURCE, path.join(PUBLIC, 'guias'));
+  if (changed) console.log(`✓ Guias publicados: ${summary.guias} (${summary.lugares} lugares)`);
+  return summary;
+});
+
+await step('mapas', () =>
+  publishMaps({
+    repo: REPO,
+    targetDir: path.join(PUBLIC, 'mapas'),
+    stateFile: path.join(STATE, 'mapas.json'),
+  }),
+);
+
+await step('fotos', async () => {
+  const { downloaded, ...summary } = await downloadPhotos({
+    photos: collectPhotos(await readGuides(path.join(PUBLIC, 'guias'))),
+    dir: path.join(PUBLIC, 'fotos'),
+    stateFile: path.join(STATE, 'fotos.json'),
+    budgetMs: PHOTOS_BUDGET_MS,
+  });
+  if (downloaded > 0) console.log(`✓ Fotos: +${downloaded}, ${summary.salvas} de ${summary.total}`);
+  return summary;
+});

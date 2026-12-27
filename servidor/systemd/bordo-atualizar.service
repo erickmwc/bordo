@@ -1,0 +1,8 @@
+[Unit]
+Description=Busca no GitHub a versão nova do servidor do Bordo
+Wants=network-online.target
+After=network-online.target docker.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/bordo atualizar

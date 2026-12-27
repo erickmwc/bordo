@@ -1,0 +1,48 @@
+name: Vigiar o mini servidor
+
+# Se falhar, o GitHub avisa o dono por e-mail. Só vale depois de criar a variável
+# BORDO_SERVIDOR_URL (Settings → Secrets and variables → Actions → Variables).
+on:
+  schedule:
+    - cron: '41 12 * * *'
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  check:
+    name: Servidor no ar e cópia em dia
+    if: vars.BORDO_SERVIDOR_URL != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Ler a situação do servidor
+        env:
+          URL: ${{ vars.BORDO_SERVIDOR_URL }}
+        run: |
+          curl -fsS --retry 5 --retry-delay 30 --retry-all-errors --max-time 30 \
+            "${URL%/}/status.json" -o status.json
+          jq . status.json
+
+          horas() { echo $(( ($(date +%s) - $(date -d "$1" +%s)) / 3600 )); }
+          problemas=0
+          problema() { echo "::error::$1"; problemas=1; }
+
+          atualizado=$(jq -r '.atualizadoEm // empty' status.json)
+          copia=$(jq -r '.backup.ultimo // empty' status.json)
+          teste=$(jq -r '.backup.testeDeRestauracao // empty' status.json)
+
+          if [ -z "$atualizado" ] || [ "$(horas "$atualizado")" -gt 24 ]; then
+            problema "O publicador está parado desde ${atualizado:-sempre}"
+          fi
+          if [ -z "$copia" ] || [ "$(horas "$copia")" -gt 48 ]; then
+            problema "Sem cópia no OneDrive desde ${copia:-sempre}. Rode 'bordo registros' no servidor"
+          fi
+          if [ -z "$teste" ] || [ "$(horas "$teste")" -gt 960 ]; then
+            problema "Sem teste de restauração desde ${teste:-sempre}"
+          fi
+          for parte in guias mapas fotos; do
+            [ "$(jq -r ".$parte.ok" status.json)" = true ] || problema "Falha ao publicar: $parte"
+          done
+          jq -e '.espacoLivreGb >= 3' status.json >/dev/null || problema 'Menos de 3 GB livres no servidor'
+          exit $problemas
