@@ -91,7 +91,7 @@ Ela traz tudo para `/srv/bordo/restaurado`, sem mexer no que está em uso, e dev
 
 ## 5. Receber avisos de problema
 
-No GitHub, em **Settings → Secrets and variables → Actions → Variables**, crie `BORDO_SERVIDOR_URL` com o valor `https://bordo.SEU-DOMINIO`. Todo dia o GitHub confere o servidor e manda um e-mail se ele estiver fora do ar, sem cópia recente ou com pouco espaço.
+Já vem ligado: todo dia o GitHub confere o site oficial e manda um e-mail se ele estiver fora do ar, sem cópia recente ou com pouco espaço. Se o endereço mudar, troque-o em `.github/workflows/vigiar-servidor.yml`.
 
 ## No dia a dia
 
