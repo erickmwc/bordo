@@ -13,6 +13,12 @@ import { backupIsDue, sample, testIsDue } from './agenda.mjs';
 const STATE_FILE = path.join(STATE, 'backup.json');
 const NO_REPOSITORY = 10;
 const force = process.env.BACKUP_AGORA === '1';
+let state = await readJson(STATE_FILE, {});
+
+async function hasSnapshots() {
+  const { stdout } = await restic(['snapshots', '--host', 'bordo', '--json']);
+  return JSON.parse(stdout).length > 0;
+}
 
 async function backUp() {
   await mkdir(path.join(DATA, 'cache/restic'), { recursive: true });
@@ -20,10 +26,13 @@ async function backUp() {
   if (code === NO_REPOSITORY) {
     await restic(['init']);
     console.log('✓ Primeira cópia: espaço criado no destino');
+  } else if (!state.lastSuccessAt && (await hasSnapshots())) {
+    // Servidor novo com cópias antigas no destino: a dele, vazia, viraria a mais recente
+    throw new Error('O OneDrive já tem cópias de outro servidor. Rode antes: bordo recuperar');
   }
   // Remove só travas abandonadas (queda de energia no meio de uma cópia)
   await restic(['unlock']);
-  await restic(['backup', '--host', 'bordo', ...BACKUP_PATHS.filter((p) => existsSync(p))]);
+  await restic(['backup', '--host', 'bordo', '--exclude', path.join(STATE, 'versao.txt'), ...BACKUP_PATHS.filter((p) => existsSync(p))]);
   await restic([
     ...['forget', '--host', 'bordo', '--group-by', 'host', '--prune'],
     ...['--keep-daily', '7', '--keep-weekly', '4', '--keep-monthly', '6'],
@@ -62,7 +71,6 @@ if (!isBackupConfigured()) {
   process.exit(force ? 1 : 0);
 }
 
-let state = await readJson(STATE_FILE, {});
 if (force || backupIsDue(state.lastSuccessAt, new Date())) {
   await backUp();
   state = { ...state, lastSuccessAt: new Date().toISOString() };

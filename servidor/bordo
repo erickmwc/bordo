@@ -27,7 +27,7 @@ precisa_instalado() {
 
 instalar() {
   docker compose version >/dev/null 2>&1 || { echo "Instale o Docker antes (veja servidor/README.md)" >&2; exit 1; }
-  mkdir -p "$DADOS"/{publico,estado,segredos,cache,restaurado}
+  mkdir -p "$DADOS"/{publico,estado,segredos,privado,cache,restaurado}
   if [ ! -f "$AMBIENTE" ]; then
     printf 'TZ=America/Sao_Paulo\n' >"$AMBIENTE"
   fi
@@ -36,7 +36,7 @@ instalar() {
     head -c 24 /dev/urandom | base64 | tr '+/' '-_' >"$senha"
     senha_nova=1
   fi
-  chown "$DONO" "$DADOS"/{publico,estado,segredos,cache,restaurado} "$DADOS"/segredos/*
+  chown "$DONO" "$DADOS"/{publico,estado,segredos,privado,cache,restaurado} "$DADOS"/segredos/*
   chmod 755 "$DADOS"
   chmod 700 "$DADOS/segredos"
   chmod 600 "$DADOS"/segredos/*
@@ -72,16 +72,34 @@ tunel() {
   definir TUNNEL_TOKEN "$chave"
   definir COMPOSE_PROFILES tunel
   compose up -d
-  echo "✓ Túnel ligado. Confira no painel da Cloudflare se ele aparece como saudável."
+  echo "✓ Túnel iniciado. Ele só está valendo quando aparecer como saudável no painel da Cloudflare."
+}
+
+ligar_onedrive() {
+  compose run --rm --entrypoint rclone -e RCLONE_CONFIG=/dados/segredos/rclone.conf backup config
+  compose run --rm --entrypoint rclone -e RCLONE_CONFIG=/dados/segredos/rclone.conf backup lsd onedrive: >/dev/null ||
+    { echo "✗ Não consegui abrir o OneDrive. O nome precisa ser exatamente: onedrive" >&2; exit 1; }
+  echo "✓ OneDrive ligado."
 }
 
 onedrive() {
   precisa_instalado
-  compose run --rm --entrypoint rclone -e RCLONE_CONFIG=/dados/segredos/rclone.conf backup config
-  compose run --rm --entrypoint rclone -e RCLONE_CONFIG=/dados/segredos/rclone.conf backup lsd onedrive: >/dev/null ||
-    { echo "✗ Não consegui abrir o OneDrive. O nome precisa ser exatamente: onedrive" >&2; exit 1; }
-  echo "✓ OneDrive ligado. Enviando a primeira cópia..."
+  ligar_onedrive
   copiar
+}
+
+recuperar() {
+  precisa_instalado
+  local senha
+  read -rsp "Cole a senha da cópia do servidor antigo e tecle Enter: " senha
+  echo
+  [ -n "$senha" ] || { echo "Sem a senha antiga não dá para abrir a cópia." >&2; exit 1; }
+  printf '%s\n' "$senha" >"$DADOS/segredos/senha-backup.txt"
+  [ -f "$DADOS/segredos/rclone.conf" ] || ligar_onedrive
+  # Ninguém mais grava enquanto os arquivos voltam
+  compose stop publicador backup
+  compose run --rm --entrypoint node backup /repo/servidor/tarefas/recuperar.mjs
+  compose up -d
 }
 
 copiar() {
@@ -132,11 +150,12 @@ bordo atualizar   busca agora a versão nova no GitHub (já é automático)
 bordo instalar    primeira instalação (pode rodar de novo sem perder nada)
 bordo tunel       liga o endereço da internet (Cloudflare)
 bordo onedrive    liga a cópia no OneDrive
+bordo recuperar   servidor novo: traz tudo de volta do OneDrive
 FIM
 }
 
 case "${1:-ajuda}" in
-  instalar | tunel | onedrive | copiar | restaurar | atualizar | situacao | ajuda) "$1" ;;
+  instalar | tunel | onedrive | copiar | restaurar | recuperar | atualizar | situacao | ajuda) "$1" ;;
   registros) precisa_instalado; compose logs -f --tail 50 ;;
   compose) precisa_instalado; shift; compose "$@" ;;
   *) ajuda; exit 1 ;;

@@ -9,7 +9,7 @@ import { backupIsDue, testIsDue } from '../tarefas/agenda.mjs';
 import { listFiles } from '../tarefas/comum.mjs';
 import { collectPhotos, downloadPhotos, photoPath } from '../tarefas/fotos.mjs';
 import { publishGuides, readGuides } from '../tarefas/guias.mjs';
-import { mapsAreDue } from '../tarefas/mapas.mjs';
+import { mapsAreDue, publishMaps } from '../tarefas/mapas.mjs';
 
 const REAL_GUIDES = path.resolve(
   path.dirname(fileURLToPath(import.meta.url)),
@@ -155,6 +155,19 @@ test('mapas: refaz na virada do mês ou com cidade nova, no máximo uma vez por 
   assert.equal(mapsAreDue({ ...wanted, triedAt: 0 }, wanted, 90 * day), false);
   assert.equal(mapsAreDue({ ...wanted, month: '2026-12', triedAt: 0 }, wanted, day), true);
   assert.equal(mapsAreDue({ ...wanted, cities: 'b', triedAt: 0 }, wanted, day / 2), false);
+});
+
+test('mapas: depois de uma falha, a situação continua acusando o problema', async () => {
+  const dir = await tempDir();
+  const options = {
+    repo: path.resolve(REAL_GUIDES, '../../../..'),
+    targetDir: path.join(dir, 'mapas'),
+    stateFile: path.join(dir, 'mapas.json'),
+  };
+  process.env.MAPAS_ORIGEM = path.join(dir, 'origem-que-nao-existe.pmtiles');
+  process.env.MAPAS_SOMENTE = 'rs-zajecar';
+  await assert.rejects(publishMaps(options));
+  assert.equal((await publishMaps(options)).ok, false);
 });
 
 test('agenda: uma cópia por dia depois das 3h, um teste por mês', () => {

@@ -63,20 +63,31 @@ printf '[onedrive]\ntype = local\n' | docker run --rm -i --user 1000:1000 -v "$B
 conferir 'nada legível no destino' '' \
   "$(grep -rl 'countries-index\|senha-backup' "$BORDO_DADOS/cache/onedrive-de-mentira" || true)"
 
-echo "— Perda total e volta"
-antes="$(cd "$BORDO_DADOS/publico" && find fotos guias -type f -print0 | sort -z | xargs -0 sha256sum)"
+echo "— Conferência"
 "$BORDO" restaurar | tee "$BORDO_DADOS/saida.txt"
 grep -q 'Diferentes dos atuais: 0' "$BORDO_DADOS/saida.txt"
-"$BORDO" compose stop publicador >/dev/null 2>&1
-rm -rf "$BORDO_DADOS/publico/fotos" "$BORDO_DADOS/publico/guias"
-"$BORDO" restaurar >/dev/null
-cp -a "$BORDO_DADOS/restaurado/dados/publico/." "$BORDO_DADOS/publico/"
-conferir 'fotos e guias voltaram idênticos' "$antes" \
-  "$(cd "$BORDO_DADOS/publico" && find fotos guias -type f -print0 | sort -z | xargs -0 sha256sum)"
+
+echo "— Servidor perdido: um novo, vazio, no lugar"
+resumo() { (cd "$BORDO_DADOS/publico" && find fotos -type f -print0 | sort -z | xargs -0 sha256sum); }
+antes="$(resumo)"
+senha_antiga="$(cat "$BORDO_DADOS/segredos/senha-backup.txt")"
+"$BORDO" compose down >/dev/null 2>&1
+rm -rf "$BORDO_DADOS"/{publico,estado,privado,restaurado,cache/restic} "$BORDO_DADOS/segredos/senha-backup.txt"
+"$BORDO" instalar >/dev/null 2>&1
+if echo 'senha-errada' | "$BORDO" recuperar >/dev/null 2>&1; then echo '✗ aceitou senha errada'; exit 1; fi
+echo '✓ senha errada é recusada'
+echo "$senha_antiga" >"$BORDO_DADOS/segredos/senha-backup.txt"
+if "$BORDO" copiar >"$BORDO_DADOS/saida.txt" 2>&1; then echo '✗ servidor vazio enviou cópia'; exit 1; fi
+grep -q 'bordo recuperar' "$BORDO_DADOS/saida.txt"
+echo '✓ servidor vazio não passa por cima das cópias antigas'
+echo "$senha_antiga" | "$BORDO" recuperar 2>/dev/null
+conferir 'fotos voltaram idênticas' "$antes" "$(resumo)"
+for _ in $(seq 60); do [ "$(codigo "$foto_url")" = 200 ] && break; sleep 1; done
 conferir 'e já são entregues de novo' foto "$(curl -s "$foto_url")"
+"$BORDO" copiar
 
 echo "— Situação"
-"$BORDO" compose start publicador >/dev/null 2>&1
+"$BORDO" compose restart publicador >/dev/null 2>&1
 for _ in $(seq 30); do curl -s "$URL/status.json" | grep -q '"testeDeRestauracao": "20' && break; sleep 1; done
 curl -s "$URL/status.json"
 curl -s "$URL/status.json" | grep -q '"testeDeRestauracao": "20'

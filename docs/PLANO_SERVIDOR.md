@@ -1,6 +1,6 @@
 # Plano — Código no GitHub, armazenamento no mini servidor, backup no OneDrive
 
-> **Situação:** planejamento (27/12/2026). Nada foi instalado nem mudou no app.
+> **Situação (27/12/2026):** etapas 0 e 1 prontas. Falta instalar no mini servidor (etapa 2, passo a passo em [servidor/README.md](../servidor/README.md)). O app ainda não usa o servidor.
 > Substitui a Parte 2 do [SETUP.md](./SETUP.md), escrita antes dos guias e dos mapas prontos.
 
 ## 1. Resumo
@@ -29,7 +29,7 @@ A estimativa das fotos vem de só 4 imagens medidas (média de 274 KB): a Wikime
 **Quatro achados que definem o plano:**
 
 1. **Os mapas estão no limite.** O GitHub Pages aceita até 1 GB por site, e nosso script para em 800 MB de cidades. Já usamos 736 MB (771 milhões de bytes). As 6 regiões que faltam da Espanha devem estourar isso, e cidades começariam a ficar de fora.
-2. **2.740 endereços de foto só existem nos guias prontos** (HU, CZ, BA, PL e RS). Apagar esses arquivos do GitHub sem antes copiar os endereços para `photos.json` perderia as fotos escolhidas.
+2. **2.740 endereços de foto só existiam nos guias prontos** (HU, CZ, BA, PL e RS). Apagar esses arquivos do GitHub perderia as fotos escolhidas. *Resolvido na etapa 0.*
 3. **As fotos somem se a Wikimedia apagar ou limitar o acesso**, e o app não as guarda para o modo avião.
 4. **103 capas vêm da área local das Wikipédias**, onde ficam pôsteres com direitos reservados. Não devemos republicá-las: continuam vindo do endereço atual, assim como as 31 do Open Library.
 
@@ -55,7 +55,7 @@ A estimativa das fotos vem de só 4 imagens medidas (média de 274 KB): a Wikime
 |---|---|---|---|
 | Código do app e do servidor | ✅ original | cópia em uso | – |
 | Textos-fonte e lista de fotos dos guias | ✅ original | cópia | ✅ |
-| Guias prontos | sai do repositório | ✅ gera e entrega | ✅ |
+| Guias prontos | sai do repositório na etapa 4 | ✅ entrega | ✅ |
 | Fotos | só o endereço, o autor e a licença | ✅ | ✅ |
 | Mapas offline | só o script | ✅ gera e entrega | não (são refeitos todo mês) |
 | Viagens sincronizadas (etapa 5, opcional) | nunca | ✅ | ✅ |
@@ -67,13 +67,13 @@ A estimativa das fotos vem de só 4 imagens medidas (média de 274 KB): a Wikime
 
 Um **LXC novo no Proxmox**, separado dos outros, com Docker Compose dentro.
 
-- Debian 12, **sem privilégios**, com *Nesting* ligado, 2 vCPUs, 2 GB de RAM e 20 GB de disco. A conta: ~1 GB de fotos, ~1,5 GB de mapas em dobro durante a troca, e folga para crescer.
+- Debian 12, **sem privilégios**, com *Nesting* e *keyctl* ligados, 2 vCPUs, 2 GB de RAM e 20 GB de disco. A conta: ~1 GB de fotos, ~1,5 GB de mapas em dobro durante a troca, e folga para crescer.
 - Se o mini servidor não usa Proxmox, os mesmos arquivos rodam em qualquer máquina com Docker.
 
 | Peça | Função |
 |---|---|
 | **Caddy** | Entrega os arquivos, somente leitura |
-| **Atualizador** | Busca o GitHub, monta os guias, baixa fotos novas e refaz os mapas todo mês |
+| **Publicador** | Publica os guias, baixa fotos novas e refaz os mapas todo mês |
 | **Cloudflared** | Liga o servidor à internet com HTTPS, sem abrir portas no roteador |
 | **Backup** | Manda a cópia diária ao OneDrive (`restic` + `rclone`) |
 | **PocketBase** | Só na etapa 5: login e sincronização das viagens |
@@ -84,6 +84,7 @@ Um **LXC novo no Proxmox**, separado dos outros, com Docker Compose dentro.
 /srv/bordo/publico/fotos/   uma imagem por arquivo
 /srv/bordo/publico/mapas/   index.json e .pmtiles
 /srv/bordo/publico/status.json   versão, contagens e data do último backup
+/srv/bordo/estado/          anotações internas
 /srv/bordo/privado/         viagens sincronizadas (etapa 5)
 /srv/bordo/segredos/        chaves do túnel, do OneDrive e do backup
 ```
@@ -124,6 +125,7 @@ O índice e o guia precisam vir sempre da mesma origem: o app confere a assinatu
 - **Login do OneDrive:** feito uma vez, num computador com navegador. O uso diário o mantém válido.
 - **A senha do backup fica fora do servidor** (gerenciador de senhas ou papel). Sem ela, não há como restaurar.
 - **Teste de restauração** uma vez por mês, automático, com alguns arquivos; e um completo antes de dar a etapa por concluída.
+- **Servidor novo não apaga o histórico:** um servidor recém-instalado se recusa a enviar cópias enquanto as antigas não forem recuperadas.
 - **Aviso de falha:** uma tarefa diária do GitHub lê o `status.json`. Se o servidor não responder ou o backup tiver mais de 2 dias, ela falha e o GitHub avisa por e-mail.
 
 ## 7. Etapas
@@ -132,14 +134,16 @@ Cada etapa pode ir ao ar sozinha e tem volta.
 
 | # | O que será feito | Quem | Pronto quando |
 |---|---|---|---|
-| **0** | Copiar os 2.740 endereços de foto para `photos.json` | Claude | Recompilar os 5 países sem a versão anterior dá as mesmas fotos |
-| **1** | Pasta `servidor/` com Docker Compose, atualizador e guia de instalação | Claude | Roda inteiro num teste, na nuvem |
+| **0** ✅ | Copiar os 2.740 endereços de foto para `photos.json`; o que a busca achar daqui em diante também vai para lá | Claude | Recompilar sem a versão anterior dá as mesmas fotos (conferido nos 9 guias) |
+| **1** ✅ | Pasta `servidor/` com Docker Compose, publicador, cópia, atualização e guia de instalação | Claude | Roda inteiro num teste, na nuvem |
 | **2** | Criar o container, ligar o túnel e baixar fotos e mapas | Você, com passo a passo | `status.json` abre no celular, fora do Wi-Fi |
 | **3** | Ligar o backup no OneDrive | Você, com passo a passo | Uma restauração completa funciona |
 | **4** | App passa a usar o servidor; depois de 2 semanas estáveis, os mapas saem do site e os guias prontos saem do GitHub | Claude | Testes passam com o servidor ligado **e** desligado |
 | **5** | *(Opcional)* Sincronizar viagens entre aparelhos | Os dois | Dois aparelhos com a mesma viagem, e backup testado |
 
 O backup vem **antes** de o app depender do servidor. Para voltar atrás na etapa 4, basta esvaziar `VITE_DADOS_URL` e publicar de novo.
+
+Na etapa 4, o servidor passa a montar os guias. Antes disso, o `country:build` precisa parar de gravar a hora no arquivo: com ela, a mesma versão sairia com assinaturas diferentes no servidor e no site, e o app acharia que há atualização toda hora.
 
 A etapa 5 exige um cuidado: hoje a configuração do PocketBase deixa **qualquer pessoa** criar conta. Isso precisa ser fechado antes de ele ficar visível na internet.
 
@@ -155,7 +159,7 @@ A etapa 5 exige um cuidado: hoje a configuração do PocketBase deixa **qualquer
 
 ## 9. O que falta decidir
 
-1. **Textos-fonte dos guias no GitHub?** Recomendado: sim (seção 3).
+1. ~~Textos-fonte dos guias no GitHub?~~ **Decidido: sim.**
 2. **Há um domínio próprio na Cloudflare?** Com ele o endereço seria algo como `dados.seudominio.com`. Sem ele, dá para usar o Tailscale Funnel, grátis, com endereço `.ts.net` e limite de velocidade não divulgado.
 3. **O mini servidor usa Proxmox?** O SETUP antigo supõe que sim.
 4. **Quanto espaço livre há no OneDrive?** Reserve ao menos 3 GB.

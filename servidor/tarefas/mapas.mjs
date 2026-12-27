@@ -15,9 +15,11 @@ export async function freeBytes(dir) {
   return bavail * bsize;
 }
 
+const mapsAreCurrent = (state, { month, cities }) => state.month === month && state.cities === cities;
+
 /** Refaz na virada do mês ou quando muda a lista de cidades, e tenta no máximo uma vez por dia. */
 export function mapsAreDue(state, { month, cities }, now) {
-  if (state.month === month && state.cities === cities) return false;
+  if (mapsAreCurrent(state, { month, cities })) return false;
   return now - (state.triedAt ?? 0) >= DAY_MS;
 }
 
@@ -34,7 +36,7 @@ export async function publishMaps({ repo, targetDir, stateFile, now = Date.now()
     cities: createHash('sha256').update(ids.sort().join('\n')).digest('hex').slice(0, 16),
   };
 
-  const state = await readJson(stateFile, {});
+  let state = await readJson(stateFile, {});
   if (mapsAreDue(state, wanted, now)) {
     // Antes de começar: se cair no meio, não recomeça em seguida
     await writeJson(stateFile, { ...state, triedAt: now });
@@ -46,9 +48,15 @@ export async function publishMaps({ repo, targetDir, stateFile, now = Date.now()
       maxBuffer: 64 * 1024 * 1024,
       env: { ...process.env, PMTILES_BIN: 'pmtiles' },
     });
-    await writeJson(stateFile, { ...wanted, triedAt: now });
+    state = { ...wanted, triedAt: now };
+    await writeJson(stateFile, state);
   }
 
   const index = await readJson(path.join(targetDir, 'index.json'));
-  return { cidades: index?.cities.length ?? 0, base: index?.baseVersion ?? null };
+  return {
+    // Falhou e ainda não é hora de tentar de novo: continua valendo como problema
+    ok: mapsAreCurrent(state, wanted),
+    cidades: index?.cities.length ?? 0,
+    base: index?.baseVersion ?? null,
+  };
 }
