@@ -14,9 +14,9 @@ const PIXEL = Buffer.from(
   'base64',
 );
 
-/** As fotos dos lugares vêm da Wikimedia: o teste não pode depender da internet. */
+/** As fotos vêm da Wikimedia ou da cópia do servidor (`/fotos`): o teste não depende de nenhuma. */
 export async function mockPlacePhotos(page: Page): Promise<void> {
-  await page.route(/wikimedia\.org/, (route) =>
+  await page.route(/wikimedia\.org|\/fotos\/commons\//, (route) =>
     route.fulfill({ body: PIXEL, contentType: 'image/png' }),
   );
 }
