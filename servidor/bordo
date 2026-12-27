@@ -75,6 +75,15 @@ tunel() {
   echo "✓ Túnel iniciado. Ele só está valendo quando aparecer como saudável no painel da Cloudflare."
 }
 
+# Para quem já tem um túnel em outro container: ele chega aqui pela rede de casa.
+# Só expõe o que o Caddy entrega, que já é público.
+rede() {
+  precisa_instalado
+  definir BORDO_ENDERECO 0.0.0.0
+  compose up -d
+  echo "✓ Aberto na rede de casa. No túnel, use HTTP e o endereço $(hostname -I | cut -d' ' -f1):${BORDO_PORTA:-8080}"
+}
+
 ligar_onedrive() {
   compose run --rm --entrypoint rclone -e RCLONE_CONFIG=/dados/segredos/rclone.conf backup config
   compose run --rm --entrypoint rclone -e RCLONE_CONFIG=/dados/segredos/rclone.conf backup lsd onedrive: >/dev/null ||
@@ -148,7 +157,8 @@ bordo copiar      envia agora uma cópia ao OneDrive e testa a restauração
 bordo restaurar   traz a última cópia para /srv/bordo/restaurado e compara
 bordo atualizar   busca agora a versão nova no GitHub (já é automático)
 bordo instalar    primeira instalação (pode rodar de novo sem perder nada)
-bordo tunel       liga o endereço da internet (Cloudflare)
+bordo tunel       liga o endereço da internet com um túnel novo (Cloudflare)
+bordo rede        aceita um túnel que já existe em outro container
 bordo onedrive    liga a cópia no OneDrive
 bordo recuperar   servidor novo: traz tudo de volta do OneDrive
 FIM
@@ -160,7 +170,7 @@ if [ "$(id -u)" != 0 ] && [ "${1:-ajuda}" != ajuda ]; then
 fi
 
 case "${1:-ajuda}" in
-  instalar | tunel | onedrive | copiar | restaurar | recuperar | atualizar | situacao | ajuda) "$1" ;;
+  instalar | tunel | rede | onedrive | copiar | restaurar | recuperar | atualizar | situacao | ajuda) "$1" ;;
   registros) precisa_instalado; compose logs -f --tail 50 ;;
   compose) precisa_instalado; shift; compose "$@" ;;
   *) ajuda; exit 1 ;;

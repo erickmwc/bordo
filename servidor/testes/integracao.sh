@@ -89,6 +89,13 @@ for _ in $(seq 60); do [ "$(codigo "$foto_url")" = 200 ] && break; sleep 1; done
 conferir 'e já são entregues de novo' foto "$(curl -s "$foto_url")"
 "$BORDO" copiar
 
+echo "— Túnel em outro container"
+ip="$(hostname -I | cut -d' ' -f1)"
+conferir 'de início, a rede de casa não alcança' 000 "$(codigo --noproxy '*' "http://$ip:$BORDO_PORTA/guias/HU.json" || true)"
+"$BORDO" rede 2>/dev/null
+for _ in $(seq 20); do [ "$(codigo --noproxy '*' "http://$ip:$BORDO_PORTA/guias/HU.json" || true)" = 200 ] && break; sleep 1; done
+conferir 'depois de `bordo rede`, alcança' 200 "$(codigo --noproxy '*' "http://$ip:$BORDO_PORTA/guias/HU.json")"
+
 echo "— Situação"
 "$BORDO" compose restart publicador >/dev/null 2>&1
 for _ in $(seq 30); do curl -s "$URL/status.json" | grep -q '"testeDeRestauracao": "20' && break; sleep 1; done

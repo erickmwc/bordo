@@ -53,6 +53,8 @@ bordo tunel
 4. De volta ao painel, em **Public Hostname**, adicione: subdomínio `dados`, seu domínio, tipo **HTTP** e endereço `caddy:8080`.
 5. **Teste:** no celular, **fora do Wi-Fi**, abra `https://dados.SEU-DOMINIO/status.json`. Deve aparecer a situação do servidor.
 
+**Já tem um túnel em outro container?** Não precisa criar outro. Rode `bordo rede` e, no túnel que já existe, adicione uma rota **Published application** do tipo **HTTP** com o endereço que o comando mostrar (como `192.168.0.10:8080`).
+
 ## 4. Ligar a cópia no OneDrive
 
 Esta parte usa seu computador uma única vez, para fazer login. Baixe nele o [rclone](https://rclone.org/downloads/).

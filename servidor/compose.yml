@@ -35,8 +35,9 @@ services:
     volumes:
       - ./caddy:/etc/caddy:ro
       - ${BORDO_DADOS:?}/publico:/publico:ro
-    # Só o próprio container Proxmox enxerga esta porta; a internet chega pelo túnel
-    ports: ['127.0.0.1:${BORDO_PORTA:-8080}:8080']
+    # Só o próprio container Proxmox enxerga esta porta, a não ser que `bordo rede` a abra para a
+    # rede de casa (túnel que já roda em outro container)
+    ports: ['${BORDO_ENDERECO:-127.0.0.1}:${BORDO_PORTA:-8080}:8080']
 
   publicador:
     <<: *tarefas

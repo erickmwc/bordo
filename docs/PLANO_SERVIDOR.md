@@ -1,6 +1,6 @@
 # Plano — Código no GitHub, armazenamento no mini servidor, backup no OneDrive
 
-> **Situação (27/12/2026):** etapas 0, 1 e 3 prontas. Na etapa 2, o servidor está instalado e funcionando em casa; falta o endereço na internet (parte 3 de [servidor/README.md](../servidor/README.md)). O app ainda não usa o servidor.
+> **Situação (27/12/2026):** etapas 0, 1 e 3 prontas. Na etapa 2, o servidor está instalado e funcionando em casa; falta o endereço na internet, pelo túnel que já existe (parte 3 de [servidor/README.md](../servidor/README.md)). O app ainda não usa o servidor.
 > Substitui a Parte 2 do [SETUP.md](./SETUP.md), escrita antes dos guias e dos mapas prontos.
 
 ## 1. Resumo
