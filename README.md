@@ -14,3 +14,4 @@ Planejador, guia editorial offline e diário de viagens **100% local-first**, **
 - **[Padrão de Coleta de Países (`bordo-country-master-v2`)](docs/PROMPT_COLETA_PAIS.md)**
 - **[Arquitetura do Projeto](docs/ARCHITECTURE.md)**
 - **[Setup Local](docs/SETUP.md)**
+- **[Plano do Mini Servidor](docs/PLANO_SERVIDOR.md)** *(Código no GitHub, armazenamento em casa, backup no OneDrive — em planejamento)*

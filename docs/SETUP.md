@@ -100,6 +100,8 @@ pnpm build      # Compilação completa (Web + PWA + Core + Tiles)
 
 ## Parte 2 — Publicar no seu Homelab (Proxmox LXC + Cloudflare Tunnel)
 
+> **Roteiro antigo.** O plano atual está em [PLANO_SERVIDOR.md](./PLANO_SERVIDOR.md).
+
 A arquitetura foi pensada para gastar o mínimo de memória e funcionar com **HTTPS automático** sem precisar abrir portas no seu roteador de casa.
 
 ### Visão geral dos 3 endereços que você vai criar no seu domínio
