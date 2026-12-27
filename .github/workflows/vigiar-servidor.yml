@@ -41,7 +41,7 @@ jobs:
           if [ -z "$teste" ] || [ "$(horas "$teste")" -gt 960 ]; then
             problema "Sem teste de restauração desde ${teste:-sempre}"
           fi
-          for parte in guias mapas fotos; do
+          for parte in site guias mapas fotos; do
             [ "$(jq -r ".$parte.ok" status.json)" = true ] || problema "Falha ao publicar: $parte"
           done
           jq -e '.espacoLivreGb >= 3' status.json >/dev/null || problema 'Menos de 3 GB livres no servidor'

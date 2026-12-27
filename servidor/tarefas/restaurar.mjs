@@ -5,7 +5,7 @@
 import { existsSync } from 'node:fs';
 import { readdir, rm } from 'node:fs/promises';
 import path from 'node:path';
-import { DATA, listFiles, sha256Of } from './comum.mjs';
+import { DATA, listFiles, REPO, sha256Of } from './comum.mjs';
 import { isBackupConfigured, restic } from './restic.mjs';
 
 const target = path.join(DATA, 'restaurado');
@@ -20,17 +20,19 @@ for (const name of await readdir(target)) {
 }
 await restic(['restore', 'latest', '--host', 'bordo', '--target', target], { show: true });
 
-const restored = path.join(target, DATA);
 let equal = 0;
 let missing = 0;
 const different = [];
-for (const file of await listFiles(restored)) {
-  // estado/ muda o tempo todo; serve de backup, não de comparação
-  if (file.startsWith('estado/')) continue;
-  const current = path.join(DATA, file);
-  if (!existsSync(current)) missing += 1;
-  else if ((await sha256Of(current)) === (await sha256Of(path.join(restored, file)))) equal += 1;
-  else different.push(file);
+for (const root of [DATA, REPO]) {
+  const restored = path.join(target, root);
+  for (const file of await listFiles(restored)) {
+    // estado/ muda o tempo todo; serve de backup, não de comparação
+    if (root === DATA && file.startsWith('estado/')) continue;
+    const current = path.join(root, file);
+    if (!existsSync(current)) missing += 1;
+    else if ((await sha256Of(current)) === (await sha256Of(path.join(restored, file)))) equal += 1;
+    else different.push(current);
+  }
 }
 console.log(`\n✓ Restaurado em /srv/bordo/restaurado`);
 console.log(`  Iguais aos atuais: ${equal}`);

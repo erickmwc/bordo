@@ -1,4 +1,4 @@
-# Container do Bordo: entrega guias, fotos e mapas, e manda a cópia de segurança ao OneDrive.
+# Container do Bordo: entrega o site, guias, fotos e mapas, e manda a cópia de segurança ao OneDrive.
 # Use pelo comando `bordo` (servidor/bordo), que já informa a pasta de dados e as chaves.
 name: bordo
 
@@ -45,6 +45,7 @@ services:
     environment:
       TZ: ${TZ:-America/Sao_Paulo}
       BORDO_PULAR: ${BORDO_PULAR:-}
+      SITE_ORIGEM: ${SITE_ORIGEM:-}
       MAPAS_ORIGEM: ${MAPAS_ORIGEM:-}
       MAPAS_SOMENTE: ${MAPAS_SOMENTE:-}
     # Sem acesso a segredos/: quem conversa com a internet não vê as chaves

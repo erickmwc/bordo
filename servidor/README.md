@@ -1,6 +1,6 @@
 # Servidor do Bordo — passo a passo
 
-O servidor guarda e entrega fotos, guias e mapas, e manda uma cópia criptografada ao OneDrive todo dia. O porquê de cada escolha está no [plano](../docs/PLANO_SERVIDOR.md).
+O servidor hospeda o site oficial do Bordo, com as fotos, os guias e os mapas, e manda uma cópia criptografada de tudo ao OneDrive todo dia. O porquê de cada escolha está no [plano](../docs/PLANO_SERVIDOR.md).
 
 **Antes de começar:** esta pasta precisa estar na `main` e os testes do GitHub precisam ter passado. É isso que cria a ramificação `publicado`, de onde o servidor se instala e se atualiza.
 
@@ -24,7 +24,7 @@ apt update && apt install -y git curl
 curl -fsSL https://get.docker.com | sh
 ```
 ```bash
-git clone --depth 1 --branch publicado https://github.com/erickmwc/bordo /opt/bordo
+git clone --branch publicado https://github.com/erickmwc/bordo /opt/bordo
 ```
 ```bash
 /opt/bordo/servidor/bordo instalar
@@ -50,8 +50,8 @@ Precisa de um domínio na sua conta da Cloudflare. Sem domínio, pare aqui e pe�
 bordo tunel
 ```
 
-4. De volta ao painel, em **Public Hostname**, adicione: subdomínio `dados`, seu domínio, tipo **HTTP** e endereço `caddy:8080`.
-5. **Teste:** no celular, **fora do Wi-Fi**, abra `https://dados.SEU-DOMINIO/status.json`. Deve aparecer a situação do servidor.
+4. De volta ao painel, em **Public Hostname**, adicione: subdomínio `bordo`, seu domínio, tipo **HTTP** e endereço `caddy:8080`.
+5. **Teste:** no celular, **fora do Wi-Fi**, abra `https://bordo.SEU-DOMINIO/status.json`. Deve aparecer a situação do servidor.
 
 **Já tem um túnel em outro container?** Não precisa criar outro. Rode `bordo rede` e, no túnel que já existe, adicione uma rota **Published application** do tipo **HTTP** com o endereço que o comando mostrar (como `192.168.0.10:8080`).
 
@@ -91,7 +91,7 @@ Ela traz tudo para `/srv/bordo/restaurado`, sem mexer no que está em uso, e dev
 
 ## 5. Receber avisos de problema
 
-No GitHub, em **Settings → Secrets and variables → Actions → Variables**, crie `BORDO_SERVIDOR_URL` com o valor `https://dados.SEU-DOMINIO`. Todo dia o GitHub confere o servidor e manda um e-mail se ele estiver fora do ar, sem cópia recente ou com pouco espaço.
+No GitHub, em **Settings → Secrets and variables → Actions → Variables**, crie `BORDO_SERVIDOR_URL` com o valor `https://bordo.SEU-DOMINIO`. Todo dia o GitHub confere o servidor e manda um e-mail se ele estiver fora do ar, sem cópia recente ou com pouco espaço.
 
 ## No dia a dia
 

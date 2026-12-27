@@ -1,19 +1,20 @@
-# Plano — Código no GitHub, armazenamento no mini servidor, backup no OneDrive
+# Plano — Site oficial no mini servidor, código no GitHub, tudo copiado no OneDrive
 
-> **Situação (27/12/2026):** etapas 0, 1 e 3 prontas. Na etapa 2, o servidor está instalado e funcionando em casa; falta o endereço na internet, pelo túnel que já existe (parte 3 de [servidor/README.md](../servidor/README.md)). O app ainda não usa o servidor.
+> **Situação (27/12/2026):** etapas 0, 1 e 3 prontas; servidor instalado e funcionando em casa. O site oficial passa a ser `https://bordo.painel.central.nom.br`, pelo túnel que já existia. Falta ele entrar no ar e as viagens serem levadas para lá (etapas 2 e 4).
 > Substitui a Parte 2 do [SETUP.md](./SETUP.md), escrita antes dos guias e dos mapas prontos.
 
 ## 1. Resumo
 
-- **GitHub:** o código e os textos-fonte dos guias. É o que o Claude edita pela nuvem, com seu PC desligado.
-- **Mini servidor (container novo):** guarda e entrega fotos, guias prontos e mapas offline. Depois, se você quiser, também a sincronização das viagens.
-- **OneDrive:** recebe todo dia uma cópia criptografada do servidor.
-- **O endereço do app não muda.** Suas viagens ficam guardadas no navegador, presas a `erickmwc.github.io`. Em outro endereço o app abriria vazio, até você restaurar uma cópia de segurança.
-- **O servidor busca as novidades no GitHub sozinho.** Ninguém entra nele de fora: nem o GitHub, nem o Claude.
+- **Mini servidor (container próprio):** hospeda o **site oficial**, as fotos, os guias e os mapas offline. Depois, se você quiser, também a sincronização das viagens.
+- **GitHub:** cópia do código e o caminho das mudanças. É por ele que o Claude edita pela nuvem, com seu PC desligado, e é de lá que o servidor recebe as versões já testadas.
+- **OneDrive:** recebe todo dia uma cópia criptografada de **tudo**, inclusive o código com o histórico. Só os mapas ficam de fora, porque são refeitos.
+- **O endereço do app muda.** As viagens ficam guardadas no navegador, presas ao endereço. No novo, o app abre vazio até você restaurar nele uma cópia de segurança feita no antigo (Configurações).
+- **O site do GitHub continua no ar como reserva.** As viagens de um não aparecem no outro: use só o oficial no dia a dia.
+- **O servidor busca as novidades sozinho.** Ninguém entra nele de fora: nem o GitHub, nem o Claude.
 
-O PC pode ficar desligado. O **mini servidor precisa ficar ligado**; se cair, o app continua abrindo (seção 5).
+O PC pode ficar desligado. O **mini servidor precisa ficar ligado**; se cair, o app continua abrindo nos aparelhos que já o usaram (seção 5).
 
-## 2. O que existe hoje
+## 2. O que existia antes
 
 | Conteúdo | Tamanho | Onde está | Problema |
 |---|---|---|---|
@@ -36,13 +37,13 @@ A estimativa das fotos vem de só 4 imagens medidas (média de 274 KB): a Wikime
 ## 3. Como vai ficar
 
 ```text
- Claude na nuvem ──► GitHub (código + textos) ──► testes ──► site e app (GitHub Pages)
-                              │                                   │
-                              │ o servidor busca sozinho          │ o app pede fotos,
-                              ▼                                   ▼ guias e mapas
+ Claude na nuvem ──► GitHub (código) ──► testes ──► versão liberada ──► site reserva
+                                                          │
+                                                          │ o servidor busca sozinho
+                                                          ▼
         ┌──────────── container "bordo" no mini servidor ────────────┐
-        │  atualizador ─► /srv/bordo ─► Caddy ─► túnel ─► internet   │
-        │                     │                                      │
+        │  atualizador ─► /srv/bordo ─► Caddy ─► túnel ─► internet ──┼──► você, no
+        │                     │                                      │    site oficial
         │                  backup                                    │
         └─────────────────────┼──────────────────────────────────────┘
                               ▼
@@ -51,17 +52,17 @@ A estimativa das fotos vem de só 4 imagens medidas (média de 274 KB): a Wikime
 
 ### O que fica em cada lugar
 
-| Item | GitHub | Servidor | OneDrive |
+| Item | Servidor | GitHub | OneDrive |
 |---|---|---|---|
-| Código do app e do servidor | ✅ original | cópia em uso | – |
-| Textos-fonte e lista de fotos dos guias | ✅ original | cópia | ✅ |
-| Guias prontos | sai do repositório na etapa 4 | ✅ entrega | ✅ |
-| Fotos | só o endereço, o autor e a licença | ✅ | ✅ |
-| Mapas offline | só o script | ✅ gera e entrega | não (são refeitos todo mês) |
-| Viagens sincronizadas (etapa 5, opcional) | nunca | ✅ | ✅ |
-| Senhas e chaves | **nunca** (repositório público) | ✅ | ✅ |
+| Site oficial | ✅ entrega | compila e testa | ✅ |
+| Código e textos-fonte dos guias | cópia em uso, com histórico | ✅ onde se edita | ✅ com histórico |
+| Guias prontos | ✅ entrega | cópia | ✅ |
+| Fotos | ✅ | só o endereço, o autor e a licença | ✅ |
+| Mapas offline | ✅ gera e entrega | só na reserva | não (são refeitos todo mês) |
+| Viagens sincronizadas (etapa 5, opcional) | ✅ | nunca | ✅ |
+| Senhas e chaves | ✅ | **nunca** (repositório público) | ✅ |
 
-**Por que os textos-fonte continuam no GitHub:** é a única parte dos guias que o Claude precisa abrir para criar ou corrigir um país. Se ficassem só no servidor, seria preciso abrir uma porta de escrita na sua casa, e os testes automáticos não teriam o que conferir. São 18 MB, sem problema de espaço.
+**Por que o código não sai do GitHub:** sem ele, o Claude só conseguiria editar com uma porta de escrita aberta na sua casa, e ninguém testaria as mudanças antes de irem ao ar. Mas o site não depende dele para funcionar: com o GitHub fora do ar, só as atualizações param.
 
 ## 4. O container
 
@@ -73,13 +74,14 @@ Um **LXC novo no Proxmox**, separado dos outros, com Docker Compose dentro.
 | Peça | Função |
 |---|---|
 | **Caddy** | Entrega os arquivos, somente leitura |
-| **Publicador** | Publica os guias, baixa fotos novas e refaz os mapas todo mês |
-| **Cloudflared** | Liga o servidor à internet com HTTPS, sem abrir portas no roteador |
+| **Publicador** | Publica o site e os guias, baixa fotos novas e refaz os mapas todo mês |
+| **Cloudflared** | Liga o servidor à internet com HTTPS, sem abrir portas no roteador. Desligado aqui: usamos o túnel que já roda em outro container |
 | **Backup** | Manda a cópia diária ao OneDrive (`restic` + `rclone`) |
 | **PocketBase** | Só na etapa 5: login e sincronização das viagens |
 
 ### Pastas
 ```text
+/srv/bordo/publico/site/    o site oficial
 /srv/bordo/publico/guias/   índice e guias prontos
 /srv/bordo/publico/fotos/   uma imagem por arquivo
 /srv/bordo/publico/mapas/   index.json e .pmtiles
@@ -92,7 +94,7 @@ Só `publico/` é visível pela internet.
 
 ### Como uma edição chega ao servidor
 1. O Claude edita e envia para a `main`.
-2. O GitHub roda os testes. **Só se passarem**, avança a ramificação `publicado`.
+2. O GitHub roda os testes. **Só se passarem**, guarda o site compilado (o mesmo que passou nos testes de navegador) e avança a ramificação `publicado`.
 3. A cada 10 minutos o servidor confere a `publicado` e, se mudou, atualiza a si mesmo.
 4. Tudo é montado numa pasta ao lado, conferido e trocado de uma vez. Se algo falhar, fica a versão anterior.
 
@@ -102,24 +104,25 @@ Para uma **foto nova**, basta o Claude pôr o endereço em `photos.json`: o serv
 
 ## 5. Mudanças no app
 
-- **Um endereço configurável** (`VITE_DADOS_URL`) para guias, fotos e mapas. Em branco, tudo funciona como hoje. Precisa entrar nos fluxos do site **e** do APK.
-- **Fotos sem mexer nos dados:** o nome do arquivo no servidor é calculado a partir do endereço original. Assim, viagens já criadas também passam a usar o servidor.
+- **Site, guias e mapas no mesmo endereço.** O app já pede os guias e os mapas ao próprio site, então nada muda neles.
+- **Fotos sem mexer nos dados:** o caminho da foto no servidor é calculado a partir do endereço original (`mirroredPhotoUrl`), então viagens já criadas também usam a cópia. Só vale no site oficial (`VITE_FOTOS_URL=/fotos`); a reserva e o APK continuam na Wikimedia.
+- **Fotos já vistas aparecem em modo avião** (até 600 por aparelho).
 - **Se o servidor estiver fora do ar:**
 
 | Conteúdo | O que acontece |
 |---|---|
-| Já baixado no aparelho | Funciona normalmente |
-| Guia ainda não baixado | Vem de uma cópia reserva publicada com o site |
-| Foto | Vem da Wikimedia, como hoje |
-| Mapa ainda não baixado | Aviso para tentar mais tarde |
+| App, viagens, guias e mapas já baixados | Funcionam normalmente |
+| Fotos já vistas | Aparecem |
+| Fotos novas, guias e mapas não baixados | Só quando o servidor voltar |
+| Aparelho que nunca abriu o site | Precisa do servidor, ou da reserva no GitHub |
 
-O índice e o guia precisam vir sempre da mesma origem: o app confere a assinatura do arquivo e recusaria uma mistura de versões.
+Se só faltar uma foto na cópia, o servidor manda o app buscá-la na Wikimedia.
 
 ## 6. Backup no OneDrive
 
 - **Todo dia de madrugada**, com cópias guardadas por 7 dias, 4 semanas e 6 meses.
 - **Criptografado antes de sair de casa.** No OneDrive aparecem arquivos ilegíveis; para ver uma foto é preciso restaurar.
-- **Entra:** fotos, guias, configurações, chaves e, na etapa 5, viagens e documentos. O banco de dados é copiado pelo recurso próprio do PocketBase, nunca com o arquivo em uso.
+- **Entra:** o site, o código com todo o histórico, fotos, guias, configurações, chaves e, na etapa 5, viagens e documentos. O banco de dados é copiado pelo recurso próprio do PocketBase, nunca com o arquivo em uso.
 - **Fica de fora:** mapas.
 - **Espaço:** ~1 GB no início, mais o histórico.
 - **Login do OneDrive:** feito uma vez, num computador com navegador. O uso diário o mantém válido.
@@ -136,14 +139,14 @@ Cada etapa pode ir ao ar sozinha e tem volta.
 |---|---|---|---|
 | **0** ✅ | Copiar os 2.740 endereços de foto para `photos.json`; o que a busca achar daqui em diante também vai para lá | Claude | Recompilar sem a versão anterior dá as mesmas fotos (conferido nos 9 guias) |
 | **1** ✅ | Pasta `servidor/` com Docker Compose, publicador, cópia, atualização e guia de instalação | Claude | Roda inteiro num teste, na nuvem |
-| **2** | Criar o container, ligar o túnel e baixar fotos e mapas | Você, com passo a passo | `status.json` abre no celular, fora do Wi-Fi |
+| **2** | Criar o container ✅, baixar fotos e mapas ✅ e ligar o endereço no túnel | Os dois | `status.json` abre no celular, fora do Wi-Fi |
 | **3** ✅ | Ligar o backup no OneDrive | Você, com passo a passo | Uma restauração completa funciona |
-| **4** | App passa a usar o servidor; depois de 2 semanas estáveis, os mapas saem do site e os guias prontos saem do GitHub | Claude | Testes passam com o servidor ligado **e** desligado |
+| **4** | Site oficial no servidor; você leva as viagens pela cópia de segurança do app e passa a usar só ele | Os dois | O site abre no celular, fora do Wi-Fi, com as viagens lá |
 | **5** | *(Opcional)* Sincronizar viagens entre aparelhos | Os dois | Dois aparelhos com a mesma viagem, e backup testado |
 
-O backup vem **antes** de o app depender do servidor. Para voltar atrás na etapa 4, basta esvaziar `VITE_DADOS_URL` e publicar de novo.
+O backup veio **antes** de o app depender do servidor. Para voltar atrás na etapa 4, basta usar de novo o site do GitHub, levando as viagens do mesmo jeito.
 
-Na etapa 4, o servidor passa a montar os guias. Antes disso, o `country:build` precisa parar de gravar a hora no arquivo: com ela, a mesma versão sairia com assinaturas diferentes no servidor e no site, e o app acharia que há atualização toda hora.
+Mais adiante, se a reserva deixar de fazer falta, os mapas podem sair do site do GitHub, que está perto do limite de tamanho.
 
 A etapa 5 exige um cuidado: hoje a configuração do PocketBase deixa **qualquer pessoa** criar conta. Isso precisa ser fechado antes de ele ficar visível na internet.
 
@@ -154,21 +157,20 @@ A etapa 5 exige um cuidado: hoje a configuração do PocketBase deixa **qualquer
 | Wikimedia limita downloads (aconteceu na análise) | Baixar devagar, respeitar o limite e retomar de onde parou. A primeira carga pode levar horas |
 | Cloudflare pode limitar contas grátis com muita imagem ou arquivo grande | Uso pessoal deve ficar longe disso. Se o app crescer, mapas vão para o Cloudflare R2, já previsto no roadmap |
 | Internet de casa lenta para enviar mapas | Um mapa de cidade tem até 13 MB, e o app o guarda depois de baixar |
-| Servidor queima ou é roubado | Recriar o container e restaurar do OneDrive |
+| Servidor queima ou é roubado | Recriar o container e restaurar do OneDrive. As viagens continuam nos aparelhos |
 | Direitos das fotos | Autor e licença continuam visíveis; capas protegidas não são copiadas |
 
-## 9. O que falta decidir
+## 9. Decisões
 
-1. ~~Textos-fonte dos guias no GitHub?~~ **Decidido: sim.**
-2. **Há um domínio próprio na Cloudflare?** Com ele o endereço seria algo como `dados.seudominio.com`. Sem ele, dá para usar o Tailscale Funnel, grátis, com endereço `.ts.net` e limite de velocidade não divulgado.
-3. **O mini servidor usa Proxmox?** O SETUP antigo supõe que sim.
-4. **Quanto espaço livre há no OneDrive?** Reserve ao menos 3 GB.
-5. **Sincronizar também as viagens (etapa 5)?** Recomendado: sim, mas só depois que o resto estiver estável.
+1. **Código e textos-fonte no GitHub:** sim, como cópia e caminho das edições.
+2. **Endereço:** `bordo.painel.central.nom.br`, por uma rota no túnel da Cloudflare que já existia.
+3. **Proxmox:** sim, container 111.
+4. **OneDrive:** cerca de 374 GB livres.
+5. **Falta decidir:** sincronizar as viagens entre aparelhos (etapa 5)? Recomendado, depois que o resto estiver estável. Hoje cada aparelho tem as suas.
 
 ## Fontes
 
 - [Limites do GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits)
 - [Termos da Cloudflare para imagens e arquivos grandes](https://www.cloudflare.com/service-specific-terms-application-services)
 - [rclone com OneDrive](https://rclone.org/onedrive)
-- [Tailscale Funnel](https://tailscale.com/docs/features/tailscale-funnel)
 - [Limite de miniaturas da Wikimedia](https://phabricator.wikimedia.org/T409450)

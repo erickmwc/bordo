@@ -7,6 +7,8 @@ RAIZ="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
 export BORDO_DADOS; BORDO_DADOS="$(mktemp -d)"
 export BORDO_PORTA=18080 BORDO_SEM_AGENDA=1 BORDO_PULAR="${BORDO_PULAR-fotos,mapas}"
 export COMPOSE_PROJECT_NAME=bordo-teste
+# O pacote do site vem do próprio servidor de teste, em vez do GitHub
+export SITE_ORIGEM=http://caddy:8080/mapas
 export BACKUP_DESTINO=rclone:onedrive:/dados/cache/onedrive-de-mentira/backup
 BORDO="$RAIZ/servidor/bordo"
 URL="http://127.0.0.1:$BORDO_PORTA"
@@ -39,17 +41,37 @@ conferir 'o app, em outro endereço, pode ler' '*' "$(cabecalho access-control-a
 
 foto='commons/thumb/4/44/Água [1].jpg/960px-Água [1].jpg'
 docker run --rm --user 1000:1000 -v "$BORDO_DADOS/publico:/p" --entrypoint sh bordo-tarefas -c \
-  "mkdir -p \"/p/fotos/$(dirname "$foto")\" && echo foto > \"/p/fotos/$foto\" && mkdir -p /p/mapas && echo 0123456789 > /p/mapas/x-1.pmtiles"
+  "mkdir -p \"/p/fotos/$(dirname "$foto")\" && echo foto > \"/p/fotos/$foto\" && mkdir -p /p/mapas && echo 0123456789 > /p/mapas/x-1.pmtiles && echo {} > /p/mapas/index.json"
 foto_url="$URL/fotos/commons/thumb/4/44/%C3%81gua%20%5B1%5D.jpg/960px-%C3%81gua%20%5B1%5D.jpg"
 conferir 'foto com acento no nome' foto "$(curl -s "$foto_url")"
 conferir 'foto pode ficar guardada no aparelho' 'public, max-age=31536000, immutable' "$(cabecalho cache-control "$foto_url")"
 conferir 'pedaço de um mapa' 234 "$(curl -s -r 2-4 "$URL/mapas/x-1.pmtiles")"
-conferir 'foto que falta responde 404' 404 "$(codigo "$URL/fotos/commons/nada.jpg")"
-conferir 'erro não fica guardado' no-store "$(cabecalho cache-control "$URL/fotos/commons/nada.jpg")"
+conferir 'foto que falta vem da original' 'https://upload.wikimedia.org/wikipedia/commons/a/%C3%81%20b.jpg' \
+  "$(cabecalho location "$URL/fotos/commons/a/%C3%81%20b.jpg")"
+conferir 'mapa no endereço que o app usa' 234 "$(curl -s -r 2-4 "$URL/offline-maps/x-1.pmtiles")"
+conferir 'mapa pode ficar guardado' 'public, max-age=31536000, immutable' "$(cabecalho cache-control "$URL/offline-maps/x-1.pmtiles")"
+conferir 'lista dos mapas é sempre conferida' no-cache "$(cabecalho cache-control "$URL/offline-maps/index.json")"
+conferir 'mapa que falta responde 404' 404 "$(codigo "$URL/mapas/nada.pmtiles")"
+conferir 'erro não fica guardado' no-store "$(cabecalho cache-control "$URL/mapas/nada.pmtiles")"
+
+echo "— Site"
+conferir 'sem o pacote, nada quebra' 404 "$(codigo "$URL/")"
+versao="$(git -C "$RAIZ" rev-parse HEAD)"
+docker run --rm --user 1000:1000 -v "$BORDO_DADOS/publico:/p" -v "$RAIZ/apps/web/public/recommendations:/r:ro" \
+  --entrypoint sh bordo-tarefas -c "cd /tmp && mkdir assets && cp -r /r recommendations && echo tela > index.html &&
+    echo sw > sw.js && echo js > assets/app-1.js && tar -czf /p/mapas/site-$versao.tar.gz ."
+"$BORDO" compose restart publicador >/dev/null 2>&1
+for _ in $(seq 30); do [ "$(codigo "$URL/")" = 200 ] && break; sleep 1; done
+conferir 'página inicial' tela "$(curl -s "$URL/")"
+conferir 'endereço de uma tela abre o app' tela "$(curl -s "$URL/viagens/abc/roteiro")"
+conferir 'a página sempre confere se há versão nova' no-cache "$(cabecalho cache-control "$URL/viagens/abc/roteiro")"
+conferir 'programa do app fica guardado' 'public, max-age=31536000, immutable' "$(cabecalho cache-control "$URL/assets/app-1.js")"
+conferir 'programa que falta não vira página' 404 "$(codigo "$URL/assets/velho.js")"
+conferir 'guia pelo endereço do app' "$esperado" "$(curl -s "$URL/recommendations/HU.json" | sha256sum | cut -d' ' -f1)"
 
 echo "— O que não pode aparecer"
 for caminho in /segredos/senha-backup.txt /../segredos/senha-backup.txt /guias/..%2f..%2fsegredos/senha-backup.txt \
-  /estado/backup.json /fotos/ /; do
+  /estado/backup.json /fotos/ /guias/ /mapas/ /offline-maps/; do
   conferir "GET $caminho" 404 "$(codigo --path-as-is "$URL$caminho")"
 done
 conferir 'gravar é recusado' 405 "$(codigo -X PUT -d x "$URL/guias/HU.json")"
@@ -67,6 +89,9 @@ conferir 'nada legível no destino' '' \
 echo "— Conferência"
 "$BORDO" restaurar | tee "$BORDO_DADOS/saida.txt"
 grep -q 'Diferentes dos atuais: 0' "$BORDO_DADOS/saida.txt"
+codigo_restaurado="$(find "$BORDO_DADOS/restaurado" -path '*/servidor/bordo' | head -1)"
+conferir 'o código volta com o histórico' "$versao" \
+  "$(git -c safe.directory='*' -C "$(dirname "$codigo_restaurado")" rev-parse HEAD)"
 conferir 'download pela metade fica fora da cópia' '' "$(find "$BORDO_DADOS/restaurado" -name '*.parcial')"
 rm "$BORDO_DADOS/publico/fotos/.parcial"
 
@@ -87,6 +112,7 @@ echo "$senha_antiga" | "$BORDO" recuperar 2>/dev/null
 conferir 'fotos voltaram idênticas' "$antes" "$(resumo)"
 for _ in $(seq 60); do [ "$(codigo "$foto_url")" = 200 ] && break; sleep 1; done
 conferir 'e já são entregues de novo' foto "$(curl -s "$foto_url")"
+conferir 'o site voltou junto' tela "$(curl -s "$URL/")"
 "$BORDO" copiar
 
 echo "— Túnel em outro container"

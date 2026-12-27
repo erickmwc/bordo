@@ -24,6 +24,7 @@ import {
 import { useEffect, useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { getMonthShortLabelPt } from '@bordo/core';
+import { photoSrc } from '@/config/services';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Dialog, DialogContent } from '@/components/ui/dialog';
@@ -781,7 +782,7 @@ function MediaCoverThumb({
     >
       {coverUrl && !failed ? (
         <img
-          src={coverUrl}
+          src={photoSrc(coverUrl)}
           alt={title}
           loading="lazy"
           referrerPolicy="no-referrer"

@@ -1,6 +1,7 @@
 /**
  * Servidor novo no lugar de um perdido: põe a última cópia do OneDrive de volta no lugar.
- * Os guias vêm do repositório, e as chaves deste servidor já existem.
+ * Os guias vêm do repositório, e as chaves deste servidor já existem. O site volta junto, para
+ * abrir mesmo que o GitHub esteja fora do ar.
  */
 import path from 'node:path';
 import { DATA, listFiles, readJson, STATE, writeJson } from './comum.mjs';
@@ -14,7 +15,8 @@ if (!isBackupConfigured()) {
 await restic(
   [
     ...['restore', `latest:${DATA}`, '--host', 'bordo', '--target', DATA],
-    ...['--include', '/publico/fotos', '--include', '/estado', '--include', '/privado'],
+    ...['--include', '/publico/fotos', '--include', '/publico/site'],
+    ...['--include', '/estado', '--include', '/privado'],
   ],
   { show: true },
 );
