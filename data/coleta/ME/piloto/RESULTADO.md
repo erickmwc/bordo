@@ -25,7 +25,7 @@ O Haiku não inventou nada, mas ficou abaixo da meta nos outros dois itens. Pela
 | Fora da conta | 1 | 1 |
 | **Total** | **60** | **60** |
 
-O campo fora da conta é o horário das muralhas de Kotor. Os dois viram o horário na página e o anotaram nas observações, mas o programa de conferência não deixou gravar (veja "Falha no programa").
+O campo fora da conta é o horário das muralhas de Kotor. Os dois viram o horário na página e o anotaram nas observações, mas o programa de conferência não deixou gravar (veja "Falha no programa, já consertada").
 
 ## Erros do Haiku
 
@@ -70,10 +70,14 @@ A explicação em `docs/prompts/montenegro/etapa-05-coleta.md` agora diz:
 - que localização descrita vale como endereço, mas nome solto não;
 - que bilhete vendido na hora significa `não precisa` de reserva;
 - que escada citada em texto de história também conta em `acesso`;
-- o que fazer quando o programa não lê uma hora como "20,00h".
+- o que fazer quando o programa reprova um horário certo.
 
-## Falha no programa
+## Falha no programa, já consertada
 
-`pnpm coleta:conferir` aprovou os arquivos do Haiku e do Sonnet. No gabarito, reprovou 1 campo: o horário das muralhas. O programa lê "20,00 h", mas não "20,00h", sem espaço, como está no aviso oficial. O valor e o trecho estão certos.
+No piloto, `pnpm coleta:conferir` lia "20,00 h", mas não "20,00h", sem espaço, como está no aviso oficial das muralhas. Por isso os dois modelos deixaram esse horário vazio, e ele ficou fora da conta. O programa foi consertado depois da comparação, e o gabarito agora passa sem reprovação.
 
-O programa não foi alterado, porque isso não faz parte desta etapa. Até o conserto, essa reprovação é esperada. O mesmo formato pode aparecer em outros sites do país.
+## Esforço e tamanho das conversas
+
+Pelas telas que o dono enviou, as duas conversas estavam em esforço médio. O roteiro pedia baixo para o Haiku, então o esforço não explica o resultado pior dele.
+
+As conversas terminaram com tamanho parecido: 202,5 mil no Haiku e 194,9 mil no Sonnet. Isso é o que estava na memória da conversa no fim, não o consumo do plano. O consumo do piloto não foi medido.

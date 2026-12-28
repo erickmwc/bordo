@@ -61,9 +61,12 @@ function lerTrecho(original) {
     new RegExp(`${MOEDA}\\s?$`).test(texto.slice(0, inicio)) ||
     new RegExp(`^\\s?${MOEDA}(?![a-z])`).test(texto.slice(fim));
 
-  // 8:30, 8h30, 8.30 PM, 8,00
+  // 8:30, 8h30, 8.30 PM, 8,00, 20,00h
   for (const m of texto.matchAll(
-    new RegExp(`${INICIO}(\\d{1,2})(:|\\s?h\\s?|[.,])(\\d{2})(?!\\d)\\s?(am|pm)?\\b`, 'g'),
+    new RegExp(
+      `${INICIO}(\\d{1,2})(:|\\s?h\\s?|[.,])(\\d{2})(?!\\d)(?:\\s?(am|pm)\\b|\\b|(?=${HORA}(?![a-z\\d])))`,
+      'g',
+    ),
   )) {
     const [tudo, a, sinal, b, periodo] = m;
     const decimal = sinal === '.' || sinal === ',';

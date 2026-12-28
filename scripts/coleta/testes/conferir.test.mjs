@@ -155,6 +155,8 @@ test('horas: formas diferentes da mesma hora são iguais', () => {
     '0800-2000',
     '8–20h',
     '8,00 – 20,00 h',
+    'od 08,00 do 20,00h',
+    '8:00h-20:00h',
   ]) {
     bate('Todos os dias, 8h', trecho);
   }
@@ -173,6 +175,7 @@ test('horas: hora diferente, preço e data não servem de prova', () => {
   falta('8h', 'open 8 PM', ['8h']);
   falta('8h', 'ulaznica 8 €', ['8h']);
   falta('8h', 'ulaznica 8,00 EUR', ['8h']);
+  falta('Todos os dias, 8h às 21h', 'od 08,00 do 20,00h', ['21h']);
   falta('15h', 'objavljeno 15.05.2026.', ['15h']);
   falta('20h', 'open 8 AM', ['20h']);
 });
