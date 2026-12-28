@@ -70,7 +70,7 @@ As horas são sugestões. Saia às 8h30 e faça a joia de manhã. A exceção é
 
 Reserve o mesmo tempo para voltar: é uma margem nossa, não um tempo medido. Jante na cidade de onde saiu; de Sveti Stefan, volte a Budva.
 
-De maio a outubro, só o museu naval depende do dia: abre de terça a sábado, das 9h às 17h. Nos outros, passeie pela marina. O Kole abre todos os dias, das 7h à meia-noite, e o Or'O, das 8h à 1h. Nas outras cidades da tabela, não temos restaurante com horário conferido. (Dezembro de 2026.)
+De maio a outubro, só o museu naval depende do dia: abre de terça a sábado, das 9h às 17h. Nos outros, passeie pela marina. O Kole abre todos os dias, das 7h à meia-noite, e o Or'O, das 8h à 1h. Nas outras cidades da tabela, nenhum restaurante tem horário conferido. (Dezembro de 2026.)
 
 ## 1. Salinas de Tivat
 
@@ -96,7 +96,7 @@ São 11 km desde Herceg Novi, por estrada estreita e com vaga incerta. As casas 
 
 São 730 metros e 513 degraus de pedra, do mosteiro Praskvica a um mirante sobre Sveti Stefan. A tradição atribui a obra, de dez anos, a Jegor Stroganov, um monge russo de um braço só.
 
-A subida leva de 15 a 20 minutos, segundo o padre do mosteiro. Antes, há 1,4 km da praia até lá. Os mapas discordam sobre o ponto: pergunte no mosteiro onde o caminho começa. Cubra ombros e joelhos.
+A subida leva de 15 a 20 minutos, segundo o padre do mosteiro. Antes, há 1,4 km da praia até lá. Pergunte ali onde o caminho começa: os mapas discordam. Cubra ombros e joelhos.
 
 - **Se chover:** não suba. Troque pelo Museu da Cidade de Budva, que fecha aos domingos.
 - **Para quem anda pouco:** pule. Não há garantia de corrimão, e a vista da praia é gratuita.
@@ -118,7 +118,7 @@ Não entre em porão, passagem ou casa sem convite. O censo de 2023 contou 42 mo
 
 A família Crnojević governou desta fortaleza até 1478. Restam as muralhas e a igreja de São Jorge, num morro junto ao pântano do lago Skadar.
 
-O fim da estrada é ruim, e o último trecho é a pé, sem serviços. Use calça comprida e calçado firme. É a primeira que cortaríamos no verão: o mato cobre parte da ruína e há mosquitos. Prefira maio ou o fim de abril, quando o museu de Cetinje já abre todos os dias.
+O fim da estrada é ruim, o último trecho é a pé e não há serviços. Use calça comprida e calçado firme. É a primeira que cortaríamos no verão: o mato cobre parte da ruína e há mosquitos. Prefira maio ou o fim de abril, quando o museu de Cetinje já abre todos os dias.
 
 - **Se chover:** fique no Museu do Rei Nicolau, em Cetinje, por € 8 (dezembro de 2026).
 - **Para quem anda pouco:** pule. Não confirmamos a distância a pé.
@@ -130,11 +130,11 @@ Cerca de 300 túmulos de pedra dos séculos XIV e XV ficam num campo aberto, ao 
 Fica a uns 7 km de Žabljak. Vá de carro ou táxi. Não suba nem se apoie nas pedras.
 
 - **Se chover:** adie. Não temos passeio coberto conferido em Žabljak.
-- **Para quem anda pouco:** serve bem: o terreno é suave.
+- **Para quem anda pouco:** serve, o terreno é suave.
 
 ## Fora da temporada
 
-- **Dezembro a fevereiro:** deixe para outra época. Nas aldeias, no caminho de Jegor e na fortaleza, o problema é a pedra molhada. Em Bare Žugića é a neve, possível de novembro a abril.
+- **Dezembro a fevereiro:** deixe para outra época. Nas aldeias, no caminho e na fortaleza, há pedra molhada. Em Bare Žugića é a neve, possível de novembro a abril.
 - **Julho e agosto:** no litoral, vá cedo. Bare Žugića está na melhor época.
 - **Museus:** o naval fecha de 1º de dezembro a 1º de março. O do Rei Nicolau abre todos os dias, das 9h às 17h, de 15 de abril a 15 de novembro; depois, só de segunda a sexta, das 9h às 15h. (Dezembro de 2026.)
 
