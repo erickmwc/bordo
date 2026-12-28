@@ -1,6 +1,6 @@
 # Etapa 5: coletar o resto
 
-**Modelo:** o vencedor da etapa 4. **Esforço:** baixo no Haiku; médio no Sonnet.
+**Modelo:** Sonnet, decidido na etapa 4 (`data/coleta/ME/piloto/RESULTADO.md`). **Esforço:** médio.
 
 **Uma conversa por região.** O pedido do dono diz qual: `baia-de-kotor`, `budva-litoral`, `cetinje-lovcen-skadar` ou `durmitor-tara`.
 
@@ -17,7 +17,7 @@
 
 Copiar os fatos dos lugares da sua região para `data/coleta/ME/fatos/<regionId>.json`.
 
-Na `baia-de-kotor`, comece copiando o que está em `data/coleta/ME/piloto/gabarito.json` e colete só os lugares que faltam.
+Na `baia-de-kotor`, comece copiando o que está em `data/coleta/ME/piloto/gabarito.json` e colete só os lugares que faltam. O horário de `kotor-muralhas` está certo, mas o programa pode reprová-lo por não ler `20,00h`: não mexa nele.
 
 Para baixar as páginas: `pnpm coleta:baixar ME --regiao <regionId>`. Se a região tiver mais de 10 lugares, faça em grupos de até 10 e salve ao fim de cada um.
 
@@ -42,6 +42,16 @@ Moldes de horário:
 - `Terça a domingo, 9h às 17h; fechado às segundas`
 - `Abril a outubro, todos os dias, 8h às 20h; novembro a março, fechado`
 - `Abril a outubro, terça a domingo, 9h às 17h; novembro a março, segunda a sexta, 9h às 15h`
+
+## Dúvidas que apareceram no piloto
+
+- **`funcionando`:** `sim` quando a página oficial diz que está aberto ou publica o horário atual. `temporada` quando fecha parte do ano ou está fechado com previsão de volta. `não` quando fechou sem previsão de volta. Aviso ou notícia de ano antigo não prova que está aberto hoje: deixe vazio e escreva em `observacoes`.
+- **`horario`:** inclua toda exceção de dia da semana que a página trouxer. `9AM - 6PM (from 10:30am on Tuesday)` vira `Quarta a segunda, 9h às 18h; terça, 10h30 às 18h`. O programa não percebe quando falta a exceção.
+- **`precoAdulto`:** em restaurante, vale o preço médio por pessoa que a própria casa informa, como `15-30`. Ingresso combinado com outro lugar não entra: vai em `observacoes`.
+- **`endereco`:** sem rua e número, vale a localização que a página descreve, como o portão, o rio ao lado ou o nome do palácio. Nome solto, como `Station Kotor`, não vale. Endereço do escritório de quem administra também não.
+- **`reserva`:** bilhete vendido na bilheteria, na hora, é `não precisa`. Só um botão de reservar não diz nada: deixe vazio.
+- **`acesso`:** leia também os textos de história. Uma escada citada ali conta, se for caminho do visitante.
+- **Hora que o programa não lê**, como `20,00h`: se ele reprovar só por isso, deixe `horario` vazio e escreva o horário completo em `observacoes`, com o endereço da página.
 
 ## Cinco regras
 
