@@ -1,0 +1,97 @@
+{
+  "pais": "CV",
+  "decididoEm": "2026-12-28",
+  "nota": "Quando houver conflito, vale nesta ordem: decisão, conferência, fato coletado. Os horários e preços vazios continuam vazios.",
+  "decisoes": [
+    {
+      "slug": "cidade-velha-convento-de-sao-francisco",
+      "campo": "historia",
+      "decisao": null,
+      "motivo": "1642 vem de uma página de caminhadas e 1657 da Wikipédia; nenhuma cita documento. O instituto do patrimônio não foi achado com data.",
+      "url": "https://en.wikipedia.org/wiki/Cidade_Velha",
+      "aviso": "Convento do século XVII, hoje em ruínas."
+    },
+    {
+      "slug": "sao-lourenco-dos-orgaos-pico-da-antonia",
+      "campo": "oQueSeVe",
+      "decisao": "Com cerca de 1.390 metros, é o ponto mais alto de Santiago.",
+      "motivo": "1.392 e 1.394 metros são diferença de medição; o número redondo serve ao viajante.",
+      "url": "https://www.keybiodiversityareas.org/site/factsheet/6140"
+    },
+    {
+      "slug": "mindelo-mercado-municipal",
+      "campo": "historia",
+      "decisao": null,
+      "motivo": "1784, 1878 e 1930 aparecem em fontes diferentes, e nenhuma é da prefeitura. Pode haver um prédio antigo refeito, mas isso é suposição.",
+      "url": "https://www.buala.org/pt/cidade/arquitetura-mindelense-um-patrimonio-ameacado-pelo-abandono",
+      "aviso": "Não dar data de construção."
+    },
+    {
+      "slug": "sal-rei-museu-dos-naufragos",
+      "campo": "horario",
+      "decisao": "Segunda a quinta e sábado, das 9h às 12h30; sexta, das 9h às 12h30 e das 18h30 às 23h; fechado aos domingos",
+      "motivo": "É o horário do site do museu. O guia que fala em 9h15 e fechamento às terças é particular.",
+      "url": "https://www.museudosnaufragos.com/pt/"
+    },
+    {
+      "slug": "praia-museu-de-arqueologia",
+      "campo": "endereco",
+      "decisao": "Temporariamente no Palácio da Cultura Ildo Lobo, Plateau, Praia",
+      "motivo": "Aviso na página oficial do museu, sem data. Os guias particulares ainda dão o prédio antigo.",
+      "url": "https://ipc.cv/en/museus/museu-de-arqueologia/",
+      "aviso": "O museu pode voltar ao prédio antigo: confirme o endereço antes de ir."
+    },
+    {
+      "slug": "mindelo-nucleo-museologico-cesaria-evora",
+      "campo": "funcionando",
+      "decisao": "sim",
+      "motivo": "O museu novo, na casa da cantora, ainda não tem data de abertura que eu tenha achado.",
+      "url": "https://ipc.cv/en/museus/nucleo-museologico-cesaria-evora/",
+      "aviso": "O acervo vai mudar para a Casa Cesária Évora quando ela ficar pronta: confirme o endereço."
+    },
+    {
+      "slug": "praia-festival-da-gamboa",
+      "campo": "funcionando",
+      "decisao": "temporada",
+      "motivo": "O costume é maio, mas a edição de 2026 foi em junho por causa das eleições.",
+      "url": "https://expressodasilhas.cv/cultura/2026/06/23/camara-da-praia-ja-divulgou-o-cartaz-da-32-edicao-do-festival-da-gamboa/103324",
+      "aviso": "Só compre passagem depois de ver a data do ano."
+    },
+    {
+      "slug": "porto-novo-alto-mira",
+      "campo": "acesso",
+      "decisao": null,
+      "motivo": "A estrada foi cortada por deslizamentos em agosto de 2025 e a área é de risco. O lugar fica, sem sugestão automática.",
+      "url": "https://www.rtp.pt/noticias/mundo/chuvas-provocam-nova-derrocada-e-cortam-estrada-na-ilha-cabo-verdiana-de-santo-antao_n1675633",
+      "aviso": "Evite na época de chuva, de agosto a outubro, e pergunte em Porto Novo se a estrada está aberta."
+    },
+    {
+      "slug": "maio-monte-batalha",
+      "campo": "lugar",
+      "decisao": "sai do guia",
+      "motivo": "As fontes só dão a altura e a área sem vegetação ao redor. Nenhuma descreve trilha, mirante ou acesso; o Monte Penoso cumpre melhor o papel.",
+      "url": "https://en.wikipedia.org/wiki/Monte_Batalha"
+    },
+    {
+      "slug": "maio-terras-salgadas",
+      "campo": "lugar",
+      "decisao": "sai do guia",
+      "motivo": "É a mesma área das dunas do Morrinho e da praia de Santana. Fica como parte daquele lugar.",
+      "url": "https://en.wikipedia.org/wiki/Terras_Salgadas"
+    },
+    {
+      "slug": "sal-morrinho-de-acucar",
+      "campo": "lugar",
+      "decisao": "sai do guia",
+      "motivo": "É uma colina pequena no meio da planície. As fontes só citam o decreto de proteção, sem trilha nem o que fazer ali.",
+      "url": "https://en.wikipedia.org/wiki/Morrinho_de_Açúcar"
+    },
+    {
+      "slug": "boa-vista-monte-santo-antonio",
+      "campo": "lugar",
+      "decisao": "sai do guia",
+      "motivo": "Nenhuma fonte descreve subida, trilha ou mirante, o mesmo motivo que já tirou a Rocha Estância.",
+      "url": "https://en.wikipedia.org/wiki/Monte_Santo_António"
+    }
+  ]
+}
