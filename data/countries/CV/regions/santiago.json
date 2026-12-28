@@ -1,0 +1,3966 @@
+{
+ "schemaVersion": "bordo-country-master-v2",
+ "part": "region_places",
+ "countryCode": "CV",
+ "checkedAt": "2026-12-28",
+ "regionId": "santiago",
+ "places": [
+  {
+   "slug": "cidade-velha-centro-historico",
+   "name": "Cidade Velha (centro histórico da Ribeira Grande)",
+   "localName": "Cidade Velha",
+   "regionId": "santiago",
+   "city": "Cidade Velha",
+   "baseCity": "Praia",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 10.6,
+   "category": "village",
+   "isUnesco": true,
+   "lat": 14.916,
+   "lng": -23.606,
+   "address": null,
+   "wikipediaTitle": "Cidade Velha",
+   "wikipediaLang": "en",
+   "commonsSearchQuery": "Cidade Velha",
+   "gem": null,
+   "summary": "Primeira capital do arquipélago, fundada em 1462 por comerciantes portugueses e hoje Patrimônio Mundial da Unesco. Igrejas, ruínas, pelourinho e forte ficam na mesma vila.",
+   "practicalTips": "Faça base na Praia e reserve meio dia. O passeio pela parte baixa é curto e plano; o forte fica no alto.",
+   "scores": {
+    "historyAndCulture": 10,
+    "museums": 1,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 3,
+    "architectureAndTowns": 8,
+    "foodAndCoffee": 4,
+    "adventureAndSports": 1,
+    "relaxAndSlow": 7,
+    "nightlifeAndVibe": 3,
+    "iconicMustSee": 10,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     11,
+     12
+    ],
+    "okMonths": [
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {
+     "summer": "calor; chuva mais provável a partir de agosto",
+     "autumn": "setembro e outubro ainda podem ter chuva",
+     "winter": "época seca, com vento",
+     "spring": "época seca"
+    }
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 8,
+    "couple": 8,
+    "familyKids": 8,
+    "seniors": 8,
+    "budgetTier": "free",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 150,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "medium",
+    "estimatedCost": null,
+    "currency": "CVE",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": [
+     "cidade-velha-pelourinho",
+     "cidade-velha-rua-banana",
+     "cidade-velha-forte-real-de-sao-filipe"
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cidade_Velha",
+    "https://forbesafricalusofona.com/?p=67558",
+    "https://whc.unesco.org/en/list/1310/"
+   ],
+   "checkedAt": "2026-12-28",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "cidade-velha-forte-real-de-sao-filipe",
+   "name": "Forte Real de São Filipe",
+   "localName": "Fortaleza Real de São Filipe",
+   "regionId": "santiago",
+   "city": "Cidade Velha",
+   "baseCity": "Praia",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 10.2,
+   "category": "monument",
+   "isUnesco": true,
+   "lat": 14.916,
+   "lng": -23.6019,
+   "address": null,
+   "wikipediaTitle": "Forte Real de São Filipe",
+   "wikipediaLang": "en",
+   "commonsSearchQuery": "Fortaleza Real de São Filipe",
+   "gem": null,
+   "summary": "Fortaleza num planalto acima da Cidade Velha, a 120 metros do nível do mar. O instituto do patrimônio a chama de primeira e mais importante fortificação do arquipélago.",
+   "practicalTips": "Fica acima do centro, então suba de carro ou a pé com calma. Há pouca sombra: leve água e chapéu.",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 1,
+    "panoramicsAndPhoto": 8,
+    "natureAndOutdoors": 1,
+    "architectureAndTowns": 7,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 2,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 8,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     11,
+     12
+    ],
+    "okMonths": [
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {
+     "summer": "calor; chuva mais provável a partir de agosto",
+     "autumn": "setembro e outubro ainda podem ter chuva",
+     "winter": "época seca, com vento",
+     "spring": "época seca"
+    }
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 8,
+    "couple": 8,
+    "familyKids": 8,
+    "seniors": 6,
+    "budgetTier": "free",
+    "physicalEffort": 3,
+    "needsCar": false,
+    "publicTransportAccess": "walking",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 45,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "CVE",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": [
+     "cidade-velha-centro-historico"
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Forte_Real_de_São_Filipe",
+    "https://ipc.cv/en/monumento-e-sitio/forte-real-de-sao-filipe/",
+    "https://whc.unesco.org/en/list/1310/"
+   ],
+   "checkedAt": "2026-12-28",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "cidade-velha-igreja-nossa-senhora-do-rosario",
+   "name": "Igreja de Nossa Senhora do Rosário",
+   "localName": "Igreja de Nossa Senhora do Rosário",
+   "regionId": "santiago",
+   "city": "Cidade Velha",
+   "baseCity": "Praia",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 10.6,
+   "category": "church",
+   "isUnesco": true,
+   "lat": 14.9166,
+   "lng": -23.6053,
+   "address": null,
+   "wikipediaTitle": "Nossa Senhora do Rosário church (Cidade Velha)",
+   "wikipediaLang": "en",
+   "commonsSearchQuery": "Igreja de Nossa Senhora do Rosário",
+   "gem": null,
+   "summary": "Construída em 1495, é o edifício mais antigo ainda de pé na Cidade Velha. A capela lateral manuelina é um exemplo raro de gótico na África subsaariana.",
+   "practicalTips": "Visite junto com a Rua Banana, que fica perto. É igreja: fale baixo e cubra os ombros.",
+   "scores": {
+    "historyAndCulture": 7,
+    "museums": 1,
+    "panoramicsAndPhoto": 2,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 7,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 4,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     11,
+     12
+    ],
+    "okMonths": [
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {
+     "summer": "calor; chuva mais provável a partir de agosto",
+     "autumn": "setembro e outubro ainda podem ter chuva",
+     "winter": "época seca, com vento",
+     "spring": "época seca"
+    }
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 8,
+    "couple": 8,
+    "familyKids": 8,
+    "seniors": 8,
+    "budgetTier": "free",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "walking",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 30,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "CVE",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": [
+     "cidade-velha-rua-banana",
+     "cidade-velha-convento-de-sao-francisco"
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Nossa_Senhora_do_Rosário_church_(Cidade_Velha)",
+    "https://www.plataformamedia.com/2020/07/11/igreja-mais-antiga-de-cabo-verde-reabre/"
+   ],
+   "checkedAt": "2026-12-28",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "cidade-velha-pelourinho",
+   "name": "Pelourinho da Cidade Velha",
+   "localName": "Pelourinho",
+   "regionId": "santiago",
+   "city": "Cidade Velha",
+   "baseCity": "Praia",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 10.5,
+   "category": "monument",
+   "isUnesco": true,
+   "lat": 14.9151,
+   "lng": -23.6051,
+   "address": null,
+   "wikipediaTitle": "Pelourinho (Cidade Velha)",
+   "wikipediaLang": "en",
+   "commonsSearchQuery": "Pelourinho",
+   "gem": null,
+   "summary": "Coluna de mármore branco em estilo manuelino, na praça principal da antiga capital. Ali funcionava o mercado de pessoas escravizadas.",
+   "practicalTips": "Fica no meio do passeio pela vila e se vê em poucos minutos. É um bom ponto para começar a caminhada.",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 1,
+    "panoramicsAndPhoto": 5,
+    "natureAndOutdoors": 1,
+    "architectureAndTowns": 7,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 2,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     11,
+     12
+    ],
+    "okMonths": [
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {
+     "summer": "calor; chuva mais provável a partir de agosto",
+     "autumn": "setembro e outubro ainda podem ter chuva",
+     "winter": "época seca, com vento",
+     "spring": "época seca"
+    }
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 8,
+    "couple": 8,
+    "familyKids": 8,
+    "seniors": 8,
+    "budgetTier": "free",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "walking",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 20,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "CVE",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": [
+     "cidade-velha-centro-historico",
+     "cidade-velha-rua-banana"
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pelourinho_(Cidade_Velha)",
+    "https://www.routard.com/fr/guide/afrique/cap-vert/ile-de-santiago/cidade-velha"
+   ],
+   "checkedAt": "2026-12-28",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "cidade-velha-rua-banana",
+   "name": "Rua Banana",
+   "localName": "Rua Banana",
+   "regionId": "santiago",
+   "city": "Cidade Velha",
+   "baseCity": "Praia",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 10.6,
+   "category": "attraction",
+   "isUnesco": true,
+   "lat": 14.915895,
+   "lng": -23.605438,
+   "address": null,
+   "wikipediaTitle": null,
+   "wikipediaLang": null,
+   "commonsSearchQuery": "Rua Banana",
+   "gem": null,
+   "summary": "Rua curta de casas tradicionais, apresentada como a primeira urbanizada pelos portugueses nos trópicos. A vizinha Rua Carreira tem casas do mesmo tipo.",
+   "practicalTips": "Passeio a pé rápido. São casas de moradores: fotografe a rua sem invadir portas e quintais.",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 1,
+    "panoramicsAndPhoto": 5,
+    "natureAndOutdoors": 1,
+    "architectureAndTowns": 8,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 2,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     11,
+     12
+    ],
+    "okMonths": [
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {
+     "summer": "calor; chuva mais provável a partir de agosto",
+     "autumn": "setembro e outubro ainda podem ter chuva",
+     "winter": "época seca, com vento",
+     "spring": "época seca"
+    }
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 8,
+    "couple": 8,
+    "familyKids": 8,
+    "seniors": 8,
+    "budgetTier": "free",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "walking",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 20,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "CVE",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": [
+     "cidade-velha-igreja-nossa-senhora-do-rosario",
+     "cidade-velha-pelourinho"
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cidade_Velha",
+    "https://www.routard.com/fr/guide/afrique/cap-vert/ile-de-santiago/cidade-velha"
+   ],
+   "checkedAt": "2026-12-28",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "cidade-velha-se-catedral",
+   "name": "Ruínas da Sé Catedral",
+   "localName": "Sé Catedral",
+   "regionId": "santiago",
+   "city": "Cidade Velha",
+   "baseCity": "Praia",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 10.4,
+   "category": "church",
+   "isUnesco": true,
+   "lat": 14.913585,
+   "lng": -23.603939,
+   "address": null,
+   "wikipediaTitle": null,
+   "wikipediaLang": null,
+   "commonsSearchQuery": "Sé Catedral",
+   "gem": null,
+   "summary": "Ruínas da antiga catedral, cuja obra começou em 1556 e só terminou em 1705. Em 1712 ela foi saqueada por corsários e piratas, e restam as paredes.",
+   "practicalTips": "Visita ao ar livre, sem sombra. Combine com o centro histórico e o forte.",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 1,
+    "panoramicsAndPhoto": 2,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 7,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 4,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 4,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     11,
+     12
+    ],
+    "okMonths": [
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {
+     "summer": "calor; chuva mais provável a partir de agosto",
+     "autumn": "setembro e outubro ainda podem ter chuva",
+     "winter": "época seca, com vento",
+     "spring": "época seca"
+    }
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 8,
+    "couple": 8,
+    "familyKids": 8,
+    "seniors": 8,
+    "budgetTier": "free",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "walking",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 30,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "CVE",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": [
+     "cidade-velha-centro-historico",
+     "cidade-velha-forte-real-de-sao-filipe"
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cidade_Velha",
+    "https://www.barcelo.com/guia-turismo/en/cape-verde/praia-cabo-verde/things-to-do/cidade-velha/"
+   ],
+   "checkedAt": "2026-12-28",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "cidade-velha-convento-de-sao-francisco",
+   "name": "Convento de São Francisco",
+   "localName": "Convento de São Francisco",
+   "regionId": "santiago",
+   "city": "Cidade Velha",
+   "baseCity": "Praia",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 10.5,
+   "category": "church",
+   "isUnesco": true,
+   "lat": 14.918314,
+   "lng": -23.604471,
+   "address": null,
+   "wikipediaTitle": null,
+   "wikipediaLang": null,
+   "commonsSearchQuery": "Convento de São Francisco",
+   "gem": null,
+   "summary": "Ruínas de um convento numa encosta um pouco afastada do centro. É uma pausa tranquila para quem já viu o principal da Cidade Velha.",
+   "practicalTips": "Há um trecho a pé em subida leve a partir do centro. Use calçado fechado. Convento do século XVII, hoje em ruínas.",
+   "scores": {
+    "historyAndCulture": 7,
+    "museums": 1,
+    "panoramicsAndPhoto": 2,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 7,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 4,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 4,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     11,
+     12
+    ],
+    "okMonths": [
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {
+     "summer": "calor; chuva mais provável a partir de agosto",
+     "autumn": "setembro e outubro ainda podem ter chuva",
+     "winter": "época seca, com vento",
+     "spring": "época seca"
+    }
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 8,
+    "couple": 8,
+    "familyKids": 8,
+    "seniors": 6,
+    "budgetTier": "free",
+    "physicalEffort": 3,
+    "needsCar": false,
+    "publicTransportAccess": "walking",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 30,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "CVE",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": [
+     "cidade-velha-igreja-nossa-senhora-do-rosario"
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cidade_Velha"
+   ],
+   "checkedAt": "2026-12-28",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "praia-plateau",
+   "name": "Plateau, centro histórico da Praia",
+   "localName": "Plateau",
+   "regionId": "santiago",
+   "city": "Praia",
+   "baseCity": "Praia",
+   "isOutsideBaseCity": false,
+   "category": "attraction",
+   "isUnesco": false,
+   "lat": 14.9199,
+   "lng": -23.5071,
+   "address": null,
+   "wikipediaTitle": "Plateau (Praia)",
+   "wikipediaLang": "en",
+   "commonsSearchQuery": "Plateau",
+   "gem": null,
+   "summary": "Centro histórico da capital, no alto de um planalto, com o traçado urbano do início do século XIX. Palácio presidencial, catedral, câmara e museus ficam no mesmo bairro.",
+   "practicalTips": "Faça tudo a pé e reserve uma manhã. Cuide dos pertences nas ruas movimentadas.",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 3,
+    "panoramicsAndPhoto": 5,
+    "natureAndOutdoors": 1,
+    "architectureAndTowns": 8,
+    "foodAndCoffee": 6,
+    "adventureAndSports": 1,
+    "relaxAndSlow": 4,
+    "nightlifeAndVibe": 5,
+    "iconicMustSee": 8,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     11,
+     12
+    ],
+    "okMonths": [
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {
+     "summer": "calor; chuva mais provável a partir de agosto",
+     "autumn": "setembro e outubro ainda podem ter chuva",
+     "winter": "época seca, com vento",
+     "spring": "época seca"
+    }
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 8,
+    "couple": 8,
+    "familyKids": 8,
+    "seniors": 8,
+    "budgetTier": "free",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "walking",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 150,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "CVE",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": [
+     "praia-praca-alexandre-albuquerque",
+     "praia-mercado-municipal",
+     "praia-museu-etnografico"
+    ]
+   },
+   "sources": [
+    "https://whc.unesco.org/en/tentativelists/6103/",
+    "https://en.wikipedia.org/wiki/Plateau_(Praia)"
+   ],
+   "checkedAt": "2026-12-28",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "praia-praca-alexandre-albuquerque",
+   "name": "Praça Alexandre Albuquerque",
+   "localName": "Praça Alexandre Albuquerque",
+   "regionId": "santiago",
+   "city": "Praia",
+   "baseCity": "Praia",
+   "isOutsideBaseCity": false,
+   "category": "attraction",
+   "isUnesco": false,
+   "lat": 14.9177,
+   "lng": -23.5091,
+   "address": null,
+   "wikipediaTitle": "Praça Alexandre Albuquerque",
+   "wikipediaLang": "en",
+   "commonsSearchQuery": "Praça Alexandre Albuquerque",
+   "gem": null,
+   "summary": "Praça principal do Plateau, antes chamada Praça do Pelourinho. Ganhou o nome atual em 1876, em homenagem a um governador português.",
+   "practicalTips": "Boa para sentar e descansar entre uma visita e outra.",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 1,
+    "panoramicsAndPhoto": 5,
+    "natureAndOutdoors": 1,
+    "architectureAndTowns": 6,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 6,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     11,
+     12
+    ],
+    "okMonths": [
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {
+     "summer": "calor; chuva mais provável a partir de agosto",
+     "autumn": "setembro e outubro ainda podem ter chuva",
+     "winter": "época seca, com vento",
+     "spring": "época seca"
+    }
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 8,
+    "couple": 8,
+    "familyKids": 8,
+    "seniors": 8,
+    "budgetTier": "free",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "walking",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 30,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "CVE",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": [
+     "praia-plateau",
+     "praia-pro-catedral-nossa-senhora-da-graca"
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Praça_Alexandre_Albuquerque",
+    "https://www.komoot.com/highlight/630891"
+   ],
+   "checkedAt": "2026-12-28",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "praia-museu-etnografico",
+   "name": "Museu Etnográfico da Praia",
+   "localName": "Museu Etnográfico da Praia",
+   "regionId": "santiago",
+   "city": "Praia",
+   "baseCity": "Praia",
+   "isOutsideBaseCity": false,
+   "category": "museum",
+   "isUnesco": false,
+   "lat": 14.9208,
+   "lng": -23.5072,
+   "address": "45 Rua 5 de Julho, Plateau, Praia",
+   "wikipediaTitle": "Museu Etnográfico da Praia",
+   "wikipediaLang": "en",
+   "commonsSearchQuery": "Museu Etnográfico da Praia",
+   "gem": null,
+   "summary": "Museu num prédio do século XIX, aberto em 1997, sobre o cotidiano e as atividades tradicionais das ilhas. Entre as peças há tecidos, como o panu di téra.",
+   "practicalTips": "Fica no Plateau, a pé das praças. Vá de manhã se for sábado. Em dezembro de 2026, o ingresso de adulto era de 200 escudos.",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 8,
+    "panoramicsAndPhoto": 1,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 4,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 4,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     11,
+     12
+    ],
+    "okMonths": [
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {
+     "summer": "calor; chuva mais provável a partir de agosto",
+     "autumn": "setembro e outubro ainda podem ter chuva",
+     "winter": "época seca, com vento",
+     "spring": "época seca"
+    }
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 8,
+    "couple": 8,
+    "familyKids": 8,
+    "seniors": 9,
+    "budgetTier": "low",
+    "physicalEffort": 1,
+    "needsCar": false,
+    "publicTransportAccess": "walking",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 60,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": "200",
+    "currency": "CVE",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Terça a sexta, 9h às 17h; sábado, 9h às 13h; fechado aos domingos, segundas e feriados",
+    "pairWellWithSlugs": [
+     "praia-plateau"
+    ]
+   },
+   "sources": [
+    "https://forbesafricalusofona.com/?p=161217",
+    "https://ipc.cv/en/museus/museu-etnografico-da-praia/",
+    "https://en.wikipedia.org/wiki/Museu_Etnográfico_da_Praia",
+    "https://www.barcelo.com/guia-turismo/en/cape-verde/praia-cabo-verde/things-to-do/museums-in-praia/",
+    "https://whc.unesco.org/en/tentativelists/6103/"
+   ],
+   "checkedAt": "2026-12-28",
+   "verification": "conferido"
+  },
+  {
+   "slug": "praia-museu-de-arqueologia",
+   "name": "Museu de Arqueologia",
+   "localName": "Museu de Arqueologia",
+   "regionId": "santiago",
+   "city": "Praia",
+   "baseCity": "Praia",
+   "isOutsideBaseCity": false,
+   "category": "museum",
+   "isUnesco": false,
+   "lat": 14.91813,
+   "lng": -23.50948,
+   "address": "Temporariamente no Palácio da Cultura Ildo Lobo, Plateau, Praia",
+   "wikipediaTitle": null,
+   "wikipediaLang": null,
+   "commonsSearchQuery": "Museu de Arqueologia",
+   "gem": null,
+   "summary": "Museu aberto em 2008 com objetos tirados de naufrágios no arquipélago: moedas, candelabros, relógios, sextantes e cerâmicas. É também onde se inventariam achados arqueológicos do país.",
+   "practicalTips": "Está no Plateau, a pé das outras visitas. Em dezembro de 2026, o ingresso de adulto era de 200 escudos. O museu pode voltar ao prédio antigo: confirme o endereço antes de ir.",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 8,
+    "panoramicsAndPhoto": 1,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 4,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 4,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     11,
+     12
+    ],
+    "okMonths": [
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {
+     "summer": "calor; chuva mais provável a partir de agosto",
+     "autumn": "setembro e outubro ainda podem ter chuva",
+     "winter": "época seca, com vento",
+     "spring": "época seca"
+    }
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 8,
+    "couple": 8,
+    "familyKids": 8,
+    "seniors": 9,
+    "budgetTier": "low",
+    "physicalEffort": 1,
+    "needsCar": false,
+    "publicTransportAccess": "walking",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 60,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": "200",
+    "currency": "CVE",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Terça a sexta, 9h às 17h; sábado, 9h às 13h; fechado aos domingos, segundas e feriados",
+    "pairWellWithSlugs": [
+     "praia-plateau"
+    ]
+   },
+   "sources": [
+    "https://ipc.cv/en/museus/museu-de-arqueologia/",
+    "https://www.barcelo.com/guia-turismo/en/cape-verde/praia-cabo-verde/things-to-do/museums-in-praia/",
+    "https://caboverde.un.org/pt/node/271528"
+   ],
+   "checkedAt": "2026-12-28",
+   "verification": "conferido"
+  },
+  {
+   "slug": "praia-sala-museu-amilcar-cabral",
+   "name": "Sala-Museu Amílcar Cabral",
+   "localName": "Sala-Museu Amílcar Cabral",
+   "regionId": "santiago",
+   "city": "Praia",
+   "baseCity": "Praia",
+   "isOutsideBaseCity": false,
+   "category": "museum",
+   "isUnesco": false,
+   "lat": 14.9172137,
+   "lng": -23.5080866,
+   "address": null,
+   "wikipediaTitle": null,
+   "wikipediaLang": null,
+   "commonsSearchQuery": "Sala-Museu Amílcar Cabral",
+   "gem": null,
+   "summary": "Pequena sala com documentos, fotografias e objetos pessoais de Amílcar Cabral, líder da independência.",
+   "practicalTips": "Visita curta, fácil de encaixar no passeio pelo Plateau. Confira se está aberta antes de ir.",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 8,
+    "panoramicsAndPhoto": 1,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 4,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 4,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 4,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     11,
+     12
+    ],
+    "okMonths": [
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {
+     "summer": "calor; chuva mais provável a partir de agosto",
+     "autumn": "setembro e outubro ainda podem ter chuva",
+     "winter": "época seca, com vento",
+     "spring": "época seca"
+    }
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 8,
+    "couple": 8,
+    "familyKids": 8,
+    "seniors": 9,
+    "budgetTier": "low",
+    "physicalEffort": 1,
+    "needsCar": false,
+    "publicTransportAccess": "walking",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 30,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "CVE",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": [
+     "praia-plateau"
+    ]
+   },
+   "sources": [
+    "https://www.barcelo.com/guia-turismo/en/cape-verde/praia-cabo-verde/things-to-do/museums-in-praia/"
+   ],
+   "checkedAt": "2026-12-28",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "praia-mercado-municipal",
+   "name": "Mercado Municipal da Praia",
+   "localName": "Mercado Municipal da Praia",
+   "regionId": "santiago",
+   "city": "Praia",
+   "baseCity": "Praia",
+   "isOutsideBaseCity": false,
+   "category": "experience",
+   "isUnesco": false,
+   "lat": 14.9188352,
+   "lng": -23.5086457,
+   "address": null,
+   "wikipediaTitle": null,
+   "wikipediaLang": null,
+   "commonsSearchQuery": "Mercado Municipal da Praia",
+   "gem": null,
+   "summary": "Mercado do Plateau, barulhento e cheio de frutas e legumes do interior da ilha. Tem uma parte de comida pronta, para comer nas mesas ou levar.",
+   "practicalTips": "Vá de manhã. Leve dinheiro trocado e peça antes de fotografar quem vende.",
+   "scores": {
+    "historyAndCulture": 4,
+    "museums": 0,
+    "panoramicsAndPhoto": 2,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 2,
+    "foodAndCoffee": 8,
+    "adventureAndSports": 1,
+    "relaxAndSlow": 2,
+    "nightlifeAndVibe": 4,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     11,
+     12
+    ],
+    "okMonths": [
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {
+     "summer": "calor; chuva mais provável a partir de agosto",
+     "autumn": "setembro e outubro ainda podem ter chuva",
+     "winter": "época seca, com vento",
+     "spring": "época seca"
+    }
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 8,
+    "couple": 8,
+    "familyKids": 8,
+    "seniors": 8,
+    "budgetTier": "free",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "walking",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 60,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "CVE",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": [
+     "praia-plateau",
+     "praia-mercado-de-sucupira"
+    ]
+   },
+   "sources": [
+    "https://expressodasilhas.cv/topico/mercado-do-plateau",
+    "https://www.barcelo.com/guia-turismo/en/cape-verde/praia-cabo-verde/things-to-do/restaurants-and-markets-praia/"
+   ],
+   "checkedAt": "2026-12-28",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "praia-mercado-de-sucupira",
+   "name": "Mercado de Sucupira",
+   "localName": "Sucupira",
+   "regionId": "santiago",
+   "city": "Praia",
+   "baseCity": "Praia",
+   "isOutsideBaseCity": false,
+   "category": "experience",
+   "isUnesco": false,
+   "lat": 14.922586,
+   "lng": -23.5096357,
+   "address": null,
+   "wikipediaTitle": null,
+   "wikipediaLang": null,
+   "commonsSearchQuery": "Sucupira",
+   "gem": null,
+   "summary": "A grande feira da capital, com dezenas de barracas e todo tipo de mercadoria. É descrito como o maior mercado da Praia.",
+   "practicalTips": "Vá de manhã, com pouco dinheiro no bolso e atenção à bolsa. Há muita gente e pouco espaço.",
+   "scores": {
+    "historyAndCulture": 4,
+    "museums": 0,
+    "panoramicsAndPhoto": 2,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 2,
+    "foodAndCoffee": 6,
+    "adventureAndSports": 1,
+    "relaxAndSlow": 2,
+    "nightlifeAndVibe": 4,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     11,
+     12
+    ],
+    "okMonths": [
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {
+     "summer": "calor; chuva mais provável a partir de agosto",
+     "autumn": "setembro e outubro ainda podem ter chuva",
+     "winter": "época seca, com vento",
+     "spring": "época seca"
+    }
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 8,
+    "couple": 8,
+    "familyKids": 8,
+    "seniors": 8,
+    "budgetTier": "free",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "walking",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 60,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "CVE",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": [
+     "praia-plateau",
+     "praia-mercado-municipal"
+    ]
+   },
+   "sources": [
+    "https://expressodasilhas.cv/topico/sucupira",
+    "https://www.barcelo.com/guia-turismo/en/cape-verde/praia-cabo-verde/things-to-do/restaurants-and-markets-praia/",
+    "https://www.barcelo.com/guia-turismo/en/cape-verde/praia-cabo-verde/things-to-do/praia/"
+   ],
+   "checkedAt": "2026-12-28",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "praia-pro-catedral-nossa-senhora-da-graca",
+   "name": "Pró-Catedral de Nossa Senhora da Graça",
+   "localName": "Igreja de Nossa Senhora da Graça",
+   "regionId": "santiago",
+   "city": "Praia",
+   "baseCity": "Praia",
+   "isOutsideBaseCity": false,
+   "category": "church",
+   "isUnesco": false,
+   "lat": 14.9173,
+   "lng": -23.5086,
+   "address": null,
+   "wikipediaTitle": "Pro-Cathedral of Our Lady of Grace, Praia",
+   "wikipediaLang": "en",
+   "commonsSearchQuery": "Igreja de Nossa Senhora da Graça",
+   "gem": null,
+   "summary": "Igreja na praça principal do Plateau, construída entre 1894 e 1902.",
+   "practicalTips": "Fica ao lado da praça, no caminho do passeio. Respeite os horários de missa.",
+   "scores": {
+    "historyAndCulture": 7,
+    "museums": 1,
+    "panoramicsAndPhoto": 2,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 7,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 4,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 4,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     11,
+     12
+    ],
+    "okMonths": [
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {
+     "summer": "calor; chuva mais provável a partir de agosto",
+     "autumn": "setembro e outubro ainda podem ter chuva",
+     "winter": "época seca, com vento",
+     "spring": "época seca"
+    }
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 8,
+    "couple": 8,
+    "familyKids": 8,
+    "seniors": 8,
+    "budgetTier": "free",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "walking",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 20,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "CVE",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": [
+     "praia-praca-alexandre-albuquerque"
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pro-Cathedral_of_Our_Lady_of_Grace,_Praia"
+   ],
+   "checkedAt": "2026-12-28",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "praia-palacio-presidencial",
+   "name": "Palácio Presidencial",
+   "localName": "Palácio do Presidente da República",
+   "regionId": "santiago",
+   "city": "Praia",
+   "baseCity": "Praia",
+   "isOutsideBaseCity": false,
+   "category": "monument",
+   "isUnesco": false,
+   "lat": 14.9164,
+   "lng": -23.5092,
+   "address": null,
+   "wikipediaTitle": "Presidential Palace of Cape Verde",
+   "wikipediaLang": "en",
+   "commonsSearchQuery": "Palácio do Presidente da República",
+   "gem": null,
+   "summary": "Palácio neoclássico erguido por volta de 1894 como residência do governador português. Hoje é o palácio do presidente da República.",
+   "practicalTips": "Veja a fachada de fora: não há informação de visita ao interior. Respeite a área de segurança.",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 1,
+    "panoramicsAndPhoto": 5,
+    "natureAndOutdoors": 1,
+    "architectureAndTowns": 7,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 2,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 4,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     11,
+     12
+    ],
+    "okMonths": [
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {
+     "summer": "calor; chuva mais provável a partir de agosto",
+     "autumn": "setembro e outubro ainda podem ter chuva",
+     "winter": "época seca, com vento",
+     "spring": "época seca"
+    }
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 8,
+    "couple": 8,
+    "familyKids": 8,
+    "seniors": 8,
+    "budgetTier": "free",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "walking",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 15,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "CVE",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": [
+     "praia-monumento-diogo-gomes",
+     "praia-praca-alexandre-albuquerque"
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Presidential_Palace_of_Cape_Verde",
+    "https://www.barcelo.com/guia-turismo/en/cape-verde/praia-cabo-verde/things-to-do/praia/",
+    "https://whc.unesco.org/en/tentativelists/6103/"
+   ],
+   "checkedAt": "2026-12-28",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "praia-monumento-diogo-gomes",
+   "name": "Monumento de Diogo Gomes",
+   "localName": "Monumento de Diogo Gomes",
+   "regionId": "santiago",
+   "city": "Praia",
+   "baseCity": "Praia",
+   "isOutsideBaseCity": false,
+   "category": "viewpoint",
+   "isUnesco": false,
+   "lat": 14.9159,
+   "lng": -23.5096,
+   "address": null,
+   "wikipediaTitle": "Monumento de Diogo Gomes",
+   "wikipediaLang": "en",
+   "commonsSearchQuery": "Monumento de Diogo Gomes",
+   "gem": null,
+   "summary": "Estátua de ferro fundido feita por Joaquim Correia em 1956, na ponta sul do Plateau. Dali se vê a praia da Gamboa de cima.",
+   "practicalTips": "Parada rápida a pé a partir do palácio.",
+   "scores": {
+    "historyAndCulture": 4,
+    "museums": 0,
+    "panoramicsAndPhoto": 9,
+    "natureAndOutdoors": 2,
+    "architectureAndTowns": 1,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 2,
+    "relaxAndSlow": 6,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 4,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     11,
+     12
+    ],
+    "okMonths": [
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "high",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {
+     "summer": "calor; chuva mais provável a partir de agosto",
+     "autumn": "setembro e outubro ainda podem ter chuva",
+     "winter": "época seca, com vento",
+     "spring": "época seca"
+    }
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 8,
+    "couple": 8,
+    "familyKids": 8,
+    "seniors": 8,
+    "budgetTier": "free",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "walking",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 20,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "sunset"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "CVE",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": [
+     "praia-palacio-presidencial"
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Monumento_de_Diogo_Gomes",
+    "https://www.komoot.com/highlight/630882"
+   ],
+   "checkedAt": "2026-12-28",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "praia-farol-dona-maria-pia",
+   "name": "Farol de D. Maria Pia",
+   "localName": "Farol de D. Maria Pia",
+   "regionId": "santiago",
+   "city": "Praia",
+   "baseCity": "Praia",
+   "isOutsideBaseCity": false,
+   "category": "viewpoint",
+   "isUnesco": false,
+   "lat": 14.90042,
+   "lng": -23.50906,
+   "address": null,
+   "wikipediaTitle": "Dona Maria Pia Lighthouse",
+   "wikipediaLang": "en",
+   "commonsSearchQuery": "Farol de D. Maria Pia",
+   "gem": null,
+   "summary": "Farol construído em 1881, com torre octogonal de 21 metros. Leva o nome de Maria Pia de Saboia, então rainha de Portugal.",
+   "practicalTips": "Vá de táxi e junte com a Prainha e Quebra Canela. O fim da tarde dá a melhor luz.",
+   "scores": {
+    "historyAndCulture": 5,
+    "museums": 0,
+    "panoramicsAndPhoto": 9,
+    "natureAndOutdoors": 7,
+    "architectureAndTowns": 1,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 2,
+    "relaxAndSlow": 6,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     11,
+     12
+    ],
+    "okMonths": [
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "high",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {
+     "summer": "calor; chuva mais provável a partir de agosto",
+     "autumn": "setembro e outubro ainda podem ter chuva",
+     "winter": "época seca, com vento",
+     "spring": "época seca"
+    }
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 8,
+    "couple": 8,
+    "familyKids": 8,
+    "seniors": 8,
+    "budgetTier": "free",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "limited",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 30,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "sunset"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "CVE",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": [
+     "praia-prainha",
+     "praia-quebra-canela"
+    ]
+   },
+   "sources": [
+    "https://forbesafricalusofona.com/?p=161217",
+    "https://en.wikipedia.org/wiki/Dona_Maria_Pia_Lighthouse"
+   ],
+   "checkedAt": "2026-12-28",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "praia-quebra-canela",
+   "name": "Praia de Quebra Canela",
+   "localName": "Quebra Canela",
+   "regionId": "santiago",
+   "city": "Praia",
+   "baseCity": "Praia",
+   "isOutsideBaseCity": false,
+   "category": "park",
+   "isUnesco": false,
+   "lat": 14.9041,
+   "lng": -23.5171,
+   "address": null,
+   "wikipediaTitle": "Quebra Canela",
+   "wikipediaLang": "en",
+   "commonsSearchQuery": "Quebra Canela",
+   "gem": null,
+   "summary": "Praia urbana da capital, de areia larga, com bares e restaurantes em volta. Serve para um banho sem sair da cidade.",
+   "practicalTips": "Vá de táxi ou a pé dos bairros do sul. Não deixe nada sem vigia na areia.",
+   "scores": {
+    "historyAndCulture": 1,
+    "museums": 0,
+    "panoramicsAndPhoto": 5,
+    "natureAndOutdoors": 5,
+    "architectureAndTowns": 1,
+    "foodAndCoffee": 5,
+    "adventureAndSports": 3,
+    "relaxAndSlow": 9,
+    "nightlifeAndVibe": 5,
+    "iconicMustSee": 6,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     11,
+     12
+    ],
+    "okMonths": [
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "high",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {
+     "summer": "calor; chuva mais provável a partir de agosto",
+     "autumn": "setembro e outubro ainda podem ter chuva",
+     "winter": "época seca, com vento",
+     "spring": "época seca"
+    }
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 8,
+    "couple": 8,
+    "familyKids": 8,
+    "seniors": 8,
+    "budgetTier": "free",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 180,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "CVE",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": [
+     "praia-prainha",
+     "praia-farol-dona-maria-pia"
+    ]
+   },
+   "sources": [
+    "https://www.barcelo.com/guia-turismo/en/cape-verde/praia-cabo-verde/things-to-do/beaches-island-of-santiago/"
+   ],
+   "checkedAt": "2026-12-28",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "praia-prainha",
+   "name": "Prainha",
+   "localName": "Prainha",
+   "regionId": "santiago",
+   "city": "Praia",
+   "baseCity": "Praia",
+   "isOutsideBaseCity": false,
+   "category": "park",
+   "isUnesco": false,
+   "lat": 14.9042649,
+   "lng": -23.5115899,
+   "address": null,
+   "wikipediaTitle": "Prainha, Praia",
+   "wikipediaLang": "en",
+   "commonsSearchQuery": "Prainha",
+   "gem": null,
+   "summary": "Praia pequena de areia e água turquesa, muito perto do centro. É rasa, o que ajuda quem vai com criança.",
+   "practicalTips": "Boa para uma pausa curta, junto com o farol.",
+   "scores": {
+    "historyAndCulture": 1,
+    "museums": 0,
+    "panoramicsAndPhoto": 7,
+    "natureAndOutdoors": 8,
+    "architectureAndTowns": 1,
+    "foodAndCoffee": 2,
+    "adventureAndSports": 3,
+    "relaxAndSlow": 9,
+    "nightlifeAndVibe": 2,
+    "iconicMustSee": 4,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     11,
+     12
+    ],
+    "okMonths": [
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "high",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {
+     "summer": "calor; chuva mais provável a partir de agosto",
+     "autumn": "setembro e outubro ainda podem ter chuva",
+     "winter": "época seca, com vento",
+     "spring": "época seca"
+    }
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 8,
+    "couple": 8,
+    "familyKids": 9,
+    "seniors": 8,
+    "budgetTier": "free",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 90,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "CVE",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": [
+     "praia-farol-dona-maria-pia"
+    ]
+   },
+   "sources": [
+    "https://www.barcelo.com/guia-turismo/en/cape-verde/praia-cabo-verde/things-to-do/beaches-island-of-santiago/"
+   ],
+   "checkedAt": "2026-12-28",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "praia-festival-da-gamboa",
+   "name": "Festival da Gamboa",
+   "localName": "Festival da Gamboa",
+   "regionId": "santiago",
+   "city": "Praia",
+   "baseCity": "Praia",
+   "isOutsideBaseCity": false,
+   "category": "experience",
+   "isUnesco": false,
+   "lat": 14.9127337,
+   "lng": -23.5113015,
+   "address": null,
+   "wikipediaTitle": null,
+   "wikipediaLang": null,
+   "commonsSearchQuery": "Festival da Gamboa",
+   "gem": null,
+   "summary": "Três dias de música num recinto montado na praia da Gamboa, um dos maiores eventos musicais do país. Costuma ser em maio.",
+   "practicalTips": "Confirme a data e as regras de idade antes de programar. Em 2026 o festival foi em junho e não deixou menores entrarem. Só compre passagem depois de ver a data do ano.",
+   "scores": {
+    "historyAndCulture": 6,
+    "museums": 0,
+    "panoramicsAndPhoto": 3,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 1,
+    "foodAndCoffee": 4,
+    "adventureAndSports": 1,
+    "relaxAndSlow": 0,
+    "nightlifeAndVibe": 10,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     5
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {
+     "summer": "calor; chuva mais provável a partir de agosto",
+     "autumn": "setembro e outubro ainda podem ter chuva",
+     "winter": "época seca, com vento",
+     "spring": "época seca"
+    }
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 8,
+    "couple": 8,
+    "familyKids": 2,
+    "seniors": 6,
+    "budgetTier": "free",
+    "physicalEffort": 3,
+    "needsCar": false,
+    "publicTransportAccess": "walking",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 240,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "evening"
+    ],
+    "crowdingLevel": "high",
+    "estimatedCost": null,
+    "currency": "CVE",
+    "advanceBooking": "none",
+    "autoSuggest": false,
+    "openingPattern": "Maio, confirmar as datas antes de ir; junho a abril, fechado",
+    "pairWellWithSlugs": [
+     "praia-plateau"
+    ]
+   },
+   "sources": [
+    "https://expressodasilhas.cv/cultura/2026/06/23/camara-da-praia-ja-divulgou-o-cartaz-da-32-edicao-do-festival-da-gamboa/103324",
+    "https://expressodasilhas.cv/topico/festival-da-gamboa",
+    "https://en.wikipedia.org/wiki/Chã_de_Areia"
+   ],
+   "checkedAt": "2026-12-28",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "tarrafal-antigo-campo-de-concentracao",
+   "name": "Antigo Campo de Concentração do Tarrafal",
+   "localName": "Campo de Concentração do Tarrafal",
+   "regionId": "santiago",
+   "city": "Tarrafal",
+   "baseCity": "Tarrafal",
+   "isOutsideBaseCity": false,
+   "category": "memorial",
+   "isUnesco": false,
+   "lat": 15.2641408,
+   "lng": -23.7438685,
+   "address": null,
+   "wikipediaTitle": "Tarrafal concentration camp",
+   "wikipediaLang": "en",
+   "commonsSearchQuery": "Campo de Concentração do Tarrafal",
+   "gem": null,
+   "summary": "Prisão política criada em 1936 pelo Estado Novo português, um recinto cercado por muros de concreto. Os últimos presos saíram em 1º de maio de 1974, e hoje é museu.",
+   "practicalTips": "A visita é pesada e tem trechos ao sol entre os pavilhões. Fecha em 1º e 15 de janeiro, 1º de maio e 25 de dezembro. Em dezembro de 2026, o ingresso de adulto era de 200 escudos.",
+   "scores": {
+    "historyAndCulture": 10,
+    "museums": 8,
+    "panoramicsAndPhoto": 1,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 4,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 4,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 8,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     11,
+     12
+    ],
+    "okMonths": [
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {
+     "summer": "calor; chuva mais provável a partir de agosto",
+     "autumn": "setembro e outubro ainda podem ter chuva",
+     "winter": "época seca, com vento",
+     "spring": "época seca"
+    }
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 8,
+    "couple": 8,
+    "familyKids": 8,
+    "seniors": 8,
+    "budgetTier": "low",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 90,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": "200",
+    "currency": "CVE",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Todos os dias, 9h às 17h",
+    "pairWellWithSlugs": [
+     "tarrafal-praia-e-baia"
+    ]
+   },
+   "sources": [
+    "https://forbesafricalusofona.com/?p=161217",
+    "https://ipc.cv/en/museus/museu-da-resistencia/",
+    "https://en.wikipedia.org/wiki/Tarrafal_concentration_camp",
+    "https://whc.unesco.org/en/tentativelists/6102/"
+   ],
+   "checkedAt": "2026-12-28",
+   "verification": "conferido"
+  },
+  {
+   "slug": "tarrafal-praia-e-baia",
+   "name": "Praia e baía do Tarrafal",
+   "localName": "Baía do Tarrafal",
+   "regionId": "santiago",
+   "city": "Tarrafal",
+   "baseCity": "Tarrafal",
+   "isOutsideBaseCity": false,
+   "category": "park",
+   "isUnesco": false,
+   "lat": 15.28128,
+   "lng": -23.75325,
+   "address": null,
+   "wikipediaTitle": "Tarrafal, Cape Verde",
+   "wikipediaLang": "en",
+   "commonsSearchQuery": "Baía do Tarrafal",
+   "gem": null,
+   "summary": "Praia de areia branca e água calma no norte de Santiago, ao pé de montanhas e ao lado da vila de pescadores. Vale uma ou duas noites.",
+   "practicalTips": "Fica longe da Praia: conte com uma viagem de estrada. No fim de semana as praias enchem; no meio da semana são mais calmas.",
+   "scores": {
+    "historyAndCulture": 1,
+    "museums": 0,
+    "panoramicsAndPhoto": 7,
+    "natureAndOutdoors": 8,
+    "architectureAndTowns": 1,
+    "foodAndCoffee": 5,
+    "adventureAndSports": 3,
+    "relaxAndSlow": 9,
+    "nightlifeAndVibe": 2,
+    "iconicMustSee": 8,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     11,
+     12
+    ],
+    "okMonths": [
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "high",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {
+     "summer": "calor; chuva mais provável a partir de agosto",
+     "autumn": "setembro e outubro ainda podem ter chuva",
+     "winter": "época seca, com vento",
+     "spring": "época seca"
+    }
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 8,
+    "couple": 8,
+    "familyKids": 9,
+    "seniors": 6,
+    "budgetTier": "free",
+    "physicalEffort": 3,
+    "needsCar": false,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 240,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "CVE",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": [
+     "tarrafal-antigo-campo-de-concentracao",
+     "serra-malagueta-parque-natural"
+    ]
+   },
+   "sources": [
+    "https://www.routard.com/fr/guide/afrique/cap-vert/ile-de-santiago/tarrafal",
+    "https://www.bradtguides.com/the-best-beaches-in-cabo-verde/"
+   ],
+   "checkedAt": "2026-12-28",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "serra-malagueta-parque-natural",
+   "name": "Parque Natural da Serra Malagueta",
+   "localName": "Serra Malagueta",
+   "regionId": "santiago",
+   "city": "Serra Malagueta",
+   "baseCity": "Assomada",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 9.2,
+   "category": "park",
+   "isUnesco": false,
+   "lat": 15.17944,
+   "lng": -23.67222,
+   "address": null,
+   "wikipediaTitle": "Serra Malagueta",
+   "wikipediaLang": "en",
+   "commonsSearchQuery": "Serra Malagueta",
+   "gem": null,
+   "summary": "Parque criado em 2005 na serra do norte da ilha, com 774 hectares. Tem 124 espécies de plantas, 14 delas só encontradas ali, e vista para o litoral.",
+   "practicalTips": "Dá para só parar no mirante ou fazer trilha com guia. A entrada é paga na chegada, mas o valor não foi achado. No alto faz mais frio que na costa.",
+   "scores": {
+    "historyAndCulture": 2,
+    "museums": 0,
+    "panoramicsAndPhoto": 8,
+    "natureAndOutdoors": 9,
+    "architectureAndTowns": 0,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 4,
+    "relaxAndSlow": 6,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     11,
+     12
+    ],
+    "okMonths": [
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "high",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {
+     "summer": "calor; chuva mais provável a partir de agosto",
+     "autumn": "setembro e outubro ainda podem ter chuva",
+     "winter": "época seca, com vento",
+     "spring": "época seca"
+    }
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 8,
+    "couple": 8,
+    "familyKids": 6,
+    "seniors": 5,
+    "budgetTier": "free",
+    "physicalEffort": 4,
+    "needsCar": true,
+    "publicTransportAccess": "limited",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 150,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "CVE",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": [
+     "tarrafal-praia-e-baia",
+     "assomada-mercado"
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Serra_Malagueta",
+    "https://www.barcelo.com/guia-turismo/en/cape-verde/praia-cabo-verde/things-to-do/serra-malagueta/"
+   ],
+   "checkedAt": "2026-12-28",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "assomada-mercado",
+   "name": "Mercado de Assomada",
+   "localName": "Mercado de Assomada",
+   "regionId": "santiago",
+   "city": "Assomada",
+   "baseCity": "Assomada",
+   "isOutsideBaseCity": false,
+   "category": "experience",
+   "isUnesco": false,
+   "lat": 15.0965965,
+   "lng": -23.6679654,
+   "address": null,
+   "wikipediaTitle": "Assomada",
+   "wikipediaLang": "en",
+   "commonsSearchQuery": "Mercado de Assomada",
+   "gem": null,
+   "summary": "Mercado fundado em 1931, um dos maiores de Santiago, com barracas coloridas de frutas, legumes e peixe. É o ponto de encontro do interior.",
+   "practicalTips": "Fica mais animado às quartas e aos sábados. Encaixe no caminho entre a Praia e o Tarrafal.",
+   "scores": {
+    "historyAndCulture": 4,
+    "museums": 0,
+    "panoramicsAndPhoto": 2,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 2,
+    "foodAndCoffee": 8,
+    "adventureAndSports": 1,
+    "relaxAndSlow": 2,
+    "nightlifeAndVibe": 4,
+    "iconicMustSee": 6,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     11,
+     12
+    ],
+    "okMonths": [
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {
+     "summer": "calor; chuva mais provável a partir de agosto",
+     "autumn": "setembro e outubro ainda podem ter chuva",
+     "winter": "época seca, com vento",
+     "spring": "época seca"
+    }
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 8,
+    "couple": 8,
+    "familyKids": 8,
+    "seniors": 8,
+    "budgetTier": "free",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 60,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "CVE",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": [
+     "assomada-poilao-de-boa-entrada",
+     "serra-malagueta-parque-natural"
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Assomada",
+    "https://www.routard.com/fr/guide/afrique/cap-vert/ile-de-santiago/assomada"
+   ],
+   "checkedAt": "2026-12-28",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "assomada-poilao-de-boa-entrada",
+   "name": "Poilão de Boa Entrada",
+   "localName": "Poilão de Boa Entrada",
+   "regionId": "santiago",
+   "city": "Boa Entrada",
+   "baseCity": "Assomada",
+   "isOutsideBaseCity": false,
+   "category": "park",
+   "isUnesco": false,
+   "lat": 15.11245,
+   "lng": -23.66883,
+   "address": null,
+   "wikipediaTitle": "Boa Entrada",
+   "wikipediaLang": "en",
+   "commonsSearchQuery": "Poilão de Boa Entrada",
+   "gem": null,
+   "summary": "Uma sumaúma enorme, de 25 metros de altura, no fundo de um vale perto do povoado de Boa Entrada. É a maior árvore da ilha.",
+   "practicalTips": "O caminho desde Assomada é íngreme até o fundo do vale, e a volta é subida. Use calçado firme e leve água.",
+   "scores": {
+    "historyAndCulture": 2,
+    "museums": 0,
+    "panoramicsAndPhoto": 8,
+    "natureAndOutdoors": 9,
+    "architectureAndTowns": 0,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 4,
+    "relaxAndSlow": 6,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 6,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     11,
+     12
+    ],
+    "okMonths": [
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "high",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {
+     "summer": "calor; chuva mais provável a partir de agosto",
+     "autumn": "setembro e outubro ainda podem ter chuva",
+     "winter": "época seca, com vento",
+     "spring": "época seca"
+    }
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 8,
+    "couple": 8,
+    "familyKids": 6,
+    "seniors": 4,
+    "budgetTier": "free",
+    "physicalEffort": 5,
+    "needsCar": false,
+    "publicTransportAccess": "limited",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 90,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "CVE",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": [
+     "assomada-mercado"
+    ]
+   },
+   "sources": [
+    "https://www.keybiodiversityareas.org/site/factsheet/6142"
+   ],
+   "checkedAt": "2026-12-28",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "ribeira-da-barca-vila",
+   "name": "Ribeira da Barca",
+   "localName": "Ribeira da Barca",
+   "regionId": "santiago",
+   "city": "Ribeira da Barca",
+   "baseCity": "Assomada",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 10.8,
+   "category": "village",
+   "isUnesco": false,
+   "lat": 15.138,
+   "lng": -23.759,
+   "address": null,
+   "wikipediaTitle": "Ribeira da Barca",
+   "wikipediaLang": "en",
+   "commonsSearchQuery": "Ribeira da Barca",
+   "gem": null,
+   "summary": "Vila de pescadores com barcos coloridos na baía e na areia, que já aparece num mapa de 1747. É o porto de quem vai às grutas de Águas Belas.",
+   "practicalTips": "Combine o passeio de barco direto com os pescadores. Peça antes de fotografar o trabalho com as redes e o peixe.",
+   "scores": {
+    "historyAndCulture": 5,
+    "museums": 1,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 3,
+    "architectureAndTowns": 7,
+    "foodAndCoffee": 4,
+    "adventureAndSports": 1,
+    "relaxAndSlow": 7,
+    "nightlifeAndVibe": 3,
+    "iconicMustSee": 4,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     11,
+     12
+    ],
+    "okMonths": [
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {
+     "summer": "calor; chuva mais provável a partir de agosto",
+     "autumn": "setembro e outubro ainda podem ter chuva",
+     "winter": "época seca, com vento",
+     "spring": "época seca"
+    }
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 8,
+    "couple": 8,
+    "familyKids": 8,
+    "seniors": 8,
+    "budgetTier": "free",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "limited",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 90,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "CVE",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": [
+     "assomada-mercado"
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ribeira_da_Barca",
+    "https://www.routard.com/fr/guide/afrique/cap-vert/ile-de-santiago/ribeira-da-barca"
+   ],
+   "checkedAt": "2026-12-28",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "sao-miguel-espinho-branco-rabelados",
+   "name": "Comunidade dos Rabelados, em Espinho Branco",
+   "localName": "Espinho Branco",
+   "regionId": "santiago",
+   "city": "Espinho Branco",
+   "baseCity": "Tarrafal",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 15.5,
+   "category": "village",
+   "isUnesco": false,
+   "lat": 15.22366,
+   "lng": -23.61818,
+   "address": null,
+   "wikipediaTitle": "Espinho Branco",
+   "wikipediaLang": "en",
+   "commonsSearchQuery": "Espinho Branco",
+   "gem": null,
+   "summary": "Maior comunidade dos rabelados, grupos que recusaram as reformas da liturgia católica nos anos 1940. O espaço Rabelart mostra e vende pinturas e objetos de palha.",
+   "practicalTips": "Há transporte coletivo entre o Tarrafal e a Calheta. A visita é gratuita e o costume é comprar uma peça. É onde as pessoas moram: peça licença para fotografar.",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 1,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 3,
+    "architectureAndTowns": 7,
+    "foodAndCoffee": 4,
+    "adventureAndSports": 1,
+    "relaxAndSlow": 7,
+    "nightlifeAndVibe": 3,
+    "iconicMustSee": 6,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     11,
+     12
+    ],
+    "okMonths": [
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {
+     "summer": "calor; chuva mais provável a partir de agosto",
+     "autumn": "setembro e outubro ainda podem ter chuva",
+     "winter": "época seca, com vento",
+     "spring": "época seca"
+    }
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 8,
+    "couple": 8,
+    "familyKids": 8,
+    "seniors": 8,
+    "budgetTier": "free",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 90,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "CVE",
+    "advanceBooking": "none",
+    "autoSuggest": false,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": [
+     "sao-miguel-calheta",
+     "tarrafal-praia-e-baia"
+    ]
+   },
+   "sources": [
+    "https://www.barcelo.com/guia-turismo/en/cape-verde/praia-cabo-verde/things-to-do/rabelados/",
+    "https://en.wikipedia.org/wiki/Rabelados"
+   ],
+   "checkedAt": "2026-12-28",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "sao-miguel-calheta",
+   "name": "Calheta de São Miguel",
+   "localName": "Calheta de São Miguel",
+   "regionId": "santiago",
+   "city": "Calheta de São Miguel",
+   "baseCity": "Calheta de São Miguel",
+   "isOutsideBaseCity": false,
+   "category": "village",
+   "isUnesco": false,
+   "lat": 15.186,
+   "lng": -23.593,
+   "address": null,
+   "wikipediaTitle": "Calheta de São Miguel",
+   "wikipediaLang": "en",
+   "commonsSearchQuery": "Calheta de São Miguel",
+   "gem": null,
+   "summary": "Vila na estrada da costa leste, com a Praia de Batalha, praia urbana de areia branca frequentada por moradores.",
+   "practicalTips": "Boa parada na volta do Tarrafal pela costa.",
+   "scores": {
+    "historyAndCulture": 5,
+    "museums": 1,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 3,
+    "architectureAndTowns": 7,
+    "foodAndCoffee": 4,
+    "adventureAndSports": 1,
+    "relaxAndSlow": 7,
+    "nightlifeAndVibe": 3,
+    "iconicMustSee": 4,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     11,
+     12
+    ],
+    "okMonths": [
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {
+     "summer": "calor; chuva mais provável a partir de agosto",
+     "autumn": "setembro e outubro ainda podem ter chuva",
+     "winter": "época seca, com vento",
+     "spring": "época seca"
+    }
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 8,
+    "couple": 8,
+    "familyKids": 8,
+    "seniors": 8,
+    "budgetTier": "free",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 60,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "CVE",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": [
+     "sao-miguel-espinho-branco-rabelados"
+    ]
+   },
+   "sources": [
+    "https://www.routard.com/fr/guide/afrique/cap-vert/ile-de-santiago/calheta-de-sao-miguel"
+   ],
+   "checkedAt": "2026-12-28",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "pedra-badejo-lagoas",
+   "name": "Lagoas de Pedra Badejo",
+   "localName": "Lagoas de Pedra Badejo",
+   "regionId": "santiago",
+   "city": "Pedra Badejo",
+   "baseCity": "Pedra Badejo",
+   "isOutsideBaseCity": false,
+   "category": "park",
+   "isUnesco": false,
+   "lat": 15.13333,
+   "lng": -23.53333,
+   "address": null,
+   "wikipediaTitle": "Lagoas de Pedra Badejo",
+   "wikipediaLang": "en",
+   "commonsSearchQuery": "Lagoas de Pedra Badejo",
+   "gem": null,
+   "summary": "Duas lagoas protegidas ao sul de Pedra Badejo, no meio de terras cultivadas. Guardam água o ano todo e atraem garças e outras aves.",
+   "practicalTips": "Passeio plano e curto. Leve binóculo e fique à distância das aves.",
+   "scores": {
+    "historyAndCulture": 2,
+    "museums": 0,
+    "panoramicsAndPhoto": 8,
+    "natureAndOutdoors": 9,
+    "architectureAndTowns": 0,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 4,
+    "relaxAndSlow": 6,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 4,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     11,
+     12
+    ],
+    "okMonths": [
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "high",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {
+     "summer": "calor; chuva mais provável a partir de agosto",
+     "autumn": "setembro e outubro ainda podem ter chuva",
+     "winter": "época seca, com vento",
+     "spring": "época seca"
+    }
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 8,
+    "couple": 8,
+    "familyKids": 8,
+    "seniors": 8,
+    "budgetTier": "free",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 60,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "CVE",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": [
+     "sao-miguel-calheta"
+    ]
+   },
+   "sources": [
+    "https://www.keybiodiversityareas.org/site/factsheet/6141",
+    "https://en.wikipedia.org/wiki/Lagoas_de_Pedra_Badejo",
+    "https://rsis.ramsar.org/ris/1577"
+   ],
+   "checkedAt": "2026-12-28",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "sao-lourenco-dos-orgaos-jardim-botanico",
+   "name": "Jardim Botânico Nacional Grandvaux Barbosa",
+   "localName": "Jardim Botânico Nacional Grandvaux Barbosa",
+   "regionId": "santiago",
+   "city": "São Jorge dos Órgãos",
+   "baseCity": "Praia",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 17.7,
+   "category": "park",
+   "isUnesco": false,
+   "lat": 15.0489,
+   "lng": -23.60376,
+   "address": null,
+   "wikipediaTitle": "Jardim Botânico Nacional Grandvaux Barbosa",
+   "wikipediaLang": "en",
+   "commonsSearchQuery": "Jardim Botânico Nacional Grandvaux Barbosa",
+   "gem": null,
+   "summary": "O único jardim botânico do país, criado em 1986, com 20 mil metros quadrados a 400 metros de altitude. Muitas das plantas só existem em Cabo Verde.",
+   "practicalTips": "Passeio leve no interior da ilha. Junte com Rui Vaz no mesmo dia.",
+   "scores": {
+    "historyAndCulture": 3,
+    "museums": 0,
+    "panoramicsAndPhoto": 5,
+    "natureAndOutdoors": 9,
+    "architectureAndTowns": 0,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 4,
+    "relaxAndSlow": 6,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 6,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     11,
+     12
+    ],
+    "okMonths": [
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "high",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {
+     "summer": "calor; chuva mais provável a partir de agosto",
+     "autumn": "setembro e outubro ainda podem ter chuva",
+     "winter": "época seca, com vento",
+     "spring": "época seca"
+    }
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 8,
+    "couple": 8,
+    "familyKids": 8,
+    "seniors": 8,
+    "budgetTier": "free",
+    "physicalEffort": 2,
+    "needsCar": true,
+    "publicTransportAccess": "limited",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 60,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "CVE",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": [
+     "sao-lourenco-dos-orgaos-pico-da-antonia",
+     "sao-domingos-rui-vaz"
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jardim_Botânico_Nacional_Grandvaux_Barbosa",
+    "https://www.komoot.com/highlight/630776"
+   ],
+   "checkedAt": "2026-12-28",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "sao-lourenco-dos-orgaos-pico-da-antonia",
+   "name": "Pico da Antónia",
+   "localName": "Pico da Antónia",
+   "regionId": "santiago",
+   "city": "São Lourenço dos Órgãos",
+   "baseCity": "Praia",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 20.1,
+   "category": "viewpoint",
+   "isUnesco": false,
+   "lat": 15.05111,
+   "lng": -23.63528,
+   "address": null,
+   "wikipediaTitle": "Pico de Antónia",
+   "wikipediaLang": "en",
+   "commonsSearchQuery": "Pico da Antónia",
+   "gem": null,
+   "summary": "Com cerca de 1.390 metros, é o ponto mais alto de Santiago e uma caminhada clássica do interior.",
+   "practicalTips": "Para quem caminha bem. Vá cedo, com guia local, água e agasalho. Quem não sobe vê a serra desde Rui Vaz.",
+   "scores": {
+    "historyAndCulture": 2,
+    "museums": 0,
+    "panoramicsAndPhoto": 9,
+    "natureAndOutdoors": 10,
+    "architectureAndTowns": 1,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 8,
+    "relaxAndSlow": 4,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     11,
+     12
+    ],
+    "okMonths": [
+     7,
+     8,
+     10
+    ],
+    "avoidMonths": [
+     9
+    ],
+    "indoor": false,
+    "weatherSensitivity": "high",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {
+     "summer": "calor; chuva mais provável a partir de agosto",
+     "autumn": "setembro e outubro ainda podem ter chuva",
+     "winter": "época seca, com vento",
+     "spring": "época seca"
+    }
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 8,
+    "couple": 8,
+    "familyKids": 4,
+    "seniors": 2,
+    "budgetTier": "low",
+    "physicalEffort": 8,
+    "needsCar": true,
+    "publicTransportAccess": "limited",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 300,
+    "tripBlock": "full_day",
+    "bestTimeOfDay": [
+     "morning"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "CVE",
+    "advanceBooking": "none",
+    "autoSuggest": false,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": [
+     "sao-domingos-rui-vaz",
+     "sao-lourenco-dos-orgaos-jardim-botanico"
+    ]
+   },
+   "sources": [
+    "https://www.keybiodiversityareas.org/site/factsheet/6140"
+   ],
+   "checkedAt": "2026-12-28",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "sao-domingos-rui-vaz",
+   "name": "Rui Vaz",
+   "localName": "Rui Vaz",
+   "regionId": "santiago",
+   "city": "Rui Vaz",
+   "baseCity": "Praia",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 16.3,
+   "category": "viewpoint",
+   "isUnesco": false,
+   "lat": 15.03482,
+   "lng": -23.60095,
+   "address": null,
+   "wikipediaTitle": "Rui Vaz",
+   "wikipediaLang": "en",
+   "commonsSearchQuery": "Rui Vaz",
+   "gem": null,
+   "summary": "Ar de serra e vista larga sem trilha, numa área de montanha com cana, mangueiras e cafezais.",
+   "practicalTips": "Vá de carro ou táxi, de manhã, antes das nuvens. Leve agasalho.",
+   "scores": {
+    "historyAndCulture": 2,
+    "museums": 0,
+    "panoramicsAndPhoto": 9,
+    "natureAndOutdoors": 7,
+    "architectureAndTowns": 1,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 2,
+    "relaxAndSlow": 6,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 6,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     11,
+     12
+    ],
+    "okMonths": [
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "high",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {
+     "summer": "calor; chuva mais provável a partir de agosto",
+     "autumn": "setembro e outubro ainda podem ter chuva",
+     "winter": "época seca, com vento",
+     "spring": "época seca"
+    }
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 8,
+    "couple": 8,
+    "familyKids": 8,
+    "seniors": 8,
+    "budgetTier": "free",
+    "physicalEffort": 2,
+    "needsCar": true,
+    "publicTransportAccess": "limited",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 60,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "sunset"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "CVE",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": [
+     "sao-lourenco-dos-orgaos-jardim-botanico"
+    ]
+   },
+   "sources": [
+    "https://www.pdc.org/wp-content/uploads/2024/07/SAO-DOMINGOS-PT.pdf",
+    "https://www.routard.com/fr/guide/afrique/cap-vert/ile-de-santiago/rui-vaz"
+   ],
+   "checkedAt": "2026-12-28",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "ribeira-da-barca-grutas-de-aguas-belas",
+   "name": "Grutas de Águas Belas",
+   "localName": "Águas Belas",
+   "regionId": "santiago",
+   "city": "Ribeira da Barca",
+   "baseCity": "Praia",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 34.7,
+   "category": "park",
+   "isUnesco": false,
+   "lat": 15.10007,
+   "lng": -23.77091,
+   "address": null,
+   "wikipediaTitle": null,
+   "wikipediaLang": null,
+   "commonsSearchQuery": "Águas Belas",
+   "gem": null,
+   "summary": "Gruta escavada pelo mar em falésias vulcânicas, com água em tons fortes de verde e azul. Chega-se principalmente de barco, saindo de Ribeira da Barca.",
+   "practicalTips": "Combine com o barqueiro o tempo e o preço antes de sair. O barco é pequeno e depende do mar.",
+   "scores": {
+    "historyAndCulture": 2,
+    "museums": 0,
+    "panoramicsAndPhoto": 7,
+    "natureAndOutdoors": 8,
+    "architectureAndTowns": 0,
+    "foodAndCoffee": 1,
+    "adventureAndSports": 7,
+    "relaxAndSlow": 4,
+    "nightlifeAndVibe": 1,
+    "iconicMustSee": 6,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     11,
+     12
+    ],
+    "okMonths": [
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "high",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {
+     "summer": "calor; chuva mais provável a partir de agosto",
+     "autumn": "setembro e outubro ainda podem ter chuva",
+     "winter": "época seca, com vento",
+     "spring": "época seca"
+    }
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 8,
+    "couple": 8,
+    "familyKids": 6,
+    "seniors": 5,
+    "budgetTier": "medium",
+    "physicalEffort": 4,
+    "needsCar": false,
+    "publicTransportAccess": "limited",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 120,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "CVE",
+    "advanceBooking": "recommended",
+    "autoSuggest": false,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": [
+     "ribeira-da-barca-vila"
+    ]
+   },
+   "sources": [
+    "https://www.routard.com/fr/guide/afrique/cap-vert/ile-de-santiago/grotte-d-aguas-belas",
+    "https://www.barcelo.com/guia-turismo/en/cape-verde/praia-cabo-verde/things-to-do/aguas-belas/"
+   ],
+   "checkedAt": "2026-12-28",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "praia-de-sao-francisco",
+   "name": "Praia de São Francisco",
+   "localName": "Praia de São Francisco",
+   "regionId": "santiago",
+   "city": "Praia",
+   "baseCity": "Praia",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 7.5,
+   "category": "park",
+   "isUnesco": false,
+   "lat": 14.9709256,
+   "lng": -23.4610995,
+   "address": null,
+   "wikipediaTitle": null,
+   "wikipediaLang": null,
+   "commonsSearchQuery": "Praia de São Francisco",
+   "gem": null,
+   "summary": "Praia de areia entre falésias e pequenas enseadas, perto da capital e com pouca gente.",
+   "practicalTips": "Vá de carro ou combine ida e volta com um táxi. O estacionamento fica um pouco longe da areia. Não há sombra nem bares: leve água e comida.",
+   "scores": {
+    "historyAndCulture": 1,
+    "museums": 0,
+    "panoramicsAndPhoto": 7,
+    "natureAndOutdoors": 8,
+    "architectureAndTowns": 1,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 3,
+    "relaxAndSlow": 9,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 6,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     11,
+     12
+    ],
+    "okMonths": [
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "high",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {
+     "summer": "calor; chuva mais provável a partir de agosto",
+     "autumn": "setembro e outubro ainda podem ter chuva",
+     "winter": "época seca, com vento",
+     "spring": "época seca"
+    }
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 8,
+    "couple": 8,
+    "familyKids": 6,
+    "seniors": 5,
+    "budgetTier": "free",
+    "physicalEffort": 4,
+    "needsCar": true,
+    "publicTransportAccess": "limited",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 180,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "CVE",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "sources": [
+    "https://www.barcelo.com/guia-turismo/en/cape-verde/praia-cabo-verde/things-to-do/beaches-island-of-santiago/"
+   ],
+   "checkedAt": "2026-12-28",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "praia-palacio-da-cultura-ildo-lobo",
+   "name": "Palácio da Cultura Ildo Lobo",
+   "localName": "Palácio da Cultura Ildo Lobo",
+   "regionId": "santiago",
+   "city": "Praia",
+   "baseCity": "Praia",
+   "isOutsideBaseCity": false,
+   "category": "attraction",
+   "isUnesco": false,
+   "lat": 14.9181346,
+   "lng": -23.5094793,
+   "address": null,
+   "wikipediaTitle": null,
+   "wikipediaLang": null,
+   "commonsSearchQuery": "Palácio da Cultura Ildo Lobo",
+   "gem": null,
+   "summary": "Centro cultural do Plateau, com exposições, filmes e concertos, alguns no pátio. A Unesco o cita entre os edifícios do centro histórico.",
+   "practicalTips": "Veja a programação na porta. O prédio estava em obras em 2025: confirme antes de ir.",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 5,
+    "panoramicsAndPhoto": 5,
+    "natureAndOutdoors": 1,
+    "architectureAndTowns": 7,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 2,
+    "nightlifeAndVibe": 4,
+    "iconicMustSee": 4,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     11,
+     12
+    ],
+    "okMonths": [
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {
+     "summer": "calor; chuva mais provável a partir de agosto",
+     "autumn": "setembro e outubro ainda podem ter chuva",
+     "winter": "época seca, com vento",
+     "spring": "época seca"
+    }
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 8,
+    "couple": 8,
+    "familyKids": 8,
+    "seniors": 8,
+    "budgetTier": "free",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "walking",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 45,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "CVE",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": [
+     "praia-plateau",
+     "praia-praca-alexandre-albuquerque"
+    ]
+   },
+   "sources": [
+    "https://www.anacao.cv/noticia/2024/11/26/praia-luis-firmino-em-concerto-no-palacio-da-cultura-ildo-lobo/",
+    "https://whc.unesco.org/en/tentativelists/6103/"
+   ],
+   "checkedAt": "2026-12-28",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "praia-kriol-jazz-festival",
+   "name": "Kriol Jazz Festival",
+   "localName": "Kriol Jazz Festival",
+   "regionId": "santiago",
+   "city": "Praia",
+   "baseCity": "Praia",
+   "isOutsideBaseCity": false,
+   "category": "experience",
+   "isUnesco": false,
+   "lat": 14.91951,
+   "lng": -23.5073,
+   "address": null,
+   "wikipediaTitle": null,
+   "wikipediaLang": null,
+   "commonsSearchQuery": "Kriol Jazz Festival",
+   "gem": null,
+   "summary": "Festival de jazz e música do mundo na Praça Luís de Camões, no Plateau, logo depois da feira Atlantic Music Expo. Em 2026 foi em abril.",
+   "practicalTips": "As datas mudam a cada ano: confirme antes de comprar passagem.",
+   "scores": {
+    "historyAndCulture": 6,
+    "museums": 0,
+    "panoramicsAndPhoto": 3,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 1,
+    "foodAndCoffee": 4,
+    "adventureAndSports": 1,
+    "relaxAndSlow": 0,
+    "nightlifeAndVibe": 10,
+    "iconicMustSee": 4,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     4
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {
+     "summer": "calor; chuva mais provável a partir de agosto",
+     "autumn": "setembro e outubro ainda podem ter chuva",
+     "winter": "época seca, com vento",
+     "spring": "época seca"
+    }
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 8,
+    "couple": 8,
+    "familyKids": 4,
+    "seniors": 6,
+    "budgetTier": "free",
+    "physicalEffort": 3,
+    "needsCar": false,
+    "publicTransportAccess": "walking",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 240,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "evening"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "CVE",
+    "advanceBooking": "none",
+    "autoSuggest": false,
+    "openingPattern": "Abril, confirmar as datas antes de ir; maio a março, fechado",
+    "pairWellWithSlugs": [
+     "praia-plateau"
+    ]
+   },
+   "sources": [
+    "https://forbesafricalusofona.com/kriol-jazz-festival-acontece-de-09-a-11-de-abril-em-cabo-verde/",
+    "https://downbeat.com/news/detail/jazz-world-music-treasures-abound-at-cabo-verde-kriol-fest"
+   ],
+   "checkedAt": "2026-12-28",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "praia-quintal-da-musica",
+   "name": "Quintal da Música",
+   "localName": "Quintal da Música",
+   "regionId": "santiago",
+   "city": "Praia",
+   "baseCity": "Praia",
+   "isOutsideBaseCity": false,
+   "category": "restaurant",
+   "isUnesco": false,
+   "lat": 14.9212935,
+   "lng": -23.5073359,
+   "address": "Avenida Amílcar Cabral, Praia",
+   "wikipediaTitle": null,
+   "wikipediaLang": null,
+   "commonsSearchQuery": "Quintal da Música",
+   "gem": null,
+   "summary": "Casa no centro da Praia que serve cozinha cabo-verdiana com música tradicional ao vivo à noite. Entre os pratos estão arroz de polvo e búzio com batata-doce.",
+   "practicalTips": "Vá no jantar e, se puder, reserve. Não foi possível confirmar o horário com a casa.",
+   "scores": {
+    "historyAndCulture": 5,
+    "museums": 0,
+    "panoramicsAndPhoto": 0,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 1,
+    "foodAndCoffee": 6,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 5,
+    "nightlifeAndVibe": 9,
+    "iconicMustSee": 6,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     11,
+     12
+    ],
+    "okMonths": [
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {
+     "summer": "calor; chuva mais provável a partir de agosto",
+     "autumn": "setembro e outubro ainda podem ter chuva",
+     "winter": "época seca, com vento",
+     "spring": "época seca"
+    }
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 8,
+    "couple": 8,
+    "familyKids": 8,
+    "seniors": 9,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": false,
+    "publicTransportAccess": "walking",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 120,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "evening"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "CVE",
+    "advanceBooking": "recommended",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": [
+     "praia-plateau"
+    ]
+   },
+   "sources": [
+    "https://www.arrivalguides.com/en/Travelguide/Capeverde/dining/quintal-da-musica-santiago-116575",
+    "https://www.barcelo.com/guia-turismo/en/cape-verde/praia-cabo-verde/things-to-do/restaurants-and-markets-praia/"
+   ],
+   "checkedAt": "2026-12-28",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "praia-nice-kriola",
+   "name": "Nice Kriola",
+   "localName": "Nice Kriola",
+   "regionId": "santiago",
+   "city": "Praia",
+   "baseCity": "Praia",
+   "isOutsideBaseCity": false,
+   "category": "restaurant",
+   "isUnesco": false,
+   "lat": 14.9045132,
+   "lng": -23.5187018,
+   "address": null,
+   "wikipediaTitle": null,
+   "wikipediaLang": null,
+   "commonsSearchQuery": "Nice Kriola",
+   "gem": null,
+   "summary": "Restaurante de cozinha crioula, forte em peixes e frutos do mar, com vista para o mar.",
+   "practicalTips": "Para almoço ou jantar sem pressa. Confirme se está aberto antes de ir.",
+   "scores": {
+    "historyAndCulture": 2,
+    "museums": 0,
+    "panoramicsAndPhoto": 2,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 1,
+    "foodAndCoffee": 9,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 6,
+    "nightlifeAndVibe": 4,
+    "iconicMustSee": 3,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     11,
+     12
+    ],
+    "okMonths": [
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {
+     "summer": "calor; chuva mais provável a partir de agosto",
+     "autumn": "setembro e outubro ainda podem ter chuva",
+     "winter": "época seca, com vento",
+     "spring": "época seca"
+    }
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 8,
+    "couple": 8,
+    "familyKids": 8,
+    "seniors": 9,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": false,
+    "publicTransportAccess": "walking",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 90,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "afternoon",
+     "evening"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "CVE",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "sources": [
+    "https://www.barcelo.com/guia-turismo/en/cape-verde/praia-cabo-verde/things-to-do/restaurants-and-markets-praia/"
+   ],
+   "checkedAt": "2026-12-28",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "praia-churrasqueira-dragoeiro",
+   "name": "Churrasqueira Dragoeiro",
+   "localName": "Churrasqueira Dragoeiro",
+   "regionId": "santiago",
+   "city": "Praia",
+   "baseCity": "Praia",
+   "isOutsideBaseCity": false,
+   "category": "restaurant",
+   "isUnesco": false,
+   "lat": 14.9091063,
+   "lng": -23.5194098,
+   "address": null,
+   "wikipediaTitle": null,
+   "wikipediaLang": null,
+   "commonsSearchQuery": "Churrasqueira Dragoeiro",
+   "gem": null,
+   "summary": "Churrasqueira popular e animada, com pratos típicos do país e carne na brasa.",
+   "practicalTips": "Vá com fome e sem pressa. Confirme se está aberta antes de ir.",
+   "scores": {
+    "historyAndCulture": 2,
+    "museums": 0,
+    "panoramicsAndPhoto": 2,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 1,
+    "foodAndCoffee": 9,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 6,
+    "nightlifeAndVibe": 4,
+    "iconicMustSee": 3,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     11,
+     12
+    ],
+    "okMonths": [
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {
+     "summer": "calor; chuva mais provável a partir de agosto",
+     "autumn": "setembro e outubro ainda podem ter chuva",
+     "winter": "época seca, com vento",
+     "spring": "época seca"
+    }
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 8,
+    "couple": 8,
+    "familyKids": 8,
+    "seniors": 9,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": false,
+    "publicTransportAccess": "walking",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 90,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "afternoon",
+     "evening"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "CVE",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "sources": [
+    "https://www.barcelo.com/guia-turismo/en/cape-verde/praia-cabo-verde/things-to-do/restaurants-and-markets-praia/"
+   ],
+   "checkedAt": "2026-12-28",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "praia-beramar-grill",
+   "name": "Beramar Grill",
+   "localName": "Beramar Grill",
+   "regionId": "santiago",
+   "city": "Praia",
+   "baseCity": "Praia",
+   "isOutsideBaseCity": false,
+   "category": "restaurant",
+   "isUnesco": false,
+   "lat": 14.9097906,
+   "lng": -23.5120701,
+   "address": null,
+   "wikipediaTitle": null,
+   "wikipediaLang": null,
+   "commonsSearchQuery": "Beramar Grill",
+   "gem": null,
+   "summary": "Restaurante com vista para o Atlântico, especializado em peixe grelhado. A barriga de atum está entre os principais pratos.",
+   "practicalTips": "Bom no fim da tarde. Confirme se está aberto antes de ir.",
+   "scores": {
+    "historyAndCulture": 2,
+    "museums": 0,
+    "panoramicsAndPhoto": 2,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 1,
+    "foodAndCoffee": 9,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 6,
+    "nightlifeAndVibe": 4,
+    "iconicMustSee": 3,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     11,
+     12
+    ],
+    "okMonths": [
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {
+     "summer": "calor; chuva mais provável a partir de agosto",
+     "autumn": "setembro e outubro ainda podem ter chuva",
+     "winter": "época seca, com vento",
+     "spring": "época seca"
+    }
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 8,
+    "couple": 8,
+    "familyKids": 8,
+    "seniors": 9,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": false,
+    "publicTransportAccess": "walking",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 90,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "afternoon",
+     "evening"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "CVE",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "sources": [
+    "https://www.barcelo.com/guia-turismo/en/cape-verde/praia-cabo-verde/things-to-do/restaurants-and-markets-praia/"
+   ],
+   "checkedAt": "2026-12-28",
+   "verification": "com_fonte"
+  }
+ ]
+}
