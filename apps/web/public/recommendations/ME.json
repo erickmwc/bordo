@@ -2,7 +2,7 @@
   "schemaVersion": "bordo-country-master-v2",
   "countryCode": "ME",
   "countryName": "Montenegro",
-  "generatedAt": "2026-12-28T15:39:50.667Z",
+  "generatedAt": "2026-12-28T16:32:32.137Z",
   "attributions": {
     "wikidata": "Wikidata (CC0 1.0)",
     "wikipedia": "Wikipedia (CC BY-SA 4.0)",
@@ -3429,6 +3429,113 @@
       }
     },
     {
+      "wikidataId": "durmitor-bare-zugica",
+      "slug": "durmitor-bare-zugica",
+      "name": "Pedras medievais de Bare Žugića",
+      "localName": "Nekropola Bare Žugića",
+      "city": "Bare Žugića",
+      "baseCity": "Žabljak",
+      "countryCode": "ME",
+      "regionId": "durmitor-tara",
+      "regionName": "Durmitor e cânion do Tara",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 6.6,
+      "estimatedTravelMinutesFromBase": 0,
+      "category": "monument",
+      "lat": 43.107449,
+      "lng": 19.168069,
+      "address": null,
+      "sitelinks": 0,
+      "isUnesco": true,
+      "fameScore": 36,
+      "fameTier": "hidden_gem",
+      "gem": {
+        "why": "Cerca de 300 túmulos de pedra dos séculos XIV e XV ficam num campo aberto, ao lado de uma estrada de aldeia. Num deles há uma roda de dança e um cavaleiro montado num cervo.",
+        "sources": [
+          "https://zabljak.travel/en/villages/",
+          "https://www.montenegro.travel/en/explore-montenegro/culture-and-tours/cultural-heritage-unesco",
+          "https://steccihorizoneu.com/zugica-bare/"
+        ]
+      },
+      "summary": "Campo com cerca de 300 túmulos de pedra dos séculos XIV e XV, ao lado de uma estrada de aldeia. É Patrimônio Mundial da Unesco desde 2016. Numa das lápides há uma roda de dança e um cavaleiro montado num cervo.",
+      "summaryLang": "pt",
+      "practicalTips": "Fica a uns 7 km a sudeste de Žabljak, num planalto a cerca de 1.400 metros. Vá de carro ou táxi. São túmulos: não suba nem se apoie nas pedras. No inverno pode haver neve na estrada e sobre as lápides.",
+      "wikipediaUrl": null,
+      "photoUrl": null,
+      "photoAuthor": null,
+      "photoLicense": null,
+      "scores": {
+        "historyAndCulture": 9,
+        "museums": 1,
+        "panoramicsAndPhoto": 7,
+        "natureAndOutdoors": 6,
+        "architectureAndTowns": 3,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 8,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 3,
+        "hiddenGem": 9
+      },
+      "seasonality": {
+        "bestMonths": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          5,
+          10
+        ],
+        "avoidMonths": [
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "indoor": false,
+        "weatherSensitivity": "high",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "summer": "melhor época",
+          "autumn": "só com tempo bom",
+          "winter": "não é passeio de inverno",
+          "spring": "confirme se a estrada abriu"
+        }
+      },
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 8,
+        "budgetTier": "free",
+        "physicalEffort": 1,
+        "needsCar": true,
+        "publicTransportAccess": "none",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 45,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "durmitor-lago-negro"
+        ]
+      }
+    },
+    {
       "wikidataId": "tivat-gornja-lastva",
       "slug": "tivat-gornja-lastva",
       "name": "Gornja Lastva",
@@ -3578,30 +3685,30 @@
       },
       "seasonality": {
         "bestMonths": [
+          3,
           4,
           5,
-          6,
-          9,
-          10
-        ],
-        "okMonths": [
-          3,
-          7,
-          8,
           11
         ],
-        "avoidMonths": [
-          12,
+        "okMonths": [
           1,
-          2
+          2,
+          9,
+          10,
+          12
+        ],
+        "avoidMonths": [
+          6,
+          7,
+          8
         ],
         "indoor": false,
         "weatherSensitivity": "medium",
         "goodOnRainyDay": false,
         "seasonalNotes": {
-          "summer": "quente: vá cedo",
-          "autumn": "boa época",
-          "winter": "estrada e pedra molhada pedem cuidado",
+          "summer": "evite: o mato cobre parte da ruína e há mosquitos",
+          "autumn": "melhor no fim da estação, com o mato baixo",
+          "winter": "muralhas à vista; vá só com tempo seco",
           "spring": "boa época"
         }
       },
@@ -3958,7 +4065,7 @@
       "fameScore": 24,
       "fameTier": "hidden_gem",
       "gem": {
-        "why": "As casas do núcleo Lekovići se ligam pelos porões: dava para atravessar a aldeia inteira sem ser visto da fronteira, que passava logo acima. Os mesmos porões guardavam o vinho de Godinje.",
+        "why": "As casas do núcleo Lekovići se ligam pelos porões: dava para atravessar o núcleo de ponta a ponta sem ser visto da fronteira, que passava logo acima. Os mesmos porões guardavam o vinho de Godinje.",
         "sources": [
           "https://nparkovi.me/parks/Skadarsko%20jezero/active_holidays",
           "https://barinfo.me/godinje-spomenik-i-selo-cekaju-na-obnovu/",
@@ -3966,7 +4073,7 @@
           "https://barinfo.me/video-otvorene-pete-jubilarne-godinjske-zvjezdane-noci/"
         ]
       },
-      "summary": "Aldeia na encosta voltada para o lago Skadar, onde as casas do núcleo Lekovići se ligam pelos porões. Dava para atravessar o lugar sem ser visto da fronteira logo acima, e os mesmos porões guardavam o vinho.",
+      "summary": "Aldeia na encosta voltada para o lago Skadar, onde as casas do núcleo Lekovići se ligam pelos porões. Dava para atravessar esse núcleo sem ser visto da fronteira logo acima, e os mesmos porões guardavam o vinho.",
       "summaryLang": "pt",
       "practicalTips": "As ruas têm degraus irregulares: calçado firme. Não entre em porões, passagens ou casas sem convite. Degustação, refeição ou visita a vinícola só com combinação prévia. O censo de 2023 contou 42 moradores. A posição no mapa é aproximada: peça a direção em Virpazar.",
       "wikipediaUrl": null,
@@ -4041,113 +4148,6 @@
         "openingPattern": "Confirmar antes de ir",
         "pairWellWithSlugs": [
           "skadar-virpazar-barco"
-        ]
-      }
-    },
-    {
-      "wikidataId": "durmitor-bare-zugica",
-      "slug": "durmitor-bare-zugica",
-      "name": "Pedras medievais de Bare Žugića",
-      "localName": "Nekropola Bare Žugića",
-      "city": "Bare Žugića",
-      "baseCity": "Žabljak",
-      "countryCode": "ME",
-      "regionId": "durmitor-tara",
-      "regionName": "Durmitor e cânion do Tara",
-      "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 6.6,
-      "estimatedTravelMinutesFromBase": 0,
-      "category": "monument",
-      "lat": 43.107449,
-      "lng": 19.168069,
-      "address": null,
-      "sitelinks": 0,
-      "isUnesco": false,
-      "fameScore": 24,
-      "fameTier": "hidden_gem",
-      "gem": {
-        "why": "Cerca de 300 túmulos de pedra dos séculos XIV e XV ficam num campo aberto, ao lado de uma estrada de aldeia. Num deles há uma roda de dança e um cavaleiro montado num cervo.",
-        "sources": [
-          "https://zabljak.travel/en/villages/",
-          "https://www.montenegro.travel/en/explore-montenegro/culture-and-tours/cultural-heritage-unesco",
-          "https://steccihorizoneu.com/zugica-bare/"
-        ]
-      },
-      "summary": "Campo com cerca de 300 túmulos de pedra dos séculos XIV e XV, ao lado de uma estrada de aldeia. Numa das lápides há uma roda de dança e um cavaleiro montado num cervo.",
-      "summaryLang": "pt",
-      "practicalTips": "Fica a uns 7 km a sudeste de Žabljak, num planalto a cerca de 1.400 metros. Vá de carro ou táxi. São túmulos: não suba nem se apoie nas pedras. No inverno pode haver neve na estrada e sobre as lápides.",
-      "wikipediaUrl": null,
-      "photoUrl": null,
-      "photoAuthor": null,
-      "photoLicense": null,
-      "scores": {
-        "historyAndCulture": 9,
-        "museums": 1,
-        "panoramicsAndPhoto": 7,
-        "natureAndOutdoors": 6,
-        "architectureAndTowns": 3,
-        "foodAndCoffee": 0,
-        "adventureAndSports": 1,
-        "relaxAndSlow": 8,
-        "nightlifeAndVibe": 0,
-        "iconicMustSee": 3,
-        "hiddenGem": 9
-      },
-      "seasonality": {
-        "bestMonths": [
-          6,
-          7,
-          8,
-          9
-        ],
-        "okMonths": [
-          5,
-          10
-        ],
-        "avoidMonths": [
-          11,
-          12,
-          1,
-          2,
-          3,
-          4
-        ],
-        "indoor": false,
-        "weatherSensitivity": "high",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {
-          "summer": "melhor época",
-          "autumn": "só com tempo bom",
-          "winter": "não é passeio de inverno",
-          "spring": "confirme se a estrada abriu"
-        }
-      },
-      "travelerFit": {
-        "solo": 7,
-        "couple": 7,
-        "familyKids": 6,
-        "seniors": 8,
-        "budgetTier": "free",
-        "physicalEffort": 1,
-        "needsCar": true,
-        "publicTransportAccess": "none",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 45,
-        "tripBlock": "quick",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "low",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "Confirmar antes de ir",
-        "pairWellWithSlugs": [
-          "durmitor-lago-negro"
         ]
       }
     },

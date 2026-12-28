@@ -33,6 +33,7 @@ fontes:
   - https://montenegro.com/me/cities/zabljak/zabljak-crnojevica
   - https://zabljak.travel/en/villages/
   - https://steccihorizoneu.com/zugica-bare/
+  - https://www.montenegro.travel/en/explore-montenegro/culture-and-tours/cultural-heritage-unesco
   - https://www.portomontenegro.com/attractions-events/naval-heritage-museum-attraction/
   - https://www.hercegfest.me/2026/10/23/novo-radno-vrijeme-za-posjete-od-1-oktobra/
   - https://muzejiigalerijebd.me/posjetite-nas/
@@ -57,7 +58,7 @@ Escolha uma ou duas, perto de onde você já vai dormir. Nenhuma justifica atrav
 
 ## Como encaixar no dia
 
-As horas são sugestões. Saia às 8h30 e faça a joia de manhã. A exceção é Godinje: barco às 10h, almoço e aldeia às 14h30.
+Saia por volta das 8h30 e faça a joia de manhã. A exceção é Godinje: barco às 10h, almoço e aldeia às 14h30.
 
 | Joia | Saia de | Reserve para ir | Visita | Resto do dia |
 |---|---|---|---|---|
@@ -68,7 +69,7 @@ As horas são sugestões. Saia às 8h30 e faça a joia de manhã. A exceção é
 | Žabljak Crnojevića | Cetinje | 1h30 | 2h | Almoço no Kole e Museu do Rei Nicolau (1h15) |
 | Bare Žugića | Žabljak | 30 min | 45 min | Almoço no Or'O e Lago Negro (2h30) |
 
-Reserve o mesmo tempo para voltar: é uma margem nossa, não um tempo medido. Jante na cidade de onde saiu; de Sveti Stefan, volte a Budva.
+Reserve o mesmo para voltar: é margem nossa, não tempo medido. Jante na cidade de onde saiu; de Sveti Stefan, volte a Budva.
 
 De maio a outubro, só o museu naval depende do dia: abre de terça a sábado, das 9h às 17h. Nos outros, passeie pela marina. O Kole abre todos os dias, das 7h à meia-noite, e o Or'O, das 8h à 1h. Nas outras cidades da tabela, nenhum restaurante tem horário conferido. (Dezembro de 2026.)
 
@@ -96,7 +97,7 @@ São 11 km desde Herceg Novi, por estrada estreita e com vaga incerta. As casas 
 
 São 730 metros e 513 degraus de pedra, do mosteiro Praskvica a um mirante sobre Sveti Stefan. A tradição atribui a obra, de dez anos, a Jegor Stroganov, um monge russo de um braço só.
 
-A subida leva de 15 a 20 minutos, segundo o padre do mosteiro. Antes, há 1,4 km da praia até lá. Pergunte ali onde o caminho começa: os mapas discordam. Cubra ombros e joelhos.
+A subida leva de 15 a 20 minutos, segundo o padre do mosteiro. Antes, há 1,4 km da praia até lá. Pergunte ali onde ele começa: os mapas discordam. Cubra ombros e joelhos.
 
 - **Se chover:** não suba. Troque pelo Museu da Cidade de Budva, que fecha aos domingos.
 - **Para quem anda pouco:** pule. Não há garantia de corrimão, e a vista da praia é gratuita.
@@ -107,7 +108,7 @@ A subida leva de 15 a 20 minutos, segundo o padre do mosteiro. Antes, há 1,4 km
 
 As casas do núcleo Lekovići se ligam pelos porões. Conta-se ali que dava para atravessá-lo sem ser visto da fronteira, logo acima. Os porões também guardavam o vinho.
 
-Não entre em porão, passagem ou casa sem convite. O censo de 2023 contou 42 moradores. Vinho ou refeição, só com combinação prévia: se é isso que você quer, não vá sem resposta. A posição no mapa é aproximada: peça a direção em Virpazar.
+Não entre em porão, passagem ou casa sem convite. O censo de 2023 contou 42 moradores. Vinho ou refeição, só com combinação prévia. A posição no mapa é aproximada: peça a direção em Virpazar.
 
 - **Se chover:** adie. Se dormir em Cetinje, troque pela Gruta de Lipa: visita guiada de uma hora, € 16,90, de abril a novembro (dezembro de 2026).
 - **Para quem anda pouco:** fique só com o barco. As ruas têm degraus irregulares.
@@ -118,14 +119,14 @@ Não entre em porão, passagem ou casa sem convite. O censo de 2023 contou 42 mo
 
 A família Crnojević governou desta fortaleza até 1478. Restam as muralhas e a igreja de São Jorge, num morro junto ao pântano do lago Skadar.
 
-O fim da estrada é ruim, o último trecho é a pé e não há serviços. Use calça comprida e calçado firme. É a primeira que cortaríamos no verão: o mato cobre parte da ruína e há mosquitos. Prefira maio ou o fim de abril, quando o museu de Cetinje já abre todos os dias.
+O fim da estrada é ruim, o último trecho é a pé e não há serviços: use calça comprida e calçado firme. No verão, corte: o mato cobre parte da ruína e há mosquitos. A época vai do fim do outono à primavera. Prefira o fim de abril ou maio, com o museu de Cetinje aberto todos os dias.
 
 - **Se chover:** fique no Museu do Rei Nicolau, em Cetinje, por € 8 (dezembro de 2026).
 - **Para quem anda pouco:** pule. Não confirmamos a distância a pé.
 
 ## 6. Bare Žugića
 
-Cerca de 300 túmulos de pedra dos séculos XIV e XV ficam num campo aberto, ao lado de uma estrada de aldeia. Num deles há uma roda de dança e um cavaleiro montado num cervo.
+Cerca de 300 túmulos de pedra dos séculos XIV e XV ficam num campo aberto, ao lado de uma estrada de aldeia. O lugar é Patrimônio Mundial da Unesco desde 2016. Num túmulo há uma roda de dança e um cavaleiro montado num cervo.
 
 Fica a uns 7 km de Žabljak. Vá de carro ou táxi. Não suba nem se apoie nas pedras.
 
@@ -134,7 +135,7 @@ Fica a uns 7 km de Žabljak. Vá de carro ou táxi. Não suba nem se apoie nas p
 
 ## Fora da temporada
 
-- **Dezembro a fevereiro:** deixe para outra época. Nas aldeias, no caminho e na fortaleza, há pedra molhada. Em Bare Žugića é a neve, possível de novembro a abril.
+- **Dezembro a fevereiro:** deixe para outra época. Nas aldeias e no caminho, há pedra molhada. A fortaleza é a exceção, só com tempo seco. Em Bare Žugića é a neve, possível de novembro a abril.
 - **Julho e agosto:** no litoral, vá cedo. Bare Žugića está na melhor época.
 - **Museus:** o naval fecha de 1º de dezembro a 1º de março. O do Rei Nicolau abre todos os dias, das 9h às 17h, de 15 de abril a 15 de novembro; depois, só de segunda a sexta, das 9h às 15h. (Dezembro de 2026.)
 
