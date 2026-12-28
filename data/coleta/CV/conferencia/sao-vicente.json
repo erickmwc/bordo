@@ -1,0 +1,447 @@
+{
+  "pais": "CV",
+  "regiao": "sao-vicente",
+  "conferidoEm": "2026-12-28",
+  "lugares": [
+    {
+      "slug": "mindelo-centro-historico",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "historia": {
+          "resultado": "ok"
+        },
+        "porQueImporta": {
+          "resultado": "ok"
+        },
+        "oQueSeVe": {
+          "resultado": "ok"
+        }
+      },
+      "notas": [
+        "A tempestade Erin, em 11/08/2025, causou muitos danos em São Vicente. O governo ainda reforçava a verba das obras depois disso (https://www.rtp.pt/noticias/economia/governo-cabo-verdiano-reforca-verbas-para-reconstrucao-de-ilhas-apos-tempestade_n1712353)."
+      ]
+    },
+    {
+      "slug": "mindelo-cnad",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "historia": {
+          "resultado": "ok",
+          "nota": "Trecho conferido numa segunda tentativa, porque a Wikipédia tinha recusado a primeira."
+        },
+        "oQueSeVe": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "mindelo-mercado-municipal",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "historia": {
+          "resultado": "duvida",
+          "versoes": [
+            {
+              "valor": "1930",
+              "trecho": "O início da sua construção ocorreu em 1930",
+              "url": "https://www.buala.org/pt/cidade/arquitetura-mindelense-um-patrimonio-ameacado-pelo-abandono"
+            },
+            {
+              "valor": "1878",
+              "trecho": "Municipal market, built in 1878",
+              "url": "https://en.wikipedia.org/wiki/Mindelo"
+            }
+          ],
+          "nota": "Datas de construção muito diferentes."
+        },
+        "oQueSeVe": {
+          "resultado": "corrigido",
+          "valor": "Um mercado de arquitetura que lembra o tempo colonial, no coração da Rua de Lisboa.",
+          "trecho": "arquitetura que lembra o tempo colonial, situado no coração da rua mais emblemática do Mindelo",
+          "url": "https://www.buala.org/pt/cidade/arquitetura-mindelense-um-patrimonio-ameacado-pelo-abandono",
+          "consultadoEm": "2026-12-28"
+        }
+      }
+    },
+    {
+      "slug": "mindelo-mercado-de-peixe",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "porQueImporta": {
+          "resultado": "ok"
+        },
+        "oQueSeVe": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "mindelo-nucleo-museologico-cesaria-evora",
+      "selo": "conferido",
+      "campos": {
+        "endereco": {
+          "resultado": "ok"
+        },
+        "horario": {
+          "resultado": "corrigido",
+          "valor": "Segunda a sexta, das 9h às 13h e das 15h às 18h; sábado, das 9h às 13h; fechado aos domingos e feriados",
+          "trecho": "2ª a 6ª feira: das 09:00 às 13:00 e das 15:00 às 18:00 | Sábado: das 9:00 às 13:00 Encerrado aos domingos e feriados",
+          "url": "https://ipc.cv/en/museus/nucleo-museologico-cesaria-evora/",
+          "consultadoEm": "2026-12-28",
+          "nota": "A pesquisa trazia \"9h às 17h\", que não está na página: há pausa para o almoço."
+        },
+        "funcionando": {
+          "resultado": "corrigido",
+          "valor": "sim",
+          "trecho": "o Núcleo Museológico Cesária Évora (2.981)",
+          "url": "https://forbesafricalusofona.com/?p=161217",
+          "consultadoEm": "2026-12-28",
+          "nota": "Visitantes de janeiro a junho de 2025. O acervo deve ir para a Casa Cesária Évora quando ela ficar pronta; não achei data."
+        },
+        "precoAdulto": {
+          "resultado": "corrigido",
+          "valor": "300",
+          "trecho": "300$00 estrangeiros",
+          "url": "https://ipc.cv/en/museus/nucleo-museologico-cesaria-evora/",
+          "consultadoEm": "2026-12-28",
+          "nota": "Preço de estrangeiro adulto, em escudos cabo-verdianos.",
+          "moeda": "CVE"
+        }
+      },
+      "editorial": {
+        "historia": {
+          "resultado": "ok"
+        },
+        "oQueSeVe": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "mindelo-rua-de-lisboa",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "historia": {
+          "resultado": "ok"
+        },
+        "oQueSeVe": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "mindelo-palacio-do-povo",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "historia": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "mindelo-praca-amilcar-cabral",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "historia": {
+          "resultado": "ok",
+          "nota": "Trecho conferido numa segunda tentativa."
+        },
+        "oQueSeVe": {
+          "resultado": "ok",
+          "nota": "Trecho conferido numa segunda tentativa."
+        },
+        "porQueImporta": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "mindelo-pro-catedral-nossa-senhora-da-luz",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "historia": {
+          "resultado": "ok",
+          "nota": "1862 numa fonte e obras concluídas em 1863 na outra: compatíveis."
+        },
+        "porQueImporta": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "mindelo-fortim-del-rei",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "historia": {
+          "resultado": "ok"
+        },
+        "oQueSeVe": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "mindelo-praia-da-laginha",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "porQueImporta": {
+          "resultado": "ok"
+        },
+        "oQueSeVe": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "mindelo-monte-cara",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "oQueSeVe": {
+          "resultado": "ok"
+        },
+        "porQueImporta": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "sao-vicente-monte-verde",
+      "selo": "com_fonte",
+      "campos": {
+        "acesso": {
+          "resultado": "ok"
+        }
+      },
+      "editorial": {
+        "oQueSeVe": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "sao-vicente-salamansa",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "oQueSeVe": {
+          "resultado": "ok"
+        },
+        "porQueImporta": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "sao-vicente-baia-das-gatas",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "oQueSeVe": {
+          "resultado": "ok"
+        },
+        "porQueImporta": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "sao-vicente-calhau",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "porQueImporta": {
+          "resultado": "ok"
+        },
+        "oQueSeVe": {
+          "resultado": "ok"
+        }
+      },
+      "posicao": {
+        "lat": 16.85284,
+        "lng": -24.86558,
+        "url": "https://www.openstreetmap.org/node/945752058",
+        "nota": "A anterior ficava a 4 km da vila, no meio do vale.",
+        "mudouM": 3993
+      }
+    },
+    {
+      "slug": "sao-vicente-praia-de-sao-pedro",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "porQueImporta": {
+          "resultado": "ok"
+        },
+        "oQueSeVe": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "sao-vicente-farol-dona-amelia",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "historia": {
+          "resultado": "ok"
+        },
+        "oQueSeVe": {
+          "resultado": "ok"
+        },
+        "porQueImporta": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "mindelo-torre-de-belem-museu-do-mar",
+      "selo": "conferido",
+      "campos": {
+        "funcionando": {
+          "resultado": "ok",
+          "nota": "3.582 visitantes de janeiro a junho de 2025. Não achei notícia sobre depois da tempestade de agosto de 2025."
+        },
+        "horario": {
+          "resultado": "ok"
+        },
+        "endereco": {
+          "resultado": "ok"
+        },
+        "precoAdulto": {
+          "resultado": "corrigido",
+          "valor": "200",
+          "trecho": "200$00 para estrangeiros",
+          "url": "https://ipc.cv/en/museus/museu-do-mar/",
+          "consultadoEm": "2026-12-28",
+          "nota": "Preço de estrangeiro adulto, em escudos.",
+          "moeda": "CVE"
+        }
+      },
+      "editorial": {
+        "historia": {
+          "resultado": "ok"
+        },
+        "oQueSeVe": {
+          "resultado": "ok"
+        },
+        "porQueImporta": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "mindelo-centro-cultural",
+      "selo": "com_fonte",
+      "campos": {
+        "funcionando": {
+          "resultado": "corrigido",
+          "valor": "sim",
+          "trecho": "O Centro Cultural do Mindelo reabre oficialmente as suas portas esta quarta-feira, 1 de Julho",
+          "url": "https://expressodasilhas.cv/cultura/2026/07/01/centro-cultural-do-mindelo-reabre-oficialmente-as-suas-portas/103431",
+          "consultadoEm": "2026-12-28",
+          "nota": "Ficou fechado por obras e pela tempestade Erin e reabriu em 01/07/2026."
+        }
+      },
+      "editorial": {
+        "historia": {
+          "resultado": "ok"
+        },
+        "porQueImporta": {
+          "resultado": "corrigido",
+          "valor": "Reabriu em julho de 2026 como um dos principais espaços de cultura de São Vicente.",
+          "trecho": "a renovação de um dos mais importantes espaços de encontro, criação e promoção da cultura em São Vicente",
+          "url": "https://expressodasilhas.cv/cultura/2026/07/01/centro-cultural-do-mindelo-reabre-oficialmente-as-suas-portas/103431",
+          "consultadoEm": "2026-12-28"
+        }
+      }
+    },
+    {
+      "slug": "mindelo-carnaval",
+      "selo": "com_fonte",
+      "campos": {
+        "funcionando": {
+          "resultado": "ok"
+        }
+      },
+      "editorial": {
+        "oQueSeVe": {
+          "resultado": "ok"
+        },
+        "porQueImporta": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "mindelo-festival-mindelact",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "porQueImporta": {
+          "resultado": "ok"
+        },
+        "historia": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "sao-vicente-praia-grande",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "oQueSeVe": {
+          "resultado": "ok"
+        },
+        "porQueImporta": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "mindelo-casa-cafe-mindelo",
+      "selo": "com_fonte",
+      "campos": {
+        "endereco": {
+          "resultado": "ok"
+        }
+      },
+      "editorial": {
+        "oQueSeVe": {
+          "resultado": "ok"
+        }
+      },
+      "notas": [
+        "Busca de fechamento: nada achado. Aparece em guias de viagem e em listas atuais de restaurantes, mas não confirmei com a casa que está aberta.",
+        "Outros sites dão ruas diferentes para a casa; a posição do OpenStreetMap é a do café."
+      ]
+    },
+    {
+      "slug": "mindelo-kalimba",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "porQueImporta": {
+          "resultado": "ok"
+        },
+        "oQueSeVe": {
+          "resultado": "ok"
+        }
+      },
+      "notas": [
+        "Busca de fechamento: nada achado. Aparece em guias de viagem e em listas atuais de restaurantes, mas não confirmei com a casa que está aberta."
+      ]
+    }
+  ]
+}
