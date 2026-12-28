@@ -515,7 +515,7 @@
       "commonsSearchQuery": "Muzej grada Perasta",
       "gem": null,
       "summary": "Museu da cidade no Palácio Bujović, de 1694, com retratos de capitães e uma varanda sobre a baía. Explica por que uma vila tão pequena juntou tanta riqueza.",
-      "practicalTips": "O palácio fica na entrada de Perast pelo lado de Risan. O site oficial dos museus não abriu para nós, então confirme dias e preço antes; um guia cita fechamento às segundas e em janeiro.",
+      "practicalTips": "O palácio fica na entrada de Perast pelo lado de Risan. O site oficial dos museus não abriu para nós, então confirme dias e preço antes; dois guias citam fechamento às segundas e em janeiro.",
       "scores": {
         "historyAndCulture": 8,
         "museums": 7,
@@ -538,7 +538,6 @@
           10
         ],
         "okMonths": [
-          1,
           2,
           3,
           7,
@@ -546,14 +545,16 @@
           11,
           12
         ],
-        "avoidMonths": [],
+        "avoidMonths": [
+          1
+        ],
         "indoor": true,
         "weatherSensitivity": "low",
         "goodOnRainyDay": true,
         "seasonalNotes": {
           "summer": "abrigo do calor",
           "autumn": "boa época",
-          "winter": "bom para dia frio ou de chuva",
+          "winter": "bom para dia frio ou de chuva; em janeiro deve estar fechado",
           "spring": "boa época"
         }
       },
@@ -581,7 +582,7 @@
         "currency": "EUR",
         "advanceBooking": "none",
         "autoSuggest": true,
-        "openingPattern": "Confirmar antes de ir",
+        "openingPattern": "Fevereiro a dezembro, terça a domingo, confirmar o horário; janeiro, fechado",
         "pairWellWithSlugs": [
           "perast-nossa-senhora-das-rochas",
           "perast-vila"

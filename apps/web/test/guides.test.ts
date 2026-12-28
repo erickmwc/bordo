@@ -176,8 +176,14 @@ describe('Guia de Montenegro', () => {
     ]);
   });
 
-  it('não sugere teleférico nem gruta fechados no inverno', () => {
-    for (const slug of ['kotor-teleferico-lovcen', 'cetinje-gruta-de-lipa']) {
+  it('não sugere no inverno o que só funciona na temporada', () => {
+    for (const slug of [
+      'kotor-teleferico-lovcen',
+      'cetinje-gruta-de-lipa',
+      'tara-rafting',
+      'durmitor-anel-panoramico',
+      'perast-museu',
+    ]) {
       const pattern = guide.places.find((p) => p.slug === slug)!.logistics!.openingPattern;
       expect(checkOpeningForDate(pattern, '2027-01-12').status).toBe('closed');
       expect(checkOpeningForDate(pattern, '2027-05-12').status).not.toBe('closed');

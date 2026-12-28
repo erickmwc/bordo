@@ -2,7 +2,7 @@
   "schemaVersion": "bordo-country-master-v2",
   "countryCode": "ME",
   "countryName": "Montenegro",
-  "generatedAt": "2026-12-28T16:35:31.860Z",
+  "generatedAt": "2026-12-28T17:37:23.227Z",
   "attributions": {
     "wikidata": "Wikidata (CC0 1.0)",
     "wikipedia": "Wikipedia (CC BY-SA 4.0)",
@@ -1950,7 +1950,7 @@
         "currency": "EUR",
         "advanceBooking": "recommended",
         "autoSuggest": true,
-        "openingPattern": "Confirmar antes de ir",
+        "openingPattern": "Abril a outubro, confirmar antes de ir; novembro a março, fechado",
         "pairWellWithSlugs": []
       }
     },
@@ -2243,7 +2243,7 @@
         "currency": "EUR",
         "advanceBooking": "none",
         "autoSuggest": true,
-        "openingPattern": "Confirmar antes de ir",
+        "openingPattern": "Maio a outubro, confirmar antes de ir",
         "pairWellWithSlugs": []
       }
     },
@@ -2766,7 +2766,7 @@
       "fameTier": "world_famous",
       "summary": "Museu da cidade no Palácio Bujović, de 1694, com retratos de capitães e uma varanda sobre a baía. Explica por que uma vila tão pequena juntou tanta riqueza.",
       "summaryLang": "pt",
-      "practicalTips": "O palácio fica na entrada de Perast pelo lado de Risan. O site oficial dos museus não abriu para nós, então confirme dias e preço antes; um guia cita fechamento às segundas e em janeiro.",
+      "practicalTips": "O palácio fica na entrada de Perast pelo lado de Risan. O site oficial dos museus não abriu para nós, então confirme dias e preço antes; dois guias citam fechamento às segundas e em janeiro.",
       "wikipediaUrl": null,
       "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Muzeum_miejskie_w_Pera%C5%9Bcie_01.jpg/960px-Muzeum_miejskie_w_Pera%C5%9Bcie_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "photoAuthor": "Marcin Konsek",
@@ -2793,7 +2793,6 @@
           10
         ],
         "okMonths": [
-          1,
           2,
           3,
           7,
@@ -2801,14 +2800,16 @@
           11,
           12
         ],
-        "avoidMonths": [],
+        "avoidMonths": [
+          1
+        ],
         "indoor": true,
         "weatherSensitivity": "low",
         "goodOnRainyDay": true,
         "seasonalNotes": {
           "summer": "abrigo do calor",
           "autumn": "boa época",
-          "winter": "bom para dia frio ou de chuva",
+          "winter": "bom para dia frio ou de chuva; em janeiro deve estar fechado",
           "spring": "boa época"
         }
       },
@@ -2835,7 +2836,7 @@
         "currency": "EUR",
         "advanceBooking": "none",
         "autoSuggest": true,
-        "openingPattern": "Confirmar antes de ir",
+        "openingPattern": "Fevereiro a dezembro, terça a domingo, confirmar o horário; janeiro, fechado",
         "pairWellWithSlugs": [
           "perast-nossa-senhora-das-rochas",
           "perast-vila"
