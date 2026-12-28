@@ -2,11 +2,11 @@
   "pais": "SI",
   "atualizadoEm": "2026-12-28",
   "resumo": {
-    "abriu": 1345,
+    "abriu": 1348,
     "vazia": 0,
-    "recusada": 12,
+    "recusada": 10,
     "bloqueada": 0,
-    "falhou": 2
+    "falhou": 1
   },
   "paginas": [
     {
@@ -258,7 +258,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 3878,
+      "caracteres": 3925,
       "data": "2026-12-28"
     },
     {
@@ -303,7 +303,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 4403,
+      "caracteres": 5300,
       "data": "2026-12-28"
     },
     {
@@ -744,7 +744,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 3752,
+      "caracteres": 3757,
       "data": "2026-12-28"
     },
     {
@@ -859,8 +859,10 @@
       "slug": "liubliana-union-cervejaria",
       "url": "https://www.union-experience.si/en/",
       "tipo": "oficial",
-      "estado": "falhou",
-      "motivo": "o site demorou demais para responder",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 1760,
+      "final": "https://www.union-experience.si/en",
       "data": "2026-12-28"
     },
     {
@@ -1038,8 +1040,9 @@
       "slug": "liubliana-smarna-gora",
       "url": "https://en.wikipedia.org/wiki/%C5%A0marna_Gora",
       "tipo": "outra",
-      "estado": "recusada",
-      "motivo": "o site recusou o pedido (erro 429)",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 13204,
       "data": "2026-12-28"
     },
     {
@@ -1111,7 +1114,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 10269,
+      "caracteres": 10155,
       "data": "2026-12-28"
     },
     {
@@ -1264,8 +1267,9 @@
       "slug": "liubliana-gostilna-cad",
       "url": "https://www.visitljubljana.com/en/poi/gostilna-cad",
       "tipo": "turismo_publico",
-      "estado": "recusada",
-      "motivo": "o site pede uma verificação contra robôs",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4231,
       "data": "2026-12-28"
     },
     {
@@ -1401,17 +1405,17 @@
       "slug": "liubliana-lepotica",
       "url": "https://www.visitljubljana.com/en/poi/butik-lepotica",
       "tipo": "turismo_publico",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 3687,
+      "estado": "recusada",
+      "motivo": "o site pede uma verificação contra robôs",
       "data": "2026-12-28"
     },
     {
       "slug": "liubliana-cafe-cokl",
       "url": "https://www.visitljubljana.com/en/poi/cafe-cokl",
       "tipo": "turismo_publico",
-      "estado": "recusada",
-      "motivo": "o site pede uma verificação contra robôs",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3757,
       "data": "2026-12-28"
     },
     {
@@ -1530,7 +1534,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 38110,
+      "caracteres": 38083,
       "data": "2026-12-28"
     },
     {
@@ -1945,7 +1949,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 8736,
+      "caracteres": 8751,
       "data": "2026-12-28"
     },
     {
@@ -1954,7 +1958,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 7206,
+      "caracteres": 7221,
       "data": "2026-12-28"
     },
     {
@@ -2462,7 +2466,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 37532,
+      "caracteres": 37527,
       "data": "2026-12-28"
     },
     {
@@ -2471,7 +2475,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 37532,
+      "caracteres": 37527,
       "data": "2026-12-28"
     },
     {
@@ -2490,7 +2494,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 37532,
+      "caracteres": 37527,
       "data": "2026-12-28"
     },
     {
@@ -2553,7 +2557,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 38253,
+      "caracteres": 38290,
       "data": "2026-12-28"
     },
     {
@@ -2716,7 +2720,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 38657,
+      "caracteres": 38632,
       "data": "2026-12-28"
     },
     {
