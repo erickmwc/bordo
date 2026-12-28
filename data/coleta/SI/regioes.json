@@ -1,0 +1,147 @@
+{
+  "pais": "SI",
+  "nome": "Eslovênia",
+  "propostoEm": "2026-12-28",
+  "observacao": "Proposta da etapa 1. As quantidades são tetos, não metas. As pistas são nomes para conferir na lista de cada região, não fatos.",
+  "regioes": [
+    {
+      "regionId": "liubliana-centro",
+      "nome": "Liubliana e Eslovênia Central",
+      "ordem": 0,
+      "baseCities": [
+        "Liubliana"
+      ],
+      "ateLugares": 25,
+      "cobre": "Capital, bairros, museus, comida e passeios de um dia: Kamnik, Velika Planina, Škofja Loka e pântano de Liubliana.",
+      "pistas": [
+        "Castelo de Liubliana",
+        "Ponte Tripla",
+        "Kamnik",
+        "Velika Planina",
+        "Škofja Loka"
+      ],
+      "listaFeita": true
+    },
+    {
+      "regionId": "bled-bohinj-alpes-julianos",
+      "nome": "Bled, Bohinj e Alpes Julianos",
+      "ordem": 1,
+      "baseCities": [
+        "Bled",
+        "Bohinj",
+        "Kranjska Gora"
+      ],
+      "ateLugares": 25,
+      "cobre": "Lagos, desfiladeiros, vilas alpinas e o Parque Nacional do Triglav.",
+      "pistas": [
+        "Lago Bled",
+        "Mala Osojnica",
+        "Vintgar",
+        "Lago Bohinj",
+        "Cachoeira Savica",
+        "Vogel",
+        "Cachoeira Peričnik",
+        "Kranjska Gora",
+        "Lago Jasna",
+        "Radovljica"
+      ],
+      "listaFeita": false
+    },
+    {
+      "regionId": "vale-do-soca-brda",
+      "nome": "Vale do Soča, Brda e Idrija",
+      "ordem": 2,
+      "baseCities": [
+        "Bovec",
+        "Kobarid",
+        "Nova Gorica"
+      ],
+      "ateLugares": 22,
+      "cobre": "Rio Soča, memória da Primeira Guerra, vinhos de Goriška Brda e a mina de Idrija.",
+      "pistas": [
+        "Passo de Vršič",
+        "Bovec",
+        "Estrada do Mangart",
+        "Kobarid",
+        "Cachoeira Kozjak",
+        "Desfiladeiro de Tolmin",
+        "Goriška Brda",
+        "Idrija"
+      ],
+      "listaFeita": false
+    },
+    {
+      "regionId": "carste-litoral",
+      "nome": "Carste e litoral",
+      "ordem": 3,
+      "baseCities": [
+        "Postojna",
+        "Piran"
+      ],
+      "ateLugares": 25,
+      "cobre": "Cavernas, castelos, vilas de pedra e a costa do Adriático.",
+      "pistas": [
+        "Cavernas de Postojna",
+        "Castelo de Predjama",
+        "Cavernas de Škocjan",
+        "Lipica",
+        "Štanjel",
+        "Piran",
+        "Portorož",
+        "Strunjan",
+        "Koper",
+        "Hrastovlje",
+        "Vale de Dragonja",
+        "Parenzana",
+        "Socerb"
+      ],
+      "listaFeita": false
+    },
+    {
+      "regionId": "maribor-ptuj-leste",
+      "nome": "Maribor, Ptuj e o leste",
+      "ordem": 4,
+      "baseCities": [
+        "Maribor",
+        "Ptuj"
+      ],
+      "ateLugares": 22,
+      "cobre": "Segunda maior cidade do país, a cidade antiga de Ptuj, vinhedos e termas.",
+      "pistas": [
+        "Maribor",
+        "Ptuj",
+        "Termas do leste"
+      ],
+      "listaFeita": false
+    },
+    {
+      "regionId": "celje-savinja-corintia",
+      "nome": "Celje, Logarska dolina e Caríntia eslovena",
+      "ordem": 5,
+      "baseCities": [
+        "Celje",
+        "Solčava"
+      ],
+      "ateLugares": 18,
+      "cobre": "Castelo de Celje, vales alpinos e antigas minas.",
+      "pistas": [
+        "Logarska dolina",
+        "Estrada Panorâmica de Solčava",
+        "Celje"
+      ],
+      "listaFeita": false
+    },
+    {
+      "regionId": "dolenjska-bela-krajina",
+      "nome": "Dolenjska e Bela Krajina",
+      "ordem": 6,
+      "baseCities": [
+        "Novo Mesto"
+      ],
+      "ateLugares": 16,
+      "cobre": "Rio Krka, castelos, mosteiros, florestas e vinho; a parte menos visitada nos artigos comparados.",
+      "pistas": [],
+      "listaFeita": false
+    }
+  ]
+}
