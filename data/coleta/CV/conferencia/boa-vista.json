@@ -1,0 +1,361 @@
+{
+  "pais": "CV",
+  "regiao": "boa-vista",
+  "conferidoEm": "2026-12-28",
+  "lugares": [
+    {
+      "slug": "sal-rei-vila",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "oQueSeVe": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "sal-rei-museu-dos-naufragos",
+      "selo": "conferido",
+      "campos": {
+        "horario": {
+          "resultado": "corrigido",
+          "valor": "Segunda a quinta e sábado, das 9h às 12h30; sexta, das 9h às 12h30 e das 18h30 às 23h; fechado aos domingos",
+          "trecho": "Segunda – Sábado 9:00 – 12:30\nSexta à noite 18:30 – 23:00, música ao vivo\nFechado: Domingo",
+          "url": "https://www.museudosnaufragos.com/pt/",
+          "consultadoEm": "2026-12-28",
+          "nota": "Entrou a noite de sexta. Um guia particular fala em abrir 9h15 e fechar às terças; vale a página oficial."
+        },
+        "precoAdulto": {
+          "resultado": "ok",
+          "nota": "Preço em euros na própria página."
+        },
+        "funcionando": {
+          "resultado": "corrigido",
+          "valor": "sim",
+          "trecho": "Segunda – Sábado 9:00 – 12:30",
+          "url": "https://www.museudosnaufragos.com/pt/",
+          "consultadoEm": "2026-12-28",
+          "nota": "A página oficial publica o horário atual; nenhuma notícia de fechamento achada. A página não tem data."
+        }
+      },
+      "editorial": {
+        "historia": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "sal-rei-ilheu-e-forte-duque-de-braganca",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "historia": {
+          "resultado": "ok"
+        },
+        "porQueImporta": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "boa-vista-naufragio-cabo-santa-maria",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "historia": {
+          "resultado": "ok"
+        },
+        "porQueImporta": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "boa-vista-deserto-de-viana",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "oQueSeVe": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "boa-vista-praia-de-santa-monica",
+      "selo": "com_fonte",
+      "campos": {
+        "acesso": {
+          "resultado": "ok"
+        }
+      },
+      "editorial": {
+        "oQueSeVe": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "boa-vista-praia-de-chaves",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "oQueSeVe": {
+          "resultado": "ok"
+        },
+        "historia": {
+          "resultado": "ok",
+          "nota": "Não é história do lugar: use em \"oQueSeVe\" ou \"porQueImporta\"."
+        }
+      },
+      "posicao": {
+        "lat": 16.1149,
+        "lng": -22.92223,
+        "url": "https://www.openstreetmap.org/way/330656419",
+        "nota": "Na beira do mar; a anterior ficava atrás da praia.",
+        "mudouM": 645
+      }
+    },
+    {
+      "slug": "boa-vista-varandinha",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "porQueImporta": {
+          "resultado": "ok"
+        },
+        "oQueSeVe": {
+          "resultado": "ok"
+        }
+      },
+      "posicao": {
+        "lat": 16.05271,
+        "lng": -22.96133,
+        "url": "https://www.openstreetmap.org/way/194450722",
+        "nota": "Ponto da praia, a 1,1 km do anterior.",
+        "mudouM": 1095
+      }
+    },
+    {
+      "slug": "boa-vista-povoacao-velha",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "historia": {
+          "resultado": "ok"
+        },
+        "oQueSeVe": {
+          "resultado": "ok"
+        },
+        "porQueImporta": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "boa-vista-rabil",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "historia": {
+          "resultado": "ok"
+        },
+        "porQueImporta": {
+          "resultado": "ok"
+        }
+      },
+      "posicao": {
+        "lat": 16.12462,
+        "lng": -22.8889,
+        "url": "https://www.openstreetmap.org/way/238602945",
+        "nota": "Olaria de Rabil, que é o motivo da parada.",
+        "mudouM": 528
+      }
+    },
+    {
+      "slug": "boa-vista-lagoa-de-rabil",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "oQueSeVe": {
+          "resultado": "corrigido",
+          "valor": "Uma lagoa junto à foz da ribeira, cercada de dunas, onde aparecem aves como o colhereiro.",
+          "trecho": "The site supports a population of Iago sparrows and several species of waders, including Eurasian spoonbill.",
+          "url": "https://en.wikipedia.org/wiki/Lagoa_do_Rabil",
+          "consultadoEm": "2026-12-28",
+          "nota": "Diz o que se vê; o texto anterior só citava a proteção oficial."
+        }
+      }
+    },
+    {
+      "slug": "boa-vista-curral-velho",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "historia": {
+          "resultado": "ok"
+        }
+      },
+      "notas": [
+        "Um marco com o mesmo nome no OpenStreetMap fica a 1,8 km do ponto da Wikipédia. Fica o da Wikipédia, que descreve a vila abandonada."
+      ]
+    },
+    {
+      "slug": "boa-vista-praia-de-lacacao",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "oQueSeVe": {
+          "resultado": "ok"
+        },
+        "historia": {
+          "resultado": "ok",
+          "nota": "Não é história do lugar: use em \"oQueSeVe\" ou \"porQueImporta\"."
+        }
+      }
+    },
+    {
+      "slug": "boa-vista-reserva-da-tartaruga-morro-negro",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "porQueImporta": {
+          "resultado": "ok"
+        },
+        "historia": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "boa-vista-norte-joao-galego-fundo-das-figueiras",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "oQueSeVe": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "boa-vista-monte-santo-antonio",
+      "selo": "nao_conferido",
+      "campos": {},
+      "editorial": {
+        "oQueSeVe": {
+          "resultado": "ok"
+        }
+      },
+      "sai": "Nenhuma fonte descreve subida, trilha ou mirante, o mesmo motivo que já tirou a Rocha Estância."
+    },
+    {
+      "slug": "sal-rei-praia-do-estoril",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "oQueSeVe": {
+          "resultado": "ok"
+        },
+        "porQueImporta": {
+          "resultado": "ok"
+        }
+      },
+      "posicao": {
+        "lat": 16.1708,
+        "lng": -22.91524,
+        "url": "https://www.openstreetmap.org/way/171520819",
+        "nota": "Ponto da praia, não do hotel.",
+        "mudouM": 240
+      }
+    },
+    {
+      "slug": "sal-rei-bowlavista",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "oQueSeVe": {
+          "resultado": "ok"
+        },
+        "porQueImporta": {
+          "resultado": "ok"
+        }
+      },
+      "notas": [
+        "Busca de fechamento: nada achado. Aparece em guias de viagem e em listas atuais de restaurantes, mas não confirmei com a casa que está aberta."
+      ]
+    },
+    {
+      "slug": "sal-rei-morabeza-beach-bar",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "oQueSeVe": {
+          "resultado": "ok"
+        },
+        "porQueImporta": {
+          "resultado": "ok"
+        }
+      },
+      "notas": [
+        "Busca de fechamento: nada achado. Aparece em guias de viagem e em listas atuais de restaurantes, mas não confirmei com a casa que está aberta."
+      ]
+    },
+    {
+      "slug": "sal-rei-museu-de-arqueologia",
+      "selo": "conferido",
+      "campos": {
+        "horario": {
+          "resultado": "corrigido",
+          "valor": "Segunda a sexta, das 8h às 12h30 e das 14h às 17h; sábado, das 8h às 13h; fechado aos domingos e feriados",
+          "trecho": "2ª a 6ª feira: das 8:00 às 12:30 e das 14:00 às 17:00  | Sábado: das 8:00 às 13:00 | Encerra aos domingos e feriados.",
+          "url": "https://ipc.cv/en/museus/museu-de-arqueologia-da-boa-vista/",
+          "consultadoEm": "2026-12-28",
+          "nota": "Está na página oficial; a coleta deixou vazio."
+        },
+        "funcionando": {
+          "resultado": "corrigido",
+          "valor": "sim",
+          "trecho": "2ª a 6ª feira: das 8:00 às 12:30 e das 14:00 às 17:00  | Sábado: das 8:00 às 13:00 | Encerra aos domingos e feriados.",
+          "url": "https://ipc.cv/en/museus/museu-de-arqueologia-da-boa-vista/",
+          "consultadoEm": "2026-12-28",
+          "nota": "A página oficial publica o horário atual; nenhuma notícia de fechamento achada. A página não tem data."
+        },
+        "precoAdulto": {
+          "resultado": "corrigido",
+          "valor": "300",
+          "trecho": "Estrangeiros 300$00",
+          "url": "https://ipc.cv/en/museus/museu-de-arqueologia-da-boa-vista/",
+          "consultadoEm": "2026-12-28",
+          "nota": "Preço de estrangeiro adulto, em escudos cabo-verdianos.",
+          "moeda": "CVE"
+        }
+      },
+      "editorial": {
+        "historia": {
+          "resultado": "corrigido",
+          "valor": "Abriu em 8 de junho de 2023, no prédio da antiga alfândega.",
+          "trecho": "inaugurado em 08 de junho de 2023",
+          "url": "https://ipc.cv/en/museus/museu-de-arqueologia-da-boa-vista/",
+          "consultadoEm": "2026-12-28"
+        },
+        "porQueImporta": {
+          "resultado": "ok"
+        },
+        "oQueSeVe": {
+          "resultado": "corrigido",
+          "valor": "Peças de cinco navios naufragados na ilha, como moedas, cerâmicas e peças de guerra, e achados do Forte Duque de Bragança.",
+          "trecho": "O espólio do museu é formado essencialmente por artefactos provenientes de 5 navios naufragados na ilha da Boa Vista",
+          "url": "https://ipc.cv/en/museus/museu-de-arqueologia-da-boa-vista/",
+          "consultadoEm": "2026-12-28",
+          "nota": "A coleta não tinha descrição do acervo."
+        }
+      },
+      "posicao": {
+        "lat": 16.1753,
+        "lng": -22.91798,
+        "url": "https://www.openstreetmap.org/node/12629237663",
+        "nota": "Ponto do próprio museu, não do centro da vila.",
+        "mudouM": 189
+      }
+    }
+  ]
+}
