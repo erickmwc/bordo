@@ -17,7 +17,8 @@ O dono não é programador: responda em português simples. Ele acompanha pelo P
    - se ela existe no GitHub, parta dela e junte a `main` mais nova;
    - se não existe, crie a partir da `main`.
    - Salve e envie ali ao fim de cada grupo de lugares. Se o envio for recusado, busque, junte e envie de novo; nunca force.
-4. Nunca envie para `main` nem `publicado`, e não abra pull request. Publicar só com o sim do dono, na conversa da etapa 4.
+4. Antes de pesquisar, confirme que consegue salvar: crie a ramificação e rode `git push --dry-run`. Se for recusado, pare, marque o pedido como `precisa` e peça ao dono para adicionar o repositório `erickmwc/bordo` na tarefa. Assim nenhum trabalho se perde.
+5. Nunca envie para `main` nem `publicado`, e não abra pull request. Publicar só com o sim do dono, na conversa da etapa 4.
 
 ## As quatro etapas
 
@@ -59,6 +60,8 @@ Os guias antigos não têm fonte por lugar. Nesse caso:
 
 ### País novo
 
+O pedido chega sem região. O código segue o padrão de duas letras (`IT`); estado brasileiro é `BR-<UF>`.
+
 Na etapa 1, proponha antes as regiões (4 a 8, com `regionId` em minúsculas e hífen) e quantos lugares por região. Grave em `data/coleta/<CC>/regioes.json`, faça a lista da primeira região e deixe as outras para os próximos pedidos. A visão geral (`overview.json`) sai na etapa 4 da primeira região.
 
 ## Regras de prova
@@ -74,6 +77,8 @@ Na etapa 1, proponha antes as regiões (4 a 8, com `regionId` em minúsculas e h
 ## Sites bloqueados pela rede
 
 Junte **todos** os endereços que a etapa vai precisar e peça de uma vez com `update_environment`, no começo. Diga ao dono que é só um cartão para aprovar. Se ele não responder, siga com o que abre e registre o resto.
+
+As conversas abertas pelo painel não têm essa ferramenta. Nelas, siga com o que abre e, se faltarem sites oficiais importantes, termine com `status: "precisa"` e a lista dos endereços em `resumo`. O dono libera no ambiente `bordo`. Não troque site oficial bloqueado por fonte fraca.
 
 ## Ao terminar
 
@@ -91,6 +96,6 @@ Quando o pedido trouxer `painel` e `pedido`, use as ferramentas do servidor de a
 - **ao terminar:** `status: "pronto"`, `resumo` (uma frase) e `terminadoEm` (data e hora ISO);
 - **se depender do dono:** `status: "precisa"` e, em `resumo`, o que ele deve fazer;
 - **se falhar:** `status: "erro"` e o motivo em `resumo`;
-- **na região:** em `paises/<CC>`, com `merge`, `regioes.<regionId>.etapa` = número da última etapa concluída (1 a 4) e, na etapa 4, `lugares` e `fotos` atuais. País novo: crie o documento com `nome`, `ordem` e as regiões.
+- **na região:** em `paises/<CC>`, com `merge`, `regioes.<regionId>.etapa` = número da última etapa concluída (1 a 4) e, na etapa 4, `lugares` e `fotos` atuais. País novo: crie o documento com `nome`, `ordem` (o próximo número), `rota: false` e **todas** as regiões propostas, cada uma como `regioes.<regionId>: {nome, ordem, lugares: 0, fotos: 0, etapa}` (`etapa: 1` na que teve a lista feita, `0` nas outras). É isso que faz os botões das regiões aparecerem no painel.
 
 Leia o documento antes e mande `ifVersion`. Sem essas ferramentas, siga o trabalho e diga no chat que o painel não foi atualizado.
