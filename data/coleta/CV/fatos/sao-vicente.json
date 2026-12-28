@@ -41,6 +41,7 @@
         },
         "paraQuem": "Para todos; dá para fazer quase tudo a pé e no plano.",
         "combinaCom": [
+          "mindelo-mercado-municipal",
           "mindelo-cnad",
           "mindelo-praia-da-laginha"
         ]
@@ -91,6 +92,44 @@
       ]
     },
     {
+      "slug": "mindelo-mercado-municipal",
+      "campos": {
+        "funcionando": {
+          "estado": "nao_encontrado"
+        },
+        "horario": {
+          "estado": "nao_encontrado"
+        },
+        "precoAdulto": {
+          "estado": "nao_encontrado"
+        },
+        "endereco": {
+          "estado": "nao_encontrado"
+        },
+        "reserva": {
+          "estado": "nao_encontrado"
+        },
+        "acesso": {
+          "estado": "nao_encontrado"
+        }
+      },
+      "editorial": {
+        "historia": {
+          "texto": "A construção do Mercado Municipal começou em 1930.",
+          "trecho": "O início da sua construção ocorreu em 1930",
+          "url": "https://www.buala.org/pt/cidade/arquitetura-mindelense-um-patrimonio-ameacado-pelo-abandono"
+        },
+        "paraQuem": "Para todos.",
+        "combinaCom": [
+          "mindelo-rua-de-lisboa",
+          "mindelo-mercado-de-peixe"
+        ]
+      },
+      "observacoes": [
+        "O Lonely Planet data o prédio de 1784; a Wikipédia, de 1878, data mais compatível com a história da cidade."
+      ]
+    },
+    {
       "slug": "mindelo-mercado-de-peixe",
       "campos": {
         "funcionando": {
@@ -124,7 +163,9 @@
           "url": "https://www.capeverde.com/?p=828"
         },
         "paraQuem": "Para quem gosta de comida e fotografia.",
-        "combinaCom": []
+        "combinaCom": [
+          "mindelo-mercado-municipal"
+        ]
       },
       "observacoes": []
     },
@@ -211,6 +252,7 @@
         },
         "paraQuem": "Para todos.",
         "combinaCom": [
+          "mindelo-mercado-municipal",
           "mindelo-palacio-do-povo"
         ]
       },
@@ -294,6 +336,46 @@
         "paraQuem": "Para todos, no fim da tarde.",
         "combinaCom": [
           "mindelo-cnad"
+        ]
+      },
+      "observacoes": []
+    },
+    {
+      "slug": "mindelo-pro-catedral-nossa-senhora-da-luz",
+      "campos": {
+        "funcionando": {
+          "estado": "nao_encontrado"
+        },
+        "horario": {
+          "estado": "nao_encontrado"
+        },
+        "precoAdulto": {
+          "estado": "nao_encontrado"
+        },
+        "endereco": {
+          "estado": "nao_encontrado"
+        },
+        "reserva": {
+          "estado": "nao_encontrado"
+        },
+        "acesso": {
+          "estado": "nao_encontrado"
+        }
+      },
+      "editorial": {
+        "historia": {
+          "texto": "Foi construída em 1862 e é um dos prédios mais antigos do Mindelo.",
+          "trecho": "Built in 1862, it is one of the oldest buildings of Mindelo.",
+          "url": "https://en.wikipedia.org/wiki/Pro-Cathedral_of_Our_Lady_of_the_Light,_Mindelo"
+        },
+        "porQueImporta": {
+          "texto": "As obras da igreja de Nossa Senhora da Luz foram concluídas em 1863.",
+          "trecho": "da igreja de Nossa senhora da Luz, cujas obras foram concluídas em 1863",
+          "url": "https://www.buala.org/pt/cidade/arquitetura-mindelense-um-patrimonio-ameacado-pelo-abandono"
+        },
+        "paraQuem": "Para quem gosta de igrejas.",
+        "combinaCom": [
+          "mindelo-mercado-municipal"
         ]
       },
       "observacoes": []
@@ -588,6 +670,46 @@
       ]
     },
     {
+      "slug": "sao-vicente-praia-de-sao-pedro",
+      "campos": {
+        "funcionando": {
+          "estado": "nao_encontrado"
+        },
+        "horario": {
+          "estado": "nao_encontrado"
+        },
+        "precoAdulto": {
+          "estado": "nao_encontrado"
+        },
+        "endereco": {
+          "estado": "nao_encontrado"
+        },
+        "reserva": {
+          "estado": "nao_encontrado"
+        },
+        "acesso": {
+          "estado": "nao_encontrado"
+        }
+      },
+      "editorial": {
+        "porQueImporta": {
+          "texto": "Dá para combinar com os pescadores, na própria praia, um passeio para nadar com tartarugas.",
+          "trecho": "Pour la nage avec les tortues, il est possible de s’arranger directement avec les pêcheurs sur la plage à votre arrivée.",
+          "url": "https://www.routard.com/fr/guide/afrique/cap-vert/ile-de-sao-vicente/sao-pedro"
+        },
+        "oQueSeVe": {
+          "texto": "A praia é conhecida por permitir nadar com tartarugas marinhas.",
+          "trecho": "a Praia de São Pedro é bastante famosa entre turistas por permitir nadar com tartarugas-marinhas",
+          "url": "https://www.deferias.pt/o-que-fazer-sao-vicente-cabo-verde-locais-visitar-restaurantes/"
+        },
+        "paraQuem": "Para quem gosta de surfe e sossego.",
+        "combinaCom": [
+          "sao-vicente-farol-dona-amelia"
+        ]
+      },
+      "observacoes": []
+    },
+    {
       "slug": "sao-vicente-farol-dona-amelia",
       "campos": {
         "funcionando": {
@@ -626,7 +748,9 @@
           "url": "https://www.ibiblio.org/lighthouse/cpv.htm"
         },
         "paraQuem": "Para quem gosta de faróis e caminhada.",
-        "combinaCom": []
+        "combinaCom": [
+          "sao-vicente-praia-de-sao-pedro"
+        ]
       },
       "observacoes": []
     },

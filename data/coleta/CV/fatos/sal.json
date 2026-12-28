@@ -2,6 +2,47 @@
   "pais": "CV",
   "lugares": [
     {
+      "slug": "santa-maria-praia",
+      "campos": {
+        "funcionando": {
+          "estado": "nao_encontrado"
+        },
+        "horario": {
+          "estado": "nao_encontrado"
+        },
+        "precoAdulto": {
+          "estado": "nao_encontrado"
+        },
+        "endereco": {
+          "estado": "nao_encontrado"
+        },
+        "reserva": {
+          "estado": "nao_encontrado"
+        },
+        "acesso": {
+          "estado": "nao_encontrado"
+        }
+      },
+      "editorial": {
+        "oQueSeVe": {
+          "texto": "Cerca de 2 km de areia.",
+          "trecho": "It is about 2 km long.",
+          "url": "https://en.wikipedia.org/wiki/Praia_de_Santa_Maria"
+        },
+        "historia": {
+          "texto": "A praia tem areia branca e mar azul-turquesa cristalino.",
+          "trecho": "uma faixa de areia branquinha com 8 quilômetros de extensão, banhada por um mar azul-turquesa cristalino",
+          "url": "https://www.civitatis.com/blog/pt-br/o-que-visitar-ilha-sal/"
+        },
+        "paraQuem": "Para todos, inclusive crianças e pessoas mais velhas.",
+        "combinaCom": [
+          "santa-maria-vila-e-pontao",
+          "santa-maria-ponta-do-sino"
+        ]
+      },
+      "observacoes": []
+    },
+    {
       "slug": "santa-maria-vila-e-pontao",
       "campos": {
         "funcionando": {
@@ -35,7 +76,9 @@
           "url": "https://www.routard.com/fr/guide/afrique/cap-vert/ile-de-sal/santa-maria"
         },
         "paraQuem": "Para todos.",
-        "combinaCom": []
+        "combinaCom": [
+          "santa-maria-praia"
+        ]
       },
       "observacoes": []
     },
@@ -73,9 +116,89 @@
           "url": "https://www.projectbiodiversity.org/protected-areas"
         },
         "paraQuem": "Para quem gosta de caminhar na praia.",
-        "combinaCom": []
+        "combinaCom": [
+          "santa-maria-praia",
+          "santa-maria-ponta-preta"
+        ]
       },
       "observacoes": []
+    },
+    {
+      "slug": "santa-maria-ponta-preta",
+      "campos": {
+        "funcionando": {
+          "estado": "nao_encontrado"
+        },
+        "horario": {
+          "estado": "nao_encontrado"
+        },
+        "precoAdulto": {
+          "estado": "nao_encontrado"
+        },
+        "endereco": {
+          "estado": "nao_encontrado"
+        },
+        "reserva": {
+          "estado": "nao_encontrado"
+        },
+        "acesso": {
+          "estado": "nao_encontrado"
+        }
+      },
+      "editorial": {
+        "oQueSeVe": {
+          "texto": "Na Ponta Preta ficam dunas conhecidas, e dá para chegar caminhando pela praia desde Santa Maria.",
+          "trecho": "É lá que estão os resorts mais elegantes e caros da Ilha, assim como as famosas dunas. O bom é que dá para ir caminhando pela praia a partir de Santa Maria.",
+          "url": "https://viajecomnorma.com.br/o-que-fazer-na-ilha-do-sal-cabo-verde/"
+        },
+        "paraQuem": "Para passear e ver o pôr do sol; o mar não é para banho.",
+        "combinaCom": [
+          "santa-maria-ponta-do-sino"
+        ]
+      },
+      "observacoes": []
+    },
+    {
+      "slug": "santa-maria-kite-beach",
+      "campos": {
+        "funcionando": {
+          "estado": "nao_encontrado"
+        },
+        "horario": {
+          "estado": "nao_encontrado"
+        },
+        "precoAdulto": {
+          "estado": "nao_encontrado"
+        },
+        "endereco": {
+          "estado": "nao_encontrado"
+        },
+        "reserva": {
+          "estado": "nao_encontrado"
+        },
+        "acesso": {
+          "estado": "nao_encontrado"
+        }
+      },
+      "editorial": {
+        "oQueSeVe": {
+          "texto": "Praia de 4,7 km, reserva natural e área de desova da tartaruga-cabeçuda.",
+          "trecho": "a 4.7 km long sandy beach which is a protected nature reserve, important as nesting area for loggerhead sea turtles",
+          "url": "https://en.wikipedia.org/wiki/Ponta_da_Fragata"
+        },
+        "historia": {
+          "texto": "É uma praia de muito vento, boa para o kitesurf.",
+          "trecho": "A kite beach é uma praia com muito vento, perfeita para o kitesurf",
+          "url": "https://projeto101paises.com.br/o-que-fazer-na-ilha-do-sal/"
+        },
+        "paraQuem": "Para quem pratica kitesurf ou gosta de assistir.",
+        "combinaCom": [
+          "sal-serra-negra"
+        ]
+      },
+      "observacoes": [
+        "A posição vem de uma foto com localização no Wikimedia Commons."
+      ]
     },
     {
       "slug": "santa-maria-salinas",
@@ -156,12 +279,128 @@
           "url": "https://www.routard.com/fr/guide/afrique/cap-vert/ile-de-sal/pedra-de-lume"
         },
         "paraQuem": "Para todos.",
-        "combinaCom": []
+        "combinaCom": [
+          "sal-shark-bay",
+          "sal-buracona-olho-azul"
+        ]
       },
       "observacoes": [
         "Está na lista indicativa da Unesco (2016), não na lista do Patrimônio Mundial.",
         "A entrada costuma ser paga; não achei horário nem preço em página oficial."
       ]
+    },
+    {
+      "slug": "sal-shark-bay",
+      "campos": {
+        "funcionando": {
+          "estado": "nao_encontrado"
+        },
+        "horario": {
+          "estado": "nao_encontrado"
+        },
+        "precoAdulto": {
+          "estado": "nao_encontrado"
+        },
+        "endereco": {
+          "estado": "nao_encontrado"
+        },
+        "reserva": {
+          "estado": "nao_encontrado"
+        },
+        "acesso": {
+          "estado": "nao_encontrado"
+        }
+      },
+      "editorial": {
+        "oQueSeVe": {
+          "texto": "Na baía se veem tubarões-limão em águas rasas.",
+          "trecho": "Aqui é possível observar tubarões-limão em águas rasas, no seu habitat natural.",
+          "url": "https://www.iatiseguros.pt/blogiati/experiencias-nao-perder-ilha-sal/"
+        },
+        "paraQuem": "Para curiosos por vida marinha.",
+        "combinaCom": [
+          "pedra-de-lume-salinas"
+        ]
+      },
+      "observacoes": []
+    },
+    {
+      "slug": "sal-buracona-olho-azul",
+      "campos": {
+        "funcionando": {
+          "estado": "nao_encontrado"
+        },
+        "horario": {
+          "estado": "nao_encontrado"
+        },
+        "precoAdulto": {
+          "estado": "nao_encontrado"
+        },
+        "endereco": {
+          "estado": "nao_encontrado"
+        },
+        "reserva": {
+          "estado": "nao_encontrado"
+        },
+        "acesso": {
+          "estado": "nao_encontrado"
+        }
+      },
+      "editorial": {
+        "oQueSeVe": {
+          "texto": "No Olho Azul, a luz do sol na água cria um reflexo azul intenso em forma de olho.",
+          "trecho": "onde a luz solar, ao incidir na água, cria um reflexo azul intenso em forma de “olho”",
+          "url": "https://www.iatiseguros.pt/blogiati/experiencias-nao-perder-ilha-sal/"
+        },
+        "paraQuem": "Para todos; vá por volta do meio-dia, com sol.",
+        "combinaCom": [
+          "pedra-de-lume-salinas"
+        ]
+      },
+      "observacoes": [
+        "O brilho azul aparece em geral perto do meio-dia.",
+        "Não achei preço de entrada em página oficial."
+      ]
+    },
+    {
+      "slug": "sal-espargos",
+      "campos": {
+        "funcionando": {
+          "estado": "nao_encontrado"
+        },
+        "horario": {
+          "estado": "nao_encontrado"
+        },
+        "precoAdulto": {
+          "estado": "nao_encontrado"
+        },
+        "endereco": {
+          "estado": "nao_encontrado"
+        },
+        "reserva": {
+          "estado": "nao_encontrado"
+        },
+        "acesso": {
+          "estado": "nao_encontrado"
+        }
+      },
+      "editorial": {
+        "porQueImporta": {
+          "texto": "Muitos muros têm arte de rua.",
+          "trecho": "admirer de nombreuses œuvres d’art de rue qui décorent les murs",
+          "url": "https://www.routard.com/fr/guide/afrique/cap-vert/ile-de-sal/espargos"
+        },
+        "oQueSeVe": {
+          "texto": "Na capital da ilha há um mirante com vista panorâmica da cidade e arredores.",
+          "trecho": "em Espargos há um mirante que vale a pena conhecer, para ter uma vista panorâmica da cidade e seus arredores",
+          "url": "https://viajecomnorma.com.br/o-que-fazer-na-ilha-do-sal-cabo-verde/"
+        },
+        "paraQuem": "Para quem quer ver a vida local.",
+        "combinaCom": [
+          "pedra-de-lume-salinas"
+        ]
+      },
+      "observacoes": []
     },
     {
       "slug": "sal-serra-negra",
@@ -192,11 +431,48 @@
           "url": "https://www.projectbiodiversity.org/protected-areas"
         },
         "paraQuem": "Para quem gosta de natureza.",
-        "combinaCom": []
+        "combinaCom": [
+          "santa-maria-kite-beach"
+        ]
       },
       "observacoes": [
         "O guia Bradt avisa que a maré alta fecha a ponta norte da praia."
       ]
+    },
+    {
+      "slug": "sal-baia-da-murdeira",
+      "campos": {
+        "funcionando": {
+          "estado": "nao_encontrado"
+        },
+        "horario": {
+          "estado": "nao_encontrado"
+        },
+        "precoAdulto": {
+          "estado": "nao_encontrado"
+        },
+        "endereco": {
+          "estado": "nao_encontrado"
+        },
+        "reserva": {
+          "estado": "nao_encontrado"
+        },
+        "acesso": {
+          "estado": "nao_encontrado"
+        }
+      },
+      "editorial": {
+        "oQueSeVe": {
+          "texto": "A praia tem formato de meia-lua, com formações rochosas e águas cristalinas.",
+          "trecho": "A praia de Murdeira tem um formato natural de meia-lua, cercada por formações rochosas e belas águas cristalinas.",
+          "url": "https://www.civitatis.com/blog/pt-br/o-que-visitar-ilha-sal/"
+        },
+        "paraQuem": "Para quem gosta de snorkel.",
+        "combinaCom": [
+          "santa-maria-praia"
+        ]
+      },
+      "observacoes": []
     },
     {
       "slug": "sal-morrinho-de-acucar",
@@ -227,7 +503,9 @@
           "url": "https://www.ecolex.org/es/details/legislation/decree-no-92014-approving-the-delimitation-of-the-natural-monument-morrinho-do-acucar-in-sal-island-lex-faoc131247/"
         },
         "paraQuem": "Para quem já viu o principal e gosta de paisagem vazia.",
-        "combinaCom": []
+        "combinaCom": [
+          "sal-buracona-olho-azul"
+        ]
       },
       "observacoes": []
     },
@@ -260,7 +538,9 @@
           "url": "https://expressodasilhas.cv/cultura/2026/09/10/34-edicao-do-festival-da-praia-de-santa-maria-com-entrada-livre/104555"
         },
         "paraQuem": "Para quem gosta de música ao vivo.",
-        "combinaCom": []
+        "combinaCom": [
+          "santa-maria-praia"
+        ]
       },
       "observacoes": [
         "funcionando não passou na conferência: temporada (https://www.visit-caboverde.com/en/islands/sal-island)",
@@ -301,7 +581,9 @@
           "url": "https://www.routard.com/fr/guide/afrique/cap-vert/ile-de-sal/palmeira"
         },
         "paraQuem": "Para uma parada curta com peixe e porto.",
-        "combinaCom": []
+        "combinaCom": [
+          "sal-buracona-olho-azul"
+        ]
       },
       "observacoes": []
     },
@@ -354,6 +636,40 @@
       ]
     },
     {
+      "slug": "santa-maria-pachamama-eco-park",
+      "campos": {
+        "funcionando": {
+          "estado": "nao_encontrado"
+        },
+        "horario": {
+          "estado": "nao_encontrado"
+        },
+        "precoAdulto": {
+          "estado": "nao_encontrado"
+        },
+        "endereco": {
+          "estado": "nao_encontrado"
+        },
+        "reserva": {
+          "estado": "nao_encontrado"
+        },
+        "acesso": {
+          "estado": "nao_encontrado"
+        }
+      },
+      "editorial": {
+        "oQueSeVe": {
+          "texto": "O parque mistura jardim botânico e pequeno zoológico, um oásis verde na ilha seca.",
+          "trecho": "é uma mistura de jardim botânico com pequeno zoológico",
+          "url": "https://www.almadeviajante.com/visitar-ilha-do-sal-cabo-verde/"
+        },
+        "paraQuem": "Para famílias e para quem gosta de plantas."
+      },
+      "observacoes": [
+        "Dois guias informam abertura todos os dias das 10h às 18h, e um deles, entrada de cerca de 500 escudos; não achei página oficial que confirme."
+      ]
+    },
+    {
       "slug": "sal-terra-boa",
       "campos": {
         "funcionando": {
@@ -382,7 +698,9 @@
           "url": "https://turistacomodista.pt/guia-ilha-do-sal/"
         },
         "paraQuem": "Para juntar com a Buracona num passeio de carro.",
-        "combinaCom": []
+        "combinaCom": [
+          "sal-buracona-olho-azul"
+        ]
       },
       "observacoes": [
         "A posição é a do povoado de Terra Boa."
@@ -459,7 +777,9 @@
           "url": "https://www.capeverde.co.uk/blog/top-5-restaurants-in-santa-maria-sal"
         },
         "paraQuem": "Para almoço na praia.",
-        "combinaCom": []
+        "combinaCom": [
+          "santa-maria-praia"
+        ]
       },
       "observacoes": [
         "Não confirmei horário nem preço."
@@ -511,7 +831,9 @@
           "url": "https://www.projectbiodiversity.org/cabo-verde-turtle-season"
         },
         "paraQuem": "Para famílias e para quem viaja entre julho e novembro.",
-        "combinaCom": []
+        "combinaCom": [
+          "santa-maria-praia"
+        ]
       },
       "observacoes": [
         "A posição é a do hotel RIU Funana, ao lado do berçário.",

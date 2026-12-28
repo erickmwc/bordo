@@ -2,11 +2,11 @@
   "pais": "CV",
   "atualizadoEm": "2026-12-28",
   "resumo": {
-    "abriu": 385,
+    "abriu": 413,
     "vazia": 0,
-    "recusada": 25,
+    "recusada": 14,
     "bloqueada": 0,
-    "falhou": 151
+    "falhou": 137
   },
   "paginas": [
     {
@@ -1245,6 +1245,14 @@
       "data": "2026-12-28"
     },
     {
+      "slug": "ribeira-grande-mercado-municipal",
+      "url": "https://rtc.cv/noticia/noticia-details/ribeira-grande-de-santo-antao-mercado-municipal-e-miradouro-turistico-recebem-obras-de-reabilitacao-no-valor-de-25-mil-contos-10902",
+      "tipo": "outra",
+      "estado": "falhou",
+      "motivo": "falha de conexão: fetch failed other side closed UND_ERR_SOCKET",
+      "data": "2026-12-28"
+    },
+    {
       "slug": "ponta-do-sol-vila",
       "url": "https://en.wikipedia.org/wiki/Ponta_do_Sol,_Cape_Verde",
       "tipo": "outra",
@@ -1637,10 +1645,11 @@
     },
     {
       "slug": "mindelo-mercado-municipal",
-      "url": "https://caboverde-info.com/Ilhas/Sao-Vicente/Roteiro",
+      "url": "https://www.buala.org/pt/cidade/arquitetura-mindelense-um-patrimonio-ameacado-pelo-abandono",
       "tipo": "outra",
-      "estado": "recusada",
-      "motivo": "o robots.txt do site não permite abrir esta página",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9475,
       "data": "2026-12-28"
     },
     {
@@ -1806,10 +1815,11 @@
     },
     {
       "slug": "mindelo-pro-catedral-nossa-senhora-da-luz",
-      "url": "https://caboverde-info.com/Ilhas/Sao-Vicente/Roteiro",
+      "url": "https://www.buala.org/pt/cidade/arquitetura-mindelense-um-patrimonio-ameacado-pelo-abandono",
       "tipo": "outra",
-      "estado": "recusada",
-      "motivo": "o robots.txt do site não permite abrir esta página",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9475,
       "data": "2026-12-28"
     },
     {
@@ -2042,10 +2052,11 @@
     },
     {
       "slug": "sao-vicente-praia-de-sao-pedro",
-      "url": "https://caboverde-info.com/Ilhas/Sao-Vicente/Roteiro",
+      "url": "https://www.deferias.pt/o-que-fazer-sao-vicente-cabo-verde-locais-visitar-restaurantes/",
       "tipo": "outra",
-      "estado": "recusada",
-      "motivo": "o robots.txt do site não permite abrir esta página",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10443,
       "data": "2026-12-28"
     },
     {
@@ -2129,10 +2140,11 @@
     },
     {
       "slug": "sao-nicolau-monte-gordo",
-      "url": "https://caboverde-info.com/Ilhas/Sao-Nicolau/Roteiro",
+      "url": "https://viagemacaboverde.com/a-ilha-magica-de-sao-nicolau/",
       "tipo": "outra",
-      "estado": "recusada",
-      "motivo": "o robots.txt do site não permite abrir esta página",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3650,
       "data": "2026-12-28"
     },
     {
@@ -2163,10 +2175,11 @@
     },
     {
       "slug": "sao-nicolau-cachaco",
-      "url": "https://caboverde-info.com/Ilhas/Sao-Nicolau/Roteiro",
+      "url": "https://www.deferias.pt/o-que-fazer-sao-nicolau-cabo-verde-locais-visitar-restaurantes/",
       "tipo": "outra",
-      "estado": "recusada",
-      "motivo": "o robots.txt do site não permite abrir esta página",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10620,
       "data": "2026-12-28"
     },
     {
@@ -2179,10 +2192,11 @@
     },
     {
       "slug": "sao-nicolau-faja-dragoeiros",
-      "url": "https://caboverde-info.com/Ilhas/Sao-Nicolau/Roteiro",
+      "url": "https://viagemacaboverde.com/a-ilha-magica-de-sao-nicolau/",
       "tipo": "outra",
-      "estado": "recusada",
-      "motivo": "o robots.txt do site não permite abrir esta página",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3650,
       "data": "2026-12-28"
     },
     {
@@ -2232,10 +2246,11 @@
     },
     {
       "slug": "sao-nicolau-tarrafal",
-      "url": "https://caboverde-info.com/Ilhas/Sao-Nicolau/Roteiro",
+      "url": "https://www.deferias.pt/o-que-fazer-sao-nicolau-cabo-verde-locais-visitar-restaurantes/",
       "tipo": "outra",
-      "estado": "recusada",
-      "motivo": "o robots.txt do site não permite abrir esta página",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10620,
       "data": "2026-12-28"
     },
     {
@@ -2257,10 +2272,11 @@
     },
     {
       "slug": "sao-nicolau-ribeira-da-prata",
-      "url": "https://caboverde-info.com/Ilhas/Sao-Nicolau/Roteiro",
+      "url": "https://antoniamarques.pt/blog/2021/07/01/rotcha-scribida/",
       "tipo": "outra",
-      "estado": "recusada",
-      "motivo": "o robots.txt do site não permite abrir esta página",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5604,
       "data": "2026-12-28"
     },
     {
@@ -2344,10 +2360,11 @@
     },
     {
       "slug": "sao-nicolau-juncalinho-piscina-natural",
-      "url": "https://caboverde-info.com/Ilhas/Sao-Nicolau/Roteiro",
+      "url": "https://viagemacaboverde.com/a-ilha-magica-de-sao-nicolau/",
       "tipo": "outra",
-      "estado": "recusada",
-      "motivo": "o robots.txt do site não permite abrir esta página",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3650,
       "data": "2026-12-28"
     },
     {
@@ -2369,10 +2386,11 @@
     },
     {
       "slug": "santa-maria-praia",
-      "url": "https://www.vagamundos.pt/visitar-ilha-do-sal-roteiro/",
+      "url": "https://www.civitatis.com/blog/pt-br/o-que-visitar-ilha-sal/",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "falha de conexão: fetch failed other side closed UND_ERR_SOCKET",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 15412,
       "data": "2026-12-28"
     },
     {
@@ -2464,10 +2482,11 @@
     },
     {
       "slug": "santa-maria-ponta-preta",
-      "url": "https://www.vagamundos.pt/visitar-ilha-do-sal-roteiro/",
+      "url": "https://viajecomnorma.com.br/o-que-fazer-na-ilha-do-sal-cabo-verde/",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "falha de conexão: fetch failed other side closed UND_ERR_SOCKET",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 27444,
       "data": "2026-12-28"
     },
     {
@@ -2489,10 +2508,11 @@
     },
     {
       "slug": "santa-maria-kite-beach",
-      "url": "https://www.vagamundos.pt/visitar-ilha-do-sal-roteiro/",
+      "url": "https://projeto101paises.com.br/o-que-fazer-na-ilha-do-sal/",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "falha de conexão: fetch failed other side closed UND_ERR_SOCKET",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 15398,
       "data": "2026-12-28"
     },
     {
@@ -2584,10 +2604,11 @@
     },
     {
       "slug": "sal-shark-bay",
-      "url": "https://www.vagamundos.pt/visitar-ilha-do-sal-roteiro/",
+      "url": "https://www.iatiseguros.pt/blogiati/experiencias-nao-perder-ilha-sal/",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "falha de conexão: fetch failed other side closed UND_ERR_SOCKET",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 17409,
       "data": "2026-12-28"
     },
     {
@@ -2618,10 +2639,11 @@
     },
     {
       "slug": "sal-buracona-olho-azul",
-      "url": "https://www.vagamundos.pt/visitar-ilha-do-sal-roteiro/",
+      "url": "https://www.iatiseguros.pt/blogiati/experiencias-nao-perder-ilha-sal/",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "falha de conexão: fetch failed other side closed UND_ERR_SOCKET",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 17409,
       "data": "2026-12-28"
     },
     {
@@ -2652,10 +2674,11 @@
     },
     {
       "slug": "sal-espargos",
-      "url": "https://www.vagamundos.pt/visitar-ilha-do-sal-roteiro/",
+      "url": "https://viajecomnorma.com.br/o-que-fazer-na-ilha-do-sal-cabo-verde/",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "falha de conexão: fetch failed other side closed UND_ERR_SOCKET",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 27444,
       "data": "2026-12-28"
     },
     {
@@ -2712,10 +2735,11 @@
     },
     {
       "slug": "sal-baia-da-murdeira",
-      "url": "https://www.vagamundos.pt/visitar-ilha-do-sal-roteiro/",
+      "url": "https://www.civitatis.com/blog/pt-br/o-que-visitar-ilha-sal/",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "falha de conexão: fetch failed other side closed UND_ERR_SOCKET",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 15412,
       "data": "2026-12-28"
     },
     {
@@ -2876,10 +2900,11 @@
     },
     {
       "slug": "boa-vista-naufragio-cabo-santa-maria",
-      "url": "https://www.vagamundos.pt/visitar-ilha-da-boa-vista-roteiro/",
+      "url": "https://www.routard.com/fr/guide/afrique/cap-vert/ile-de-boa-vista",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "falha de conexão: fetch failed other side closed UND_ERR_SOCKET",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 13280,
       "data": "2026-12-28"
     },
     {
@@ -2901,10 +2926,11 @@
     },
     {
       "slug": "boa-vista-deserto-de-viana",
-      "url": "https://www.vagamundos.pt/visitar-ilha-da-boa-vista-roteiro/",
+      "url": "https://www.lonelyplanet.fr/destinations/afrique/cap-vert/boa-vista",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "falha de conexão: fetch failed other side closed UND_ERR_SOCKET",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 17209,
       "data": "2026-12-28"
     },
     {
@@ -2935,10 +2961,11 @@
     },
     {
       "slug": "boa-vista-praia-de-santa-monica",
-      "url": "https://www.vagamundos.pt/visitar-ilha-da-boa-vista-roteiro/",
+      "url": "https://www.lonelyplanet.fr/destinations/afrique/cap-vert/boa-vista",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "falha de conexão: fetch failed other side closed UND_ERR_SOCKET",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 17209,
       "data": "2026-12-28"
     },
     {
@@ -2960,10 +2987,11 @@
     },
     {
       "slug": "boa-vista-praia-de-chaves",
-      "url": "https://www.vagamundos.pt/visitar-ilha-da-boa-vista-roteiro/",
+      "url": "https://www.routard.com/fr/guide/afrique/cap-vert/ile-de-boa-vista",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "falha de conexão: fetch failed other side closed UND_ERR_SOCKET",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 13280,
       "data": "2026-12-28"
     },
     {
@@ -2985,10 +3013,11 @@
     },
     {
       "slug": "boa-vista-varandinha",
-      "url": "https://www.vagamundos.pt/visitar-ilha-da-boa-vista-roteiro/",
+      "url": "https://www.civitatis.com/br/sal-rei/santa-monica-deserto-viana-varandinha/",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "falha de conexão: fetch failed other side closed UND_ERR_SOCKET",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 12533,
       "data": "2026-12-28"
     },
     {
@@ -3010,10 +3039,11 @@
     },
     {
       "slug": "boa-vista-povoacao-velha",
-      "url": "https://www.vagamundos.pt/visitar-ilha-da-boa-vista-roteiro/",
-      "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "falha de conexão: fetch failed other side closed UND_ERR_SOCKET",
+      "url": "https://www.boavistaofficial.com/explore/povoacao-velha/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6583,
       "data": "2026-12-28"
     },
     {
@@ -3121,6 +3151,15 @@
       "data": "2026-12-28"
     },
     {
+      "slug": "boa-vista-praia-de-lacacao",
+      "url": "https://feelcaboverde.com/en/beaches-and-natural-pools/",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 19411,
+      "data": "2026-12-28"
+    },
+    {
       "slug": "boa-vista-reserva-da-tartaruga-morro-negro",
       "url": "https://www.visit-caboverde.com/en/islands/boa-vista-island",
       "tipo": "oficial",
@@ -3183,10 +3222,11 @@
     },
     {
       "slug": "boa-vista-norte-joao-galego-fundo-das-figueiras",
-      "url": "https://www.vagamundos.pt/visitar-ilha-da-boa-vista-roteiro/",
-      "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "falha de conexão: fetch failed other side closed UND_ERR_SOCKET",
+      "url": "https://www.boavistaofficial.com/explore/joao-galego/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6136,
       "data": "2026-12-28"
     },
     {
@@ -3992,10 +4032,11 @@
     },
     {
       "slug": "brava-furna",
-      "url": "https://caboverde-info.com/Ilhas/Brava/Roteiro",
+      "url": "https://www.travelocapeverde.com/places-to-visit/brava-island/",
       "tipo": "outra",
-      "estado": "recusada",
-      "motivo": "o robots.txt do site não permite abrir esta página",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7525,
       "data": "2026-12-28"
     },
     {
@@ -4080,10 +4121,11 @@
     },
     {
       "slug": "brava-vinagre",
-      "url": "https://caboverde-info.com/Ilhas/Brava/Roteiro",
+      "url": "https://www.travelocapeverde.com/places-to-visit/brava-island/",
       "tipo": "outra",
-      "estado": "recusada",
-      "motivo": "o robots.txt do site não permite abrir esta página",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7525,
       "data": "2026-12-28"
     },
     {
@@ -4288,6 +4330,15 @@
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 17869,
+      "data": "2026-12-28"
+    },
+    {
+      "slug": "paul-o-curral",
+      "url": "https://gaiatourism.cv/grogue-tour",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6667,
       "data": "2026-12-28"
     },
     {
@@ -4649,10 +4700,11 @@
     },
     {
       "slug": "santa-maria-pachamama-eco-park",
-      "url": "https://www.vagamundos.pt/visitar-ilha-do-sal-roteiro/",
+      "url": "https://www.almadeviajante.com/visitar-ilha-do-sal-cabo-verde/",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "falha de conexão: fetch failed other side closed UND_ERR_SOCKET",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 37903,
       "data": "2026-12-28"
     },
     {
