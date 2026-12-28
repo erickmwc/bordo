@@ -25,22 +25,12 @@
       "baseCities": [
         "Bled",
         "Bohinj",
-        "Kranjska Gora"
-      ],
-      "cobre": "Lagos, desfiladeiros, vilas alpinas e o Parque Nacional do Triglav.",
-      "pistas": [
-        "Lago Bled",
-        "Mala Osojnica",
-        "Vintgar",
-        "Lago Bohinj",
-        "Cachoeira Savica",
-        "Vogel",
-        "Cachoeira Peričnik",
         "Kranjska Gora",
-        "Lago Jasna",
         "Radovljica"
       ],
-      "listaFeita": false,
+      "cobre": "Bled, Bohinj e Pokljuka; Kranjska Gora, Planica e os vales do Triglav; Radovljica, Kropa e Begunje; Žirovnica e Jesenice; Tržič, Jezersko e Preddvor.",
+      "pistas": [],
+      "listaFeita": true,
       "observacao": "Kranj, Jamnik, Krvavec e Cerklje já estão em liubliana-centro; não repetir."
     },
     {
@@ -50,20 +40,12 @@
       "baseCities": [
         "Bovec",
         "Kobarid",
-        "Nova Gorica"
-      ],
-      "cobre": "Rio Soča, memória da Primeira Guerra, vinhos de Goriška Brda e a mina de Idrija.",
-      "pistas": [
-        "Passo de Vršič",
-        "Bovec",
-        "Estrada do Mangart",
-        "Kobarid",
-        "Cachoeira Kozjak",
-        "Desfiladeiro de Tolmin",
-        "Goriška Brda",
+        "Nova Gorica",
         "Idrija"
       ],
-      "listaFeita": false
+      "cobre": "Trenta, Bovec, Kobarid, Tolmin e Kanal; Goriška Brda; Nova Gorica e o vale do Vipava; Idrija e Cerkno.",
+      "pistas": [],
+      "listaFeita": true
     },
     {
       "regionId": "carste-litoral",
@@ -73,23 +55,9 @@
         "Postojna",
         "Piran"
       ],
-      "cobre": "Cavernas, castelos, vilas de pedra e a costa do Adriático.",
-      "pistas": [
-        "Cavernas de Postojna",
-        "Castelo de Predjama",
-        "Cavernas de Škocjan",
-        "Lipica",
-        "Štanjel",
-        "Piran",
-        "Portorož",
-        "Strunjan",
-        "Koper",
-        "Hrastovlje",
-        "Vale de Dragonja",
-        "Parenzana",
-        "Socerb"
-      ],
-      "listaFeita": false
+      "cobre": "Postojna, Predjama, Pivka, Cerknica e Snežnik; Carste, Škocjan, Lipica e Štanjel; Piran, Portorož, Izola, Koper e a borda do Carste.",
+      "pistas": [],
+      "listaFeita": true
     },
     {
       "regionId": "maribor-ptuj-leste",
@@ -97,15 +65,12 @@
       "ordem": 4,
       "baseCities": [
         "Maribor",
-        "Ptuj"
-      ],
-      "cobre": "Segunda maior cidade do país, a cidade antiga de Ptuj, vinhedos e termas.",
-      "pistas": [
-        "Maribor",
         "Ptuj",
-        "Termas do leste"
+        "Moravske Toplice"
       ],
-      "listaFeita": false
+      "cobre": "Maribor, Pohorje do leste e a estrada do coração; Ptuj, Haloze e Ptujska Gora; Ormož, Jeruzalem e Prlekija; Prekmurje inteiro.",
+      "pistas": [],
+      "listaFeita": true
     },
     {
       "regionId": "celje-savinja-corintia",
@@ -113,34 +78,38 @@
       "ordem": 5,
       "baseCities": [
         "Celje",
-        "Solčava"
+        "Solčava",
+        "Podčetrtek",
+        "Slovenj Gradec"
       ],
-      "cobre": "Castelo de Celje, vales alpinos e antigas minas.",
-      "pistas": [
-        "Logarska dolina",
-        "Estrada Panorâmica de Solčava",
-        "Celje",
-        "Trbovlje e as minas de Zasavje",
-        "Trbovlje e as minas de Zasavje"
-      ],
-      "listaFeita": false
+      "cobre": "Celje, Žalec, Laško e Zasavje; vale do Logar e alta Savinja; Velenje; Caríntia eslovena; Rogla, Konjice e Žiče; Rogaška, Podčetrtek e Kozjansko.",
+      "pistas": [],
+      "listaFeita": true
     },
     {
       "regionId": "dolenjska-bela-krajina",
       "nome": "Dolenjska e Bela Krajina",
       "ordem": 6,
       "baseCities": [
-        "Novo Mesto"
+        "Novo Mesto",
+        "Brežice",
+        "Črnomelj",
+        "Kočevje"
       ],
-      "cobre": "Rio Krka, castelos, mosteiros, florestas e vinho; a parte menos visitada nos artigos comparados.",
-      "pistas": [
-        "Kočevje e a floresta de Krokar",
-        "Rio Kolpa",
-        "Kočevje e a floresta de Krokar",
-        "Rio Kolpa"
-      ],
-      "listaFeita": false,
+      "cobre": "Novo Mesto e o rio Krka; Kostanjevica, Brežice, Bizeljsko, Krško e Sevnica; Kočevje, Kostel e Ribnica; Bela Krajina e o rio Kolpa.",
+      "pistas": [],
+      "listaFeita": true,
       "observacao": "Stična, Muljava, Višnja Gora, nascente do Krka, Bogenšperk, Turjak e Rašica já estão em liubliana-centro; não repetir."
     }
+  ],
+  "decisoes": [
+    "Tržič, Jezersko e Preddvor ficam com Bled: o viajante dorme em Bled ou Radovljica.",
+    "O vale do Vipava fica com o Soča, por Nova Gorica; o Nanos também.",
+    "O passo de Vršič está na região do Soča; a subida pela Estrada Russa, na de Bled.",
+    "Cerknica, Pivka e Snežnik ficam no Carste, por Postojna.",
+    "Zasavje, Rogla, Žiče, Rogaška, Podčetrtek e Kozjansko ficam com Celje.",
+    "Prekmurje fica com Maribor e Ptuj.",
+    "Kočevje, Ribnica e o Posavje ficam com a Dolenjska.",
+    "Kumrovec fica na Croácia e não entra."
   ]
 }

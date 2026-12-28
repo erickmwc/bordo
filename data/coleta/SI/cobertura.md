@@ -24,3 +24,22 @@ Todo lugar citado em dois ou mais artigos entrou, com estas exceções:
 Os dez passeios que o In Your Pocket indica na região estão todos na lista. O que ficou de fora, com o motivo, está em `recusados`, no fim de `candidatos.json`.
 
 As outras regiões têm os nomes citados em `regioes.json`, no campo `pistas`.
+
+## As outras seis regiões (28/12/2026)
+
+Fontes varridas: os sites oficiais de turismo de Bled, Bohinj, Kranjska Gora, Radol'ca, Žirovnica, Jesenice, Tržič, Jezersko e Preddvor; Soča, Brda, Vipava, Idrija e Cerkno; Kras, Zeleni kras, Postojna, Portorož e Piran, Izola e Koper; Maribor, Ptuj, Jeruzalem e Pomurje; Celje, Žalec, Savinjska, vale do Logar, Šaleška, Koroška, Rogla, Laško, Rogaška e Kozjansko; Dolenjska, Bela krajina, Kočevsko, Ribnica, Posavje, Krško e Sevnica. Também o Parque Nacional do Triglav e a lista do Guia Michelin 2026 publicada pelo turismo esloveno.
+
+Artigos comparados só pelos nomes, além dos seis de país citados acima:
+
+- **Bled e Soča:** [Loudavým krokem, Bled e Bohinj](https://loudavymkrokem.cz/pt-br/o-que-fazer-bled-eslovenia/), [Zigzag on Earth, Bled](https://www.zigzagonearth.com/pt-pt/o-que-fazer-lago-bled-eslovenia/), [Chasing the Donkey, Soča](https://chasingthedonkey.com/attractions-soca-river-valley-slovenia-travel-blog), [Places of Juma, Soča](https://www.placesofjuma.com/soca-valley-slovenia/) e Wikivoyage (Bled, Bohinj, Bovec, Kobarid).
+- **País, em português:** [Viciada em Viajar](https://www.viciadaemviajar.com/o-que-fazer-na-eslovenia/) e [Zigzag on Earth](https://www.zigzagonearth.com/pt-pt/o-que-fazer-eslovenia/).
+- **Litoral e leste:** Wikivoyage (Piran, Izola, Koper, Postojna, Maribor, Ptuj, Celje, Novo Mesto), [Rough Guides, leste](https://www.roughguides.com/slovenia/eastern-slovenia/), [Lonely Planet, leste](https://www.lonelyplanet.com/articles/exploring-eastern-slovenia) e [In Your Pocket, Pomurje](https://www.inyourpocket.com/slovenia/pomurje).
+
+O que a comparação trouxe: Slavnik, Marezige e Krkavče, que entraram no litoral. Não abriram para comparar: VagaMundos, Frommer's e Thatch.
+
+| Citado | Decisão |
+|---|---|
+| Cânion de Sušec (canyoning) | Vendido por agências de Bovec; fica como dica no texto do rafting |
+| Colunas, praças e capelas de Maribor | Estão em "Praça Principal" e "Lent" |
+| Casa Bardinc, brasões e Čevljarska, em Koper | Estão em "Koper e a Praça Tito" |
+| "Orelhas da Ístria" (Veli Badin), em Sočerga | Sem página oficial que confirme o acesso; anotado em `pistas-joias.md` |
