@@ -22,7 +22,7 @@ const load = (country: string) =>
     ),
   ) as CountryRecommendationCatalog;
 
-describe.each(['HU', 'CZ', 'BA', 'PL', 'RS', 'AT', 'ES', 'BR-AL'])('Obras culturais de %s', (country) => {
+describe.each(['HU', 'CZ', 'BA', 'PL', 'RS', 'AT', 'ES', 'ME', 'BR-AL'])('Obras culturais de %s', (country) => {
   const media = load(country).overview?.culturalMedia ?? [];
   const rated = media.flatMap((m) => (m.relevance ? [m.relevance] : []));
 
@@ -125,6 +125,52 @@ describe('Áustria e Espanha: relógio e joias', () => {
     const gems = load('AT').places.filter((p) => p.gem);
     expect(gems).toHaveLength(23);
     expect(gems.every((p) => p.gem!.why && (p.gem!.sources?.length ?? 0) >= 2)).toBe(true);
+  });
+});
+
+describe('Guia de Montenegro', () => {
+  const guide = load('ME');
+  const read = (path: string) =>
+    JSON.parse(readFileSync(fileURLToPath(new URL(path, import.meta.url)), 'utf8')) as {
+      places: { slug: string; sources?: string[]; verification?: string }[];
+    };
+  const raw = [
+    'baia-de-kotor',
+    'budva-litoral',
+    'cetinje-lovcen-skadar',
+    'durmitor-tara',
+    'hidden-gems',
+  ].flatMap((file) => read(`../../../data/countries/ME/regions/${file}.json`).places);
+
+  it('tem lugares nas 4 regiões, sem repetir lugar nem foto', () => {
+    expect(guide.overview!.regions).toHaveLength(4);
+    expect(new Set(guide.places.map((p) => p.regionId))).toEqual(
+      new Set(guide.overview!.regions.map((r) => r.id)),
+    );
+    expect(new Set(guide.places.map((p) => p.slug)).size).toBe(guide.places.length);
+    const photos = guide.places.flatMap((p) => (p.photoUrl ? [p.photoUrl] : []));
+    expect(new Set(photos).size).toBe(photos.length);
+  });
+
+  it('não usa parênteses em horário', () => {
+    for (const p of guide.places) expect(p.logistics!.openingPattern).not.toMatch(/[()]/);
+  });
+
+  it('tem fonte e selo em todos os lugares dos arquivos de origem', () => {
+    expect(raw).toHaveLength(guide.places.length);
+    for (const p of raw) {
+      expect(p.sources?.length, p.slug).toBeGreaterThan(0);
+      expect(['conferido', 'com_fonte'], p.slug).toContain(p.verification);
+    }
+  });
+
+  it('não sugere teleférico nem gruta fechados no inverno', () => {
+    for (const slug of ['kotor-teleferico-lovcen', 'cetinje-gruta-de-lipa']) {
+      const pattern = guide.places.find((p) => p.slug === slug)!.logistics!.openingPattern;
+      expect(checkOpeningForDate(pattern, '2027-01-12').status).toBe('closed');
+      expect(checkOpeningForDate(pattern, '2027-05-12').status).not.toBe('closed');
+    }
+    expect(timeZoneOf({ countryCode: 'ME', lng: 18.77 })).toBe('Europe/Podgorica');
   });
 });
 

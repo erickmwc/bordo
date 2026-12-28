@@ -2,6 +2,7 @@ import type { Destination } from '@bordo/core';
 
 export const COMMON_TIMEZONES = [
   'Europe/Belgrade',
+  'Europe/Podgorica',
   'Europe/Sarajevo',
   'Europe/Budapest',
   'Europe/Warsaw',
@@ -18,6 +19,7 @@ export const COMMON_TIMEZONES = [
 
 const ZONE_BY_COUNTRY: Record<string, string> = {
   RS: 'Europe/Belgrade',
+  ME: 'Europe/Podgorica',
   BA: 'Europe/Sarajevo',
   HU: 'Europe/Budapest',
   PL: 'Europe/Warsaw',

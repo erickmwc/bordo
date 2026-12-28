@@ -18,7 +18,8 @@ Este documento organiza, em português simples, o plano estratégico para evolui
   - **Áustria (`AT`, fora da rota 2027):** 904 lugares (23 joias) · 9 regiões · 30 itens gastronômicos · 24 obras culturais com ordem (21 capas) · 18 marcos de história · 387 fotos
   - **Espanha (`ES`, em construção):** 1.761 lugares em 7 das 13 regiões · 62 itens gastronômicos · 36 obras culturais com ordem (33 capas) · 24 marcos de história · 696 fotos. Faltam as duas Andaluzias, Galícia, Astúrias e Cantábria, País Basco/Navarra/La Rioja, Canárias e as joias
   - **Alagoas (`BR-AL`, primeiro guia por estado do Brasil):** 161 lugares (9 joias) · 7 regiões · 28 itens gastronômicos · 21 obras culturais com ordem para assistir · 13 marcos de história · 16 lugares com aviso de maré · 89 fotos e 14 capas escolhidas em `photos.json`
-  - *(Total atual v2: **6.277 lugares**, **3.912 com foto** · 56 regiões · **219 obras culturais, 160 com capa/pôster**)*
+  - **Montenegro (`ME`, fora da rota 2027, primeiro guia com coleta com prova):** 42 lugares (6 joias) · 4 regiões · 12 itens gastronômicos · 10 marcos de história · 10 obras culturais com ordem (8 capas) · 26 fotos olhadas uma a uma · selos: 11 `conferido` e 31 `com_fonte` (o app ainda não mostra o selo)
+  - *(Total atual v2: **6.319 lugares**, **3.938 com foto** · 60 regiões · **229 obras culturais, 168 com capa/pôster**)*
 
 ---
 

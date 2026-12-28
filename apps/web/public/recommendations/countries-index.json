@@ -1,6 +1,6 @@
 {
   "schemaVersion": "bordo-countries-index-v1",
-  "generatedAt": "2026-12-26T12:05:28.528Z",
+  "generatedAt": "2026-12-28T15:39:50.801Z",
   "countries": [
     {
       "code": "ES",
@@ -143,6 +143,21 @@
       "sizeKb": 606,
       "contentHash": "765e2216ab616e68631c5327e7c560e25c9312f87c66500fe74d3ebff73f191c",
       "generatedAt": "2026-12-23T23:29:34.055Z"
+    },
+    {
+      "code": "ME",
+      "name": "Montenegro",
+      "continent": "Europa",
+      "schemaVersion": "bordo-country-master-v2",
+      "hasFullGuide": true,
+      "placesCount": 42,
+      "regionsCount": 4,
+      "foodCount": 12,
+      "mediaCount": 10,
+      "sizeBytes": 183195,
+      "sizeKb": 179,
+      "contentHash": "1141d41fd1e59e74c18d32285f86adba3cbd6c5858fa6aff151d061586028bf8",
+      "generatedAt": "2026-12-28T15:39:50.667Z"
     }
   ]
 }
