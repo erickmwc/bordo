@@ -54,9 +54,13 @@ pnpm --filter @bordo/web exec playwright test             # testes E2E (desktop 
 pnpm country:build <CC>                                   # compilar/enriquecer país (ex.: HU, CZ, BA, PL, RS, BR-AL) + atualiza countries-index.json; `--offline` não busca fotos
 pnpm maps:build --out offline-maps                         # recortar os mapas offline das cidades (precisa do go-pmtiles)
 pnpm countries:index                                      # regenerar apenas countries-index.json
+pnpm coleta:identidade <CC>                               # guia novo: posição, artigo e site de cada candidato, em bases abertas
+pnpm coleta:baixar <CC> [--regiao <id>] [--lote piloto]   # guia novo: texto das páginas dos candidatos (cache/, fora do git)
+pnpm coleta:conferir <CC> [--arquivo <caminho>]           # guia novo: reprova dado sem prova na página baixada
 ```
 
 ## Dados de países
 - Fontes brutas: `data/countries/<CC>/full.json` (ou `overview.json` + `regions/*.json`).
+- Coleta com prova (guias novos, a começar por `ME`): `data/coleta/<CC>/`, com os programas em `scripts/coleta/` e o passo a passo em `docs/prompts/montenegro/`. Em `candidatos.json`, `outrosNomes` (lista, no lugar) e `area` (south, west, north, east, no guia) são opcionais.
 - Pacotes compilados para o app: `apps/web/public/recommendations/<CC>.json` + `countries-index.json`.
 - Antes de publicar qualquer mudança de UI, sempre testar `pnpm lint`, `pnpm typecheck`, `pnpm test`, ambos os builds (`VITE_BASE_PATH=/bordo/` e normal) e os testes Playwright em `1440px` e `390px` (temas claro e escuro).

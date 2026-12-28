@@ -373,7 +373,7 @@ function resolveCanonicalRegion(fileBaseName, regionData, overviewRegions) {
   };
 }
 
-function buildCommonsQueriesForPlace(place, countryCode = 'BA') {
+function buildCommonsQueriesForPlace(place) {
   const queries = [];
   if (CURATED_COMMONS_HINTS[place.slug]) {
     queries.push(...CURATED_COMMONS_HINTS[place.slug]);
@@ -396,12 +396,7 @@ function buildCommonsQueriesForPlace(place, countryCode = 'BA') {
   if (place.wikipediaTitle) {
     queries.push(place.wikipediaTitle.replace(/_/g, ' '));
   }
-  // Fallback temático pela cidade + país
-  const countryEn = COUNTRY_NAME_EN[countryCode] || '';
-  // Joia sem foto é melhor que joia com a foto genérica da cidade
-  if (baseCity && !place.gem) {
-    queries.push(`${baseCity} ${countryEn}`.trim());
-  }
+  // Nunca buscar só por cidade e país: lugar sem foto é melhor que a mesma foto genérica em dezenas
   return [...new Set(queries.map((q) => q.trim()).filter(Boolean))];
 }
 
@@ -585,7 +580,7 @@ async function main() {
       }
 
       if (!photoUrl) {
-        const queries = buildCommonsQueriesForPlace(p, countryCode);
+        const queries = buildCommonsQueriesForPlace(p);
         const commons = await searchCommonsPhoto(queries);
         if (commons) {
           photoUrl = commons.photoUrl;

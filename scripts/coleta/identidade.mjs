@@ -1,0 +1,214 @@
+#!/usr/bin/env node
+/**
+ * Procura cada candidato na Overture Maps e na Wikipédia, para sugerir posição e site. Grava em
+ * `candidatos.json` todas as opções achadas, nunca só a escolhida.
+ *
+ * Uso: pnpm coleta:identidade <CC> [--pasta <pasta de ensaio>]
+ *
+ * O que já foi preenchido à mão (`lat`, `lng`, `wikipediaTitle`, `paginas`) não muda. O nome é
+ * comparado com `name`, `localName` e, se existir, a lista opcional `outrosNomes`. Guia que não
+ * cobre o país inteiro precisa de `area` (south, west, north, east) em candidatos.json.
+ */
+import { areaDoGuia, dentroDaArea } from './area.mjs';
+import { executar, gravarJson, lerArgumentos, lerCandidatos } from './comum.mjs';
+import { lugaresDaOverture } from './overture.mjs';
+import {
+  confirmarPosicao,
+  criarPesos,
+  melhorSemelhanca,
+  nomesDoLugar,
+  organizarOpcoes,
+} from './posicoes.mjs';
+import { IdiomaIndisponivel, buscarTitulos, idiomasDoPais, pesquisar } from './wikipedia.mjs';
+
+/** Sites que não são do próprio lugar ou que a coleta não pode usar */
+const SITE_IGNORADO = /(?:^|\.)(?:tripadvisor|google|goo)\.[a-z.]+$/;
+
+function opcaoDaOverture(registro, semelhanca) {
+  return {
+    origem: `overture:${registro.fonte}`,
+    nome: registro.nomes[0] ?? null,
+    lat: registro.lat,
+    lng: registro.lng,
+    semelhanca,
+    sites: registro.sites.filter(
+      (s) => URL.canParse(s) && !SITE_IGNORADO.test(new URL(s).hostname),
+    ),
+    localidade: registro.localidade,
+    pais: registro.pais,
+    categoria: registro.categoria,
+    ...(registro.situacao && registro.situacao !== 'open' ? { situacao: registro.situacao } : {}),
+    id: registro.id,
+  };
+}
+
+function opcaoDaWikipedia(artigo, semelhanca) {
+  return {
+    origem: `wikipedia:${artigo.idioma}`,
+    nome: artigo.titulo,
+    ...artigo.posicao,
+    semelhanca,
+    ...(artigo.wikidata ? { id: artigo.wikidata } : {}),
+  };
+}
+
+/** Artigos com posição dentro da área, por slug. Idioma que falha é avisado e não derruba o resto. */
+async function procurarNaWikipedia({ lugares, idiomas, area, peso }) {
+  const porSlug = new Map(lugares.map((l) => [l.slug, []]));
+  const falhas = new Map();
+  for (const idioma of idiomas) {
+    const guardar = (artigos, quais) => {
+      for (const lugar of quais) {
+        const lista = porSlug.get(lugar.slug);
+        for (const artigo of artigos) {
+          if (!artigo.posicao || !dentroDaArea(artigo.posicao, area)) continue;
+          if (lista.some((o) => o.origem === `wikipedia:${idioma}` && o.nome === artigo.titulo))
+            continue;
+          const indicado = lugar.wikipediaTitle === artigo.titulo && lugar.wikipediaLang === idioma;
+          const semelhanca = indicado ? 1 : melhorSemelhanca(lugar, artigo, peso);
+          lista.push(opcaoDaWikipedia(artigo, semelhanca));
+        }
+      }
+    };
+    try {
+      const titulos = lugares.flatMap((l) => [
+        ...nomesDoLugar(l),
+        ...(l.wikipediaTitle && l.wikipediaLang === idioma ? [l.wikipediaTitle] : []),
+      ]);
+      guardar(await buscarTitulos(idioma, titulos), lugares);
+
+      // A busca livre custa um pedido por lugar: só para quem ainda não tem artigo de mesmo nome
+      const semArtigo = lugares.filter(
+        (l) => !porSlug.get(l.slug).some((o) => o.semelhanca > 0.999),
+      );
+      const sugeridos = [];
+      for (const lugar of semArtigo) {
+        // Sem a cidade: "Manastir Ostrog Cetinje" traria o mosteiro de Cetinje
+        sugeridos.push(...(await pesquisar(idioma, lugar.localName || lugar.name)));
+      }
+      if (sugeridos.length > 0) guardar(await buscarTitulos(idioma, sugeridos), semArtigo);
+    } catch (erro) {
+      if (!(erro instanceof IdiomaIndisponivel)) throw erro;
+      falhas.set(`wikipedia:${idioma}`, erro.message);
+    }
+  }
+  return { porSlug, falhas };
+}
+
+/** Só sugere o título quando há um único artigo com o mesmo nome e a posição não o desmente. */
+function sugerirArtigo(opcoes, confirmacao) {
+  const artigos = opcoes.filter((o) => o.origem.startsWith('wikipedia:') && o.nomeIgual);
+  const assuntos = new Set(artigos.map((o) => o.id ?? `${o.origem} ${o.nome}`));
+  if (assuntos.size !== 1) return null;
+  if (!confirmacao.confirmada || !confirmacao.origens.some((o) => o.startsWith('wikipedia:')))
+    return null;
+  return { titulo: artigos[0].nome, idioma: artigos[0].origem.split(':')[1] };
+}
+
+function relatar(lugar, opcoes, omitidas, confirmacao, notas) {
+  const iguais = opcoes.filter((o) => o.nomeIgual);
+  const maior = Math.max(
+    0,
+    ...iguais.flatMap((a) => iguais.map((b) => a.distanciasM[opcoes.indexOf(b)])),
+  );
+  const sites = [
+    ...new Set(
+      iguais.flatMap((o) => o.sites ?? []).map((s) => new URL(s).hostname.replace(/^www\./, '')),
+    ),
+  ];
+  console.log(`\n${lugar.slug} (${lugar.localName || lugar.name})`);
+  if (confirmacao.confirmada) {
+    console.log(
+      `  posição CONFIRMADA: ${confirmacao.origens.join(' e ')}, a ${confirmacao.metros} m uma da outra`,
+    );
+  } else {
+    console.log(`  posição em dúvida: ${confirmacao.motivo}`);
+  }
+  console.log(`  ${opcoes.length} opção(ões), ${iguais.length} com o mesmo nome`);
+  if (maior > 1000) {
+    console.log(
+      `  ATENÇÃO: opções de mesmo nome a até ${Math.round(maior / 1000)} km uma da outra`,
+    );
+  }
+  if (sites.length > 1) console.log(`  ATENÇÃO: sites diferentes citados: ${sites.join(', ')}`);
+  else if (sites.length === 1) console.log(`  site citado: ${sites[0]}`);
+  if (omitidas > 0) console.log(`  ${omitidas} opção(ões) menos parecida(s) não foram gravadas`);
+  if (opcoes.length === 0) {
+    console.log('  nada achado; se o lugar tem outro nome, acrescente "outrosNomes": ["..."]');
+  }
+  for (const nota of notas) console.log(`  ${nota}`);
+}
+
+async function main(argv) {
+  const { pais, pasta, cache } = lerArgumentos(argv);
+  const { arquivo, dados } = lerCandidatos({ pais, pasta });
+  const area = areaDoGuia(pais, dados.area);
+
+  const falhas = new Map();
+  let overture = { lugares: [] };
+  try {
+    overture = await lugaresDaOverture(area, cache);
+    const comSite = overture.lugares.filter((l) => l.sites.length > 0).length;
+    console.log(
+      `Overture ${overture.versao}: ${overture.lugares.length} registros na área, ${comSite} com site.`,
+    );
+  } catch (erro) {
+    falhas.set('overture:', erro.message);
+  }
+  const peso = criarPesos(overture.lugares.map((l) => l.nomes));
+
+  const idiomas = idiomasDoPais(pais);
+  for (const { wikipediaLang } of dados.lugares) {
+    if (wikipediaLang && !idiomas.includes(wikipediaLang)) idiomas.push(wikipediaLang);
+  }
+  const wiki = await procurarNaWikipedia({ lugares: dados.lugares, idiomas, area, peso });
+  for (const [origem, motivo] of wiki.falhas) falhas.set(origem, motivo);
+
+  let confirmados = 0;
+  for (const lugar of dados.lugares) {
+    // Base que não respondeu hoje não apaga o que já tinha sido achado nela
+    const antigas = (lugar.opcoesDePosicao ?? []).filter(
+      (o) =>
+        [...falhas.keys()].some((origem) => o.origem.startsWith(origem)) &&
+        !wiki.porSlug
+          .get(lugar.slug)
+          .some((nova) => nova.origem === o.origem && nova.nome === o.nome),
+    );
+    const { opcoes, omitidas } = organizarOpcoes([
+      ...overture.lugares.map((r) => opcaoDaOverture(r, melhorSemelhanca(lugar, r, peso))),
+      ...wiki.porSlug.get(lugar.slug),
+      ...antigas,
+    ]);
+    const confirmacao = confirmarPosicao(lugar, opcoes, pais);
+    const notas = [];
+
+    lugar.opcoesDePosicao = opcoes;
+    lugar.posicaoConfirmada = confirmacao.confirmada;
+    if (confirmacao.confirmada) {
+      confirmados++;
+      if (!Number.isFinite(lugar.lat) || !Number.isFinite(lugar.lng)) {
+        lugar.lat = confirmacao.lat;
+        lugar.lng = confirmacao.lng;
+        notas.push(`posição preenchida: ${lugar.lat}, ${lugar.lng}`);
+      }
+    } else if (Number.isFinite(lugar.lat)) {
+      notas.push('a posição que já estava preenchida foi mantida');
+    }
+    const artigo = lugar.wikipediaTitle ? null : sugerirArtigo(opcoes, confirmacao);
+    if (artigo) {
+      lugar.wikipediaTitle = artigo.titulo;
+      lugar.wikipediaLang = artigo.idioma;
+      notas.push(`artigo preenchido: "${artigo.titulo}" (${artigo.idioma})`);
+    }
+    relatar(lugar, opcoes, omitidas, confirmacao, notas);
+  }
+  gravarJson(arquivo, dados);
+
+  console.log(`\n${confirmados} de ${dados.lugares.length} posições confirmadas.`);
+  for (const [origem, motivo] of falhas) {
+    console.log(`NÃO CONSULTADA: ${origem.replace(/:$/, '')} (${motivo})`);
+  }
+  return falhas.has('overture:') ? 1 : 0;
+}
+
+executar(import.meta.url, main, { internet: true });
