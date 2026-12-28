@@ -1,0 +1,778 @@
+{
+  "schemaVersion": "bordo-country-master-v2",
+  "part": "region_places",
+  "countryCode": "ME",
+  "checkedAt": "2026-12-28",
+  "regionId": "budva-litoral",
+  "places": [
+    {
+      "slug": "budva-muralhas-centro-antigo",
+      "name": "Muralhas e centro antigo de Budva",
+      "localName": "Bedemi grada Budve",
+      "regionId": "budva-litoral",
+      "city": "Budva",
+      "baseCity": "Budva",
+      "isOutsideBaseCity": false,
+      "category": "monument",
+      "isUnesco": false,
+      "lat": 42.27723,
+      "lng": 18.8387,
+      "address": "Citadela, lado sul da cidade velha",
+      "wikipediaTitle": null,
+      "commonsSearchQuery": "Bedemi grada Budve",
+      "gem": null,
+      "summary": "Volta curta por cima das muralhas do centro antigo de Budva, com o mar dos dois lados. É bem mais leve que a subida de Kotor.",
+      "practicalTips": "O percurso começa e termina na Citadela, no lado sul da cidade velha, que é privada e cobrada à parte. O ingresso das muralhas era de € 2 em 2026. A página oficial é antiga: confirme na entrada. Há degraus.",
+      "scores": {
+        "historyAndCulture": 7,
+        "museums": 1,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 3,
+        "architectureAndTowns": 8,
+        "foodAndCoffee": 2,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 5,
+        "nightlifeAndVibe": 2,
+        "iconicMustSee": 7,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          3,
+          7,
+          8,
+          11
+        ],
+        "avoidMonths": [
+          12,
+          1,
+          2
+        ],
+        "indoor": false,
+        "weatherSensitivity": "high",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "summer": "muito sol: suba cedo",
+          "autumn": "boa época até outubro",
+          "winter": "sem bilheteria, por conta própria",
+          "spring": "boa época"
+        }
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 5,
+        "budgetTier": "low",
+        "physicalEffort": 3,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 60,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "sunset"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": "2",
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Abril a novembro, todos os dias, 10h às 20h; dezembro a março, fechado",
+        "pairWellWithSlugs": [
+          "budva-museu-da-cidade",
+          "budva-jadran-kod-krsta"
+        ]
+      },
+      "sources": [
+        "https://muzejiigalerijebd.me/bedemi-grada-budve/",
+        "https://budva.travel/attraction/20",
+        "https://montenegro.com/hr/blog/budva-complete-guide"
+      ],
+      "checkedAt": "2026-12-28",
+      "verification": "conferido"
+    },
+    {
+      "slug": "budva-museu-da-cidade",
+      "name": "Museu da Cidade de Budva",
+      "localName": "Muzej grada Budve",
+      "regionId": "budva-litoral",
+      "city": "Budva",
+      "baseCity": "Budva",
+      "isOutsideBaseCity": false,
+      "category": "museum",
+      "isUnesco": false,
+      "lat": 42.278141,
+      "lng": 18.83856,
+      "address": "Petra I Petrovića 11, Stari grad",
+      "wikipediaTitle": null,
+      "commonsSearchQuery": "Muzej grada Budve",
+      "gem": null,
+      "summary": "Museu no centro antigo com adornos, vidros e vasos gregos e romanos achados na própria cidade. Mostra que Budva é muito mais velha que as suas praias.",
+      "practicalTips": "Fica na rua Petra I Petrovića 11. Em 2026 o ingresso era de € 5 para adulto, € 3 de 12 a 18 anos e grátis abaixo de 12. Há preço menor para grupo de cinco ou mais.",
+      "scores": {
+        "historyAndCulture": 8,
+        "museums": 8,
+        "panoramicsAndPhoto": 0,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 4,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 4,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "summer": "abrigo do calor",
+          "autumn": "boa época",
+          "winter": "bom para dia frio ou de chuva",
+          "spring": "boa época"
+        }
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 6,
+        "familyKids": 6,
+        "seniors": 6,
+        "budgetTier": "low",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 60,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": "5",
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Segunda a sexta, 8h às 20h; sábado, 12h às 20h; fechado aos domingos",
+        "pairWellWithSlugs": [
+          "budva-muralhas-centro-antigo"
+        ]
+      },
+      "sources": [
+        "https://muzejiigalerijebd.me/posjetite-nas/",
+        "https://montenegro.com/hr/blog/budva-complete-guide"
+      ],
+      "checkedAt": "2026-12-28",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "sveti-stefan",
+      "name": "Sveti Stefan",
+      "localName": "Sveti Stefan",
+      "regionId": "budva-litoral",
+      "city": "Sveti Stefan",
+      "baseCity": "Budva",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 5.0,
+      "category": "viewpoint",
+      "isUnesco": false,
+      "lat": 42.255833,
+      "lng": 18.891111,
+      "address": null,
+      "wikipediaTitle": "Sveti Stefan",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Sveti Stefan",
+      "gem": null,
+      "summary": "Ilhota ligada à praia, hoje um hotel, e o cartão-postal mais conhecido do litoral. A vista da praia pública e da estrada não custa nada.",
+      "practicalTips": "Na ilha entram hóspedes, quem tem reserva para jantar e visitas marcadas. As praias de Sveti Stefan e do Rei são públicas, com parte reservada a moradores; a da Rainha é do hotel das 8h às 20h. Julho e agosto têm trânsito e praia cheia. A informação vem de um guia particular de 2026.",
+      "scores": {
+        "historyAndCulture": 5,
+        "museums": 0,
+        "panoramicsAndPhoto": 10,
+        "natureAndOutdoors": 6,
+        "architectureAndTowns": 8,
+        "foodAndCoffee": 3,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 7,
+        "nightlifeAndVibe": 2,
+        "iconicMustSee": 9,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          4,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "summer": "cheio e quente: cedo ou no fim da tarde",
+          "autumn": "outubro é calmo",
+          "winter": "pouca gente e menos coisa aberta",
+          "spring": "boa época"
+        }
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 9,
+        "familyKids": 7,
+        "seniors": 7,
+        "budgetTier": "free",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 90,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "sunset"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "sveti-stefan-caminho-de-jegor"
+        ]
+      },
+      "sources": [
+        "https://bokanews.me/spajic-sveti-stefan-od-ljeta-ponovo-otvoren/",
+        "https://montenegro.com/en/cities/sveti-stefan/sveti-stefan-comprehensive-travel-guide"
+      ],
+      "checkedAt": "2026-12-28",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "stari-bar",
+      "name": "Stari Bar, a cidade velha de Bar",
+      "localName": "Stari Bar",
+      "regionId": "budva-litoral",
+      "city": "Stari Bar",
+      "baseCity": "Budva",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 31.9,
+      "category": "monument",
+      "isUnesco": false,
+      "lat": 42.09328,
+      "lng": 19.13538,
+      "address": null,
+      "wikipediaTitle": null,
+      "commonsSearchQuery": "Stari Bar",
+      "gem": null,
+      "summary": "Cidade antiga em ruínas entre oliveiras e montanhas, com igrejas, banho turco e aqueduto. Caminhar por ela mostra séculos de história sem a multidão do litoral.",
+      "practicalTips": "Stari Bar fica no alto, longe da cidade nova: veja se há ônibus local ou vá de táxi. O preço atual não foi confirmado; conte com € 3 a € 5 por adulto e leve dinheiro. A página de turismo fala em 8h às 21h na temporada e 8h às 17h fora dela, sem dizer os meses. Há ladeira e chão irregular: calçado firme e água.",
+      "scores": {
+        "historyAndCulture": 9,
+        "museums": 3,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 5,
+        "architectureAndTowns": 9,
+        "foodAndCoffee": 3,
+        "adventureAndSports": 2,
+        "relaxAndSlow": 5,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 7,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          3,
+          7,
+          8,
+          11
+        ],
+        "avoidMonths": [
+          12,
+          1,
+          2
+        ],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "summer": "quente: vá cedo",
+          "autumn": "boa época",
+          "winter": "estrada e pedra molhada pedem cuidado",
+          "spring": "boa época"
+        }
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 8,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 4,
+        "budgetTier": "low",
+        "physicalEffort": 4,
+        "needsCar": false,
+        "publicTransportAccess": "limited",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 150,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "bar-oliveira-milenar",
+          "stari-bar-kaldrma"
+        ]
+      },
+      "sources": [
+        "https://bar.travel/listing/stari-bar/",
+        "https://montenegro.com/en/cities/bar/bar-comprehensive-travel-guide"
+      ],
+      "checkedAt": "2026-12-28",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "bar-oliveira-milenar",
+      "name": "Oliveira milenar de Mirovica",
+      "localName": "Stara maslina",
+      "regionId": "budva-litoral",
+      "city": "Bar",
+      "baseCity": "Budva",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 32.5,
+      "category": "attraction",
+      "isUnesco": false,
+      "lat": 42.080141,
+      "lng": 19.129338,
+      "address": "Mirovica, no quinto quilômetro de Bar para Ulcinj",
+      "wikipediaTitle": "Stara Maslina",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Stara maslina",
+      "gem": null,
+      "summary": "Uma das oliveiras mais antigas da Europa, no povoado de Mirovica. É uma visita curta e plana, que faz pensar em quanto tempo uma árvore aguenta.",
+      "practicalTips": "Fica no quinto quilômetro da estrada de Bar para Ulcinj, e combina com Stari Bar de táxi. Em 2026 o ingresso era de € 2 para adulto e € 1 para criança com mais de 8 anos, no site da empresa municipal que cuida da árvore.",
+      "scores": {
+        "historyAndCulture": 6,
+        "museums": 0,
+        "panoramicsAndPhoto": 3,
+        "natureAndOutdoors": 6,
+        "architectureAndTowns": 0,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 5,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 4,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          4,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "summer": "cheio e quente: cedo ou no fim da tarde",
+          "autumn": "outubro é calmo",
+          "winter": "pouca gente e menos coisa aberta",
+          "spring": "boa época"
+        }
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 5,
+        "couple": 5,
+        "familyKids": 6,
+        "seniors": 8,
+        "budgetTier": "low",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "limited",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 20,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": "2",
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Todos os dias, 8h às 18h",
+        "pairWellWithSlugs": [
+          "stari-bar"
+        ]
+      },
+      "sources": [
+        "https://bar.travel/listing/stara-maslina/",
+        "https://montenegro.com/en/cities/bar/bar-comprehensive-travel-guide",
+        "https://www.kucamaslina.me/stara-maslina/"
+      ],
+      "checkedAt": "2026-12-28",
+      "verification": "conferido"
+    },
+    {
+      "slug": "ulcinj-cidade-velha",
+      "name": "Cidade velha de Ulcinj",
+      "localName": "Stari grad Ulcinj",
+      "regionId": "budva-litoral",
+      "city": "Ulcinj",
+      "baseCity": "Budva",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 49.5,
+      "category": "monument",
+      "isUnesco": false,
+      "lat": 41.92369,
+      "lng": 19.20122,
+      "address": null,
+      "wikipediaTitle": null,
+      "commonsSearchQuery": "Stari grad Ulcinj",
+      "gem": null,
+      "summary": "Cidadela murada sobre o mar, no extremo sul, com uma igreja que virou mesquita e depois museu. É onde se vê o lado albanês e otomano de Montenegro.",
+      "practicalTips": "Há poucos ônibus por dia de Budva: confira a volta antes de sair e não tente encaixar Budva, Bar e Ulcinj no mesmo dia. Não achamos horário nem preço, e a situação atual do museu não foi confirmada. Há subidas e pedra irregular.",
+      "scores": {
+        "historyAndCulture": 8,
+        "museums": 4,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 3,
+        "architectureAndTowns": 8,
+        "foodAndCoffee": 5,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 5,
+        "nightlifeAndVibe": 3,
+        "iconicMustSee": 6,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          3,
+          7,
+          8,
+          11
+        ],
+        "avoidMonths": [
+          12,
+          1,
+          2
+        ],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "summer": "quente: vá cedo",
+          "autumn": "boa época",
+          "winter": "estrada e pedra molhada pedem cuidado",
+          "spring": "boa época"
+        }
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 4,
+        "budgetTier": "free",
+        "physicalEffort": 4,
+        "needsCar": false,
+        "publicTransportAccess": "limited",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 150,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "afternoon",
+          "sunset"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": []
+      },
+      "sources": [
+        "https://www.montenegro.travel/en/unique-montenegro/cities-of-montenegro/old-towns-of-montenegro",
+        "https://www.montenegro.travel/en/explore-montenegro/culture-and-tours/fortresses"
+      ],
+      "checkedAt": "2026-12-28",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "budva-jadran-kod-krsta",
+      "name": "Jadran kod Krsta",
+      "localName": "Jadran kod Krsta",
+      "regionId": "budva-litoral",
+      "city": "Budva",
+      "baseCity": "Budva",
+      "isOutsideBaseCity": false,
+      "category": "restaurant",
+      "isUnesco": false,
+      "lat": 42.28199,
+      "lng": 18.83858,
+      "address": "Slovenska obala 10",
+      "wikipediaTitle": null,
+      "commonsSearchQuery": "Jadran kod Krsta",
+      "gem": null,
+      "summary": "Restaurante de família no calçadão de Budva, com peixe e pratos locais à beira do mar. É uma parada prática depois do centro antigo.",
+      "practicalTips": "O endereço é Slovenska obala 10. Não achamos horário nem prova recente de funcionamento, e há outra casa com nome parecido no mesmo número: passe na frente ou ligue antes. O telefone na lista de turismo é +382 69 030 180.",
+      "scores": {
+        "historyAndCulture": 0,
+        "museums": 0,
+        "panoramicsAndPhoto": 5,
+        "natureAndOutdoors": 2,
+        "architectureAndTowns": 0,
+        "foodAndCoffee": 7,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 5,
+        "nightlifeAndVibe": 4,
+        "iconicMustSee": 2,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          4,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "summer": "mais movimento",
+          "autumn": "boa época",
+          "winter": "menos movimento: confirme se abre",
+          "spring": "boa época"
+        }
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 6,
+        "couple": 7,
+        "familyKids": 7,
+        "seniors": 6,
+        "budgetTier": "medium",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 75,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "afternoon",
+          "evening"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "budva-muralhas-centro-antigo"
+        ]
+      },
+      "sources": [
+        "https://budva.travel/wine-and-dine"
+      ],
+      "checkedAt": "2026-12-28",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "stari-bar-kaldrma",
+      "name": "Kaldrma",
+      "localName": "Kaldrma",
+      "regionId": "budva-litoral",
+      "city": "Stari Bar",
+      "baseCity": "Budva",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 31.8,
+      "category": "restaurant",
+      "isUnesco": false,
+      "lat": 42.093872,
+      "lng": 19.133944,
+      "address": null,
+      "wikipediaTitle": null,
+      "commonsSearchQuery": "Kaldrma",
+      "gem": null,
+      "summary": "Casa de comida caseira de influência turca, na ladeira de pedra que leva às ruínas de Stari Bar. Ajuda a provar a herança otomana da região.",
+      "practicalTips": "Não serve álcool, segundo um catálogo de restaurantes. O horário não foi confirmado: as fontes concordam entre 11h e 22h; ligue para +382 67 846 404. Aproveite na descida das ruínas.",
+      "scores": {
+        "historyAndCulture": 3,
+        "museums": 0,
+        "panoramicsAndPhoto": 2,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 3,
+        "foodAndCoffee": 8,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 6,
+        "nightlifeAndVibe": 1,
+        "iconicMustSee": 2,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          4,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "summer": "mais movimento",
+          "autumn": "boa época",
+          "winter": "menos movimento: confirme se abre",
+          "spring": "boa época"
+        }
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 6,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 5,
+        "budgetTier": "low",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "limited",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 60,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "afternoon"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "stari-bar"
+        ]
+      },
+      "sources": [
+        "https://foodbook.me/en/profile/kaldrma"
+      ],
+      "checkedAt": "2026-12-28",
+      "verification": "com_fonte"
+    }
+  ]
+}

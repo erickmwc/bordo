@@ -1,0 +1,687 @@
+{
+  "schemaVersion": "bordo-country-master-v2",
+  "part": "region_places",
+  "countryCode": "ME",
+  "checkedAt": "2026-12-28",
+  "regionId": "cetinje-lovcen-skadar",
+  "places": [
+    {
+      "slug": "cetinje-museu-rei-nicolau",
+      "name": "Museu do Rei Nicolau",
+      "localName": "Muzej kralja Nikole",
+      "regionId": "cetinje-lovcen-skadar",
+      "city": "Cetinje",
+      "baseCity": "Cetinje",
+      "isOutsideBaseCity": false,
+      "category": "museum",
+      "isUnesco": false,
+      "lat": 42.387497,
+      "lng": 18.924399,
+      "address": null,
+      "wikipediaTitle": "Cetinje Royal Palace",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Muzej kralja Nikole",
+      "gem": null,
+      "summary": "A casa do último rei de Montenegro, com os quartos ainda mobiliados. É o jeito mais direto de entender que este país pequeno foi um reino.",
+      "practicalTips": "Em 2026 o ingresso era de € 8, grátis até 12 anos. De 15 a 30 de abril e de 1º a 15 de novembro abre todos os dias até as 17h. Os últimos grupos entram 30 minutos antes de fechar; no fim de outubro de 2026 passou a fechar às 16h, então confirme nessa época. Cetinje se visita a pé.",
+      "scores": {
+        "historyAndCulture": 9,
+        "museums": 9,
+        "panoramicsAndPhoto": 1,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 6,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 7,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "summer": "abrigo do calor",
+          "autumn": "boa época",
+          "winter": "bom para dia frio ou de chuva",
+          "spring": "boa época"
+        }
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 8,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "medium",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 75,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": "8",
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Maio a outubro, todos os dias, 9h às 17h; novembro a abril, segunda a sexta, 9h às 15h",
+        "pairWellWithSlugs": [
+          "cetinje-mosteiro",
+          "cetinje-restaurante-kole"
+        ]
+      },
+      "sources": [
+        "https://narodnimuzej.me/radno-vrijeme/",
+        "https://en.narodnimuzej.me/cjenovnik/",
+        "https://montenegro.com/en/cities/cetinje/cetinje-comprehensive-travel-guide"
+      ],
+      "checkedAt": "2026-12-28",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "cetinje-mosteiro",
+      "name": "Mosteiro de Cetinje",
+      "localName": "Cetinjski manastir",
+      "regionId": "cetinje-lovcen-skadar",
+      "city": "Cetinje",
+      "baseCity": "Cetinje",
+      "isOutsideBaseCity": false,
+      "category": "church",
+      "isUnesco": false,
+      "lat": 42.387844,
+      "lng": 18.921689,
+      "address": null,
+      "wikipediaTitle": "Cetinje Monastery",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Cetinjski manastir",
+      "gem": null,
+      "summary": "Principal centro da igreja ortodoxa no país, a poucos passos do museu do rei, com relíquias veneradas por peregrinos. A visita mostra a ligação entre fé e poder na antiga capital.",
+      "practicalTips": "É um mosteiro em atividade: cubra ombros e joelhos e faça silêncio. Um guia particular diz entrada grátis e aberto todo dia, em geral das 8h às 20h, mas não há página oficial com horário.",
+      "scores": {
+        "historyAndCulture": 9,
+        "museums": 3,
+        "panoramicsAndPhoto": 2,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 6,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 4,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 6,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "summer": "abrigo do calor",
+          "autumn": "boa época",
+          "winter": "bom para dia frio ou de chuva",
+          "spring": "boa época"
+        }
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 6,
+        "familyKids": 4,
+        "seniors": 6,
+        "budgetTier": "low",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 40,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "cetinje-museu-rei-nicolau"
+        ]
+      },
+      "sources": [
+        "https://mitropolija.com/muski-manastiri/",
+        "https://montenegro.com/en/cities/cetinje/cetinje-comprehensive-travel-guide"
+      ],
+      "checkedAt": "2026-12-28",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "lovcen-mausoleu-njegos",
+      "name": "Mausoléu de Njegoš",
+      "localName": "Njegošev mauzolej",
+      "regionId": "cetinje-lovcen-skadar",
+      "city": "Lovćen",
+      "baseCity": "Cetinje",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 7.0,
+      "category": "monument",
+      "isUnesco": false,
+      "lat": 42.399652,
+      "lng": 18.83756,
+      "address": null,
+      "wikipediaTitle": "Mausoleum of Njegoš",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Njegošev mauzolej",
+      "gem": null,
+      "summary": "Túmulo de Njegoš, poeta e governante, no alto do monte Lovćen. A vista alcança boa parte do país, e o lugar é um símbolo nacional.",
+      "practicalTips": "Chega-se por um túnel com 461 degraus. Não achamos ônibus público: vá de táxi ou passeio. A temporada vai de 15 de abril a 15 de novembro; uma página oficial diz fechar às 18h, mas chegue antes das 17h. Em 2026 o ingresso era de € 8, incluindo a casa natal de Njegoš, e o parque nacional cobrava € 3 à parte. Evite dia de neblina e leve agasalho.",
+      "scores": {
+        "historyAndCulture": 9,
+        "museums": 3,
+        "panoramicsAndPhoto": 10,
+        "natureAndOutdoors": 7,
+        "architectureAndTowns": 7,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 4,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 9,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          5,
+          6,
+          9
+        ],
+        "okMonths": [
+          7,
+          8,
+          10
+        ],
+        "avoidMonths": [
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "indoor": false,
+        "weatherSensitivity": "high",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "summer": "boa época; leve agasalho se ventar",
+          "autumn": "fecha em meados de novembro",
+          "winter": "fechado",
+          "spring": "reabre em meados de abril"
+        }
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 8,
+        "couple": 8,
+        "familyKids": 5,
+        "seniors": 2,
+        "budgetTier": "medium",
+        "physicalEffort": 6,
+        "needsCar": false,
+        "publicTransportAccess": "none",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 150,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": "8",
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Maio a outubro, todos os dias, 9h às 17h; novembro a abril, fechado",
+        "pairWellWithSlugs": []
+      },
+      "sources": [
+        "https://narodnimuzej.me/posjeta-njegosev-mauzolej/",
+        "https://en.narodnimuzej.me/cjenovnik/",
+        "https://narodnimuzej.me/radno-vrijeme/",
+        "https://nparkovi.me/sections/29/lovcen",
+        "https://montenegro.com/en/cities/cetinje/cetinje-comprehensive-travel-guide"
+      ],
+      "checkedAt": "2026-12-28",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "skadar-virpazar-barco",
+      "name": "Virpazar e barco no lago Skadar",
+      "localName": "Virpazar",
+      "regionId": "cetinje-lovcen-skadar",
+      "city": "Virpazar",
+      "baseCity": "Cetinje",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 21.0,
+      "category": "experience",
+      "isUnesco": false,
+      "lat": 42.24635,
+      "lng": 19.0917,
+      "address": null,
+      "wikipediaTitle": null,
+      "commonsSearchQuery": "Virpazar",
+      "gem": null,
+      "summary": "Passeio de barco pelo lago Skadar, entre nenúfares e aves, saindo da vila de Virpazar. É o maior lago da região e um respiro de natureza.",
+      "practicalTips": "Virpazar tem estação de trem na linha Bar–Podgorica. Um guia particular diz que 2 horas costumam custar de € 15 a € 25 por pessoa. O parque cobrava € 5 por dia em 2026, e desde 1º de dezembro de 2026 o bilhete diário só é vendido nos centros de visitantes de Virpazar e Vranjina. Combine duração e volta antes de embarcar.",
+      "scores": {
+        "historyAndCulture": 3,
+        "museums": 0,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 10,
+        "architectureAndTowns": 3,
+        "foodAndCoffee": 4,
+        "adventureAndSports": 2,
+        "relaxAndSlow": 9,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 7,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          5,
+          6,
+          9
+        ],
+        "okMonths": [
+          3,
+          4,
+          7,
+          8,
+          10,
+          11
+        ],
+        "avoidMonths": [
+          12,
+          1,
+          2
+        ],
+        "indoor": false,
+        "weatherSensitivity": "high",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "summer": "sol forte no barco",
+          "autumn": "boa época até outubro",
+          "winter": "frio e menos barcos",
+          "spring": "aves e nenúfares: confirme a época"
+        }
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 9,
+        "familyKids": 9,
+        "seniors": 7,
+        "budgetTier": "medium",
+        "physicalEffort": 3,
+        "needsCar": false,
+        "publicTransportAccess": "limited",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 180,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "sunset"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "recommended",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "virpazar-godinje"
+        ]
+      },
+      "sources": [
+        "https://nparkovi.me/sections/30/skadarsko-jezero",
+        "https://nparkovi.me/news/562/obavjestenje-za-posjetioce-np-skadarsko-jezero",
+        "https://bar.travel/listing/besac/",
+        "https://montenegro.com/en/cities/virpazar/virpazar-comprehensive-travel-guide"
+      ],
+      "checkedAt": "2026-12-28",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "cetinje-gruta-de-lipa",
+      "name": "Gruta de Lipa",
+      "localName": "Lipska pećina",
+      "regionId": "cetinje-lovcen-skadar",
+      "city": "Cetinje",
+      "baseCity": "Cetinje",
+      "isOutsideBaseCity": false,
+      "category": "attraction",
+      "isUnesco": false,
+      "lat": 42.36677,
+      "lng": 18.9534,
+      "address": null,
+      "wikipediaTitle": "Lipa Cave",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Lipska pećina",
+      "gem": null,
+      "summary": "Gruta grande perto de Cetinje, com visita guiada de uma hora e um trenzinho até a entrada. Serve para fugir do calor ou da chuva.",
+      "practicalTips": "Chegue 30 minutos antes. Em 2026 as saídas eram às 10h, 12h e 14h em abril e novembro, e às 10h, 11h30, 13h, 14h30 e 16h de maio a outubro. O ingresso era de € 16,90. Dentro faz de 10 a 12 graus: leve agasalho. Não entra cadeira de rodas nem carrinho de bebê.",
+      "scores": {
+        "historyAndCulture": 3,
+        "museums": 0,
+        "panoramicsAndPhoto": 3,
+        "natureAndOutdoors": 8,
+        "architectureAndTowns": 0,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 4,
+        "relaxAndSlow": 2,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 5,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          4,
+          10,
+          11
+        ],
+        "avoidMonths": [
+          12,
+          1,
+          2,
+          3
+        ],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "summer": "refresco do calor",
+          "autumn": "aberta até novembro",
+          "winter": "fechada",
+          "spring": "abre em abril"
+        }
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 8,
+        "seniors": 4,
+        "budgetTier": "medium",
+        "physicalEffort": 3,
+        "needsCar": false,
+        "publicTransportAccess": "limited",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 120,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": "16,90",
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": []
+      },
+      "sources": [
+        "https://lipa-cave.me/how-and-when-to-buy-tickets-for-lipa-cave/",
+        "https://lipa-cave.me/tours/cave-experience/",
+        "https://lipa-cave.me/lipa-cave-all-you-need-to-know-before-you-go/",
+        "https://montenegro.com/en/cities/cetinje/cetinje-comprehensive-travel-guide"
+      ],
+      "checkedAt": "2026-12-28",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "ostrog-mosteiro",
+      "name": "Mosteiro de Ostrog",
+      "localName": "Manastir Ostrog",
+      "regionId": "cetinje-lovcen-skadar",
+      "city": "Ostrog",
+      "baseCity": "Cetinje",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 33.1,
+      "category": "church",
+      "isUnesco": false,
+      "lat": 42.674782,
+      "lng": 19.030425,
+      "address": null,
+      "wikipediaTitle": "Ostrog Monastery",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Manastir Ostrog",
+      "gem": null,
+      "summary": "Mosteiro branco encaixado num paredão de pedra, o maior lugar de peregrinação de Montenegro. Impressiona pela construção e pela devoção de quem chega.",
+      "practicalTips": "Fica longe de Cetinje e do lago: reserve um dia só para ele. Não achamos ônibus público; vá de táxi ou passeio. São dois conjuntos, o de Cima e o de Baixo, ligados por 3 km de asfalto. Um guia particular diz entrada grátis e abertura por volta das 6h, sem horário oficial. Cubra ombros e joelhos.",
+      "scores": {
+        "historyAndCulture": 9,
+        "museums": 2,
+        "panoramicsAndPhoto": 9,
+        "natureAndOutdoors": 6,
+        "architectureAndTowns": 8,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 2,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 9,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          4,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "summer": "cheio e quente: cedo ou no fim da tarde",
+          "autumn": "outubro é calmo",
+          "winter": "pouca gente e menos coisa aberta",
+          "spring": "boa época"
+        }
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 8,
+        "couple": 7,
+        "familyKids": 5,
+        "seniors": 4,
+        "budgetTier": "free",
+        "physicalEffort": 4,
+        "needsCar": false,
+        "publicTransportAccess": "none",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 360,
+        "tripBlock": "full_day",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": []
+      },
+      "sources": [
+        "https://mitropolija.com/muski-manastiri/",
+        "https://manastirostrog.com/?jezik=lat",
+        "https://montenegro.com/en/blog/ostrog-comprehensive-travel-guide"
+      ],
+      "checkedAt": "2026-12-28",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "cetinje-restaurante-kole",
+      "name": "Restaurante Kole",
+      "localName": "Restoran Kole",
+      "regionId": "cetinje-lovcen-skadar",
+      "city": "Cetinje",
+      "baseCity": "Cetinje",
+      "isOutsideBaseCity": false,
+      "category": "restaurant",
+      "isUnesco": false,
+      "lat": 42.392017,
+      "lng": 18.921679,
+      "address": "Crnogorskih Junaka 12",
+      "wikipediaTitle": null,
+      "commonsSearchQuery": "Restoran Kole",
+      "gem": null,
+      "summary": "Restaurante de cozinha montenegrina de montanha, perto do centro de Cetinje. Encaixa bem entre um museu e outro.",
+      "practicalTips": "O endereço é Crnogorskih Junaka 12. O horário é o do site da própria casa; um catálogo mostra fechamento um pouco mais cedo. Há entrada para pessoa com deficiência, segundo o mesmo catálogo.",
+      "scores": {
+        "historyAndCulture": 2,
+        "museums": 0,
+        "panoramicsAndPhoto": 0,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 1,
+        "foodAndCoffee": 8,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 5,
+        "nightlifeAndVibe": 2,
+        "iconicMustSee": 2,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          4,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "summer": "mais movimento",
+          "autumn": "boa época",
+          "winter": "menos movimento: confirme se abre",
+          "spring": "boa época"
+        }
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 7,
+        "seniors": 7,
+        "budgetTier": "medium",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 75,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "afternoon",
+          "evening"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Todos os dias, 7h às 00h",
+        "pairWellWithSlugs": [
+          "cetinje-museu-rei-nicolau"
+        ]
+      },
+      "sources": [
+        "http://www.restaurantkole.me/",
+        "https://foodbook.me/profile/kole"
+      ],
+      "checkedAt": "2026-12-28",
+      "verification": "com_fonte"
+    }
+  ]
+}

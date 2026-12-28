@@ -1,0 +1,585 @@
+{
+  "schemaVersion": "bordo-country-master-v2",
+  "part": "region_places",
+  "countryCode": "ME",
+  "checkedAt": "2026-12-28",
+  "regionId": "durmitor-tara",
+  "places": [
+    {
+      "slug": "durmitor-lago-negro",
+      "name": "Lago Negro",
+      "localName": "Crno jezero",
+      "regionId": "durmitor-tara",
+      "city": "Žabljak",
+      "baseCity": "Žabljak",
+      "isOutsideBaseCity": false,
+      "category": "park",
+      "isUnesco": false,
+      "lat": 43.143333,
+      "lng": 19.0875,
+      "address": null,
+      "wikipediaTitle": "Black Lake (Montenegro)",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Crno jezero",
+      "gem": null,
+      "summary": "Lago de montanha perto de Žabljak, cercado de pinheiros e picos. Uma trilha circular de cerca de 3,6 km, de 1 hora, mostra o melhor do Durmitor sem subida pesada.",
+      "practicalTips": "De Žabljak dá para ir a pé. O parque nacional cobrava € 5 por pessoa por dia; um guia diz que menores de 15 não pagam. Há aluguel de barco e caiaque com o guarda do parque, a € 10 por hora. Leve agasalho mesmo no verão.",
+      "scores": {
+        "historyAndCulture": 2,
+        "museums": 0,
+        "panoramicsAndPhoto": 9,
+        "natureAndOutdoors": 10,
+        "architectureAndTowns": 0,
+        "foodAndCoffee": 2,
+        "adventureAndSports": 3,
+        "relaxAndSlow": 8,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 9,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          10,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "high",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "summer": "melhor época",
+          "autumn": "frio chegando",
+          "winter": "neve possível: pergunte antes",
+          "spring": "ainda pode haver neve"
+        }
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 9,
+        "couple": 9,
+        "familyKids": 8,
+        "seniors": 5,
+        "budgetTier": "low",
+        "physicalEffort": 3,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 150,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "zabljak-restaurante-oro"
+        ]
+      },
+      "sources": [
+        "https://nparkovi.me/sections/27/durmitor",
+        "https://nparkovi.me/parks/Durmitor/active_holidays",
+        "https://montenegro.com/en/cities/zabljak/zabljak-comprehensive-travel-guide"
+      ],
+      "checkedAt": "2026-12-28",
+      "verification": "conferido"
+    },
+    {
+      "slug": "tara-ponte-durdevica",
+      "name": "Ponte Đurđevića Tara",
+      "localName": "Most na Đurđevića Tari",
+      "regionId": "durmitor-tara",
+      "city": "Đurđevića Tara",
+      "baseCity": "Žabljak",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 14.2,
+      "category": "monument",
+      "isUnesco": false,
+      "lat": 43.150177,
+      "lng": 19.294618,
+      "address": null,
+      "wikipediaTitle": null,
+      "commonsSearchQuery": "Most na Đurđevića Tari",
+      "gem": null,
+      "summary": "Ponte de arcos de concreto de 1940 sobre o cânion do Tara, com história de guerra. Da pista se vê a profundidade do vale e a cor do rio.",
+      "practicalTips": "Reabriu em outubro de 2026, ainda em obras: na reabertura o trânsito passava em uma faixa só e parava das 10h às 15h30. A situação mudou depois e não foi confirmada: pergunte em Žabljak antes de ir. Sem carro, vá de táxi ou passeio.",
+      "scores": {
+        "historyAndCulture": 6,
+        "museums": 0,
+        "panoramicsAndPhoto": 9,
+        "natureAndOutdoors": 7,
+        "architectureAndTowns": 7,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 2,
+        "relaxAndSlow": 2,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 7,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          4,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "summer": "cheio e quente: cedo ou no fim da tarde",
+          "autumn": "outubro é calmo",
+          "winter": "pouca gente e menos coisa aberta",
+          "spring": "boa época"
+        }
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 7,
+        "seniors": 7,
+        "budgetTier": "free",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "limited",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 45,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "durmitor-mirante-curevac"
+        ]
+      },
+      "sources": [
+        "https://tvpljevlja.me/2026/10/19/most-na-djurdjevica-tari-od-sjutra-ponovo-otvoren-za-saobracaj/",
+        "https://en.wikipedia.org/wiki/%C4%90ur%C4%91evi%C4%87a_Tara_Bridge",
+        "https://rtcg.me/vijesti/drustvo/894794/mjestani-i-turisticki-radnici-zadovoljni-most-na-djurdjevica-tari-ponovo-otvoren.html"
+      ],
+      "checkedAt": "2026-12-28",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "durmitor-mirante-curevac",
+      "name": "Mirante Ćurevac",
+      "localName": "Ćurevac",
+      "regionId": "durmitor-tara",
+      "city": "Žabljak",
+      "baseCity": "Žabljak",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 5.6,
+      "category": "viewpoint",
+      "isUnesco": false,
+      "lat": 43.20155,
+      "lng": 19.09298,
+      "address": null,
+      "wikipediaTitle": null,
+      "commonsSearchQuery": "Ćurevac",
+      "gem": null,
+      "summary": "Mirante sobre o cânion do Tara, a poucos quilômetros de Žabljak. É a forma mais fácil de ver o desfiladeiro do alto.",
+      "practicalTips": "Saindo do centro, a entrada fica à direita a 4 km. Um guia diz que a estrada acaba antes e o fim é a pé. Sem carro, combine táxi. Fique longe da beirada, sobretudo com criança ou vento.",
+      "scores": {
+        "historyAndCulture": 1,
+        "museums": 0,
+        "panoramicsAndPhoto": 10,
+        "natureAndOutdoors": 8,
+        "architectureAndTowns": 0,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 3,
+        "relaxAndSlow": 6,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 6,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          10,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "high",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "summer": "melhor época",
+          "autumn": "frio chegando",
+          "winter": "neve possível: pergunte antes",
+          "spring": "ainda pode haver neve"
+        }
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 9,
+        "familyKids": 5,
+        "seniors": 4,
+        "budgetTier": "free",
+        "physicalEffort": 3,
+        "needsCar": false,
+        "publicTransportAccess": "none",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 75,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "sunset"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "tara-ponte-durdevica"
+        ]
+      },
+      "sources": [
+        "https://zabljak.travel/en/panoramski-putevi",
+        "https://nparkovi.me/parks/Durmitor/active_holidays",
+        "https://montenegro.com/en/cities/zabljak/zabljak-comprehensive-travel-guide"
+      ],
+      "checkedAt": "2026-12-28",
+      "verification": "conferido"
+    },
+    {
+      "slug": "tara-rafting",
+      "name": "Rafting no rio Tara",
+      "localName": "Rafting Tara",
+      "regionId": "durmitor-tara",
+      "city": "Đurđevića Tara",
+      "baseCity": "Žabljak",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 14.6,
+      "category": "experience",
+      "isUnesco": false,
+      "lat": 43.14909,
+      "lng": 19.2998,
+      "address": null,
+      "wikipediaTitle": null,
+      "commonsSearchQuery": "Rafting Tara",
+      "gem": null,
+      "summary": "Descida de bote pelo fundo do cânion do Tara, no trecho de Splavište a Žugića Luka, de cerca de 14 km. É o jeito de ver o desfiladeiro por dentro.",
+      "practicalTips": "A temporada vai de abril a outubro, e a época mais segura é de 1º de julho a 15 de setembro; na primavera o rio é mais forte. Em 2026 um dia custava cerca de € 70. O preço muda com o trecho e o que está incluído, e um guia cita € 150 com almoço e transporte. Pergunte o ponto de embarque. Capacete, cinto e roupa adequada são exigidos.",
+      "scores": {
+        "historyAndCulture": 1,
+        "museums": 0,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 10,
+        "architectureAndTowns": 0,
+        "foodAndCoffee": 1,
+        "adventureAndSports": 10,
+        "relaxAndSlow": 2,
+        "nightlifeAndVibe": 1,
+        "iconicMustSee": 8,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          4,
+          5,
+          6,
+          10
+        ],
+        "avoidMonths": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "indoor": false,
+        "weatherSensitivity": "high",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "summer": "água mais calma e época mais segura",
+          "autumn": "fim da temporada em outubro",
+          "winter": "fora de temporada",
+          "spring": "rio mais forte"
+        }
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 8,
+        "couple": 8,
+        "familyKids": 3,
+        "seniors": 1,
+        "budgetTier": "high",
+        "physicalEffort": 6,
+        "needsCar": false,
+        "publicTransportAccess": "limited",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 360,
+        "tripBlock": "full_day",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": "70",
+        "currency": "EUR",
+        "advanceBooking": "recommended",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": []
+      },
+      "sources": [
+        "https://www.montenegro.travel/en/explore-montenegro/nature-and-adventure/rafting",
+        "https://zabljak.travel/en/rafting-and-kayaking/",
+        "https://nparkovi.me/parks/Durmitor/active_holidays"
+      ],
+      "checkedAt": "2026-12-28",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "durmitor-anel-panoramico",
+      "name": "Anel panorâmico do Durmitor",
+      "localName": "Durmitorski prsten",
+      "regionId": "durmitor-tara",
+      "city": "Žabljak",
+      "baseCity": "Žabljak",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 8.5,
+      "category": "scenic_drive",
+      "isUnesco": false,
+      "lat": 43.0985,
+      "lng": 19.0505,
+      "address": null,
+      "wikipediaTitle": null,
+      "commonsSearchQuery": "Durmitorski prsten",
+      "gem": null,
+      "summary": "Estrada circular que cruza o maciço do Durmitor e passa pelo passo Sedlo. Mostra a alta montanha sem precisar de trilha.",
+      "practicalTips": "Começa no centro de Žabljak; as páginas de turismo falam em 76 ou 85 km. Precisa de carro ou passeio. Os meses em que abre não foram confirmados, e não é passeio de inverno: pergunte antes. Motorhome grande não passa bem. Abasteça e saia cedo.",
+      "scores": {
+        "historyAndCulture": 2,
+        "museums": 0,
+        "panoramicsAndPhoto": 10,
+        "natureAndOutdoors": 9,
+        "architectureAndTowns": 1,
+        "foodAndCoffee": 1,
+        "adventureAndSports": 3,
+        "relaxAndSlow": 6,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 7,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          5,
+          10
+        ],
+        "avoidMonths": [
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "indoor": false,
+        "weatherSensitivity": "high",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "summer": "melhor época",
+          "autumn": "só com tempo bom",
+          "winter": "não é passeio de inverno",
+          "spring": "confirme se a estrada abriu"
+        }
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 9,
+        "familyKids": 7,
+        "seniors": 6,
+        "budgetTier": "free",
+        "physicalEffort": 2,
+        "needsCar": true,
+        "publicTransportAccess": "none",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 240,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": []
+      },
+      "sources": [
+        "https://zabljak.travel/en/panoramski-putevi",
+        "https://zabljak.travel/en/obrnite-taj-krug-oko-durmitora/"
+      ],
+      "checkedAt": "2026-12-28",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "zabljak-restaurante-oro",
+      "name": "Restaurante Or'O",
+      "localName": "Or'O",
+      "regionId": "durmitor-tara",
+      "city": "Žabljak",
+      "baseCity": "Žabljak",
+      "isOutsideBaseCity": false,
+      "category": "restaurant",
+      "isUnesco": false,
+      "lat": 43.15501,
+      "lng": 19.12018,
+      "address": "Njegoševa 3",
+      "wikipediaTitle": null,
+      "commonsSearchQuery": "Or'O",
+      "gem": null,
+      "summary": "Restaurante no centro de Žabljak, com pratos de montanha como cordeiro e kačamak, um creme encorpado servido quente. É comida para depois da caminhada.",
+      "practicalTips": "O endereço é Njegoševa 3. O horário é o do site da casa; um catálogo diz abrir uma hora antes. O telefone no site é +382 69 406 210.",
+      "scores": {
+        "historyAndCulture": 2,
+        "museums": 0,
+        "panoramicsAndPhoto": 0,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 0,
+        "foodAndCoffee": 8,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 5,
+        "nightlifeAndVibe": 3,
+        "iconicMustSee": 2,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          4,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "summer": "mais movimento",
+          "autumn": "boa época",
+          "winter": "menos movimento: confirme se abre",
+          "spring": "boa época"
+        }
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 7,
+        "seniors": 7,
+        "budgetTier": "medium",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 75,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "afternoon",
+          "evening"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Todos os dias, 8h à 1h",
+        "pairWellWithSlugs": [
+          "durmitor-lago-negro"
+        ]
+      },
+      "sources": [
+        "https://restaurantoro.me/rezervacije/",
+        "https://foodbook.me/profile/or-o"
+      ],
+      "checkedAt": "2026-12-28",
+      "verification": "com_fonte"
+    }
+  ]
+}
