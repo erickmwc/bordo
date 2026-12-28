@@ -1,0 +1,195 @@
+{
+  "pais": "ME",
+  "regiao": "budva-litoral",
+  "lugares": [
+    {
+      "slug": "budva-muralhas-centro-antigo",
+      "selo": "conferido",
+      "campos": {
+        "funcionando": {
+          "resultado": "ok",
+          "nota": "Segunda fonte igual: https://montenegro.com/hr/blog/budva-complete-guide (conferido por ela em 30/08/2026; pode ter copiado a página oficial)."
+        },
+        "horario": {
+          "resultado": "ok",
+          "nota": "Segunda fonte igual de abril a novembro: https://montenegro.com/hr/blog/budva-complete-guide. \"Dezembro a março, fechado\" é leitura de \"de abril a novembro\"."
+        },
+        "precoAdulto": {
+          "resultado": "ok",
+          "nota": "Segunda fonte igual: https://montenegro.com/hr/blog/budva-complete-guide. Um resumo de busca atribuiu 15 euros a https://www.ricksteves.com/europe/montenegro/guidebook-updates; a página não abriu e o número parece ser das muralhas de Kotor (suposição)."
+        },
+        "endereco": {
+          "resultado": "ok"
+        }
+      },
+      "notas": [
+        "Busca de fechamento ou obra em 2026: nada encontrado sobre as muralhas. A Citadela é outra cobrança e não publica horário nem preço (https://montenegro.com/hr/blog/budva-complete-guide)."
+      ]
+    },
+    {
+      "slug": "budva-museu-da-cidade",
+      "selo": "com_fonte",
+      "campos": {
+        "funcionando": {
+          "resultado": "ok",
+          "nota": "Segunda fonte confirma que funciona: https://montenegro.com/hr/blog/budva-complete-guide."
+        },
+        "horario": {
+          "resultado": "duvida",
+          "versoes": [
+            {
+              "valor": "Segunda a sexta, 8h às 20h; sábado, 12h às 20h; fechado aos domingos",
+              "trecho": "Ponedjeljak–petak: od 8 do 20 časova\nSubota: od 12 do 20 časova\nNedjelja: zatvoreno\n\nCijena ulaznica:",
+              "url": "https://muzejiigalerijebd.me/posjetite-nas/"
+            },
+            {
+              "valor": "Terça a sexta, 8h às 22h; sábado e domingo, 14h às 21h; fechado às segundas",
+              "trecho": "od utorka do petka otvoren od 8 do 22 časa, a subotom i nedjeljom od 14 do 21 čas",
+              "url": "https://montenegro.com/hr/blog/budva-complete-guide",
+              "nota": "Guia particular, horário conferido por ele em 13/09/2026."
+            }
+          ],
+          "nota": "A página oficial não tem data (rodapé de 2018) e fecha no domingo; o guia de 2026 fecha na segunda."
+        },
+        "precoAdulto": {
+          "resultado": "ok",
+          "nota": "Segunda fonte igual, 5 euros: https://montenegro.com/hr/blog/budva-complete-guide."
+        },
+        "endereco": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "sveti-stefan",
+      "selo": "com_fonte",
+      "campos": {},
+      "notas": [
+        "A ilha reabriu em 01/07/2026 segundo várias notícias (resumo de busca). Entram hóspedes, quem tem reserva para jantar e visitas marcadas: \"open only to hotel guests, diners with a reservation and booked tours\" (https://montenegro.com/en/cities/sveti-stefan/sveti-stefan-comprehensive-travel-guide, atualizado em 13/10/2026).",
+        "A ficha da região diz que só hóspedes entram: está incompleto, ajustar na etapa 7 ou 8.",
+        "Praias de Sveti Stefan e do Rei são públicas pelo acordo, parte da estrutura reservada a moradores; a da Rainha é do hotel das 8h às 20h (https://montenegro.com/en/cities/sveti-stefan/sveti-stefan-comprehensive-travel-guide). A Wikipedia em inglês (01/10/2026) ainda diz que está fechado, o que parece desatualizado.",
+        "Sem página oficial sobre o acesso: campos continuam vazios."
+      ]
+    },
+    {
+      "slug": "stari-bar",
+      "selo": "com_fonte",
+      "campos": {
+        "funcionando": {
+          "resultado": "ok",
+          "nota": "Segunda fonte confirma que recebe visitas: https://montenegro.com/en/cities/bar/bar-comprehensive-travel-guide. Nenhum fechamento encontrado."
+        },
+        "precoAdulto": {
+          "resultado": "duvida",
+          "versoes": [
+            {
+              "valor": "3",
+              "trecho": "Entrance to the Old Town of Bar is charged EUR 3 for adults and EUR 1 for children up to 12 years.",
+              "url": "https://bar.travel/listing/stari-bar/"
+            },
+            {
+              "valor": "2-3",
+              "trecho": "Entry has run at €2–3, but neither the municipality nor the Cultural Centre publishes a tariff or an opening time",
+              "url": "https://montenegro.com/en/cities/bar/bar-comprehensive-travel-guide",
+              "nota": "Guia particular, 13/10/2026."
+            },
+            {
+              "valor": "5",
+              "trecho": null,
+              "url": "https://loudavymkrokem.cz/en/bar-montenegro-things-to-do/",
+              "nota": "Visto só no resumo da busca; a página não abriu neste ambiente. Confirmar."
+            }
+          ],
+          "nota": "A página oficial de turismo não tem data (rodapé de 2023)."
+        }
+      },
+      "notas": [
+        "Horário segue vazio: a página oficial dá 8h às 21h na temporada e 8h às 17h fora dela, sem dizer os meses."
+      ]
+    },
+    {
+      "slug": "bar-oliveira-milenar",
+      "selo": "conferido",
+      "campos": {
+        "funcionando": {
+          "resultado": "ok",
+          "nota": "Segunda fonte confirma: https://montenegro.com/en/cities/bar/bar-comprehensive-travel-guide."
+        },
+        "horario": {
+          "resultado": "ok",
+          "nota": "Segunda fonte igual, todo dia das 8h às 18h: https://montenegro.com/en/cities/bar/bar-comprehensive-travel-guide."
+        },
+        "precoAdulto": {
+          "resultado": "duvida",
+          "versoes": [
+            {
+              "valor": "1",
+              "trecho": "The entrance fee is charged EUR 1 and EUR 0.50 for children.",
+              "url": "https://bar.travel/listing/stara-maslina/"
+            },
+            {
+              "valor": "2",
+              "trecho": "every day from 08:00 to 18:00, €2 for an adult and €1 for a child over eight",
+              "url": "https://montenegro.com/en/cities/bar/bar-comprehensive-travel-guide",
+              "nota": "Guia particular de 13/10/2026; diz que uma decisão de agosto de 2026 mudou a tabela sem a página publicada mudar."
+            }
+          ],
+          "nota": "Pode ter havido aumento em 2026."
+        },
+        "endereco": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "ulcinj-cidade-velha",
+      "selo": "com_fonte",
+      "campos": {},
+      "notas": [
+        "Nenhuma fonte encontrada com horário, preço ou aviso de fechamento da cidade velha em 2026.",
+        "Um resumo de busca diz que um trecho sul das muralhas desabou em 2021 e seguia sem obra em março de 2025 (https://dsa-travel.com/walls-of-ulcinjs-old-town-await-reconstruction/, não abriu).",
+        "O museu da cidade velha: situação atual não confirmada."
+      ]
+    },
+    {
+      "slug": "budva-jadran-kod-krsta",
+      "selo": "com_fonte",
+      "campos": {
+        "endereco": {
+          "resultado": "ok"
+        }
+      },
+      "notas": [
+        "Busca obrigatória de restaurante: nenhuma notícia de fechamento; também nenhuma prova datada de que está aberto.",
+        "Telefone diverge: +382 69 030 180 na lista do turismo de Budva; um resumo de busca cita +382 68 033 180."
+      ]
+    },
+    {
+      "slug": "stari-bar-kaldrma",
+      "selo": "com_fonte",
+      "campos": {
+        "horario": {
+          "resultado": "duvida",
+          "versoes": [
+            {
+              "valor": "Todos os dias, 11h às 22h",
+              "trecho": "Monday 11:00h - 22:00h\n\nTuesday 11:00h - 22:00h\n\nWednesday 11:00h - 22:00h\n\nThursday 11:00h - 22:00h\n\nFriday 11:00h - 22:00h\n\nSaturday 11:00h - 22:00h\n\nSunday 11:00h - 22:00h",
+              "url": "https://foodbook.me/en/profile/kaldrma"
+            },
+            {
+              "valor": "Todos os dias, 9h às 22h",
+              "trecho": null,
+              "url": "https://spinach.guide/venues/kaldrma-241814/",
+              "nota": "Visto só no resumo da busca; a página não abriu neste ambiente. Confirmar."
+            }
+          ],
+          "nota": "Nenhuma das duas é da própria casa nem tem data."
+        },
+        "endereco": {
+          "resultado": "ok"
+        }
+      },
+      "notas": ["Busca obrigatória de restaurante: nenhuma notícia de fechamento encontrada."]
+    }
+  ]
+}
