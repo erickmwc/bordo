@@ -2,7 +2,7 @@
   "schemaVersion": "bordo-country-master-v2",
   "countryCode": "ME",
   "countryName": "Montenegro",
-  "generatedAt": "2026-12-28T16:32:32.137Z",
+  "generatedAt": "2026-12-28T16:35:31.860Z",
   "attributions": {
     "wikidata": "Wikidata (CC0 1.0)",
     "wikipedia": "Wikipedia (CC BY-SA 4.0)",
@@ -993,7 +993,7 @@
       "lng": 18.771632,
       "address": "Portão de Parilo, atrás da igreja da Beata Ozana, ou praça Škaljarska",
       "sitelinks": 20,
-      "isUnesco": false,
+      "isUnesco": true,
       "fameScore": 100,
       "fameTier": "world_famous",
       "summary": "Muralhas medievais que sobem a montanha atrás do centro antigo de Kotor até a Fortaleza de São João. A subida é por escadas e a vista pega a baía inteira.",
@@ -1072,6 +1072,204 @@
         "pairWellWithSlugs": [
           "kotor-catedral-sao-trifao",
           "kotor-igreja-sao-lucas"
+        ]
+      }
+    },
+    {
+      "wikidataId": "perast-nossa-senhora-das-rochas",
+      "slug": "perast-nossa-senhora-das-rochas",
+      "name": "Nossa Senhora das Rochas",
+      "localName": "Gospa od Škrpjela",
+      "city": "Perast",
+      "baseCity": "Kotor",
+      "countryCode": "ME",
+      "regionId": "baia-de-kotor",
+      "regionName": "Baía de Kotor",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 9.6,
+      "estimatedTravelMinutesFromBase": 0,
+      "category": "church",
+      "lat": 42.4867,
+      "lng": 18.68875,
+      "address": null,
+      "sitelinks": 26,
+      "isUnesco": true,
+      "fameScore": 100,
+      "fameTier": "world_famous",
+      "summary": "Ilha diante de Perast que os marinheiros formaram pedra sobre pedra, com uma igreja pintada e um museu de promessas. É a imagem mais conhecida da baía e conta a fé de quem vivia do mar.",
+      "summaryLang": "pt",
+      "practicalTips": "Vá até Perast e pegue o barco no cais; no inverno ele sai menos. Dentro da casa ao lado da igreja, o andar de cima é por escada. Não há horário, preço da visita nem valor do barco em página oficial: pergunte no cais e combine a volta.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Our_Lady_of_the_Rocks",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Nuestra_Se%C3%B1ora_de_las_Rocas%2C_Perast%2C_Bah%C3%ADa_de_Kotor%2C_Montenegro%2C_2014-04-19%2C_DD_19.JPG/960px-Nuestra_Se%C3%B1ora_de_las_Rocas%2C_Perast%2C_Bah%C3%ADa_de_Kotor%2C_Montenegro%2C_2014-04-19%2C_DD_19.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photoAuthor": "Diego Delso",
+      "photoLicense": "CC BY-SA 4.0",
+      "scores": {
+        "historyAndCulture": 8,
+        "museums": 6,
+        "panoramicsAndPhoto": 9,
+        "natureAndOutdoors": 4,
+        "architectureAndTowns": 7,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 4,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 9,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          4,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "summer": "cheio e quente: cedo ou no fim da tarde",
+          "autumn": "outubro é calmo",
+          "winter": "pouca gente e menos coisa aberta",
+          "spring": "boa época"
+        }
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 9,
+        "familyKids": 8,
+        "seniors": 6,
+        "budgetTier": "low",
+        "physicalEffort": 3,
+        "needsCar": false,
+        "publicTransportAccess": "limited",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 90,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "perast-vila",
+          "perast-museu"
+        ]
+      }
+    },
+    {
+      "wikidataId": "perast-vila",
+      "slug": "perast-vila",
+      "name": "Perast",
+      "localName": "Perast",
+      "city": "Perast",
+      "baseCity": "Kotor",
+      "countryCode": "ME",
+      "regionId": "baia-de-kotor",
+      "regionName": "Baía de Kotor",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 9,
+      "estimatedTravelMinutesFromBase": 0,
+      "category": "village",
+      "lat": 42.486944,
+      "lng": 18.699167,
+      "address": null,
+      "sitelinks": 34,
+      "isUnesco": true,
+      "fameScore": 96,
+      "fameTier": "world_famous",
+      "summary": "Vila barroca à beira d’água, com palácios de pedra, quase sem carros. O passeio é a própria orla, com as duas ilhas em frente.",
+      "summaryLang": "pt",
+      "practicalTips": "O ônibus Blue Line liga Kotor, Perast e Risan quase de hora em hora, com menos saídas aos domingos; confirme o horário da volta. O caminho principal é plano. Junte com o barco até a ilha e vá no fim da tarde para pegar menos gente.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Perast",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Perast_100.jpg/960px-Perast_100.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photoAuthor": "FrDr",
+      "photoLicense": "CC BY-SA 4.0",
+      "scores": {
+        "historyAndCulture": 7,
+        "museums": 1,
+        "panoramicsAndPhoto": 9,
+        "natureAndOutdoors": 4,
+        "architectureAndTowns": 9,
+        "foodAndCoffee": 5,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 8,
+        "nightlifeAndVibe": 1,
+        "iconicMustSee": 8,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          4,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "summer": "cheio e quente: cedo ou no fim da tarde",
+          "autumn": "outubro é calmo",
+          "winter": "pouca gente e menos coisa aberta",
+          "spring": "boa época"
+        }
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 9,
+        "familyKids": 7,
+        "seniors": 8,
+        "budgetTier": "free",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 120,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "sunset"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "perast-nossa-senhora-das-rochas",
+          "perast-museu"
         ]
       }
     },
@@ -1269,105 +1467,6 @@
       }
     },
     {
-      "wikidataId": "perast-nossa-senhora-das-rochas",
-      "slug": "perast-nossa-senhora-das-rochas",
-      "name": "Nossa Senhora das Rochas",
-      "localName": "Gospa od Škrpjela",
-      "city": "Perast",
-      "baseCity": "Kotor",
-      "countryCode": "ME",
-      "regionId": "baia-de-kotor",
-      "regionName": "Baía de Kotor",
-      "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 9.6,
-      "estimatedTravelMinutesFromBase": 0,
-      "category": "church",
-      "lat": 42.4867,
-      "lng": 18.68875,
-      "address": null,
-      "sitelinks": 26,
-      "isUnesco": false,
-      "fameScore": 92,
-      "fameTier": "world_famous",
-      "summary": "Ilha diante de Perast que os marinheiros formaram pedra sobre pedra, com uma igreja pintada e um museu de promessas. É a imagem mais conhecida da baía e conta a fé de quem vivia do mar.",
-      "summaryLang": "pt",
-      "practicalTips": "Vá até Perast e pegue o barco no cais; no inverno ele sai menos. Dentro da casa ao lado da igreja, o andar de cima é por escada. Não há horário, preço da visita nem valor do barco em página oficial: pergunte no cais e combine a volta.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Our_Lady_of_the_Rocks",
-      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Nuestra_Se%C3%B1ora_de_las_Rocas%2C_Perast%2C_Bah%C3%ADa_de_Kotor%2C_Montenegro%2C_2014-04-19%2C_DD_19.JPG/960px-Nuestra_Se%C3%B1ora_de_las_Rocas%2C_Perast%2C_Bah%C3%ADa_de_Kotor%2C_Montenegro%2C_2014-04-19%2C_DD_19.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "photoAuthor": "Diego Delso",
-      "photoLicense": "CC BY-SA 4.0",
-      "scores": {
-        "historyAndCulture": 8,
-        "museums": 6,
-        "panoramicsAndPhoto": 9,
-        "natureAndOutdoors": 4,
-        "architectureAndTowns": 7,
-        "foodAndCoffee": 0,
-        "adventureAndSports": 1,
-        "relaxAndSlow": 4,
-        "nightlifeAndVibe": 0,
-        "iconicMustSee": 9,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          5,
-          6,
-          9,
-          10
-        ],
-        "okMonths": [
-          1,
-          2,
-          3,
-          4,
-          7,
-          8,
-          11,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {
-          "summer": "cheio e quente: cedo ou no fim da tarde",
-          "autumn": "outubro é calmo",
-          "winter": "pouca gente e menos coisa aberta",
-          "spring": "boa época"
-        }
-      },
-      "travelerFit": {
-        "solo": 8,
-        "couple": 9,
-        "familyKids": 8,
-        "seniors": 6,
-        "budgetTier": "low",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "limited",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 90,
-        "tripBlock": "quick",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "high",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "Confirmar antes de ir",
-        "pairWellWithSlugs": [
-          "perast-vila",
-          "perast-museu"
-        ]
-      }
-    },
-    {
       "wikidataId": "sveti-stefan",
       "slug": "sveti-stefan",
       "name": "Sveti Stefan",
@@ -1466,48 +1565,49 @@
       }
     },
     {
-      "wikidataId": "perast-vila",
-      "slug": "perast-vila",
-      "name": "Perast",
-      "localName": "Perast",
-      "city": "Perast",
+      "wikidataId": "kotor-catedral-sao-trifao",
+      "slug": "kotor-catedral-sao-trifao",
+      "name": "Catedral de São Trifão",
+      "localName": "Katedrala Svetog Tripuna",
+      "city": "Kotor",
       "baseCity": "Kotor",
       "countryCode": "ME",
       "regionId": "baia-de-kotor",
       "regionName": "Baía de Kotor",
-      "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 9,
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0,
       "estimatedTravelMinutesFromBase": 0,
-      "category": "village",
-      "lat": 42.486944,
-      "lng": 18.699167,
+      "category": "church",
+      "lat": 42.424219,
+      "lng": 18.771176,
       "address": null,
-      "sitelinks": 34,
-      "isUnesco": false,
-      "fameScore": 84,
+      "sitelinks": 22,
+      "isUnesco": true,
+      "fameScore": 88,
       "fameTier": "world_famous",
-      "summary": "Vila barroca à beira d’água, com palácios de pedra, quase sem carros. O passeio é a própria orla, com as duas ilhas em frente.",
+      "summary": "Catedral românica no centro antigo, com uma capela de relíquias e um tesouro. É a visita que mostra o peso religioso e a riqueza da Kotor antiga, e protege da chuva.",
       "summaryLang": "pt",
-      "practicalTips": "O ônibus Blue Line liga Kotor, Perast e Risan quase de hora em hora, com menos saídas aos domingos; confirme o horário da volta. O caminho principal é plano. Junte com o barco até a ilha e vá no fim da tarde para pegar menos gente.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Perast",
-      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Perast_100.jpg/960px-Perast_100.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "photoAuthor": "FrDr",
-      "photoLicense": "CC BY-SA 4.0",
+      "practicalTips": "Fica a pé de qualquer ponto do centro antigo. A capela das relíquias pede uma escadaria. Não há horário nem preço em página oficial: guias divergem, então confira na porta. O domingo de manhã tem missa. Vista-se com discrição.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kotor_Cathedral",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Kotor_Cathedral_church.jpg/960px-Kotor_Cathedral_church.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photoAuthor": "Geotiger18",
+      "photoLicense": "CC BY-SA 3.0",
       "scores": {
-        "historyAndCulture": 7,
-        "museums": 1,
-        "panoramicsAndPhoto": 9,
-        "natureAndOutdoors": 4,
-        "architectureAndTowns": 9,
-        "foodAndCoffee": 5,
+        "historyAndCulture": 8,
+        "museums": 5,
+        "panoramicsAndPhoto": 3,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 8,
+        "foodAndCoffee": 0,
         "adventureAndSports": 0,
-        "relaxAndSlow": 8,
-        "nightlifeAndVibe": 1,
-        "iconicMustSee": 8,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 7,
         "hiddenGem": 0
       },
       "seasonality": {
         "bestMonths": [
+          4,
           5,
           6,
           9,
@@ -1517,50 +1617,49 @@
           1,
           2,
           3,
-          4,
           7,
           8,
           11,
           12
         ],
         "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
         "seasonalNotes": {
-          "summer": "cheio e quente: cedo ou no fim da tarde",
-          "autumn": "outubro é calmo",
-          "winter": "pouca gente e menos coisa aberta",
+          "summer": "abrigo do calor",
+          "autumn": "boa época",
+          "winter": "bom para dia frio ou de chuva",
           "spring": "boa época"
         }
       },
       "travelerFit": {
-        "solo": 8,
-        "couple": 9,
-        "familyKids": 7,
-        "seniors": 8,
-        "budgetTier": "free",
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 5,
+        "seniors": 6,
+        "budgetTier": "low",
         "physicalEffort": 2,
         "needsCar": false,
-        "publicTransportAccess": "bus",
+        "publicTransportAccess": "walking",
         "wheelchairFriendly": false
       },
       "logistics": {
-        "durationMinutes": 120,
-        "tripBlock": "half_day",
+        "durationMinutes": 45,
+        "tripBlock": "quick",
         "bestTimeOfDay": [
           "morning",
-          "sunset"
+          "afternoon"
         ],
-        "crowdingLevel": "high",
+        "crowdingLevel": "medium",
         "estimatedCost": null,
         "currency": "EUR",
         "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "Confirmar antes de ir",
         "pairWellWithSlugs": [
-          "perast-nossa-senhora-das-rochas",
-          "perast-museu"
+          "kotor-igreja-sao-lucas",
+          "kotor-muralhas"
         ]
       }
     },
@@ -1658,105 +1757,6 @@
         "autoSuggest": true,
         "openingPattern": "Maio a outubro, todos os dias, 9h às 17h; novembro a abril, fechado",
         "pairWellWithSlugs": []
-      }
-    },
-    {
-      "wikidataId": "kotor-catedral-sao-trifao",
-      "slug": "kotor-catedral-sao-trifao",
-      "name": "Catedral de São Trifão",
-      "localName": "Katedrala Svetog Tripuna",
-      "city": "Kotor",
-      "baseCity": "Kotor",
-      "countryCode": "ME",
-      "regionId": "baia-de-kotor",
-      "regionName": "Baía de Kotor",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
-      "estimatedTravelMinutesFromBase": 0,
-      "category": "church",
-      "lat": 42.424219,
-      "lng": 18.771176,
-      "address": null,
-      "sitelinks": 22,
-      "isUnesco": false,
-      "fameScore": 76,
-      "fameTier": "city_highlight",
-      "summary": "Catedral românica no centro antigo, com uma capela de relíquias e um tesouro. É a visita que mostra o peso religioso e a riqueza da Kotor antiga, e protege da chuva.",
-      "summaryLang": "pt",
-      "practicalTips": "Fica a pé de qualquer ponto do centro antigo. A capela das relíquias pede uma escadaria. Não há horário nem preço em página oficial: guias divergem, então confira na porta. O domingo de manhã tem missa. Vista-se com discrição.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kotor_Cathedral",
-      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Kotor_Cathedral_church.jpg/960px-Kotor_Cathedral_church.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "photoAuthor": "Geotiger18",
-      "photoLicense": "CC BY-SA 3.0",
-      "scores": {
-        "historyAndCulture": 8,
-        "museums": 5,
-        "panoramicsAndPhoto": 3,
-        "natureAndOutdoors": 0,
-        "architectureAndTowns": 8,
-        "foodAndCoffee": 0,
-        "adventureAndSports": 0,
-        "relaxAndSlow": 3,
-        "nightlifeAndVibe": 0,
-        "iconicMustSee": 7,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          4,
-          5,
-          6,
-          9,
-          10
-        ],
-        "okMonths": [
-          1,
-          2,
-          3,
-          7,
-          8,
-          11,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": true,
-        "weatherSensitivity": "low",
-        "goodOnRainyDay": true,
-        "seasonalNotes": {
-          "summer": "abrigo do calor",
-          "autumn": "boa época",
-          "winter": "bom para dia frio ou de chuva",
-          "spring": "boa época"
-        }
-      },
-      "travelerFit": {
-        "solo": 7,
-        "couple": 7,
-        "familyKids": 5,
-        "seniors": 6,
-        "budgetTier": "low",
-        "physicalEffort": 2,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 45,
-        "tripBlock": "quick",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "medium",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "Confirmar antes de ir",
-        "pairWellWithSlugs": [
-          "kotor-igreja-sao-lucas",
-          "kotor-muralhas"
-        ]
       }
     },
     {
@@ -2049,6 +2049,104 @@
         "openingPattern": "Confirmar antes de ir",
         "pairWellWithSlugs": [
           "cetinje-museu-rei-nicolau"
+        ]
+      }
+    },
+    {
+      "wikidataId": "kotor-igreja-sao-lucas",
+      "slug": "kotor-igreja-sao-lucas",
+      "name": "Igreja de São Lucas",
+      "localName": "Crkva Svetog Luke",
+      "city": "Kotor",
+      "baseCity": "Kotor",
+      "countryCode": "ME",
+      "regionId": "baia-de-kotor",
+      "regionName": "Baía de Kotor",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0,
+      "estimatedTravelMinutesFromBase": 0,
+      "category": "church",
+      "lat": 42.42548,
+      "lng": 18.77121,
+      "address": null,
+      "sitelinks": 5,
+      "isUnesco": true,
+      "fameScore": 57,
+      "fameTier": "world_famous",
+      "summary": "Igrejinha de 1195 numa praça do centro antigo de Kotor, que já teve altar católico e altar ortodoxo lado a lado. Em poucos minutos ela conta como as duas tradições conviveram na cidade.",
+      "summaryLang": "pt",
+      "practicalTips": "Entra bem entre a catedral e uma refeição, sem precisar de tempo reservado. Não achamos horário nem preço oficiais: se estiver fechada, veja por fora e siga. Cubra os ombros para entrar.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_St._Luke_(Kotor)",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Cerkiew_%C5%9Bw._%C5%81ukasza_w_Kotorze_04.jpg/960px-Cerkiew_%C5%9Bw._%C5%81ukasza_w_Kotorze_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photoAuthor": "Marcin Konsek",
+      "photoLicense": "CC BY-SA 4.0",
+      "scores": {
+        "historyAndCulture": 7,
+        "museums": 0,
+        "panoramicsAndPhoto": 3,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 6,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 5,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "summer": "abrigo do calor",
+          "autumn": "boa época",
+          "winter": "bom para dia frio ou de chuva",
+          "spring": "boa época"
+        }
+      },
+      "travelerFit": {
+        "solo": 7,
+        "couple": 6,
+        "familyKids": 5,
+        "seniors": 7,
+        "budgetTier": "low",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 20,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "kotor-catedral-sao-trifao"
         ]
       }
     },
@@ -2646,6 +2744,105 @@
       }
     },
     {
+      "wikidataId": "perast-museu",
+      "slug": "perast-museu",
+      "name": "Museu da Cidade de Perast",
+      "localName": "Muzej grada Perasta",
+      "city": "Perast",
+      "baseCity": "Kotor",
+      "countryCode": "ME",
+      "regionId": "baia-de-kotor",
+      "regionName": "Baía de Kotor",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 9.3,
+      "estimatedTravelMinutesFromBase": 0,
+      "category": "museum",
+      "lat": 42.487869,
+      "lng": 18.695719,
+      "address": "Palácio Bujović, na entrada de Perast pelo lado de Risan",
+      "sitelinks": 0,
+      "isUnesco": true,
+      "fameScore": 52,
+      "fameTier": "world_famous",
+      "summary": "Museu da cidade no Palácio Bujović, de 1694, com retratos de capitães e uma varanda sobre a baía. Explica por que uma vila tão pequena juntou tanta riqueza.",
+      "summaryLang": "pt",
+      "practicalTips": "O palácio fica na entrada de Perast pelo lado de Risan. O site oficial dos museus não abriu para nós, então confirme dias e preço antes; um guia cita fechamento às segundas e em janeiro.",
+      "wikipediaUrl": null,
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Muzeum_miejskie_w_Pera%C5%9Bcie_01.jpg/960px-Muzeum_miejskie_w_Pera%C5%9Bcie_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "photoAuthor": "Marcin Konsek",
+      "photoLicense": "CC BY-SA 4.0",
+      "scores": {
+        "historyAndCulture": 8,
+        "museums": 7,
+        "panoramicsAndPhoto": 6,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 7,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 4,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 5,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {
+          "summer": "abrigo do calor",
+          "autumn": "boa época",
+          "winter": "bom para dia frio ou de chuva",
+          "spring": "boa época"
+        }
+      },
+      "travelerFit": {
+        "solo": 7,
+        "couple": 6,
+        "familyKids": 4,
+        "seniors": 6,
+        "budgetTier": "low",
+        "physicalEffort": 3,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 45,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "perast-nossa-senhora-das-rochas",
+          "perast-vila"
+        ]
+      }
+    },
+    {
       "wikidataId": "ulcinj-cidade-velha",
       "slug": "ulcinj-cidade-velha",
       "name": "Cidade velha de Ulcinj",
@@ -2935,104 +3132,6 @@
         "autoSuggest": true,
         "openingPattern": "Abril a novembro, confirmar antes de ir; dezembro a março, fechado",
         "pairWellWithSlugs": []
-      }
-    },
-    {
-      "wikidataId": "kotor-igreja-sao-lucas",
-      "slug": "kotor-igreja-sao-lucas",
-      "name": "Igreja de São Lucas",
-      "localName": "Crkva Svetog Luke",
-      "city": "Kotor",
-      "baseCity": "Kotor",
-      "countryCode": "ME",
-      "regionId": "baia-de-kotor",
-      "regionName": "Baía de Kotor",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
-      "estimatedTravelMinutesFromBase": 0,
-      "category": "church",
-      "lat": 42.42548,
-      "lng": 18.77121,
-      "address": null,
-      "sitelinks": 5,
-      "isUnesco": false,
-      "fameScore": 45,
-      "fameTier": "city_highlight",
-      "summary": "Igrejinha de 1195 numa praça do centro antigo de Kotor, que já teve altar católico e altar ortodoxo lado a lado. Em poucos minutos ela conta como as duas tradições conviveram na cidade.",
-      "summaryLang": "pt",
-      "practicalTips": "Entra bem entre a catedral e uma refeição, sem precisar de tempo reservado. Não achamos horário nem preço oficiais: se estiver fechada, veja por fora e siga. Cubra os ombros para entrar.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_St._Luke_(Kotor)",
-      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Cerkiew_%C5%9Bw._%C5%81ukasza_w_Kotorze_04.jpg/960px-Cerkiew_%C5%9Bw._%C5%81ukasza_w_Kotorze_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "photoAuthor": "Marcin Konsek",
-      "photoLicense": "CC BY-SA 4.0",
-      "scores": {
-        "historyAndCulture": 7,
-        "museums": 0,
-        "panoramicsAndPhoto": 3,
-        "natureAndOutdoors": 0,
-        "architectureAndTowns": 6,
-        "foodAndCoffee": 0,
-        "adventureAndSports": 0,
-        "relaxAndSlow": 3,
-        "nightlifeAndVibe": 0,
-        "iconicMustSee": 5,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          4,
-          5,
-          6,
-          9,
-          10
-        ],
-        "okMonths": [
-          1,
-          2,
-          3,
-          7,
-          8,
-          11,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": true,
-        "weatherSensitivity": "low",
-        "goodOnRainyDay": true,
-        "seasonalNotes": {
-          "summer": "abrigo do calor",
-          "autumn": "boa época",
-          "winter": "bom para dia frio ou de chuva",
-          "spring": "boa época"
-        }
-      },
-      "travelerFit": {
-        "solo": 7,
-        "couple": 6,
-        "familyKids": 5,
-        "seniors": 7,
-        "budgetTier": "low",
-        "physicalEffort": 1,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 20,
-        "tripBlock": "quick",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "medium",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "Confirmar antes de ir",
-        "pairWellWithSlugs": [
-          "kotor-catedral-sao-trifao"
-        ]
       }
     },
     {
@@ -3326,105 +3425,6 @@
         "openingPattern": "Confirmar antes de ir",
         "pairWellWithSlugs": [
           "herceg-novi-mosteiro-savina"
-        ]
-      }
-    },
-    {
-      "wikidataId": "perast-museu",
-      "slug": "perast-museu",
-      "name": "Museu da Cidade de Perast",
-      "localName": "Muzej grada Perasta",
-      "city": "Perast",
-      "baseCity": "Kotor",
-      "countryCode": "ME",
-      "regionId": "baia-de-kotor",
-      "regionName": "Baía de Kotor",
-      "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 9.3,
-      "estimatedTravelMinutesFromBase": 0,
-      "category": "museum",
-      "lat": 42.487869,
-      "lng": 18.695719,
-      "address": "Palácio Bujović, na entrada de Perast pelo lado de Risan",
-      "sitelinks": 0,
-      "isUnesco": false,
-      "fameScore": 40,
-      "fameTier": "city_highlight",
-      "summary": "Museu da cidade no Palácio Bujović, de 1694, com retratos de capitães e uma varanda sobre a baía. Explica por que uma vila tão pequena juntou tanta riqueza.",
-      "summaryLang": "pt",
-      "practicalTips": "O palácio fica na entrada de Perast pelo lado de Risan. O site oficial dos museus não abriu para nós, então confirme dias e preço antes; um guia cita fechamento às segundas e em janeiro.",
-      "wikipediaUrl": null,
-      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Muzeum_miejskie_w_Pera%C5%9Bcie_01.jpg/960px-Muzeum_miejskie_w_Pera%C5%9Bcie_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "photoAuthor": "Marcin Konsek",
-      "photoLicense": "CC BY-SA 4.0",
-      "scores": {
-        "historyAndCulture": 8,
-        "museums": 7,
-        "panoramicsAndPhoto": 6,
-        "natureAndOutdoors": 0,
-        "architectureAndTowns": 7,
-        "foodAndCoffee": 0,
-        "adventureAndSports": 0,
-        "relaxAndSlow": 4,
-        "nightlifeAndVibe": 0,
-        "iconicMustSee": 5,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          4,
-          5,
-          6,
-          9,
-          10
-        ],
-        "okMonths": [
-          1,
-          2,
-          3,
-          7,
-          8,
-          11,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": true,
-        "weatherSensitivity": "low",
-        "goodOnRainyDay": true,
-        "seasonalNotes": {
-          "summer": "abrigo do calor",
-          "autumn": "boa época",
-          "winter": "bom para dia frio ou de chuva",
-          "spring": "boa época"
-        }
-      },
-      "travelerFit": {
-        "solo": 7,
-        "couple": 6,
-        "familyKids": 4,
-        "seniors": 6,
-        "budgetTier": "low",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 45,
-        "tripBlock": "quick",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "low",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "Confirmar antes de ir",
-        "pairWellWithSlugs": [
-          "perast-nossa-senhora-das-rochas",
-          "perast-vila"
         ]
       }
     },

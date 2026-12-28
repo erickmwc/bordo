@@ -164,6 +164,18 @@ describe('Guia de Montenegro', () => {
     }
   });
 
+  it('marca como Unesco só o que tem prova', () => {
+    expect(guide.places.flatMap((p) => (p.isUnesco ? [p.slug] : [])).sort()).toEqual([
+      'durmitor-bare-zugica',
+      'kotor-catedral-sao-trifao',
+      'kotor-igreja-sao-lucas',
+      'kotor-muralhas',
+      'perast-museu',
+      'perast-nossa-senhora-das-rochas',
+      'perast-vila',
+    ]);
+  });
+
   it('não sugere teleférico nem gruta fechados no inverno', () => {
     for (const slug of ['kotor-teleferico-lovcen', 'cetinje-gruta-de-lipa']) {
       const pattern = guide.places.find((p) => p.slug === slug)!.logistics!.openingPattern;
