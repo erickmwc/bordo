@@ -265,11 +265,28 @@
         }
       ],
       "outrosNomes": [
-        "Dragon Bridge"
+        "Dragon Bridge",
+        "Zmajski most / Dragon Bridge"
       ],
       "wikipediaTitle": "Dragon Bridge (Ljubljana)",
       "wikipediaLang": "en",
       "opcoesDePosicao": [
+        {
+          "origem": "overture:meta",
+          "nome": "Zmajski most / Dragon Bridge",
+          "lat": 46.051941,
+          "lng": 14.510279,
+          "semelhanca": 1,
+          "sites": [
+            "http://www.visitljubljana.com/en/directory/1914/detail.html"
+          ],
+          "localidade": "Ljubljana",
+          "pais": "SI",
+          "categoria": "bridge",
+          "id": "37d6fd05-5c1c-4c34-a526-4041689338f9",
+          "nomeIgual": true,
+          "distanciasM": [0, 3, 5, 127, 156855]
+        },
         {
           "origem": "wikipedia:en",
           "nome": "Dragon Bridge (Ljubljana)",
@@ -278,7 +295,7 @@
           "semelhanca": 1,
           "id": "Q660029",
           "nomeIgual": true,
-          "distanciasM": [0, 7, 124, 156857, 3]
+          "distanciasM": [3, 0, 7, 124, 156857]
         },
         {
           "origem": "wikipedia:sl",
@@ -288,7 +305,7 @@
           "semelhanca": 1,
           "id": "Q660029",
           "nomeIgual": true,
-          "distanciasM": [7, 0, 130, 156855, 5]
+          "distanciasM": [5, 7, 0, 130, 156855]
         },
         {
           "origem": "overture:foursquare",
@@ -302,7 +319,7 @@
           "categoria": "public_transit_facility_or_service",
           "id": "f82c615c-d138-4663-98b7-de3ab2ef06b6",
           "nomeIgual": false,
-          "distanciasM": [124, 130, 0, 156961, 127]
+          "distanciasM": [127, 124, 130, 0, 156961]
         },
         {
           "origem": "overture:meta",
@@ -316,26 +333,13 @@
           "categoria": "cafe",
           "id": "fce9f597-8125-4a45-8322-2ada2b200e96",
           "nomeIgual": false,
-          "distanciasM": [156857, 156855, 156961, 0, 156855]
-        },
-        {
-          "origem": "overture:meta",
-          "nome": "Zmajski most / Dragon Bridge",
-          "lat": 46.051941,
-          "lng": 14.510279,
-          "semelhanca": 0.51,
-          "sites": [
-            "http://www.visitljubljana.com/en/directory/1914/detail.html"
-          ],
-          "localidade": "Ljubljana",
-          "pais": "SI",
-          "categoria": "bridge",
-          "id": "37d6fd05-5c1c-4c34-a526-4041689338f9",
-          "nomeIgual": false,
-          "distanciasM": [3, 5, 127, 156855, 0]
+          "distanciasM": [156855, 156857, 156855, 156961, 0]
         }
       ],
-      "posicaoConfirmada": false
+      "posicaoConfirmada": true,
+      "lat": 46.051947,
+      "lng": 14.510241,
+      "posicaoNota": "A Wikipédia e a Overture marcam a ponte com 3 m de diferença; o nome só está escrito de outro jeito."
     },
     {
       "slug": "liubliana-mercado-central",
@@ -1028,7 +1032,10 @@
           "distanciasM": [140, 83, 0]
         }
       ],
-      "posicaoConfirmada": false
+      "posicaoConfirmada": false,
+      "lat": 46.042364,
+      "lng": 14.502127,
+      "posicaoNota": "OpenStreetMap (Karunova ulica 4-6) e Overture concordam; o ponto da Wikipédia cai a cerca de 50 m."
     },
     {
       "slug": "liubliana-museu-da-cidade",
@@ -1288,7 +1295,10 @@
           "distanciasM": [20137, 20101, 20058, 83009, 87818, 0]
         }
       ],
-      "posicaoConfirmada": false
+      "posicaoConfirmada": false,
+      "lat": 46.054023,
+      "lng": 14.50026,
+      "posicaoNota": "OpenStreetMap e Wikipédia em esloveno concordam, a poucos metros."
     },
     {
       "slug": "liubliana-parque-tivoli",
@@ -1613,7 +1623,7 @@
       "porQueEntra": "Bairros baixos e tranquilos ao sul do centro, com hortas e margem do rio; também servem para dormir.",
       "paginas": [
         {
-          "url": "https://en.wikipedia.org/wiki/Krakovo_(Ljubljana)",
+          "url": "https://sl.wikipedia.org/wiki/Krakovo,_Ljubljana",
           "tipo": "outra"
         },
         {
@@ -1697,15 +1707,52 @@
       "porQueEntra": "Vê as pontes e as margens de Plečnik pela água, sem caminhada.",
       "paginas": [
         {
-          "url": "https://www.ljubljana.si/en/ljubljana-for-you/transport-in-ljubljana/other-forms-of-mobility",
+          "url": "https://www.barka-ljubljanica.si/",
           "tipo": "oficial"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Ljubljanica",
+          "tipo": "outra"
         }
       ],
       "outrosNomes": [
         "Ljubljanica river boat",
-        "Turistična ladjica Ljubljana"
+        "Turistična ladjica Ljubljana",
+        "Barka Ljubljanica"
       ],
       "opcoesDePosicao": [
+        {
+          "origem": "overture:meta",
+          "nome": "Barka Ljubljanica",
+          "lat": 46.04813,
+          "lng": 14.504889,
+          "semelhanca": 1,
+          "sites": [
+            "http://www.barka-ljubljanica.com/"
+          ],
+          "localidade": "Ljubljana",
+          "pais": "SI",
+          "categoria": "travel_service",
+          "id": "924fb65a-8cb7-47a9-8042-d5e1f7a6169b",
+          "nomeIgual": true,
+          "distanciasM": [0, 46711, 98, 1187]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "BARKA Ljubljanica",
+          "lat": 46.357418,
+          "lng": 14.094159,
+          "semelhanca": 1,
+          "sites": [
+            "https://www.youtube.com/@Barka-Ljubljanica"
+          ],
+          "localidade": "Bled",
+          "pais": "SI",
+          "categoria": "travel_service",
+          "id": "ce314cc2-99b0-4812-b5cf-fc3eddf9a949",
+          "nomeIgual": true,
+          "distanciasM": [46711, 0, 46809, 47809]
+        },
         {
           "origem": "overture:meta",
           "nome": "Ljubljanica Boat",
@@ -1718,7 +1765,7 @@
           "categoria": "corporate_or_business_office",
           "id": "3b917d87-50ce-4b9c-a32b-6a36eb7e0e03",
           "nomeIgual": false,
-          "distanciasM": [0, 1099]
+          "distanciasM": [98, 46809, 0, 1099]
         },
         {
           "origem": "overture:meta",
@@ -1734,10 +1781,13 @@
           "categoria": "event_or_party_service",
           "id": "770fae70-6906-41b8-9141-2026ae0613b5",
           "nomeIgual": false,
-          "distanciasM": [1099, 0]
+          "distanciasM": [1187, 47809, 1099, 0]
         }
       ],
-      "posicaoConfirmada": false
+      "posicaoConfirmada": false,
+      "lat": 46.046815,
+      "lng": 14.505279,
+      "posicaoNota": "É a margem Breg, de onde a Barka Ljubljanica diz que embarca; posição da rua no OpenStreetMap. Falta marcar o cais exato. Outros barcos saem de outros cais."
     },
     {
       "slug": "liubliana-metelkova",
@@ -1938,7 +1988,7 @@
           "tipo": "oficial"
         },
         {
-          "url": "https://en.wikipedia.org/wiki/%C5%BDale_(Ljubljana)",
+          "url": "https://sl.wikipedia.org/wiki/Pokopali%C5%A1%C4%8De_%C5%BDale",
           "tipo": "outra"
         }
       ],
@@ -2126,7 +2176,10 @@
           "distanciasM": [58107, 58129, 0]
         }
       ],
-      "posicaoConfirmada": false
+      "posicaoConfirmada": false,
+      "lat": 46.051132,
+      "lng": 14.508103,
+      "posicaoNota": "A página oficial diz praça Pogačarjev, e o ponto da Overture fica nela."
     },
     {
       "slug": "liubliana-gostilna-na-gradu",
@@ -2135,7 +2188,7 @@
       "regionId": "liubliana-centro",
       "baseCity": "Liubliana",
       "category": "restaurant",
-      "porQueEntra": "Cozinha eslovena dentro do castelo; casa citada pelo Guia Michelin.",
+      "porQueEntra": "Pratos urbanos tradicionais em versão moderna, dentro do castelo; combina com a visita.",
       "paginas": [
         {
           "url": "https://www.jezersek.si/en/locations/ljubljana-castle",
@@ -2177,7 +2230,10 @@
           "distanciasM": [40542, 0]
         }
       ],
-      "posicaoConfirmada": false
+      "posicaoConfirmada": false,
+      "lat": 46.048801,
+      "lng": 14.50857,
+      "posicaoNota": "Fica dentro do castelo, e o ponto está a poucos metros da posição confirmada dele."
     },
     {
       "slug": "liubliana-druga-violina",
@@ -2187,12 +2243,7 @@
       "baseCity": "Liubliana",
       "category": "restaurant",
       "porQueEntra": "Pratos tradicionais no centro antigo, numa casa que emprega pessoas com deficiência.",
-      "paginas": [
-        {
-          "url": "https://www.ljubljana.si/en/news/the-award-winning-film-on-druga-violina",
-          "tipo": "outra"
-        }
-      ],
+      "paginas": [],
       "outrosNomes": [
         "Gostilna Druga violina"
       ],
@@ -2212,7 +2263,10 @@
           "distanciasM": [0]
         }
       ],
-      "posicaoConfirmada": false
+      "posicaoConfirmada": false,
+      "lat": 46.046976,
+      "lng": 14.506677,
+      "posicaoNota": "OpenStreetMap (Stari trg 21) e Overture concordam, a poucos metros."
     },
     {
       "slug": "liubliana-gostilna-trnovski-pristan",
@@ -2263,7 +2317,10 @@
           "distanciasM": [191, 0]
         }
       ],
-      "posicaoConfirmada": false
+      "posicaoConfirmada": false,
+      "lat": 46.042875,
+      "lng": 14.505989,
+      "posicaoNota": "OpenStreetMap e Overture concordam no endereço (Trnovski pristan 4a), mas o OpenStreetMap chama a casa de \"Gostilna Jakob Franc\". Confirmar o nome atual na etapa 2."
     },
     {
       "slug": "kamnik-centro-antigo",
@@ -2741,7 +2798,10 @@
           "distanciasM": [38684, 47120, 47017, 47261, 47550, 47507, 47749, 47550, 47515, 47094, 47694, 47482, 47255, 12402, 1739, 0]
         }
       ],
-      "posicaoConfirmada": false
+      "posicaoConfirmada": false,
+      "lat": 46.295935,
+      "lng": 14.65201,
+      "posicaoNota": "É o povoado de pastores no planalto, onde OpenStreetMap e Wikipédia concordam. O teleférico sai do vale, em Kamniška Bistrica: o OpenStreetMap marca o meio da linha em 46.30431, 14.61703; falta a posição da estação de baixo."
     },
     {
       "slug": "skofja-loka-centro-antigo",
@@ -3438,7 +3498,10 @@
           "distanciasM": [6794, 0]
         }
       ],
-      "posicaoConfirmada": false
+      "posicaoConfirmada": false,
+      "lat": 45.959435,
+      "lng": 14.527578,
+      "posicaoNota": "É a casa de exposição, na vila de Ig, onde a visita começa (só a Overture marca). As casas sobre estacas ficam a cerca de 2 km; o OpenStreetMap marca ali em 45.964675, 14.543111."
     }
   ]
 }

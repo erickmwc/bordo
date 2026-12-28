@@ -2,11 +2,11 @@
   "pais": "SI",
   "atualizadoEm": "2026-12-28",
   "resumo": {
-    "abriu": 42,
+    "abriu": 46,
     "vazia": 0,
     "recusada": 0,
     "bloqueada": 0,
-    "falhou": 5
+    "falhou": 1
   },
   "paginas": [
     {
@@ -218,10 +218,11 @@
     },
     {
       "slug": "liubliana-krakovo-trnovo",
-      "url": "https://en.wikipedia.org/wiki/Krakovo_(Ljubljana)",
+      "url": "https://sl.wikipedia.org/wiki/Krakovo,_Ljubljana",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6196,
       "data": "2026-12-28"
     },
     {
@@ -235,10 +236,20 @@
     },
     {
       "slug": "liubliana-barco-ljubljanica",
-      "url": "https://www.ljubljana.si/en/ljubljana-for-you/transport-in-ljubljana/other-forms-of-mobility",
+      "url": "https://www.barka-ljubljanica.si/",
       "tipo": "oficial",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 1906,
+      "data": "2026-12-28"
+    },
+    {
+      "slug": "liubliana-barco-ljubljanica",
+      "url": "https://en.wikipedia.org/wiki/Ljubljanica",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 14867,
       "data": "2026-12-28"
     },
     {
@@ -297,10 +308,11 @@
     },
     {
       "slug": "liubliana-cemiterio-zale",
-      "url": "https://en.wikipedia.org/wiki/%C5%BDale_(Ljubljana)",
+      "url": "https://sl.wikipedia.org/wiki/Pokopali%C5%A1%C4%8De_%C5%BDale",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 28587,
       "data": "2026-12-28"
     },
     {
@@ -328,14 +340,6 @@
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 6621,
-      "data": "2026-12-28"
-    },
-    {
-      "slug": "liubliana-druga-violina",
-      "url": "https://www.ljubljana.si/en/news/the-award-winning-film-on-druga-violina",
-      "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
       "data": "2026-12-28"
     },
     {
