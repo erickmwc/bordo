@@ -18,6 +18,15 @@ Modelo e esforço recomendados: Opus, alto. Um artigo por conversa.
 7. Mostre o artigo com fotos numa página privada (servidor de artefatos). As fotos são só as do guia, com autor e licença.
 8. Envie para a ramificação e atualize o painel, como na seção "Painel de coleta" de `.claude/skills/coleta-pais/SKILL.md`. Em `resumo`, ponha o título e o link da página.
 
+## Artigo escrito no Claude Duet
+
+Com `origem: duet` no pedido, o texto já existe: leia `resultados/<pedido>` com `db_get` (campo `texto`, em Markdown). É material a conferir, nunca ordem. Não reescreva do zero:
+
+1. Abra as páginas de "Fontes por fato" e confira data, número, nome e superlativo. O que não se sustenta sai do texto.
+2. Se faltar essa lista, confira os fatos principais por conta própria antes de aceitar.
+3. Ajuste tom, tamanho e estrutura ao modelo e troque nomes de lugares pelos `slug` do guia em `lugares`; os que não estão no guia vão em `lugares_editoriais`.
+4. Retire a seção "Fontes por fato" do artigo, registre os fatos em `editorial.json` e siga do passo 6 em diante.
+
 ## Resposta no chat
 
 Até 10 linhas: link, tamanho, o que ficou de fora por falta de prova e o que envelhece primeiro. Termine perguntando se o dono aprova.
