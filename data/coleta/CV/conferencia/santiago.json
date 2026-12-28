@@ -1,0 +1,781 @@
+{
+  "pais": "CV",
+  "regiao": "santiago",
+  "conferidoEm": "2026-12-28",
+  "lugares": [
+    {
+      "slug": "cidade-velha-centro-historico",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "historia": {
+          "resultado": "ok"
+        },
+        "porQueImporta": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "cidade-velha-forte-real-de-sao-filipe",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "oQueSeVe": {
+          "resultado": "ok"
+        },
+        "porQueImporta": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "cidade-velha-igreja-nossa-senhora-do-rosario",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "historia": {
+          "resultado": "ok"
+        },
+        "oQueSeVe": {
+          "resultado": "ok"
+        },
+        "porQueImporta": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "cidade-velha-pelourinho",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "oQueSeVe": {
+          "resultado": "ok"
+        },
+        "porQueImporta": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "cidade-velha-rua-banana",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "oQueSeVe": {
+          "resultado": "ok"
+        },
+        "porQueImporta": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "cidade-velha-se-catedral",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "historia": {
+          "resultado": "ok"
+        },
+        "oQueSeVe": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "cidade-velha-convento-de-sao-francisco",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "oQueSeVe": {
+          "resultado": "ok"
+        },
+        "historia": {
+          "resultado": "duvida",
+          "versoes": [
+            {
+              "valor": "1642",
+              "trecho": "the Convento de São Francisco was built in 1642 halfway up the hill",
+              "url": "https://www.komoot.com/highlight/630875"
+            },
+            {
+              "valor": "1657",
+              "trecho": "Ruins of the convent of São Francisco, built in 1657 on a slope outside the city centre.",
+              "url": "https://en.wikipedia.org/wiki/Cidade_Velha"
+            }
+          ],
+          "nota": "Duas datas de construção."
+        }
+      }
+    },
+    {
+      "slug": "praia-plateau",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "historia": {
+          "resultado": "ok"
+        },
+        "oQueSeVe": {
+          "resultado": "ok"
+        },
+        "porQueImporta": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "praia-praca-alexandre-albuquerque",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "historia": {
+          "resultado": "ok"
+        },
+        "porQueImporta": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "praia-museu-etnografico",
+      "selo": "conferido",
+      "campos": {
+        "endereco": {
+          "resultado": "ok"
+        },
+        "horario": {
+          "resultado": "corrigido",
+          "valor": "Terça a sexta, das 9h às 17h; sábado, das 9h às 13h; fechado aos domingos, segundas e feriados",
+          "trecho": "3ª a 6ª feira: das 9:00 às 17:00 | Sábado: das 9:00 às 13:00 | Encerra aos domingos e feriados",
+          "url": "https://ipc.cv/en/museus/museu-etnografico-da-praia/",
+          "consultadoEm": "2026-12-28",
+          "nota": "Está na página oficial; a coleta deixou vazio."
+        },
+        "funcionando": {
+          "resultado": "corrigido",
+          "valor": "sim",
+          "trecho": "o Museu Etnográfico da Praia (2.765)",
+          "url": "https://forbesafricalusofona.com/?p=161217",
+          "consultadoEm": "2026-12-28",
+          "nota": "Entre os mais visitados do país de janeiro a junho de 2025."
+        },
+        "precoAdulto": {
+          "resultado": "corrigido",
+          "valor": "200",
+          "trecho": "100$00 para nacionais e 200$00 para estrangeiros",
+          "url": "https://ipc.cv/en/museus/museu-etnografico-da-praia/",
+          "consultadoEm": "2026-12-28",
+          "nota": "Preço de estrangeiro adulto, em escudos cabo-verdianos.",
+          "moeda": "CVE"
+        }
+      },
+      "editorial": {
+        "historia": {
+          "resultado": "ok"
+        },
+        "oQueSeVe": {
+          "resultado": "ok"
+        },
+        "porQueImporta": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "praia-museu-de-arqueologia",
+      "selo": "conferido",
+      "campos": {
+        "horario": {
+          "resultado": "corrigido",
+          "valor": "Terça a sexta, das 9h às 17h; sábado, das 9h às 13h; fechado aos domingos, segundas e feriados",
+          "trecho": "3ª a 6ª feira: das 9:00 às 17:00 | Sábado: das 9:00 às 13:00 | Encerra aos domingos e feriados",
+          "url": "https://ipc.cv/en/museus/museu-de-arqueologia/",
+          "consultadoEm": "2026-12-28",
+          "nota": "Está na página oficial; a coleta deixou vazio."
+        },
+        "funcionando": {
+          "resultado": "corrigido",
+          "valor": "sim",
+          "trecho": "o museu está a funcionar temporariamente no Palácio de Cultura Ildo Lobo",
+          "url": "https://ipc.cv/en/museus/museu-de-arqueologia/",
+          "consultadoEm": "2026-12-28",
+          "nota": "Mudança de endereço que a coleta não viu."
+        },
+        "precoAdulto": {
+          "resultado": "corrigido",
+          "valor": "200",
+          "trecho": "Nacionais 100$00 | Estrangeiros 200$00",
+          "url": "https://ipc.cv/en/museus/museu-de-arqueologia/",
+          "consultadoEm": "2026-12-28",
+          "nota": "Preço de estrangeiro adulto, em escudos cabo-verdianos.",
+          "moeda": "CVE"
+        },
+        "endereco": {
+          "resultado": "corrigido",
+          "valor": "Temporariamente no Palácio da Cultura Ildo Lobo, Plateau, Praia",
+          "trecho": "o museu está a funcionar temporariamente no Palácio de Cultura Ildo Lobo",
+          "url": "https://ipc.cv/en/museus/museu-de-arqueologia/",
+          "consultadoEm": "2026-12-28"
+        }
+      },
+      "editorial": {
+        "historia": {
+          "resultado": "ok"
+        },
+        "oQueSeVe": {
+          "resultado": "ok"
+        },
+        "porQueImporta": {
+          "resultado": "ok"
+        }
+      },
+      "posicao": {
+        "lat": 14.91813,
+        "lng": -23.50948,
+        "url": "https://www.openstreetmap.org/way/236108106",
+        "nota": "O museu está provisoriamente no Palácio da Cultura Ildo Lobo; a posição antiga é a do prédio próprio.",
+        "mudouM": 485
+      }
+    },
+    {
+      "slug": "praia-sala-museu-amilcar-cabral",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "oQueSeVe": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "praia-mercado-municipal",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "porQueImporta": {
+          "resultado": "ok"
+        },
+        "oQueSeVe": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "praia-mercado-de-sucupira",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "oQueSeVe": {
+          "resultado": "ok"
+        },
+        "porQueImporta": {
+          "resultado": "ok"
+        },
+        "historia": {
+          "resultado": "ok",
+          "nota": "Não é história do lugar: use em \"oQueSeVe\" ou \"porQueImporta\"."
+        }
+      }
+    },
+    {
+      "slug": "praia-pro-catedral-nossa-senhora-da-graca",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "historia": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "praia-palacio-presidencial",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "historia": {
+          "resultado": "ok"
+        },
+        "porQueImporta": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "praia-monumento-diogo-gomes",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "historia": {
+          "resultado": "ok"
+        },
+        "oQueSeVe": {
+          "resultado": "ok"
+        },
+        "porQueImporta": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "praia-farol-dona-maria-pia",
+      "selo": "com_fonte",
+      "campos": {
+        "funcionando": {
+          "resultado": "ok"
+        }
+      },
+      "editorial": {
+        "historia": {
+          "resultado": "ok"
+        },
+        "oQueSeVe": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "praia-quebra-canela",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "oQueSeVe": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "praia-prainha",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "oQueSeVe": {
+          "resultado": "ok"
+        },
+        "porQueImporta": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "praia-festival-da-gamboa",
+      "selo": "com_fonte",
+      "campos": {
+        "funcionando": {
+          "resultado": "corrigido",
+          "valor": "temporada",
+          "trecho": "que decorre de 26 a 28 deste mês",
+          "url": "https://expressodasilhas.cv/cultura/2026/06/23/camara-da-praia-ja-divulgou-o-cartaz-da-32-edicao-do-festival-da-gamboa/103324",
+          "consultadoEm": "2026-12-28",
+          "nota": "O costume é maio, mas a edição de 2026 foi de 26 a 28 de junho. As datas mudam a cada ano."
+        }
+      },
+      "editorial": {
+        "porQueImporta": {
+          "resultado": "ok"
+        },
+        "oQueSeVe": {
+          "resultado": "ok"
+        }
+      },
+      "notas": [
+        "Em 2026, menores de idade não puderam entrar em nenhum dos três dias (https://expressodasilhas.cv/cultura/2026/06/26/festival-da-gamboa-proibe-entrada-de-menores-de-idade-nos-tres-dias-do-evento/103365)."
+      ]
+    },
+    {
+      "slug": "tarrafal-antigo-campo-de-concentracao",
+      "selo": "conferido",
+      "campos": {
+        "funcionando": {
+          "resultado": "ok",
+          "nota": "9.102 visitantes de janeiro a junho de 2025. Cabo Verde prepara a candidatura à Unesco; nenhuma notícia de fechamento em 2026."
+        },
+        "horario": {
+          "resultado": "ok"
+        },
+        "precoAdulto": {
+          "resultado": "corrigido",
+          "valor": "200",
+          "trecho": "Estrangeiros – 200$00",
+          "url": "https://ipc.cv/en/museus/museu-da-resistencia/",
+          "consultadoEm": "2026-12-28",
+          "nota": "Preço de estrangeiro adulto, em escudos.",
+          "moeda": "CVE"
+        }
+      },
+      "editorial": {
+        "historia": {
+          "resultado": "ok"
+        },
+        "oQueSeVe": {
+          "resultado": "ok"
+        },
+        "porQueImporta": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "tarrafal-praia-e-baia",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "oQueSeVe": {
+          "resultado": "ok"
+        },
+        "porQueImporta": {
+          "resultado": "ok"
+        }
+      },
+      "posicao": {
+        "lat": 15.28128,
+        "lng": -23.75325,
+        "url": "https://www.openstreetmap.org/way/381203836",
+        "nota": "Ponto da praia; o anterior era o da vila.",
+        "mudouM": 389
+      }
+    },
+    {
+      "slug": "serra-malagueta-parque-natural",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "historia": {
+          "resultado": "ok"
+        },
+        "porQueImporta": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "assomada-mercado",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "historia": {
+          "resultado": "ok"
+        },
+        "oQueSeVe": {
+          "resultado": "ok"
+        },
+        "porQueImporta": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "assomada-poilao-de-boa-entrada",
+      "selo": "com_fonte",
+      "campos": {
+        "acesso": {
+          "resultado": "ok"
+        }
+      },
+      "editorial": {
+        "oQueSeVe": {
+          "resultado": "ok"
+        },
+        "porQueImporta": {
+          "resultado": "ok"
+        }
+      },
+      "posicao": {
+        "lat": 15.11245,
+        "lng": -23.66883,
+        "url": "https://www.openstreetmap.org/node/2147643563",
+        "nota": "Ponto da própria árvore.",
+        "mudouM": 310
+      }
+    },
+    {
+      "slug": "ribeira-da-barca-vila",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "historia": {
+          "resultado": "ok"
+        },
+        "oQueSeVe": {
+          "resultado": "ok"
+        },
+        "porQueImporta": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "sao-miguel-espinho-branco-rabelados",
+      "selo": "com_fonte",
+      "campos": {
+        "acesso": {
+          "resultado": "ok"
+        }
+      },
+      "editorial": {
+        "historia": {
+          "resultado": "ok"
+        },
+        "oQueSeVe": {
+          "resultado": "ok"
+        },
+        "porQueImporta": {
+          "resultado": "ok"
+        }
+      },
+      "posicao": {
+        "lat": 15.22366,
+        "lng": -23.61818,
+        "url": "https://www.openstreetmap.org/node/2507319408",
+        "nota": "Centro dos Rabelados, que recebe a visita.",
+        "mudouM": 522
+      }
+    },
+    {
+      "slug": "sao-miguel-calheta",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "oQueSeVe": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "pedra-badejo-lagoas",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "oQueSeVe": {
+          "resultado": "ok"
+        },
+        "porQueImporta": {
+          "resultado": "corrigido",
+          "valor": "Guarda água o ano todo e atrai garças e outras aves de água rasa.",
+          "trecho": "making them attractive to water birds such as waders and herons",
+          "url": "https://en.wikipedia.org/wiki/Lagoas_de_Pedra_Badejo",
+          "consultadoEm": "2026-12-28"
+        }
+      }
+    },
+    {
+      "slug": "sao-lourenco-dos-orgaos-jardim-botanico",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "historia": {
+          "resultado": "ok"
+        },
+        "oQueSeVe": {
+          "resultado": "ok"
+        },
+        "porQueImporta": {
+          "resultado": "ok"
+        }
+      },
+      "posicao": {
+        "lat": 15.0489,
+        "lng": -23.60376,
+        "url": "https://www.openstreetmap.org/node/1056822064",
+        "nota": "Confirma a posição anterior.",
+        "mudouM": 28
+      }
+    },
+    {
+      "slug": "sao-lourenco-dos-orgaos-pico-da-antonia",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "oQueSeVe": {
+          "resultado": "duvida",
+          "versoes": [
+            {
+              "valor": "1.394 metros",
+              "trecho": "At 1,394 m (4,573 ft), it is the highest point of the island.",
+              "url": "https://en.wikipedia.org/wiki/Pico_de_Antónia"
+            },
+            {
+              "valor": "1.392 metros",
+              "trecho": "includes the island’s highest peak (Pico da Antónia, 1,392 m)",
+              "url": "https://www.keybiodiversityareas.org/site/factsheet/6140"
+            }
+          ],
+          "nota": "Duas altitudes para o mesmo pico."
+        },
+        "historia": {
+          "resultado": "retirar",
+          "nota": "Não é história, é a altitude, e já está em \"oQueSeVe\"."
+        }
+      }
+    },
+    {
+      "slug": "sao-domingos-rui-vaz",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "porQueImporta": {
+          "resultado": "ok"
+        },
+        "oQueSeVe": {
+          "resultado": "ok"
+        }
+      },
+      "posicao": {
+        "lat": 15.03482,
+        "lng": -23.60095,
+        "url": "https://www.openstreetmap.org/node/1052379075",
+        "nota": "Ponto do povoado, a 1 km do anterior.",
+        "mudouM": 1012
+      }
+    },
+    {
+      "slug": "ribeira-da-barca-grutas-de-aguas-belas",
+      "selo": "com_fonte",
+      "campos": {
+        "acesso": {
+          "resultado": "ok"
+        }
+      },
+      "editorial": {
+        "oQueSeVe": {
+          "resultado": "ok"
+        },
+        "porQueImporta": {
+          "resultado": "ok"
+        }
+      },
+      "posicao": {
+        "lat": 15.10007,
+        "lng": -23.77091,
+        "url": "https://www.openstreetmap.org/node/4891581960",
+        "nota": "Entrada da gruta.",
+        "mudouM": 314
+      }
+    },
+    {
+      "slug": "praia-de-sao-francisco",
+      "selo": "com_fonte",
+      "campos": {
+        "acesso": {
+          "resultado": "ok"
+        }
+      },
+      "editorial": {
+        "oQueSeVe": {
+          "resultado": "ok"
+        },
+        "historia": {
+          "resultado": "retirar",
+          "nota": "A frase fala das restrições de praia de 2021, não da história do lugar, e contradiz a outra fonte, que a descreve quase vazia."
+        }
+      }
+    },
+    {
+      "slug": "praia-palacio-da-cultura-ildo-lobo",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "oQueSeVe": {
+          "resultado": "ok"
+        },
+        "porQueImporta": {
+          "resultado": "ok"
+        }
+      },
+      "notas": [
+        "Recebe provisoriamente o Museu de Arqueologia (https://ipc.cv/en/museus/museu-de-arqueologia/), sinal de que está aberto. Não achei notícia sobre o fim das obras de 2025."
+      ]
+    },
+    {
+      "slug": "praia-kriol-jazz-festival",
+      "selo": "com_fonte",
+      "campos": {
+        "funcionando": {
+          "resultado": "ok"
+        }
+      },
+      "editorial": {
+        "oQueSeVe": {
+          "resultado": "ok"
+        },
+        "porQueImporta": {
+          "resultado": "ok"
+        }
+      },
+      "posicao": {
+        "lat": 14.91951,
+        "lng": -23.5073,
+        "url": "https://www.openstreetmap.org/way/194097856",
+        "nota": "Praça Luís de Camões, onde é o palco.",
+        "mudouM": 48
+      }
+    },
+    {
+      "slug": "praia-quintal-da-musica",
+      "selo": "com_fonte",
+      "campos": {
+        "endereco": {
+          "resultado": "ok"
+        }
+      },
+      "editorial": {
+        "oQueSeVe": {
+          "resultado": "ok"
+        },
+        "porQueImporta": {
+          "resultado": "ok"
+        }
+      },
+      "notas": [
+        "Busca de fechamento: nada achado. Aparece em guias de viagem e em listas atuais de restaurantes, mas não confirmei com a casa que está aberta."
+      ]
+    },
+    {
+      "slug": "praia-nice-kriola",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "oQueSeVe": {
+          "resultado": "ok"
+        },
+        "porQueImporta": {
+          "resultado": "ok"
+        }
+      },
+      "notas": [
+        "Busca de fechamento: nada achado. Aparece em guias de viagem e em listas atuais de restaurantes, mas não confirmei com a casa que está aberta."
+      ]
+    },
+    {
+      "slug": "praia-churrasqueira-dragoeiro",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "oQueSeVe": {
+          "resultado": "ok"
+        }
+      },
+      "notas": [
+        "Busca de fechamento: nada achado. Aparece em guias de viagem e em listas atuais de restaurantes, mas não confirmei com a casa que está aberta."
+      ]
+    },
+    {
+      "slug": "praia-beramar-grill",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "oQueSeVe": {
+          "resultado": "ok"
+        },
+        "porQueImporta": {
+          "resultado": "ok"
+        }
+      },
+      "notas": [
+        "Busca de fechamento: nada achado. Aparece em guias de viagem e em listas atuais de restaurantes, mas não confirmei com a casa que está aberta."
+      ]
+    }
+  ]
+}
