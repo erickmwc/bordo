@@ -17,6 +17,7 @@ Este arquivo orienta automaticamente o **Claude Code** (e qualquer assistente) a
 - `docs/ROADMAP_ESCALA.md` — **roadmap principal ativo** (Etapas 5–8 + Diferenciais Priorizados P3–P5).
 - `docs/ROADMAP.md` — histórico das Fases 0 a 4 (todas concluídas).
 - `docs/ARCHITECTURE.md` — arquitetura do monorepo (`packages/core`, `apps/web`, `services/tiles`, `pocketbase`, `apps/email-worker`).
+- `.claude/skills/` — skills `coleta-pais` (lista, coleta, conferência e guia de uma região) e `artigo-viagem` (blog); os pedidos do Painel de coleta usam as duas.
 - `docs/PROMPT_COLETA_PAIS.md` — padrão `bordo-country-master-v2` para adicionar novos países (incluindo filmes, **séries**, documentários, livros e música em `culturalMedia`).
 - `docs/ANDROID.md` — geração e instalação do APK Android direto (Capacitor 8 em `apps/web/android/`).
 
