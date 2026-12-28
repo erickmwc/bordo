@@ -12,13 +12,14 @@ O dono não é programador: responda em português simples. Ele acompanha pelo P
 ## Antes de começar
 
 1. Leia `CLAUDE.md` e identifique no pedido: **etapa**, **país** (`<CC>`), **região** (`regionId`) e, se vier do painel, o **código do pedido**.
-2. Faça só a etapa pedida. Se faltar o resultado da anterior, pare e diga qual falta.
-3. Trabalhe na ramificação `claude/curadoria-<CC>`:
+2. Se o pedido trouxer várias **regiões**, faça a mesma etapa em todas, uma por vez, na ordem dada. Ao fim de cada uma, envie o trabalho e atualize a região no painel, sem esperar o dono. Se parar antes do fim, marque `precisa` e diga quais faltam.
+3. Faça só a etapa pedida. Se faltar o resultado da anterior, pare e diga qual falta.
+4. Trabalhe na ramificação `claude/curadoria-<CC>`:
    - se ela existe no GitHub, parta dela e junte a `main` mais nova;
    - se não existe, crie a partir da `main`.
    - Salve e envie ali ao fim de cada grupo de lugares. Se o envio for recusado, busque, junte e envie de novo; nunca force.
-4. Antes de pesquisar, confirme que consegue salvar: crie a ramificação e rode `git push --dry-run`. Se for recusado, pare, marque o pedido como `precisa` e peça ao dono para adicionar o repositório `erickmwc/bordo` na tarefa. Assim nenhum trabalho se perde.
-5. Nunca envie para `main` nem `publicado`, e não abra pull request. Publicar só com o sim do dono, na conversa da etapa 4.
+5. Antes de pesquisar, confirme que consegue salvar: crie a ramificação e rode `git push --dry-run`. Se for recusado, pare, marque o pedido como `precisa` e peça ao dono para adicionar o repositório `erickmwc/bordo` na tarefa. Assim nenhum trabalho se perde.
+6. Nunca envie para `main` nem `publicado`, e não abra pull request. Publicar só com o sim do dono, na conversa da etapa 4.
 
 ## As quatro etapas
 
@@ -117,7 +118,7 @@ Quando o pedido trouxer `painel` e `pedido`, use as ferramentas do servidor de a
 - **ao terminar:** `status: "pronto"`, `resumo` (uma frase) e `terminadoEm` (data e hora ISO);
 - **se depender do dono:** `status: "precisa"` e, em `resumo`, o que ele deve fazer;
 - **se falhar:** `status: "erro"` e o motivo em `resumo`;
-- **na região:** em `paises/<CC>`, com `merge`, `regioes.<regionId>.etapa` = número da última etapa concluída (1 a 4) e, na etapa 4, `lugares` e `fotos` atuais. País novo: crie o documento com `nome`, `ordem` (o próximo número), `rota: false` e **todas** as regiões propostas, cada uma como `regioes.<regionId>: {nome, ordem, lugares: 0, fotos: 0, etapa}` (`etapa: 1` nas que tiveram a lista feita, `0` nas outras). É isso que faz os botões das regiões aparecerem no painel.
+- **na região:** em `paises/<CC>`, com `merge`, `regioes.<regionId>.etapa` = número da última etapa concluída (1 a 4) `regioes.<regionId>.naLista` = quantos lugares a região tem em `candidatos.json` e, na etapa 4, `lugares` e `fotos` atuais. País novo: crie o documento com `nome`, `ordem` (o próximo número), `rota: false` e **todas** as regiões propostas, cada uma como `regioes.<regionId>: {nome, ordem, lugares: 0, fotos: 0, etapa}` (`etapa: 1` nas que tiveram a lista feita, `0` nas outras). É isso que faz os botões das regiões aparecerem no painel.
 
 Na etapa 4, atualize também `nomes/<CC>` (`regioes.<regionId>`: lista de `slug|nome|cidade`, dos mais importantes para os menos): é o que evita lugar repetido nos pedidos ao Duet.
 
