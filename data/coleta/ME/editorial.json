@@ -1,0 +1,26 @@
+{
+  "sobre": "Lugares citados em artigos do blog que ainda não estão no guia do app. Fatos curtos, com a página de onde saíram. Para entrar no guia, cada um precisa passar pelas etapas 2 a 9.",
+  "checkedAt": "2026-12-28",
+  "lugares": [
+    { "slug": "petrovac", "nome": "Petrovac", "regionId": "budva-litoral",
+      "fatos": ["Fica entre Budva (17 km) e Bar", "Praia de areia avermelhada de cerca de 600 m", "Fortaleza veneziana Kastio e duas ilhotas em frente", "Mosaicos da época romana (as fontes divergem entre o século III e o IV)", "Caminho no fim da orla leva a Lučice", "Mosteiro de Reževići fica na estrada para Budva"],
+      "fontes": ["https://montenegro.com/en/blog/petrovac-comprehensive-travel-guide"],
+      "duvidas": ["A mesma página chama Reževići de Patrimônio Mundial: não confirmado, não usar"] },
+    { "slug": "rijeka-crnojevica", "nome": "Rijeka Crnojevića e Pavlova Strana", "regionId": "cetinje-lovcen-skadar",
+      "fatos": ["Ivan Crnojević levou a sede de Žabljak para a colina de Obod", "Ponte de Danilo, de 1853", "Porto mais conhecido do país nos séculos XIX e XX", "Pavlova Strana fica logo antes da vila"],
+      "fontes": ["https://www.montenegro.travel/rijeka-crnojevica", "https://en.wikipedia.org/wiki/Rijeka_Crnojevi%C4%87a"],
+      "duvidas": ["O turismo oficial diz que o Oktoih de 1494 saiu de Obod; o guia diz Cetinje. Não usar sem resolver"] },
+    { "slug": "lago-piva", "nome": "Lago e cânion do Piva", "regionId": "durmitor-tara",
+      "fatos": ["Barragem de Mratinje, 220 m, concluída em 1975 ou 1976", "56 túneis na estrada do cânion", "Mosteiro fundado em 1573, transferido entre 1969 e 1982, com mais de mil fragmentos de afrescos", "A antiga Plužine ficou no fundo do lago"],
+      "fontes": ["https://montenegro.com/en/blog/pluzine-comprehensive-travel-guide", "https://en.wikipedia.org/wiki/Mratinje_Dam"],
+      "duvidas": ["A página da Wikipédia foi lida só pelo resumo da busca"] },
+    { "slug": "biogradska-gora", "nome": "Parque Nacional Biogradska Gora", "regionId": "norte-leste",
+      "fatos": ["Protegida desde 1878, parque desde 1952", "5.650 hectares, com 1.600 de floresta primária", "Árvores de mais de 40 m e até 500 anos", "Volta do lago Biograd: 3,3 km"],
+      "fontes": ["https://www.montenegro.travel/en/unique-montenegro/national-parks-of-montenegro/national-park-biogradska-gora", "https://montenegro.com/en/blog/biogradsko-jezero-comprehensive-travel-guide"],
+      "duvidas": ["Não escrever que é uma das três últimas da Europa: a segunda fonte contesta esse número"] },
+    { "slug": "prokletije", "nome": "Parque Nacional Prokletije", "regionId": "norte-leste",
+      "fatos": ["Criado em 2009, o mais novo dos cinco", "Zla Kolata, 2.534 m, ponto mais alto do país", "Fronteira com Albânia e Kosovo", "Municípios de Plav e Gusinje", "Nascentes de Ali Pasha perto de Gusinje", "Mesquitas históricas e torre Redžepagić"],
+      "fontes": ["https://www.montenegro.travel/en/unique-montenegro/national-parks-of-montenegro/prokletije-national-park", "https://montenegro.com/en/blog/plav-comprehensive-travel-guide"],
+      "duvidas": [] }
+  ]
+}
