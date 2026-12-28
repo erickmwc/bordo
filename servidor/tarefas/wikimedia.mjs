@@ -7,6 +7,11 @@ import { USER_AGENT } from './fotos.mjs';
 
 export const TITLES_PER_REQUEST = 50;
 const ATTEMPTS = 6;
+/**
+ * `maxlag` pede para o site nos recusar quando estiver atrasado. Na Wikidata o atraso conta também
+ * o do serviço de consultas e pode durar horas: depois de esperar, uma leitura pequena segue sem ele.
+ */
+const ATTEMPTS_WITH_MAXLAG = 2;
 const MAX_WAIT_MS = 120_000;
 const MAX_CONTINUATIONS = 10;
 
@@ -26,7 +31,12 @@ export function createWikimedia({ fetchImpl = fetch, wait = sleep, intervalMs = 
         const res = await fetchImpl(`https://${host}/w/api.php`, {
           method: 'POST',
           headers: { 'User-Agent': USER_AGENT },
-          body: new URLSearchParams({ format: 'json', formatversion: '2', maxlag: '5', ...params }),
+          body: new URLSearchParams({
+            format: 'json',
+            formatversion: '2',
+            ...(attempt < ATTEMPTS_WITH_MAXLAG ? { maxlag: '5' } : {}),
+            ...params,
+          }),
           signal: AbortSignal.timeout(60_000),
         });
         waitMs = Math.max(waitMs, (Number(res.headers.get('retry-after')) || 0) * 1000);

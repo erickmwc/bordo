@@ -199,7 +199,7 @@ export function rankFiles(place, found, count) {
 }
 
 /** Artigo de cada lugar: o indicado, ou um de mesmo nome cuja posição confirme. */
-async function findArticles(wiki, { places, langs }) {
+async function findArticles(wiki, { places, langs }, warn) {
   const articles = new Map();
   for (const lang of new Set([...langs, ...places.filter((p) => p.title).map((p) => p.lang)])) {
     const wanted = new Map();
@@ -248,13 +248,18 @@ async function findArticles(wiki, { places, langs }) {
 
   const items = [...new Set([...articles.values()].map((a) => a.item).filter(Boolean))];
   const entities = {};
-  for (const ids of inBatches(items)) {
-    const body = await wiki.ask('www.wikidata.org', {
-      action: 'wbgetentities',
-      ids: ids.join('|'),
-      props: 'claims|sitelinks',
-    });
-    Object.assign(entities, body.entities);
+  try {
+    for (const ids of inBatches(items)) {
+      const body = await wiki.ask('www.wikidata.org', {
+        action: 'wbgetentities',
+        ids: ids.join('|'),
+        props: 'claims|sitelinks',
+      });
+      Object.assign(entities, body.entities);
+    }
+  } catch (err) {
+    // Sem ela, ainda há a imagem do artigo e as categorias de mesmo nome
+    warn(err.message);
   }
   for (const article of articles.values()) {
     const entity = entities[article.item];
@@ -263,10 +268,13 @@ async function findArticles(wiki, { places, langs }) {
     article.category =
       value('P373') ?? (commons?.startsWith('Category:') ? commons.slice(9) : null) ?? null;
     if (!article.image && value('P18')) article.image = `File:${value('P18')}`;
-    article.sitelinks = Object.keys(entity?.sitelinks ?? {}).filter(
-      (site) =>
-        /^[a-z_]+wiki$/.test(site) && !/^(commons|species|meta|wikidata|mediawiki)/.test(site),
-    ).length;
+    // `null` = não deu para saber
+    article.sitelinks = !entity
+      ? null
+      : Object.keys(entity.sitelinks ?? {}).filter(
+          (site) =>
+            /^[a-z_]+wiki$/.test(site) && !/^(commons|species|meta|wikidata|mediawiki)/.test(site),
+        ).length;
   }
   return articles;
 }
@@ -343,10 +351,18 @@ async function filesInCategory(wiki, category) {
  * Procura as candidatas de todos os lugares e devolve `true` quando terminou. `done` guarda o que
  * já foi achado: se o tempo acabar ou a Wikimedia parar de responder, a próxima volta continua.
  */
-export async function searchPlaces({ wiki, request, done, save, deadline, now = Date.now }) {
+export async function searchPlaces({
+  wiki,
+  request,
+  done,
+  save,
+  deadline,
+  now = Date.now,
+  warn = console.warn,
+}) {
   const pending = request.places.filter((p) => !done[p.slug]);
   if (pending.length === 0) return true;
-  const articles = await findArticles(wiki, { ...request, places: pending });
+  const articles = await findArticles(wiki, { ...request, places: pending }, warn);
   const named = await findNamedCategories(wiki, pending);
 
   const leads = new Map();
@@ -405,7 +421,7 @@ export async function searchPlaces({ wiki, request, done, save, deadline, now = 
 
     done[place.slug] = {
       wikipediaUrl: article?.url ?? null,
-      sitelinks: article?.sitelinks ?? 0,
+      sitelinks: article?.sitelinks ?? null,
       candidatas: rankFiles(place, found, request.perPlace),
       ...(searchRefusals > 0 ? { buscaOcupada: true } : {}),
     };
@@ -441,8 +457,10 @@ export async function publishCandidates({
 
   const deadline = now() + budgetMs;
   const summary = [];
+  const failures = [];
   for (const request of open) {
     const progressFile = path.join(stateDir, request.id, 'busca.json');
+    const avisos = [];
     const progress = {
       lugares: {},
       consultas: 0,
@@ -459,6 +477,8 @@ export async function publishCandidates({
         consultas: progress.consultas,
         segundos: Math.round(progress.segundos),
         fotos,
+        // Só o site e o código da recusa: a página é pública
+        avisos,
         lugares: progress.lugares,
       });
 
@@ -474,14 +494,24 @@ export async function publishCandidates({
       await writeJson(progressFile, progress);
       await publish('procurando');
     };
-    const finished = await searchPlaces({
-      wiki,
-      request,
-      done: progress.lugares,
-      save,
-      deadline,
-      now,
-    });
+    let finished;
+    try {
+      finished = await searchPlaces({
+        wiki,
+        request,
+        done: progress.lugares,
+        save,
+        deadline,
+        now,
+        warn: (message) => avisos.push(message),
+      });
+    } catch (err) {
+      // O que já foi achado fica, a próxima volta continua, e os outros pedidos não esperam
+      avisos.push(err.message);
+      await save();
+      failures.push(err);
+      continue;
+    }
 
     const photos = new Map();
     for (const { slug } of request.places) {
@@ -511,5 +541,6 @@ export async function publishCandidates({
       fotos: fotos.salvas,
     });
   }
+  if (failures.length > 0) throw failures[0];
   return { pedidos: summary, recusados: requests.filter((r) => !r).length };
 }

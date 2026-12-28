@@ -199,6 +199,7 @@ async function receber(pais, pasta) {
     `${resultado.situacao}: ${Object.keys(resultado.lugares).length} de ${pedido.lugares.length} lugares, ` +
       `${resultado.fotos?.salvas ?? 0} fotos, ${resultado.consultas} consultas em ${resultado.segundos} s.`,
   );
+  for (const aviso of resultado.avisos ?? []) console.log(`  aviso: ${aviso}`);
   if (resultado.situacao !== 'pronto') return 2;
 
   fs.rmSync(pasta, { recursive: true, force: true });
@@ -253,7 +254,10 @@ export function aplicarEscolhas({ registro, lugares, escolhas }) {
     // Sem achar nada agora, uma foto já registrada continua valendo
     if (!foto && places[slug]?.photoUrl && achado.candidatas.length === 0) continue;
     const artigo = achado.wikipediaUrl
-      ? { wikipediaUrl: achado.wikipediaUrl, sitelinks: achado.sitelinks }
+      ? {
+          wikipediaUrl: achado.wikipediaUrl,
+          sitelinks: achado.sitelinks ?? places[slug]?.sitelinks ?? 0,
+        }
       : null;
     places[slug] = foto
       ? {

@@ -157,6 +157,8 @@ function fakeWorld(requests) {
     }
     const p = Object.fromEntries(options.body);
     world.asked.push({ host: new URL(url).host, ...p });
+    if (world.lagged && p.maxlag) return Response.json({ error: { code: 'maxlag' } });
+    if (url.includes('wikidata') && world.wikidataDown) return new Response('', { status: 503 });
     if (world.down) return new Response('', { status: 503 });
     const pages = (list) => Response.json({ query: { pages: list } });
     if (p.action === 'wbgetentities') {
@@ -231,10 +233,27 @@ test('pedido: depois de uma queda, continua; vencido ou retirado, some do ar', a
   const world = fakeWorld([request(), { id: '../x' }]);
   world.down = true;
   await assert.rejects(run(world), /não respondeu/);
+  const index = path.join(world.root, 'candidatas/ME-202612281800/index.json');
+  assert.match(JSON.parse(await readFile(index, 'utf8')).avisos[0], /wikipedia\.org.*HTTP 503/);
   world.down = false;
   assert.equal((await run(world)).recusados, 1);
   const dirs = [path.join(world.root, 'candidatas'), path.join(world.root, 'estado')];
   assert.ok((await listFiles(dirs[0])).length > 0);
   await run(world, NOW + 6 * DAY);
   for (const dir of dirs) assert.deepEqual(await listFiles(dir), []);
+});
+
+test('pedido: site atrasado ou Wikidata fora do ar não impedem o resultado', async () => {
+  const lagged = fakeWorld([request()]);
+  lagged.lagged = true;
+  assert.equal((await run(lagged)).pedidos[0].situacao, 'pronto');
+
+  const partial = fakeWorld([request()]);
+  partial.wikidataDown = true;
+  assert.equal((await run(partial)).pedidos[0].situacao, 'pronto');
+  const file = path.join(partial.root, 'candidatas/ME-202612281800/index.json');
+  const index = JSON.parse(await readFile(file, 'utf8'));
+  assert.match(index.avisos[0], /wikidata/);
+  assert.equal(index.lugares['perast-vila'].sitelinks, null);
+  assert.equal(names(index.lugares['perast-vila'].candidatas)[0], 'Perast_lead.jpg');
 });
