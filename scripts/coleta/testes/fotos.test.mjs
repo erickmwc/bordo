@@ -46,6 +46,7 @@ test('escolhas: grava a foto, aceita "nenhuma" e mantém o que já havia', () =>
     vila: { ...achado('a', 'b'), wikipediaUrl: 'https://en.wikipedia.org/wiki/V', sitelinks: 4 },
     museu: achado('c'),
     restaurante: achado(),
+    velho: achado('x'),
   };
   const { places, media } = aplicarEscolhas({
     registro,

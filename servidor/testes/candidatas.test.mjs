@@ -92,6 +92,9 @@ test('prova pelo nome: palavra genérica ou só a cidade não bastam', () => {
   const museum = place({ ...KAMPANA, nomes: ['Muzej grada Budve'], cidade: 'Budva' });
   assert.ok(!citesPlace(museum, 'Budva old town.jpg'));
   assert.ok(citesPlace(museum, 'Muzej grada Budva 1.jpg'));
+  const solila = place({ ...KAMPANA, nomes: ['Tivatska solila'], cidade: 'Tivat' });
+  assert.ok(citesPlace(solila, 'Special Nature Reserve "Solila", Montenegro 01.jpg'));
+  assert.ok(!citesPlace(solila, 'Tivat marina.jpg'));
   const oro = place({ ...KAMPANA, nomes: ["Or'O"], cidade: 'Žabljak' });
   assert.ok(!citesPlace(oro, 'Lake or river.jpg'));
 });
