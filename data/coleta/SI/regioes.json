@@ -2,24 +2,20 @@
   "pais": "SI",
   "nome": "Eslovênia",
   "propostoEm": "2026-12-28",
-  "observacao": "Proposta da etapa 1. As quantidades são tetos, não metas. As pistas são nomes para conferir na lista de cada região, não fatos.",
+  "observacao": "Proposta da etapa 1. Não há teto de lugares por região: entra tudo o que vale a visita. As pistas são nomes para conferir na lista de cada região, não fatos.",
   "regioes": [
     {
       "regionId": "liubliana-centro",
       "nome": "Liubliana e Eslovênia Central",
       "ordem": 0,
       "baseCities": [
-        "Liubliana"
-      ],
-      "ateLugares": 25,
-      "cobre": "Capital, bairros, museus, comida e passeios de um dia: Kamnik, Velika Planina, Škofja Loka e pântano de Liubliana.",
-      "pistas": [
-        "Castelo de Liubliana",
-        "Ponte Tripla",
+        "Liubliana",
         "Kamnik",
-        "Velika Planina",
-        "Škofja Loka"
+        "Škofja Loka",
+        "Kranj"
       ],
+      "cobre": "Capital, bairros, museus, comida e tudo o que se visita em um dia a partir dela: Kamnik e Velika Planina, Škofja Loka e seus vales, Kranj e Krvavec, pântano de Liubliana, Vrhnika, Polhov Gradec, Grosuplje, Stična, Velike Lašče e Litija.",
+      "pistas": [],
       "listaFeita": true
     },
     {
@@ -31,7 +27,6 @@
         "Bohinj",
         "Kranjska Gora"
       ],
-      "ateLugares": 25,
       "cobre": "Lagos, desfiladeiros, vilas alpinas e o Parque Nacional do Triglav.",
       "pistas": [
         "Lago Bled",
@@ -45,7 +40,8 @@
         "Lago Jasna",
         "Radovljica"
       ],
-      "listaFeita": false
+      "listaFeita": false,
+      "observacao": "Kranj, Jamnik, Krvavec e Cerklje já estão em liubliana-centro; não repetir."
     },
     {
       "regionId": "vale-do-soca-brda",
@@ -56,7 +52,6 @@
         "Kobarid",
         "Nova Gorica"
       ],
-      "ateLugares": 22,
       "cobre": "Rio Soča, memória da Primeira Guerra, vinhos de Goriška Brda e a mina de Idrija.",
       "pistas": [
         "Passo de Vršič",
@@ -78,7 +73,6 @@
         "Postojna",
         "Piran"
       ],
-      "ateLugares": 25,
       "cobre": "Cavernas, castelos, vilas de pedra e a costa do Adriático.",
       "pistas": [
         "Cavernas de Postojna",
@@ -105,7 +99,6 @@
         "Maribor",
         "Ptuj"
       ],
-      "ateLugares": 22,
       "cobre": "Segunda maior cidade do país, a cidade antiga de Ptuj, vinhedos e termas.",
       "pistas": [
         "Maribor",
@@ -122,12 +115,13 @@
         "Celje",
         "Solčava"
       ],
-      "ateLugares": 18,
       "cobre": "Castelo de Celje, vales alpinos e antigas minas.",
       "pistas": [
         "Logarska dolina",
         "Estrada Panorâmica de Solčava",
-        "Celje"
+        "Celje",
+        "Trbovlje e as minas de Zasavje",
+        "Trbovlje e as minas de Zasavje"
       ],
       "listaFeita": false
     },
@@ -138,10 +132,15 @@
       "baseCities": [
         "Novo Mesto"
       ],
-      "ateLugares": 16,
       "cobre": "Rio Krka, castelos, mosteiros, florestas e vinho; a parte menos visitada nos artigos comparados.",
-      "pistas": [],
-      "listaFeita": false
+      "pistas": [
+        "Kočevje e a floresta de Krokar",
+        "Rio Kolpa",
+        "Kočevje e a floresta de Krokar",
+        "Rio Kolpa"
+      ],
+      "listaFeita": false,
+      "observacao": "Stična, Muljava, Višnja Gora, nascente do Krka, Bogenšperk, Turjak e Rašica já estão em liubliana-centro; não repetir."
     }
   ]
 }

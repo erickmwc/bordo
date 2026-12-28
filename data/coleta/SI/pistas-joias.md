@@ -1,8 +1,6 @@
 # Pistas de joias escondidas
 
-Só pistas, para a etapa de curadoria. Nada aqui foi conferido: falta confirmar acesso, posição e se vale a viagem.
+Só pistas, para a etapa de curadoria. Falta confirmar acesso e se vale a viagem.
 
-- **Garganta Pekel, gruta Županova jama, Iški Vintgar e mosteiro de Stična:** citados numa matéria do turismo de Liubliana sobre lugares pouco conhecidos nos arredores.
-- **Cemitério Navje (Liubliana):** cemitério antigo, anterior ao de Žale.
-- **Igreja de São Miguel no Barje (Liubliana):** obra de Plečnik no pântano; a busca não trouxe página sobre ela.
-- **Sveti Primož (Kamnik):** igreja na montanha acima da cidade.
+- **Já na lista, com o nível "pouco conhecido":** Biblioteca do Seminário, São Miguel no Pântano, comporta de Plečnik, Navje, Mali plac, trilha do Goriški mah, lagoas de Draga, Castelo Tuštanj, mina Sitarjevec, fortaleza de Goli vrh, forte de Lanišče, Suha, Menina planina, São Nicolau na Montanha e cachoeiras de Višnja Gora.
+- **Fora da lista, para conferir:** gruta Podpeč (Dobrepolje), Mesa de Pedra em Žiri e gruta de Kevderc no Lubnik.
