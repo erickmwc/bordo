@@ -5,25 +5,44 @@
   "lugares": [
     {
       "slug": "kotor-muralhas",
-      "selo": "com_fonte",
+      "selo": "conferido",
       "campos": {
         "horario": {
-          "resultado": "ok",
-          "nota": "Aviso oficial de 28/02/2025. Não cobre dezembro a fevereiro. Segunda fonte: montenegro.com (18/12/2026) traz os mesmos horários."
+          "resultado": "corrigido",
+          "valor": "Março a abril, todos os dias, 8h às 18h; maio a setembro, todos os dias, 7h às 20h; outubro a novembro, todos os dias, 8h às 17h; dezembro a fevereiro, bilheteria fechada, subida por conta e risco do visitante",
+          "trecho": "Peak season\nMay 1st – September 30th\n\n7:00 AM - 8:00 PM\nevery day\n\nPre-season\nMarch 1st - April 30th\n\n8:00 AM - 6:00 PM\nevery day\n\nPost-season\nOctober 1st - November 30th\n\n8:00 AM - 5:00 PM\nevery day\n\nWinter period\nDecember 1st - February 28th/29th\n\nToll booths ARE CLOSED\nThe climb is open at your own risk",
+          "url": "https://www.kotorcitywalls.me/",
+          "consultadoEm": "2026-12-28",
+          "nota": "Os horários já coletados estavam certos; faltava o inverno. Outra fonte: aviso da prefeitura de 28/02/2025."
         },
         "precoAdulto": {
           "resultado": "ok",
-          "nota": "Segunda fonte: DAN (2023) e montenegro.com (18/12/2026), que chama os 15 euros de último valor publicado, de 2025."
+          "nota": "O site oficial vende ingresso, mas não mostra o preço no texto. Os 15 euros são do aviso de 2025; segunda fonte: DAN (2023) e montenegro.com (18/12/2026)."
         },
         "endereco": {
           "resultado": "ok",
           "nota": "Os mesmos dois acessos aparecem no DAN e em guias de 2026."
+        },
+        "funcionando": {
+          "resultado": "corrigido",
+          "valor": "sim",
+          "trecho": "Winter period\nDecember 1st - February 28th/29th\n\nToll booths ARE CLOSED\nThe climb is open at your own risk",
+          "url": "https://www.kotorcitywalls.me/",
+          "consultadoEm": "2026-12-28",
+          "nota": "A coleta deixou vazio. Em dezembro a subida está aberta, sem bilheteria."
+        },
+        "acesso": {
+          "resultado": "corrigido",
+          "valor": "Subida íngreme e sem iluminação; é proibido ficar ou subir depois das 22h.",
+          "trecho": "Staying on and climbing the city walls after 10 PM throughout the year is officially prohibited and extremely risky due to the unlit and steep terrain.",
+          "url": "https://www.kotorcitywalls.me/",
+          "consultadoEm": "2026-12-28",
+          "nota": "A coleta deixou vazio. Guias falam em cerca de 1.350 degraus."
         }
       },
       "notas": [
-        "Falta confirmar em fonte oficial atual se está aberto. O site de visitantes da prefeitura (www.kotorcitywalls.me) não abriu aqui; um guia de 18/12/2026 (montenegro.com) diz que ele repete o horário de 2025 e que de dezembro a fevereiro a bilheteria fecha e a subida é por conta do visitante.",
         "Comunicado da prefeitura de 2026: duas passagens irregulares nas muralhas foram fechadas com pedra, após feridos. Entrar só por Parilo ou Škaljarska pjaca.",
-        "Outro guia independente (https://kotorvisit.com) confirma os dois acessos e a abertura às 7h de maio a setembro e às 8h na primavera e no outono."
+        "Outro guia independente (https://kotorvisit.com) confirma os dois acessos."
       ]
     },
     {
