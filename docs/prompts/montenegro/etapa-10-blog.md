@@ -1,5 +1,7 @@
 # Etapa 10: artigos do blog
 
+> **O padrão mudou em 28/12/2026.** Siga `docs/prompts/blog/MODELO_ARTIGOS.md`: tom, estrutura, tamanhos e uso de preço e horário. Onde este arquivo disser outra coisa, vale o modelo.
+
 **Modelo:** Opus. **Esforço:** alto. **Uma conversa por artigo.** O pedido do dono diz qual.
 
 ## Regras desta etapa
