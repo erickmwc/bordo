@@ -104,6 +104,10 @@ function sameWord(a, b) {
   return (i >= 5 && ending <= 2) || (i === 4 && ending <= 1);
 }
 
+/** "Tivatska", de Tivat: diz a cidade, não o lugar. */
+const fromCity = (word, city) =>
+  sameWord(word, city) || (city.length >= 5 && word.startsWith(city.slice(0, -1)));
+
 /** O título ou a descrição do arquivo cita o lugar? Palavra genérica sozinha não vale. */
 export function citesPlace(place, fileText) {
   const words = [...palavrasDoNome(fileText)];
@@ -111,7 +115,7 @@ export function citesPlace(place, fileText) {
   const cityWords = [...palavrasDoNome(place.city)];
   return [...place.names, ...(place.title ? [place.title] : [])].some((name) => {
     const all = [...palavrasDoNome(name)];
-    const own = all.filter((w) => !GENERIC.has(w) && !cityWords.some((c) => sameWord(w, c)));
+    const own = all.filter((w) => !GENERIC.has(w) && !cityWords.some((c) => fromCity(w, c)));
     if (own.some((w) => w.length >= 4)) return own.every(has);
     // "Muzej grada Budve", "Stari grad", "Or'O": sem nome próprio claro, só tudo com a cidade
     return all.length > 0 && all.every(has) && cityWords.every(has);

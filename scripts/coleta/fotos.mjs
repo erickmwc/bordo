@@ -239,7 +239,7 @@ async function receber(pais, pasta) {
   return 0;
 }
 
-/** Junta as escolhas ao registro. Cada lugar com candidata precisa de uma decisão. */
+/** Junta as escolhas ao registro. Lugar sem foto que tem candidata precisa de uma decisão. */
 export function aplicarEscolhas({ registro, lugares, escolhas }) {
   const desconhecidos = Object.keys(escolhas).filter((slug) => !lugares[slug]);
   if (desconhecidos.length > 0) {
@@ -248,6 +248,8 @@ export function aplicarEscolhas({ registro, lugares, escolhas }) {
   const places = { ...registro.places };
   for (const [slug, achado] of Object.entries(lugares)) {
     const numero = achado.candidatas.length === 0 ? null : escolhas[slug];
+    // Quem já tem foto só muda se houver uma escolha nova
+    if (numero === undefined && places[slug]?.photoUrl) continue;
     if (numero === undefined) throw new ErroDeUso(`Falta a escolha de "${slug}"`);
     const foto = numero === null ? null : achado.candidatas[numero - 1];
     if (foto === undefined) throw new ErroDeUso(`"${slug}" não tem a candidata ${numero}`);
