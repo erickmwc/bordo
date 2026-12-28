@@ -1,0 +1,135 @@
+{
+  "pais": "CV",
+  "regiao": "maio",
+  "conferidoEm": "2026-12-28",
+  "lugares": [
+    {
+      "slug": "porto-ingles-centro",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "oQueSeVe": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "porto-ingles-forte-de-sao-jose",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "historia": {
+          "resultado": "ok"
+        }
+      },
+      "notas": [
+        "O farol dentro do forte foi restaurado e a reinauguração foi marcada para 15/07/2025 (https://expressodasilhas.cv/cultura/2025/07/14/ilha-do-maio-farol-de-sao-jose-reinaugurado-esta-terca-feira-apos-obras-de-reabilitacao/97981). Não confirmei horário nem se o espaço de exposição abriu."
+      ]
+    },
+    {
+      "slug": "porto-ingles-salinas",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "oQueSeVe": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "porto-ingles-praia-bitche-rotcha",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "oQueSeVe": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "maio-praia-do-morro",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "oQueSeVe": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "maio-calheta",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "oQueSeVe": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "maio-dunas-do-morrinho",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "oQueSeVe": {
+          "resultado": "ok"
+        },
+        "porQueImporta": {
+          "resultado": "corrigido",
+          "valor": "Fica ao lado das Terras Salgadas, o maior ambiente salino do país, com grandes dunas.",
+          "trecho": "It is the largest saline ecosystem of the whole archipelago, characterized by imposing sand dunes.",
+          "url": "https://en.wikipedia.org/wiki/Terras_Salgadas",
+          "consultadoEm": "2026-12-28",
+          "nota": "Junta aqui as Terras Salgadas, que saem como lugar separado."
+        }
+      }
+    },
+    {
+      "slug": "maio-terras-salgadas",
+      "selo": "nao_conferido",
+      "campos": {},
+      "editorial": {
+        "oQueSeVe": {
+          "resultado": "ok"
+        }
+      },
+      "sai": "É a mesma área das dunas do Morrinho e da praia de Santana. Fica como parte daquele lugar."
+    },
+    {
+      "slug": "maio-monte-penoso",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "oQueSeVe": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "maio-monte-batalha",
+      "selo": "nao_conferido",
+      "campos": {},
+      "editorial": {
+        "oQueSeVe": {
+          "resultado": "ok"
+        }
+      },
+      "sai": "As fontes só dão a altura e a área sem vegetação ao redor. Nenhuma descreve trilha, mirante ou acesso; o Monte Penoso cumpre melhor o papel."
+    },
+    {
+      "slug": "maio-lagoa-cimidor",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "oQueSeVe": {
+          "resultado": "corrigido",
+          "valor": "Uma das maiores águas permanentes da ilha, importante para aves e tartarugas.",
+          "trecho": "One of the largest permanent bodies of water on the island, it is an important area for birds and turtles.",
+          "url": "https://en.wikipedia.org/wiki/Lagoa_Cimidor",
+          "consultadoEm": "2026-12-28",
+          "nota": "O texto anterior citava só o zoneamento da reserva."
+        }
+      }
+    }
+  ]
+}
