@@ -120,7 +120,7 @@ Perast é plana no caminho principal e tem palácios de pedra de frente para a �
 
 O museu fica no Palácio Bujović, de 1694, e tem uma varanda sobre a baía. Confirme horário e preço assim que chegar.
 
-A Scala Santa é uma taverna com lareira e peixe na brasa. O horário muda no inverno e a casa não publica um: ligue ou passe antes. Se estiver fechada, volte à Karampana.
+A Scala Santa é uma taverna com lareira e peixe na brasa. O horário muda no inverno e a casa não publica um: ligue ou passe antes. Alternativa: Karampana.
 
 - **Se chover:** visite o museu e pergunte no cais se há barco. Com chuva o dia todo, troque com Tivat, conferindo os dias de folga.
 - **Para quem anda pouco:** fique na orla e na ilha. O andar de cima da casa da ilha pede escada. Pergunte no cais como é o embarque.
@@ -140,7 +140,7 @@ A Scala Santa é uma taverna com lareira e peixe na brasa. O horário muda no in
 
 O museu naval mostra um submarino iugoslavo e máquinas do antigo arsenal. Abre de terça a sábado, das 9h às 17h, e fecha de 1º de dezembro a 1º de março (dezembro de 2026). O preço não está na página oficial.
 
-Não confirmamos o ônibus de Kotor a Tivat: pergunte na rodoviária na véspera. Também não temos restaurante conferido em Tivat.
+Não confirmamos o ônibus de Kotor a Tivat: pergunte na rodoviária na véspera. Lá, também não temos restaurante conferido.
 
 Gornja Lastva é uma aldeia de pedra a 300 metros de altura, com igreja e lagar de azeite. Não confirmamos ônibus até lá. Combine com o taxista o preço de ida, espera e volta antes de entrar.
 
@@ -148,7 +148,7 @@ Gornja Lastva é uma aldeia de pedra a 300 metros de altura, com igreja e lagar 
 
 O Galion fica a cinco minutos a pé do centro antigo de Kotor, com vista para as muralhas. Fecha às 21h (dezembro de 2026), por isso o jantar é cedo. Não confirmamos a faixa de preço: olhe o cardápio antes de sentar.
 
-- **Se chover:** fique com o museu e a marina e pule a aldeia, que é de ladeira.
+- **Se chover:** fique no museu e pule a aldeia, que é de ladeira.
 - **Para quem anda pouco:** troque a aldeia pelas Salinas de Tivat, uma reserva plana e gratuita, com aves. Reserve 2h30, água e chapéu. Não há horário oficial.
 
 ## Dia 4, opcional: Budva
