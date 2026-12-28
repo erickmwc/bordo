@@ -97,7 +97,7 @@ São 11 km desde Herceg Novi, por estrada estreita e com vaga incerta. As casas 
 
 São 730 metros e 513 degraus de pedra, do mosteiro Praskvica a um mirante sobre Sveti Stefan. A tradição atribui a obra, de dez anos, a Jegor Stroganov, um monge russo de um braço só.
 
-A subida leva de 15 a 20 minutos, segundo o padre do mosteiro. Antes, há 1,4 km da praia até lá. Pergunte ali onde ele começa: os mapas discordam. Cubra ombros e joelhos.
+A subida leva de 15 a 20 minutos, segundo o padre local. Antes, há 1,4 km da praia ao mosteiro. Pergunte lá onde o caminho começa: os mapas discordam. Cubra ombros e joelhos.
 
 - **Se chover:** não suba. Troque pelo Museu da Cidade de Budva, que fecha aos domingos.
 - **Para quem anda pouco:** pule. Não há garantia de corrimão, e a vista da praia é gratuita.
