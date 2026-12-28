@@ -29,4 +29,4 @@ Com `origem: duet` no pedido, o texto já existe: leia `resultados/<pedido>` com
 
 ## Resposta no chat
 
-Até 10 linhas: link, tamanho, o que ficou de fora por falta de prova e o que envelhece primeiro. Termine perguntando se o dono aprova.
+Até 10 linhas: link, tamanho, o que ficou de fora por falta de prova e o que envelhece primeiro. As escolhas de lugar, ordem, título e recorte são suas: não peça ao dono para decidir. A única pergunta é se ele aprova o texto.
