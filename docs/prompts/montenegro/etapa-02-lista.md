@@ -54,3 +54,7 @@ Depois da aprovação, rode `pnpm coleta:baixar ME`. Troque as páginas que não
 - O dono receber no chat a lista em tabela (nome, região, por que entra), os lugares que você recusou e por quê, e quantas páginas abriram.
 
 Termine perguntando se ele quer tirar ou incluir algum lugar. Só depois da resposta a etapa 3 começa.
+
+## Teste de cobertura
+
+Antes de fechar a lista, faça o teste de cobertura de `docs/prompts/blog/MODELO_ARTIGOS.md`: compare os nomes com 3 a 5 artigos conhecidos sobre o país e inclua o que aparece em 2 ou mais.
