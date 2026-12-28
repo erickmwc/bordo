@@ -5,7 +5,7 @@ set -euo pipefail
 
 RAIZ="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
 TESTE="$(mktemp -d)"
-export BORDO_DADOS="$TESTE/dados" BORDO_PORTA=18081 BORDO_SEM_AGENDA=1 BORDO_PULAR=fotos,mapas
+export BORDO_DADOS="$TESTE/dados" BORDO_PORTA=18081 BORDO_SEM_AGENDA=1 BORDO_PULAR=fotos,mapas,candidatas
 export COMPOSE_PROJECT_NAME=bordo-teste-atualizacao
 export GIT_AUTHOR_NAME=teste GIT_AUTHOR_EMAIL=teste@localhost GIT_COMMITTER_NAME=teste GIT_COMMITTER_EMAIL=teste@localhost
 URL="http://127.0.0.1:$BORDO_PORTA"

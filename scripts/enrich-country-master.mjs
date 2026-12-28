@@ -550,7 +550,8 @@ async function main() {
   let commonsPhotoCount = 0;
   let missingPhotoCount = 0;
 
-  const enrichedPlaces = await processWithConcurrency(rawPlaces, 3, async (p, idx) => {
+  // Um lugar por vez: sem conta, a Wikimedia aceita um pedido de cada vez
+  const enrichedPlaces = await processWithConcurrency(rawPlaces, 1, async (p, idx) => {
     let photoUrl = null;
     let photoAuthor = null;
     let photoLicense = null;
@@ -872,7 +873,7 @@ async function enrichSingleCulturalMedia(item, countryCode) {
     console.log(
       `[${guideCode}] Enriquecendo ${overview.culturalMedia.length} obra(s) culturais com capas/pôsteres...`,
     );
-    enrichedMedia = await processWithConcurrency(overview.culturalMedia, 2, async (item) => {
+    enrichedMedia = await processWithConcurrency(overview.culturalMedia, 1, async (item) => {
       const chosen = curated.media[mediaKey(item)];
       if (chosen !== undefined && !(forceMediaRefetch && chosen?.auto)) {
         return { ...item, coverUrl: chosen?.coverUrl ?? null, coverSource: chosen?.coverSource ?? null };

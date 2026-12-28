@@ -5,7 +5,7 @@ import { listFiles, readJson, writeJson } from './comum.mjs';
 
 const HOSTS = new Set(['upload.wikimedia.org', 'thumb.wikimedia.org']);
 /** A Wikimedia recusa robôs que não se identificam (https://w.wiki/4wJS). */
-const USER_AGENT = 'BordoTravelApp/1.0 (https://github.com/erickmwc/bordo; offline-travel-guide)';
+export const USER_AGENT = 'BordoTravelApp/1.0 (https://github.com/erickmwc/bordo; offline-travel-guide)';
 const MAX_BYTES = 20 * 1024 * 1024;
 const RETRY_BROKEN_MS = 7 * 24 * 60 * 60 * 1000;
 const REFUSALS_TO_PAUSE = 5;

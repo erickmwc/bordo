@@ -22,6 +22,7 @@
     "coleta:identidade": "node scripts/coleta/identidade.mjs",
     "coleta:baixar": "node scripts/coleta/baixar.mjs",
     "coleta:conferir": "node scripts/coleta/conferir.mjs",
+    "coleta:fotos": "node scripts/coleta/fotos.mjs",
     "maps:build": "node scripts/build-offline-maps.mjs",
     "countries:index": "node scripts/build-countries-index.mjs"
   },

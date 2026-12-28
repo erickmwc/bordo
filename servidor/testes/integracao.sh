@@ -5,7 +5,7 @@ set -euo pipefail
 
 RAIZ="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
 export BORDO_DADOS; BORDO_DADOS="$(mktemp -d)"
-export BORDO_PORTA=18080 BORDO_SEM_AGENDA=1 BORDO_PULAR="${BORDO_PULAR-fotos,mapas}"
+export BORDO_PORTA=18080 BORDO_SEM_AGENDA=1 BORDO_PULAR="${BORDO_PULAR-fotos,mapas,candidatas}"
 export COMPOSE_PROJECT_NAME=bordo-teste
 # O pacote do site vem do próprio servidor de teste, em vez do GitHub
 export SITE_ORIGEM=http://caddy:8080/mapas
@@ -54,6 +54,18 @@ conferir 'lista dos mapas é sempre conferida' no-cache "$(cabecalho cache-contr
 conferir 'mapa que falta responde 404' 404 "$(codigo "$URL/mapas/nada.pmtiles")"
 conferir 'erro não fica guardado' no-store "$(cabecalho cache-control "$URL/mapas/nada.pmtiles")"
 
+docker run --rm --user 1000:1000 -v "$BORDO_DADOS/publico:/p" --entrypoint sh bordo-tarefas -c \
+  'mkdir -p /p/candidatas/ME-1/fotos && echo {} > /p/candidatas/ME-1/index.json && echo foto > /p/candidatas/ME-1/fotos/a-1.jpg'
+conferir 'foto candidata' foto "$(curl -s "$URL/candidatas/ME-1/fotos/a-1.jpg")"
+conferir 'candidatas ficam fora dos buscadores' noindex "$(cabecalho x-robots-tag "$URL/candidatas/ME-1/index.json")"
+conferir 'candidata que falta responde 404' 404 "$(codigo "$URL/candidatas/ME-1/fotos/b-1.jpg")"
+# A tarefa de verdade carrega dentro do container e responde a uma lista sem pedidos
+conferir 'tarefa das candidatas roda no container' '{"pedidos":[],"recusados":0}' \
+  "$("$BORDO" compose exec -T publicador node --input-type=module -e "
+    import { publishCandidates } from '/repo/servidor/tarefas/candidatas.mjs';
+    console.log(JSON.stringify(await publishCandidates({ origin: 'x', targetDir: '/tmp/a', stateDir: '/tmp/b',
+      budgetMs: 1000, fetchImpl: async () => Response.json({ pedidos: [] }) })))")"
+
 echo "— Site"
 conferir 'sem o pacote, nada quebra' 404 "$(codigo "$URL/")"
 versao="$(git -C "$RAIZ" rev-parse HEAD)"
@@ -72,7 +84,7 @@ conferir 'guia pelo endereço do app' "$esperado" "$(curl -s "$URL/recommendatio
 
 echo "— O que não pode aparecer"
 for caminho in /segredos/senha-backup.txt /../segredos/senha-backup.txt /guias/..%2f..%2fsegredos/senha-backup.txt \
-  /estado/backup.json /fotos/ /guias/ /mapas/ /offline-maps/; do
+  /estado/backup.json /candidatas /candidatas/ /candidatas/ME-1/ /fotos/ /guias/ /mapas/ /offline-maps/; do
   conferir "GET $caminho" 404 "$(codigo --path-as-is "$URL$caminho")"
 done
 conferir 'gravar é recusado' 405 "$(codigo -X PUT -d x "$URL/guias/HU.json")"

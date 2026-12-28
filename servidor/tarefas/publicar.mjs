@@ -1,9 +1,10 @@
 /**
- * Uma volta do publicador: site, guias, mapas e fotos, para /dados/publico.
+ * Uma volta do publicador: site, guias, fotos candidatas, mapas e fotos, para /dados/publico.
  * Cada parte falha sozinha, e o resultado sai em `status.json`.
  */
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
+import { publishCandidates } from './candidatas.mjs';
 import { PUBLIC, readJson, REPO, STATE, writeJson } from './comum.mjs';
 import { collectPhotos, downloadPhotos } from './fotos.mjs';
 import { publishGuides, readGuides } from './guias.mjs';
@@ -11,9 +12,14 @@ import { freeBytes, publishMaps } from './mapas.mjs';
 import { publishSite } from './site.mjs';
 
 const PHOTOS_BUDGET_MS = 20 * 60 * 1000;
+const CANDIDATES_BUDGET_MS = 30 * 60 * 1000;
 const GUIDES_SOURCE = path.join(REPO, 'apps/web/public/recommendations');
 const SITE_ORIGIN =
   process.env.SITE_ORIGEM || 'https://github.com/erickmwc/bordo/releases/download/site';
+/** Direto da main: um pedido de fotos não precisa esperar os testes, porque é conferido aqui */
+const REQUESTS_ORIGIN =
+  process.env.PEDIDOS_ORIGEM ||
+  'https://raw.githubusercontent.com/erickmwc/bordo/main/data/pedidos-fotos.json';
 const STATUS_FILE = path.join(PUBLIC, 'status.json');
 
 // Para testes e manutenção: BORDO_PULAR=fotos,mapas
@@ -64,6 +70,16 @@ await step('guias', async () => {
   if (changed) console.log(`✓ Guias publicados: ${summary.guias} (${summary.lugares} lugares)`);
   return summary;
 });
+
+// Antes dos mapas, que podem levar mais de uma hora: há alguém esperando estas fotos
+await step('candidatas', () =>
+  publishCandidates({
+    origin: REQUESTS_ORIGIN,
+    targetDir: path.join(PUBLIC, 'candidatas'),
+    stateDir: path.join(STATE, 'candidatas'),
+    budgetMs: CANDIDATES_BUDGET_MS,
+  }),
+);
 
 await step('mapas', () =>
   publishMaps({

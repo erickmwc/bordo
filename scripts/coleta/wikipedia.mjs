@@ -1,7 +1,8 @@
 /** Posição e título exato de artigos da Wikipédia, com poucos pedidos e pausas entre eles. */
 import { detalharErro, pausa, redeBloqueou } from './comum.mjs';
 
-const USER_AGENT = 'ColetaGuia/1.0 (coleta de posicoes para guia de viagem offline)';
+/** A Wikimedia exige um contato: https://foundation.wikimedia.org/wiki/Policy:Wikimedia_Foundation_User-Agent_Policy */
+const USER_AGENT = 'BordoTravelApp/1.0 (https://github.com/erickmwc/bordo; offline-travel-guide)';
 const PAUSA_MS = 1000;
 const TITULOS_POR_PEDIDO = 50;
 const TENTATIVAS = 6;

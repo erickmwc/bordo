@@ -100,6 +100,13 @@ Só `publico/` é visível pela internet.
 
 Para uma **foto nova**, basta o Claude pôr o endereço em `photos.json`: o servidor baixa.
 
+### Fotos de um guia novo
+O servidor também **procura** as fotos, sem IA e sem gastar tokens. A internet de casa não sofre o limite que a Wikimedia impõe ao endereço dividido da nuvem.
+1. O Claude roda `pnpm coleta:fotos <CC> --pedir` e envia `data/pedidos-fotos.json` para a `main`. O servidor lê o arquivo direto dali, sem esperar os testes, e confere cada campo antes de usar.
+2. `candidatas.mjs` pede artigos em lotes de 50, olha as categorias do Commons e só usa a busca para quem ainda precisa. É um pedido por vez, com pausa, contato no cabeçalho e parada quando a Wikimedia manda esperar. Só entra foto com licença livre, autor, prova de que é o lugar e, se tiver posição, perto dele.
+3. As candidatas ficam em `/candidatas/<pedido>/`, um endereço público e fora dos buscadores, por 5 dias (14 no máximo), e depois são apagadas.
+4. `--receber` monta as folhas para olhar e `--gravar` registra a escolha em `photos.json`.
+
 **Cuidado:** quem consegue enviar para a `main` controla o que roda no container. Por isso ele é isolado, e a conta do GitHub deve ter verificação em duas etapas.
 
 ## 5. Mudanças no app

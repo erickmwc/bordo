@@ -83,6 +83,14 @@
 		}
 	}
 
+	# Fotos à espera de escolha para um guia novo: temporárias, fora dos buscadores
+	handle /candidatas/* {
+		import aberto
+		header X-Robots-Tag noindex
+		header Cache-Control "private, no-cache"
+		file_server
+	}
+
 	@variaveis path /guias/*.json /status.json
 	handle @variaveis {
 		import aberto
@@ -91,7 +99,7 @@
 		file_server
 	}
 
-	@fechado path /guias /guias/* /fotos /mapas /offline-maps
+	@fechado path /guias /guias/* /candidatas /fotos /mapas /offline-maps
 	handle @fechado {
 		respond 404
 	}
