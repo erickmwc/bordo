@@ -1,0 +1,183 @@
+{
+  "pais": "ME",
+  "regiao": "cetinje-lovcen-skadar",
+  "lugares": [
+    {
+      "slug": "cetinje-museu-rei-nicolau",
+      "selo": "com_fonte",
+      "campos": {
+        "funcionando": {
+          "resultado": "ok",
+          "nota": "Segunda fonte confirma: https://montenegro.com/en/cities/cetinje/cetinje-comprehensive-travel-guide. Nenhum fechamento encontrado."
+        },
+        "precoAdulto": {
+          "resultado": "ok",
+          "nota": "Segunda fonte igual, 8 euros: https://montenegro.com/en/cities/cetinje/cetinje-comprehensive-travel-guide."
+        },
+        "horario": {
+          "resultado": "duvida",
+          "versoes": [
+            {
+              "valor": "15/04 a 15/11, todos os dias, 9h às 17h; 16/11 a 14/04, segunda a sexta, 9h às 15h",
+              "trecho": "Muzej kralja Nikole\n\n15.04-15.11. | 9-17h | svakog dana\n\n16.11-14.04. | 9-15h | ponedjeljak-petak",
+              "url": "https://narodnimuzej.me/radno-vrijeme/",
+              "nota": "Página oficial. Os últimos grupos entram 30 minutos antes de fechar."
+            },
+            {
+              "valor": "11/04 a 15/11, todos os dias, 9h às 17h",
+              "trecho": "Summer runs 11 April to 15 November — every house open daily, 09.00 to 17.00.",
+              "url": "https://montenegro.com/en/cities/cetinje/cetinje-comprehensive-travel-guide",
+              "nota": "Guia particular que diz ter lido as páginas oficiais em 11/09/2026."
+            }
+          ],
+          "nota": "Só o começo do verão diverge (11 ou 15 de abril)."
+        }
+      }
+    },
+    {
+      "slug": "cetinje-mosteiro",
+      "selo": "com_fonte",
+      "campos": {},
+      "notas": [
+        "Guia particular diz entrada grátis e aberto todo dia, em geral 8h às 20h (https://montenegro.com/en/cities/cetinje/cetinje-comprehensive-travel-guide); resumos de busca dão outros horários. Sem página oficial: campos continuam vazios."
+      ]
+    },
+    {
+      "slug": "lovcen-mausoleu-njegos",
+      "selo": "com_fonte",
+      "campos": {
+        "funcionando": {
+          "resultado": "ok",
+          "nota": "Segunda fonte confirma que fecha no inverno: https://montenegro.com/en/cities/cetinje/cetinje-comprehensive-travel-guide. Nenhuma obra em 2026 encontrada."
+        },
+        "precoAdulto": {
+          "resultado": "ok",
+          "nota": "Segunda fonte igual, 8 euros: https://montenegro.com/en/cities/cetinje/cetinje-comprehensive-travel-guide."
+        },
+        "endereco": {
+          "resultado": "ok"
+        },
+        "acesso": {
+          "resultado": "ok",
+          "nota": "\"tunelom sa 461 stepenicom\" quer dizer túnel com 461 degraus."
+        },
+        "horario": {
+          "resultado": "duvida",
+          "versoes": [
+            {
+              "valor": "15/04 a 15/11, todos os dias, 9h às 18h; 16/11 a 14/04, fechado",
+              "trecho": "15.04-15.11. | 9-18h | svakog dana\n\n16.11-14.04. | zatvoren za posjetu",
+              "url": "https://narodnimuzej.me/posjeta-njegosev-mauzolej/",
+              "nota": "Página oficial do mausoléu."
+            },
+            {
+              "valor": "15/04 a 15/11, todos os dias, 9h às 17h; 16/11 a 14/04, fechado",
+              "trecho": "Njegošev mauzolej\n\n15.04-15.11. | 9-17h | svakog dana\n\n16.11-14.04. | zatvoren za posjetu",
+              "url": "https://narodnimuzej.me/radno-vrijeme/",
+              "nota": "Página oficial geral de horários."
+            },
+            {
+              "valor": "11/04 a 15/11, todos os dias, 9h às 18h; 16/11 a 10/04, fechado",
+              "trecho": "11 April–15 November, 09.00–18.00 daily. Closed 16 November–10 April.",
+              "url": "https://montenegro.com/en/cities/cetinje/cetinje-comprehensive-travel-guide",
+              "nota": "Guia particular."
+            }
+          ],
+          "nota": "Divergem a hora de fechar e o primeiro dia da temporada."
+        }
+      },
+      "notas": [
+        "O parque do Lovćen cobra 3 euros à parte; um resumo de busca fala em proposta de aumento em setembro de 2026."
+      ]
+    },
+    {
+      "slug": "skadar-virpazar-barco",
+      "selo": "com_fonte",
+      "campos": {},
+      "notas": [
+        "Passeio de barco sem fonte oficial. Guia particular: 2 horas costumam custar 15 a 25 euros por pessoa (https://montenegro.com/en/cities/virpazar/virpazar-comprehensive-travel-guide).",
+        "Entrada do parque: 5 euros na página oficial (nparkovi.me); o mesmo guia diz 4 euros. Vale a oficial."
+      ]
+    },
+    {
+      "slug": "cetinje-gruta-de-lipa",
+      "selo": "com_fonte",
+      "campos": {
+        "funcionando": {
+          "resultado": "ok",
+          "nota": "Temporada: abre em 1º de abril e fecha em 30/11 ou 1º/12 (duas páginas oficiais). Nenhuma obra encontrada."
+        },
+        "precoAdulto": {
+          "resultado": "ok",
+          "nota": "Segunda fonte igual, 16,90 euros: https://montenegro.com/en/cities/cetinje/cetinje-comprehensive-travel-guide."
+        },
+        "endereco": {
+          "resultado": "ok"
+        },
+        "reserva": {
+          "resultado": "ok"
+        },
+        "acesso": {
+          "resultado": "ok"
+        }
+      },
+      "notas": [
+        "Horário segue vazio porque a casa publica horas de saída: abril e novembro 10h, 12h, 14h; maio a outubro 10h, 11h30, 13h, 14h30, 16h (segunda fonte igual de maio a outubro). Com um molde para horas de saída, o selo poderia ser conferido.",
+        "O passeio \"Adventure Tale\" (outro produto) aparece como cancelado desde setembro de 2026 (https://montenegro.com/en/cities/cetinje/cetinje-comprehensive-travel-guide)."
+      ]
+    },
+    {
+      "slug": "ostrog-mosteiro",
+      "selo": "com_fonte",
+      "campos": {
+        "endereco": {
+          "resultado": "ok"
+        }
+      },
+      "notas": [
+        "Guia particular (13/10/2026): entrada grátis e sem horário anual confiável publicado; abre por volta das 6h (https://montenegro.com/en/blog/ostrog-comprehensive-travel-guide). Sem página oficial de visita: campos continuam vazios."
+      ]
+    },
+    {
+      "slug": "cetinje-restaurante-kole",
+      "selo": "com_fonte",
+      "campos": {
+        "funcionando": {
+          "resultado": "ok",
+          "nota": "Site da casa com rodapé de 2026. Busca obrigatória de restaurante: nenhum fechamento encontrado."
+        },
+        "horario": {
+          "resultado": "duvida",
+          "versoes": [
+            {
+              "valor": "Todos os dias, 7h às 00h",
+              "trecho": "PONEDJELJAK - NEDJELJA:\n\nod 07:00 do 00:00",
+              "url": "http://www.restaurantkole.me/"
+            },
+            {
+              "valor": "Verão, 7h às 23h30; inverno, 7h às 23h",
+              "trecho": "Ponedjeljak 07:00h - 23:30h",
+              "url": "https://foodbook.me/profile/kole",
+              "nota": "Catálogo; o trecho mostra a tabela de verão."
+            }
+          ],
+          "nota": "Um resumo de busca repete 7h à meia-noite."
+        },
+        "endereco": {
+          "resultado": "ok"
+        },
+        "acesso": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "rijeka-crnojevica-poslednja-luka",
+      "selo": "nao_conferido",
+      "campos": {},
+      "notas": [
+        "Busca obrigatória de restaurante: só um guia colaborativo, sem data, horário ou contato. Nada prova que está aberto. Candidato a sair."
+      ]
+    }
+  ]
+}

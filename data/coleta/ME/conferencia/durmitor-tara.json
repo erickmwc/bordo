@@ -1,0 +1,139 @@
+{
+  "pais": "ME",
+  "regiao": "durmitor-tara",
+  "lugares": [
+    {
+      "slug": "durmitor-lago-negro",
+      "selo": "conferido",
+      "campos": {
+        "acesso": {
+          "resultado": "corrigido",
+          "valor": "Há uma trilha circular em volta do lago, de cerca de 3,6 km, que leva 1 hora.",
+          "trecho": "Edukativna staza oko Crnog jezera\n\n- dužina: oko 3.6 km, - vrijeme potrebno za obilazak: 1 h, - kružna.",
+          "url": "https://nparkovi.me/parks/Durmitor/active_holidays",
+          "nota": "Campo que estava vazio, preenchido com a página oficial."
+        }
+      },
+      "notas": [
+        "Entrada do parque: 5 euros por pessoa por dia na página oficial, igual no guia particular, que diz que menores de 15 não pagam (https://montenegro.com/en/cities/zabljak/zabljak-comprehensive-travel-guide). O campo de preço segue vazio porque a página oficial não liga o bilhete ao lago."
+      ]
+    },
+    {
+      "slug": "tara-ponte-durdevica",
+      "selo": "com_fonte",
+      "campos": {
+        "funcionando": {
+          "resultado": "ok",
+          "nota": "Reabriu depois da obra de agosto a outubro de 2026. Situação de dezembro não confirmada: confirmar antes de ir."
+        },
+        "endereco": {
+          "resultado": "ok"
+        }
+      },
+      "notas": [
+        "Resumo de busca (Antenam, 29/10): em novembro o trânsito parava das 8h às 10h e das 11h às 16h; antes, das 10h às 15h30. As páginas não abriram. Não se sabe se a obra terminou."
+      ]
+    },
+    {
+      "slug": "durmitor-mirante-curevac",
+      "selo": "conferido",
+      "campos": {
+        "endereco": {
+          "resultado": "ok",
+          "nota": "A entrada fica a 4 km do centro, à direita. Guia particular diz que a estrada acaba antes do mirante e o resto é a pé (https://montenegro.com/en/cities/zabljak/zabljak-comprehensive-travel-guide)."
+        }
+      },
+      "notas": [
+        "Acesso confirmado pelo turismo de Žabljak (zabljak.travel). Nenhum fechamento encontrado."
+      ]
+    },
+    {
+      "slug": "tara-rafting",
+      "selo": "com_fonte",
+      "campos": {
+        "funcionando": {
+          "resultado": "ok",
+          "nota": "Temporada de abril a outubro; resumo de busca de uma operadora diz o mesmo. A mesma página oficial fala em rafting em janeiro."
+        },
+        "precoAdulto": {
+          "resultado": "duvida",
+          "versoes": [
+            {
+              "valor": "70",
+              "trecho": "The price of a one-day trip is around 70€ per person",
+              "url": "https://www.montenegro.travel/en/explore-montenegro/nature-and-adventure/rafting"
+            },
+            {
+              "valor": "70 meio dia; 150 dia inteiro",
+              "trecho": "€70 for a half day of about 10 km paddling, transport from Žabljak included",
+              "url": "https://montenegro.com/en/cities/zabljak/zabljak-comprehensive-travel-guide",
+              "nota": "Guia particular de 13/10/2026; o dia inteiro a 150 euros com almoço e transporte está na mesma tabela."
+            },
+            {
+              "valor": "60-75",
+              "trecho": null,
+              "url": "https://monteriver.com/en/one-day-rafting-tara-tour/",
+              "nota": "Visto só no resumo da busca; a página não abriu neste ambiente. Confirmar. Operadoras, um dia."
+            }
+          ],
+          "nota": "Depende do trecho e do que está incluído."
+        },
+        "acesso": {
+          "resultado": "corrigido",
+          "valor": "É preciso usar capacete, cinto e roupa apropriada.",
+          "trecho": "On your rafting adventure, make sure to use helmets and belts, as well as appropriate suits.",
+          "url": "https://www.montenegro.travel/en/explore-montenegro/nature-and-adventure/rafting",
+          "nota": "A tradução anterior dizia \"cinto de segurança\", que é de carro."
+        }
+      }
+    },
+    {
+      "slug": "durmitor-anel-panoramico",
+      "selo": "com_fonte",
+      "campos": {
+        "endereco": {
+          "resultado": "ok"
+        }
+      },
+      "notas": ["Extensão diverge (76 ou 85 km). Nenhuma fonte diz em que meses a estrada abre."]
+    },
+    {
+      "slug": "zabljak-restaurante-oro",
+      "selo": "com_fonte",
+      "campos": {
+        "funcionando": {
+          "resultado": "ok",
+          "nota": "Busca obrigatória de restaurante: nenhum fechamento encontrado."
+        },
+        "horario": {
+          "resultado": "duvida",
+          "versoes": [
+            {
+              "valor": "Todos os dias, 8h à 1h",
+              "trecho": "RADNO VRIJEME:\n\nPon-Ned\n08h -01h",
+              "url": "https://restaurantoro.me/rezervacije/"
+            },
+            {
+              "valor": "Todos os dias, 7h à 1h",
+              "trecho": "Ponedjeljak 07:00h - 01:00h",
+              "url": "https://foodbook.me/profile/or-o",
+              "nota": "Catálogo; o trecho mostra a segunda-feira."
+            }
+          ],
+          "nota": "Só a hora de abrir diverge."
+        },
+        "endereco": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "zabljak-konoba-luna",
+      "selo": "nao_conferido",
+      "campos": {},
+      "notas": [
+        "Busca obrigatória de restaurante: só sites agregadores (Njegoševa 9, +382 69 680 599, horário 6h à meia-noite), sem confirmação oficial. Nenhum fechamento encontrado."
+      ]
+    }
+  ]
+}
