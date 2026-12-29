@@ -59,7 +59,7 @@ pnpm country:build <CC>                                   # compilar/enriquecer 
 pnpm maps:build --out offline-maps                         # recortar os mapas offline das cidades (precisa do go-pmtiles)
 pnpm countries:index                                      # regenerar apenas countries-index.json
 pnpm coleta:descobrir <CC> [--comparar] [--minimo 20]     # guia novo: lista inicial do zero (Overture, Wikidata, Wikipédia, Wikivoyage) em descobertos.json
-pnpm coleta:posicoes <CC>                                 # guia novo: posição confirmada, em dúvida ou reprovada, com o motivo
+pnpm coleta:posicoes <CC>                                 # guia novo: posição confirmada, provável, em dúvida ou reprovada, e a trava de 70%
 pnpm coleta:identidade <CC>                               # guia novo: posição, artigo e site de cada candidato, em bases abertas
 pnpm coleta:baixar <CC> [--regiao <id>] [--lote piloto]   # guia novo: texto das páginas dos candidatos (cache/, fora do git)
 pnpm coleta:trechos <CC> [--regiao <id>]                  # guia novo: parágrafos úteis das páginas baixadas, até 1.500 letras por lugar (cache/, fora do git)
@@ -68,6 +68,7 @@ pnpm coleta:fotos <CC> --pedir | --receber | --gravar     # guia novo: fotos can
 ```
 
 ## Dados de países
+- Conferência de posições (`pnpm coleta:posicoes <CC>`): `confirmada`, `provavel`, `em_duvida` ou `reprovada`, com trava de 70% entre os escolhidos. Regras e medições em `docs/POSICOES_ETAPA_1B.md`.
 - Fontes brutas: `data/countries/<CC>/full.json` (ou `overview.json` + `regions/*.json`).
 - Coleta com prova (guias novos, a começar por `ME`): `data/coleta/<CC>/`, com os programas em `scripts/coleta/` e o passo a passo em `docs/prompts/montenegro/`. Em `candidatos.json`, `outrosNomes` (lista, no lugar) e `area` (south, west, north, east, no guia) são opcionais.
 - Pacotes compilados para o app: `apps/web/public/recommendations/<CC>.json` + `countries-index.json`.

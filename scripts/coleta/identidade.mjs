@@ -1,9 +1,11 @@
 #!/usr/bin/env node
 /**
- * Procura cada candidato na Overture Maps e na Wikipédia, para sugerir posição e site. Grava em
+ * Procura cada candidato na Overture Maps, no OpenStreetMap e na Wikipédia, para sugerir posição e site. Grava em
  * `candidatos.json` todas as opções achadas, nunca só a escolhida.
  *
- * Uso: pnpm coleta:identidade <CC> [--pasta <pasta de ensaio>]
+ * Uso: pnpm coleta:identidade <CC> [--so-osm] [--pasta <pasta de ensaio>]
+ *
+ * `--so-osm` só atualiza as opções do OpenStreetMap e deixa as outras como estão.
  *
  * O que já foi preenchido à mão (`lat`, `lng`, `wikipediaTitle`, `paginas`) não muda. O nome é
  * comparado com `name`, `localName` e, se existir, a lista opcional `outrosNomes`. Guia que não
@@ -11,14 +13,14 @@
  */
 import { areaDoGuia, dentroDaArea } from './area.mjs';
 import { executar, gravarJson, lerArgumentos, lerCandidatos } from './comum.mjs';
-import { lugaresDaOverture } from './overture.mjs';
+import { nomesDoLugar } from './nomes.mjs';
 import {
-  confirmarPosicao,
-  criarPesos,
-  melhorSemelhanca,
-  nomesDoLugar,
-  organizarOpcoes,
-} from './posicoes.mjs';
+  CREDITO_DO_OSM,
+  opcoesDoOpenStreetMap,
+  registrosDoOpenStreetMap,
+} from './openstreetmap.mjs';
+import { lugaresDaOverture } from './overture.mjs';
+import { confirmarPosicao, criarPesos, melhorSemelhanca, organizarOpcoes } from './posicoes.mjs';
 import { IdiomaIndisponivel, buscarTitulos, idiomasDoPais, pesquisar } from './wikipedia.mjs';
 
 /** Sites que não são do próprio lugar ou que a coleta não pode usar */
@@ -139,10 +141,44 @@ function relatar(lugar, opcoes, omitidas, confirmacao, notas) {
   for (const nota of notas) console.log(`  ${nota}`);
 }
 
+const ehDoOsm = (opcao) => opcao.origem === 'openstreetmap';
+
+/** Troca só as opções do OpenStreetMap; a situação de cada posição sai de `coleta:posicoes`. */
+async function atualizarOsm({ pais, area, cache, arquivo, dados }) {
+  const { registros } = await registrosDoOpenStreetMap(area, cache);
+  const doOsm = opcoesDoOpenStreetMap(dados.lugares, registros, { pais });
+  let achados = 0;
+  for (const lugar of dados.lugares) {
+    const novas = doOsm.get(lugar.slug);
+    if (novas.length > 0) achados++;
+    const outras = (lugar.opcoesDePosicao ?? []).filter((o) => !ehDoOsm(o));
+    lugar.opcoesDePosicao = organizarOpcoes([...outras, ...novas]).opcoes;
+  }
+  if (dados.lugares.some((l) => l.opcoesDePosicao.some(ehDoOsm))) {
+    dados.creditoDoOpenStreetMap = CREDITO_DO_OSM;
+  }
+  gravarJson(arquivo, dados);
+  console.log(
+    `OpenStreetMap: ${registros.length} registros com nome na área; ` +
+      `${achados} de ${dados.lugares.length} lugares têm opção nele.`,
+  );
+}
+
 async function main(argv) {
-  const { pais, pasta, cache } = lerArgumentos(argv);
+  const {
+    pais,
+    pasta,
+    cache,
+    opcoes: pedido,
+  } = lerArgumentos(argv, {
+    'so-osm': { type: 'boolean', default: false },
+  });
   const { arquivo, dados } = lerCandidatos({ pais, pasta });
   const area = areaDoGuia(pais, dados.area);
+  if (pedido['so-osm']) {
+    await atualizarOsm({ pais, area, cache, arquivo, dados });
+    return 0;
+  }
 
   const falhas = new Map();
   let overture = { lugares: [] };
@@ -155,6 +191,14 @@ async function main(argv) {
   } catch (erro) {
     falhas.set('overture:', erro.message);
   }
+  let osm = [];
+  try {
+    osm = (await registrosDoOpenStreetMap(area, cache)).registros;
+    console.log(`OpenStreetMap: ${osm.length} registros com nome na área.`);
+  } catch (erro) {
+    falhas.set('openstreetmap', erro.message);
+  }
+  const doOsm = opcoesDoOpenStreetMap(dados.lugares, osm, { pais });
   const peso = criarPesos(overture.lugares.map((l) => l.nomes));
 
   const idiomas = idiomasDoPais(pais);
@@ -176,6 +220,7 @@ async function main(argv) {
     );
     const { opcoes, omitidas } = organizarOpcoes([
       ...overture.lugares.map((r) => opcaoDaOverture(r, melhorSemelhanca(lugar, r, peso))),
+      ...doOsm.get(lugar.slug),
       ...wiki.porSlug.get(lugar.slug),
       ...antigas,
     ]);
@@ -189,6 +234,7 @@ async function main(argv) {
       if (!Number.isFinite(lugar.lat) || !Number.isFinite(lugar.lng)) {
         lugar.lat = confirmacao.lat;
         lugar.lng = confirmacao.lng;
+        if (confirmacao.posicaoFonte) lugar.posicaoFonte = confirmacao.posicaoFonte;
         notas.push(`posição preenchida: ${lugar.lat}, ${lugar.lng}`);
       }
     } else if (Number.isFinite(lugar.lat)) {
@@ -201,6 +247,9 @@ async function main(argv) {
       notas.push(`artigo preenchido: "${artigo.titulo}" (${artigo.idioma})`);
     }
     relatar(lugar, opcoes, omitidas, confirmacao, notas);
+  }
+  if (dados.lugares.some((l) => l.opcoesDePosicao.some(ehDoOsm))) {
+    dados.creditoDoOpenStreetMap = CREDITO_DO_OSM;
   }
   gravarJson(arquivo, dados);
 

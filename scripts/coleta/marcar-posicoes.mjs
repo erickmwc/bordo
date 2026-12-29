@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Diz se a posição de cada lugar está confirmada, em dúvida ou reprovada, e por quê. Não usa a
+ * Diz se a posição de cada lugar está confirmada, provável, em dúvida ou reprovada, e por quê. Não usa a
  * internet: compara as opções achadas por `coleta:descobrir` ou `coleta:identidade`.
  *
  * Uso: pnpm coleta:posicoes <CC> [--pasta <pasta de ensaio>]
@@ -9,15 +9,19 @@
  * `posicaoConfirmada`, `posicaoSituacao` e `posicaoMotivos`. Posição já preenchida não muda; a melhor
  * opção, quando há, vai em `posicaoSugerida`. Em `regioes.json`, `area` (south, west, north, east) em
  * cada região é opcional; sem ela, o lugar é julgado pelos vizinhos. As regras ficam em `posicoes.mjs`.
+ *
+ * No fim mostra a porcentagem de confirmadas mais prováveis, só dos lugares escolhidos para o guia
+ * (sem `foraDoGuia` nem `pendente`). Da lista bruta de `coleta:descobrir` ela não é calculada.
  */
 import fs from 'node:fs';
 import path from 'node:path';
 import { areaDoGuia, contornoDoPais } from './area.mjs';
 import { ErroDeUso, executar, gravarJson, lerArgumentos, lerJson, lerLista } from './comum.mjs';
-import { avaliarPosicoes } from './posicoes.mjs';
+import { MINIMO_DE_APOIADAS, avaliarPosicoes, contarApoiadas } from './posicoes.mjs';
 
 const TITULOS = {
   confirmada: 'confirmada',
+  provavel: 'provável',
   em_duvida: 'em dúvida',
   reprovada: 'REPROVADA',
 };
@@ -41,11 +45,12 @@ async function main(argv) {
     ),
   });
 
-  const totais = { confirmada: 0, em_duvida: 0, reprovada: 0 };
-  resultado.forEach(({ slug, situacao, motivos, preenchida, sugestao, lat, lng }, i) => {
+  const totais = { confirmada: 0, provavel: 0, em_duvida: 0, reprovada: 0 };
+  resultado.forEach((avaliado, i) => {
+    const { slug, situacao, motivos, preenchida, sugestao, lat, lng, posicaoFonte } = avaliado;
     const lugar = dados.lugares[i];
     totais[situacao]++;
-    if (preenchida) Object.assign(lugar, { lat, lng });
+    if (preenchida) Object.assign(lugar, { lat, lng, ...(posicaoFonte ? { posicaoFonte } : {}) });
     lugar.posicaoConfirmada = situacao === 'confirmada';
     lugar.posicaoSituacao = situacao;
     lugar.posicaoMotivos = motivos;
@@ -56,7 +61,20 @@ async function main(argv) {
   gravarJson(arquivo, dados);
   console.log(
     `\n${resultado.length} lugar(es) em ${path.basename(arquivo)}: ${totais.confirmada} confirmada(s), ` +
-      `${totais.em_duvida} em dúvida, ${totais.reprovada} reprovada(s).`,
+      `${totais.provavel} provável(is), ${totais.em_duvida} em dúvida, ${totais.reprovada} reprovada(s).`,
+  );
+  if (path.basename(arquivo) !== 'candidatos.json') {
+    console.log('Lista bruta: a porcentagem só vale para os escolhidos, em candidatos.json.');
+    return;
+  }
+  const { escolhidos, apoiadas, porcentagem, passa } = contarApoiadas(
+    dados.lugares,
+    resultado.map((r) => r.situacao),
+  );
+  console.log(
+    `Confirmadas mais prováveis entre os escolhidos para o guia: ${apoiadas} de ${escolhidos} ` +
+      `(${String(porcentagem).replace('.', ',')}%). ` +
+      `${passa ? 'Passa' : 'NÃO PASSA'} no mínimo de ${MINIMO_DE_APOIADAS}%.`,
   );
 }
 

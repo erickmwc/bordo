@@ -6,7 +6,12 @@ import path from 'node:path';
 import { test } from 'node:test';
 import { contornoDoPais, distanciaDoContornoM } from '../area.mjs';
 import { ROOT } from '../comum.mjs';
-import { avaliarPosicoes, confirmarPosicao, motivoDeArredondamento } from '../posicoes.mjs';
+import {
+  avaliarPosicoes,
+  confirmarPosicao,
+  contarApoiadas,
+  motivoDeArredondamento,
+} from '../posicoes.mjs';
 
 /** Caixa de 1 grau, só para as contas: o "país" vai de 14 a 15 e de -24 a -23 */
 const CONTORNO = [
@@ -157,6 +162,139 @@ test('reprovada: sugere a posição melhor que já está nas bases', () => {
   assert.deepEqual(r.sugestao, { origem: 'overture:meta', lat: 14.51234, lng: -23.51234 });
 });
 
+const OSM = 'https://www.openstreetmap.org/node/1';
+const WIKI = 'https://en.wikipedia.org/wiki/Forte';
+/** Forte em 14.51234, -23.51234; 0.0001 grau são 11 m */
+const avaliarForte = (posicaoFonte, opcoes, extra = {}) =>
+  avaliar([
+    { ...FORTE, lat: 14.51234, lng: -23.51234, posicaoFonte, opcoesDePosicao: opcoes, ...extra },
+  ])[0];
+const parecida = (origem, nome, lat, extra = {}) =>
+  opcao(origem, lat, -23.51234, { nome, nomeIgual: false, ...extra });
+
+test('OpenStreetMap copiado à mão e registro do OpenStreetMap são a mesma origem', () => {
+  for (const fonte of [OSM, 'https://nominatim.openstreetmap.org/ui/details.html']) {
+    const r = avaliarForte(fonte, [opcao('openstreetmap', 14.51244, -23.51234, { nome: 'Forte' })]);
+    assert.equal(r.situacao, 'em_duvida');
+    assert.match(r.motivos[0], /só a própria fonte da posição a apoia \(openstreetmap\)/);
+  }
+  const outra = avaliarForte(WIKI, [opcao('openstreetmap', 14.51244, -23.51234)]);
+  assert.equal(outra.situacao, 'confirmada');
+});
+
+test('provável: outra origem apoia com um nome que diz a mesma coisa', () => {
+  const igreja = { name: 'Igreja de Nossa Senhora do Rosário', category: 'church' };
+  const r = avaliarForte(
+    WIKI,
+    [parecida('overture:meta', 'Nossa Senhora do Rosario', 14.51244)],
+    igreja,
+  );
+  assert.equal(r.situacao, 'provavel');
+  assert.match(r.motivos[0], /overture:meta "Nossa Senhora do Rosario" a 11 m/);
+  assert.deepEqual(r.apoios, [
+    { origem: 'overture:meta', nome: 'Nossa Senhora do Rosario', metros: 11 },
+  ]);
+  const longe = avaliarForte(
+    WIKI,
+    [parecida('overture:meta', 'Nossa Senhora do Rosario', 14.51634)],
+    igreja,
+  );
+  assert.equal(longe.situacao, 'em_duvida');
+});
+
+test('ponto idêntico é cópia: não apoia, e conta como a fonte', () => {
+  const r = avaliarForte(WIKI, [opcao('overture:meta', 14.51234, -23.51234, { nome: 'Forte' })]);
+  assert.equal(r.situacao, 'em_duvida');
+  assert.match(r.motivos[0], /só a própria fonte/);
+});
+
+test('sem fonte anotada: um apoio pode ser a própria fonte; dois diferentes, não', () => {
+  const igreja = { name: 'Igreja de Nossa Senhora do Rosário', category: 'church' };
+  const meta = parecida('overture:meta', 'Nossa Senhora do Rosario', 14.51244);
+  const osm = parecida('openstreetmap', 'Nossa Senhora do Rosário', 14.51254);
+  const um = avaliarForte(undefined, [meta], igreja);
+  assert.equal(um.situacao, 'em_duvida');
+  assert.match(um.motivos[0], /sem fonte anotada/);
+  assert.equal(avaliarForte(undefined, [meta, osm], igreja).situacao, 'provavel');
+  // O ponto é o da Overture: a fonte é ela, e o OpenStreetMap é outra origem
+  const igual = { ...meta, lat: 14.51234 };
+  assert.equal(avaliarForte(undefined, [igual], igreja).situacao, 'em_duvida');
+  assert.equal(avaliarForte(undefined, [igual, osm], igreja).situacao, 'provavel');
+});
+
+test('outra origem de nome igual aponta para longe: em dúvida, com a distância', () => {
+  const igreja = { name: 'Igreja de Nossa Senhora do Rosário', category: 'church' };
+  const r = avaliarForte(
+    WIKI,
+    [
+      parecida('overture:meta', 'Nossa Senhora do Rosario', 14.51244),
+      opcao('openstreetmap', 14.53234, -23.51234, { nome: 'Igreja de Nossa Senhora do Rosário' }),
+    ],
+    igreja,
+  );
+  assert.equal(r.situacao, 'em_duvida');
+  assert.match(r.motivos[0], /openstreetmap põe .* longe, a 2,2 km/);
+});
+
+test('reprovação vale mais que apoio', () => {
+  const [r] = avaliar([
+    {
+      ...FORTE,
+      lat: 14.51,
+      lng: -23.51,
+      posicaoFonte: WIKI,
+      opcoesDePosicao: [opcao('overture:meta', 14.5101, -23.5101)],
+    },
+  ]);
+  assert.equal(r.situacao, 'reprovada');
+});
+
+test('o apelido por perto não confirma quando o nome principal está em outro ponto', () => {
+  const gruta = {
+    name: 'Gruta sob Babji zob',
+    localName: 'Jama pod Babjim zobom',
+    outrosNomes: ['Babji zob'],
+    category: 'park',
+  };
+  const r = avaliarForte(
+    undefined,
+    [
+      opcao('overture:meta', 14.51244, -23.51234, { nome: 'Babji zob' }),
+      opcao('wikipedia:en', 14.51264, -23.51234, { nome: 'Babji zob' }),
+      opcao('openstreetmap', 14.52334, -23.51234, {
+        nome: 'Jama pod Babjim zobom',
+        categoria: 'cave_entrance',
+      }),
+    ],
+    gruta,
+  );
+  assert.equal(r.situacao, 'em_duvida');
+  assert.match(r.motivos[0], /"Jama pod Babjim zobom" longe, a 1,2 km/);
+});
+
+test('posição nova prefere a outra origem ao OpenStreetMap; se for dele, anota o endereço', () => {
+  const dele = opcao('openstreetmap', 14.51244, -23.51234, { id: 'way/7' });
+  const outra = confirmarPosicao(FORTE, [dele, opcao('wikidata', 14.51234, -23.51234)], 'CV');
+  assert.deepEqual([outra.lat, outra.posicaoFonte], [14.51234, undefined]);
+  const arredondada = confirmarPosicao(FORTE, [dele, opcao('wikidata', 14.512, -23.512)], 'CV');
+  assert.equal(arredondada.lat, 14.51244);
+  assert.equal(arredondada.posicaoFonte, 'https://www.openstreetmap.org/way/7');
+});
+
+test('trava: conta só os escolhidos e não arredonda para passar', () => {
+  const lugares = [{}, {}, {}, { pendente: true }, { foraDoGuia: true }];
+  const situacoes = ['confirmada', 'provavel', 'em_duvida', 'confirmada', 'confirmada'];
+  assert.deepEqual(contarApoiadas(lugares, situacoes), {
+    escolhidos: 3,
+    apoiadas: 2,
+    porcentagem: 66.6,
+    passa: false,
+  });
+  const dez = Array.from({ length: 10 }, () => ({}));
+  const sete = dez.map((_, i) => (i < 7 ? 'provavel' : 'reprovada'));
+  assert.equal(contarApoiadas(dez, sete).passa, true);
+});
+
 test('contorno: ilhas, mar e país sem contorno', () => {
   const caboVerde = contornoDoPais('CV');
   assert.ok(caboVerde.length >= 9);
@@ -193,6 +331,7 @@ test('comando: grava a situação na pasta de ensaio sem trocar a posição de n
   const { status, stdout } = rodar();
   assert.equal(status, 0);
   assert.match(stdout, /REPROVADA +forte \| ponto arredondado/);
+  assert.match(stdout, /0 de 1 \(0%\)\. NÃO PASSA no mínimo de 70%/);
   const [lugar] = JSON.parse(fs.readFileSync(arquivo, 'utf8')).lugares;
   assert.deepEqual([lugar.lat, lugar.lng, lugar.posicaoConfirmada], [14.92, -23.62, false]);
   assert.equal(lugar.posicaoSugerida.lat, 14.92123);

@@ -1,6 +1,18 @@
 /** Compara nomes e posições das bases abertas com os candidatos. Só contas, sem internet. */
 import { FOLGA_DO_CONTORNO_M, dentroDaArea, distanciaDoContornoM } from './area.mjs';
 import { distanciaM, latinizar } from './comum.mjs';
+import {
+  grauDoNome,
+  mesmoNome,
+  nomesDoLugar,
+  palavrasDoNome,
+  parecidas,
+  soLevaONome,
+  tipoDesmente,
+} from './nomes.mjs';
+
+// O mini servidor importa daqui
+export { palavrasDoNome };
 
 const LIMITE_M = 300;
 const LIMITE_AREA_M = 1000;
@@ -8,12 +20,9 @@ const LIMITE_AREA_M = 1000;
 const COPIA_M = 2;
 /** Abaixo disto os nomes têm pouco em comum */
 const SEMELHANCA_MINIMA = 0.5;
+/** Mais longe que isto, o nome igual é de outro lugar, e não do vizinho confundido com este */
+const VIZINHO_M = 5000;
 const MAXIMO_DE_OPCOES = 40;
-const LIGACOES = new Set(
-  'a as o os e i u na no da de do das dos em the of and in at la le el di del der die das und'.split(
-    ' ',
-  ),
-);
 /** Lugar grande: duas fontes podem marcar pontos diferentes dele */
 const NOME_DE_AREA =
   /\b(?:lago|lagoa|parque|canion|desfiladeiro|vila|aldeia|jezero|kanjon|selo|lake|canyon|gorge|village|national park|nacionalni park)\b/;
@@ -27,15 +36,6 @@ export function limiteDoLugar({ category, name = '', localName = '', grande = fa
     : LIMITE_M;
 }
 
-/** "Đurđevića", "Djurdjevica" e "Ђурђевића" viram a mesma palavra. */
-export function palavrasDoNome(nome) {
-  const todas = latinizar((nome ?? '').replace(/\([^)]*\)/g, ' '))
-    .replace(/dj/g, 'd')
-    .match(/[\p{L}\p{N}]+/gu);
-  const uteis = (todas ?? []).filter((p) => !LIGACOES.has(p));
-  return new Set(uteis);
-}
-
 /** Palavra rara pesa mais: "Crno" diz muito, "restoran" diz pouco. */
 export function criarPesos(listasDeNomes) {
   const frequencia = new Map();
@@ -46,13 +46,6 @@ export function criarPesos(listasDeNomes) {
   }
   const total = listasDeNomes.length + 1;
   return (palavra) => Math.log(1 + total / (frequencia.get(palavra) ?? 1));
-}
-
-/** "jezero" e "jezera" são a mesma palavra em outra forma */
-export function parecidas(a, b) {
-  let i = 0;
-  while (i < a.length && a[i] === b[i]) i++;
-  return i >= 5 && a.length - i <= 3 && b.length - i <= 3;
 }
 
 /**
@@ -85,10 +78,6 @@ export function semelhanca(nomeA, nomeB, { cidade = '', naCidade = false, peso =
   return comum / total;
 }
 
-export const nomesDoLugar = (lugar) => [
-  ...new Set([lugar.localName, lugar.name, ...(lugar.outrosNomes ?? [])].filter(Boolean)),
-];
-
 /** Quanto os nomes de um registro combinam com os do candidato. */
 export function melhorSemelhanca(lugar, registro, peso) {
   const cidade = lugar.baseCity ?? '';
@@ -112,7 +101,7 @@ export function organizarOpcoes(achadas) {
   const opcoes = boas.slice(0, MAXIMO_DE_OPCOES).map((o) => ({
     ...o,
     semelhanca: Number(o.semelhanca.toFixed(2)),
-    nomeIgual: o.semelhanca > 0.999,
+    nomeIgual: o.nomeIgual ?? o.semelhanca > 0.999,
   }));
   return {
     opcoes: opcoes.map((o) => ({ ...o, distanciasM: opcoes.map((outra) => distanciaM(o, outra)) })),
@@ -120,9 +109,13 @@ export function organizarOpcoes(achadas) {
   };
 }
 
-/** A Wikidata e os idiomas da Wikipédia copiam a posição uns dos outros: contam como uma origem só. */
+/**
+ * A Wikidata, os idiomas da Wikipédia e o Commons copiam a posição uns dos outros: contam como uma
+ * origem só. O mesmo vale para tudo que sai do OpenStreetMap.
+ */
 export function origemIndependente(origem) {
-  if (origem === 'wikidata' || origem.startsWith('wikipedia:')) return 'wikimedia';
+  if (/^(?:wikidata|wikipedia|commons)(?::|$)/.test(origem)) return 'wikimedia';
+  if (/^(?:overture:)?openstreetmap/.test(origem)) return 'openstreetmap';
   return origem.startsWith('wikivoyage:') ? 'wikivoyage' : origem;
 }
 
@@ -154,20 +147,72 @@ export function motivoDeArredondamento(lugar, { lat, lng }) {
   return null;
 }
 
+const temPonto = (o) => Number.isFinite(o?.lat) && Number.isFinite(o?.lng);
+
+const distanciaPorExtenso = (metros) =>
+  metros < 1000 ? `${metros} m` : `${(metros / 1000).toFixed(1).replace('.', ',')} km`;
+
+/** O ponto cai dentro do contorno da opção (vale, ilha, parque): o meio dela longe não o desmente. */
+const dentroDaCaixa = ({ lat, lng }, { caixa }) =>
+  Boolean(caixa) && lat >= caixa[0] && lng >= caixa[1] && lat <= caixa[2] && lng <= caixa[3];
+
+/**
+ * Opções que são mesmo do lugar, com o `grau` do nome. `nomeIgual` já vem da procura; quem não o tem
+ * ainda pode dizer a mesma coisa com outras palavras. Comércio com o nome do lugar sai.
+ */
+function opcoesDoLugar(lugar, opcoes, pais) {
+  return opcoes
+    .filter((o) => temPonto(o) && (!o.pais || o.pais === pais.slice(0, 2)))
+    .map((o) => {
+      if (o.daFonte) return { ...o, grau: 'igual' };
+      if (soLevaONome(lugar, o)) return null;
+      if (origemIndependente(o.origem) === 'openstreetmap' && tipoDesmente(lugar, o)) return null;
+      const grau = o.nomeIgual ? 'igual' : grauDoNome(lugar, o, { pais });
+      const principal = Boolean(grau && grauDoNome(lugar, o, { pais, soPrincipal: true }));
+      return { ...o, grau, principal };
+    })
+    .filter((o) => o?.grau);
+}
+
+/** Nomes diferentes entre si, que só combinam por `outrosNomes`: a folga de lugar grande não vale. */
+function limiteDoPar(a, b, limite) {
+  if (a.principal && b.principal) return limite;
+  if ((a.daFonte && b.principal) || (b.daFonte && a.principal)) return limite;
+  return !a.daFonte && !b.daFonte && mesmoNome(a.nome, b.nome) ? limite : LIMITE_M;
+}
+
 /**
  * Procura duas origens independentes, com o mesmo nome e perto uma da outra. Se isso acontecer em
  * dois lugares diferentes do mapa, não confirma nenhum: a escolha é de uma pessoa.
  */
 export function confirmarPosicao(lugar, opcoes, pais) {
   const limite = limiteDoLugar(lugar);
-  const manual = Number.isFinite(lugar.lat) && Number.isFinite(lugar.lng) ? lugar : null;
-  const servem = opcoes.filter(
-    (o) =>
-      o.nomeIgual &&
-      Number.isFinite(o.lat) &&
-      (!o.pais || o.pais === pais.slice(0, 2)) &&
-      (!manual || distanciaM(manual, o) <= limite),
-  );
+  const manual = temPonto(lugar) ? lugar : null;
+  const doLugar = opcoesDoLugar(lugar, opcoes, pais).filter((o) => o.grau === 'igual');
+  const servem = doLugar.filter((o) => !manual || distanciaM(manual, o) <= limite);
+  const escrita = origemIndependente(origemDoEndereco(lugar.posicaoFonte) ?? '');
+  // Por perto só há o apelido ("Babji zob"), e o nome principal ("Jama pod Babjim zobom") está longe
+  const outroPonto =
+    manual && !servem.some((o) => o.principal)
+      ? doLugar.find(
+          (o) =>
+            o.principal &&
+            distanciaM(manual, o) <= VIZINHO_M &&
+            !dentroDaCaixa(manual, o) &&
+            origemIndependente(o.origem) !== escrita,
+        )
+      : null;
+  if (outroPonto) {
+    const metros = distanciaM(manual, outroPonto);
+    return {
+      confirmada: false,
+      outroPonto: true,
+      motivo: `${outroPonto.origem} põe "${outroPonto.nome}" longe, a ${distanciaPorExtenso(metros)}`,
+    };
+  }
+  // Quem só combina com um dos `outrosNomes` pode ser o vizinho famoso: tem de estar no próprio ponto
+  const pontoServe = (a, b) =>
+    !manual || [a, b].every((o) => o.daFonte || distanciaM(manual, o) <= limiteDoPar(a, b, limite));
   const pares = [];
   let copias = false;
   servem.forEach((a, i) => {
@@ -175,7 +220,9 @@ export function confirmarPosicao(lugar, opcoes, pais) {
       if (origemIndependente(a.origem) === origemIndependente(b.origem)) continue;
       const metros = distanciaM(a, b);
       if (umaCopiouAOutra(a, b, metros)) copias = true;
-      else if (metros <= limite) pares.push({ a, b, metros });
+      else if (metros <= limiteDoPar(a, b, limite) && pontoServe(a, b)) {
+        pares.push({ a, b, metros });
+      }
     }
   });
   if (pares.length === 0) {
@@ -195,18 +242,131 @@ export function confirmarPosicao(lugar, opcoes, pais) {
   const wiki = [par.a, par.b].find((o) => origemIndependente(o.origem) === 'wikimedia');
   const base = [par.a, par.b].find((o) => o !== wiki);
   const preferidas = limite === LIMITE_AREA_M && wiki ? [wiki, base] : [base, wiki ?? par.a];
+  // O OpenStreetMap confere; o ponto gravado sai da outra origem sempre que ela for exata
+  const doOsm = (o) => origemIndependente(o.origem) === 'openstreetmap';
+  preferidas.sort((a, b) => Number(doOsm(a)) - Number(doOsm(b)));
   // Entre duas que concordam, a que não está arredondada
-  const { lat, lng } = preferidas.find((o) => !motivoDeArredondamento(lugar, o)) ?? preferidas[0];
-  return { confirmada: true, lat, lng, metros: par.metros, origens: [par.a.origem, par.b.origem] };
+  const ponto = preferidas.find((o) => !motivoDeArredondamento(lugar, o)) ?? preferidas[0];
+  return {
+    confirmada: true,
+    lat: ponto.lat,
+    lng: ponto.lng,
+    // A licença dele pede o crédito: o endereço fica anotado junto da posição
+    ...(doOsm(ponto) && ponto.id
+      ? { posicaoFonte: `https://www.openstreetmap.org/${ponto.id}` }
+      : {}),
+    metros: par.metros,
+    origens: [par.a.origem, par.b.origem],
+  };
 }
+
+/** Mapas feitos com os dados do OpenStreetMap: copiar deles é copiar dele. */
+const FEITO_COM_O_OSM =
+  /(?:^|\.)(?:openstreetmap\.(?:org|de|fr)|osm\.org|opentopomap\.org|openseamap\.org|waymarkedtrails\.org|mapcarta\.com|organicmaps\.app|overpass-turbo\.eu)$/;
 
 /** Site de onde a posição foi copiada à mão (`posicaoFonte`) → origem. */
 function origemDoEndereco(endereco) {
   if (!URL.canParse(endereco ?? '')) return null;
   const host = new URL(endereco).hostname.replace(/^www\./, '');
-  const [idioma, projeto] = host.split('.');
-  if (['wikipedia', 'wikivoyage'].includes(projeto)) return `${projeto}:${idioma}`;
-  return host === 'wikidata.org' ? 'wikidata' : host;
+  if (FEITO_COM_O_OSM.test(host)) return 'openstreetmap';
+  const [, idioma, projeto] =
+    /^(?:([a-z-]+)\.)?(?:m\.)?(wikipedia|wikivoyage)\.org$/.exec(host) ?? [];
+  if (projeto) return `${projeto}:${idioma ?? 'en'}`;
+  if (/(?:^|\.)wikidata\.org$/.test(host)) return 'wikidata';
+  if (host === 'commons.wikimedia.org') return 'commons';
+  return /(?:^|\.)overturemaps\.org$/.test(host) ? 'overture' : host;
+}
+
+/** "overture" sozinho não diz de qual base a posição saiu: não é diferente de nenhuma delas. */
+const mesmaOrigem = (a, b) =>
+  a === b || [a, b].some((o, i) => o === 'overture' && [b, a][i].startsWith('overture:'));
+
+const descrever = (o, metros) => `${o.origem} "${o.nome ?? o.nomes?.[0] ?? '?'}" a ${metros} m`;
+/**
+ * Para a posição que não foi confirmada: alguma origem diferente da fonte dela apoia o ponto?
+ *
+ * A fonte é a que está escrita em `posicaoFonte` e toda origem que tenha o mesmíssimo ponto. Quando
+ * não há nem uma nem outra, qualquer apoio pode ser a própria fonte: aí só valem dois, de origens
+ * diferentes entre si, porque pelo menos um deles não é ela.
+ */
+export function apoiosDaPosicao(lugar, opcoes, pais) {
+  const limite = limiteDoLugar(lugar);
+  const doLugar = opcoesDoLugar(
+    lugar,
+    opcoes.filter((o) => !o.daFonte),
+    pais,
+  ).map((o) => ({
+    ...o,
+    metros: distanciaM(lugar, o),
+    familia: origemIndependente(o.origem),
+  }));
+  const escrita = origemDoEndereco(lugar.posicaoFonte);
+  const fontes = new Set(escrita ? [origemIndependente(escrita)] : []);
+  const daFonte = (o) => [...fontes].some((f) => mesmaOrigem(f, o.familia));
+  // Ponto idêntico, ou o mesmo ponto com menos casas: é de onde a posição saiu, ou uma cópia dela
+  const referencia = { lat: lugar.lat, lng: lugar.lng, origem: escrita ?? '' };
+  for (const o of doLugar) {
+    if (o.metros < COPIA_M || (escrita && umaCopiouAOutra(referencia, o, o.metros))) {
+      fontes.add(o.familia);
+    }
+  }
+
+  // De cada origem, o registro mais próximo dentro do limite
+  const porOrigem = new Map();
+  for (const o of [...doLugar].sort((a, b) => a.metros - b.metros)) {
+    const maximo = o.principal ? limite : LIMITE_M;
+    if (o.metros <= maximo && !porOrigem.has(o.familia)) porOrigem.set(o.familia, o);
+  }
+  const apoios = [...porOrigem.values()];
+  const deFora = apoios.filter((o) => !daFonte(o));
+  // Origem que só conhece este nome longe dali
+  const contra = doLugar
+    .filter(
+      (o) =>
+        o.grau === 'igual' &&
+        o.metros > limite &&
+        !daFonte(o) &&
+        !porOrigem.has(o.familia) &&
+        !dentroDaCaixa(lugar, o),
+    )
+    .sort((a, b) => a.metros - b.metros)[0];
+
+  if (contra) {
+    return {
+      provavel: false,
+      motivo: `${contra.origem} põe "${contra.nome}" longe, a ${distanciaPorExtenso(contra.metros)}`,
+    };
+  }
+  if (fontes.size === 0) {
+    if (deFora.length >= 2) {
+      return {
+        provavel: true,
+        apoios: deFora,
+        motivo: `${deFora.map((o) => descrever(o, o.metros)).join(' e ')}; sem fonte anotada, mas são duas origens`,
+      };
+    }
+    return {
+      provavel: false,
+      motivo:
+        deFora.length === 1
+          ? `sem fonte anotada: o único apoio, ${descrever(deFora[0], deFora[0].metros)}, pode ser a própria fonte`
+          : 'nenhuma origem tem este nome por perto',
+    };
+  }
+  if (deFora.length > 0) {
+    return {
+      provavel: true,
+      apoios: deFora,
+      motivo: `apoiada por ${deFora.map((o) => descrever(o, o.metros)).join(' e ')}`,
+    };
+  }
+  return {
+    provavel: false,
+    motivo:
+      apoios.length > 0
+        ? `só a própria fonte da posição a apoia (${[...fontes].join(', ')})`
+        : 'nenhuma origem tem este nome por perto',
+  };
 }
 
 /** Para um lugar contra os outros da mesma região: metros até o mais próximo e quem o cerca. */
@@ -247,8 +407,13 @@ function lugaresNoMesmoPonto(comPosicao) {
 }
 
 /**
- * Situação da posição de cada lugar: `confirmada`, `em_duvida` ou `reprovada`, com os motivos. Quem
- * não tem posição recebe a confirmada, se houver.
+ * Situação da posição de cada lugar, com os motivos:
+ * - `confirmada`: duas origens independentes com o mesmo nome, perto uma da outra;
+ * - `provavel`: pelo menos uma origem diferente da fonte da própria posição a apoia;
+ * - `em_duvida`: ninguém além da própria fonte a apoia, ou outra origem aponta para longe;
+ * - `reprovada`: há um motivo contra ela (fora do país, ponto repetido, arredondada...).
+ *
+ * Quem não tem posição recebe a confirmada, se houver.
  *
  * `area` é o retângulo do guia, `contorno` são os anéis do país (`contornoDoPais`) e
  * `areasDasRegioes` vem de `regioes.json`. Região sem `area` é julgada pelos lugares vizinhos.
@@ -258,7 +423,7 @@ export function avaliarPosicoes(lugares, { pais, area, contorno = [], areasDasRe
     const temPosicao = Number.isFinite(lugar.lat) && Number.isFinite(lugar.lng);
     const opcoes = [...(lugar.opcoesDePosicao ?? [])];
     const origem = temPosicao ? origemDoEndereco(lugar.posicaoFonte) : null;
-    if (origem) opcoes.push({ origem, lat: lugar.lat, lng: lugar.lng, nomeIgual: true });
+    if (origem) opcoes.push({ origem, lat: lugar.lat, lng: lugar.lng, daFonte: true });
     const confirmacao = confirmarPosicao(lugar, opcoes, pais);
     const ponto = temPosicao ? lugar : confirmacao.confirmada ? confirmacao : null;
     return {
@@ -295,12 +460,19 @@ export function avaliarPosicoes(lugares, { pais, area, contorno = [], areasDasRe
     const arredondado = motivoDeArredondamento(lugar, lugar);
     if (arredondado) motivos.push(arredondado);
 
-    const base = { slug, lat, lng, preenchida };
+    const base = {
+      slug,
+      lat,
+      lng,
+      preenchida,
+      ...(preenchida && confirmacao.posicaoFonte ? { posicaoFonte: confirmacao.posicaoFonte } : {}),
+    };
     if (motivos.length > 0) {
       // Uma posição melhor já achada nas bases, para quem for corrigir
       const melhor = opcoes.find(
         (o) =>
           o.nomeIgual &&
+          !soLevaONome(lugar, o) &&
           Number.isFinite(o.lat) &&
           distanciaM(o, lugar) > COPIA_M &&
           !motivoDeArredondamento(lugar, o) &&
@@ -316,7 +488,19 @@ export function avaliarPosicoes(lugares, { pais, area, contorno = [], areasDasRe
       };
     }
     if (!confirmacao.confirmada) {
-      return { ...base, situacao: 'em_duvida', motivos: [confirmacao.motivo] };
+      const {
+        provavel,
+        motivo,
+        apoios = [],
+      } = confirmacao.outroPonto ? confirmacao : apoiosDaPosicao(lugar, opcoes, pais);
+      return {
+        ...base,
+        situacao: provavel ? 'provavel' : 'em_duvida',
+        motivos: [motivo],
+        ...(provavel
+          ? { apoios: apoios.map(({ origem, nome, metros }) => ({ origem, nome, metros })) }
+          : {}),
+      };
     }
     return {
       ...base,
@@ -325,4 +509,27 @@ export function avaliarPosicoes(lugares, { pais, area, contorno = [], areasDasRe
       motivos: [`${confirmacao.origens.join(' e ')} concordam, a ${confirmacao.metros} m`],
     };
   });
+}
+
+/** Lugar que vai para o guia: nem recusado, nem à espera de pesquisa. */
+export const escolhidoParaOGuia = (lugar) => !lugar.foraDoGuia && !lugar.pendente;
+
+/** Abaixo disto, a coleta do país não deve começar. */
+export const MINIMO_DE_APOIADAS = 70;
+
+/** Quantos dos lugares escolhidos têm a posição confirmada ou provável, em %. */
+export function contarApoiadas(lugares, situacoes) {
+  const escolhidos = lugares
+    .map((lugar, i) => ({ lugar, situacao: situacoes[i] }))
+    .filter(({ lugar }) => escolhidoParaOGuia(lugar));
+  const apoiadas = escolhidos.filter(({ situacao }) =>
+    ['confirmada', 'provavel'].includes(situacao),
+  ).length;
+  const porcentagem = escolhidos.length === 0 ? 0 : (100 * apoiadas) / escolhidos.length;
+  return {
+    escolhidos: escolhidos.length,
+    apoiadas,
+    porcentagem: Math.floor(porcentagem * 10) / 10,
+    passa: porcentagem >= MINIMO_DE_APOIADAS,
+  };
 }

@@ -4,8 +4,7 @@
  * existindo na página.
  */
 import { latinizar } from './comum.mjs';
-import { nomeComum } from './descoberta.mjs';
-import { nomesDoLugar, palavrasDoNome, parecidas } from './posicoes.mjs';
+import { nomeComum, nomesDoLugar, palavrasDoNome, parecidas } from './nomes.mjs';
 
 export const LIMITE_POR_LUGAR = 1500;
 const LIMITE_POR_TRECHO = 600;

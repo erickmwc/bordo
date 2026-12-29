@@ -10,8 +10,8 @@ import {
   compararComGuia,
   limparNome,
   montarLista,
-  nomeComum,
 } from '../descoberta.mjs';
+import { nomeComum } from '../nomes.mjs';
 import { idiomasDoPais } from '../wikipedia.mjs';
 import { lerGraus, lugaresDaPagina } from '../wikivoyage.mjs';
 

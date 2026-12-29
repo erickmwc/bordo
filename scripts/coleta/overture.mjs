@@ -9,7 +9,7 @@ import { parquetMetadataAsync, parquetReadObjects } from 'hyparquet';
 import { dentroDaArea } from './area.mjs';
 import { detalharErro, gravarJson, lerJson, pausa, redeBloqueou } from './comum.mjs';
 
-const ORIGEM = 'https://overturemaps-us-west-2.s3.amazonaws.com';
+export const ORIGEM = 'https://overturemaps-us-west-2.s3.amazonaws.com';
 const COLUNAS = [
   'id',
   'bbox',
@@ -25,7 +25,7 @@ const COLUNAS = [
 /** Muda quando o recorte ganha campos: o cache antigo deixa de valer */
 const FORMATO = 2;
 
-async function pedir(url, headers = {}) {
+export async function pedir(url, headers = {}) {
   let motivo;
   for (let tentativa = 0; tentativa < 4; tentativa++) {
     if (tentativa > 0) await pausa(2000 * tentativa);
@@ -45,7 +45,7 @@ async function listar(consulta) {
   return (await pedir(`${ORIGEM}/?list-type=2&${consulta}`)).toString('utf8');
 }
 
-async function versaoMaisNova() {
+export async function versaoMaisNova() {
   const xml = await listar('prefix=release/&delimiter=/');
   const versoes = [...xml.matchAll(/<Prefix>release\/(\d{4}-\d{2}-\d{2}\.\d+)\/<\/Prefix>/g)];
   const mais = versoes
@@ -72,23 +72,29 @@ function blocoTocaArea(bloco, area) {
   );
 }
 
+export const nomesDaLinha = ({ names }) => [
+  ...new Set(
+    [
+      names?.primary,
+      ...Object.values(names?.common ?? {}),
+      ...(names?.rules ?? []).map((r) => r.value),
+    ].filter(Boolean),
+  ),
+];
+
+export const meioDaCaixa = ({ xmin, ymin, xmax, ymax }) => ({
+  lat: Number(((ymin + ymax) / 2).toFixed(6)),
+  lng: Number(((xmin + xmax) / 2).toFixed(6)),
+});
+
 function resumir(linha) {
   const endereco = linha.addresses?.[0];
   // A primeira fonte sem "property" é de onde vieram o nome e a posição
   const fonte = linha.sources?.find((s) => !s.property) ?? linha.sources?.[0];
   return {
     id: linha.id,
-    nomes: [
-      ...new Set(
-        [
-          linha.names?.primary,
-          ...Object.values(linha.names?.common ?? {}),
-          ...(linha.names?.rules ?? []).map((r) => r.value),
-        ].filter(Boolean),
-      ),
-    ],
-    lat: Number(((linha.bbox.ymin + linha.bbox.ymax) / 2).toFixed(6)),
-    lng: Number(((linha.bbox.xmin + linha.bbox.xmax) / 2).toFixed(6)),
+    nomes: nomesDaLinha(linha),
+    ...meioDaCaixa(linha.bbox),
     fonte: String(fonte?.dataset ?? 'desconhecida').toLowerCase(),
     sites: linha.websites ?? [],
     localidade: endereco?.locality ?? null,
@@ -101,17 +107,19 @@ function resumir(linha) {
   };
 }
 
-async function lerArquivo({ chave, tamanho }, area) {
-  const url = `${ORIGEM}/${chave}`;
+export async function lerPedaco({ chave, tamanho }, inicio, fim = tamanho) {
+  const bytes = await pedir(`${ORIGEM}/${chave}`, { Range: `bytes=${inicio}-${fim - 1}` });
+  return bytes.buffer.slice(bytes.byteOffset, bytes.byteOffset + bytes.byteLength);
+}
+
+/** Lê as `colunas` dos blocos que tocam a área e passa cada bloco de linhas por `tratar`. */
+export async function lerArquivo(arquivo, area, colunas, tratar) {
   const file = {
-    byteLength: tamanho,
-    async slice(inicio, fim = tamanho) {
-      const bytes = await pedir(url, { Range: `bytes=${inicio}-${fim - 1}` });
-      return bytes.buffer.slice(bytes.byteOffset, bytes.byteOffset + bytes.byteLength);
-    },
+    byteLength: arquivo.tamanho,
+    slice: (inicio, fim) => lerPedaco(arquivo, inicio, fim),
   };
   const metadata = await parquetMetadataAsync(file);
-  const lugares = [];
+  const achados = [];
   let rowStart = 0;
   for (const bloco of metadata.row_groups) {
     const rowEnd = rowStart + Number(bloco.num_rows);
@@ -121,14 +129,24 @@ async function lerArquivo({ chave, tamanho }, area) {
         metadata,
         rowStart,
         rowEnd,
-        columns: COLUNAS,
+        columns: colunas,
         compressors: { ZSTD: (bytes) => zstdDecompressSync(bytes) },
       });
-      lugares.push(...linhas.map(resumir).filter((l) => dentroDaArea(l, area)));
+      achados.push(...tratar(linhas));
     }
     rowStart = rowEnd;
   }
-  return lugares;
+  return achados;
+}
+
+/** Arquivos de um tipo de dado (`theme=places/type=place`), com o tamanho de cada um. */
+export async function arquivosDoTipo(versao, tipo) {
+  const xml = await listar(`prefix=release/${versao}/${tipo}/`);
+  const arquivos = [...xml.matchAll(/<Key>([^<]+\.parquet)<\/Key>.*?<Size>(\d+)<\/Size>/gs)].map(
+    ([, chave, tamanho]) => ({ chave, tamanho: Number(tamanho) }),
+  );
+  if (arquivos.length === 0) throw new Error(`a versão ${versao} da Overture está sem ${tipo}`);
+  return arquivos;
 }
 
 /** Guarda o recorte no cache: rodar o comando de novo não baixa a base outra vez. */
@@ -145,12 +163,11 @@ export async function lugaresDaOverture(area, cache) {
       return anterior;
     }
   }
-  const xml = await listar(`prefix=release/${versao}/theme=places/type=place/`);
-  const arquivos = [...xml.matchAll(/<Key>([^<]+\.parquet)<\/Key>.*?<Size>(\d+)<\/Size>/gs)].map(
-    ([, chave, tamanho]) => ({ chave, tamanho: Number(tamanho) }),
-  );
-  if (arquivos.length === 0) throw new Error(`a versão ${versao} da Overture está sem arquivos`);
-  const lugares = (await Promise.all(arquivos.map((a) => lerArquivo(a, area)))).flat();
+  const arquivos = await arquivosDoTipo(versao, 'theme=places/type=place');
+  const tratar = (linhas) => linhas.map(resumir).filter((l) => dentroDaArea(l, area));
+  const lugares = (
+    await Promise.all(arquivos.map((a) => lerArquivo(a, area, COLUNAS, tratar)))
+  ).flat();
   const recorte = { formato: FORMATO, versao, area, lugares };
   gravarJson(guardado, recorte);
   return recorte;

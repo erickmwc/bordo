@@ -35,7 +35,9 @@ import {
   lerArgumentos,
   lerJson,
 } from './comum.mjs';
-import { anotarCitacoes, compararComGuia, montarLista, nomeComum } from './descoberta.mjs';
+import { anotarCitacoes, compararComGuia, montarLista } from './descoberta.mjs';
+import { nomeComum } from './nomes.mjs';
+import { opcoesDoOpenStreetMap, registrosDoOpenStreetMap } from './openstreetmap.mjs';
 import { lugaresDaOverture } from './overture.mjs';
 import { criarPesos } from './posicoes.mjs';
 import { lugaresDaWikidata } from './wikidata.mjs';
@@ -334,6 +336,16 @@ async function main(argv) {
   const lista = montarLista(registros, { pais, idiomas: bases.idiomas, peso, minimo });
   const fora = [...descartados, ...lista.descartados];
   porRegiao(lista.lugares, pasta);
+  // O OpenStreetMap só ajuda a conferir a posição: não põe lugar na lista
+  try {
+    const { registros: doMapa } = await registrosDoOpenStreetMap(area, cache);
+    const opcoesDoMapa = opcoesDoOpenStreetMap(lista.lugares, doMapa, { pais });
+    for (const l of lista.lugares) l.opcoesDePosicao.push(...opcoesDoMapa.get(l.slug));
+    console.log(`openstreetmap: ${doMapa.length} registro(s) com nome na área`);
+  } catch (erro) {
+    bases.falhas.set('openstreetmap', erro.message);
+    console.log(`openstreetmap: NÃO CONSULTADO (${erro.message})`);
+  }
 
   const falhas = Object.fromEntries(bases.falhas);
   gravarJson(path.join(pasta, 'descobertos.json'), {
@@ -341,7 +353,8 @@ async function main(argv) {
     criadoEm: hojeLocal(),
     ...(informada ? { area } : {}),
     licencas:
-      'Overture Maps: licença em cada fonte. Wikidata: CC0. Wikipédia e Wikivoyage: CC BY-SA 4.0.',
+      'Overture Maps: licença em cada fonte. Wikidata: CC0. Wikipédia e Wikivoyage: CC BY-SA 4.0. ' +
+      'OpenStreetMap (só em opcoesDePosicao): © colaboradores do OpenStreetMap, ODbL 1.0.',
     basesNaoConsultadas: falhas,
     resumo: {
       lugares: lista.lugares.length,

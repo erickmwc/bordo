@@ -7,72 +7,8 @@
  */
 import { PARECE_COMERCIO, classePeloNome, ehSoGeografia } from './classes.mjs';
 import { distanciaM, latinizar } from './comum.mjs';
-import {
-  confirmarPosicao,
-  motivoDeArredondamento,
-  palavrasDoNome,
-  semelhanca,
-} from './posicoes.mjs';
-
-/** Palavras que dizem o tipo do lugar, em vários idiomas: "Praia de X" é "X Beach". */
-const GENERICAS = new Map(
-  [
-    'praia playa plage spiaggia strand beach',
-    'igreja iglesia eglise chiesa kirche church',
-    'capela capilla chapelle cappella kapelle chapel',
-    'catedral cathedrale cattedrale kathedrale cathedral',
-    'mosteiro monasterio monastere monastero kloster monastery',
-    'museu museo musee museum',
-    'forte fuerte fort fortaleza fortezza forteresse fortress festung',
-    'castelo castillo castello chateau schloss burg castle',
-    'palacio palazzo palais palast palace',
-    'ilha isla ile isola insel island',
-    'ilheu ilhota islote ilot islet',
-    'monte mont monti mount berg mountain',
-    'pico pic peak gipfel',
-    'farol faro phare leuchtturm lighthouse',
-    'mercado mercato marche markt market',
-    'praca plaza piazza platz square',
-    'ponta punta pointe point',
-    'cabo cap capo cape kap',
-    'baia bahia baie bucht bay',
-    'gruta caverna cueva grotte grotta hohle cave',
-    'parque parc parco park',
-    'jardim jardin giardino garten garden',
-    'natural naturel naturale',
-    'nacional national nazionale',
-    'ponte puente pont brucke bridge',
-    'torre turm tower',
-    'vale valle vallee tal valley',
-    'cachoeira cascata cascada cascade wasserfall waterfall',
-    'vulcao volcan volcano vulcano vulkan',
-    'lago lac see lake',
-    'cidade ciudad ville citta stadt city vila aldeia village',
-    'teatro theatre theater',
-    'biblioteca bibliotheque bibliothek library',
-    'templo temple tempio tempel',
-    'templos temples templi',
-    'centro centre center zentrum',
-    'historico historique storico historic',
-    'antigo antiguo ancien antico old',
-    'deserto desierto desert wuste',
-    'santo santa sao san saint sainte st sankt',
-  ].flatMap((linha) => {
-    const palavras = linha.split(' ');
-    return palavras.map((p) => [p, palavras[0]]);
-  }),
-);
-const NOSSA_SENHORA =
-  /\b(?:nossa senhora|nuestra senora|our lady|notre[ -]dame|nostra signora|n\.? ?s(?:ra|enhora)?\.?(?= d[aeo]s? ))\b/g;
-
-/** Nome com as palavras de tipo sempre no mesmo idioma, só para comparar. */
-export function nomeComum(nome) {
-  return latinizar(nome.replace(/\([^)]*\)/g, ' '))
-    .replace(NOSSA_SENHORA, 'nossasenhora')
-    .replace(/[\p{L}\p{N}]+/gu, (p) => GENERICAS.get(p) ?? p);
-}
-const TIPOS_COMUNS = new Set(GENERICAS.values());
-const soTipo = (nome) => [...palavrasDoNome(nome)].every((p) => TIPOS_COMUNS.has(p));
+import { TIPOS_COMUNS, nomeComum, palavrasDoNome, soTipo } from './nomes.mjs';
+import { confirmarPosicao, motivoDeArredondamento, semelhanca } from './posicoes.mjs';
 
 const RAIO_M = { igual: 1000, parecido: 500, contido: 300, grande: 3000, soTipo: 100 };
 const PARECIDO = 0.7;
