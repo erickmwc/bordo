@@ -55,7 +55,7 @@
     {
       "slug": "kamnik-gostilna-repnik",
       "campo": "horario",
-      "decisao": "Quinta a sábado, 10h às 22h; domingo, 10h às 17h; fechado de segunda a quarta",
+      "decisao": "Quinta a sábado, 10h às 22h; domingo, 10h às 17h",
       "motivo": "Turismo público e mais detalhado; o guia particular não tem data.",
       "url": "https://www.visitljubljana.com/en/poi/gostilna-repnik",
       "trecho": "Mondays to Wednesdays 19:00 to 22:00 (on previous appointment only), Thursdays, Fridays, Saturdays 10:00 to 22:00, Sundays 10:00-17:00.",
@@ -309,6 +309,85 @@
       "campo": "guia",
       "decisao": "sai",
       "motivo": "Não é um lugar que se possa visitar com os dados que temos: a prova é de uma fazenda (Olea d’Istria) sem endereço, contato ou horário, e a posição no mapa é de outro produtor (Ronkaldo). A degustação de azeite já aparece na Domačija Butul.",
+      "url": null
+    },
+    {
+      "slug": "maribor-museu-libertacao",
+      "campo": "horario",
+      "decisao": "Segunda a sexta, 8h às 17h; sábado e domingo, 9h às 12h",
+      "motivo": "O museu se contradiz na mesma página; vale o horário mais curto, certo nas duas versões.",
+      "url": "https://mnom.si/odpiralni-cas/",
+      "trecho": "Ponedeljek - petek od 8.00 do 17.00 Sobota od 9.00 do 12.00 Nedelja od 9.00 do 12.00.",
+      "aviso": "No fim de semana, vá de manhã."
+    },
+    {
+      "slug": "race-castelo",
+      "campo": "horario",
+      "decisao": null,
+      "motivo": "A mesma fonte avisa que a entrada depende da programação, e a prefeitura não informa horário.",
+      "url": "https://www.visitmaribor.si/en/offer/cultural-landmarks/6869-race-castle/",
+      "aviso": "Por fora e nas lagoas a visita é livre. Para entrar no castelo, ligue antes: +386 2 609 60 10."
+    },
+    {
+      "slug": "ptuj-mosteiro-dominicano",
+      "campo": "horario",
+      "decisao": "Abril a setembro, terça a domingo, 10h às 18h; outubro a março, fechado",
+      "motivo": "Duas páginas do turismo oficial discordam no fim de semana; vale o horário mais curto.",
+      "url": "https://visitptuj.eu/en/see-do/culture-heritage/sightseeing/dominican-monastery/",
+      "trecho": "Open between 1 April and 30 September Tuesday through Sunday from 10 AM to 6 PM",
+      "aviso": "De outubro a março, só com confirmação: +386 70 180 057."
+    },
+    {
+      "slug": "velika-nedelja",
+      "campo": "horario",
+      "decisao": "Abril a outubro, segunda a sexta, 9h às 17h; novembro a março, fechado",
+      "motivo": "O museu se contradiz sobre o sábado; vale a versão mais curta.",
+      "url": "https://pmpo.si/odpiralni-casi/",
+      "trecho": "Grad Velika Nedelja Zimski odpiralni čas, 1. november – 31. marec Zaprto, ogled možen po predhodni najavi. Poletni odpiralni čas, 1. april – 31. oktober Dan Odpiralni čas PONEDELJEK – PETEK 9.00 – 17.00 Sobota, nedelja in prazniki zaprto",
+      "aviso": "Sábado, só confirmando: +386 2 741 72 80."
+    },
+    {
+      "slug": "murska-sobota-castelo",
+      "campo": "horario",
+      "decisao": "Terça a sexta, 9h às 15h; sábado, 9h às 13h; domingo, 12h às 16h; fechado às segundas e feriados",
+      "motivo": "Vale a página do próprio museu, de dezembro de 2026.",
+      "url": "https://www.pomurski-muzej.si/pages/si/obisk/odpiralni-cas.php",
+      "trecho": "torek – petek: 9.00 – 15.00 sobota: 9.00 – 13.00 nedelja: 12.00 - 16.00 ponedeljek in prazniki: zaprto",
+      "aviso": "É o horário de inverno; o de verão pode ser mais longo."
+    },
+    {
+      "slug": "maribor-vinho-meljski",
+      "campo": "guia",
+      "decisao": "sai",
+      "motivo": "Entrou como mirante do Drava, mas nenhuma fonte aberta confirma vista, ponto de parada ou trilha de visita. Piramida e Calvário, já na lista, dão a vista com acesso provado.",
+      "url": null
+    },
+    {
+      "slug": "ptuj-kipertz",
+      "campo": "guia",
+      "decisao": "sai",
+      "motivo": "O café ficava no Hotel Mitra, que mudou de dono e de nome (Hotel Ptuj) e fechou de outubro a 25/12/2026 (https://svet24.si/lokalno/podravje/novice/gospodarstvo/hotel-ptuj-zaprt-kdaj-ga-bodo-odprli-1939967). O site novo do hotel não cita o Kipertz, e não há horário nem prova de que o café continue.",
+      "url": null
+    },
+    {
+      "slug": "fala-hidreletrica",
+      "campo": "guia",
+      "decisao": "sai",
+      "motivo": "Só recebe grupos marcados, com mínimo de 5 a 7 adultos: casal ou viajante sozinho não consegue contar com a visita.",
+      "url": null
+    },
+    {
+      "slug": "razkrizje",
+      "campo": "guia",
+      "decisao": "sai",
+      "motivo": "Nenhuma fonte diz como nem quando visitar a réplica, e o moinho da ficha não existe nas páginas.",
+      "url": null
+    },
+    {
+      "slug": "dokleza-barco-mura",
+      "campo": "guia",
+      "decisao": "sai",
+      "motivo": "Nenhuma prova de que o barqueiro ainda opere, nem do lugar de embarque.",
       "url": null
     }
   ]
