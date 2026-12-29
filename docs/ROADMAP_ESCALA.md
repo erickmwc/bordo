@@ -19,7 +19,7 @@ Este documento organiza, em português simples, o plano estratégico para evolui
   - **Espanha (`ES`, em construção):** 1.761 lugares em 7 das 13 regiões · 62 itens gastronômicos · 36 obras culturais com ordem (33 capas) · 24 marcos de história · 696 fotos. Faltam as duas Andaluzias, Galícia, Astúrias e Cantábria, País Basco/Navarra/La Rioja, Canárias e as joias
   - **Alagoas (`BR-AL`, primeiro guia por estado do Brasil):** 161 lugares (9 joias) · 7 regiões · 28 itens gastronômicos · 21 obras culturais com ordem para assistir · 13 marcos de história · 16 lugares com aviso de maré · 89 fotos e 14 capas escolhidas em `photos.json`
   - **Montenegro (`ME`, fora da rota 2027, primeiro guia com coleta com prova):** 42 lugares (6 joias) · 4 regiões · 12 itens gastronômicos · 10 marcos de história · 10 obras culturais com ordem (8 capas) · 30 fotos olhadas uma a uma · selos: 11 `conferido` e 31 `com_fonte` (o app ainda não mostra o selo)
-  - **Cabo Verde (`CV`, fora da rota 2027):** 169 lugares · 9 ilhas · 12 comidas e compras · 10 marcos de história · 8 obras (sem capa) · 101 fotos · sem joias · montado em `claude/curadoria-CV`, ainda não publicado
+  - **Cabo Verde (`CV`, fora da rota 2027):** 169 lugares · 9 ilhas · 12 comidas e compras · 10 marcos de história · 8 obras (sem capa) · 101 fotos · sem joias · publicado em 29/12/2026
   - *(Total atual v2: **6.319 lugares**, **3.942 com foto** · 60 regiões · **229 obras culturais, 168 com capa/pôster**)*
 
 ---
