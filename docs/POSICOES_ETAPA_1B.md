@@ -7,8 +7,8 @@ O que mudou no programa que confere posições, o que isso rendeu e quanto risco
 | Lista                          | Lugares | Confirmadas   | Prováveis  | Em dúvida     | Reprovadas | Confirmadas + prováveis |
 | ------------------------------ | ------- | ------------- | ---------- | ------------- | ---------- | ----------------------- |
 | Cabo Verde, publicados         | 169     | 49 → **83**   | 0 → **6**  | 89 → **49**   | 31 → 31    | 28,9% → **52,6%**       |
-| Cabo Verde, lista nova (bruta) | 748     | 80 → **284**  | 0 → **15** | 622 → **403** | 46 → 46    | a trava não vale aqui   |
-| Eslovênia                      | 805     | 235 → **348** | 0 → **18** | 542 → **411** | 28 → 28    | 29,1% → **45,4%**       |
+| Cabo Verde, lista nova (bruta) | 748     | 80 → **285**  | 0 → **15** | 622 → **402** | 46 → 46    | a trava não vale aqui   |
+| Eslovênia                      | 805     | 235 → **359** | 0 → **18** | 542 → **400** | 28 → 28    | 29,1% → **46,8%**       |
 | Montenegro                     | 43      | 11 → **19**   | 0 → **1**  | 32 → **23**   | 0 → 0      | 25,5% → **46,5%**       |
 
 Porcentagens sem arredondar para cima. Os números que motivaram o pedido conferem: 80 em 748, 49 em 169 e, dos 89 em dúvida, 26 com outra origem por perto, 36 só com a própria fonte e 27 sem apoio.
@@ -17,7 +17,7 @@ Porcentagens sem arredondar para cima. Os números que motivaram o pedido confer
 
 **1. OpenStreetMap.** Lido das cópias que a Overture publica: `base` e `buildings`, mais `divisions` (vilas e bairros). São 7.187 registros com nome em Cabo Verde e 184.284 na área da Eslovênia. A Geofabrik está bloqueada pela rede deste ambiente.
 
-- **Cobertura:** 79 dos 169 publicados têm um registro do OpenStreetMap de mesmo nome por perto. Dos 53 cuja posição foi copiada à mão do OpenStreetMap (ou seja, existem lá), só 12 aparecem (23%); na Eslovênia, 25 de 77 (32%). Faltam os pontos soltos, como restaurantes, estátuas e museus sem contorno próprio, e as ruas.
+- **Cobertura:** 80 dos 169 publicados têm um registro do OpenStreetMap de mesmo nome por perto. Dos 53 cuja posição foi copiada à mão do OpenStreetMap (ou seja, existem lá), só 13 aparecem (24%); na Eslovênia, 27 de 77 (35%). Faltam os pontos soltos, como restaurantes, estátuas e museus sem contorno próprio, e as ruas.
 - A Geofabrik traria esses pontos, mas não ajudaria os lugares cuja posição já veio do OpenStreetMap: seria a mesma origem.
 - Posição copiada de openstreetmap.org (ou de mapas feitos com ele) e registro do OpenStreetMap contam como uma origem só. O Commons conta junto com a Wikipédia e a Wikidata.
 - O tipo que ele informa serve de prova contra: o pico "Babji zob" não confirma a gruta de nome parecido. Rios, paradas de ônibus, escolas e hotéis não confirmam lugar.
@@ -102,7 +102,7 @@ São 80 dos 169 publicados: 49 em dúvida e 31 reprovadas. Reprovada não quer d
 
 `pnpm coleta:posicoes <CC>` termina com a porcentagem de confirmadas mais prováveis, só dos escolhidos em `candidatos.json` (sem `foraDoGuia` nem `pendente`). O limite segue 70%. **Nenhum dos três países passa hoje.**
 
-**Malta, estimativa:** só com os programas, não deve passar; o esperado é perto de 45% a 60%, o que deram os três países. Malta é pequena e bem mapeada, o que ajuda, mas não medi nada dela. Pelos três países juntos, as vilas passam de 70% e as igrejas ficam em 69,8%; restaurantes, experiências e museus derrubam a conta (na Eslovênia, 12 de 105 restaurantes).
+**Malta, estimativa:** só com os programas, não deve passar; o esperado é perto de 45% a 60%, o que deram os três países. Malta é pequena e bem mapeada, o que ajuda, mas não medi nada dela. Pelos três países juntos, as vilas passam de 70% e as igrejas ficam em 69,8%; restaurantes, experiências e museus derrubam a conta (na Eslovênia, 23 de 105 restaurantes).
 
 ### O que muda no texto da etapa 2
 
