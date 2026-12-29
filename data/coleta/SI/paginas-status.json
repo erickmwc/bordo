@@ -2,11 +2,11 @@
   "pais": "SI",
   "atualizadoEm": "2026-12-28",
   "resumo": {
-    "abriu": 1347,
+    "abriu": 1322,
     "vazia": 0,
-    "recusada": 11,
+    "recusada": 12,
     "bloqueada": 0,
-    "falhou": 1
+    "falhou": 25
   },
   "paginas": [
     {
@@ -5088,7 +5088,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 12096,
+      "caracteres": 12090,
       "final": "https://www.tnp.si/sl/obisk-parka/aktivnosti/pohodnistvo/soska-pot/",
       "data": "2026-12-28"
     },
@@ -5098,7 +5098,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 9324,
+      "caracteres": 9043,
       "data": "2026-12-28"
     },
     {
@@ -5126,7 +5126,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 10833,
+      "caracteres": 10353,
       "data": "2026-12-28"
     },
     {
@@ -5208,9 +5208,8 @@
       "slug": "bovec-vila",
       "url": "https://en.wikipedia.org/wiki/Bovec",
       "tipo": "outra",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 14169,
+      "estado": "recusada",
+      "motivo": "o site recusou o pedido (erro 429)",
       "data": "2026-12-28"
     },
     {
@@ -5262,9 +5261,8 @@
       "slug": "bovec-cachoeira-boka",
       "url": "https://en.wikipedia.org/wiki/Boka_Falls",
       "tipo": "outra",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 5191,
+      "estado": "recusada",
+      "motivo": "o site recusou o pedido (erro 429)",
       "data": "2026-12-28"
     },
     {
@@ -5337,7 +5335,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 20740,
+      "caracteres": 20734,
       "final": "https://www.tnp.si/sl/obisk-parka/aktivnosti/pohodnistvo/ucna-pot-mangrt/",
       "data": "2026-12-28"
     },
@@ -5345,9 +5343,8 @@
       "slug": "log-mangart",
       "url": "https://en.wikipedia.org/wiki/Mangart_Saddle",
       "tipo": "outra",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 4794,
+      "estado": "recusada",
+      "motivo": "o site recusou o pedido (erro 429)",
       "data": "2026-12-28"
     },
     {
@@ -5455,7 +5452,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 9054,
+      "caracteres": 8790,
       "data": "2026-12-28"
     },
     {
@@ -5883,7 +5880,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 1589,
+      "caracteres": 1524,
       "data": "2026-12-28"
     },
     {
@@ -5920,7 +5917,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 2264,
+      "caracteres": 2223,
       "data": "2026-12-28"
     },
     {
@@ -5929,7 +5926,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 1379,
+      "caracteres": 1432,
       "data": "2026-12-28"
     },
     {
@@ -5938,7 +5935,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 1599,
+      "caracteres": 1586,
       "data": "2026-12-28"
     },
     {
@@ -5947,7 +5944,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 2019,
+      "caracteres": 2040,
       "data": "2026-12-28"
     },
     {
@@ -6323,26 +6320,25 @@
       "slug": "vipava-vinhos",
       "url": "https://www.vipavskadolina.si/en/okusaj/vino/vinoteke/",
       "tipo": "turismo_publico",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 5632,
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2026-12-28"
     },
     {
       "slug": "vipava-osmica",
       "url": "https://www.vipavskadolina.si/en/okusaj/kulinarika/osmice/",
       "tipo": "turismo_publico",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 8540,
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2026-12-28"
     },
     {
       "slug": "vipava-nanos",
       "url": "https://en.wikipedia.org/wiki/Nanos_(plateau)",
       "tipo": "outra",
-      "estado": "recusada",
-      "motivo": "o site recusou o pedido (erro 429)",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7265,
       "data": "2026-12-28"
     },
     {
@@ -6367,18 +6363,16 @@
       "slug": "vipava-pri-lojzetu",
       "url": "https://www.vipavskadolina.si/en/odkrivaj/dediscina/kultura/gradovi-in-dvorci/dvorec-zemono-pri-vipavi",
       "tipo": "turismo_publico",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 4676,
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2026-12-28"
     },
     {
       "slug": "vipava-podfarovz",
       "url": "https://www.vipavskadolina.si/en/okusaj/kulinarika/restavracije/visoka-kulinarika/gostilna-podfarovz/",
       "tipo": "turismo_publico",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 3221,
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2026-12-28"
     },
     {
@@ -6468,8 +6462,9 @@
       "slug": "idrija-renda",
       "url": "https://en.wikipedia.org/wiki/Idrija_lace",
       "tipo": "outra",
-      "estado": "recusada",
-      "motivo": "o site recusou o pedido (erro 429)",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8842,
       "data": "2026-12-28"
     },
     {
@@ -6522,8 +6517,9 @@
       "slug": "idrija-idrijca",
       "url": "https://sl.wikipedia.org/wiki/Krajinski_park_Zgornja_Idrijca",
       "tipo": "outra",
-      "estado": "recusada",
-      "motivo": "o site recusou o pedido (erro 429)",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7521,
       "data": "2026-12-28"
     },
     {
@@ -7202,7 +7198,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 5928,
+      "caracteres": 5979,
       "data": "2026-12-28"
     },
     {
@@ -7220,7 +7216,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 3923,
+      "caracteres": 3907,
       "data": "2026-12-28"
     },
     {
@@ -7238,7 +7234,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 5413,
+      "caracteres": 5378,
       "data": "2026-12-28"
     },
     {
@@ -7256,7 +7252,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 4273,
+      "caracteres": 4186,
       "data": "2026-12-28"
     },
     {
@@ -7265,15 +7261,16 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 3748,
+      "caracteres": 3735,
       "data": "2026-12-28"
     },
     {
       "slug": "divaca-vilenica",
       "url": "https://en.wikipedia.org/wiki/Vilenica_Cave",
       "tipo": "outra",
-      "estado": "recusada",
-      "motivo": "o site recusou o pedido (erro 429)",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6569,
       "data": "2026-12-28"
     },
     {
@@ -7282,7 +7279,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 3859,
+      "caracteres": 3920,
       "data": "2026-12-28"
     },
     {
@@ -7291,7 +7288,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 3416,
+      "caracteres": 3445,
       "data": "2026-12-28"
     },
     {
@@ -7300,7 +7297,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 4221,
+      "caracteres": 4185,
       "data": "2026-12-28"
     },
     {
@@ -7309,7 +7306,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 3657,
+      "caracteres": 3782,
       "data": "2026-12-28"
     },
     {
@@ -7318,7 +7315,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 5628,
+      "caracteres": 5747,
       "data": "2026-12-28"
     },
     {
@@ -7327,7 +7324,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 4007,
+      "caracteres": 4001,
       "data": "2026-12-28"
     },
     {
@@ -7345,7 +7342,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 3193,
+      "caracteres": 3234,
       "data": "2026-12-28"
     },
     {
@@ -7354,7 +7351,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 3847,
+      "caracteres": 3787,
       "data": "2026-12-28"
     },
     {
@@ -7363,7 +7360,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 4279,
+      "caracteres": 4249,
       "data": "2026-12-28"
     },
     {
@@ -7372,7 +7369,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 3238,
+      "caracteres": 3247,
       "data": "2026-12-28"
     },
     {
@@ -7381,7 +7378,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 4516,
+      "caracteres": 4585,
       "data": "2026-12-28"
     },
     {
@@ -7390,7 +7387,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 4629,
+      "caracteres": 4633,
       "data": "2026-12-28"
     },
     {
@@ -7399,7 +7396,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 6109,
+      "caracteres": 6008,
       "data": "2026-12-28"
     },
     {
@@ -7408,7 +7405,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 3235,
+      "caracteres": 3240,
       "data": "2026-12-28"
     },
     {
@@ -7417,7 +7414,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 4336,
+      "caracteres": 4312,
       "data": "2026-12-28"
     },
     {
@@ -7426,7 +7423,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 3545,
+      "caracteres": 3603,
       "data": "2026-12-28"
     },
     {
@@ -7435,7 +7432,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 9400,
+      "caracteres": 9297,
       "data": "2026-12-28"
     },
     {
@@ -7444,7 +7441,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 2477,
+      "caracteres": 2525,
       "data": "2026-12-28"
     },
     {
@@ -7453,7 +7450,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 2589,
+      "caracteres": 2604,
       "data": "2026-12-28"
     },
     {
@@ -7462,7 +7459,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 2798,
+      "caracteres": 2799,
       "data": "2026-12-28"
     },
     {
@@ -7480,7 +7477,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 2422,
+      "caracteres": 2543,
       "data": "2026-12-28"
     },
     {
@@ -7498,7 +7495,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 2301,
+      "caracteres": 2268,
       "data": "2026-12-28"
     },
     {
@@ -7534,7 +7531,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 2485,
+      "caracteres": 2432,
       "data": "2026-12-28"
     },
     {
@@ -7552,7 +7549,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 4315,
+      "caracteres": 4312,
       "data": "2026-12-28"
     },
     {
@@ -7561,7 +7558,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 4683,
+      "caracteres": 4738,
       "data": "2026-12-28"
     },
     {
@@ -7643,7 +7640,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 2120,
+      "caracteres": 2119,
       "data": "2026-12-28"
     },
     {
@@ -7718,7 +7715,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 6226,
+      "caracteres": 6224,
       "data": "2026-12-28"
     },
     {
@@ -7841,9 +7838,8 @@
       "slug": "piran-padna",
       "url": "https://sl.wikipedia.org/wiki/Padna",
       "tipo": "outra",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 17155,
+      "estado": "recusada",
+      "motivo": "o site recusou o pedido (erro 429)",
       "data": "2026-12-28"
     },
     {
@@ -8162,9 +8158,8 @@
       "slug": "hrastovlje-santissima-trindade",
       "url": "https://en.wikipedia.org/wiki/Holy_Trinity_Church_(Hrastovlje)",
       "tipo": "outra",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 9976,
+      "estado": "recusada",
+      "motivo": "o site recusou o pedido (erro 429)",
       "data": "2026-12-28"
     },
     {
@@ -8227,7 +8222,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 5832,
+      "caracteres": 5734,
       "data": "2026-12-28"
     },
     {
@@ -9046,9 +9041,8 @@
       "slug": "ptuj-kurentovanje",
       "url": "https://en.wikipedia.org/wiki/Kurentovanje",
       "tipo": "outra",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 22333,
+      "estado": "recusada",
+      "motivo": "o site recusou o pedido (erro 429)",
       "data": "2026-12-28"
     },
     {
@@ -9318,7 +9312,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 3234,
+      "caracteres": 3282,
       "data": "2026-12-28"
     },
     {
@@ -9336,7 +9330,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 2995,
+      "caracteres": 3030,
       "data": "2026-12-28"
     },
     {
@@ -9354,7 +9348,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 2860,
+      "caracteres": 2886,
       "data": "2026-12-28"
     },
     {
@@ -9372,7 +9366,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 2911,
+      "caracteres": 2943,
       "data": "2026-12-28"
     },
     {
@@ -9381,7 +9375,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 3913,
+      "caracteres": 3829,
       "data": "2026-12-28"
     },
     {
@@ -9409,7 +9403,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 3108,
+      "caracteres": 3178,
       "data": "2026-12-28"
     },
     {
@@ -9418,7 +9412,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 2771,
+      "caracteres": 2849,
       "data": "2026-12-28"
     },
     {
@@ -9445,7 +9439,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 2771,
+      "caracteres": 2785,
       "data": "2026-12-28"
     },
     {
@@ -9472,7 +9466,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 2829,
+      "caracteres": 2815,
       "data": "2026-12-28"
     },
     {
@@ -9490,7 +9484,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 2780,
+      "caracteres": 2740,
       "data": "2026-12-28"
     },
     {
@@ -9499,7 +9493,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 2834,
+      "caracteres": 2855,
       "data": "2026-12-28"
     },
     {
@@ -9508,7 +9502,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 38924,
+      "caracteres": 39123,
       "data": "2026-12-28"
     },
     {
@@ -9526,7 +9520,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 3344,
+      "caracteres": 3302,
       "data": "2026-12-28"
     },
     {
@@ -9544,7 +9538,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 2930,
+      "caracteres": 2892,
       "data": "2026-12-28"
     },
     {
@@ -9553,7 +9547,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 3163,
+      "caracteres": 3156,
       "data": "2026-12-28"
     },
     {
@@ -9571,7 +9565,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 2581,
+      "caracteres": 2634,
       "data": "2026-12-28"
     },
     {
@@ -9589,7 +9583,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 2705,
+      "caracteres": 2683,
       "data": "2026-12-28"
     },
     {
@@ -9598,7 +9592,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 2973,
+      "caracteres": 3029,
       "data": "2026-12-28"
     },
     {
@@ -9616,7 +9610,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 3062,
+      "caracteres": 3013,
       "data": "2026-12-28"
     },
     {
@@ -9634,7 +9628,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 2832,
+      "caracteres": 2798,
       "data": "2026-12-28"
     },
     {
@@ -9643,7 +9637,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 2732,
+      "caracteres": 2742,
       "data": "2026-12-28"
     },
     {
@@ -9652,7 +9646,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 2715,
+      "caracteres": 2626,
       "data": "2026-12-28"
     },
     {
@@ -9661,7 +9655,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 2885,
+      "caracteres": 2860,
       "data": "2026-12-28"
     },
     {
@@ -9670,7 +9664,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 2564,
+      "caracteres": 2606,
       "data": "2026-12-28"
     },
     {
@@ -9688,7 +9682,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 3171,
+      "caracteres": 3104,
       "data": "2026-12-28"
     },
     {
@@ -9724,7 +9718,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 5904,
+      "caracteres": 5886,
       "data": "2026-12-28"
     },
     {
@@ -9733,7 +9727,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 7378,
+      "caracteres": 7365,
       "final": "https://www.visitcelje.eu/product/celje-castle/",
       "data": "2026-12-28"
     },
@@ -9770,7 +9764,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 13479,
+      "caracteres": 13509,
       "data": "2026-12-28"
     },
     {
@@ -9779,7 +9773,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 4067,
+      "caracteres": 4106,
       "final": "https://www.pokmuz-ce.si/en",
       "data": "2026-12-28"
     },
@@ -9798,7 +9792,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 4067,
+      "caracteres": 4106,
       "final": "https://www.pokmuz-ce.si/en",
       "data": "2026-12-28"
     },
@@ -9817,7 +9811,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 4888,
+      "caracteres": 4930,
       "data": "2026-12-28"
     },
     {
@@ -9826,7 +9820,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 8126,
+      "caracteres": 8116,
       "final": "https://www.visitcelje.eu/product/urban-forest-and-its-tree-house/",
       "data": "2026-12-28"
     },
@@ -9836,7 +9830,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 7487,
+      "caracteres": 7470,
       "data": "2026-12-28"
     },
     {
@@ -9980,7 +9974,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 3562,
+      "caracteres": 3611,
       "data": "2026-12-28"
     },
     {
@@ -9998,7 +9992,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 3856,
+      "caracteres": 3841,
       "data": "2026-12-28"
     },
     {
@@ -10016,7 +10010,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 3160,
+      "caracteres": 3136,
       "data": "2026-12-28"
     },
     {
@@ -10043,7 +10037,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 5275,
+      "caracteres": 5328,
       "data": "2026-12-28"
     },
     {
@@ -10061,7 +10055,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 3102,
+      "caracteres": 3053,
       "data": "2026-12-28"
     },
     {
@@ -10070,7 +10064,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 3633,
+      "caracteres": 3558,
       "data": "2026-12-28"
     },
     {
@@ -10079,7 +10073,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 4275,
+      "caracteres": 4348,
       "data": "2026-12-28"
     },
     {
@@ -10087,9 +10081,9 @@
       "url": "https://www.zasavski-muzej-trbovlje.si/",
       "tipo": "oficial",
       "estado": "abriu",
-      "via": "navegador",
-      "caracteres": 4454,
-      "final": "https://check.kabi.si/c?t=eyJ0IjoicmVxIiwicyI6Im11emVqdHJib3ZsamUiLCJyIjoiaHR0cHM6XC9cL3d3dy56YXNhdnNraS1tdXplai10cmJvdmxqZS5zaVwvIiwiaXBiIjoiNDM5OTMzMDIiLCJ1YWIiOiJiYmQ4MTM0ZiIsImEiOjAsImV4cCI6MTc5ODQ5NzI3NCwidiI6MX0.4UW8Fbrx4Xgrb-3iICivNs-gvPZnwesFYERsqlCP8f4",
+      "via": "pagina",
+      "caracteres": 224,
+      "final": "https://check.kabi.si/c?t=eyJ0IjoicmVxIiwicyI6Im11emVqdHJib3ZsamUiLCJyIjoiaHR0cHM6XC9cL3d3dy56YXNhdnNraS1tdXplai10cmJvdmxqZS5zaVwvIiwiaXBiIjoiNDM5OTMzMDIiLCJ1YWIiOiJiYmQ4MTM0ZiIsImEiOjAsImV4cCI6MTc5ODUwMjgwMywidiI6MX0.4P4unvzB6OU4ckM5Nxf0lXTztNa2d3PLEWQ2k0nBbtU",
       "data": "2026-12-28"
     },
     {
@@ -10206,8 +10200,9 @@
       "slug": "solcava-robanov-kot",
       "url": "https://sl.wikipedia.org/wiki/Robanov_kot",
       "tipo": "outra",
-      "estado": "recusada",
-      "motivo": "o site recusou o pedido (erro 429)",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5307,
       "data": "2026-12-28"
     },
     {
@@ -10485,9 +10480,8 @@
       "slug": "slovenj-gradec",
       "url": "https://en.wikipedia.org/wiki/Slovenj_Gradec",
       "tipo": "outra",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 14176,
+      "estado": "recusada",
+      "motivo": "o site recusou o pedido (erro 429)",
       "data": "2026-12-28"
     },
     {
@@ -10884,7 +10878,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 37897,
+      "caracteres": 37912,
       "data": "2026-12-28"
     },
     {
@@ -10911,7 +10905,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 37897,
+      "caracteres": 37912,
       "data": "2026-12-28"
     },
     {
@@ -10929,7 +10923,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 37897,
+      "caracteres": 37912,
       "data": "2026-12-28"
     },
     {
@@ -10983,7 +10977,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 37897,
+      "caracteres": 37912,
       "data": "2026-12-28"
     },
     {
@@ -11064,34 +11058,31 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 38843,
+      "caracteres": 39001,
       "data": "2026-12-28"
     },
     {
       "slug": "novo-mesto-museu",
       "url": "https://www.visitdolenjska.eu/en/offer/museum-of-dolenjska/",
       "tipo": "turismo_publico",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 5146,
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2026-12-28"
     },
     {
       "slug": "novo-mesto-museu",
       "url": "https://www.dolenjskimuzej.si/en/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 2675,
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2026-12-28"
     },
     {
       "slug": "novo-mesto-casa-jakac",
       "url": "https://www.dolenjskimuzej.si/en/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 2675,
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2026-12-28"
     },
     {
@@ -11100,7 +11091,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 38843,
+      "caracteres": 39001,
       "data": "2026-12-28"
     },
     {
@@ -11125,27 +11116,24 @@
       "slug": "novo-mesto-krka-barco",
       "url": "https://www.visitdolenjska.eu/en/offer/water-adventures-on-the-river-krka/",
       "tipo": "turismo_publico",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 4564,
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2026-12-28"
     },
     {
       "slug": "novo-mesto-krka-barco",
       "url": "https://www.visitdolenjska.eu/en/offer/boating-and-sup-on-krka-river/",
       "tipo": "turismo_publico",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 4978,
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2026-12-28"
     },
     {
       "slug": "novo-mesto-trdinov-vrh",
       "url": "https://www.visitdolenjska.eu/en/offer/hike-up-to-trdinov-vrh-hill-with-youthful-enthusiasm/",
       "tipo": "turismo_publico",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 5610,
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2026-12-28"
     },
     {
@@ -11161,9 +11149,8 @@
       "slug": "novo-mesto-gostilnica-barba",
       "url": "https://www.visitdolenjska.eu/en/offer/gostilnica-barba-inn/",
       "tipo": "turismo_publico",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 4439,
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2026-12-28"
     },
     {
@@ -11215,9 +11202,8 @@
       "slug": "otocec-restaurante",
       "url": "https://www.visitdolenjska.eu/en/offer/restaurant-grad-otocec/",
       "tipo": "turismo_publico",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 4344,
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2026-12-28"
     },
     {
@@ -11242,9 +11228,8 @@
       "slug": "zuzemberk-castelo",
       "url": "https://www.visitdolenjska.eu/en/offer/castle-zuzemberk/",
       "tipo": "turismo_publico",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 4024,
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2026-12-28"
     },
     {
@@ -11260,9 +11245,8 @@
       "slug": "soteska-torre-diabo",
       "url": "https://www.visitdolenjska.eu/en/offer/hudicev-turn-the-devils-tower-and-museum-of-old-vehicles/",
       "tipo": "turismo_publico",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 7318,
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2026-12-28"
     },
     {
@@ -11280,60 +11264,56 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 38843,
+      "caracteres": 39001,
       "data": "2026-12-28"
     },
     {
       "slug": "dolenjske-baza-20",
       "url": "https://www.visitdolenjska.eu/en/offer/base-20/",
       "tipo": "turismo_publico",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 4585,
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2026-12-28"
     },
     {
       "slug": "dolenjske-baza-20",
       "url": "https://en.wikipedia.org/wiki/Base_20",
       "tipo": "outra",
-      "estado": "recusada",
-      "motivo": "o site recusou o pedido (erro 429)",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 36238,
       "data": "2026-12-28"
     },
     {
       "slug": "dolenjske-cvinger",
       "url": "https://www.visitdolenjska.eu/en/offer/cvinger-archaeological-trail/",
       "tipo": "turismo_publico",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 5164,
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2026-12-28"
     },
     {
       "slug": "smarjeske-klevevz",
       "url": "https://www.visitdolenjska.eu/en/offer/klevevska-spa-in-smarjeske-toplice/",
       "tipo": "turismo_publico",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 4415,
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2026-12-28"
     },
     {
       "slug": "smarjeske-klevevz",
       "url": "https://www.visitdolenjska.eu/en/offer/klevevz-castle-park/",
       "tipo": "turismo_publico",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 4813,
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2026-12-28"
     },
     {
       "slug": "sentrupert-terra-secadores",
       "url": "https://www.visitdolenjska.eu/en/offer/land-of-hayracks/",
       "tipo": "turismo_publico",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 4792,
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2026-12-28"
     },
     {
@@ -11349,18 +11329,16 @@
       "slug": "trebnje-galeria-naif",
       "url": "https://www.visitdolenjska.eu/en/offer/gallery-of-naive-artists-trebnje/",
       "tipo": "turismo_publico",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 5392,
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2026-12-28"
     },
     {
       "slug": "trebnje-rakar",
       "url": "https://www.visitdolenjska.eu/en/offer/rakar-inn-and-accommodation/",
       "tipo": "turismo_publico",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 4487,
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2026-12-28"
     },
     {
@@ -11403,9 +11381,8 @@
       "slug": "dolenjska-zidanice",
       "url": "https://www.visitdolenjska.eu/en/vineyard-cottages/",
       "tipo": "turismo_publico",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 5228,
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2026-12-28"
     },
     {
@@ -11414,25 +11391,23 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 37621,
+      "caracteres": 37571,
       "data": "2026-12-28"
     },
     {
       "slug": "kobila-garganta",
       "url": "https://www.visitdolenjska.eu/en/offer/kobila-stream-gorge/",
       "tipo": "turismo_publico",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 5549,
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2026-12-28"
     },
     {
       "slug": "kostanjevica-cidade",
       "url": "https://en.wikipedia.org/wiki/Kostanjevica_na_Krki",
       "tipo": "outra",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 11748,
+      "estado": "recusada",
+      "motivo": "o site recusou o pedido (erro 429)",
       "data": "2026-12-28"
     },
     {
@@ -12139,8 +12114,9 @@
       "slug": "metlika-tri-fare",
       "url": "https://sl.wikipedia.org/wiki/Rosalnice",
       "tipo": "outra",
-      "estado": "recusada",
-      "motivo": "o site recusou o pedido (erro 429)",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6140,
       "data": "2026-12-28"
     },
     {
@@ -12293,9 +12269,8 @@
       "slug": "crnomelj-mitreu",
       "url": "https://sl.wikipedia.org/wiki/Rožanec",
       "tipo": "outra",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 7683,
+      "estado": "recusada",
+      "motivo": "o site recusou o pedido (erro 429)",
       "data": "2026-12-28"
     },
     {
@@ -12349,9 +12324,8 @@
       "slug": "smarjeske-fonte-cvicek",
       "url": "https://www.visitdolenjska.eu/en/offer/wine-fountain-izvir-cvicka/",
       "tipo": "turismo_publico",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 5623,
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2026-12-28"
     },
     {
@@ -12403,8 +12377,9 @@
       "slug": "koper-krkavce",
       "url": "https://sl.wikipedia.org/wiki/Krkavče",
       "tipo": "outra",
-      "estado": "recusada",
-      "motivo": "o site recusou o pedido (erro 429)",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 12470,
       "data": "2026-12-28"
     }
   ]
