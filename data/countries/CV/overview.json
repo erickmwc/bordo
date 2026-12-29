@@ -1,0 +1,989 @@
+{
+ "schemaVersion": "bordo-country-master-v2",
+ "part": "overview",
+ "countryCode": "CV",
+ "countryName": "Cabo Verde",
+ "checkedAt": "2026-12-28",
+ "currency": {
+  "code": "CVE",
+  "symbol": "CVE",
+  "fixedPegToEur": 110.265,
+  "cashVsCardNotes": "A moeda é o escudo cabo-verdiano, preso ao euro: 1 euro vale 110,265 escudos. Leve dinheiro para transporte coletivo, mercado, vila pequena e ilha pouco visitada; não conte com cartão em todo lugar."
+ },
+ "practicalInfo": {
+  "languages": [
+   "Português",
+   "Crioulo cabo-verdiano"
+  ],
+  "englishLevel": "O português resolve quase tudo. Entre si, as pessoas falam crioulo. Inglês é mais comum nos hotéis de Sal e Boa Vista.",
+  "plugTypes": [
+   "C",
+   "F"
+  ],
+  "voltage": "230 V, 50 Hz",
+  "euRoamingIncluded": false,
+  "esimOrSimTip": "O roaming europeu não vale em Cabo Verde. Veja o preço do roaming do seu plano brasileiro ou compre um chip local ou eSIM na chegada.",
+  "drivingSide": "right",
+  "borderAndVisaNotes": "Em dezembro de 2026, as fontes consultadas indicavam que brasileiro entra sem visto para turismo de até 30 dias: confirme no consulado antes de comprar a passagem. É preciso fazer o pré-registo no site oficial ease.gov.cv e pagar a taxa de segurança aeroportuária. Desde novembro de 2026, a taxa é de 4.400 escudos em voo internacional e 200 em voo entre ilhas; muitos sites ainda mostram o valor antigo.",
+  "safetyNotes": "Cuide dos pertences na Praia e em mercados cheios. Polícia 132, ambulância 130, bombeiros 131. O atendimento médico é limitado fora das cidades maiores: viaje com seguro. No mar, muitas praias têm ondas e correnteza fortes. Evite dirigir à noite em estrada de montanha.",
+  "intercityTransport": "Entre as ilhas há avião e barco, com horários que mudam: confirme perto da data e deixe folga antes do voo internacional. Em março de 2026 os voos entre ilhas passaram para a CVsky; os barcos são da CV Interilhas. Foram anunciadas tarifas únicas para algumas rotas a partir de 2027, sem informação se valem para estrangeiros."
+ },
+ "monthlyCalendar": [
+  {
+   "month": 1,
+   "season": "winter",
+   "avgTempC": {
+    "min": 19,
+    "max": 27
+   },
+   "crowdLevel": "high",
+   "priceLevel": "high",
+   "overallScore": 9,
+   "highlights": [
+    "Tempo seco e ameno, bom para praias e trilhas."
+   ],
+   "warnings": [
+    "Venta bastante, sobretudo em Sal e Boa Vista. Pode haver poeira no ar vinda da África.",
+    "As temperaturas são do litoral (Praia, Sal e Mindelo); na montanha faz mais frio."
+   ],
+   "events": [
+    "Alta temporada de inverno europeu: reserve cedo."
+   ]
+  },
+  {
+   "month": 2,
+   "season": "winter",
+   "avgTempC": {
+    "min": 19,
+    "max": 27
+   },
+   "crowdLevel": "high",
+   "priceLevel": "high",
+   "overallScore": 9,
+   "highlights": [
+    "Mês seco, de Carnaval em Mindelo e Ribeira Brava."
+   ],
+   "warnings": [
+    "No Carnaval, voos e hospedagem em São Vicente esgotam."
+   ],
+   "events": [
+    "Carnaval: em 2027, a terça-feira é 9 de fevereiro."
+   ]
+  },
+  {
+   "month": 3,
+   "season": "spring",
+   "avgTempC": {
+    "min": 19,
+    "max": 28
+   },
+   "crowdLevel": "medium",
+   "priceLevel": "medium",
+   "overallScore": 9,
+   "highlights": [
+    "Seco e agradável para caminhar em Santo Antão e São Nicolau."
+   ],
+   "warnings": [
+    "O vento continua forte."
+   ],
+   "events": [
+    "Festival do Café do Fogo: em 2026 foi em março."
+   ]
+  },
+  {
+   "month": 4,
+   "season": "spring",
+   "avgTempC": {
+    "min": 20,
+    "max": 28
+   },
+   "crowdLevel": "medium",
+   "priceLevel": "medium",
+   "overallScore": 9,
+   "highlights": [
+    "Tempo seco. Baleias passam pelo Maio."
+   ],
+   "warnings": [],
+   "events": [
+    "Kriol Jazz Festival, na Praia: em 2026 foi em abril."
+   ]
+  },
+  {
+   "month": 5,
+   "season": "spring",
+   "avgTempC": {
+    "min": 21,
+    "max": 29
+   },
+   "crowdLevel": "medium",
+   "priceLevel": "medium",
+   "overallScore": 8,
+   "highlights": [
+    "Seco, com mar mais convidativo."
+   ],
+   "warnings": [],
+   "events": [
+    "Festa das Bandeiras, em São Filipe.",
+    "Festival da Gamboa, na Praia: costuma ser em maio."
+   ]
+  },
+  {
+   "month": 6,
+   "season": "summer",
+   "avgTempC": {
+    "min": 22,
+    "max": 30
+   },
+   "crowdLevel": "low",
+   "priceLevel": "low",
+   "overallScore": 8,
+   "highlights": [
+    "Começa a temporada de desova das tartarugas."
+   ],
+   "warnings": [
+    "Calor aumentando."
+   ],
+   "events": [
+    "São João em Santo Antão e São Nicolau."
+   ]
+  },
+  {
+   "month": 7,
+   "season": "summer",
+   "avgTempC": {
+    "min": 23,
+    "max": 30
+   },
+   "crowdLevel": "medium",
+   "priceLevel": "medium",
+   "overallScore": 7,
+   "highlights": [
+    "Tartarugas nas praias de Sal e Boa Vista, só com guia."
+   ],
+   "warnings": [
+    "Calor e sol fortes."
+   ],
+   "events": [
+    "Independência, 5 de julho: feriado."
+   ]
+  },
+  {
+   "month": 8,
+   "season": "summer",
+   "avgTempC": {
+    "min": 24,
+    "max": 31
+   },
+   "crowdLevel": "high",
+   "priceLevel": "medium",
+   "overallScore": 6,
+   "highlights": [
+    "Mar quente. Festival da Baía das Gatas em São Vicente."
+   ],
+   "warnings": [
+    "Começa a época de chuva: estradas de montanha podem fechar."
+   ],
+   "events": [
+    "Festival da Baía das Gatas, num fim de semana de lua cheia."
+   ]
+  },
+  {
+   "month": 9,
+   "season": "autumn",
+   "avgTempC": {
+    "min": 24,
+    "max": 31
+   },
+   "crowdLevel": "low",
+   "priceLevel": "low",
+   "overallScore": 5,
+   "highlights": [
+    "Ilhas de montanha ficam verdes."
+   ],
+   "warnings": [
+    "É o mês mais chuvoso. Chuva forte corta estradas em Santo Antão e São Vicente."
+   ],
+   "events": [
+    "Festival de Santa Maria, em Sal."
+   ]
+  },
+  {
+   "month": 10,
+   "season": "autumn",
+   "avgTempC": {
+    "min": 24,
+    "max": 31
+   },
+   "crowdLevel": "low",
+   "priceLevel": "low",
+   "overallScore": 7,
+   "highlights": [
+    "Paisagem ainda verde depois das chuvas, mar quente."
+   ],
+   "warnings": [
+    "Ainda pode chover forte."
+   ],
+   "events": [
+    "Fim da desova das tartarugas, em meados do mês."
+   ]
+  },
+  {
+   "month": 11,
+   "season": "autumn",
+   "avgTempC": {
+    "min": 22,
+    "max": 30
+   },
+   "crowdLevel": "medium",
+   "priceLevel": "medium",
+   "overallScore": 8,
+   "highlights": [
+    "Fim das chuvas, bom para trilhas."
+   ],
+   "warnings": [],
+   "events": [
+    "Festival Mindelact de teatro, no Mindelo."
+   ]
+  },
+  {
+   "month": 12,
+   "season": "winter",
+   "avgTempC": {
+    "min": 21,
+    "max": 28
+   },
+   "crowdLevel": "high",
+   "priceLevel": "high",
+   "overallScore": 9,
+   "highlights": [
+    "Época seca de volta, procurada pelo sol de inverno."
+   ],
+   "warnings": [
+    "Vento forte em alguns dias."
+   ],
+   "events": [
+    "Fim de ano cheio, com preços mais altos."
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "id": "santiago",
+   "name": "Santiago",
+   "baseCities": [
+    "Praia",
+    "Tarrafal",
+    "Assomada"
+   ],
+   "center": {
+    "lat": 15.07,
+    "lng": -23.62
+   },
+   "recommendedDays": {
+    "quick": 2,
+    "ideal": 4,
+    "deep": 6
+   },
+   "bestMonths": [
+    11,
+    12,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "vibeSummary": "A ilha da capital: Cidade Velha, mercados, serra e a baía do Tarrafal. Rápida: Praia e Cidade Velha. Ideal: some o interior e o Tarrafal.",
+   "transportFromCapital": "A Praia é a capital. Para o interior, há táxi e transporte coletivo."
+  },
+  {
+   "id": "santo-antao",
+   "name": "Santo Antão",
+   "baseCities": [
+    "Ponta do Sol",
+    "Ribeira Grande",
+    "Pombas",
+    "Porto Novo"
+   ],
+   "center": {
+    "lat": 17.08,
+    "lng": -25.1
+   },
+   "recommendedDays": {
+    "quick": 3,
+    "ideal": 5,
+    "deep": 7
+   },
+   "bestMonths": [
+    11,
+    12,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "vibeSummary": "A ilha das caminhadas: cratera, vales de cana e aldeias na encosta. Rápida: Estrada da Corda e Paúl. Ideal: some a costa de Fontainhas.",
+   "transportFromCapital": "Voe até São Vicente e pegue o barco do Mindelo para Porto Novo."
+  },
+  {
+   "id": "sao-vicente",
+   "name": "São Vicente",
+   "baseCities": [
+    "Mindelo"
+   ],
+   "center": {
+    "lat": 16.86,
+    "lng": -24.97
+   },
+   "recommendedDays": {
+    "quick": 2,
+    "ideal": 3,
+    "deep": 5
+   },
+   "bestMonths": [
+    11,
+    12,
+    1,
+    2,
+    3,
+    4,
+    5,
+    8
+   ],
+   "vibeSummary": "Mindelo, a cidade da música, com praia no centro, museus e festas.",
+   "transportFromCapital": "Voo da Praia para o Mindelo; há também ligação de barco."
+  },
+  {
+   "id": "sao-nicolau",
+   "name": "São Nicolau",
+   "baseCities": [
+    "Ribeira Brava",
+    "Tarrafal de São Nicolau"
+   ],
+   "center": {
+    "lat": 16.6,
+    "lng": -24.28
+   },
+   "recommendedDays": {
+    "quick": 2,
+    "ideal": 4,
+    "deep": 5
+   },
+   "bestMonths": [
+    11,
+    12,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "vibeSummary": "Ilha quieta de vales, parque de montanha e costa de rocha esculpida.",
+   "transportFromCapital": "Voo ou barco, com poucas saídas: confirme os dias antes de montar o roteiro."
+  },
+  {
+   "id": "sal",
+   "name": "Sal",
+   "baseCities": [
+    "Santa Maria",
+    "Espargos"
+   ],
+   "center": {
+    "lat": 16.73,
+    "lng": -22.94
+   },
+   "recommendedDays": {
+    "quick": 2,
+    "ideal": 4,
+    "deep": 7
+   },
+   "bestMonths": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "vibeSummary": "Praia, vento, salinas e tartarugas. A ilha mais fácil para descansar.",
+   "transportFromCapital": "Voo da Praia para o aeroporto internacional do Sal."
+  },
+  {
+   "id": "boa-vista",
+   "name": "Boa Vista",
+   "baseCities": [
+    "Sal Rei"
+   ],
+   "center": {
+    "lat": 16.09,
+    "lng": -22.82
+   },
+   "recommendedDays": {
+    "quick": 2,
+    "ideal": 4,
+    "deep": 7
+   },
+   "bestMonths": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "vibeSummary": "Dunas, praias enormes e vilas pequenas. Fora de Sal Rei, quase tudo pede veículo.",
+   "transportFromCapital": "Voo da Praia ou do Sal para Boa Vista."
+  },
+  {
+   "id": "maio",
+   "name": "Maio",
+   "baseCities": [
+    "Porto Inglês"
+   ],
+   "center": {
+    "lat": 15.22,
+    "lng": -23.17
+   },
+   "recommendedDays": {
+    "quick": 2,
+    "ideal": 3,
+    "deep": 4
+   },
+   "bestMonths": [
+    11,
+    12,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "vibeSummary": "Ilha plana e tranquila, de salinas, dunas e praias vazias.",
+   "transportFromCapital": "Voo ou barco desde a Praia: confirme os dias."
+  },
+  {
+   "id": "fogo",
+   "name": "Fogo",
+   "baseCities": [
+    "São Filipe",
+    "Chã das Caldeiras",
+    "Mosteiros"
+   ],
+   "center": {
+    "lat": 14.93,
+    "lng": -24.38
+   },
+   "recommendedDays": {
+    "quick": 2,
+    "ideal": 3,
+    "deep": 5
+   },
+   "bestMonths": [
+    11,
+    12,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "vibeSummary": "O vulcão, a vida dentro da cratera, o vinho, o café e os sobrados de São Filipe.",
+   "transportFromCapital": "Voo ou barco desde a Praia para São Filipe."
+  },
+  {
+   "id": "brava",
+   "name": "Brava",
+   "baseCities": [
+    "Nova Sintra"
+   ],
+   "center": {
+    "lat": 14.85,
+    "lng": -24.71
+   },
+   "recommendedDays": {
+    "quick": 1,
+    "ideal": 3,
+    "deep": 4
+   },
+   "bestMonths": [
+    11,
+    12,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "vibeSummary": "Ilha pequena e montanhosa, de flores, neblina e morna. Conte com folga por causa do barco.",
+   "transportFromCapital": "Não há aeroporto em uso: vá ao Fogo e pegue o barco para Furna."
+  }
+ ],
+ "localFoodAndCulture": [
+  {
+   "name": "Cachupa",
+   "type": "dish",
+   "description": "O prato nacional: um cozido de milho com feijão, mandioca, batata-doce, banana verde e abóbora, mais rico ou mais simples conforme o que vai dentro. No café da manhã, vem refogada ou frita.",
+   "avgPriceLocal": null,
+   "whereToTry": "Restaurantes e casas de comida em todas as ilhas"
+  },
+  {
+   "name": "Peixe e atum",
+   "type": "dish",
+   "description": "O peixe é a base da cozinha do arquipélago: grelhado, em caldo ou no atum de conserva do Tarrafal de São Nicolau.",
+   "avgPriceLocal": null,
+   "whereToTry": "Vilas de pescadores e restaurantes à beira-mar"
+  },
+  {
+   "name": "Búzio e polvo",
+   "type": "dish",
+   "description": "Frutos do mar aparecem como petisco, o bafa, ou em arroz e guisado.",
+   "avgPriceLocal": null,
+   "whereToTry": "Praia, Mindelo e vilas do litoral"
+  },
+  {
+   "name": "Lagosta",
+   "type": "dish",
+   "description": "Servida cozida ou em molho vermelho, a lagosta suada.",
+   "avgPriceLocal": null,
+   "whereToTry": "Restaurantes do litoral; pergunte o preço antes"
+  },
+  {
+   "name": "Xerém e cuscuz",
+   "type": "dish",
+   "description": "Pratos de milho: o xerém acompanha sopa, e o cuscuz é cozido no vapor e comido com manteiga e café.",
+   "avgPriceLocal": null,
+   "whereToTry": "Casas de comida e mercados"
+  },
+  {
+   "name": "Queijo de cabra com doce de papaia",
+   "type": "dessert",
+   "description": "Queijo fresco de cabra servido com doce de papaia.",
+   "avgPriceLocal": null,
+   "whereToTry": "Restaurantes e mercados"
+  },
+  {
+   "name": "Grogue",
+   "type": "drink",
+   "description": "Aguardente de cana feita em trapiches, sobretudo em Santo Antão e Santiago. É forte: prove com calma.",
+   "avgPriceLocal": null,
+   "whereToTry": "Vale do Paúl e Cidade Velha"
+  },
+  {
+   "name": "Ponche",
+   "type": "drink",
+   "description": "Versão doce do grogue, com mel de cana ou leite condensado.",
+   "avgPriceLocal": null,
+   "whereToTry": "Bares e festas"
+  },
+  {
+   "name": "Vinho do Fogo",
+   "type": "drink",
+   "description": "Vinho de uvas plantadas em cinza vulcânica dentro da cratera.",
+   "avgPriceLocal": null,
+   "whereToTry": "Chã das Caldeiras"
+  },
+  {
+   "name": "Café do Fogo",
+   "type": "coffee",
+   "description": "Café plantado nas encostas úmidas do vulcão desde o século XVIII.",
+   "avgPriceLocal": null,
+   "whereToTry": "Mosteiros"
+  },
+  {
+   "name": "Cerâmica de barro",
+   "type": "shopping",
+   "description": "Potes e utensílios moldados à mão. Embale bem para o voo.",
+   "avgPriceLocal": null,
+   "whereToTry": "Rabil, na Boa Vista, Morro, no Maio, e Fonte Lima, em Santiago"
+  },
+  {
+   "name": "Panu di téra",
+   "type": "shopping",
+   "description": "O tecido tradicional, que já serviu de moeda no comércio com a costa africana.",
+   "avgPriceLocal": null,
+   "whereToTry": "Mercados da Praia e centros de artesanato"
+  }
+ ],
+ "historyTimeline": [
+  {
+   "period": "1456 a 1462",
+   "title": "Chegada dos portugueses",
+   "summary": "Navegadores a serviço de Portugal chegaram às ilhas, que estavam desabitadas. Em 1462 foi fundada Ribeira Grande, a primeira povoação europeia permanente nos trópicos.",
+   "whereToSee": "Cidade Velha, Santiago",
+   "sources": [
+    "https://en.wikipedia.org/wiki/History_of_Cape_Verde"
+   ]
+  },
+  {
+   "period": "Séculos XV e XVI",
+   "title": "Comércio de pessoas escravizadas",
+   "summary": "O arquipélago enriqueceu como entreposto do tráfico entre a África, a Europa e as Américas. Pessoas escravizadas trabalhavam nas plantações de Santiago e do Fogo.",
+   "whereToSee": "Pelourinho, na Cidade Velha",
+   "sources": [
+    "https://en.wikipedia.org/wiki/History_of_Cape_Verde"
+   ]
+  },
+  {
+   "period": "1582 a 1770",
+   "title": "Ataques e mudança da capital",
+   "summary": "Francis Drake saqueou Ribeira Grande nos anos 1580, e um ataque francês em 1712 agravou o declínio. A Praia passou a ser a capital em 1770.",
+   "whereToSee": "Forte Real de São Filipe, na Cidade Velha",
+   "sources": [
+    "https://en.wikipedia.org/wiki/History_of_Cape_Verde"
+   ]
+  },
+  {
+   "period": "1839 em diante",
+   "title": "Mindelo e o carvão",
+   "summary": "Os britânicos montaram em Mindelo uma estação de carvão para os navios que cruzavam o Atlântico, e o Porto Grande fez a cidade crescer.",
+   "whereToSee": "Orla e centro do Mindelo",
+   "sources": [
+    "https://en.wikipedia.org/wiki/History_of_Cape_Verde"
+   ]
+  },
+  {
+   "period": "1864",
+   "title": "Fim da escravidão",
+   "summary": "A escravidão foi abolida nas ilhas em 1864, um ano depois do fim dos morgados, as grandes propriedades de herança.",
+   "whereToSee": "Sobrados de São Filipe, no Fogo",
+   "sources": [
+    "https://en.wikipedia.org/wiki/History_of_Cape_Verde"
+   ]
+  },
+  {
+   "period": "1866 a 1947",
+   "title": "Escola e literatura",
+   "summary": "O seminário de São Nicolau, criado em 1866, formou gerações. Em 1947 saiu Chiquinho, de Baltasar Lopes, marco de uma literatura voltada para a vida das ilhas.",
+   "whereToSee": "Seminário-Liceu, em Ribeira Brava",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chiquinho_(novel)",
+    "https://en.wikipedia.org/wiki/Ribeira_Brava,_Cape_Verde",
+    "https://ipc.cv/en/monumento-e-sitio/centro-historico-da-ribeira-brava/"
+   ]
+  },
+  {
+   "period": "1936 a 1974",
+   "title": "O campo do Tarrafal",
+   "summary": "O Estado Novo português mandou presos políticos para o campo do Tarrafal. Os últimos saíram em 1º de maio de 1974.",
+   "whereToSee": "Museu do antigo campo, no Tarrafal",
+   "sources": [
+    "https://ipc.cv/en/museus/museu-da-resistencia/"
+   ]
+  },
+  {
+   "period": "1941 a 1948",
+   "title": "As grandes fomes",
+   "summary": "Secas e abandono causaram duas grandes fomes, com cerca de 45 mil mortes estimadas, e empurraram muita gente para a emigração.",
+   "whereToSee": "Sem um lugar de visita no guia",
+   "sources": [
+    "https://en.wikipedia.org/wiki/History_of_Cape_Verde"
+   ]
+  },
+  {
+   "period": "1975 a 1991",
+   "title": "Independência e eleições",
+   "summary": "Cabo Verde ficou independente em 5 de julho de 1975. O partido único acabou em 1990, e as primeiras eleições com vários partidos foram em 1991.",
+   "whereToSee": "Sala-Museu Amílcar Cabral, na Praia",
+   "sources": [
+    "https://en.wikipedia.org/wiki/History_of_Cape_Verde"
+   ]
+  },
+  {
+   "period": "2019",
+   "title": "A morna no patrimônio da humanidade",
+   "summary": "A Unesco inscreveu a morna, o gênero que Cesária Évora levou ao mundo, como patrimônio imaterial.",
+   "whereToSee": "Núcleo Museológico Cesária Évora, no Mindelo",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Morna_(music)"
+   ]
+  }
+ ],
+ "culturalMedia": [
+  {
+   "title": "Chiquinho",
+   "originalTitle": "Chiquinho",
+   "type": "book",
+   "year": 1947,
+   "creator": "Baltasar Lopes",
+   "episodes": null,
+   "episodeMinutes": null,
+   "relatedPlaces": [
+    "São Nicolau",
+    "Mindelo"
+   ],
+   "filmedIn": [],
+   "whyWatchOrRead": "Romance em três partes que começa na infância em São Nicolau. É a obra cabo-verdiana mais conhecida e um marco da literatura voltada para a vida das ilhas.",
+   "contentWarning": null,
+   "relevance": {
+    "history": 36,
+    "places": 18,
+    "importance": 20,
+    "ease": 5,
+    "total": 79,
+    "tier": "essential",
+    "order": 1,
+    "reason": "Explica a vida nas ilhas, a seca e a emigração."
+   },
+   "availability": {
+    "br": null,
+    "checkedAt": "2026-12-28"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chiquinho_(novel)"
+   ]
+  },
+  {
+   "title": "Miss Perfumado",
+   "originalTitle": "Miss Perfumado",
+   "type": "music",
+   "year": 1992,
+   "creator": "Cesária Évora",
+   "episodes": null,
+   "episodeMinutes": null,
+   "relatedPlaces": [
+    "Mindelo"
+   ],
+   "filmedIn": [],
+   "whyWatchOrRead": "O disco de mornas e coladeiras de Cesária Évora, a voz que levou Mindelo ao mundo. Ouça antes de chegar ao museu dedicado a ela.",
+   "contentWarning": null,
+   "relevance": {
+    "history": 28,
+    "places": 18,
+    "importance": 20,
+    "ease": 11,
+    "total": 77,
+    "tier": "essential",
+    "order": 2,
+    "reason": "É a porta de entrada para a música que se ouve na viagem."
+   },
+   "availability": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ces%C3%A1ria_%C3%89vora"
+   ]
+  },
+  {
+   "title": "O Testamento do Sr. Napumoceno",
+   "originalTitle": "O Testamento do Sr. Napumoceno da Silva Araújo",
+   "type": "book",
+   "year": 1989,
+   "creator": "Germano Almeida",
+   "episodes": null,
+   "episodeMinutes": null,
+   "relatedPlaces": [
+    "Mindelo"
+   ],
+   "filmedIn": [],
+   "whyWatchOrRead": "Romance bem-humorado em que a leitura de um testamento revela a outra vida de um comerciante respeitado do Mindelo. O autor, nascido na Boa Vista, recebeu o Prêmio Camões em 2018.",
+   "contentWarning": null,
+   "relevance": {
+    "history": 26,
+    "places": 18,
+    "importance": 17,
+    "ease": 12,
+    "total": 73,
+    "tier": "worthwhile",
+    "order": 3,
+    "reason": "Retrata a sociedade do Mindelo e tem edição brasileira."
+   },
+   "availability": {
+    "br": "Amazon Brasil e sebos, edição da Companhia das Letras",
+    "checkedAt": "2026-12-28"
+   },
+   "sources": [
+    "https://www.amazon.com.br/Testamento-do-Sr-Napumoceno/dp/8571645779",
+    "https://en.wikipedia.org/wiki/Germano_Almeida"
+   ]
+  },
+  {
+   "title": "Os Flagelados do Vento Leste",
+   "originalTitle": "Os Flagelados do Vento Leste",
+   "type": "book",
+   "year": 1960,
+   "creator": "Manuel Lopes",
+   "episodes": null,
+   "episodeMinutes": null,
+   "relatedPlaces": [
+    "Santo Antão"
+   ],
+   "filmedIn": [],
+   "whyWatchOrRead": "Romance sobre a seca e a fome no campo cabo-verdiano. Ajuda a entender por que tanta gente partiu.",
+   "contentWarning": "Fome e morte",
+   "relevance": {
+    "history": 34,
+    "places": 10,
+    "importance": 16,
+    "ease": 6,
+    "total": 66,
+    "tier": "worthwhile",
+    "order": 4,
+    "reason": "Trata das secas que marcaram o país."
+   },
+   "availability": {
+    "br": "Edição da Ática, de 1979, em sebos e bibliotecas",
+    "checkedAt": "2026-12-28"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Os_Flagelados_do_Vento_Leste",
+    "https://nantilus.univ-nantes.fr/vufind/Record/PPN086353853"
+   ]
+  },
+  {
+   "title": "O Ilhéu de Contenda",
+   "originalTitle": "O Ilhéu de Contenda",
+   "type": "film",
+   "year": 1995,
+   "creator": "Leão Lopes",
+   "episodes": null,
+   "episodeMinutes": null,
+   "relatedPlaces": [
+    "Fogo"
+   ],
+   "filmedIn": [],
+   "whyWatchOrRead": "No Fogo de 1964, a velha aristocracia da terra perde espaço para uma classe mestiça de comerciantes. Baseado no romance de Henrique Teixeira de Sousa.",
+   "contentWarning": null,
+   "relevance": {
+    "history": 32,
+    "places": 20,
+    "importance": 12,
+    "ease": 1,
+    "total": 65,
+    "tier": "worthwhile",
+    "order": 5,
+    "reason": "É o retrato da sociedade dos sobrados do Fogo."
+   },
+   "availability": {
+    "br": null,
+    "checkedAt": "2026-12-28"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Island_of_Contenda"
+   ]
+  },
+  {
+   "title": "Cesária Évora",
+   "originalTitle": "Cesária Évora",
+   "type": "documentary",
+   "year": 2022,
+   "creator": "Ana Sofia Fonseca",
+   "episodes": null,
+   "episodeMinutes": null,
+   "relatedPlaces": [
+    "Mindelo"
+   ],
+   "filmedIn": [],
+   "whyWatchOrRead": "Documentário com imagens de arquivo sobre a vida da cantora, do Mindelo aos palcos de fora. Ajuda a entender a cidade e a morna.",
+   "contentWarning": null,
+   "relevance": {
+    "history": 28,
+    "places": 18,
+    "importance": 14,
+    "ease": 3,
+    "total": 63,
+    "tier": "worthwhile",
+    "order": 6,
+    "reason": "Conta a cantora e a cidade dela."
+   },
+   "availability": {
+    "br": null,
+    "checkedAt": "2026-12-28"
+   },
+   "sources": [
+    "https://br.in-edit.org/filmes/cesaria-evora/",
+    "https://www.adorocinema.com/filmes/filme-302694/"
+   ]
+  },
+  {
+   "title": "O Testamento do Senhor Napumoceno",
+   "originalTitle": "O Testamento do Senhor Napumoceno",
+   "type": "film",
+   "year": 1997,
+   "creator": "Francisco Manso",
+   "episodes": null,
+   "episodeMinutes": null,
+   "relatedPlaces": [
+    "Mindelo"
+   ],
+   "filmedIn": [],
+   "whyWatchOrRead": "Adaptação do romance de Germano Almeida, com Nelson Xavier no papel principal e participação de Cesária Évora.",
+   "contentWarning": null,
+   "relevance": {
+    "history": 22,
+    "places": 18,
+    "importance": 12,
+    "ease": 7,
+    "total": 59,
+    "tier": "worthwhile",
+    "order": 7,
+    "reason": "Leva o romance e o Mindelo para a tela."
+   },
+   "availability": {
+    "br": null,
+    "checkedAt": "2026-12-28"
+   },
+   "sources": [
+    "https://www.rtp.pt/programa/tv/p3720",
+    "https://en.wikipedia.org/wiki/Napomuceno%27s_Will"
+   ]
+  },
+  {
+   "title": "Casa de Lava",
+   "originalTitle": "Casa de Lava",
+   "type": "film",
+   "year": 1995,
+   "creator": "Pedro Costa",
+   "episodes": null,
+   "episodeMinutes": null,
+   "relatedPlaces": [
+    "Cabo Verde"
+   ],
+   "filmedIn": [],
+   "whyWatchOrRead": "Uma enfermeira portuguesa acompanha de Lisboa a Cabo Verde um trabalhador em coma. É um filme lento, sobre emigração e pertencimento.",
+   "contentWarning": null,
+   "relevance": {
+    "history": 18,
+    "places": 15,
+    "importance": 15,
+    "ease": 4,
+    "total": 52,
+    "tier": "if_time",
+    "order": 8,
+    "reason": "Para quem gosta de cinema de autor."
+   },
+   "availability": {
+    "br": null,
+    "checkedAt": "2026-12-28"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Down_to_Earth_(1995_film)"
+   ]
+  }
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/History_of_Cape_Verde",
+  "https://en.wikipedia.org/wiki/Cape_Verdean_cuisine",
+  "https://en.wikipedia.org/wiki/Praia",
+  "https://en.wikipedia.org/wiki/Sal,_Cape_Verde",
+  "https://en.wikipedia.org/wiki/Mindelo",
+  "https://www.correiodamanhacanada.com/cabo-verde-aumenta-taxa-aeroportuaria-e-beneficia-protecao-civil/",
+  "https://expressodasilhas.cv/pais/2026/12/21/ministerio-do-mar-divulga-rotas-interilhas-abrangidas-pelas-tarifas-unicas-de-barco-e-aviao/106057",
+  "https://www.cia.gov/the-world-factbook/countries/cabo-verde/travel-facts"
+ ]
+}

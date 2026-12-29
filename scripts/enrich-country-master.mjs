@@ -211,6 +211,7 @@ const WIKI_LANGS_BY_COUNTRY = {
   AT: ['en', 'de', 'pt'],
   ES: ['en', 'es', 'ca', 'pt'],
   ME: ['en', 'sr', 'sh', 'pt'],
+  CV: ['en', 'pt'],
   BR: ['pt', 'en'],
 };
 
@@ -224,6 +225,7 @@ const COUNTRY_NAME_EN = {
   AT: 'Austria',
   ES: 'Spain',
   ME: 'Montenegro',
+  CV: 'Cape Verde',
   BR: 'Brazil',
 };
 

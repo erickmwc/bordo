@@ -17,6 +17,7 @@ export const APP_CONFIG = {
 export const FIXED_EUR_PEGS: Record<string, string> = {
   BAM: '1.95583',
   BGN: '1.95583',
+  CVE: '110.265',
 };
 
 /**
@@ -36,6 +37,7 @@ export const COUNTRY_DEFAULT_CURRENCY: Record<string, string> = {
   HU: 'HUF',
   RS: 'RSD',
   ME: 'EUR',
+  CV: 'CVE',
   BA: 'BAM',
   AR: 'ARS',
   UY: 'UYU',

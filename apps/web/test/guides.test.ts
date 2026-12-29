@@ -22,7 +22,7 @@ const load = (country: string) =>
     ),
   ) as CountryRecommendationCatalog;
 
-describe.each(['HU', 'CZ', 'BA', 'PL', 'RS', 'AT', 'ES', 'ME', 'BR-AL'])('Obras culturais de %s', (country) => {
+describe.each(['HU', 'CZ', 'BA', 'PL', 'RS', 'AT', 'ES', 'ME', 'CV', 'BR-AL'])('Obras culturais de %s', (country) => {
   const media = load(country).overview?.culturalMedia ?? [];
   const rated = media.flatMap((m) => (m.relevance ? [m.relevance] : []));
 
@@ -189,6 +189,59 @@ describe('Guia de Montenegro', () => {
       expect(checkOpeningForDate(pattern, '2027-05-12').status).not.toBe('closed');
     }
     expect(timeZoneOf({ countryCode: 'ME', lng: 18.77 })).toBe('Europe/Podgorica');
+  });
+});
+
+describe('Guia de Cabo Verde', () => {
+  const guide = load('CV');
+  const regions = [
+    'santiago',
+    'santo-antao',
+    'sao-vicente',
+    'sao-nicolau',
+    'sal',
+    'boa-vista',
+    'maio',
+    'fogo',
+    'brava',
+  ];
+  const raw = regions.flatMap(
+    (region) =>
+      (
+        JSON.parse(
+          readFileSync(
+            fileURLToPath(
+              new URL(`../../../data/countries/CV/regions/${region}.json`, import.meta.url),
+            ),
+            'utf8',
+          ),
+        ) as { places: { slug: string; sources?: string[]; verification?: string }[] }
+      ).places,
+  );
+
+  it('tem lugares nas 9 ilhas, sem repetir', () => {
+    expect(guide.overview!.regions.map((r) => r.id)).toEqual(regions);
+    expect(new Set(guide.places.map((p) => p.regionId))).toEqual(new Set(regions));
+    expect(new Set(guide.places.map((p) => p.slug)).size).toBe(guide.places.length);
+  });
+
+  it('tem fonte e selo em todos os lugares e nenhum parêntese em horário', () => {
+    expect(raw).toHaveLength(guide.places.length);
+    for (const p of raw) {
+      expect(p.sources?.length, p.slug).toBeGreaterThan(0);
+      expect(['conferido', 'com_fonte'], p.slug).toContain(p.verification);
+    }
+    for (const p of guide.places) expect(p.logistics!.openingPattern).not.toMatch(/[()]/);
+  });
+
+  it('não sugere fora da época o que é de temporada', () => {
+    for (const p of guide.places) {
+      const pattern = p.logistics!.openingPattern;
+      if (!pattern.includes('fechado') || !/^(Fevereiro|Abril|Maio|Junho|Setembro|Novembro),/.test(pattern))
+        continue;
+      expect(checkOpeningForDate(pattern, '2027-03-10').status, p.slug).toBe('closed');
+    }
+    expect(timeZoneOf({ countryCode: 'CV', lng: -23.5 })).toBe('Atlantic/Cape_Verde');
   });
 });
 

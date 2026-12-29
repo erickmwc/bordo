@@ -33,6 +33,7 @@ const CONTINENT_BY_COUNTRY = {
   FR: 'Europa',
   GR: 'Europa',
   ME: 'Europa',
+  CV: 'África',
   AL: 'Europa',
   SK: 'Europa',
   JP: 'Ásia',
