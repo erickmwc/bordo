@@ -153,8 +153,19 @@ const daOverture = (registro) => ({
   sinais: { confianca: registro.confianca ?? 0 },
 });
 
+/** Sem posição não dá para saber: `false`. */
+function foraDoPais(ponto, { pais, area, contorno, paises = [] }) {
+  if (!Number.isFinite(ponto.lat)) return false;
+  const longe = distanciaDoContornoM(ponto, contorno);
+  return (
+    !dentroDaArea(ponto, area) ||
+    (longe !== null && longe > FOLGA_DO_CONTORNO_M) ||
+    (paises.length > 0 && !paises.includes(pais.slice(0, 2)))
+  );
+}
+
 /** Consulta as quatro bases. A que falhar entra em `falhas` e não derruba as outras. */
-async function consultarBases({ pais, area, cache, refazer }) {
+async function consultarBases({ pais, area, contorno, cache, refazer }) {
   const falhas = new Map();
   const idiomas = idiomasDoPais(pais);
   const tentar = async (nome, buscar, vazio, extra) => {
@@ -209,7 +220,10 @@ async function consultarBases({ pais, area, cache, refazer }) {
         idiomas,
         raizes: RAIZES,
         extras,
-        interessa: (item) => [null, 'fechado ou extinto'].includes(classificarItem(item).descarte),
+        noPais: (ponto) => !foraDoPais(ponto, { pais, area, contorno }),
+        interessa: (item) =>
+          [null, 'fechado ou extinto'].includes(classificarItem(item).descarte) &&
+          !foraDoPais(item, { pais, area, contorno, paises: item.paises }),
       }),
     [],
     RAIZES,
@@ -222,24 +236,15 @@ function prepararRegistros(
   { overture, artigos, paginas, fichas, itens },
   { pais, area, contorno },
 ) {
-  const codigo = pais.slice(0, 2);
   const itemPorId = new Map(itens.map((i) => [i.id, i]));
   const classePorItem = new Map(itens.map((i) => [i.id, classificarItem(i)]));
   const registros = [];
   const descartados = [];
   const guardar = (registro, { classe, descarte }, paises = []) => {
     let motivo = descarte;
+    // O de outro país nem teve o nome pedido: este motivo vem antes de "sem nome"
+    if (!motivo && foraDoPais(registro, { pais, area, contorno, paises })) motivo = 'fora do país';
     if (!motivo && registro.nomes.length === 0) motivo = 'sem nome';
-    if (!motivo && Number.isFinite(registro.lat)) {
-      const longe = distanciaDoContornoM(registro, contorno);
-      if (
-        !dentroDaArea(registro, area) ||
-        (longe !== null && longe > FOLGA_DO_CONTORNO_M) ||
-        (paises.length > 0 && !paises.includes(codigo))
-      ) {
-        motivo = 'fora do país';
-      }
-    }
     if (motivo) descartados.push({ motivo, registros: [{ ...registro, classe }] });
     else registros.push({ ...registro, classe });
   };
@@ -317,7 +322,13 @@ async function main(argv) {
   const area = areaDoGuia(pais, informada);
   const contorno = contornoDoPais(pais);
 
-  const bases = await consultarBases({ pais, area, cache, refazer: opcoes.refazer });
+  const bases = await consultarBases({
+    pais,
+    area,
+    contorno,
+    cache,
+    refazer: opcoes.refazer,
+  });
   const { registros, descartados } = prepararRegistros(bases, { pais, area, contorno });
   const peso = criarPesos(registros.map((r) => r.nomes.map(nomeComum)));
   const lista = montarLista(registros, { pais, idiomas: bases.idiomas, peso, minimo });

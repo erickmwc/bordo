@@ -5,7 +5,7 @@ import { IdiomaIndisponivel, USER_AGENT } from './wikipedia.mjs';
 const SERVICO = 'https://query.wikidata.org/sparql';
 const PAUSA_MS = 500;
 const TENTATIVAS = 5;
-const ITENS_POR_PEDIDO = 300;
+const ITENS_POR_PEDIDO = 1000;
 const TIPOS_POR_PEDIDO = 40;
 /** Área com mais itens que isto é dividida em quatro */
 const ITENS_POR_AREA = 20_000;
@@ -175,10 +175,11 @@ async function lerRaizes(tipos, raizes) {
 
 /**
  * `extras`: itens citados pela Wikipédia ou pelo Wikivoyage que não têm posição na Wikidata.
- * `interessa(item)` decide, só pelo tipo, para quais vale pedir nomes e artigos.
+ * `noPais(ponto)` tira de saída os vizinhos que o retângulo pega: em Montenegro são a maior parte.
+ * `interessa(item)` decide, pelo tipo e pelo país, para quais vale pedir nomes e artigos.
  */
-export async function lugaresDaWikidata({ area, idiomas, raizes, extras = [], interessa }) {
-  const itens = await itensNaArea(area);
+export async function lugaresDaWikidata({ area, idiomas, raizes, extras = [], noPais, interessa }) {
+  const itens = new Map([...(await itensNaArea(area))].filter(([, item]) => noPais(item)));
   for (const id of extras) if (!itens.has(id)) itens.set(id, { id });
   await lerTipos(itens);
   const tipos = [...new Set([...itens.values()].flatMap((i) => i.tipos ?? []))];
