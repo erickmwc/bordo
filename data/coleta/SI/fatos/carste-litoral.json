@@ -4104,9 +4104,49 @@
           "estado": "nao_encontrado"
         }
       },
-      "editorial": {},
+      "editorial": {
+        "historia": [
+          {
+            "texto": "O registro mais antigo é de 5 de julho de 1186, com o nome de Pedina.",
+            "trecho": "Prvi ohranjeni zapis o kraju je iz 5. julija 1186",
+            "url": "https://sl.wikipedia.org/wiki/Padna"
+          }
+        ],
+        "oQueSeVe": [
+          {
+            "texto": "Aldeia compacta sobre uma crista que desce para os vales.",
+            "trecho": "Slikovita gručasta, tesno pozidana vas",
+            "url": "https://sl.wikipedia.org/wiki/Padna"
+          },
+          {
+            "texto": "Igreja de São Brás no centro.",
+            "trecho": "V središču vasi stoji cerkev sv. Blaža",
+            "url": "https://sl.wikipedia.org/wiki/Padna"
+          },
+          {
+            "texto": "Galeria com gravuras de Božidar Jakac, expostas de vez em quando.",
+            "trecho": "V galeriji so občasno na ogled nekatere grafike Božidarja Jakca.",
+            "url": "https://sl.wikipedia.org/wiki/Padna"
+          }
+        ],
+        "porQueImporta": [
+          {
+            "texto": "Tem oliveiras com mais de 300 anos e faz parte do Caminho do Azeite da Ístria eslovena.",
+            "trecho": "Raziskave so pokazale, da so drevesa stara več kot 300 let",
+            "url": "https://sl.wikipedia.org/wiki/Padna"
+          }
+        ],
+        "paraQuem": [
+          {
+            "texto": "Para quem gosta de mirantes: a vista se abre em todas as direções.",
+            "trecho": "Padna je že od nekdaj znana kot zelo dobra razgledna točka",
+            "url": "https://sl.wikipedia.org/wiki/Padna"
+          }
+        ]
+      },
       "observacoes": [
-        "Nenhuma das páginas sustenta nada sobre Padna: a da Wikipedia (https://sl.wikipedia.org/wiki/Padna) não abriu e a de campo do portoroz.si não cita a aldeia."
+        "A página portoroz.si não cita Padna; fala do interior de Piran em geral.",
+        "Festa de São Brás em 3 de fevereiro (https://sl.wikipedia.org/wiki/Padna)."
       ]
     },
     {
@@ -5345,11 +5385,7 @@
       "slug": "hrastovlje-santissima-trindade",
       "campos": {
         "funcionando": {
-          "estado": "encontrado",
-          "valor": "sim",
-          "trecho": "Every day from 9 a.m. to 5 p.m. by prior arrangement.",
-          "url": "https://visitkoper.si/en/sight/historic-sights-church-of-the-holy-trinity/",
-          "consultadoEm": "2026-12-28"
+          "estado": "nao_encontrado"
         },
         "horario": {
           "estado": "encontrado",
@@ -5366,7 +5402,11 @@
           "consultadoEm": "2026-12-28"
         },
         "endereco": {
-          "estado": "nao_encontrado"
+          "estado": "encontrado",
+          "valor": "Hrastovlje 19a, 6275 Črni Kal",
+          "trecho": "Address: Hrastovlje 19a, 6275 Črni Kal",
+          "url": "https://visitkoper.si/en/sight/historic-sights-church-of-the-holy-trinity/",
+          "consultadoEm": "2026-12-28"
         },
         "reserva": {
           "estado": "encontrado",
@@ -5382,39 +5422,40 @@
       "editorial": {
         "historia": [
           {
-            "texto": "Igreja gótica do século 15, com afrescos de João de Kastav concluídos em 1490.",
-            "trecho": "distinguished by its frescoes, which were completed in 1490",
-            "url": "https://visitkoper.si/en/sight/historic-sights-church-of-the-holy-trinity/"
+            "texto": "João de Kastav terminou os afrescos góticos em 13 de julho de 1490.",
+            "trecho": "Johannes de Castua, who finished his work on 13 July 1490",
+            "url": "https://en.wikipedia.org/wiki/Holy_Trinity_Church_(Hrastovlje)"
           },
           {
-            "texto": "O muro com torres é do século 16, contra as invasões turcas.",
-            "trecho": "built in the 16th century to defend against Turkish invasions",
+            "texto": "A muralha em volta foi usada no século XVI contra invasões turcas.",
+            "trecho": "The church is surrounded by 16th-century walls, which were used to defend against Turkish invasions.",
             "url": "https://visitkoper.si/en/sight/historic-sights-church-of-the-holy-trinity/"
           }
         ],
         "oQueSeVe": [
           {
-            "texto": "A Dança da Morte, com pessoas de todas as classes marchando ao lado de esqueletos.",
+            "texto": "A Dança da Morte, com pessoas de todas as classes sociais caminhando ao lado de esqueletos.",
             "trecho": "depicting a procession of individuals from diverse social classes marching towards death alongside skeletons",
             "url": "https://visitkoper.si/en/sight/historic-sights-church-of-the-holy-trinity/"
           },
           {
-            "texto": "O muro alto de pedra com duas torres de defesa.",
+            "texto": "Muralha alta de pedra com duas torres de defesa.",
             "trecho": "surrounded by a high stone wall with two defensive towers",
             "url": "https://visitkoper.si/en/sight/historic-sights-church-of-the-holy-trinity/"
           }
         ],
         "porQueImporta": [
           {
-            "texto": "Marco cultural precioso da Ístria eslovena, famoso pelos afrescos medievais.",
+            "texto": "É um marco cultural da Ístria eslovena, conhecido pelos extensos afrescos medievais.",
             "trecho": "a precious cultural landmark in Slovenian Istria",
             "url": "https://visitkoper.si/en/sight/historic-sights-church-of-the-holy-trinity/"
           }
         ]
       },
       "observacoes": [
-        "Visita combinada: contato Rozana Rihter, +386 (0)31 432 231. O endereço Hrastovlje 19a aparece junto do contato e pode ser o da pessoa responsável, não o da igreja; não usei.",
-        "A Wikipédia em inglês não abriu."
+        "Telefone para marcar a visita: +386 31 432 231 (https://visitkoper.si/en/sight/historic-sights-church-of-the-holy-trinity/).",
+        "Descoberta dos afrescos: 1949 na Wikipedia e interior restaurado em 1951 na página de Koper.",
+        "A origem da igreja é disputada: século XII ou XV (Wikipedia)."
       ]
     },
     {
