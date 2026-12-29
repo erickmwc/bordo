@@ -263,6 +263,53 @@
       "decisao": "Planina Razor",
       "motivo": "Não há prova de que se faça ou venda queijo Tolminc ali.",
       "url": null
+    },
+    {
+      "slug": "postojna-storja",
+      "campo": "endereco",
+      "decisao": "Ulica 1. maja 2, 6230 Postojna",
+      "motivo": "Vale o site do próprio bistrô.",
+      "url": "https://bistrostorja.si",
+      "trecho": "Ulica 1. maja 2 6230 Postojna"
+    },
+    {
+      "slug": "postojna-storja",
+      "campo": "horario",
+      "decisao": null,
+      "motivo": "Site da casa, Guia Michelin e outras listas discordam no jantar e no sábado.",
+      "url": "https://guide.michelin.com/si/en/inner-carniola/postojna_2574384/restaurant/bistro-storja",
+      "aviso": "Certo mesmo, só o almoço dos dias úteis, das 11h às 14h30. Para o jantar, ligue antes."
+    },
+    {
+      "slug": "dimnice-gruta",
+      "campo": "precoAdulto",
+      "decisao": "15",
+      "motivo": "O valor do ministério é a média por visitante, com grupos e crianças, e não o preço do adulto.",
+      "url": "https://showcaves.com/english/si/showcaves/Dimnice.html",
+      "trecho": "Adult EUR 15.",
+      "aviso": "Preço de 2026."
+    },
+    {
+      "slug": "izola-museu-izolana",
+      "campo": "horario",
+      "decisao": null,
+      "motivo": "O museu anuncia os dias de cada mês, e o horário fixo do turismo não bate com eles.",
+      "url": "https://www.portoroz.si/en/what-to-do/experiences-and-excursions/item/61292-visit-izolana-house-of-the-sea/",
+      "aviso": "Veja no site do museu os dias abertos do mês."
+    },
+    {
+      "slug": "divaca-malovec",
+      "campo": "guia",
+      "decisao": "sai",
+      "motivo": "O site do próprio hotel diz que o restaurante só atende por encomenda, para grupos fechados. Não serve ao viajante comum; o Etna, também em Divača, cobre a área.",
+      "url": null
+    },
+    {
+      "slug": "istria-azeite",
+      "campo": "guia",
+      "decisao": "sai",
+      "motivo": "Não é um lugar que se possa visitar com os dados que temos: a prova é de uma fazenda (Olea d’Istria) sem endereço, contato ou horário, e a posição no mapa é de outro produtor (Ronkaldo). A degustação de azeite já aparece na Domačija Butul.",
+      "url": null
     }
   ]
 }
