@@ -1,4 +1,4 @@
-/** Peças usadas pelos três comandos de coleta (`coleta:identidade`, `coleta:baixar`, `coleta:conferir`). */
+/** Peças usadas pelos comandos de coleta (`coleta:descobrir`, `coleta:baixar`, `coleta:conferir`...). */
 import { spawnSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -64,21 +64,29 @@ export function gravarJson(arquivo, dados) {
   fs.renameSync(`${arquivo}.novo`, arquivo);
 }
 
-export function lerCandidatos({ pais, pasta }) {
-  const arquivo = path.join(pasta, 'candidatos.json');
+/** A lista escolhida; antes de ela existir, a que `coleta:descobrir` montou. */
+export function lerLista({ pais, pasta }) {
+  const nome = ['candidatos.json', 'descobertos.json'].find((n) =>
+    fs.existsSync(path.join(pasta, n)),
+  );
+  return lerCandidatos({ pais, pasta, nome });
+}
+
+export function lerCandidatos({ pais, pasta, nome = 'candidatos.json' }) {
+  const arquivo = path.join(pasta, nome);
   const dados = lerJson(arquivo);
   if (dados.pais !== pais) {
-    throw new ErroDeUso(`candidatos.json é do país "${dados.pais}", não "${pais}"`);
+    throw new ErroDeUso(`${nome} é do país "${dados.pais}", não "${pais}"`);
   }
-  if (!Array.isArray(dados.lugares)) throw new ErroDeUso('candidatos.json está sem "lugares"');
+  if (!Array.isArray(dados.lugares)) throw new ErroDeUso(`${nome} está sem "lugares"`);
   const vistos = new Set();
   for (const lugar of dados.lugares) {
     // O slug vira nome de pasta: nada de barra nem de ".."
     if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(lugar.slug ?? '')) {
-      throw new ErroDeUso(`candidatos.json: slug inválido "${lugar.slug}"`);
+      throw new ErroDeUso(`${nome}: slug inválido "${lugar.slug}"`);
     }
     if (vistos.has(lugar.slug)) {
-      throw new ErroDeUso(`candidatos.json: slug repetido "${lugar.slug}"`);
+      throw new ErroDeUso(`${nome}: slug repetido "${lugar.slug}"`);
     }
     vistos.add(lugar.slug);
   }

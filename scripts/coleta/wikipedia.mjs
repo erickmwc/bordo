@@ -1,13 +1,26 @@
-/** Posição e título exato de artigos da Wikipédia, com poucos pedidos e pausas entre eles. */
-import { detalharErro, pausa, redeBloqueou } from './comum.mjs';
+/**
+ * Pedidos à Wikipédia e ao Wikivoyage, poucos e com pausas entre eles: posição e título exato dos
+ * artigos, e as páginas que ficam dentro de uma área.
+ */
+import { dentroDaArea } from './area.mjs';
+import { detalharErro, distanciaM, pausa, redeBloqueou } from './comum.mjs';
 
 /** A Wikimedia exige um contato: https://foundation.wikimedia.org/wiki/Policy:Wikimedia_Foundation_User-Agent_Policy */
-const USER_AGENT = 'BordoTravelApp/1.0 (https://github.com/erickmwc/bordo; offline-travel-guide)';
+export const USER_AGENT =
+  'BordoTravelApp/1.0 (https://github.com/erickmwc/bordo; offline-travel-guide)';
 const PAUSA_MS = 1000;
 const TITULOS_POR_PEDIDO = 50;
 const TENTATIVAS = 6;
 
-/** Idiomas locais de cada país; inglês e português entram sempre. */
+/** Páginas por pedido na busca por área; o site só entrega até a 10.000ª */
+const PAGINAS_POR_PEDIDO = 500;
+const TEXTOS_POR_PEDIDO = 50;
+const LIMITE_DA_BUSCA = 9000;
+
+/**
+ * Idiomas locais de cada país; inglês e português entram sempre. País fora da lista usa o idioma
+ * principal que o próprio Node conhece.
+ */
 const IDIOMAS_LOCAIS = {
   ME: ['sr', 'sh'],
   RS: ['sr', 'sh'],
@@ -44,13 +57,15 @@ const IDIOMAS_LOCAIS = {
   MX: ['es'],
 };
 
+const idiomaPrincipal = (pais) => new Intl.Locale(`und-${pais.slice(0, 2)}`).maximize().language;
+
 export const idiomasDoPais = (pais) => [
-  ...new Set(['en', ...(IDIOMAS_LOCAIS[pais.slice(0, 2)] ?? []), 'pt']),
+  ...new Set(['en', ...(IDIOMAS_LOCAIS[pais.slice(0, 2)] ?? [idiomaPrincipal(pais)]), 'pt']),
 ];
 
 export class IdiomaIndisponivel extends Error {}
 
-async function consultar(idioma, parametros) {
+async function consultar(idioma, parametros, projeto = 'wikipedia') {
   const corpo = new URLSearchParams({
     action: 'query',
     format: 'json',
@@ -62,7 +77,7 @@ async function consultar(idioma, parametros) {
     await pausa(PAUSA_MS);
     let resposta;
     try {
-      resposta = await fetch(`https://${idioma}.wikipedia.org/w/api.php`, {
+      resposta = await fetch(`https://${idioma}.${projeto}.org/w/api.php`, {
         method: 'POST',
         headers: { 'User-Agent': USER_AGENT },
         body: corpo,
@@ -150,4 +165,73 @@ export async function pesquisar(idioma, texto) {
     srprop: '',
   });
   return (dados.query?.search ?? []).map((r) => r.title);
+}
+
+const quatroPartes = ({ south, west, north, east }) => {
+  const lat = (south + north) / 2;
+  const lng = (west + east) / 2;
+  return [
+    { south, west, north: lat, east: lng },
+    { south, west: lng, north: lat, east },
+    { south: lat, west, north, east: lng },
+    { south: lat, west: lng, north, east },
+  ];
+};
+
+/**
+ * Páginas com posição dentro da área. Com `comTexto`, traz também o texto de cada uma. Área com
+ * páginas demais é dividida em quatro.
+ */
+export async function paginasNaArea(
+  idioma,
+  area,
+  { projeto = 'wikipedia', comTexto = false } = {},
+) {
+  const centro = { lat: (area.south + area.north) / 2, lng: (area.west + area.east) / 2 };
+  const raioKm = Math.ceil(
+    Math.max(
+      distanciaM(centro, { lat: area.south, lng: area.west }),
+      distanciaM(centro, { lat: area.north, lng: area.east }),
+    ) / 1000,
+  );
+  const paginas = new Map();
+  let continuar = {};
+  do {
+    const dados = await consultar(
+      idioma,
+      {
+        generator: 'search',
+        gsrsearch: `nearcoord:${raioKm}km,${centro.lat.toFixed(5)},${centro.lng.toFixed(5)}`,
+        gsrnamespace: '0',
+        gsrlimit: String(comTexto ? TEXTOS_POR_PEDIDO : PAGINAS_POR_PEDIDO),
+        gsrinfo: 'totalhits',
+        prop: `coordinates|pageprops${comTexto ? '|revisions' : ''}`,
+        ppprop: 'disambiguation|wikibase_item',
+        colimit: 'max',
+        ...(comTexto ? { rvprop: 'content', rvslots: 'main' } : {}),
+        ...continuar,
+      },
+      projeto,
+    );
+    if ((dados.query?.searchinfo?.totalhits ?? 0) > LIMITE_DA_BUSCA) {
+      const partes = [];
+      for (const parte of quatroPartes(area)) {
+        partes.push(...(await paginasNaArea(idioma, parte, { projeto, comTexto })));
+      }
+      return [...new Map(partes.map((p) => [p.titulo, p])).values()];
+    }
+    for (const pagina of dados.query?.pages ?? []) {
+      const lida = paginas.get(pagina.title) ?? { idioma, titulo: pagina.title };
+      if (pagina.pageprops?.disambiguation !== undefined) lida.desambiguacao = true;
+      lida.wikidata ??= pagina.pageprops?.wikibase_item;
+      const posicao = pagina.coordinates?.[0];
+      if (posicao) lida.posicao = { lat: posicao.lat, lng: posicao.lon };
+      lida.texto ??= pagina.revisions?.[0]?.slots?.main?.content;
+      paginas.set(pagina.title, lida);
+    }
+    continuar = dados.continue;
+  } while (continuar);
+  return [...paginas.values()].filter(
+    (p) => !p.desambiguacao && p.posicao && dentroDaArea(p.posicao, area),
+  );
 }

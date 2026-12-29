@@ -146,9 +146,31 @@ function lerTrecho(original) {
   return { horas, precos, inteiros };
 }
 
+/** "20 mil", "20 thousand" → "20000"; "1,2 milhão", "1.2 million" → "1200000" */
+function escreverMilhares(texto) {
+  return String(texto).replace(
+    /(?<![\d.,])(\d{1,3}(?:[.,]\d{1,2})?)\s(mil(?:le|a)?|thousand|tausend|milh(?:ão|ões|oes)|millions?|millones|millón|milion[ei]|Millionen)(?![\p{L}\p{N}])/giu,
+    (_, numero, escala) => {
+      const fator = /^(?:mil|mille|mila|thousand|tausend)$/i.test(escala) ? 1000 : 1_000_000;
+      return String(Math.round(Number(numero.replace(',', '.')) * fator));
+    },
+  );
+}
+
 /** Números de `valor` que não aparecem em `trecho`, como foram escritos. */
-export function numerosAusentes(campo, valor, trecho) {
+export function numerosAusentes(campo, valorOriginal, trechoOriginal) {
+  const corrido = campo === 'editorial';
+  const valor = corrido ? escreverMilhares(valorOriginal) : valorOriginal;
+  const trecho = corrido ? escreverMilhares(trechoOriginal) : trechoOriginal;
   const lido = lerTrecho(trecho);
+  if (corrido) {
+    // Texto corrido: "seven cannons" prova "7 canhões", e "1888/1890" são dois anos
+    for (const palavra of palavras(trecho)) {
+      const n =
+        POR_EXTENSO.get(palavra) ?? (/^(?:1\d{3}|20\d{2})$/.test(palavra) ? Number(palavra) : null);
+      if (n !== null) lido.inteiros.add(n);
+    }
+  }
   const ausentes = [];
   const exigir = (escrito, existe) => {
     if (!existe) ausentes.push(escrito.trim());
@@ -193,4 +215,160 @@ export function numerosAusentes(campo, valor, trecho) {
     exigir(escrito, existe);
   }
   return [...new Set(ausentes)];
+}
+
+/** Meses em português, inglês, espanhol, francês, italiano, alemão e sérvio, sem acento. */
+const MESES = [
+  'janeiro january jan enero janvier gennaio januar',
+  'fevereiro february feb fev febrero fevrier febbraio februar',
+  'marco march mar marzo mars marz mart',
+  'abril april apr abr avril aprile',
+  'maio may mayo mai maggio maj',
+  'junho june jun junio juin giugno juni',
+  'julho july jul julio juillet luglio juli',
+  'agosto august aug ago aout avgust',
+  'setembro september sep sept set septiembre septembre settembre septembar',
+  'outubro october oct out octubre octobre ottobre oktober oktobar',
+  'novembro november nov noviembre novembre novembar',
+  'dezembro december dec dez diciembre decembre dicembre dezember decembar',
+].map((linha) => new Set(linha.split(' ')));
+
+/** Números por extenso, do 2 ao 12 e as dezenas. "Um" fica fora: quase sempre é artigo. */
+const POR_EXTENSO = new Map(
+  [
+    [2, 'dois duas two deux dos due zwei dva dvije'],
+    [3, 'tres three trois tre drei tri'],
+    [4, 'quatro four quatre cuatro quattro vier cetiri'],
+    [5, 'cinco five cinq cinque funf pet'],
+    [6, 'seis six sei sechs sest'],
+    [7, 'sete seven sept siete sette sieben sedam'],
+    [8, 'oito eight huit ocho otto acht osam'],
+    [9, 'nove nine neuf nueve neun devet'],
+    [10, 'dez ten dix diez dieci zehn deset'],
+    [11, 'onze eleven once undici elf'],
+    [12, 'doze twelve douze doce dodici zwolf'],
+    [15, 'quinze fifteen quince quindici funfzehn'],
+    [20, 'vinte twenty vingt veinte venti zwanzig'],
+    [30, 'trinta thirty trente treinta trenta dreissig'],
+    [40, 'quarenta forty quarante cuarenta quaranta vierzig'],
+    [50, 'cinquenta fifty cinquante cincuenta funfzig'],
+    [60, 'sessenta sixty soixante sesenta sessanta sechzig'],
+    [100, 'cem hundred cent cien cento hundert'],
+    [1000, 'mil thousand mille tausend'],
+  ].flatMap(([n, nomes]) => nomes.split(' ').map((nome) => [nome, n])),
+);
+const EXTENSO_PT = new Map(
+  (
+    'dois:2 duas:2 tres:3 quatro:4 cinco:5 seis:6 sete:7 oito:8 nove:9 dez:10 onze:11 doze:12 quinze:15 ' +
+    'vinte:20 trinta:30 quarenta:40 cinquenta:50 sessenta:60 cem:100'
+  )
+    .split(' ')
+    .map((par) => par.split(':'))
+    .map(([nome, n]) => [nome, Number(n)]),
+);
+const ORDINAIS = [
+  'first premier erste primeiro',
+  'second deuxieme zweite segundo',
+  'third troisieme dritte terceiro',
+  'fourth quatrieme vierte quarto',
+  'fifth cinquieme funfte quinto',
+  'sixth sixieme sechste sexto',
+  'seventh septieme siebte setimo',
+  'eighth huitieme achte oitavo',
+  'ninth neuvieme neunte nono',
+  'tenth dixieme zehnte decimo',
+  'eleventh onzieme elfte',
+  'twelfth douzieme zwolfte',
+  'thirteenth treizieme dreizehnte',
+  'fourteenth quatorzieme vierzehnte',
+  'fifteenth quinzieme funfzehnte',
+  'sixteenth seizieme sechzehnte',
+  'seventeenth dix-septieme siebzehnte',
+  'eighteenth dix-huitieme achtzehnte',
+  'nineteenth dix-neuvieme neunzehnte',
+  'twentieth vingtieme zwanzigste',
+].map((linha) => linha.split(' '));
+
+function lerRomano(texto) {
+  if (!/^(?=[ivx])x{0,2}(?:ix|iv|v?i{0,3})$/.test(texto)) return null;
+  const valores = { i: 1, v: 5, x: 10 };
+  return [...texto].reduce((soma, letra, i) => {
+    const seguinte = valores[texto[i + 1]] ?? 0;
+    return soma + (valores[letra] < seguinte ? -valores[letra] : valores[letra]);
+  }, 0);
+}
+
+const palavras = (texto) => preparar(texto).match(/[\p{L}\p{N}]+/gu) ?? [];
+const semAcentoMinimo = (texto) => texto.normalize('NFKD').replace(/\p{M}/gu, '');
+const temPalavra = (texto, palavra) =>
+  new RegExp(`(?<![\\p{L}\\p{N}])${palavra}(?![\\p{L}\\p{N}])`, 'u').test(texto);
+
+/** "19th century", "XIXe siècle", "século XIX", "nineteenth-century", "19. Jahrhundert" */
+function temSeculo(trecho, seculo) {
+  const texto = preparar(trecho);
+  const NOME =
+    '(?:century|centuries|seculos?|secc?\\.?|siglos?|siecles?|secol[oi]|jahrhunderts?|vek|vijeka?)';
+  const forma = `(?:${seculo}(?:st|nd|rd|th|er|e|eme|o|\\.)?|${romano(seculo)}(?:e|eme|er|\\.)?|${ORDINAIS[seculo - 1].join('|')})`;
+  // Entre o número e a palavra pode haver outro século: "17th and 18th centuries"
+  const outros =
+    '(?:\\s?(?:,|-|and|e|et|y|und|a|to|to the|and the)\\s?(?:early |late |mid-?)?[\\divx]+(?:st|nd|rd|th|e|eme|\\.)?)?';
+  if (
+    new RegExp(`(?<![\\p{L}\\p{N}])${forma}${outros}[\\s-]?(?:\\w+\\s)?${NOME}`, 'u').test(texto) ||
+    new RegExp(
+      `${NOME}\\s(?:[ivx\\d]+\\s?(?:,|-|e|y|a|et)\\s?)?${forma}(?![\\p{L}\\p{N}])`,
+      'u',
+    ).test(texto)
+  ) {
+    return true;
+  }
+  // Um ano dentro do século também prova
+  return [...texto.matchAll(/(?<!\d)(\d{3,4})(?!\d)/g)].some(
+    ([, ano]) => Math.ceil(Number(ano) / 100) === seculo,
+  );
+}
+
+function romano(n) {
+  return (
+    'x'.repeat(Math.floor(n / 10)) +
+    ['', 'i', 'ii', 'iii', 'iv', 'v', 'vi', 'vii', 'viii', 'ix'][n % 10]
+  );
+}
+
+/**
+ * O que `numerosAusentes` não vê num texto corrido em português: séculos, meses e números por
+ * extenso (estes, só com `extenso`). Devolve os que não aparecem no trecho, em qualquer dos idiomas acima.
+ */
+export function datasAusentes(texto, trecho, { extenso = true } = {}) {
+  const doTexto = preparar(texto);
+  const doTrecho = preparar(trecho);
+  const lidas = palavras(trecho);
+  const numeros = new Set(
+    lidas.flatMap((p) => (/^\d+$/.test(p) ? [Number(p)] : (POR_EXTENSO.get(p) ?? []))),
+  );
+  const ausentes = [];
+
+  for (const [, lista] of doTexto.matchAll(
+    /\bseculos?\s((?:[ivx]+|\d{1,2})(?:(?:\s?(?:,|-|e|a|ao)\s?)(?:[ivx]+|\d{1,2})(?![\p{L}\p{N}]))*)/gu,
+  )) {
+    for (const escrito of lista.match(/[ivx]+|\d+/g)) {
+      const seculo = /^\d+$/.test(escrito) ? Number(escrito) : lerRomano(escrito);
+      if (seculo >= 1 && seculo <= 21 && !temSeculo(trecho, seculo)) {
+        ausentes.push(`século ${escrito.toUpperCase()}`);
+      }
+    }
+  }
+  MESES.forEach((nomes, i) => {
+    const [nome] = nomes;
+    // Em português o mês vem em minúscula; "Maio" pode ser a ilha
+    if (!temPalavra(semAcentoMinimo(texto), nome)) return;
+    const numerico = new RegExp(
+      `(?<!\\d)(?:\\d{1,2}[./-]0?${i + 1}[./-]\\d{2,4}|\\d{4}-0?${i + 1}-\\d{1,2})(?!\\d)`,
+    ).test(doTrecho);
+    if (!numerico && !lidas.some((p) => nomes.has(p))) ausentes.push(nome);
+  });
+  for (const palavra of new Set(extenso ? palavras(texto) : [])) {
+    const n = EXTENSO_PT.get(palavra);
+    if (n !== undefined && !numeros.has(n)) ausentes.push(palavra);
+  }
+  return ausentes;
 }

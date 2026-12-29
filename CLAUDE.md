@@ -58,9 +58,12 @@ pnpm --filter @bordo/web exec playwright test             # testes E2E (desktop 
 pnpm country:build <CC>                                   # compilar/enriquecer país (ex.: HU, CZ, BA, PL, RS, BR-AL) + atualiza countries-index.json; `--offline` não busca fotos
 pnpm maps:build --out offline-maps                         # recortar os mapas offline das cidades (precisa do go-pmtiles)
 pnpm countries:index                                      # regenerar apenas countries-index.json
+pnpm coleta:descobrir <CC> [--comparar] [--minimo 20]     # guia novo: lista inicial do zero (Overture, Wikidata, Wikipédia, Wikivoyage) em descobertos.json
+pnpm coleta:posicoes <CC>                                 # guia novo: posição confirmada, em dúvida ou reprovada, com o motivo
 pnpm coleta:identidade <CC>                               # guia novo: posição, artigo e site de cada candidato, em bases abertas
 pnpm coleta:baixar <CC> [--regiao <id>] [--lote piloto]   # guia novo: texto das páginas dos candidatos (cache/, fora do git)
-pnpm coleta:conferir <CC> [--arquivo <caminho>]           # guia novo: reprova dado sem prova na página baixada
+pnpm coleta:trechos <CC> [--regiao <id>]                  # guia novo: parágrafos úteis das páginas baixadas, até 1.500 letras por lugar (cache/, fora do git)
+pnpm coleta:conferir <CC> [--arquivo <caminho>]           # guia novo: reprova dado e item de `editorial` sem prova na página baixada
 pnpm coleta:fotos <CC> --pedir | --receber | --gravar     # guia novo: fotos candidatas pelo mini servidor
 ```
 

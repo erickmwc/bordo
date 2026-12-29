@@ -19,7 +19,11 @@ const COLUNAS = [
   'sources',
   'basic_category',
   'operating_status',
+  'confidence',
+  'taxonomy',
 ];
+/** Muda quando o recorte ganha campos: o cache antigo deixa de valer */
+const FORMATO = 2;
 
 async function pedir(url, headers = {}) {
   let motivo;
@@ -91,6 +95,9 @@ function resumir(linha) {
     pais: endereco?.country ?? null,
     categoria: linha.basic_category ?? null,
     situacao: linha.operating_status ?? null,
+    confianca: Number.isFinite(linha.confidence) ? Number(linha.confidence.toFixed(2)) : null,
+    ramos: linha.taxonomy?.hierarchy ?? [],
+    licenca: fonte?.license ?? null,
   };
 }
 
@@ -130,7 +137,11 @@ export async function lugaresDaOverture(area, cache) {
   const guardado = path.join(cache, '_overture.json');
   if (fs.existsSync(guardado)) {
     const anterior = lerJson(guardado);
-    if (anterior.versao === versao && JSON.stringify(anterior.area) === JSON.stringify(area)) {
+    if (
+      anterior.formato === FORMATO &&
+      anterior.versao === versao &&
+      JSON.stringify(anterior.area) === JSON.stringify(area)
+    ) {
       return anterior;
     }
   }
@@ -140,7 +151,7 @@ export async function lugaresDaOverture(area, cache) {
   );
   if (arquivos.length === 0) throw new Error(`a versão ${versao} da Overture está sem arquivos`);
   const lugares = (await Promise.all(arquivos.map((a) => lerArquivo(a, area)))).flat();
-  const recorte = { versao, area, lugares };
+  const recorte = { formato: FORMATO, versao, area, lugares };
   gravarJson(guardado, recorte);
   return recorte;
 }

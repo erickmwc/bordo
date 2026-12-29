@@ -4,7 +4,7 @@
  */
 import { checkOpeningForDate } from '../../packages/core/src/optimize/openingHours.ts';
 import { CAMPOS, semAcento } from './comum.mjs';
-import { numerosAusentes } from './numeros.mjs';
+import { datasAusentes, numerosAusentes } from './numeros.mjs';
 
 const TRECHO_MINIMO = 15;
 const VALIDADE_DIAS = 180;
@@ -66,6 +66,73 @@ function vazio(valor) {
   return valor === undefined || valor === null || String(valor).trim() === '';
 }
 
+/** O endereço é do lugar, a página foi baixada e o trecho está nela. */
+function problemasDaProva({ trecho, url }, { candidato, copias }) {
+  const problemas = [];
+  if (trecho.replace(/\s+/g, ' ').trim().length < TRECHO_MINIMO) {
+    problemas.push(`o trecho tem menos de ${TRECHO_MINIMO} caracteres: "${trecho.trim()}"`);
+  }
+  if (!(candidato.paginas ?? []).some((pagina) => pagina.url === url)) {
+    problemas.push(`o endereço não está nas páginas deste lugar: ${url}`);
+    return problemas;
+  }
+  const copia = copias.find((c) => c.url === url);
+  if (!copia) {
+    problemas.push(`a página não foi baixada (rode pnpm coleta:baixar): ${url}`);
+  } else if (!compactar(copia.texto).includes(compactar(trecho))) {
+    problemas.push(`o trecho não existe na página baixada: "${trecho.trim().slice(0, 80)}"`);
+  }
+  return problemas;
+}
+
+/** Itens de `editorial` que afirmam fatos e precisam de prova. */
+const EDITORIAL_COM_PROVA = ['historia', 'oQueSeVe', 'porQueImporta'];
+
+/** Motivos para reprovar um item de `editorial`; `oQueSeVe` pode ser uma lista de itens. */
+function problemasDoEditorial(chave, item, contexto) {
+  if (chave === 'combinaCom') {
+    const slugs = Array.isArray(item) ? item : [];
+    if (!Array.isArray(item)) return ['"combinaCom" precisa ser uma lista de slugs'];
+    return slugs
+      .filter((slug) => !contexto.slugs.has(slug))
+      .map((slug) => `slug desconhecido: ${slug}`);
+  }
+  if (chave === 'paraQuem' && typeof item === 'string') {
+    // É opinião de quem escreve, sem trecho: número ou mês ali seria um fato sem prova
+    return [
+      ...numerosAusentes('editorial', item, ''),
+      ...datasAusentes(item, '', { extenso: false }),
+    ].map((n) => `número ou data sem trecho que prove: ${n}`);
+  }
+  if (![...EDITORIAL_COM_PROVA, 'paraQuem'].includes(chave)) {
+    return ['este item não existe no formato'];
+  }
+  if (Array.isArray(item)) {
+    if (item.length === 0) return ['lista vazia; se não achou, retire o item'];
+    return item.flatMap((parte, i) =>
+      problemasDoEditorial(chave, Array.isArray(parte) ? null : parte, contexto).map(
+        (motivo) => `${i + 1}º: ${motivo}`,
+      ),
+    );
+  }
+  const faltam = ['texto', 'trecho', 'url'].filter((parte) => vazio(item?.[parte]));
+  if (faltam.length > 0) return [`falta preencher: ${faltam.join(', ')}`];
+  const texto = String(item.texto);
+  const trecho = String(item.trecho);
+  const problemas = problemasDaProva({ trecho, url: item.url }, contexto);
+  const ausentes = [
+    ...new Set([...numerosAusentes('editorial', texto, trecho), ...datasAusentes(texto, trecho)]),
+  ];
+  if (ausentes.length > 0) {
+    problemas.push(`número ou data do texto que não aparece no trecho: ${ausentes.join(', ')}`);
+  }
+  if (item.consultadoEm !== undefined) {
+    const problemaData = problemaDaData(item.consultadoEm, contexto.hoje);
+    if (problemaData) problemas.push(problemaData);
+  }
+  return problemas;
+}
+
 /** Motivos para reprovar um campo; lista vazia quando ele passa. */
 function problemasDoCampo(campo, fato, { candidato, copias, hoje }) {
   if (fato === undefined) return ['campo faltando'];
@@ -81,23 +148,9 @@ function problemasDoCampo(campo, fato, { candidato, copias, hoje }) {
   const faltam = ['valor', 'trecho', 'url', 'consultadoEm'].filter((chave) => vazio(fato[chave]));
   if (faltam.length > 0) return [`falta preencher: ${faltam.join(', ')}`];
 
-  const problemas = [];
   const valor = String(fato.valor);
   const trecho = String(fato.trecho);
-
-  if (trecho.replace(/\s+/g, ' ').trim().length < TRECHO_MINIMO) {
-    problemas.push(`o trecho tem menos de ${TRECHO_MINIMO} caracteres: "${trecho.trim()}"`);
-  }
-  if (!(candidato.paginas ?? []).some((pagina) => pagina.url === fato.url)) {
-    problemas.push(`o endereço não está nas páginas deste lugar: ${fato.url}`);
-  } else {
-    const copia = copias.find((c) => c.url === fato.url);
-    if (!copia) {
-      problemas.push(`a página não foi baixada (rode pnpm coleta:baixar): ${fato.url}`);
-    } else if (!compactar(copia.texto).includes(compactar(trecho))) {
-      problemas.push(`o trecho não existe na página baixada: "${trecho.trim().slice(0, 80)}"`);
-    }
-  }
+  const problemas = problemasDaProva({ trecho, url: fato.url }, { candidato, copias });
   const ausentes = numerosAusentes(campo, valor, trecho);
   if (ausentes.length > 0) {
     problemas.push(`número do valor que não aparece no trecho: ${ausentes.join(', ')}`);
@@ -121,6 +174,7 @@ export function conferir({ pais, candidatos, arquivos, copiasDe, hoje }) {
   const vistos = new Map();
   const reprovacoes = [];
   const totais = { lugares: 0, encontrados: 0, vazios: 0, reprovados: 0 };
+  const editorial = { itens: 0, reprovados: 0 };
 
   for (const { nome, dados } of arquivos) {
     const reprovar = (lugar, campo, motivo) =>
@@ -147,7 +201,7 @@ export function conferir({ pais, candidatos, arquivos, copiasDe, hoje }) {
       for (const campo of Object.keys(campos)) {
         if (!CAMPOS.includes(campo)) reprovar(slug, campo, 'este campo não existe no formato');
       }
-      const contexto = { candidato, copias: copiasDe(slug), hoje };
+      const contexto = { candidato, copias: copiasDe(slug), hoje, slugs: porSlug };
       for (const campo of CAMPOS) {
         const problemas = problemasDoCampo(campo, campos[campo], contexto);
         if (campos[campo]?.estado === 'encontrado') totais.encontrados++;
@@ -155,7 +209,13 @@ export function conferir({ pais, candidatos, arquivos, copiasDe, hoje }) {
         if (problemas.length > 0) totais.reprovados++;
         for (const motivo of problemas) reprovar(slug, campo, motivo);
       }
+      for (const [chave, item] of Object.entries(lugar.editorial ?? {})) {
+        const problemas = problemasDoEditorial(chave, item, contexto);
+        editorial.itens++;
+        if (problemas.length > 0) editorial.reprovados++;
+        for (const motivo of problemas) reprovar(slug, `editorial.${chave}`, motivo);
+      }
     }
   }
-  return { reprovacoes, totais };
+  return { reprovacoes, totais, editorial };
 }

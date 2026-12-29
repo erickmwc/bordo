@@ -4,7 +4,9 @@
  *
  * Uso: pnpm coleta:conferir <CC> [--arquivo <caminho>] [--pasta <pasta de ensaio>]
  *
- * Compara com as páginas baixadas por `pnpm coleta:baixar`. Sai com erro se houver reprovação.
+ * Confere os campos de cada lugar e os itens de `editorial`: o trecho tem de existir na página, e os
+ * números e datas do texto têm de estar no trecho. Compara com as páginas baixadas por
+ * `pnpm coleta:baixar`. Sai com erro se houver reprovação.
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -32,7 +34,7 @@ async function main(argv) {
         .map((nome) => path.join(pastaFatos, nome));
   if (caminhos.length === 0) throw new ErroDeUso(`Nenhum arquivo de fatos em ${pastaFatos}`);
 
-  const { reprovacoes, totais } = conferir({
+  const { reprovacoes, totais, editorial } = conferir({
     pais,
     candidatos: dados.lugares,
     arquivos: caminhos.map((caminho) => ({
@@ -51,6 +53,9 @@ async function main(argv) {
     `${totais.lugares} lugar(es): ${totais.encontrados} campo(s) encontrado(s), ` +
       `${totais.vazios} vazio(s), ${totais.reprovados} reprovado(s).`,
   );
+  if (editorial.itens > 0) {
+    console.log(`Editorial: ${editorial.itens} item(ns), ${editorial.reprovados} reprovado(s).`);
+  }
   console.log(reprovacoes.length > 0 ? 'Resultado: NÃO passou.' : 'Resultado: passou.');
   return reprovacoes.length > 0 ? 1 : 0;
 }

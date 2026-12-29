@@ -209,6 +209,82 @@ test('outros campos: milhar e número de rua', () => {
   );
 });
 
+/** Motivos de reprovação de um item de `editorial` do lugar "museu". */
+const PAGINA_DE_HISTORIA = `The fort was built in 1587 by King Philip, and rebuilt in the 19th century.
+It has seven cannons and a view over the valley. About 20,000 people visit it every May.`;
+function doEditorial(editorial) {
+  const { reprovacoes, editorial: totais } = conferir({
+    pais: 'ME',
+    candidatos: [
+      { slug: 'museu', paginas: [{ url: URL_OFICIAL }] },
+      { slug: 'igreja', paginas: [] },
+    ],
+    arquivos: [{ nome: 'a.json', dados: { pais: 'ME', lugares: [{ ...lugar(), editorial }] } }],
+    copiasDe: () => [{ url: URL_OFICIAL, texto: PAGINA_DE_HISTORIA }],
+    hoje: HOJE,
+  });
+  assert.equal(totais.itens, Object.keys(editorial).length);
+  assert.equal(totais.reprovados > 0, reprovacoes.length > 0);
+  return reprovacoes.map((r) => `${r.campo}: ${r.motivo}`);
+}
+const historia = (texto, trecho) => doEditorial({ historia: { texto, trecho, url: URL_OFICIAL } });
+const CONSTRUIDO = 'The fort was built in 1587 by King Philip, and rebuilt in the 19th century.';
+
+test('editorial: o trecho precisa existir na página baixada deste lugar', () => {
+  assert.deepEqual(historia('Erguido em 1587 e refeito no século XIX.', CONSTRUIDO), []);
+  assert.match(
+    historia('Um forte antigo.', 'The fort was built by the Romans.')[0],
+    /^editorial\.historia: o trecho não existe na página baixada/,
+  );
+  const deOutra = { texto: 'Um forte.', trecho: CONSTRUIDO, url: 'https://outra.exemplo/' };
+  assert.match(doEditorial({ historia: deOutra })[0], /não está nas páginas deste lugar/);
+  assert.match(
+    doEditorial({ historia: { texto: 'Um forte.' } })[0],
+    /falta preencher: trecho, url/,
+  );
+});
+
+test('editorial: número, ano, século, mês e número por extenso precisam estar no trecho', () => {
+  assert.match(historia('Erguido em 1578.', CONSTRUIDO)[0], /não aparece no trecho: 1578/);
+  assert.match(historia('Refeito no século XVIII.', CONSTRUIDO)[0], /século XVIII/);
+  // O ano de 1587 prova o século XVI
+  assert.deepEqual(historia('Forte do século XVI.', CONSTRUIDO), []);
+
+  const numeros =
+    'It has seven cannons and a view over the valley. About 20,000 people visit it every May.';
+  assert.deepEqual(historia('Tem 7 canhões e recebe 20 mil pessoas em maio.', numeros), []);
+  assert.deepEqual(historia('Tem sete canhões.', numeros), []);
+  assert.match(historia('Tem oito canhões.', numeros)[0], /oito/);
+  assert.match(historia('Recebe 30 mil pessoas.', numeros)[0], /30000/);
+  assert.match(historia('A festa é em junho.', numeros)[0], /junho/);
+  // Aqui "Maio" é a ilha, e não o mês
+  assert.deepEqual(historia('O forte da ilha do Maio.', CONSTRUIDO), []);
+});
+
+test('editorial: lista, "para quem", "combina com" e item desconhecido', () => {
+  const bom = {
+    texto: 'Sete canhões.',
+    trecho: 'It has seven cannons and a view',
+    url: URL_OFICIAL,
+  };
+  assert.deepEqual(
+    doEditorial({
+      oQueSeVe: [bom, bom],
+      paraQuem: 'Quem gosta de história e vista.',
+      combinaCom: ['igreja'],
+    }),
+    [],
+  );
+  assert.match(
+    doEditorial({ oQueSeVe: [bom, { ...bom, texto: 'Nove canhões.' }] })[0],
+    /^editorial\.oQueSeVe: 2º: .*nove/,
+  );
+  assert.match(doEditorial({ oQueSeVe: [] })[0], /lista vazia/);
+  assert.match(doEditorial({ paraQuem: 'Quem tem 2 horas.' })[0], /sem trecho que prove: 2/);
+  assert.match(doEditorial({ combinaCom: ['farol'] })[0], /slug desconhecido: farol/);
+  assert.match(doEditorial({ dica: bom })[0], /não existe no formato/);
+});
+
 test('comando: mostra lugar, campo e motivo, e sai com erro só quando reprova', (t) => {
   const pasta = fs.mkdtempSync(path.join(os.tmpdir(), 'coleta-'));
   t.after(() => fs.rmSync(pasta, { recursive: true, force: true }));
@@ -244,4 +320,14 @@ test('comando: mostra lugar, campo e motivo, e sai com erro só quando reprova',
   const ruim = rodar('--arquivo', path.join(pasta, 'outro.json'));
   assert.equal(ruim.status, 1);
   assert.match(ruim.stdout, /museu \| horario \| .*7h/);
+
+  const comEditorial = JSON.parse(fatos(HORARIO_BOM.valor));
+  comEditorial.lugares[0].editorial = {
+    historia: { texto: 'Aberto em 1920.', trecho: 'Muzej Primjer Radno vrijeme', url: URL_OFICIAL },
+  };
+  gravar('editorial.json', JSON.stringify(comEditorial));
+  const semProva = rodar('--arquivo', path.join(pasta, 'editorial.json'));
+  assert.equal(semProva.status, 1);
+  assert.match(semProva.stdout, /museu \| editorial\.historia \| .*1920/);
+  assert.match(semProva.stdout, /Editorial: 1 item\(ns\), 1 reprovado/);
 });

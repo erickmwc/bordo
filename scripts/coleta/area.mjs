@@ -1,7 +1,9 @@
-/** Retângulo que cobre o país, tirado dos contornos do `world-atlas` que o app já usa. */
+/** Retângulo e contorno do país, tirados dos contornos do `world-atlas` que o app já usa. */
 import { createRequire } from 'node:module';
 import path from 'node:path';
 import { ErroDeUso, ROOT, lerJson, semAcento } from './comum.mjs';
+
+const METROS_POR_GRAU = 111_195;
 
 const MARGEM_GRAUS = 0.1;
 const AREA_GRANDE_GRAUS = 30;
@@ -41,34 +43,39 @@ function mesmoNome(doAtlas, completo) {
   );
 }
 
-function retanguloDoPais(codigo) {
+/** Anéis (ilhas, continente, enclaves) do país, como listas de `[lng, lat]`; vazio se não achar. */
+export function contornoDoPais(codigo) {
+  if (codigo.includes('-')) return [];
   const daWeb = createRequire(path.join(ROOT, 'apps/web/package.json'));
   const mundo = lerJson(daWeb.resolve('world-atlas/countries-10m.json'));
   const nome =
     NOMES_NO_ATLAS[codigo] ?? new Intl.DisplayNames(['en'], { type: 'region' }).of(codigo);
-  const formas = mundo.objects.countries.geometries.filter((g) =>
-    mesmoNome(g.properties.name, nome),
-  );
-  if (formas.length === 0) return null;
-
   const { scale, translate } = mundo.transform;
-  const area = { south: 90, west: 180, north: -90, east: -180 };
-  const arcos = new Set(
-    formas.flatMap((g) => (g.arcs ?? []).flat(Infinity)).map((i) => (i < 0 ? ~i : i)),
-  );
-  for (const i of arcos) {
+  const arco = (i) => {
     let x = 0;
     let y = 0;
-    for (const [dx, dy] of mundo.arcs[i]) {
+    const pontos = mundo.arcs[i < 0 ? ~i : i].map(([dx, dy]) => {
       x += dx;
       y += dy;
-      const lng = x * scale[0] + translate[0];
-      const lat = y * scale[1] + translate[1];
-      area.south = Math.min(area.south, lat);
-      area.north = Math.max(area.north, lat);
-      area.west = Math.min(area.west, lng);
-      area.east = Math.max(area.east, lng);
-    }
+      return [x * scale[0] + translate[0], y * scale[1] + translate[1]];
+    });
+    return i < 0 ? pontos.reverse() : pontos;
+  };
+  return mundo.objects.countries.geometries
+    .filter((g) => mesmoNome(g.properties.name, nome))
+    .flatMap((g) => (g.type === 'Polygon' ? [g.arcs] : (g.arcs ?? [])).flat())
+    .map((anel) => anel.flatMap(arco));
+}
+
+function retanguloDoPais(codigo) {
+  const pontos = contornoDoPais(codigo).flat();
+  if (pontos.length === 0) return null;
+  const area = { south: 90, west: 180, north: -90, east: -180 };
+  for (const [lng, lat] of pontos) {
+    area.south = Math.min(area.south, lat);
+    area.north = Math.max(area.north, lat);
+    area.west = Math.min(area.west, lng);
+    area.east = Math.max(area.east, lng);
   }
   return {
     south: area.south - MARGEM_GRAUS,
@@ -77,6 +84,34 @@ function retanguloDoPais(codigo) {
     east: area.east + MARGEM_GRAUS,
   };
 }
+
+/** Metros do ponto até o país: 0 dentro dele, `null` quando não há contorno. */
+export function distanciaDoContornoM({ lat, lng }, aneis) {
+  if (aneis.length === 0) return null;
+  const larguraDoGrau = METROS_POR_GRAU * Math.cos((lat * Math.PI) / 180);
+  let dentro = false;
+  let menor = Infinity;
+  for (const anel of aneis) {
+    for (let i = 1; i < anel.length; i++) {
+      const [ax, ay] = anel[i - 1];
+      const [bx, by] = anel[i];
+      if (ay > lat !== by > lat && lng < ((bx - ax) * (lat - ay)) / (by - ay) + ax) {
+        dentro = !dentro;
+      }
+      const x1 = (ax - lng) * larguraDoGrau;
+      const y1 = (ay - lat) * METROS_POR_GRAU;
+      const dx = (bx - ax) * larguraDoGrau;
+      const dy = (by - ay) * METROS_POR_GRAU;
+      const tamanho = dx * dx + dy * dy;
+      const t = tamanho === 0 ? 0 : Math.max(0, Math.min(1, -(x1 * dx + y1 * dy) / tamanho));
+      menor = Math.min(menor, Math.hypot(x1 + t * dx, y1 + t * dy));
+    }
+  }
+  return dentro ? 0 : Math.round(menor);
+}
+
+/** O contorno é simplificado: praia, ilhota e porto podem cair um pouco para fora dele. */
+export const FOLGA_DO_CONTORNO_M = 3000;
 
 /** `area` em candidatos.json vale mais; sem ela, o retângulo do país. */
 export function areaDoGuia(pais, informada) {
@@ -88,7 +123,7 @@ export function areaDoGuia(pais, informada) {
     }
     return { south, west, north, east };
   }
-  const area = pais.includes('-') ? null : retanguloDoPais(pais);
+  const area = retanguloDoPais(pais);
   if (!area) {
     throw new ErroDeUso(`Não sei a área de "${pais}". Acrescente em candidatos.json: ${exemplo}`);
   }
