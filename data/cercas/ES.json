@@ -1,0 +1,7798 @@
+{
+  "pais": "ES",
+  "versao": "2026-12-16.0",
+  "credito": "© colaboradores do OpenStreetMap, ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+  "ajustes": {},
+  "liberados": {
+    "alicante-tabarca": "ilha pequena, fora do contorno simplificado do país; conferido no OpenStreetMap: a posição está certa",
+    "cabezuela-del-valle-cerejeiras-em-flor-no-jerte": "estrada do vale: o ponto fica na subida, em Tornavacas"
+  },
+  "nomeNoMapa": {},
+  "regioes": {
+    "castile-leon": {
+      "vaoKm": 31.1,
+      "inteira": [
+        40.0819,
+        -7.0771,
+        43.2382,
+        -1.7754
+      ],
+      "cidades": {
+        "Aguilar de Campoo (Palência)": {
+          "caixas": [
+            [
+              42.6881,
+              -4.4299,
+              42.9035,
+              -4.1255
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Alba de Tormes (Salamanca)": {
+          "caixas": [
+            [
+              40.7817,
+              -5.5592,
+              40.8662,
+              -5.4578
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Aldeadávila de la Ribera (Salamanca)": {
+          "caixas": [
+            [
+              41.1797,
+              -6.6995,
+              41.2552,
+              -6.5805
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Almazán (Sória)": {
+          "caixas": [
+            [
+              41.376,
+              -2.6461,
+              41.5811,
+              -2.4671
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Almenara de Adaja (Valladolid)": {
+          "caixas": [
+            [
+              41.1855,
+              -4.7155,
+              41.2292,
+              -4.6465
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Aranda de Duero (Burgos)": {
+          "caixas": [
+            [
+              41.6313,
+              -3.8093,
+              41.7483,
+              -3.5736
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Arenas de San Pedro (Ávila)": {
+          "caixas": [
+            [
+              40.0849,
+              -5.2411,
+              40.2681,
+              -4.9487
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Arévalo (Ávila)": {
+          "caixas": [
+            [
+              40.9793,
+              -4.7761,
+              41.1076,
+              -4.6596
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Arganza (León)": {
+          "caixas": [
+            [
+              42.6077,
+              -6.7228,
+              42.6976,
+              -6.6412
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true
+        },
+        "Astorga (León)": {
+          "caixas": [
+            [
+              42.4374,
+              -6.2063,
+              42.4896,
+              -6.0301
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Atapuerca (Burgos)": {
+          "caixas": [
+            [
+              42.346,
+              -3.5604,
+              42.4069,
+              -3.3833
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Ávila": {
+          "caixas": [
+            [
+              40.5608,
+              -4.8165,
+              40.7537,
+              -4.4536
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Ayllón (Segóvia)": {
+          "caixas": [
+            [
+              41.2577,
+              -3.4529,
+              41.4676,
+              -3.2069
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Barruelo de Santullán (Palência)": {
+          "caixas": [
+            [
+              42.8416,
+              -4.3767,
+              42.928,
+              -4.2442
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Becerril de Campos (Palência)": {
+          "caixas": [
+            [
+              42.0503,
+              -4.7119,
+              42.1727,
+              -4.5389
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Béjar (Salamanca)": {
+          "caixas": [
+            [
+              40.3378,
+              -5.839,
+              40.4254,
+              -5.6901
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Benavente (Zamora)": {
+          "caixas": [
+            [
+              41.962,
+              -5.7358,
+              42.048,
+              -5.6116
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Castilla y León"
+        },
+        "Burgos": {
+          "caixas": [
+            [
+              42.2853,
+              -3.7944,
+              42.4043,
+              -3.5853
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Cacabelos (León)": {
+          "caixas": [
+            [
+              42.5892,
+              -6.7671,
+              42.6675,
+              -6.6937
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true
+        },
+        "Calatañazor (Sória)": {
+          "caixas": [
+            [
+              41.6554,
+              -2.8914,
+              41.7814,
+              -2.7242
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Caltojar (Sória)": {
+          "caixas": [
+            [
+              41.3469,
+              -2.8197,
+              41.4587,
+              -2.6762
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Candelario (Salamanca)": {
+          "caixas": [
+            [
+              40.2808,
+              -5.8027,
+              40.3837,
+              -5.6901
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Castilla y León"
+        },
+        "Carrascal del Río (Segóvia)": {
+          "caixas": [
+            [
+              41.3106,
+              -3.925,
+              41.3964,
+              -3.8424
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Carrión de los Condes (Palência)": {
+          "caixas": [
+            [
+              42.2576,
+              -4.6908,
+              42.3805,
+              -4.5507
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Carucedo (León)": {
+          "caixas": [
+            [
+              42.4469,
+              -6.8375,
+              42.5226,
+              -6.7518
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Ciudad Rodrigo (Salamanca)": {
+          "caixas": [
+            [
+              40.5308,
+              -6.609,
+              40.7032,
+              -6.3653
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Coca (Segóvia)": {
+          "caixas": [
+            [
+              41.1617,
+              -4.6096,
+              41.2812,
+              -4.4438
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Castilla y León"
+        },
+        "Covarrubias (Burgos)": {
+          "caixas": [
+            [
+              41.9831,
+              -3.5875,
+              42.1024,
+              -3.4895
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Castilla y León"
+        },
+        "Cuéllar (Segóvia)": {
+          "caixas": [
+            [
+              41.2454,
+              -4.4027,
+              41.4623,
+              -4.1458
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Dehesa de Montejo (Palência)": {
+          "caixas": [
+            [
+              42.766,
+              -4.5905,
+              42.8599,
+              -4.4525
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "El Burgo de Osma-Ciudad de Osma (Sória)": {
+          "caixas": [
+            [
+              41.4788,
+              -3.1929,
+              41.6968,
+              -2.8942
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "El Cabaco (Salamanca)": {
+          "caixas": [
+            [
+              40.5027,
+              -6.1797,
+              40.6346,
+              -6.1055
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "El Tiemblo (Ávila)": {
+          "caixas": [
+            [
+              40.3402,
+              -4.5531,
+              40.4383,
+              -4.4219
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Fermoselle (Zamora)": {
+          "caixas": [
+            [
+              41.2694,
+              -6.4796,
+              41.3533,
+              -6.317
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Frías (Burgos)": {
+          "caixas": [
+            [
+              42.7119,
+              -3.3501,
+              42.7839,
+              -3.2261
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Frómista (Palência)": {
+          "caixas": [
+            [
+              42.2276,
+              -4.46,
+              42.3152,
+              -4.3588
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Galende (Zamora)": {
+          "caixas": [
+            [
+              42.0752,
+              -6.8071,
+              42.2022,
+              -6.6376
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Garray (Sória)": {
+          "caixas": [
+            [
+              41.7904,
+              -2.5864,
+              41.9021,
+              -2.4156
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Gormaz (Sória)": {
+          "caixas": [
+            [
+              41.4817,
+              -3.0297,
+              41.5444,
+              -2.9887
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Gradefes (León)": {
+          "caixas": [
+            [
+              42.5518,
+              -5.3906,
+              42.7573,
+              -5.1686
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Granja de Moreruela (Zamora)": {
+          "caixas": [
+            [
+              41.7814,
+              -5.8102,
+              41.8447,
+              -5.6899
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Guijuelo (Salamanca)": {
+          "caixas": [
+            [
+              40.5238,
+              -5.7611,
+              40.6442,
+              -5.6302
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Hortigüela (Burgos)": {
+          "caixas": [
+            [
+              42.0335,
+              -3.4984,
+              42.0883,
+              -3.3993
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Hospital de Órbigo (León)": {
+          "caixas": [
+            [
+              42.452,
+              -5.8993,
+              42.4741,
+              -5.8599
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Ibeas de Juarros (Burgos)": {
+          "caixas": [
+            [
+              42.2127,
+              -3.6029,
+              42.3522,
+              -3.3393
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Jiménez de Jamuz (Santa Elena de Jamuz) (León)": {
+          "caixas": [
+            [
+              42.2649,
+              -5.9292,
+              42.2649,
+              -5.9292
+            ]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Castilla y León"
+        },
+        "La Alberca (Salamanca)": {
+          "caixas": [
+            [
+              40.4356,
+              -6.1987,
+              40.5128,
+              -6.0705
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Castilla y León"
+        },
+        "La Pola de Gordón (León)": {
+          "caixas": [
+            [
+              42.8157,
+              -5.8237,
+              42.9272,
+              -5.5724
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "León": {
+          "caixas": [
+            [
+              42.5469,
+              -5.6308,
+              42.6404,
+              -5.5338
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Castilla y León"
+        },
+        "Lerma (Burgos)": {
+          "caixas": [
+            [
+              41.8865,
+              -3.8888,
+              42.0876,
+              -3.6432
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Madrigal de las Altas Torres (Ávila)": {
+          "caixas": [
+            [
+              41.038,
+              -5.1292,
+              41.1545,
+              -4.9416
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Mambrillas de Lara (Burgos)": {
+          "caixas": [
+            [
+              42.0711,
+              -3.5526,
+              42.1503,
+              -3.4387
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Masueco (Salamanca)": {
+          "caixas": [
+            [
+              41.1659,
+              -6.6179,
+              41.2391,
+              -6.5634
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Medina de Rioseco (Valladolid)": {
+          "caixas": [
+            [
+              41.7291,
+              -5.117,
+              41.9395,
+              -4.8849
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Medina del Campo (Valladolid)": {
+          "caixas": [
+            [
+              41.2294,
+              -4.9909,
+              41.439,
+              -4.8145
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Medinaceli (Sória)": {
+          "caixas": [
+            [
+              41.0577,
+              -2.5174,
+              41.269,
+              -2.3469
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Merindad de Sotoscueva (Burgos)": {
+          "caixas": [
+            [
+              42.9681,
+              -3.7606,
+              43.1084,
+              -3.5372
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Morales de Toro (Zamora)": {
+          "caixas": [
+            [
+              41.4903,
+              -5.3454,
+              41.5755,
+              -5.2289
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Muriel de la Fuente (Sória)": {
+          "caixas": [
+            [
+              41.7145,
+              -2.8867,
+              41.7316,
+              -2.851
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Palência": {
+          "caixas": [
+            [
+              41.9194,
+              -4.6543,
+              42.0712,
+              -4.4818
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Pedraza (Segóvia)": {
+          "caixas": [
+            [
+              41.0933,
+              -3.8496,
+              41.1568,
+              -3.7569
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Castilla y León"
+        },
+        "Pedrosa de la Vega (Palência)": {
+          "caixas": [
+            [
+              42.4557,
+              -4.8003,
+              42.5088,
+              -4.7003
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Peñafiel (Valladolid)": {
+          "caixas": [
+            [
+              41.5498,
+              -4.2244,
+              41.6423,
+              -4.0412
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Peñalba de Castro (Burgos)": {
+          "caixas": [
+            [
+              41.7886,
+              -3.3669,
+              41.7886,
+              -3.3669
+            ]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Castilla y León"
+        },
+        "Peñaranda de Duero (Burgos)": {
+          "caixas": [
+            [
+              41.6376,
+              -3.5107,
+              41.7439,
+              -3.4166
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Pesquera de Duero (Valladolid)": {
+          "caixas": [
+            [
+              41.6205,
+              -4.2857,
+              41.7028,
+              -4.1312
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Ponferrada (León)": {
+          "caixas": [
+            [
+              42.3862,
+              -6.7141,
+              42.6127,
+              -6.4072
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Posada de Valdeón (León)": {
+          "caixas": [
+            [
+              43.0903,
+              -5.0019,
+              43.2382,
+              -4.8346
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Prádena (Segóvia)": {
+          "caixas": [
+            [
+              41.0842,
+              -3.7361,
+              41.205,
+              -3.6342
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Puebla de Sanabria (Zamora)": {
+          "caixas": [
+            [
+              41.9617,
+              -6.6663,
+              42.0792,
+              -6.5186
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Real Sitio de San Ildefonso (Segóvia)": {
+          "caixas": [
+            [
+              40.7808,
+              -4.1671,
+              40.9229,
+              -3.9422
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Riaño (León)": {
+          "caixas": [
+            [
+              42.9184,
+              -5.11,
+              43.0321,
+              -4.934
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true
+        },
+        "Rueda (Valladolid)": {
+          "caixas": [
+            [
+              41.3552,
+              -5.051,
+              41.4658,
+              -4.9287
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Castilla y León"
+        },
+        "Sabero (León)": {
+          "caixas": [
+            [
+              42.8173,
+              -5.2224,
+              42.8615,
+              -5.1198
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Sahagún (León)": {
+          "caixas": [
+            [
+              42.2575,
+              -5.1096,
+              42.4471,
+              -4.9032
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Salamanca": {
+          "caixas": [
+            [
+              40.9146,
+              -5.7358,
+              40.9932,
+              -5.6226
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "San Juan de Gredos (Ávila)": {
+          "caixas": [
+            [
+              40.245,
+              -5.3006,
+              40.4392,
+              -5.1929
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Santa María de Huerta (Sória)": {
+          "caixas": [
+            [
+              41.1312,
+              -2.2157,
+              41.2958,
+              -2.0799
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Santo Domingo de Silos (Burgos)": {
+          "caixas": [
+            [
+              41.8997,
+              -3.4984,
+              42.0096,
+              -3.3721
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Segóvia": {
+          "caixas": [
+            [
+              40.8347,
+              -4.3367,
+              40.988,
+              -4.0525
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Castilla y León"
+        },
+        "Sepúlveda (Segóvia)": {
+          "caixas": [
+            [
+              41.2248,
+              -3.8854,
+              41.3575,
+              -3.6569
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Simancas (Valladolid)": {
+          "caixas": [
+            [
+              41.5508,
+              -4.8884,
+              41.6306,
+              -4.7749
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Castilla y León"
+        },
+        "Solosancho (Ávila)": {
+          "caixas": [
+            [
+              40.4984,
+              -4.9563,
+              40.5913,
+              -4.8655
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Sória": {
+          "caixas": [
+            [
+              41.6763,
+              -3.0168,
+              41.9329,
+              -1.9133
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Castilla y León"
+        },
+        "Tordesillas (Valladolid)": {
+          "caixas": [
+            [
+              41.4517,
+              -5.1567,
+              41.5614,
+              -4.8581
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Toro (Zamora)": {
+          "caixas": [
+            [
+              41.36,
+              -5.564,
+              41.5798,
+              -5.3075
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Castilla y León"
+        },
+        "Ucero (Sória)": {
+          "caixas": [
+            [
+              41.6929,
+              -3.084,
+              41.7477,
+              -3.03
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Urueña (Valladolid)": {
+          "caixas": [
+            [
+              41.6904,
+              -5.2437,
+              41.7654,
+              -5.1277
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Valbuena de Duero (Valladolid)": {
+          "caixas": [
+            [
+              41.6221,
+              -4.3458,
+              41.7047,
+              -4.2224
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Valladolid": {
+          "caixas": [
+            [
+              41.5231,
+              -4.9282,
+              41.8155,
+              -4.6308
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Valle de Sedano (Burgos)": {
+          "caixas": [
+            [
+              42.6062,
+              -3.8671,
+              42.8752,
+              -3.6143
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Vegacervera (León)": {
+          "caixas": [
+            [
+              42.8713,
+              -5.6178,
+              42.9242,
+              -5.5029
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Venta de Baños (Palência)": {
+          "caixas": [
+            [
+              41.9065,
+              -4.5031,
+              41.9633,
+              -4.4357
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Villafáfila (Zamora)": {
+          "caixas": [
+            [
+              41.7747,
+              -5.6704,
+              41.8994,
+              -5.5267
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Villalcázar de Sirga (Palência)": {
+          "caixas": [
+            [
+              42.2903,
+              -4.5778,
+              42.3498,
+              -4.5022
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Villar de la Yegua (Salamanca)": {
+          "caixas": [
+            [
+              40.6727,
+              -6.7691,
+              40.785,
+              -6.6581
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Villar del Río (Sória)": {
+          "caixas": [
+            [
+              41.9899,
+              -2.5194,
+              42.1396,
+              -2.2736
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Vinuesa (Sória)": {
+          "caixas": [
+            [
+              41.8479,
+              -2.8767,
+              42.047,
+              -2.697
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla y León"
+        },
+        "Zamora": {
+          "caixas": [
+            [
+              41.4585,
+              -5.9775,
+              41.5742,
+              -5.6353
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Castilla y León"
+        }
+      },
+      "semCerca": []
+    },
+    "catalonia": {
+      "vaoKm": 16.1,
+      "inteira": [
+        40.523,
+        0.1594,
+        42.8614,
+        3.3223
+      ],
+      "cidades": {
+        "Àger (Lleida)": {
+          "caixas": [
+            [
+              41.9297,
+              0.6419,
+              42.0746,
+              0.8887
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Agramunt (Lleida)": {
+          "caixas": [
+            [
+              41.717,
+              0.9843,
+              41.8596,
+              1.1526
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Aiguamúrcia (Tarragona)": {
+          "caixas": [
+            [
+              41.3189,
+              1.3375,
+              41.4056,
+              1.538
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Alcover (Tarragona)": {
+          "caixas": [
+            [
+              41.2235,
+              1.0985,
+              41.3054,
+              1.2156
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Alt Àneu (Vielha)": {
+          "caixas": [
+            [
+              42.5928,
+              0.9588,
+              42.7883,
+              1.1707
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Altafulla (Tarragona)": {
+          "caixas": [
+            [
+              41.1323,
+              1.361,
+              41.1735,
+              1.3956
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Amposta (Tortosa)": {
+          "caixas": [
+            [
+              40.6255,
+              0.5326,
+              40.7518,
+              0.7954
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Arres (Vielha)": {
+          "caixas": [
+            [
+              42.738,
+              0.6627,
+              42.7785,
+              0.752
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Catalunya"
+        },
+        "Baix Pallars (Lleida)": {
+          "caixas": [
+            [
+              42.259,
+              0.9529,
+              42.4182,
+              1.1755
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Balaguer (Lleida)": {
+          "caixas": [
+            [
+              41.7307,
+              0.7323,
+              41.8313,
+              0.9308
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Banyoles (Girona)": {
+          "caixas": [
+            [
+              42.1052,
+              2.7467,
+              42.1439,
+              2.8059
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Barcelona": {
+          "caixas": [
+            [
+              41.317,
+              2.0525,
+              41.4679,
+              2.2284
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Begur (Girona)": {
+          "caixas": [
+            [
+              41.9223,
+              3.1553,
+              41.9817,
+              3.234
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Bellmunt del Priorat (Tarragona)": {
+          "caixas": [
+            [
+              41.1412,
+              0.734,
+              41.1725,
+              0.7844
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Berga (Barcelona)": {
+          "caixas": [
+            [
+              42.0711,
+              1.799,
+              42.1239,
+              1.8877
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Besalú (Girona)": {
+          "caixas": [
+            [
+              42.1922,
+              2.6748,
+              42.211,
+              2.7182
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Bigues i Riells del Fai (Barcelona)": {
+          "caixas": [
+            [
+              41.6501,
+              2.1632,
+              41.7159,
+              2.2472
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Blanes (Girona)": {
+          "caixas": [
+            [
+              41.6505,
+              2.7579,
+              41.7307,
+              2.8168
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Bossòst (Vielha)": {
+          "caixas": [
+            [
+              42.7495,
+              0.6392,
+              42.8027,
+              0.7597
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Bot (Tortosa)": {
+          "caixas": [
+            [
+              40.9753,
+              0.3336,
+              41.0495,
+              0.4204
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Cadaqués": {
+          "caixas": [
+            [
+              42.251,
+              3.2378,
+              42.333,
+              3.3223
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Caldes de Montbui (Barcelona)": {
+          "caixas": [
+            [
+              41.6012,
+              2.0959,
+              41.6898,
+              2.2038
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Cambrils (Tarragona)": {
+          "caixas": [
+            [
+              41.0523,
+              0.9853,
+              41.1152,
+              1.1178
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Catalunya"
+        },
+        "Camprodon (Girona)": {
+          "caixas": [
+            [
+              42.2651,
+              2.3122,
+              42.372,
+              2.5581
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Canet de Mar (Barcelona)": {
+          "caixas": [
+            [
+              41.5824,
+              2.5538,
+              41.6146,
+              2.5954
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Cardona (Barcelona)": {
+          "caixas": [
+            [
+              41.8677,
+              1.5689,
+              41.9624,
+              1.7246
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Castell de Mur (Lleida)": {
+          "caixas": [
+            [
+              42.0352,
+              0.7742,
+              42.143,
+              0.9013
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Castellar de n'Hug (Barcelona)": {
+          "caixas": [
+            [
+              42.2517,
+              1.9401,
+              42.3157,
+              2.0703
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Castellfollit de la Roca (Girona)": {
+          "caixas": [
+            [
+              42.2131,
+              2.531,
+              42.2226,
+              2.556
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Castelló d'Empúries (Girona)": {
+          "caixas": [
+            [
+              42.2039,
+              3.0493,
+              42.2886,
+              3.1505
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Cercs (Barcelona)": {
+          "caixas": [
+            [
+              42.0862,
+              1.7763,
+              42.1953,
+              1.9207
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Cervera (Lleida)": {
+          "caixas": [
+            [
+              41.6231,
+              1.229,
+              41.7378,
+              1.337
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Catalunya"
+        },
+        "Coll de Nargó (Lleida)": {
+          "caixas": [
+            [
+              42.0771,
+              1.1554,
+              42.2197,
+              1.354
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Constantí (Tarragona)": {
+          "caixas": [
+            [
+              41.1304,
+              1.1439,
+              41.1935,
+              1.2381
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Corbera d'Ebre (Tortosa)": {
+          "caixas": [
+            [
+              41.0553,
+              0.4167,
+              41.1416,
+              0.5364
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Cornellà de Llobregat (Barcelona)": {
+          "caixas": [
+            [
+              41.3413,
+              2.0494,
+              41.3698,
+              2.0999
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Cornudella de Montsant (Tarragona)": {
+          "caixas": [
+            [
+              41.2076,
+              0.8651,
+              41.3266,
+              0.9761
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Deltebre (Tortosa)": {
+          "caixas": [
+            [
+              40.6943,
+              0.5999,
+              40.7939,
+              0.867
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "El Cogul (Lleida)": {
+          "caixas": [
+            [
+              41.4241,
+              0.6621,
+              41.4796,
+              0.7237
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "El Pinell de Brai (Tortosa)": {
+          "caixas": [
+            [
+              40.9762,
+              0.4397,
+              41.0628,
+              0.5712
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "El Port de la Selva (Cadaqués)": {
+          "caixas": [
+            [
+              42.2887,
+              3.1294,
+              42.3548,
+              3.2861
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Es Bòrdes (Vielha)": {
+          "caixas": [
+            [
+              42.6886,
+              0.6669,
+              42.747,
+              0.7469
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Espot (Vielha)": {
+          "caixas": [
+            [
+              42.5088,
+              0.9372,
+              42.6102,
+              1.1462
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Esterri d'Àneu (Vielha)": {
+          "caixas": [
+            [
+              42.5945,
+              1.0808,
+              42.6458,
+              1.1392
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Falset (Tarragona)": {
+          "caixas": [
+            [
+              41.1339,
+              0.7607,
+              41.1896,
+              0.8634
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Figueres (Girona)": {
+          "caixas": [
+            [
+              42.2379,
+              2.9294,
+              42.291,
+              3.0298
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Catalunya"
+        },
+        "Fogars de Montclús (Barcelona)": {
+          "caixas": [
+            [
+              41.7039,
+              2.3968,
+              41.7906,
+              2.4819
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Forallac (Girona)": {
+          "caixas": [
+            [
+              41.8889,
+              3.0436,
+              41.9917,
+              3.1273
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Gandesa (Tortosa)": {
+          "caixas": [
+            [
+              40.9942,
+              0.3567,
+              41.1123,
+              0.503
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Girona": {
+          "caixas": [
+            [
+              41.9392,
+              2.7831,
+              42.0297,
+              2.8982
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Guimerà (Lleida)": {
+          "caixas": [
+            [
+              41.5179,
+              1.1535,
+              41.5966,
+              1.2196
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Horta de Sant Joan (Tortosa)": {
+          "caixas": [
+            [
+              40.84,
+              0.2586,
+              41.0211,
+              0.3762
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "L'Escala (Girona)": {
+          "caixas": [
+            [
+              42.0984,
+              3.0896,
+              42.1558,
+              3.1769
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Catalunya"
+        },
+        "L'Espluga de Francolí (Tarragona)": {
+          "caixas": [
+            [
+              41.3598,
+              1.0551,
+              41.4738,
+              1.1487
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "La Garriga (Barcelona)": {
+          "caixas": [
+            [
+              41.6571,
+              2.2523,
+              41.7188,
+              2.3103
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Catalunya"
+        },
+        "La Jonquera (Girona)": {
+          "caixas": [
+            [
+              42.3862,
+              2.8177,
+              42.4821,
+              2.9882
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Catalunya"
+        },
+        "La Morera de Montsant (Tarragona)": {
+          "caixas": [
+            [
+              41.2076,
+              0.7668,
+              41.3118,
+              0.8984
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "La Pera (Girona)": {
+          "caixas": [
+            [
+              41.9973,
+              2.9504,
+              42.0371,
+              2.995
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Catalunya"
+        },
+        "La Pobla de Lillet (Barcelona)": {
+          "caixas": [
+            [
+              42.1936,
+              1.9143,
+              42.2595,
+              2.03
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "La Ràpita (Tortosa)": {
+          "caixas": [
+            [
+              40.5511,
+              0.5335,
+              40.6533,
+              0.7507
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Catalunya"
+        },
+        "La Seu d'Urgell (Lleida)": {
+          "caixas": [
+            [
+              42.3354,
+              1.4267,
+              42.3844,
+              1.5083
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "La Vall de Boí (Vielha)": {
+          "caixas": [
+            [
+              42.4541,
+              0.7394,
+              42.6319,
+              0.9727
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Les Oluges (Lleida)": {
+          "caixas": [
+            [
+              41.6709,
+              1.2958,
+              41.7145,
+              1.3819
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Lleida": {
+          "caixas": [
+            [
+              41.5103,
+              0.3636,
+              41.7396,
+              0.742
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Llívia (Girona)": {
+          "caixas": [
+            [
+              42.4467,
+              1.9566,
+              42.495,
+              2.0144
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Catalunya"
+        },
+        "Lloret de Mar (Girona)": {
+          "caixas": [
+            [
+              41.6865,
+              2.776,
+              41.7623,
+              2.8969
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Manresa (Barcelona)": {
+          "caixas": [
+            [
+              41.6881,
+              1.7692,
+              41.7582,
+              1.8744
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Miravet (Tortosa)": {
+          "caixas": [
+            [
+              40.9999,
+              0.5275,
+              41.0697,
+              0.626
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Monistrol de Montserrat (Barcelona)": {
+          "caixas": [
+            [
+              41.5907,
+              1.8115,
+              41.6574,
+              1.8646
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Mont-ras (Girona)": {
+          "caixas": [
+            [
+              41.867,
+              3.1236,
+              41.9185,
+              3.1795
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Montblanc (Tarragona)": {
+          "caixas": [
+            [
+              41.3054,
+              1.0643,
+              41.4269,
+              1.2402
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Montellà i Martinet (Girona)": {
+          "caixas": [
+            [
+              42.2796,
+              1.6515,
+              42.3662,
+              1.7395
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Mura (Barcelona)": {
+          "caixas": [
+            [
+              41.6442,
+              1.9138,
+              41.7302,
+              2.0224
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Catalunya"
+        },
+        "Naut Aran (Vielha)": {
+          "caixas": [
+            [
+              42.5892,
+              0.7898,
+              42.815,
+              1.0379
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Olot (Girona)": {
+          "caixas": [
+            [
+              42.1497,
+              2.4464,
+              42.2053,
+              2.5491
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Palafrugell (Girona)": {
+          "caixas": [
+            [
+              41.8608,
+              3.1172,
+              41.9443,
+              3.2193
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Palamós (Girona)": {
+          "caixas": [
+            [
+              41.8495,
+              3.1279,
+              41.8495,
+              3.1279
+            ]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "repetido": true,
+          "divisao": "Catalunya"
+        },
+        "Pals (Girona)": {
+          "caixas": [
+            [
+              41.9498,
+              3.1347,
+              42.0105,
+              3.2075
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Portbou (Cadaqués)": {
+          "caixas": [
+            [
+              42.4154,
+              3.1015,
+              42.4382,
+              3.175
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Prades (Tarragona)": {
+          "caixas": [
+            [
+              41.2899,
+              0.9359,
+              41.3528,
+              1.0643
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Catalunya"
+        },
+        "Puigcerdà (Girona)": {
+          "caixas": [
+            [
+              42.3619,
+              1.8982,
+              42.4546,
+              1.9864
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Queralbs (Girona)": {
+          "caixas": [
+            [
+              42.332,
+              2.0859,
+              42.4269,
+              2.2478
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Reus (Tarragona)": {
+          "caixas": [
+            [
+              41.1024,
+              1.0575,
+              41.1902,
+              1.1913
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Ripoll (Girona)": {
+          "caixas": [
+            [
+              42.1378,
+              2.1373,
+              42.2415,
+              2.2969
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Roses (Cadaqués)": {
+          "caixas": [
+            [
+              42.2323,
+              3.1314,
+              42.3074,
+              3.2666
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Rupit i Pruit (Girona)": {
+          "caixas": [
+            [
+              41.966,
+              2.4194,
+              42.0779,
+              2.5062
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Saldes (Barcelona)": {
+          "caixas": [
+            [
+              42.179,
+              1.6804,
+              42.2806,
+              1.8001
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Sant Cugat del Vallès (Barcelona)": {
+          "caixas": [
+            [
+              41.415,
+              1.9997,
+              41.5196,
+              2.1299
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Sant Esteve de la Sarga (Lleida)": {
+          "caixas": [
+            [
+              42.04,
+              0.6797,
+              42.1285,
+              0.8616
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Sant Fruitós de Bages (Barcelona)": {
+          "caixas": [
+            [
+              41.7207,
+              1.8284,
+              41.7837,
+              1.9065
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Sant Joan de les Abadesses (Girona)": {
+          "caixas": [
+            [
+              42.2037,
+              2.2285,
+              42.2746,
+              2.3757
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Sant Sadurní d'Anoia (Barcelona)": {
+          "caixas": [
+            [
+              41.4095,
+              1.7508,
+              41.4675,
+              1.8157
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Santa Coloma de Cervelló (Barcelona)": {
+          "caixas": [
+            [
+              41.355,
+              1.998,
+              41.3833,
+              2.0485
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Santa Pau (Girona)": {
+          "caixas": [
+            [
+              42.1137,
+              2.4937,
+              42.1944,
+              2.6297
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Setcases (Girona)": {
+          "caixas": [
+            [
+              42.3614,
+              2.2329,
+              42.4387,
+              2.3462
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Sitges (Barcelona)": {
+          "caixas": [
+            [
+              41.2186,
+              1.7562,
+              41.2913,
+              1.9449
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Solsona (Barcelona)": {
+          "caixas": [
+            [
+              41.9676,
+              1.4839,
+              42.0214,
+              1.5512
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Sort (Vielha)": {
+          "caixas": [
+            [
+              42.3701,
+              1.0164,
+              42.5309,
+              1.1932
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Catalunya"
+        },
+        "Tarragona": {
+          "caixas": [
+            [
+              41.0546,
+              1.094,
+              41.2547,
+              1.4958
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Tàrrega (Lleida)": {
+          "caixas": [
+            [
+              41.6097,
+              1.0583,
+              41.7413,
+              1.2079
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Terrassa (Barcelona)": {
+          "caixas": [
+            [
+              41.5163,
+              1.9436,
+              41.6488,
+              2.0688
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Torroella de Montgrí (Girona)": {
+          "caixas": [
+            [
+              42.0026,
+              3.0994,
+              42.1089,
+              3.2288
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Tortosa": {
+          "caixas": [
+            [
+              40.7329,
+              0.2328,
+              40.8976,
+              0.6642
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Tossa de Mar (Girona)": {
+          "caixas": [
+            [
+              41.7049,
+              2.8674,
+              41.7737,
+              2.9711
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Ullastret (Girona)": {
+          "caixas": [
+            [
+              41.9846,
+              3.0409,
+              42.0207,
+              3.0985
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Ulldecona (Tortosa)": {
+          "caixas": [
+            [
+              40.5479,
+              0.3294,
+              40.6949,
+              0.5425
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Vallbona de les Monges (Lleida)": {
+          "caixas": [
+            [
+              41.4668,
+              1.0561,
+              41.5371,
+              1.1809
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Valls (Tarragona)": {
+          "caixas": [
+            [
+              41.2421,
+              1.191,
+              41.3426,
+              1.2895
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Catalunya"
+        },
+        "Vic (Barcelona)": {
+          "caixas": [
+            [
+              41.8817,
+              2.1661,
+              41.9597,
+              2.2865
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Vielha e Mijaran (Vielha)": {
+          "caixas": [
+            [
+              42.6097,
+              0.6598,
+              42.8057,
+              0.9037
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Vila-seca (Tarragona)": {
+          "caixas": [
+            [
+              41.0657,
+              1.094,
+              41.1309,
+              1.2064
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Vilafranca del Penedès (Barcelona)": {
+          "caixas": [
+            [
+              41.3235,
+              1.6638,
+              41.372,
+              1.738
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Vilagrassa (Lleida)": {
+          "caixas": [
+            [
+              41.611,
+              1.0427,
+              41.6873,
+              1.126
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Vilamòs (Vielha)": {
+          "caixas": [
+            [
+              42.7221,
+              0.6704,
+              42.7883,
+              0.7747
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Vilanova i la Geltrú (Barcelona)": {
+          "caixas": [
+            [
+              41.2017,
+              1.6682,
+              41.2717,
+              1.7516
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        },
+        "Vimbodí i Poblet (Tarragona)": {
+          "caixas": [
+            [
+              41.325,
+              0.993,
+              41.443,
+              1.0973
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Catalunya"
+        }
+      },
+      "semCerca": []
+    },
+    "valencia-murcia": {
+      "vaoKm": 37.3,
+      "cidades": {
+        "Abarán (Múrcia)": {
+          "caixas": [
+            [
+              38.1704,
+              -1.4667,
+              38.3201,
+              -1.1973
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Región de Murcia"
+        },
+        "Águilas (Cartagena)": {
+          "caixas": [
+            [
+              37.3739,
+              -1.705,
+              37.5666,
+              -1.4677
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Región de Murcia"
+        },
+        "Albaida (Valência)": {
+          "caixas": [
+            [
+              38.8039,
+              -0.5798,
+              38.8929,
+              -0.462
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Alboraya (Valência)": {
+          "caixas": [
+            [
+              39.4841,
+              -0.3599,
+              39.5184,
+              -0.3176
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Alcoi (Alicante)": {
+          "caixas": [
+            [
+              38.6202,
+              -0.6349,
+              38.7435,
+              -0.4276
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Alcossebre (Peñíscola)": {
+          "caixas": [
+            [
+              40.2447,
+              0.2756,
+              40.2447,
+              0.2756
+            ]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Alfauir (Valência)": {
+          "caixas": [
+            [
+              38.9091,
+              -0.2613,
+              38.9523,
+              -0.2343
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Algemesí (Valência)": {
+          "caixas": [
+            [
+              39.1726,
+              -0.4675,
+              39.2476,
+              -0.3758
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Alhama de Murcia (Múrcia)": {
+          "caixas": [
+            [
+              37.7218,
+              -1.5649,
+              37.906,
+              -1.2679
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Región de Murcia"
+        },
+        "Alicante": {
+          "caixas": [
+            [
+              38.1605,
+              -0.7058,
+              38.6509,
+              -0.301
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Altea (Alicante)": {
+          "caixas": [
+            [
+              38.5769,
+              -0.0854,
+              38.6647,
+              0.011
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Altura (Valência)": {
+          "caixas": [
+            [
+              39.7417,
+              -0.6562,
+              39.8734,
+              -0.494
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Anna (Valência)": {
+          "caixas": [
+            [
+              38.9846,
+              -0.7164,
+              39.0456,
+              -0.6184
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Archena (Múrcia)": {
+          "caixas": [
+            [
+              38.0862,
+              -1.3256,
+              38.1401,
+              -1.2654
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Región de Murcia"
+        },
+        "Ares del Maestrat (Peñíscola)": {
+          "caixas": [
+            [
+              40.3667,
+              -0.2127,
+              40.5115,
+              -0.0396
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Banyeres de Mariola (Alicante)": {
+          "caixas": [
+            [
+              38.6571,
+              -0.7458,
+              38.7594,
+              -0.6181
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Barx (Valência)": {
+          "caixas": [
+            [
+              38.9962,
+              -0.3581,
+              39.0262,
+              -0.2686
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Benicarló (Peñíscola)": {
+          "caixas": [
+            [
+              40.3995,
+              0.3549,
+              40.492,
+              0.4535
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Benicàssim (Peñíscola)": {
+          "caixas": [
+            [
+              40.0154,
+              -0.0033,
+              40.0865,
+              0.0939
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Benidorm (Alicante)": {
+          "caixas": [
+            [
+              38.5012,
+              -0.1869,
+              38.6101,
+              -0.0668
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Benisanó (Valência)": {
+          "caixas": [
+            [
+              39.6069,
+              -0.5845,
+              39.6247,
+              -0.5599
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Biar (Alicante)": {
+          "caixas": [
+            [
+              38.5753,
+              -0.8117,
+              38.7107,
+              -0.6784
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Bicorp (Valência)": {
+          "caixas": [
+            [
+              39.025,
+              -0.9203,
+              39.171,
+              -0.7607
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Blanca (Múrcia)": {
+          "caixas": [
+            [
+              38.1601,
+              -1.4043,
+              38.2717,
+              -1.2131
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Región de Murcia"
+        },
+        "Bocairent (Valência)": {
+          "caixas": [
+            [
+              38.6866,
+              -0.7172,
+              38.7951,
+              -0.507
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Bullas (Múrcia)": {
+          "caixas": [
+            [
+              37.9655,
+              -1.7225,
+              38.0959,
+              -1.6152
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Región de Murcia"
+        },
+        "Buñol (Valência)": {
+          "caixas": [
+            [
+              39.3829,
+              -0.9781,
+              39.4884,
+              -0.7336
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Busot (Alicante)": {
+          "caixas": [
+            [
+              38.4568,
+              -0.4519,
+              38.5407,
+              -0.3822
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Calasparra (Múrcia)": {
+          "caixas": [
+            [
+              38.1621,
+              -1.7464,
+              38.3139,
+              -1.579
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Región de Murcia"
+        },
+        "Calles (Valência)": {
+          "caixas": [
+            [
+              39.651,
+              -1.0578,
+              39.822,
+              -0.8823
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Callosa d'en Sarrià (Alicante)": {
+          "caixas": [
+            [
+              38.6201,
+              -0.1562,
+              38.6833,
+              -0.0598
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Calp (Alicante)": {
+          "caixas": [
+            [
+              38.6257,
+              -0.0067,
+              38.6806,
+              0.0848
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Caravaca de la Cruz (Múrcia)": {
+          "caixas": [
+            [
+              37.8685,
+              -2.2992,
+              38.1474,
+              -1.8101
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Región de Murcia"
+        },
+        "Cartagena": {
+          "caixas": [
+            [
+              37.5339,
+              -1.2261,
+              37.7309,
+              -0.6479
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Región de Murcia"
+        },
+        "Castell de Castells (Alicante)": {
+          "caixas": [
+            [
+              38.6986,
+              -0.238,
+              38.7733,
+              -0.1432
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Castelló de la Plana (Valência)": {
+          "caixas": [
+            [
+              39.8503,
+              -0.1644,
+              40.0644,
+              0.6903
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Castielfabib (Valência)": {
+          "caixas": [
+            [
+              40.0801,
+              -1.4572,
+              40.2117,
+              -1.2443
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Cehegín (Múrcia)": {
+          "caixas": [
+            [
+              37.9448,
+              -1.8333,
+              38.1858,
+              -1.6257
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Región de Murcia"
+        },
+        "Chelva (Valência)": {
+          "caixas": [
+            [
+              39.6134,
+              -1.1468,
+              39.8495,
+              -0.8834
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Chiva (Valência)": {
+          "caixas": [
+            [
+              39.4235,
+              -0.9196,
+              39.5546,
+              -0.5344
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Chulilla (Valência)": {
+          "caixas": [
+            [
+              39.6091,
+              -0.915,
+              39.6877,
+              -0.7877
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Cieza (Múrcia)": {
+          "caixas": [
+            [
+              38.1622,
+              -1.595,
+              38.3764,
+              -1.3189
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Región de Murcia"
+        },
+        "Cirat (Valência)": {
+          "caixas": [
+            [
+              40.0067,
+              -0.5065,
+              40.088,
+              -0.4034
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Cocentaina (Alicante)": {
+          "caixas": [
+            [
+              38.688,
+              -0.5075,
+              38.773,
+              -0.398
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Cofrentes (Valência)": {
+          "caixas": [
+            [
+              39.2059,
+              -1.1769,
+              39.3155,
+              -0.9968
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Crevillent (Elche)": {
+          "caixas": [
+            [
+              38.1559,
+              -0.8959,
+              38.295,
+              -0.7519
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Culla (Peñíscola)": {
+          "caixas": [
+            [
+              40.22,
+              -0.2096,
+              40.3625,
+              -0.0158
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Cullera (Valência)": {
+          "caixas": [
+            [
+              39.1033,
+              -0.3089,
+              39.2254,
+              -0.2164
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Dénia (Alicante)": {
+          "caixas": [
+            [
+              38.7469,
+              -0.0443,
+              38.8871,
+              0.1673
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "El Castell de Guadalest (Alicante)": {
+          "caixas": [
+            [
+              38.6442,
+              -0.2042,
+              38.7009,
+              -0.1439
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "El Poble Nou de Benitatxell (Alicante)": {
+          "caixas": [
+            [
+              38.6981,
+              0.1134,
+              38.7436,
+              0.1803
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "El Puig (Valência)": {
+          "caixas": [
+            [
+              39.566,
+              -0.3793,
+              39.6334,
+              -0.2665
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Elche": {
+          "caixas": [
+            [
+              38.1279,
+              -0.782,
+              38.3448,
+              -0.5102
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Fanzara (Valência)": {
+          "caixas": [
+            [
+              39.9698,
+              -0.3526,
+              40.066,
+              -0.2813
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Forcall (Peñíscola)": {
+          "caixas": [
+            [
+              40.6144,
+              -0.2669,
+              40.6979,
+              -0.1514
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Gandia (Valência)": {
+          "caixas": [
+            [
+              38.9498,
+              -0.2971,
+              39.0413,
+              -0.1442
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Guardamar del Segura (Elche)": {
+          "caixas": [
+            [
+              38.0295,
+              -0.6993,
+              38.1287,
+              -0.6374
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Jalance (Valência)": {
+          "caixas": [
+            [
+              39.163,
+              -1.1971,
+              39.2467,
+              -0.9801
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Jérica (Valência)": {
+          "caixas": [
+            [
+              39.836,
+              -0.6916,
+              39.9534,
+              -0.5024
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Jumilla (Múrcia)": {
+          "caixas": [
+            [
+              38.2879,
+              -1.4987,
+              38.704,
+              -1.0773
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Región de Murcia"
+        },
+        "L'Alfàs del Pi (Alicante)": {
+          "caixas": [
+            [
+              38.546,
+              -0.1213,
+              38.6059,
+              -0.0486
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "La Unión (Cartagena)": {
+          "caixas": [
+            [
+              37.5748,
+              -0.9292,
+              37.6457,
+              -0.8406
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Región de Murcia"
+        },
+        "La Vall d'Uixó (Valência)": {
+          "caixas": [
+            [
+              39.7705,
+              -0.3086,
+              39.8635,
+              -0.1713
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "La Vall de Laguar (Alicante)": {
+          "caixas": [
+            [
+              38.7375,
+              -0.1758,
+              38.7974,
+              -0.0852
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "La Vila Joiosa (Alicante)": {
+          "caixas": [
+            [
+              38.4823,
+              -0.3322,
+              38.5628,
+              -0.1665
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Lorca (Múrcia)": {
+          "caixas": [
+            [
+              37.421,
+              -2.0127,
+              37.9696,
+              -1.3966
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Región de Murcia"
+        },
+        "Manises (Valência)": {
+          "caixas": [
+            [
+              39.4827,
+              -0.5292,
+              39.525,
+              -0.4465
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Mazarrón (Cartagena)": {
+          "caixas": [
+            [
+              37.5174,
+              -1.476,
+              37.724,
+              -1.2082
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Región de Murcia"
+        },
+        "Moixent (Valência)": {
+          "caixas": [
+            [
+              38.7858,
+              -0.9024,
+              38.9201,
+              -0.6928
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Monòver (Alicante)": {
+          "caixas": [
+            [
+              38.3618,
+              -1.0012,
+              38.5061,
+              -0.8044
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Montanejos (Valência)": {
+          "caixas": [
+            [
+              40.0288,
+              -0.583,
+              40.1104,
+              -0.4922
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Moratalla (Múrcia)": {
+          "caixas": [
+            [
+              38.0011,
+              -2.3444,
+              38.3813,
+              -1.6693
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Región de Murcia"
+        },
+        "Morella (Peñíscola)": {
+          "caixas": [
+            [
+              40.4137,
+              -0.216,
+              40.743,
+              0.0852
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Mula (Múrcia)": {
+          "caixas": [
+            [
+              37.8602,
+              -1.7336,
+              38.19,
+              -1.3576
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Región de Murcia"
+        },
+        "Múrcia": {
+          "caixas": [
+            [
+              37.7159,
+              -1.3855,
+              38.1179,
+              -0.8509
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Región de Murcia"
+        },
+        "Navajas (Valência)": {
+          "caixas": [
+            [
+              39.8645,
+              -0.5206,
+              39.897,
+              -0.4773
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Novelda (Alicante)": {
+          "caixas": [
+            [
+              38.35,
+              -0.8658,
+              38.4425,
+              -0.7242
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Oliva (Valência)": {
+          "caixas": [
+            [
+              38.8563,
+              -0.1632,
+              38.9438,
+              -0.0247
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Onda (Valência)": {
+          "caixas": [
+            [
+              39.9258,
+              -0.313,
+              40.0486,
+              -0.1352
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Ontinyent (Valência)": {
+          "caixas": [
+            [
+              38.7496,
+              -0.7385,
+              38.8679,
+              -0.5602
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Orihuela (Elche)": {
+          "caixas": [
+            [
+              37.8883,
+              -1.0367,
+              38.3296,
+              -0.7069
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Orpesa (Peñíscola)": {
+          "caixas": [
+            [
+              40.0556,
+              0.0842,
+              40.1284,
+              0.1608
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Paterna (Valência)": {
+          "caixas": [
+            [
+              39.4864,
+              -0.5187,
+              39.5654,
+              -0.4185
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Peñíscola": {
+          "caixas": [
+            [
+              40.2743,
+              0.2958,
+              40.4243,
+              0.4177
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Petrer (Alicante)": {
+          "caixas": [
+            [
+              38.4375,
+              -0.8063,
+              38.5518,
+              -0.6533
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Picassent (Valência)": {
+          "caixas": [
+            [
+              39.3008,
+              -0.5514,
+              39.3995,
+              -0.4217
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Pinoso (Alicante)": {
+          "caixas": [
+            [
+              38.3455,
+              -1.0942,
+              38.5011,
+              -0.9636
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Relleu (Alicante)": {
+          "caixas": [
+            [
+              38.5245,
+              -0.4088,
+              38.6222,
+              -0.2685
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Requena (Valência)": {
+          "caixas": [
+            [
+              39.2657,
+              -1.3853,
+              39.6171,
+              -0.9649
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Sagunto (Valência)": {
+          "caixas": [
+            [
+              39.6138,
+              -0.3793,
+              39.8014,
+              -0.1884
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "San Pedro del Pinatar (Cartagena)": {
+          "caixas": [
+            [
+              37.7907,
+              -0.842,
+              37.8727,
+              -0.7482
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Región de Murcia"
+        },
+        "Sant Mateu (Peñíscola)": {
+          "caixas": [
+            [
+              40.4209,
+              0.0916,
+              40.5056,
+              0.2336
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Santa Pola (Elche)": {
+          "caixas": [
+            [
+              38.1523,
+              -0.6706,
+              38.2466,
+              -0.5071
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Sax (Alicante)": {
+          "caixas": [
+            [
+              38.5087,
+              -0.8675,
+              38.5997,
+              -0.7492
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Segorbe (Valência)": {
+          "caixas": [
+            [
+              39.7147,
+              -0.5306,
+              39.8787,
+              -0.3853
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Serra (Valência)": {
+          "caixas": [
+            [
+              39.6419,
+              -0.5168,
+              39.7264,
+              -0.3895
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Simat de la Valldigna (Valência)": {
+          "caixas": [
+            [
+              39.0096,
+              -0.385,
+              39.0783,
+              -0.2751
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Tírig (Peñíscola)": {
+          "caixas": [
+            [
+              40.3873,
+              0.0292,
+              40.4811,
+              0.1155
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Torrevieja (Elche)": {
+          "caixas": [
+            [
+              37.9408,
+              -0.7619,
+              38.0486,
+              -0.6473
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Utiel (Valência)": {
+          "caixas": [
+            [
+              39.5408,
+              -1.3495,
+              39.6976,
+              -1.0885
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Valência": {
+          "caixas": [
+            [
+              39.2784,
+              -0.4326,
+              39.5666,
+              -0.2725
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Vall d'Alba (Peñíscola)": {
+          "caixas": [
+            [
+              40.1461,
+              -0.0858,
+              40.2154,
+              0.0276
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Venta del Moro (Valência)": {
+          "caixas": [
+            [
+              39.3608,
+              -1.5289,
+              39.55,
+              -1.2713
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Vilafamés (Valência)": {
+          "caixas": [
+            [
+              40.0761,
+              -0.1481,
+              40.1655,
+              0.0185
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Villahermosa del Río (Valência)": {
+          "caixas": [
+            [
+              40.1578,
+              -0.5135,
+              40.2614,
+              -0.3382
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Villena (Alicante)": {
+          "caixas": [
+            [
+              38.4967,
+              -1.0261,
+              38.7838,
+              -0.7985
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Vinaròs (Peñíscola)": {
+          "caixas": [
+            [
+              40.4426,
+              0.3519,
+              40.5838,
+              0.5154
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Vistabella del Maestrat (Peñíscola)": {
+          "caixas": [
+            [
+              40.2228,
+              -0.4004,
+              40.3757,
+              -0.1975
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Xàbia (Alicante)": {
+          "caixas": [
+            [
+              38.7166,
+              0.1023,
+              38.8182,
+              0.2342
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Xàtiva (Valência)": {
+          "caixas": [
+            [
+              38.9316,
+              -0.6447,
+              39.0716,
+              -0.3742
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Xixona (Alicante)": {
+          "caixas": [
+            [
+              38.4715,
+              -0.575,
+              38.6509,
+              -0.3939
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        },
+        "Yecla (Múrcia)": {
+          "caixas": [
+            [
+              38.4379,
+              -1.3443,
+              38.7551,
+              -1.0015
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Región de Murcia"
+        },
+        "Zorita del Maestrazgo (Peñíscola)": {
+          "caixas": [
+            [
+              40.6929,
+              -0.2394,
+              40.7886,
+              -0.1017
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunitat Valenciana"
+        }
+      },
+      "semCerca": []
+    },
+    "castile-la-mancha-extremadura": {
+      "vaoKm": 31.6,
+      "cidades": {
+        "Alange (Mérida)": {
+          "caixas": [
+            [
+              38.6532,
+              -6.3574,
+              38.8056,
+              -6.1857
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Extremadura"
+        },
+        "Alarcón (Cuenca)": {
+          "caixas": [
+            [
+              39.317,
+              -2.1833,
+              39.6081,
+              -1.956
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Albacete": {
+          "caixas": [
+            [
+              38.6722,
+              -2.1804,
+              39.1863,
+              -1.6228
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Alcalá del Júcar (Albacete)": {
+          "caixas": [
+            [
+              39.1238,
+              -1.4873,
+              39.2505,
+              -1.3097
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Alcántara (Cáceres)": {
+          "caixas": [
+            [
+              39.5133,
+              -7.065,
+              39.8587,
+              -6.6024
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Extremadura"
+        },
+        "Alcaraz (Albacete)": {
+          "caixas": [
+            [
+              38.4913,
+              -2.7655,
+              38.8982,
+              -2.2004
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Alcázar de San Juan (Almagro)": {
+          "caixas": [
+            [
+              39.1005,
+              -3.3699,
+              39.4764,
+              -3.0916
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Alcuéscar (Cáceres)": {
+          "caixas": [
+            [
+              39.0565,
+              -6.3194,
+              39.2377,
+              -6.1679
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Extremadura"
+        },
+        "Aldea del Rey (Almagro)": {
+          "caixas": [
+            [
+              38.6362,
+              -3.9479,
+              38.8028,
+              -3.7909
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Almadén (Almagro)": {
+          "caixas": [
+            [
+              38.673,
+              -4.8552,
+              38.9023,
+              -4.5945
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Almagro": {
+          "caixas": [
+            [
+              38.765,
+              -3.9458,
+              39.0053,
+              -3.5551
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Almansa (Albacete)": {
+          "caixas": [
+            [
+              38.7362,
+              -1.2984,
+              38.9495,
+              -0.9236
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Almendralejo (Mérida)": {
+          "caixas": [
+            [
+              38.6267,
+              -6.5176,
+              38.7781,
+              -6.3183
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Extremadura"
+        },
+        "Alpera (Albacete)": {
+          "caixas": [
+            [
+              38.9202,
+              -1.3901,
+              39.055,
+              -1.1472
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Argamasilla de Alba (Almagro)": {
+          "caixas": [
+            [
+              38.9547,
+              -3.2066,
+              39.2032,
+              -2.8783
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Atienza (Sigüenza)": {
+          "caixas": [
+            [
+              41.0535,
+              -2.9679,
+              41.2745,
+              -2.7825
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Aýna (Albacete)": {
+          "caixas": [
+            [
+              38.5006,
+              -2.2356,
+              38.6438,
+              -2.0048
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Badajoz": {
+          "caixas": [
+            [
+              38.5548,
+              -7.1593,
+              39.194,
+              -6.5596
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Extremadura"
+        },
+        "Baños de Montemayor (Plasencia)": {
+          "caixas": [
+            [
+              40.2687,
+              -5.9172,
+              40.3384,
+              -5.8384
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Extremadura"
+        },
+        "Belmonte (Cuenca)": {
+          "caixas": [
+            [
+              39.5099,
+              -2.76,
+              39.6726,
+              -2.6317
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Brihuega (Sigüenza)": {
+          "caixas": [
+            [
+              40.6177,
+              -2.9878,
+              40.8703,
+              -2.7182
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Burujón (Toledo)": {
+          "caixas": [
+            [
+              39.8329,
+              -4.3327,
+              39.9275,
+              -4.2482
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Cabezuela del Valle (Plasencia)": {
+          "caixas": [
+            [
+              40.155,
+              -5.8849,
+              40.2494,
+              -5.734
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Extremadura"
+        },
+        "Cáceres": {
+          "caixas": [
+            [
+              39.1553,
+              -6.8021,
+              39.6488,
+              -6.0787
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Extremadura"
+        },
+        "Calera de León (Mérida)": {
+          "caixas": [
+            [
+              37.9852,
+              -6.3787,
+              38.1598,
+              -6.2979
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Extremadura"
+        },
+        "Caminomorisco (Riomalo de Abajo) (Plasencia)": {
+          "caixas": [
+            [
+              40.2973,
+              -6.3254,
+              40.4161,
+              -6.0647
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Extremadura"
+        },
+        "Campo de Criptana (Almagro)": {
+          "caixas": [
+            [
+              39.1713,
+              -3.1851,
+              39.4964,
+              -2.9825
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Cañada del Hoyo (Cuenca)": {
+          "caixas": [
+            [
+              39.9269,
+              -1.9808,
+              40.0256,
+              -1.8244
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Cañamero (Trujillo)": {
+          "caixas": [
+            [
+              39.2718,
+              -5.4707,
+              39.4717,
+              -5.3032
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Extremadura"
+        },
+        "Cantalojas (Sigüenza)": {
+          "caixas": [
+            [
+              41.1492,
+              -3.4156,
+              41.3044,
+              -3.1786
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Carrión de Calatrava (Almagro)": {
+          "caixas": [
+            [
+              38.9795,
+              -3.9106,
+              39.146,
+              -3.7764
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Casar de Cáceres (Cáceres)": {
+          "caixas": [
+            [
+              39.4591,
+              -6.5705,
+              39.6274,
+              -6.3823
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Extremadura"
+        },
+        "Casas de Reina (Mérida)": {
+          "caixas": [
+            [
+              38.0326,
+              -6.083,
+              38.2828,
+              -5.9008
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Extremadura"
+        },
+        "Castañar de Ibor (Trujillo)": {
+          "caixas": [
+            [
+              39.5959,
+              -5.5184,
+              39.7712,
+              -5.3282
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Extremadura"
+        },
+        "Cedillo (Cáceres)": {
+          "caixas": [
+            [
+              39.5749,
+              -7.5417,
+              39.6673,
+              -7.426
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Extremadura"
+        },
+        "Chinchilla de Montearagón (Albacete)": {
+          "caixas": [
+            [
+              38.6799,
+              -1.82,
+              39.0798,
+              -1.3588
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Ciudad Real (Almagro)": {
+          "caixas": [
+            [
+              38.842,
+              -4.0921,
+              39.0812,
+              -3.8654
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Consuegra (Toledo)": {
+          "caixas": [
+            [
+              39.2991,
+              -3.8448,
+              39.6142,
+              -3.5745
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Coria (Plasencia)": {
+          "caixas": [
+            [
+              39.928,
+              -6.6042,
+              40.0297,
+              -6.3977
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Extremadura"
+        },
+        "Cuacos de Yuste (Plasencia)": {
+          "caixas": [
+            [
+              40.0227,
+              -5.757,
+              40.1257,
+              -5.5815
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Extremadura"
+        },
+        "Cuenca": {
+          "caixas": [
+            [
+              39.8264,
+              -2.355,
+              40.523,
+              -1.6972
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Daimiel (Almagro)": {
+          "caixas": [
+            [
+              38.9234,
+              -3.8061,
+              39.1764,
+              -3.4408
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Don Benito (Mérida)": {
+          "caixas": [
+            [
+              38.7234,
+              -6.1205,
+              39.1294,
+              -5.6001
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Extremadura"
+        },
+        "El Toboso (Toledo)": {
+          "caixas": [
+            [
+              39.4415,
+              -3.0758,
+              39.6133,
+              -2.9205
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Feria (Mérida)": {
+          "caixas": [
+            [
+              38.436,
+              -6.6057,
+              38.5631,
+              -6.4991
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Extremadura"
+        },
+        "Fuente del Arco (Mérida)": {
+          "caixas": [
+            [
+              37.9942,
+              -6.0527,
+              38.1952,
+              -5.8515
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Extremadura"
+        },
+        "Fuentes de León (Mérida)": {
+          "caixas": [
+            [
+              38.0078,
+              -6.6225,
+              38.1289,
+              -6.4432
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Extremadura"
+        },
+        "Garganta la Olla (Plasencia)": {
+          "caixas": [
+            [
+              40.0695,
+              -5.8299,
+              40.173,
+              -5.734
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Extremadura"
+        },
+        "Granátula de Calatrava (Almagro)": {
+          "caixas": [
+            [
+              38.6638,
+              -3.8158,
+              38.8438,
+              -3.5831
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Guadalajara (Sigüenza)": {
+          "caixas": [
+            [
+              40.4608,
+              -3.3141,
+              40.7707,
+              -2.9812
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Guadalupe (Trujillo)": {
+          "caixas": [
+            [
+              39.3909,
+              -5.3828,
+              39.5037,
+              -5.2627
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Extremadura"
+        },
+        "Guadamur (Toledo)": {
+          "caixas": [
+            [
+              39.7821,
+              -4.1989,
+              39.8876,
+              -4.0922
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Hellín (Albacete)": {
+          "caixas": [
+            [
+              38.3087,
+              -1.8762,
+              38.6893,
+              -1.4749
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Hervás (Plasencia)": {
+          "caixas": [
+            [
+              40.229,
+              -5.9129,
+              40.3119,
+              -5.7634
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Extremadura"
+        },
+        "Hornachos (Mérida)": {
+          "caixas": [
+            [
+              38.4755,
+              -6.1874,
+              38.6581,
+              -5.9006
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Extremadura"
+        },
+        "Jaraíz de la Vera (Plasencia)": {
+          "caixas": [
+            [
+              39.9661,
+              -5.8096,
+              40.0828,
+              -5.6919
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Extremadura"
+        },
+        "Jarandilla de la Vera (Plasencia)": {
+          "caixas": [
+            [
+              40.0405,
+              -5.6884,
+              40.1481,
+              -5.5463
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Extremadura"
+        },
+        "Jerez de los Caballeros (Badajoz)": {
+          "caixas": [
+            [
+              38.1738,
+              -6.9888,
+              38.4808,
+              -6.6011
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Extremadura"
+        },
+        "Jerte (Plasencia)": {
+          "caixas": [
+            [
+              40.1706,
+              -5.8003,
+              40.289,
+              -5.6899
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Extremadura"
+        },
+        "La Nava de Santiago (Mérida)": {
+          "caixas": [
+            [
+              39.0345,
+              -6.5595,
+              39.1108,
+              -6.4692
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Extremadura"
+        },
+        "Las Valeras (Cuenca)": {
+          "caixas": [
+            [
+              39.7112,
+              -2.2098,
+              39.877,
+              -2.0921
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Llerena (Mérida)": {
+          "caixas": [
+            [
+              38.1556,
+              -6.1639,
+              38.3122,
+              -5.9429
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Extremadura"
+        },
+        "Losar de la Vera (Plasencia)": {
+          "caixas": [
+            [
+              40.0475,
+              -5.6256,
+              40.2169,
+              -5.5122
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Extremadura"
+        },
+        "Malpartida de Cáceres (Cáceres)": {
+          "caixas": [
+            [
+              39.4079,
+              -6.5468,
+              39.4747,
+              -6.4566
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Extremadura"
+        },
+        "Medellín (Mérida)": {
+          "caixas": [
+            [
+              38.9265,
+              -6.0609,
+              39.0154,
+              -5.9224
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Extremadura"
+        },
+        "Mérida": {
+          "caixas": [
+            [
+              38.7269,
+              -6.657,
+              39.1817,
+              -6.1406
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Extremadura"
+        },
+        "Molina de Aragón (Sigüenza)": {
+          "caixas": [
+            [
+              40.8025,
+              -1.9288,
+              40.9458,
+              -1.7072
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Monesterio (Mérida)": {
+          "caixas": [
+            [
+              37.941,
+              -6.3364,
+              38.1663,
+              -5.9534
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Extremadura"
+        },
+        "Mota del Cuervo (Cuenca)": {
+          "caixas": [
+            [
+              39.3471,
+              -2.9359,
+              39.5597,
+              -2.7918
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Navas de Estena (Almagro)": {
+          "caixas": [
+            [
+              39.3675,
+              -4.6184,
+              39.5616,
+              -4.4616
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Nuñomoral (El Gasco) (Plasencia)": {
+          "caixas": [
+            [
+              40.3657,
+              -6.363,
+              40.4518,
+              -6.1549
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Extremadura"
+        },
+        "Oliva de Plasencia (Plasencia)": {
+          "caixas": [
+            [
+              40.0563,
+              -6.183,
+              40.1717,
+              -6.0282
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Extremadura"
+        },
+        "Olivenza (Badajoz)": {
+          "caixas": [
+            [
+              38.4539,
+              -7.2725,
+              38.7856,
+              -6.9527
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Extremadura"
+        },
+        "Orellana la Vieja (Mérida)": {
+          "caixas": [
+            [
+              38.9789,
+              -5.603,
+              39.063,
+              -5.5175
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Extremadura"
+        },
+        "Oropesa (Toledo)": {
+          "caixas": [
+            [
+              39.8304,
+              -5.4062,
+              40.1152,
+              -5.0503
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Ossa de Montiel (Albacete)": {
+          "caixas": [
+            [
+              38.8675,
+              -2.8819,
+              39.0635,
+              -2.6664
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Pastrana (Sigüenza)": {
+          "caixas": [
+            [
+              40.346,
+              -3.0244,
+              40.4621,
+              -2.8045
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Pedroso de Acim (Plasencia)": {
+          "caixas": [
+            [
+              39.8056,
+              -6.4399,
+              39.8963,
+              -6.3753
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Extremadura"
+        },
+        "Pelegrina (Sigüenza) (Sigüenza)": {
+          "caixas": [
+            [
+              41.0147,
+              -2.6372,
+              41.0148,
+              -2.6372
+            ]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Plasencia": {
+          "caixas": [
+            [
+              39.87,
+              -6.3053,
+              40.0957,
+              -5.9766
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Extremadura"
+        },
+        "Puebla de Alcocer (Mérida)": {
+          "caixas": [
+            [
+              38.9614,
+              -5.4161,
+              39.2369,
+              -4.9743
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Extremadura"
+        },
+        "Pueblo Nuevo del Bullaque (Retuerta del Bullaque) (Almagro)": {
+          "caixas": [
+            [
+              39.2697,
+              -4.5125,
+              39.5768,
+              -4.03
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Puertollano (Almagro)": {
+          "caixas": [
+            [
+              38.5719,
+              -4.2621,
+              38.7111,
+              -3.927
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Riópar (Albacete)": {
+          "caixas": [
+            [
+              38.3948,
+              -2.5405,
+              38.5274,
+              -2.3477
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Robledillo de Gata (Plasencia)": {
+          "caixas": [
+            [
+              40.3018,
+              -6.5164,
+              40.3729,
+              -6.4328
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Extremadura"
+        },
+        "Ruidera (Almagro)": {
+          "caixas": [
+            [
+              38.9559,
+              -2.9385,
+              39.0261,
+              -2.8519
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Saelices (Cuenca)": {
+          "caixas": [
+            [
+              39.8386,
+              -2.8574,
+              39.9551,
+              -2.735
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla-La Mancha"
+        },
+        "San Carlos del Valle (Almagro)": {
+          "caixas": [
+            [
+              38.8052,
+              -3.2913,
+              38.8842,
+              -3.1935
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla-La Mancha"
+        },
+        "San Martín de Montalbán (Toledo)": {
+          "caixas": [
+            [
+              39.6587,
+              -4.5164,
+              39.7811,
+              -4.3424
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla-La Mancha"
+        },
+        "San Martín de Trevejo (Plasencia)": {
+          "caixas": [
+            [
+              40.1717,
+              -6.8865,
+              40.2455,
+              -6.7556
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Extremadura"
+        },
+        "San Vicente de Alcántara (Badajoz)": {
+          "caixas": [
+            [
+              39.2392,
+              -7.2039,
+              39.4367,
+              -6.8735
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Extremadura"
+        },
+        "Sigüenza": {
+          "caixas": [
+            [
+              40.989,
+              -2.8227,
+              41.2131,
+              -2.4686
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Socuéllamos (Almagro)": {
+          "caixas": [
+            [
+              39.087,
+              -2.9452,
+              39.3978,
+              -2.7221
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Talavera de la Reina (Toledo)": {
+          "caixas": [
+            [
+              39.8854,
+              -5.06,
+              40.0188,
+              -4.6432
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Tembleque (Toledo)": {
+          "caixas": [
+            [
+              39.5817,
+              -3.6734,
+              39.7464,
+              -3.4043
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Toledo": {
+          "caixas": [
+            [
+              39.8108,
+              -4.1801,
+              39.9254,
+              -3.8148
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Tomelloso (Almagro)": {
+          "caixas": [
+            [
+              39.0901,
+              -3.0559,
+              39.3509,
+              -2.8744
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Torija (Sigüenza)": {
+          "caixas": [
+            [
+              40.7083,
+              -3.0828,
+              40.7935,
+              -2.9942
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Torrejón el Rubio (Plasencia)": {
+          "caixas": [
+            [
+              39.6609,
+              -6.0824,
+              39.8383,
+              -5.8565
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Extremadura"
+        },
+        "Torrejoncillo del Rey (Cuenca)": {
+          "caixas": [
+            [
+              39.9136,
+              -2.6875,
+              40.0904,
+              -2.3981
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Trujillo": {
+          "caixas": [
+            [
+              39.3224,
+              -6.3052,
+              39.6672,
+              -5.7308
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Extremadura"
+        },
+        "Uclés (Cuenca)": {
+          "caixas": [
+            [
+              39.7888,
+              -2.9205,
+              40.0402,
+              -2.8109
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Valdastillas (Plasencia)": {
+          "caixas": [
+            [
+              40.1248,
+              -5.9541,
+              40.1682,
+              -5.8605
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Extremadura"
+        },
+        "Valdecabras (Cuenca) (Cuenca)": {
+          "caixas": [
+            [
+              40.159,
+              -2.0357,
+              40.159,
+              -2.0357
+            ]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Valdepeñas (Almagro)": {
+          "caixas": [
+            [
+              38.6699,
+              -3.5493,
+              38.9485,
+              -3.2439
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Valverde (Ciudad Real) (Almagro)": {
+          "caixas": [
+            [
+              38.964,
+              -4.0403,
+              38.964,
+              -4.0403
+            ]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "repetido": true,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Valverde de los Arroyos (Sigüenza)": {
+          "caixas": [
+            [
+              41.0976,
+              -3.2801,
+              41.173,
+              -3.1833
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Vega del Codorno (Cuenca)": {
+          "caixas": [
+            [
+              40.4147,
+              -1.9882,
+              40.4794,
+              -1.8973
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Villalba de la Sierra (Cuenca)": {
+          "caixas": [
+            [
+              40.2004,
+              -2.1245,
+              40.2761,
+              -2.0381
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Villamiel (Trevejo) (Plasencia)": {
+          "caixas": [
+            [
+              40.1099,
+              -6.8726,
+              40.2042,
+              -6.7409
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Extremadura"
+        },
+        "Villanueva de los Infantes (Almagro)": {
+          "caixas": [
+            [
+              38.649,
+              -3.129,
+              38.7962,
+              -2.9541
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Villar de Domingo García (Cuenca)": {
+          "caixas": [
+            [
+              40.1445,
+              -2.3406,
+              40.2751,
+              -2.2238
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Villaviciosa de Tajuña (Brihuega) (Sigüenza)": {
+          "caixas": [
+            [
+              40.7852,
+              -2.8374,
+              40.7852,
+              -2.8374
+            ]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Viso del Marqués (Almagro)": {
+          "caixas": [
+            [
+              38.394,
+              -3.759,
+              38.672,
+              -3.3747
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Zafra (Mérida)": {
+          "caixas": [
+            [
+              38.3736,
+              -6.5254,
+              38.4957,
+              -6.395
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Extremadura"
+        },
+        "Zalamea de la Serena (Mérida)": {
+          "caixas": [
+            [
+              38.5163,
+              -5.8501,
+              38.7309,
+              -5.5261
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Extremadura"
+        },
+        "Zaorejas (Sigüenza)": {
+          "caixas": [
+            [
+              40.676,
+              -2.3274,
+              40.8461,
+              -2.0711
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla-La Mancha"
+        },
+        "Zarza de Granadilla (Plasencia)": {
+          "caixas": [
+            [
+              40.1771,
+              -6.1348,
+              40.3568,
+              -5.9889
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Extremadura"
+        },
+        "Zorita de los Canes (Sigüenza)": {
+          "caixas": [
+            [
+              40.3003,
+              -2.9207,
+              40.3596,
+              -2.8491
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Castilla-La Mancha"
+        }
+      },
+      "semCerca": []
+    },
+    "madrid": {
+      "vaoKm": 11,
+      "inteira": [
+        39.8846,
+        -4.579,
+        41.1657,
+        -3.053
+      ],
+      "cidades": {
+        "Alcalá de Henares (Madri)": {
+          "caixas": [
+            [
+              40.4459,
+              -3.4474,
+              40.5451,
+              -3.2838
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunidad de Madrid"
+        },
+        "Aranjuez (Madri)": {
+          "caixas": [
+            [
+              39.8846,
+              -3.8759,
+              40.1301,
+              -3.5136
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunidad de Madrid"
+        },
+        "Buitrago del Lozoya (Madri)": {
+          "caixas": [
+            [
+              40.9537,
+              -3.6687,
+              41.0247,
+              -3.5813
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunidad de Madrid"
+        },
+        "Cercedilla (Madri)": {
+          "caixas": [
+            [
+              40.7143,
+              -4.097,
+              40.7938,
+              -4.0215
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunidad de Madrid"
+        },
+        "Chinchón (Madri)": {
+          "caixas": [
+            [
+              40.0994,
+              -3.5809,
+              40.2185,
+              -3.3854
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunidad de Madrid"
+        },
+        "Colmenar de Oreja (Madri)": {
+          "caixas": [
+            [
+              40.0342,
+              -3.594,
+              40.1361,
+              -3.3438
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunidad de Madrid"
+        },
+        "Colmenar del Arroyo (Madri)": {
+          "caixas": [
+            [
+              40.3478,
+              -4.2536,
+              40.4557,
+              -4.1462
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunidad de Madrid"
+        },
+        "Madri": {
+          "caixas": [
+            [
+              40.312,
+              -3.889,
+              40.6437,
+              -3.5183
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Comunidad de Madrid"
+        },
+        "Manzanares el Real (Madri)": {
+          "caixas": [
+            [
+              40.6486,
+              -3.9797,
+              40.815,
+              -3.8016
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunidad de Madrid"
+        },
+        "Montejo de la Sierra (Madri)": {
+          "caixas": [
+            [
+              41.0493,
+              -3.548,
+              41.1497,
+              -3.4761
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunidad de Madrid"
+        },
+        "Móstoles (Madri)": {
+          "caixas": [
+            [
+              40.2858,
+              -3.9454,
+              40.3541,
+              -3.8409
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunidad de Madrid"
+        },
+        "Navalcarnero (Madri)": {
+          "caixas": [
+            [
+              40.2256,
+              -4.088,
+              40.3392,
+              -3.9369
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunidad de Madrid"
+        },
+        "Nuevo Baztán (Madri)": {
+          "caixas": [
+            [
+              40.3462,
+              -3.28,
+              40.403,
+              -3.2196
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunidad de Madrid"
+        },
+        "Patones (Madri)": {
+          "caixas": [
+            [
+              40.8473,
+              -3.5255,
+              40.9183,
+              -3.4401
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunidad de Madrid"
+        },
+        "Rascafría (Madri)": {
+          "caixas": [
+            [
+              40.7878,
+              -3.98,
+              40.9588,
+              -3.7984
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunidad de Madrid"
+        },
+        "San Lorenzo de El Escorial (Madri)": {
+          "caixas": [
+            [
+              40.5625,
+              -4.1993,
+              40.6552,
+              -4.0315
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunidad de Madrid"
+        },
+        "San Martín de la Vega (Madri)": {
+          "caixas": [
+            [
+              40.1898,
+              -3.6438,
+              40.297,
+              -3.4827
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunidad de Madrid"
+        },
+        "San Martín de Valdeiglesias (Madri)": {
+          "caixas": [
+            [
+              40.3096,
+              -4.4606,
+              40.4115,
+              -4.2379
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunidad de Madrid"
+        },
+        "Torrelaguna (Madri)": {
+          "caixas": [
+            [
+              40.7874,
+              -3.6046,
+              40.863,
+              -3.5019
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Comunidad de Madrid"
+        }
+      },
+      "semCerca": []
+    },
+    "aragon": {
+      "vaoKm": 11.5,
+      "inteira": [
+        39.8468,
+        -2.1737,
+        42.9245,
+        0.7713
+      ],
+      "cidades": {
+        "Agüero (Huesca)": {
+          "caixas": [
+            [
+              42.2399,
+              -0.919,
+              42.395,
+              -0.7718
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Aragón"
+        },
+        "Aínsa": {
+          "caixas": [
+            [
+              42.4172,
+              0.1386,
+              42.4172,
+              0.1386
+            ]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Aragón"
+        },
+        "Aísa (Jaca)": {
+          "caixas": [
+            [
+              42.6197,
+              -0.6822,
+              42.7992,
+              -0.5126
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Albarracín": {
+          "caixas": [
+            [
+              40.185,
+              -1.8064,
+              40.59,
+              -1.2562
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Alcañiz": {
+          "caixas": [
+            [
+              40.9755,
+              -0.3762,
+              41.192,
+              0.0369
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Alcubierre (Huesca)": {
+          "caixas": [
+            [
+              41.7151,
+              -0.5196,
+              41.8507,
+              -0.36
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Alhama de Aragón (Zaragoza)": {
+          "caixas": [
+            [
+              41.2507,
+              -1.9442,
+              41.3631,
+              -1.8494
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Aliaga (Teruel)": {
+          "caixas": [
+            [
+              40.5519,
+              -0.7768,
+              40.7705,
+              -0.5872
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Alquézar (Huesca)": {
+          "caixas": [
+            [
+              42.1365,
+              -0.0311,
+              42.2239,
+              0.0422
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Anento (Zaragoza)": {
+          "caixas": [
+            [
+              41.0479,
+              -1.3601,
+              41.0968,
+              -1.2815
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Ansó (Jaca)": {
+          "caixas": [
+            [
+              42.6348,
+              -0.8629,
+              42.9245,
+              -0.5512
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Arcos de las Salinas (Teruel)": {
+          "caixas": [
+            [
+              39.9608,
+              -1.1652,
+              40.0817,
+              -0.9763
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Arén (Huesca)": {
+          "caixas": [
+            [
+              42.204,
+              0.6128,
+              42.3822,
+              0.7399
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Aragón"
+        },
+        "Azaila (Alcañiz)": {
+          "caixas": [
+            [
+              41.2471,
+              -0.5825,
+              41.3544,
+              -0.4387
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Barbastro (Huesca)": {
+          "caixas": [
+            [
+              41.9754,
+              0.0373,
+              42.0981,
+              0.2041
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Beceite (Alcañiz)": {
+          "caixas": [
+            [
+              40.741,
+              0.1256,
+              40.8714,
+              0.2799
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Belchite (Zaragoza)": {
+          "caixas": [
+            [
+              41.2368,
+              -0.8683,
+              41.4243,
+              -0.4443
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Benasque (Aínsa)": {
+          "caixas": [
+            [
+              42.5408,
+              0.4313,
+              42.7055,
+              0.7018
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Bielsa (Aínsa)": {
+          "caixas": [
+            [
+              42.5783,
+              0.0115,
+              42.7369,
+              0.2977
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Bierge (Huesca)": {
+          "caixas": [
+            [
+              42.145,
+              -0.1636,
+              42.3606,
+              -0.03
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Bolea (Huesca)": {
+          "caixas": [
+            [
+              42.2594,
+              -0.5532,
+              42.2595,
+              -0.5532
+            ]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Aragón"
+        },
+        "Borau (Jaca)": {
+          "caixas": [
+            [
+              42.615,
+              -0.6381,
+              42.7563,
+              -0.5323
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Borja (Zaragoza)": {
+          "caixas": [
+            [
+              41.7285,
+              -1.6288,
+              41.921,
+              -1.4794
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Broto (Aínsa)": {
+          "caixas": [
+            [
+              42.5018,
+              -0.2462,
+              42.6329,
+              -0.0486
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Bulbuente (Zaragoza)": {
+          "caixas": [
+            [
+              41.8016,
+              -1.6552,
+              41.8545,
+              -1.5777
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Calaceite (Alcañiz)": {
+          "caixas": [
+            [
+              40.9516,
+              0.1294,
+              41.0721,
+              0.2377
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Calanda (Alcañiz)": {
+          "caixas": [
+            [
+              40.8853,
+              -0.3237,
+              41.0082,
+              -0.1488
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Calatayud (Zaragoza)": {
+          "caixas": [
+            [
+              41.3079,
+              -1.7424,
+              41.4583,
+              -1.4946
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Calomarde (Albarracín)": {
+          "caixas": [
+            [
+              40.3337,
+              -1.6162,
+              40.3985,
+              -1.5384
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Canfranc (Jaca)": {
+          "caixas": [
+            [
+              42.6973,
+              -0.5376,
+              42.8094,
+              -0.4211
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Cantavieja (Alcañiz)": {
+          "caixas": [
+            [
+              40.4513,
+              -0.4902,
+              40.5813,
+              -0.2902
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Cariñena (Zaragoza)": {
+          "caixas": [
+            [
+              41.2996,
+              -1.269,
+              41.4145,
+              -1.1446
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Caspe (Alcañiz)": {
+          "caixas": [
+            [
+              41.1202,
+              -0.2165,
+              41.397,
+              0.1182
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Castejón de Monegros (Huesca)": {
+          "caixas": [
+            [
+              41.5725,
+              -0.3362,
+              41.7464,
+              -0.0934
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Castellote (Alcañiz)": {
+          "caixas": [
+            [
+              40.6722,
+              -0.4903,
+              40.8626,
+              -0.2336
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Aragón"
+        },
+        "Cerler (Aínsa)": {
+          "caixas": [
+            [
+              42.5927,
+              0.5384,
+              42.5927,
+              0.5384
+            ]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Aragón"
+        },
+        "Cervera de la Cañada (Zaragoza)": {
+          "caixas": [
+            [
+              41.3795,
+              -1.8016,
+              41.4586,
+              -1.7125
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Colungo (Huesca)": {
+          "caixas": [
+            [
+              42.1443,
+              0.0232,
+              42.2188,
+              0.1089
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Daroca (Zaragoza)": {
+          "caixas": [
+            [
+              41.0714,
+              -1.4746,
+              41.1552,
+              -1.3545
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "El Cuervo (Teruel)": {
+          "caixas": [
+            [
+              40.1289,
+              -1.3877,
+              40.1849,
+              -1.3166
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "El Vallecillo (Albarracín)": {
+          "caixas": [
+            [
+              40.2065,
+              -1.6177,
+              40.2744,
+              -1.5458
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Aragón"
+        },
+        "Escucha (Teruel)": {
+          "caixas": [
+            [
+              40.7466,
+              -0.9206,
+              40.8132,
+              -0.7854
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Estopiñán del Castillo (Huesca)": {
+          "caixas": [
+            [
+              41.955,
+              0.4586,
+              42.0892,
+              0.6192
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Fabara (Alcañiz)": {
+          "caixas": [
+            [
+              41.1298,
+              0.0872,
+              41.2853,
+              0.2561
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Fanlo (Aínsa)": {
+          "caixas": [
+            [
+              42.4892,
+              -0.0984,
+              42.6947,
+              0.1051
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Fiscal (Aínsa)": {
+          "caixas": [
+            [
+              42.4078,
+              -0.183,
+              42.5674,
+              0.035
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Aragón"
+        },
+        "Frías de Albarracín (Albarracín)": {
+          "caixas": [
+            [
+              40.2908,
+              -1.6773,
+              40.3905,
+              -1.5813
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Fuendetodos (Zaragoza)": {
+          "caixas": [
+            [
+              41.3149,
+              -0.9882,
+              41.4028,
+              -0.8734
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Gallocanta (Zaragoza)": {
+          "caixas": [
+            [
+              40.9606,
+              -1.5794,
+              41.0236,
+              -1.4717
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Graus (Huesca)": {
+          "caixas": [
+            [
+              42.0576,
+              0.259,
+              42.3516,
+              0.5157
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true
+        },
+        "Hecho (Jaca)": {
+          "caixas": [
+            [
+              42.7384,
+              -0.7503,
+              42.7384,
+              -0.7503
+            ]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Aragón"
+        },
+        "Hoz de Jaca (Jaca)": {
+          "caixas": [
+            [
+              42.6658,
+              -0.3211,
+              42.7037,
+              -0.2518
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Huesca": {
+          "caixas": [
+            [
+              42.028,
+              -0.5179,
+              42.2451,
+              -0.3367
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Ibieca (Huesca)": {
+          "caixas": [
+            [
+              42.1246,
+              -0.2199,
+              42.1841,
+              -0.1713
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Jaca": {
+          "caixas": [
+            [
+              42.415,
+              -0.7016,
+              42.828,
+              -0.3991
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Aragón"
+        },
+        "Jaraba (Zaragoza)": {
+          "caixas": [
+            [
+              41.1455,
+              -1.9513,
+              41.2337,
+              -1.8504
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Juslibol (Zaragoza)": {
+          "caixas": [
+            [
+              41.6864,
+              -1.1229,
+              41.9315,
+              -0.8514
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "La Fresneda (Alcañiz)": {
+          "caixas": [
+            [
+              40.8952,
+              0.0263,
+              40.9628,
+              0.1048
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Aragón"
+        },
+        "La Iglesuela del Cid (Alcañiz)": {
+          "caixas": [
+            [
+              40.4431,
+              -0.3816,
+              40.5313,
+              -0.2714
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "La Portellada (Alcañiz)": {
+          "caixas": [
+            [
+              40.8617,
+              0.0239,
+              40.9048,
+              0.1101
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Lanaja (Huesca)": {
+          "caixas": [
+            [
+              41.6301,
+              -0.4607,
+              41.8372,
+              -0.2463
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Lanuza (Jaca)": {
+          "caixas": [
+            [
+              42.7562,
+              -0.3155,
+              42.7562,
+              -0.3155
+            ]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Aragón"
+        },
+        "Lárrede (Jaca)": {
+          "caixas": [
+            [
+              42.5531,
+              -0.3164,
+              42.5531,
+              -0.3164
+            ]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Aragón"
+        },
+        "Larrés (Jaca)": {
+          "caixas": [
+            [
+              42.5616,
+              -0.3827,
+              42.5616,
+              -0.3827
+            ]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Aragón"
+        },
+        "Linares de Mora (Teruel)": {
+          "caixas": [
+            [
+              40.2318,
+              -0.6423,
+              40.3853,
+              -0.4947
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Loarre (Huesca)": {
+          "caixas": [
+            [
+              42.2656,
+              -0.7142,
+              42.3617,
+              -0.578
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Luesia (Zaragoza)": {
+          "caixas": [
+            [
+              42.2663,
+              -1.1074,
+              42.459,
+              -0.914
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Mequinenza (Alcañiz)": {
+          "caixas": [
+            [
+              41.2533,
+              0.0893,
+              41.4288,
+              0.3745
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Mirambel (Alcañiz)": {
+          "caixas": [
+            [
+              40.5454,
+              -0.4217,
+              40.6129,
+              -0.2931
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Molinos (Alcañiz)": {
+          "caixas": [
+            [
+              40.7513,
+              -0.5572,
+              40.8552,
+              -0.397
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Aragón"
+        },
+        "Monreal del Campo (Teruel)": {
+          "caixas": [
+            [
+              40.7307,
+              -1.4305,
+              40.8184,
+              -1.2712
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Monzón (Huesca)": {
+          "caixas": [
+            [
+              41.8326,
+              0.0259,
+              41.9585,
+              0.293
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Mora de Rubielos (Teruel)": {
+          "caixas": [
+            [
+              40.1406,
+              -0.8191,
+              40.3468,
+              -0.6606
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Muel (Zaragoza)": {
+          "caixas": [
+            [
+              41.422,
+              -1.1929,
+              41.525,
+              -1.0277
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Murillo de Gállego (Huesca)": {
+          "caixas": [
+            [
+              42.1644,
+              -0.8384,
+              42.3905,
+              -0.7292
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Naval (Aínsa)": {
+          "caixas": [
+            [
+              42.1606,
+              0.1241,
+              42.2399,
+              0.228
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Nuévalos (Zaragoza)": {
+          "caixas": [
+            [
+              41.1603,
+              -1.8123,
+              41.2373,
+              -1.7267
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Panticosa (Jaca)": {
+          "caixas": [
+            [
+              42.6774,
+              -0.3139,
+              42.8082,
+              -0.1779
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Peñaflor (Zaragoza)": {
+          "caixas": [
+            [
+              37.6776,
+              -5.4297,
+              37.7819,
+              -5.3041
+            ]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "repetido": true
+        },
+        "Peñarroya de Tastavins (Alcañiz)": {
+          "caixas": [
+            [
+              40.691,
+              -0.0186,
+              40.7989,
+              0.1413
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Peracense (Albarracín)": {
+          "caixas": [
+            [
+              40.6159,
+              -1.4986,
+              40.6843,
+              -1.4153
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Piedrafita de Jaca (Jaca)": {
+          "caixas": [
+            [
+              42.696,
+              -0.3257,
+              42.696,
+              -0.3257
+            ]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Aragón"
+        },
+        "Pitarque (Teruel)": {
+          "caixas": [
+            [
+              40.576,
+              -0.6516,
+              40.6676,
+              -0.5545
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Plan (Aínsa)": {
+          "caixas": [
+            [
+              42.5073,
+              0.2068,
+              42.5931,
+              0.4079
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Puente de Montañana (Huesca)": {
+          "caixas": [
+            [
+              42.1233,
+              0.6011,
+              42.2233,
+              0.714
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Puertomingalvo (Teruel)": {
+          "caixas": [
+            [
+              40.2287,
+              -0.5143,
+              40.3551,
+              -0.3822
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Quinto (Zaragoza)": {
+          "caixas": [
+            [
+              41.3455,
+              -0.6039,
+              41.4839,
+              -0.4475
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Aragón"
+        },
+        "Revilla (Aínsa)": {
+          "caixas": [
+            [
+              42.5991,
+              0.1465,
+              42.5991,
+              0.1465
+            ]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "repetido": true,
+          "divisao": "Aragón"
+        },
+        "Riglos (Huesca)": {
+          "caixas": [
+            [
+              42.3483,
+              -0.7267,
+              42.3483,
+              -0.7267
+            ]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Aragón"
+        },
+        "Roda de Isábena (Huesca)": {
+          "caixas": [
+            [
+              42.2913,
+              0.5286,
+              42.2913,
+              0.5286
+            ]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Aragón"
+        },
+        "Rodellar (Huesca)": {
+          "caixas": [
+            [
+              42.2824,
+              -0.0781,
+              42.2824,
+              -0.0781
+            ]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Aragón"
+        },
+        "Rubielos de Mora (Teruel)": {
+          "caixas": [
+            [
+              40.1274,
+              -0.7175,
+              40.2263,
+              -0.5975
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Sabiñánigo (Jaca)": {
+          "caixas": [
+            [
+              42.2955,
+              -0.5063,
+              42.7324,
+              -0.0659
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Sádaba (Zaragoza)": {
+          "caixas": [
+            [
+              42.2022,
+              -1.4175,
+              42.3425,
+              -1.2298
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Salas Bajas (Huesca)": {
+          "caixas": [
+            [
+              42.0774,
+              0.0568,
+              42.1154,
+              0.1137
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Sallent de Gállego (Jaca)": {
+          "caixas": [
+            [
+              42.7005,
+              -0.4607,
+              42.8494,
+              -0.2377
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Samitier (Aínsa)": {
+          "caixas": [
+            [
+              42.3026,
+              0.1993,
+              42.3026,
+              0.1993
+            ]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Aragón"
+        },
+        "Santa Cruz de la Serós (Jaca)": {
+          "caixas": [
+            [
+              42.5066,
+              -0.7192,
+              42.5638,
+              -0.644
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Sarrión (Teruel)": {
+          "caixas": [
+            [
+              40.0763,
+              -0.9557,
+              40.1957,
+              -0.7477
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Sástago (Zaragoza)": {
+          "caixas": [
+            [
+              41.2561,
+              -0.4288,
+              41.4473,
+              -0.1303
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Secastilla (Huesca)": {
+          "caixas": [
+            [
+              42.143,
+              0.2234,
+              42.2469,
+              0.2961
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Siresa (Jaca)": {
+          "caixas": [
+            [
+              42.7556,
+              -0.7545,
+              42.7556,
+              -0.7545
+            ]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Aragón"
+        },
+        "Sos del Rey Católico (Zaragoza)": {
+          "caixas": [
+            [
+              42.3554,
+              -1.3599,
+              42.5568,
+              -1.1024
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Tarazona (Zaragoza)": {
+          "caixas": [
+            [
+              41.7784,
+              -1.8638,
+              42.0081,
+              -1.5766
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Tella (Aínsa)": {
+          "caixas": [
+            [
+              42.5743,
+              0.183,
+              42.5743,
+              0.183
+            ]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "repetido": true,
+          "divisao": "Aragón"
+        },
+        "Teruel": {
+          "caixas": [
+            [
+              40.2273,
+              -1.2785,
+              40.5111,
+              -0.9539
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Tobed (Zaragoza)": {
+          "caixas": [
+            [
+              41.313,
+              -1.4369,
+              41.3862,
+              -1.3435
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Torla-Ordesa (Aínsa)": {
+          "caixas": [
+            [
+              42.5954,
+              -0.2076,
+              42.7985,
+              0.0214
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Tramacastilla (Albarracín)": {
+          "caixas": [
+            [
+              40.3932,
+              -1.6128,
+              40.4715,
+              -1.5444
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Trasmoz (Zaragoza)": {
+          "caixas": [
+            [
+              41.7806,
+              -1.7994,
+              41.8532,
+              -1.6989
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Uncastillo (Zaragoza)": {
+          "caixas": [
+            [
+              42.2711,
+              -1.2892,
+              42.4509,
+              -1.004
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Utrillas (Teruel)": {
+          "caixas": [
+            [
+              40.7719,
+              -0.9611,
+              40.8285,
+              -0.816
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Valderrobres (Alcañiz)": {
+          "caixas": [
+            [
+              40.7183,
+              0.0727,
+              40.9543,
+              0.2231
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Valpalmas (Zaragoza)": {
+          "caixas": [
+            [
+              42.115,
+              -0.8932,
+              42.1947,
+              -0.8139
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Vera de Moncayo (Zaragoza)": {
+          "caixas": [
+            [
+              41.7926,
+              -1.743,
+              41.8624,
+              -1.6288
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Viacamp (Huesca)": {
+          "caixas": [
+            [
+              42.1278,
+              0.6152,
+              42.1278,
+              0.6152
+            ]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Aragón"
+        },
+        "Villanúa (Jaca)": {
+          "caixas": [
+            [
+              42.6438,
+              -0.5672,
+              42.734,
+              -0.4421
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Villarluengo (Alcañiz)": {
+          "caixas": [
+            [
+              40.5551,
+              -0.624,
+              40.7258,
+              -0.3809
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Aragón"
+        },
+        "Zaragoza": {
+          "caixas": [
+            [
+              41.3855,
+              -1.1737,
+              42.0151,
+              -0.5089
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Aragón"
+        }
+      },
+      "semCerca": [
+        "Villanueva de Sijena"
+      ]
+    },
+    "balearic-islands": {
+      "vaoKm": 5,
+      "inteira": [
+        38.6404,
+        1.1573,
+        40.0946,
+        4.328
+      ],
+      "cidades": {
+        "Alaior (Maó)": {
+          "caixas": [
+            [
+              39.855,
+              4.0541,
+              39.9759,
+              4.2099
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Illes Balears"
+        },
+        "Alaró (Palma)": {
+          "caixas": [
+            [
+              39.6723,
+              2.7519,
+              39.7752,
+              2.8507
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Illes Balears"
+        },
+        "Alcúdia (Palma)": {
+          "caixas": [
+            [
+              39.799,
+              3.0356,
+              39.8934,
+              3.2045
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Illes Balears"
+        },
+        "Algaida (Palma)": {
+          "caixas": [
+            [
+              39.5163,
+              2.8284,
+              39.614,
+              2.9689
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Illes Balears"
+        },
+        "Andratx (Palma)": {
+          "caixas": [
+            [
+              39.5208,
+              2.303,
+              39.6438,
+              2.4604
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Illes Balears"
+        },
+        "Artà (Palma)": {
+          "caixas": [
+            [
+              39.6394,
+              3.2251,
+              39.7894,
+              3.4206
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Illes Balears"
+        },
+        "Banyalbufar (Palma)": {
+          "caixas": [
+            [
+              39.6546,
+              2.487,
+              39.7018,
+              2.5664
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Illes Balears"
+        },
+        "Binissalem (Palma)": {
+          "caixas": [
+            [
+              39.6547,
+              2.8118,
+              39.7156,
+              2.9052
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Illes Balears"
+        },
+        "Bunyola (Palma)": {
+          "caixas": [
+            [
+              39.6488,
+              2.6458,
+              39.7775,
+              2.8019
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Illes Balears"
+        },
+        "Caimari (Palma)": {
+          "caixas": [
+            [
+              39.7711,
+              2.9034,
+              39.7711,
+              2.9035
+            ]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Illes Balears"
+        },
+        "Campos (Palma)": {
+          "caixas": [
+            [
+              39.3251,
+              2.9309,
+              39.4764,
+              3.1008
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Illes Balears"
+        },
+        "Capdepera (Palma)": {
+          "caixas": [
+            [
+              39.635,
+              3.3811,
+              39.7518,
+              3.4788
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Illes Balears"
+        },
+        "Ciutadella": {
+          "caixas": [
+            [
+              39.9213,
+              3.7909,
+              40.0629,
+              3.9873
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Illes Balears"
+        },
+        "Colònia de Sant Jordi (Palma)": {
+          "caixas": [
+            [
+              39.3184,
+              2.9924,
+              39.3184,
+              2.9924
+            ]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Illes Balears"
+        },
+        "Deià (Sóller)": {
+          "caixas": [
+            [
+              39.7249,
+              2.6156,
+              39.7724,
+              2.6791
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Illes Balears"
+        },
+        "Es Castell (Maó)": {
+          "caixas": [
+            [
+              39.8424,
+              4.2643,
+              39.8867,
+              4.3088
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Illes Balears"
+        },
+        "Es Mercadal (Maó)": {
+          "caixas": [
+            [
+              39.9553,
+              4.0076,
+              40.0946,
+              4.2133
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Illes Balears"
+        },
+        "Es Migjorn Gran (Maó)": {
+          "caixas": [
+            [
+              39.9066,
+              3.9878,
+              39.9757,
+              4.0784
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Illes Balears"
+        },
+        "Escorca (Palma)": {
+          "caixas": [
+            [
+              39.7472,
+              2.7296,
+              39.902,
+              2.9528
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Illes Balears"
+        },
+        "Escorca (Sóller)": {
+          "caixas": [
+            [
+              39.7472,
+              2.7296,
+              39.902,
+              2.9528
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Illes Balears"
+        },
+        "Estellencs (Palma)": {
+          "caixas": [
+            [
+              39.6275,
+              2.4367,
+              39.6725,
+              2.5077
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Illes Balears"
+        },
+        "Felanitx (Palma)": {
+          "caixas": [
+            [
+              39.376,
+              3.0597,
+              39.535,
+              3.2773
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Illes Balears"
+        },
+        "Ferreries (Ciutadella)": {
+          "caixas": [
+            [
+              39.9287,
+              3.9574,
+              40.0596,
+              4.0638
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Illes Balears"
+        },
+        "Formentera": {
+          "caixas": [
+            [
+              38.6404,
+              1.3801,
+              38.8051,
+              1.5847
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Illes Balears"
+        },
+        "Fornalutx (Sóller)": {
+          "caixas": [
+            [
+              39.7668,
+              2.7235,
+              39.8258,
+              2.7851
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Illes Balears"
+        },
+        "Ibiza": {
+          "caixas": [
+            [
+              38.8136,
+              1.1573,
+              39.1184,
+              1.6504
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Illes Balears"
+        },
+        "Inca (Palma)": {
+          "caixas": [
+            [
+              39.6707,
+              2.8782,
+              39.7509,
+              2.9997
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Illes Balears"
+        },
+        "Llucmajor (Palma)": {
+          "caixas": [
+            [
+              39.3523,
+              2.7219,
+              39.5519,
+              2.9764
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Illes Balears"
+        },
+        "Manacor (Palma)": {
+          "caixas": [
+            [
+              39.4389,
+              3.1226,
+              39.6789,
+              3.3759
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Illes Balears"
+        },
+        "Maó": {
+          "caixas": [
+            [
+              39.8309,
+              4.1565,
+              40.0215,
+              4.328
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Illes Balears"
+        },
+        "Montuïri (Palma)": {
+          "caixas": [
+            [
+              39.5181,
+              2.9425,
+              39.6064,
+              3.0448
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Illes Balears"
+        },
+        "Muro (Palma)": {
+          "caixas": [
+            [
+              39.7021,
+              3.0196,
+              39.8154,
+              3.1452
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Illes Balears"
+        },
+        "Palma": {
+          "caixas": [
+            [
+              39.1207,
+              2.5638,
+              39.6583,
+              2.9799
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Illes Balears"
+        },
+        "Petra (Palma)": {
+          "caixas": [
+            [
+              39.5724,
+              3.0625,
+              39.7035,
+              3.2514
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Illes Balears"
+        },
+        "Pollença (Palma)": {
+          "caixas": [
+            [
+              39.8166,
+              2.921,
+              39.9625,
+              3.2145
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Illes Balears"
+        },
+        "Porto Cristo (Palma)": {
+          "caixas": [
+            [
+              39.5423,
+              3.3344,
+              39.5423,
+              3.3344
+            ]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Illes Balears"
+        },
+        "Sa Pobla (Palma)": {
+          "caixas": [
+            [
+              39.7306,
+              2.9853,
+              39.8258,
+              3.0924
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Illes Balears"
+        },
+        "Sant Antoni de Portmany (Ibiza)": {
+          "caixas": [
+            [
+              38.9272,
+              1.2836,
+              39.0786,
+              1.4295
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Illes Balears"
+        },
+        "Sant Joan de Labritja (Ibiza)": {
+          "caixas": [
+            [
+              38.993,
+              1.3892,
+              39.1184,
+              1.6114
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Illes Balears"
+        },
+        "Sant Josep de sa Talaia (Ibiza)": {
+          "caixas": [
+            [
+              38.8136,
+              1.1573,
+              38.9953,
+              1.4125
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Illes Balears"
+        },
+        "Sant Llorenç des Cardassar (Palma)": {
+          "caixas": [
+            [
+              39.5658,
+              3.2415,
+              39.684,
+              3.4042
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Illes Balears"
+        },
+        "Sant Lluís (Maó)": {
+          "caixas": [
+            [
+              39.7991,
+              4.2025,
+              39.8651,
+              4.304
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Illes Balears"
+        },
+        "Santa Eulària des Riu (Ibiza)": {
+          "caixas": [
+            [
+              38.9127,
+              1.3824,
+              39.0694,
+              1.6504
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Illes Balears"
+        },
+        "Santa Margalida (Palma)": {
+          "caixas": [
+            [
+              39.6757,
+              3.0702,
+              39.7739,
+              3.2376
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Illes Balears"
+        },
+        "Santanyí (Palma)": {
+          "caixas": [
+            [
+              39.2643,
+              3.0275,
+              39.4116,
+              3.2423
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Illes Balears"
+        },
+        "Sineu (Palma)": {
+          "caixas": [
+            [
+              39.6088,
+              2.9648,
+              39.6888,
+              3.0856
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Illes Balears"
+        },
+        "Sóller": {
+          "caixas": [
+            [
+              39.7352,
+              2.6621,
+              39.8234,
+              2.7603
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Illes Balears"
+        },
+        "Valldemossa (Palma)": {
+          "caixas": [
+            [
+              39.6548,
+              2.5558,
+              39.7437,
+              2.6622
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Illes Balears"
+        },
+        "Vilafranca de Bonany (Palma)": {
+          "caixas": [
+            [
+              39.5299,
+              3.0789,
+              39.5808,
+              3.1582
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Illes Balears"
+        }
+      },
+      "semCerca": []
+    }
+  }
+}

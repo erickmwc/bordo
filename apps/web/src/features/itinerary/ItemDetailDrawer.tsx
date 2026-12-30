@@ -11,6 +11,7 @@ import {
 } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
+import { useLiveQuery } from 'dexie-react-hooks';
 import {
   buildGoogleMapsPlaceUrl,
   formatAmountForInput,
@@ -23,6 +24,7 @@ import { AmountInput } from '@/components/ui/amount-input';
 import { Button } from '@/components/ui/button';
 import { Input, Select, Textarea } from '@/components/ui/input';
 import { createRecord, updateRecord } from '@/db/mutations';
+import { getGuideMapHints } from '@/features/discover/catalog';
 import { openExternalNavigation } from '@/map/navigation';
 import { PlaceLinkFix } from './PlaceLinkFix';
 import { clearPlacePhoto, findAndAttachPlacePhoto, saveLocalPlacePhoto } from './placePhotoHelper';
@@ -45,6 +47,9 @@ export function ItemDetailDrawer({
   const { t } = useTranslation();
   const photoInputRef = useRef<HTMLInputElement | null>(null);
   const resolvedPhotoUrl = useResolvedPlacePhotoUrl(place?.photoUrl);
+
+  const mapHints = useLiveQuery(() => (place ? getGuideMapHints(place) : {}), [place]);
+  const gmapsUrl = place ? buildGoogleMapsPlaceUrl({ ...place, ...mapHints }) : null;
 
   const [title, setTitle] = useState('');
   const [type, setType] = useState<ItineraryItem['type']>('visit');
@@ -423,17 +428,20 @@ export function ItemDetailDrawer({
                   <Navigation className="h-3.5 w-3.5" />
                   {t('itinerary.actions.go')}
                 </Button>
-                <a
-                  href={buildGoogleMapsPlaceUrl(place)}
-                  data-testid="detail-open-gmaps"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex min-h-9 items-center gap-1 rounded-lg border border-line bg-surface px-3 text-xs font-medium text-ink hover:bg-surface-muted"
-                >
-                  <ExternalLink className="h-3.5 w-3.5" />
-                  {t('common.openGoogleMaps')}
-                </a>
+                {gmapsUrl && (
+                  <a
+                    href={gmapsUrl}
+                    data-testid="detail-open-gmaps"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex min-h-9 items-center gap-1 rounded-lg border border-line bg-surface px-3 text-xs font-medium text-ink hover:bg-surface-muted"
+                  >
+                    <ExternalLink className="h-3.5 w-3.5" />
+                    {t('common.openGoogleMaps')}
+                  </a>
+                )}
               </div>
+              {!gmapsUrl && <p className="text-ink-muted">{t('common.mapsUnderReview')}</p>}
               <PlaceLinkFix key={place.id} place={place} />
             </div>
           )}

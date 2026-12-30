@@ -19,6 +19,7 @@
     "android:apk": "node scripts/build-android-apk.mjs",
     "android:apk:debug": "node scripts/build-android-apk.mjs --debug",
     "country:build": "node scripts/enrich-country-master.mjs",
+    "coleta:cercas": "node scripts/coleta/cercar.mjs",
     "coleta:descobrir": "node scripts/coleta/descobrir.mjs",
     "coleta:posicoes": "node scripts/coleta/marcar-posicoes.mjs",
     "coleta:identidade": "node scripts/coleta/identidade.mjs",

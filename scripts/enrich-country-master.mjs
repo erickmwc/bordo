@@ -19,6 +19,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { buildCountriesIndex } from './build-countries-index.mjs';
+import { camposDoMapa } from './coleta/cercas.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -555,6 +556,7 @@ async function main() {
   let missingPhotoCount = 0;
 
   // Um lugar por vez: sem conta, a Wikimedia aceita um pedido de cada vez
+  const doMapa = camposDoMapa(guideCode);
   const enrichedPlaces = await processWithConcurrency(rawPlaces, 1, async (p, idx) => {
     let photoUrl = null;
     let photoAuthor = null;
@@ -657,6 +659,7 @@ async function main() {
       travelerFit: p.travelerFit,
       logistics: p.logistics,
       ...(p.tide?.dependsOnTide ? { tide: p.tide } : {}),
+      ...doMapa({ ...p, baseCity: p.baseCity ?? p.city }),
     };
   });
 

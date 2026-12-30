@@ -6,11 +6,7 @@ export interface ParsedGoogleMapsLink {
   originalUrl: string;
 }
 
-const SHORT_LINK_HOSTS = new Set([
-  'maps.app.goo.gl',
-  'goo.gl',
-  'g.co',
-]);
+const SHORT_LINK_HOSTS = new Set(['maps.app.goo.gl', 'goo.gl', 'g.co']);
 
 /** `google.com`, `google.com.br`, `google.co.uk`... e subdomínios; nunca `google.algo-falso.com`. */
 const GOOGLE_HOST = /^(?:[a-z0-9-]+\.)*google\.(?:com|[a-z]{2}|com?\.[a-z]{2})$/;
@@ -29,9 +25,35 @@ export function extractFirstUrl(text: string): string | null {
   }
 }
 
+/** Nome do país em inglês, que o Google entende em qualquer idioma ("Malta", "Czechia"). */
+function countryNameForMaps(countryCode: string | null | undefined): string | null {
+  if (!countryCode || !/^[a-z]{2}$/i.test(countryCode)) return null;
+  const code = countryCode.toUpperCase();
+  try {
+    const name = new Intl.DisplayNames(['en'], { type: 'region' }).of(code);
+    return name && name !== code ? name : null;
+  } catch {
+    return null;
+  }
+}
+
+/** Acrescenta região e país, a não ser que já sejam uma das partes: "Malta" em "Malta Maritime Museum" não é o país. */
+function appendArea(query: string, areas: ReadonlyArray<string | null | undefined>): string {
+  const parts = query.split(',').map((p) => p.trim());
+  for (const area of areas) {
+    const text = area?.trim();
+    if (text && !parts.some((p) => p.toLowerCase() === text.toLowerCase())) parts.push(text);
+  }
+  return parts.join(', ');
+}
+
 /**
- * Link que abre a ficha do lugar no Google Maps. Buscar por nome + endereço cai no lugar certo;
- * só as coordenadas abririam um pino solto, e as dos guias podem ser aproximadas.
+ * Link que abre a ficha do lugar no Google Maps. Buscar por nome + endereço + cidade + país cai no
+ * lugar certo ("Rabat" sozinho abre a capital do Marrocos); só as coordenadas abririam um pino solto, e
+ * as dos guias podem ser aproximadas. `mapsArea` é a região, só onde a cidade tem homônima no país.
+ *
+ * Devolve `null` quando a posição está fora da cerca da cidade (`outsideFence`, decidido ao compilar o
+ * guia): melhor nenhum link que um errado. O link colado pelo viajante vale sempre.
  */
 export function buildGoogleMapsPlaceUrl(place: {
   name: string;
@@ -43,14 +65,22 @@ export function buildGoogleMapsPlaceUrl(place: {
   source?: string;
   website?: string | null;
   mapsUrl?: string | null;
-}): string {
+  countryCode?: string | null;
+  mapsArea?: string | null;
+  outsideFence?: boolean;
+}): string | null {
   const saved = place.mapsUrl ?? (place.source === 'google_link' ? place.website : null);
   if (saved && parseGoogleMapsUrl(saved)) return saved;
+
+  if (place.outsideFence) return null;
 
   // Ponto marcado à mão no mapa: o nome foi inventado pelo viajante, só a posição vale
   const query =
     place.address || place.city
-      ? joinAddress([place.localName || place.name, place.address, place.city])
+      ? appendArea(joinAddress([place.localName || place.name, place.address, place.city]), [
+          place.mapsArea,
+          countryNameForMaps(place.countryCode),
+        ])
       : `${place.lat},${place.lng}`;
   return buildGoogleMapsSearchUrl(query);
 }

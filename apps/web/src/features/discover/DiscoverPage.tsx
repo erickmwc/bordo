@@ -1414,6 +1414,7 @@ function DiscoverPlaceCard({
   const { t } = useTranslation();
   const [imgFailed, setImgFailed] = useState(false);
 
+  const gmapsUrl = buildGoogleMapsPlaceUrl(place);
   const costLabel = place.logistics ? formatCostLabel(place.logistics, t) : null;
 
   return (
@@ -1617,17 +1618,19 @@ function DiscoverPlaceCard({
                   ? t('discover.actions.savedIdea')
                   : t('discover.actions.inItinerary', { date: formatShortDate(savedDate) })}
             </Button>
-            <Button asChild size="sm" variant="ghost">
-              <a
-                href={buildGoogleMapsPlaceUrl(place)}
-                target="_blank"
-                rel="noopener noreferrer"
-                data-testid={`discover-gmaps-${place.wikidataId}`}
-              >
-                <ExternalLink className="h-3.5 w-3.5" />
-                Google Maps
-              </a>
-            </Button>
+            {gmapsUrl && (
+              <Button asChild size="sm" variant="ghost">
+                <a
+                  href={gmapsUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-testid={`discover-gmaps-${place.wikidataId}`}
+                >
+                  <ExternalLink className="h-3.5 w-3.5" />
+                  Google Maps
+                </a>
+              </Button>
+            )}
           </div>
         </div>
       </CardContent>

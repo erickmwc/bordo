@@ -60,6 +60,7 @@ pnpm country:build <CC>                                   # compilar/enriquecer 
 pnpm maps:build --out offline-maps                         # recortar os mapas offline das cidades (precisa do go-pmtiles)
 pnpm countries:index                                      # regenerar apenas countries-index.json
 pnpm coleta:descobrir <CC> [--comparar] [--minimo 20]     # guia novo: lista inicial do zero (Overture, Wikidata, Wikipédia, Wikivoyage) em descobertos.json
+pnpm coleta:cercas <CC>                                   # guia novo, ANTES da pesquisa: limites do país, das regiões e das cidades (`data/cercas/`); também refaz a lista de conferência
 pnpm coleta:posicoes <CC>                                 # guia novo: posição confirmada, provável, em dúvida ou reprovada, e a trava de 70%
 pnpm coleta:identidade <CC>                               # guia novo: posição, artigo e site de cada candidato, em bases abertas
 pnpm coleta:baixar <CC> [--regiao <id>] [--lote piloto]   # guia novo: texto das páginas dos candidatos (cache/, fora do git)
@@ -69,6 +70,8 @@ pnpm coleta:fotos <CC> --pedir | --receber | --gravar     # guia novo: fotos can
 ```
 
 ## Dados de países
+- **Cercas (`data/cercas/<CC>.json`):** limite de coordenadas do país, de cada região e de cada cidade, dos contornos oficiais (Overture/OpenStreetMap), feito antes da pesquisa. O que cair fora é negado em `coleta:identidade` e `coleta:posicoes`, e no `country:build` recebe `outsideFence`, que esconde o link do Google Maps. As cercas nunca saem das posições dos lugares. Escritos à mão e nunca apagados: `ajustes` (caixa de cidade sem limite nos mapas), `liberados` (lugar conferido, longe da cidade de propósito) e `nomeNoMapa` (região no link). Listas em `data/cercas/conferencia/`. Depois de mudar um deles, rode `pnpm coleta:cercas <CC> --so-conferir` e `pnpm country:build <CC> --offline`.
+- **Link do Google Maps:** nome, endereço, cidade, região (`mapsArea`, só onde a cidade tem homônima no país) e país. Não use o nome da região do guia: "Mdina, Rabat e o norte" faz a busca abrir uma lista. O link comum do Google não aceita limite de área, então o país reduz o erro, mas não garante.
 - Conferência de posições (`pnpm coleta:posicoes <CC>`): `confirmada`, `provavel`, `em_duvida` ou `reprovada`, com trava de 70% entre os escolhidos. Regras e medições em `docs/POSICOES_ETAPA_1B.md`.
 - Fontes brutas: `data/countries/<CC>/full.json` (ou `overview.json` + `regions/*.json`).
 - Coleta com prova (guias novos, a começar por `ME`): `data/coleta/<CC>/`, com os programas em `scripts/coleta/` e o passo a passo em `docs/prompts/montenegro/`. Em `candidatos.json`, `outrosNomes` (lista, no lugar) e `area` (south, west, north, east, no guia) são opcionais.

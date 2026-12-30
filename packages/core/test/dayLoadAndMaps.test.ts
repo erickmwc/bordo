@@ -62,7 +62,7 @@ describe('Ritmo do dia', () => {
 
 describe('Links do Google Maps', () => {
   const place = { name: 'Parlamento da Hungria', city: 'Budapeste', ...HOTEL };
-  const query = (url: string) => new URL(url).searchParams.get('query');
+  const query = (url: string | null) => new URL(url ?? '').searchParams.get('query');
 
   it('abre a ficha pelo nome local e endereço, sem repetir a cidade', () => {
     expect(
@@ -75,6 +75,27 @@ describe('Links do Google Maps', () => {
       ),
     ).toBe('Országház, Kossuth Lajos tér 1-3, Budapeste');
     expect(query(buildGoogleMapsPlaceUrl(place))).toBe('Parlamento da Hungria, Budapeste');
+  });
+
+  it('cidade de nome comum leva a região e o país: Rabat é em Malta, não no Marrocos', () => {
+    const rabat = { name: 'Rabat', city: 'Rabat', lat: 35.8817, lng: 14.3989, countryCode: 'MT' };
+    expect(query(buildGoogleMapsPlaceUrl(rabat))).toBe('Rabat, Malta');
+    expect(
+      query(
+        buildGoogleMapsPlaceUrl({ ...rabat, name: 'Victoria', city: 'Victoria', mapsArea: 'Gozo' }),
+      ),
+    ).toBe('Victoria, Gozo, Malta');
+    // O nome do país dentro do nome do lugar não conta como país
+    expect(
+      query(buildGoogleMapsPlaceUrl({ ...rabat, name: 'Malta Maritime Museum', city: 'Birgu' })),
+    ).toBe('Malta Maritime Museum, Birgu, Malta');
+  });
+
+  it('fora da cerca não há link, a não ser o que o viajante colou', () => {
+    const fora = { ...place, countryCode: 'HU', outsideFence: true };
+    expect(buildGoogleMapsPlaceUrl(fora)).toBeNull();
+    const mapsUrl = 'https://maps.app.goo.gl/abc123';
+    expect(buildGoogleMapsPlaceUrl({ ...fora, mapsUrl })).toBe(mapsUrl);
   });
 
   it('ponto marcado à mão abre pela posição, e o link do viajante vale mais que tudo', () => {

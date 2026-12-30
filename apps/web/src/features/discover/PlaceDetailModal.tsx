@@ -289,12 +289,16 @@ export function PlaceDetailModal({
 
           {/* Ações */}
           <div className="flex flex-wrap items-center justify-end gap-2 pt-2 border-t border-line">
-            <Button asChild size="sm" variant="ghost">
-              <a href={gmapsUrl} target="_blank" rel="noopener noreferrer">
-                <ExternalLink className="h-3.5 w-3.5" />
-                Google Maps
-              </a>
-            </Button>
+            {gmapsUrl ? (
+              <Button asChild size="sm" variant="ghost">
+                <a href={gmapsUrl} target="_blank" rel="noopener noreferrer">
+                  <ExternalLink className="h-3.5 w-3.5" />
+                  Google Maps
+                </a>
+              </Button>
+            ) : (
+              <p className="mr-auto text-xs text-ink-muted">{t('common.mapsUnderReview')}</p>
+            )}
             <Button
               type="button"
               size="sm"

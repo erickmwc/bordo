@@ -7,11 +7,17 @@
  *
  * `--so-osm` só atualiza as opções do OpenStreetMap e deixa as outras como estão.
  *
+ * Antes de procurar, garante as cercas do país, das regiões e das cidades (`coleta:cercas`). O que as
+ * bases acharem fora delas é negado e vai para `fora-da-cerca.json`, para conferência.
+ *
  * O que já foi preenchido à mão (`lat`, `lng`, `wikipediaTitle`, `paginas`) não muda. O nome é
  * comparado com `name`, `localName` e, se existir, a lista opcional `outrosNomes`. Guia que não
  * cobre o país inteiro precisa de `area` (south, west, north, east) em candidatos.json.
  */
 import { areaDoGuia, dentroDaArea } from './area.mjs';
+import path from 'node:path';
+import { garantirCercas } from './cercar.mjs';
+import { opcaoNaCerca } from './cercas.mjs';
 import { executar, gravarJson, lerArgumentos, lerCandidatos } from './comum.mjs';
 import { nomesDoLugar } from './nomes.mjs';
 import {
@@ -144,12 +150,12 @@ function relatar(lugar, opcoes, omitidas, confirmacao, notas) {
 const ehDoOsm = (opcao) => opcao.origem === 'openstreetmap';
 
 /** Troca só as opções do OpenStreetMap; a situação de cada posição sai de `coleta:posicoes`. */
-async function atualizarOsm({ pais, area, cache, arquivo, dados }) {
+async function atualizarOsm({ pais, area, cache, arquivo, dados, julgar }) {
   const { registros } = await registrosDoOpenStreetMap(area, cache);
   const doOsm = opcoesDoOpenStreetMap(dados.lugares, registros, { pais });
   let achados = 0;
   for (const lugar of dados.lugares) {
-    const novas = doOsm.get(lugar.slug);
+    const novas = doOsm.get(lugar.slug).filter((o) => opcaoNaCerca(julgar, lugar, o));
     if (novas.length > 0) achados++;
     const outras = (lugar.opcoesDePosicao ?? []).filter((o) => !ehDoOsm(o));
     lugar.opcoesDePosicao = organizarOpcoes([...outras, ...novas]).opcoes;
@@ -175,11 +181,13 @@ async function main(argv) {
   });
   const { arquivo, dados } = lerCandidatos({ pais, pasta });
   const area = areaDoGuia(pais, dados.area);
+  const julgar = await garantirCercas({ pais, pasta });
   if (pedido['so-osm']) {
-    await atualizarOsm({ pais, area, cache, arquivo, dados });
+    await atualizarOsm({ pais, area, cache, arquivo, dados, julgar });
     return 0;
   }
 
+  const negadas = [];
   const falhas = new Map();
   let overture = { lugares: [] };
   try {
@@ -218,14 +226,24 @@ async function main(argv) {
           .get(lugar.slug)
           .some((nova) => nova.origem === o.origem && nova.nome === o.nome),
     );
-    const { opcoes, omitidas } = organizarOpcoes([
+    const achadas = [
       ...overture.lugares.map((r) => opcaoDaOverture(r, melhorSemelhanca(lugar, r, peso))),
       ...doOsm.get(lugar.slug),
       ...wiki.porSlug.get(lugar.slug),
       ...antigas,
-    ]);
+    ];
+    const { opcoes, omitidas } = organizarOpcoes(
+      achadas.filter((o) => opcaoNaCerca(julgar, lugar, o)),
+    );
+    const homonimas = achadas.filter(
+      (o) => (o.nomeIgual ?? o.semelhanca > 0.999) && !opcaoNaCerca(julgar, lugar, o),
+    );
+    if (homonimas.length > 0)
+      negadas.push({ slug: lugar.slug, city: lugar.city ?? null, homonimas });
     const confirmacao = confirmarPosicao(lugar, opcoes, pais);
     const notas = [];
+    if (homonimas.length > 0)
+      notas.push(`${homonimas.length} de mesmo nome NEGADA(S), fora da cerca`);
 
     lugar.opcoesDePosicao = opcoes;
     lugar.posicaoConfirmada = confirmacao.confirmada;
@@ -252,6 +270,25 @@ async function main(argv) {
     dados.creditoDoOpenStreetMap = CREDITO_DO_OSM;
   }
   gravarJson(arquivo, dados);
+  gravarJson(path.join(pasta, 'fora-da-cerca.json'), {
+    pais,
+    lugares: negadas.map(({ homonimas, ...l }) => ({
+      ...l,
+      negadas: homonimas.map(({ origem, nome, lat, lng }) => ({
+        origem,
+        nome,
+        lat,
+        lng,
+        motivo: julgar({
+          ...l,
+          ...dados.lugares.find((d) => d.slug === l.slug),
+          slug: null,
+          lat,
+          lng,
+        }).motivo,
+      })),
+    })),
+  });
 
   console.log(`\n${confirmados} de ${dados.lugares.length} posições confirmadas.`);
   for (const [origem, motivo] of falhas) {

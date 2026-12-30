@@ -1,5 +1,6 @@
 /** Compara nomes e posições das bases abertas com os candidatos. Só contas, sem internet. */
 import { FOLGA_DO_CONTORNO_M, dentroDaArea, distanciaDoContornoM } from './area.mjs';
+import { opcaoNaCerca } from './cercas.mjs';
 import { distanciaM, latinizar } from './comum.mjs';
 import {
   grauDoNome,
@@ -416,12 +417,17 @@ function lugaresNoMesmoPonto(comPosicao) {
  * Quem não tem posição recebe a confirmada, se houver.
  *
  * `area` é o retângulo do guia, `contorno` são os anéis do país (`contornoDoPais`) e
- * `areasDasRegioes` vem de `regioes.json`. Região sem `area` é julgada pelos lugares vizinhos.
+ * `areasDasRegioes` vem de `regioes.json`. `julgar` é a cerca do país, da região e da cidade
+ * (`cercas.mjs`): o que cair fora dela é negado, tanto a posição como as opções das bases. Região sem
+ * `area` e sem cerca é julgada pelos lugares vizinhos.
  */
-export function avaliarPosicoes(lugares, { pais, area, contorno = [], areasDasRegioes = {} }) {
+export function avaliarPosicoes(
+  lugares,
+  { pais, area, contorno = [], areasDasRegioes = {}, julgar = null },
+) {
   const avaliados = lugares.map((lugar) => {
     const temPosicao = Number.isFinite(lugar.lat) && Number.isFinite(lugar.lng);
-    const opcoes = [...(lugar.opcoesDePosicao ?? [])];
+    const opcoes = (lugar.opcoesDePosicao ?? []).filter((o) => opcaoNaCerca(julgar, lugar, o));
     const origem = temPosicao ? origemDoEndereco(lugar.posicaoFonte) : null;
     if (origem) opcoes.push({ origem, lat: lugar.lat, lng: lugar.lng, daFonte: true });
     const confirmacao = confirmarPosicao(lugar, opcoes, pais);
@@ -452,10 +458,12 @@ export function avaliarPosicoes(lugares, { pais, area, contorno = [], areasDasRe
     const daRegiao = areasDasRegioes[lugar.regionId];
     if (daRegiao) {
       if (!dentroDaArea(lugar, daRegiao)) motivos.push(`fora da região "${lugar.regionId}"`);
-    } else {
+    } else if (!julgar) {
       const motivo = regiaoDesmentida(lugar, comPosicao);
       if (motivo) motivos.push(motivo);
     }
+    const veredito = julgar?.(lugar);
+    if (veredito?.situacao === 'fora' && motivos.length === 0) motivos.push(veredito.motivo);
     if (iguais.has(lugar)) motivos.push(`mesmo ponto de: ${iguais.get(lugar).join(', ')}`);
     const arredondado = motivoDeArredondamento(lugar, lugar);
     if (arredondado) motivos.push(arredondado);

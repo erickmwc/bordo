@@ -1,0 +1,249 @@
+{
+  "pais": "ME",
+  "versao": "2026-12-16.0",
+  "credito": "© colaboradores do OpenStreetMap, ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+  "ajustes": {},
+  "liberados": {
+    "ostrog-mosteiro": "conferido no OpenStreetMap: a posição está certa",
+    "durmitor-anel-panoramico": "estrada circular: o ponto é o passo Sedlo"
+  },
+  "nomeNoMapa": {},
+  "regioes": {
+    "baia-de-kotor": {
+      "vaoKm": 5,
+      "cidades": {
+        "Gornja Lastva (Kotor)": {
+          "caixas": [
+            [
+              42.4395,
+              18.6923,
+              42.4615,
+              18.7295
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Opština Tivat"
+        },
+        "Herceg Novi (Kotor)": {
+          "caixas": [
+            [
+              42.4491,
+              18.5141,
+              42.4661,
+              18.5624
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Opština Herceg Novi"
+        },
+        "Kotor": {
+          "caixas": [
+            [
+              42.4212,
+              18.7663,
+              42.4275,
+              18.7748
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Opština Kotor"
+        },
+        "Perast (Kotor)": {
+          "caixas": [
+            [
+              42.4863,
+              18.6989,
+              42.4863,
+              18.6989
+            ]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Opština Kotor"
+        },
+        "Tivat (Kotor)": {
+          "caixas": [
+            [
+              42.4174,
+              18.6844,
+              42.4462,
+              18.7237
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Opština Tivat"
+        },
+        "Žlijebi (Kotor)": {
+          "caixas": [
+            [
+              42.4785,
+              18.5511,
+              42.5417,
+              18.6055
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Opština Herceg Novi"
+        }
+      },
+      "semCerca": []
+    },
+    "durmitor-tara": {
+      "vaoKm": 11,
+      "cidades": {
+        "Bare Žugića (Žabljak)": {
+          "caixas": [
+            [
+              43.109,
+              19.1709,
+              43.109,
+              19.1709
+            ]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Opština Žabljak"
+        },
+        "Đurđevića Tara (Žabljak)": {
+          "caixas": [
+            [
+              43.1512,
+              19.2938,
+              43.1512,
+              19.2938
+            ]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Opština Žabljak"
+        },
+        "Žabljak": {
+          "caixas": [
+            [
+              43.1489,
+              19.11,
+              43.1645,
+              19.1375
+            ]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Opština Žabljak"
+        }
+      },
+      "semCerca": []
+    },
+    "cetinje-lovcen-skadar": {
+      "vaoKm": 19.2,
+      "cidades": {
+        "Cetinje": {
+          "caixas": [
+            [
+              42.3768,
+              18.8864,
+              42.4064,
+              18.939
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Prijestolnica Cetinje"
+        },
+        "Godinje (Cetinje)": {
+          "caixas": [
+            [
+              42.2035,
+              19.0962,
+              42.235,
+              19.124
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Opština Bar"
+        },
+        "Virpazar (Cetinje)": {
+          "caixas": [
+            [
+              42.2378,
+              19.0786,
+              42.2554,
+              19.1076
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Opština Bar"
+        }
+      },
+      "semCerca": [
+        "Lovćen",
+        "Ostrog",
+        "Žabljak Crnojevića"
+      ]
+    },
+    "budva-litoral": {
+      "vaoKm": 18.3,
+      "cidades": {
+        "Bar (Budva)": {
+          "caixas": [
+            [
+              42.077,
+              19.068,
+              42.1225,
+              19.1083
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Opština Bar"
+        },
+        "Budva": {
+          "caixas": [
+            [
+              42.2735,
+              18.822,
+              42.3028,
+              18.861
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Opština Budva"
+        },
+        "Stari Bar (Budva)": {
+          "caixas": [
+            [
+              42.0854,
+              19.122,
+              42.1109,
+              19.1424
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Opština Bar"
+        },
+        "Sveti Stefan (Budva)": {
+          "caixas": [
+            [
+              42.2431,
+              18.8901,
+              42.2623,
+              18.9041
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Opština Budva"
+        },
+        "Ulcinj (Budva)": {
+          "caixas": [
+            [
+              41.9058,
+              19.1909,
+              41.9395,
+              19.2486
+            ]
+          ],
+          "margemKm": 5,
+          "divisao": "Opština Ulcinj - Komuna e Ulqinit"
+        }
+      },
+      "semCerca": []
+    }
+  }
+}

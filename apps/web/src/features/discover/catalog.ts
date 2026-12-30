@@ -8,6 +8,7 @@ import type {
   PlaceTide,
   PlaceTravelerFit,
 } from '@bordo/core';
+import { haversineKm } from '@bordo/core';
 import { db } from '@/db/database';
 
 /** Lista de fallback caso o índice ainda não tenha sido carregado (novos países vêm dinamicamente de countries-index.json) */
@@ -215,6 +216,10 @@ export interface RecommendationPlace {
   travelerFit?: PlaceTravelerFit | null;
   logistics?: PlaceLogistics | null;
   tide?: PlaceTide | null;
+  /** Região para o link do Google Maps, só onde a cidade tem homônima no país */
+  mapsArea?: string;
+  /** Posição fora da cerca da cidade (`data/cercas/`): o link do Google Maps não aparece */
+  outsideFence?: boolean;
 }
 
 /** Selo do lugar. Guia baixado antes da nova curadoria ainda traz "joias" que não eram joias. */
@@ -614,6 +619,29 @@ export async function getLocalGuideFor(
     if (pack?.bounds && isInsideBounds(city, pack.bounds)) return pack;
   }
   return null;
+}
+
+const SAME_POSITION_KM = 1;
+
+/**
+ * O que o guia baixado diz sobre o link do mapa de uma parada que veio dele. Se a posição já foi
+ * corrigida na viagem, a cerca do guia não vale mais para ela. Não usa a rede.
+ */
+export async function getGuideMapHints(
+  place: Pick<Place, 'source' | 'wikidataId' | 'countryCode' | 'lat' | 'lng'>,
+): Promise<Pick<RecommendationPlace, 'mapsArea' | 'outsideFence'>> {
+  if (place.source !== 'wikidata' || !place.wikidataId || !place.countryCode) return {};
+  const guide = await getLocalGuideFor({
+    countryCode: place.countryCode,
+    lat: place.lat,
+    lng: place.lng,
+  });
+  const rec = guide?.places.find((p) => p.wikidataId === place.wikidataId);
+  if (!rec) return {};
+  return {
+    mapsArea: rec.mapsArea,
+    outsideFence: rec.outsideFence && haversineKm(rec, place) <= SAME_POSITION_KM,
+  };
 }
 
 /**

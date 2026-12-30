@@ -1,0 +1,2570 @@
+{
+  "pais": "AT",
+  "versao": "2026-12-16.0",
+  "credito": "© colaboradores do OpenStreetMap, ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+  "ajustes": {},
+  "liberados": {},
+  "nomeNoMapa": {},
+  "regioes": {
+    "vienna": {
+      "vaoKm": 5,
+      "inteira": [48.1179, 16.1818, 48.3227, 16.5775],
+      "cidades": {
+        "Viena": {
+          "caixas": [
+            [48.1179, 16.1818, 48.3227, 16.5775]
+          ],
+          "margemKm": 5,
+          "divisao": "Wien"
+        }
+      },
+      "semCerca": []
+    },
+    "salzkammergut": {
+      "vaoKm": 9.8,
+      "cidades": {
+        "Altaussee (Bad Aussee)": {
+          "caixas": [
+            [47.602, 13.6941, 47.7272, 13.8959]
+          ],
+          "margemKm": 5,
+          "divisao": "Steiermark"
+        },
+        "Attersee am Attersee (Gmunden)": {
+          "caixas": [
+            [47.8871, 13.4929, 47.9282, 13.563]
+          ],
+          "margemKm": 5,
+          "divisao": "Oberösterreich"
+        },
+        "Bad Aussee": {
+          "caixas": [
+            [47.5203, 13.6917, 47.632, 13.9019]
+          ],
+          "margemKm": 5,
+          "divisao": "Steiermark"
+        },
+        "Bad Goisern (Bad Ischl)": {
+          "caixas": [
+            [47.5668, 13.4841, 47.6883, 13.7079]
+          ],
+          "margemKm": 5,
+          "divisao": "Oberösterreich"
+        },
+        "Bad Ischl": {
+          "caixas": [
+            [47.6547, 13.5169, 47.815, 13.7793]
+          ],
+          "margemKm": 5,
+          "divisao": "Oberösterreich"
+        },
+        "Bad Mitterndorf (Bad Aussee)": {
+          "caixas": [
+            [47.4981, 13.7847, 47.6408, 14.062]
+          ],
+          "margemKm": 5,
+          "divisao": "Steiermark"
+        },
+        "Ebensee (Gmunden)": {
+          "caixas": [
+            [47.7124, 13.615, 47.8499, 13.9099]
+          ],
+          "margemKm": 5,
+          "divisao": "Oberösterreich"
+        },
+        "Fuschl am See (Bad Ischl)": {
+          "caixas": [
+            [47.7686, 13.2508, 47.8139, 13.351]
+          ],
+          "margemKm": 5,
+          "divisao": "Salzburg"
+        },
+        "Gmunden": {
+          "caixas": [
+            [47.8186, 13.7748, 47.9402, 13.9003]
+          ],
+          "margemKm": 5,
+          "divisao": "Oberösterreich"
+        },
+        "Gosau (Hallstatt)": {
+          "caixas": [
+            [47.473, 13.4754, 47.6304, 13.6516]
+          ],
+          "margemKm": 5,
+          "divisao": "Oberösterreich"
+        },
+        "Grünau im Almtal (Gmunden)": {
+          "caixas": [
+            [47.6973, 13.8549, 47.8892, 14.0978]
+          ],
+          "margemKm": 5,
+          "divisao": "Oberösterreich"
+        },
+        "Grundlsee (Bad Aussee)": {
+          "caixas": [
+            [47.6066, 13.7934, 47.7177, 14.0554]
+          ],
+          "margemKm": 5,
+          "divisao": "Steiermark"
+        },
+        "Hallstatt": {
+          "caixas": [
+            [47.475, 13.5516, 47.5937, 13.6721]
+          ],
+          "margemKm": 5,
+          "divisao": "Oberösterreich"
+        },
+        "Lambach (Gmunden)": {
+          "caixas": [
+            [48.0829, 13.8298, 48.1022, 13.8946]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Oberösterreich"
+        },
+        "Mondsee (Bad Ischl)": {
+          "caixas": [
+            [47.7979, 13.3237, 47.8675, 13.4506]
+          ],
+          "margemKm": 5,
+          "divisao": "Oberösterreich"
+        },
+        "Obertraun (Hallstatt)": {
+          "caixas": [
+            [47.4611, 13.6087, 47.5816, 13.7607]
+          ],
+          "margemKm": 5,
+          "divisao": "Oberösterreich"
+        },
+        "Roitham am Traunfall (Gmunden)": {
+          "caixas": [
+            [48.0008, 13.7945, 48.0555, 13.8821]
+          ],
+          "margemKm": 5,
+          "divisao": "Oberösterreich"
+        },
+        "Schörfling am Attersee (Gmunden)": {
+          "caixas": [
+            [47.9085, 13.563, 47.9612, 13.6649]
+          ],
+          "margemKm": 5,
+          "divisao": "Oberösterreich"
+        },
+        "St. Gilgen (Bad Ischl)": {
+          "caixas": [
+            [47.6762, 13.328, 47.8099, 13.5387]
+          ],
+          "margemKm": 5,
+          "divisao": "Salzburg"
+        },
+        "St. Wolfgang (Bad Ischl)": {
+          "caixas": [
+            [47.7379, 13.4483, 47.7379, 13.4483]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "repetido": true,
+          "divisao": "Oberösterreich"
+        },
+        "Stainach-Pürgg (Bad Aussee)": {
+          "caixas": [
+            [47.5007, 14.0145, 47.6204, 14.1335]
+          ],
+          "margemKm": 5,
+          "divisao": "Steiermark"
+        },
+        "Steinbach am Attersee (Gmunden)": {
+          "caixas": [
+            [47.7613, 13.5268, 47.8598, 13.6412]
+          ],
+          "margemKm": 5,
+          "divisao": "Oberösterreich"
+        },
+        "Strobl (Bad Ischl)": {
+          "caixas": [
+            [47.6249, 13.3351, 47.7386, 13.5509]
+          ],
+          "margemKm": 5,
+          "divisao": "Salzburg"
+        },
+        "Tiefgraben (Bad Ischl)": {
+          "caixas": [
+            [47.843, 13.2701, 47.9132, 13.4017]
+          ],
+          "margemKm": 5,
+          "divisao": "Oberösterreich"
+        },
+        "Traunkirchen (Gmunden)": {
+          "caixas": [
+            [47.8252, 13.6973, 47.8685, 13.8011]
+          ],
+          "margemKm": 5,
+          "divisao": "Oberösterreich"
+        }
+      },
+      "semCerca": []
+    },
+    "salzburg": {
+      "vaoKm": 18.5,
+      "inteira": [46.9439, 12.0761, 48.0415, 13.9961],
+      "cidades": {
+        "Anif (Salzburgo)": {
+          "caixas": [
+            [47.723, 13.0465, 47.762, 13.0829]
+          ],
+          "margemKm": 5,
+          "divisao": "Salzburg"
+        },
+        "Bad Gastein": {
+          "caixas": [
+            [47.0134, 13.0005, 47.1604, 13.2773]
+          ],
+          "margemKm": 5,
+          "divisao": "Salzburg"
+        },
+        "Bad Hofgastein (Bad Gastein)": {
+          "caixas": [
+            [47.0848, 13.0195, 47.2355, 13.1669]
+          ],
+          "margemKm": 5,
+          "divisao": "Salzburg"
+        },
+        "Bergheim (Salzburgo)": {
+          "caixas": [
+            [47.8296, 12.9876, 47.8801, 13.0616]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Salzburg"
+        },
+        "Bramberg am Wildkogel (Zell am See)": {
+          "caixas": [
+            [47.1414, 12.2641, 47.3326, 12.4045]
+          ],
+          "margemKm": 5,
+          "divisao": "Salzburg"
+        },
+        "Dorfgastein (Bad Gastein)": {
+          "caixas": [
+            [47.1928, 13.0404, 47.2882, 13.1551]
+          ],
+          "margemKm": 5,
+          "divisao": "Salzburg"
+        },
+        "Elsbethen (Salzburgo)": {
+          "caixas": [
+            [47.7405, 13.0747, 47.8021, 13.1566]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Salzburg"
+        },
+        "Filzmoos (Salzburgo)": {
+          "caixas": [
+            [47.4058, 13.4358, 47.4965, 13.5927]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Salzburg"
+        },
+        "Fusch an der Großglocknerstraße (Zell am See)": {
+          "caixas": [
+            [47.0924, 12.7304, 47.2682, 12.9079]
+          ],
+          "margemKm": 5,
+          "divisao": "Salzburg"
+        },
+        "Goldegg (Bad Gastein)": {
+          "caixas": [
+            [47.2971, 13.0256, 47.3601, 13.1321]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Salzburg"
+        },
+        "Golling an der Salzach (Salzburgo)": {
+          "caixas": [
+            [47.5155, 13.0309, 47.6106, 13.2128]
+          ],
+          "margemKm": 5,
+          "divisao": "Salzburg"
+        },
+        "Grödig (Salzburgo)": {
+          "caixas": [
+            [47.7074, 12.975, 47.7613, 13.055]
+          ],
+          "margemKm": 5,
+          "divisao": "Salzburg"
+        },
+        "Großgmain (Salzburgo)": {
+          "caixas": [
+            [47.7071, 12.9042, 47.7629, 12.9872]
+          ],
+          "margemKm": 5,
+          "divisao": "Salzburg"
+        },
+        "Hallein (Salzburgo)": {
+          "caixas": [
+            [47.6329, 13.0423, 47.7316, 13.1288]
+          ],
+          "margemKm": 5,
+          "divisao": "Salzburg"
+        },
+        "Kaprun (Zell am See)": {
+          "caixas": [
+            [47.1207, 12.6661, 47.2883, 12.7985]
+          ],
+          "margemKm": 5,
+          "divisao": "Salzburg"
+        },
+        "Krimml (Zell am See)": {
+          "caixas": [
+            [47.0692, 12.0818, 47.2446, 12.2838]
+          ],
+          "margemKm": 5,
+          "divisao": "Salzburg"
+        },
+        "Leogang (Zell am See)": {
+          "caixas": [
+            [47.3926, 12.624, 47.4779, 12.8072]
+          ],
+          "margemKm": 5,
+          "divisao": "Salzburg"
+        },
+        "Mariapfarr (Tamsweg)": {
+          "caixas": [
+            [47.1127, 13.6809, 47.2608, 13.7772]
+          ],
+          "margemKm": 5,
+          "divisao": "Salzburg"
+        },
+        "Mattsee (Salzburgo)": {
+          "caixas": [
+            [47.9344, 13.0695, 47.9968, 13.1512]
+          ],
+          "margemKm": 5,
+          "divisao": "Salzburg"
+        },
+        "Mauterndorf (Tamsweg)": {
+          "caixas": [
+            [47.0987, 13.62, 47.1652, 13.7174]
+          ],
+          "margemKm": 5,
+          "repetido": true
+        },
+        "Mittersill (Zell am See)": {
+          "caixas": [
+            [47.1276, 12.3744, 47.3286, 12.5664]
+          ],
+          "margemKm": 5,
+          "divisao": "Salzburg"
+        },
+        "Oberndorf bei Salzburg (Salzburgo)": {
+          "caixas": [
+            [47.9317, 12.9192, 47.9612, 12.9601]
+          ],
+          "margemKm": 5,
+          "divisao": "Salzburg"
+        },
+        "Radstadt (Salzburgo)": {
+          "caixas": [
+            [47.3325, 13.4319, 47.4181, 13.5742]
+          ],
+          "margemKm": 5,
+          "divisao": "Salzburg"
+        },
+        "Rauris (Zell am See)": {
+          "caixas": [
+            [47.0356, 12.8203, 47.2691, 13.0535]
+          ],
+          "margemKm": 5,
+          "divisao": "Salzburg"
+        },
+        "Saalfelden am Steinernen Meer (Zell am See)": {
+          "caixas": [
+            [47.3634, 12.7521, 47.5128, 12.9319]
+          ],
+          "margemKm": 5,
+          "divisao": "Salzburg"
+        },
+        "Salzburgo": {
+          "caixas": [
+            [47.7981, 13.0465, 47.7981, 13.0465]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Salzburg"
+        },
+        "Sankt Martin bei Lofer (Zell am See)": {
+          "caixas": [
+            [47.4738, 12.6532, 47.5828, 12.7864]
+          ],
+          "margemKm": 5,
+          "divisao": "Salzburg"
+        },
+        "Tamsweg": {
+          "caixas": [
+            [47.0816, 13.7664, 47.2199, 13.9961]
+          ],
+          "margemKm": 5,
+          "divisao": "Salzburg"
+        },
+        "Taxenbach (Zell am See)": {
+          "caixas": [
+            [47.1985, 12.8879, 47.3497, 13.0358]
+          ],
+          "margemKm": 5,
+          "divisao": "Salzburg"
+        },
+        "Unternberg (Tamsweg)": {
+          "caixas": [
+            [47.0833, 13.6981, 47.1246, 13.7848]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Salzburg"
+        },
+        "Weißbach bei Lofer (Zell am See)": {
+          "caixas": [
+            [47.4705, 12.711, 47.568, 12.8855]
+          ],
+          "margemKm": 5,
+          "divisao": "Salzburg"
+        },
+        "Werfen (Salzburgo)": {
+          "caixas": [
+            [47.4158, 13.0098, 47.5557, 13.2132]
+          ],
+          "margemKm": 5,
+          "divisao": "Salzburg"
+        },
+        "Zell am See": {
+          "caixas": [
+            [47.282, 12.7355, 47.3653, 12.9]
+          ],
+          "margemKm": 5,
+          "divisao": "Salzburg"
+        }
+      },
+      "semCerca": [
+        "St. Johann im Pongau"
+      ]
+    },
+    "lower-austria-burgenland": {
+      "vaoKm": 21.3,
+      "cidades": {
+        "Aggsbach-Dorf (Melk)": {
+          "caixas": [
+            [48.295, 15.4169, 48.2951, 15.4169]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Niederösterreich"
+        },
+        "Altenburg (Krems)": {
+          "caixas": [
+            [48.622, 15.523, 48.667, 15.6345]
+          ],
+          "margemKm": 5,
+          "repetido": true
+        },
+        "Annaberg (St. Pölten)": {
+          "caixas": [
+            [47.8257, 15.2676, 47.9029, 15.4338]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Niederösterreich"
+        },
+        "Artstetten (Melk)": {
+          "caixas": [
+            [48.2426, 15.2048, 48.2426, 15.2048]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Niederösterreich"
+        },
+        "Asparn an der Zaya (Retz)": {
+          "caixas": [
+            [48.5601, 16.4003, 48.6281, 16.5256]
+          ],
+          "margemKm": 5,
+          "divisao": "Niederösterreich"
+        },
+        "Bad Großpertholz (Krems)": {
+          "caixas": [
+            [48.5514, 14.6902, 48.6483, 14.9057]
+          ],
+          "margemKm": 5,
+          "divisao": "Niederösterreich"
+        },
+        "Baden": {
+          "caixas": [
+            [47.9639, 16.172, 48.0245, 16.3032]
+          ],
+          "margemKm": 5,
+          "divisao": "Niederösterreich"
+        },
+        "Breitenstein (Semmering)": {
+          "caixas": [
+            [47.6318, 15.7409, 47.6717, 15.8762]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Niederösterreich"
+        },
+        "Dürnstein (Krems)": {
+          "caixas": [
+            [48.384, 15.4637, 48.4309, 15.5623]
+          ],
+          "margemKm": 5,
+          "divisao": "Niederösterreich"
+        },
+        "Eckartsau (Baden)": {
+          "caixas": [
+            [48.1151, 16.732, 48.1973, 16.872]
+          ],
+          "margemKm": 5,
+          "divisao": "Niederösterreich"
+        },
+        "Eisenstadt": {
+          "caixas": [
+            [47.7935, 16.4838, 47.884, 16.5855]
+          ],
+          "margemKm": 5,
+          "divisao": "Burgenland"
+        },
+        "Engelhartstetten (Baden)": {
+          "caixas": [
+            [48.1391, 16.8217, 48.2357, 16.9774]
+          ],
+          "margemKm": 5,
+          "divisao": "Niederösterreich"
+        },
+        "Erlauf (Melk)": {
+          "caixas": [
+            [48.1609, 15.1509, 48.2022, 15.2187]
+          ],
+          "margemKm": 5,
+          "divisao": "Niederösterreich"
+        },
+        "Felling (Retz)": {
+          "caixas": [
+            [48.8655, 15.7984, 48.8655, 15.7984]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "repetido": true,
+          "divisao": "Niederösterreich"
+        },
+        "Forchtenstein (Eisenstadt)": {
+          "caixas": [
+            [47.6871, 16.2951, 47.7322, 16.3747]
+          ],
+          "margemKm": 5,
+          "divisao": "Burgenland"
+        },
+        "Frauenkirchen (Eisenstadt)": {
+          "caixas": [
+            [47.7816, 16.8793, 47.8577, 16.9737]
+          ],
+          "margemKm": 5,
+          "divisao": "Burgenland"
+        },
+        "Furth bei Göttweig (Krems)": {
+          "caixas": [
+            [48.3571, 15.578, 48.4045, 15.6388]
+          ],
+          "margemKm": 5,
+          "divisao": "Niederösterreich"
+        },
+        "Geras (Retz)": {
+          "caixas": [
+            [48.7368, 15.5651, 48.8375, 15.7322]
+          ],
+          "margemKm": 5,
+          "divisao": "Niederösterreich"
+        },
+        "Gmünd (Krems)": {
+          "caixas": [
+            [48.7405, 14.9532, 48.8239, 15.0227]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Niederösterreich"
+        },
+        "Grafenegg (Krems)": {
+          "caixas": [
+            [48.3959, 15.7024, 48.4831, 15.7858]
+          ],
+          "margemKm": 5,
+          "divisao": "Niederösterreich"
+        },
+        "Gumpoldskirchen (Baden)": {
+          "caixas": [
+            [48.0292, 16.2505, 48.0585, 16.3032]
+          ],
+          "margemKm": 5,
+          "divisao": "Niederösterreich"
+        },
+        "Güssing (Eisenstadt)": {
+          "caixas": [
+            [47.0177, 16.2532, 47.0931, 16.4034]
+          ],
+          "margemKm": 5,
+          "divisao": "Burgenland"
+        },
+        "Hainburg an der Donau (Baden)": {
+          "caixas": [
+            [48.1212, 16.9005, 48.1766, 16.9997]
+          ],
+          "margemKm": 5,
+          "divisao": "Niederösterreich"
+        },
+        "Halbturn (Eisenstadt)": {
+          "caixas": [
+            [47.8086, 16.9437, 47.9079, 17.0778]
+          ],
+          "margemKm": 5,
+          "divisao": "Burgenland"
+        },
+        "Hardegg (Retz)": {
+          "caixas": [
+            [48.7764, 15.7333, 48.8776, 15.9701]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Niederösterreich"
+        },
+        "Heidenreichstein (Krems)": {
+          "caixas": [
+            [48.7964, 15.0249, 48.9018, 15.1734]
+          ],
+          "margemKm": 5,
+          "divisao": "Niederösterreich"
+        },
+        "Heiligenbrunn (Eisenstadt)": {
+          "caixas": [
+            [46.9927, 16.3675, 47.0612, 16.5124]
+          ],
+          "margemKm": 5,
+          "divisao": "Burgenland"
+        },
+        "Heiligenkreuz (Baden)": {
+          "caixas": [
+            [48.0119, 16.0999, 48.0783, 16.2234]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Niederösterreich"
+        },
+        "Herrnbaumgarten (Retz)": {
+          "caixas": [
+            [48.6764, 16.6545, 48.7281, 16.7331]
+          ],
+          "margemKm": 5,
+          "divisao": "Niederösterreich"
+        },
+        "Hinterbrühl (Baden)": {
+          "caixas": [
+            [48.0652, 16.1709, 48.1065, 16.2658]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Niederösterreich"
+        },
+        "Illmitz (Eisenstadt)": {
+          "caixas": [
+            [47.6952, 16.7197, 47.8306, 16.8472]
+          ],
+          "margemKm": 5,
+          "divisao": "Burgenland"
+        },
+        "Klosterneuburg (Baden)": {
+          "caixas": [
+            [48.2383, 16.2015, 48.3596, 16.3632]
+          ],
+          "margemKm": 5,
+          "divisao": "Niederösterreich"
+        },
+        "Krems": {
+          "caixas": [
+            [48.3683, 15.525, 48.4512, 15.7287]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Niederösterreich"
+        },
+        "Lackenbach (Eisenstadt)": {
+          "caixas": [
+            [47.5706, 16.41, 47.6647, 16.4874]
+          ],
+          "margemKm": 5,
+          "divisao": "Burgenland"
+        },
+        "Langenlois (Krems)": {
+          "caixas": [
+            [48.4383, 15.5614, 48.5499, 15.7247]
+          ],
+          "margemKm": 5,
+          "divisao": "Niederösterreich"
+        },
+        "Laxenburg (Baden)": {
+          "caixas": [
+            [48.0366, 16.3265, 48.0781, 16.3801]
+          ],
+          "margemKm": 5,
+          "divisao": "Niederösterreich"
+        },
+        "Leobendorf (Baden)": {
+          "caixas": [
+            [48.3516, 16.2718, 48.4194, 16.3687]
+          ],
+          "margemKm": 5,
+          "divisao": "Niederösterreich"
+        },
+        "Lilienfeld (St. Pölten)": {
+          "caixas": [
+            [47.94, 15.4973, 48.0363, 15.6815]
+          ],
+          "margemKm": 5,
+          "divisao": "Niederösterreich"
+        },
+        "Lockenhaus (Eisenstadt)": {
+          "caixas": [
+            [47.3443, 16.3489, 47.441, 16.4635]
+          ],
+          "margemKm": 5,
+          "divisao": "Burgenland"
+        },
+        "Maria Enzersdorf (Baden)": {
+          "caixas": [
+            [48.082, 16.2558, 48.1047, 16.3147]
+          ],
+          "margemKm": 5,
+          "divisao": "Niederösterreich"
+        },
+        "Maria Gugging (Baden)": {
+          "caixas": [
+            [48.3126, 16.2506, 48.3126, 16.2506]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Niederösterreich"
+        },
+        "Maria Taferl (Melk)": {
+          "caixas": [
+            [48.2226, 15.1045, 48.2476, 15.2048]
+          ],
+          "margemKm": 5,
+          "divisao": "Niederösterreich"
+        },
+        "Mayerling (Baden)": {
+          "caixas": [
+            [48.0451, 16.0967, 48.0451, 16.0967]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Niederösterreich"
+        },
+        "Melk": {
+          "caixas": [
+            [48.1819, 15.2864, 48.2416, 15.3838]
+          ],
+          "margemKm": 5,
+          "divisao": "Niederösterreich"
+        },
+        "Mönchhof (Eisenstadt)": {
+          "caixas": [
+            [47.8572, 16.9014, 47.9379, 17.0349]
+          ],
+          "margemKm": 5,
+          "divisao": "Burgenland"
+        },
+        "Mörbisch am See (Eisenstadt)": {
+          "caixas": [
+            [47.7353, 16.6343, 47.7885, 16.7245]
+          ],
+          "margemKm": 5,
+          "divisao": "Burgenland"
+        },
+        "Muggendorf (Semmering)": {
+          "caixas": [
+            [47.8971, 15.8145, 47.9609, 15.999]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Niederösterreich"
+        },
+        "Niedersulz (Retz)": {
+          "caixas": [
+            [48.486, 16.6789, 48.486, 16.6789]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Niederösterreich"
+        },
+        "Orth an der Donau (Baden)": {
+          "caixas": [
+            [48.1166, 16.6507, 48.1848, 16.7601]
+          ],
+          "margemKm": 5,
+          "divisao": "Niederösterreich"
+        },
+        "Petronell-Carnuntum (Baden)": {
+          "caixas": [
+            [48.0733, 16.821, 48.1485, 16.9032]
+          ],
+          "margemKm": 5,
+          "divisao": "Niederösterreich"
+        },
+        "Podersdorf am See (Eisenstadt)": {
+          "caixas": [
+            [47.8024, 16.7356, 47.8731, 16.8885]
+          ],
+          "margemKm": 5,
+          "divisao": "Burgenland"
+        },
+        "Poysdorf (Retz)": {
+          "caixas": [
+            [48.6126, 16.5149, 48.7381, 16.7092]
+          ],
+          "margemKm": 5,
+          "divisao": "Niederösterreich"
+        },
+        "Puchberg am Schneeberg (Semmering)": {
+          "caixas": [
+            [47.7309, 15.8046, 47.8271, 15.9736]
+          ],
+          "margemKm": 5,
+          "divisao": "Niederösterreich"
+        },
+        "Raiding (Eisenstadt)": {
+          "caixas": [
+            [47.5304, 16.5058, 47.5784, 16.5828]
+          ],
+          "margemKm": 5,
+          "divisao": "Burgenland"
+        },
+        "Rappottenstein (Krems)": {
+          "caixas": [
+            [48.4708, 14.9759, 48.5534, 15.1521]
+          ],
+          "margemKm": 5,
+          "divisao": "Niederösterreich"
+        },
+        "Rechnitz (Eisenstadt)": {
+          "caixas": [
+            [47.2709, 16.3842, 47.3529, 16.4894]
+          ],
+          "margemKm": 5,
+          "divisao": "Burgenland"
+        },
+        "Reichenau an der Rax (Semmering)": {
+          "caixas": [
+            [47.6422, 15.7142, 47.7712, 15.8693]
+          ],
+          "margemKm": 5,
+          "divisao": "Niederösterreich"
+        },
+        "Retz": {
+          "caixas": [
+            [48.7157, 15.8792, 48.7853, 16.0335]
+          ],
+          "margemKm": 5,
+          "divisao": "Niederösterreich"
+        },
+        "Rosenburg (Krems)": {
+          "caixas": [
+            [47.3548, 9.9252, 47.3548, 9.9252]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "isolada": true,
+          "divisao": "Vorarlberg"
+        },
+        "Rust (Eisenstadt)": {
+          "caixas": [
+            [47.7818, 16.642, 47.8259, 16.7318]
+          ],
+          "margemKm": 5,
+          "divisao": "Burgenland"
+        },
+        "Sankt Margarethen (Eisenstadt)": {
+          "caixas": [
+            [47.8039, 16.6085, 47.8039, 16.6085]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "repetido": true,
+          "divisao": "Burgenland"
+        },
+        "Schollach (Melk)": {
+          "caixas": [
+            [48.1654, 15.3174, 48.2131, 15.4031]
+          ],
+          "margemKm": 5,
+          "divisao": "Niederösterreich"
+        },
+        "Seitenstetten (St. Pölten)": {
+          "caixas": [
+            [47.9719, 14.626, 48.0559, 14.6996]
+          ],
+          "margemKm": 5,
+          "divisao": "Niederösterreich"
+        },
+        "Semmering": {
+          "caixas": [
+            [47.6181, 15.7813, 47.6573, 15.85]
+          ],
+          "margemKm": 5,
+          "divisao": "Niederösterreich"
+        },
+        "Spitz (Krems)": {
+          "caixas": [
+            [48.3261, 15.3381, 48.3909, 15.4275]
+          ],
+          "margemKm": 5,
+          "divisao": "Niederösterreich"
+        },
+        "St. Pölten": {
+          "caixas": [
+            [48.1185, 15.5559, 48.2683, 15.7392]
+          ],
+          "margemKm": 5,
+          "divisao": "Niederösterreich"
+        },
+        "Stadtschlaining (Eisenstadt)": {
+          "caixas": [
+            [47.2556, 16.2445, 47.3835, 16.3253]
+          ],
+          "margemKm": 5,
+          "divisao": "Burgenland"
+        },
+        "Steinberg-Dörfl (Eisenstadt)": {
+          "caixas": [
+            [47.4353, 16.407, 47.5137, 16.5241]
+          ],
+          "margemKm": 5,
+          "divisao": "Burgenland"
+        },
+        "Tulln (St. Pölten)": {
+          "caixas": [
+            [48.2771, 15.9654, 48.3797, 16.1487]
+          ],
+          "margemKm": 5,
+          "divisao": "Niederösterreich"
+        },
+        "Waidhofen an der Ybbs (St. Pölten)": {
+          "caixas": [
+            [47.8795, 14.6491, 48.0231, 14.933]
+          ],
+          "margemKm": 5,
+          "divisao": "Niederösterreich"
+        },
+        "Weißenkirchen in der Wachau (Krems)": {
+          "caixas": [
+            [48.3639, 15.4105, 48.4241, 15.4923]
+          ],
+          "margemKm": 5,
+          "divisao": "Niederösterreich"
+        },
+        "Wiener Neustadt (Baden)": {
+          "caixas": [
+            [47.7427, 16.1465, 47.8716, 16.2859]
+          ],
+          "margemKm": 5,
+          "divisao": "Niederösterreich"
+        },
+        "Willendorf in der Wachau (Krems)": {
+          "caixas": [
+            [48.3228, 15.4049, 48.3228, 15.4049]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Niederösterreich"
+        },
+        "Zwettl (Krems)": {
+          "caixas": [
+            [48.6053, 15.1682, 48.6053, 15.1682]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Niederösterreich"
+        }
+      },
+      "semCerca": []
+    },
+    "styria-graz": {
+      "vaoKm": 16.5,
+      "inteira": [46.612, 13.5633, 47.8279, 16.1718],
+      "cidades": {
+        "Admont": {
+          "caixas": [
+            [47.4938, 14.3381, 47.6566, 14.7254]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Steiermark"
+        },
+        "Aich (Schladming)": {
+          "caixas": [
+            [47.3349, 13.7703, 47.4687, 13.869]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Steiermark"
+        },
+        "Alpl, Krieglach (Graz)": {
+          "caixas": [
+            [47.6669, 15.5748, 47.6669, 15.5748],
+            [47.5074, 15.6378, 47.5074, 15.6378]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "repetido": true,
+          "divisao": "Steiermark"
+        },
+        "Auersbach (Bad Gleichenberg)": {
+          "caixas": [
+            [47.0173, 15.8621, 47.0173, 15.8621]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "repetido": true,
+          "divisao": "Steiermark"
+        },
+        "Bad Blumau (Graz)": {
+          "caixas": [
+            [47.0822, 15.9695, 47.1496, 16.0959]
+          ],
+          "margemKm": 5,
+          "divisao": "Steiermark"
+        },
+        "Bad Gleichenberg": {
+          "caixas": [
+            [46.8324, 15.8639, 46.9126, 15.9498]
+          ],
+          "margemKm": 5,
+          "divisao": "Steiermark"
+        },
+        "Bad Loipersdorf (Bad Gleichenberg)": {
+          "caixas": [
+            [46.9653, 16.0611, 47.0374, 16.1556]
+          ],
+          "margemKm": 5,
+          "divisao": "Steiermark"
+        },
+        "Bad Radkersburg (Bad Gleichenberg)": {
+          "caixas": [
+            [46.6561, 15.9442, 46.7306, 16.0425]
+          ],
+          "margemKm": 5,
+          "divisao": "Steiermark"
+        },
+        "Bärnbach (Graz)": {
+          "caixas": [
+            [47.0492, 15.0449, 47.1396, 15.1689]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Steiermark"
+        },
+        "Bruck an der Mur (Graz)": {
+          "caixas": [
+            [47.3368, 15.1506, 47.443, 15.3604]
+          ],
+          "margemKm": 5,
+          "divisao": "Steiermark"
+        },
+        "Deutschlandsberg (Graz)": {
+          "caixas": [
+            [46.7931, 15.0079, 46.9279, 15.2664]
+          ],
+          "margemKm": 5,
+          "divisao": "Steiermark"
+        },
+        "Dürntal, Weiz (Graz)": {
+          "caixas": [
+            [47.251, 15.5581, 47.251, 15.5581]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "repetido": true,
+          "divisao": "Steiermark"
+        },
+        "Edelsbach bei Feldbach (Bad Gleichenberg)": {
+          "caixas": [
+            [46.9681, 15.7984, 47.0319, 15.854]
+          ],
+          "margemKm": 5,
+          "divisao": "Steiermark"
+        },
+        "Ehrenhausen an der Weinstraße (Graz)": {
+          "caixas": [
+            [46.68, 15.5505, 46.751, 15.6145]
+          ],
+          "margemKm": 5,
+          "divisao": "Steiermark"
+        },
+        "Eisenerz (Admont)": {
+          "caixas": [
+            [47.4824, 14.805, 47.6145, 14.9834]
+          ],
+          "margemKm": 5,
+          "divisao": "Steiermark"
+        },
+        "Gamlitz (Graz)": {
+          "caixas": [
+            [46.6693, 15.4786, 46.7445, 15.5734]
+          ],
+          "margemKm": 5,
+          "divisao": "Steiermark"
+        },
+        "Gratwein-Straßengel (Graz)": {
+          "caixas": [
+            [47.0913, 15.1611, 47.2045, 15.3635]
+          ],
+          "margemKm": 5,
+          "divisao": "Steiermark"
+        },
+        "Graz": {
+          "caixas": [
+            [47.0119, 15.3497, 47.1345, 15.5342]
+          ],
+          "margemKm": 5,
+          "divisao": "Steiermark"
+        },
+        "Johnsbach (Admont)": {
+          "caixas": [
+            [47.5398, 14.5843, 47.5398, 14.5843]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Steiermark"
+        },
+        "Judenburg (Murau)": {
+          "caixas": [
+            [47.0718, 14.5401, 47.2083, 14.7129]
+          ],
+          "margemKm": 5,
+          "divisao": "Steiermark"
+        },
+        "Kapfenstein (Bad Gleichenberg)": {
+          "caixas": [
+            [46.8466, 15.9312, 46.9188, 16.0354]
+          ],
+          "margemKm": 5,
+          "divisao": "Steiermark"
+        },
+        "Kitzeck im Sausal (Graz)": {
+          "caixas": [
+            [46.7523, 15.4175, 46.8116, 15.4917]
+          ],
+          "margemKm": 5,
+          "divisao": "Steiermark"
+        },
+        "Köflach (Graz)": {
+          "caixas": [
+            [47.0238, 14.9893, 47.1555, 15.1214]
+          ],
+          "margemKm": 5,
+          "divisao": "Steiermark"
+        },
+        "Leibnitz (Graz)": {
+          "caixas": [
+            [46.733, 15.5023, 46.8058, 15.5699]
+          ],
+          "margemKm": 5,
+          "repetido": true
+        },
+        "Leoben (Graz)": {
+          "caixas": [
+            [47.227, 14.6012, 47.6145, 15.2323]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Steiermark"
+        },
+        "Leutschach an der Weinstraße (Graz)": {
+          "caixas": [
+            [46.612, 15.3826, 46.7211, 15.5535]
+          ],
+          "margemKm": 5,
+          "divisao": "Steiermark"
+        },
+        "Mariazell": {
+          "caixas": [
+            [47.6229, 15.067, 47.8279, 15.5066]
+          ],
+          "margemKm": 5,
+          "divisao": "Steiermark"
+        },
+        "Mixnitz (Graz)": {
+          "caixas": [
+            [47.3297, 15.3634, 47.3297, 15.3634]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Steiermark"
+        },
+        "Murau": {
+          "caixas": [
+            [46.9093, 13.7835, 47.3295, 14.59]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Steiermark"
+        },
+        "Mürzzuschlag (Graz)": {
+          "caixas": [
+            [47.5488, 15.6262, 47.641, 15.7698]
+          ],
+          "margemKm": 5,
+          "divisao": "Steiermark"
+        },
+        "Neuberg an der Mürz (Graz)": {
+          "caixas": [
+            [47.6133, 15.3773, 47.7678, 15.729]
+          ],
+          "margemKm": 5,
+          "divisao": "Steiermark"
+        },
+        "Palfau (Admont)": {
+          "caixas": [
+            [47.7102, 14.8029, 47.7102, 14.8029]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Steiermark"
+        },
+        "Pöllau (Graz)": {
+          "caixas": [
+            [47.2411, 15.7341, 47.3753, 15.9047]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Steiermark"
+        },
+        "Pölstal (Murau)": {
+          "caixas": [
+            [47.2204, 14.2409, 47.4389, 14.5562]
+          ],
+          "margemKm": 5,
+          "divisao": "Steiermark"
+        },
+        "Premstätten (Graz)": {
+          "caixas": [
+            [46.9334, 15.3634, 46.9931, 15.4667]
+          ],
+          "margemKm": 5,
+          "divisao": "Steiermark"
+        },
+        "Ramsau am Dachstein (Schladming)": {
+          "caixas": [
+            [47.3934, 13.5633, 47.4756, 13.7646]
+          ],
+          "margemKm": 5,
+          "divisao": "Steiermark"
+        },
+        "Riegersburg (Bad Gleichenberg)": {
+          "caixas": [
+            [46.9457, 15.8665, 47.0631, 15.9854]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Steiermark"
+        },
+        "Rohrmoos, Schladming (Schladming)": {
+          "caixas": [
+            [47.3827, 13.6685, 47.3827, 13.6685]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "repetido": true,
+          "divisao": "Steiermark"
+        },
+        "Schladming": {
+          "caixas": [
+            [47.2595, 13.5642, 47.4184, 13.8404]
+          ],
+          "margemKm": 5,
+          "divisao": "Steiermark"
+        },
+        "Seckau (Murau)": {
+          "caixas": [
+            [47.2266, 14.7531, 47.3371, 14.8559]
+          ],
+          "margemKm": 5,
+          "divisao": "Steiermark"
+        },
+        "Semriach (Graz)": {
+          "caixas": [
+            [47.1716, 15.3424, 47.2846, 15.4663]
+          ],
+          "margemKm": 5,
+          "divisao": "Steiermark"
+        },
+        "Spielberg (Murau)": {
+          "caixas": [
+            [47.1827, 14.7228, 47.2526, 14.8233]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Steiermark"
+        },
+        "St. Lambrecht (Murau)": {
+          "caixas": [
+            [47.0257, 14.2363, 47.1271, 14.3594]
+          ],
+          "margemKm": 5,
+          "divisao": "Steiermark"
+        },
+        "St. Stefan ob Stainz (Graz)": {
+          "caixas": [
+            [46.9097, 15.1189, 46.9693, 15.2963]
+          ],
+          "margemKm": 5,
+          "divisao": "Steiermark"
+        },
+        "Stainz (Graz)": {
+          "caixas": [
+            [46.8372, 15.1154, 46.9376, 15.3753]
+          ],
+          "margemKm": 5,
+          "divisao": "Steiermark"
+        },
+        "Stubenberg am See (Graz)": {
+          "caixas": [
+            [47.2444, 15.802, 47.2444, 15.802]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Steiermark"
+        },
+        "Untertal, Schladming (Schladming)": {
+          "caixas": [
+            [47.371, 13.6789, 47.371, 13.6789]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "repetido": true,
+          "divisao": "Steiermark"
+        },
+        "Vorau (Graz)": {
+          "caixas": [
+            [47.349, 15.8028, 47.4508, 15.9643]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Steiermark"
+        },
+        "Wagna (Graz)": {
+          "caixas": [
+            [46.7411, 15.5239, 46.8063, 15.585]
+          ],
+          "margemKm": 5,
+          "divisao": "Steiermark"
+        },
+        "Zeltweg (Murau)": {
+          "caixas": [
+            [47.1707, 14.7149, 47.2017, 14.7698]
+          ],
+          "margemKm": 5,
+          "divisao": "Steiermark"
+        }
+      },
+      "semCerca": [
+        "St. Andrä-Höch",
+        "St. Georgen am Kreischberg",
+        "St. Radegund bei Graz",
+        "Stübing",
+        "Tragöß"
+      ]
+    },
+    "upper-austria-linz": {
+      "vaoKm": 34.4,
+      "inteira": [47.4611, 12.7492, 48.7726, 14.9922],
+      "cidades": {
+        "Alkoven (Linz)": {
+          "caixas": [
+            [48.2475, 14.0444, 48.3201, 14.1645]
+          ],
+          "margemKm": 5,
+          "divisao": "Oberösterreich"
+        },
+        "Asten (Linz)": {
+          "caixas": [
+            [48.2115, 14.3857, 48.2484, 14.4373]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Oberösterreich"
+        },
+        "Braunau am Inn (Linz)": {
+          "caixas": [
+            [48.2002, 12.952, 48.2693, 13.0738]
+          ],
+          "margemKm": 5,
+          "divisao": "Oberösterreich"
+        },
+        "Engelhartszell (Linz)": {
+          "caixas": [
+            [48.5052, 13.7326, 48.5052, 13.7326]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Oberösterreich"
+        },
+        "Enns (Linz)": {
+          "caixas": [
+            [48.1692, 14.4203, 48.2444, 14.5212]
+          ],
+          "margemKm": 5,
+          "divisao": "Oberösterreich"
+        },
+        "Freistadt (Linz)": {
+          "caixas": [
+            [48.4795, 14.4583, 48.5307, 14.5255]
+          ],
+          "margemKm": 5,
+          "divisao": "Oberösterreich"
+        },
+        "Grein (Linz)": {
+          "caixas": [
+            [48.1937, 14.8135, 48.2559, 14.8886]
+          ],
+          "margemKm": 5,
+          "divisao": "Oberösterreich"
+        },
+        "Haibach ob der Donau (Linz)": {
+          "caixas": [
+            [48.3739, 13.853, 48.4548, 13.9496]
+          ],
+          "margemKm": 5,
+          "divisao": "Oberösterreich"
+        },
+        "Haslach an der Mühl (Linz)": {
+          "caixas": [
+            [48.5485, 14.0208, 48.5973, 14.0734]
+          ],
+          "margemKm": 5,
+          "divisao": "Oberösterreich"
+        },
+        "Hinterstoder (Linz)": {
+          "caixas": [
+            [47.6159, 14.0106, 47.7661, 14.2126]
+          ],
+          "margemKm": 5,
+          "divisao": "Oberösterreich"
+        },
+        "Kefermarkt (Linz)": {
+          "caixas": [
+            [48.4105, 14.4726, 48.4912, 14.5732]
+          ],
+          "margemKm": 5,
+          "divisao": "Oberösterreich"
+        },
+        "Klam (Linz)": {
+          "caixas": [
+            [48.2127, 14.7572, 48.2488, 14.8182]
+          ],
+          "margemKm": 5,
+          "divisao": "Oberösterreich"
+        },
+        "Kopfing (Linz)": {
+          "caixas": [
+            [47.2326, 15.9281, 47.2326, 15.9281]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "isolada": true,
+          "divisao": "Steiermark"
+        },
+        "Kremsmünster (Linz)": {
+          "caixas": [
+            [48.0156, 14.0726, 48.1012, 14.1918]
+          ],
+          "margemKm": 5,
+          "divisao": "Oberösterreich"
+        },
+        "Langenstein (Linz)": {
+          "caixas": [
+            [48.2363, 14.4406, 48.2825, 14.495]
+          ],
+          "margemKm": 5,
+          "divisao": "Oberösterreich"
+        },
+        "Linz": {
+          "caixas": [
+            [48.2114, 14.2457, 48.3787, 14.4092]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Oberösterreich"
+        },
+        "Mauthausen (Linz)": {
+          "caixas": [
+            [48.231, 14.4891, 48.262, 14.5836]
+          ],
+          "margemKm": 5,
+          "divisao": "Oberösterreich"
+        },
+        "Molln (Steyr)": {
+          "caixas": [
+            [47.7823, 14.1553, 47.9227, 14.4153]
+          ],
+          "margemKm": 5,
+          "divisao": "Oberösterreich"
+        },
+        "Rainbach im Mühlkreis (Linz)": {
+          "caixas": [
+            [48.518, 14.3858, 48.6053, 14.5126]
+          ],
+          "margemKm": 5,
+          "divisao": "Oberösterreich"
+        },
+        "Schärding (Linz)": {
+          "caixas": [
+            [48.4421, 13.4269, 48.4789, 13.4523]
+          ],
+          "margemKm": 5,
+          "divisao": "Oberösterreich"
+        },
+        "Spital am Pyhrn (Linz)": {
+          "caixas": [
+            [47.6064, 14.2231, 47.7168, 14.436]
+          ],
+          "margemKm": 5,
+          "divisao": "Oberösterreich"
+        },
+        "St. Florian (Linz)": {
+          "caixas": [
+            [48.1667, 14.2926, 48.236, 14.4295]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Oberösterreich"
+        },
+        "Steyr": {
+          "caixas": [
+            [48.0236, 14.3762, 48.0889, 14.4699]
+          ],
+          "margemKm": 5,
+          "divisao": "Oberösterreich"
+        },
+        "Wels (Linz)": {
+          "caixas": [
+            [48.1258, 13.9635, 48.2113, 14.0908]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Oberösterreich"
+        },
+        "Wernstein am Inn (Linz)": {
+          "caixas": [
+            [48.4788, 13.4433, 48.531, 13.5163]
+          ],
+          "margemKm": 5,
+          "divisao": "Oberösterreich"
+        },
+        "Wilhering (Linz)": {
+          "caixas": [
+            [48.2691, 14.1362, 48.3321, 14.2368]
+          ],
+          "margemKm": 5,
+          "divisao": "Oberösterreich"
+        }
+      },
+      "semCerca": []
+    },
+    "vorarlberg": {
+      "vaoKm": 7.2,
+      "inteira": [46.8408, 9.5307, 47.5961, 10.2372],
+      "cidades": {
+        "Andelsbuch (Bregenz)": {
+          "caixas": [
+            [47.385, 9.8491, 47.4279, 9.9781]
+          ],
+          "margemKm": 5,
+          "divisao": "Vorarlberg"
+        },
+        "Bezau (Bregenz)": {
+          "caixas": [
+            [47.33, 9.8781, 47.3994, 10.093]
+          ],
+          "margemKm": 5,
+          "divisao": "Vorarlberg"
+        },
+        "Bludenz": {
+          "caixas": [
+            [47.1249, 9.8023, 47.1775, 9.9227]
+          ],
+          "margemKm": 5,
+          "divisao": "Vorarlberg"
+        },
+        "Brand (Bludenz)": {
+          "caixas": [
+            [47.0522, 9.676, 47.123, 9.7697]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Vorarlberg"
+        },
+        "Bregenz": {
+          "caixas": [
+            [47.48, 9.664, 47.5341, 9.8077]
+          ],
+          "margemKm": 5,
+          "divisao": "Vorarlberg"
+        },
+        "Damüls (Bregenz)": {
+          "caixas": [
+            [47.2679, 9.8237, 47.314, 9.9296]
+          ],
+          "margemKm": 5,
+          "divisao": "Vorarlberg"
+        },
+        "Dornbirn (Bregenz)": {
+          "caixas": [
+            [47.2843, 9.6919, 47.4497, 9.8486]
+          ],
+          "margemKm": 5,
+          "divisao": "Vorarlberg"
+        },
+        "Egg (Bregenz)": {
+          "caixas": [
+            [47.3359, 9.8529, 47.4523, 10.1209]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Vorarlberg"
+        },
+        "Feldkirch": {
+          "caixas": [
+            [47.2046, 9.5307, 47.3002, 9.6323]
+          ],
+          "margemKm": 5,
+          "divisao": "Vorarlberg"
+        },
+        "Fußach (Bregenz)": {
+          "caixas": [
+            [47.4557, 9.6059, 47.5347, 9.6816]
+          ],
+          "margemKm": 5,
+          "divisao": "Vorarlberg"
+        },
+        "Hittisau (Bregenz)": {
+          "caixas": [
+            [47.4268, 9.9282, 47.4892, 10.1039]
+          ],
+          "margemKm": 5,
+          "divisao": "Vorarlberg"
+        },
+        "Hohenems (Bregenz)": {
+          "caixas": [
+            [47.3376, 9.6495, 47.3932, 9.7624]
+          ],
+          "margemKm": 5,
+          "divisao": "Vorarlberg"
+        },
+        "Krumbach (Bregenz)": {
+          "caixas": [
+            [47.4721, 9.8779, 47.5032, 9.943]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Vorarlberg"
+        },
+        "Lech (Bludenz)": {
+          "caixas": [
+            [47.148, 10.0321, 47.2517, 10.2138]
+          ],
+          "margemKm": 5,
+          "divisao": "Vorarlberg"
+        },
+        "Lingenau (Bregenz)": {
+          "caixas": [
+            [47.4413, 9.8867, 47.4631, 9.9464]
+          ],
+          "margemKm": 5,
+          "divisao": "Vorarlberg"
+        },
+        "Lochau (Bregenz)": {
+          "caixas": [
+            [47.499, 9.7382, 47.5425, 9.8038]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Vorarlberg"
+        },
+        "Lustenau (Bregenz)": {
+          "caixas": [
+            [47.3913, 9.6443, 47.4629, 9.6983]
+          ],
+          "margemKm": 5,
+          "divisao": "Vorarlberg"
+        },
+        "Partenen (Bludenz)": {
+          "caixas": [
+            [46.969, 10.0607, 46.969, 10.0607]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Vorarlberg"
+        },
+        "Rankweil (Feldkirch)": {
+          "caixas": [
+            [47.239, 9.5763, 47.3071, 9.6879]
+          ],
+          "margemKm": 5,
+          "divisao": "Vorarlberg"
+        },
+        "Riefensberg (Bregenz)": {
+          "caixas": [
+            [47.4803, 9.9202, 47.523, 9.9995]
+          ],
+          "margemKm": 5,
+          "divisao": "Vorarlberg"
+        },
+        "Riezlern (Bregenz)": {
+          "caixas": [
+            [47.3594, 10.1883, 47.3594, 10.1883]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Vorarlberg"
+        },
+        "Schoppernau (Bregenz)": {
+          "caixas": [
+            [47.252, 9.9931, 47.3477, 10.091]
+          ],
+          "margemKm": 5,
+          "divisao": "Vorarlberg"
+        },
+        "Schröcken (Bludenz)": {
+          "caixas": [
+            [47.2261, 10.0417, 47.2826, 10.1374]
+          ],
+          "margemKm": 5,
+          "divisao": "Vorarlberg"
+        },
+        "Schruns (Bludenz)": {
+          "caixas": [
+            [47.0436, 9.8865, 47.0948, 9.9883]
+          ],
+          "margemKm": 5,
+          "divisao": "Vorarlberg"
+        },
+        "Schwarzenberg (Bregenz)": {
+          "caixas": [
+            [47.3773, 9.8012, 47.4427, 9.882]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Vorarlberg"
+        },
+        "Silbertal (Bludenz)": {
+          "caixas": [
+            [47.025, 9.9513, 47.1136, 10.1569]
+          ],
+          "margemKm": 5,
+          "divisao": "Vorarlberg"
+        },
+        "Sonntag (Bludenz)": {
+          "caixas": [
+            [47.1858, 9.8603, 47.2739, 10.0708]
+          ],
+          "margemKm": 5,
+          "divisao": "Vorarlberg"
+        },
+        "St. Gerold (Bludenz)": {
+          "caixas": [
+            [47.2209, 9.8155, 47.2209, 9.8155]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Vorarlberg"
+        }
+      },
+      "semCerca": []
+    },
+    "tyrol-innsbruck": {
+      "vaoKm": 15.4,
+      "inteira": [46.6514, 10.0978, 47.743, 12.966],
+      "cidades": {
+        "Achenkirch (Innsbruck)": {
+          "caixas": [
+            [47.4573, 11.6006, 47.5946, 11.7776]
+          ],
+          "margemKm": 5,
+          "divisao": "Tirol"
+        },
+        "Alpbach (Kufstein)": {
+          "caixas": [
+            [47.3214, 11.9122, 47.4175, 12.027]
+          ],
+          "margemKm": 5,
+          "divisao": "Tirol"
+        },
+        "Buchen (Innsbruck)": {
+          "caixas": [
+            [47.3335, 11.1084, 47.3335, 11.1084]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "repetido": true,
+          "divisao": "Tirol"
+        },
+        "Ehrwald (Reutte)": {
+          "caixas": [
+            [47.3612, 10.8926, 47.4681, 10.9912]
+          ],
+          "margemKm": 5,
+          "divisao": "Tirol"
+        },
+        "Elbigenalp (Reutte)": {
+          "caixas": [
+            [47.2553, 10.3536, 47.3269, 10.4529]
+          ],
+          "margemKm": 5,
+          "divisao": "Tirol"
+        },
+        "Ellmau (Kitzbühel)": {
+          "caixas": [
+            [47.4724, 12.2488, 47.5661, 12.3247]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Tirol"
+        },
+        "Erl (Kufstein)": {
+          "caixas": [
+            [47.6573, 12.1624, 47.743, 12.265]
+          ],
+          "margemKm": 5,
+          "divisao": "Tirol"
+        },
+        "Fulpmes (Innsbruck)": {
+          "caixas": [
+            [47.1068, 11.3013, 47.1611, 11.3815]
+          ],
+          "margemKm": 5,
+          "divisao": "Tirol"
+        },
+        "Galtür (St. Anton)": {
+          "caixas": [
+            [46.8479, 10.0978, 46.9913, 10.2495]
+          ],
+          "margemKm": 5,
+          "divisao": "Tirol"
+        },
+        "Ginzling (Mayrhofen)": {
+          "caixas": [
+            [47.1003, 11.809, 47.1003, 11.809]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Tirol"
+        },
+        "Gschnitz (Innsbruck)": {
+          "caixas": [
+            [46.9739, 11.2421, 47.0672, 11.3793]
+          ],
+          "margemKm": 5,
+          "divisao": "Tirol"
+        },
+        "Hall in Tirol (Innsbruck)": {
+          "caixas": [
+            [47.271, 11.4725, 47.2913, 11.5287]
+          ],
+          "margemKm": 5,
+          "divisao": "Tirol"
+        },
+        "Heiterwang (Reutte)": {
+          "caixas": [
+            [47.4134, 10.6876, 47.4737, 10.8422]
+          ],
+          "margemKm": 5,
+          "divisao": "Tirol"
+        },
+        "Hinterriß (Innsbruck)": {
+          "caixas": [
+            [47.473, 11.4665, 47.473, 11.4665]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Tirol"
+        },
+        "Hintertux (Mayrhofen)": {
+          "caixas": [
+            [47.115, 11.6825, 47.115, 11.6825]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Tirol"
+        },
+        "Hochgurgl (Sölden)": {
+          "caixas": [
+            [46.8999, 11.0514, 46.8999, 11.0514]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Tirol"
+        },
+        "Holzgau (Reutte)": {
+          "caixas": [
+            [47.2202, 10.266, 47.3175, 10.3595]
+          ],
+          "margemKm": 5,
+          "divisao": "Tirol"
+        },
+        "Igls (Innsbruck)": {
+          "caixas": [
+            [47.2108, 11.3992, 47.2397, 11.454]
+          ],
+          "margemKm": 5,
+          "divisao": "Tirol"
+        },
+        "Imst (Innsbruck)": {
+          "caixas": [
+            [47.2109, 10.5384, 47.341, 10.7758]
+          ],
+          "margemKm": 5,
+          "divisao": "Tirol"
+        },
+        "Innsbruck": {
+          "caixas": [
+            [47.2108, 11.3016, 47.3601, 11.456]
+          ],
+          "margemKm": 5,
+          "divisao": "Tirol"
+        },
+        "Jenbach (Innsbruck)": {
+          "caixas": [
+            [47.3803, 11.6765, 47.4167, 11.7938]
+          ],
+          "margemKm": 5,
+          "divisao": "Tirol"
+        },
+        "Kaunertal (St. Anton)": {
+          "caixas": [
+            [46.8225, 10.6616, 47.0719, 10.8216]
+          ],
+          "margemKm": 5,
+          "divisao": "Tirol"
+        },
+        "Kitzbühel": {
+          "caixas": [
+            [47.395, 12.3411, 47.4779, 12.5091]
+          ],
+          "margemKm": 5,
+          "divisao": "Tirol"
+        },
+        "Kramsach (Kufstein)": {
+          "caixas": [
+            [47.4254, 11.827, 47.4851, 11.931]
+          ],
+          "margemKm": 5,
+          "divisao": "Tirol"
+        },
+        "Kufstein": {
+          "caixas": [
+            [47.5522, 12.1328, 47.6146, 12.3196]
+          ],
+          "margemKm": 5,
+          "divisao": "Tirol"
+        },
+        "Kundl (Kufstein)": {
+          "caixas": [
+            [47.4353, 11.9512, 47.4857, 12.0382]
+          ],
+          "margemKm": 5,
+          "divisao": "Tirol"
+        },
+        "Landeck (St. Anton)": {
+          "caixas": [
+            [47.0982, 10.5264, 47.1567, 10.6054]
+          ],
+          "margemKm": 5,
+          "divisao": "Tirol"
+        },
+        "Längenfeld (Sölden)": {
+          "caixas": [
+            [46.9443, 10.8854, 47.1217, 11.1187]
+          ],
+          "margemKm": 5,
+          "divisao": "Tirol"
+        },
+        "Leutasch (Innsbruck)": {
+          "caixas": [
+            [47.3309, 11.043, 47.4339, 11.2536]
+          ],
+          "margemKm": 5,
+          "divisao": "Tirol"
+        },
+        "Maurach (Innsbruck)": {
+          "caixas": [
+            [47.4239, 11.7498, 47.4239, 11.7498],
+            [47.3833, 11.7832, 47.3833, 11.7832]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "repetido": true,
+          "divisao": "Tirol"
+        },
+        "Mayrhofen": {
+          "caixas": [
+            [47.0101, 11.7494, 47.192, 11.9805]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Tirol"
+        },
+        "Mieders (Innsbruck)": {
+          "caixas": [
+            [47.1239, 11.3608, 47.1825, 11.4264]
+          ],
+          "margemKm": 5,
+          "divisao": "Tirol"
+        },
+        "Mösern (Innsbruck)": {
+          "caixas": [
+            [47.3117, 11.1487, 47.3117, 11.1487]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "repetido": true,
+          "divisao": "Tirol"
+        },
+        "Neustift im Stubaital (Innsbruck)": {
+          "caixas": [
+            [46.9625, 11.0901, 47.1453, 11.374]
+          ],
+          "margemKm": 5,
+          "divisao": "Tirol"
+        },
+        "Oetz (Sölden)": {
+          "caixas": [
+            [47.1751, 10.8596, 47.2296, 10.9567]
+          ],
+          "margemKm": 5,
+          "divisao": "Tirol"
+        },
+        "Pertisau (Innsbruck)": {
+          "caixas": [
+            [47.4401, 11.699, 47.4401, 11.699]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Tirol"
+        },
+        "Rattenberg (Kufstein)": {
+          "caixas": [
+            [47.4371, 11.8894, 47.4413, 11.8956]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Tirol"
+        },
+        "Reutte": {
+          "caixas": [
+            [47.3759, 10.6131, 47.5373, 10.9186]
+          ],
+          "margemKm": 5,
+          "divisao": "Tirol"
+        },
+        "Schwaz (Innsbruck)": {
+          "caixas": [
+            [47.3165, 11.6949, 47.369, 11.7739]
+          ],
+          "margemKm": 5,
+          "divisao": "Tirol"
+        },
+        "Seefeld in Tirol (Innsbruck)": {
+          "caixas": [
+            [47.3194, 11.1635, 47.37, 11.2569]
+          ],
+          "margemKm": 5,
+          "divisao": "Tirol"
+        },
+        "Serfaus (St. Anton)": {
+          "caixas": [
+            [46.9916, 10.4677, 47.0653, 10.6365]
+          ],
+          "margemKm": 5,
+          "divisao": "Tirol"
+        },
+        "Sölden": {
+          "caixas": [
+            [46.7628, 10.726, 47.0222, 11.1681]
+          ],
+          "margemKm": 5,
+          "divisao": "Tirol"
+        },
+        "Söll (Kufstein)": {
+          "caixas": [
+            [47.4652, 12.1407, 47.5555, 12.2625]
+          ],
+          "margemKm": 5,
+          "divisao": "Tirol"
+        },
+        "St. Anton am Arlberg (St. Anton)": {
+          "caixas": [
+            [47.1289, 10.2664, 47.1289, 10.2664]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Tirol"
+        },
+        "St. Jakob in Haus (Kitzbühel)": {
+          "caixas": [
+            [47.4984, 12.5502, 47.4984, 12.5502]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Tirol"
+        },
+        "St. Johann in Tirol (Kitzbühel)": {
+          "caixas": [
+            [47.5224, 12.4287, 47.5224, 12.4287]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Tirol"
+        },
+        "Stams (Innsbruck)": {
+          "caixas": [
+            [47.2036, 10.9539, 47.2911, 11.0947]
+          ],
+          "margemKm": 5,
+          "divisao": "Tirol"
+        },
+        "Stans (Innsbruck)": {
+          "caixas": [
+            [47.3571, 11.6602, 47.4013, 11.7533]
+          ],
+          "margemKm": 5,
+          "divisao": "Tirol"
+        },
+        "Stanz bei Landeck (St. Anton)": {
+          "caixas": [
+            [47.1405, 10.5323, 47.1728, 10.5775]
+          ],
+          "margemKm": 5,
+          "divisao": "Tirol"
+        },
+        "Tarrenz (Innsbruck)": {
+          "caixas": [
+            [47.2449, 10.6849, 47.3618, 10.8579]
+          ],
+          "margemKm": 5,
+          "divisao": "Tirol"
+        },
+        "Umhausen (Sölden)": {
+          "caixas": [
+            [47.0777, 10.8252, 47.1898, 11.0649]
+          ],
+          "margemKm": 5,
+          "divisao": "Tirol"
+        },
+        "Volders (Innsbruck)": {
+          "caixas": [
+            [47.1709, 11.5403, 47.3004, 11.5948]
+          ],
+          "margemKm": 5,
+          "divisao": "Tirol"
+        },
+        "Wattens (Innsbruck)": {
+          "caixas": [
+            [47.2425, 11.5777, 47.3031, 11.6186]
+          ],
+          "margemKm": 5,
+          "divisao": "Tirol"
+        },
+        "Zams (St. Anton)": {
+          "caixas": [
+            [47.1402, 10.4234, 47.2491, 10.6767]
+          ],
+          "margemKm": 5,
+          "divisao": "Tirol"
+        }
+      },
+      "semCerca": []
+    },
+    "carinthia-east-tyrol": {
+      "vaoKm": 11.4,
+      "cidades": {
+        "Amlach (Lienz)": {
+          "caixas": [
+            [46.7473, 12.7347, 46.8197, 12.7958]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Tirol"
+        },
+        "Assling (Lienz)": {
+          "caixas": [
+            [46.7387, 12.5041, 46.8593, 12.7105]
+          ],
+          "margemKm": 5,
+          "divisao": "Tirol"
+        },
+        "Bad Bleiberg (Villach)": {
+          "caixas": [
+            [46.5884, 13.5542, 46.6571, 13.7646]
+          ],
+          "margemKm": 5,
+          "divisao": "Kärnten"
+        },
+        "Bad Eisenkappel (Klagenfurt)": {
+          "caixas": [
+            [46.4868, 14.5932, 46.4868, 14.5932]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Kärnten"
+        },
+        "Bad Kleinkirchheim (Villach)": {
+          "caixas": [
+            [46.7819, 13.7414, 46.9228, 13.8462]
+          ],
+          "margemKm": 5,
+          "divisao": "Kärnten"
+        },
+        "Dölsach (Lienz)": {
+          "caixas": [
+            [46.7919, 12.7903, 46.9229, 12.9055]
+          ],
+          "margemKm": 5,
+          "divisao": "Tirol"
+        },
+        "Ferlach (Klagenfurt)": {
+          "caixas": [
+            [46.4322, 14.163, 46.5554, 14.3955]
+          ],
+          "margemKm": 5,
+          "divisao": "Kärnten"
+        },
+        "Finkenstein am Faaker See (Villach)": {
+          "caixas": [
+            [46.4968, 13.7968, 46.5859, 14.0006]
+          ],
+          "margemKm": 5,
+          "divisao": "Kärnten"
+        },
+        "Flattach (Lienz)": {
+          "caixas": [
+            [46.9013, 12.9833, 47.0439, 13.1485]
+          ],
+          "margemKm": 5,
+          "divisao": "Kärnten"
+        },
+        "Friesach (Klagenfurt)": {
+          "caixas": [
+            [46.9339, 14.235, 47.0347, 14.4987]
+          ],
+          "margemKm": 5,
+          "repetido": true
+        },
+        "Globasnitz (Klagenfurt)": {
+          "caixas": [
+            [46.507, 14.6584, 46.593, 14.7438]
+          ],
+          "margemKm": 5,
+          "divisao": "Kärnten"
+        },
+        "Gmünd in Kärnten (Villach)": {
+          "caixas": [
+            [46.8637, 13.5106, 46.9933, 13.5744]
+          ],
+          "margemKm": 5,
+          "divisao": "Kärnten"
+        },
+        "Griffen (Klagenfurt)": {
+          "caixas": [
+            [46.6699, 14.6463, 46.8261, 14.8063]
+          ],
+          "margemKm": 5,
+          "divisao": "Kärnten"
+        },
+        "Gurk (Klagenfurt)": {
+          "caixas": [
+            [46.8212, 14.2231, 46.8928, 14.3513]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Kärnten"
+        },
+        "Heiligenblut (Lienz)": {
+          "caixas": [
+            [46.9566, 12.6568, 47.1313, 12.9556]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Kärnten"
+        },
+        "Hermagor (Villach)": {
+          "caixas": [
+            [46.5512, 12.6837, 46.7567, 13.5775]
+          ],
+          "margemKm": 5,
+          "divisao": "Kärnten"
+        },
+        "Innervillgraten (Lienz)": {
+          "caixas": [
+            [46.775, 12.2803, 46.88, 12.4275]
+          ],
+          "margemKm": 5,
+          "divisao": "Tirol"
+        },
+        "Kals am Großglockner (Lienz)": {
+          "caixas": [
+            [46.9183, 12.5758, 47.1254, 12.7723]
+          ],
+          "margemKm": 5,
+          "divisao": "Tirol"
+        },
+        "Keutschach am See (Klagenfurt)": {
+          "caixas": [
+            [46.5631, 14.1221, 46.6114, 14.2495]
+          ],
+          "margemKm": 5,
+          "divisao": "Kärnten"
+        },
+        "Klagenfurt": {
+          "caixas": [
+            [46.4304, 14.0482, 46.7338, 14.5429]
+          ],
+          "margemKm": 5,
+          "divisao": "Kärnten"
+        },
+        "Kötschach-Mauthen (Lienz)": {
+          "caixas": [
+            [46.5953, 12.8887, 46.7287, 13.0739]
+          ],
+          "margemKm": 5,
+          "divisao": "Kärnten"
+        },
+        "Krems in Kärnten (Villach)": {
+          "caixas": [
+            [46.8477, 13.5511, 47.0048, 13.8154]
+          ],
+          "margemKm": 5,
+          "divisao": "Kärnten"
+        },
+        "Lendorf (Villach)": {
+          "caixas": [
+            [46.8105, 13.378, 46.9126, 13.4792]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Kärnten"
+        },
+        "Lienz": {
+          "caixas": [
+            [46.814, 12.6954, 46.8452, 12.8086]
+          ],
+          "margemKm": 5,
+          "divisao": "Tirol"
+        },
+        "Magdalensberg (Klagenfurt)": {
+          "caixas": [
+            [46.6403, 14.3642, 46.7338, 14.4711]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Kärnten"
+        },
+        "Malta (Villach)": {
+          "caixas": [
+            [46.9134, 13.2394, 47.0989, 13.5458]
+          ],
+          "margemKm": 5,
+          "divisao": "Kärnten"
+        },
+        "Maria Luggau, Lesachtal (Lienz)": {
+          "caixas": [
+            [46.7056, 12.7348, 46.7056, 12.7349]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Kärnten"
+        },
+        "Maria Saal (Klagenfurt)": {
+          "caixas": [
+            [46.6603, 14.2814, 46.7255, 14.4053]
+          ],
+          "margemKm": 5,
+          "divisao": "Kärnten"
+        },
+        "Maria Wörth (Klagenfurt)": {
+          "caixas": [
+            [46.5929, 14.1012, 46.6299, 14.2439]
+          ],
+          "margemKm": 5,
+          "divisao": "Kärnten"
+        },
+        "Matrei in Osttirol (Lienz)": {
+          "caixas": [
+            [46.9034, 12.3456, 47.1578, 12.6152]
+          ],
+          "margemKm": 5,
+          "divisao": "Tirol"
+        },
+        "Metnitz (Klagenfurt)": {
+          "caixas": [
+            [46.9173, 14.0122, 47.0772, 14.299]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Kärnten"
+        },
+        "Micheldorf (Klagenfurt)": {
+          "caixas": [
+            [46.688, 14.1504, 46.688, 14.1504]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "repetido": true,
+          "divisao": "Kärnten"
+        },
+        "Millstatt am See (Villach)": {
+          "caixas": [
+            [46.7765, 13.5393, 46.8796, 13.6614]
+          ],
+          "margemKm": 5,
+          "divisao": "Kärnten"
+        },
+        "Neuhaus (Klagenfurt)": {
+          "caixas": [
+            [46.6019, 14.8224, 46.6681, 14.9557]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Kärnten"
+        },
+        "Obertilliach (Lienz)": {
+          "caixas": [
+            [46.6514, 12.5497, 46.7496, 12.6789]
+          ],
+          "margemKm": 5,
+          "divisao": "Tirol"
+        },
+        "Ossiach (Villach)": {
+          "caixas": [
+            [46.6467, 13.9246, 46.6966, 14.0439]
+          ],
+          "margemKm": 5,
+          "divisao": "Kärnten"
+        },
+        "Prägraten am Großvenediger (Lienz)": {
+          "caixas": [
+            [46.9668, 12.1993, 47.1093, 12.4243]
+          ],
+          "margemKm": 5,
+          "divisao": "Tirol"
+        },
+        "Reichenau (Villach)": {
+          "caixas": [
+            [46.7782, 13.788, 46.9202, 13.9733]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Kärnten"
+        },
+        "Spittal an der Drau (Villach)": {
+          "caixas": [
+            [46.744, 13.466, 46.8159, 13.6191]
+          ],
+          "margemKm": 5,
+          "divisao": "Kärnten"
+        },
+        "St. Jakob in Defereggen (Lienz)": {
+          "caixas": [
+            [46.8652, 12.1212, 47.0273, 12.3751]
+          ],
+          "margemKm": 5,
+          "divisao": "Tirol"
+        },
+        "St. Paul im Lavanttal (Klagenfurt)": {
+          "caixas": [
+            [46.7008, 14.8695, 46.7008, 14.8695]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Kärnten"
+        },
+        "St. Veit an der Glan (Klagenfurt)": {
+          "caixas": [
+            [46.6933, 14.2732, 46.7834, 14.427]
+          ],
+          "margemKm": 5,
+          "divisao": "Kärnten"
+        },
+        "Treffen am Ossiacher See (Villach)": {
+          "caixas": [
+            [46.648, 13.7595, 46.7249, 13.9593]
+          ],
+          "margemKm": 5,
+          "divisao": "Kärnten"
+        },
+        "Tristach (Lienz)": {
+          "caixas": [
+            [46.7549, 12.7729, 46.827, 12.8296]
+          ],
+          "margemKm": 5,
+          "divisao": "Tirol"
+        },
+        "Tröpolach, Hermagor (Villach)": {
+          "caixas": [
+            [46.6129, 13.2782, 46.6129, 13.2782]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Kärnten"
+        },
+        "Velden am Wörthersee (Villach)": {
+          "caixas": [
+            [46.6152, 14.0451, 46.6152, 14.0451]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Kärnten"
+        },
+        "Villach": {
+          "caixas": [
+            [46.5585, 13.6937, 46.6684, 13.9792]
+          ],
+          "margemKm": 5,
+          "divisao": "Kärnten"
+        },
+        "Virgen (Lienz)": {
+          "caixas": [
+            [46.9452, 12.3477, 47.0538, 12.5126]
+          ],
+          "margemKm": 5,
+          "divisao": "Tirol"
+        },
+        "Weißensee (Villach)": {
+          "caixas": [
+            [46.6551, 13.2286, 46.738, 13.4416]
+          ],
+          "margemKm": 5,
+          "divisao": "Kärnten"
+        },
+        "Wernberg (Villach)": {
+          "caixas": [
+            [46.5906, 13.9219, 46.655, 14.0025]
+          ],
+          "margemKm": 5,
+          "divisao": "Kärnten"
+        }
+      },
+      "semCerca": [
+        "St. Georgen am Längsee",
+        "St. Kanzian"
+      ]
+    }
+  }
+}
