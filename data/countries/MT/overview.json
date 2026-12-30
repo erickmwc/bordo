@@ -8,7 +8,7 @@
     "code": "EUR",
     "symbol": "€",
     "fixedPegToEur": null,
-    "cashVsCardNotes": ""
+    "cashVsCardNotes": "Malta usa o euro, e outras moedas não são aceitas no balcão: troque antes em casa de câmbio ou banco."
   },
   "practicalInfo": {
     "languages": [
@@ -21,13 +21,222 @@
     ],
     "voltage": "230 V, 50 Hz, tomada britânica de três pinos: leve adaptador.",
     "euRoamingIncluded": true,
-    "esimOrSimTip": "",
+    "esimOrSimTip": "As operadoras locais (Epic, GO e Melita) vendem eSIM, que dá para comprar antes de chegar.",
     "drivingSide": "left",
     "borderAndVisaNotes": "Malta faz parte da União Europeia e do espaço Schengen.",
-    "safetyNotes": "Emergências: 112.",
-    "intercityTransport": ""
+    "safetyNotes": "Malta é considerada segura em geral; à noite, atenção em Paceville. Guardador de estacionamento pode pedir gorjeta, mas ela é voluntária. Emergências: 112.",
+    "intercityTransport": "Não há trem: anda-se de ônibus. O passe semanal Tallinja custava € 27 e o de 4 dias, € 21, no verão de 2026. Entre Malta e Gozo há balsa de Ċirkewwa a Mġarr, em cerca de 25 minutos."
   },
-  "monthlyCalendar": [],
+  "monthlyCalendar": [
+    {
+      "month": 1,
+      "season": "winter",
+      "avgTempC": {
+        "min": 10,
+        "max": 16
+      },
+      "crowdLevel": "low",
+      "priceLevel": "low",
+      "overallScore": 6,
+      "highlights": [
+        "Bom para museus, cidades e templos. Mar a cerca de 15 °C."
+      ],
+      "warnings": [
+        "Meses de mais chuva, cerca de 79 mm."
+      ],
+      "events": []
+    },
+    {
+      "month": 2,
+      "season": "winter",
+      "avgTempC": {
+        "min": 10,
+        "max": 16
+      },
+      "crowdLevel": "low",
+      "priceLevel": "low",
+      "overallScore": 6,
+      "highlights": [
+        "Bom para museus, cidades e templos. Mar a cerca de 15 °C."
+      ],
+      "warnings": [
+        "Meses de mais chuva, cerca de 73 mm."
+      ],
+      "events": []
+    },
+    {
+      "month": 3,
+      "season": "spring",
+      "avgTempC": {
+        "min": 11,
+        "max": 17
+      },
+      "crowdLevel": "medium",
+      "priceLevel": "medium",
+      "overallScore": 7,
+      "highlights": [
+        "Bom para museus, cidades e templos. Mar a cerca de 15 °C."
+      ],
+      "warnings": [],
+      "events": []
+    },
+    {
+      "month": 4,
+      "season": "spring",
+      "avgTempC": {
+        "min": 13,
+        "max": 20
+      },
+      "crowdLevel": "high",
+      "priceLevel": "medium",
+      "overallScore": 9,
+      "highlights": [
+        "Tempo ameno, bom para cidades, templos e Gozo. Mar a cerca de 16 °C."
+      ],
+      "warnings": [],
+      "events": []
+    },
+    {
+      "month": 5,
+      "season": "spring",
+      "avgTempC": {
+        "min": 16,
+        "max": 24
+      },
+      "crowdLevel": "high",
+      "priceLevel": "medium",
+      "overallScore": 9,
+      "highlights": [
+        "Tempo ameno, bom para cidades, templos e Gozo. Mar a cerca de 18 °C."
+      ],
+      "warnings": [],
+      "events": []
+    },
+    {
+      "month": 6,
+      "season": "summer",
+      "avgTempC": {
+        "min": 20,
+        "max": 29
+      },
+      "crowdLevel": "high",
+      "priceLevel": "high",
+      "overallScore": 8,
+      "highlights": [
+        "Época de praia. Mar a cerca de 21 °C."
+      ],
+      "warnings": [
+        "Calor: leve água e proteção para o sol."
+      ],
+      "events": []
+    },
+    {
+      "month": 7,
+      "season": "summer",
+      "avgTempC": {
+        "min": 22,
+        "max": 32
+      },
+      "crowdLevel": "peak",
+      "priceLevel": "high",
+      "overallScore": 6,
+      "highlights": [
+        "Praias e passeios de barco. Mar a cerca de 24 °C."
+      ],
+      "warnings": [
+        "Calor forte: deixe templos e caminhadas para o começo ou o fim do dia."
+      ],
+      "events": []
+    },
+    {
+      "month": 8,
+      "season": "summer",
+      "avgTempC": {
+        "min": 23,
+        "max": 32
+      },
+      "crowdLevel": "peak",
+      "priceLevel": "high",
+      "overallScore": 6,
+      "highlights": [
+        "Praias e passeios de barco. Mar a cerca de 26 °C."
+      ],
+      "warnings": [
+        "Calor forte: deixe templos e caminhadas para o começo ou o fim do dia."
+      ],
+      "events": []
+    },
+    {
+      "month": 9,
+      "season": "autumn",
+      "avgTempC": {
+        "min": 21,
+        "max": 29
+      },
+      "crowdLevel": "high",
+      "priceLevel": "high",
+      "overallScore": 8,
+      "highlights": [
+        "Época de praia. Mar a cerca de 25 °C."
+      ],
+      "warnings": [
+        "Calor: leve água e proteção para o sol."
+      ],
+      "events": []
+    },
+    {
+      "month": 10,
+      "season": "autumn",
+      "avgTempC": {
+        "min": 18,
+        "max": 25
+      },
+      "crowdLevel": "high",
+      "priceLevel": "medium",
+      "overallScore": 9,
+      "highlights": [
+        "Tempo ameno, bom para cidades, templos e Gozo. Mar a cerca de 23 °C."
+      ],
+      "warnings": [],
+      "events": []
+    },
+    {
+      "month": 11,
+      "season": "autumn",
+      "avgTempC": {
+        "min": 15,
+        "max": 21
+      },
+      "crowdLevel": "low",
+      "priceLevel": "low",
+      "overallScore": 7,
+      "highlights": [
+        "Bom para museus, cidades e templos. Mar a cerca de 21 °C."
+      ],
+      "warnings": [
+        "Meses de mais chuva, cerca de 91 mm."
+      ],
+      "events": []
+    },
+    {
+      "month": 12,
+      "season": "winter",
+      "avgTempC": {
+        "min": 12,
+        "max": 17
+      },
+      "crowdLevel": "medium",
+      "priceLevel": "medium",
+      "overallScore": 6,
+      "highlights": [
+        "Bom para museus, cidades e templos. Mar a cerca de 17 °C."
+      ],
+      "warnings": [
+        "Meses de mais chuva, cerca de 94 mm."
+      ],
+      "events": []
+    }
+  ],
   "regions": [
     {
       "id": "valeta-e-arredores",
@@ -52,7 +261,7 @@
         10
       ],
       "vibeSummary": "A capital, as Três Cidades do outro lado do porto, Sliema, o Hipogeu e Tarxien.",
-      "transportFromCapital": ""
+      "transportFromCapital": "Valeta é o ponto de partida; há ônibus para os arredores."
     },
     {
       "id": "mdina-e-norte",
@@ -77,7 +286,7 @@
         10
       ],
       "vibeSummary": "A antiga capital murada, as catacumbas de Rabat, Mosta, as falésias de Dingli e as praias do norte.",
-      "transportFromCapital": ""
+      "transportFromCapital": "De ônibus, pela rede Tallinja."
     },
     {
       "id": "sul",
@@ -102,7 +311,7 @@
         10
       ],
       "vibeSummary": "Templos sobre o mar, a Gruta Azul e a vila de pescadores de Marsaxlokk.",
-      "transportFromCapital": ""
+      "transportFromCapital": "De ônibus, pela rede Tallinja."
     },
     {
       "id": "gozo-e-comino",
@@ -127,14 +336,59 @@
         10
       ],
       "vibeSummary": "A ilha menor, com a cidadela, os templos de Ġgantija, praias e a lagoa de Comino.",
-      "transportFromCapital": ""
+      "transportFromCapital": "Balsa de Ċirkewwa, no norte de Malta, até Mġarr, em Gozo: cerca de 25 minutos."
     }
   ],
-  "localFoodAndCulture": [],
+  "localFoodAndCulture": [
+    {
+      "name": "Pastizzi",
+      "type": "dish",
+      "description": "Salgado pequeno de massa folhada, presente em toda parte na ilha. É o lanche rápido do dia a dia.",
+      "avgPriceLocal": null,
+      "whereToTry": "Em lanchonetes e padarias por toda Malta"
+    },
+    {
+      "name": "Fenek e fenkata",
+      "type": "dish",
+      "description": "Coelho é uma das especialidades. A fenkata é a refeição de festa: costuma começar com espaguete ao molho de coelho e segue com a carne, ensopada ou frita.",
+      "avgPriceLocal": null,
+      "whereToTry": "Em casas especializadas em fenkata"
+    },
+    {
+      "name": "Ħobż biż-żejt",
+      "type": "dish",
+      "description": "Pão maltês regado de óleo, com uma camada de pasta de tomate e coberturas como atum, azeitonas, alcaparras e tomate seco.",
+      "avgPriceLocal": null,
+      "whereToTry": "Em padarias e bares"
+    },
+    {
+      "name": "Bigilla e ġbejniet",
+      "type": "dish",
+      "description": "A bigilla é um purê de fava com ervas. O ġbejna é um queijinho de leite de cabra ou ovelha, servido fresco, seco ou apimentado.",
+      "avgPriceLocal": null,
+      "whereToTry": "Na tábua maltesa de entradas, comum em restaurantes para visitantes"
+    },
+    {
+      "name": "Linguiça maltesa",
+      "type": "dish",
+      "description": "Linguiça de porco temperada com coentro em semente e salsinha. Pode vir seca ou assada.",
+      "avgPriceLocal": null,
+      "whereToTry": "Na tábua maltesa de entradas"
+    },
+    {
+      "name": "Lampuki",
+      "type": "dish",
+      "description": "Peixe dourado-do-mar, frito e servido com molho de tomate e alcaparras. É coisa do fim do verão.",
+      "avgPriceLocal": null,
+      "whereToTry": "Em restaurantes, no fim do verão"
+    }
+  ],
   "historyTimeline": [],
   "culturalMedia": [],
   "sources": [
     "https://en.wikivoyage.org/wiki/Malta",
-    "https://www.visitmalta.com/en/"
+    "https://www.visitmalta.com/en/",
+    "https://en.wikipedia.org/wiki/Valletta",
+    "https://en.wikipedia.org/wiki/Climate_of_Malta"
   ]
 }

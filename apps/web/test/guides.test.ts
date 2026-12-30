@@ -22,7 +22,7 @@ const load = (country: string) =>
     ),
   ) as CountryRecommendationCatalog;
 
-describe.each(['HU', 'CZ', 'BA', 'PL', 'RS', 'AT', 'ES', 'ME', 'CV', 'BR-AL'])('Obras culturais de %s', (country) => {
+describe.each(['HU', 'CZ', 'BA', 'PL', 'RS', 'AT', 'ES', 'ME', 'CV', 'MT', 'BR-AL'])('Obras culturais de %s', (country) => {
   const media = load(country).overview?.culturalMedia ?? [];
   const rated = media.flatMap((m) => (m.relevance ? [m.relevance] : []));
 
@@ -242,6 +242,28 @@ describe('Guia de Cabo Verde', () => {
       expect(checkOpeningForDate(pattern, '2027-03-10').status, p.slug).toBe('closed');
     }
     expect(timeZoneOf({ countryCode: 'CV', lng: -23.5 })).toBe('Atlantic/Cape_Verde');
+  });
+});
+
+describe('Guia de Malta', () => {
+  const guide = load('MT');
+
+  it('tem lugares nas 4 regiões, sem repetir lugar nem foto', () => {
+    expect(new Set(guide.places.map((p) => p.regionId))).toEqual(
+      new Set(guide.overview!.regions.map((r) => r.id)),
+    );
+    expect(new Set(guide.places.map((p) => p.slug)).size).toBe(guide.places.length);
+    const photos = guide.places.flatMap((p) => (p.photoUrl ? [p.photoUrl] : []));
+    expect(photos.length).toBeGreaterThan(40);
+    expect(new Set(photos).size).toBe(photos.length);
+  });
+
+  it('tem os 12 meses e nenhum parêntese em horário', () => {
+    expect(guide.overview!.monthlyCalendar.map((m) => m.month)).toEqual([
+      1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12,
+    ]);
+    for (const p of guide.places) expect(p.logistics!.openingPattern ?? '').not.toMatch(/[()]/);
+    expect(timeZoneOf({ countryCode: 'MT', lng: 14.5 })).toBe('Europe/Malta');
   });
 });
 
