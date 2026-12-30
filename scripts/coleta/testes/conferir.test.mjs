@@ -331,3 +331,9 @@ test('comando: mostra lugar, campo e motivo, e sai com erro só quando reprova',
   assert.match(semProva.stdout, /museu \| editorial\.historia \| .*1920/);
   assert.match(semProva.stdout, /Editorial: 1 item\(ns\), 1 reprovado/);
 });
+
+test('horário escrito como "0900hrs" é lido como 9h', () => {
+  const trecho = 'Monday to Sunday: 0900hrs till 1700hrs.';
+  assert.deepEqual(numerosAusentes('horario', 'Todos os dias, 9h às 17h', trecho), []);
+  assert.notDeepEqual(numerosAusentes('horario', 'Todos os dias, 9h às 18h', trecho), []);
+});

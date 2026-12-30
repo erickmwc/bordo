@@ -39,7 +39,7 @@
           "nomeIgual": true,
           "categoria": "city",
           "id": "node/1501909943",
-          "distanciasM": [0, 1713, 442, 128, 1236, 3212, 353, 1152, 5817, 318]
+          "distanciasM": [0, 1713, 442, 128, 1236, 353, 3212, 1152, 5817, 318]
         },
         {
           "origem": "overture:meta",
@@ -53,7 +53,7 @@
           "categoria": null,
           "id": "57d37673-e8ad-4dfe-9a28-c4af029e95a8",
           "nomeIgual": true,
-          "distanciasM": [1713, 0, 2065, 1665, 803, 1547, 1617, 2298, 6459, 1634]
+          "distanciasM": [1713, 0, 2065, 1665, 803, 1617, 1547, 2298, 6459, 1634]
         },
         {
           "origem": "overture:meta",
@@ -67,7 +67,7 @@
           "categoria": "community_and_government",
           "id": "25d178fd-01c7-413f-aef4-5856d865213f",
           "nomeIgual": true,
-          "distanciasM": [442, 2065, 0, 561, 1665, 3508, 773, 1406, 6030, 736]
+          "distanciasM": [442, 2065, 0, 561, 1665, 773, 3508, 1406, 6030, 736]
         },
         {
           "origem": "wikipedia:en",
@@ -77,7 +77,7 @@
           "semelhanca": 1,
           "id": "Q23800",
           "nomeIgual": true,
-          "distanciasM": [128, 1665, 561, 0, 1141, 3182, 225, 1056, 5717, 190]
+          "distanciasM": [128, 1665, 561, 0, 1141, 225, 3182, 1056, 5717, 190]
         },
         {
           "origem": "wikipedia:pt",
@@ -87,21 +87,7 @@
           "semelhanca": 1,
           "id": "Q23800",
           "nomeIgual": true,
-          "distanciasM": [1236, 803, 1665, 1141, 0, 2310, 1005, 1525, 5706, 1034]
-        },
-        {
-          "origem": "overture:meta",
-          "nome": "The Valley",
-          "lat": 35.917616,
-          "lng": 14.486397,
-          "semelhanca": 0.8,
-          "sites": [],
-          "localidade": "San Ġiljan",
-          "pais": "MT",
-          "categoria": "hotel",
-          "id": "53b8ce90-2ce4-4fb2-be00-61164e713b7a",
-          "nomeIgual": false,
-          "distanciasM": [3212, 1547, 3508, 3182, 2310, 0, 3156, 3832, 7692, 3171]
+          "distanciasM": [1236, 803, 1665, 1141, 0, 1005, 2310, 1525, 5706, 1034]
         },
         {
           "origem": "overture:foursquare",
@@ -115,7 +101,21 @@
           "categoria": "casual_eatery",
           "id": "0e71c89a-e25a-4315-8340-0f470277bbf9",
           "nomeIgual": false,
-          "distanciasM": [353, 1617, 773, 225, 1005, 3156, 0, 893, 5535, 37]
+          "distanciasM": [353, 1617, 773, 225, 1005, 0, 3156, 893, 5535, 37]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "The Valley",
+          "lat": 35.917616,
+          "lng": 14.486397,
+          "semelhanca": 0.8,
+          "sites": [],
+          "localidade": "San Ġiljan",
+          "pais": "MT",
+          "categoria": "hotel",
+          "id": "53b8ce90-2ce4-4fb2-be00-61164e713b7a",
+          "nomeIgual": false,
+          "distanciasM": [3212, 1547, 3508, 3182, 2310, 3156, 0, 3832, 7692, 3171]
         },
         {
           "origem": "overture:meta",
@@ -129,7 +129,7 @@
           "categoria": null,
           "id": "10fe9acd-b42a-44d7-bf77-723492c3df4e",
           "nomeIgual": false,
-          "distanciasM": [1152, 2298, 1406, 1056, 1525, 3832, 893, 0, 4664, 909]
+          "distanciasM": [1152, 2298, 1406, 1056, 1525, 893, 3832, 0, 4664, 909]
         },
         {
           "origem": "overture:meta",
@@ -145,7 +145,7 @@
           "categoria": "lounge",
           "id": "fd565af9-3b01-428b-ba8b-c7fa5f8b9080",
           "nomeIgual": false,
-          "distanciasM": [5817, 6459, 6030, 5717, 5706, 7692, 5535, 4664, 0, 5556]
+          "distanciasM": [5817, 6459, 6030, 5717, 5706, 5535, 7692, 4664, 0, 5556]
         },
         {
           "origem": "overture:meta",
@@ -161,7 +161,7 @@
           "categoria": "professional_service",
           "id": "81cb0e48-f231-4eb9-a8c6-325872736a40",
           "nomeIgual": false,
-          "distanciasM": [318, 1634, 736, 190, 1034, 3171, 37, 909, 5556, 0]
+          "distanciasM": [318, 1634, 736, 190, 1034, 37, 3171, 909, 5556, 0]
         }
       ],
       "posicaoConfirmada": true,
@@ -3702,6 +3702,17 @@
       ],
       "opcoesDePosicao": [
         {
+          "origem": "openstreetmap",
+          "nome": "Basilica of the Blessed Virgin of Ta' Pinu",
+          "lat": 36.061911,
+          "lng": 14.214905,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "church",
+          "id": "way/33779121",
+          "distanciasM": [0, 16, 16, 686, 64, 566, 8616]
+        },
+        {
           "origem": "overture:meta",
           "nome": "Basilica of Ta' Pinu",
           "lat": 36.061777,
@@ -3715,7 +3726,7 @@
           "categoria": "christian_place_of_worship",
           "id": "81a135dc-09fe-43f4-b75e-8a586421d5ba",
           "nomeIgual": true,
-          "distanciasM": [0, 0, 669, 66, 552, 8615]
+          "distanciasM": [16, 0, 0, 669, 66, 552, 8615]
         },
         {
           "origem": "wikipedia:en",
@@ -3725,7 +3736,7 @@
           "semelhanca": 1,
           "id": "Q248511",
           "nomeIgual": true,
-          "distanciasM": [0, 0, 670, 66, 552, 8615]
+          "distanciasM": [16, 0, 0, 670, 66, 552, 8615]
         },
         {
           "origem": "overture:meta",
@@ -3741,7 +3752,7 @@
           "categoria": "pharmacy_and_drug_store",
           "id": "83739247-9881-470f-82fd-ea09bb21981f",
           "nomeIgual": false,
-          "distanciasM": [669, 670, 0, 677, 456, 8469]
+          "distanciasM": [686, 669, 670, 0, 677, 456, 8469]
         },
         {
           "origem": "overture:meta",
@@ -3757,7 +3768,7 @@
           "categoria": "historic_site",
           "id": "b3b2b9dc-356b-44a7-98c5-55e8a060ed89",
           "nomeIgual": false,
-          "distanciasM": [66, 66, 677, 0, 602, 8552]
+          "distanciasM": [64, 66, 66, 677, 0, 602, 8552]
         },
         {
           "origem": "overture:meta",
@@ -3773,7 +3784,7 @@
           "categoria": "private_lodging",
           "id": "c7c33802-8d13-4fad-bd2c-0f3130b9f396",
           "nomeIgual": false,
-          "distanciasM": [552, 552, 456, 602, 0, 8886]
+          "distanciasM": [566, 552, 552, 456, 602, 0, 8886]
         },
         {
           "origem": "overture:meta",
@@ -3789,13 +3800,16 @@
           "categoria": "corporate_or_business_office",
           "id": "9e05dd18-efa0-4122-810b-55d035381723",
           "nomeIgual": false,
-          "distanciasM": [8615, 8615, 8469, 8552, 8886, 0]
+          "distanciasM": [8616, 8615, 8615, 8469, 8552, 8886, 0]
         }
       ],
-      "posicaoConfirmada": false,
-      "posicaoSituacao": "em_duvida",
+      "posicaoConfirmada": true,
+      "posicaoSituacao": "confirmada",
       "posicaoMotivos": [
-        "só a própria fonte da posição a apoia (wikimedia, overture:meta)"
+        "openstreetmap e overture:meta concordam, a 16 m"
+      ],
+      "outrosNomes": [
+        "Basilica of the Blessed Virgin of Ta' Pinu"
       ]
     },
     {
@@ -3934,6 +3948,17 @@
       ],
       "opcoesDePosicao": [
         {
+          "origem": "openstreetmap",
+          "nome": "Qawra tad-Dwejra",
+          "lat": 36.053785,
+          "lng": 14.191221,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "lagoon",
+          "id": "way/23559792",
+          "distanciasM": [0, 11, 31]
+        },
+        {
           "origem": "wikipedia:en",
           "nome": "Inland Sea, Gozo",
           "lat": 36.0538,
@@ -3941,7 +3966,7 @@
           "semelhanca": 1,
           "id": "Q1639436",
           "nomeIgual": true,
-          "distanciasM": [0, 27]
+          "distanciasM": [11, 0, 27]
         },
         {
           "origem": "overture:meta",
@@ -3957,13 +3982,17 @@
           "categoria": "beach",
           "id": "f0c86e3a-1282-458b-82c9-7c4c46ee514e",
           "nomeIgual": false,
-          "distanciasM": [27, 0]
+          "distanciasM": [31, 27, 0]
         }
       ],
-      "posicaoConfirmada": false,
-      "posicaoSituacao": "em_duvida",
+      "posicaoConfirmada": true,
+      "posicaoSituacao": "confirmada",
       "posicaoMotivos": [
-        "só a própria fonte da posição a apoia (wikimedia)"
+        "openstreetmap e wikipedia:en concordam, a 11 m"
+      ],
+      "outrosNomes": [
+        "Qawra tad-Dwejra",
+        "Dwejra Inland Sea"
       ]
     },
     {
@@ -4563,7 +4592,10 @@
       "posicaoMotivos": [
         "overture:meta põe \"Blue Lagoon\" longe, a 2,5 km"
       ],
-      "posicaoFonte": "https://overturemaps.org"
+      "posicaoFonte": "https://overturemaps.org",
+      "outrosNomes": [
+        "Bejn il-Kmiemen Blue Lagoon"
+      ]
     }
   ],
   "creditoDoOpenStreetMap": "© colaboradores do OpenStreetMap, ODbL 1.0 (https://www.openstreetmap.org/copyright)"

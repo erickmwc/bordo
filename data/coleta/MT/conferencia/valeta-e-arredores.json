@@ -1,0 +1,146 @@
+{
+  "pais": "MT",
+  "regiao": "valeta-e-arredores",
+  "lugares": [
+    {
+      "slug": "valeta",
+      "selo": "com_fonte",
+      "campos": {}
+    },
+    {
+      "slug": "co-catedral-de-sao-joao",
+      "selo": "com_fonte",
+      "campos": {
+        "precoAdulto": {
+          "resultado": "ok"
+        },
+        "horario": {
+          "resultado": "duvida",
+          "nota": "ver decisoes.json"
+        }
+      }
+    },
+    {
+      "slug": "palacio-do-grao-mestre",
+      "selo": "com_fonte",
+      "campos": {
+        "precoAdulto": {
+          "resultado": "ok"
+        },
+        "horario": {
+          "resultado": "duvida",
+          "nota": "ver decisoes.json"
+        }
+      }
+    },
+    {
+      "slug": "jardins-upper-barrakka",
+      "selo": "com_fonte",
+      "campos": {}
+    },
+    {
+      "slug": "forte-de-santo-elmo",
+      "selo": "com_fonte",
+      "campos": {}
+    },
+    {
+      "slug": "museu-de-arqueologia",
+      "selo": "com_fonte",
+      "campos": {
+        "funcionando": {
+          "resultado": "ok"
+        },
+        "horario": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "muza",
+      "selo": "com_fonte",
+      "campos": {}
+    },
+    {
+      "slug": "teatro-manoel",
+      "selo": "com_fonte",
+      "campos": {}
+    },
+    {
+      "slug": "casa-rocca-piccola",
+      "selo": "com_fonte",
+      "campos": {
+        "funcionando": {
+          "resultado": "ok"
+        },
+        "horario": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "lascaris-war-rooms",
+      "selo": "com_fonte",
+      "campos": {
+        "precoAdulto": {
+          "resultado": "ok"
+        },
+        "horario": {
+          "resultado": "duvida",
+          "nota": "ver decisoes.json"
+        }
+      }
+    },
+    {
+      "slug": "birgu",
+      "selo": "com_fonte",
+      "campos": {}
+    },
+    {
+      "slug": "forte-de-santo-angelo",
+      "selo": "com_fonte",
+      "campos": {
+        "funcionando": {
+          "resultado": "ok"
+        },
+        "horario": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "senglea",
+      "selo": "com_fonte",
+      "campos": {}
+    },
+    {
+      "slug": "museu-maritimo",
+      "selo": "com_fonte",
+      "campos": {}
+    },
+    {
+      "slug": "hipogeu-de-hal-saflieni",
+      "selo": "com_fonte",
+      "campos": {
+        "funcionando": {
+          "resultado": "ok"
+        },
+        "horario": {
+          "resultado": "ok"
+        },
+        "reserva": {
+          "resultado": "ok"
+        }
+      }
+    },
+    {
+      "slug": "templos-de-tarxien",
+      "selo": "com_fonte",
+      "campos": {}
+    },
+    {
+      "slug": "sliema",
+      "selo": "com_fonte",
+      "campos": {}
+    }
+  ]
+}

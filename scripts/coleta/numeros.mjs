@@ -18,7 +18,8 @@ function preparar(texto) {
     /(\d)([⁰¹²³⁴-⁹]{2})(?![⁰¹²³⁴-⁹])/g,
     (_, hora, minutos) => `${hora}:${minutos.normalize('NFKC')}`,
   );
-  return latinizar(comExpoente)
+  // "0900hrs", como escreve o turismo de Malta, é 09:00 (ano solto, sem "hrs", não muda)
+  return latinizar(comExpoente.replace(/\b([01]\d|2[0-3])([0-5]\d)(?=\s?hrs\b)/gi, '$1:$2'))
     .replace(/[‐-―−]/g, '-')
     .replace(/\s+/g, ' ')
     .replace(/\b([ap])\.?\s?m\b\.?/g, '$1m');
