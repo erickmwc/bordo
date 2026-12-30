@@ -11,7 +11,7 @@ test.describe('Link do Google Maps e cerca da cidade', () => {
     const tripId = page.url().match(/\/trips\/([^/?]+)/)![1]!;
 
     const abrir = async (guia: string, busca: string) => {
-      await page.goto(`/trips/${tripId}/discover?country=${guia}`);
+      await page.goto(`/trips/${tripId}/discover`);
       await page.getByTestId('discover-country-select').selectOption(guia);
       await page.getByTestId('discover-search-input').fill(busca);
     };
