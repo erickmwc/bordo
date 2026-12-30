@@ -1,0 +1,1168 @@
+{
+  "schemaVersion": "bordo-country-master-v2",
+  "part": "region_places",
+  "countryCode": "MT",
+  "checkedAt": "2026-12-30",
+  "regionId": "mdina-e-norte",
+  "places": [
+    {
+      "slug": "mdina",
+      "name": "Mdina",
+      "localName": "Mdina",
+      "regionId": "mdina-e-norte",
+      "city": "Mdina",
+      "baseCity": "Mdina",
+      "isOutsideBaseCity": false,
+      "category": "village",
+      "isUnesco": false,
+      "lat": 35.8858,
+      "lng": 14.4031,
+      "address": "",
+      "wikipediaTitle": "Mdina",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Mdina Malta",
+      "gem": null,
+      "summary": "A antiga capital de Malta, cidade murada no alto, silenciosa e quase sem carros.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 10,
+        "museums": 0,
+        "panoramicsAndPhoto": 9,
+        "natureAndOutdoors": 2,
+        "architectureAndTowns": 8,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 10,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          3,
+          4,
+          5,
+          10,
+          11
+        ],
+        "okMonths": [
+          1,
+          2,
+          6,
+          7,
+          8,
+          9,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 4,
+        "budgetTier": "medium",
+        "physicalEffort": 3,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 180,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": null,
+        "pairWellWithSlugs": [
+          "rabat",
+          "catedral-de-sao-paulo-mdina"
+        ]
+      },
+      "sources": [
+        "https://www.visitmalta.com/en/a/info/mdina/",
+        "https://en.wikipedia.org/wiki/Mdina",
+        "https://en.wikivoyage.org/wiki/Mdina"
+      ],
+      "checkedAt": "2026-12-30",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "catedral-de-sao-paulo-mdina",
+      "name": "Catedral de São Paulo (Mdina)",
+      "localName": "St Paul's Cathedral",
+      "regionId": "mdina-e-norte",
+      "city": "Mdina",
+      "baseCity": "Mdina",
+      "isOutsideBaseCity": false,
+      "category": "church",
+      "isUnesco": false,
+      "lat": 35.886389,
+      "lng": 14.403889,
+      "address": "",
+      "wikipediaTitle": "St Paul's Cathedral, Mdina",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "St Paul's Cathedral Malta",
+      "gem": null,
+      "summary": "A catedral barroca de Mdina, com pinturas de Mattia Preti e piso de lápides em mármore.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 9,
+        "museums": 0,
+        "panoramicsAndPhoto": 7,
+        "natureAndOutdoors": 2,
+        "architectureAndTowns": 8,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 7,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 6,
+        "budgetTier": "medium",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 60,
+        "tripBlock": "short",
+        "bestTimeOfDay": [
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": null,
+        "pairWellWithSlugs": [
+          "mdina"
+        ]
+      },
+      "sources": [
+        "https://www.visitmalta.com/en/a/info/mdinacathedral/",
+        "https://en.wikipedia.org/wiki/St_Paul's_Cathedral,_Mdina",
+        "https://en.wikivoyage.org/wiki/Mdina"
+      ],
+      "checkedAt": "2026-12-30",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "rabat",
+      "name": "Rabat",
+      "localName": "Rabat",
+      "regionId": "mdina-e-norte",
+      "city": "Rabat",
+      "baseCity": "Mdina",
+      "isOutsideBaseCity": false,
+      "category": "village",
+      "isUnesco": false,
+      "lat": 35.881667,
+      "lng": 14.398889,
+      "address": "",
+      "wikipediaTitle": "Rabat, Malta",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Rabat Malta",
+      "gem": null,
+      "summary": "A cidade encostada em Mdina, mais viva que a vizinha, com catacumbas romanas e a casa da Domvs Romana.",
+      "practicalTips": "Visite junto com Mdina.",
+      "scores": {
+        "historyAndCulture": 8,
+        "museums": 0,
+        "panoramicsAndPhoto": 6,
+        "natureAndOutdoors": 2,
+        "architectureAndTowns": 8,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 7,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          3,
+          4,
+          5,
+          10,
+          11
+        ],
+        "okMonths": [
+          1,
+          2,
+          6,
+          7,
+          8,
+          9,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 6,
+        "budgetTier": "medium",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 90,
+        "tripBlock": "medium",
+        "bestTimeOfDay": [
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": null,
+        "pairWellWithSlugs": [
+          "mdina"
+        ]
+      },
+      "sources": [
+        "https://www.visitmalta.com/en/a/info/rabat/",
+        "https://en.wikipedia.org/wiki/Rabat,_Malta",
+        "https://en.wikivoyage.org/wiki/Rabat_(Malta)"
+      ],
+      "checkedAt": "2026-12-30",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "catacumbas-de-sao-paulo",
+      "name": "Catacumbas de São Paulo",
+      "localName": "St Paul's Catacombs",
+      "regionId": "mdina-e-norte",
+      "city": "Rabat",
+      "baseCity": "Mdina",
+      "isOutsideBaseCity": false,
+      "category": "attraction",
+      "isUnesco": false,
+      "lat": 35.88069,
+      "lng": 14.39761,
+      "address": "",
+      "wikipediaTitle": "St. Paul's Catacombs",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "St Paul's Catacombs Malta",
+      "gem": null,
+      "summary": "Grande cemitério romano subterrâneo em Rabat, a marca mais antiga do cristianismo em Malta.",
+      "practicalTips": "Há escadas e passagens apertadas.",
+      "scores": {
+        "historyAndCulture": 9,
+        "museums": 0,
+        "panoramicsAndPhoto": 5,
+        "natureAndOutdoors": 2,
+        "architectureAndTowns": 3,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 8,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 2,
+        "budgetTier": "medium",
+        "physicalEffort": 4,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 75,
+        "tripBlock": "medium",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": null,
+        "pairWellWithSlugs": []
+      },
+      "sources": [
+        "https://www.visitmalta.com/en/a/info/stpaulscatacombs/",
+        "https://en.wikipedia.org/wiki/St._Paul's_Catacombs",
+        "https://en.wikivoyage.org/wiki/Rabat_(Malta)"
+      ],
+      "checkedAt": "2026-12-30",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "domvs-romana",
+      "name": "Domvs Romana",
+      "localName": "Domvs Romana",
+      "regionId": "mdina-e-norte",
+      "city": "Rabat",
+      "baseCity": "Mdina",
+      "isOutsideBaseCity": false,
+      "category": "museum",
+      "isUnesco": false,
+      "lat": 35.885306,
+      "lng": 14.400083,
+      "address": "",
+      "wikipediaTitle": "Domvs Romana",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Domvs Romana Malta",
+      "gem": null,
+      "summary": "Restos de uma casa rica da cidade romana, com mosaicos, entre Mdina e Rabat.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 7,
+        "museums": 8,
+        "panoramicsAndPhoto": 4,
+        "natureAndOutdoors": 2,
+        "architectureAndTowns": 3,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 4,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 8,
+        "budgetTier": "medium",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 45,
+        "tripBlock": "short",
+        "bestTimeOfDay": [
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": null,
+        "pairWellWithSlugs": []
+      },
+      "sources": [
+        "https://www.visitmalta.com/en/a/info/domus-romana/",
+        "https://en.wikipedia.org/wiki/Domvs_Romana",
+        "https://en.wikivoyage.org/wiki/Rabat_(Malta)"
+      ],
+      "checkedAt": "2026-12-30",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "rotunda-de-mosta",
+      "name": "Rotunda de Mosta",
+      "localName": "Rotunda of Mosta",
+      "regionId": "mdina-e-norte",
+      "city": "Mosta",
+      "baseCity": "Mdina",
+      "isOutsideBaseCity": false,
+      "category": "church",
+      "isUnesco": false,
+      "lat": 35.910083,
+      "lng": 14.425889,
+      "address": "",
+      "wikipediaTitle": "Rotunda of Mosta",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Rotunda of Mosta Malta",
+      "gem": null,
+      "summary": "Igreja redonda de cúpula enorme, inspirada no Panteão de Roma.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 7,
+        "museums": 0,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 2,
+        "architectureAndTowns": 8,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 8,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 6,
+        "budgetTier": "medium",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 45,
+        "tripBlock": "short",
+        "bestTimeOfDay": [
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": null,
+        "pairWellWithSlugs": []
+      },
+      "sources": [
+        "https://www.visitmalta.com/en/a/info/mostadome/",
+        "https://en.wikipedia.org/wiki/Rotunda_of_Mosta",
+        "https://en.wikivoyage.org/wiki/Mosta"
+      ],
+      "checkedAt": "2026-12-30",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "falesias-de-dingli",
+      "name": "Falésias de Dingli",
+      "localName": "Dingli Cliffs",
+      "regionId": "mdina-e-norte",
+      "city": "Dingli",
+      "baseCity": "Mdina",
+      "isOutsideBaseCity": false,
+      "category": "attraction",
+      "isUnesco": false,
+      "lat": 35.853741,
+      "lng": 14.379601,
+      "address": "",
+      "wikipediaTitle": "Dingli Cliffs",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Dingli Cliffs Malta",
+      "gem": null,
+      "summary": "Paredões na costa oeste, com vista para o mar aberto e para a ilhota de Filfla.",
+      "practicalTips": "Vá no fim da tarde e leve água: não conte com sombra.",
+      "scores": {
+        "historyAndCulture": 3,
+        "museums": 0,
+        "panoramicsAndPhoto": 9,
+        "natureAndOutdoors": 2,
+        "architectureAndTowns": 3,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 7,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          3,
+          4,
+          5,
+          10,
+          11
+        ],
+        "okMonths": [
+          1,
+          2,
+          6,
+          7,
+          8,
+          9,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 4,
+        "budgetTier": "medium",
+        "physicalEffort": 3,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 60,
+        "tripBlock": "short",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": null,
+        "pairWellWithSlugs": []
+      },
+      "sources": [
+        "https://www.visitmalta.com/en/a/info/dinglicliffs/",
+        "https://en.wikipedia.org/wiki/Dingli_Cliffs",
+        "https://en.wikivoyage.org/wiki/Malta"
+      ],
+      "checkedAt": "2026-12-30",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "jardins-buskett",
+      "name": "Bosque de Buskett",
+      "localName": "Buskett Gardens",
+      "regionId": "mdina-e-norte",
+      "city": "Rabat",
+      "baseCity": "Mdina",
+      "isOutsideBaseCity": false,
+      "category": "park",
+      "isUnesco": false,
+      "lat": 35.85939,
+      "lng": 14.39812,
+      "address": "",
+      "wikipediaTitle": "Buskett Gardens",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Buskett Gardens Malta",
+      "gem": null,
+      "summary": "Bosque plantado pelos Cavaleiros para caça, uma das áreas mais verdes de Malta, ao lado do Palácio Verdala.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 4,
+        "museums": 0,
+        "panoramicsAndPhoto": 5,
+        "natureAndOutdoors": 8,
+        "architectureAndTowns": 3,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 8,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 3,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          3,
+          4,
+          5,
+          10,
+          11
+        ],
+        "okMonths": [
+          1,
+          2,
+          6,
+          7,
+          8,
+          9,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 6,
+        "budgetTier": "medium",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 60,
+        "tripBlock": "short",
+        "bestTimeOfDay": [
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": null,
+        "pairWellWithSlugs": []
+      },
+      "sources": [
+        "https://www.visitmalta.com/en/a/info/buskettgardens/",
+        "https://en.wikipedia.org/wiki/Buskett_Gardens",
+        "https://en.wikivoyage.org/wiki/Rabat_(Malta)"
+      ],
+      "checkedAt": "2026-12-30",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "popeye-village",
+      "name": "Popeye Village",
+      "localName": "Popeye Village",
+      "regionId": "mdina-e-norte",
+      "city": "Mellieħa",
+      "baseCity": "Mdina",
+      "isOutsideBaseCity": false,
+      "category": "park",
+      "isUnesco": false,
+      "lat": 35.960848,
+      "lng": 14.3413,
+      "address": "",
+      "wikipediaTitle": "Popeye Village",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Popeye Village Malta",
+      "gem": null,
+      "summary": "O cenário do filme Popeye, numa enseada perto de Mellieħa, transformado em parque.",
+      "practicalTips": "Programa para quem viaja com criança.",
+      "scores": {
+        "historyAndCulture": 2,
+        "museums": 0,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 8,
+        "architectureAndTowns": 3,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 8,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 4,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          3,
+          4,
+          5,
+          10,
+          11
+        ],
+        "okMonths": [
+          1,
+          2,
+          6,
+          7,
+          8,
+          9,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 8,
+        "familyKids": 8,
+        "seniors": 4,
+        "budgetTier": "medium",
+        "physicalEffort": 3,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 180,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": null,
+        "pairWellWithSlugs": []
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Popeye_Village",
+        "https://en.wikivoyage.org/wiki/Mellie%C4%A7a"
+      ],
+      "checkedAt": "2026-12-30",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "golden-bay",
+      "name": "Golden Bay",
+      "localName": "Golden Bay",
+      "regionId": "mdina-e-norte",
+      "city": "Mellieħa",
+      "baseCity": "Mdina",
+      "isOutsideBaseCity": false,
+      "category": "park",
+      "isUnesco": false,
+      "lat": 35.934,
+      "lng": 14.343,
+      "address": "",
+      "wikipediaTitle": "Golden Bay (Malta)",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Golden Bay Malta",
+      "gem": null,
+      "summary": "Praia de areia no noroeste, em área de campo, com estrutura para o dia.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 1,
+        "museums": 0,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 8,
+        "architectureAndTowns": 3,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 2,
+        "relaxAndSlow": 8,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 6,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          3,
+          4,
+          7,
+          8,
+          11
+        ],
+        "avoidMonths": [
+          12,
+          1,
+          2
+        ],
+        "indoor": false,
+        "weatherSensitivity": "high",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 6,
+        "budgetTier": "medium",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 180,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": null,
+        "pairWellWithSlugs": []
+      },
+      "sources": [
+        "https://www.visitmalta.com/en/a/info/goldenbay/",
+        "https://en.wikipedia.org/wiki/Golden_Bay_(Malta)",
+        "https://en.wikivoyage.org/wiki/Malta"
+      ],
+      "checkedAt": "2026-12-30",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "baia-de-mellieha",
+      "name": "Baía de Mellieħa (Għadira)",
+      "localName": "Mellieħa Bay",
+      "regionId": "mdina-e-norte",
+      "city": "Mellieħa",
+      "baseCity": "Mdina",
+      "isOutsideBaseCity": false,
+      "category": "park",
+      "isUnesco": false,
+      "lat": 35.969861,
+      "lng": 14.350333,
+      "address": "",
+      "wikipediaTitle": "Mellieħa Bay",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Mellieħa Bay Malta",
+      "gem": null,
+      "summary": "A maior praia de areia de Malta, de água rasa, ao lado da reserva de aves de Għadira.",
+      "practicalTips": "Boa para crianças e para quem tem dificuldade de andar.",
+      "scores": {
+        "historyAndCulture": 1,
+        "museums": 0,
+        "panoramicsAndPhoto": 7,
+        "natureAndOutdoors": 8,
+        "architectureAndTowns": 3,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 8,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 6,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          3,
+          4,
+          7,
+          8,
+          11
+        ],
+        "avoidMonths": [
+          12,
+          1,
+          2
+        ],
+        "indoor": false,
+        "weatherSensitivity": "high",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 8,
+        "familyKids": 8,
+        "seniors": 8,
+        "budgetTier": "medium",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 180,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": null,
+        "pairWellWithSlugs": []
+      },
+      "sources": [
+        "https://www.visitmalta.com/en/a/info/melliehabay/",
+        "https://en.wikipedia.org/wiki/Mellie%C4%A7a_Bay",
+        "https://en.wikivoyage.org/wiki/Mellie%C4%A7a"
+      ],
+      "checkedAt": "2026-12-30",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "santuario-de-mellieha",
+      "name": "Santuário de Nossa Senhora de Mellieħa",
+      "localName": "Sanctuary of Our Lady of Mellieħa",
+      "regionId": "mdina-e-norte",
+      "city": "Mellieħa",
+      "baseCity": "Mdina",
+      "isOutsideBaseCity": false,
+      "category": "church",
+      "isUnesco": false,
+      "lat": 35.9604,
+      "lng": 14.3613,
+      "address": "",
+      "wikipediaTitle": "Sanctuary of Our Lady of Mellieħa",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Sanctuary of Our Lady of Mellieħa Malta",
+      "gem": null,
+      "summary": "Santuário em torno de uma gruta, tido como o mais antigo dedicado a Maria em Malta.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 8,
+        "museums": 0,
+        "panoramicsAndPhoto": 6,
+        "natureAndOutdoors": 2,
+        "architectureAndTowns": 8,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 4,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 4,
+        "budgetTier": "medium",
+        "physicalEffort": 3,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 30,
+        "tripBlock": "short",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": null,
+        "pairWellWithSlugs": []
+      },
+      "sources": [
+        "https://www.visitmalta.com/en/a/info/sanctuaryofmellieha/",
+        "https://en.wikipedia.org/wiki/Sanctuary_of_Our_Lady_of_Mellie%C4%A7a",
+        "https://en.wikivoyage.org/wiki/Mellie%C4%A7a"
+      ],
+      "checkedAt": "2026-12-30",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "aquario-nacional",
+      "name": "Aquário Nacional de Malta",
+      "localName": "Malta National Aquarium",
+      "regionId": "mdina-e-norte",
+      "city": "Qawra",
+      "baseCity": "Mdina",
+      "isOutsideBaseCity": false,
+      "category": "attraction",
+      "isUnesco": false,
+      "lat": 35.958333,
+      "lng": 14.422778,
+      "address": "",
+      "wikipediaTitle": "Malta National Aquarium",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Malta National Aquarium Malta",
+      "gem": null,
+      "summary": "Aquário na orla de Qawra, opção coberta para dia de vento ou chuva.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 1,
+        "museums": 0,
+        "panoramicsAndPhoto": 4,
+        "natureAndOutdoors": 2,
+        "architectureAndTowns": 3,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 3,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 8,
+        "familyKids": 8,
+        "seniors": 8,
+        "budgetTier": "medium",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 90,
+        "tripBlock": "medium",
+        "bestTimeOfDay": [
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": null,
+        "pairWellWithSlugs": []
+      },
+      "sources": [
+        "https://www.visitmalta.com/en/a/info/malta-national-aquarium/",
+        "https://en.wikipedia.org/wiki/Malta_National_Aquarium",
+        "https://en.wikivoyage.org/wiki/Qawra"
+      ],
+      "checkedAt": "2026-12-30",
+      "verification": "com_fonte"
+    }
+  ]
+}

@@ -1,0 +1,815 @@
+{
+  "schemaVersion": "bordo-country-master-v2",
+  "part": "region_places",
+  "countryCode": "MT",
+  "checkedAt": "2026-12-30",
+  "regionId": "gozo-e-comino",
+  "places": [
+    {
+      "slug": "victoria-gozo",
+      "name": "Victoria (Rabat de Gozo)",
+      "localName": "Victoria",
+      "regionId": "gozo-e-comino",
+      "city": "Victoria",
+      "baseCity": "Victoria",
+      "isOutsideBaseCity": false,
+      "category": "village",
+      "isUnesco": false,
+      "lat": 36.043611,
+      "lng": 14.243056,
+      "address": "",
+      "wikipediaTitle": "Victoria, Malta",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Victoria Malta",
+      "gem": null,
+      "summary": "A cidade principal de Gozo, aos pés da Cittadella. Os moradores também a chamam de Rabat.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 7,
+        "museums": 0,
+        "panoramicsAndPhoto": 6,
+        "natureAndOutdoors": 2,
+        "architectureAndTowns": 8,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 7,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          3,
+          4,
+          5,
+          10,
+          11
+        ],
+        "okMonths": [
+          1,
+          2,
+          6,
+          7,
+          8,
+          9,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 6,
+        "budgetTier": "medium",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 90,
+        "tripBlock": "medium",
+        "bestTimeOfDay": [
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": null,
+        "pairWellWithSlugs": [
+          "cittadella"
+        ]
+      },
+      "sources": [
+        "https://www.visitmalta.com/en/a/info/victoria/",
+        "https://en.wikipedia.org/wiki/Victoria,_Malta",
+        "https://en.wikivoyage.org/wiki/Gozo"
+      ],
+      "checkedAt": "2026-12-30",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "cittadella",
+      "name": "Cittadella de Gozo",
+      "localName": "Ċittadella",
+      "regionId": "gozo-e-comino",
+      "city": "Victoria",
+      "baseCity": "Victoria",
+      "isOutsideBaseCity": false,
+      "category": "monument",
+      "isUnesco": false,
+      "lat": 36.046389,
+      "lng": 14.239444,
+      "address": "",
+      "wikipediaTitle": "Cittadella (Gozo)",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Ċittadella Malta",
+      "gem": null,
+      "summary": "Cidadela murada no alto de Victoria, com a catedral e vista para a ilha inteira.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 9,
+        "museums": 0,
+        "panoramicsAndPhoto": 9,
+        "natureAndOutdoors": 2,
+        "architectureAndTowns": 8,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 9,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          3,
+          4,
+          5,
+          10,
+          11
+        ],
+        "okMonths": [
+          1,
+          2,
+          6,
+          7,
+          8,
+          9,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 2,
+        "budgetTier": "medium",
+        "physicalEffort": 4,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 90,
+        "tripBlock": "medium",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": null,
+        "pairWellWithSlugs": [
+          "victoria-gozo"
+        ]
+      },
+      "sources": [
+        "https://www.visitmalta.com/en/a/info/citadel/",
+        "https://en.wikipedia.org/wiki/Cittadella_(Gozo)",
+        "https://en.wikivoyage.org/wiki/Gozo"
+      ],
+      "checkedAt": "2026-12-30",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "ggantija",
+      "name": "Templos de Ġgantija",
+      "localName": "Ġgantija",
+      "regionId": "gozo-e-comino",
+      "city": "Xagħra",
+      "baseCity": "Victoria",
+      "isOutsideBaseCity": false,
+      "category": "attraction",
+      "isUnesco": true,
+      "lat": 36.047222,
+      "lng": 14.269167,
+      "address": "",
+      "wikipediaTitle": "Ġgantija",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Ġgantija Malta",
+      "gem": null,
+      "summary": "Os templos de Gozo, com pedras gigantes e mais de cinco mil anos, Patrimônio Mundial.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 10,
+        "museums": 0,
+        "panoramicsAndPhoto": 7,
+        "natureAndOutdoors": 2,
+        "architectureAndTowns": 3,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 10,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          3,
+          4,
+          5,
+          10,
+          11
+        ],
+        "okMonths": [
+          1,
+          2,
+          6,
+          7,
+          8,
+          9,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 6,
+        "budgetTier": "medium",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 75,
+        "tripBlock": "medium",
+        "bestTimeOfDay": [
+          "afternoon"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": null,
+        "pairWellWithSlugs": []
+      },
+      "sources": [
+        "https://www.visitmalta.com/en/a/info/ggantijatemples/",
+        "https://en.wikipedia.org/wiki/%C4%A0gantija",
+        "https://en.wikivoyage.org/wiki/Gozo"
+      ],
+      "checkedAt": "2026-12-30",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "ta-pinu",
+      "name": "Basílica de Ta' Pinu",
+      "localName": "Ta' Pinu",
+      "regionId": "gozo-e-comino",
+      "city": "Għarb",
+      "baseCity": "Victoria",
+      "isOutsideBaseCity": false,
+      "category": "church",
+      "isUnesco": false,
+      "lat": 36.061778,
+      "lng": 14.214833,
+      "address": "",
+      "wikipediaTitle": "Ta' Pinu",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Ta' Pinu Malta",
+      "gem": null,
+      "summary": "Santuário no campo de Gozo, destino de peregrinação.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 6,
+        "museums": 0,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 2,
+        "architectureAndTowns": 8,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 6,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 8,
+        "budgetTier": "medium",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 45,
+        "tripBlock": "short",
+        "bestTimeOfDay": [
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": null,
+        "pairWellWithSlugs": []
+      },
+      "sources": [
+        "https://www.visitmalta.com/en/a/info/tapinu/",
+        "https://en.wikipedia.org/wiki/Ta'_Pinu",
+        "https://en.wikivoyage.org/wiki/Gozo"
+      ],
+      "checkedAt": "2026-12-30",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "ramla-bay",
+      "name": "Baía de Ramla",
+      "localName": "Ramla Bay",
+      "regionId": "gozo-e-comino",
+      "city": "Xagħra",
+      "baseCity": "Victoria",
+      "isOutsideBaseCity": false,
+      "category": "park",
+      "isUnesco": false,
+      "lat": 36.062,
+      "lng": 14.283,
+      "address": "",
+      "wikipediaTitle": "Ramla Bay",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Ramla Bay Malta",
+      "gem": null,
+      "summary": "A maior praia de areia de Gozo, de cor avermelhada, entre morros em terraços.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 3,
+        "museums": 0,
+        "panoramicsAndPhoto": 9,
+        "natureAndOutdoors": 8,
+        "architectureAndTowns": 3,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 3,
+        "relaxAndSlow": 8,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 7,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          3,
+          4,
+          7,
+          8,
+          11
+        ],
+        "avoidMonths": [
+          12,
+          1,
+          2
+        ],
+        "indoor": false,
+        "weatherSensitivity": "high",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 4,
+        "budgetTier": "medium",
+        "physicalEffort": 3,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 180,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": null,
+        "pairWellWithSlugs": []
+      },
+      "sources": [
+        "https://www.visitmalta.com/en/a/info/ramlabay/",
+        "https://en.wikipedia.org/wiki/Ramla_Bay",
+        "https://en.wikivoyage.org/wiki/Gozo"
+      ],
+      "checkedAt": "2026-12-30",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "mar-interior-de-dwejra",
+      "name": "Mar Interior de Dwejra",
+      "localName": "Inland Sea",
+      "regionId": "gozo-e-comino",
+      "city": "San Lawrenz",
+      "baseCity": "Victoria",
+      "isOutsideBaseCity": false,
+      "category": "park",
+      "isUnesco": false,
+      "lat": 36.0538,
+      "lng": 14.1911,
+      "address": "",
+      "wikipediaTitle": "Inland Sea, Gozo",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Inland Sea Malta",
+      "gem": null,
+      "summary": "Lagoa rasa no oeste de Gozo, ligada ao mar por um túnel no paredão. O famoso arco Azure Window, ao lado, caiu.",
+      "practicalTips": "O passeio de barco pelo túnel só sai com mar calmo.",
+      "scores": {
+        "historyAndCulture": 3,
+        "museums": 0,
+        "panoramicsAndPhoto": 9,
+        "natureAndOutdoors": 8,
+        "architectureAndTowns": 3,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 3,
+        "relaxAndSlow": 8,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 7,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          3,
+          4,
+          7,
+          8,
+          11
+        ],
+        "avoidMonths": [
+          12,
+          1,
+          2
+        ],
+        "indoor": false,
+        "weatherSensitivity": "high",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 4,
+        "budgetTier": "medium",
+        "physicalEffort": 3,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 90,
+        "tripBlock": "medium",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": null,
+        "pairWellWithSlugs": []
+      },
+      "sources": [
+        "https://www.visitmalta.com/en/a/info/inlandsea/",
+        "https://en.wikipedia.org/wiki/Inland_Sea,_Gozo",
+        "https://en.wikivoyage.org/wiki/Gozo"
+      ],
+      "checkedAt": "2026-12-30",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "xlendi",
+      "name": "Xlendi",
+      "localName": "Xlendi",
+      "regionId": "gozo-e-comino",
+      "city": "Xlendi",
+      "baseCity": "Victoria",
+      "isOutsideBaseCity": false,
+      "category": "village",
+      "isUnesco": false,
+      "lat": 36.029722,
+      "lng": 14.218889,
+      "address": "",
+      "wikipediaTitle": "Xlendi",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Xlendi Malta",
+      "gem": null,
+      "summary": "Vila numa enseada funda de Gozo, para banho nas pedras e refeição à beira d'água.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 3,
+        "museums": 0,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 2,
+        "architectureAndTowns": 8,
+        "foodAndCoffee": 5,
+        "adventureAndSports": 3,
+        "relaxAndSlow": 8,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 6,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          3,
+          4,
+          7,
+          8,
+          11
+        ],
+        "avoidMonths": [
+          12,
+          1,
+          2
+        ],
+        "indoor": false,
+        "weatherSensitivity": "high",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 4,
+        "budgetTier": "medium",
+        "physicalEffort": 3,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 150,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": null,
+        "pairWellWithSlugs": []
+      },
+      "sources": [
+        "https://www.visitmalta.com/en/a/info/xlendibay/",
+        "https://en.wikipedia.org/wiki/Xlendi",
+        "https://en.wikivoyage.org/wiki/Gozo"
+      ],
+      "checkedAt": "2026-12-30",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "salinas-de-xwejni",
+      "name": "Salinas de Xwejni",
+      "localName": "Xwejni Salt Pans",
+      "regionId": "gozo-e-comino",
+      "city": "Marsalforn",
+      "baseCity": "Victoria",
+      "isOutsideBaseCity": false,
+      "category": "attraction",
+      "isUnesco": false,
+      "lat": 36.079264,
+      "lng": 14.241975,
+      "address": "",
+      "wikipediaTitle": "Xwejni Bay",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Xwejni Salt Pans Malta",
+      "gem": null,
+      "summary": "Salinas cavadas na rocha à beira-mar, perto de Marsalforn, em Gozo.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 4,
+        "museums": 0,
+        "panoramicsAndPhoto": 7,
+        "natureAndOutdoors": 2,
+        "architectureAndTowns": 3,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 4,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          3,
+          4,
+          5,
+          10,
+          11
+        ],
+        "okMonths": [
+          1,
+          2,
+          6,
+          7,
+          8,
+          9,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 6,
+        "budgetTier": "medium",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 45,
+        "tripBlock": "short",
+        "bestTimeOfDay": [
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": null,
+        "pairWellWithSlugs": []
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Xwejni_Bay",
+        "https://en.wikivoyage.org/wiki/Gozo"
+      ],
+      "checkedAt": "2026-12-30",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "blue-lagoon-comino",
+      "name": "Blue Lagoon (Comino)",
+      "localName": "Blue Lagoon",
+      "regionId": "gozo-e-comino",
+      "city": "Comino",
+      "baseCity": "Victoria",
+      "isOutsideBaseCity": false,
+      "category": "park",
+      "isUnesco": false,
+      "lat": 36.013981,
+      "lng": 14.32283,
+      "address": "",
+      "wikipediaTitle": null,
+      "wikipediaLang": null,
+      "commonsSearchQuery": "Blue Lagoon Malta",
+      "gem": null,
+      "summary": "Água azul muito clara entre Comino e a ilhota de Cominotto. O lugar mais disputado do verão.",
+      "practicalTips": "No verão, evite o meio do dia: entre 10h e 16h fica lotado.",
+      "scores": {
+        "historyAndCulture": 1,
+        "museums": 0,
+        "panoramicsAndPhoto": 10,
+        "natureAndOutdoors": 8,
+        "architectureAndTowns": 3,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 3,
+        "relaxAndSlow": 8,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 9,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          3,
+          4,
+          7,
+          8,
+          11
+        ],
+        "avoidMonths": [
+          12,
+          1,
+          2
+        ],
+        "indoor": false,
+        "weatherSensitivity": "high",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 4,
+        "budgetTier": "medium",
+        "physicalEffort": 3,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 240,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": null,
+        "pairWellWithSlugs": []
+      },
+      "sources": [
+        "https://www.visitmalta.com/en/a/info/bluelagoon/",
+        "https://en.wikivoyage.org/wiki/Comino"
+      ],
+      "checkedAt": "2026-12-30",
+      "verification": "com_fonte"
+    }
+  ]
+}

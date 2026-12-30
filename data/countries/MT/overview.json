@@ -1,0 +1,140 @@
+{
+  "schemaVersion": "bordo-country-master-v2",
+  "part": "overview",
+  "countryCode": "MT",
+  "countryName": "Malta",
+  "checkedAt": "2026-12-30",
+  "currency": {
+    "code": "EUR",
+    "symbol": "€",
+    "fixedPegToEur": null,
+    "cashVsCardNotes": ""
+  },
+  "practicalInfo": {
+    "languages": [
+      "Maltês",
+      "Inglês"
+    ],
+    "englishLevel": "O inglês é língua oficial, ao lado do maltês.",
+    "plugTypes": [
+      "G"
+    ],
+    "voltage": "230 V, 50 Hz, tomada britânica de três pinos: leve adaptador.",
+    "euRoamingIncluded": true,
+    "esimOrSimTip": "",
+    "drivingSide": "left",
+    "borderAndVisaNotes": "Malta faz parte da União Europeia e do espaço Schengen.",
+    "safetyNotes": "Emergências: 112.",
+    "intercityTransport": ""
+  },
+  "monthlyCalendar": [],
+  "regions": [
+    {
+      "id": "valeta-e-arredores",
+      "name": "Valeta e arredores",
+      "baseCities": [
+        "Valletta"
+      ],
+      "center": {
+        "lat": 35.897,
+        "lng": 14.512
+      },
+      "recommendedDays": {
+        "quick": 2,
+        "ideal": 3,
+        "deep": 4
+      },
+      "bestMonths": [
+        4,
+        5,
+        6,
+        9,
+        10
+      ],
+      "vibeSummary": "A capital, as Três Cidades do outro lado do porto, Sliema, o Hipogeu e Tarxien.",
+      "transportFromCapital": ""
+    },
+    {
+      "id": "mdina-e-norte",
+      "name": "Mdina, Rabat e o norte",
+      "baseCities": [
+        "Mdina"
+      ],
+      "center": {
+        "lat": 35.886,
+        "lng": 14.403
+      },
+      "recommendedDays": {
+        "quick": 1,
+        "ideal": 2,
+        "deep": 3
+      },
+      "bestMonths": [
+        4,
+        5,
+        6,
+        9,
+        10
+      ],
+      "vibeSummary": "A antiga capital murada, as catacumbas de Rabat, Mosta, as falésias de Dingli e as praias do norte.",
+      "transportFromCapital": ""
+    },
+    {
+      "id": "sul",
+      "name": "Sul de Malta",
+      "baseCities": [
+        "Valletta"
+      ],
+      "center": {
+        "lat": 35.83,
+        "lng": 14.5
+      },
+      "recommendedDays": {
+        "quick": 1,
+        "ideal": 2,
+        "deep": 2
+      },
+      "bestMonths": [
+        4,
+        5,
+        6,
+        9,
+        10
+      ],
+      "vibeSummary": "Templos sobre o mar, a Gruta Azul e a vila de pescadores de Marsaxlokk.",
+      "transportFromCapital": ""
+    },
+    {
+      "id": "gozo-e-comino",
+      "name": "Gozo e Comino",
+      "baseCities": [
+        "Victoria"
+      ],
+      "center": {
+        "lat": 36.044,
+        "lng": 14.239
+      },
+      "recommendedDays": {
+        "quick": 1,
+        "ideal": 2,
+        "deep": 3
+      },
+      "bestMonths": [
+        4,
+        5,
+        6,
+        9,
+        10
+      ],
+      "vibeSummary": "A ilha menor, com a cidadela, os templos de Ġgantija, praias e a lagoa de Comino.",
+      "transportFromCapital": ""
+    }
+  ],
+  "localFoodAndCulture": [],
+  "historyTimeline": [],
+  "culturalMedia": [],
+  "sources": [
+    "https://en.wikivoyage.org/wiki/Malta",
+    "https://www.visitmalta.com/en/"
+  ]
+}

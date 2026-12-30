@@ -1,0 +1,547 @@
+{
+  "schemaVersion": "bordo-country-master-v2",
+  "part": "region_places",
+  "countryCode": "MT",
+  "checkedAt": "2026-12-30",
+  "regionId": "sul",
+  "places": [
+    {
+      "slug": "hagar-qim",
+      "name": "Templos de Ħaġar Qim",
+      "localName": "Ħaġar Qim",
+      "regionId": "sul",
+      "city": "Qrendi",
+      "baseCity": "Valletta",
+      "isOutsideBaseCity": false,
+      "category": "attraction",
+      "isUnesco": true,
+      "lat": 35.827778,
+      "lng": 14.442222,
+      "address": "",
+      "wikipediaTitle": "Ħaġar Qim",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Ħaġar Qim Malta",
+      "gem": null,
+      "summary": "Templos de pedra pré-históricos no alto da costa sul, hoje sob cobertura protetora.",
+      "practicalTips": "Visite junto com Mnajdra, a poucos minutos a pé.",
+      "scores": {
+        "historyAndCulture": 10,
+        "museums": 0,
+        "panoramicsAndPhoto": 9,
+        "natureAndOutdoors": 2,
+        "architectureAndTowns": 3,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 9,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          3,
+          4,
+          5,
+          10,
+          11
+        ],
+        "okMonths": [
+          1,
+          2,
+          6,
+          7,
+          8,
+          9,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 6,
+        "budgetTier": "medium",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 75,
+        "tripBlock": "medium",
+        "bestTimeOfDay": [
+          "afternoon"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": null,
+        "pairWellWithSlugs": [
+          "mnajdra"
+        ]
+      },
+      "sources": [
+        "https://www.visitmalta.com/en/a/info/hagarqim/",
+        "https://en.wikipedia.org/wiki/%C4%A6a%C4%A1ar_Qim",
+        "https://en.wikivoyage.org/wiki/Malta"
+      ],
+      "checkedAt": "2026-12-30",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "mnajdra",
+      "name": "Templos de Mnajdra",
+      "localName": "Mnajdra",
+      "regionId": "sul",
+      "city": "Qrendi",
+      "baseCity": "Valletta",
+      "isOutsideBaseCity": false,
+      "category": "attraction",
+      "isUnesco": true,
+      "lat": 35.826667,
+      "lng": 14.436389,
+      "address": "",
+      "wikipediaTitle": "Mnajdra",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Mnajdra Malta",
+      "gem": null,
+      "summary": "Vizinho de Ħaġar Qim, feito de um calcário mais duro.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 10,
+        "museums": 0,
+        "panoramicsAndPhoto": 9,
+        "natureAndOutdoors": 2,
+        "architectureAndTowns": 3,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 9,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          3,
+          4,
+          5,
+          10,
+          11
+        ],
+        "okMonths": [
+          1,
+          2,
+          6,
+          7,
+          8,
+          9,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 4,
+        "budgetTier": "medium",
+        "physicalEffort": 3,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 60,
+        "tripBlock": "short",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": null,
+        "pairWellWithSlugs": [
+          "hagar-qim"
+        ]
+      },
+      "sources": [
+        "https://www.visitmalta.com/en/a/info/mnajdratemples/",
+        "https://en.wikipedia.org/wiki/Mnajdra",
+        "https://en.wikivoyage.org/wiki/Malta"
+      ],
+      "checkedAt": "2026-12-30",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "gruta-azul",
+      "name": "Gruta Azul",
+      "localName": "Blue Grotto (Malta)",
+      "regionId": "sul",
+      "city": "Qrendi",
+      "baseCity": "Valletta",
+      "isOutsideBaseCity": false,
+      "category": "park",
+      "isUnesco": false,
+      "lat": 35.821432,
+      "lng": 14.456704,
+      "address": "",
+      "wikipediaTitle": "Blue Grotto (Malta)",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Blue Grotto (Malta) Malta",
+      "gem": null,
+      "summary": "Grutas no mar na costa sul, onde a água reflete tons de azul nas paredes. Visita em barco pequeno.",
+      "practicalTips": "Os barcos saem do cais de Wied iż-Żurrieq e dependem do mar calmo.",
+      "scores": {
+        "historyAndCulture": 1,
+        "museums": 0,
+        "panoramicsAndPhoto": 10,
+        "natureAndOutdoors": 8,
+        "architectureAndTowns": 3,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 2,
+        "relaxAndSlow": 8,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 8,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          3,
+          4,
+          7,
+          8,
+          11
+        ],
+        "avoidMonths": [
+          12,
+          1,
+          2
+        ],
+        "indoor": false,
+        "weatherSensitivity": "high",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 6,
+        "budgetTier": "medium",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 90,
+        "tripBlock": "medium",
+        "bestTimeOfDay": [
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": null,
+        "pairWellWithSlugs": []
+      },
+      "sources": [
+        "https://www.visitmalta.com/en/a/info/bluegrotto/",
+        "https://en.wikipedia.org/wiki/Blue_Grotto_(Malta)",
+        "https://en.wikivoyage.org/wiki/Malta"
+      ],
+      "checkedAt": "2026-12-30",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "marsaxlokk",
+      "name": "Marsaxlokk",
+      "localName": "Marsaxlokk",
+      "regionId": "sul",
+      "city": "Marsaxlokk",
+      "baseCity": "Valletta",
+      "isOutsideBaseCity": false,
+      "category": "village",
+      "isUnesco": false,
+      "lat": 35.841667,
+      "lng": 14.544722,
+      "address": "",
+      "wikipediaTitle": "Marsaxlokk",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Marsaxlokk Malta",
+      "gem": null,
+      "summary": "Vila de pescadores no sul, conhecida pelos barcos coloridos com um olho pintado na proa.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 6,
+        "museums": 0,
+        "panoramicsAndPhoto": 9,
+        "natureAndOutdoors": 2,
+        "architectureAndTowns": 8,
+        "foodAndCoffee": 5,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 9,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          3,
+          4,
+          5,
+          10,
+          11
+        ],
+        "okMonths": [
+          1,
+          2,
+          6,
+          7,
+          8,
+          9,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 6,
+        "budgetTier": "medium",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 150,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "afternoon"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": null,
+        "pairWellWithSlugs": []
+      },
+      "sources": [
+        "https://www.visitmalta.com/en/a/info/marsaxlokk/",
+        "https://en.wikipedia.org/wiki/Marsaxlokk",
+        "https://en.wikivoyage.org/wiki/Marsaxlokk"
+      ],
+      "checkedAt": "2026-12-30",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "ghar-dalam",
+      "name": "Gruta e museu de Għar Dalam",
+      "localName": "Għar Dalam",
+      "regionId": "sul",
+      "city": "Birżebbuġa",
+      "baseCity": "Valletta",
+      "isOutsideBaseCity": false,
+      "category": "museum",
+      "isUnesco": false,
+      "lat": 35.836417,
+      "lng": 14.528028,
+      "address": "",
+      "wikipediaTitle": "Għar Dalam",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Għar Dalam Malta",
+      "gem": null,
+      "summary": "Caverna com ossos de animais que viveram em Malta na pré-história, com um museu na entrada.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 8,
+        "museums": 8,
+        "panoramicsAndPhoto": 4,
+        "natureAndOutdoors": 2,
+        "architectureAndTowns": 3,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 4,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 4,
+        "budgetTier": "medium",
+        "physicalEffort": 3,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 75,
+        "tripBlock": "medium",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": null,
+        "pairWellWithSlugs": []
+      },
+      "sources": [
+        "https://www.visitmalta.com/en/a/info/ghardalamcavemuseum/",
+        "https://en.wikipedia.org/wiki/G%C4%A7ar_Dalam",
+        "https://en.wikivoyage.org/wiki/Malta"
+      ],
+      "checkedAt": "2026-12-30",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "st-peters-pool",
+      "name": "St Peter's Pool",
+      "localName": "St Peter's Pool",
+      "regionId": "sul",
+      "city": "Marsaxlokk",
+      "baseCity": "Valletta",
+      "isOutsideBaseCity": false,
+      "category": "park",
+      "isUnesco": false,
+      "lat": 35.8329,
+      "lng": 14.5625,
+      "address": "",
+      "wikipediaTitle": "St Peter's Pool, Malta",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "St Peter's Pool Malta",
+      "gem": null,
+      "summary": "Enseada de pedra com água transparente, procurada para snorkel, na península de Delimara.",
+      "practicalTips": "Há placas avisando de pedras que caem dos paredões: não fique encostado neles.",
+      "scores": {
+        "historyAndCulture": 2,
+        "museums": 0,
+        "panoramicsAndPhoto": 9,
+        "natureAndOutdoors": 8,
+        "architectureAndTowns": 3,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 5,
+        "relaxAndSlow": 8,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 5,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          3,
+          4,
+          7,
+          8,
+          11
+        ],
+        "avoidMonths": [
+          12,
+          1,
+          2
+        ],
+        "indoor": false,
+        "weatherSensitivity": "high",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 1,
+        "budgetTier": "medium",
+        "physicalEffort": 5,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 150,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": null,
+        "pairWellWithSlugs": []
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/St_Peter's_Pool,_Malta",
+        "https://en.wikivoyage.org/wiki/Malta"
+      ],
+      "checkedAt": "2026-12-30",
+      "verification": "com_fonte"
+    }
+  ]
+}

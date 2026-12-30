@@ -28,6 +28,7 @@ import {
 } from './comum.mjs';
 import { lerRobots, robotsPermite } from './robots.mjs';
 import { decodificar, htmlParaTexto, pdfParaTexto } from './texto.mjs';
+import { USER_AGENT as AGENTE_DA_WIKIMEDIA } from './wikipedia.mjs';
 
 const AGENTE = 'ColetaGuia';
 const USER_AGENT = `Mozilla/5.0 (compatible; ${AGENTE}/1.0)`;
@@ -99,12 +100,15 @@ function conferirLogin(pedida, final) {
   }
 }
 
+/** A Wikimedia recusa quem não diz um contato */
+const WIKIMEDIA = /(^|\.)(wikipedia|wikivoyage|wikimedia|wikidata)\.org$/;
+
 async function pedir(url) {
   const resposta = await fetch(url, {
     redirect: 'manual',
     signal: AbortSignal.timeout(TEMPO_LIMITE_MS),
     headers: {
-      'User-Agent': USER_AGENT,
+      'User-Agent': WIKIMEDIA.test(new URL(url).hostname) ? AGENTE_DA_WIKIMEDIA : USER_AGENT,
       Accept: 'text/html,application/xhtml+xml,application/pdf;q=0.9,*/*;q=0.5',
       'Accept-Language': 'en,pt;q=0.8,*;q=0.5',
     },

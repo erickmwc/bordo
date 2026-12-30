@@ -1,0 +1,4570 @@
+{
+  "pais": "MT",
+  "lugares": [
+    {
+      "slug": "valeta",
+      "name": "Valeta",
+      "localName": "Valletta",
+      "regionId": "valeta-e-arredores",
+      "baseCity": "Valletta",
+      "nivel": "essencial",
+      "category": "village",
+      "porQueEntra": "Capital e Patrimônio Mundial; é a base do guia.",
+      "lat": 35.898333,
+      "lng": 14.5125,
+      "posicaoFonte": "https://en.wikipedia.org/wiki/Valletta",
+      "wikipediaTitle": "Valletta",
+      "wikipediaLang": "en",
+      "paginas": [
+        {
+          "url": "https://www.visitmalta.com/en/a/info/valletta/",
+          "tipo": "oficial"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Valletta",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Valletta",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "openstreetmap",
+          "nome": "Valletta",
+          "lat": 35.898996,
+          "lng": 14.513661,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "city",
+          "id": "node/1501909943",
+          "distanciasM": [0, 1713, 442, 128, 1236, 3212, 353, 1152, 5817, 318]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "La Valletta",
+          "lat": 35.906893,
+          "lng": 14.497334,
+          "semelhanca": 1,
+          "sites": [],
+          "localidade": "Gżira",
+          "pais": "MT",
+          "categoria": null,
+          "id": "57d37673-e8ad-4dfe-9a28-c4af029e95a8",
+          "nomeIgual": true,
+          "distanciasM": [1713, 0, 2065, 1665, 803, 1547, 1617, 2298, 6459, 1634]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Valletta",
+          "lat": 35.899725,
+          "lng": 14.518482,
+          "semelhanca": 1,
+          "sites": [],
+          "localidade": "Valletta",
+          "pais": "MT",
+          "categoria": "community_and_government",
+          "id": "25d178fd-01c7-413f-aef4-5856d865213f",
+          "nomeIgual": true,
+          "distanciasM": [442, 2065, 0, 561, 1665, 3508, 773, 1406, 6030, 736]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Valletta",
+          "lat": 35.898333,
+          "lng": 14.5125,
+          "semelhanca": 1,
+          "id": "Q23800",
+          "nomeIgual": true,
+          "distanciasM": [128, 1665, 561, 0, 1141, 3182, 225, 1056, 5717, 190]
+        },
+        {
+          "origem": "wikipedia:pt",
+          "nome": "Valeta",
+          "lat": 35.9,
+          "lng": 14.5,
+          "semelhanca": 1,
+          "id": "Q23800",
+          "nomeIgual": true,
+          "distanciasM": [1236, 803, 1665, 1141, 0, 2310, 1005, 1525, 5706, 1034]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "The Valley",
+          "lat": 35.917616,
+          "lng": 14.486397,
+          "semelhanca": 0.8,
+          "sites": [],
+          "localidade": "San Ġiljan",
+          "pais": "MT",
+          "categoria": "hotel",
+          "id": "53b8ce90-2ce4-4fb2-be00-61164e713b7a",
+          "nomeIgual": false,
+          "distanciasM": [3212, 1547, 3508, 3182, 2310, 0, 3156, 3832, 7692, 3171]
+        },
+        {
+          "origem": "overture:foursquare",
+          "nome": "La Valette",
+          "lat": 35.897058,
+          "lng": 14.510555,
+          "semelhanca": 0.8,
+          "sites": [],
+          "localidade": "Valletta",
+          "pais": "MT",
+          "categoria": "casual_eatery",
+          "id": "0e71c89a-e25a-4315-8340-0f470277bbf9",
+          "nomeIgual": false,
+          "distanciasM": [353, 1617, 773, 225, 1005, 3156, 0, 893, 5535, 37]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Valletta, Malta",
+          "lat": 35.88903,
+          "lng": 14.510155,
+          "semelhanca": 0.68,
+          "sites": [],
+          "localidade": "Floriana",
+          "pais": "MT",
+          "categoria": null,
+          "id": "10fe9acd-b42a-44d7-bf77-723492c3df4e",
+          "nomeIgual": false,
+          "distanciasM": [1152, 2298, 1406, 1056, 1525, 3832, 893, 0, 4664, 909]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "La Valette Club",
+          "lat": 35.848825,
+          "lng": 14.495385,
+          "semelhanca": 0.56,
+          "sites": [
+            "http://www.lavaletteclub.com"
+          ],
+          "localidade": "Luqa",
+          "pais": "MT",
+          "categoria": "lounge",
+          "id": "fd565af9-3b01-428b-ba8b-c7fa5f8b9080",
+          "nomeIgual": false,
+          "distanciasM": [5817, 6459, 6030, 5717, 5706, 7692, 5535, 4664, 0, 5556]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Valletta Services",
+          "lat": 35.897177,
+          "lng": 14.510942,
+          "semelhanca": 0.51,
+          "sites": [
+            "http://www.vallettaservices.com/"
+          ],
+          "localidade": "Valletta",
+          "pais": "MT",
+          "categoria": "professional_service",
+          "id": "81cb0e48-f231-4eb9-a8c6-325872736a40",
+          "nomeIgual": false,
+          "distanciasM": [318, 1634, 736, 190, 1034, 3171, 37, 909, 5556, 0]
+        }
+      ],
+      "posicaoConfirmada": true,
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "openstreetmap e wikipedia:en concordam, a 128 m"
+      ]
+    },
+    {
+      "slug": "co-catedral-de-sao-joao",
+      "name": "Cocatedral de São João",
+      "localName": "St John's Co-Cathedral",
+      "regionId": "valeta-e-arredores",
+      "baseCity": "Valletta",
+      "nivel": "essencial",
+      "category": "church",
+      "porQueEntra": "Igreja principal da Ordem de São João.",
+      "lat": 35.897778,
+      "lng": 14.512778,
+      "posicaoFonte": "https://en.wikipedia.org/wiki/St_John's_Co-Cathedral",
+      "wikipediaTitle": "St John's Co-Cathedral",
+      "wikipediaLang": "en",
+      "paginas": [
+        {
+          "url": "https://www.visitmalta.com/en/a/info/stjohnscocathedral/",
+          "tipo": "oficial"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/St_John's_Co-Cathedral",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Valletta",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "openstreetmap",
+          "nome": "Saint John's Co-Cathedral",
+          "lat": 35.897694,
+          "lng": 14.512641,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "cathedral",
+          "id": "way/23352829",
+          "distanciasM": [0, 24, 15, 15]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "St. John's Co-Cathedral",
+          "lat": 35.897552,
+          "lng": 14.51244,
+          "semelhanca": 1,
+          "sites": [
+            "https://www.stjohnscocathedral.com/buy-tickets/"
+          ],
+          "localidade": "Valletta",
+          "pais": "MT",
+          "categoria": "christian_place_of_worship",
+          "id": "61d8e3e7-28bc-4627-8844-4b17c372f0d6",
+          "nomeIgual": true,
+          "distanciasM": [24, 0, 39, 39]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "St John's Co-Cathedral",
+          "lat": 35.897778,
+          "lng": 14.512778,
+          "semelhanca": 1,
+          "id": "Q613619",
+          "nomeIgual": true,
+          "distanciasM": [15, 39, 0, 0]
+        },
+        {
+          "origem": "wikipedia:pt",
+          "nome": "Cocatedral de São João (Valeta)",
+          "lat": 35.897778,
+          "lng": 14.512778,
+          "semelhanca": 1,
+          "id": "Q613619",
+          "nomeIgual": true,
+          "distanciasM": [15, 39, 0, 0]
+        }
+      ],
+      "posicaoConfirmada": true,
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "openstreetmap e wikipedia:en concordam, a 15 m"
+      ]
+    },
+    {
+      "slug": "palacio-do-grao-mestre",
+      "name": "Palácio do Grão-Mestre",
+      "localName": "Grandmaster's Palace",
+      "regionId": "valeta-e-arredores",
+      "baseCity": "Valletta",
+      "nivel": "essencial",
+      "category": "monument",
+      "porQueEntra": "Sede dos grão-mestres da Ordem.",
+      "lat": 35.898611,
+      "lng": 14.514167,
+      "posicaoFonte": "https://en.wikipedia.org/wiki/Grandmaster's_Palace,_Valletta",
+      "wikipediaTitle": "Grandmaster's Palace (Valletta)",
+      "wikipediaLang": "en",
+      "paginas": [
+        {
+          "url": "https://www.visitmalta.com/en/a/info/grandmasterspalace/",
+          "tipo": "oficial"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Grandmaster's_Palace_(Valletta)",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Valletta",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "openstreetmap",
+          "nome": "Grandmaster's Palace",
+          "lat": 35.898603,
+          "lng": 14.51411,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "entertainment",
+          "id": "relation/4434917",
+          "distanciasM": [0, 5]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Grandmaster's Palace, Valletta",
+          "lat": 35.898611,
+          "lng": 14.514167,
+          "semelhanca": 1,
+          "id": "Q1368885",
+          "nomeIgual": true,
+          "distanciasM": [5, 0]
+        }
+      ],
+      "posicaoConfirmada": true,
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "openstreetmap e wikipedia:en concordam, a 5 m"
+      ]
+    },
+    {
+      "slug": "jardins-upper-barrakka",
+      "name": "Jardins Upper Barrakka",
+      "localName": "Upper Barrakka Gardens",
+      "regionId": "valeta-e-arredores",
+      "baseCity": "Valletta",
+      "nivel": "essencial",
+      "category": "park",
+      "porQueEntra": "Vista clássica do Grande Porto.",
+      "lat": 35.894722,
+      "lng": 14.512222,
+      "posicaoFonte": "https://en.wikipedia.org/wiki/Upper_Barrakka_Gardens",
+      "wikipediaTitle": "Upper Barrakka Gardens",
+      "wikipediaLang": "en",
+      "paginas": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Upper_Barrakka_Gardens",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Valletta",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "openstreetmap",
+          "nome": "Upper Barrakka Gardens",
+          "lat": 35.894955,
+          "lng": 14.512009,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "fountain",
+          "id": "way/561351027",
+          "distanciasM": [0, 365, 32, 1002, 12, 27]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Upper Barrakka Gardens",
+          "lat": 35.897568,
+          "lng": 14.514461,
+          "semelhanca": 1,
+          "sites": [
+            "http://en.wikipedia.org/wiki/Upper_Barrakka_Gardens"
+          ],
+          "localidade": "Valletta",
+          "pais": "MT",
+          "categoria": "garden",
+          "id": "0165c1ef-2834-49ac-83f1-e8f4a88fb26f",
+          "nomeIgual": true,
+          "distanciasM": [365, 0, 375, 643, 353, 391]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Upper Barrakka Gardens",
+          "lat": 35.894722,
+          "lng": 14.512222,
+          "semelhanca": 1,
+          "id": "Q7898477",
+          "nomeIgual": true,
+          "distanciasM": [32, 375, 0, 1016, 38, 42]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Upper Barrakka Garden, Valletta - Malta",
+          "lat": 35.902836,
+          "lng": 14.517399,
+          "semelhanca": 0.86,
+          "sites": [],
+          "localidade": "Valletta",
+          "pais": "MT",
+          "categoria": "travel_service",
+          "id": "7b56b24b-a778-4352-b8ed-0ae49472c545",
+          "nomeIgual": false,
+          "distanciasM": [1002, 643, 1016, 0, 990, 1027]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Upper Barrakka",
+          "lat": 35.895046,
+          "lng": 14.512079,
+          "semelhanca": 0.72,
+          "sites": [],
+          "localidade": "Valletta",
+          "pais": "MT",
+          "categoria": "park",
+          "id": "2dd87810-0354-4c6d-ae38-fd9ed50d50d3",
+          "nomeIgual": false,
+          "distanciasM": [12, 353, 38, 990, 0, 39]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Upper Barrakka Kiosk",
+          "lat": 35.894804,
+          "lng": 14.511769,
+          "semelhanca": 0.57,
+          "sites": [],
+          "localidade": "Valletta",
+          "pais": "MT",
+          "categoria": "cafe",
+          "id": "a954dd2c-f97f-4dd2-8b19-f51498bc51d3",
+          "nomeIgual": false,
+          "distanciasM": [27, 391, 42, 1027, 39, 0]
+        }
+      ],
+      "posicaoConfirmada": true,
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "openstreetmap e wikipedia:en concordam, a 32 m"
+      ]
+    },
+    {
+      "slug": "forte-de-santo-elmo",
+      "name": "Forte de Santo Elmo e Museu da Guerra",
+      "localName": "Fort Saint Elmo",
+      "regionId": "valeta-e-arredores",
+      "baseCity": "Valletta",
+      "nivel": "recomendado",
+      "category": "museum",
+      "porQueEntra": "Forte do Grande Cerco, hoje museu.",
+      "lat": 35.902,
+      "lng": 14.5188,
+      "posicaoFonte": "https://en.wikipedia.org/wiki/Fort_Saint_Elmo",
+      "wikipediaTitle": "Fort Saint Elmo",
+      "wikipediaLang": "en",
+      "paginas": [
+        {
+          "url": "https://www.visitmalta.com/en/a/info/fortstelmo/",
+          "tipo": "oficial"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Fort_Saint_Elmo",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Valletta",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "wikipedia:en",
+          "nome": "Fort Saint Elmo",
+          "lat": 35.902,
+          "lng": 14.5188,
+          "semelhanca": 1,
+          "id": "Q1438745",
+          "nomeIgual": true,
+          "distanciasM": [0, 13]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Fort St Elmo",
+          "lat": 35.902119,
+          "lng": 14.518821,
+          "semelhanca": 0.58,
+          "sites": [
+            "http://www.heritagemalta.org/"
+          ],
+          "localidade": "Valletta",
+          "pais": "MT",
+          "categoria": "public_fountain",
+          "id": "73e9a447-6b26-454a-8562-0d022439894e",
+          "nomeIgual": false,
+          "distanciasM": [13, 0]
+        }
+      ],
+      "posicaoConfirmada": true,
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "wikipedia:en e overture:meta concordam, a 13 m"
+      ]
+    },
+    {
+      "slug": "museu-de-arqueologia",
+      "name": "Museu Nacional de Arqueologia",
+      "localName": "National Museum of Archaeology",
+      "regionId": "valeta-e-arredores",
+      "baseCity": "Valletta",
+      "nivel": "recomendado",
+      "category": "museum",
+      "porQueEntra": "Guarda as peças dos templos.",
+      "lat": 35.89749,
+      "lng": 14.51123,
+      "wikipediaTitle": "National Museum of Archaeology, Malta",
+      "wikipediaLang": "en",
+      "paginas": [
+        {
+          "url": "https://www.visitmalta.com/en/a/info/nationalmuseumofarchaeology/",
+          "tipo": "oficial"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/National_Museum_of_Archaeology,_Malta",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Valletta",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "openstreetmap",
+          "nome": "National Museum of Archaeology",
+          "lat": 35.897512,
+          "lng": 14.511156,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "public",
+          "id": "way/31233115",
+          "distanciasM": [0, 9, 29498, 29483]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "National Museum of Archaeology",
+          "lat": 35.897432,
+          "lng": 14.511134,
+          "semelhanca": 1,
+          "sites": [
+            "http://heritagemalta.org/museums-sites/national-museum-of-archaeology/"
+          ],
+          "localidade": "Valletta",
+          "pais": "MT",
+          "categoria": "museum",
+          "id": "e7c0254f-8647-40eb-b252-63e4003d4890",
+          "nomeIgual": true,
+          "distanciasM": [9, 0, 29501, 29487]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Gozo Museum of Archaeology",
+          "lat": 36.045889,
+          "lng": 14.239436,
+          "semelhanca": 0.59,
+          "sites": [
+            "http://www.heritagemalta.org/"
+          ],
+          "localidade": "Victoria",
+          "pais": "MT",
+          "categoria": "museum",
+          "id": "f4d428b7-b750-448e-adca-92b216da3319",
+          "nomeIgual": false,
+          "distanciasM": [29498, 29501, 0, 15]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Gozo Museum of Archaeology",
+          "lat": 36.045833,
+          "lng": 14.239583,
+          "semelhanca": 0.59,
+          "id": "Q3329557",
+          "nomeIgual": false,
+          "distanciasM": [29483, 29487, 15, 0]
+        }
+      ],
+      "posicaoConfirmada": true,
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "openstreetmap e overture:meta concordam, a 9 m"
+      ]
+    },
+    {
+      "slug": "muza",
+      "name": "MUŻA, museu nacional de arte",
+      "localName": "MUŻA",
+      "regionId": "valeta-e-arredores",
+      "baseCity": "Valletta",
+      "nivel": "se sobrar tempo",
+      "category": "museum",
+      "porQueEntra": "Museu nacional de arte.",
+      "lat": 35.896389,
+      "lng": 14.511389,
+      "posicaoFonte": "https://en.wikipedia.org/wiki/MU%C5%BBA",
+      "wikipediaTitle": "MUŻA",
+      "wikipediaLang": "en",
+      "paginas": [
+        {
+          "url": "https://en.wikipedia.org/wiki/MU%C5%BBA",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Valletta",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "overture:meta",
+          "nome": "MUZA",
+          "lat": 35.89646,
+          "lng": 14.511433,
+          "semelhanca": 1,
+          "sites": [
+            "https://muza.mt/the-monument-of-self/"
+          ],
+          "localidade": "Valletta",
+          "pais": "MT",
+          "categoria": "museum",
+          "id": "808d9618-9433-477a-a89d-e1d1a9a1ca4d",
+          "nomeIgual": true,
+          "distanciasM": [0, 9]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "MUŻA",
+          "lat": 35.896389,
+          "lng": 14.511389,
+          "semelhanca": 1,
+          "id": "Q6974470",
+          "nomeIgual": true,
+          "distanciasM": [9, 0]
+        }
+      ],
+      "posicaoConfirmada": true,
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "overture:meta e wikipedia:en concordam, a 9 m"
+      ]
+    },
+    {
+      "slug": "teatro-manoel",
+      "name": "Teatro Manoel",
+      "localName": "Manoel Theatre",
+      "regionId": "valeta-e-arredores",
+      "baseCity": "Valletta",
+      "nivel": "se sobrar tempo",
+      "category": "attraction",
+      "porQueEntra": "Teatro do século XVIII ainda em uso.",
+      "lat": 35.89975,
+      "lng": 14.51257,
+      "wikipediaTitle": "Manoel Theatre",
+      "wikipediaLang": "en",
+      "paginas": [
+        {
+          "url": "https://www.visitmalta.com/en/a/info/manoeltheatre/",
+          "tipo": "oficial"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Manoel_Theatre",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Valletta",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "openstreetmap",
+          "nome": "Teatro Manoel",
+          "lat": 35.899767,
+          "lng": 14.512574,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "entertainment",
+          "id": "way/33458937",
+          "distanciasM": [0, 6]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Manoel Theatre",
+          "lat": 35.899799,
+          "lng": 14.512525,
+          "semelhanca": 1,
+          "sites": [
+            "http://www.teatrumanoel.com.mt"
+          ],
+          "localidade": "Valletta",
+          "pais": "MT",
+          "categoria": "theatre_venue",
+          "id": "da391f50-0a4c-4027-8ade-6012c53cfdfa",
+          "nomeIgual": true,
+          "distanciasM": [6, 0]
+        }
+      ],
+      "posicaoConfirmada": true,
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "openstreetmap e overture:meta concordam, a 6 m"
+      ]
+    },
+    {
+      "slug": "casa-rocca-piccola",
+      "name": "Casa Rocca Piccola",
+      "localName": "Casa Rocca Piccola",
+      "regionId": "valeta-e-arredores",
+      "baseCity": "Valletta",
+      "nivel": "se sobrar tempo",
+      "category": "museum",
+      "porQueEntra": "Casa nobre habitada, aberta à visita.",
+      "lat": 35.899861,
+      "lng": 14.515417,
+      "posicaoFonte": "https://en.wikipedia.org/wiki/Casa_Rocca_Piccola",
+      "wikipediaTitle": "Casa Rocca Piccola",
+      "wikipediaLang": "en",
+      "paginas": [
+        {
+          "url": "https://www.visitmalta.com/en/a/info/casaroccapiccola/",
+          "tipo": "oficial"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Casa_Rocca_Piccola",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Valletta",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "openstreetmap",
+          "nome": "Casa Rocca Piccola",
+          "lat": 35.899826,
+          "lng": 14.515327,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "entertainment",
+          "id": "way/33506558",
+          "distanciasM": [0, 6, 9, 9]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Casa Rocca Piccola",
+          "lat": 35.899862,
+          "lng": 14.515275,
+          "semelhanca": 1,
+          "sites": [
+            "https://www.casaroccapiccolabandb.com/"
+          ],
+          "localidade": "Valletta",
+          "pais": "MT",
+          "categoria": "museum",
+          "id": "4c0c8227-ce02-4f9f-a0d4-f4eeb378f354",
+          "nomeIgual": true,
+          "distanciasM": [6, 0, 13, 13]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Casa Rocca Piccola",
+          "lat": 35.899861,
+          "lng": 14.515417,
+          "semelhanca": 1,
+          "id": "Q2044132",
+          "nomeIgual": true,
+          "distanciasM": [9, 13, 0, 0]
+        },
+        {
+          "origem": "wikipedia:pt",
+          "nome": "Casa Rocca Piccola",
+          "lat": 35.899861,
+          "lng": 14.515417,
+          "semelhanca": 1,
+          "id": "Q2044132",
+          "nomeIgual": true,
+          "distanciasM": [9, 13, 0, 0]
+        }
+      ],
+      "posicaoConfirmada": true,
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "openstreetmap e overture:meta concordam, a 6 m"
+      ]
+    },
+    {
+      "slug": "lascaris-war-rooms",
+      "name": "Salas de Guerra Lascaris",
+      "localName": "Lascaris War Rooms",
+      "regionId": "valeta-e-arredores",
+      "baseCity": "Valletta",
+      "nivel": "recomendado",
+      "category": "monument",
+      "porQueEntra": "Quartel subterrâneo da Segunda Guerra.",
+      "lat": 35.89515,
+      "lng": 14.51201,
+      "wikipediaTitle": "Lascaris War Rooms",
+      "wikipediaLang": "en",
+      "paginas": [
+        {
+          "url": "https://www.visitmalta.com/en/a/info/lascaris-war-rooms/",
+          "tipo": "oficial"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Lascaris_War_Rooms",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Valletta",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "overture:meta",
+          "nome": "Lascaris War Rooms",
+          "lat": 35.894934,
+          "lng": 14.512645,
+          "semelhanca": 1,
+          "sites": [
+            "http://www.lascariswarrooms.com/"
+          ],
+          "localidade": "Valletta",
+          "pais": "MT",
+          "categoria": "historic_site",
+          "id": "cc8fc1df-7967-4060-89dd-557d0f669f61",
+          "nomeIgual": true,
+          "distanciasM": [0]
+        }
+      ],
+      "posicaoConfirmada": true,
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "overture:meta e wikivoyage:en concordam, a 62 m"
+      ],
+      "posicaoFonte": "https://en.wikivoyage.org/wiki/Valletta"
+    },
+    {
+      "slug": "birgu",
+      "name": "Birgu (Vittoriosa)",
+      "localName": "Birgu",
+      "regionId": "valeta-e-arredores",
+      "baseCity": "Valletta",
+      "nivel": "essencial",
+      "category": "village",
+      "porQueEntra": "A mais visitada das Três Cidades.",
+      "lat": 35.888056,
+      "lng": 14.5225,
+      "posicaoFonte": "https://en.wikipedia.org/wiki/Birgu",
+      "wikipediaTitle": "Birgu",
+      "wikipediaLang": "en",
+      "paginas": [
+        {
+          "url": "https://www.visitmalta.com/en/a/info/vittoriosa/",
+          "tipo": "oficial"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Birgu",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Three_Cities",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "openstreetmap",
+          "nome": "Биргу",
+          "lat": 35.888113,
+          "lng": 14.523844,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "town",
+          "id": "node/2522930881",
+          "distanciasM": [0, 220, 121, 266, 161]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Birgu",
+          "lat": 35.886404,
+          "lng": 14.522606,
+          "semelhanca": 1,
+          "sites": [],
+          "localidade": "Birgu",
+          "pais": "MT",
+          "categoria": "recreational_trail_or_path",
+          "id": "d2d2659e-1a63-416d-a1e5-d70dc543453c",
+          "nomeIgual": true,
+          "distanciasM": [220, 0, 184, 140, 181]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Birgu",
+          "lat": 35.888056,
+          "lng": 14.5225,
+          "semelhanca": 1,
+          "id": "Q752346",
+          "nomeIgual": true,
+          "distanciasM": [121, 184, 0, 164, 40]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "BIRGU marina",
+          "lat": 35.886999,
+          "lng": 14.521232,
+          "semelhanca": 0.51,
+          "sites": [],
+          "localidade": "Birgu",
+          "pais": "MT",
+          "categoria": "marina",
+          "id": "fa92ec8f-7dd8-46a0-a8c7-9c96e18b33b0",
+          "nomeIgual": false,
+          "distanciasM": [266, 140, 164, 0, 132]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Pjazza Birgu",
+          "lat": 35.887976,
+          "lng": 14.522065,
+          "semelhanca": 0.51,
+          "sites": [],
+          "localidade": "Birgu",
+          "pais": "MT",
+          "categoria": "public_plaza",
+          "id": "fd262283-c85e-4145-b46c-82b06e60df57",
+          "nomeIgual": false,
+          "distanciasM": [161, 181, 40, 132, 0]
+        }
+      ],
+      "posicaoConfirmada": true,
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "openstreetmap e wikipedia:en concordam, a 121 m"
+      ]
+    },
+    {
+      "slug": "forte-de-santo-angelo",
+      "name": "Forte de Santo Ângelo",
+      "localName": "Fort St Angelo",
+      "regionId": "valeta-e-arredores",
+      "baseCity": "Valletta",
+      "nivel": "recomendado",
+      "category": "monument",
+      "porQueEntra": "Fortaleza na ponta de Birgu.",
+      "lat": 35.891944,
+      "lng": 14.518333,
+      "posicaoFonte": "https://en.wikipedia.org/wiki/Fort_St._Angelo",
+      "wikipediaTitle": "Fort St. Angelo",
+      "wikipediaLang": "en",
+      "paginas": [
+        {
+          "url": "https://www.visitmalta.com/en/a/info/fortstangelo/",
+          "tipo": "oficial"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Fort_St._Angelo",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Three_Cities",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "overture:meta",
+          "nome": "Fort St Angelo",
+          "lat": 35.892195,
+          "lng": 14.51825,
+          "semelhanca": 1,
+          "sites": [
+            "https://heritagemalta.mt/explore/fort-st-angelo/"
+          ],
+          "localidade": "Valletta",
+          "pais": "MT",
+          "categoria": "fort",
+          "id": "c86346b1-dc0d-40cb-8e77-0eb1b4eddf11",
+          "nomeIgual": true,
+          "distanciasM": [0, 29, 1091]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Fort St. Angelo",
+          "lat": 35.891944,
+          "lng": 14.518333,
+          "semelhanca": 1,
+          "id": "Q2207146",
+          "nomeIgual": true,
+          "distanciasM": [29, 0, 1119]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Fort Saint Elmo",
+          "lat": 35.902,
+          "lng": 14.5188,
+          "semelhanca": 0.55,
+          "id": "Q1438745",
+          "nomeIgual": false,
+          "distanciasM": [1091, 1119, 0]
+        }
+      ],
+      "posicaoConfirmada": true,
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "overture:meta e wikipedia:en concordam, a 29 m"
+      ]
+    },
+    {
+      "slug": "senglea",
+      "name": "Senglea",
+      "localName": "Senglea",
+      "regionId": "valeta-e-arredores",
+      "baseCity": "Valletta",
+      "nivel": "se sobrar tempo",
+      "category": "village",
+      "porQueEntra": "Outra das Três Cidades, com vista para Valeta.",
+      "lat": 35.887778,
+      "lng": 14.516944,
+      "posicaoFonte": "https://en.wikipedia.org/wiki/Senglea",
+      "wikipediaTitle": "Senglea",
+      "wikipediaLang": "en",
+      "paginas": [
+        {
+          "url": "https://www.visitmalta.com/en/a/info/senglea/",
+          "tipo": "oficial"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Senglea",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Three_Cities",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "openstreetmap",
+          "nome": "Senglea",
+          "lat": 35.887173,
+          "lng": 14.517306,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "town",
+          "id": "node/130931427",
+          "distanciasM": [0, 75, 517, 278, 174, 94]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Senglea",
+          "lat": 35.887778,
+          "lng": 14.516944,
+          "semelhanca": 1,
+          "id": "Q846593",
+          "nomeIgual": true,
+          "distanciasM": [75, 0, 445, 203, 249, 91]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Senglea Point",
+          "lat": 35.890799,
+          "lng": 14.513705,
+          "semelhanca": 0.56,
+          "sites": [],
+          "localidade": "Valletta",
+          "pais": "MT",
+          "categoria": "geographic_entities",
+          "id": "9115c605-a978-46b5-ab24-9937e66266c1",
+          "nomeIgual": false,
+          "distanciasM": [517, 445, 0, 262, 691, 505]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Senglea Suites",
+          "lat": 35.889481,
+          "lng": 14.516118,
+          "semelhanca": 0.54,
+          "sites": [
+            "https://www.booking.com/hotel/mt/senglea-suites.en-gb.html"
+          ],
+          "localidade": "Valletta",
+          "pais": "MT",
+          "categoria": "lodging",
+          "id": "628e0905-877a-4334-b95a-3a5af3732bfb",
+          "nomeIgual": false,
+          "distanciasM": [278, 203, 262, 0, 450, 247]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Parrocca Senglea",
+          "lat": 35.885868,
+          "lng": 14.518379,
+          "semelhanca": 0.54,
+          "sites": [
+            "http://www.sengleaparish.org/"
+          ],
+          "localidade": "Birgu",
+          "pais": "MT",
+          "categoria": "religious_organization",
+          "id": "776b6a2e-4099-450c-9d59-d5def9cddead",
+          "nomeIgual": false,
+          "distanciasM": [174, 249, 691, 450, 0, 222]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Senglea Waterfront",
+          "lat": 35.887836,
+          "lng": 14.517953,
+          "semelhanca": 0.51,
+          "sites": [],
+          "localidade": "Birgu",
+          "pais": "MT",
+          "categoria": "sport_or_fitness_facility",
+          "id": "3ab13c6d-3fe7-491a-9058-3c6ab656ba47",
+          "nomeIgual": false,
+          "distanciasM": [94, 91, 505, 247, 222, 0]
+        }
+      ],
+      "posicaoConfirmada": true,
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "openstreetmap e wikipedia:en concordam, a 75 m"
+      ]
+    },
+    {
+      "slug": "museu-maritimo",
+      "name": "Museu Marítimo de Malta",
+      "localName": "Malta Maritime Museum",
+      "regionId": "valeta-e-arredores",
+      "baseCity": "Valletta",
+      "nivel": "se sobrar tempo",
+      "category": "museum",
+      "porQueEntra": "História naval, em Birgu.",
+      "lat": 35.8875,
+      "lng": 14.520833,
+      "posicaoFonte": "https://en.wikipedia.org/wiki/Malta_Maritime_Museum",
+      "wikipediaTitle": "Malta Maritime Museum",
+      "wikipediaLang": "en",
+      "paginas": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Malta_Maritime_Museum",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Three_Cities",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "openstreetmap",
+          "nome": "Malta Maritime Museum",
+          "lat": 35.887753,
+          "lng": 14.52081,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "entertainment",
+          "id": "way/240871554",
+          "distanciasM": [0, 12, 28]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Malta Maritime Museum",
+          "lat": 35.887707,
+          "lng": 14.520688,
+          "semelhanca": 1,
+          "sites": [
+            "http://www.heritagemalta.org/"
+          ],
+          "localidade": "Birgu",
+          "pais": "MT",
+          "categoria": "museum",
+          "id": "294a0732-925b-4b61-b0b9-b3fe4d27f27f",
+          "nomeIgual": true,
+          "distanciasM": [12, 0, 26]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Malta Maritime Museum",
+          "lat": 35.8875,
+          "lng": 14.520833,
+          "semelhanca": 1,
+          "id": "Q3013993",
+          "nomeIgual": true,
+          "distanciasM": [28, 26, 0]
+        }
+      ],
+      "posicaoConfirmada": true,
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "openstreetmap e overture:meta concordam, a 12 m"
+      ]
+    },
+    {
+      "slug": "hipogeu-de-hal-saflieni",
+      "name": "Hipogeu de Ħal Saflieni",
+      "localName": "Ħal Saflieni Hypogeum",
+      "regionId": "valeta-e-arredores",
+      "baseCity": "Valletta",
+      "nivel": "essencial",
+      "category": "attraction",
+      "porQueEntra": "Templo subterrâneo, Patrimônio Mundial.",
+      "lat": 35.869583,
+      "lng": 14.506806,
+      "posicaoFonte": "https://en.wikipedia.org/wiki/%C4%A6al_Saflieni_Hypogeum",
+      "wikipediaTitle": "Ħal Saflieni Hypogeum",
+      "wikipediaLang": "en",
+      "paginas": [
+        {
+          "url": "https://www.visitmalta.com/en/a/info/hypogeum/",
+          "tipo": "oficial"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/%C4%A6al_Saflieni_Hypogeum",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Malta",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "openstreetmap",
+          "nome": "Ħal Saflieni Hypogeum",
+          "lat": 35.869553,
+          "lng": 14.506891,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "entertainment",
+          "id": "way/386844095",
+          "distanciasM": [0, 8, 3]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Ħal Saflieni Hypogeum",
+          "lat": 35.869583,
+          "lng": 14.506806,
+          "semelhanca": 1,
+          "id": "Q755514",
+          "nomeIgual": true,
+          "distanciasM": [8, 0, 9]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Hal Saflieni Hypogeum",
+          "lat": 35.869526,
+          "lng": 14.506881,
+          "semelhanca": 0.59,
+          "sites": [
+            "https://heritagemalta.mt/explore/hal-saflieni-hypogeum/"
+          ],
+          "localidade": "Paola",
+          "pais": "MT",
+          "categoria": "historic_site",
+          "id": "ed2aa157-8a49-4a1d-894b-fac5af90c2b9",
+          "nomeIgual": false,
+          "distanciasM": [3, 9, 0]
+        }
+      ],
+      "posicaoConfirmada": true,
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "openstreetmap e wikipedia:en concordam, a 8 m"
+      ]
+    },
+    {
+      "slug": "templos-de-tarxien",
+      "name": "Templos de Tarxien",
+      "localName": "Tarxien Temples",
+      "regionId": "valeta-e-arredores",
+      "baseCity": "Valletta",
+      "nivel": "recomendado",
+      "category": "attraction",
+      "porQueEntra": "Conjunto pré-histórico perto do hipogeu.",
+      "lat": 35.869184,
+      "lng": 14.511796,
+      "wikipediaTitle": "Tarxien Temples",
+      "wikipediaLang": "en",
+      "paginas": [
+        {
+          "url": "https://www.visitmalta.com/en/a/info/tarxientemples/",
+          "tipo": "oficial"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Tarxien_Temples",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Malta",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "wikipedia:pt",
+          "nome": "Templos de Tarxien",
+          "lat": 35.871,
+          "lng": 14.512611,
+          "semelhanca": 1,
+          "id": "Q1064331",
+          "nomeIgual": true,
+          "distanciasM": [0, 215, 261]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Templi di Tarxien",
+          "lat": 35.869184,
+          "lng": 14.511796,
+          "semelhanca": 0.89,
+          "sites": [],
+          "localidade": "Tarxien",
+          "pais": "MT",
+          "categoria": "historic_site",
+          "id": "2aaacfcb-898b-4d34-8f0c-a30a6fb87d9e",
+          "nomeIgual": false,
+          "distanciasM": [215, 0, 68]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Tarxien Neolithic Temples",
+          "lat": 35.869009,
+          "lng": 14.511069,
+          "semelhanca": 0.6,
+          "sites": [
+            "http://www.heritagemalta.org"
+          ],
+          "localidade": "Paola",
+          "pais": "MT",
+          "categoria": "historic_site",
+          "id": "96f5a8e9-9792-4132-88f3-1e5ad6ea77fe",
+          "nomeIgual": false,
+          "distanciasM": [261, 68, 0]
+        }
+      ],
+      "posicaoConfirmada": true,
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "wikipedia:pt e overture:meta concordam, a 215 m"
+      ],
+      "posicaoFonte": "https://overturemaps.org"
+    },
+    {
+      "slug": "sliema",
+      "name": "Sliema",
+      "localName": "Sliema",
+      "regionId": "valeta-e-arredores",
+      "baseCity": "Valletta",
+      "nivel": "se sobrar tempo",
+      "category": "village",
+      "porQueEntra": "Orla e base para dormir em frente a Valeta.",
+      "lat": 35.912222,
+      "lng": 14.504167,
+      "posicaoFonte": "https://en.wikipedia.org/wiki/Sliema",
+      "wikipediaTitle": "Sliema",
+      "wikipediaLang": "en",
+      "paginas": [
+        {
+          "url": "https://www.visitmalta.com/en/a/info/tassliema/",
+          "tipo": "oficial"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Sliema",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Sliema",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "openstreetmap",
+          "nome": "Sliema",
+          "lat": 35.91276,
+          "lng": 14.502071,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "town",
+          "id": "node/1501849405",
+          "distanciasM": [0, 46, 461, 198, 198, 442]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Sliema",
+          "lat": 35.912378,
+          "lng": 14.501864,
+          "semelhanca": 1,
+          "sites": [],
+          "localidade": "Sliema",
+          "pais": "MT",
+          "categoria": "sport_or_fitness_facility",
+          "id": "7cf86e52-1a27-4447-8ddc-6b65bae62e15",
+          "nomeIgual": true,
+          "distanciasM": [46, 0, 466, 208, 208, 402]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Sliema",
+          "lat": 35.914583,
+          "lng": 14.497469,
+          "semelhanca": 1,
+          "sites": [],
+          "localidade": "Sliema",
+          "pais": "MT",
+          "categoria": "private_lodging",
+          "id": "80148f20-2678-4d89-9a98-b3ab664cdce2",
+          "nomeIgual": true,
+          "distanciasM": [461, 466, 0, 658, 658, 787]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Sliema",
+          "lat": 35.912222,
+          "lng": 14.504167,
+          "semelhanca": 1,
+          "id": "Q39526",
+          "nomeIgual": true,
+          "distanciasM": [198, 208, 658, 0, 0, 409]
+        },
+        {
+          "origem": "wikipedia:pt",
+          "nome": "Sliema",
+          "lat": 35.912222,
+          "lng": 14.504167,
+          "semelhanca": 1,
+          "id": "Q39526",
+          "nomeIgual": true,
+          "distanciasM": [198, 208, 658, 0, 0, 409]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Sliema Hotel",
+          "lat": 35.908802,
+          "lng": 14.502503,
+          "semelhanca": 0.52,
+          "sites": [],
+          "localidade": "Sliema",
+          "pais": "MT",
+          "categoria": "hotel",
+          "id": "4790ca15-ab6d-45dd-b40c-ccb945f10e84",
+          "nomeIgual": false,
+          "distanciasM": [442, 402, 787, 409, 409, 0]
+        }
+      ],
+      "posicaoConfirmada": true,
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "openstreetmap e wikipedia:en concordam, a 198 m"
+      ]
+    },
+    {
+      "slug": "mdina",
+      "name": "Mdina",
+      "localName": "Mdina",
+      "regionId": "mdina-e-norte",
+      "baseCity": "Mdina",
+      "nivel": "essencial",
+      "category": "village",
+      "porQueEntra": "Antiga capital murada.",
+      "lat": 35.8858,
+      "lng": 14.4031,
+      "wikipediaTitle": "Mdina",
+      "wikipediaLang": "en",
+      "paginas": [
+        {
+          "url": "https://www.visitmalta.com/en/a/info/mdina/",
+          "tipo": "oficial"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Mdina",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Mdina",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "openstreetmap",
+          "nome": "Mdina",
+          "lat": 35.885866,
+          "lng": 14.402724,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "macrohood",
+          "id": "way/15801416",
+          "distanciasM": [0, 18, 30, 27, 7337, 4395]
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Мдина",
+          "lat": 35.885893,
+          "lng": 14.40253,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "town",
+          "id": "node/4224194638",
+          "distanciasM": [18, 0, 48, 33, 7336, 4406]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Mdina",
+          "lat": 35.885833,
+          "lng": 14.403056,
+          "semelhanca": 1,
+          "id": "Q207277",
+          "nomeIgual": true,
+          "distanciasM": [30, 48, 0, 38, 7336, 4375]
+        },
+        {
+          "origem": "wikipedia:pt",
+          "nome": "Mdina",
+          "lat": 35.8861,
+          "lng": 14.4028,
+          "semelhanca": 1,
+          "id": "Q207277",
+          "nomeIgual": true,
+          "distanciasM": [27, 33, 38, 0, 7310, 4373]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Mdina (Slient City) Malta",
+          "lat": 35.95101,
+          "lng": 14.415651,
+          "semelhanca": 0.75,
+          "sites": [
+            "http://www.visitmalta.com/en/mdina-and-rabat"
+          ],
+          "localidade": "San Pawl il-Baħar",
+          "pais": "MT",
+          "categoria": "historic_site",
+          "id": "64140c1e-1676-49ee-a0ca-508322733ac7",
+          "nomeIgual": false,
+          "distanciasM": [7337, 7336, 7336, 7310, 0, 4888]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Villa Mdina",
+          "lat": 35.911619,
+          "lng": 14.439739,
+          "semelhanca": 0.54,
+          "sites": [
+            "https://busybee.com.mt/home-catering"
+          ],
+          "localidade": "Birkirkara",
+          "pais": "MT",
+          "categoria": "event_or_party_service",
+          "id": "c5ed03a8-d539-4d1c-b163-4a2ef4f43750",
+          "nomeIgual": false,
+          "distanciasM": [4395, 4406, 4375, 4373, 4888, 0]
+        }
+      ],
+      "posicaoConfirmada": true,
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "openstreetmap e wikipedia:pt concordam, a 27 m"
+      ]
+    },
+    {
+      "slug": "catedral-de-sao-paulo-mdina",
+      "name": "Catedral de São Paulo (Mdina)",
+      "localName": "St Paul's Cathedral",
+      "regionId": "mdina-e-norte",
+      "baseCity": "Mdina",
+      "nivel": "recomendado",
+      "category": "church",
+      "porQueEntra": "Catedral barroca de Mdina.",
+      "lat": 35.886389,
+      "lng": 14.403889,
+      "posicaoFonte": "https://en.wikipedia.org/wiki/St_Paul's_Cathedral,_Mdina",
+      "wikipediaTitle": "St Paul's Cathedral, Mdina",
+      "wikipediaLang": "en",
+      "paginas": [
+        {
+          "url": "https://www.visitmalta.com/en/a/info/mdinacathedral/",
+          "tipo": "oficial"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/St_Paul's_Cathedral,_Mdina",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Mdina",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "openstreetmap",
+          "nome": "Kathedrale St. Paul",
+          "lat": 35.886419,
+          "lng": 14.404111,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "cathedral",
+          "id": "way/27044968",
+          "distanciasM": [0, 25, 9838, 20, 24278, 24267, 7562]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "St Paul's Cathedral",
+          "lat": 35.886381,
+          "lng": 14.403842,
+          "semelhanca": 1,
+          "sites": [
+            "http://metropolitanchapter.com"
+          ],
+          "localidade": "Mdina",
+          "pais": "MT",
+          "categoria": "christian_place_of_worship",
+          "id": "6ecb1183-2ac5-4c6c-bf2d-d7b7dada31ca",
+          "nomeIgual": true,
+          "distanciasM": [25, 0, 9863, 4, 24269, 24258, 7571]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "St. Paul's Cathedral",
+          "lat": 35.900719,
+          "lng": 14.511892,
+          "semelhanca": 1,
+          "sites": [
+            "https://www.stpaulspromalta.org/"
+          ],
+          "localidade": "Valletta",
+          "pais": "MT",
+          "categoria": "christian_place_of_worship",
+          "id": "e3b616a3-156d-499b-b405-3b96809ab22d",
+          "nomeIgual": true,
+          "distanciasM": [9838, 9863, 0, 9859, 29500, 29492, 9946]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "St Paul's Cathedral, Mdina",
+          "lat": 35.886389,
+          "lng": 14.403889,
+          "semelhanca": 1,
+          "id": "Q1630170",
+          "nomeIgual": true,
+          "distanciasM": [20, 4, 9859, 0, 24271, 24260, 7569]
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Saint Paul",
+          "lat": 36.071516,
+          "lng": 14.261,
+          "semelhanca": 0.9,
+          "nomeIgual": false,
+          "categoria": "church",
+          "id": "way/140936276",
+          "distanciasM": [24278, 24269, 29500, 24271, 0, 13, 19600]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "St Paul's Church",
+          "lat": 36.071402,
+          "lng": 14.261005,
+          "semelhanca": 0.5,
+          "sites": [],
+          "localidade": "Żebbuġ",
+          "pais": "MT",
+          "categoria": "christian_place_of_worship",
+          "id": "a481694f-580c-481f-b12a-1cbf6a9c4720",
+          "nomeIgual": false,
+          "distanciasM": [24267, 24258, 29492, 24260, 13, 0, 19591]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "St Paul's Bay",
+          "lat": 35.952839,
+          "lng": 14.422124,
+          "semelhanca": 0.5,
+          "sites": [],
+          "localidade": "San Pawl il-Baħar",
+          "pais": "MT",
+          "categoria": "private_lodging",
+          "id": "1ef82874-6433-45c0-b98f-27f5c7c6b993",
+          "nomeIgual": false,
+          "distanciasM": [7562, 7571, 9946, 7569, 19600, 19591, 0]
+        }
+      ],
+      "posicaoConfirmada": true,
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "overture:meta e wikipedia:en concordam, a 4 m"
+      ]
+    },
+    {
+      "slug": "rabat",
+      "name": "Rabat",
+      "localName": "Rabat",
+      "regionId": "mdina-e-norte",
+      "baseCity": "Mdina",
+      "nivel": "recomendado",
+      "category": "village",
+      "porQueEntra": "Cidade ao lado de Mdina.",
+      "lat": 35.881667,
+      "lng": 14.398889,
+      "posicaoFonte": "https://en.wikipedia.org/wiki/Rabat,_Malta",
+      "wikipediaTitle": "Rabat, Malta",
+      "wikipediaLang": "en",
+      "paginas": [
+        {
+          "url": "https://www.visitmalta.com/en/a/info/rabat/",
+          "tipo": "oficial"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Rabat,_Malta",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Rabat_(Malta)",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "openstreetmap",
+          "nome": "Рабат",
+          "lat": 35.881891,
+          "lng": 14.398822,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "town",
+          "id": "node/130908825",
+          "distanciasM": [0, 22673, 22917, 26, 581, 22801, 589, 368]
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Rabat",
+          "lat": 36.041014,
+          "lng": 14.241299,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "residential",
+          "id": "way/29559892",
+          "caixa": [36.03285, 14.23202, 36.04918, 14.25058],
+          "distanciasM": [22673, 0, 246, 22696, 22576, 329, 22539, 22927]
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Rabat (Victoria)",
+          "lat": 36.042889,
+          "lng": 14.239847,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "city",
+          "id": "node/129953609",
+          "distanciasM": [22917, 246, 0, 22941, 22820, 299, 22782, 23172]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Rabat, Malta",
+          "lat": 35.881667,
+          "lng": 14.398889,
+          "semelhanca": 1,
+          "id": "Q44381",
+          "nomeIgual": true,
+          "distanciasM": [26, 22696, 22941, 0, 596, 22825, 606, 345]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Mdina",
+          "lat": 35.885833,
+          "lng": 14.403056,
+          "semelhanca": 1,
+          "id": "Q207277",
+          "nomeIgual": true,
+          "distanciasM": [581, 22576, 22820, 596, 0, 22697, 38, 912]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Victoria, Malta",
+          "lat": 36.043611,
+          "lng": 14.243056,
+          "semelhanca": 1,
+          "id": "Q752348",
+          "nomeIgual": true,
+          "distanciasM": [22801, 329, 299, 22825, 22697, 0, 22659, 23059]
+        },
+        {
+          "origem": "wikipedia:pt",
+          "nome": "Mdina",
+          "lat": 35.8861,
+          "lng": 14.4028,
+          "semelhanca": 1,
+          "id": "Q207277",
+          "nomeIgual": true,
+          "distanciasM": [589, 22539, 22782, 606, 38, 22659, 0, 928]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Museum Rabat",
+          "lat": 35.878611,
+          "lng": 14.398251,
+          "semelhanca": 0.51,
+          "sites": [
+            "http://sdcmuseum.org/"
+          ],
+          "localidade": "Rabat",
+          "pais": "MT",
+          "categoria": "museum",
+          "id": "165d90cb-ebe4-4ce7-908f-a5f078f6bc55",
+          "nomeIgual": false,
+          "distanciasM": [368, 22927, 23172, 345, 912, 23059, 928, 0]
+        }
+      ],
+      "posicaoConfirmada": true,
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "openstreetmap e wikipedia:en concordam, a 26 m"
+      ]
+    },
+    {
+      "slug": "catacumbas-de-sao-paulo",
+      "name": "Catacumbas de São Paulo",
+      "localName": "St Paul's Catacombs",
+      "regionId": "mdina-e-norte",
+      "baseCity": "Mdina",
+      "nivel": "recomendado",
+      "category": "attraction",
+      "porQueEntra": "Cemitério subterrâneo antigo.",
+      "lat": 35.88069,
+      "lng": 14.39761,
+      "posicaoFonte": "https://en.wikipedia.org/wiki/St._Paul's_Catacombs",
+      "wikipediaTitle": "St. Paul's Catacombs",
+      "wikipediaLang": "en",
+      "paginas": [
+        {
+          "url": "https://www.visitmalta.com/en/a/info/stpaulscatacombs/",
+          "tipo": "oficial"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/St._Paul's_Catacombs",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Rabat_(Malta)",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "overture:meta",
+          "nome": "St Paul's Catacombs",
+          "lat": 35.880579,
+          "lng": 14.397624,
+          "semelhanca": 1,
+          "sites": [
+            "http://heritagemalta.org/museums-sites/st-pauls-catacombs/"
+          ],
+          "localidade": "Rabat",
+          "pais": "MT",
+          "categoria": "museum",
+          "id": "9e135af9-3e9b-4f45-b917-ca7a6022922b",
+          "nomeIgual": true,
+          "distanciasM": [0, 12]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "St. Paul's Catacombs",
+          "lat": 35.88069,
+          "lng": 14.39761,
+          "semelhanca": 1,
+          "id": "Q3663203",
+          "nomeIgual": true,
+          "distanciasM": [12, 0]
+        }
+      ],
+      "posicaoConfirmada": true,
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "overture:meta e wikipedia:en concordam, a 12 m"
+      ]
+    },
+    {
+      "slug": "domvs-romana",
+      "name": "Domvs Romana",
+      "localName": "Domvs Romana",
+      "regionId": "mdina-e-norte",
+      "baseCity": "Mdina",
+      "nivel": "se sobrar tempo",
+      "category": "museum",
+      "porQueEntra": "Restos de casa romana com mosaicos.",
+      "lat": 35.885306,
+      "lng": 14.400083,
+      "posicaoFonte": "https://en.wikipedia.org/wiki/Domvs_Romana",
+      "wikipediaTitle": "Domvs Romana",
+      "wikipediaLang": "en",
+      "paginas": [
+        {
+          "url": "https://www.visitmalta.com/en/a/info/domus-romana/",
+          "tipo": "oficial"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Domvs_Romana",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Rabat_(Malta)",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "overture:meta",
+          "nome": "Domvs Romana",
+          "lat": 35.885157,
+          "lng": 14.400297,
+          "semelhanca": 1,
+          "sites": [
+            "http://www.heritagemalta.org"
+          ],
+          "localidade": "Rabat",
+          "pais": "MT",
+          "categoria": "museum",
+          "id": "f0c27b66-565c-44fd-909d-01070364e2c1",
+          "nomeIgual": true,
+          "distanciasM": [0, 25]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Domvs Romana",
+          "lat": 35.885306,
+          "lng": 14.400083,
+          "semelhanca": 1,
+          "id": "Q5291392",
+          "nomeIgual": true,
+          "distanciasM": [25, 0]
+        }
+      ],
+      "posicaoConfirmada": true,
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "overture:meta e wikipedia:en concordam, a 25 m"
+      ]
+    },
+    {
+      "slug": "rotunda-de-mosta",
+      "name": "Rotunda de Mosta",
+      "localName": "Rotunda of Mosta",
+      "regionId": "mdina-e-norte",
+      "baseCity": "Mdina",
+      "nivel": "recomendado",
+      "category": "church",
+      "porQueEntra": "Igreja de cúpula enorme.",
+      "lat": 35.910083,
+      "lng": 14.425889,
+      "posicaoFonte": "https://en.wikipedia.org/wiki/Rotunda_of_Mosta",
+      "wikipediaTitle": "Rotunda of Mosta",
+      "wikipediaLang": "en",
+      "paginas": [
+        {
+          "url": "https://www.visitmalta.com/en/a/info/mostadome/",
+          "tipo": "oficial"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Rotunda_of_Mosta",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Mosta",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "overture:meta",
+          "nome": "Mosta Rotunda",
+          "lat": 35.909777,
+          "lng": 14.425976,
+          "semelhanca": 1,
+          "sites": [
+            "https://mostarotundafoundation.org/"
+          ],
+          "localidade": "Mosta",
+          "pais": "MT",
+          "categoria": "christian_place_of_worship",
+          "id": "c50b38dc-cb57-42f9-ad16-cad5c3a60e95",
+          "nomeIgual": true,
+          "distanciasM": [0, 35, 34]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Rotunda of Mosta",
+          "lat": 35.910083,
+          "lng": 14.425889,
+          "semelhanca": 1,
+          "id": "Q153816",
+          "nomeIgual": true,
+          "distanciasM": [35, 0, 1]
+        },
+        {
+          "origem": "wikipedia:pt",
+          "nome": "Rotunda de Mosta",
+          "lat": 35.910081,
+          "lng": 14.4259,
+          "semelhanca": 1,
+          "id": "Q153816",
+          "nomeIgual": true,
+          "distanciasM": [34, 1, 0]
+        }
+      ],
+      "posicaoConfirmada": true,
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "overture:meta e wikipedia:pt concordam, a 34 m"
+      ]
+    },
+    {
+      "slug": "falesias-de-dingli",
+      "name": "Falésias de Dingli",
+      "localName": "Dingli Cliffs",
+      "regionId": "mdina-e-norte",
+      "baseCity": "Mdina",
+      "nivel": "recomendado",
+      "category": "attraction",
+      "porQueEntra": "Falésias altas na costa oeste.",
+      "lat": 35.853741,
+      "lng": 14.379601,
+      "wikipediaTitle": "Dingli Cliffs",
+      "wikipediaLang": "en",
+      "paginas": [
+        {
+          "url": "https://www.visitmalta.com/en/a/info/dinglicliffs/",
+          "tipo": "oficial"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Dingli_Cliffs",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Malta",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "openstreetmap",
+          "nome": "Dingli Cliffs",
+          "lat": 35.855995,
+          "lng": 14.3788,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "cliff",
+          "id": "way/30375276",
+          "caixa": [35.84142, 14.35887, 35.87057, 14.39873],
+          "distanciasM": [0, 3120, 261, 530, 610, 258]
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Dingli Cliffs",
+          "lat": 35.841686,
+          "lng": 14.408574,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "cliff",
+          "id": "way/1448713469",
+          "caixa": [35.84013, 14.3989, 35.84324, 14.41825],
+          "distanciasM": [3120, 0, 2935, 3206, 3170, 2935]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Dingli Cliffs",
+          "lat": 35.853741,
+          "lng": 14.379601,
+          "semelhanca": 1,
+          "sites": [
+            "http://en.wikipedia.org/wiki/Dingli"
+          ],
+          "localidade": "Dingli",
+          "pais": "MT",
+          "categoria": "historic_site",
+          "id": "c5676fb7-98cc-484e-a442-2393a8bb67a2",
+          "nomeIgual": true,
+          "distanciasM": [261, 2935, 0, 745, 809, 4]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Dingli",
+          "lat": 35.860278,
+          "lng": 14.381389,
+          "semelhanca": 1,
+          "id": "Q905641",
+          "nomeIgual": true,
+          "distanciasM": [530, 3206, 745, 0, 96, 741]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Dingli Cliffs Malta",
+          "lat": 35.86067,
+          "lng": 14.38234,
+          "semelhanca": 0.86,
+          "sites": [],
+          "localidade": "Dingli",
+          "pais": "MT",
+          "categoria": "geographic_entities",
+          "id": "b7cc98f5-caa6-4abd-9385-ed233d06962d",
+          "nomeIgual": false,
+          "distanciasM": [610, 3170, 809, 96, 0, 806]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "The Cliffs",
+          "lat": 35.853769,
+          "lng": 14.379622,
+          "semelhanca": 0.55,
+          "sites": [],
+          "localidade": "Dingli",
+          "pais": "MT",
+          "categoria": "restaurant",
+          "id": "2841c6ce-7e48-40f8-b33c-50769d59c312",
+          "nomeIgual": false,
+          "distanciasM": [258, 2935, 4, 741, 806, 0]
+        }
+      ],
+      "posicaoConfirmada": true,
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "openstreetmap e overture:meta concordam, a 261 m"
+      ],
+      "posicaoFonte": "https://overturemaps.org"
+    },
+    {
+      "slug": "jardins-buskett",
+      "name": "Bosque de Buskett",
+      "localName": "Buskett Gardens",
+      "regionId": "mdina-e-norte",
+      "baseCity": "Mdina",
+      "nivel": "se sobrar tempo",
+      "category": "park",
+      "porQueEntra": "Uma das poucas áreas de árvores.",
+      "lat": 35.85939,
+      "lng": 14.39812,
+      "wikipediaTitle": "Buskett Gardens",
+      "wikipediaLang": "en",
+      "paginas": [
+        {
+          "url": "https://www.visitmalta.com/en/a/info/buskettgardens/",
+          "tipo": "oficial"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Buskett_Gardens",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Rabat_(Malta)",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "openstreetmap",
+          "nome": "Buskett Gardens",
+          "lat": 35.858994,
+          "lng": 14.399695,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "national_park",
+          "id": "way/30605179",
+          "caixa": [35.8553, 14.39473, 35.86268, 14.40466],
+          "distanciasM": [0, 167]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Buskett Gardens",
+          "lat": 35.858812,
+          "lng": 14.397861,
+          "semelhanca": 1,
+          "sites": [
+            "https://en.wikipedia.org/wiki/Buskett_Gardens"
+          ],
+          "localidade": "Siġġiewi",
+          "pais": "MT",
+          "categoria": "park",
+          "id": "3c11ef4a-1c57-4289-a634-019713a24c7c",
+          "nomeIgual": true,
+          "distanciasM": [167, 0]
+        }
+      ],
+      "posicaoConfirmada": true,
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "openstreetmap e overture:meta concordam, a 167 m"
+      ]
+    },
+    {
+      "slug": "popeye-village",
+      "name": "Popeye Village",
+      "localName": "Popeye Village",
+      "regionId": "mdina-e-norte",
+      "baseCity": "Mdina",
+      "nivel": "se sobrar tempo",
+      "category": "park",
+      "porQueEntra": "Cenário de filme virado parque.",
+      "lat": 35.960848,
+      "lng": 14.3413,
+      "posicaoFonte": "https://en.wikipedia.org/wiki/Popeye_Village",
+      "wikipediaTitle": "Popeye Village",
+      "wikipediaLang": "en",
+      "paginas": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Popeye_Village",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Mellie%C4%A7a",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "openstreetmap",
+          "nome": "Popeye Village",
+          "lat": 35.960846,
+          "lng": 14.34072,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "theme_park",
+          "id": "way/30109554",
+          "distanciasM": [0, 22, 52, 7300, 2823, 68]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Popeye Village",
+          "lat": 35.960848,
+          "lng": 14.340963,
+          "semelhanca": 1,
+          "sites": [
+            "http://www.popeyemalta.com"
+          ],
+          "localidade": "Reġjun tat-Tramuntana",
+          "pais": "MT",
+          "categoria": "amusement_park",
+          "id": "b7546009-e76b-4c8a-b024-0f751d6c842f",
+          "nomeIgual": true,
+          "distanciasM": [22, 0, 30, 7278, 2820, 46]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Popeye Village",
+          "lat": 35.960848,
+          "lng": 14.3413,
+          "semelhanca": 1,
+          "id": "Q1859009",
+          "nomeIgual": true,
+          "distanciasM": [52, 30, 0, 7248, 2817, 16]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Popey Village",
+          "lat": 35.955219,
+          "lng": 14.421527,
+          "semelhanca": 0.89,
+          "sites": [],
+          "localidade": "San Pawl il-Baħar",
+          "pais": "MT",
+          "categoria": null,
+          "id": "f999ab49-7b32-4cec-8ca0-9dea0d8dc810",
+          "nomeIgual": false,
+          "distanciasM": [7300, 7278, 7248, 0, 7734, 7232]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Popeye Village, Malta",
+          "lat": 35.986048,
+          "lng": 14.344489,
+          "semelhanca": 0.86,
+          "sites": [],
+          "localidade": "Mellieħa",
+          "pais": "MT",
+          "categoria": "food_and_drink",
+          "id": "9a3ba912-4b7f-44c9-b958-4c47edbde1d6",
+          "nomeIgual": false,
+          "distanciasM": [2823, 2820, 2817, 7734, 0, 2816]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Malte Village De Popey",
+          "lat": 35.96084,
+          "lng": 14.341478,
+          "semelhanca": 0.59,
+          "sites": [],
+          "localidade": null,
+          "pais": "MT",
+          "categoria": "amusement_park",
+          "id": "4b93a798-282c-42b5-a5ef-175e58e7224e",
+          "nomeIgual": false,
+          "distanciasM": [68, 46, 16, 7232, 2816, 0]
+        }
+      ],
+      "posicaoConfirmada": true,
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "openstreetmap e overture:meta concordam, a 22 m"
+      ]
+    },
+    {
+      "slug": "golden-bay",
+      "name": "Golden Bay",
+      "localName": "Golden Bay",
+      "regionId": "mdina-e-norte",
+      "baseCity": "Mdina",
+      "nivel": "recomendado",
+      "category": "park",
+      "porQueEntra": "Praia de areia no noroeste.",
+      "lat": 35.934,
+      "lng": 14.343,
+      "posicaoFonte": "https://en.wikipedia.org/wiki/Golden_Bay",
+      "wikipediaTitle": "Golden Bay (Malta)",
+      "wikipediaLang": "en",
+      "paginas": [
+        {
+          "url": "https://www.visitmalta.com/en/a/info/goldenbay/",
+          "tipo": "oficial"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Golden_Bay_(Malta)",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Malta",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "openstreetmap",
+          "nome": "Golden Bay",
+          "lat": 35.933413,
+          "lng": 14.34364,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "bay",
+          "id": "way/515002284",
+          "caixa": [35.93215, 14.34272, 35.93468, 14.34456],
+          "distanciasM": [0, 87, 7338, 116, 13236, 13121, 12994, 13787, 126]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Golden Bay (Malta)",
+          "lat": 35.934,
+          "lng": 14.343,
+          "semelhanca": 1,
+          "id": "Q20922839",
+          "nomeIgual": true,
+          "distanciasM": [87, 0, 7377, 126, 13299, 13184, 13055, 13856, 128]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Golden Bay Malta",
+          "lat": 35.950495,
+          "lng": 14.42237,
+          "semelhanca": 0.83,
+          "sites": [],
+          "localidade": "San Pawl il-Baħar",
+          "pais": "MT",
+          "categoria": "beach",
+          "id": "d2f19dad-257e-4727-82a9-7a307fe6d144",
+          "nomeIgual": false,
+          "distanciasM": [7338, 7377, 0, 7251, 6874, 6671, 6467, 7947, 7249]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Malta Golden Bay",
+          "lat": 35.934278,
+          "lng": 14.344353,
+          "semelhanca": 0.83,
+          "sites": [],
+          "localidade": "Mellieħa",
+          "pais": "MT",
+          "categoria": "hotel",
+          "id": "2db04f05-eb75-4c15-9426-cdd15558d06d",
+          "nomeIgual": false,
+          "distanciasM": [116, 126, 7251, 0, 13181, 13065, 12936, 13744, 13]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Golden Bay Malta",
+          "lat": 35.921675,
+          "lng": 14.489918,
+          "semelhanca": 0.83,
+          "sites": [],
+          "localidade": "San Ġiljan",
+          "pais": "MT",
+          "categoria": "beach",
+          "id": "da231fb4-2f52-49a7-92fb-a6fe228e0fd2",
+          "nomeIgual": false,
+          "distanciasM": [13236, 13299, 6874, 13181, 0, 285, 550, 1530, 13184]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Golden Bay Beach",
+          "lat": 35.924101,
+          "lng": 14.488914,
+          "semelhanca": 0.68,
+          "sites": [],
+          "localidade": "San Ġiljan",
+          "pais": "MT",
+          "categoria": "beach",
+          "id": "f3a36be1-16b0-4056-9c88-79013d945f62",
+          "nomeIgual": false,
+          "distanciasM": [13121, 13184, 6671, 13065, 285, 0, 266, 1813, 13067]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Golden Bay Beach",
+          "lat": 35.926279,
+          "lng": 14.487683,
+          "semelhanca": 0.68,
+          "sites": [],
+          "localidade": "San Ġiljan",
+          "pais": "MT",
+          "categoria": "beach",
+          "id": "edb25851-f020-4603-a761-508c643739ee",
+          "nomeIgual": false,
+          "distanciasM": [12994, 13055, 6467, 12936, 550, 266, 0, 2075, 12938]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Golden Bay Beach, Malta",
+          "lat": 35.908232,
+          "lng": 14.49355,
+          "semelhanca": 0.6,
+          "sites": [],
+          "localidade": "Sliema",
+          "pais": "MT",
+          "categoria": "beach",
+          "id": "ac81f9bf-f160-4355-85b3-4d6cbd0d78fd",
+          "nomeIgual": false,
+          "distanciasM": [13787, 13856, 7947, 13744, 1530, 1813, 2075, 0, 13747]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Munchies Golden Bay",
+          "lat": 35.934393,
+          "lng": 14.344341,
+          "semelhanca": 0.58,
+          "sites": [],
+          "localidade": "Mellieħa",
+          "pais": "MT",
+          "categoria": "restaurant",
+          "id": "53cf7469-e127-4259-944f-833429224ec8",
+          "nomeIgual": false,
+          "distanciasM": [126, 128, 7249, 13, 13184, 13067, 12938, 13747, 0]
+        }
+      ],
+      "posicaoConfirmada": true,
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "openstreetmap e wikipedia:en concordam, a 87 m"
+      ]
+    },
+    {
+      "slug": "baia-de-mellieha",
+      "name": "Baía de Mellieħa (Għadira)",
+      "localName": "Mellieħa Bay",
+      "regionId": "mdina-e-norte",
+      "baseCity": "Mdina",
+      "nivel": "recomendado",
+      "category": "park",
+      "porQueEntra": "Maior praia de areia.",
+      "lat": 35.969861,
+      "lng": 14.350333,
+      "posicaoFonte": "https://en.wikipedia.org/wiki/Mellie%C4%A7a_Bay",
+      "wikipediaTitle": "Mellieħa Bay",
+      "wikipediaLang": "en",
+      "paginas": [
+        {
+          "url": "https://www.visitmalta.com/en/a/info/melliehabay/",
+          "tipo": "oficial"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Mellie%C4%A7a_Bay",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Mellie%C4%A7a",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "openstreetmap",
+          "nome": "Mellieħa Bay",
+          "lat": 35.971054,
+          "lng": 14.350353,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "beach",
+          "id": "way/23614009",
+          "caixa": [35.96871, 14.34939, 35.9734, 14.35132],
+          "distanciasM": [0, 395, 133, 424, 1898, 15419, 1829, 1431, 6848, 102, 2764, 688, 144]
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Mellieħa Bay",
+          "lat": 35.970905,
+          "lng": 14.354734,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "bay",
+          "id": "way/516819786",
+          "caixa": [35.9661, 14.34994, 35.97571, 14.35953],
+          "distanciasM": [395, 0, 413, 411, 1688, 15053, 1638, 1138, 6471, 416, 2561, 604, 474]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Mellieħa Bay",
+          "lat": 35.969861,
+          "lng": 14.350333,
+          "semelhanca": 1,
+          "id": "Q20922822",
+          "nomeIgual": true,
+          "distanciasM": [133, 413, 0, 314, 1792, 15368, 1719, 1354, 6807, 34, 2653, 574, 271]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Mellieha Bay",
+          "lat": 35.967669,
+          "lng": 14.352532,
+          "semelhanca": 0.88,
+          "sites": [
+            "http://www.mellieha.gov.mt/"
+          ],
+          "localidade": "Mellieħa",
+          "pais": "MT",
+          "categoria": "beach",
+          "id": "aa2ea5e4-8052-4a90-9f5c-d2afebbcf083",
+          "nomeIgual": false,
+          "distanciasM": [424, 411, 314, 0, 1478, 15090, 1406, 1057, 6545, 346, 2341, 264, 568]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Melliha Bay",
+          "lat": 35.957064,
+          "lng": 14.362432,
+          "semelhanca": 0.88,
+          "sites": [],
+          "localidade": "Mellieħa",
+          "pais": "MT",
+          "categoria": "beach",
+          "id": "279cb557-6627-44ce-a033-c66a1c32562a",
+          "nomeIgual": false,
+          "distanciasM": [1898, 1688, 1792, 1478, 0, 13831, 117, 659, 5425, 1824, 873, 1221, 2039]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Mellieha Bay",
+          "lat": 35.914902,
+          "lng": 14.506961,
+          "semelhanca": 0.88,
+          "sites": [],
+          "localidade": "Sliema",
+          "pais": "MT",
+          "categoria": "beach",
+          "id": "2ad02f70-e363-4382-99b8-95aca4b63c22",
+          "nomeIgual": false,
+          "distanciasM": [15419, 15053, 15368, 15090, 13831, 0, 13943, 14041, 8611, 15391, 13221, 14894, 15524]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Mellieha Bay Malta",
+          "lat": 35.957113,
+          "lng": 14.361135,
+          "semelhanca": 0.75,
+          "sites": [],
+          "localidade": "Mellieħa",
+          "pais": "MT",
+          "categoria": "beach",
+          "id": "e25a3766-9cb3-4fac-896f-f7285372f788",
+          "nomeIgual": false,
+          "distanciasM": [1829, 1638, 1719, 1406, 117, 13943, 0, 669, 5541, 1752, 935, 1146, 1971]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Mellieha Bay, Malta",
+          "lat": 35.962984,
+          "lng": 14.362745,
+          "semelhanca": 0.75,
+          "sites": [],
+          "localidade": "Mellieħa",
+          "pais": "MT",
+          "categoria": "beach",
+          "id": "3c581d7b-fa04-409f-a626-e6f62d5c9411",
+          "nomeIgual": false,
+          "distanciasM": [1431, 1138, 1354, 1057, 659, 14041, 669, 0, 5520, 1381, 1486, 854, 1559]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Mellieha Bay, Malta",
+          "lat": 35.950773,
+          "lng": 14.422194,
+          "semelhanca": 0.75,
+          "sites": [],
+          "localidade": "San Pawl il-Baħar",
+          "pais": "MT",
+          "categoria": "beach",
+          "id": "b648210d-80df-4d10-9f28-c28dbcbca29e",
+          "nomeIgual": false,
+          "distanciasM": [6848, 6471, 6807, 6545, 5425, 8611, 5541, 5520, 0, 6828, 4999, 6371, 6945]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Mellieha Bay Beach",
+          "lat": 35.970148,
+          "lng": 14.350204,
+          "semelhanca": 0.62,
+          "sites": [],
+          "localidade": "Mellieħa",
+          "pais": "MT",
+          "categoria": "beach",
+          "id": "5f1fb405-321f-468f-bc8b-1d770a879a8a",
+          "nomeIgual": false,
+          "distanciasM": [102, 416, 34, 346, 1824, 15391, 1752, 1381, 6828, 0, 2686, 607, 237]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Mellieħa",
+          "lat": 35.949999,
+          "lng": 14.366666,
+          "semelhanca": 0.6,
+          "sites": [
+            "http://mellieha.gov.mt/"
+          ],
+          "localidade": null,
+          "pais": "MT",
+          "categoria": "government_office",
+          "id": "ae429144-9cd9-4411-98af-a35217fd8835",
+          "nomeIgual": false,
+          "distanciasM": [2764, 2561, 2653, 2341, 873, 13221, 935, 1486, 4999, 2686, 0, 2079, 2906]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Mellieha Bay Resort",
+          "lat": 35.965528,
+          "lng": 14.353793,
+          "semelhanca": 0.58,
+          "sites": [
+            "http://www.melliehabayhotel.com/"
+          ],
+          "localidade": "Mellieħa",
+          "pais": "MT",
+          "categoria": "resort",
+          "id": "09b6bc4e-34cb-4c6a-9db9-285055d70f2c",
+          "nomeIgual": false,
+          "distanciasM": [688, 604, 574, 264, 1221, 14894, 1146, 854, 6371, 607, 2079, 0, 832]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Munchies Mellieha Bay",
+          "lat": 35.97225,
+          "lng": 14.349739,
+          "semelhanca": 0.53,
+          "sites": [
+            "https://www.munchies.mt/munchies-bistro"
+          ],
+          "localidade": "Mellieħa",
+          "pais": "MT",
+          "categoria": "restaurant",
+          "id": "f1552808-6ebe-49fb-8d5f-483c981d8706",
+          "nomeIgual": false,
+          "distanciasM": [144, 474, 271, 568, 2039, 15524, 1971, 1559, 6945, 237, 2906, 832, 0]
+        }
+      ],
+      "posicaoConfirmada": true,
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "openstreetmap e wikipedia:en concordam, a 133 m"
+      ]
+    },
+    {
+      "slug": "santuario-de-mellieha",
+      "name": "Santuário de Nossa Senhora de Mellieħa",
+      "localName": "Sanctuary of Our Lady of Mellieħa",
+      "regionId": "mdina-e-norte",
+      "baseCity": "Mdina",
+      "nivel": "se sobrar tempo",
+      "category": "church",
+      "porQueEntra": "Santuário antigo de peregrinação.",
+      "lat": 35.9604,
+      "lng": 14.3613,
+      "posicaoFonte": "https://en.wikipedia.org/wiki/Sanctuary_of_Our_Lady_of_Mellie%C4%A7a",
+      "wikipediaTitle": "Sanctuary of Our Lady of Mellieħa",
+      "wikipediaLang": "en",
+      "paginas": [
+        {
+          "url": "https://www.visitmalta.com/en/a/info/sanctuaryofmellieha/",
+          "tipo": "oficial"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Sanctuary_of_Our_Lady_of_Mellie%C4%A7a",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Mellie%C4%A7a",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "openstreetmap",
+          "nome": "Sanctuary of Our Lady of Mellieħa",
+          "lat": 35.960379,
+          "lng": 14.361271,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "church",
+          "id": "way/133570160",
+          "distanciasM": [0, 4, 5, 10630]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Sanctuary of Our Lady of Mellieħa",
+          "lat": 35.9604,
+          "lng": 14.3613,
+          "semelhanca": 1,
+          "id": "Q4405866",
+          "nomeIgual": true,
+          "distanciasM": [4, 0, 7, 10629]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Sanctuary of Our Lady of Mellieha",
+          "lat": 35.960337,
+          "lng": 14.361299,
+          "semelhanca": 0.95,
+          "sites": [
+            "http://www.mellieha.com/sanctuary.htm"
+          ],
+          "localidade": "Mellieħa",
+          "pais": "MT",
+          "categoria": "christian_place_of_worship",
+          "id": "86d485fd-62b1-4e84-a6a9-a3813ff6b4f8",
+          "nomeIgual": false,
+          "distanciasM": [5, 7, 0, 10625]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "The Sanctuary of Our Lady of Mellieha",
+          "lat": 35.901865,
+          "lng": 14.454633,
+          "semelhanca": 0.95,
+          "sites": [],
+          "localidade": "Birkirkara",
+          "pais": "MT",
+          "categoria": "christian_place_of_worship",
+          "id": "cdcd0f06-8613-4399-8da7-fc7866237c10",
+          "nomeIgual": false,
+          "distanciasM": [10630, 10629, 10625, 0]
+        }
+      ],
+      "posicaoConfirmada": true,
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "openstreetmap e wikipedia:en concordam, a 4 m"
+      ]
+    },
+    {
+      "slug": "aquario-nacional",
+      "name": "Aquário Nacional de Malta",
+      "localName": "Malta National Aquarium",
+      "regionId": "mdina-e-norte",
+      "baseCity": "Mdina",
+      "nivel": "se sobrar tempo",
+      "category": "attraction",
+      "porQueEntra": "Opção coberta para família.",
+      "lat": 35.958333,
+      "lng": 14.422778,
+      "posicaoFonte": "https://en.wikipedia.org/wiki/Malta_National_Aquarium",
+      "wikipediaTitle": "Malta National Aquarium",
+      "wikipediaLang": "en",
+      "paginas": [
+        {
+          "url": "https://www.visitmalta.com/en/a/info/malta-national-aquarium/",
+          "tipo": "oficial"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Malta_National_Aquarium",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Qawra",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "openstreetmap",
+          "nome": "Malta National Aquarium",
+          "lat": 35.958603,
+          "lng": 14.423203,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "entertainment",
+          "id": "way/275577212",
+          "distanciasM": [0, 12, 49]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Malta National Aquarium",
+          "lat": 35.958498,
+          "lng": 14.423251,
+          "semelhanca": 1,
+          "sites": [
+            "http://aquarium.com.mt/"
+          ],
+          "localidade": "San Pawl il-Baħar",
+          "pais": "MT",
+          "categoria": "aquarium",
+          "id": "369bd23f-81cf-4b20-8f65-8bed5332ae2a",
+          "nomeIgual": true,
+          "distanciasM": [12, 0, 46]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Malta National Aquarium",
+          "lat": 35.958333,
+          "lng": 14.422778,
+          "semelhanca": 1,
+          "id": "Q97126855",
+          "nomeIgual": true,
+          "distanciasM": [49, 46, 0]
+        }
+      ],
+      "posicaoConfirmada": true,
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "openstreetmap e overture:meta concordam, a 12 m"
+      ]
+    },
+    {
+      "slug": "hagar-qim",
+      "name": "Templos de Ħaġar Qim",
+      "localName": "Ħaġar Qim",
+      "regionId": "sul",
+      "baseCity": "Marsaxlokk",
+      "nivel": "essencial",
+      "category": "attraction",
+      "porQueEntra": "Templos megalíticos sobre o mar.",
+      "lat": 35.827778,
+      "lng": 14.442222,
+      "posicaoFonte": "https://en.wikipedia.org/wiki/%C4%A6a%C4%A1ar_Qim",
+      "wikipediaTitle": "Ħaġar Qim",
+      "wikipediaLang": "en",
+      "paginas": [
+        {
+          "url": "https://www.visitmalta.com/en/a/info/hagarqim/",
+          "tipo": "oficial"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/%C4%A6a%C4%A1ar_Qim",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Malta",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "openstreetmap",
+          "nome": "Ħaġar Qim",
+          "lat": 35.827198,
+          "lng": 14.443548,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "entertainment",
+          "id": "way/112265657",
+          "distanciasM": [0, 136, 136, 3]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Ħaġar Qim",
+          "lat": 35.827778,
+          "lng": 14.442222,
+          "semelhanca": 1,
+          "id": "Q343053",
+          "nomeIgual": true,
+          "distanciasM": [136, 0, 0, 138]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Ħaġar Qim Temples",
+          "lat": 35.827776,
+          "lng": 14.442222,
+          "semelhanca": 0.93,
+          "sites": [
+            "http://heritagemalta.org/index.php/museums-sites/hagar-qim-temples/"
+          ],
+          "localidade": null,
+          "pais": "MT",
+          "categoria": "historic_site",
+          "id": "7a379baf-eb7c-4906-8fa9-25a69f786dd7",
+          "nomeIgual": false,
+          "distanciasM": [136, 0, 0, 138]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Ħaġar Qim Visitor Centre",
+          "lat": 35.827171,
+          "lng": 14.443561,
+          "semelhanca": 0.58,
+          "sites": [],
+          "localidade": null,
+          "pais": "MT",
+          "categoria": "travel_service",
+          "id": "5b1a7c54-8804-45dd-967e-98ecd3110344",
+          "nomeIgual": false,
+          "distanciasM": [3, 138, 138, 0]
+        }
+      ],
+      "posicaoConfirmada": true,
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "openstreetmap e wikipedia:en concordam, a 136 m"
+      ]
+    },
+    {
+      "slug": "mnajdra",
+      "name": "Templos de Mnajdra",
+      "localName": "Mnajdra",
+      "regionId": "sul",
+      "baseCity": "Marsaxlokk",
+      "nivel": "essencial",
+      "category": "attraction",
+      "porQueEntra": "Vizinho de Ħaġar Qim.",
+      "lat": 35.826667,
+      "lng": 14.436389,
+      "posicaoFonte": "https://en.wikipedia.org/wiki/Mnajdra",
+      "wikipediaTitle": "Mnajdra",
+      "wikipediaLang": "en",
+      "paginas": [
+        {
+          "url": "https://www.visitmalta.com/en/a/info/mnajdratemples/",
+          "tipo": "oficial"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Mnajdra",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Malta",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "wikipedia:en",
+          "nome": "Mnajdra",
+          "lat": 35.826667,
+          "lng": 14.436389,
+          "semelhanca": 1,
+          "id": "Q584366",
+          "nomeIgual": true,
+          "distanciasM": [0, 0, 0, 10072]
+        },
+        {
+          "origem": "wikipedia:pt",
+          "nome": "Mnajdra",
+          "lat": 35.82667,
+          "lng": 14.43639,
+          "semelhanca": 1,
+          "id": "Q584366",
+          "nomeIgual": true,
+          "distanciasM": [0, 0, 0, 10072]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Mnajdra Temples",
+          "lat": 35.826666,
+          "lng": 14.436388,
+          "semelhanca": 0.9,
+          "sites": [
+            "http://heritagemalta.org/index.php/museums-sites/mnajdra-temples/"
+          ],
+          "localidade": null,
+          "pais": "MT",
+          "categoria": "historic_site",
+          "id": "b6249478-d85d-46d2-b5d5-e25d3b773ad4",
+          "nomeIgual": false,
+          "distanciasM": [0, 0, 0, 10072]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Mnajdra Temples",
+          "lat": 35.893528,
+          "lng": 14.511789,
+          "semelhanca": 0.9,
+          "sites": [
+            "http://heritagemalta.org/museums-sites/mnajdra-temples/"
+          ],
+          "localidade": "Valletta",
+          "pais": "MT",
+          "categoria": "historic_site",
+          "id": "bda56779-456e-440d-946c-4c75ae3024e6",
+          "nomeIgual": false,
+          "distanciasM": [10072, 10072, 10072, 0]
+        }
+      ],
+      "posicaoConfirmada": false,
+      "posicaoSituacao": "em_duvida",
+      "posicaoMotivos": [
+        "só a própria fonte da posição a apoia (wikimedia, overture:meta)"
+      ]
+    },
+    {
+      "slug": "gruta-azul",
+      "name": "Gruta Azul",
+      "localName": "Blue Grotto (Malta)",
+      "regionId": "sul",
+      "baseCity": "Marsaxlokk",
+      "nivel": "recomendado",
+      "category": "park",
+      "porQueEntra": "Grutas marinhas visitadas de barco.",
+      "lat": 35.821432,
+      "lng": 14.456704,
+      "posicaoFonte": "https://overturemaps.org",
+      "wikipediaTitle": "Blue Grotto (Malta)",
+      "wikipediaLang": "en",
+      "paginas": [
+        {
+          "url": "https://www.visitmalta.com/en/a/info/bluegrotto/",
+          "tipo": "oficial"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Blue_Grotto_(Malta)",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Malta",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "openstreetmap",
+          "nome": "Blue Grotto",
+          "lat": 35.821186,
+          "lng": 14.45662,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "cave_entrance",
+          "id": "node/9197009834",
+          "distanciasM": [0, 28, 23, 1946, 780, 452, 452, 473]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Blue Grotto",
+          "lat": 35.821432,
+          "lng": 14.456704,
+          "semelhanca": 1,
+          "sites": [
+            "https://www.bluegrottomalta.com.mt"
+          ],
+          "localidade": "Qrendi",
+          "pais": "MT",
+          "categoria": "land_feature",
+          "id": "fee3aeed-4eaf-4f62-992a-aedefc761a4e",
+          "nomeIgual": true,
+          "distanciasM": [28, 0, 6, 1927, 804, 468, 468, 492]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Gruta Azul (Malta)",
+          "lat": 35.82139,
+          "lng": 14.456666,
+          "semelhanca": 1,
+          "sites": [],
+          "localidade": "Qrendi",
+          "pais": "MT",
+          "categoria": "historic_site",
+          "id": "75edda4b-4982-4bd7-be03-523aaa3c7aa6",
+          "nomeIgual": true,
+          "distanciasM": [23, 6, 0, 1932, 798, 463, 463, 487]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Blue Grotto",
+          "lat": 35.829168,
+          "lng": 14.475834,
+          "semelhanca": 1,
+          "sites": [],
+          "localidade": "Żurrieq",
+          "pais": "MT",
+          "categoria": "arts_and_entertainment",
+          "id": "4ae9c768-4180-4c56-bb48-4ba5e8157ddf",
+          "nomeIgual": true,
+          "distanciasM": [1946, 1927, 1932, 0, 2712, 2394, 2394, 2419]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Blue Grotto (Malta)",
+          "lat": 35.816667,
+          "lng": 14.45,
+          "semelhanca": 1,
+          "id": "Q882491",
+          "nomeIgual": true,
+          "distanciasM": [780, 804, 798, 2712, 0, 394, 394, 351]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Blue Grotto Malta",
+          "lat": 35.819866,
+          "lng": 14.451883,
+          "semelhanca": 0.85,
+          "sites": [
+            "http://www.bluegrottomalta.com.mt/"
+          ],
+          "localidade": "Żurrieq",
+          "pais": "MT",
+          "categoria": "corporate_or_business_office",
+          "id": "7313bc5c-952e-478a-aa70-c0b40f4b19bc",
+          "nomeIgual": false,
+          "distanciasM": [452, 468, 463, 2394, 394, 0, 0, 46]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Blue Grotto Malta",
+          "lat": 35.819866,
+          "lng": 14.451883,
+          "semelhanca": 0.85,
+          "sites": [
+            "http://www.bluegrottomalta.com.mt/"
+          ],
+          "localidade": "Qrendi",
+          "pais": "MT",
+          "categoria": "corporate_or_business_office",
+          "id": "787d47e7-e635-45fc-aac1-b3e3f3158142",
+          "nomeIgual": false,
+          "distanciasM": [452, 468, 463, 2394, 394, 0, 0, 46]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Blue Grotto Seaside",
+          "lat": 35.819452,
+          "lng": 14.451825,
+          "semelhanca": 0.62,
+          "sites": [],
+          "localidade": "Qrendi",
+          "pais": "MT",
+          "categoria": "sport_or_fitness_facility",
+          "id": "10c15e0f-5edb-4de6-ae81-55e4193b421c",
+          "nomeIgual": false,
+          "distanciasM": [473, 492, 487, 2419, 351, 46, 46, 0]
+        }
+      ],
+      "posicaoConfirmada": true,
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "overture:meta e overture concordam, a 6 m"
+      ]
+    },
+    {
+      "slug": "marsaxlokk",
+      "name": "Marsaxlokk",
+      "localName": "Marsaxlokk",
+      "regionId": "sul",
+      "baseCity": "Marsaxlokk",
+      "nivel": "essencial",
+      "category": "village",
+      "porQueEntra": "Vila de pescadores e mercado.",
+      "lat": 35.841667,
+      "lng": 14.544722,
+      "posicaoFonte": "https://en.wikipedia.org/wiki/Marsaxlokk",
+      "wikipediaTitle": "Marsaxlokk",
+      "wikipediaLang": "en",
+      "paginas": [
+        {
+          "url": "https://www.visitmalta.com/en/a/info/marsaxlokk/",
+          "tipo": "oficial"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Marsaxlokk",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Marsaxlokk",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "openstreetmap",
+          "nome": "Marsaxlokk",
+          "lat": 35.841764,
+          "lng": 14.544836,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "village",
+          "id": "node/265695880",
+          "distanciasM": [0, 15, 162, 104]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Marsaxlokk",
+          "lat": 35.841667,
+          "lng": 14.544722,
+          "semelhanca": 1,
+          "id": "Q781921",
+          "nomeIgual": true,
+          "distanciasM": [15, 0, 151, 103]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Marsaxlokk Bay",
+          "lat": 35.840307,
+          "lng": 14.544722,
+          "semelhanca": 0.56,
+          "sites": [
+            "http://ashoreplus.com/product/marsaxlokk-market-and-blue-grotto/"
+          ],
+          "localidade": "Marsaxlokk",
+          "pais": "MT",
+          "categoria": "historic_site",
+          "id": "cb9e57a5-61c2-4016-80b6-cb114aa6fe20",
+          "nomeIgual": false,
+          "distanciasM": [162, 151, 0, 110]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Marsaxlokk Harbour",
+          "lat": 35.841034,
+          "lng": 14.54555,
+          "semelhanca": 0.51,
+          "sites": [
+            "https://www.duncanmt.com"
+          ],
+          "localidade": "Marsaxlokk",
+          "pais": "MT",
+          "categoria": "food_and_drink",
+          "id": "ec403be5-99de-440b-88dc-fbc842f9f558",
+          "nomeIgual": false,
+          "distanciasM": [104, 103, 110, 0]
+        }
+      ],
+      "posicaoConfirmada": true,
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "openstreetmap e wikipedia:en concordam, a 15 m"
+      ]
+    },
+    {
+      "slug": "ghar-dalam",
+      "name": "Gruta e museu de Għar Dalam",
+      "localName": "Għar Dalam",
+      "regionId": "sul",
+      "baseCity": "Marsaxlokk",
+      "nivel": "se sobrar tempo",
+      "category": "museum",
+      "porQueEntra": "Ossos de animais extintos.",
+      "lat": 35.836417,
+      "lng": 14.528028,
+      "posicaoFonte": "https://en.wikipedia.org/wiki/G%C4%A7ar_Dalam",
+      "wikipediaTitle": "Għar Dalam",
+      "wikipediaLang": "en",
+      "paginas": [
+        {
+          "url": "https://www.visitmalta.com/en/a/info/ghardalamcavemuseum/",
+          "tipo": "oficial"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/G%C4%A7ar_Dalam",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Malta",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "openstreetmap",
+          "nome": "Għar Dalam",
+          "lat": 35.836462,
+          "lng": 14.528076,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "entertainment",
+          "id": "way/223392824",
+          "distanciasM": [0, 68, 12, 7]
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Għar Dalam",
+          "lat": 35.835978,
+          "lng": 14.527623,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "cave_entrance",
+          "id": "node/2385503888",
+          "distanciasM": [68, 0, 73, 61]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Għar Dalam",
+          "lat": 35.836557,
+          "lng": 14.528016,
+          "semelhanca": 1,
+          "sites": [
+            "https://heritagemalta.org/ghar-dalam/"
+          ],
+          "localidade": "Birżebbuġa",
+          "pais": "MT",
+          "categoria": "historic_site",
+          "id": "4c6c448b-b578-477c-954a-f2bdcb3ed5de",
+          "nomeIgual": true,
+          "distanciasM": [12, 73, 0, 16]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Għar Dalam",
+          "lat": 35.836417,
+          "lng": 14.528028,
+          "semelhanca": 1,
+          "id": "Q742598",
+          "nomeIgual": true,
+          "distanciasM": [7, 61, 16, 0]
+        }
+      ],
+      "posicaoConfirmada": true,
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "openstreetmap e wikipedia:en concordam, a 7 m"
+      ]
+    },
+    {
+      "slug": "st-peters-pool",
+      "name": "St Peter's Pool",
+      "localName": "St Peter's Pool",
+      "regionId": "sul",
+      "baseCity": "Marsaxlokk",
+      "nivel": "se sobrar tempo",
+      "category": "park",
+      "porQueEntra": "Piscina natural para banho.",
+      "lat": 35.8329,
+      "lng": 14.5625,
+      "posicaoFonte": "https://en.wikipedia.org/wiki/St_Peter's_Pool,_Malta",
+      "wikipediaTitle": "St Peter's Pool, Malta",
+      "wikipediaLang": "en",
+      "paginas": [
+        {
+          "url": "https://en.wikipedia.org/wiki/St_Peter's_Pool,_Malta",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Malta",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "openstreetmap",
+          "nome": "Saint Peter's Pool",
+          "lat": 35.832949,
+          "lng": 14.562549,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "bay",
+          "id": "node/11993615969",
+          "distanciasM": [0, 28, 2016, 43, 7, 1731, 3231]
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Saint Peter's Pool",
+          "lat": 35.833023,
+          "lng": 14.562248,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "beach",
+          "id": "way/373216550",
+          "distanciasM": [28, 0, 1989, 16, 27, 1705, 3207]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "St. Peter's pool - Marsaxlokk",
+          "lat": 35.841902,
+          "lng": 14.543099,
+          "semelhanca": 1,
+          "sites": [],
+          "localidade": "Sliema",
+          "pais": "MT",
+          "categoria": "beach",
+          "id": "3e249868-4ca9-4817-98a6-dd06bdc35780",
+          "nomeIgual": true,
+          "distanciasM": [2016, 1989, 0, 1973, 2015, 429, 2322]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "St. Peter's Pool",
+          "lat": 35.833117,
+          "lng": 14.562116,
+          "semelhanca": 1,
+          "sites": [],
+          "localidade": "Marsaxlokk",
+          "pais": "MT",
+          "categoria": "beach",
+          "id": "aeccc944-0f78-4b1f-bb45-77a9ded1a0fc",
+          "nomeIgual": true,
+          "distanciasM": [43, 16, 1973, 0, 42, 1689, 3198]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "St Peter's Pool, Malta",
+          "lat": 35.8329,
+          "lng": 14.5625,
+          "semelhanca": 1,
+          "id": "Q108749320",
+          "nomeIgual": true,
+          "distanciasM": [7, 27, 2015, 42, 0, 1731, 3225]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "St. Peter's Pool Holiday Apartment",
+          "lat": 35.84284,
+          "lng": 14.547718,
+          "semelhanca": 0.64,
+          "sites": [],
+          "localidade": "Marsaxlokk",
+          "pais": "MT",
+          "categoria": "lodging",
+          "id": "37867040-d40e-4813-baf1-eb348e6e08a6",
+          "nomeIgual": false,
+          "distanciasM": [1731, 1705, 429, 1689, 1731, 0, 2663]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "St Peter's Fc",
+          "lat": 35.824923,
+          "lng": 14.52811,
+          "semelhanca": 0.53,
+          "sites": [],
+          "localidade": "Birżebbuġa",
+          "pais": "MT",
+          "categoria": "sport_field",
+          "id": "f3905934-4fe8-4a0e-80b4-e75c5d382928",
+          "nomeIgual": false,
+          "distanciasM": [3231, 3207, 2322, 3198, 3225, 2663, 0]
+        }
+      ],
+      "posicaoConfirmada": true,
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "openstreetmap e wikipedia:en concordam, a 7 m"
+      ]
+    },
+    {
+      "slug": "victoria-gozo",
+      "name": "Victoria (Rabat de Gozo)",
+      "localName": "Victoria",
+      "regionId": "gozo-e-comino",
+      "baseCity": "Victoria",
+      "nivel": "essencial",
+      "category": "village",
+      "porQueEntra": "Centro de Gozo.",
+      "lat": 36.043611,
+      "lng": 14.243056,
+      "posicaoFonte": "https://en.wikipedia.org/wiki/Victoria,_Malta",
+      "wikipediaTitle": "Victoria, Malta",
+      "wikipediaLang": "en",
+      "paginas": [
+        {
+          "url": "https://www.visitmalta.com/en/a/info/victoria/",
+          "tipo": "oficial"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Victoria,_Malta",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Gozo",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "openstreetmap",
+          "nome": "Victoria",
+          "lat": 36.042889,
+          "lng": 14.239847,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "city",
+          "id": "node/129953609",
+          "distanciasM": [0, 895, 299, 2382, 369]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Victoria",
+          "lat": 36.043745,
+          "lng": 14.249741,
+          "semelhanca": 1,
+          "sites": [],
+          "localidade": "Reġjun Għawdex",
+          "pais": "MT",
+          "categoria": "lodging",
+          "id": "80be7c50-28a7-41b2-a2cd-1e3d22827d74",
+          "nomeIgual": true,
+          "distanciasM": [895, 0, 601, 1514, 1015]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Victoria, Malta",
+          "lat": 36.043611,
+          "lng": 14.243056,
+          "semelhanca": 1,
+          "id": "Q752348",
+          "nomeIgual": true,
+          "distanciasM": [299, 601, 0, 2083, 541]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Victor's",
+          "lat": 36.049221,
+          "lng": 14.26516,
+          "semelhanca": 0.54,
+          "sites": [],
+          "localidade": "Xagħra",
+          "pais": "MT",
+          "categoria": "electronics_store",
+          "id": "e7c5dc01-9fce-4130-ae86-67abd647686f",
+          "nomeIgual": false,
+          "distanciasM": [2382, 1514, 2083, 0, 2528]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Museum Victoria",
+          "lat": 36.039576,
+          "lng": 14.239696,
+          "semelhanca": 0.51,
+          "sites": [
+            "https://www.sdcmuseum.org/"
+          ],
+          "localidade": "Victoria",
+          "pais": "MT",
+          "categoria": "religious_organization",
+          "id": "624d95e6-aa7f-4b1a-ba72-356307c5e399",
+          "nomeIgual": false,
+          "distanciasM": [369, 1015, 541, 2528, 0]
+        }
+      ],
+      "posicaoConfirmada": true,
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "openstreetmap e wikipedia:en concordam, a 299 m"
+      ]
+    },
+    {
+      "slug": "cittadella",
+      "name": "Cittadella de Gozo",
+      "localName": "Ċittadella",
+      "regionId": "gozo-e-comino",
+      "baseCity": "Victoria",
+      "nivel": "essencial",
+      "category": "monument",
+      "porQueEntra": "Cidadela murada no alto de Victoria.",
+      "lat": 36.046389,
+      "lng": 14.239444,
+      "posicaoFonte": "https://en.wikipedia.org/wiki/Cittadella",
+      "wikipediaTitle": "Cittadella (Gozo)",
+      "wikipediaLang": "en",
+      "paginas": [
+        {
+          "url": "https://www.visitmalta.com/en/a/info/citadel/",
+          "tipo": "oficial"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Cittadella_(Gozo)",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Gozo",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "overture:meta",
+          "nome": "Ċittadella",
+          "lat": 36.046618,
+          "lng": 14.239458,
+          "semelhanca": 1,
+          "sites": [
+            "https://en.wikipedia.org/wiki/Cittadella_(Gozo)"
+          ],
+          "localidade": "Victoria",
+          "pais": "MT",
+          "categoria": "fort",
+          "id": "ac1436a2-76cd-43b7-88f0-f1df2ede0efc",
+          "nomeIgual": true,
+          "distanciasM": [0, 25]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Cittadella (Gozo)",
+          "lat": 36.046389,
+          "lng": 14.239444,
+          "semelhanca": 1,
+          "id": "Q867647",
+          "nomeIgual": true,
+          "distanciasM": [25, 0]
+        }
+      ],
+      "posicaoConfirmada": true,
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "overture:meta e wikipedia:en concordam, a 25 m"
+      ]
+    },
+    {
+      "slug": "ggantija",
+      "name": "Templos de Ġgantija",
+      "localName": "Ġgantija",
+      "regionId": "gozo-e-comino",
+      "baseCity": "Victoria",
+      "nivel": "essencial",
+      "category": "attraction",
+      "porQueEntra": "Templos megalíticos de Gozo.",
+      "lat": 36.047222,
+      "lng": 14.269167,
+      "posicaoFonte": "https://en.wikipedia.org/wiki/%C4%A0gantija",
+      "wikipediaTitle": "Ġgantija",
+      "wikipediaLang": "en",
+      "paginas": [
+        {
+          "url": "https://www.visitmalta.com/en/a/info/ggantijatemples/",
+          "tipo": "oficial"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/%C4%A0gantija",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Gozo",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "overture:meta",
+          "nome": "Ġgantija",
+          "lat": 36.047304,
+          "lng": 14.269005,
+          "semelhanca": 1,
+          "sites": [
+            "http://www.heritagemalta.org"
+          ],
+          "localidade": null,
+          "pais": "MT",
+          "categoria": "historic_site",
+          "id": "53979635-4bad-42aa-8b82-88e594750521",
+          "nomeIgual": true,
+          "distanciasM": [0, 17, 300]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Ġgantija",
+          "lat": 36.047222,
+          "lng": 14.269167,
+          "semelhanca": 1,
+          "id": "Q216862",
+          "nomeIgual": true,
+          "distanciasM": [17, 0, 310]
+        },
+        {
+          "origem": "wikipedia:pt",
+          "nome": "Ġgantija",
+          "lat": 36.05,
+          "lng": 14.26889,
+          "semelhanca": 1,
+          "id": "Q216862",
+          "nomeIgual": true,
+          "distanciasM": [300, 310, 0]
+        }
+      ],
+      "posicaoConfirmada": true,
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "overture:meta e wikipedia:en concordam, a 17 m"
+      ]
+    },
+    {
+      "slug": "ta-pinu",
+      "name": "Basílica de Ta' Pinu",
+      "localName": "Ta' Pinu",
+      "regionId": "gozo-e-comino",
+      "baseCity": "Victoria",
+      "nivel": "recomendado",
+      "category": "church",
+      "porQueEntra": "Santuário nacional no campo.",
+      "lat": 36.061778,
+      "lng": 14.214833,
+      "posicaoFonte": "https://en.wikipedia.org/wiki/Ta'_Pinu",
+      "wikipediaTitle": "Ta' Pinu",
+      "wikipediaLang": "en",
+      "paginas": [
+        {
+          "url": "https://www.visitmalta.com/en/a/info/tapinu/",
+          "tipo": "oficial"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Ta'_Pinu",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Gozo",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "overture:meta",
+          "nome": "Basilica of Ta' Pinu",
+          "lat": 36.061777,
+          "lng": 14.214832,
+          "semelhanca": 1,
+          "sites": [
+            "http://www.tapinu.org"
+          ],
+          "localidade": "Għarb",
+          "pais": "MT",
+          "categoria": "christian_place_of_worship",
+          "id": "81a135dc-09fe-43f4-b75e-8a586421d5ba",
+          "nomeIgual": true,
+          "distanciasM": [0, 0, 669, 66, 552, 8615]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Ta' Pinu",
+          "lat": 36.061778,
+          "lng": 14.214833,
+          "semelhanca": 1,
+          "id": "Q248511",
+          "nomeIgual": true,
+          "distanciasM": [0, 0, 670, 66, 552, 8615]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Ta' Pinu Pharmacy",
+          "lat": 36.055944,
+          "lng": 14.212987,
+          "semelhanca": 0.7,
+          "sites": [
+            "https://tapinupharmacy.com/bookings"
+          ],
+          "localidade": "Kerċem",
+          "pais": "MT",
+          "categoria": "pharmacy_and_drug_store",
+          "id": "83739247-9881-470f-82fd-ea09bb21981f",
+          "nomeIgual": false,
+          "distanciasM": [669, 670, 0, 677, 456, 8469]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Our Lady of Ta' Pinu Basilica",
+          "lat": 36.06167,
+          "lng": 14.215557,
+          "semelhanca": 0.61,
+          "sites": [
+            "http://ashoreplus.com/product/hop-on-hop-off-gozo-tour/"
+          ],
+          "localidade": "Għarb",
+          "pais": "MT",
+          "categoria": "historic_site",
+          "id": "b3b2b9dc-356b-44a7-98c5-55e8a060ed89",
+          "nomeIgual": false,
+          "distanciasM": [66, 66, 677, 0, 602, 8552]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Veduta Ta' Pinu ",
+          "lat": 36.059061,
+          "lng": 14.209689,
+          "semelhanca": 0.58,
+          "sites": [
+            "http://www.vedutatapinu.com/"
+          ],
+          "localidade": "Għarb",
+          "pais": "MT",
+          "categoria": "private_lodging",
+          "id": "c7c33802-8d13-4fad-bd2c-0f3130b9f396",
+          "nomeIgual": false,
+          "distanciasM": [552, 552, 456, 602, 0, 8886]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "M.V. Ta' Pinu",
+          "lat": 36.024073,
+          "lng": 14.298538,
+          "semelhanca": 0.5,
+          "sites": [
+            "http://www.gozochannel.com/en/fleet/fleet/3/mv-ta-pinu.htm"
+          ],
+          "localidade": "Għajnsielem",
+          "pais": "MT",
+          "categoria": "corporate_or_business_office",
+          "id": "9e05dd18-efa0-4122-810b-55d035381723",
+          "nomeIgual": false,
+          "distanciasM": [8615, 8615, 8469, 8552, 8886, 0]
+        }
+      ],
+      "posicaoConfirmada": false,
+      "posicaoSituacao": "em_duvida",
+      "posicaoMotivos": [
+        "só a própria fonte da posição a apoia (wikimedia, overture:meta)"
+      ]
+    },
+    {
+      "slug": "ramla-bay",
+      "name": "Baía de Ramla",
+      "localName": "Ramla Bay",
+      "regionId": "gozo-e-comino",
+      "baseCity": "Victoria",
+      "nivel": "recomendado",
+      "category": "park",
+      "porQueEntra": "Praia de areia avermelhada.",
+      "lat": 36.062,
+      "lng": 14.283,
+      "posicaoFonte": "https://en.wikipedia.org/wiki/Ramla_Bay",
+      "wikipediaTitle": "Ramla Bay",
+      "wikipediaLang": "en",
+      "paginas": [
+        {
+          "url": "https://www.visitmalta.com/en/a/info/ramlabay/",
+          "tipo": "oficial"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Ramla_Bay",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Gozo",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "overture:meta",
+          "nome": "Ramla Bay",
+          "lat": 36.062029,
+          "lng": 14.2829,
+          "semelhanca": 1,
+          "sites": [
+            "https://de.wikipedia.org/wiki/Ramla_Bay_%28Gozo%29"
+          ],
+          "localidade": "Nadur",
+          "pais": "MT",
+          "categoria": "beach",
+          "id": "35dcd1bf-04b0-4bd4-9b45-f51506f9a274",
+          "nomeIgual": true,
+          "distanciasM": [0, 10, 10176, 90, 142]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Ramla Bay",
+          "lat": 36.062,
+          "lng": 14.283,
+          "semelhanca": 1,
+          "id": "Q909059",
+          "nomeIgual": true,
+          "distanciasM": [10, 0, 10168, 80, 139]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Ramla Bay Resort",
+          "lat": 35.987265,
+          "lng": 14.348156,
+          "semelhanca": 0.64,
+          "sites": [
+            "https://linktr.ee/ramlabayresort"
+          ],
+          "localidade": "Mellieħa",
+          "pais": "MT",
+          "categoria": "resort",
+          "id": "f46f427a-530e-45ce-8907-7cd317c6b599",
+          "nomeIgual": false,
+          "distanciasM": [10176, 10168, 0, 10094, 10059]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Ramla Bay Watersports",
+          "lat": 36.061619,
+          "lng": 14.28376,
+          "semelhanca": 0.63,
+          "sites": [],
+          "localidade": "Nadur",
+          "pais": "MT",
+          "categoria": "recreational_equipment_rental",
+          "id": "ac4c71ae-68b4-4409-8807-457ea0a9c254",
+          "nomeIgual": false,
+          "distanciasM": [90, 80, 10094, 0, 122]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Rose’s Ramla Bay",
+          "lat": 36.060751,
+          "lng": 14.282922,
+          "semelhanca": 0.54,
+          "sites": [],
+          "localidade": "Nadur",
+          "pais": "MT",
+          "categoria": "restaurant",
+          "id": "68b3f1eb-af56-4eae-b989-255b70f29a3e",
+          "nomeIgual": false,
+          "distanciasM": [142, 139, 10059, 122, 0]
+        }
+      ],
+      "posicaoConfirmada": true,
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "overture:meta e wikipedia:en concordam, a 10 m"
+      ]
+    },
+    {
+      "slug": "mar-interior-de-dwejra",
+      "name": "Mar Interior de Dwejra",
+      "localName": "Inland Sea",
+      "regionId": "gozo-e-comino",
+      "baseCity": "Victoria",
+      "nivel": "recomendado",
+      "category": "park",
+      "porQueEntra": "Lagoa ligada ao mar por um túnel na rocha.",
+      "lat": 36.0538,
+      "lng": 14.1911,
+      "posicaoFonte": "https://en.wikipedia.org/wiki/Inland_Sea,_Gozo",
+      "wikipediaTitle": "Inland Sea, Gozo",
+      "wikipediaLang": "en",
+      "paginas": [
+        {
+          "url": "https://www.visitmalta.com/en/a/info/inlandsea/",
+          "tipo": "oficial"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Inland_Sea,_Gozo",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Gozo",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "wikipedia:en",
+          "nome": "Inland Sea, Gozo",
+          "lat": 36.0538,
+          "lng": 14.1911,
+          "semelhanca": 1,
+          "id": "Q1639436",
+          "nomeIgual": true,
+          "distanciasM": [0, 27]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Inland Sea Dive Spot",
+          "lat": 36.053564,
+          "lng": 14.19102,
+          "semelhanca": 0.53,
+          "sites": [
+            "https://en.wikipedia.org/wiki/Inland_Sea,_Gozo"
+          ],
+          "localidade": "San Lawrenz",
+          "pais": "MT",
+          "categoria": "beach",
+          "id": "f0c86e3a-1282-458b-82c9-7c4c46ee514e",
+          "nomeIgual": false,
+          "distanciasM": [27, 0]
+        }
+      ],
+      "posicaoConfirmada": false,
+      "posicaoSituacao": "em_duvida",
+      "posicaoMotivos": [
+        "só a própria fonte da posição a apoia (wikimedia)"
+      ]
+    },
+    {
+      "slug": "xlendi",
+      "name": "Xlendi",
+      "localName": "Xlendi",
+      "regionId": "gozo-e-comino",
+      "baseCity": "Victoria",
+      "nivel": "se sobrar tempo",
+      "category": "village",
+      "porQueEntra": "Baía com vila para banho e comida.",
+      "lat": 36.029722,
+      "lng": 14.218889,
+      "posicaoFonte": "https://en.wikipedia.org/wiki/Xlendi",
+      "wikipediaTitle": "Xlendi",
+      "wikipediaLang": "en",
+      "paginas": [
+        {
+          "url": "https://www.visitmalta.com/en/a/info/xlendibay/",
+          "tipo": "oficial"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Xlendi",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Gozo",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "openstreetmap",
+          "nome": "Xlendi",
+          "lat": 36.031199,
+          "lng": 14.218266,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "village",
+          "id": "node/60796220",
+          "distanciasM": [0, 136, 174, 602, 297, 133]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Xlendi",
+          "lat": 36.030548,
+          "lng": 14.216992,
+          "semelhanca": 1,
+          "sites": [],
+          "localidade": "Munxar",
+          "pais": "MT",
+          "categoria": "beach",
+          "id": "be3ed520-88ec-4f5d-93b3-e9346fdc1426",
+          "nomeIgual": true,
+          "distanciasM": [136, 0, 194, 469, 278, 9]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Xlendi",
+          "lat": 36.029722,
+          "lng": 14.218889,
+          "semelhanca": 1,
+          "id": "Q670218",
+          "nomeIgual": true,
+          "distanciasM": [174, 194, 0, 560, 128, 200]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Xlendi Tower",
+          "lat": 36.027639,
+          "lng": 14.213217,
+          "semelhanca": 0.55,
+          "sites": [
+            "https://en.wikipedia.org/wiki/Xlendi_Tower"
+          ],
+          "localidade": null,
+          "pais": "MT",
+          "categoria": "historic_site",
+          "id": "9ad75b28-1e3d-4948-9bf8-fc38efc5e803",
+          "nomeIgual": false,
+          "distanciasM": [602, 469, 560, 0, 520, 473]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Xlendi Gardens",
+          "lat": 36.028574,
+          "lng": 14.218884,
+          "semelhanca": 0.53,
+          "sites": [],
+          "localidade": "Munxar",
+          "pais": "MT",
+          "categoria": "historic_site",
+          "id": "89e06a4c-48d3-4edc-b794-e764632d7e74",
+          "nomeIgual": false,
+          "distanciasM": [297, 278, 128, 520, 0, 286]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Xlendi Watersports",
+          "lat": 36.030622,
+          "lng": 14.216968,
+          "semelhanca": 0.5,
+          "sites": [
+            "http://www.gozoboathire.com/"
+          ],
+          "localidade": "Munxar",
+          "pais": "MT",
+          "categoria": "recreational_equipment_rental",
+          "id": "369b1940-f6a5-423e-9b76-a79a26cefd5c",
+          "nomeIgual": false,
+          "distanciasM": [133, 9, 200, 473, 286, 0]
+        }
+      ],
+      "posicaoConfirmada": true,
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "openstreetmap e overture:meta concordam, a 136 m"
+      ]
+    },
+    {
+      "slug": "salinas-de-xwejni",
+      "name": "Salinas de Xwejni",
+      "localName": "Xwejni Salt Pans",
+      "regionId": "gozo-e-comino",
+      "baseCity": "Victoria",
+      "nivel": "se sobrar tempo",
+      "category": "attraction",
+      "porQueEntra": "Salinas escavadas na rocha.",
+      "wikipediaTitle": "Xwejni Bay",
+      "wikipediaLang": "en",
+      "paginas": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Xwejni_Bay",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Gozo",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "openstreetmap",
+          "nome": "Xwejni Salt Pans",
+          "lat": 36.079264,
+          "lng": 14.241975,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "salt_pond",
+          "id": "relation/13010742",
+          "caixa": [36.07655, 14.23001, 36.08197, 14.25394],
+          "distanciasM": [0, 542, 370]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Xwejni Bay",
+          "lat": 36.079,
+          "lng": 14.248,
+          "semelhanca": 1,
+          "id": "Q3571076",
+          "nomeIgual": true,
+          "distanciasM": [542, 0, 194]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Salt Pans",
+          "lat": 36.079742,
+          "lng": 14.246048,
+          "semelhanca": 0.64,
+          "sites": [
+            "https://www.visitgozo.com/wp-content/uploads/2016/07/saltpans-walk.pdf"
+          ],
+          "localidade": "Iz-Zebbug",
+          "pais": "MT",
+          "categoria": "historic_site",
+          "id": "950c6d91-98b2-4dd7-8937-b26a16832b41",
+          "nomeIgual": false,
+          "distanciasM": [370, 194, 0]
+        }
+      ],
+      "posicaoConfirmada": false,
+      "posicaoSituacao": "em_duvida",
+      "posicaoMotivos": [
+        "wikipedia:en põe \"Xwejni Bay\" longe, a 542 m"
+      ],
+      "lat": 36.079264,
+      "lng": 14.241975,
+      "posicaoFonte": "https://www.openstreetmap.org/#map=18/36.079264/14.241975"
+    },
+    {
+      "slug": "blue-lagoon-comino",
+      "name": "Blue Lagoon (Comino)",
+      "localName": "Blue Lagoon",
+      "regionId": "gozo-e-comino",
+      "baseCity": "Victoria",
+      "nivel": "essencial",
+      "category": "park",
+      "porQueEntra": "Águas claras de Comino.",
+      "lat": 36.013981,
+      "lng": 14.32283,
+      "paginas": [
+        {
+          "url": "https://www.visitmalta.com/en/a/info/bluelagoon/",
+          "tipo": "oficial"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Comino",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "overture:meta",
+          "nome": "Blue Lagoon",
+          "lat": 36.023758,
+          "lng": 14.298113,
+          "semelhanca": 1,
+          "sites": [],
+          "localidade": "Għajnsielem",
+          "pais": "MT",
+          "categoria": "beach",
+          "id": "31830dd6-ed51-4dbe-bb5f-9be3cb681c04",
+          "nomeIgual": true,
+          "distanciasM": [0, 2475, 8213, 18253, 17805, 6596, 4905, 9212, 328, 328, 2590, 13336, 20746, 9452, 2585, 2596, 14, 4906, 8613, 12701, 11937, 22525, 24092, 2590, 2485]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Blue Lagoon",
+          "lat": 36.013981,
+          "lng": 14.32283,
+          "semelhanca": 1,
+          "sites": [],
+          "localidade": "Għajnsielem",
+          "pais": "MT",
+          "categoria": "hotel",
+          "id": "eaf3a93b-c372-44b5-841b-6b8a4881dc43",
+          "nomeIgual": true,
+          "distanciasM": [2475, 0, 6095, 15890, 15433, 4177, 2984, 7056, 2802, 2802, 133, 10946, 18292, 7318, 149, 139, 2488, 2969, 6416, 10304, 9642, 20081, 21667, 135, 2963]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Blue Lagoon, Malta",
+          "lat": 35.965246,
+          "lng": 14.353835,
+          "semelhanca": 0.84,
+          "sites": [],
+          "localidade": "Mellieħa",
+          "pais": "MT",
+          "categoria": "beach",
+          "id": "98d7cad6-29fd-487f-9599-b1d823f897d6",
+          "nomeIgual": false,
+          "distanciasM": [8213, 6095, 0, 10274, 9865, 2682, 3320, 1010, 8521, 8521, 6044, 5624, 13272, 1239, 6071, 6042, 8228, 3315, 597, 5076, 3902, 14921, 16319, 6048, 8972]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Blue Lagoon Malta",
+          "lat": 35.913509,
+          "lng": 14.448388,
+          "semelhanca": 0.84,
+          "sites": [
+            "http://www.malta-guide.net/travel/blue-lagoon-beach-comino-island/"
+          ],
+          "localidade": "Naxxar",
+          "pais": "MT",
+          "categoria": "beach",
+          "id": "44d72bab-affa-4018-9625-3d8c62010420",
+          "nomeIgual": false,
+          "distanciasM": [18253, 15890, 10274, 0, 502, 11723, 13511, 9279, 18576, 18576, 15804, 4965, 3954, 9108, 15821, 15799, 18268, 13499, 9768, 5614, 6379, 5052, 6137, 15806, 18398]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Blue Lagoon Malta",
+          "lat": 35.917719,
+          "lng": 14.446368,
+          "semelhanca": 0.84,
+          "sites": [
+            "http://www.malta-guide.net/travel/blue-lagoon-beach-comino-island/"
+          ],
+          "localidade": "Naxxar",
+          "pais": "MT",
+          "categoria": "beach",
+          "id": "2c61f47e-ee33-4170-a68b-3e00e78cb69c",
+          "nomeIgual": false,
+          "distanciasM": [17805, 15433, 9865, 502, 0, 11262, 13083, 8876, 18129, 18129, 15345, 4495, 4054, 8713, 15362, 15341, 17820, 13070, 9350, 5143, 5964, 5300, 6488, 15347, 17923]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Blue Lagoon Express",
+          "lat": 35.989161,
+          "lng": 14.357679,
+          "semelhanca": 0.65,
+          "sites": [],
+          "localidade": "Mellieħa",
+          "pais": "MT",
+          "categoria": "travel_service",
+          "id": "c8fe194b-f355-44ec-ae78-3325631af803",
+          "nomeIgual": false,
+          "distanciasM": [6596, 4177, 2682, 11723, 11262, 0, 2539, 3376, 6924, 6924, 4085, 6771, 14159, 3666, 4101, 4080, 6610, 2505, 2702, 6128, 5559, 15931, 17498, 4087, 6758]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Blue Lagoon Comino",
+          "lat": 35.987696,
+          "lng": 14.329518,
+          "semelhanca": 0.65,
+          "sites": [],
+          "localidade": "Mellieħa",
+          "pais": "MT",
+          "categoria": "hotel",
+          "id": "06d9769d-d5ed-45ab-8220-f20b44fc4fdb",
+          "nomeIgual": false,
+          "distanciasM": [4905, 2984, 3320, 13511, 13083, 2539, 0, 4326, 5208, 5208, 2970, 8698, 16291, 4557, 3002, 2969, 4919, 39, 3760, 8092, 7139, 18005, 19481, 2975, 5946]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Blue Lagoon, Comino",
+          "lat": 35.959003,
+          "lng": 14.361982,
+          "semelhanca": 0.65,
+          "sites": [],
+          "localidade": "Mellieħa",
+          "pais": "MT",
+          "categoria": "beach",
+          "id": "dc9e5a83-d2a3-4abe-abc1-d39065f5390c",
+          "nomeIgual": false,
+          "distanciasM": [9212, 7056, 1010, 9279, 8876, 3376, 4326, 0, 9522, 9522, 6999, 4707, 12342, 290, 7024, 6996, 9226, 4320, 678, 4195, 2922, 13967, 15341, 7003, 9897]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Blue Lagoon Ferry",
+          "lat": 36.025301,
+          "lng": 14.294999,
+          "semelhanca": 0.63,
+          "sites": [
+            "https://www.bluelagoonferry.com/"
+          ],
+          "localidade": "Għajnsielem",
+          "pais": "MT",
+          "categoria": "travel_and_transportation",
+          "id": "7268f536-4059-4359-866f-623e184d7753",
+          "nomeIgual": false,
+          "distanciasM": [328, 2802, 8521, 18576, 18129, 6924, 5208, 9522, 0, 0, 2916, 13661, 21074, 9760, 2911, 2922, 314, 5210, 8927, 13026, 12256, 22853, 24419, 2916, 2569]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Blue lagoon charter",
+          "lat": 36.025301,
+          "lng": 14.294999,
+          "semelhanca": 0.61,
+          "sites": [
+            "http://www.barbarossaexcursions.com/"
+          ],
+          "localidade": "Għajnsielem",
+          "pais": "MT",
+          "categoria": "travel_service",
+          "id": "222f0c05-ada8-49a8-a487-dd26a7d5510e",
+          "nomeIgual": false,
+          "distanciasM": [328, 2802, 8521, 18576, 18129, 6924, 5208, 9522, 0, 0, 2916, 13661, 21074, 9760, 2911, 2922, 314, 5210, 8927, 13026, 12256, 22853, 24419, 2916, 2569]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Blue Lagoon Pier",
+          "lat": 36.014071,
+          "lng": 14.324301,
+          "semelhanca": 0.58,
+          "sites": [
+            "http://www.visitmalta.com/en/info/bluelagoon"
+          ],
+          "localidade": "Għajnsielem",
+          "pais": "MT",
+          "categoria": "pier",
+          "id": "c54e23d3-5527-4319-b186-32662247b500",
+          "nomeIgual": false,
+          "distanciasM": [2590, 133, 6044, 15804, 15345, 4085, 2970, 6999, 2916, 2916, 0, 10856, 18189, 7263, 35, 7, 2604, 2954, 6355, 10213, 9566, 19979, 21570, 6, 2980]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Blue Lagoon, Comino, Malta",
+          "lat": 35.947199,
+          "lng": 14.412206,
+          "semelhanca": 0.58,
+          "sites": [],
+          "localidade": "San Pawl il-Baħar",
+          "pais": "MT",
+          "categoria": "beach",
+          "id": "3294b521-e4b1-4735-863a-d2d461b55ddf",
+          "nomeIgual": false,
+          "distanciasM": [13336, 10946, 5624, 4965, 4495, 6771, 8698, 4707, 13661, 13661, 10856, 0, 7648, 4616, 10872, 10852, 13350, 8682, 5060, 650, 1923, 9318, 10788, 10858, 13434]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Blue Lagoon, Comino, Malta",
+          "lat": 35.921717,
+          "lng": 14.491112,
+          "semelhanca": 0.58,
+          "sites": [],
+          "localidade": "San Ġiljan",
+          "pais": "MT",
+          "categoria": "beach",
+          "id": "467e0c62-1767-418c-ab4d-d37bf452e585",
+          "nomeIgual": false,
+          "distanciasM": [20746, 18292, 13272, 3954, 4054, 14159, 16291, 12342, 21074, 21074, 18189, 7648, 0, 12230, 18200, 18183, 20760, 16272, 12707, 8218, 9454, 1858, 3673, 18190, 20478]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Blue Lagoon Real Estate",
+          "lat": 35.956398,
+          "lng": 14.362201,
+          "semelhanca": 0.57,
+          "sites": [],
+          "localidade": "Mellieħa",
+          "pais": "MT",
+          "categoria": "real_estate_service",
+          "id": "d8268186-48b8-402b-95d9-c698b91db1ac",
+          "nomeIgual": false,
+          "distanciasM": [9452, 7318, 1239, 9108, 8713, 3666, 4557, 290, 9760, 9760, 7263, 4616, 12230, 0, 7289, 7260, 9466, 4553, 966, 4129, 2783, 13836, 15188, 7267, 10170]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Blue Lagoon Lockers",
+          "lat": 36.014376,
+          "lng": 14.324409,
+          "semelhanca": 0.55,
+          "sites": [
+            "https://bluelagoonlockers.com/"
+          ],
+          "localidade": "Għajnsielem",
+          "pais": "MT",
+          "categoria": "storage_facility",
+          "id": "d344b826-35a1-468c-bd9e-64c136f0fbe5",
+          "nomeIgual": false,
+          "distanciasM": [2585, 149, 6071, 15821, 15362, 4101, 3002, 7024, 2911, 2911, 35, 10872, 18200, 7289, 0, 34, 2598, 2985, 6380, 10229, 9586, 19991, 21583, 30, 2949]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Visit Blue Lagoon Malta",
+          "lat": 36.014074,
+          "lng": 14.324375,
+          "semelhanca": 0.55,
+          "sites": [
+            "http://visitbluelagoonmalta.com/"
+          ],
+          "localidade": "Għajnsielem",
+          "pais": "MT",
+          "categoria": "travel_service",
+          "id": "ea9f7bec-a15c-4b18-94d4-35891e38ff20",
+          "nomeIgual": false,
+          "distanciasM": [2596, 139, 6042, 15799, 15341, 4080, 2969, 6996, 2922, 2922, 7, 10852, 18183, 7260, 34, 0, 2609, 2953, 6352, 10209, 9562, 19974, 21565, 7, 2981]
+        },
+        {
+          "origem": "overture:microsoft",
+          "nome": "Visit Blue Lagoon Malta",
+          "lat": 36.023844,
+          "lng": 14.297995,
+          "semelhanca": 0.55,
+          "sites": [
+            "https://www.visitbluelagoonmalta.com/"
+          ],
+          "localidade": "Għajnsielem",
+          "pais": "MT",
+          "categoria": "travel_service",
+          "id": "7edd30ad-ec75-43e9-bbcd-3a3a387a1c81",
+          "nomeIgual": false,
+          "distanciasM": [14, 2488, 8228, 18268, 17820, 6610, 4919, 9226, 314, 314, 2604, 13350, 20760, 9466, 2598, 2609, 0, 4920, 8628, 12715, 11952, 22539, 24106, 2603, 2485]
+        },
+        {
+          "origem": "overture:microsoft",
+          "nome": "Visit Blue Lagoon Malta",
+          "lat": 35.987894,
+          "lng": 14.329879,
+          "semelhanca": 0.55,
+          "sites": [
+            "https://www.visitbluelagoonmalta.com/"
+          ],
+          "localidade": "Il-Mellieħa",
+          "pais": "MT",
+          "categoria": "travel_service",
+          "id": "700f3257-f305-4f59-adc0-686c54068c02",
+          "nomeIgual": false,
+          "distanciasM": [4906, 2969, 3315, 13499, 13070, 2505, 39, 4320, 5210, 5210, 2954, 8682, 16272, 4553, 2985, 2953, 4920, 0, 3751, 8075, 7128, 17988, 19465, 2958, 5931]
+        },
+        {
+          "origem": "overture:microsoft",
+          "nome": "Visit Blue Lagoon Malta",
+          "lat": 35.96497,
+          "lng": 14.360457,
+          "semelhanca": 0.55,
+          "sites": [
+            "https://www.visitbluelagoonmalta.com/"
+          ],
+          "localidade": "Il-Mellieħa",
+          "pais": "MT",
+          "categoria": "travel_service",
+          "id": "98083a11-26d0-453d-a755-9d69497b2752",
+          "nomeIgual": false,
+          "distanciasM": [8613, 6416, 597, 9768, 9350, 2702, 3760, 678, 8927, 8927, 6355, 5060, 12707, 966, 6380, 6352, 8628, 3751, 0, 4500, 3389, 14369, 15787, 6359, 9237]
+        },
+        {
+          "origem": "overture:microsoft",
+          "nome": "Visit Blue Lagoon Malta",
+          "lat": 35.951782,
+          "lng": 14.407722,
+          "semelhanca": 0.55,
+          "sites": [
+            "https://www.visitbluelagoonmalta.com/"
+          ],
+          "localidade": "San Pawl il-Baħar",
+          "pais": "MT",
+          "categoria": "travel_service",
+          "id": "367ccc97-9713-45c2-85aa-c4585d74eba0",
+          "nomeIgual": false,
+          "distanciasM": [12701, 10304, 5076, 5614, 5143, 6128, 8092, 4195, 13026, 13026, 10213, 650, 8218, 4129, 10229, 10209, 12715, 8075, 4500, 0, 1610, 9914, 11408, 10215, 12784]
+        },
+        {
+          "origem": "overture:microsoft",
+          "nome": "Visit Blue Lagoon Malta",
+          "lat": 35.946983,
+          "lng": 14.39085,
+          "semelhanca": 0.55,
+          "sites": [
+            "https://www.visitbluelagoonmalta.com/"
+          ],
+          "localidade": "San Pawl il-Baħar",
+          "pais": "MT",
+          "categoria": "travel_service",
+          "id": "3b9b3672-495d-4018-8a38-2d3d1821abe7",
+          "nomeIgual": false,
+          "distanciasM": [11937, 9642, 3902, 6379, 5964, 5559, 7139, 2922, 12256, 12256, 9566, 1923, 9454, 2783, 9586, 9562, 11952, 7128, 3389, 1610, 0, 11053, 12420, 9569, 12317]
+        },
+        {
+          "origem": "overture:microsoft",
+          "nome": "Visit Blue Lagoon Malta",
+          "lat": 35.908781,
+          "lng": 14.504176,
+          "semelhanca": 0.55,
+          "sites": [
+            "https://www.visitbluelagoonmalta.com/"
+          ],
+          "localidade": "Sliema",
+          "pais": "MT",
+          "categoria": "cafe",
+          "id": "987726d3-2a80-4473-ab94-5846ae53f5f9",
+          "nomeIgual": false,
+          "distanciasM": [22525, 20081, 14921, 5052, 5300, 15931, 18005, 13967, 22853, 22853, 19979, 9318, 1858, 13836, 19991, 19974, 22539, 17988, 14369, 9914, 11053, 0, 1860, 19980, 22307]
+        },
+        {
+          "origem": "overture:microsoft",
+          "nome": "Visit Blue Lagoon Malta",
+          "lat": 35.893223,
+          "lng": 14.51175,
+          "semelhanca": 0.55,
+          "sites": [
+            "https://www.visitbluelagoonmalta.com/"
+          ],
+          "localidade": "Il-Belt Valletta",
+          "pais": "MT",
+          "categoria": "travel_service",
+          "id": "d8658b1d-9a41-480f-b5ae-915ac8f88be1",
+          "nomeIgual": false,
+          "distanciasM": [24092, 21667, 16319, 6137, 6488, 17498, 19481, 15341, 24419, 24419, 21570, 10788, 3673, 15188, 21583, 21565, 24106, 19465, 15787, 11408, 12420, 1860, 0, 21571, 23972]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Blue Lagoon Cocktail Bar",
+          "lat": 36.014118,
+          "lng": 14.324325,
+          "semelhanca": 0.53,
+          "sites": [
+            "http://www.visitmalta.com/en/info/bluelagoon"
+          ],
+          "localidade": "Għajnsielem",
+          "pais": "MT",
+          "categoria": "beach",
+          "id": "e6f71ff3-1006-4bc9-a86f-35f5d064f035",
+          "nomeIgual": false,
+          "distanciasM": [2590, 135, 6048, 15806, 15347, 4087, 2975, 7003, 2916, 2916, 6, 10858, 18190, 7267, 30, 7, 2603, 2958, 6359, 10215, 9569, 19980, 21571, 0, 2975]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Blue Lagoon View B&B",
+          "lat": 36.040182,
+          "lng": 14.316858,
+          "semelhanca": 0.51,
+          "sites": [
+            "http://Bluelagoonview.com/"
+          ],
+          "localidade": "Qala",
+          "pais": "MT",
+          "categoria": "hotel",
+          "id": "8284a10b-f78d-4a4d-903e-316f2c8deb1e",
+          "nomeIgual": false,
+          "distanciasM": [2485, 2963, 8972, 18398, 17923, 6758, 5946, 9897, 2569, 2569, 2980, 13434, 20478, 10170, 2949, 2981, 2485, 5931, 9237, 12784, 12317, 22307, 23972, 2975, 0]
+        }
+      ],
+      "posicaoConfirmada": false,
+      "posicaoSituacao": "em_duvida",
+      "posicaoMotivos": [
+        "overture:meta põe \"Blue Lagoon\" longe, a 2,5 km"
+      ],
+      "posicaoFonte": "https://overturemaps.org"
+    }
+  ],
+  "creditoDoOpenStreetMap": "© colaboradores do OpenStreetMap, ODbL 1.0 (https://www.openstreetmap.org/copyright)"
+}
