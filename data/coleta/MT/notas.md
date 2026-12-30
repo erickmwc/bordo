@@ -20,7 +20,7 @@ Feita pela mesma conversa que coletou, então não é uma segunda opinião indep
 
 ## O que falta
 
-- Restaurantes, fotos, joias, obras culturais, calendário mensal, história e transporte.
+- Restaurantes, 3 fotos (Blue Lagoon: só vieram fotos da Islândia; Salinas de Xwejni: nenhuma mostra as salinas; MUŻA: só do museu antigo), joias, obras culturais, calendário mensal, história e transporte.
 - Notas, tempo de visita, melhores meses e esforço são estimativa de curadoria, sem fonte.
 
 ## Mudança em programa
