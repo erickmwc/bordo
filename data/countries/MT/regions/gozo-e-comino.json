@@ -740,7 +740,7 @@
       "commonsSearchQuery": "Blue Lagoon Malta",
       "gem": null,
       "summary": "Água azul muito clara entre Comino e a ilhota de Cominotto. O lugar mais disputado do verão.",
-      "practicalTips": "No verão, evite o meio do dia: entre 10h e 16h fica lotado.",
+      "practicalTips": "Só se chega de barco. Antes de ir, reserve pela internet um horário gratuito (8h às 13h, 13h30 às 17h30 ou 18h às 22h) e leve o código QR. No verão, entre 10h e 16h fica lotado.",
       "scores": {
         "historyAndCulture": 1,
         "museums": 0,
@@ -787,7 +787,7 @@
         "budgetTier": "medium",
         "physicalEffort": 3,
         "needsCar": false,
-        "publicTransportAccess": "bus",
+        "publicTransportAccess": "none",
         "wheelchairFriendly": false
       },
       "logistics": {
@@ -799,14 +799,15 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "required",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
       },
       "sources": [
         "https://www.visitmalta.com/en/a/info/bluelagoon/",
-        "https://en.wikivoyage.org/wiki/Comino"
+        "https://en.wikivoyage.org/wiki/Comino",
+        "https://mta.com.mt/news/new-visitor-booking-system-cominos-blue-lagoon/"
       ],
       "checkedAt": "2026-12-30",
       "verification": "com_fonte"

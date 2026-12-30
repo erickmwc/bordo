@@ -27,3 +27,7 @@ Feita pela mesma conversa que coletou, então não é uma segunda opinião indep
 
 `scripts/coleta/baixar.mjs` agora se identifica à Wikimedia com o contato do repositório, como ela exige (antes vinha erro 429).
 `scripts/coleta/numeros.mjs` passou a ler horário escrito como "0900hrs", com teste.
+
+## Correção de 30/12/2026
+
+- Blue Lagoon: sem ônibus e com reserva obrigatória (MTA). St Peter's Pool: sem transporte público; a pé ou de barco (Wikivoyage e um blog). Marsaxlokk: de manhã, com a feira de domingo (Guide Me Malta). Dingli: fim da tarde, como a dica já dizia.

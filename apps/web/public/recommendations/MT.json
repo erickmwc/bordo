@@ -2,7 +2,7 @@
   "schemaVersion": "bordo-country-master-v2",
   "countryCode": "MT",
   "countryName": "Malta",
-  "generatedAt": "2026-12-30T14:07:13.211Z",
+  "generatedAt": "2026-12-30T14:21:36.633Z",
   "attributions": {
     "wikidata": "Wikidata (CC0 1.0)",
     "wikipedia": "Wikipedia (CC BY-SA 4.0)",
@@ -1234,7 +1234,7 @@
       "fameTier": "world_famous",
       "summary": "Vila de pescadores no sul, conhecida pelos barcos coloridos com um olho pintado na proa.",
       "summaryLang": "pt",
-      "practicalTips": "",
+      "practicalTips": "No domingo há a feira de peixe à beira d'água, das 6h ou 7h até perto do meio-dia: vá cedo, a vila enche.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Marsaxlokk",
       "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Marsaxlokk_Boats_-_Vivid_-_panoramio.jpg/960px-Marsaxlokk_Boats_-_Vivid_-_panoramio.jpg",
       "photoAuthor": "Adrian Farwell",
@@ -1290,7 +1290,7 @@
         "durationMinutes": 150,
         "tripBlock": "half_day",
         "bestTimeOfDay": [
-          "afternoon"
+          "morning"
         ],
         "crowdingLevel": "high",
         "estimatedCost": null,
@@ -2104,7 +2104,8 @@
         "durationMinutes": 60,
         "tripBlock": "short",
         "bestTimeOfDay": [
-          "morning"
+          "afternoon",
+          "sunset"
         ],
         "crowdingLevel": "medium",
         "estimatedCost": null,
@@ -2322,7 +2323,7 @@
       "fameTier": "world_famous",
       "summary": "Água azul muito clara entre Comino e a ilhota de Cominotto. O lugar mais disputado do verão.",
       "summaryLang": "pt",
-      "practicalTips": "No verão, evite o meio do dia: entre 10h e 16h fica lotado.",
+      "practicalTips": "Só se chega de barco. Antes de ir, reserve pela internet um horário gratuito (8h às 13h, 13h30 às 17h30 ou 18h às 22h) e leve o código QR. No verão, entre 10h e 16h fica lotado.",
       "wikipediaUrl": null,
       "photoUrl": null,
       "photoAuthor": null,
@@ -2372,7 +2373,7 @@
         "budgetTier": "medium",
         "physicalEffort": 3,
         "needsCar": false,
-        "publicTransportAccess": "bus",
+        "publicTransportAccess": "none",
         "wheelchairFriendly": false
       },
       "logistics": {
@@ -2384,7 +2385,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "required",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -3940,7 +3941,7 @@
       "fameTier": "city_highlight",
       "summary": "Enseada de pedra com água transparente, procurada para snorkel, na península de Delimara.",
       "summaryLang": "pt",
-      "practicalTips": "Há placas avisando de pedras que caem dos paredões: não fique encostado neles.",
+      "practicalTips": "De Marsaxlokk, vai-se a pé (uns 40 minutos, pelo morro) ou de barquinho, que sai do porto. Há placas avisando de pedras que caem dos paredões: não fique encostado neles.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Peter%27s_Pool,_Malta",
       "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Piscina_de_San_Pedro%2C_Marsaxlokk%2C_isla_de_Malta%2C_Malta%2C_2021-08-21%2C_DD_36-46_PAN.jpg/960px-Piscina_de_San_Pedro%2C_Marsaxlokk%2C_isla_de_Malta%2C_Malta%2C_2021-08-21%2C_DD_36-46_PAN.jpg",
       "photoAuthor": "Diego Delso",
@@ -3990,7 +3991,7 @@
         "budgetTier": "medium",
         "physicalEffort": 5,
         "needsCar": false,
-        "publicTransportAccess": "bus",
+        "publicTransportAccess": "none",
         "wheelchairFriendly": false
       },
       "logistics": {
