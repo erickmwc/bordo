@@ -19,9 +19,11 @@ jobs:
     name: Rodar o pedido
     if: github.repository == 'erickmwc/bordo'
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 180
     env:
       TZ: America/Recife
+      # País grande tem centenas de milhares de registros na memória
+      NODE_OPTIONS: --max-old-space-size=10240
     steps:
       - uses: actions/checkout@v4
         with:

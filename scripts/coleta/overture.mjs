@@ -112,13 +112,17 @@ export async function lerPedaco({ chave, tamanho }, inicio, fim = tamanho) {
   return bytes.buffer.slice(bytes.byteOffset, bytes.byteOffset + bytes.byteLength);
 }
 
+/** O índice de cada arquivo serve para todas as áreas do mesmo pedido */
+const indices = new Map();
+
 /** Lê as `colunas` dos blocos que tocam a área e passa cada bloco de linhas por `tratar`. */
 export async function lerArquivo(arquivo, area, colunas, tratar) {
   const file = {
     byteLength: arquivo.tamanho,
     slice: (inicio, fim) => lerPedaco(arquivo, inicio, fim),
   };
-  const metadata = await parquetMetadataAsync(file);
+  if (!indices.has(arquivo.chave)) indices.set(arquivo.chave, parquetMetadataAsync(file));
+  const metadata = await indices.get(arquivo.chave);
   const achados = [];
   let rowStart = 0;
   for (const bloco of metadata.row_groups) {

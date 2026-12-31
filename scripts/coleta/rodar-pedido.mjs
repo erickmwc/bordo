@@ -4,19 +4,22 @@
  * O GitHub chama este arquivo (`.github/workflows/coleta.yml`); no computador: `pnpm coleta:pedido`.
  *
  *   { "pais": "SM", "etapa": "lista" }
+ *   { "pais": "AR", "etapa": "lista", "regiao": "mendoza-e-cuyo" }   (país grande: uma região por vez)
  *   { "pais": "SM", "etapa": "posicoes", "regiao": "" }
  *   { "pais": "SM", "etapa": "conferir" }
  *
  * Grava `data/coleta/<CC>/relatorio-programa.md` e, quando há lista, `lista-resumida.txt`.
  * O texto das páginas baixadas fica em `cache/`, fora do git: o repositório é público.
  */
-import { spawnSync } from 'node:child_process';
+import { spawn } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 import { ErroDeUso, ROOT, executar, lerJson } from './comum.mjs';
 
 export const ETAPAS = ['lista', 'posicoes', 'conferir'];
 const LINHAS_POR_PASSO = 300;
+/** Cidade grande tem milhares de lugares: a lista para a IA ler fica com os mais citados */
+const LUGARES_POR_REGIAO = 300;
 
 export function validarPedido(pedido) {
   const { pais, etapa, regiao = '' } = pedido ?? {};
@@ -38,7 +41,7 @@ export function passosDaEtapa({ pais, etapa, regiao }, existe) {
   if (etapa === 'lista') {
     return [
       ...(existe('regioes.json') ? [['cercar', pais]] : []),
-      ['descobrir', pais],
+      ['descobrir', pais, ...soRegiao],
       ...(existe('candidatos.json') ? [] : [['marcar-posicoes', pais]]),
     ];
   }
@@ -64,15 +67,64 @@ export function passosDaEtapa({ pais, etapa, regiao }, existe) {
 }
 
 /** Uma linha por lugar, do mais importante para o menos: é o que a IA lê no lugar do JSON grande. */
-export function resumirLista(lugares) {
+export function resumirLista(lugares, porRegiao = LUGARES_POR_REGIAO) {
+  const contados = new Map();
+  let fora = 0;
   const linhas = [...lugares]
     .sort((a, b) => (b.importancia?.nota ?? 0) - (a.importancia?.nota ?? 0))
+    .filter((l) => {
+      const n = (contados.get(l.regionId) ?? 0) + 1;
+      contados.set(l.regionId, n);
+      if (n > porRegiao) fora += 1;
+      return n <= porRegiao;
+    })
     .map((l) =>
-      [l.importancia?.nota ?? '', l.tipo ?? l.category ?? '', l.name, l.posicaoSituacao ?? '', l.slug]
+      [
+        l.importancia?.nota ?? '',
+        l.tipo ?? l.category ?? '',
+        l.name,
+        l.regionId ?? '',
+        l.posicaoSituacao ?? '',
+        l.slug,
+      ]
         .join(' | ')
         .replace(/[\r\n]+/g, ' '),
     );
-  return ['importancia | tipo | nome | posicao | slug', ...linhas, ''].join('\n');
+  const resto = fora > 0 ? [`(mais ${fora} lugares menos citados em descobertos.json)`] : [];
+  return ['importancia | tipo | nome | regiao | posicao | slug', ...linhas, ...resto, ''].join('\n');
+}
+
+/** Roda um programa mostrando cada linha na hora: sem isso, um passo demorado parece travado. */
+export function rodar(programa, argumentos, escrever = (texto) => process.stdout.write(texto)) {
+  return new Promise((resolve) => {
+    const filho = spawn(
+      process.execPath,
+      [path.join(ROOT, 'scripts/coleta', `${programa}.mjs`), ...argumentos],
+      { cwd: ROOT },
+    );
+    let saida = '';
+    const inicio = Date.now();
+    // A cada minuto sem novidade, diz que continua rodando
+    let ultima = Date.now();
+    const aviso = setInterval(() => {
+      if (Date.now() - ultima < 60_000) return;
+      ultima = Date.now();
+      const minutos = Math.round((Date.now() - inicio) / 60_000);
+      escrever(`... ${programa} ainda rodando (${minutos} min)\n`);
+    }, 15_000);
+    for (const fluxo of [filho.stdout, filho.stderr]) {
+      fluxo.setEncoding('utf8');
+      fluxo.on('data', (texto) => {
+        saida += texto;
+        ultima = Date.now();
+        escrever(texto);
+      });
+    }
+    filho.on('close', (status) => {
+      clearInterval(aviso);
+      resolve({ status, saida: saida.trimEnd() });
+    });
+  });
 }
 
 async function main() {
@@ -86,31 +138,30 @@ async function main() {
   const passos = passosDaEtapa(pedido, existe);
   for (const [programa, ...argumentos] of passos) {
     console.log(`\n=== ${programa} ${argumentos.join(' ')}`);
-    const fim = spawnSync(
-      process.execPath,
-      [path.join(ROOT, 'scripts/coleta', `${programa}.mjs`), ...argumentos],
-      { cwd: ROOT, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 },
-    );
-    const saida = `${fim.stdout ?? ''}${fim.stderr ?? ''}`.trimEnd();
-    console.log(saida);
+    const fim = await rodar(programa, argumentos);
     if (fim.status === 0) certos += 1;
     relatorio.push(
       `## ${programa}: ${fim.status === 0 ? 'ok' : 'terminou com avisos ou erro'}`,
       '',
       '```',
-      ...saida.split('\n').slice(-LINHAS_POR_PASSO),
+      ...fim.saida.split('\n').slice(-LINHAS_POR_PASSO),
       '```',
       '',
     );
   }
   fs.writeFileSync(path.join(pasta, 'relatorio-programa.md'), relatorio.join('\n'));
 
-  const lista = ['candidatos.json', 'descobertos.json'].find(existe);
-  if (lista) {
-    fs.writeFileSync(
-      path.join(pasta, 'lista-resumida.txt'),
-      resumirLista(lerJson(path.join(pasta, lista)).lugares ?? []),
-    );
+  // A etapa "lista" mostra o que foi descoberto, mesmo que já haja escolhidos
+  const nomes =
+    pedido.etapa === 'lista'
+      ? ['descobertos.json', 'candidatos.json']
+      : ['candidatos.json', 'descobertos.json'];
+  const lugares = nomes
+    .filter(existe)
+    .map((nome) => lerJson(path.join(pasta, nome)).lugares ?? [])
+    .find((lista) => lista.length > 0);
+  if (lugares) {
+    fs.writeFileSync(path.join(pasta, 'lista-resumida.txt'), resumirLista(lugares));
   }
   return certos > 0 ? 0 : 1;
 }

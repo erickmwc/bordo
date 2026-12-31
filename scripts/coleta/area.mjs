@@ -67,7 +67,7 @@ export function contornoDoPais(codigo) {
     .map((anel) => anel.flatMap(arco));
 }
 
-function retanguloDoPais(codigo) {
+export function retanguloDoPais(codigo) {
   const pontos = contornoDoPais(codigo).flat();
   if (pontos.length === 0) return null;
   const area = { south: 90, west: 180, north: -90, east: -180 };
@@ -114,7 +114,7 @@ export function distanciaDoContornoM({ lat, lng }, aneis) {
 export const FOLGA_DO_CONTORNO_M = 3000;
 
 /** `area` em candidatos.json vale mais; sem ela, o retângulo do país. */
-export function areaDoGuia(pais, informada) {
+export function areaDoGuia(pais, informada, { qualquerTamanho = false } = {}) {
   const exemplo = '"area": { "south": 41.8, "west": 18.4, "north": 43.6, "east": 20.4 }';
   if (informada) {
     const { south, west, north, east } = informada;
@@ -127,9 +127,11 @@ export function areaDoGuia(pais, informada) {
   if (!area) {
     throw new ErroDeUso(`Não sei a área de "${pais}". Acrescente em candidatos.json: ${exemplo}`);
   }
-  if (area.east - area.west > AREA_GRANDE_GRAUS || area.north - area.south > AREA_GRANDE_GRAUS) {
+  const grande =
+    area.east - area.west > AREA_GRANDE_GRAUS || area.north - area.south > AREA_GRANDE_GRAUS;
+  if (grande && !qualquerTamanho) {
     throw new ErroDeUso(
-      `"${pais}" cobre uma área grande demais. Limite-a em candidatos.json: ${exemplo}`,
+      `"${pais}" cobre uma área grande demais. Escreva as cidades de cada região em regioes.json e rode coleta:cercas`,
     );
   }
   return area;
@@ -137,3 +139,40 @@ export function areaDoGuia(pais, informada) {
 
 export const dentroDaArea = ({ lat, lng }, area) =>
   lat >= area.south && lat <= area.north && lng >= area.west && lng <= area.east;
+
+/** País cujo retângulo passa disto, em graus quadrados, é consultado em volta das cidades */
+export const AREA_PARA_DIVIDIR = 6;
+/** Retângulos juntados não passam deste tamanho, em graus quadrados */
+const MAIOR_AREA_JUNTA = 4;
+
+export const tamanhoEmGraus = ({ south, west, north, east }) => (north - south) * (east - west);
+
+export const dentroDeAlguma = (ponto, areas) => areas.some((area) => dentroDaArea(ponto, area));
+
+/** Cerca cada caixa `[sul, oeste, norte, leste]` com `margem` em graus e junta as que se cruzam. */
+export function juntarCaixas(caixas, margem) {
+  const areas = caixas.map(([south, west, north, east]) => ({
+    south: south - margem,
+    west: west - margem,
+    north: north + margem,
+    east: east + margem,
+  }));
+  for (let i = 0; i < areas.length; i++) {
+    for (let j = i + 1; j < areas.length; j++) {
+      const [a, b] = [areas[i], areas[j]];
+      if (a.south > b.north || b.south > a.north || a.west > b.east || b.west > a.east) continue;
+      const junta = {
+        south: Math.min(a.south, b.south),
+        west: Math.min(a.west, b.west),
+        north: Math.max(a.north, b.north),
+        east: Math.max(a.east, b.east),
+      };
+      if (tamanhoEmGraus(junta) > MAIOR_AREA_JUNTA) continue;
+      areas[i] = junta;
+      areas.splice(j, 1);
+      // A área cresceu: compara de novo com todas
+      j = i;
+    }
+  }
+  return areas;
+}
