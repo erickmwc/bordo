@@ -117,107 +117,6 @@
       ],
       "opcoesDePosicao": [
         {
-          "origem": "wikidata",
-          "nome": "Teatro Colón",
-          "lat": -34.601083,
-          "lng": -58.383083,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "id": "Q827401"
-        },
-        {
-          "origem": "wikidata",
-          "nome": "Teatro Colón",
-          "lat": -34.600917,
-          "lng": -58.381694,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "id": "Q18416278"
-        },
-        {
-          "origem": "wikipedia:en",
-          "nome": "Teatro Colón",
-          "lat": -34.601083,
-          "lng": -58.383083,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "id": "Teatro Colón"
-        },
-        {
-          "origem": "wikipedia:es",
-          "nome": "Teatro Colón",
-          "lat": -34.601083,
-          "lng": -58.383083,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "id": "Teatro Colón"
-        },
-        {
-          "origem": "wikipedia:pt",
-          "nome": "Teatro Colón",
-          "lat": -34.60111,
-          "lng": -58.38278,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "id": "Teatro Colón"
-        },
-        {
-          "origem": "wikivoyage:en",
-          "nome": "Teatro Colón",
-          "lat": -34.601083,
-          "lng": -58.383083,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "id": "Buenos Aires/Centro"
-        },
-        {
-          "origem": "wikivoyage:de",
-          "nome": "Teatro Colón",
-          "lat": -34.601049,
-          "lng": -58.383153,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "id": "Buenos Aires"
-        },
-        {
-          "origem": "wikivoyage:es",
-          "nome": "Teatro Colón",
-          "lat": -34.601083,
-          "lng": -58.383083,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "id": "Buenos Aires/Tribunales"
-        },
-        {
-          "origem": "wikivoyage:it",
-          "nome": "Teatro Colón",
-          "lat": -34.601083,
-          "lng": -58.383083,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "id": "San Nicolás (Buenos Aires)"
-        },
-        {
-          "origem": "overture:meta",
-          "nome": "Teatro Colón",
-          "lat": -34.601154,
-          "lng": -58.383331,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "pais": "AR",
-          "id": "fadbe0ae-508d-4408-9355-d0c80b142863"
-        },
-        {
-          "origem": "overture:meta",
-          "nome": "Teatro Colón",
-          "lat": -34.603764,
-          "lng": -58.383965,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "pais": "AR",
-          "id": "7dc77184-1ec8-42b8-b814-ad75be53938a"
-        },
-        {
           "origem": "openstreetmap",
           "nome": "Teatro Colón",
           "lat": -34.60108,
@@ -225,12 +124,155 @@
           "semelhanca": 1,
           "nomeIgual": true,
           "categoria": "entertainment",
-          "id": "way/23633911"
+          "id": "way/23633911",
+          "distanciasM": [0, 307, 16, 9, 9, 37, 1777, 6440, 145, 217, 9469]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Teatro Colón",
+          "lat": -34.603764,
+          "lng": -58.383965,
+          "semelhanca": 1,
+          "sites": [
+            "http://www.teatrocolon.org.ar/"
+          ],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "theatre_venue",
+          "id": "7dc77184-1ec8-42b8-b814-ad75be53938a",
+          "nomeIgual": true,
+          "distanciasM": [307, 0, 296, 309, 309, 314, 1634, 6159, 217, 398, 9515]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Teatro Colón",
+          "lat": -34.601154,
+          "lng": -58.383331,
+          "semelhanca": 1,
+          "sites": [
+            "http://www.teatrocolon.org.ar/"
+          ],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "theatre_venue",
+          "id": "fadbe0ae-508d-4408-9355-d0c80b142863",
+          "nomeIgual": true,
+          "distanciasM": [16, 296, 0, 24, 24, 51, 1781, 6434, 144, 230, 9459]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Teatro Colón",
+          "lat": -34.601083,
+          "lng": -58.383083,
+          "semelhanca": 1,
+          "id": "Q827401",
+          "nomeIgual": true,
+          "distanciasM": [9, 309, 24, 0, 0, 28, 1771, 6438, 141, 208, 9478]
+        },
+        {
+          "origem": "wikipedia:es",
+          "nome": "Teatro Colón",
+          "lat": -34.601083,
+          "lng": -58.383083,
+          "semelhanca": 1,
+          "id": "Q827401",
+          "nomeIgual": true,
+          "distanciasM": [9, 309, 24, 0, 0, 28, 1771, 6438, 141, 208, 9478]
+        },
+        {
+          "origem": "wikipedia:pt",
+          "nome": "Teatro Colón",
+          "lat": -34.60111,
+          "lng": -58.38278,
+          "semelhanca": 1,
+          "id": "Q827401",
+          "nomeIgual": true,
+          "distanciasM": [37, 314, 51, 28, 28, 0, 1750, 6431, 129, 180, 9504]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Teatro Colonial",
+          "lat": -34.61253,
+          "lng": -58.369629,
+          "semelhanca": 0.89,
+          "sites": [
+            "https://linktr.ee/teatrocolonial?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAdGRleAUt3HBleHRuA2FlbQIxMQBwZG9mAmZkaWQWUPmV6PsMonqr71crcS-NTAOzbQIVk3NydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABpyYvAy-r_oyL2vAbCrDXnwYDHFffozoLemObM_4abtgcfwvRlAUtcaKg0Haq_aem_87vrraXI-9TvdGTbaNIf6w"
+          ],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "theatre_venue",
+          "id": "f1fb8d04-f637-4a4f-b5b5-fb22cf32f122",
+          "nomeIgual": false,
+          "distanciasM": [1777, 1634, 1781, 1771, 1771, 1750, 0, 5078, 1640, 1616, 11110]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Teatro Colonial",
+          "lat": -34.658178,
+          "lng": -58.371395,
+          "semelhanca": 0.89,
+          "sites": [
+            "http://www.teatrocolonial.com/"
+          ],
+          "localidade": "Avellaneda",
+          "pais": "AR",
+          "categoria": "theatre_venue",
+          "id": "20fed782-ebb5-46df-b461-cb0e7c105acb",
+          "nomeIgual": false,
+          "distanciasM": [6440, 6159, 6434, 6438, 6438, 6431, 5078, 0, 6301, 6385, 13914]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Apart Teatro Colon",
+          "lat": -34.602247,
+          "lng": -58.382481,
+          "semelhanca": 0.65,
+          "sites": [
+            "https://www.booking.com/hotel/ar/apart-teatro-colon.es-ar.html"
+          ],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "hotel",
+          "id": "3f5ea56b-8c57-403e-8381-50db4c2232b8",
+          "nomeIgual": false,
+          "distanciasM": [145, 217, 144, 141, 141, 129, 1640, 6301, 0, 186, 9576]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Apart Teatro Colon",
+          "lat": -34.601286,
+          "lng": -58.380821,
+          "semelhanca": 0.65,
+          "sites": [
+            "https://www.booking.com/hotel/ar/apart-teatro-colon.es-ar.html"
+          ],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "hotel",
+          "id": "5c9e7a57-6d92-494f-87fe-241baa74571e",
+          "nomeIgual": false,
+          "distanciasM": [217, 398, 230, 208, 208, 180, 1616, 6385, 186, 0, 9679]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "La Colón",
+          "lat": -34.570295,
+          "lng": -58.479622,
+          "semelhanca": 0.57,
+          "sites": [
+            "http://www.confiterialacolon.com/"
+          ],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "casual_eatery",
+          "id": "3b99fb6d-c609-4cda-ba81-d71ec97b9f7f",
+          "nomeIgual": false,
+          "distanciasM": [9469, 9515, 9459, 9478, 9478, 9504, 11110, 13914, 9576, 9679, 0]
         }
       ],
       "posicaoSituacao": "confirmada",
       "posicaoMotivos": [
-        "wikivoyage:de e openstreetmap concordam, a 4 m"
+        "openstreetmap e wikipedia:en concordam, a 9 m"
       ],
       "city": "Buenos Aires",
       "baseCity": "Buenos Aires"
@@ -325,70 +367,6 @@
       ],
       "opcoesDePosicao": [
         {
-          "origem": "wikidata",
-          "nome": "Palacio Barolo",
-          "lat": -34.609556,
-          "lng": -58.385861,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "id": "Q571763"
-        },
-        {
-          "origem": "wikipedia:en",
-          "nome": "Palacio Barolo",
-          "lat": -34.609556,
-          "lng": -58.385861,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "id": "Palacio Barolo"
-        },
-        {
-          "origem": "wikipedia:es",
-          "nome": "Palacio Barolo",
-          "lat": -34.609556,
-          "lng": -58.385861,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "id": "Palacio Barolo"
-        },
-        {
-          "origem": "wikipedia:pt",
-          "nome": "Palacio Barolo",
-          "lat": -34.609556,
-          "lng": -58.385861,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "id": "Palacio Barolo"
-        },
-        {
-          "origem": "wikivoyage:en",
-          "nome": "Palacio Barolo",
-          "lat": -34.609556,
-          "lng": -58.385861,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "id": "Buenos Aires/Centro"
-        },
-        {
-          "origem": "wikivoyage:it",
-          "nome": "Palacio Barolo",
-          "lat": -34.609556,
-          "lng": -58.385861,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "id": "Monserrat (Buenos Aires)"
-        },
-        {
-          "origem": "overture:meta",
-          "nome": "Palacio Barolo",
-          "lat": -34.609571,
-          "lng": -58.385845,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "pais": "AR",
-          "id": "818992fd-a581-43d0-ae84-895b7714abdb"
-        },
-        {
           "origem": "openstreetmap",
           "nome": "Palacio Barolo",
           "lat": -34.609661,
@@ -396,12 +374,89 @@
           "semelhanca": 1,
           "nomeIgual": true,
           "categoria": "entertainment",
-          "id": "way/1386044833"
+          "id": "way/1386044833",
+          "distanciasM": [0, 15, 17, 17, 17, 102, 7352]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Palacio Barolo",
+          "lat": -34.609571,
+          "lng": -58.385845,
+          "semelhanca": 1,
+          "sites": [
+            "http://www.palaciobarolotours.com/"
+          ],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "public_fountain",
+          "id": "818992fd-a581-43d0-ae84-895b7714abdb",
+          "nomeIgual": true,
+          "distanciasM": [15, 0, 2, 2, 2, 110, 7338]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Palacio Barolo",
+          "lat": -34.609556,
+          "lng": -58.385861,
+          "semelhanca": 1,
+          "id": "Q571763",
+          "nomeIgual": true,
+          "distanciasM": [17, 2, 0, 0, 0, 111, 7336]
+        },
+        {
+          "origem": "wikipedia:es",
+          "nome": "Palacio Barolo",
+          "lat": -34.609556,
+          "lng": -58.385861,
+          "semelhanca": 1,
+          "id": "Q571763",
+          "nomeIgual": true,
+          "distanciasM": [17, 2, 0, 0, 0, 111, 7336]
+        },
+        {
+          "origem": "wikipedia:pt",
+          "nome": "Palacio Barolo",
+          "lat": -34.609556,
+          "lng": -58.385861,
+          "semelhanca": 1,
+          "id": "Q571763",
+          "nomeIgual": true,
+          "distanciasM": [17, 2, 0, 0, 0, 111, 7336]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Palacio Barolo Eventos",
+          "lat": -34.609377,
+          "lng": -58.38467,
+          "semelhanca": 0.76,
+          "sites": [
+            "http://www.baroloeventos.com.ar/"
+          ],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "event_or_party_service",
+          "id": "a0b84d13-fb50-42a8-8e39-4154c0e4451b",
+          "nomeIgual": false,
+          "distanciasM": [102, 110, 111, 111, 111, 0, 7426]
+        },
+        {
+          "origem": "overture:foursquare",
+          "nome": "Barolo (Lava Autos Artesanal)",
+          "lat": -34.581018,
+          "lng": -58.458122,
+          "semelhanca": 0.6,
+          "sites": [],
+          "localidade": "Capital Federal",
+          "pais": "AR",
+          "categoria": "automotive_service",
+          "id": "7331c729-93f3-49a8-b56f-4d5c7aa61eec",
+          "nomeIgual": false,
+          "distanciasM": [7352, 7338, 7336, 7336, 7336, 7426, 0]
         }
       ],
       "posicaoSituacao": "confirmada",
       "posicaoMotivos": [
-        "wikidata e overture:meta concordam, a 2 m"
+        "overture:meta e wikipedia:en concordam, a 2 m"
       ],
       "city": "Buenos Aires",
       "baseCity": "Buenos Aires"
@@ -494,52 +549,6 @@
       ],
       "opcoesDePosicao": [
         {
-          "origem": "wikidata",
-          "nome": "Cabildo of Buenos Aires",
-          "lat": -34.608858,
-          "lng": -58.373756,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "id": "Q1024829"
-        },
-        {
-          "origem": "wikipedia:en",
-          "nome": "Cabildo of Buenos Aires",
-          "lat": -34.608889,
-          "lng": -58.373611,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "id": "Cabildo of Buenos Aires"
-        },
-        {
-          "origem": "wikipedia:es",
-          "nome": "Cabildo de Buenos Aires",
-          "lat": -34.608858,
-          "lng": -58.373756,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "id": "Cabildo de Buenos Aires"
-        },
-        {
-          "origem": "wikivoyage:en",
-          "nome": "Cabildo of Buenos Aires",
-          "lat": -34.608858,
-          "lng": -58.373756,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "id": "Buenos Aires/Centro"
-        },
-        {
-          "origem": "overture:meta",
-          "nome": "Cabildo de Buenos Aires",
-          "lat": -34.608725,
-          "lng": -58.373615,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "pais": "AR",
-          "id": "a3fae403-49d1-4879-a9ea-77d14135134b"
-        },
-        {
           "origem": "openstreetmap",
           "nome": "Cabildo de Buenos Aires",
           "lat": -34.608807,
@@ -547,12 +556,573 @@
           "semelhanca": 1,
           "nomeIgual": true,
           "categoria": null,
-          "id": "way/293947112"
+          "id": "way/293947112",
+          "distanciasM": [0, 9307, 4946, 11, 11, 9, 4, 7419, 8165, 7304, 784, 8113, 9308, 3471, 1276, 9248, 9953, 8793, 2015, 11434, 7075, 16085, 15771, 11631, 9986, 6681, 5617, 5316, 6153, 3734, 1376, 1015, 1475, 411, 822, 2857, 10110, 8688, 4952, 9690]
+        },
+        {
+          "origem": "overture:alltheplaces",
+          "nome": "Cabildo",
+          "lat": -34.562941,
+          "lng": -58.458717,
+          "semelhanca": 1,
+          "sites": [
+            "https://www.starbucks.com.ar/stores"
+          ],
+          "localidade": "CABA",
+          "pais": "AR",
+          "categoria": "coffee_shop",
+          "id": "7dd6558b-ecab-4c94-a247-9576d5e8b5af",
+          "nomeIgual": true,
+          "distanciasM": [9307, 0, 4449, 9307, 9317, 9304, 9303, 1888, 1141, 13612, 8660, 1194, 231, 5837, 8676, 193, 778, 618, 8147, 2336, 15224, 16562, 16634, 11142, 3189, 5092, 4920, 4304, 6610, 5573, 8870, 10040, 8046, 8907, 8570, 8510, 905, 619, 6938, 550]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "El Cabildo",
+          "lat": -34.589479,
+          "lng": -58.422344,
+          "semelhanca": 1,
+          "sites": [],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "restaurant",
+          "id": "de8bd619-33ac-46a6-8147-5973f486d8f0",
+          "nomeIgual": true,
+          "distanciasM": [4946, 4449, 0, 4947, 4955, 4942, 4942, 2603, 3323, 9636, 4379, 3279, 4487, 1537, 4229, 4420, 5156, 3895, 3707, 6703, 10878, 15023, 14914, 9742, 5221, 3006, 1827, 631, 3762, 1311, 4421, 5612, 3857, 4564, 4277, 4917, 5307, 3840, 3339, 4890]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Cabildo de Buenos Aires",
+          "lat": -34.608725,
+          "lng": -58.373615,
+          "semelhanca": 1,
+          "sites": [
+            "http://zh.wikipedia.org/zh-cn/%03%9C%FA%AF%7E%29%AF%61%D4%14%1A"
+          ],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "museum",
+          "id": "a3fae403-49d1-4879-a9ea-77d14135134b",
+          "nomeIgual": true,
+          "distanciasM": [11, 9307, 4947, 0, 18, 20, 12, 7419, 8165, 7315, 778, 8113, 9308, 3471, 1285, 9248, 9953, 8793, 2024, 11433, 7082, 16096, 15782, 11641, 9989, 6687, 5622, 5319, 6161, 3734, 1387, 1023, 1470, 409, 817, 2847, 10109, 8688, 4960, 9689]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Cabildo of Buenos Aires",
+          "lat": -34.608889,
+          "lng": -58.373611,
+          "semelhanca": 1,
+          "id": "Q1024829",
+          "nomeIgual": true,
+          "distanciasM": [11, 9317, 4955, 18, 0, 14, 15, 7430, 8175, 7297, 795, 8123, 9318, 3481, 1278, 9258, 9964, 8803, 2019, 11445, 7064, 16083, 15769, 11632, 9994, 6687, 5625, 5325, 6157, 3744, 1377, 1005, 1486, 422, 833, 2865, 10120, 8698, 4956, 9700]
+        },
+        {
+          "origem": "wikipedia:es",
+          "nome": "Cabildo de Buenos Aires",
+          "lat": -34.608858,
+          "lng": -58.373756,
+          "semelhanca": 1,
+          "id": "Q1024829",
+          "nomeIgual": true,
+          "distanciasM": [9, 9304, 4942, 20, 14, 0, 8, 7417, 8162, 7297, 787, 8110, 9305, 3468, 1267, 9245, 9951, 8790, 2007, 11433, 7071, 16076, 15762, 11622, 9980, 6674, 5611, 5312, 6145, 3731, 1368, 1011, 1477, 411, 823, 2863, 10107, 8685, 4944, 9687]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Museo Nacional del Cabildo de Buenos Aires y de la Revolucion de Mayo",
+          "lat": -34.608789,
+          "lng": -58.373718,
+          "semelhanca": 0.83,
+          "sites": [
+            "http://cabildonacional.cultura.gob.ar/"
+          ],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "museum",
+          "id": "cf07daca-f2c9-4470-a502-437d8dd8a9d9",
+          "nomeIgual": false,
+          "distanciasM": [4, 9303, 4942, 12, 15, 8, 0, 7415, 8161, 7305, 781, 8109, 9304, 3467, 1274, 9244, 9949, 8789, 2013, 11430, 7077, 16084, 15770, 11629, 9982, 6677, 5613, 5312, 6150, 3730, 1375, 1018, 1472, 408, 818, 2855, 10106, 8684, 4950, 9686]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Cabildo Club",
+          "lat": -34.572031,
+          "lng": -58.441307,
+          "semelhanca": 0.63,
+          "sites": [
+            "http://www.alquilatucancha.com/sportclub/678"
+          ],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "sports_and_recreation",
+          "id": "6036c435-a863-4e9b-b1ee-1ada98ab2cd0",
+          "nomeIgual": false,
+          "distanciasM": [7419, 1888, 2603, 7419, 7430, 7417, 7415, 0, 747, 12038, 6774, 693, 1897, 3951, 6811, 1833, 2558, 1415, 6310, 4099, 13461, 16063, 16060, 10630, 3810, 3991, 3440, 2563, 5363, 3687, 7013, 8162, 6165, 7020, 6684, 6726, 2712, 1269, 5437, 2293]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Casa Cabildo",
+          "lat": -34.568602,
+          "lng": -58.448318,
+          "semelhanca": 0.63,
+          "sites": [],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "real_estate_service",
+          "id": "b089fb86-1432-4d55-b102-f57af2f613c8",
+          "nomeIgual": false,
+          "distanciasM": [8165, 1141, 3323, 8165, 8175, 8162, 8161, 747, 0, 12638, 7520, 64, 1164, 4696, 7544, 1097, 1834, 703, 7028, 3393, 14146, 16215, 16243, 10775, 3436, 4344, 3970, 3223, 5798, 4432, 7741, 8902, 6910, 7766, 7430, 7433, 1984, 523, 5991, 1570]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "La tienda de Cabildo",
+          "lat": -34.672617,
+          "lng": -58.392643,
+          "semelhanca": 0.6,
+          "sites": [],
+          "localidade": "Piñeyro",
+          "pais": "AR",
+          "categoria": "shopping",
+          "id": "e568c309-e073-4615-912b-b7a049ac4f2b",
+          "nomeIgual": false,
+          "distanciasM": [7304, 13612, 9636, 7315, 7297, 7297, 7305, 12038, 12638, 0, 7941, 12614, 13729, 9005, 6607, 13654, 14387, 12995, 6529, 15945, 3335, 10745, 10226, 8443, 12461, 8753, 8692, 9494, 7230, 9207, 6349, 6396, 8463, 7537, 7904, 10152, 14516, 13087, 6676, 14140]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Hotel el Cabildo",
+          "lat": -34.602352,
+          "lng": -58.377129,
+          "semelhanca": 0.59,
+          "sites": [
+            "https://www.instagram.com/hotelelcabildobuenosaires/"
+          ],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "hotel",
+          "id": "621e12b1-5749-41ef-b6f6-40a83e6428fd",
+          "nomeIgual": false,
+          "distanciasM": [784, 8660, 4379, 778, 795, 787, 781, 6774, 7520, 7941, 0, 7466, 8650, 2860, 1497, 8592, 9286, 8165, 2067, 10746, 7846, 16361, 16075, 11742, 9519, 6392, 5257, 4807, 6042, 3113, 1704, 1788, 696, 419, 116, 2232, 9443, 8042, 4877, 9024]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Veterinaria Cabildo",
+          "lat": -34.56859,
+          "lng": -58.447624,
+          "semelhanca": 0.57,
+          "sites": [
+            "http://www.veterinariacabildo.com"
+          ],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "animal_or_pet_service",
+          "id": "0d8585f5-4971-4d92-a1f8-ed82a13f2a72",
+          "nomeIgual": false,
+          "distanciasM": [8113, 1194, 3279, 8113, 8123, 8110, 8109, 693, 64, 12614, 7466, 0, 1209, 4644, 7497, 1143, 1877, 767, 6985, 3432, 14109, 16236, 16261, 10795, 3489, 4344, 3952, 3189, 5791, 4380, 7696, 8853, 6854, 7713, 7376, 7371, 2028, 576, 5971, 1612]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Accesorios Cabildo",
+          "lat": -34.561209,
+          "lng": -58.457317,
+          "semelhanca": 0.56,
+          "sites": [],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "electronics_store",
+          "id": "d0e6dfc7-17cd-4bae-b0b1-70a9b48c3b91",
+          "nomeIgual": false,
+          "distanciasM": [9308, 231, 4487, 9308, 9318, 9305, 9304, 1897, 1164, 13729, 8650, 1209, 0, 5844, 8706, 76, 674, 767, 8192, 2241, 15298, 16780, 16849, 11357, 3421, 5255, 5038, 4374, 6764, 5579, 8904, 10058, 8027, 8906, 8562, 8441, 821, 656, 7060, 414]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Cabildo Barberia",
+          "lat": -34.592371,
+          "lng": -58.405922,
+          "semelhanca": 0.55,
+          "sites": [],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "wellness_service",
+          "id": "1f9add1c-2483-449a-99e4-5f018895266d",
+          "nomeIgual": false,
+          "distanciasM": [3471, 5837, 1537, 3471, 3481, 3468, 3467, 3951, 4696, 9005, 2860, 4644, 5844, 0, 2942, 5782, 6495, 5322, 2604, 7998, 9834, 15542, 15369, 10444, 6747, 4098, 2852, 2043, 4362, 266, 3171, 4226, 2320, 3076, 2762, 3511, 6651, 5219, 3529, 6230]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Cabildo Home",
+          "lat": -34.613419,
+          "lng": -58.386448,
+          "semelhanca": 0.55,
+          "sites": [],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "hardware_home_and_garden_store",
+          "id": "e5670098-b5b2-4664-bbea-23c95d77e39c",
+          "nomeIgual": false,
+          "distanciasM": [1276, 8676, 4229, 1285, 1278, 1267, 1274, 6811, 7544, 6607, 1497, 7497, 8706, 2942, 0, 8640, 9370, 8123, 767, 10899, 6952, 14887, 14592, 10364, 9019, 5548, 4569, 4482, 4911, 3203, 263, 1445, 1877, 1204, 1420, 3696, 9523, 8064, 3703, 9104]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Consultorios Cabildo",
+          "lat": -34.561865,
+          "lng": -58.457069,
+          "semelhanca": 0.55,
+          "sites": [],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "outpatient_care_facility",
+          "id": "47656019-0e4e-4ce1-bbef-441c2defdc1a",
+          "nomeIgual": false,
+          "distanciasM": [9248, 193, 4420, 9248, 9258, 9245, 9244, 1833, 1097, 13654, 8592, 1143, 76, 5782, 8640, 0, 746, 691, 8124, 2314, 15226, 16715, 16782, 11291, 3375, 5179, 4962, 4302, 6688, 5517, 8838, 9995, 7971, 8847, 8504, 8398, 890, 584, 6984, 488]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Confiteria Cabildo",
+          "lat": -34.55644,
+          "lng": -58.461853,
+          "semelhanca": 0.54,
+          "sites": [],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "professional_service",
+          "id": "bb3d1e39-397a-41a1-b59c-d9995073b77e",
+          "nomeIgual": false,
+          "distanciasM": [9953, 778, 5156, 9953, 9964, 9951, 9949, 2558, 1834, 14387, 9286, 1877, 674, 6495, 9370, 746, 0, 1395, 8862, 1569, 15971, 17201, 17291, 11797, 3664, 5861, 5695, 5047, 7384, 6230, 9570, 10715, 8655, 9550, 9200, 9002, 158, 1329, 7715, 266]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Grafica Cabildo",
+          "lat": -34.568014,
+          "lng": -58.455967,
+          "semelhanca": 0.54,
+          "sites": [],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "printing_service",
+          "id": "e0069688-7339-441a-a3d5-3a6a882aca21",
+          "nomeIgual": false,
+          "distanciasM": [8793, 618, 3895, 8793, 8803, 8790, 8789, 1415, 703, 12995, 8165, 767, 767, 5322, 8123, 691, 1395, 0, 7577, 2951, 14625, 16079, 16136, 10648, 2931, 4489, 4303, 3716, 6000, 5061, 8312, 9502, 7567, 8398, 8072, 8131, 1522, 357, 6321, 1159]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "cabildo design",
+          "lat": -34.613928,
+          "lng": -58.394806,
+          "semelhanca": 0.54,
+          "sites": [
+            "http://www.cabildodesign.com/"
+          ],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "hardware_home_and_garden_store",
+          "id": "1f0a848d-991e-459a-9d0c-f5723efa190b",
+          "nomeIgual": false,
+          "distanciasM": [2015, 8147, 3707, 2024, 2019, 2007, 2013, 6310, 7028, 6529, 2067, 6985, 8192, 2604, 767, 8124, 8862, 7577, 0, 10409, 7241, 14312, 14039, 9683, 8324, 4797, 3856, 3884, 4147, 2845, 821, 2169, 2247, 1867, 1968, 4129, 9012, 7542, 2941, 8597]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Kiosco cabildo",
+          "lat": -34.544668,
+          "lng": -58.471302,
+          "semelhanca": 0.54,
+          "sites": [],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "food_and_beverage_store",
+          "id": "52cab7a8-d4c9-4a2b-803a-9a065d73a037",
+          "nomeIgual": false,
+          "distanciasM": [11434, 2336, 6703, 11433, 11445, 11433, 11430, 4099, 3393, 15945, 10746, 3432, 2241, 7998, 10899, 2314, 1569, 2951, 10409, 0, 17538, 18328, 18459, 12984, 4666, 7357, 7254, 6613, 8894, 7732, 11105, 12224, 10099, 11028, 10665, 10297, 1432, 2897, 9269, 1828]
+        },
+        {
+          "origem": "overture:foursquare",
+          "nome": "la buenos aires",
+          "lat": -34.670792,
+          "lng": -58.356243,
+          "semelhanca": 0.54,
+          "sites": [],
+          "localidade": "avellaneda",
+          "pais": "AR",
+          "categoria": "restaurant",
+          "id": "023d81d0-ba1c-4762-a4d2-e22a5f75decc",
+          "nomeIgual": false,
+          "distanciasM": [7075, 15224, 10878, 7082, 7064, 7071, 7077, 13461, 14146, 3335, 7846, 14109, 15298, 9834, 6952, 15226, 15971, 14625, 7241, 17538, 0, 13959, 13406, 11723, 14673, 10850, 10444, 10925, 9464, 10081, 6701, 6060, 8508, 7434, 7858, 9790, 16115, 14642, 8589, 15710]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Buenos Aires",
+          "lat": -34.707518,
+          "lng": -58.502232,
+          "semelhanca": 0.54,
+          "sites": [],
+          "localidade": "Tapiales",
+          "pais": "AR",
+          "categoria": "airport",
+          "id": "1725bac1-6564-478e-8847-0c9f1da861f3",
+          "nomeIgual": false,
+          "distanciasM": [16085, 16562, 15023, 16096, 16083, 16076, 16084, 16063, 16215, 10745, 16361, 16236, 16780, 15542, 14887, 16715, 17201, 16079, 14312, 18328, 13959, 0, 689, 5441, 13662, 12213, 13219, 14478, 11276, 15574, 14726, 15569, 16531, 16090, 16269, 18404, 17245, 16376, 12018, 17068]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Buenos Aires",
+          "lat": -34.709513,
+          "lng": -58.495098,
+          "semelhanca": 0.54,
+          "sites": [],
+          "localidade": "Tapiales",
+          "pais": "AR",
+          "categoria": "airport",
+          "id": "437a5967-1a2a-4686-8356-b8ac05b79434",
+          "nomeIgual": false,
+          "distanciasM": [15771, 16634, 14914, 15782, 15769, 15762, 15770, 16060, 16243, 10226, 16075, 16261, 16849, 15369, 14592, 16782, 17291, 16136, 14039, 18459, 13406, 689, 0, 5494, 13797, 12162, 13127, 14385, 11155, 15413, 14422, 15222, 16271, 15792, 15986, 18150, 17341, 16425, 11840, 17149]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Buenos Aires",
+          "lat": -34.660978,
+          "lng": -58.483871,
+          "semelhanca": 0.54,
+          "sites": [],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "casual_eatery",
+          "id": "84962853-e75f-4606-bc40-2f4cb2e77c68",
+          "nomeIgual": false,
+          "distanciasM": [11631, 11142, 9742, 11641, 11632, 11622, 11629, 10630, 10775, 8443, 11742, 10795, 11357, 10444, 10364, 11291, 11797, 10648, 9683, 12984, 11723, 5441, 5494, 0, 8335, 6837, 7917, 9166, 6085, 10437, 10259, 11342, 11775, 11545, 11637, 13588, 11849, 10941, 7016, 11655]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Buenos Aires",
+          "lat": -34.586119,
+          "lng": -58.479237,
+          "semelhanca": 0.54,
+          "sites": [],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "food_and_beverage_store",
+          "id": "f63113b6-c0fb-437b-95c5-c9dd1a2ba0ac",
+          "nomeIgual": false,
+          "distanciasM": [9986, 3189, 5221, 9989, 9994, 9980, 9982, 3810, 3436, 12461, 9519, 3489, 3421, 6747, 9019, 3375, 3664, 2931, 8324, 4666, 14673, 13662, 13797, 8335, 0, 3823, 4475, 4720, 5257, 6531, 9139, 10464, 9053, 9640, 9410, 10083, 3675, 3288, 6094, 3595]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Buenos Aires",
+          "lat": -34.607649,
+          "lng": -58.446667,
+          "semelhanca": 0.54,
+          "sites": [],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "bar",
+          "id": "7e6658e0-55f3-476f-b7b6-382701527497",
+          "nomeIgual": false,
+          "distanciasM": [6681, 5092, 3006, 6687, 6687, 6674, 6677, 3991, 4344, 8753, 6392, 4344, 5255, 4098, 5548, 5179, 5861, 4489, 4797, 7357, 10850, 12213, 12162, 6837, 3823, 0, 1248, 2390, 1547, 3995, 5614, 6964, 6103, 6401, 6276, 7591, 5969, 4676, 2274, 5642]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Buenos Aires",
+          "lat": -34.602468,
+          "lng": -58.43457,
+          "semelhanca": 0.54,
+          "sites": [],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "corporate_or_business_office",
+          "id": "e9b82b6a-6c7f-424d-8cee-eb0920decb0e",
+          "nomeIgual": false,
+          "distanciasM": [5617, 4920, 1827, 5622, 5625, 5611, 5613, 3440, 3970, 8692, 5257, 3952, 5038, 2852, 4569, 4962, 5695, 4303, 3856, 7254, 10444, 13219, 13127, 7917, 4475, 1248, 0, 1258, 2026, 2747, 4675, 6011, 4918, 5307, 5143, 6353, 5824, 4401, 2023, 5448]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Buenos aires",
+          "lat": -34.592419,
+          "lng": -58.428246,
+          "semelhanca": 0.54,
+          "sites": [],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "health_care",
+          "id": "df0e66b5-452d-4402-8e76-2e000b4feb68",
+          "nomeIgual": false,
+          "distanciasM": [5316, 4304, 631, 5319, 5325, 5312, 5312, 2563, 3223, 9494, 4807, 3189, 4374, 2043, 4482, 4302, 5047, 3716, 3884, 6613, 10925, 14478, 14385, 9166, 4720, 2390, 1258, 0, 3259, 1851, 4649, 5903, 4334, 4953, 4700, 5502, 5192, 3718, 2998, 4785]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Buenos Aires",
+          "lat": -34.620237,
+          "lng": -58.439468,
+          "semelhanca": 0.54,
+          "sites": [],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": null,
+          "id": "7c23a863-744f-4915-8494-9b2cd02f3ba8",
+          "nomeIgual": false,
+          "distanciasM": [6153, 6610, 3762, 6161, 6157, 6145, 6150, 5363, 5798, 7230, 6042, 5791, 6764, 4362, 4911, 6688, 7384, 6000, 4147, 8894, 9464, 11276, 11155, 6085, 5257, 1547, 2026, 3259, 0, 4353, 4907, 6219, 5918, 5951, 5928, 7630, 7496, 6166, 1212, 7158]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Buenos Aires",
+          "lat": -34.590803,
+          "lng": -58.408115,
+          "semelhanca": 0.54,
+          "sites": [],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "travel_service",
+          "id": "34b69423-66e1-402f-a109-8688a9229546",
+          "nomeIgual": false,
+          "distanciasM": [3734, 5573, 1311, 3734, 3744, 3731, 3730, 3687, 4432, 9207, 3113, 4380, 5579, 266, 3203, 5517, 6230, 5061, 2845, 7732, 10081, 15574, 15413, 10437, 6531, 3995, 2747, 1851, 4353, 0, 3429, 4492, 2558, 3337, 3017, 3661, 6385, 4955, 3581, 5965]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Buenos Aires",
+          "lat": -34.61577,
+          "lng": -58.386116,
+          "semelhanca": 0.54,
+          "sites": [],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "travel_service",
+          "id": "fc82d5bd-318e-4f48-b8ff-7e719d64018b",
+          "nomeIgual": false,
+          "distanciasM": [1376, 8870, 4421, 1387, 1377, 1368, 1375, 7013, 7741, 6349, 1704, 7696, 8904, 3171, 263, 8838, 9570, 8312, 821, 11105, 6701, 14726, 14422, 10259, 9139, 5614, 4675, 4649, 4907, 3429, 0, 1349, 2125, 1375, 1636, 3921, 9723, 8260, 3695, 9305]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "at Buenos Aires",
+          "lat": -34.617769,
+          "lng": -58.371571,
+          "semelhanca": 0.54,
+          "sites": [
+            "https://linktr.ee/atbuenosaires"
+          ],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "real_estate_service",
+          "id": "24cb1379-0f1b-4f87-b9dd-8aa2693c4e67",
+          "nomeIgual": false,
+          "distanciasM": [1015, 10040, 5612, 1023, 1005, 1011, 1018, 8162, 8902, 6396, 1788, 8853, 10058, 4226, 1445, 9995, 10715, 9502, 2169, 12224, 6060, 15569, 15222, 11342, 10464, 6964, 6011, 5903, 6219, 4492, 1349, 0, 2464, 1381, 1808, 3829, 10870, 9424, 5008, 10450]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Buenos Aires",
+          "lat": -34.59709,
+          "lng": -58.381237,
+          "semelhanca": 0.54,
+          "sites": [
+            "http://www.buenosairesbakery.com.ar"
+          ],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "casual_eatery",
+          "id": "425659a2-5fb2-43cf-968e-c2394bb2a512",
+          "nomeIgual": false,
+          "distanciasM": [1475, 8046, 3857, 1470, 1486, 1477, 1472, 6165, 6910, 8463, 696, 6854, 8027, 2320, 1877, 7971, 8655, 7567, 2247, 10099, 8508, 16531, 16271, 11775, 9053, 6103, 4918, 4334, 5918, 2558, 2125, 2464, 0, 1083, 657, 1883, 8812, 7429, 4806, 8395]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "buenos aires",
+          "lat": -34.606104,
+          "lng": -58.376751,
+          "semelhanca": 0.54,
+          "sites": [],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "lodging",
+          "id": "f0ba3541-5f32-4049-8eb2-7884015960b1",
+          "nomeIgual": false,
+          "distanciasM": [411, 8907, 4564, 409, 422, 411, 408, 7020, 7766, 7537, 419, 7713, 8906, 3076, 1204, 8847, 9550, 8398, 1867, 11028, 7434, 16090, 15792, 11545, 9640, 6401, 5307, 4953, 5951, 3337, 1375, 1381, 1083, 0, 427, 2620, 9706, 8289, 4764, 9286]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Buenos Aires",
+          "lat": -34.60251,
+          "lng": -58.37838,
+          "semelhanca": 0.54,
+          "sites": [],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "convenience_store",
+          "id": "10b70b17-3297-48cf-a036-bbf706c91521",
+          "nomeIgual": false,
+          "distanciasM": [822, 8570, 4277, 817, 833, 823, 818, 6684, 7430, 7904, 116, 7376, 8562, 2762, 1420, 8504, 9200, 8072, 1968, 10665, 7858, 16269, 15986, 11637, 9410, 6276, 5143, 4700, 5928, 3017, 1636, 1808, 657, 427, 0, 2288, 9357, 7952, 4765, 8938]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "buenos aires",
+          "lat": -34.583389,
+          "lng": -58.369148,
+          "semelhanca": 0.54,
+          "sites": [],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "bar",
+          "id": "d2daee7e-f0b1-41b6-afc8-dcc9c16a853f",
+          "nomeIgual": false,
+          "distanciasM": [2857, 8510, 4917, 2847, 2865, 2863, 2855, 6726, 7433, 10152, 2232, 7371, 8441, 3511, 3696, 8398, 9002, 8131, 4129, 10297, 9790, 18404, 18150, 13588, 10083, 7591, 6353, 5502, 7630, 3661, 3921, 3829, 1883, 2620, 2288, 0, 9157, 7920, 6580, 8758]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Cerrajeria Cabildo",
+          "lat": -34.555761,
+          "lng": -58.463364,
+          "semelhanca": 0.54,
+          "sites": [],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "hardware_home_and_garden_store",
+          "id": "9adcb7b7-1ee0-4834-914d-4dcf1129195f",
+          "nomeIgual": false,
+          "distanciasM": [10110, 905, 5307, 10109, 10120, 10107, 10106, 2712, 1984, 14516, 9443, 2028, 821, 6651, 9523, 890, 158, 1522, 9012, 1432, 16115, 17245, 17341, 11849, 3675, 5969, 5824, 5192, 7496, 6385, 9723, 10870, 8812, 9706, 9357, 9157, 0, 1475, 7842, 420]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "SportClub Cabildo",
+          "lat": -34.56592,
+          "lng": -58.453011,
+          "semelhanca": 0.54,
+          "sites": [
+            "http://www.sportclub.com.ar"
+          ],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "gym",
+          "id": "d488c83e-c21f-4c3d-919a-39b5dbc948cf",
+          "nomeIgual": false,
+          "distanciasM": [8688, 619, 3840, 8688, 8698, 8685, 8684, 1269, 523, 13087, 8042, 576, 656, 5219, 8064, 584, 1329, 357, 7542, 2897, 14642, 16376, 16425, 10941, 3288, 4676, 4401, 3718, 6166, 4955, 8260, 9424, 7429, 8289, 7952, 7920, 1475, 0, 6424, 1068]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Museo del cabildo",
+          "lat": -34.619329,
+          "lng": -58.426266,
+          "semelhanca": 0.53,
+          "sites": [],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "museum",
+          "id": "d7ca55f1-987f-43ec-a0b5-abcdebe8f7d8",
+          "nomeIgual": false,
+          "distanciasM": [4952, 6938, 3339, 4960, 4956, 4944, 4950, 5437, 5991, 6676, 4877, 5971, 7060, 3529, 3703, 6984, 7715, 6321, 2941, 9269, 8589, 12018, 11840, 7016, 6094, 2274, 2023, 2998, 1212, 3581, 3695, 5008, 4806, 4764, 4765, 6580, 7842, 6424, 0, 7469]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Joyería Cabildo",
+          "lat": -34.558062,
+          "lng": -58.459724,
+          "semelhanca": 0.53,
+          "sites": [
+            "http://www.joyeriacabildo.com/"
+          ],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "fashion_and_apparel_store",
+          "id": "5ed0aeff-62da-4b48-b568-36668f7e819f",
+          "nomeIgual": false,
+          "distanciasM": [9690, 550, 4890, 9689, 9700, 9687, 9686, 2293, 1570, 14140, 9024, 1612, 414, 6230, 9104, 488, 266, 1159, 8597, 1828, 15710, 17068, 17149, 11655, 3595, 5642, 5448, 4785, 7158, 5965, 9305, 10450, 8395, 9286, 8938, 8758, 420, 1068, 7469, 0]
         }
       ],
       "posicaoSituacao": "confirmada",
       "posicaoMotivos": [
-        "wikidata e openstreetmap concordam, a 9 m"
+        "openstreetmap e wikipedia:es concordam, a 9 m"
       ],
       "city": "Buenos Aires",
       "baseCity": "Buenos Aires"
@@ -571,7 +1141,7 @@
       "tipo": "comida e bebida",
       "lat": -34.608667,
       "lng": -58.37825,
-      "posicaoConfirmada": true,
+      "posicaoConfirmada": false,
       "wikipediaTitle": "Café Tortoni",
       "wikipediaLang": "en",
       "importancia": {
@@ -678,46 +1248,85 @@
       ],
       "opcoesDePosicao": [
         {
-          "origem": "wikidata",
-          "nome": "Café Tortoni",
-          "lat": -34.608789,
-          "lng": -58.378306,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "id": "Q1025674"
-        },
-        {
-          "origem": "wikivoyage:en",
-          "nome": "Cafe Tortoni",
-          "lat": -34.608667,
-          "lng": -58.37825,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "id": "Buenos Aires/Centro"
-        },
-        {
-          "origem": "wikivoyage:it",
-          "nome": "Cafe Tortoni",
-          "lat": -34.608667,
-          "lng": -58.37825,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "id": "Monserrat (Buenos Aires)"
-        },
-        {
           "origem": "overture:meta",
           "nome": "Café Tortoni",
           "lat": -34.608725,
           "lng": -58.378204,
           "semelhanca": 1,
-          "nomeIgual": true,
+          "sites": [
+            "http://www.cafetortoni.com.ar/"
+          ],
+          "localidade": "Ciudad de Buenos Aires",
           "pais": "AR",
-          "id": "dcb4536c-7c49-4c81-8020-b6f9f39031e3"
+          "categoria": "coffee_shop",
+          "id": "dcb4536c-7c49-4c81-8020-b6f9f39031e3",
+          "nomeIgual": true,
+          "distanciasM": [0, 1634, 9355, 2323, 6273]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Cafe Tortone",
+          "lat": -34.594919,
+          "lng": -58.384327,
+          "semelhanca": 0.86,
+          "sites": [],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "cafe",
+          "id": "15aa79dc-6017-4ff0-b39a-a28a2e8b07dd",
+          "nomeIgual": false,
+          "distanciasM": [1634, 0, 7981, 2232, 7894]
+        },
+        {
+          "origem": "overture:foursquare",
+          "nome": "TORTO",
+          "lat": -34.554632,
+          "lng": -58.45647,
+          "semelhanca": 0.8,
+          "sites": [],
+          "localidade": "Ciudad Autónoma de Buenos Aire",
+          "pais": "AR",
+          "categoria": "corporate_or_business_office",
+          "id": "919ba655-e5fd-4956-8e19-4c9d4509d2fb",
+          "nomeIgual": false,
+          "distanciasM": [9355, 7981, 0, 7601, 14803]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Tortor",
+          "lat": -34.607294,
+          "lng": -58.40353,
+          "semelhanca": 0.8,
+          "sites": [
+            "http://www.carruselmayorista.com/"
+          ],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "fashion_and_apparel_store",
+          "id": "1963400a-d980-48ae-80aa-db5ffefae8e4",
+          "nomeIgual": false,
+          "distanciasM": [2323, 2232, 7601, 0, 7257]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Tortonese Propiedades",
+          "lat": -34.663946,
+          "lng": -58.364151,
+          "semelhanca": 0.57,
+          "sites": [
+            "http://www.tortonesepropiedades.com.ar/"
+          ],
+          "localidade": "Avellaneda",
+          "pais": "AR",
+          "categoria": "real_estate_service",
+          "id": "a4982317-c5d9-4114-8be5-12c6c886c7a9",
+          "nomeIgual": false,
+          "distanciasM": [6273, 7894, 14803, 7257, 0]
         }
       ],
-      "posicaoSituacao": "confirmada",
+      "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
-        "wikivoyage:en e overture:meta concordam, a 8 m"
+        "sem fonte anotada: o único apoio, overture:meta \"Café Tortoni\" a 8 m, pode ser a própria fonte"
       ],
       "city": "Buenos Aires",
       "baseCity": "Buenos Aires"
@@ -739,7 +1348,7 @@
       "tipo": "museu",
       "lat": -34.908968,
       "lng": -57.935394,
-      "posicaoConfirmada": false,
+      "posicaoConfirmada": true,
       "wikipediaTitle": "La Plata Museum",
       "wikipediaLang": "en",
       "importancia": {
@@ -822,58 +1431,20 @@
       ],
       "opcoesDePosicao": [
         {
-          "origem": "wikidata",
+          "origem": "overture:meta",
           "nome": "La Plata Museum",
-          "lat": -34.909,
-          "lng": -57.935417,
+          "lat": -34.908968,
+          "lng": -57.935394,
           "semelhanca": 1,
+          "sites": [
+            "http://www.museo.fcnym.unlp.edu.ar"
+          ],
+          "localidade": "La Plata",
+          "pais": "AR",
+          "categoria": "museum",
+          "id": "404811e4-7757-4dd3-ba52-5072a73dc8b9",
           "nomeIgual": true,
-          "id": "Q1798541"
-        },
-        {
-          "origem": "wikipedia:en",
-          "nome": "La Plata Museum",
-          "lat": -34.909,
-          "lng": -57.9354,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "id": "La Plata Museum"
-        },
-        {
-          "origem": "wikipedia:es",
-          "nome": "Museo de La Plata",
-          "lat": -34.909,
-          "lng": -57.935417,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "id": "Museo de La Plata"
-        },
-        {
-          "origem": "wikivoyage:en",
-          "nome": "Museum of La Plata",
-          "lat": -34.909028,
-          "lng": -57.935381,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "id": "La Plata"
-        },
-        {
-          "origem": "wikivoyage:es",
-          "nome": "Museo de La Plata",
-          "lat": -34.909028,
-          "lng": -57.935381,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "id": "La Plata"
-        },
-        {
-          "origem": "wikivoyage:it",
-          "nome": "Museo di La Plata",
-          "lat": -34.909028,
-          "lng": -57.935381,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "id": "La Plata"
+          "distanciasM": [0, 13, 704, 4, 4, 781, 1453, 51938]
         },
         {
           "origem": "overture:meta",
@@ -881,24 +1452,102 @@
           "lat": -34.908857,
           "lng": -57.935417,
           "semelhanca": 1,
-          "nomeIgual": true,
+          "sites": [
+            "http://www.museo.fcnym.unlp.edu.ar/"
+          ],
+          "localidade": "La Plata",
           "pais": "AR",
-          "id": "ec19fb8d-6cdc-4fda-8c67-dfb3fb62d634"
+          "categoria": "museum",
+          "id": "ec19fb8d-6cdc-4fda-8c67-dfb3fb62d634",
+          "nomeIgual": true,
+          "distanciasM": [13, 0, 713, 16, 16, 783, 1459, 51928]
         },
         {
           "origem": "overture:meta",
-          "nome": "La Plata Museum",
-          "lat": -34.908968,
-          "lng": -57.935394,
+          "nome": "Museo La Plata",
+          "lat": -34.912855,
+          "lng": -57.929306,
           "semelhanca": 1,
-          "nomeIgual": true,
+          "sites": [],
+          "localidade": "La Plata",
           "pais": "AR",
-          "id": "404811e4-7757-4dd3-ba52-5072a73dc8b9"
+          "categoria": "education",
+          "id": "d437fdd0-db96-488d-be03-7132216f2126",
+          "nomeIgual": true,
+          "distanciasM": [704, 713, 0, 702, 703, 526, 1772, 52641]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "La Plata Museum",
+          "lat": -34.909,
+          "lng": -57.9354,
+          "semelhanca": 1,
+          "id": "Q1798541",
+          "nomeIgual": true,
+          "distanciasM": [4, 16, 702, 0, 2, 782, 1451, 51940]
+        },
+        {
+          "origem": "wikipedia:es",
+          "nome": "Museo de La Plata",
+          "lat": -34.909,
+          "lng": -57.935417,
+          "semelhanca": 1,
+          "id": "Q1798541",
+          "nomeIgual": true,
+          "distanciasM": [4, 16, 703, 2, 0, 784, 1450, 51939]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Facultad de Ciencias Naturales y Museo",
+          "lat": -34.908575,
+          "lng": -57.926838,
+          "semelhanca": 0.6,
+          "sites": [
+            "http://www.fcnym.unlp.edu.ar"
+          ],
+          "localidade": "La Plata",
+          "pais": "AR",
+          "categoria": "college_university",
+          "id": "71345a4b-6731-443f-be08-6d44ef3d855a",
+          "nomeIgual": false,
+          "distanciasM": [781, 783, 526, 782, 784, 0, 2147, 52513]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Museo Estudiantes de La Plata",
+          "lat": -34.916826,
+          "lng": -57.948132,
+          "semelhanca": 0.59,
+          "sites": [
+            "https://linktr.ee/edelpmuseo"
+          ],
+          "localidade": "La Plata",
+          "pais": "AR",
+          "categoria": "museum",
+          "id": "514a3146-66f6-4751-9749-a577efcc65fa",
+          "nomeIgual": false,
+          "distanciasM": [1453, 1459, 1772, 1451, 1450, 2147, 0, 51621]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Buenos Aires Museo",
+          "lat": -34.609951,
+          "lng": -58.372169,
+          "semelhanca": 0.58,
+          "sites": [
+            "https://www.buenosaires.gob.ar/museos/buenos-aires-museo"
+          ],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "museum",
+          "id": "c9cbe5ad-dd75-424d-b45f-1bc6889a8a14",
+          "nomeIgual": false,
+          "distanciasM": [51938, 51928, 52641, 51940, 51939, 52513, 51621, 0]
         }
       ],
-      "posicaoSituacao": "reprovada",
+      "posicaoSituacao": "confirmada",
       "posicaoMotivos": [
-        "fora da cerca da região \"buenos-aires\": a 43 km dela"
+        "overture:meta e wikipedia:en concordam, a 4 m"
       ],
       "city": "La Plata",
       "baseCity": "Buenos Aires"
@@ -1037,70 +1686,6 @@
       ],
       "opcoesDePosicao": [
         {
-          "origem": "wikidata",
-          "nome": "Cementerio de la Recoleta",
-          "lat": -34.588056,
-          "lng": -58.393056,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "id": "Q831322"
-        },
-        {
-          "origem": "wikipedia:en",
-          "nome": "La Recoleta Cemetery",
-          "lat": -34.588056,
-          "lng": -58.393056,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "id": "La Recoleta Cemetery"
-        },
-        {
-          "origem": "wikipedia:es",
-          "nome": "Cementerio de la Recoleta",
-          "lat": -34.588056,
-          "lng": -58.393056,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "id": "Cementerio de la Recoleta"
-        },
-        {
-          "origem": "wikipedia:pt",
-          "nome": "Cemitério da Recoleta",
-          "lat": -34.588056,
-          "lng": -58.393056,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "id": "Cemitério da Recoleta"
-        },
-        {
-          "origem": "wikivoyage:en",
-          "nome": "Recoleta Cemetery",
-          "lat": -34.588056,
-          "lng": -58.393056,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "id": "Buenos Aires/Palermo and Recoleta"
-        },
-        {
-          "origem": "wikivoyage:it",
-          "nome": "Cimitero della Recoleta",
-          "lat": -34.588056,
-          "lng": -58.393056,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "id": "Recoleta (Buenos Aires)"
-        },
-        {
-          "origem": "overture:foursquare",
-          "nome": "Cementerio de la Recoleta",
-          "lat": -34.587557,
-          "lng": -58.393318,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "pais": "AR",
-          "id": "25dbe053-abdc-404c-80e7-a1cc737e880f"
-        },
-        {
           "origem": "openstreetmap",
           "nome": "Cementerio de la Recoleta",
           "lat": -34.587654,
@@ -1109,17 +1694,147 @@
           "nomeIgual": true,
           "categoria": "wall",
           "id": "way/183842128",
-          "caixa": [
-            -34.5891,
-            -58.39514,
-            -34.58621,
-            -58.39187
-          ]
+          "caixa": [-34.5891, -58.39514, -34.58621, -58.39187],
+          "distanciasM": [0, 20, 4821, 51, 2898, 2032, 1899, 61, 61, 61, 3294]
+        },
+        {
+          "origem": "overture:foursquare",
+          "nome": "Cementerio de la Recoleta",
+          "lat": -34.587557,
+          "lng": -58.393318,
+          "semelhanca": 1,
+          "sites": [
+            "http://www.cementeriorecoleta.com.ar"
+          ],
+          "localidade": "Buenos Aires",
+          "pais": "AR",
+          "categoria": "cemetery",
+          "id": "25dbe053-abdc-404c-80e7-a1cc737e880f",
+          "nomeIgual": true,
+          "distanciasM": [20, 0, 4820, 31, 2898, 2020, 1894, 60, 60, 60, 3289]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Cemiterio Recoleta",
+          "lat": -34.623484,
+          "lng": -58.363846,
+          "semelhanca": 1,
+          "sites": [],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "community_and_government",
+          "id": "fda33753-8fcd-40a1-9cf3-881521b01182",
+          "nomeIgual": true,
+          "distanciasM": [4821, 4820, 0, 4814, 1928, 3411, 3001, 4761, 4761, 4761, 1811]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Recoleta Cemetery",
+          "lat": -34.58745,
+          "lng": -58.393009,
+          "semelhanca": 1,
+          "sites": [
+            "http://cementeriorecoleta.com.ar/"
+          ],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "community_and_government",
+          "id": "b2045492-a5b4-4138-921d-72a1be392b07",
+          "nomeIgual": true,
+          "distanciasM": [51, 31, 4814, 0, 2894, 1997, 1882, 68, 68, 68, 3276]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Cemiterio Recoleta",
+          "lat": -34.609728,
+          "lng": -58.376667,
+          "semelhanca": 1,
+          "sites": [],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "community_and_government",
+          "id": "f3c58e24-2a7e-4d92-8cbd-57522923080c",
+          "nomeIgual": true,
+          "distanciasM": [2898, 2898, 1928, 2894, 0, 1827, 1176, 2839, 2839, 2839, 955]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Cemiterio Recoleta",
+          "lat": -34.593653,
+          "lng": -58.372536,
+          "semelhanca": 1,
+          "sites": [],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "arts_and_entertainment",
+          "id": "054426d6-f904-460b-afeb-f85cf060c41f",
+          "nomeIgual": true,
+          "distanciasM": [2032, 2020, 3411, 1997, 1827, 0, 812, 1979, 1979, 1979, 1617]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Cemiterio Recoleta",
+          "lat": -34.599237,
+          "lng": -58.378254,
+          "semelhanca": 1,
+          "sites": [],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "arts_and_entertainment",
+          "id": "53caa771-cad2-45a4-8244-25a4614a1812",
+          "nomeIgual": true,
+          "distanciasM": [1899, 1894, 3001, 1882, 1176, 812, 0, 1839, 1839, 1839, 1396]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "La Recoleta Cemetery",
+          "lat": -34.588056,
+          "lng": -58.393056,
+          "semelhanca": 1,
+          "id": "Q831322",
+          "nomeIgual": true,
+          "distanciasM": [61, 60, 4761, 68, 2839, 1979, 1839, 0, 0, 0, 3234]
+        },
+        {
+          "origem": "wikipedia:es",
+          "nome": "Cementerio de la Recoleta",
+          "lat": -34.588056,
+          "lng": -58.393056,
+          "semelhanca": 1,
+          "id": "Q831322",
+          "nomeIgual": true,
+          "distanciasM": [61, 60, 4761, 68, 2839, 1979, 1839, 0, 0, 0, 3234]
+        },
+        {
+          "origem": "wikipedia:pt",
+          "nome": "Cemitério da Recoleta",
+          "lat": -34.588056,
+          "lng": -58.393056,
+          "semelhanca": 1,
+          "id": "Q831322",
+          "nomeIgual": true,
+          "distanciasM": [61, 60, 4761, 68, 2839, 1979, 1839, 0, 0, 0, 3234]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Cemetec",
+          "lat": -34.607361,
+          "lng": -58.366631,
+          "semelhanca": 0.52,
+          "sites": [
+            "http://www.cemetec.com.ar/"
+          ],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "specialty_store",
+          "id": "90c76b7e-d2f1-4718-a45f-a2b2b1a01662",
+          "nomeIgual": false,
+          "distanciasM": [3294, 3289, 1811, 3276, 955, 1617, 1396, 3234, 3234, 3234, 0]
         }
       ],
       "posicaoSituacao": "confirmada",
       "posicaoMotivos": [
-        "overture:foursquare e openstreetmap concordam, a 20 m"
+        "openstreetmap e overture:foursquare concordam, a 20 m"
       ],
       "city": "Buenos Aires",
       "baseCity": "Buenos Aires"
@@ -1213,61 +1928,6 @@
       ],
       "opcoesDePosicao": [
         {
-          "origem": "wikidata",
-          "nome": "Puente de la Mujer",
-          "lat": -34.607939,
-          "lng": -58.364911,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "id": "Q2336867"
-        },
-        {
-          "origem": "wikipedia:en",
-          "nome": "Puente de la Mujer",
-          "lat": -34.607939,
-          "lng": -58.364911,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "id": "Puente de la Mujer"
-        },
-        {
-          "origem": "wikipedia:es",
-          "nome": "Puente de la Mujer",
-          "lat": -34.607939,
-          "lng": -58.364911,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "id": "Puente de la Mujer"
-        },
-        {
-          "origem": "wikivoyage:en",
-          "nome": "Puente de la Mujer",
-          "lat": -34.607939,
-          "lng": -58.364911,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "id": "Buenos Aires/Centro"
-        },
-        {
-          "origem": "wikivoyage:it",
-          "nome": "Ponte delle donne",
-          "lat": -34.607939,
-          "lng": -58.364911,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "id": "Puerto Madero"
-        },
-        {
-          "origem": "overture:meta",
-          "nome": "Puente de la Mujer",
-          "lat": -34.60796,
-          "lng": -58.366196,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "pais": "AR",
-          "id": "e05fc573-41b1-4e7f-8237-33c4f09209d0"
-        },
-        {
           "origem": "openstreetmap",
           "nome": "Puente de la Mujer",
           "lat": -34.608019,
@@ -1275,7 +1935,72 @@
           "semelhanca": 1,
           "nomeIgual": true,
           "categoria": "movable",
-          "id": "way/307155462"
+          "id": "way/307155462",
+          "distanciasM": [0, 98, 22, 22, 7999, 119]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Puente de la Mujer",
+          "lat": -34.60796,
+          "lng": -58.366196,
+          "semelhanca": 1,
+          "sites": [
+            "http://es.wikipedia.org/wiki/puente_de_la_mujer"
+          ],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "public_fountain",
+          "id": "e05fc573-41b1-4e7f-8237-33c4f09209d0",
+          "nomeIgual": true,
+          "distanciasM": [98, 0, 118, 118, 7901, 107]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Puente de la Mujer",
+          "lat": -34.607939,
+          "lng": -58.364911,
+          "semelhanca": 1,
+          "id": "Q2336867",
+          "nomeIgual": true,
+          "distanciasM": [22, 118, 0, 0, 8019, 139]
+        },
+        {
+          "origem": "wikipedia:es",
+          "nome": "Puente de la Mujer",
+          "lat": -34.607939,
+          "lng": -58.364911,
+          "semelhanca": 1,
+          "id": "Q2336867",
+          "nomeIgual": true,
+          "distanciasM": [22, 118, 0, 0, 8019, 139]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Puerto Madero, Puente De La Mujer",
+          "lat": -34.606409,
+          "lng": -58.452507,
+          "semelhanca": 0.54,
+          "sites": [],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "monument",
+          "id": "a5574933-766c-4850-a9ae-aae760b10b26",
+          "nomeIgual": false,
+          "distanciasM": [7999, 7901, 8019, 8019, 0, 7932]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Puerto De Madero - Puente De La Mujer- Buenos Aires",
+          "lat": -34.608891,
+          "lng": -58.365887,
+          "semelhanca": 0.54,
+          "sites": [],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "sports_and_recreation",
+          "id": "87e46f4f-2313-4572-9251-18293f791bca",
+          "nomeIgual": false,
+          "distanciasM": [119, 107, 139, 139, 7932, 0]
         }
       ],
       "mesmoNomeQue": [
@@ -1283,7 +2008,7 @@
       ],
       "posicaoSituacao": "confirmada",
       "posicaoMotivos": [
-        "wikidata e openstreetmap concordam, a 22 m"
+        "openstreetmap e wikipedia:en concordam, a 22 m"
       ],
       "city": "Buenos Aires",
       "baseCity": "Buenos Aires"
@@ -1402,89 +2127,6 @@
       ],
       "opcoesDePosicao": [
         {
-          "origem": "wikidata",
-          "nome": "Jardim Botânico de Buenos Aires",
-          "lat": -34.582469,
-          "lng": -58.418597,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "id": "Q831148"
-        },
-        {
-          "origem": "wikipedia:en",
-          "nome": "Buenos Aires Botanical Garden",
-          "lat": -34.58247,
-          "lng": -58.418598,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "id": "Buenos Aires Botanical Garden"
-        },
-        {
-          "origem": "wikipedia:es",
-          "nome": "Jardín botánico de Buenos Aires",
-          "lat": -34.582469,
-          "lng": -58.418597,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "id": "Jardín botánico de Buenos Aires"
-        },
-        {
-          "origem": "wikipedia:pt",
-          "nome": "Jardim Botânico de Buenos Aires",
-          "lat": -34.582639,
-          "lng": -58.417361,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "id": "Jardim Botânico de Buenos Aires"
-        },
-        {
-          "origem": "wikivoyage:en",
-          "nome": "Buenos Aires Botanical Garden",
-          "lat": -34.582469,
-          "lng": -58.418597,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "id": "Buenos Aires/Palermo and Recoleta"
-        },
-        {
-          "origem": "wikivoyage:es",
-          "nome": "Jardin Botanico Buenos Aires",
-          "lat": -34.582469,
-          "lng": -58.418597,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "id": "Palermo (Buenos Aires)"
-        },
-        {
-          "origem": "wikivoyage:it",
-          "nome": "Orto Botanico di Buenos Aires",
-          "lat": -34.582469,
-          "lng": -58.418597,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "id": "Palermo (Buenos Aires)"
-        },
-        {
-          "origem": "overture:meta",
-          "nome": "Jardín Botánico Carlos Thays",
-          "lat": -34.582798,
-          "lng": -58.419144,
-          "semelhanca": 0.77,
-          "nomeIgual": false,
-          "pais": "AR",
-          "id": "15a67ed2-d57d-4254-820e-ccc454fcc0f0"
-        },
-        {
-          "origem": "overture:meta",
-          "nome": "Parque Jardín Botánico",
-          "lat": -34.581388,
-          "lng": -58.416012,
-          "semelhanca": 0.76,
-          "nomeIgual": false,
-          "pais": "AR",
-          "id": "fcf17644-8266-456e-b2c2-ad059bf5b34e"
-        },
-        {
           "origem": "openstreetmap",
           "nome": "Jardín Botánico de Buenos Aires",
           "lat": -34.582855,
@@ -1493,33 +2135,191 @@
           "nomeIgual": true,
           "categoria": "fence",
           "id": "way/9937501",
-          "caixa": [
-            -34.58414,
-            -58.42012,
-            -34.58157,
-            -58.41455
-          ]
+          "caixa": [-34.58414, -58.42012, -34.58157, -58.41455],
+          "distanciasM": [0, 166, 203, 5001, 2241, 4033, 4180, 123, 123, 24, 1266, 1544, 3732, 4360]
         },
         {
-          "origem": "openstreetmap",
-          "nome": "Jardín Botánico",
-          "lat": -34.582273,
-          "lng": -59.083254,
-          "semelhanca": 0.9,
-          "nomeIgual": false,
+          "origem": "overture:meta",
+          "nome": "Jardín Botánico Carlos Thays",
+          "lat": -34.582798,
+          "lng": -58.419144,
+          "semelhanca": 1,
+          "sites": [
+            "http://www.buenosaires.gob.ar/jardinbotanico"
+          ],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
           "categoria": "garden",
-          "id": "relation/11308273",
-          "caixa": [
-            -34.58403,
-            -59.08613,
-            -34.58052,
-            -59.08038
-          ]
+          "id": "15a67ed2-d57d-4254-820e-ccc454fcc0f0",
+          "nomeIgual": true,
+          "distanciasM": [166, 0, 327, 5102, 2401, 4167, 4330, 62, 62, 164, 1273, 1400, 3866, 4488]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Parque Jardín Botánico",
+          "lat": -34.581388,
+          "lng": -58.416012,
+          "semelhanca": 1,
+          "sites": [],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "park",
+          "id": "fcf17644-8266-456e-b2c2-ad059bf5b34e",
+          "nomeIgual": true,
+          "distanciasM": [203, 327, 0, 5070, 2182, 4045, 4155, 266, 265, 186, 1440, 1727, 3747, 4385]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Parque Jardín Botánico",
+          "lat": -34.619848,
+          "lng": -58.386253,
+          "semelhanca": 1,
+          "sites": [
+            "http://www.buenosaires.gob.ar/espaciopublico/mantenimiento/espaciosverdes/jardinbotanico"
+          ],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "park",
+          "id": "e6ca0b49-4f46-40f8-adf4-1fef5a806f09",
+          "nomeIgual": true,
+          "distanciasM": [5001, 5102, 5070, 0, 3513, 1615, 2316, 5103, 5103, 5022, 4079, 5454, 1762, 1244]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Jardim Botânico Buenos Aires",
+          "lat": -34.588907,
+          "lng": -58.39399,
+          "semelhanca": 1,
+          "sites": [],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "park",
+          "id": "df7a65d5-c7ed-40d7-9fc9-218571c55904",
+          "nomeIgual": true,
+          "distanciasM": [2241, 2401, 2182, 3513, 0, 2109, 2018, 2364, 2364, 2250, 2289, 3526, 1844, 2507]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Jardín Botánico De Buenos Aires",
+          "lat": -34.605576,
+          "lng": -58.382999,
+          "semelhanca": 1,
+          "sites": [],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "sports_and_recreation",
+          "id": "c6a24a76-f9d2-452c-a99d-5eb767595eb5",
+          "nomeIgual": true,
+          "distanciasM": [4033, 4167, 4045, 1615, 2109, 0, 791, 4150, 4150, 4049, 3456, 4895, 301, 413]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Jardín Botánico De Buenos Aires",
+          "lat": -34.600464,
+          "lng": -58.376987,
+          "semelhanca": 1,
+          "sites": [],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "sports_and_recreation",
+          "id": "2793ff9f-8113-47b6-b450-2f35612f1860",
+          "nomeIgual": true,
+          "distanciasM": [4180, 4330, 4155, 2316, 2018, 791, 0, 4303, 4302, 4194, 3831, 5242, 888, 1078]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Buenos Aires Botanical Garden",
+          "lat": -34.58247,
+          "lng": -58.418598,
+          "semelhanca": 1,
+          "id": "Q831148",
+          "nomeIgual": true,
+          "distanciasM": [123, 62, 266, 5103, 2364, 4150, 4303, 0, 0, 115, 1307, 1462, 3849, 4474]
+        },
+        {
+          "origem": "wikipedia:es",
+          "nome": "Jardín botánico de Buenos Aires",
+          "lat": -34.582469,
+          "lng": -58.418597,
+          "semelhanca": 1,
+          "id": "Q831148",
+          "nomeIgual": true,
+          "distanciasM": [123, 62, 265, 5103, 2364, 4150, 4302, 0, 0, 115, 1307, 1462, 3849, 4474]
+        },
+        {
+          "origem": "wikipedia:pt",
+          "nome": "Jardim Botânico de Buenos Aires",
+          "lat": -34.582639,
+          "lng": -58.417361,
+          "semelhanca": 1,
+          "id": "Q831148",
+          "nomeIgual": true,
+          "distanciasM": [24, 164, 186, 5022, 2250, 4049, 4194, 115, 115, 0, 1290, 1553, 3749, 4378]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Del Botánico",
+          "lat": -34.594221,
+          "lng": -58.418144,
+          "semelhanca": 0.59,
+          "sites": [
+            "https://m.facebook.com/DelBotanico"
+          ],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "hardware_home_and_garden_store",
+          "id": "ee911e14-87b3-47ef-9396-5ece677b237b",
+          "nomeIgual": false,
+          "distanciasM": [1266, 1273, 1440, 4079, 2289, 3456, 3831, 1307, 1307, 1290, 0, 1441, 3165, 3699]
+        },
+        {
+          "origem": "overture:foursquare",
+          "nome": "Parque Bar Botánico",
+          "lat": -34.588923,
+          "lng": -58.432507,
+          "semelhanca": 0.57,
+          "sites": [
+            "http://parquebar.com"
+          ],
+          "localidade": "Buenos Aires",
+          "pais": "AR",
+          "categoria": "alcoholic_beverage_venue",
+          "id": "977b5152-fd5a-4408-9055-986c4607fc5b",
+          "nomeIgual": false,
+          "distanciasM": [1544, 1400, 1727, 5454, 3526, 4895, 5242, 1462, 1462, 1553, 1441, 0, 4603, 5138]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Jardim Das Rosas - Buenos Aires",
+          "lat": -34.604013,
+          "lng": -58.385681,
+          "semelhanca": 0.54,
+          "sites": [],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "park",
+          "id": "7c8de0ff-a304-4aa0-9c1a-62ed85fc4daf",
+          "nomeIgual": false,
+          "distanciasM": [3732, 3866, 3747, 1762, 1844, 301, 888, 3849, 3849, 3749, 3165, 4603, 0, 666]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Jardim Das Rosas - Buenos Aires",
+          "lat": -34.609207,
+          "lng": -58.382065,
+          "semelhanca": 0.54,
+          "sites": [],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "park",
+          "id": "4d536844-9be2-4384-9525-2e979ec062cd",
+          "nomeIgual": false,
+          "distanciasM": [4360, 4488, 4385, 1244, 2507, 413, 1078, 4474, 4474, 4378, 3699, 5138, 666, 0]
         }
       ],
       "posicaoSituacao": "confirmada",
       "posicaoMotivos": [
-        "wikipedia:pt e openstreetmap concordam, a 24 m"
+        "openstreetmap e wikipedia:pt concordam, a 24 m"
       ],
       "city": "Buenos Aires",
       "baseCity": "Buenos Aires"
@@ -1618,62 +2418,6 @@
       ],
       "opcoesDePosicao": [
         {
-          "origem": "wikidata",
-          "nome": "Basilica of Our Lady of Luján",
-          "lat": -34.564444,
-          "lng": -59.121389,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "id": "Q2607636"
-        },
-        {
-          "origem": "wikipedia:en",
-          "nome": "Basilica of Our Lady of Luján",
-          "lat": -34.564444,
-          "lng": -59.121389,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "id": "Basilica of Our Lady of Luján"
-        },
-        {
-          "origem": "wikipedia:es",
-          "nome": "Basílica de Nuestra Señora de Luján",
-          "lat": -34.564444,
-          "lng": -59.121389,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "id": "Basílica de Nuestra Señora de Luján"
-        },
-        {
-          "origem": "wikivoyage:es",
-          "nome": "Basílica Nacional de Nuestra Señora de Luján",
-          "lat": -34.564525,
-          "lng": -59.121465,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "id": "Luján"
-        },
-        {
-          "origem": "overture:meta",
-          "nome": "Basilica de Luján",
-          "lat": -34.564322,
-          "lng": -59.121578,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "pais": "AR",
-          "id": "e78418d3-9954-4119-8bb1-61448574d1a3"
-        },
-        {
-          "origem": "overture:meta",
-          "nome": "Cripta de la Basílica Nuestra Sra. de Luján",
-          "lat": -34.564157,
-          "lng": -59.121494,
-          "semelhanca": 0.34,
-          "nomeIgual": false,
-          "pais": "AR",
-          "id": "8f9be624-bc52-47c7-b40a-5a3458711bda"
-        },
-        {
           "origem": "openstreetmap",
           "nome": "Basílica Nuestra Señora de Luján",
           "lat": -34.564445,
@@ -1681,12 +2425,103 @@
           "semelhanca": 1,
           "nomeIgual": true,
           "categoria": "church",
-          "id": "way/186577050"
+          "id": "way/186577050",
+          "distanciasM": [0, 33, 19, 4, 4, 79, 588, 2291]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Cripta de la Basílica Nuestra Sra. de Luján",
+          "lat": -34.564157,
+          "lng": -59.121494,
+          "semelhanca": 1,
+          "sites": [],
+          "localidade": "Luján",
+          "pais": "AR",
+          "categoria": "christian_place_of_worship",
+          "id": "8f9be624-bc52-47c7-b40a-5a3458711bda",
+          "nomeIgual": true,
+          "distanciasM": [33, 0, 20, 33, 33, 52, 617, 2307]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Basilica de Luján",
+          "lat": -34.564322,
+          "lng": -59.121578,
+          "semelhanca": 1,
+          "sites": [],
+          "localidade": "Luján",
+          "pais": "AR",
+          "categoria": "christian_place_of_worship",
+          "id": "e78418d3-9954-4119-8bb1-61448574d1a3",
+          "nomeIgual": true,
+          "distanciasM": [19, 20, 0, 22, 22, 72, 607, 2308]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Basilica of Our Lady of Luján",
+          "lat": -34.564444,
+          "lng": -59.121389,
+          "semelhanca": 1,
+          "id": "Q2607636",
+          "nomeIgual": true,
+          "distanciasM": [4, 33, 22, 0, 0, 78, 585, 2288]
+        },
+        {
+          "origem": "wikipedia:es",
+          "nome": "Basílica de Nuestra Señora de Luján",
+          "lat": -34.564444,
+          "lng": -59.121389,
+          "semelhanca": 1,
+          "id": "Q2607636",
+          "nomeIgual": true,
+          "distanciasM": [4, 33, 22, 0, 0, 78, 585, 2288]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Santería Basílica de Luján",
+          "lat": -34.563768,
+          "lng": -59.121174,
+          "semelhanca": 0.64,
+          "sites": [],
+          "localidade": "Luján",
+          "pais": "AR",
+          "categoria": "arts_crafts_and_hobby_store",
+          "id": "1cd24034-be77-42af-bd18-c58ab2ba994c",
+          "nomeIgual": false,
+          "distanciasM": [79, 52, 72, 78, 78, 0, 638, 2293]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Basílica",
+          "lat": -34.568701,
+          "lng": -59.117626,
+          "semelhanca": 0.6,
+          "sites": [],
+          "localidade": "Luján",
+          "pais": "AR",
+          "categoria": "christian_place_of_worship",
+          "id": "841f86f6-1527-4f5c-8722-99a55b2cf3dd",
+          "nomeIgual": false,
+          "distanciasM": [588, 617, 607, 585, 585, 638, 0, 1848]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Hospital Nuestra Señora de Luján",
+          "lat": -34.570688,
+          "lng": -59.097584,
+          "semelhanca": 0.56,
+          "sites": [],
+          "localidade": "Luján",
+          "pais": "AR",
+          "categoria": "hospital",
+          "id": "17595c76-c292-4890-a11a-e1e2a9a1f398",
+          "nomeIgual": false,
+          "distanciasM": [2291, 2307, 2308, 2288, 2288, 2293, 1848, 0]
         }
       ],
       "posicaoSituacao": "confirmada",
       "posicaoMotivos": [
-        "wikidata e openstreetmap concordam, a 4 m"
+        "openstreetmap e wikipedia:en concordam, a 4 m"
       ],
       "city": "Luján",
       "baseCity": "Buenos Aires"
@@ -1847,49 +2682,94 @@
       ],
       "opcoesDePosicao": [
         {
-          "origem": "wikidata",
-          "nome": "Costanera Sur Ecological Reserve",
-          "lat": -34.603889,
-          "lng": -58.3525,
+          "origem": "overture:meta",
+          "nome": "Recs",
+          "lat": -34.611181,
+          "lng": -58.388,
           "semelhanca": 1,
+          "sites": [
+            "http://casaalsina.com.ar/"
+          ],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "technical_service",
+          "id": "c906ca10-7ee2-4c88-9c0c-614106667e76",
           "nomeIgual": true,
-          "id": "Q1034280"
+          "distanciasM": [0, 2939, 2273, 2802, 3349, 3349, 3271, 3898, 3349, 3349, 3349, 2138, 7501, 1710, 2866, 9550, 3296, 5829, 8081, 2644, 2722, 2790, 687, 3175, 2829]
         },
         {
-          "origem": "wikipedia:en",
-          "nome": "Costanera Sur Ecological Reserve",
-          "lat": -34.603889,
-          "lng": -58.3525,
+          "origem": "overture:meta",
+          "nome": "La Reserva, Costanera Sur",
+          "lat": -34.615536,
+          "lng": -58.356319,
           "semelhanca": 1,
+          "sites": [],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "historic_site",
+          "id": "fa352bb2-40b1-4671-aaab-30652ef026ff",
           "nomeIgual": true,
-          "id": "Costanera Sur Ecological Reserve"
+          "distanciasM": [2939, 0, 1984, 2336, 1342, 1342, 1049, 1316, 1341, 1341, 1341, 4076, 10176, 1298, 715, 11715, 5954, 8767, 10736, 622, 405, 213, 3597, 2091, 137]
         },
         {
-          "origem": "wikipedia:es",
-          "nome": "Reserva ecológica Costanera Sur",
-          "lat": -34.603889,
-          "lng": -58.3525,
+          "origem": "overture:meta",
+          "nome": "Reserva Ecológica Costanera Sur",
+          "lat": -34.60008,
+          "lng": -58.367142,
           "semelhanca": 1,
+          "sites": [],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "environmental_or_ecological_service",
+          "id": "f508b810-0380-4e63-b1e2-0ffa3b314d81",
           "nomeIgual": true,
-          "id": "Reserva ecológica Costanera Sur (Buenos Aires)"
+          "distanciasM": [2273, 1984, 0, 583, 1406, 1406, 1507, 2141, 1405, 1405, 1405, 2319, 9725, 1216, 1382, 9793, 4405, 7713, 10310, 1366, 1580, 1772, 2674, 910, 1852]
         },
         {
-          "origem": "wikipedia:pt",
+          "origem": "overture:meta",
+          "nome": "Reserva Ecológica Costanera Sur",
+          "lat": -34.595512,
+          "lng": -58.364025,
+          "semelhanca": 1,
+          "sites": [],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "environmental_or_ecological_service",
+          "id": "5501b42f-6fbc-4f68-b2d2-4d3c08cf5ab9",
+          "nomeIgual": true,
+          "distanciasM": [2802, 2336, 583, 0, 1407, 1407, 1609, 2156, 1407, 1407, 1407, 2457, 10189, 1775, 1652, 9659, 4595, 8047, 10776, 1720, 1937, 2135, 3138, 566, 2215]
+        },
+        {
+          "origem": "overture:meta",
           "nome": "Reserva Ecológica de Buenos Aires",
-          "lat": -34.60389,
-          "lng": -58.3525,
+          "lat": -34.603888,
+          "lng": -58.352497,
           "semelhanca": 1,
+          "sites": [
+            "http://www.buenosaires.gob.ar/ambienteyespaciopublico/mantenimiento/espaciosverdes/reservaecologica"
+          ],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "national_park",
+          "id": "9ca80bc7-41e4-4104-857a-b55d6a818b25",
           "nomeIgual": true,
-          "id": "Reserva Ecológica de Buenos Aires"
+          "distanciasM": [3349, 1342, 1406, 1407, 0, 0, 300, 754, 0, 0, 0, 3722, 10840, 1724, 702, 11067, 5809, 9036, 11416, 948, 1073, 1221, 3885, 938, 1279]
         },
         {
-          "origem": "wikivoyage:it",
-          "nome": "Reserva ecológica Costanera Sur",
-          "lat": -34.603889,
-          "lng": -58.3525,
+          "origem": "overture:meta",
+          "nome": "Costanera Sur Ecological Reserve",
+          "lat": -34.603888,
+          "lng": -58.352497,
           "semelhanca": 1,
+          "sites": [
+            "http://www.buenosaires.gob.ar/ambienteyespaciopublico/mantenimiento/espaciosverdes/reservaecologica"
+          ],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "national_park",
+          "id": "04e424ce-f4fe-464f-949d-9612bbca5ef3",
           "nomeIgual": true,
-          "id": "Puerto Madero"
+          "distanciasM": [3349, 1342, 1406, 1407, 0, 0, 300, 754, 0, 0, 0, 3722, 10840, 1724, 702, 11067, 5809, 9036, 11416, 948, 1073, 1221, 3885, 938, 1279]
         },
         {
           "origem": "overture:meta",
@@ -1897,19 +2777,15 @@
           "lat": -34.606581,
           "lng": -58.352699,
           "semelhanca": 1,
-          "nomeIgual": true,
+          "sites": [
+            "http://www.buenosaires.gob.ar/reservaecologica"
+          ],
+          "localidade": "Ciudad de Buenos Aires",
           "pais": "AR",
-          "id": "97a28527-cf9f-439b-836c-e24e51db3cef"
-        },
-        {
-          "origem": "overture:meta",
-          "nome": "Costanera Sur Ecological Reserve",
-          "lat": -34.603888,
-          "lng": -58.352497,
-          "semelhanca": 1,
+          "categoria": "park",
+          "id": "97a28527-cf9f-439b-836c-e24e51db3cef",
           "nomeIgual": true,
-          "pais": "AR",
-          "id": "04e424ce-f4fe-464f-949d-9612bbca5ef3"
+          "distanciasM": [3271, 1049, 1507, 1609, 300, 300, 0, 658, 300, 300, 300, 3821, 10735, 1594, 468, 11252, 5875, 9019, 11308, 728, 814, 943, 3840, 1194, 996]
         },
         {
           "origem": "overture:meta",
@@ -1917,37 +2793,264 @@
           "lat": -34.607622,
           "lng": -58.345623,
           "semelhanca": 1,
-          "nomeIgual": true,
+          "sites": [
+            "http://www.buenosaires.gob.ar/ambienteyespaciopublico/mantenimiento/espaciosverdes/reservaecologica"
+          ],
+          "localidade": "Buenos Aires",
           "pais": "AR",
-          "id": "30ec63a5-ae69-4ce8-b78d-83322a2a439d"
+          "categoria": "national_park",
+          "id": "30ec63a5-ae69-4ce8-b78d-83322a2a439d",
+          "nomeIgual": true,
+          "distanciasM": [3898, 1316, 2141, 2156, 754, 754, 658, 0, 754, 754, 754, 4460, 11329, 2199, 1035, 11814, 6528, 9669, 11898, 1275, 1269, 1314, 4484, 1656, 1331]
         },
         {
-          "origem": "overture:meta",
-          "nome": "Reserva Ecológica de Buenos Aires",
-          "lat": -34.603888,
-          "lng": -58.352497,
+          "origem": "wikipedia:en",
+          "nome": "Costanera Sur Ecological Reserve",
+          "lat": -34.603889,
+          "lng": -58.3525,
           "semelhanca": 1,
+          "id": "Q1034280",
           "nomeIgual": true,
-          "pais": "AR",
-          "id": "9ca80bc7-41e4-4104-857a-b55d6a818b25"
+          "distanciasM": [3349, 1341, 1405, 1407, 0, 0, 300, 754, 0, 0, 0, 3721, 10840, 1724, 701, 11066, 5809, 9036, 11416, 948, 1073, 1221, 3885, 938, 1279]
+        },
+        {
+          "origem": "wikipedia:es",
+          "nome": "Reserva ecológica Costanera Sur (Buenos Aires)",
+          "lat": -34.603889,
+          "lng": -58.3525,
+          "semelhanca": 1,
+          "id": "Q1034280",
+          "nomeIgual": true,
+          "distanciasM": [3349, 1341, 1405, 1407, 0, 0, 300, 754, 0, 0, 0, 3721, 10840, 1724, 701, 11066, 5809, 9036, 11416, 948, 1073, 1221, 3885, 938, 1279]
+        },
+        {
+          "origem": "wikipedia:pt",
+          "nome": "Reserva Ecológica de Buenos Aires",
+          "lat": -34.60389,
+          "lng": -58.3525,
+          "semelhanca": 1,
+          "id": "Q1034280",
+          "nomeIgual": true,
+          "distanciasM": [3349, 1341, 1405, 1407, 0, 0, 300, 754, 0, 0, 0, 3721, 10840, 1724, 701, 11067, 5809, 9036, 11416, 948, 1072, 1221, 3885, 938, 1279]
         },
         {
           "origem": "overture:meta",
-          "nome": "La Reserva, Costanera Sur",
-          "lat": -34.615536,
-          "lng": -58.356319,
-          "semelhanca": 0.72,
-          "nomeIgual": false,
+          "nome": "Reserva Ecológica Costanera Sur_Oficial",
+          "lat": -34.59207,
+          "lng": -58.390537,
+          "semelhanca": 0.83,
+          "sites": [
+            "http://issuu.com/fteichmann/docs/revista_n__1_-_recs/0"
+          ],
+          "localidade": "Ciudad de Buenos Aires",
           "pais": "AR",
-          "id": "fa352bb2-40b1-4671-aaab-30652ef026ff"
+          "categoria": "national_park",
+          "id": "458a2508-8d92-4656-8372-c0aae469080a",
+          "nomeIgual": false,
+          "distanciasM": [2138, 4076, 2319, 2457, 3722, 3722, 3821, 4460, 3721, 3721, 3721, 0, 8251, 2853, 3625, 7687, 2141, 5732, 8838, 3527, 3709, 3869, 1838, 3021, 3940]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Reserva Natural Costanera Sur",
+          "lat": -34.633436,
+          "lng": -58.465385,
+          "semelhanca": 0.78,
+          "sites": [],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "sports_and_recreation",
+          "id": "99abdabd-cc84-4d5d-9386-0686dde743d1",
+          "nomeIgual": false,
+          "distanciasM": [7501, 10176, 9725, 10189, 10840, 10840, 10735, 11329, 10840, 10840, 10840, 8251, 0, 9141, 10299, 10738, 6706, 3438, 589, 10054, 10078, 10087, 7055, 10635, 10101]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Reserva Ecologica - Puerto Madero, Buenos Aires",
+          "lat": -34.610867,
+          "lng": -58.369324,
+          "semelhanca": 0.67,
+          "sites": [
+            "http://www.buenosaires.gob.ar/ambienteyespaciopublico/mantenimiento/espaciosverdes/reservaecologica"
+          ],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "food_and_drink",
+          "id": "ab665926-c1a0-4293-b754-3010fb4e7562",
+          "nomeIgual": false,
+          "distanciasM": [1710, 1298, 1216, 1775, 1724, 1724, 1594, 2199, 1724, 1724, 1724, 2853, 9141, 0, 1164, 10536, 4660, 7525, 9714, 935, 1022, 1119, 2332, 1876, 1172]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Reserva Ecologica - Puerto Madero, Buenos Aires",
+          "lat": -34.609121,
+          "lng": -58.356781,
+          "semelhanca": 0.67,
+          "sites": [
+            "http://www.buenosaires.gob.ar/ambienteyespaciopublico/mantenimiento/espaciosverdes/reservaecologica"
+          ],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "food_and_drink",
+          "id": "f78895e5-04ca-4389-ad75-071fdd203bdb",
+          "nomeIgual": false,
+          "distanciasM": [2866, 715, 1382, 1652, 702, 702, 468, 1035, 701, 701, 701, 3625, 10299, 1164, 0, 11174, 5617, 8656, 10870, 260, 377, 549, 3463, 1376, 619]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Reserva Ecológica Costanera Norte",
+          "lat": -34.538542,
+          "lng": -58.443661,
+          "semelhanca": 0.67,
+          "sites": [
+            "https://recostaneranorte.blogspot.com"
+          ],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "nature_reserve",
+          "id": "b686d407-9f66-4bfe-b90a-62e9970fca6b",
+          "nomeIgual": false,
+          "distanciasM": [9550, 11715, 9793, 9659, 11067, 11067, 11252, 11814, 11066, 11066, 11067, 7687, 10738, 10536, 11174, 0, 6395, 7400, 11129, 11128, 11328, 11503, 8959, 10169, 11578]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Reserva Ecológica Otamendi",
+          "lat": -34.590551,
+          "lng": -58.413857,
+          "semelhanca": 0.64,
+          "sites": [
+            "http://ar.fotolog.com/fundacionambient/23617757/#profile_start"
+          ],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "national_park",
+          "id": "777ce492-67f7-4864-809e-3d043b5e9d07",
+          "nomeIgual": false,
+          "distanciasM": [3296, 5954, 4405, 4595, 5809, 5809, 5875, 6528, 5809, 5809, 5809, 2141, 6706, 4660, 5617, 6395, 0, 3769, 7276, 5476, 5631, 5763, 2642, 5156, 5824]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Vivero de la RECS",
+          "lat": -34.604799,
+          "lng": -58.451218,
+          "semelhanca": 0.62,
+          "sites": [
+            "http://instagram.com/viverodelarecs"
+          ],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "environmental_or_ecological_service",
+          "id": "2ab4b0d8-8cea-42c4-95cc-d65d2d4bb9de",
+          "nomeIgual": false,
+          "distanciasM": [5829, 8767, 7713, 8047, 9036, 9036, 9019, 9669, 9036, 9036, 9036, 5732, 3438, 7525, 8656, 7400, 3769, 0, 3919, 8452, 8545, 8619, 5195, 8575, 8658]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Costanera Sur, Buenos Aires",
+          "lat": -34.636072,
+          "lng": -58.47097,
+          "semelhanca": 0.62,
+          "sites": [],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": null,
+          "id": "20ac7e08-8454-46ae-84ab-5c3438820cbc",
+          "nomeIgual": false,
+          "distanciasM": [8081, 10736, 10310, 10776, 11416, 11416, 11308, 11898, 11416, 11416, 11416, 8838, 589, 9714, 10870, 11129, 7276, 3919, 0, 10624, 10645, 10650, 7641, 11220, 10663]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Costanera Sur",
+          "lat": -34.610445,
+          "lng": -58.359123,
+          "semelhanca": 0.62,
+          "sites": [
+            "http://www.carlospazweb.com/hotelambar/"
+          ],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "park",
+          "id": "72f0444f-6dea-4379-93d0-ea9f59a9e970",
+          "nomeIgual": false,
+          "distanciasM": [2644, 622, 1366, 1720, 948, 948, 728, 1275, 948, 948, 948, 3527, 10054, 935, 260, 11128, 5476, 8452, 10624, 0, 217, 416, 3257, 1522, 496]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Costanera Sur",
+          "lat": -34.612276,
+          "lng": -58.358288,
+          "semelhanca": 0.62,
+          "sites": [],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "park",
+          "id": "b530a704-2977-4ed6-b44c-63efda02581c",
+          "nomeIgual": false,
+          "distanciasM": [2722, 405, 1580, 1937, 1073, 1073, 814, 1269, 1073, 1073, 1072, 3709, 10078, 1022, 377, 11328, 5631, 8545, 10645, 217, 0, 199, 3354, 1723, 279]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Costanera Sur",
+          "lat": -34.613997,
+          "lng": -58.357708,
+          "semelhanca": 0.62,
+          "sites": [],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "park",
+          "id": "0418bc4d-b58d-4a18-931f-94975032a6ff",
+          "nomeIgual": false,
+          "distanciasM": [2790, 213, 1772, 2135, 1221, 1221, 943, 1314, 1221, 1221, 1221, 3869, 10087, 1119, 549, 11503, 5763, 8619, 10650, 416, 199, 0, 3437, 1914, 81]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Costanera Sur",
+          "lat": -34.608259,
+          "lng": -58.394611,
+          "semelhanca": 0.62,
+          "sites": [],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": "historic_site",
+          "id": "1e9b72ed-d66a-49ab-a479-1b97d97e9a0b",
+          "nomeIgual": false,
+          "distanciasM": [687, 3597, 2674, 3138, 3885, 3885, 3840, 4484, 3885, 3885, 3885, 1838, 7055, 2332, 3463, 8959, 2642, 5195, 7641, 3257, 3354, 3437, 0, 3582, 3481]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Reserva ecológica Puerto Madero",
+          "lat": -34.596786,
+          "lng": -58.358036,
+          "semelhanca": 0.58,
+          "sites": [],
+          "localidade": "Buenos Aires",
+          "pais": "AR",
+          "categoria": null,
+          "id": "506d34bc-3699-4ba0-a320-936b13eb5545",
+          "nomeIgual": false,
+          "distanciasM": [3175, 2091, 910, 566, 938, 938, 1194, 1656, 938, 938, 938, 3021, 10635, 1876, 1376, 10169, 5156, 8575, 11220, 1522, 1723, 1914, 3582, 0, 1989]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Club Costanera Sur",
+          "lat": -34.614668,
+          "lng": -58.357376,
+          "semelhanca": 0.51,
+          "sites": [],
+          "localidade": "Ciudad de Buenos Aires",
+          "pais": "AR",
+          "categoria": null,
+          "id": "f8f1a142-bcae-4bfe-83f2-290c0fe2324b",
+          "nomeIgual": false,
+          "distanciasM": [2829, 137, 1852, 2215, 1279, 1279, 996, 1331, 1279, 1279, 1279, 3940, 10101, 1172, 619, 11578, 5824, 8658, 10663, 496, 279, 81, 3481, 1989, 0]
         }
       ],
       "posicaoSituacao": "confirmada",
       "posicaoMotivos": [
-        "wikidata e overture:meta concordam, a 300 m"
+        "overture:meta e wikipedia:en concordam, a 300 m"
       ],
       "city": "Buenos Aires",
       "baseCity": "Buenos Aires"
     }
-  ]
+  ],
+  "creditoDoOpenStreetMap": "© colaboradores do OpenStreetMap, ODbL 1.0 (https://www.openstreetmap.org/copyright)"
 }
