@@ -65,7 +65,7 @@ export const idiomasDoPais = (pais) => [
 
 export class IdiomaIndisponivel extends Error {}
 
-async function consultar(idioma, parametros, projeto = 'wikipedia') {
+export async function consultar(idioma, parametros, projeto = 'wikipedia') {
   const corpo = new URLSearchParams({
     action: 'query',
     format: 'json',
