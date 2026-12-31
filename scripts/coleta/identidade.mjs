@@ -35,7 +35,13 @@ import {
   registrosDoOpenStreetMap,
 } from './openstreetmap.mjs';
 import { lugaresDaOverture } from './overture.mjs';
-import { confirmarPosicao, criarPesos, melhorSemelhanca, organizarOpcoes } from './posicoes.mjs';
+import {
+  SEMELHANCA_MINIMA,
+  confirmarPosicao,
+  criarPesos,
+  melhorSemelhanca,
+  organizarOpcoes,
+} from './posicoes.mjs';
 import { IdiomaIndisponivel, buscarTitulos, idiomasDoPais, pesquisar } from './wikipedia.mjs';
 
 /** Sites que não são do próprio lugar ou que a coleta não pode usar */
@@ -284,8 +290,9 @@ async function main(argv) {
       ...wiki.porSlug.get(lugar.slug),
       ...antigas,
     ];
+    // O nome vem antes da cerca: medir a cerca de centenas de milhares de registros levava minutos
     const { opcoes, omitidas } = organizarOpcoes(
-      achadas.filter((o) => opcaoNaCerca(julgar, lugar, o)),
+      achadas.filter((o) => o.semelhanca >= SEMELHANCA_MINIMA && opcaoNaCerca(julgar, lugar, o)),
     );
     const homonimas = achadas.filter(
       (o) => (o.nomeIgual ?? o.semelhanca > 0.999) && !opcaoNaCerca(julgar, lugar, o),
