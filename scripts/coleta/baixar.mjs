@@ -39,8 +39,9 @@ const SITES_AO_MESMO_TEMPO = 4;
 /** Com menos texto que isto, a página pode depender de JavaScript: vale abrir no navegador */
 const TEXTO_CURTO = 400;
 const TEXTO_VAZIO = 60;
+/** Google Maps, TripAdvisor e guias cujos termos proíbem a coleta */
 const FONTES_PROIBIDAS =
-  /(^|\.)(tripadvisor\.[a-z.]+|maps\.app\.goo\.gl|maps\.google\.[a-z.]+)$|^(www\.)?google\.[a-z.]+\/maps/;
+  /(^|\.)(tripadvisor\.[a-z.]+|lonelyplanet\.com|ricksteves\.com|dk\.com|maps\.app\.goo\.gl|maps\.google\.[a-z.]+)$|^(www\.)?google\.[a-z.]+\/maps/;
 
 export const ESTADOS = {
   abriu: 'abriu',
@@ -251,7 +252,7 @@ async function baixarPagina(url) {
     }
     const { host, pathname } = new URL(url);
     if (FONTES_PROIBIDAS.test(host) || FONTES_PROIBIDAS.test(host + pathname)) {
-      throw new SemPagina('recusada', 'Google Maps e TripAdvisor não podem ser usados como fonte');
+      throw new SemPagina('recusada', 'este site não pode ser usado como fonte');
     }
 
     const { final, corpo, tipo } = await buscarPagina(url);
