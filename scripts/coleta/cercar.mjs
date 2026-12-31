@@ -14,7 +14,7 @@
  */
 import fs from 'node:fs';
 import path from 'node:path';
-import { areaDoGuia, contornoDoPais } from './area.mjs';
+import { areaDoGuia, contornoDoPais, retanguloDoPais } from './area.mjs';
 import {
   arquivoDasCercas,
   cercarCidades,
@@ -120,7 +120,13 @@ async function definirCercas({ pais, regioes, lista, candidatos, guia }) {
     ...guia.map((l) => [l.regionId, l.regionName]),
     ...regioes.map((r) => [r.regionId, r.nome]),
   ]);
-  const area = areaDoGuia(pais, lista?.area ?? areaDosLugares(pais, guia));
+  // Os limites das cidades são do país inteiro: ler só a "area" deixava cidades "sem cerca".
+  // País espalhado pelo mundo (ilhas, territórios) continua pela "area".
+  const inteiro = retanguloDoPais(pais);
+  const area =
+    inteiro && inteiro.east - inteiro.west <= 60
+      ? inteiro
+      : areaDoGuia(pais, lista?.area ?? areaDosLugares(pais, guia));
   const { versao, limites } = await baixarLimites(pais, area);
   const anterior = lerCercas(pais);
   const dados = {

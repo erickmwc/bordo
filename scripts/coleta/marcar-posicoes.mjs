@@ -44,7 +44,7 @@ async function main(argv) {
   }
   const resultado = avaliarPosicoes(dados.lugares, {
     pais,
-    area: areaDoGuia(pais, dados.area),
+    area: areaDoGuia(pais, dados.area, { qualquerTamanho: true }),
     contorno: contornoDoPais(pais),
     julgar,
     areasDasRegioes: Object.fromEntries(

@@ -66,9 +66,11 @@ export function gravarJson(arquivo, dados) {
 
 /** A lista escolhida; antes de ela existir, a que `coleta:descobrir` montou. */
 export function lerLista({ pais, pasta }) {
-  const nome = ['candidatos.json', 'descobertos.json'].find((n) =>
+  const nomes = ['candidatos.json', 'descobertos.json'].filter((n) =>
     fs.existsSync(path.join(pasta, n)),
   );
+  // candidatos.json só com "area" (ou vazio) não esconde a lista descoberta
+  const nome = nomes.find((n) => lerJson(path.join(pasta, n)).lugares?.length > 0) ?? nomes[0];
   return lerCandidatos({ pais, pasta, nome });
 }
 

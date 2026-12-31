@@ -41,7 +41,29 @@ Grave `data/coleta/pedido.json`:
 { "pais": "SM", "etapa": "lista" }
 ```
 
-`etapa` é `lista`, `posicoes` ou `conferir`. `"regiao": "<regionId>"` limita o download a uma região.
+`etapa` é `lista`, `posicoes` ou `conferir`. `"regiao": "<regionId>"` limita a lista ou o download a uma região.
+
+## Depois de enviar um pedido, pare
+
+Os programas levam de minutos a mais de uma hora. **Não fique consultando o GitHub nem lendo páginas enquanto espera: isso gasta muito.** Diga ao dono: "Pedido enviado. Quando a aba Actions mostrar que terminou, me chame." E encerre a resposta.
+
+O registro do Actions mostra o avanço (base, área e minutos). Só é caso de cancelar se passar de 10 minutos sem nenhuma linha nova além de "ainda rodando" em país pequeno, ou de 30 em país grande.
+
+## País grande (Argentina, Brasil, Itália, França, Espanha)
+
+- Em `regioes.json`, escreva em cada região `cidadeBase` e `cidades`. O programa consulta só em volta dessas cidades (uns 35 km), então ponha também a vila perto das atrações de natureza.
+- Peça a lista **uma região por vez**: `{ "pais": "AR", "etapa": "lista", "regiao": "mendoza-e-cuyo" }`. Cada pedido junta a região à lista que já existe.
+- Não escreva `"area"` em `candidatos.json`: ela limita as buscas e deixava cidades "sem cerca". Se já houver uma, apague.
+
+## Cidade "sem cerca"
+
+O relatório do `cercar` lista as cidades que os mapas não acharam. Confira primeiro o nome (como se escreve no país, sem apelido). Se o nome estiver certo, escreva uma caixa em `data/cercas/<CC>.json`, em `ajustes`, e peça de novo:
+
+```json
+"ajustes": { "patagonia-sul|El Chaltén": [-49.36, -72.92, -49.30, -72.86] }
+```
+
+A ordem é sul, oeste, norte, leste. Tire os números de uma fonte aberta (Wikipédia, OpenStreetMap), nunca do Google Maps.
 
 - **Pelo GitHub:** faça commit e envie o ramo. O GitHub roda sozinho (aba **Actions**, "Coleta de um país") e grava o resultado no mesmo ramo. Depois, `git pull`. Para repetir um pedido igual, acrescente `"vez": 2`.
 - **No computador, com internet:** `pnpm install` (peça o sim do dono antes) e `pnpm coleta:pedido`. Assim o texto das páginas fica em `cache/coleta/<CC>/` e `trechos.json` poupa leitura.
@@ -54,4 +76,5 @@ O ramo precisa ter saído de um que já tenha `.github/workflows/coleta.yml`. No
 - Escreva em lotes de 25, uma conversa nova por lote, lendo e escrevendo de uma vez.
 - Comece pelo folheto do turismo oficial do país: um arquivo cita quase tudo e serve de segunda fonte.
 - Guia básico: principais lugares, obras (filmes, séries, documentários, livros, música) e pratos. Lugar pouco conhecido entra com texto curto. Guia completo fica para depois.
+- Enquanto um programa roda, não faça nada: veja "Depois de enviar um pedido, pare".
 - No fim, diga quantos lugares ficaram prontos, quantos faltaram e o que o programa não conseguiu abrir.

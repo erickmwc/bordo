@@ -53,11 +53,13 @@ function tiposCombinam(a, b) {
   return true;
 }
 
-/** Quadriculado de cerca de 5 km, para comparar só com quem está por perto. */
+/** Quadriculado de cerca de 5 km (ou o pedido), para comparar só com quem está por perto. */
 const CELULA = 0.05;
-function criarGrade(vizinhas = 1) {
+/** Cerca de 1,1 km: cobre o raio de quem não é lugar grande */
+const CELULA_PEQUENA = 0.01;
+function criarGrade(vizinhas = 1, celula = CELULA) {
   const celulas = new Map();
-  const casa = (v) => Math.floor(v / CELULA);
+  const casa = (v) => Math.floor(v / celula);
   return {
     guardar(ponto, dado) {
       const chave = `${casa(ponto.lat)} ${casa(ponto.lng)}`;
@@ -124,7 +126,12 @@ export function juntarRepetidos(registros, { peso } = {}) {
   );
   const grupos = [];
   const porItem = new Map();
-  const grade = criarGrade();
+  // Duas grades: numa cidade grande, olhar 15 km em volta de cada registro levava horas
+  const grade = criarGrade(1, CELULA_PEQUENA);
+  const gradeDosGrandes = criarGrade();
+  const anotarGrande = (grupo) => {
+    if (grupo.classe?.grande && Number.isFinite(grupo.lat)) gradeDosGrandes.guardar(grupo, grupo);
+  };
   for (const registro of ordenados) {
     const comuns = registro.nomes.map(nomeComum);
     const temPosicao = temLugar(registro);
@@ -132,12 +139,16 @@ export function juntarRepetidos(registros, { peso } = {}) {
     let nota = 1;
     if (!grupo && temPosicao) {
       let melhor = null;
-      for (const candidato of grade.perto(registro)) {
-        if (!tiposCombinam(candidato.classe, registro.classe)) continue;
+      const perto = grade.perto(registro);
+      for (const grupoGrande of gradeDosGrandes.perto(registro)) perto.add(grupoGrande);
+      for (const candidato of perto) {
         // Dois itens da Wikidata só são o mesmo lugar com o mesmo nome
         const grande = Boolean(candidato.classe?.grande && (registro.classe?.grande ?? true));
-        const { semelhanca: s, raio } = compararNomes(candidato.comuns, comuns, { grande, peso });
+        // A distância sai de uma conta curta: só quem está no raio tem o nome comparado
         const metros = distanciaM(candidato, registro);
+        if (metros > (grande ? RAIO_M.grande : RAIO_M.igual)) continue;
+        if (!tiposCombinam(candidato.classe, registro.classe)) continue;
+        const { semelhanca: s, raio } = compararNomes(candidato.comuns, comuns, { grande, peso });
         if (metros > raio || (familia(registro) === 'wikidata' && s <= 0.999)) continue;
         if (!melhor || s > melhor.s || (s === melhor.s && metros < melhor.metros)) {
           melhor = { candidato, s, metros };
@@ -167,6 +178,7 @@ export function juntarRepetidos(registros, { peso } = {}) {
     grupo.registros.push({ ...registro, semelhanca: nota });
     grupo.comuns = [...new Set([...grupo.comuns, ...comuns])];
     if (forca(registro.classe) > forca(grupo.classe)) grupo.classe = registro.classe;
+    anotarGrande(grupo);
     if (registro.wikidata && !porItem.has(registro.wikidata)) porItem.set(registro.wikidata, grupo);
   }
   return grupos;

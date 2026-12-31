@@ -22,6 +22,10 @@ Abra o repositório erickmwc/bordo no ramo claude/project-thread-ya7rw4, leia o 
 1. Instale o Antigravity no computador e entre com a sua conta Google. O antigo Gemini CLI deixou de atender os planos Pro e Ultra em junho de 2026.
 2. Cole o texto acima. Ele baixa o repositório e pode pedir para instalar ferramentas (Git, Node): é o esperado para rodar o projeto.
 
+## Se o programa demorar
+
+Não deixe a IA esperando: ela gasta o seu crédito olhando o GitHub. Diga "pare e me avise para eu chamar depois". Volte quando a aba **Actions** mostrar que terminou.
+
 ## Créditos
 
 - Codex: nos planos Plus e Pro, pode usar créditos depois de acabar o limite incluído.

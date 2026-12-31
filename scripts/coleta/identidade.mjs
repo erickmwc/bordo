@@ -10,14 +10,23 @@
  * Antes de procurar, garante as cercas do país, das regiões e das cidades (`coleta:cercas`). O que as
  * bases acharem fora delas é negado e vai para `fora-da-cerca.json`, para conferência.
  *
+ * Em país grande, as bases são consultadas só em volta dos candidatos, uma área por vez.
+ *
  * O que já foi preenchido à mão (`lat`, `lng`, `wikipediaTitle`, `paginas`) não muda. O nome é
  * comparado com `name`, `localName` e, se existir, a lista opcional `outrosNomes`. Guia que não
  * cobre o país inteiro precisa de `area` (south, west, north, east) em candidatos.json.
  */
-import { areaDoGuia, dentroDaArea } from './area.mjs';
+import {
+  AREA_PARA_DIVIDIR,
+  areaDoGuia,
+  dentroDeAlguma,
+  juntarCaixas,
+  retanguloDoPais,
+  tamanhoEmGraus,
+} from './area.mjs';
 import path from 'node:path';
 import { garantirCercas } from './cercar.mjs';
-import { opcaoNaCerca } from './cercas.mjs';
+import { lerCercas, opcaoNaCerca } from './cercas.mjs';
 import { executar, gravarJson, lerArgumentos, lerCandidatos } from './comum.mjs';
 import { nomesDoLugar } from './nomes.mjs';
 import {
@@ -31,6 +40,48 @@ import { IdiomaIndisponivel, buscarTitulos, idiomasDoPais, pesquisar } from './w
 
 /** Sites que não são do próprio lugar ou que a coleta não pode usar */
 const SITE_IGNORADO = /(?:^|\.)(?:tripadvisor|google|goo)\.[a-z.]+$/;
+
+/** País pequeno: um retângulo só. Grande: em volta de cada candidato, ou da cidade dele. */
+function areasDosCandidatos(pais, dados) {
+  if (dados.area) return [areaDoGuia(pais, dados.area)];
+  const inteiro = retanguloDoPais(pais);
+  if (inteiro && tamanhoEmGraus(inteiro) <= AREA_PARA_DIVIDIR) return [areaDoGuia(pais)];
+  const cercas = lerCercas(pais);
+  const caixas = dados.lugares.flatMap((l) => {
+    if (Number.isFinite(l.lat) && Number.isFinite(l.lng)) return [[l.lat, l.lng, l.lat, l.lng]];
+    const cidades = Object.entries(cercas?.regioes[l.regionId]?.cidades ?? {});
+    return cidades
+      .filter(([chave]) => chave === l.city || chave.startsWith(`${l.city} (`))
+      .flatMap(([, c]) => c.caixas);
+  });
+  return caixas.length > 0 ? juntarCaixas(caixas, 0.1) : [areaDoGuia(pais)];
+}
+
+/** Uma área por vez, com o avanço no registro, sem repetir o que aparece em duas. */
+async function porArea(nome, areas, cache, buscar) {
+  const registros = new Map();
+  for (const [i, area] of areas.entries()) {
+    console.log(`${nome}: consultando a área ${i + 1} de ${areas.length}...`);
+    const pasta = areas.length > 1 ? path.join(cache, `area-${i}`) : cache;
+    for (const r of await buscar(area, pasta)) registros.set(r.id ?? r, r);
+  }
+  return [...registros.values()];
+}
+
+const mapaDasAreas = (areas, cache) =>
+  porArea('openstreetmap', areas, cache, async (area, pasta) =>
+    (await registrosDoOpenStreetMap(area, pasta)).registros,
+  );
+
+async function overtureDasAreas(areas, cache) {
+  let versao;
+  const lugares = await porArea('overture', areas, cache, async (area, pasta) => {
+    const recorte = await lugaresDaOverture(area, pasta);
+    ({ versao } = recorte);
+    return recorte.lugares;
+  });
+  return { versao, lugares };
+}
 
 function opcaoDaOverture(registro, semelhanca) {
   return {
@@ -61,7 +112,7 @@ function opcaoDaWikipedia(artigo, semelhanca) {
 }
 
 /** Artigos com posição dentro da área, por slug. Idioma que falha é avisado e não derruba o resto. */
-async function procurarNaWikipedia({ lugares, idiomas, area, peso }) {
+async function procurarNaWikipedia({ lugares, idiomas, areas, peso }) {
   const porSlug = new Map(lugares.map((l) => [l.slug, []]));
   const falhas = new Map();
   for (const idioma of idiomas) {
@@ -69,7 +120,7 @@ async function procurarNaWikipedia({ lugares, idiomas, area, peso }) {
       for (const lugar of quais) {
         const lista = porSlug.get(lugar.slug);
         for (const artigo of artigos) {
-          if (!artigo.posicao || !dentroDaArea(artigo.posicao, area)) continue;
+          if (!artigo.posicao || !dentroDeAlguma(artigo.posicao, areas)) continue;
           if (lista.some((o) => o.origem === `wikipedia:${idioma}` && o.nome === artigo.titulo))
             continue;
           const indicado = lugar.wikipediaTitle === artigo.titulo && lugar.wikipediaLang === idioma;
@@ -150,8 +201,8 @@ function relatar(lugar, opcoes, omitidas, confirmacao, notas) {
 const ehDoOsm = (opcao) => opcao.origem === 'openstreetmap';
 
 /** Troca só as opções do OpenStreetMap; a situação de cada posição sai de `coleta:posicoes`. */
-async function atualizarOsm({ pais, area, cache, arquivo, dados, julgar }) {
-  const { registros } = await registrosDoOpenStreetMap(area, cache);
+async function atualizarOsm({ pais, areas, cache, arquivo, dados, julgar }) {
+  const registros = await mapaDasAreas(areas, cache);
   const doOsm = opcoesDoOpenStreetMap(dados.lugares, registros, { pais });
   let achados = 0;
   for (const lugar of dados.lugares) {
@@ -180,10 +231,11 @@ async function main(argv) {
     'so-osm': { type: 'boolean', default: false },
   });
   const { arquivo, dados } = lerCandidatos({ pais, pasta });
-  const area = areaDoGuia(pais, dados.area);
   const julgar = await garantirCercas({ pais, pasta });
+  const areas = areasDosCandidatos(pais, dados);
+  console.log(`${areas.length} área(s) para consultar`);
   if (pedido['so-osm']) {
-    await atualizarOsm({ pais, area, cache, arquivo, dados, julgar });
+    await atualizarOsm({ pais, areas, cache, arquivo, dados, julgar });
     return 0;
   }
 
@@ -191,7 +243,7 @@ async function main(argv) {
   const falhas = new Map();
   let overture = { lugares: [] };
   try {
-    overture = await lugaresDaOverture(area, cache);
+    overture = await overtureDasAreas(areas, cache);
     const comSite = overture.lugares.filter((l) => l.sites.length > 0).length;
     console.log(
       `Overture ${overture.versao}: ${overture.lugares.length} registros na área, ${comSite} com site.`,
@@ -201,7 +253,7 @@ async function main(argv) {
   }
   let osm = [];
   try {
-    osm = (await registrosDoOpenStreetMap(area, cache)).registros;
+    osm = await mapaDasAreas(areas, cache);
     console.log(`OpenStreetMap: ${osm.length} registros com nome na área.`);
   } catch (erro) {
     falhas.set('openstreetmap', erro.message);
@@ -213,7 +265,7 @@ async function main(argv) {
   for (const { wikipediaLang } of dados.lugares) {
     if (wikipediaLang && !idiomas.includes(wikipediaLang)) idiomas.push(wikipediaLang);
   }
-  const wiki = await procurarNaWikipedia({ lugares: dados.lugares, idiomas, area, peso });
+  const wiki = await procurarNaWikipedia({ lugares: dados.lugares, idiomas, areas, peso });
   for (const [origem, motivo] of wiki.falhas) falhas.set(origem, motivo);
 
   let confirmados = 0;

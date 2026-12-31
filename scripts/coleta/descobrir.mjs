@@ -3,8 +3,11 @@
  * Monta do zero uma lista de lugares do país, juntando Overture Maps, Wikidata, Wikipédia e
  * Wikivoyage. Grava `data/coleta/<CC>/descobertos.json`; não mexe em `candidatos.json`.
  *
- * Uso: pnpm coleta:descobrir <CC> [--area sul,oeste,norte,leste] [--minimo 20] [--comparar]
- *        [--refazer] [--pasta <pasta de ensaio>]
+ * Uso: pnpm coleta:descobrir <CC> [--area sul,oeste,norte,leste] [--regiao <id>] [--minimo 20]
+ *        [--comparar] [--refazer] [--pasta <pasta de ensaio>]
+ *
+ * País grande é consultado em volta das cidades das cercas (rode `coleta:cercas` antes), uma área por
+ * vez. `--regiao` consulta só as cidades de uma região e junta o resultado à lista que já existe.
  *
  * `--minimo` corta por importância (0 a 100). `--comparar` confere a lista com o guia já publicado
  * em `data/countries/<CC>` e grava `comparacao.json`. As respostas das bases ficam no cache por
@@ -13,12 +16,18 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {
+  AREA_PARA_DIVIDIR,
   FOLGA_DO_CONTORNO_M,
   areaDoGuia,
   contornoDoPais,
   dentroDaArea,
+  dentroDeAlguma,
   distanciaDoContornoM,
+  juntarCaixas,
+  retanguloDoPais,
+  tamanhoEmGraus,
 } from './area.mjs';
+import { lerCercas } from './cercas.mjs';
 import {
   RAIZES,
   classificarFicha,
@@ -29,6 +38,7 @@ import {
 import {
   ErroDeUso,
   ROOT,
+  distanciaM,
   executar,
   gravarJson,
   hojeLocal,
@@ -155,12 +165,45 @@ const daOverture = (registro) => ({
   sinais: { confianca: registro.confianca ?? 0 },
 });
 
+/** Em volta de cada cidade, em graus (perto de 35 km): pega os passeios de um dia */
+const MARGEM_DA_CIDADE = 0.35;
+
+/** Caixas das cidades cercadas e das ajustadas à mão, de todas as regiões ou de uma. */
+function caixasDasCidades(pais, regiao) {
+  const cercas = lerCercas(pais);
+  if (!cercas) return [];
+  const daRegiao = Object.entries(cercas.regioes).filter(([id]) => !regiao || id === regiao);
+  return [
+    ...daRegiao.flatMap(([, r]) => Object.values(r.cidades).flatMap((c) => c.caixas)),
+    ...Object.entries(cercas.ajustes ?? {})
+      .filter(([chave]) => !regiao || chave.startsWith(`${regiao}|`))
+      .map(([, caixa]) => caixa),
+  ];
+}
+
+/** Os retângulos a consultar: o pedido, o país pequeno inteiro ou em volta das cidades. */
+export function areasDaBusca({ pais, informada, regiao, caixas }) {
+  if (regiao) {
+    if (caixas.length === 0) {
+      throw new ErroDeUso(
+        `Não há cidades cercadas na região "${regiao}". Confira regioes.json e rode coleta:cercas`,
+      );
+    }
+    return juntarCaixas(caixas, MARGEM_DA_CIDADE);
+  }
+  if (informada) return [areaDoGuia(pais, informada)];
+  const inteiro = retanguloDoPais(pais);
+  if (inteiro && tamanhoEmGraus(inteiro) <= AREA_PARA_DIVIDIR) return [areaDoGuia(pais)];
+  if (caixas.length > 0) return juntarCaixas(caixas, MARGEM_DA_CIDADE);
+  return [areaDoGuia(pais)];
+}
+
 /** Sem posição não dá para saber: `false`. */
-function foraDoPais(ponto, { pais, area, contorno, paises = [] }) {
+function foraDoPais(ponto, { pais, areas, contorno, paises = [] }) {
   if (!Number.isFinite(ponto.lat)) return false;
   const longe = distanciaDoContornoM(ponto, contorno);
   return (
-    !dentroDaArea(ponto, area) ||
+    !dentroDeAlguma(ponto, areas) ||
     (longe !== null && longe > FOLGA_DO_CONTORNO_M) ||
     (paises.length > 0 && !paises.includes(pais.slice(0, 2)))
   );
@@ -172,9 +215,12 @@ async function consultarBases({ pais, area, contorno, cache, refazer }) {
   const idiomas = idiomasDoPais(pais);
   const tentar = async (nome, buscar, vazio, extra) => {
     const chave = JSON.stringify([area, idiomas, extra]);
+    const inicio = Date.now();
+    console.log(`${nome}: consultando...`);
     try {
       const dados = await comCache({ cache, nome, chave, refazer }, buscar);
-      console.log(`${nome}: ${dados.length} registro(s) na área`);
+      const segundos = Math.round((Date.now() - inicio) / 1000);
+      console.log(`${nome}: ${dados.length} registro(s) na área (${segundos} s)`);
       return dados;
     } catch (erro) {
       falhas.set(nome, erro.message);
@@ -222,10 +268,10 @@ async function consultarBases({ pais, area, contorno, cache, refazer }) {
         idiomas,
         raizes: RAIZES,
         extras,
-        noPais: (ponto) => !foraDoPais(ponto, { pais, area, contorno }),
+        noPais: (ponto) => !foraDoPais(ponto, { pais, areas: [area], contorno }),
         interessa: (item) =>
           [null, 'fechado ou extinto'].includes(classificarItem(item).descarte) &&
-          !foraDoPais(item, { pais, area, contorno, paises: item.paises }),
+          !foraDoPais(item, { pais, areas: [area], contorno, paises: item.paises }),
       }),
     [],
     RAIZES,
@@ -233,10 +279,95 @@ async function consultarBases({ pais, area, contorno, cache, refazer }) {
   return { overture, artigos, paginas, fichas, itens, idiomas, falhas };
 }
 
+/** Uma área por vez; o que aparece em duas entra uma vez só. */
+async function consultarAreas({ pais, areas, contorno, cache, refazer }) {
+  const juntos = {
+    overture: new Map(),
+    artigos: new Map(),
+    fichas: new Map(),
+    itens: new Map(),
+    paginas: new Map(),
+  };
+  const falhas = new Map();
+  let idiomas;
+  for (const [i, area] of areas.entries()) {
+    const [s, o, n, l] = [area.south, area.west, area.north, area.east].map((v) => v.toFixed(2));
+    console.log(`\n--- área ${i + 1} de ${areas.length}: ${s},${o},${n},${l}`);
+    const pasta = areas.length > 1 ? path.join(cache, `area-${i}`) : cache;
+    const bases = await consultarBases({ pais, area, contorno, cache: pasta, refazer });
+    ({ idiomas } = bases);
+    for (const r of bases.overture) juntos.overture.set(r.id, r);
+    for (const a of bases.artigos) juntos.artigos.set(`${a.idioma} ${a.titulo}`, a);
+    for (const p of bases.paginas) juntos.paginas.set(`${p.idioma} ${p.titulo}`, p);
+    for (const f of bases.fichas) {
+      juntos.fichas.set(`${f.pagina.idioma} ${f.pagina.titulo} ${f.ficha.nomes?.[0]}`, f);
+    }
+    for (const item of bases.itens) juntos.itens.set(item.id, item);
+    for (const [nome, motivo] of bases.falhas) falhas.set(nome, motivo);
+  }
+  return {
+    ...Object.fromEntries(Object.entries(juntos).map(([k, mapa]) => [k, [...mapa.values()]])),
+    idiomas,
+    falhas,
+  };
+}
+
+/** Os registros do OpenStreetMap das áreas, sem repetir. */
+async function mapaDasAreas(areas, cache) {
+  const registros = new Map();
+  for (const [i, area] of areas.entries()) {
+    console.log(`openstreetmap: consultando a área ${i + 1} de ${areas.length}...`);
+    const pasta = areas.length > 1 ? path.join(cache, `area-${i}`) : cache;
+    for (const r of (await registrosDoOpenStreetMap(area, pasta)).registros) {
+      registros.set(r.id ?? r, r);
+    }
+  }
+  return [...registros.values()];
+}
+
+/** Junta a lista de uma região à que já existe, sem repetir lugar nem `slug`. */
+export function juntarListas(anteriores, novos, regiao) {
+  const outros = anteriores.filter((l) => l.regionId !== regiao);
+  const porSlug = new Map(outros.map((l) => [l.slug, l]));
+  const juntos = [...outros];
+  for (const lugar of novos) {
+    const igual = porSlug.get(lugar.slug);
+    if (igual && distanciaM(igual, lugar) <= 300) continue;
+    let slug = lugar.slug;
+    for (let n = 2; porSlug.has(slug); n++) slug = `${lugar.slug}-${n}`;
+    const novo = { ...lugar, slug };
+    porSlug.set(slug, novo);
+    juntos.push(novo);
+  }
+  return juntos.sort(
+    (a, b) => b.importancia.nota - a.importancia.nota || a.name.localeCompare(b.name),
+  );
+}
+
+/** A região da cidade cercada mais próxima, para quem não caiu em nenhuma `area` de regioes.json. */
+function regiaoMaisPerto(lugares, pais) {
+  const cercas = lerCercas(pais);
+  if (!cercas) return;
+  const cidades = Object.entries(cercas.regioes).flatMap(([regionId, r]) =>
+    Object.values(r.cidades).flatMap((c) =>
+      c.caixas.map(([s, o, n, l]) => ({ regionId, lat: (s + n) / 2, lng: (o + l) / 2 })),
+    ),
+  );
+  if (cidades.length === 0) return;
+  for (const lugar of lugares) {
+    if (lugar.regionId) continue;
+    let menor = Infinity;
+    for (const cidade of cidades) {
+      const metros = distanciaM(lugar, cidade);
+      if (metros < menor) [menor, lugar.regionId] = [metros, cidade.regionId];
+    }
+  }
+}
+
 /** Do que veio das bases aos registros que valem; o resto sai com o motivo. */
 function prepararRegistros(
   { overture, artigos, paginas, fichas, itens },
-  { pais, area, contorno },
+  { pais, areas, contorno },
 ) {
   const itemPorId = new Map(itens.map((i) => [i.id, i]));
   const classePorItem = new Map(itens.map((i) => [i.id, classificarItem(i)]));
@@ -245,7 +376,7 @@ function prepararRegistros(
   const guardar = (registro, { classe, descarte }, paises = []) => {
     let motivo = descarte;
     // O de outro país nem teve o nome pedido: este motivo vem antes de "sem nome"
-    if (!motivo && foraDoPais(registro, { pais, area, contorno, paises })) motivo = 'fora do país';
+    if (!motivo && foraDoPais(registro, { pais, areas, contorno, paises })) motivo = 'fora do país';
     if (!motivo && registro.nomes.length === 0) motivo = 'sem nome';
     if (motivo) descartados.push({ motivo, registros: [{ ...registro, classe }] });
     else registros.push({ ...registro, classe });
@@ -313,6 +444,7 @@ function porRegiao(lugares, pasta) {
 async function main(argv) {
   const { pais, pasta, cache, opcoes } = lerArgumentos(argv, {
     area: { type: 'string' },
+    regiao: { type: 'string' },
     minimo: { type: 'string', default: '0' },
     comparar: { type: 'boolean', default: false },
     refazer: { type: 'boolean', default: false },
@@ -321,24 +453,30 @@ async function main(argv) {
   if (!Number.isFinite(minimo)) throw new ErroDeUso('"--minimo" precisa ser um número de 0 a 100');
   const publicados = opcoes.comparar ? lerPublicados(pais) : null;
   const informada = areaInformada(pasta, opcoes.area);
-  const area = areaDoGuia(pais, informada);
+  const { regiao } = opcoes;
+  const caixas = caixasDasCidades(pais, regiao);
+  const areas = areasDaBusca({ pais, informada, regiao, caixas });
   const contorno = contornoDoPais(pais);
+  console.log(`${areas.length} área(s) para consultar`);
 
-  const bases = await consultarBases({
+  const bases = await consultarAreas({
     pais,
-    area,
+    areas,
     contorno,
     cache,
     refazer: opcoes.refazer,
   });
-  const { registros, descartados } = prepararRegistros(bases, { pais, area, contorno });
+  const { registros, descartados } = prepararRegistros(bases, { pais, areas, contorno });
+  console.log(`\nJuntando ${registros.length} registro(s) em lugares...`);
   const peso = criarPesos(registros.map((r) => r.nomes.map(nomeComum)));
   const lista = montarLista(registros, { pais, idiomas: bases.idiomas, peso, minimo });
   const fora = [...descartados, ...lista.descartados];
   porRegiao(lista.lugares, pasta);
+  if (regiao) for (const l of lista.lugares) l.regionId = regiao;
+  else regiaoMaisPerto(lista.lugares, pais);
   // O OpenStreetMap só ajuda a conferir a posição: não põe lugar na lista
   try {
-    const { registros: doMapa } = await registrosDoOpenStreetMap(area, cache);
+    const doMapa = await mapaDasAreas(areas, cache);
     const opcoesDoMapa = opcoesDoOpenStreetMap(lista.lugares, doMapa, { pais });
     for (const l of lista.lugares) l.opcoesDePosicao.push(...opcoesDoMapa.get(l.slug));
     console.log(`openstreetmap: ${doMapa.length} registro(s) com nome na área`);
@@ -348,10 +486,14 @@ async function main(argv) {
   }
 
   const falhas = Object.fromEntries(bases.falhas);
-  gravarJson(path.join(pasta, 'descobertos.json'), {
+  const arquivoDaLista = path.join(pasta, 'descobertos.json');
+  if (regiao && fs.existsSync(arquivoDaLista)) {
+    lista.lugares = juntarListas(lerJson(arquivoDaLista).lugares ?? [], lista.lugares, regiao);
+  }
+  gravarJson(arquivoDaLista, {
     pais,
     criadoEm: hojeLocal(),
-    ...(informada ? { area } : {}),
+    ...(informada ? { area: informada } : {}),
     licencas:
       'Overture Maps: licença em cada fonte. Wikidata: CC0. Wikipédia e Wikivoyage: CC BY-SA 4.0. ' +
       'OpenStreetMap (só em opcoesDePosicao): © colaboradores do OpenStreetMap, ODbL 1.0.',

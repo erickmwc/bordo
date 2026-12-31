@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
+import { juntarCaixas } from '../area.mjs';
 import { passosDaEtapa, resumirLista, validarPedido } from '../rodar-pedido.mjs';
 
 const nomes = (passos) => passos.map(([programa]) => programa);
@@ -33,5 +34,23 @@ test('resume a lista do mais importante para o menos', () => {
     { slug: 'b', name: 'B', tipo: 'museu', importancia: { nota: 10 } },
     { slug: 'a', name: 'A', tipo: 'castelo', importancia: { nota: 90 } },
   ]);
-  assert.equal(texto.split('\n')[1], '90 | castelo | A |  | a');
+  assert.equal(texto.split('\n')[1], '90 | castelo | A |  |  | a');
+});
+
+test('lista de uma região passa a região para a descoberta', () => {
+  const passos = passosDaEtapa({ pais: 'AR', etapa: 'lista', regiao: 'norte' }, () => true);
+  assert.deepEqual(passos, [['cercar', 'AR'], ['descobrir', 'AR', '--regiao', 'norte']]);
+});
+
+test('junta as caixas que se cruzam e separa as distantes', () => {
+  const areas = juntarCaixas(
+    [
+      [-34.7, -58.5, -34.5, -58.3],
+      [-34.5, -58.6, -34.4, -58.5],
+      [-24.8, -65.5, -24.7, -65.3],
+    ],
+    0.35,
+  );
+  assert.equal(areas.length, 2);
+  assert.ok(areas[0].west <= -58.9 && areas[0].east >= -58.0);
 });
