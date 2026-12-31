@@ -2,11 +2,11 @@
   "pais": "AR",
   "atualizadoEm": "2026-12-31",
   "resumo": {
-    "abriu": 448,
+    "abriu": 499,
     "vazia": 0,
-    "recusada": 2,
+    "recusada": 5,
     "bloqueada": 0,
-    "falhou": 2
+    "falhou": 11
   },
   "paginas": [
     {
@@ -1535,7 +1535,7 @@
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 4628,
+      "caracteres": 4532,
       "data": "2026-12-31"
     },
     {
@@ -1596,9 +1596,8 @@
       "slug": "san-juan-ischigualasto",
       "url": "https://whc.unesco.org/en/list/966/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 19484,
+      "estado": "recusada",
+      "motivo": "o site pede uma verificação contra robôs",
       "data": "2026-12-31"
     },
     {
@@ -1718,6 +1717,33 @@
       "data": "2026-12-31"
     },
     {
+      "slug": "museo-nacional-del-vino-y-la-vendimia",
+      "url": "https://www.interpatagonia.com/mendoza/museo-nacional-del-vino-y-la-vendimia-maipu.html",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10146,
+      "data": "2026-12-31"
+    },
+    {
+      "slug": "bodega-la-rural",
+      "url": "https://es.wikipedia.org/wiki/Bodega_La_Rural",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4608,
+      "data": "2026-12-31"
+    },
+    {
+      "slug": "bodegas-lopez",
+      "url": "https://www.mendoza.gov.ar/prensa/una-excursion-asequible-por-maipu-corazon-enoturistico-de-mendoza/",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4358,
+      "data": "2026-12-31"
+    },
+    {
       "slug": "catedral-de-la-ciudad-de-san-juan",
       "url": "https://en.wikipedia.org/wiki/San_Juan_de_Cuyo_Cathedral",
       "tipo": "outra",
@@ -1754,6 +1780,24 @@
       "data": "2026-12-31"
     },
     {
+      "slug": "dique-de-ullum",
+      "url": "https://www.argentina.gob.ar/node/146967",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3945,
+      "data": "2026-12-31"
+    },
+    {
+      "slug": "catedral-de-san-luis",
+      "url": "https://www.welcomeargentina.com/sanluis/city-tour-san-luis.html",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5781,
+      "data": "2026-12-31"
+    },
+    {
       "slug": "embalse-potrero-de-los-funes",
       "url": "https://en.wikipedia.org/wiki/Potrero_de_los_Funes_Dam",
       "tipo": "outra",
@@ -1781,6 +1825,15 @@
       "data": "2026-12-31"
     },
     {
+      "slug": "las-lenas-dormy-house-edificio-laquir",
+      "url": "https://es.wikipedia.org/wiki/Las_Le%C3%B1as",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9679,
+      "data": "2026-12-31"
+    },
+    {
       "slug": "caverna-de-las-brujas",
       "url": "https://en.wikipedia.org/wiki/Witches'_Cave",
       "tipo": "outra",
@@ -1796,6 +1849,24 @@
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 10249,
+      "data": "2026-12-31"
+    },
+    {
+      "slug": "la-payunia",
+      "url": "https://es.wikipedia.org/wiki/Reserva_provincial_La_Payunia",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9218,
+      "data": "2026-12-31"
+    },
+    {
+      "slug": "oratorio-de-la-difunta-correa",
+      "url": "https://es.wikipedia.org/wiki/Difunta_Correa",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 15521,
       "data": "2026-12-31"
     },
     {
@@ -2150,6 +2221,24 @@
       "data": "2026-12-31"
     },
     {
+      "slug": "quebrada-de-las-conchas",
+      "url": "https://es.wikipedia.org/wiki/Quebrada_de_las_Conchas",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6394,
+      "data": "2026-12-31"
+    },
+    {
+      "slug": "cuesta-del-obispo",
+      "url": "https://es.wikipedia.org/wiki/Cuesta_del_Obispo",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9025,
+      "data": "2026-12-31"
+    },
+    {
       "slug": "museo-arqueologico-de-cachi",
       "url": "https://es.wikipedia.org/wiki/Museo_Arqueol%C3%B3gico_de_Cachi",
       "tipo": "outra",
@@ -2237,6 +2326,14 @@
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 11251,
+      "data": "2026-12-31"
+    },
+    {
+      "slug": "parque-9-de-julio",
+      "url": "",
+      "tipo": "outra",
+      "estado": "falhou",
+      "motivo": "o endereço está escrito errado",
       "data": "2026-12-31"
     },
     {
@@ -2411,6 +2508,15 @@
       "data": "2026-12-31"
     },
     {
+      "slug": "marco-das-tres-fronteiras",
+      "url": "https://www.welcomeargentina.com/puertoiguazu/hito-3-fronteras.html",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4526,
+      "data": "2026-12-31"
+    },
+    {
       "slug": "guira-oga",
       "url": "https://es.wikipedia.org/wiki/Paisaje_protegido_Andr%C3%A9s_Giai",
       "tipo": "outra",
@@ -2519,6 +2625,15 @@
       "data": "2026-12-31"
     },
     {
+      "slug": "el-che-guevara-birthplace-house",
+      "url": "https://www.rosario.tur.ar/donde-ir/patrimonio/patrimonio/casa-natal-del-che",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 2170,
+      "data": "2026-12-31"
+    },
+    {
       "slug": "teatro-el-circulo",
       "url": "https://en.wikipedia.org/wiki/Teatro_El_C%C3%ADrculo",
       "tipo": "outra",
@@ -2606,6 +2721,23 @@
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 15502,
+      "data": "2026-12-31"
+    },
+    {
+      "slug": "ponte-colgante",
+      "url": "",
+      "tipo": "outra",
+      "estado": "falhou",
+      "motivo": "o endereço está escrito errado",
+      "data": "2026-12-31"
+    },
+    {
+      "slug": "museo-provincial-de-bellas-artes-dr-juan-ramon-vidal",
+      "url": "https://www.welcomeargentina.com/corrientes/museo-provincial-bellas-artes.html",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 2640,
       "data": "2026-12-31"
     },
     {
@@ -2717,6 +2849,24 @@
       "data": "2026-12-31"
     },
     {
+      "slug": "manzana-jesuitica",
+      "url": "https://es.wikipedia.org/wiki/Manzana_Jesu%C3%ADtica",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 12803,
+      "data": "2026-12-31"
+    },
+    {
+      "slug": "cripta-jesuitica",
+      "url": "https://www.welcomeargentina.com/cordoba/cripta-jesuitica.html",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6397,
+      "data": "2026-12-31"
+    },
+    {
       "slug": "museo-historico-provincial-marques-de-sobremonte",
       "url": "https://en.wikipedia.org/wiki/Marquis_of_Sobremonte_provincial_historical_museum",
       "tipo": "outra",
@@ -2780,6 +2930,15 @@
       "data": "2026-12-31"
     },
     {
+      "slug": "paseo-del-buen-pastor",
+      "url": "https://es.wikipedia.org/wiki/Paseo_del_Buen_Pastor",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8342,
+      "data": "2026-12-31"
+    },
+    {
       "slug": "iglesia-del-sagrado-corazon-de-jesus",
       "url": "https://es.wikipedia.org/wiki/Iglesia_del_Sagrado_Coraz%C3%B3n_(C%C3%B3rdoba)",
       "tipo": "outra",
@@ -2834,6 +2993,24 @@
       "data": "2026-12-31"
     },
     {
+      "slug": "archivo-provincial-de-la-memoria-de-cordoba",
+      "url": "https://www.sitesofconscience.org/membership/archivo-de-la-memoria-de-la-provincia-de-cordoba-argentina/",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 2645,
+      "final": "https://www.sitesofconscience.org/members/archivo-de-la-memoria-de-la-provincia-de-cordoba-argentina/",
+      "data": "2026-12-31"
+    },
+    {
+      "slug": "centro-clandestino-de-detencion-tortura-y-exterminio-la-perl",
+      "url": "https://apm.gov.ar/sites/default/files/carta_de_navegacion_perla2_0.pdf",
+      "tipo": "outra",
+      "estado": "falhou",
+      "motivo": "o endereço do site não foi encontrado",
+      "data": "2026-12-31"
+    },
+    {
       "slug": "teatro-del-libertador-general-san-martin",
       "url": "https://en.wikipedia.org/wiki/Teatro_del_Libertador_General_San_Mart%C3%ADn",
       "tipo": "outra",
@@ -2849,6 +3026,16 @@
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 15963,
+      "data": "2026-12-31"
+    },
+    {
+      "slug": "museo-anatomico-dr-pedro-ara",
+      "url": "https://www.museoara.fcm.unc.edu.ar/historia",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7783,
+      "final": "https://www.museoara.fcm.unc.edu.ar/historia/",
       "data": "2026-12-31"
     },
     {
@@ -2912,6 +3099,15 @@
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 11849,
+      "data": "2026-12-31"
+    },
+    {
+      "slug": "estancia-jesus-maria-iglesia-y-convento-de-san-isidro",
+      "url": "https://www.argentina.gob.ar/node/272145",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10226,
       "data": "2026-12-31"
     },
     {
@@ -2984,6 +3180,15 @@
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 53779,
+      "data": "2026-12-31"
+    },
+    {
+      "slug": "reloj-cucu",
+      "url": "https://www.c5n.com/sociedad/cuando-fue-inaugurado-el-reloj-cucu-villa-carlos-paz-y-como-se-volvio-un-icono-n203178",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6026,
       "data": "2026-12-31"
     },
     {
@@ -3149,6 +3354,14 @@
       "data": "2026-12-31"
     },
     {
+      "slug": "catedral-de-san-carlos-de-bariloche",
+      "url": "",
+      "tipo": "outra",
+      "estado": "falhou",
+      "motivo": "o endereço está escrito errado",
+      "data": "2026-12-31"
+    },
+    {
       "slug": "parque-nacional-nahuel-huapi",
       "url": "https://en.wikipedia.org/wiki/Nahuel_Huapi_National_Park",
       "tipo": "outra",
@@ -3185,6 +3398,24 @@
       "data": "2026-12-31"
     },
     {
+      "slug": "circuito-chico",
+      "url": "https://www.welcomeargentina.com/bariloche/circuito-chico-nahuel-huapi.html",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5901,
+      "data": "2026-12-31"
+    },
+    {
+      "slug": "cerro-campanario-bariloche",
+      "url": "https://www.welcomeargentina.com/bariloche/aerosilla_cerro_campanario.html",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5290,
+      "data": "2026-12-31"
+    },
+    {
       "slug": "cerro-catedral",
       "url": "https://es.wikipedia.org/wiki/Cerro_Catedral_(Argentina)",
       "tipo": "outra",
@@ -3218,6 +3449,15 @@
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 3888,
+      "data": "2026-12-31"
+    },
+    {
+      "slug": "colonia-suiza-2",
+      "url": "https://www.interpatagonia.com/coloniasuiza/",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8049,
       "data": "2026-12-31"
     },
     {
@@ -3338,6 +3578,24 @@
       "data": "2026-12-31"
     },
     {
+      "slug": "cascada-chachin",
+      "url": "https://www.argentina.travel/actividades/cascada-chachin",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 1656,
+      "data": "2026-12-31"
+    },
+    {
+      "slug": "camino-de-los-siete-lagos",
+      "url": "https://es.wikipedia.org/wiki/Camino_de_los_Siete_Lagos",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6096,
+      "data": "2026-12-31"
+    },
+    {
       "slug": "parque-nacional-lago-puelo",
       "url": "https://en.wikipedia.org/wiki/Lago_Puelo_National_Park",
       "tipo": "outra",
@@ -3365,6 +3623,15 @@
       "data": "2026-12-31"
     },
     {
+      "slug": "bosque-tallado",
+      "url": "https://rionegro.gov.ar/articulo/31241/el-bosque-tallado-imperdible-escenario-a-visitar-en-el-bolson",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3056,
+      "data": "2026-12-31"
+    },
+    {
       "slug": "parque-nacional-los-alerces",
       "url": "https://en.wikipedia.org/wiki/Los_Alerces_National_Park",
       "tipo": "outra",
@@ -3380,6 +3647,15 @@
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 23748,
+      "data": "2026-12-31"
+    },
+    {
+      "slug": "la-trochita",
+      "url": "https://es.wikipedia.org/wiki/La_Trochita",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 24327,
       "data": "2026-12-31"
     },
     {
@@ -3500,6 +3776,15 @@
       "data": "2026-12-31"
     },
     {
+      "slug": "muelle-luis-piedrabuena",
+      "url": "https://cholilaonline.ar/2022/01/el-muelle-comandante-luis-piedra-buena-cumplio-su-112-aniversario.html",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7982,
+      "data": "2026-12-31"
+    },
+    {
       "slug": "museu-paleontologico-egidio-feruglio",
       "url": "https://es.wikipedia.org/wiki/Museo_paleontol%C3%B3gico_Egidio_Feruglio",
       "tipo": "outra",
@@ -3536,6 +3821,14 @@
       "data": "2026-12-31"
     },
     {
+      "slug": "gaiman",
+      "url": "",
+      "tipo": "outra",
+      "estado": "falhou",
+      "motivo": "o endereço está escrito errado",
+      "data": "2026-12-31"
+    },
+    {
       "slug": "tunel-de-gaiman-patagonia",
       "url": "https://es.wikipedia.org/wiki/T%C3%BAnel_de_Gaiman",
       "tipo": "outra",
@@ -3554,6 +3847,42 @@
       "data": "2026-12-31"
     },
     {
+      "slug": "punta-tombo",
+      "url": "https://es.wikipedia.org/wiki/Punta_Tombo",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 17398,
+      "data": "2026-12-31"
+    },
+    {
+      "slug": "punta-delgada",
+      "url": "https://www.welcomeargentina.com/puertopiramides/playa-el-arenal.html",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4671,
+      "data": "2026-12-31"
+    },
+    {
+      "slug": "caleta-valdes",
+      "url": "https://es.wikipedia.org/wiki/Caleta_Vald%C3%A9s",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5846,
+      "data": "2026-12-31"
+    },
+    {
+      "slug": "punta-norte",
+      "url": "https://es.wikipedia.org/wiki/Punta_Norte_(Chubut)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4930,
+      "data": "2026-12-31"
+    },
+    {
       "slug": "reserva-faunistica-provincial-cabo-dos-bahias",
       "url": "https://es.wikipedia.org/wiki/Reserva_faun%C3%ADstica_provincial_Cabo_Dos_Bah%C3%ADas",
       "tipo": "outra",
@@ -3563,12 +3892,39 @@
       "data": "2026-12-31"
     },
     {
+      "slug": "balneario-las-grutas",
+      "url": "https://es.wikipedia.org/wiki/Las_Grutas_(balneario)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 31442,
+      "data": "2026-12-31"
+    },
+    {
+      "slug": "piedras-coloradas",
+      "url": "https://rionegro.gov.ar/articulo/52465/vacacionas-en-las-grutas-no-te-pierdas-estas-increibles-playas",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3164,
+      "data": "2026-12-31"
+    },
+    {
       "slug": "salinas-grandes-2",
       "url": "https://es.wikipedia.org/wiki/Salinas_Grandes_(Chubut)",
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 4698,
+      "data": "2026-12-31"
+    },
+    {
+      "slug": "glaciar-perito-moreno",
+      "url": "https://es.wikipedia.org/wiki/Glaciar_Perito_Moreno",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 17688,
       "data": "2026-12-31"
     },
     {
@@ -3608,6 +3964,33 @@
       "data": "2026-12-31"
     },
     {
+      "slug": "glaciarium",
+      "url": "",
+      "tipo": "outra",
+      "estado": "falhou",
+      "motivo": "o endereço está escrito errado",
+      "data": "2026-12-31"
+    },
+    {
+      "slug": "centro-de-interpretacion-calafate",
+      "url": "https://elcalafate.tur.ar/museum/centro-de-interpretacion-historica.htm",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 1980,
+      "final": "https://www.elcalafate.tur.ar/museum/centro-de-interpretacion-historica.htm",
+      "data": "2026-12-31"
+    },
+    {
+      "slug": "laguna-nimez",
+      "url": "https://es.wikipedia.org/wiki/Laguna_Nimez",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7891,
+      "data": "2026-12-31"
+    },
+    {
       "slug": "lago-argentino",
       "url": "https://en.wikipedia.org/wiki/Lake_Argentino",
       "tipo": "outra",
@@ -3623,6 +4006,15 @@
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 7602,
+      "data": "2026-12-31"
+    },
+    {
+      "slug": "punta-bandera-glaciar-upsala",
+      "url": "https://es.wikipedia.org/wiki/Glaciar_Upsala",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7986,
       "data": "2026-12-31"
     },
     {
@@ -3653,12 +4045,46 @@
       "data": "2026-12-31"
     },
     {
+      "slug": "laguna-de-los-tres",
+      "url": "https://es.wikipedia.org/wiki/El_Chalt%C3%A9n",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 15796,
+      "data": "2026-12-31"
+    },
+    {
       "slug": "laguna-torre",
       "url": "https://en.wikipedia.org/wiki/Laguna_Torre",
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 4863,
+      "data": "2026-12-31"
+    },
+    {
+      "slug": "laguna-torre",
+      "url": "https://argentina.gob.ar/sites/default/files/2019/06/folleto_senderos_zona_norte_pnlg_espanol.pdf",
+      "tipo": "outra",
+      "estado": "recusada",
+      "motivo": "o robots.txt do site não permite abrir esta página",
+      "data": "2026-12-31"
+    },
+    {
+      "slug": "laguna-capri",
+      "url": "https://es.wikipedia.org/wiki/El_Chalt%C3%A9n",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 15796,
+      "data": "2026-12-31"
+    },
+    {
+      "slug": "chorrillo-del-salto",
+      "url": "https://argentina.gob.ar/sites/default/files/2019/06/folleto_senderos_zona_norte_pnlg_espanol.pdf",
+      "tipo": "outra",
+      "estado": "recusada",
+      "motivo": "o robots.txt do site não permite abrir esta página",
       "data": "2026-12-31"
     },
     {
@@ -3677,6 +4103,14 @@
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 10648,
+      "data": "2026-12-31"
+    },
+    {
+      "slug": "lago-del-desierto",
+      "url": "",
+      "tipo": "outra",
+      "estado": "falhou",
+      "motivo": "o endereço está escrito errado",
       "data": "2026-12-31"
     },
     {
@@ -3725,6 +4159,15 @@
       "data": "2026-12-31"
     },
     {
+      "slug": "beagle-channel",
+      "url": "https://en.wikipedia.org/wiki/Beagle_Channel",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 13943,
+      "data": "2026-12-31"
+    },
+    {
       "slug": "farol-les-eclaireurs",
       "url": "https://en.wikipedia.org/wiki/Les_Eclaireurs_Lighthouse",
       "tipo": "outra",
@@ -3770,6 +4213,24 @@
       "data": "2026-12-31"
     },
     {
+      "slug": "glaciar-martial",
+      "url": "https://www.welcomeargentina.com/ushuaia/glaciar_martial.html",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6438,
+      "data": "2026-12-31"
+    },
+    {
+      "slug": "laguna-esmeralda",
+      "url": "https://argentina.travel/actividades/laguna-esmeralda",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 1578,
+      "data": "2026-12-31"
+    },
+    {
       "slug": "cerro-castor",
       "url": "https://es.wikipedia.org/wiki/Cerro_Castor",
       "tipo": "outra",
@@ -3797,6 +4258,33 @@
       "data": "2026-12-31"
     },
     {
+      "slug": "pinguineria-sulla-isla-martillo",
+      "url": "https://www.interpatagonia.com/ushuaia/pinguinera-de-isla-martillo-desde-la-estancia-harberton.html",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 12524,
+      "data": "2026-12-31"
+    },
+    {
+      "slug": "cueva-de-las-manos",
+      "url": "https://es.wikipedia.org/wiki/Cueva_de_las_Manos",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 19191,
+      "data": "2026-12-31"
+    },
+    {
+      "slug": "cabo-virgenes-estrecho-de-magallanes",
+      "url": "https://es.wikipedia.org/wiki/Cabo_V%C3%ADrgenes",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10650,
+      "data": "2026-12-31"
+    },
+    {
       "slug": "mar-del-plata",
       "url": "https://en.wikipedia.org/wiki/Mar_del_Plata",
       "tipo": "outra",
@@ -3815,6 +4303,15 @@
       "data": "2026-12-31"
     },
     {
+      "slug": "torreon-del-monje",
+      "url": "https://es.wikipedia.org/wiki/Torre%C3%B3n_del_Monje",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9564,
+      "data": "2026-12-31"
+    },
+    {
       "slug": "museo-de-arte-contemporaneo-de-mar-del-plata",
       "url": "https://es.wikipedia.org/wiki/Museo_de_Arte_Contempor%C3%A1neo_de_la_Provincia_de_Buenos_Aires",
       "tipo": "outra",
@@ -3830,6 +4327,14 @@
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 7416,
+      "data": "2026-12-31"
+    },
+    {
+      "slug": "mar-del-plata-aquarium",
+      "url": "",
+      "tipo": "outra",
+      "estado": "falhou",
+      "motivo": "o endereço está escrito errado",
       "data": "2026-12-31"
     },
     {
@@ -3869,6 +4374,15 @@
       "data": "2026-12-31"
     },
     {
+      "slug": "villa-victoria",
+      "url": "https://es.wikipedia.org/wiki/Villa_Victoria",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 2536,
+      "data": "2026-12-31"
+    },
+    {
       "slug": "villa-ortiz-basualdo",
       "url": "https://en.wikipedia.org/wiki/Juan_Carlos_Castagnino_Municipal_Museum_of_Art",
       "tipo": "outra",
@@ -3896,21 +4410,12 @@
       "data": "2026-12-31"
     },
     {
-      "slug": "museo-del-mar",
-      "url": "https://en.wikipedia.org/wiki/Mar_del_Plata_Museum_of_the_Sea",
+      "slug": "banquina-de-pescadores",
+      "url": "https://es.wikipedia.org/wiki/Mar_del_Plata",
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 6645,
-      "data": "2026-12-31"
-    },
-    {
-      "slug": "museo-del-mar",
-      "url": "https://es.wikipedia.org/wiki/Museo_del_Mar_(Mar_del_Plata)",
-      "tipo": "outra",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 6175,
+      "caracteres": 148344,
       "data": "2026-12-31"
     },
     {
@@ -3920,6 +4425,24 @@
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 5958,
+      "data": "2026-12-31"
+    },
+    {
+      "slug": "playa-varese",
+      "url": "https://es.wikipedia.org/wiki/Mar_del_Plata",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 148344,
+      "data": "2026-12-31"
+    },
+    {
+      "slug": "playa-mar-del-plata-argentina",
+      "url": "https://es.wikipedia.org/wiki/Mar_del_Plata",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 148344,
       "data": "2026-12-31"
     },
     {
@@ -3947,6 +4470,33 @@
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 16304,
+      "data": "2026-12-31"
+    },
+    {
+      "slug": "piedra-movediza",
+      "url": "https://es.wikipedia.org/wiki/Piedra_Movediza",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10888,
+      "data": "2026-12-31"
+    },
+    {
+      "slug": "calvario-de-tandil",
+      "url": "https://es.wikipedia.org/wiki/Tandil",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 82102,
+      "data": "2026-12-31"
+    },
+    {
+      "slug": "museo-historico-fuerte-independencia",
+      "url": "https://es.wikipedia.org/wiki/Tandil",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 82102,
       "data": "2026-12-31"
     },
     {
@@ -3992,6 +4542,14 @@
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 52106,
+      "data": "2026-12-31"
+    },
+    {
+      "slug": "parque-provincial-ernesto-tornquist",
+      "url": "",
+      "tipo": "outra",
+      "estado": "falhou",
+      "motivo": "o endereço está escrito errado",
       "data": "2026-12-31"
     },
     {
