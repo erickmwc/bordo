@@ -2,11 +2,11 @@
   "pais": "IT",
   "atualizadoEm": "2026-12-31",
   "resumo": {
-    "abriu": 451,
+    "abriu": 452,
     "vazia": 0,
     "recusada": 5,
     "bloqueada": 0,
-    "falhou": 32
+    "falhou": 31
   },
   "paginas": [
     {
@@ -520,7 +520,7 @@
       "url": "http://www.stoa.org/trajan/",
       "tipo": "oficial",
       "estado": "falhou",
-      "motivo": "falha de conexão: fetch failed connect EHOSTUNREACH 15.204.130.71:80 EHOSTUNREACH",
+      "motivo": "o site demorou demais para responder",
       "data": "2026-12-31"
     },
     {
@@ -769,8 +769,9 @@
       "slug": "tumulo-de-cecilia-metela",
       "url": "https://www.parcoarcheologicoappiaantica.it/",
       "tipo": "oficial",
-      "estado": "falhou",
-      "motivo": "falha de conexão: fetch failed other side closed UND_ERR_SOCKET",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8154,
       "data": "2026-12-31"
     },
     {
@@ -804,8 +805,10 @@
       "slug": "vila-dos-quintili",
       "url": "http://www.parcoarcheologicoappiaantica.it",
       "tipo": "oficial",
-      "estado": "falhou",
-      "motivo": "falha de conexão: fetch failed other side closed UND_ERR_SOCKET",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8154,
+      "final": "https://www.parcoarcheologicoappiaantica.it",
       "data": "2026-12-31"
     },
     {
@@ -1022,8 +1025,8 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 74,
-      "final": "https://www.hotelcampodefiori.com",
+      "caracteres": 6519,
+      "final": "https://www.hotelcampodefiori.com/en/",
       "data": "2026-12-31"
     },
     {
@@ -1156,9 +1159,8 @@
       "slug": "testaccio",
       "url": "https://www.romainweb.com/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 74,
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2026-12-31"
     },
     {
@@ -1366,8 +1368,10 @@
       "slug": "fonte-das-tartarugas",
       "url": "http://www.060608.it",
       "tipo": "oficial",
-      "estado": "falhou",
-      "motivo": "o site demorou demais para responder",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 1351,
+      "final": "https://060608.comune.roma.it/",
       "data": "2026-12-31"
     },
     {
@@ -1582,8 +1586,9 @@
       "slug": "galeria-doria-pamphilj",
       "url": "https://www.doriapamphilj.it/en/rome/",
       "tipo": "oficial",
-      "estado": "falhou",
-      "motivo": "o site demorou demais para responder",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 1908,
       "data": "2026-12-31"
     },
     {
@@ -1619,7 +1624,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 74,
+      "caracteres": 3060,
       "data": "2026-12-31"
     },
     {
@@ -1908,7 +1913,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 5951,
+      "caracteres": 5990,
       "final": "https://www.museodiromaintrastevere.it/",
       "data": "2026-12-31"
     },
@@ -1981,7 +1986,7 @@
       "url": "http://www.keats-shelley-house.org/",
       "tipo": "oficial",
       "estado": "falhou",
-      "motivo": "robots.txt respondeu com erro 503",
+      "motivo": "o site demorou demais para responder",
       "data": "2026-12-31"
     },
     {
@@ -2054,7 +2059,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 5582,
+      "caracteres": 5543,
       "final": "https://www.museodellemuraroma.it/",
       "data": "2026-12-31"
     },
@@ -2349,7 +2354,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 74,
+      "caracteres": 5455,
       "final": "https://www.chiesadelgesu.org/",
       "data": "2026-12-31"
     },
@@ -2959,8 +2964,10 @@
       "slug": "santa-maria-della-pace",
       "url": "http://www.060608.it/it/cultura-e-svago/luoghi-di-culto-di-interesse-storico-artistico/chiese-cattoliche/chiesa-santa-maria-della-pace.html",
       "tipo": "oficial",
-      "estado": "falhou",
-      "motivo": "o site demorou demais para responder",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 1351,
+      "final": "https://060608.comune.roma.it/",
       "data": "2026-12-31"
     },
     {
@@ -3032,7 +3039,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 74,
+      "caracteres": 1758,
       "final": "https://www.scala-santa.com/",
       "data": "2026-12-31"
     },
@@ -3140,10 +3147,8 @@
       "slug": "sala-da-te-babington-s",
       "url": "http://www.babingtons.com",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "navegador",
-      "caracteres": 204,
-      "final": "https://www.babingtons.com",
+      "estado": "falhou",
+      "motivo": "falha de conexão: fetch failed other side closed UND_ERR_SOCKET",
       "data": "2026-12-31"
     },
     {
@@ -3253,7 +3258,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 74,
+      "caracteres": 9292,
       "final": "https://www.daenzoal29.com/",
       "data": "2026-12-31"
     },
@@ -3331,9 +3336,8 @@
       "slug": "ivo-a-trastevere",
       "url": "https://ivoatrastevere.it/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "navegador",
-      "caracteres": 207,
+      "estado": "falhou",
+      "motivo": "falha de conexão: fetch failed other side closed UND_ERR_SOCKET",
       "data": "2026-12-31"
     },
     {
@@ -3846,10 +3850,8 @@
       "slug": "castello-odescalchi",
       "url": "http://www.odescalchi.it",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "navegador",
-      "caracteres": 203,
-      "final": "https://www.odescalchi.it",
+      "estado": "falhou",
+      "motivo": "falha de conexão: fetch failed other side closed UND_ERR_SOCKET",
       "data": "2026-12-31"
     },
     {
@@ -4100,8 +4102,8 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 74,
-      "final": "https://www.tarquinia-cerveteri.it/",
+      "caracteres": 6795,
+      "final": "https://tarquinia-cerveteri.it/",
       "data": "2026-12-31"
     },
     {
@@ -4137,7 +4139,8 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 74,
+      "caracteres": 6795,
+      "final": "https://tarquinia-cerveteri.it/",
       "data": "2026-12-31"
     },
     {
@@ -4243,7 +4246,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 74,
+      "caracteres": 3865,
       "data": "2026-12-31"
     },
     {
