@@ -414,7 +414,7 @@
       ]
     },
     "lisboa-sintra-cascais": {
-      "vaoKm": 5,
+      "vaoKm": 7,
       "cidades": {
         "Alcochete (Lisboa)": {
           "caixas": [
@@ -422,6 +422,13 @@
           ],
           "margemKm": 5,
           "divisao": "Setúbal"
+        },
+        "Alenquer (Lisboa)": {
+          "caixas": [
+            [39.0007, -9.1639, 39.1887, -8.9187]
+          ],
+          "margemKm": 5,
+          "divisao": "Lisboa"
         },
         "Almada (Lisboa)": {
           "caixas": [
@@ -458,6 +465,13 @@
           ],
           "margemKm": 5,
           "divisao": "Leiria"
+        },
+        "Cadaval (Lisboa)": {
+          "caixas": [
+            [39.1676, -9.1784, 39.312, -8.9752]
+          ],
+          "margemKm": 5,
+          "repetido": true
         },
         "Caldas da Rainha (Lisboa)": {
           "caixas": [
