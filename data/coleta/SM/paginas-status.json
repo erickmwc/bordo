@@ -2,11 +2,11 @@
   "pais": "SM",
   "atualizadoEm": "2026-12-31",
   "resumo": {
-    "abriu": 45,
+    "abriu": 44,
     "vazia": 0,
     "recusada": 0,
     "bloqueada": 0,
-    "falhou": 1
+    "falhou": 2
   },
   "paginas": [
     {
@@ -186,10 +186,8 @@
       "slug": "porta-san-francesco",
       "url": "http://www.visitsanmarino.com/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 3363,
-      "final": "https://www.visitsanmarino.com/",
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2026-12-31"
     },
     {
