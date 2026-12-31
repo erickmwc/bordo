@@ -23,6 +23,11 @@ test('pula preto e branco e foto antiga', () => {
   assert.deepEqual(escolher(lugares), { a: 3 });
 });
 
+test('achada só pelo nome e sem GPS é homônimo: fica sem foto', () => {
+  const lugares = { a: { candidatas: [foto('Lagoa.jpg', { origem: 'nome', distanciaKm: null })] } };
+  assert.deepEqual(escolher(lugares), { a: null });
+});
+
 test('a mesma foto não vai para dois lugares, e a imagem do artigo escolhe primeiro', () => {
   const lugares = {
     b: { candidatas: [foto('Praia.jpg')] },

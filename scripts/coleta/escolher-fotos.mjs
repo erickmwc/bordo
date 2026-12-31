@@ -28,12 +28,15 @@ export const REGRAS = {
     (c.origem === 'artigo' || c.citaOLugar) &&
     !c.pretoEBranco &&
     !RUIM.test(nomeDoArquivo(c.source)),
+  /** A padrão: achada só pelo nome e sem GPS é quase sempre um homônimo de outro lugar. */
+  local: (c) =>
+    REGRAS.cuidadosa(c) && (c.distanciaKm !== null || c.origem === 'artigo' || c.origem === 'categoria'),
   exigente: (c) =>
     REGRAS.cuidadosa(c) && c.citaOLugar && (c.origem === 'artigo' || c.distanciaKm !== null),
 };
 
 /** `{ slug: numero | null }`, sem repetir a mesma foto em dois lugares. */
-export function escolher(lugares, regra = 'cuidadosa') {
+export function escolher(lugares, regra = 'local') {
   const vale = REGRAS[regra];
   const usadas = new Set();
   const escolhas = {};
