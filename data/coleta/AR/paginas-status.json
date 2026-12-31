@@ -2,11 +2,11 @@
   "pais": "AR",
   "atualizadoEm": "2026-12-31",
   "resumo": {
-    "abriu": 154,
+    "abriu": 157,
     "vazia": 0,
     "recusada": 1,
     "bloqueada": 0,
-    "falhou": 3
+    "falhou": 2
   },
   "paginas": [
     {
@@ -409,15 +409,25 @@
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 74,
+      "caracteres": 13545,
+      "data": "2026-12-31"
+    },
+    {
+      "slug": "san-isidro-villa-ocampo",
+      "url": "https://es.wikipedia.org/wiki/Victoria_Ocampo",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 105048,
       "data": "2026-12-31"
     },
     {
       "slug": "la-plata-casa-curutchet",
       "url": "https://caubauno.org/2026/07/12/visitas-a-la-casa-curutchet/",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site demorou demais para responder",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 12061,
       "data": "2026-12-31"
     },
     {
@@ -435,6 +445,15 @@
       "tipo": "oficial",
       "estado": "recusada",
       "motivo": "o site pede uma verificação contra robôs",
+      "data": "2026-12-31"
+    },
+    {
+      "slug": "la-plata-casa-curutchet",
+      "url": "https://es.wikipedia.org/wiki/Casa_Curutchet",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11764,
       "data": "2026-12-31"
     },
     {
