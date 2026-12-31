@@ -20,7 +20,7 @@ const LIMITE_AREA_M = 1000;
 /** Duas bases no mesmíssimo ponto: uma copiou a outra, e isso não prova nada */
 const COPIA_M = 2;
 /** Abaixo disto os nomes têm pouco em comum */
-const SEMELHANCA_MINIMA = 0.5;
+export const SEMELHANCA_MINIMA = 0.5;
 /** Mais longe que isto, o nome igual é de outro lugar, e não do vizinho confundido com este */
 const VIZINHO_M = 5000;
 const MAXIMO_DE_OPCOES = 40;
