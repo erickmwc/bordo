@@ -50,12 +50,12 @@ saida.push(t/(p.length/4))}document.getElementById('r').textContent=JSON.stringi
 }
 
 /** Grade de fotos com legenda, 4 por linha, num JPEG. `quadros`: `[{ legenda, arquivo }]`. */
-export function folha(quadros, destino) {
+export function folha(quadros, destino, { colunas = 4, largura = 300, altura = 200 } = {}) {
   const lista = quadros.map((q) => ({ l: q.legenda, s: dados(q.arquivo) }));
   const html = `<!doctype html><meta charset="utf-8"><pre id="r"></pre><script>${CARREGAR}
-(async()=>{const q=${JSON.stringify(lista)},L=300,A=200,T=22;const c=document.createElement('canvas');
-c.width=4*(L+8)+8;c.height=Math.ceil(q.length/4)*(A+T+8)+8;const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);
-for(let n=0;n<q.length;n++){const px=8+(n%4)*(L+8)+(n%4>1?8:0),py=8+Math.floor(n/4)*(A+T+8);x.fillStyle='#ddd';x.fillRect(px,py+T,L,A);
+(async()=>{const q=${JSON.stringify(lista)},N=${colunas},L=${largura},A=${altura},T=22;const c=document.createElement('canvas');
+c.width=N*(L+8)+8;c.height=Math.ceil(q.length/N)*(A+T+8)+8;const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);
+for(let n=0;n<q.length;n++){const px=8+(n%N)*(L+8),py=8+Math.floor(n/N)*(A+T+8);x.fillStyle='#ddd';x.fillRect(px,py+T,L,A);
 x.fillStyle='#111';x.font='bold 15px sans-serif';x.fillText(q[n].l,px,py+16,L);const i=await carregar(q[n].s);
 if(i){const e=Math.min(L/i.width,A/i.height);x.drawImage(i,px+(L-i.width*e)/2,py+T+(A-i.height*e)/2,i.width*e,i.height*e)}}
 document.getElementById('r').textContent=c.toDataURL('image/jpeg',0.7)})()</script>`;

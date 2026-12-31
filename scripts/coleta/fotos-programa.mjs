@@ -224,6 +224,65 @@ async function refazerFolhas(pais) {
   await montarFolhas(pais, pasta, pares);
 }
 
+/**
+ * Folhas para revisar um país: uma linha por lugar (a foto de hoje no app e todas as candidatas).
+ * Onde o programa escolheu a mesma foto do app, vai só uma, em folhas separadas.
+ */
+async function folhasDeRevisao(pais) {
+  const pasta = pastaDo(pais);
+  const { lugares } = lerJson(path.join(pasta, 'candidatas.json'));
+  const escolhas = lerJson(path.join(pasta, 'escolhas.json'));
+  const registro = registroDo(pais);
+  const dir = path.join(pasta, 'revisao');
+  fs.rmSync(dir, { recursive: true, force: true });
+  fs.mkdirSync(dir, { recursive: true });
+  const quadro = async (legenda, url) => {
+    const arquivo = url ? miniatura(pais, url) : null;
+    const ok = url ? await baixarMiniatura(url, arquivo) : false;
+    return { legenda: ok || !url ? legenda : `${legenda} (não baixou)`, arquivo: ok ? arquivo : null };
+  };
+  const iguais = [];
+  const linhas = [];
+  for (const [slug, achado] of Object.entries(lugares)) {
+    const noApp = registro.places[slug]?.photoUrl ?? null;
+    const c = escolhas[slug] ? achado.candidatas[escolhas[slug] - 1] : null;
+    if (noApp && c && nomeDoArquivo(noApp) === nomeDoArquivo(c.source)) {
+      iguais.push({ slug, url: c.previewUrl });
+    } else if (noApp || achado.candidatas.length > 0) {
+      linhas.push({ slug, noApp: noApp?.replace(/\/960px-/, '/500px-').split('?')[0] ?? null, achado });
+    }
+  }
+  const indice = { iguais: iguais.map((i) => i.slug), linhas: linhas.map((l) => l.slug) };
+  for (let n = 0; n * 30 < iguais.length; n++) {
+    const quadros = [];
+    for (const [i, { slug, url }] of iguais.slice(n * 30, (n + 1) * 30).entries()) {
+      quadros.push(await quadro(`I${n * 30 + i + 1} ${slug}`, url));
+    }
+    folha(quadros, path.join(dir, `iguais-${n + 1}.jpg`), { colunas: 6, largura: 240, altura: 160 });
+  }
+  for (let n = 0; n * 9 < linhas.length; n++) {
+    const quadros = [];
+    for (const [i, { slug, noApp, achado }] of linhas.slice(n * 9, (n + 1) * 9).entries()) {
+      quadros.push(await quadro(`L${n * 9 + i + 1} ${slug}`, noApp));
+      for (let k = 0; k < POR_LUGAR; k++) {
+        const c = achado.candidatas[k];
+        quadros.push(
+          c
+            ? await quadro(`L${n * 9 + i + 1}.${k + 1}${escolhas[slug] === k + 1 ? ' P' : ''}`, c.previewUrl)
+            : { legenda: '', arquivo: null },
+        );
+      }
+    }
+    folha(quadros, path.join(dir, `linhas-${String(n + 1).padStart(2, '0')}.jpg`), {
+      colunas: POR_LUGAR + 1,
+      largura: 216,
+      altura: 144,
+    });
+  }
+  gravarJson(path.join(dir, 'indice.json'), indice);
+  console.log(JSON.stringify({ pais, iguais: iguais.length, linhas: linhas.length }));
+}
+
 export function medir({ pedido, lugares, registro }) {
   const linhas = [];
   for (const { slug } of pedido.places) {
@@ -318,12 +377,13 @@ function aplicar(pais) {
 
 async function main(args) {
   if (args.includes('--pedido')) {
-    const { paises, medir: medirJunto = false, folhas = false } = lerJson(path.join(ROOT, 'data/coleta/pedido-fotos.json'));
+    const { paises, medir: medirJunto = false, folhas = false, revisao = false } = lerJson(path.join(ROOT, 'data/coleta/pedido-fotos.json'));
     let falhas = 0;
     for (const pais of paises) {
       if (!/^[A-Z]{2}(-[A-Z]{2})?$/.test(pais)) throw new Error('País inválido no pedido');
       try {
-        if (folhas) await refazerFolhas(pais);
+        if (revisao) await folhasDeRevisao(pais);
+        else if (folhas) await refazerFolhas(pais);
         else await rodar(pais, { medirJunto });
       } catch (err) {
         falhas += 1;
