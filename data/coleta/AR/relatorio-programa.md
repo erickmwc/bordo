@@ -1,227 +1,322 @@
-# Relatório do programa: AR, etapa conferir
+# Relatório do programa: AR, etapa lista
 
-## baixar: ok
-
-```
-abriu                               buenos-aires-museo-sitio-memoria-esma  https://es.wikipedia.org/wiki/Museo_Sitio_de_Memoria_ESMA
-abriu                               buenos-aires-plaza-de-mayo  https://turismo.buenosaires.gob.ar/es/otros-establecimientos/casa-de-gobierno-casa-rosada
-abriu                               buenos-aires-casa-rosada  https://turismo.buenosaires.gob.ar/es/otros-establecimientos/casa-de-gobierno-casa-rosada
-não existe ou site fora do ar       tigre-delta-e-puerto-de-frutos  https://www.tigre.gob.ar/tigre/turismo  (falha de conexão: fetch failed unable to verify the first certificate UNABLE_TO_VERIFY_LEAF_SIGNATURE)
-não existe ou site fora do ar       tigre-museo-de-arte-tigre  https://www.tigre.gob.ar/cultura/museos  (falha de conexão: fetch failed unable to verify the first certificate UNABLE_TO_VERIFY_LEAF_SIGNATURE)
-abriu                               tigre-delta-e-puerto-de-frutos  https://es.wikipedia.org/wiki/Tigre_(Buenos_Aires)
-abriu                               san-isidro-villa-ocampo  https://asociacionamigosdevillaocampo.org.ar/
-abriu                               tigre-delta-e-puerto-de-frutos  https://buenosaires.tur.ar/info/tourist-information/search?q=Delta
-abriu                               la-plata-casa-curutchet  https://en.wikipedia.org/wiki/Curutchet_House
-abriu                               tigre-museo-de-arte-tigre  https://es.wikipedia.org/wiki/Museo_de_Arte_Tigre
-abriu                               la-plata-casa-curutchet  https://caubauno.org/2026/07/12/visitas-a-la-casa-curutchet/
-recusada pelo site                  la-plata-casa-curutchet  https://whc.unesco.org/en/statesparties/ar/  (o site pede uma verificação contra robôs)
-abriu                               museu-historico-nacional-da-argentina  https://en.wikipedia.org/wiki/National_Historical_Museum_(Argentina)
-abriu                               san-isidro-villa-ocampo  https://es.wikipedia.org/wiki/Victoria_Ocampo
-abriu                               la-plata-museo-de-la-plata  https://www.museo.fcnym.unlp.edu.ar/
-abriu                               museu-nacional-de-artes-decorativas  https://en.wikipedia.org/wiki/National_Museum_of_Decorative_Arts%2C_Buenos_Aires
-abriu                               la-plata-casa-curutchet  https://es.wikipedia.org/wiki/Casa_Curutchet
-abriu                               la-plata-museo-de-la-plata  https://reddemuseos.unlp.edu.ar/2023/09/18/museo-de-la-plata/
-abriu                               museo-historico-sarmiento  https://en.wikipedia.org/wiki/Sarmiento_Historical_Museum
-abriu                               la-plata-museo-de-la-plata  https://es.wikipedia.org/wiki/Museo_de_La_Plata
-abriu                               museo-de-arte-moderno-de-buenos-aires  https://en.wikipedia.org/wiki/Buenos_Aires_Museum_of_Modern_Art
-abriu                               san-antonio-de-areco-museo-guiraldes  https://museoguiraldes.areco.gob.ar/index.php/visitas/
-abriu                               lujan-basilica-nuestra-senora-de-lujan  https://es.wikipedia.org/wiki/Bas%C3%ADlica_de_Nuestra_Se%C3%B1ora_de_Luj%C3%A1n
-abriu                               buenos-aires-cabildo  https://turismo.buenosaires.gob.ar/es/otros-establecimientos/el-cabildo
-abriu                               coleccion-de-arte-amalia-lacroze-de-fortabat  https://en.wikipedia.org/wiki/AMALITA_Collection
-abriu                               lujan-basilica-nuestra-senora-de-lujan  https://es.wikipedia.org/wiki/Nuestra_Se%C3%B1ora_de_Luj%C3%A1n
-abriu                               san-antonio-de-areco-museo-guiraldes  https://www.scielo.org.ar/scielo.php?script=sci_arttext&pid=S1851-28792013000100001
-abriu                               museo-de-arte-espanol-enrique-larreta  https://en.wikipedia.org/wiki/Museo_de_Arte_Espa%C3%B1ol_Enrique_Larreta
-abriu                               museu-historico-nacional-da-argentina  https://es.wikipedia.org/wiki/Museo_Hist%C3%B3rico_Nacional_(Argentina)
-abriu                               ara-presidente-sarmiento  https://argentina.gob.ar/armada/museos/buque-presidente-sarmiento
-abriu                               museo-mitre  https://en.wikipedia.org/wiki/Museo_Mitre
-abriu                               barrancas-de-belgrano  https://buenosaires.gob.ar/gcaba_historico/noticias/las-barrancas-de-belgrano-recuperan-su-aspecto-original
-abriu                               museo-nacional-de-la-inmigracion  https://es.wikipedia.org/wiki/Hotel_de_Inmigrantes
-abriu                               museo-de-arte-hispanoamericano-isaac-fernandez-blanco  https://en.wikipedia.org/wiki/Museo_de_Arte_Hispanoamericano_Isaac_Fern%C3%A1ndez_Blanco
-abriu                               banchero  https://buenosaires.gob.ar/gcaba_historico/noticias/historias-de-mi-comuna-pizzeria-banchero
-abriu                               museu-nacional-de-artes-decorativas  https://es.wikipedia.org/wiki/Museo_Nacional_de_Arte_Decorativo
-abriu                               fundacion-proa  https://en.wikipedia.org/wiki/Fundaci%C3%B3n_Proa
-abriu                               rojo-tango-show  https://www.faena.com/buenos-aires/event/rojo-tango
-abriu                               buenos-aires-catedral-metropolitana  https://turismo.buenosaires.gob.ar/es/otros-establecimientos/catedral-metropolitana
-abriu                               museo-historico-sarmiento  https://es.wikipedia.org/wiki/Museo_Hist%C3%B3rico_Sarmiento
-abriu                               la-cabrera  https://www.the50.com/discovery/Establishments/Argentina/Buenos-Aires/La-Cabrera.html
-abriu                               centro-cultural-recoleta  https://en.wikipedia.org/wiki/Centro_Cultural_Recoleta
-abriu                               museo-argentino-de-ciencias-naturales-bernardino-rivadavia  https://es.wikipedia.org/wiki/Museo_Argentino_de_Ciencias_Naturales
-abriu                               torre-monumental  https://en.wikipedia.org/wiki/Torre_Monumental
-abriu                               museo-de-arte-moderno-de-buenos-aires  https://es.wikipedia.org/wiki/Museo_de_Arte_Moderno_de_Buenos_Aires
-abriu                               palacio-paz  https://en.wikipedia.org/wiki/Paz_Palace
-abriu                               coleccion-de-arte-amalia-lacroze-de-fortabat  https://es.wikipedia.org/wiki/Colecci%C3%B3n_de_Arte_Amalia_Lacroze_de_Fortabat
-abriu                               palacio-de-aguas-corrientes  https://en.wikipedia.org/wiki/Palacio_de_Aguas_Corrientes
-abriu                               museo-de-arte-espanol-enrique-larreta  https://es.wikipedia.org/wiki/Museo_de_Arte_Espa%C3%B1ol_Enrique_Larreta
-abriu                               manzana-de-las-luces  https://en.wikipedia.org/wiki/Illuminated_Block
-abriu                               buenos-aires-obelisco  https://turismo.buenosaires.gob.ar/es/article/mirador-obelisco?QHS2026
-abriu                               museo-mitre  https://es.wikipedia.org/wiki/Museo_Mitre
-abriu                               iglesia-de-san-ignacio-de-loyola-buenos-aires  https://en.wikipedia.org/wiki/St._Ignatius_Church_(Buenos_Aires)
-abriu                               museo-de-arte-hispanoamericano-isaac-fernandez-blanco  https://es.wikipedia.org/wiki/Museo_de_Arte_Hispanoamericano_Isaac_Fern%C3%A1ndez_Blanco
-abriu                               convento-de-santo-domingo  https://en.wikipedia.org/wiki/Santo_Domingo_Convent
-abriu                               museo-casa-carlos-gardel  https://es.wikipedia.org/wiki/Museo_Casa_Carlos_Gardel
-abriu                               basilica-nuestra-senora-del-pilar  https://en.wikipedia.org/wiki/Basilica_of_Our_Lady_of_the_Pillar%2C_Buenos_Aires
-abriu                               museo-de-la-pasion-boquense  https://es.wikipedia.org/wiki/Museo_de_Artistas_Argentinos_Benito_Quinquela_Mart%C3%ADn
-abriu                               centro-cultural-islamico-rey-fahd  https://en.wikipedia.org/wiki/King_Fahd_Islamic_Cultural_Center
-abriu                               museo-de-la-pasion-boquense  https://es.wikipedia.org/wiki/Museo_de_la_Pasi%C3%B3n_Boquense
-abriu                               palacio-do-congresso-da-nacao-argentina  https://en.wikipedia.org/wiki/Palace_of_the_Argentine_National_Congress
-abriu                               buenos-aires-teatro-colon  https://turismo.buenosaires.gob.ar/es/otros-establecimientos/teatro-col%C3%B3n
-abriu                               museo-de-arte-popular-jose-hernandez  https://es.wikipedia.org/wiki/Museo_de_Arte_Popular_Jos%C3%A9_Hern%C3%A1ndez
-abriu                               palacio-do-congresso-da-nacao-argentina  https://en.wikipedia.org/wiki/Argentine_National_Congress
-abriu                               museo-xul-solar  https://es.wikipedia.org/wiki/Museo_Xul_Solar
-abriu                               plaza-del-congreso  https://en.wikipedia.org/wiki/Plaza_del_Congreso
-abriu                               museo-del-holocausto-buenos-aires  https://es.wikipedia.org/wiki/Museo_del_Holocausto_(Buenos_Aires)
-abriu                               avenida-de-mayo  https://en.wikipedia.org/wiki/Avenida_de_Mayo
-abriu                               museo-casa-rosada  https://es.wikipedia.org/wiki/Museo_de_la_Casa_Rosada
-abriu                               confiteria-del-molino  https://en.wikipedia.org/wiki/Confiter%C3%ADa_del_Molino
-abriu                               fundacion-proa  https://es.wikipedia.org/wiki/Fundaci%C3%B3n_Proa
-abriu                               galeria-guemes  https://en.wikipedia.org/wiki/Galer%C3%ADa_G%C3%BCemes
-abriu                               usina-del-arte  https://es.wikipedia.org/wiki/Usina_del_Arte
-abriu                               buenos-aires-teatro-colon  https://turismo.buenosaires.gob.ar/es/24-48-72/exclusivo
-abriu                               buenos-aires-puente-de-la-mujer  https://turismo.buenosaires.gob.ar/es/24-48-72/exclusivo
-abriu                               buenos-aires-museo-nacional-bellas-artes  https://turismo.buenosaires.gob.ar/es/24-48-72/exclusivo
-abriu                               buenos-aires-jardin-japones  https://turismo.buenosaires.gob.ar/es/24-48-72/exclusivo
-abriu                               rua-florida  https://en.wikipedia.org/wiki/Florida_Street
-abriu                               torre-monumental  https://es.wikipedia.org/wiki/Torre_Monumental
-abriu                               teatro-nacional-cervantes  https://en.wikipedia.org/wiki/Teatro_Nacional_Cervantes
-abriu                               plaza-san-martin  https://es.wikipedia.org/wiki/Plaza_General_San_Mart%C3%ADn_(Buenos_Aires)
-abriu                               biblioteca-nacional-da-argentina  https://en.wikipedia.org/wiki/National_Library_of_Argentina
-abriu                               palacio-paz  https://es.wikipedia.org/wiki/Palacio_Paz
-abriu                               puente-transbordador-nicolas-avellaneda  https://en.wikipedia.org/wiki/Puente_Transbordador
-abriu                               palacio-de-aguas-corrientes  https://es.wikipedia.org/wiki/Palacio_de_Aguas_Corrientes
-abriu                               parque-lezama  https://en.wikipedia.org/wiki/Lezama_Park
-abriu                               buenos-aires-palacio-barolo  https://turismo.buenosaires.gob.ar/es/otros-establecimientos/palacio-barolo
-abriu                               manzana-de-las-luces  https://es.wikipedia.org/wiki/Manzana_de_las_Luces
-abriu                               jardim-botanico-de-buenos-aires  https://en.wikipedia.org/wiki/Buenos_Aires_Botanical_Garden
-abriu                               iglesia-de-san-ignacio-de-loyola-buenos-aires  https://es.wikipedia.org/wiki/Iglesia_de_San_Ignacio_(Buenos_Aires)
-abriu                               bosques-de-palermo  https://en.wikipedia.org/wiki/Parque_Tres_de_Febrero
-abriu                               convento-de-santo-domingo  https://es.wikipedia.org/wiki/Convento_de_Santo_Domingo_(Buenos_Aires)
-abriu                               barrio-chino  https://en.wikipedia.org/wiki/Barrio_Chino_(Buenos_Aires)
-abriu                               iglesia-de-san-pedro-telmo  https://es.wikipedia.org/wiki/Iglesia_de_San_Pedro_Telmo_(Buenos_Aires)
-abriu                               parque-de-la-memoria-de-buenos-aires  https://en.wikipedia.org/wiki/Parque_de_la_Memoria
-abriu                               basilica-nuestra-senora-del-pilar  https://es.wikipedia.org/wiki/Bas%C3%ADlica_de_Nuestra_Se%C3%B1ora_del_Pilar_(Buenos_Aires)
-abriu                               estadio-mas-monumental  https://en.wikipedia.org/wiki/Estadio_Monumental_(Buenos_Aires)
-abriu                               buenos-aires-palacio-libertad  https://turismo.buenosaires.gob.ar/es/otros-establecimientos/palacio-libertad-domingo-f-sarmiento
-abriu                               centro-cultural-islamico-rey-fahd  https://es.wikipedia.org/wiki/Centro_cultural_isl%C3%A1mico_Rey_Fahd
-abriu                               el-viejo-almacen  https://en.wikipedia.org/wiki/San_Telmo,_Buenos_Aires
-abriu                               palacio-do-congresso-da-nacao-argentina  https://es.wikipedia.org/wiki/Congreso_de_la_Naci%C3%B3n_Argentina
-abriu                               catedral-de-la-plata  https://en.wikipedia.org/wiki/Cathedral_of_La_Plata
-abriu                               palacio-do-congresso-da-nacao-argentina  https://es.wikipedia.org/wiki/Palacio_del_Congreso_de_la_Naci%C3%B3n_Argentina
-abriu                               republica-de-los-ninos  https://en.wikipedia.org/wiki/The_Children's_Republic
-abriu                               plaza-del-congreso  https://es.wikipedia.org/wiki/Plaza_del_Congreso
-abriu                               teatro-argentino-de-la-plata  https://en.wikipedia.org/wiki/Teatro_Argentino_de_La_Plata
-abriu                               confiteria-del-molino  https://es.wikipedia.org/wiki/Confiter%C3%ADa_del_Molino
-abriu                               catedral-de-san-isidro  https://en.wikipedia.org/wiki/San_Isidro_Cathedral
-abriu                               buenos-aires-reserva-ecologica-costanera-sur  https://turismo.buenosaires.gob.ar/es/otros-establecimientos/reserva-ecologica-costanera-sur
-abriu                               galeria-guemes  https://es.wikipedia.org/wiki/Galer%C3%ADa_General_G%C3%BCemes
-abriu                               museo-juan-martin-de-pueyrredon  https://en.wikipedia.org/wiki/Museo_Pueyrredon
-abriu                               rua-florida  https://es.wikipedia.org/wiki/Calle_Florida
-abriu                               temaiken  https://en.wikipedia.org/wiki/Temaik%C3%A8n
-abriu                               teatro-nacional-cervantes  https://es.wikipedia.org/wiki/Teatro_Nacional_Cervantes
-abriu                               parque-de-la-costa  https://en.wikipedia.org/wiki/Parque_de_la_Costa
-abriu                               biblioteca-nacional-da-argentina  https://es.wikipedia.org/wiki/Biblioteca_Nacional_(Argentina)
-abriu                               puente-transbordador-nicolas-avellaneda  https://es.wikipedia.org/wiki/Puente_Transbordador_Nicol%C3%A1s_Avellaneda
-abriu                               buenos-aires-plaza-dorrego  https://turismo.buenosaires.gob.ar/es/otros-establecimientos/plaza-dorrego
-abriu                               parque-lezama  https://es.wikipedia.org/wiki/Parque_Lezama
-abriu                               jardim-botanico-de-buenos-aires  https://es.wikipedia.org/wiki/Jard%C3%ADn_bot%C3%A1nico_de_Buenos_Aires
-abriu                               bosques-de-palermo  https://es.wikipedia.org/wiki/Parque_3_de_Febrero
-abriu                               barrio-chino  https://es.wikipedia.org/wiki/Barrio_chino_(Buenos_Aires)
-abriu                               parque-de-la-memoria-de-buenos-aires  https://es.wikipedia.org/wiki/Parque_de_la_Memoria_de_Buenos_Aires
-abriu                               buenos-aires-mercado-san-telmo  https://turismo.buenosaires.gob.ar/es/otros-establecimientos/mercado-san-telmo
-abriu                               estadio-mas-monumental  https://es.wikipedia.org/wiki/Estadio_Monumental_(River_Plate)
-abriu                               feira-de-mataderos  https://es.wikipedia.org/wiki/Feria_de_Mataderos
-abriu                               confiteria-london-city  https://es.wikipedia.org/wiki/London_City_(caf%C3%A9)
-abriu                               las-cuartetas  https://es.wikipedia.org/wiki/Las_Cuartetas
-abriu                               catedral-de-la-plata  https://es.wikipedia.org/wiki/Catedral_de_la_Inmaculada_Concepci%C3%B3n_(La_Plata)
-abriu                               buenos-aires-caminito  https://turismo.buenosaires.gob.ar/es/otros-establecimientos/calle-museo-caminito
-abriu                               paseo-del-bosque  https://es.wikipedia.org/wiki/Paseo_del_Bosque
-abriu                               republica-de-los-ninos  https://es.wikipedia.org/wiki/Rep%C3%BAblica_de_los_Ni%C3%B1os
-abriu                               teatro-argentino-de-la-plata  https://es.wikipedia.org/wiki/Teatro_Argentino_de_La_Plata
-abriu                               catedral-de-san-isidro  https://es.wikipedia.org/wiki/Catedral_de_San_Isidro_Labrador_(San_Isidro)
-abriu                               temaiken  https://es.wikipedia.org/wiki/Bioparque_Temaik%C3%A8n
-abriu                               buenos-aires-la-bombonera  https://turismo.buenosaires.gob.ar/es/otros-establecimientos/estadio-de-boca-juniors-la-bombonera
-abriu                               parque-de-la-costa  https://es.wikipedia.org/wiki/Parque_de_la_Costa
-abriu                               buenos-aires-cemiterio-recoleta  https://turismo.buenosaires.gob.ar/es/otros-establecimientos/cementerio-de-la-recoleta
-abriu                               buenos-aires-el-ateneo-grand-splendid  https://turismo.buenosaires.gob.ar/es/otros-establecimientos/el-ateneo-grand-splendid
-abriu                               buenos-aires-museo-nacional-bellas-artes  https://turismo.buenosaires.gob.ar/es/otros-establecimientos/museo-nacional-de-bellas-artes
-abriu                               buenos-aires-floralis-generica  https://turismo.buenosaires.gob.ar/es/otros-establecimientos/floralis-gen%C3%A9rica
-abriu                               buenos-aires-malba  https://turismo.buenosaires.gob.ar/es/otros-establecimientos/museo-de-arte-latinoamericano-malba
-abriu                               buenos-aires-museo-evita  https://turismo.buenosaires.gob.ar/es/otros-establecimientos/museo-evita
-abriu                               buenos-aires-jardin-japones  https://turismo.buenosaires.gob.ar/es/otros-establecimientos/jardin-japones
-abriu                               buenos-aires-rosedal-palermo  https://turismo.buenosaires.gob.ar/en/article/el-rosedal
-abriu                               buenos-aires-planetario-galileo-galilei  https://turismo.buenosaires.gob.ar/es/otros-establecimientos/planetario-galileo-galilei
-abriu                               buenos-aires-museo-sitio-memoria-esma  https://turismo.buenosaires.gob.ar/es/otros-establecimientos/museo-sitio-de-memoria-esma
-abriu                               buenos-aires-cafe-tortoni  https://turismo.buenosaires.gob.ar/es/gastronomico/caf%C3%A9-tortoni
-abriu                               buenos-aires-la-biela  https://turismo.buenosaires.gob.ar/es/gastronomico/la-biela
-abriu                               buenos-aires-las-violetas  https://turismo.buenosaires.gob.ar/es/gastronomico/las-violetas
-abriu                               buenos-aires-pizzeria-guerrin  https://turismo.buenosaires.gob.ar/es/gastronomico/pizzer%C3%ADa-g%C3%BCerr%C3%ADn
-abriu                               buenos-aires-el-cuartito  https://turismo.buenosaires.gob.ar/es/otros-establecimientos/el-cuartito
-abriu                               buenos-aires-parrilla-don-julio  https://turismo.buenosaires.gob.ar/es/otros-establecimientos/parrilla-don-julio
-abriu                               buenos-aires-la-brigada  https://turismo.buenosaires.gob.ar/es/gastronomico/la-brigada
-abriu                               buenos-aires-el-preferido-de-palermo  https://turismo.buenosaires.gob.ar/es/gastronomico/el-preferido-de-palermo
-abriu                               buenos-aires-el-imparcial  https://turismo.buenosaires.gob.ar/es/gastronomico/el-imparcial
-abriu                               buenos-aires-el-globo  https://turismo.buenosaires.gob.ar/es/gastronomico/el-globo
-abriu                               buenos-aires-el-puentecito  https://turismo.buenosaires.gob.ar/es/gastronomico/el-puentecito
-abriu                               confiteria-london-city  https://turismo.buenosaires.gob.ar/es/gastronomico/london-city
-abriu                               bar-el-federal  https://turismo.buenosaires.gob.ar/es/gastronomico/bar-el-federal
-
-111 lugar(es):
-  abriu: 157
-  vazia: 0
-  recusada pelo site: 1
-  bloqueada pela rede deste ambiente: 0
-  não existe ou site fora do ar: 2
-  sem nenhuma página na lista: el-zanjon-de-granados, esquina-homero-manzi, cafe-de-los-angelitos, bar-britanico, cafe-margot, la-puerto-rico, desnivel
-```
-
-## conferir: terminou com avisos ou erro
+## cercar: ok
 
 ```
-REPROVADO  buenos-aires.json | buenos-aires-museo-sitio-memoria-esma | editorial.porQueImporta | 1º: o trecho não existe na página baixada: "Patrimonio de la Humanidad por la UNESCO"
-REPROVADO  iguazu-e-litoral.json | puerto-iguazu-parque-nacional-iguazu | - | slug desconhecido: não está em candidatos.json
-REPROVADO  iguazu-e-litoral.json | san-ignacio-reduccion-san-ignacio-mini | - | slug desconhecido: não está em candidatos.json
-REPROVADO  iguazu-e-litoral.json | el-soberbio-saltos-del-mocona | - | slug desconhecido: não está em candidatos.json
-REPROVADO  iguazu-e-litoral.json | corrientes-parque-nacional-ibera | - | slug desconhecido: não está em candidatos.json
-REPROVADO  iguazu-e-litoral.json | colon-parque-nacional-el-palmar | - | slug desconhecido: não está em candidatos.json
-REPROVADO  iguazu-e-litoral.json | rosario-monumento-a-la-bandera | - | slug desconhecido: não está em candidatos.json
-REPROVADO  mendoza-e-cuyo.json | mendoza-parque-general-san-martin | - | slug desconhecido: não está em candidatos.json
-REPROVADO  mendoza-e-cuyo.json | mendoza-cerro-de-la-gloria | - | slug desconhecido: não está em candidatos.json
-REPROVADO  mendoza-e-cuyo.json | mendoza-plaza-independencia | - | slug desconhecido: não está em candidatos.json
-REPROVADO  mendoza-e-cuyo.json | mendoza-museo-del-area-fundacional | - | slug desconhecido: não está em candidatos.json
-REPROVADO  mendoza-e-cuyo.json | mendoza-parque-provincial-aconcagua | - | slug desconhecido: não está em candidatos.json
-REPROVADO  mendoza-e-cuyo.json | mendoza-puente-del-inca | - | slug desconhecido: não está em candidatos.json
-REPROVADO  mendoza-e-cuyo.json | mendoza-termas-de-cacheuta | - | slug desconhecido: não está em candidatos.json
-REPROVADO  mendoza-e-cuyo.json | mendoza-embalse-potrerillos | - | slug desconhecido: não está em candidatos.json
-REPROVADO  mendoza-e-cuyo.json | san-rafael-canon-del-atuel | - | slug desconhecido: não está em candidatos.json
-REPROVADO  mendoza-e-cuyo.json | san-juan-ischigualasto | - | slug desconhecido: não está em candidatos.json
-REPROVADO  mendoza-e-cuyo.json | san-juan-casa-natal-de-sarmiento | - | slug desconhecido: não está em candidatos.json
-REPROVADO  mendoza-e-cuyo.json | san-juan-parque-nacional-el-leoncito | - | slug desconhecido: não está em candidatos.json
-REPROVADO  mendoza-e-cuyo.json | san-luis-sierra-de-las-quijadas | - | slug desconhecido: não está em candidatos.json
-REPROVADO  mendoza-e-cuyo.json | lujan-de-cuyo-bodega-catena-zapata | - | slug desconhecido: não está em candidatos.json
-REPROVADO  mendoza-e-cuyo.json | maipu-bodega-trapiche | - | slug desconhecido: não está em candidatos.json
-REPROVADO  mendoza-e-cuyo.json | maipu-casa-vigil | - | slug desconhecido: não está em candidatos.json
-REPROVADO  mendoza-e-cuyo.json | tunuyan-bodega-salentein | - | slug desconhecido: não está em candidatos.json
-REPROVADO  mendoza-e-cuyo.json | san-carlos-zuccardi-valle-de-uco | - | slug desconhecido: não está em candidatos.json
-REPROVADO  mendoza-e-cuyo.json | lujan-de-cuyo-bodega-norton | - | slug desconhecido: não está em candidatos.json
-REPROVADO  mendoza-e-cuyo.json | lujan-de-cuyo-susana-balbo-wines | - | slug desconhecido: não está em candidatos.json
-REPROVADO  mendoza-e-cuyo.json | mendoza-1884-restaurante | - | slug desconhecido: não está em candidatos.json
-REPROVADO  norte-andino.json | salta-maam | - | slug desconhecido: não está em candidatos.json
-REPROVADO  norte-andino.json | salta-teleferico-san-bernardo | - | slug desconhecido: não está em candidatos.json
-REPROVADO  norte-andino.json | salta-tren-a-las-nubes | - | slug desconhecido: não está em candidatos.json
-REPROVADO  norte-andino.json | salta-pena-balderrama | - | slug desconhecido: não está em candidatos.json
-REPROVADO  norte-andino.json | salta-parque-nacional-los-cardones | - | slug desconhecido: não está em candidatos.json
-REPROVADO  norte-andino.json | cafayate-bodega-el-esteco | - | slug desconhecido: não está em candidatos.json
-REPROVADO  norte-andino.json | cafayate-bodega-amalaya | - | slug desconhecido: não está em candidatos.json
-REPROVADO  norte-andino.json | jujuy-quebrada-de-humahuaca | - | slug desconhecido: não está em candidatos.json
-REPROVADO  norte-andino.json | purmamarca-cerro-de-los-siete-colores | - | slug desconhecido: não está em candidatos.json
-REPROVADO  norte-andino.json | tilcara-pucara-de-tilcara | - | slug desconhecido: não está em candidatos.json
-REPROVADO  norte-andino.json | humahuaca-serrania-de-hornocal | - | slug desconhecido: não está em candidatos.json
-REPROVADO  norte-andino.json | jujuy-salinas-grandes | - | slug desconhecido: não está em candidatos.json
-REPROVADO  norte-andino.json | tucuman-casa-historica-de-la-independencia | - | slug desconhecido: não está em candidatos.json
-REPROVADO  norte-andino.json | tucuman-ciudad-sagrada-de-quilmes | - | slug desconhecido: não está em candidatos.json
-REPROVADO  norte-andino.json | tucuman-museo-pachamama | - | slug desconhecido: não está em candidatos.json
-REPROVADO  norte-andino.json | la-rioja-parque-nacional-talampaya | - | slug desconhecido: não está em candidatos.json
+buenos-aires: 7 cidade(s) com cerca
+mendoza-e-cuyo: 11 cidade(s) com cerca; sem cerca: San Agustín de Valle Fértil
+norte-andino: 13 cidade(s) com cerca
+iguazu-e-litoral: 10 cidade(s) com cerca
+cordoba-e-sierras: 10 cidade(s) com cerca
+patagonia-lagos: 9 cidade(s) com cerca
+patagonia-atlantica: 7 cidade(s) com cerca
+patagonia-sul: 6 cidade(s) com cerca
+pampa-e-costa-atlantica: 7 cidade(s) com cerca
 
-147 lugar(es): 115 campo(s) encontrado(s), 509 vazio(s), 0 reprovado(s).
-Editorial: 193 item(ns), 1 reprovado(s).
-Resultado: NÃO passou.
+AR: 0 lugar(es) no guia, 0 negado(s), 0 para conferir.
+```
+
+## descobrir: ok
+
+```
+wikivoyage-pt: consultando...
+wikivoyage-pt: 0 registro(s) na área (1 s)
+wikivoyage-de: consultando...
+wikivoyage-de: 2 registro(s) na área (1 s)
+wikivoyage-fr: consultando...
+wikivoyage-fr: 1 registro(s) na área (1 s)
+wikivoyage-es: consultando...
+wikivoyage-es: 1 registro(s) na área (1 s)
+wikivoyage-it: consultando...
+wikivoyage-it: 4 registro(s) na área (1 s)
+wikidata: consultando...
+wikidata: 107 registro(s) na área (5 s)
+
+--- área 35 de 41: -47.00,-72.03,-46.18,-71.24
+overture-lugares: consultando...
+overture-lugares: 433 registro(s) na área (1 s)
+wikipedia-en: consultando...
+wikipedia-en: 9 registro(s) na área (1 s)
+wikipedia-es: consultando...
+wikipedia-es: 18 registro(s) na área (1 s)
+wikipedia-pt: consultando...
+wikipedia-pt: 1 registro(s) na área (1 s)
+wikivoyage-en: consultando...
+wikivoyage-en: 0 registro(s) na área (1 s)
+wikivoyage-pt: consultando...
+wikivoyage-pt: 0 registro(s) na área (1 s)
+wikivoyage-de: consultando...
+wikivoyage-de: 1 registro(s) na área (1 s)
+wikivoyage-fr: consultando...
+wikivoyage-fr: 0 registro(s) na área (1 s)
+wikivoyage-es: consultando...
+wikivoyage-es: 0 registro(s) na área (1 s)
+wikivoyage-it: consultando...
+wikivoyage-it: 0 registro(s) na área (1 s)
+wikidata: consultando...
+wikidata: 69 registro(s) na área (4 s)
+
+--- área 36 de 41: -52.09,-69.74,-51.22,-68.72
+overture-lugares: consultando...
+overture-lugares: 3202 registro(s) na área (1 s)
+wikipedia-en: consultando...
+wikipedia-en: 9 registro(s) na área (1 s)
+wikipedia-es: consultando...
+wikipedia-es: 28 registro(s) na área (1 s)
+wikipedia-pt: consultando...
+wikipedia-pt: 1 registro(s) na área (1 s)
+wikivoyage-en: consultando...
+wikivoyage-en: 1 registro(s) na área (1 s)
+wikivoyage-pt: consultando...
+wikivoyage-pt: 1 registro(s) na área (1 s)
+wikivoyage-de: consultando...
+wikivoyage-de: 1 registro(s) na área (1 s)
+wikivoyage-fr: consultando...
+wikivoyage-fr: 0 registro(s) na área (1 s)
+wikivoyage-es: consultando...
+wikivoyage-es: 0 registro(s) na área (1 s)
+wikivoyage-it: consultando...
+wikivoyage-it: 1 registro(s) na área (1 s)
+wikidata: consultando...
+wikidata: 175 registro(s) na área (6 s)
+
+--- área 37 de 41: -55.10,-67.75,-54.04,-66.65
+overture-lugares: consultando...
+overture-lugares: 377 registro(s) na área (1 s)
+wikipedia-en: consultando...
+wikipedia-en: 25 registro(s) na área (1 s)
+wikipedia-es: consultando...
+wikipedia-es: 56 registro(s) na área (1 s)
+wikipedia-pt: consultando...
+wikipedia-pt: 7 registro(s) na área (1 s)
+wikivoyage-en: consultando...
+wikivoyage-en: 1 registro(s) na área (1 s)
+wikivoyage-pt: consultando...
+wikivoyage-pt: 2 registro(s) na área (1 s)
+wikivoyage-de: consultando...
+wikivoyage-de: 3 registro(s) na área (1 s)
+wikivoyage-fr: consultando...
+wikivoyage-fr: 1 registro(s) na área (1 s)
+wikivoyage-es: consultando...
+wikivoyage-es: 1 registro(s) na área (1 s)
+wikivoyage-it: consultando...
+wikivoyage-it: 2 registro(s) na área (1 s)
+wikidata: consultando...
+wikidata: 145 registro(s) na área (6 s)
+
+--- área 38 de 41: -55.21,-68.81,-54.40,-67.85
+overture-lugares: consultando...
+overture-lugares: 3057 registro(s) na área (1 s)
+wikipedia-en: consultando...
+wikipedia-en: 21 registro(s) na área (1 s)
+wikipedia-es: consultando...
+wikipedia-es: 69 registro(s) na área (1 s)
+wikipedia-pt: consultando...
+wikipedia-pt: 3 registro(s) na área (1 s)
+wikivoyage-en: consultando...
+wikivoyage-en: 4 registro(s) na área (1 s)
+wikivoyage-pt: consultando...
+wikivoyage-pt: 1 registro(s) na área (1 s)
+wikivoyage-de: consultando...
+wikivoyage-de: 2 registro(s) na área (1 s)
+wikivoyage-fr: consultando...
+wikivoyage-fr: 1 registro(s) na área (1 s)
+wikivoyage-es: consultando...
+wikivoyage-es: 2 registro(s) na área (1 s)
+wikivoyage-it: consultando...
+wikivoyage-it: 5 registro(s) na área (1 s)
+wikidata: consultando...
+wikidata: 235 registro(s) na área (7 s)
+
+--- área 39 de 41: -38.64,-58.23,-36.67,-56.44
+overture-lugares: consultando...
+overture-lugares: 32590 registro(s) na área (2 s)
+wikipedia-en: consultando...
+wikipedia-en: 69 registro(s) na área (1 s)
+wikipedia-es: consultando...
+wikipedia-es: 178 registro(s) na área (1 s)
+wikipedia-pt: consultando...
+wikipedia-pt: 4 registro(s) na área (1 s)
+wikivoyage-en: consultando...
+wikivoyage-en: 3 registro(s) na área (1 s)
+wikivoyage-pt: consultando...
+wikivoyage-pt: 2 registro(s) na área (1 s)
+wikivoyage-de: consultando...
+wikivoyage-de: 4 registro(s) na área (1 s)
+wikivoyage-fr: consultando...
+wikivoyage-fr: 1 registro(s) na área (1 s)
+wikivoyage-es: consultando...
+wikivoyage-es: 1 registro(s) na área (1 s)
+wikivoyage-it: consultando...
+wikivoyage-it: 1 registro(s) na área (1 s)
+wikidata: consultando...
+wikidata: 1263 registro(s) na área (13 s)
+
+--- área 40 de 41: -38.50,-62.16,-37.76,-61.43
+overture-lugares: consultando...
+overture-lugares: 753 registro(s) na área (1 s)
+wikipedia-en: consultando...
+wikipedia-en: 6 registro(s) na área (1 s)
+wikipedia-es: consultando...
+wikipedia-es: 28 registro(s) na área (1 s)
+wikipedia-pt: consultando...
+wikipedia-pt: 0 registro(s) na área (1 s)
+wikivoyage-en: consultando...
+wikivoyage-en: 1 registro(s) na área (1 s)
+wikivoyage-pt: consultando...
+wikivoyage-pt: 0 registro(s) na área (1 s)
+wikivoyage-de: consultando...
+wikivoyage-de: 0 registro(s) na área (1 s)
+wikivoyage-fr: consultando...
+wikivoyage-fr: 0 registro(s) na área (1 s)
+wikivoyage-es: consultando...
+wikivoyage-es: 0 registro(s) na área (1 s)
+wikivoyage-it: consultando...
+wikivoyage-it: 0 registro(s) na área (1 s)
+wikidata: consultando...
+wikidata: 170 registro(s) na área (5 s)
+
+--- área 41 de 41: -37.75,-59.57,-36.91,-58.70
+overture-lugares: consultando...
+overture-lugares: 5179 registro(s) na área (1 s)
+wikipedia-en: consultando...
+wikipedia-en: 6 registro(s) na área (1 s)
+wikipedia-es: consultando...
+wikipedia-es: 40 registro(s) na área (1 s)
+wikipedia-pt: consultando...
+wikipedia-pt: 3 registro(s) na área (1 s)
+wikivoyage-en: consultando...
+wikivoyage-en: 1 registro(s) na área (1 s)
+wikivoyage-pt: consultando...
+wikivoyage-pt: 0 registro(s) na área (1 s)
+wikivoyage-de: consultando...
+wikivoyage-de: 1 registro(s) na área (1 s)
+wikivoyage-fr: consultando...
+wikivoyage-fr: 0 registro(s) na área (1 s)
+wikivoyage-es: consultando...
+wikivoyage-es: 0 registro(s) na área (1 s)
+wikivoyage-it: consultando...
+wikivoyage-it: 0 registro(s) na área (1 s)
+wikidata: consultando...
+wikidata: 280 registro(s) na área (6 s)
+
+Juntando 202753 registro(s) em lugares...
+openstreetmap: consultando a área 1 de 41...
+openstreetmap: consultando a área 2 de 41...
+openstreetmap: consultando a área 3 de 41...
+openstreetmap: consultando a área 4 de 41...
+openstreetmap: consultando a área 5 de 41...
+openstreetmap: consultando a área 6 de 41...
+openstreetmap: consultando a área 7 de 41...
+openstreetmap: consultando a área 8 de 41...
+openstreetmap: consultando a área 9 de 41...
+openstreetmap: consultando a área 10 de 41...
+openstreetmap: consultando a área 11 de 41...
+openstreetmap: consultando a área 12 de 41...
+openstreetmap: consultando a área 13 de 41...
+openstreetmap: consultando a área 14 de 41...
+openstreetmap: consultando a área 15 de 41...
+openstreetmap: consultando a área 16 de 41...
+openstreetmap: consultando a área 17 de 41...
+openstreetmap: consultando a área 18 de 41...
+openstreetmap: consultando a área 19 de 41...
+openstreetmap: consultando a área 20 de 41...
+openstreetmap: consultando a área 21 de 41...
+openstreetmap: consultando a área 22 de 41...
+openstreetmap: consultando a área 23 de 41...
+openstreetmap: consultando a área 24 de 41...
+openstreetmap: consultando a área 25 de 41...
+openstreetmap: consultando a área 26 de 41...
+openstreetmap: consultando a área 27 de 41...
+openstreetmap: consultando a área 28 de 41...
+openstreetmap: consultando a área 29 de 41...
+openstreetmap: consultando a área 30 de 41...
+openstreetmap: consultando a área 31 de 41...
+openstreetmap: consultando a área 32 de 41...
+openstreetmap: consultando a área 33 de 41...
+openstreetmap: consultando a área 34 de 41...
+openstreetmap: consultando a área 35 de 41...
+openstreetmap: consultando a área 36 de 41...
+openstreetmap: consultando a área 37 de 41...
+openstreetmap: consultando a área 38 de 41...
+openstreetmap: consultando a área 39 de 41...
+openstreetmap: consultando a área 40 de 41...
+openstreetmap: consultando a área 41 de 41...
+openstreetmap: 246893 registro(s) com nome na área
+
+16212 lugar(es) na lista:
+  lugar histórico: 2955
+  parque: 1890
+  sítio arqueológico: 1796
+  cidade ou vila: 1789
+  museu: 1627
+  praça: 1074
+  comida e bebida: 872
+  praia: 807
+  outro: 552
+  atração: 271
+  monumento: 245
+  templo ou igreja: 241
+  mercado: 220
+  animais: 145
+  lago: 136
+  parque de diversões: 134
+  passeio ou atividade: 130
+  torre: 129
+  serra ou montanha: 126
+  bairro: 124
+  trilha: 88
+  palácio: 78
+  teatro ou ópera: 74
+  ponte: 73
+  jardim: 73
+  área protegida: 64
+  cachoeira: 58
+  memorial: 56
+  natureza: 35
+  ilha: 34
+  farol: 31
+  caverna: 28
+  baía: 27
+  centro cultural: 23
+  cemitério: 23
+  cachoeira ou fonte termal: 22
+  parque nacional: 18
+  castelo: 17
+  vale: 16
+  edifício histórico: 13
+  fortificação: 12
+  fortificação ou palácio: 12
+  estátua: 11
+  vulcão: 10
+  ponta ou cabo: 9
+  cânion: 7
+  zoológico: 7
+  represa: 6
+  fonte: 5
+  mirante: 5
+  galeria: 5
+  aquário: 2
+  ciência: 2
+  planalto: 2
+  mosteiro: 2
+  fonte termal: 1
+
+Registros descartados:
+  comércio comum: 726884
+  só um nome no mapa: 42449
+  escola, hospital ou repartição: 20701
+  só numa base, sem sinal de ser atração: 15278
+  fora do país: 12188
+  empresa ou órgão: 5883
+  transporte: 2966
+  não é um lugar: 2404
+  divisão administrativa: 1856
+  sem nome: 1581
+  hospedagem: 1443
+  sem posição em nenhuma base: 1343
+  registro pouco confiável: 1066
+  fechado ou extinto: 901
+  esporte: 121
+  nome que não diz qual lugar é: 53
 ```
