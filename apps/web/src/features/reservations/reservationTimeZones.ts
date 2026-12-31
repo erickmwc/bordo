@@ -24,6 +24,7 @@ const ZONE_BY_COUNTRY: Record<string, string> = {
   ME: 'Europe/Podgorica',
   CV: 'Atlantic/Cape_Verde',
   MT: 'Europe/Malta',
+  MK: 'Europe/Skopje',
   BA: 'Europe/Sarajevo',
   HU: 'Europe/Budapest',
   PL: 'Europe/Warsaw',
