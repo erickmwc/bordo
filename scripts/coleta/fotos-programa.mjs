@@ -52,10 +52,10 @@ const miniatura = (pais, url) =>
   path.join(ROOT, 'cache/fotos', pais, 'programa', `${createHash('sha1').update(url).digest('hex')}.jpg`);
 
 /** Marca preto e branco nas candidatas escolhidas, até a escolha parar de mudar. */
-async function marcarCores(pais, lugares) {
+async function marcarCores(pais, lugares, jaUsadas = []) {
   const vistas = new Set();
   for (let volta = 0; volta < 4; volta++) {
-    const escolhas = escolher(lugares);
+    const escolhas = escolher(lugares, 'local', jaUsadas);
     const novas = [];
     for (const [slug, n] of Object.entries(escolhas)) {
       const c = n ? lugares[slug].candidatas[n - 1] : null;
@@ -333,9 +333,15 @@ async function rodar(pais, { todos = false, medirJunto = false } = {}) {
     save: async () => gravarJson(parcial, lugares),
     deadline: Date.now() + 100 * 60_000,
   });
-  await marcarCores(pais, lugares);
+  // Ao medir, a própria foto do app não pode travar a escolha
+  const jaUsadas = medirJunto
+    ? []
+    : Object.entries(registro.places)
+        .filter(([slug, foto]) => foto?.photoUrl && !lugares[slug])
+        .map(([, foto]) => foto.photoUrl);
+  await marcarCores(pais, lugares, jaUsadas);
 
-  const escolhas = escolher(lugares);
+  const escolhas = escolher(lugares, 'local', jaUsadas);
   const semFoto = Object.keys(escolhas).filter((slug) => escolhas[slug] === null);
   const fora = await procurarFora(pedido, semFoto);
 
@@ -348,6 +354,7 @@ async function rodar(pais, { todos = false, medirJunto = false } = {}) {
   const resumo = {
     pais,
     lugares: Object.keys(lugares).length,
+    semPosicao: fichas.length - comPosicao.length,
     comFoto: Object.keys(escolhas).length - semFoto.length,
     consultasWikimedia: wiki.requests,
     openverse: { consultas: fora.consultas, sugestoes: Object.keys(fora.sugestoes).length, parou: fora.parou },

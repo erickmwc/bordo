@@ -35,10 +35,13 @@ export const REGRAS = {
     REGRAS.cuidadosa(c) && c.citaOLugar && (c.origem === 'artigo' || c.distanciaKm !== null),
 };
 
-/** `{ slug: numero | null }`, sem repetir a mesma foto em dois lugares. */
-export function escolher(lugares, regra = 'local') {
+/**
+ * `{ slug: numero | null }`, sem repetir a mesma foto em dois lugares. `jaUsadas`: endereços de
+ * fotos que outros lugares do guia já têm.
+ */
+export function escolher(lugares, regra = 'local', jaUsadas = []) {
   const vale = REGRAS[regra];
-  const usadas = new Set();
+  const usadas = new Set(jaUsadas.map(nomeDoArquivo));
   const escolhas = {};
   // Quem tem a imagem do próprio artigo escolhe primeiro
   const ordem = Object.entries(lugares).sort(
@@ -46,8 +49,8 @@ export function escolher(lugares, regra = 'local') {
       Number(b.candidatas[0]?.origem === 'artigo') - Number(a.candidatas[0]?.origem === 'artigo'),
   );
   for (const [slug, achado] of ordem) {
-    const i = achado.candidatas.findIndex((c) => vale(c) && !usadas.has(c.photoUrl));
-    if (i >= 0) usadas.add(achado.candidatas[i].photoUrl);
+    const i = achado.candidatas.findIndex((c) => vale(c) && !usadas.has(nomeDoArquivo(c.photoUrl)));
+    if (i >= 0) usadas.add(nomeDoArquivo(achado.candidatas[i].photoUrl));
     escolhas[slug] = i >= 0 ? i + 1 : null;
   }
   return escolhas;

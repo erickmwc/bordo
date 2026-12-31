@@ -36,6 +36,11 @@ test('a mesma foto não vai para dois lugares, e a imagem do artigo escolhe prim
   assert.deepEqual(escolher(lugares), { a: 1, b: null });
 });
 
+test('não repete a foto que outro lugar do guia já tem', () => {
+  const lugares = { a: { candidatas: [foto('Praia.jpg')] } };
+  assert.deepEqual(escolher(lugares, 'local', [foto('Praia.jpg').photoUrl]), { a: null });
+});
+
 test('o nome do arquivo sai igual da página e da miniatura', () => {
   assert.equal(nomeDoArquivo('https://commons.wikimedia.org/wiki/File:Sal_Rei.jpg'), 'Sal Rei.jpg');
   assert.equal(nomeDoArquivo(foto('Sal_Rei.jpg').photoUrl), 'Sal Rei.jpg');
