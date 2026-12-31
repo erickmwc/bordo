@@ -206,11 +206,7 @@
           "estado": "nao_encontrado"
         },
         "endereco": {
-          "estado": "encontrado",
-          "valor": "Ruta Nacional 7, km 180 desde Ciudad de Mendoza",
-          "trecho": "El parque se encuentra sobre la Ruta Nacional N° 7, en el corredor internacional que conecta Argentina y Chile.",
-          "url": "https://mendoza.tur.ar/destino/cerro-aconcagua/",
-          "consultadoEm": "2026-12-31"
+          "estado": "nao_encontrado"
         },
         "reserva": {
           "estado": "encontrado",
@@ -221,7 +217,7 @@
         },
         "acesso": {
           "estado": "encontrado",
-          "valor": "Cerca de 3h de carro desde a cidade de Mendoza pela Ruta Nacional 7",
+          "valor": "Cerca de 3 horas de carro desde a cidade de Mendoza",
           "trecho": "Desde la Ciudad de Mendoza, el viaje en vehículo es de aproximadamente 3 horas.",
           "url": "https://mendoza.tur.ar/destino/cerro-aconcagua/",
           "consultadoEm": "2026-12-31"
@@ -230,7 +226,7 @@
       "editorial": {
         "porQueImporta": [
           {
-            "texto": "Abriga o Cerro Aconcagua (6.962 m), montanha mais alta das Américas, além de trechos do Qhapaq Ñan (Caminho Inca), Patrimônio Mundial da UNESCO.",
+            "texto": "Abriga o Cerro Aconcágua, a montanha mais alta das Américas, e trechos do Caminho Inca (Qhapaq Ñan), Patrimônio Mundial da UNESCO.",
             "trecho": "Se encuentran importantes sitios arqueológicos forma parte del sistema vial andino “Qhapac Ñan” –Camino del Inca-, declarado Patrimonio Mundial por la Unesco.",
             "url": "https://mendoza.tur.ar/destino/cerro-aconcagua/",
             "consultadoEm": "2026-12-31"
@@ -409,7 +405,7 @@
         },
         "acesso": {
           "estado": "encontrado",
-          "valor": "A mais de 200 km ao sul da capital, pelas rotas RN 40, RN 143 ou voando ao aeroporto de San Rafael",
+          "valor": "A mais de 200 km ao sul da capital da província",
           "trecho": "A más de 200 km al sur de la capital provincial",
           "url": "https://mendoza.tur.ar/destino/zona-sur/",
           "consultadoEm": "2026-12-31"
@@ -446,14 +442,14 @@
         },
         "precoAdulto": {
           "estado": "encontrado",
-          "valor": "ARS 65.000 estrangeiros e ARS 45.000 argentinos (até 31/12/2026)",
+          "valor": "ARS 65.000 estrangeiros e ARS 45.000 argentinos (valor de 2026)",
           "trecho": "Hasta el 31 de diciembre de 2026: Extranjeros: $65.000 Residentes argentinos: $45.000",
           "url": "https://sanjuan.tur.ar/atractivos/paleontologicos/ischigualasto",
           "consultadoEm": "2026-12-31"
         },
         "endereco": {
           "estado": "encontrado",
-          "valor": "Ruta Nacional 150, a 75 km de San Agustín de Valle Fértil, San Juan",
+          "valor": "Ruta Nacional 150, San Juan",
           "trecho": "El acceso principal es la Ruta Nacional 150: se ingresa hacia el este si venís por la RN 40 desde Jáchal o San Juan",
           "url": "https://sanjuan.tur.ar/atractivos/paleontologicos/ischigualasto",
           "consultadoEm": "2026-12-31"
@@ -474,14 +470,6 @@
         }
       },
       "editorial": {
-        "porQueImporta": [
-          {
-            "texto": "Junto com o parque vizinho, guarda o registro fóssil continental mais completo conhecido do Período Triássico.",
-            "trecho": "These two contiguous parks, extending over 275,300 ha in the desert region on the western border of the Sierra Pampeanas of central Argentina, contain the most complete continental fossil record known from the Triassic Period (245-208 million years ago).",
-            "url": "https://whc.unesco.org/en/list/966/",
-            "consultadoEm": "2026-12-31"
-          }
-        ],
         "oQueSeVe": [
           {
             "texto": "Paradas em geoformas como El Gusano, Valle Pintado, Cancha de Bochas, El Submarino e El Hongo, além do Centro de Interpretação com réplicas de fósseis.",
@@ -653,35 +641,19 @@
       "slug": "lujan-de-cuyo-bodega-catena-zapata",
       "campos": {
         "funcionando": {
-          "estado": "encontrado",
-          "valor": "sim",
-          "trecho": "Si está planeando un viaje a Mendoza – ARG, nos encantaría que nos visite en La Pirámide, nuestra bodega familiar.",
-          "url": "https://catenazapata.com/contact-es/",
-          "consultadoEm": "2026-12-31"
+          "estado": "nao_encontrado"
         },
         "horario": {
           "estado": "nao_encontrado"
         },
         "precoAdulto": {
-          "estado": "encontrado",
-          "valor": "A partir de ARS 118.000 por pessoa (degustações a partir de jan/2027; ARS 112.000 até dez/2026)",
-          "trecho": "AR$ 112.000 p/p desde el 1 de Octubre al 31 de Diciembre de 2026 AR$ 118.000 p/p desde el 1 de Enero al 31 de Marzo de 2027",
-          "url": "https://catenazapata.com/contact-es/",
-          "consultadoEm": "2026-12-31"
+          "estado": "nao_encontrado"
         },
         "endereco": {
-          "estado": "encontrado",
-          "valor": "Cobos s/n, Luján de Cuyo, Mendoza",
-          "trecho": "Cobos s/n – Luján de Cuyo (5509), Mendoza, Argentina",
-          "url": "https://catenazapata.com/contact-es/",
-          "consultadoEm": "2026-12-31"
+          "estado": "nao_encontrado"
         },
         "reserva": {
-          "estado": "encontrado",
-          "valor": "Recomendada com antecedência; tours para grupos reduzidos",
-          "trecho": "Nuestros guías especializados realizan tours para grupos reducidos, por lo que recomendamos reservar un día y horario con anticipación.",
-          "url": "https://catenazapata.com/contact-es/",
-          "consultadoEm": "2026-12-31"
+          "estado": "nao_encontrado"
         },
         "acesso": {
           "estado": "nao_encontrado"
@@ -690,9 +662,9 @@
       "editorial": {
         "historia": [
           {
-            "texto": "A história da família Catena Zapata faz parte da história do vinho argentino.",
-            "trecho": "De Italia a Mendoza, del Bonarda al Malbec, la historia de la familia Catena Zapata es parte de la historia del vino argentino.",
-            "url": "https://catenazapata.com/contact-es/",
+            "texto": "Fundada em 1902 pelo imigrante italiano Nicola Catena.",
+            "trecho": "The winery was founded in 1902 by Italian immigrant Nicola Catena",
+            "url": "https://en.wikipedia.org/wiki/Bodega_Catena_Zapata",
             "consultadoEm": "2026-12-31"
           }
         ]
@@ -851,7 +823,7 @@
         },
         "acesso": {
           "estado": "encontrado",
-          "valor": "A 110 km da cidade de Mendoza (cerca de 1h40 de carro)",
+          "valor": "A 110 km da cidade de Mendoza",
           "trecho": "El espacio Salentein se encuentra a 110 kilómetros de la Ciudad de Mendoza (1hs 40min aproximadamente)",
           "url": "https://www.bodegasalentein.com/es/bodega/acerca/ubicacion.html",
           "consultadoEm": "2026-12-31"
@@ -914,10 +886,10 @@
         }
       },
       "editorial": {
-        "porQueImporta": [
+        "oQueSeVe": [
           {
-            "texto": "Eleita Melhor Vinícola do Mundo pelo World's Best Vineyards em 2019, 2020, 2021 e 2022.",
-            "trecho": "World's Best Vineyards – Mejor Bodega del Mundo (2019, 2020, 2021 y 2022).",
+            "texto": "Há visitas guiadas pela vinícola.",
+            "trecho": "se pueden realizar visitas guiadas por la bodega.",
             "url": "https://www.argentina.travel/enoturismo/bodega-zuccardi-valle-de-uco",
             "consultadoEm": "2026-12-31"
           }
@@ -944,7 +916,7 @@
         },
         "precoAdulto": {
           "estado": "encontrado",
-          "valor": "USD 20 tour histórico; USD 25 a USD 80 no restaurante",
+          "valor": "USD 25 a USD 80 por pessoa",
           "trecho": "Precio estimado: entre USD 25 y USD 80 por persona",
           "url": "https://www.argentina.travel/enoturismo/bodega-norton",
           "consultadoEm": "2026-12-31"
@@ -1359,14 +1331,6 @@
             "url": "https://es.wikipedia.org/wiki/Villa_de_Merlo",
             "consultadoEm": "2026-12-31"
           }
-        ],
-        "oQueSeVe": [
-          {
-            "texto": "Destino procurado para turismo de aventura.",
-            "trecho": "es un lugar frecuente para los amantes del turismo de aventura.",
-            "url": "https://es.wikipedia.org/wiki/Villa_de_Merlo",
-            "consultadoEm": "2026-12-31"
-          }
         ]
       },
       "observacoes": []
@@ -1396,9 +1360,9 @@
       "editorial": {
         "historia": [
           {
-            "texto": "Inaugurado em 1980.",
-            "trecho": "Fue inaugurado el 3 de diciembre de 1980.",
-            "url": "https://www.argentina.gob.ar/node/146967",
+            "texto": "Depois de inaugurada, a represa virou atração turística.",
+            "trecho": "el embalse se transformó en una novedad turística.",
+            "url": "https://www.diariodecuyo.com.ar/noticias/agua-en-el-desierto-dique-de-ullum-la-obra-prima-que-permitio-domar-el-rio-san-juan-110178.html",
             "consultadoEm": "2026-12-31"
           }
         ]
