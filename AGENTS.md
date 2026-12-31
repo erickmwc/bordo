@@ -31,7 +31,7 @@ Os programas não usam IA e fazem o trabalho repetido. Você escolhe os lugares,
 | 6. Pedido `conferir` | programa | o que foi reprovado, em `relatorio-programa.md` |
 | 7. Correções, textos e guia | você | `data/countries/<CC>/` |
 
-Em `candidatos.json`, copie de `descobertos.json` os lugares escolhidos com todos os campos e mantenha o `slug`. Não leia o `descobertos.json` inteiro: use `lista-resumida.txt` para escolher e filtre pelo `slug` com um comando curto.
+Em `candidatos.json`, copie de `descobertos.json` os lugares escolhidos com todos os campos e mantenha o `slug`. **Nunca leia o `descobertos.json` inteiro** (passa de 10 MB numa cidade grande): escolha por `lista-resumida.txt` e copie com um comando, porque cada lugar ocupa uma linha com `"slug":"..."`. A lista resumida mostra os 300 mais citados de cada região e tem muita praça e lugar sem interesse: a escolha é sua.
 
 ## Como chamar o programa
 
@@ -62,6 +62,8 @@ O relatório do `cercar` lista as cidades que os mapas não acharam. Confira pri
 ```json
 "ajustes": { "patagonia-sul|El Chaltén": [-49.36, -72.92, -49.30, -72.86] }
 ```
+
+Passeio bom longe de qualquer cidade sai `reprovada` por estar fora da cerca: registre-o em `liberados`, no mesmo arquivo, com o motivo (`"liberados": { "<slug>": "motivo" }`).
 
 A ordem é sul, oeste, norte, leste. Tire os números de uma fonte aberta (Wikipédia, OpenStreetMap), nunca do Google Maps.
 

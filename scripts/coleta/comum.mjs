@@ -54,6 +54,15 @@ export function lerJson(arquivo) {
 }
 
 /** Grava por inteiro ou nada. Listas de números ficam numa linha só, para o arquivo ser legível. */
+/** Como `gravarJson`, com um lugar por linha: arquivo menor, e um `grep` pelo slug traz o lugar todo. */
+export function gravarLista(arquivo, { lugares, ...resto }) {
+  const linhas = lugares.map((l) => `    ${JSON.stringify(l)}`).join(',\n');
+  const inicio = JSON.stringify(resto, null, 2).replace(/\n\}$/, ',');
+  fs.mkdirSync(path.dirname(arquivo), { recursive: true });
+  fs.writeFileSync(`${arquivo}.novo`, `${inicio}\n  "lugares": [\n${linhas}\n  ]\n}\n`, 'utf8');
+  fs.renameSync(`${arquivo}.novo`, arquivo);
+}
+
 export function gravarJson(arquivo, dados) {
   const texto = JSON.stringify(dados, null, 2).replace(
     /\[\s+(-?[\d.]+(?:,\s+-?[\d.]+)*)\s+\]/g,

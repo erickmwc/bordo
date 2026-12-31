@@ -41,6 +41,7 @@ import {
   distanciaM,
   executar,
   gravarJson,
+  gravarLista,
   hojeLocal,
   lerArgumentos,
   lerJson,
@@ -490,7 +491,7 @@ async function main(argv) {
   if (regiao && fs.existsSync(arquivoDaLista)) {
     lista.lugares = juntarListas(lerJson(arquivoDaLista).lugares ?? [], lista.lugares, regiao);
   }
-  gravarJson(arquivoDaLista, {
+  gravarLista(arquivoDaLista, {
     pais,
     criadoEm: hojeLocal(),
     ...(informada ? { area: informada } : {}),
