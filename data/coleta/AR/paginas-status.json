@@ -2,11 +2,11 @@
   "pais": "AR",
   "atualizadoEm": "2026-12-31",
   "resumo": {
-    "abriu": 38,
+    "abriu": 37,
     "vazia": 0,
     "recusada": 2,
     "bloqueada": 0,
-    "falhou": 0
+    "falhou": 1
   },
   "paginas": [
     {
@@ -51,8 +51,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 1665,
-      "final": "https://palaciobarolo.com.ar/?lang=en",
+      "caracteres": 74,
       "data": "2026-12-31"
     },
     {
@@ -121,9 +120,8 @@
       "slug": "cafe-tortoni",
       "url": "https://cafetortoni.com.ar",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 1025,
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2026-12-31"
     },
     {

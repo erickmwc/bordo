@@ -121,40 +121,40 @@ abriu                               palacio-barolo  https://en.wikipedia.org/wik
 abriu                               museu-de-la-plata  https://en.wikivoyage.org/wiki/La_Plata
 abriu                               cabildo-de-buenos-aires  https://en.wikipedia.org/wiki/Cabildo_of_Buenos_Aires
 abriu                               cabildo-de-buenos-aires  https://es.wikipedia.org/wiki/Cabildo_de_Buenos_Aires
+abriu                               palacio-barolo  https://palaciobarolo.com.ar/
 abriu                               cemiterio-da-recoleta  https://en.wikivoyage.org/wiki/Buenos_Aires%2FPalermo_and_Recoleta
 abriu                               jardim-botanico-de-buenos-aires  https://en.wikivoyage.org/wiki/Buenos_Aires%2FPalermo_and_Recoleta
 recusada pelo site                  cabildo-de-buenos-aires  https://cabildonacional.cultura.gob.ar/  (o site pede uma verificação contra robôs)
-abriu                               palacio-barolo  https://palaciobarolo.com.ar/
-abriu                               cafe-tortoni  https://cafetortoni.com.ar
-abriu                               cafe-tortoni  https://en.wikipedia.org/wiki/Caf%C3%A9_Tortoni
 abriu                               cafe-tortoni  https://es.wikipedia.org/wiki/Caf%C3%A9_Tortoni
+abriu                               cafe-tortoni  https://en.wikipedia.org/wiki/Caf%C3%A9_Tortoni
 abriu                               museu-de-la-plata  https://www.museo.fcnym.unlp.edu.ar/
-abriu                               puente-de-la-mujer  https://it.wikivoyage.org/wiki/Puerto_Madero
-abriu                               reserva-ecologica-de-buenos-aires  https://it.wikivoyage.org/wiki/Puerto_Madero
 abriu                               museu-de-la-plata  https://es.wikipedia.org/wiki/Museo_de_La_Plata
 abriu                               museu-de-la-plata  https://en.wikipedia.org/wiki/La_Plata_Museum
-abriu                               jardim-botanico-de-buenos-aires  https://buenosaires.gob.ar/vicejefatura/ambiente/jardin-botanico
 abriu                               cemiterio-da-recoleta  https://en.wikipedia.org/wiki/La_Recoleta_Cemetery
 abriu                               cemiterio-da-recoleta  https://es.wikipedia.org/wiki/Cementerio_de_la_Recoleta
-abriu                               puente-de-la-mujer  https://en.wikipedia.org/wiki/Puente_de_la_Mujer
 abriu                               puente-de-la-mujer  https://es.wikipedia.org/wiki/Puente_de_la_Mujer
-recusada pelo site                  reserva-ecologica-de-buenos-aires  https://buenosaires.gob.ar/vicejefatura/ambiente/reservasecologicas/reserva-ecologica-costanera-sur  (o site recusou o pedido (erro 403))
-abriu                               basilica-de-nossa-senhora-de-lujan  https://santuariodelujan.org.ar/
+abriu                               puente-de-la-mujer  https://en.wikipedia.org/wiki/Puente_de_la_Mujer
 abriu                               jardim-botanico-de-buenos-aires  https://es.wikipedia.org/wiki/Jard%C3%ADn_bot%C3%A1nico_de_Buenos_Aires
 abriu                               jardim-botanico-de-buenos-aires  https://en.wikipedia.org/wiki/Buenos_Aires_Botanical_Garden
-abriu                               basilica-de-nossa-senhora-de-lujan  https://es.wikivoyage.org/wiki/Luj%C3%A1n
-abriu                               basilica-de-nossa-senhora-de-lujan  https://es.wikipedia.org/wiki/Bas%C3%ADlica_de_Nuestra_Se%C3%B1ora_de_Luj%C3%A1n
+não existe ou site fora do ar       cafe-tortoni  https://cafetortoni.com.ar  (o site demorou demais para responder)
+abriu                               puente-de-la-mujer  https://it.wikivoyage.org/wiki/Puerto_Madero
+abriu                               reserva-ecologica-de-buenos-aires  https://it.wikivoyage.org/wiki/Puerto_Madero
 abriu                               basilica-de-nossa-senhora-de-lujan  https://en.wikipedia.org/wiki/Basilica_of_Our_Lady_of_Luj%C3%A1n
+abriu                               jardim-botanico-de-buenos-aires  https://buenosaires.gob.ar/vicejefatura/ambiente/jardin-botanico
+abriu                               basilica-de-nossa-senhora-de-lujan  https://es.wikipedia.org/wiki/Bas%C3%ADlica_de_Nuestra_Se%C3%B1ora_de_Luj%C3%A1n
 abriu                               reserva-ecologica-de-buenos-aires  https://es.wikipedia.org/wiki/Reserva_ecol%C3%B3gica_Costanera_Sur_(Buenos_Aires)
-abriu                               cemiterio-da-recoleta  https://turismo.buenosaires.gob.ar/es/atractivo/cementerio-de-la-recoleta
 abriu                               reserva-ecologica-de-buenos-aires  https://en.wikipedia.org/wiki/Costanera_Sur_Ecological_Reserve
+abriu                               basilica-de-nossa-senhora-de-lujan  https://santuariodelujan.org.ar/
+abriu                               basilica-de-nossa-senhora-de-lujan  https://es.wikivoyage.org/wiki/Luj%C3%A1n
+abriu                               cemiterio-da-recoleta  https://turismo.buenosaires.gob.ar/es/atractivo/cementerio-de-la-recoleta
+recusada pelo site                  reserva-ecologica-de-buenos-aires  https://buenosaires.gob.ar/vicejefatura/ambiente/reservasecologicas/reserva-ecologica-costanera-sur  (o site recusou o pedido (erro 403))
 
 10 lugar(es):
-  abriu: 38
+  abriu: 37
   vazia: 0
   recusada pelo site: 2
   bloqueada pela rede deste ambiente: 0
-  não existe ou site fora do ar: 0
+  não existe ou site fora do ar: 1
 ```
 
 ## trechos: ok
