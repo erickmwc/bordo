@@ -2,11 +2,11 @@
   "pais": "PT",
   "atualizadoEm": "2026-12-31",
   "resumo": {
-    "abriu": 450,
+    "abriu": 448,
     "vazia": 0,
     "recusada": 14,
     "bloqueada": 0,
-    "falhou": 27
+    "falhou": 29
   },
   "paginas": [
     {
@@ -227,7 +227,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 7735,
+      "caracteres": 7768,
       "data": "2026-12-31"
     },
     {
@@ -719,10 +719,8 @@
       "slug": "museu-da-carris",
       "url": "http://museu.carris.pt/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 3781,
-      "final": "https://museu.carris.pt/en/homepage-museu/",
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2026-12-31"
     },
     {
@@ -1302,7 +1300,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 2507,
+      "caracteres": 2567,
       "final": "https://socgeografialisboa.pt/museu/",
       "data": "2026-12-31"
     },
@@ -1337,9 +1335,8 @@
       "slug": "museu-nacional-do-teatro-e-da-danca",
       "url": "http://www.museudoteatroedanca.gov.pt/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 3407,
+      "estado": "falhou",
+      "motivo": "o endereço do site não foi encontrado",
       "data": "2026-12-31"
     },
     {
@@ -1930,8 +1927,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 3587,
-      "final": "https://www.acad-ciencias.pt/",
+      "caracteres": 74,
       "data": "2026-12-31"
     },
     {
@@ -2031,7 +2027,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 3147,
+      "caracteres": 3158,
       "data": "2026-12-31"
     },
     {
@@ -4252,7 +4248,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 3385,
+      "caracteres": 3380,
       "data": "2026-12-31"
     },
     {
@@ -4279,7 +4275,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 2593,
+      "caracteres": 2602,
       "data": "2026-12-31"
     },
     {
@@ -4316,7 +4312,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 3320,
+      "caracteres": 3298,
       "data": "2026-12-31"
     },
     {
