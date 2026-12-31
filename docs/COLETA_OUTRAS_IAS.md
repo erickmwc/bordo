@@ -27,7 +27,9 @@ Abra o repositório erickmwc/bordo no ramo claude/project-thread-ya7rw4, leia o 
 - Codex: nos planos Plus e Pro, pode usar créditos depois de acabar o limite incluído.
 - Antigravity: usa primeiro a cota do plano; os créditos de IA só entram nos planos Pro e Ultra, com o excedente ligado em Settings > Usage.
 
-## O que não foi testado
+## O que foi testado (31/12/2026)
+
+Com San Marino, só os programas, pelo GitHub: 158 lugares na lista; em 12 escolhidos, 10 posições confirmadas e 45 de 46 páginas abertas; um trecho falso, posto de propósito, foi reprovado.
 
 O ChatGPT e o Antigravity ainda não foram testados com este método. Os nomes de botões podem ser um pouco diferentes.
 
