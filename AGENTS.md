@@ -45,7 +45,7 @@ Grave `data/coleta/pedido.json`:
 
 ## Depois de enviar um pedido, pare
 
-Os programas levam de minutos a mais de uma hora. **Não fique consultando o GitHub nem lendo páginas enquanto espera: isso gasta muito.** Diga ao dono: "Pedido enviado. Quando a aba Actions mostrar que terminou, me chame." E encerre a resposta.
+Os programas levam de minutos a mais de uma hora (Argentina em 31/12/2026: lista de Buenos Aires em 12 min, posições de 10 lugares em 3 min, país inteiro de uma vez em 43 min). **Não fique consultando o GitHub nem lendo páginas enquanto espera: isso gasta muito.** Diga ao dono: "Pedido enviado. Quando a aba Actions mostrar que terminou, me chame." E encerre a resposta.
 
 O registro do Actions mostra o avanço (base, área e minutos). Só é caso de cancelar se passar de 10 minutos sem nenhuma linha nova além de "ainda rodando" em país pequeno, ou de 30 em país grande.
 
@@ -54,6 +54,10 @@ O registro do Actions mostra o avanço (base, área e minutos). Só é caso de c
 - Em `regioes.json`, escreva em cada região `cidadeBase` e `cidades`. O programa consulta só em volta dessas cidades (uns 35 km), então ponha também a vila perto das atrações de natureza.
 - Peça a lista **uma região por vez**: `{ "pais": "AR", "etapa": "lista", "regiao": "mendoza-e-cuyo" }`. Cada pedido junta a região à lista que já existe.
 - Não escreva `"area"` em `candidatos.json`: ela limita as buscas e deixava cidades "sem cerca". Se já houver uma, apague.
+
+## Ramo que já existia
+
+Antes de continuar, traga os programas mais novos: `git fetch origin claude/project-thread-ya7rw4` e `git merge origin/claude/project-thread-ya7rw4`. Se o `descobertos.json` foi feito com os programas antigos, apague e peça a lista de novo.
 
 ## Cidade "sem cerca"
 
