@@ -7,43 +7,14 @@
   "nomeNoMapa": {},
   "regioes": {
     "buenos-aires": {
-      "vaoKm": 22,
+      "vaoKm": 5,
       "cidades": {
-        "Belén de Escobar (Buenos Aires)": {
-          "caixas": [
-            [-34.3915, -58.8832, -34.2619, -58.7406]
-          ],
-          "margemKm": 5,
-          "divisao": "Buenos Aires"
-        },
         "Buenos Aires": {
           "caixas": [
             [-34.7058, -58.5315, -34.5266, -58.3351]
           ],
           "margemKm": 5,
           "divisao": "Ciudad Autónoma de Buenos Aires"
-        },
-        "La Plata (Buenos Aires)": {
-          "caixas": [
-            [-34.9539, -57.9941, -34.8876, -57.9131]
-          ],
-          "margemKm": 5,
-          "isolada": true,
-          "divisao": "Buenos Aires"
-        },
-        "Luján (Buenos Aires)": {
-          "caixas": [
-            [-34.8044, -59.3384, -34.3746, -58.9542]
-          ],
-          "margemKm": 5,
-          "divisao": "Buenos Aires"
-        },
-        "San Antonio de Areco (Buenos Aires)": {
-          "caixas": [
-            [-34.4177, -59.782, -33.9835, -59.2661]
-          ],
-          "margemKm": 5,
-          "divisao": "Buenos Aires"
         },
         "San Isidro (Buenos Aires)": {
           "caixas": [
@@ -60,7 +31,12 @@
           "divisao": "Buenos Aires"
         }
       },
-      "semCerca": []
+      "semCerca": [
+        "Belén de Escobar",
+        "La Plata",
+        "Luján",
+        "San Antonio de Areco"
+      ]
     },
     "mendoza-e-cuyo": {
       "vaoKm": 5,
@@ -108,15 +84,7 @@
     },
     "iguazu-e-litoral": {
       "vaoKm": 5,
-      "cidades": {
-        "San Ignacio (Puerto Iguazú)": {
-          "caixas": [
-            [-34.5691, -58.7376, -34.5623, -58.7288]
-          ],
-          "margemKm": 5,
-          "divisao": "Buenos Aires"
-        }
-      },
+      "cidades": {},
       "semCerca": [
         "Colón",
         "Colonia Carlos Pellegrini",
@@ -126,6 +94,7 @@
         "Posadas",
         "Puerto Iguazú",
         "Rosario",
+        "San Ignacio",
         "Santa Fe"
       ]
     },
@@ -162,21 +131,14 @@
     },
     "patagonia-atlantica": {
       "vaoKm": 5,
-      "cidades": {
-        "Rawson (Puerto Madryn)": {
-          "caixas": [
-            [-34.4541, -59.4453, -34.4498, -59.4379]
-          ],
-          "margemKm": 5,
-          "divisao": "Buenos Aires"
-        }
-      },
+      "cidades": {},
       "semCerca": [
         "Camarones",
         "Gaiman",
         "Las Grutas",
         "Puerto Madryn",
         "Puerto Pirámides",
+        "Rawson",
         "Trelew"
       ]
     },
