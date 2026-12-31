@@ -85,3 +85,10 @@ test('passado só conta antes de dizer o que o lugar é hoje', () => {
   assert.equal(falaNoPassado('pt', 'O Museu X é um museu que foi a casa de Y.'), false);
   assert.equal(falaNoPassado('en', 'The X is a former palace.'), false);
 });
+
+test('coisa comum do mapa só entra com guia, patrimônio ou 3 idiomas', () => {
+  const morro = { tipo: 'serra ou montanha' };
+  assert.match(motivoDeFora(lugar('m', 'Cerro Anexo', morro)), /coisa comum/);
+  const citado = { ...morro, importancia: { basesIndependentes: 2, guiasDoWikivoyage: 1 } };
+  assert.equal(motivoDeFora(lugar('m', 'Cerro Anexo', citado)), null);
+});

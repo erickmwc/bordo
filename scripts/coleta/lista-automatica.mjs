@@ -55,6 +55,18 @@ export function falaNoPassado(idioma, resumo) {
 const SEM_PASSEIO =
   /edificio (de departamentos|de apartamentos|residencial|de oficinas)|complejo (habitacional|de departamentos|de torres)|casa colectiva|central (térmica|eléctrica|termoeléctrica)|aut[óo]dromo|establecimiento (educativo|penitenciario)|apartment building|office (building|tower)|residential (building|complex|tower)|power (station|plant)|edifício (residencial|de apartamentos|de escritórios)/i;
 
+/** Coisa comum no mapa (lago, morro, bairro, córrego): só com guia, patrimônio ou 3 idiomas */
+const TIPOS_COMUNS = new Set(['lago', 'serra ou montanha', 'bairro', 'praça', 'vale', 'ponte']);
+const NOME_COMUM = /^(r[ií]o|arroyo|barrio|cerro|proyecto)(?![\p{L}])/iu;
+/** Obra que nunca saiu do papel */
+const NAO_EXISTE =
+  /\b(sería construid[oa]|seria construíd[oa]|would be built|nombre de un proyecto)\b/i;
+
+export function comumDemais(lugar) {
+  const comum = TIPOS_COMUNS.has(lugar.tipo) || NOME_COMUM.test(lugar.localName ?? lugar.name);
+  return comum && !citadoPorGuia(lugar) && (lugar.importancia?.idiomasNaWikipedia ?? 0) < 3;
+}
+
 const citadoPorGuia = (lugar) =>
   (lugar.importancia?.guiasDoWikivoyage ?? 0) > 0 || Boolean(lugar.importancia?.patrimonio);
 
@@ -77,6 +89,7 @@ export function motivoDeFora(lugar) {
   if ((sinais.basesIndependentes ?? 0) < 2 && (sinais.idiomasNaWikipedia ?? 0) < 3) {
     return 'sinal fraco (uma base só e menos de 3 idiomas)';
   }
+  if (comumDemais(lugar)) return 'coisa comum do mapa (lago, morro, bairro, córrego)';
   if (!citadoPorGuia(lugar) && NOME_DE_SERVICO.test(`${lugar.name} ${lugar.localName ?? ''}`)) {
     return 'escola, hospital, estação ou parecido';
   }
@@ -194,8 +207,10 @@ export async function montarListaAutomatica(descobertos, pedir = consultar, avis
 
   const lugares = [];
   const artigosUsados = new Set();
+  const guias = (e) => Number((e.lugar.importancia?.guiasDoWikivoyage ?? 0) > 0);
   const ordenados = escolhidos.sort(
-    (a, b) => (b.lugar.importancia?.nota ?? 0) - (a.lugar.importancia?.nota ?? 0),
+    (a, b) =>
+      guias(b) - guias(a) || (b.lugar.importancia?.nota ?? 0) - (a.lugar.importancia?.nota ?? 0),
   );
   for (const { lugar, artigos } of ordenados) {
     const tirar = (motivo, frase) =>
@@ -214,6 +229,10 @@ export async function montarListaAutomatica(descobertos, pedir = consultar, avis
     const passado = resumos.find(([i, resumo]) => falaNoPassado(i, resumo));
     if (passado) {
       tirar('pode não existir mais (o artigo fala no passado)', frases(passado[1])[0]);
+      continue;
+    }
+    if (resumos.some(([, resumo]) => NAO_EXISTE.test(resumo))) {
+      tirar('projeto que não saiu do papel');
       continue;
     }
     const semPasseio = resumos
@@ -240,7 +259,12 @@ export async function montarListaAutomatica(descobertos, pedir = consultar, avis
       lat: lugar.lat,
       lng: lugar.lng,
       importancia: lugar.importancia?.nota ?? 0,
+      idiomas: lugar.importancia?.idiomasNaWikipedia ?? 0,
+      // Citado num guia de viagem (Wikivoyage): aparece primeiro
+      destaque: (lugar.importancia?.guiasDoWikivoyage ?? 0) > 0,
+      nomes: [...new Set([lugar.name, lugar.localName, ...Object.values(artigos)].filter(Boolean))],
       texto: resumir(pagina.extrato),
+      ...(idioma === 'pt' ? {} : { frases: frases(resumir(pagina.extrato)) }),
       idioma,
       fonte: endereco(idioma, pagina.titulo),
       licenca: 'CC-BY-SA-4.0',
@@ -279,6 +303,7 @@ export function relatorioDaLista({ pais, lugares, fora, segundos, curados }) {
     `# Lista automática: ${pais}`,
     '',
     `${lugares.length} lugares, montados em ${Math.round(segundos)} segundos, sem IA.`,
+    `${lugares.filter((l) => l.destaque).length} são destaques (citados no Wikivoyage).`,
     `${juntos} deles também estão na coleta com curadoria (${curados.size} lugares).`,
     '',
     ...tabela('Por região', contar(lugares, 'regionId')),
