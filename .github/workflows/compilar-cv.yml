@@ -1,0 +1,27 @@
+name: Compilar Cabo Verde (temporário)
+on:
+  push:
+    branches: ['claude/fotos-sem-ia-enj7p3']
+    paths: ['.github/workflows/compilar-cv.yml']
+permissions:
+  contents: write
+jobs:
+  compilar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: 'pnpm'
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm country:build CV --offline
+      - run: |
+          git status --short
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add apps/web/public/recommendations data/countries/CV
+          git commit -m 'CV: pacote recompilado [skip ci]'
+          git push origin HEAD:claude/fotos-sem-ia-enj7p3
