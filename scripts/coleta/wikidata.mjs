@@ -12,10 +12,10 @@ const ITENS_POR_AREA = 20_000;
 /** Artigos criados em massa por programa: não dizem que o lugar é conhecido */
 const ARTIGOS_DE_ROBO = /^(?:ceb|sv|war|arz|ce|tt|vi|min|azb)\.wikipedia\.org$/;
 
-const valor = (linha, chave) => linha[chave]?.value;
-const codigo = (endereco) => endereco?.slice(endereco.lastIndexOf('/') + 1);
+export const valor = (linha, chave) => linha[chave]?.value;
+export const codigo = (endereco) => endereco?.slice(endereco.lastIndexOf('/') + 1);
 
-async function perguntar(consulta) {
+export async function perguntar(consulta) {
   let motivo;
   for (let tentativa = 0; tentativa < TENTATIVAS; tentativa++) {
     await pausa(PAUSA_MS);
