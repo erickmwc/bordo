@@ -54,3 +54,9 @@ test('junta as caixas que se cruzam e separa as distantes', () => {
   assert.equal(areas.length, 2);
   assert.ok(areas[0].west <= -58.9 && areas[0].east >= -58.0);
 });
+
+test('corta a lista por região e diz quantos ficaram de fora', () => {
+  const lugar = (slug, nota) => ({ slug, name: slug, regionId: 'r', importancia: { nota } });
+  const texto = resumirLista([lugar('a', 1), lugar('b', 2), lugar('c', 3)], 2);
+  assert.match(texto, /c\n.*b\n\(mais 1 lugares/s);
+});

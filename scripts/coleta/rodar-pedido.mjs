@@ -18,6 +18,8 @@ import { ErroDeUso, ROOT, executar, lerJson } from './comum.mjs';
 
 export const ETAPAS = ['lista', 'posicoes', 'conferir'];
 const LINHAS_POR_PASSO = 300;
+/** Cidade grande tem milhares de lugares: a lista para a IA ler fica com os mais citados */
+const LUGARES_POR_REGIAO = 300;
 
 export function validarPedido(pedido) {
   const { pais, etapa, regiao = '' } = pedido ?? {};
@@ -65,9 +67,17 @@ export function passosDaEtapa({ pais, etapa, regiao }, existe) {
 }
 
 /** Uma linha por lugar, do mais importante para o menos: é o que a IA lê no lugar do JSON grande. */
-export function resumirLista(lugares) {
+export function resumirLista(lugares, porRegiao = LUGARES_POR_REGIAO) {
+  const contados = new Map();
+  let fora = 0;
   const linhas = [...lugares]
     .sort((a, b) => (b.importancia?.nota ?? 0) - (a.importancia?.nota ?? 0))
+    .filter((l) => {
+      const n = (contados.get(l.regionId) ?? 0) + 1;
+      contados.set(l.regionId, n);
+      if (n > porRegiao) fora += 1;
+      return n <= porRegiao;
+    })
     .map((l) =>
       [
         l.importancia?.nota ?? '',
@@ -80,7 +90,8 @@ export function resumirLista(lugares) {
         .join(' | ')
         .replace(/[\r\n]+/g, ' '),
     );
-  return ['importancia | tipo | nome | regiao | posicao | slug', ...linhas, ''].join('\n');
+  const resto = fora > 0 ? [`(mais ${fora} lugares menos citados em descobertos.json)`] : [];
+  return ['importancia | tipo | nome | regiao | posicao | slug', ...linhas, ...resto, ''].join('\n');
 }
 
 /** Roda um programa mostrando cada linha na hora: sem isso, um passo demorado parece travado. */

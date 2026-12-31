@@ -18,7 +18,15 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { areaDoGuia, contornoDoPais } from './area.mjs';
 import { cercaDoPais } from './cercas.mjs';
-import { ErroDeUso, executar, gravarJson, lerArgumentos, lerJson, lerLista } from './comum.mjs';
+import {
+  ErroDeUso,
+  executar,
+  gravarJson,
+  gravarLista,
+  lerArgumentos,
+  lerJson,
+  lerLista,
+} from './comum.mjs';
 import { MINIMO_DE_APOIADAS, avaliarPosicoes, contarApoiadas } from './posicoes.mjs';
 
 const TITULOS = {
@@ -53,6 +61,7 @@ async function main(argv) {
   });
 
   const totais = { confirmada: 0, provavel: 0, em_duvida: 0, reprovada: 0 };
+  const bruta = path.basename(arquivo) === 'descobertos.json';
   resultado.forEach((avaliado, i) => {
     const { slug, situacao, motivos, preenchida, sugestao, lat, lng, posicaoFonte } = avaliado;
     const lugar = dados.lugares[i];
@@ -63,9 +72,10 @@ async function main(argv) {
     lugar.posicaoMotivos = motivos;
     if (sugestao) lugar.posicaoSugerida = sugestao;
     else delete lugar.posicaoSugerida;
-    console.log(`${TITULOS[situacao].padEnd(11)} ${slug} | ${motivos.join('; ')}`);
+    // A lista bruta tem milhares: uma linha para cada só encheria o relatório
+    if (!bruta) console.log(`${TITULOS[situacao].padEnd(11)} ${slug} | ${motivos.join('; ')}`);
   });
-  gravarJson(arquivo, dados);
+  (bruta ? gravarLista : gravarJson)(arquivo, dados);
   console.log(
     `\n${resultado.length} lugar(es) em ${path.basename(arquivo)}: ${totais.confirmada} confirmada(s), ` +
       `${totais.provavel} provável(is), ${totais.em_duvida} em dúvida, ${totais.reprovada} reprovada(s).`,
