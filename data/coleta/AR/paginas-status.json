@@ -2,11 +2,11 @@
   "pais": "AR",
   "atualizadoEm": "2026-12-31",
   "resumo": {
-    "abriu": 153,
+    "abriu": 154,
     "vazia": 0,
     "recusada": 1,
     "bloqueada": 0,
-    "falhou": 2
+    "falhou": 3
   },
   "paginas": [
     {
@@ -253,6 +253,15 @@
       "data": "2026-12-31"
     },
     {
+      "slug": "buenos-aires-museo-sitio-memoria-esma",
+      "url": "https://es.wikipedia.org/wiki/Museo_Sitio_de_Memoria_ESMA",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9427,
+      "data": "2026-12-31"
+    },
+    {
       "slug": "buenos-aires-cafe-tortoni",
       "url": "https://turismo.buenosaires.gob.ar/es/gastronomico/caf%C3%A9-tortoni",
       "tipo": "oficial",
@@ -400,16 +409,15 @@
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 13545,
+      "caracteres": 74,
       "data": "2026-12-31"
     },
     {
       "slug": "la-plata-casa-curutchet",
       "url": "https://caubauno.org/2026/07/12/visitas-a-la-casa-curutchet/",
       "tipo": "outra",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 12061,
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2026-12-31"
     },
     {
@@ -445,6 +453,15 @@
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 3653,
+      "data": "2026-12-31"
+    },
+    {
+      "slug": "la-plata-museo-de-la-plata",
+      "url": "https://es.wikipedia.org/wiki/Museo_de_La_Plata",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 35421,
       "data": "2026-12-31"
     },
     {
