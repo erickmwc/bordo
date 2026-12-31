@@ -22,6 +22,32 @@
       ]
     },
     {
+      "slug": "termas-de-caracala",
+      "city": "Roma",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Roma Termas De Caracalla",
+          "lat": 43.776257,
+          "lng": 11.246531,
+          "motivo": "fora da cerca da cidade \"Roma\": a 199 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "domus-aurea",
+      "city": "Roma",
+      "negadas": [
+        {
+          "origem": "overture:brightquery",
+          "nome": "Domus Aurea",
+          "lat": 43.768354,
+          "lng": 11.246199,
+          "motivo": "fora da cerca da cidade \"Roma\": a 198 km dela"
+        }
+      ]
+    },
+    {
       "slug": "muralha-aureliana",
       "city": "Roma",
       "negadas": [
@@ -77,6 +103,27 @@
           "lat": 42.297354,
           "lng": 12.411801,
           "motivo": "fora da cerca da cidade \"Roma\": a 17 km dela"
+        },
+        {
+          "origem": "overture:brightquery",
+          "nome": "Fiori Di Campo",
+          "lat": 43.721239,
+          "lng": 10.946489,
+          "motivo": "fora da cerca da cidade \"Roma\": a 205 km dela"
+        },
+        {
+          "origem": "overture:foursquare",
+          "nome": "Campo dei Fiori",
+          "lat": 43.70001,
+          "lng": 10.620358,
+          "motivo": "fora da cerca da cidade \"Roma\": a 218 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Campo Dei Fiori",
+          "lat": 43.69908,
+          "lng": 10.618078,
+          "motivo": "fora da cerca da cidade \"Roma\": a 218 km dela"
         }
       ]
     },
@@ -90,6 +137,20 @@
           "lat": 42.561068,
           "lng": 12.646973,
           "motivo": "fora da cerca da cidade \"Roma\": a 47 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Piazza del Popolo",
+          "lat": 43.718758,
+          "lng": 10.947677,
+          "motivo": "fora da cerca da cidade \"Roma\": a 204 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Piazza del Popolo",
+          "lat": 43.058372,
+          "lng": 11.489902,
+          "motivo": "fora da cerca da cidade \"Roma\": a 119 km dela"
         },
         {
           "origem": "openstreetmap",
@@ -118,6 +179,33 @@
           "lat": 42.71928,
           "lng": 12.110549,
           "motivo": "fora da cerca da cidade \"Roma\": a 65 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Piazza del Popolo",
+          "lat": 43.121592,
+          "lng": 11.956254,
+          "motivo": "fora da cerca da cidade \"Roma\": a 111 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Piazza del Popolo",
+          "lat": 43.05843,
+          "lng": 11.489981,
+          "motivo": "fora da cerca da cidade \"Roma\": a 119 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "piazza-venezia",
+      "city": "Roma",
+      "negadas": [
+        {
+          "origem": "openstreetmap",
+          "nome": "Piazza Venezia",
+          "lat": 43.132156,
+          "lng": 11.857569,
+          "motivo": "fora da cerca da cidade \"Roma\": a 114 km dela"
         }
       ]
     },
@@ -169,91 +257,76 @@
     },
     {
       "slug": "palazzo-farnese",
-      "city": "Roma",
+      "city": "Caprarola",
       "negadas": [
-        {
-          "origem": "overture:foursquare",
-          "nome": "Villa Farnese",
-          "lat": 42.32851,
-          "lng": 12.237154,
-          "motivo": "fora da cerca da cidade \"Roma\": a 21 km dela"
-        },
-        {
-          "origem": "overture:meta",
-          "nome": "Palazzo Farnese Caprarola",
-          "lat": 42.328142,
-          "lng": 12.237572,
-          "motivo": "fora da cerca da cidade \"Roma\": a 21 km dela"
-        },
-        {
-          "origem": "overture:meta",
-          "nome": "Palazzo Farnese a Caprarola",
-          "lat": 42.324268,
-          "lng": 12.242263,
-          "motivo": "fora da cerca da cidade \"Roma\": a 20 km dela"
-        },
-        {
-          "origem": "overture:meta",
-          "nome": "Palazzo Farnese",
-          "lat": 42.329994,
-          "lng": 12.231997,
-          "motivo": "fora da cerca da cidade \"Roma\": a 21 km dela"
-        },
-        {
-          "origem": "overture:meta",
-          "nome": "Villa Farnese",
-          "lat": 42.329994,
-          "lng": 12.231997,
-          "motivo": "fora da cerca da cidade \"Roma\": a 21 km dela"
-        },
-        {
-          "origem": "openstreetmap",
-          "nome": "Palazzo Farnese",
-          "lat": 42.328669,
-          "lng": 12.236977,
-          "motivo": "fora da cerca da cidade \"Roma\": a 21 km dela"
-        },
         {
           "origem": "openstreetmap",
           "nome": "Palazzo Farnese",
           "lat": 42.415226,
           "lng": 12.102324,
-          "motivo": "fora da cerca da cidade \"Roma\": a 32 km dela"
+          "motivo": "fora da cerca da cidade \"Caprarola\": a 6,1 km dela"
         },
         {
           "origem": "openstreetmap",
           "nome": "Palazzo Farnese",
           "lat": 42.644119,
           "lng": 11.856114,
-          "motivo": "fora da cerca da cidade \"Roma\": a 64 km dela"
+          "motivo": "fora da cerca da cidade \"Caprarola\": a 38 km dela"
         },
         {
           "origem": "openstreetmap",
           "nome": "Palazzo Farnese",
           "lat": 42.626326,
           "lng": 11.828678,
-          "motivo": "fora da cerca da cidade \"Roma\": a 63 km dela"
+          "motivo": "fora da cerca da cidade \"Caprarola\": a 38 km dela"
         },
         {
           "origem": "openstreetmap",
           "nome": "Palazzo Farnese",
           "lat": 42.550091,
           "lng": 11.723699,
-          "motivo": "fora da cerca da cidade \"Roma\": a 62 km dela"
+          "motivo": "fora da cerca da cidade \"Caprarola\": a 39 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Palazzo Farnese",
+          "lat": 41.894653,
+          "lng": 12.470683,
+          "motivo": "fora da cerca da cidade \"Caprarola\": a 45 km dela"
         },
         {
           "origem": "wikipedia:en",
-          "nome": "Villa Farnese",
-          "lat": 42.328829,
-          "lng": 12.236798,
-          "motivo": "fora da cerca da cidade \"Roma\": a 21 km dela"
+          "nome": "Palazzo Farnese",
+          "lat": 41.894722,
+          "lng": 12.470833,
+          "motivo": "fora da cerca da cidade \"Caprarola\": a 45 km dela"
         },
         {
-          "origem": "wikipedia:it",
-          "nome": "Palazzo Farnese (Caprarola)",
-          "lat": 42.328889,
-          "lng": 12.236667,
-          "motivo": "fora da cerca da cidade \"Roma\": a 21 km dela"
+          "origem": "wikipedia:pt",
+          "nome": "Palácio Farnésio (Roma)",
+          "lat": 41.894722,
+          "lng": 12.470833,
+          "motivo": "fora da cerca da cidade \"Caprarola\": a 45 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "galeria-nacional-de-arte-moderna-e-contemporanea",
+      "city": "Roma",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Gnam Gnam",
+          "lat": 43.93251,
+          "lng": 10.915072,
+          "motivo": "fora da cerca da cidade \"Roma\": a 226 km dela"
+        },
+        {
+          "origem": "overture:foursquare",
+          "nome": "Galleria Nazionale",
+          "lat": 43.916498,
+          "lng": 10.928739,
+          "motivo": "fora da cerca da cidade \"Roma\": a 224 km dela"
         }
       ]
     },
@@ -274,6 +347,26 @@
           "lat": 41.29114,
           "lng": 13.532496,
           "motivo": "fora da cerca da cidade \"Roma\": a 69 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Chiesa di Santa Maria Maggiore",
+          "lat": 43.773283,
+          "lng": 11.252905,
+          "motivo": "fora da cerca da cidade \"Roma\": a 198 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "basilica-de-sao-clemente",
+      "city": "Roma",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "San Clemente",
+          "lat": 43.474087,
+          "lng": 11.878124,
+          "motivo": "fora da cerca da cidade \"Roma\": a 151 km dela"
         }
       ]
     },
@@ -282,11 +375,86 @@
       "city": "Roma",
       "negadas": [
         {
+          "origem": "overture:meta",
+          "nome": "Chiesa del Gesù",
+          "lat": 43.092754,
+          "lng": 11.782496,
+          "motivo": "fora da cerca da cidade \"Roma\": a 112 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Chiesa del Gesu",
+          "lat": 43.341206,
+          "lng": 11.92575,
+          "motivo": "fora da cerca da cidade \"Roma\": a 136 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Chiesa del Gesù (Cortona)",
+          "lat": 43.274933,
+          "lng": 11.984936,
+          "motivo": "fora da cerca da cidade \"Roma\": a 128 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Chiesa del Gesu",
+          "lat": 43.111681,
+          "lng": 12.389893,
+          "motivo": "fora da cerca da cidade \"Roma\": a 108 km dela"
+        },
+        {
           "origem": "openstreetmap",
           "nome": "Chiesa del Gesù",
           "lat": 42.715578,
           "lng": 12.10874,
           "motivo": "fora da cerca da cidade \"Roma\": a 65 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Chiesa del Gesù",
+          "lat": 43.111645,
+          "lng": 12.390154,
+          "motivo": "fora da cerca da cidade \"Roma\": a 108 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Chiesa del Gesù",
+          "lat": 43.092813,
+          "lng": 11.782559,
+          "motivo": "fora da cerca da cidade \"Roma\": a 112 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "igreja-de-santo-inacio-de-loyola",
+      "city": "Roma",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Chiesa di Sant'Ignazio di Loyola",
+          "lat": 43.934179,
+          "lng": 10.915863,
+          "motivo": "fora da cerca da cidade \"Roma\": a 226 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "basilica-de-santa-sabina",
+      "city": "Roma",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Santa Sabina in",
+          "lat": 43.089203,
+          "lng": 12.31666,
+          "motivo": "fora da cerca da cidade \"Roma\": a 105 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Santa Sabina in",
+          "lat": 43.09021,
+          "lng": 12.321818,
+          "motivo": "fora da cerca da cidade \"Roma\": a 106 km dela"
         }
       ]
     },
@@ -309,6 +477,20 @@
           "motivo": "fora da cerca da cidade \"Roma\": a 44 km dela"
         },
         {
+          "origem": "overture:brightquery",
+          "nome": "Santa Maria Della Pace",
+          "lat": 43.68494,
+          "lng": 11.02678,
+          "motivo": "fora da cerca da cidade \"Roma\": a 198 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Chiesa di S. Maria della Pace",
+          "lat": 43.004505,
+          "lng": 11.956576,
+          "motivo": "fora da cerca da cidade \"Roma\": a 99 km dela"
+        },
+        {
           "origem": "openstreetmap",
           "nome": "Santa Maria della pace",
           "lat": 42.416407,
@@ -321,6 +503,26 @@
           "lat": 42.532623,
           "lng": 12.663132,
           "motivo": "fora da cerca da cidade \"Roma\": a 44 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Chiesa di Santa Maria della Pace",
+          "lat": 43.004612,
+          "lng": 11.956682,
+          "motivo": "fora da cerca da cidade \"Roma\": a 99 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "antico-caffe-greco",
+      "city": "Roma",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Caffe Greco",
+          "lat": 43.551432,
+          "lng": 10.310566,
+          "motivo": "fora da cerca da cidade \"Roma\": a 222 km dela"
         }
       ]
     },
@@ -336,11 +538,136 @@
           "motivo": "fora da cerca da cidade \"Roma\": a 37 km dela"
         },
         {
+          "origem": "overture:foursquare",
+          "nome": "La Pergola",
+          "lat": 43.361553,
+          "lng": 11.02506,
+          "motivo": "fora da cerca da cidade \"Roma\": a 168 km dela"
+        },
+        {
+          "origem": "overture:brightquery",
+          "nome": "La Pergola",
+          "lat": 43.089163,
+          "lng": 11.150845,
+          "motivo": "fora da cerca da cidade \"Roma\": a 138 km dela"
+        },
+        {
+          "origem": "overture:foursquare",
+          "nome": "La Pergola",
+          "lat": 43.065207,
+          "lng": 12.068398,
+          "motivo": "fora da cerca da cidade \"Roma\": a 104 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "La Pergola",
+          "lat": 43.43671,
+          "lng": 11.877469,
+          "motivo": "fora da cerca da cidade \"Roma\": a 147 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "La Pergola",
+          "lat": 43.580162,
+          "lng": 10.342909,
+          "motivo": "fora da cerca da cidade \"Roma\": a 222 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "La Pergola",
+          "lat": 43.661179,
+          "lng": 10.633798,
+          "motivo": "fora da cerca da cidade \"Roma\": a 213 km dela"
+        },
+        {
+          "origem": "overture:brightquery",
+          "nome": "La Pergola",
+          "lat": 43.837891,
+          "lng": 10.537122,
+          "motivo": "fora da cerca da cidade \"Roma\": a 234 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Pergola",
+          "lat": 43.85387,
+          "lng": 10.507467,
+          "motivo": "fora da cerca da cidade \"Roma\": a 237 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "La Pergola",
+          "lat": 44.074331,
+          "lng": 10.481384,
+          "motivo": "fora da cerca da cidade \"Roma\": a 258 km dela"
+        },
+        {
           "origem": "openstreetmap",
           "nome": "La Pergola",
           "lat": 42.371195,
           "lng": 12.471934,
           "motivo": "fora da cerca da cidade \"Roma\": a 26 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "La Pergola",
+          "lat": 43.850298,
+          "lng": 11.201192,
+          "motivo": "fora da cerca da cidade \"Roma\": a 208 km dela"
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Teatro della Pergola",
+          "lat": 43.773278,
+          "lng": 11.261082,
+          "motivo": "fora da cerca da cidade \"Roma\": a 198 km dela"
+        },
+        {
+          "origem": "wikipedia:it",
+          "nome": "Teatro della Pergola",
+          "lat": 43.773219,
+          "lng": 11.261611,
+          "motivo": "fora da cerca da cidade \"Roma\": a 198 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "villa-adriana",
+      "city": "Tivoli",
+      "negadas": [
+        {
+          "origem": "overture:brightquery",
+          "nome": "Villa Adriano",
+          "lat": 43.558197,
+          "lng": 11.3324,
+          "motivo": "fora da cerca da cidade \"Tivoli\": a 205 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Villa Adriano",
+          "lat": 43.935856,
+          "lng": 10.482936,
+          "motivo": "fora da cerca da cidade \"Tivoli\": a 280 km dela"
+        },
+        {
+          "origem": "overture:brightquery",
+          "nome": "Villa Adriano",
+          "lat": 43.940941,
+          "lng": 10.486728,
+          "motivo": "fora da cerca da cidade \"Tivoli\": a 280 km dela"
+        },
+        {
+          "origem": "overture:brightquery",
+          "nome": "Villa Adriano",
+          "lat": 43.979574,
+          "lng": 10.547432,
+          "motivo": "fora da cerca da cidade \"Tivoli\": a 280 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Villa Adriana",
+          "lat": 43.328453,
+          "lng": 10.818571,
+          "motivo": "fora da cerca da cidade \"Tivoli\": a 212 km dela"
         }
       ]
     },
@@ -653,84 +980,63 @@
     },
     {
       "slug": "palazzo-farnese-2",
-      "city": "Caprarola",
+      "city": "Roma",
       "negadas": [
         {
           "origem": "overture:meta",
-          "nome": "Palazzo Madama",
-          "lat": 41.899248,
-          "lng": 12.474134,
-          "motivo": "fora da cerca da cidade \"Caprarola\": a 45 km dela"
-        },
-        {
-          "origem": "overture:meta",
-          "nome": "Ambasciata di Francia",
-          "lat": 41.909216,
-          "lng": 12.498577,
-          "motivo": "fora da cerca da cidade \"Caprarola\": a 45 km dela"
+          "nome": "Palazzo Farnese",
+          "lat": 42.329994,
+          "lng": 12.231997,
+          "motivo": "fora da cerca da cidade \"Roma\": a 21 km dela"
         },
         {
           "origem": "openstreetmap",
           "nome": "Palazzo Farnese",
-          "lat": 41.894653,
-          "lng": 12.470683,
-          "motivo": "fora da cerca da cidade \"Caprarola\": a 45 km dela"
+          "lat": 42.328669,
+          "lng": 12.236977,
+          "motivo": "fora da cerca da cidade \"Roma\": a 21 km dela"
         },
         {
           "origem": "openstreetmap",
           "nome": "Palazzo Farnese",
           "lat": 42.415226,
           "lng": 12.102324,
-          "motivo": "fora da cerca da cidade \"Caprarola\": a 6,1 km dela"
+          "motivo": "fora da cerca da cidade \"Roma\": a 32 km dela"
         },
         {
           "origem": "openstreetmap",
           "nome": "Palazzo Farnese",
           "lat": 42.550091,
           "lng": 11.723699,
-          "motivo": "fora da cerca da cidade \"Caprarola\": a 39 km dela"
+          "motivo": "fora da cerca da cidade \"Roma\": a 62 km dela"
         },
         {
           "origem": "openstreetmap",
           "nome": "Palazzo Farnese",
           "lat": 42.626326,
           "lng": 11.828678,
-          "motivo": "fora da cerca da cidade \"Caprarola\": a 38 km dela"
+          "motivo": "fora da cerca da cidade \"Roma\": a 63 km dela"
         },
         {
           "origem": "openstreetmap",
           "nome": "Palazzo Farnese",
           "lat": 42.644119,
           "lng": 11.856114,
-          "motivo": "fora da cerca da cidade \"Caprarola\": a 38 km dela"
+          "motivo": "fora da cerca da cidade \"Roma\": a 64 km dela"
         },
         {
           "origem": "wikipedia:en",
-          "nome": "Palazzo Farnese",
-          "lat": 41.894722,
-          "lng": 12.470833,
-          "motivo": "fora da cerca da cidade \"Caprarola\": a 45 km dela"
+          "nome": "Villa Farnese",
+          "lat": 42.328829,
+          "lng": 12.236798,
+          "motivo": "fora da cerca da cidade \"Roma\": a 21 km dela"
         },
         {
-          "origem": "wikipedia:en",
-          "nome": "Palazzo Madama, Rome",
-          "lat": 41.8992,
-          "lng": 12.4743,
-          "motivo": "fora da cerca da cidade \"Caprarola\": a 45 km dela"
-        },
-        {
-          "origem": "wikipedia:pt",
-          "nome": "Palazzo Madama (Roma)",
-          "lat": 41.899191,
-          "lng": 12.474278,
-          "motivo": "fora da cerca da cidade \"Caprarola\": a 45 km dela"
-        },
-        {
-          "origem": "wikipedia:pt",
-          "nome": "Palácio Farnésio (Roma)",
-          "lat": 41.894722,
-          "lng": 12.470833,
-          "motivo": "fora da cerca da cidade \"Caprarola\": a 45 km dela"
+          "origem": "wikipedia:it",
+          "nome": "Palazzo Farnese (Caprarola)",
+          "lat": 42.328889,
+          "lng": 12.236667,
+          "motivo": "fora da cerca da cidade \"Roma\": a 21 km dela"
         }
       ]
     },
@@ -779,10 +1085,24 @@
       "city": "Viterbo",
       "negadas": [
         {
+          "origem": "overture:meta",
+          "nome": "Cattedrale di San Lorenzo",
+          "lat": 43.11215,
+          "lng": 12.388978,
+          "motivo": "fora da cerca da cidade \"Viterbo\": a 60 km dela"
+        },
+        {
           "origem": "openstreetmap",
           "nome": "Cattedrale di San Lorenzo",
           "lat": 41.965639,
           "lng": 12.79709,
+          "motivo": "fora da cerca da cidade \"Viterbo\": a 60 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Cattedrale di San Lorenzo",
+          "lat": 43.112541,
+          "lng": 12.38883,
           "motivo": "fora da cerca da cidade \"Viterbo\": a 60 km dela"
         }
       ]
@@ -858,6 +1178,20 @@
           "lat": 41.896603,
           "lng": 12.487941,
           "motivo": "fora da cerca da cidade \"Frascati\": a 12 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Villa Aldobrandini",
+          "lat": 43.873295,
+          "lng": 11.125073,
+          "motivo": "fora da cerca da cidade \"Frascati\": a 256 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Villa Aldobrandini",
+          "lat": 43.874233,
+          "lng": 11.120906,
+          "motivo": "fora da cerca da cidade \"Frascati\": a 256 km dela"
         }
       ]
     },
@@ -926,6 +1260,2971 @@
           "lat": 41.320906,
           "lng": 12.97327,
           "motivo": "fora da cerca da cidade \"Terracina\": a 7,3 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "florenca",
+      "city": "Firenze",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Florence",
+          "lat": 41.911232,
+          "lng": 12.500311,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 223 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Firenze",
+          "lat": 43.467903,
+          "lng": 11.146959,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 29 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Firenze",
+          "lat": 43.136024,
+          "lng": 11.864912,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 78 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Firenze",
+          "lat": 43.866985,
+          "lng": 10.245661,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 73 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Firenze",
+          "lat": 43.778767,
+          "lng": 10.339239,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 65 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Firenze",
+          "lat": 43.052757,
+          "lng": 11.519157,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 76 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Firenze",
+          "lat": 41.811384,
+          "lng": 12.803837,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 244 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "santa-maria-del-fiore",
+      "city": "Firenze",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo Di Firenze",
+          "lat": 41.853395,
+          "lng": 12.412721,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 226 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo Di Firenze",
+          "lat": 43.56205,
+          "lng": 11.498214,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 22 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "batisterio-de-sao-joao",
+      "city": "Firenze",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Battistero di San Giovanni",
+          "lat": 43.401712,
+          "lng": 10.85846,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 43 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Battistero di San Giovanni",
+          "lat": 43.723248,
+          "lng": 10.394157,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 61 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Battistero di San Giovanni",
+          "lat": 43.723269,
+          "lng": 10.394198,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 61 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "museo-dell-opera-di-santa-maria-del-fiore",
+      "city": "Firenze",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Museo dell'Opera del Duomo",
+          "lat": 43.881767,
+          "lng": 11.097997,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 6,6 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Museo dell'Opera del Duomo",
+          "lat": 43.317616,
+          "lng": 11.329585,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 45 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Museo dell'Opera del Duomo",
+          "lat": 43.722521,
+          "lng": 10.397053,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 60 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Museo dell'Opera del Duomo (Perugia)",
+          "lat": 43.112309,
+          "lng": 12.388499,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 109 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Museo dell'Opera del Duomo",
+          "lat": 43.72271,
+          "lng": 10.397124,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 60 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "galeria-da-academia-de-belas-artes-de-florenca",
+      "city": "Firenze",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Accademia",
+          "lat": 41.827513,
+          "lng": 12.687528,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 238 km dela"
+        },
+        {
+          "origem": "overture:brightquery",
+          "nome": "Accademia",
+          "lat": 41.940199,
+          "lng": 12.544372,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 222 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "palazzo-vecchio-2",
+      "city": "Firenze",
+      "negadas": [
+        {
+          "origem": "openstreetmap",
+          "nome": "Palazzo di Vecchio",
+          "lat": 43.803122,
+          "lng": 10.577494,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 46 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Palazzo Vecchio",
+          "lat": 43.161982,
+          "lng": 11.901135,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 77 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Palazzo Vecchio",
+          "lat": 41.68676,
+          "lng": 12.777298,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 255 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "piazza-della-signoria",
+      "city": "Firenze",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Piazza dei priori",
+          "lat": 42.519291,
+          "lng": 12.51546,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 165 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Piazza dei Priori",
+          "lat": 43.402096,
+          "lng": 10.85956,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 43 km dela"
+        },
+        {
+          "origem": "wikipedia:it",
+          "nome": "Piazza dei Priori",
+          "lat": 43.40207,
+          "lng": 10.85957,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 43 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "loggia-della-signoria",
+      "city": "Firenze",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Loggia Dei Priori",
+          "lat": 42.519419,
+          "lng": 12.514893,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 165 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "basilica-de-santa-cruz",
+      "city": "Firenze",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Chiesa di Santa Croce",
+          "lat": 41.84029,
+          "lng": 12.89375,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 245 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Chiesa Santa Croce",
+          "lat": 42.155474,
+          "lng": 12.651095,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 205 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Chiesa di Santa Croce",
+          "lat": 42.562256,
+          "lng": 12.645896,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 167 km dela"
+        },
+        {
+          "origem": "overture:foursquare",
+          "nome": "Chiesa di Santa Croce",
+          "lat": 43.787529,
+          "lng": 10.926933,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 18 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Chiesa di Santa Croce (Monte Santa Croce)",
+          "lat": 43.133972,
+          "lng": 10.918051,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 68 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Chiesa di Santa Croce",
+          "lat": 43.519613,
+          "lng": 11.570053,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 30 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Chiesa di Santa Croce",
+          "lat": 43.618528,
+          "lng": 11.472583,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 16 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Chiesa Santa Croce",
+          "lat": 43.166992,
+          "lng": 11.772074,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 71 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "santa-maria-novella",
+      "city": "Firenze",
+      "negadas": [
+        {
+          "origem": "overture:brightquery",
+          "nome": "Officina Profumo - Farmaceutica Di Santa Maria Novella",
+          "lat": 41.898647,
+          "lng": 12.473843,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 223 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Officina Profumo-Farmaceutica di Santa Maria Novella",
+          "lat": 41.906717,
+          "lng": 12.481148,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 223 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Chiesa di Santa Maria Novella",
+          "lat": 43.0165,
+          "lng": 11.948647,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 93 km dela"
+        },
+        {
+          "origem": "overture:foursquare",
+          "nome": "Officina Profumo - Farmaceutica di Santa Maria Novella",
+          "lat": 43.463654,
+          "lng": 11.879114,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 52 km dela"
+        },
+        {
+          "origem": "overture:microsoft",
+          "nome": "Officina Profumo-Farmaceutica di Santa Maria Novella",
+          "lat": 43.956726,
+          "lng": 10.172232,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 79 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "museu-nacional-do-bargello",
+      "city": "Firenze",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Bargello",
+          "lat": 43.961891,
+          "lng": 10.894627,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 25 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "basilica-de-sao-lourenco",
+      "city": "Firenze",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "San Lorenzo",
+          "lat": 42.471746,
+          "lng": 12.377266,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 163 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "San Lorenzo",
+          "lat": 41.897766,
+          "lng": 12.515733,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 225 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Church of San Lorenzo",
+          "lat": 43.678974,
+          "lng": 10.942768,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 17 km dela"
+        },
+        {
+          "origem": "overture:brightquery",
+          "nome": "San Lorenzo",
+          "lat": 43.557285,
+          "lng": 10.951539,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 25 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Church of San Lorenzo",
+          "lat": 43.565735,
+          "lng": 10.516659,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 54 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "San Lorenzo",
+          "lat": 43.837288,
+          "lng": 10.361697,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 63 km dela"
+        },
+        {
+          "origem": "overture:foursquare",
+          "nome": "Basilica di San Lorenzo",
+          "lat": 43.111197,
+          "lng": 12.388502,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 109 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "basilica-do-espirito-santo",
+      "city": "Firenze",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Chiesa di Santo Spirito",
+          "lat": 43.317856,
+          "lng": 11.337445,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 45 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Chiesa di Santo Spirito",
+          "lat": 43.107233,
+          "lng": 12.385953,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 109 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "basilica-di-san-miniato-al-monte",
+      "city": "Firenze",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Chiesa di San Miniato",
+          "lat": 43.536312,
+          "lng": 11.269952,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 21 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Chiesa di San Miniato",
+          "lat": 43.674225,
+          "lng": 10.524029,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 51 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "palazzo-medici-riccardi",
+      "city": "Firenze",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Palazzo Medici",
+          "lat": 43.714788,
+          "lng": 10.407065,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 60 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "santa-maria-del-carmine",
+      "city": "Firenze",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Chiesa di Santa Maria del Carmine",
+          "lat": 43.936146,
+          "lng": 10.916578,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 22 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Chiesa di Santa Maria del Carmine (Morrocco)",
+          "lat": 43.560411,
+          "lng": 11.205346,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 18 km dela"
+        },
+        {
+          "origem": "overture:foursquare",
+          "nome": "Chiesa di Santa Maria del Carmine",
+          "lat": 43.712803,
+          "lng": 10.400526,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 60 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Santa Maria del Carmine",
+          "lat": 43.712959,
+          "lng": 10.400502,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 60 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Santa Maria del Carmine",
+          "lat": 42.13401,
+          "lng": 12.120585,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 188 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "basilica-della-santissima-annunziata",
+      "city": "Firenze",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Chiesa della Santissima Annunziata",
+          "lat": 41.841572,
+          "lng": 12.890491,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 245 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Chiesa della Santissima Annunziata",
+          "lat": 43.677822,
+          "lng": 10.846046,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 25 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Chiesa della Santissima Annunziata",
+          "lat": 43.784271,
+          "lng": 10.924395,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 18 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Chiesa della Santissima Annunziata",
+          "lat": 43.932129,
+          "lng": 10.921807,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 21 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Chiesa della Santissima Annunziata",
+          "lat": 43.317238,
+          "lng": 11.328565,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 45 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Chiesa della Santissima Annunziata",
+          "lat": 43.467196,
+          "lng": 11.878041,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 52 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Chiesa della Santissima Annunziata",
+          "lat": 43.551746,
+          "lng": 10.31039,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 70 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Chiesa della Santissima Annunziata",
+          "lat": 43.859241,
+          "lng": 10.532063,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 50 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Chiesa della Santissima Annunziata",
+          "lat": 44.072657,
+          "lng": 10.483508,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 59 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "villa-medicea-la-petraia",
+      "city": "Firenze",
+      "negadas": [
+        {
+          "origem": "overture:brightquery",
+          "nome": "Villa La Petraia",
+          "lat": 43.545586,
+          "lng": 11.313959,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 20 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Villa La Petraia",
+          "lat": 43.935606,
+          "lng": 11.04419,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 14 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "catedral-de-fiesole",
+      "city": "Firenze",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo Di Firenze",
+          "lat": 41.853395,
+          "lng": 12.412721,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 226 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo",
+          "lat": 42.633757,
+          "lng": 11.66589,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 124 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo",
+          "lat": 42.587387,
+          "lng": 12.440721,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 155 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo",
+          "lat": 41.291899,
+          "lng": 13.248501,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 313 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo",
+          "lat": 43.401657,
+          "lng": 10.859109,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 43 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo Di Firenze",
+          "lat": 43.56205,
+          "lng": 11.498214,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 22 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo",
+          "lat": 43.46689,
+          "lng": 11.882641,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 52 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "duomo",
+          "lat": 43.550629,
+          "lng": 10.309213,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 70 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo",
+          "lat": 44.037945,
+          "lng": 10.14382,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 84 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo",
+          "lat": 43.112122,
+          "lng": 12.389054,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 109 km dela"
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Siena Cathedral",
+          "lat": 43.3177,
+          "lng": 11.329,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 45 km dela"
+        },
+        {
+          "origem": "wikipedia:it",
+          "nome": "Duomo di Siena",
+          "lat": 43.31743,
+          "lng": 11.32871,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 45 km dela"
+        },
+        {
+          "origem": "wikipedia:it",
+          "nome": "Cattedrale di San Zeno",
+          "lat": 43.933219,
+          "lng": 10.9179,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 22 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "teatro-romano-di-fiesole",
+      "city": "Firenze",
+      "negadas": [
+        {
+          "origem": "overture:brightquery",
+          "nome": "Teatro Romano",
+          "lat": 41.758204,
+          "lng": 12.29775,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 232 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Teatro Romano (Roman Theater & Baths)",
+          "lat": 43.404415,
+          "lng": 10.857685,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 43 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "villa-medici-em-fiesole",
+      "city": "Firenze",
+      "negadas": [
+        {
+          "origem": "openstreetmap",
+          "nome": "Villa Medici",
+          "lat": 43.747833,
+          "lng": 11.068517,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 6,5 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Villa Medici",
+          "lat": 41.908272,
+          "lng": 12.482674,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 223 km dela"
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Villa Medici",
+          "lat": 41.908,
+          "lng": 12.483,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 223 km dela"
+        },
+        {
+          "origem": "wikipedia:it",
+          "nome": "Villa Medici",
+          "lat": 41.90827,
+          "lng": 12.48252,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 223 km dela"
+        },
+        {
+          "origem": "wikipedia:pt",
+          "nome": "Villa Medici",
+          "lat": 41.90827,
+          "lng": 12.48252,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 223 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "mercato-centrale",
+      "city": "Firenze",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Mercato Centrale",
+          "lat": 43.549936,
+          "lng": 10.312572,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 70 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Mercato Centrale",
+          "lat": 43.549971,
+          "lng": 10.312598,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 70 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "all-antico-vinaio",
+      "city": "Firenze",
+      "negadas": [
+        {
+          "origem": "overture:pinmeto",
+          "nome": "All'Antico Vinaio",
+          "lat": 41.796919,
+          "lng": 12.252527,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 227 km dela"
+        },
+        {
+          "origem": "overture:foursquare",
+          "nome": "All' Antico Vinaio",
+          "lat": 41.807556,
+          "lng": 12.485718,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 233 km dela"
+        },
+        {
+          "origem": "overture:brightquery",
+          "nome": "All'antico Vinaio",
+          "lat": 41.899954,
+          "lng": 12.47655,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 223 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "All'Antico Vinaio",
+          "lat": 41.900377,
+          "lng": 12.50184,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 224 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "pasticceria-nannini",
+      "city": "Siena",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "La Conca d'Oro",
+          "lat": 41.780653,
+          "lng": 12.681483,
+          "motivo": "fora da cerca da cidade \"Siena\": a 193 km dela"
+        },
+        {
+          "origem": "overture:foursquare",
+          "nome": "La Conca d'Oro",
+          "lat": 41.781822,
+          "lng": 12.682132,
+          "motivo": "fora da cerca da cidade \"Siena\": a 193 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Bar Pasticceria",
+          "lat": 41.867859,
+          "lng": 12.466487,
+          "motivo": "fora da cerca da cidade \"Siena\": a 176 km dela"
+        },
+        {
+          "origem": "overture:foursquare",
+          "nome": "Bar Pasticceria",
+          "lat": 41.856623,
+          "lng": 12.480959,
+          "motivo": "fora da cerca da cidade \"Siena\": a 177 km dela"
+        },
+        {
+          "origem": "overture:brightquery",
+          "nome": "Bar La Pasticceria",
+          "lat": 41.884975,
+          "lng": 12.512316,
+          "motivo": "fora da cerca da cidade \"Siena\": a 176 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Bar Pasticceria",
+          "lat": 41.882763,
+          "lng": 12.523436,
+          "motivo": "fora da cerca da cidade \"Siena\": a 176 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Bar Pasticceria",
+          "lat": 41.861275,
+          "lng": 12.552978,
+          "motivo": "fora da cerca da cidade \"Siena\": a 180 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Conca d'Oro (zona di Roma)",
+          "lat": 41.940542,
+          "lng": 12.526826,
+          "motivo": "fora da cerca da cidade \"Siena\": a 171 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Bar Pasticceria",
+          "lat": 41.947193,
+          "lng": 12.525752,
+          "motivo": "fora da cerca da cidade \"Siena\": a 170 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Bar Pasticceria",
+          "lat": 42.681992,
+          "lng": 11.713735,
+          "motivo": "fora da cerca da cidade \"Siena\": a 67 km dela"
+        },
+        {
+          "origem": "overture:brightquery",
+          "nome": "Nannini",
+          "lat": 43.871147,
+          "lng": 10.924211,
+          "motivo": "fora da cerca da cidade \"Siena\": a 61 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Pasticceria Nannini",
+          "lat": 43.933208,
+          "lng": 10.916241,
+          "motivo": "fora da cerca da cidade \"Siena\": a 68 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Pasticceria Bar",
+          "lat": 43.933208,
+          "lng": 10.916241,
+          "motivo": "fora da cerca da cidade \"Siena\": a 68 km dela"
+        },
+        {
+          "origem": "overture:foursquare",
+          "nome": "Bar Pasticceria",
+          "lat": 43.774445,
+          "lng": 11.246465,
+          "motivo": "fora da cerca da cidade \"Siena\": a 45 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Pasticceria Bar",
+          "lat": 43.959082,
+          "lng": 10.2295,
+          "motivo": "fora da cerca da cidade \"Siena\": a 104 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "La Conca d'Oro",
+          "lat": 44.072712,
+          "lng": 10.484341,
+          "motivo": "fora da cerca da cidade \"Siena\": a 99 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "pisa",
+      "city": "Pisa",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Pısa",
+          "lat": 41.89407,
+          "lng": 12.418058,
+          "motivo": "fora da cerca da cidade \"Pisa\": a 247 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Pısa",
+          "lat": 41.894775,
+          "lng": 12.417478,
+          "motivo": "fora da cerca da cidade \"Pisa\": a 247 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Pisa",
+          "lat": 43.633675,
+          "lng": 10.570258,
+          "motivo": "fora da cerca da cidade \"Pisa\": a 9,2 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Pisa",
+          "lat": 43.634298,
+          "lng": 10.576581,
+          "motivo": "fora da cerca da cidade \"Pisa\": a 9,7 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "campo-dei-miracoli",
+      "city": "Pisa",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Campo dei Miracoli",
+          "lat": 41.848843,
+          "lng": 12.41246,
+          "motivo": "fora da cerca da cidade \"Pisa\": a 250 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Piazza Del Duomo",
+          "lat": 42.242085,
+          "lng": 12.346939,
+          "motivo": "fora da cerca da cidade \"Pisa\": a 214 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Piazza Dei Miracoli",
+          "lat": 41.871943,
+          "lng": 12.567376,
+          "motivo": "fora da cerca da cidade \"Pisa\": a 257 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Piazza Del Duomo",
+          "lat": 42.717121,
+          "lng": 12.112538,
+          "motivo": "fora da cerca da cidade \"Pisa\": a 165 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Piazza Del Duomo",
+          "lat": 43.679718,
+          "lng": 10.851229,
+          "motivo": "fora da cerca da cidade \"Pisa\": a 32 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Piazza del Duomo",
+          "lat": 43.933598,
+          "lng": 10.917494,
+          "motivo": "fora da cerca da cidade \"Pisa\": a 42 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Piazza del Duomo",
+          "lat": 43.882168,
+          "lng": 11.097449,
+          "motivo": "fora da cerca da cidade \"Pisa\": a 53 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Piazza del Duomo",
+          "lat": 43.773098,
+          "lng": 11.255464,
+          "motivo": "fora da cerca da cidade \"Pisa\": a 64 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Piazza Del Duomo",
+          "lat": 43.784817,
+          "lng": 11.255486,
+          "motivo": "fora da cerca da cidade \"Pisa\": a 64 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Piazza Del Duomo",
+          "lat": 43.050362,
+          "lng": 10.888105,
+          "motivo": "fora da cerca da cidade \"Pisa\": a 69 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Piazza Duomo",
+          "lat": 43.467825,
+          "lng": 11.04323,
+          "motivo": "fora da cerca da cidade \"Pisa\": a 49 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Piazza del Duomo",
+          "lat": 43.422295,
+          "lng": 11.120384,
+          "motivo": "fora da cerca da cidade \"Pisa\": a 56 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Piazza Duomo",
+          "lat": 43.662487,
+          "lng": 10.635891,
+          "motivo": "fora da cerca da cidade \"Pisa\": a 14 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "torre-de-pisa",
+      "city": "Pisa",
+      "negadas": [
+        {
+          "origem": "overture:brightquery",
+          "nome": "La Torre",
+          "lat": 41.689919,
+          "lng": 12.779934,
+          "motivo": "fora da cerca da cidade \"Pisa\": a 283 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "tower of pisa",
+          "lat": 41.899179,
+          "lng": 12.501005,
+          "motivo": "fora da cerca da cidade \"Pisa\": a 251 km dela"
+        },
+        {
+          "origem": "overture:brightquery",
+          "nome": "La Torre",
+          "lat": 42.105087,
+          "lng": 12.448367,
+          "motivo": "fora da cerca da cidade \"Pisa\": a 231 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "La torre di pisa",
+          "lat": 41.871939,
+          "lng": 12.567379,
+          "motivo": "fora da cerca da cidade \"Pisa\": a 257 km dela"
+        },
+        {
+          "origem": "overture:brightquery",
+          "nome": "La Torre Di Pisa",
+          "lat": 41.884649,
+          "lng": 12.565968,
+          "motivo": "fora da cerca da cidade \"Pisa\": a 255 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Il Campanile",
+          "lat": 42.611792,
+          "lng": 12.547919,
+          "motivo": "fora da cerca da cidade \"Pisa\": a 201 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Il Campanile",
+          "lat": 41.299135,
+          "lng": 13.337148,
+          "motivo": "fora da cerca da cidade \"Pisa\": a 347 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Leaning Tower Of Pisa",
+          "lat": 43.810202,
+          "lng": 11.178533,
+          "motivo": "fora da cerca da cidade \"Pisa\": a 58 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Torre De Pisa",
+          "lat": 43.799038,
+          "lng": 11.22701,
+          "motivo": "fora da cerca da cidade \"Pisa\": a 62 km dela"
+        },
+        {
+          "origem": "overture:foursquare",
+          "nome": "La Torre",
+          "lat": 43.771828,
+          "lng": 11.255916,
+          "motivo": "fora da cerca da cidade \"Pisa\": a 64 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "The leaning Tower In Pisa",
+          "lat": 43.766264,
+          "lng": 11.272348,
+          "motivo": "fora da cerca da cidade \"Pisa\": a 66 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Tower Pisa",
+          "lat": 43.781601,
+          "lng": 11.255935,
+          "motivo": "fora da cerca da cidade \"Pisa\": a 64 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "La Torre",
+          "lat": 43.47109,
+          "lng": 11.146502,
+          "motivo": "fora da cerca da cidade \"Pisa\": a 57 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Il Campanile",
+          "lat": 43.279846,
+          "lng": 11.15494,
+          "motivo": "fora da cerca da cidade \"Pisa\": a 66 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "La Torre Pendente",
+          "lat": 43.303612,
+          "lng": 11.419298,
+          "motivo": "fora da cerca da cidade \"Pisa\": a 84 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "La Torre",
+          "lat": 43.592524,
+          "lng": 11.632032,
+          "motivo": "fora da cerca da cidade \"Pisa\": a 95 km dela"
+        },
+        {
+          "origem": "overture:brightquery",
+          "nome": "La Torre",
+          "lat": 43.127029,
+          "lng": 12.051378,
+          "motivo": "fora da cerca da cidade \"Pisa\": a 138 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "La Torre",
+          "lat": 43.217642,
+          "lng": 12.054106,
+          "motivo": "fora da cerca da cidade \"Pisa\": a 135 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Torre",
+          "lat": 43.902172,
+          "lng": 10.459465,
+          "motivo": "fora da cerca da cidade \"Pisa\": a 17 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "catedral-de-pisa",
+      "city": "Pisa",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo Di Firenze",
+          "lat": 41.853395,
+          "lng": 12.412721,
+          "motivo": "fora da cerca da cidade \"Pisa\": a 250 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo",
+          "lat": 42.633757,
+          "lng": 11.66589,
+          "motivo": "fora da cerca da cidade \"Pisa\": a 144 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo di Santa Maria Assunta",
+          "lat": 42.241312,
+          "lng": 12.226142,
+          "motivo": "fora da cerca da cidade \"Pisa\": a 207 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo",
+          "lat": 42.587387,
+          "lng": 12.440721,
+          "motivo": "fora da cerca da cidade \"Pisa\": a 195 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Cattedrale di Santa Maria Assunta",
+          "lat": 42.264433,
+          "lng": 12.684086,
+          "motivo": "fora da cerca da cidade \"Pisa\": a 233 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Cattedrale di Santa Maria Assunta",
+          "lat": 42.560341,
+          "lng": 12.643577,
+          "motivo": "fora da cerca da cidade \"Pisa\": a 211 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Cattedrale di Santa Maria Assunta",
+          "lat": 42.40218,
+          "lng": 12.859224,
+          "motivo": "fora da cerca da cidade \"Pisa\": a 235 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo",
+          "lat": 41.291899,
+          "lng": 13.248501,
+          "motivo": "fora da cerca da cidade \"Pisa\": a 342 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo Di Firenze",
+          "lat": 43.839554,
+          "lng": 11.161698,
+          "motivo": "fora da cerca da cidade \"Pisa\": a 57 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo Di Firenze",
+          "lat": 43.835136,
+          "lng": 11.162287,
+          "motivo": "fora da cerca da cidade \"Pisa\": a 57 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo",
+          "lat": 43.770523,
+          "lng": 11.252563,
+          "motivo": "fora da cerca da cidade \"Pisa\": a 64 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo",
+          "lat": 43.768675,
+          "lng": 11.260201,
+          "motivo": "fora da cerca da cidade \"Pisa\": a 65 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo Di Santa Maria Assunta",
+          "lat": 43.778749,
+          "lng": 11.257701,
+          "motivo": "fora da cerca da cidade \"Pisa\": a 64 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo",
+          "lat": 43.401657,
+          "lng": 10.859109,
+          "motivo": "fora da cerca da cidade \"Pisa\": a 38 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Cattedrale di Santa Maria Assunta",
+          "lat": 43.317089,
+          "lng": 11.328458,
+          "motivo": "fora da cerca da cidade \"Pisa\": a 76 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo Di Firenze",
+          "lat": 43.56205,
+          "lng": 11.498214,
+          "motivo": "fora da cerca da cidade \"Pisa\": a 84 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo",
+          "lat": 43.46689,
+          "lng": 11.882641,
+          "motivo": "fora da cerca da cidade \"Pisa\": a 116 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo",
+          "lat": 44.037945,
+          "lng": 10.14382,
+          "motivo": "fora da cerca da cidade \"Pisa\": a 33 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo",
+          "lat": 43.112122,
+          "lng": 12.389054,
+          "motivo": "fora da cerca da cidade \"Pisa\": a 165 km dela"
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Florence Cathedral",
+          "lat": 43.773056,
+          "lng": 11.256944,
+          "motivo": "fora da cerca da cidade \"Pisa\": a 64 km dela"
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Siena Cathedral",
+          "lat": 43.3177,
+          "lng": 11.329,
+          "motivo": "fora da cerca da cidade \"Pisa\": a 76 km dela"
+        },
+        {
+          "origem": "wikipedia:it",
+          "nome": "Cattedrale di Santa Maria del Fiore",
+          "lat": 43.773056,
+          "lng": 11.256944,
+          "motivo": "fora da cerca da cidade \"Pisa\": a 64 km dela"
+        },
+        {
+          "origem": "wikipedia:it",
+          "nome": "Duomo di Siena",
+          "lat": 43.31743,
+          "lng": 11.32871,
+          "motivo": "fora da cerca da cidade \"Pisa\": a 76 km dela"
+        },
+        {
+          "origem": "wikipedia:it",
+          "nome": "Duomo di Pienza",
+          "lat": 43.076356,
+          "lng": 11.679164,
+          "motivo": "fora da cerca da cidade \"Pisa\": a 114 km dela"
+        },
+        {
+          "origem": "wikipedia:it",
+          "nome": "Cattedrale di San Zeno",
+          "lat": 43.933219,
+          "lng": 10.9179,
+          "motivo": "fora da cerca da cidade \"Pisa\": a 42 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "lucca",
+      "city": "Lucca",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Luca Luca",
+          "lat": 41.881538,
+          "lng": 12.458302,
+          "motivo": "fora da cerca da cidade \"Lucca\": a 251 km dela"
+        },
+        {
+          "origem": "overture:brightquery",
+          "nome": "De Luca",
+          "lat": 41.865328,
+          "lng": 12.64784,
+          "motivo": "fora da cerca da cidade \"Lucca\": a 261 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Da Luca",
+          "lat": 42.921574,
+          "lng": 11.589118,
+          "motivo": "fora da cerca da cidade \"Lucca\": a 115 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "catedral-de-lucca",
+      "city": "Lucca",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo Di Firenze",
+          "lat": 41.853395,
+          "lng": 12.412721,
+          "motivo": "fora da cerca da cidade \"Lucca\": a 251 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo",
+          "lat": 42.633757,
+          "lng": 11.66589,
+          "motivo": "fora da cerca da cidade \"Lucca\": a 145 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo",
+          "lat": 42.587387,
+          "lng": 12.440721,
+          "motivo": "fora da cerca da cidade \"Lucca\": a 189 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo",
+          "lat": 41.291899,
+          "lng": 13.248501,
+          "motivo": "fora da cerca da cidade \"Lucca\": a 342 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo Di Firenze",
+          "lat": 43.839554,
+          "lng": 11.161698,
+          "motivo": "fora da cerca da cidade \"Lucca\": a 34 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo Di Firenze",
+          "lat": 43.835136,
+          "lng": 11.162287,
+          "motivo": "fora da cerca da cidade \"Lucca\": a 34 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo",
+          "lat": 43.770523,
+          "lng": 11.252563,
+          "motivo": "fora da cerca da cidade \"Lucca\": a 41 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo",
+          "lat": 43.768675,
+          "lng": 11.260201,
+          "motivo": "fora da cerca da cidade \"Lucca\": a 42 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo",
+          "lat": 43.401657,
+          "lng": 10.859109,
+          "motivo": "fora da cerca da cidade \"Lucca\": a 40 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo Di Firenze",
+          "lat": 43.56205,
+          "lng": 11.498214,
+          "motivo": "fora da cerca da cidade \"Lucca\": a 65 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo",
+          "lat": 43.46689,
+          "lng": 11.882641,
+          "motivo": "fora da cerca da cidade \"Lucca\": a 97 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "duomo",
+          "lat": 43.550629,
+          "lng": 10.309213,
+          "motivo": "fora da cerca da cidade \"Lucca\": a 22 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo",
+          "lat": 43.112122,
+          "lng": 12.389054,
+          "motivo": "fora da cerca da cidade \"Lucca\": a 151 km dela"
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Florence Cathedral",
+          "lat": 43.773056,
+          "lng": 11.256944,
+          "motivo": "fora da cerca da cidade \"Lucca\": a 42 km dela"
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Siena Cathedral",
+          "lat": 43.3177,
+          "lng": 11.329,
+          "motivo": "fora da cerca da cidade \"Lucca\": a 68 km dela"
+        },
+        {
+          "origem": "wikipedia:it",
+          "nome": "Cattedrale di Santa Maria del Fiore",
+          "lat": 43.773056,
+          "lng": 11.256944,
+          "motivo": "fora da cerca da cidade \"Lucca\": a 42 km dela"
+        },
+        {
+          "origem": "wikipedia:it",
+          "nome": "Duomo di Siena",
+          "lat": 43.31743,
+          "lng": 11.32871,
+          "motivo": "fora da cerca da cidade \"Lucca\": a 68 km dela"
+        },
+        {
+          "origem": "wikipedia:it",
+          "nome": "Cattedrale di San Zeno",
+          "lat": 43.933219,
+          "lng": 10.9179,
+          "motivo": "fora da cerca da cidade \"Lucca\": a 14 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "piazza-dell-anfiteatro",
+      "city": "Lucca",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Piazza del mercato",
+          "lat": 41.786407,
+          "lng": 12.885777,
+          "motivo": "fora da cerca da cidade \"Lucca\": a 280 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Piazza del Mercato",
+          "lat": 43.831177,
+          "lng": 11.200166,
+          "motivo": "fora da cerca da cidade \"Lucca\": a 37 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Piazza del Mercato",
+          "lat": 43.806805,
+          "lng": 11.295028,
+          "motivo": "fora da cerca da cidade \"Lucca\": a 45 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Piazza del mercato",
+          "lat": 43.317213,
+          "lng": 11.332648,
+          "motivo": "fora da cerca da cidade \"Lucca\": a 68 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "museu-nacional-de-villa-guinigi",
+      "city": "Lucca",
+      "negadas": [
+        {
+          "origem": "wikipedia:en",
+          "nome": "Pinacoteca Nazionale (Siena)",
+          "lat": 43.315556,
+          "lng": 11.330556,
+          "motivo": "fora da cerca da cidade \"Lucca\": a 68 km dela"
+        },
+        {
+          "origem": "wikipedia:it",
+          "nome": "Pinacoteca nazionale (Siena)",
+          "lat": 43.315556,
+          "lng": 11.330556,
+          "motivo": "fora da cerca da cidade \"Lucca\": a 68 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "catedral-de-siena",
+      "city": "Siena",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo Di Firenze",
+          "lat": 41.853395,
+          "lng": 12.412721,
+          "motivo": "fora da cerca da cidade \"Siena\": a 175 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo",
+          "lat": 42.633757,
+          "lng": 11.66589,
+          "motivo": "fora da cerca da cidade \"Siena\": a 71 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo",
+          "lat": 42.587387,
+          "lng": 12.440721,
+          "motivo": "fora da cerca da cidade \"Siena\": a 111 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Dom",
+          "lat": 41.853691,
+          "lng": 12.67453,
+          "motivo": "fora da cerca da cidade \"Siena\": a 186 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Cattedrale di Santa Maria Assunta",
+          "lat": 42.264433,
+          "lng": 12.684086,
+          "motivo": "fora da cerca da cidade \"Siena\": a 150 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Cattedrale di Santa Maria Assunta",
+          "lat": 42.560341,
+          "lng": 12.643577,
+          "motivo": "fora da cerca da cidade \"Siena\": a 125 km dela"
+        },
+        {
+          "origem": "overture:foursquare",
+          "nome": "Santa Maria Assunta",
+          "lat": 42.367012,
+          "lng": 12.597323,
+          "motivo": "fora da cerca da cidade \"Siena\": a 137 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Cattedrale di Santa Maria Assunta",
+          "lat": 42.40218,
+          "lng": 12.859224,
+          "motivo": "fora da cerca da cidade \"Siena\": a 150 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo",
+          "lat": 41.291899,
+          "lng": 13.248501,
+          "motivo": "fora da cerca da cidade \"Siena\": a 264 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Santa Maria Assunta",
+          "lat": 43.906174,
+          "lng": 10.9521,
+          "motivo": "fora da cerca da cidade \"Siena\": a 64 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo Di Firenze",
+          "lat": 43.839554,
+          "lng": 11.161698,
+          "motivo": "fora da cerca da cidade \"Siena\": a 53 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo Di Firenze",
+          "lat": 43.835136,
+          "lng": 11.162287,
+          "motivo": "fora da cerca da cidade \"Siena\": a 52 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo",
+          "lat": 43.770523,
+          "lng": 11.252563,
+          "motivo": "fora da cerca da cidade \"Siena\": a 45 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo",
+          "lat": 43.768675,
+          "lng": 11.260201,
+          "motivo": "fora da cerca da cidade \"Siena\": a 45 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Santa Maria Assunta",
+          "lat": 43.769098,
+          "lng": 11.262005,
+          "motivo": "fora da cerca da cidade \"Siena\": a 45 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo",
+          "lat": 43.401657,
+          "lng": 10.859109,
+          "motivo": "fora da cerca da cidade \"Siena\": a 30 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo Di Firenze",
+          "lat": 43.56205,
+          "lng": 11.498214,
+          "motivo": "fora da cerca da cidade \"Siena\": a 22 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Santa Maria Assunta",
+          "lat": 43.02343,
+          "lng": 12.070173,
+          "motivo": "fora da cerca da cidade \"Siena\": a 58 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo",
+          "lat": 43.46689,
+          "lng": 11.882641,
+          "motivo": "fora da cerca da cidade \"Siena\": a 38 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "duomo",
+          "lat": 43.550629,
+          "lng": 10.309213,
+          "motivo": "fora da cerca da cidade \"Siena\": a 77 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo",
+          "lat": 44.037945,
+          "lng": 10.14382,
+          "motivo": "fora da cerca da cidade \"Siena\": a 115 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo",
+          "lat": 43.112122,
+          "lng": 12.389054,
+          "motivo": "fora da cerca da cidade \"Siena\": a 79 km dela"
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Florence Cathedral",
+          "lat": 43.773056,
+          "lng": 11.256944,
+          "motivo": "fora da cerca da cidade \"Siena\": a 45 km dela"
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Pienza Cathedral",
+          "lat": 43.0763,
+          "lng": 11.6791,
+          "motivo": "fora da cerca da cidade \"Siena\": a 28 km dela"
+        },
+        {
+          "origem": "wikipedia:it",
+          "nome": "Cattedrale di Santa Maria del Fiore",
+          "lat": 43.773056,
+          "lng": 11.256944,
+          "motivo": "fora da cerca da cidade \"Siena\": a 45 km dela"
+        },
+        {
+          "origem": "wikipedia:it",
+          "nome": "Duomo di Pisa",
+          "lat": 43.723293,
+          "lng": 10.395502,
+          "motivo": "fora da cerca da cidade \"Siena\": a 78 km dela"
+        },
+        {
+          "origem": "wikipedia:it",
+          "nome": "Duomo di Pienza",
+          "lat": 43.076356,
+          "lng": 11.679164,
+          "motivo": "fora da cerca da cidade \"Siena\": a 28 km dela"
+        },
+        {
+          "origem": "wikipedia:it",
+          "nome": "Cattedrale di San Zeno",
+          "lat": 43.933219,
+          "lng": 10.9179,
+          "motivo": "fora da cerca da cidade \"Siena\": a 68 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "piazza-del-campo",
+      "city": "Siena",
+      "negadas": [
+        {
+          "origem": "overture:foursquare",
+          "nome": "Il Campo",
+          "lat": 41.910734,
+          "lng": 12.465549,
+          "motivo": "fora da cerca da cidade \"Siena\": a 171 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Piazza del Campo",
+          "lat": 41.925606,
+          "lng": 13.099052,
+          "motivo": "fora da cerca da cidade \"Siena\": a 201 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Piazza Del Campo",
+          "lat": 43.318504,
+          "lng": 11.490971,
+          "motivo": "fora da cerca da cidade \"Siena\": a 5,0 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Piazza del Campo",
+          "lat": 42.136658,
+          "lng": 12.103545,
+          "motivo": "fora da cerca da cidade \"Siena\": a 136 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "santa-maria-della-scala-siena",
+      "city": "Siena",
+      "negadas": [
+        {
+          "origem": "wikipedia:en",
+          "nome": "Santa Maria della Scala",
+          "lat": 41.891111,
+          "lng": 12.467778,
+          "motivo": "fora da cerca da cidade \"Siena\": a 173 km dela"
+        },
+        {
+          "origem": "wikipedia:pt",
+          "nome": "Santa Maria della Scala",
+          "lat": 41.891058,
+          "lng": 12.467586,
+          "motivo": "fora da cerca da cidade \"Siena\": a 173 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "pinacoteca-nazionale-di-siena",
+      "city": "Siena",
+      "negadas": [
+        {
+          "origem": "wikipedia:it",
+          "nome": "Museo nazionale di Villa Guinigi",
+          "lat": 43.845493,
+          "lng": 10.512439,
+          "motivo": "fora da cerca da cidade \"Siena\": a 79 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "basilica-de-san-domenico",
+      "city": "Siena",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Chiesa di San Domenico",
+          "lat": 42.403273,
+          "lng": 12.856107,
+          "motivo": "fora da cerca da cidade \"Siena\": a 150 km dela"
+        },
+        {
+          "origem": "overture:foursquare",
+          "nome": "Chiesa di San Domenico",
+          "lat": 42.720947,
+          "lng": 12.113467,
+          "motivo": "fora da cerca da cidade \"Siena\": a 81 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Chiesa di San Domenico",
+          "lat": 41.294565,
+          "lng": 13.24974,
+          "motivo": "fora da cerca da cidade \"Siena\": a 264 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "San Domenico",
+          "lat": 43.930622,
+          "lng": 10.916468,
+          "motivo": "fora da cerca da cidade \"Siena\": a 68 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Basilica di San Domenico",
+          "lat": 43.881622,
+          "lng": 11.094028,
+          "motivo": "fora da cerca da cidade \"Siena\": a 58 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Chiesa di San Domenico",
+          "lat": 43.881371,
+          "lng": 11.094087,
+          "motivo": "fora da cerca da cidade \"Siena\": a 58 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "San Domenico",
+          "lat": 43.796701,
+          "lng": 11.286059,
+          "motivo": "fora da cerca da cidade \"Siena\": a 48 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Chiesa di San Domenico",
+          "lat": 43.252502,
+          "lng": 11.817409,
+          "motivo": "fora da cerca da cidade \"Siena\": a 31 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Chiesa di San Domenico (Castiglione del Lago)",
+          "lat": 43.126991,
+          "lng": 12.052549,
+          "motivo": "fora da cerca da cidade \"Siena\": a 52 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Chiesa di San Domenico",
+          "lat": 43.274204,
+          "lng": 11.9891,
+          "motivo": "fora da cerca da cidade \"Siena\": a 45 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Chiesa di San Domenico",
+          "lat": 43.468927,
+          "lng": 11.881816,
+          "motivo": "fora da cerca da cidade \"Siena\": a 38 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Basilica di San Domenico",
+          "lat": 43.106668,
+          "lng": 12.391667,
+          "motivo": "fora da cerca da cidade \"Siena\": a 80 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Basilica di San Domenico",
+          "lat": 43.106575,
+          "lng": 12.391943,
+          "motivo": "fora da cerca da cidade \"Siena\": a 80 km dela"
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "San Domenico, Perugia",
+          "lat": 43.106667,
+          "lng": 12.391667,
+          "motivo": "fora da cerca da cidade \"Siena\": a 80 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "abadia-de-san-galgano",
+      "city": "Siena",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "La Spada nella Roccia",
+          "lat": 42.14352,
+          "lng": 12.384838,
+          "motivo": "fora da cerca da cidade \"Siena\": a 146 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Abbazia di San Galgano",
+          "lat": 43.765583,
+          "lng": 11.164878,
+          "motivo": "fora da cerca da cidade \"Siena\": a 45 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Abbazia di San Galgano",
+          "lat": 43.794552,
+          "lng": 11.209435,
+          "motivo": "fora da cerca da cidade \"Siena\": a 48 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Abbazia di San Galgano",
+          "lat": 43.792639,
+          "lng": 11.214486,
+          "motivo": "fora da cerca da cidade \"Siena\": a 47 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "La Spada nella Roccia",
+          "lat": 43.152504,
+          "lng": 11.155306,
+          "motivo": "fora da cerca da cidade \"Siena\": a 12 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Abbazia di San Galgano",
+          "lat": 43.149448,
+          "lng": 11.155006,
+          "motivo": "fora da cerca da cidade \"Siena\": a 13 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Abbazia di San Galgano",
+          "lat": 43.149426,
+          "lng": 11.155324,
+          "motivo": "fora da cerca da cidade \"Siena\": a 13 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Abbazia di San Galgano",
+          "lat": 43.148994,
+          "lng": 11.155539,
+          "motivo": "fora da cerca da cidade \"Siena\": a 13 km dela"
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Abbey of San Galgano",
+          "lat": 43.149408,
+          "lng": 11.155628,
+          "motivo": "fora da cerca da cidade \"Siena\": a 13 km dela"
+        },
+        {
+          "origem": "wikipedia:it",
+          "nome": "Abbazia di San Galgano",
+          "lat": 43.149408,
+          "lng": 11.155628,
+          "motivo": "fora da cerca da cidade \"Siena\": a 13 km dela"
+        },
+        {
+          "origem": "wikipedia:pt",
+          "nome": "Abadia de San Galgano",
+          "lat": 43.14942,
+          "lng": 11.15506,
+          "motivo": "fora da cerca da cidade \"Siena\": a 13 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "colegiada-de-san-gimignano",
+      "city": "San Gimignano",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo Di Firenze",
+          "lat": 41.853395,
+          "lng": 12.412721,
+          "motivo": "fora da cerca da cidade \"San Gimignano\": a 202 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo",
+          "lat": 42.633757,
+          "lng": 11.66589,
+          "motivo": "fora da cerca da cidade \"San Gimignano\": a 96 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Collegiata di Santa Maria Assunta",
+          "lat": 42.575996,
+          "lng": 12.333398,
+          "motivo": "fora da cerca da cidade \"San Gimignano\": a 135 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo",
+          "lat": 42.587387,
+          "lng": 12.440721,
+          "motivo": "fora da cerca da cidade \"San Gimignano\": a 141 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Collegiata di Santa Maria Assunta",
+          "lat": 42.423016,
+          "lng": 12.476664,
+          "motivo": "fora da cerca da cidade \"San Gimignano\": a 155 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Collegiata di Santa Maria Assunta",
+          "lat": 42.125521,
+          "lng": 12.500237,
+          "motivo": "fora da cerca da cidade \"San Gimignano\": a 181 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo",
+          "lat": 41.291899,
+          "lng": 13.248501,
+          "motivo": "fora da cerca da cidade \"San Gimignano\": a 293 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo Di Firenze",
+          "lat": 43.839554,
+          "lng": 11.161698,
+          "motivo": "fora da cerca da cidade \"San Gimignano\": a 33 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo Di Firenze",
+          "lat": 43.835136,
+          "lng": 11.162287,
+          "motivo": "fora da cerca da cidade \"San Gimignano\": a 32 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo",
+          "lat": 43.770523,
+          "lng": 11.252563,
+          "motivo": "fora da cerca da cidade \"San Gimignano\": a 27 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo",
+          "lat": 43.768675,
+          "lng": 11.260201,
+          "motivo": "fora da cerca da cidade \"San Gimignano\": a 27 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo",
+          "lat": 43.401657,
+          "lng": 10.859109,
+          "motivo": "fora da cerca da cidade \"San Gimignano\": a 7,4 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Collegiata di Santa Maria Assunta",
+          "lat": 43.341976,
+          "lng": 11.043193,
+          "motivo": "fora da cerca da cidade \"San Gimignano\": a 6,6 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo Di Firenze",
+          "lat": 43.56205,
+          "lng": 11.498214,
+          "motivo": "fora da cerca da cidade \"San Gimignano\": a 31 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo",
+          "lat": 43.46689,
+          "lng": 11.882641,
+          "motivo": "fora da cerca da cidade \"San Gimignano\": a 62 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "duomo",
+          "lat": 43.550629,
+          "lng": 10.309213,
+          "motivo": "fora da cerca da cidade \"San Gimignano\": a 52 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo",
+          "lat": 44.037945,
+          "lng": 10.14382,
+          "motivo": "fora da cerca da cidade \"San Gimignano\": a 85 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo",
+          "lat": 43.112122,
+          "lng": 12.389054,
+          "motivo": "fora da cerca da cidade \"San Gimignano\": a 108 km dela"
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Florence Cathedral",
+          "lat": 43.773056,
+          "lng": 11.256944,
+          "motivo": "fora da cerca da cidade \"San Gimignano\": a 28 km dela"
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Siena Cathedral",
+          "lat": 43.3177,
+          "lng": 11.329,
+          "motivo": "fora da cerca da cidade \"San Gimignano\": a 20 km dela"
+        },
+        {
+          "origem": "wikipedia:it",
+          "nome": "Cattedrale di Santa Maria del Fiore",
+          "lat": 43.773056,
+          "lng": 11.256944,
+          "motivo": "fora da cerca da cidade \"San Gimignano\": a 28 km dela"
+        },
+        {
+          "origem": "wikipedia:it",
+          "nome": "Duomo di Siena",
+          "lat": 43.31743,
+          "lng": 11.32871,
+          "motivo": "fora da cerca da cidade \"San Gimignano\": a 20 km dela"
+        },
+        {
+          "origem": "wikipedia:it",
+          "nome": "Cattedrale di San Zeno",
+          "lat": 43.933219,
+          "lng": 10.9179,
+          "motivo": "fora da cerca da cidade \"San Gimignano\": a 43 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "catedral-de-pienza",
+      "city": "Pienza",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo Di Firenze",
+          "lat": 41.853395,
+          "lng": 12.412721,
+          "motivo": "fora da cerca da região \"toscana\": a 43 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Cattedrale di Santa Maria Assunta",
+          "lat": 42.264433,
+          "lng": 12.684086,
+          "motivo": "fora da cerca da região \"toscana\": a 26 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Cattedrale di Santa Maria Assunta",
+          "lat": 42.560341,
+          "lng": 12.643577,
+          "motivo": "fora da cerca da região \"toscana\": a 22 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Cattedrale di Santa Maria Assunta",
+          "lat": 42.40218,
+          "lng": 12.859224,
+          "motivo": "fora da cerca da região \"toscana\": a 40 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo",
+          "lat": 41.291899,
+          "lng": 13.248501,
+          "motivo": "fora da cerca da região \"toscana\": a 128 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "duomo-di-montalcino",
+      "city": "Montalcino",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Chiesa di San Salvatore",
+          "lat": 42.56012,
+          "lng": 12.647908,
+          "motivo": "fora da cerca da região \"toscana\": a 23 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "duomo-di-montepulciano",
+      "city": "Montepulciano",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Cattedrale di Santa Maria Assunta",
+          "lat": 42.264433,
+          "lng": 12.684086,
+          "motivo": "fora da cerca da região \"toscana\": a 26 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Cattedrale di Santa Maria Assunta",
+          "lat": 42.560341,
+          "lng": 12.643577,
+          "motivo": "fora da cerca da região \"toscana\": a 22 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Cattedrale di Santa Maria Assunta",
+          "lat": 42.40218,
+          "lng": 12.859224,
+          "motivo": "fora da cerca da região \"toscana\": a 40 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Chiesa di Santa Maria Assunta",
+          "lat": 42.598328,
+          "lng": 12.767691,
+          "motivo": "fora da cerca da região \"toscana\": a 32 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "rocca-di-castellina-in-chianti",
+      "city": "Greve in Chianti",
+      "negadas": [
+        {
+          "origem": "overture:microsoft",
+          "nome": "Rocca di Castellina in Chianti",
+          "lat": 43.469231,
+          "lng": 11.287189,
+          "motivo": "fora da cerca da cidade \"Greve in Chianti\": a 5,5 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Rocca di Castellina in Chianti",
+          "lat": 43.469097,
+          "lng": 11.287086,
+          "motivo": "fora da cerca da cidade \"Greve in Chianti\": a 5,5 km dela"
+        },
+        {
+          "origem": "wikipedia:it",
+          "nome": "Rocca di Castellina in Chianti",
+          "lat": 43.469062,
+          "lng": 11.287108,
+          "motivo": "fora da cerca da cidade \"Greve in Chianti\": a 5,5 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "brolio",
+      "city": "Greve in Chianti",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Castello di Brolio",
+          "lat": 43.415985,
+          "lng": 11.458714,
+          "motivo": "fora da cerca da cidade \"Greve in Chianti\": a 12 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Castello di Brolio",
+          "lat": 43.413322,
+          "lng": 11.463416,
+          "motivo": "fora da cerca da cidade \"Greve in Chianti\": a 12 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Castello di Brolio",
+          "lat": 43.413506,
+          "lng": 11.463582,
+          "motivo": "fora da cerca da cidade \"Greve in Chianti\": a 12 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Brolio",
+          "lat": 43.293032,
+          "lng": 11.856709,
+          "motivo": "fora da cerca da cidade \"Greve in Chianti\": a 44 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Brolio",
+          "lat": 43.823048,
+          "lng": 11.369781,
+          "motivo": "fora da cerca da cidade \"Greve in Chianti\": a 14 km dela"
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Castello di Brolio",
+          "lat": 43.413333,
+          "lng": 11.463333,
+          "motivo": "fora da cerca da cidade \"Greve in Chianti\": a 12 km dela"
+        },
+        {
+          "origem": "wikipedia:it",
+          "nome": "Brolio",
+          "lat": 43.288881,
+          "lng": 11.857728,
+          "motivo": "fora da cerca da cidade \"Greve in Chianti\": a 44 km dela"
+        },
+        {
+          "origem": "wikipedia:it",
+          "nome": "Castello di Brolio",
+          "lat": 43.413331,
+          "lng": 11.463971,
+          "motivo": "fora da cerca da cidade \"Greve in Chianti\": a 13 km dela"
+        },
+        {
+          "origem": "wikipedia:pt",
+          "nome": "Castello di Brolio",
+          "lat": 43.413331,
+          "lng": 11.463971,
+          "motivo": "fora da cerca da cidade \"Greve in Chianti\": a 13 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "arezzo-2",
+      "city": "Arezzo",
+      "negadas": [
+        {
+          "origem": "openstreetmap",
+          "nome": "Arezzo",
+          "lat": 42.709702,
+          "lng": 12.62824,
+          "motivo": "fora da cerca da cidade \"Arezzo\": a 82 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "chiesa-di-santa-maria-della-pieve",
+      "city": "Arezzo",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Pieve di Santa Maria",
+          "lat": 43.726742,
+          "lng": 11.322706,
+          "motivo": "fora da cerca da cidade \"Arezzo\": a 39 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Pieve di Santa Maria",
+          "lat": 43.485081,
+          "lng": 11.005734,
+          "motivo": "fora da cerca da cidade \"Arezzo\": a 59 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Pieve di Santa Maria Assunta",
+          "lat": 43.232212,
+          "lng": 11.062716,
+          "motivo": "fora da cerca da cidade \"Arezzo\": a 56 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Pieve di Santa Maria Assunta",
+          "lat": 43.022404,
+          "lng": 11.027288,
+          "motivo": "fora da cerca da cidade \"Arezzo\": a 67 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Pieve di Santa Maria Assunta",
+          "lat": 43.083216,
+          "lng": 10.986118,
+          "motivo": "fora da cerca da cidade \"Arezzo\": a 67 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Pieve di Santa Maria",
+          "lat": 43.384792,
+          "lng": 11.48066,
+          "motivo": "fora da cerca da cidade \"Arezzo\": a 21 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Pieve di Santa Maria (Vicopisano)",
+          "lat": 43.700249,
+          "lng": 10.583282,
+          "motivo": "fora da cerca da cidade \"Arezzo\": a 95 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "duomo-di-volterra",
+      "city": "Volterra",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo Di Firenze",
+          "lat": 41.853395,
+          "lng": 12.412721,
+          "motivo": "fora da cerca da cidade \"Volterra\": a 198 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo",
+          "lat": 42.633757,
+          "lng": 11.66589,
+          "motivo": "fora da cerca da cidade \"Volterra\": a 91 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Chiesa di Santa Maria Assunta",
+          "lat": 42.587666,
+          "lng": 12.295032,
+          "motivo": "fora da cerca da cidade \"Volterra\": a 131 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo",
+          "lat": 42.587387,
+          "lng": 12.440721,
+          "motivo": "fora da cerca da cidade \"Volterra\": a 141 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Cattedrale di Santa Maria Assunta",
+          "lat": 42.264433,
+          "lng": 12.684086,
+          "motivo": "fora da cerca da cidade \"Volterra\": a 179 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Cattedrale di Santa Maria Assunta",
+          "lat": 42.560341,
+          "lng": 12.643577,
+          "motivo": "fora da cerca da cidade \"Volterra\": a 156 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Cattedrale di Santa Maria Assunta",
+          "lat": 42.40218,
+          "lng": 12.859224,
+          "motivo": "fora da cerca da cidade \"Volterra\": a 181 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Chiesa di Santa Maria Assunta",
+          "lat": 42.598328,
+          "lng": 12.767691,
+          "motivo": "fora da cerca da cidade \"Volterra\": a 163 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo",
+          "lat": 41.291899,
+          "lng": 13.248501,
+          "motivo": "fora da cerca da cidade \"Volterra\": a 289 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Chiesa di Santa Maria Assunta (Spicchio)",
+          "lat": 43.729248,
+          "lng": 10.948924,
+          "motivo": "fora da cerca da cidade \"Volterra\": a 26 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Chiesa di Santa Maria Assunta",
+          "lat": 43.830719,
+          "lng": 10.988433,
+          "motivo": "fora da cerca da cidade \"Volterra\": a 37 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Chiesa di Santa Maria Assunta",
+          "lat": 43.810499,
+          "lng": 10.984829,
+          "motivo": "fora da cerca da cidade \"Volterra\": a 35 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Chiesa di Santa Maria Assunta",
+          "lat": 43.820351,
+          "lng": 11.046266,
+          "motivo": "fora da cerca da cidade \"Volterra\": a 36 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo Di Firenze",
+          "lat": 43.839554,
+          "lng": 11.161698,
+          "motivo": "fora da cerca da cidade \"Volterra\": a 40 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo Di Firenze",
+          "lat": 43.835136,
+          "lng": 11.162287,
+          "motivo": "fora da cerca da cidade \"Volterra\": a 39 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Chiesa Santa Maria Assunta",
+          "lat": 43.895798,
+          "lng": 11.066107,
+          "motivo": "fora da cerca da cidade \"Volterra\": a 44 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Chiesa di Santa Maria Assunta",
+          "lat": 43.987907,
+          "lng": 11.099841,
+          "motivo": "fora da cerca da cidade \"Volterra\": a 55 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo",
+          "lat": 43.770523,
+          "lng": 11.252563,
+          "motivo": "fora da cerca da cidade \"Volterra\": a 36 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo",
+          "lat": 43.768675,
+          "lng": 11.260201,
+          "motivo": "fora da cerca da cidade \"Volterra\": a 36 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Cattedrale di Santa Maria Assunta",
+          "lat": 43.317089,
+          "lng": 11.328458,
+          "motivo": "fora da cerca da cidade \"Volterra\": a 25 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo Di Firenze",
+          "lat": 43.56205,
+          "lng": 11.498214,
+          "motivo": "fora da cerca da cidade \"Volterra\": a 40 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Chiesa di Santa Maria Assunta",
+          "lat": 43.287264,
+          "lng": 11.601559,
+          "motivo": "fora da cerca da cidade \"Volterra\": a 48 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Chiesa di Santa Maria Assunta",
+          "lat": 43.140984,
+          "lng": 11.664648,
+          "motivo": "fora da cerca da cidade \"Volterra\": a 56 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Chiesa di Santa Maria Assunta",
+          "lat": 43.057955,
+          "lng": 11.606098,
+          "motivo": "fora da cerca da cidade \"Volterra\": a 55 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Chiesa di Santa Maria Assunta (Poggio di Loro)",
+          "lat": 43.618393,
+          "lng": 11.631941,
+          "motivo": "fora da cerca da cidade \"Volterra\": a 52 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Chiesa di Santa Maria Assunta",
+          "lat": 42.976692,
+          "lng": 11.742694,
+          "motivo": "fora da cerca da cidade \"Volterra\": a 69 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo",
+          "lat": 43.46689,
+          "lng": 11.882641,
+          "motivo": "fora da cerca da cidade \"Volterra\": a 70 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Chiesa di Santa Maria Assunta",
+          "lat": 43.533926,
+          "lng": 11.899129,
+          "motivo": "fora da cerca da cidade \"Volterra\": a 71 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "duomo",
+          "lat": 43.550629,
+          "lng": 10.309213,
+          "motivo": "fora da cerca da cidade \"Volterra\": a 38 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo",
+          "lat": 44.037945,
+          "lng": 10.14382,
+          "motivo": "fora da cerca da cidade \"Volterra\": a 78 km dela"
+        },
+        {
+          "origem": "overture:foursquare",
+          "nome": "Chiesa Di Santa Maria Assunta",
+          "lat": 43.927593,
+          "lng": 10.644938,
+          "motivo": "fora da cerca da cidade \"Volterra\": a 49 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo",
+          "lat": 43.112122,
+          "lng": 12.389054,
+          "motivo": "fora da cerca da cidade \"Volterra\": a 113 km dela"
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Florence Cathedral",
+          "lat": 43.773056,
+          "lng": 11.256944,
+          "motivo": "fora da cerca da cidade \"Volterra\": a 36 km dela"
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Siena Cathedral",
+          "lat": 43.3177,
+          "lng": 11.329,
+          "motivo": "fora da cerca da cidade \"Volterra\": a 25 km dela"
+        },
+        {
+          "origem": "wikipedia:it",
+          "nome": "Cattedrale di Santa Maria del Fiore",
+          "lat": 43.773056,
+          "lng": 11.256944,
+          "motivo": "fora da cerca da cidade \"Volterra\": a 36 km dela"
+        },
+        {
+          "origem": "wikipedia:it",
+          "nome": "Duomo di Pisa",
+          "lat": 43.723293,
+          "lng": 10.395502,
+          "motivo": "fora da cerca da cidade \"Volterra\": a 39 km dela"
+        },
+        {
+          "origem": "wikipedia:it",
+          "nome": "Duomo di Siena",
+          "lat": 43.31743,
+          "lng": 11.32871,
+          "motivo": "fora da cerca da cidade \"Volterra\": a 25 km dela"
+        },
+        {
+          "origem": "wikipedia:it",
+          "nome": "Duomo di Pienza",
+          "lat": 43.076356,
+          "lng": 11.679164,
+          "motivo": "fora da cerca da cidade \"Volterra\": a 59 km dela"
+        },
+        {
+          "origem": "wikipedia:it",
+          "nome": "Cattedrale di San Zeno",
+          "lat": 43.933219,
+          "lng": 10.9179,
+          "motivo": "fora da cerca da cidade \"Volterra\": a 48 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "museu-etrusco-guarnacci",
+      "city": "Volterra",
+      "negadas": [
+        {
+          "origem": "wikipedia:en",
+          "nome": "National Etruscan Museum of Villa Giulia",
+          "lat": 41.9183,
+          "lng": 12.4778,
+          "motivo": "fora da cerca da cidade \"Volterra\": a 195 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "catedral-de-pistoia",
+      "city": "Pistoia",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo Di Firenze",
+          "lat": 41.853395,
+          "lng": 12.412721,
+          "motivo": "fora da cerca da cidade \"Pistoia\": a 241 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo",
+          "lat": 42.633757,
+          "lng": 11.66589,
+          "motivo": "fora da cerca da cidade \"Pistoia\": a 137 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo",
+          "lat": 42.587387,
+          "lng": 12.440721,
+          "motivo": "fora da cerca da cidade \"Pistoia\": a 174 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo",
+          "lat": 41.291899,
+          "lng": 13.248501,
+          "motivo": "fora da cerca da cidade \"Pistoia\": a 330 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo Di Firenze",
+          "lat": 43.839554,
+          "lng": 11.161698,
+          "motivo": "fora da cerca da cidade \"Pistoia\": a 7,2 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo Di Firenze",
+          "lat": 43.835136,
+          "lng": 11.162287,
+          "motivo": "fora da cerca da cidade \"Pistoia\": a 7,3 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo",
+          "lat": 43.770523,
+          "lng": 11.252563,
+          "motivo": "fora da cerca da cidade \"Pistoia\": a 15 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo",
+          "lat": 43.768675,
+          "lng": 11.260201,
+          "motivo": "fora da cerca da cidade \"Pistoia\": a 15 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo",
+          "lat": 43.401657,
+          "lng": 10.859109,
+          "motivo": "fora da cerca da cidade \"Pistoia\": a 43 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo Di Firenze",
+          "lat": 43.56205,
+          "lng": 11.498214,
+          "motivo": "fora da cerca da cidade \"Pistoia\": a 43 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo",
+          "lat": 43.46689,
+          "lng": 11.882641,
+          "motivo": "fora da cerca da cidade \"Pistoia\": a 74 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "duomo",
+          "lat": 43.550629,
+          "lng": 10.309213,
+          "motivo": "fora da cerca da cidade \"Pistoia\": a 36 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo",
+          "lat": 44.037945,
+          "lng": 10.14382,
+          "motivo": "fora da cerca da cidade \"Pistoia\": a 38 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Duomo",
+          "lat": 43.112122,
+          "lng": 12.389054,
+          "motivo": "fora da cerca da cidade \"Pistoia\": a 130 km dela"
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Florence Cathedral",
+          "lat": 43.773056,
+          "lng": 11.256944,
+          "motivo": "fora da cerca da cidade \"Pistoia\": a 15 km dela"
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Siena Cathedral",
+          "lat": 43.3177,
+          "lng": 11.329,
+          "motivo": "fora da cerca da cidade \"Pistoia\": a 56 km dela"
+        },
+        {
+          "origem": "wikipedia:it",
+          "nome": "Cattedrale di Santa Maria del Fiore",
+          "lat": 43.773056,
+          "lng": 11.256944,
+          "motivo": "fora da cerca da cidade \"Pistoia\": a 15 km dela"
+        },
+        {
+          "origem": "wikipedia:it",
+          "nome": "Duomo di Siena",
+          "lat": 43.31743,
+          "lng": 11.32871,
+          "motivo": "fora da cerca da cidade \"Pistoia\": a 56 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "viareggio",
+      "city": "Viareggio",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Firenze-Viareggio",
+          "lat": 43.767298,
+          "lng": 11.24002,
+          "motivo": "fora da cerca da cidade \"Viareggio\": a 75 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Viareggio",
+          "lat": 43.832649,
+          "lng": 10.477609,
+          "motivo": "fora da cerca da cidade \"Viareggio\": a 13 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "alpi-apuane",
+      "city": "Viareggio",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Parco naturale regionale delle Alpi Apuane",
+          "lat": 43.948997,
+          "lng": 10.216001,
+          "motivo": "fora da cerca da cidade \"Viareggio\": a 5,9 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Alpi Apuane",
+          "lat": 44.001431,
+          "lng": 10.296397,
+          "motivo": "fora da cerca da cidade \"Viareggio\": a 12 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Apuan Alps",
+          "lat": 44.009884,
+          "lng": 10.309749,
+          "motivo": "fora da cerca da cidade \"Viareggio\": a 13 km dela"
+        },
+        {
+          "origem": "wikipedia:it",
+          "nome": "Parco naturale regionale delle Alpi Apuane",
+          "lat": 44.072922,
+          "lng": 10.274701,
+          "motivo": "fora da cerca da cidade \"Viareggio\": a 20 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "museo-leonardiano-di-vinci",
+      "city": "Firenze",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Da Vinci Museum",
+          "lat": 43.787573,
+          "lng": 10.927241,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 18 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Leonardo Museum",
+          "lat": 43.786781,
+          "lng": 10.927108,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 18 km dela"
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Museo leonardiano di Vinci",
+          "lat": 43.78756,
+          "lng": 10.92726,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 18 km dela"
+        },
+        {
+          "origem": "wikipedia:it",
+          "nome": "Museo leonardiano di Vinci",
+          "lat": 43.786794,
+          "lng": 10.92711,
+          "motivo": "fora da cerca da cidade \"Firenze\": a 18 km dela"
         }
       ]
     }
