@@ -1,6 +1,12 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { frases, montarListaAutomatica, motivoDeFora, resumir } from '../lista-automatica.mjs';
+import {
+  falaNoPassado,
+  frases,
+  montarListaAutomatica,
+  motivoDeFora,
+  resumir,
+} from '../lista-automatica.mjs';
 
 const lugar = (slug, titulo, extra = {}) => ({
   slug,
@@ -70,4 +76,12 @@ test('o resumo fica em frases inteiras e não quebra em abreviatura', () => {
       .length < 460,
     true,
   );
+});
+
+test('passado só conta antes de dizer o que o lugar é hoje', () => {
+  assert.equal(falaNoPassado('es', 'El Museo X es un museo. Fue la casa de Y.'), false);
+  assert.equal(falaNoPassado('es', 'El Museo X es un museo que fue la casa de Y.'), false);
+  assert.equal(falaNoPassado('es', 'El Teatro X fue un teatro de la ciudad.'), true);
+  assert.equal(falaNoPassado('pt', 'O Museu X é um museu que foi a casa de Y.'), false);
+  assert.equal(falaNoPassado('en', 'The X is a former palace.'), false);
 });

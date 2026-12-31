@@ -25,12 +25,38 @@ const TIPOS_FORA = new Set(['cidade ou vila']);
 const NOME_DE_SERVICO =
   /\b(universidad|universidade|university|facultad|faculdade|escuela|escola|school|colegio|colégio|college|instituto|institute|hospital|sanatorio|cl[ií]nica|cárcel|penitenciaría|aeropuerto|aeroporto|airport|estación|estação|station|cooperativa|sindicato|embajada|embaixada|embassy|regimiento|torres? le parc)\b/i;
 
-/** Primeira frase que diz que o lugar já não existe (ou não é mais aquilo) */
-const PASSADO = {
-  pt: /\b(foi|era) (um|uma|o|a)\b|demolid[oa]|extint[oa]|desativad[oa]/i,
-  es: /\b(fue|era) (un|una|el|la)\b|demolid[oa]|desaparecid[oa]|extint[oa]/i,
-  en: /\b(was) (a|an|the)\b|demolished|defunct|former\b/i,
+/** Palavra inteira, inclusive com acento (`\b` não entende "é") */
+const palavra = (lista) => new RegExp(`(?<![\\p{L}])(?:${lista})(?![\\p{L}])`, 'iu');
+
+const PRESENTE = {
+  pt: palavra('é|são|está|estão|fica|localiza-se|constitui|abriga'),
+  es: palavra('es|son|está|están|se encuentra|se ubica|se halla|constituye|alberga'),
+  en: palavra('is|are|stands|houses'),
 };
+const PASSADO = {
+  pt: palavra('(?:foi|era) (?:um|uma|o|a)|demolid[oa]|extint[oa]|desativad[oa]'),
+  es: palavra('(?:fue|era) (?:un|una|el|la)|demolid[oa]|desaparecid[oa]|extint[oa]'),
+  en: palavra('was (?:a|an|the)|demolished|defunct'),
+};
+const FECHOU =
+  /cerró sus puertas|cerrad[oa] definitivamente|clausurad[oa] definitivamente|fechou (as|suas) portas|closed permanently|permanently closed/i;
+
+/** O resumo diz que fechou, ou fala no passado antes de dizer o que o lugar é hoje? */
+export function falaNoPassado(idioma, resumo) {
+  if (FECHOU.test(resumo)) return true;
+  const primeira = frases(resumo)[0] ?? '';
+  const passado = primeira.search(PASSADO[idioma]);
+  if (passado < 0) return false;
+  const presente = primeira.search(PRESENTE[idioma]);
+  return presente < 0 || passado < presente;
+}
+
+/** Prédio de moradia ou escritório, usina e parecidos: só entram se um guia ou o patrimônio citar */
+const SEM_PASSEIO =
+  /edificio (de departamentos|de apartamentos|residencial|de oficinas)|complejo (habitacional|de departamentos|de torres)|casa colectiva|central (térmica|eléctrica|termoeléctrica)|aut[óo]dromo|establecimiento (educativo|penitenciario)|apartment building|office (building|tower)|residential (building|complex|tower)|power (station|plant)|edifício (residencial|de apartamentos|de escritórios)/i;
+
+const citadoPorGuia = (lugar) =>
+  (lugar.importancia?.guiasDoWikivoyage ?? 0) > 0 || Boolean(lugar.importancia?.patrimonio);
 
 /** Título do artigo por idioma, a partir das fontes do lugar. */
 export function artigosDoLugar(lugar) {
@@ -51,8 +77,7 @@ export function motivoDeFora(lugar) {
   if ((sinais.basesIndependentes ?? 0) < 2 && (sinais.idiomasNaWikipedia ?? 0) < 3) {
     return 'sinal fraco (uma base só e menos de 3 idiomas)';
   }
-  const citado = (sinais.guiasDoWikivoyage ?? 0) > 0 || sinais.patrimonio;
-  if (!citado && NOME_DE_SERVICO.test(`${lugar.name} ${lugar.localName ?? ''}`)) {
+  if (!citadoPorGuia(lugar) && NOME_DE_SERVICO.test(`${lugar.name} ${lugar.localName ?? ''}`)) {
     return 'escola, hospital, estação ou parecido';
   }
   return null;
@@ -75,6 +100,8 @@ export function frases(texto) {
 /** Tira pronúncia e parênteses vazios e fica com as primeiras frases inteiras. */
 export function resumir(extrato, limite = TAMANHO_DO_TEXTO) {
   const limpo = String(extrato ?? '')
+    .replace(/[\u200B-\u200D\uFEFF]/g, '')
+    .replace(/(\p{Ll}{2})\.(?=\p{Lu}\p{Ll})/gu, '$1. ')
     .replace(
       /\((?:[^()]|\([^()]*\))*(?:pronunci|\bIPA\b|escuchar|ouvir|listen|\/[^)]*\/|\[[^\]]*\])(?:[^()]|\([^()]*\))*\)/giu,
       '',
@@ -171,7 +198,8 @@ export async function montarListaAutomatica(descobertos, pedir = consultar, avis
     (a, b) => (b.lugar.importancia?.nota ?? 0) - (a.lugar.importancia?.nota ?? 0),
   );
   for (const { lugar, artigos } of ordenados) {
-    const tirar = (motivo) => fora.push({ slug: lugar.slug, name: lugar.name, motivo });
+    const tirar = (motivo, frase) =>
+      fora.push({ slug: lugar.slug, name: lugar.name, motivo, ...(frase ? { frase } : {}) });
     const idioma = IDIOMAS.find(
       (i) => resumir(textos[i].get(artigos[i])?.extrato).length >= TEXTO_MINIMO,
     );
@@ -179,13 +207,20 @@ export async function montarListaAutomatica(descobertos, pedir = consultar, avis
       tirar('sem texto ou texto curto demais');
       continue;
     }
-    // Passado em qualquer idioma lido vale: os artigos nem sempre são atualizados juntos
-    const passado = IDIOMAS.some((i) => {
-      const extrato = textos[i].get(artigos[i])?.extrato;
-      return extrato && PASSADO[i].test(frases(resumir(extrato))[0] ?? '');
-    });
+    // Vale o artigo em qualquer idioma: eles nem sempre são atualizados juntos
+    const resumos = IDIOMAS.map((i) => [i, resumir(textos[i].get(artigos[i])?.extrato)]).filter(
+      ([, resumo]) => resumo,
+    );
+    const passado = resumos.find(([i, resumo]) => falaNoPassado(i, resumo));
     if (passado) {
-      tirar('pode não existir mais (o artigo fala no passado)');
+      tirar('pode não existir mais (o artigo fala no passado)', frases(passado[1])[0]);
+      continue;
+    }
+    const semPasseio = resumos
+      .map(([, resumo]) => frases(resumo)[0])
+      .find((frase) => SEM_PASSEIO.test(frase));
+    if (semPasseio && !citadoPorGuia(lugar)) {
+      tirar('moradia, escritório, usina ou parecido', semPasseio);
       continue;
     }
     const pagina = textos[idioma].get(artigos[idioma]);
