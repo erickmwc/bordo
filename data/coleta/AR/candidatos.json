@@ -24219,8 +24219,8 @@
       "outrosNomes": [],
       "category": "park",
       "grande": true,
-      "lat": -32.889181,
-      "lng": -68.845654,
+      "lat": -32.65306,
+      "lng": -70.01167,
       "posicaoConfirmada": false,
       "paginas": [
         {
@@ -24229,10 +24229,8 @@
         }
       ],
       "opcoesDePosicao": [],
-      "posicaoSituacao": "reprovada",
-      "posicaoMotivos": [
-        "fora da cerca da cidade \"Uspallata\": a 55 km dela"
-      ]
+      "posicaoSituacao": "em_duvida",
+      "posicaoFonte": "https://en.wikipedia.org/wiki/Aconcagua"
     },
     {
       "slug": "mendoza-puente-del-inca",
@@ -24246,8 +24244,8 @@
         "Puente Del Incas"
       ],
       "category": "monument",
-      "lat": -32.891748,
-      "lng": -68.837894,
+      "lat": -32.826733,
+      "lng": -69.910629,
       "posicaoConfirmada": false,
       "paginas": [
         {
@@ -24256,10 +24254,8 @@
         }
       ],
       "opcoesDePosicao": [],
-      "posicaoSituacao": "reprovada",
-      "posicaoMotivos": [
-        "fora da cerca da cidade \"Uspallata\": a 56 km dela"
-      ]
+      "posicaoSituacao": "em_duvida",
+      "posicaoFonte": "https://showcaves.com/english/ar/karst/Inca.html"
     },
     {
       "slug": "mendoza-termas-de-cacheuta",
@@ -25041,7 +25037,7 @@
           "distanciasM": [653, 4787, 1446, 0]
         }
       ],
-      "posicaoSituacao": "reprovada",
+      "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
         "fora da cerca da região \"mendoza-e-cuyo\": a 220 km dela"
       ]
@@ -25071,9 +25067,9 @@
       "opcoesDePosicao": [],
       "posicaoConfirmada": false,
       "posicaoSituacao": "em_duvida",
-      "posicaoMotivos": [
-        "sem posição: nenhuma base aberta tem este nome"
-      ]
+      "lat": -30.16333,
+      "lng": -67.84222,
+      "posicaoFonte": "https://es.wikipedia.org/wiki/Parque_provincial_Ischigualasto"
     },
     {
       "slug": "san-juan-casa-natal-de-sarmiento",
@@ -25292,7 +25288,9 @@
       "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
         "sem posição: sem duas origens independentes de acordo"
-      ]
+      ],
+      "lat": -33.050001,
+      "lng": -68.866703
     },
     {
       "slug": "maipu-bodega-trapiche",
@@ -25612,7 +25610,9 @@
       "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
         "sem posição: sem duas origens independentes de acordo"
-      ]
+      ],
+      "lat": -33.114786,
+      "lng": -68.903133
     },
     {
       "slug": "mendoza-1884-restaurante",
@@ -25650,7 +25650,9 @@
       "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
         "sem posição: sem duas origens independentes de acordo"
-      ]
+      ],
+      "lat": -32.912455,
+      "lng": -68.84322
     },
     {
       "slug": "museo-nacional-del-vino-y-la-vendimia",
@@ -25668,7 +25670,12 @@
       "lat": -32.974375,
       "lng": -68.78825,
       "posicaoConfirmada": true,
-      "paginas": [],
+      "paginas": [
+        {
+          "url": "https://www.interpatagonia.com/mendoza/museo-nacional-del-vino-y-la-vendimia-maipu.html",
+          "tipo": "outra"
+        }
+      ],
       "opcoesDePosicao": [
         {
           "origem": "openstreetmap",
@@ -25741,7 +25748,12 @@
       "lat": -32.956564,
       "lng": -68.744759,
       "posicaoConfirmada": true,
-      "paginas": [],
+      "paginas": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Bodega_La_Rural",
+          "tipo": "outra"
+        }
+      ],
       "opcoesDePosicao": [
         {
           "origem": "openstreetmap",
@@ -25804,7 +25816,12 @@
       "lat": -32.962618,
       "lng": -68.784222,
       "posicaoConfirmada": false,
-      "paginas": [],
+      "paginas": [
+        {
+          "url": "https://www.mendoza.gov.ar/prensa/una-excursion-asequible-por-maipu-corazon-enoturistico-de-mendoza/",
+          "tipo": "outra"
+        }
+      ],
       "opcoesDePosicao": [
         {
           "origem": "openstreetmap",
@@ -26233,7 +26250,12 @@
       "lat": -31.475702,
       "lng": -68.651676,
       "posicaoConfirmada": false,
-      "paginas": [],
+      "paginas": [
+        {
+          "url": "https://www.argentina.gob.ar/node/146967",
+          "tipo": "outra"
+        }
+      ],
       "opcoesDePosicao": [
         {
           "origem": "overture:meta",
@@ -26264,7 +26286,7 @@
           "distanciasM": [151854, 0]
         }
       ],
-      "posicaoSituacao": "reprovada",
+      "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
         "fora da cerca da região \"mendoza-e-cuyo\": a 139 km dela"
       ],
@@ -26290,7 +26312,12 @@
       "lat": -33.30231,
       "lng": -66.3357,
       "posicaoConfirmada": false,
-      "paginas": [],
+      "paginas": [
+        {
+          "url": "https://www.welcomeargentina.com/sanluis/city-tour-san-luis.html",
+          "tipo": "outra"
+        }
+      ],
       "opcoesDePosicao": [
         {
           "origem": "overture:foursquare",
@@ -27071,7 +27098,7 @@
           "distanciasM": [3231, 2542, 0]
         }
       ],
-      "posicaoSituacao": "reprovada",
+      "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
         "fora da cerca da cidade \"Mendoza\": a 37 km dela"
       ],
@@ -27094,7 +27121,12 @@
       "lat": -35.214689,
       "lng": -69.718563,
       "posicaoConfirmada": false,
-      "paginas": [],
+      "paginas": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Las_Le%C3%B1as",
+          "tipo": "outra"
+        }
+      ],
       "opcoesDePosicao": [
         {
           "origem": "overture:meta",
@@ -27127,7 +27159,7 @@
           "distanciasM": [336877, 0]
         }
       ],
-      "posicaoSituacao": "reprovada",
+      "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
         "fora da cerca da região \"mendoza-e-cuyo\": a 254 km dela"
       ]
@@ -27179,7 +27211,7 @@
           "distanciasM": [0]
         }
       ],
-      "posicaoSituacao": "reprovada",
+      "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
         "fora da cerca da região \"mendoza-e-cuyo\": a 319 km dela"
       ]
@@ -27192,7 +27224,12 @@
       "city": "Malargüe",
       "baseCity": "Mendoza",
       "nivel": "pouco conhecido",
-      "paginas": [],
+      "paginas": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Reserva_provincial_La_Payunia",
+          "tipo": "outra"
+        }
+      ],
       "opcoesDePosicao": [
         {
           "origem": "overture:meta",
@@ -27240,7 +27277,12 @@
       "baseCity": "Mendoza",
       "nivel": "pouco conhecido",
       "category": "attraction",
-      "paginas": [],
+      "paginas": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Difunta_Correa",
+          "tipo": "outra"
+        }
+      ],
       "opcoesDePosicao": [
         {
           "origem": "overture:meta",
@@ -27942,7 +27984,9 @@
       "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
         "sem posição: sem duas origens independentes de acordo"
-      ]
+      ],
+      "lat": -24.793894,
+      "lng": -65.401661
     },
     {
       "slug": "salta-tren-a-las-nubes",
@@ -28099,7 +28143,9 @@
       "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
         "sem posição: sem duas origens independentes de acordo"
-      ]
+      ],
+      "lat": -24.799213,
+      "lng": -65.410408
     },
     {
       "slug": "salta-parque-nacional-los-cardones",
@@ -28262,7 +28308,9 @@
       "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
         "sem posição: sem duas origens independentes de acordo"
-      ]
+      ],
+      "lat": -26.062914,
+      "lng": -65.965511
     },
     {
       "slug": "cafayate-bodega-amalaya",
@@ -28311,7 +28359,9 @@
       "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
         "sem posição: sem duas origens independentes de acordo"
-      ]
+      ],
+      "lat": -26.080138,
+      "lng": -66.002602
     },
     {
       "slug": "jujuy-quebrada-de-humahuaca",
@@ -28326,8 +28376,8 @@
       ],
       "category": "park",
       "grande": true,
-      "lat": -23.1,
-      "lng": -65.33333,
+      "lat": -23.19986,
+      "lng": -65.348858,
       "posicaoConfirmada": false,
       "wikipediaTitle": "Quebrada de Humahuaca",
       "wikipediaLang": "en",
@@ -28407,10 +28457,7 @@
           "distanciasM": [11252, 118, 11249, 117, 0]
         }
       ],
-      "posicaoSituacao": "reprovada",
-      "posicaoMotivos": [
-        "ponto arredondado: graus e minutos inteiros, sem os segundos"
-      ],
+      "posicaoSituacao": "em_duvida",
       "posicaoSugerida": {
         "origem": "wikipedia:es",
         "lat": -23.199861,
@@ -28795,7 +28842,7 @@
           "distanciasM": [6146, 5773, 5907, 14966, 0]
         }
       ],
-      "posicaoSituacao": "reprovada",
+      "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
         "fora da cerca da cidade \"Humahuaca\": a 5,5 km dela"
       ],
@@ -28849,7 +28896,7 @@
           "distanciasM": [0]
         }
       ],
-      "posicaoSituacao": "reprovada",
+      "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
         "fora da cerca da cidade \"Purmamarca\": a 16 km dela"
       ]
@@ -29016,7 +29063,7 @@
         "ruinas-de-quilmes-2",
         "ruinas-de-quilmes-3"
       ],
-      "posicaoSituacao": "reprovada",
+      "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
         "fora da cerca da região \"norte-andino\": a 185 km dela"
       ]
@@ -29064,7 +29111,7 @@
           "distanciasM": [0]
         }
       ],
-      "posicaoSituacao": "reprovada",
+      "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
         "fora da cerca da região \"norte-andino\": a 195 km dela"
       ]
@@ -29815,7 +29862,12 @@
       "lat": -24.786837,
       "lng": -65.407154,
       "posicaoConfirmada": false,
-      "paginas": [],
+      "paginas": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Quebrada_de_las_Conchas",
+          "tipo": "outra"
+        }
+      ],
       "opcoesDePosicao": [
         {
           "origem": "openstreetmap",
@@ -29970,7 +30022,12 @@
       "lat": -25.123011,
       "lng": -66.165768,
       "posicaoConfirmada": false,
-      "paginas": [],
+      "paginas": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Cuesta_del_Obispo",
+          "tipo": "outra"
+        }
+      ],
       "opcoesDePosicao": [
         {
           "origem": "overture:meta",
@@ -30556,7 +30613,7 @@
         "parque-nacional-calilegua-3",
         "parque-nacional-calilegua-4"
       ],
-      "posicaoSituacao": "reprovada",
+      "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
         "fora da cerca da cidade \"San Salvador de Jujuy\": a 39 km dela"
       ]
@@ -30692,6 +30749,10 @@
         },
         {
           "url": "https://es.wikipedia.org/wiki/Parque_9_de_Julio",
+          "tipo": "outra"
+        },
+        {
+          "url": "",
           "tipo": "outra"
         }
       ],
@@ -31447,7 +31508,7 @@
         "cuesta-del-portezuelo-2",
         "cuesta-del-portezuelo-3"
       ],
-      "posicaoSituacao": "reprovada",
+      "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
         "fora da cerca da região \"norte-andino\": a 400 km dela"
       ],
@@ -32467,7 +32528,7 @@
         "parque-nacional-el-palmar-2",
         "parque-nacional-el-palmar-3"
       ],
-      "posicaoSituacao": "reprovada",
+      "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
         "fora da cerca da região \"iguazu-e-litoral\": a 195 km dela"
       ]
@@ -32798,7 +32859,12 @@
       "posicaoConfirmada": false,
       "wikipediaTitle": "Marco das Três Fronteiras",
       "wikipediaLang": "pt",
-      "paginas": [],
+      "paginas": [
+        {
+          "url": "https://www.welcomeargentina.com/puertoiguazu/hito-3-fronteras.html",
+          "tipo": "outra"
+        }
+      ],
       "opcoesDePosicao": [
         {
           "origem": "overture:meta",
@@ -34222,7 +34288,12 @@
       "lat": -32.9424186,
       "lng": -60.6423214,
       "posicaoConfirmada": false,
-      "paginas": [],
+      "paginas": [
+        {
+          "url": "https://www.rosario.tur.ar/donde-ir/patrimonio/patrimonio/casa-natal-del-che",
+          "tipo": "outra"
+        }
+      ],
       "opcoesDePosicao": [
         {
           "origem": "overture:meta",
@@ -35230,6 +35301,10 @@
         {
           "url": "https://es.wikipedia.org/wiki/Puente_Colgante_de_Santa_Fe",
           "tipo": "outra"
+        },
+        {
+          "url": "",
+          "tipo": "outra"
         }
       ],
       "opcoesDePosicao": [
@@ -35325,7 +35400,12 @@
       "lat": -27.464642,
       "lng": -58.836575,
       "posicaoConfirmada": true,
-      "paginas": [],
+      "paginas": [
+        {
+          "url": "https://www.welcomeargentina.com/corrientes/museo-provincial-bellas-artes.html",
+          "tipo": "outra"
+        }
+      ],
       "opcoesDePosicao": [
         {
           "origem": "openstreetmap",
@@ -35715,7 +35795,7 @@
           "distanciasM": [0]
         }
       ],
-      "posicaoSituacao": "reprovada",
+      "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
         "fora da cerca da região \"iguazu-e-litoral\": a 188 km dela"
       ]
@@ -36268,7 +36348,12 @@
       "lat": -31.418413,
       "lng": -64.186916,
       "posicaoConfirmada": false,
-      "paginas": [],
+      "paginas": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Manzana_Jesu%C3%ADtica",
+          "tipo": "outra"
+        }
+      ],
       "opcoesDePosicao": [
         {
           "origem": "overture:meta",
@@ -36325,7 +36410,12 @@
       "posicaoConfirmada": false,
       "wikipediaTitle": "Cripta Jesuítica",
       "wikipediaLang": "es",
-      "paginas": [],
+      "paginas": [
+        {
+          "url": "https://www.welcomeargentina.com/cordoba/cripta-jesuitica.html",
+          "tipo": "outra"
+        }
+      ],
       "opcoesDePosicao": [
         {
           "origem": "overture:meta",
@@ -36848,7 +36938,12 @@
       "lat": -31.42407,
       "lng": -64.18653,
       "posicaoConfirmada": true,
-      "paginas": [],
+      "paginas": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Paseo_del_Buen_Pastor",
+          "tipo": "outra"
+        }
+      ],
       "opcoesDePosicao": [
         {
           "origem": "openstreetmap",
@@ -37515,6 +37610,10 @@
         {
           "url": "https://es.wikipedia.org/wiki/Archivo_Provincial_de_la_Memoria_de_C%C3%B3rdoba",
           "tipo": "outra"
+        },
+        {
+          "url": "https://www.sitesofconscience.org/membership/archivo-de-la-memoria-de-la-provincia-de-cordoba-argentina/",
+          "tipo": "outra"
         }
       ],
       "opcoesDePosicao": [
@@ -37626,7 +37725,12 @@
       "posicaoConfirmada": false,
       "wikipediaTitle": "La Perla (Centro Clandestino de Detención, Tortura y Exterminio)",
       "wikipediaLang": "es",
-      "paginas": [],
+      "paginas": [
+        {
+          "url": "https://apm.gov.ar/sites/default/files/carta_de_navegacion_perla2_0.pdf",
+          "tipo": "outra"
+        }
+      ],
       "opcoesDePosicao": [
         {
           "origem": "overture:meta",
@@ -38055,7 +38159,12 @@
       "lat": -31.405,
       "lng": -64.2026,
       "posicaoConfirmada": false,
-      "paginas": [],
+      "paginas": [
+        {
+          "url": "https://www.museoara.fcm.unc.edu.ar/historia",
+          "tipo": "outra"
+        }
+      ],
       "opcoesDePosicao": [
         {
           "origem": "overture:meta",
@@ -39045,7 +39154,7 @@
         }
       ],
       "opcoesDePosicao": [],
-      "posicaoSituacao": "reprovada",
+      "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
         "fora da cerca da cidade \"Jesús María\": a 13 km dela"
       ]
@@ -39074,6 +39183,10 @@
       "paginas": [
         {
           "url": "https://es.wikipedia.org/wiki/Estancia_de_Jes%C3%BAs_Mar%C3%ADa_-_Museo_Jesu%C3%ADtico_Nacional",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://www.argentina.gob.ar/node/272145",
           "tipo": "outra"
         }
       ],
@@ -39916,7 +40029,7 @@
           "distanciasM": [1121, 773, 10527, 757, 0]
         }
       ],
-      "posicaoSituacao": "reprovada",
+      "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
         "fora da cerca da cidade \"Villa General Belgrano\": a 25 km dela"
       ]
@@ -40294,7 +40407,12 @@
       "lat": -31.415287,
       "lng": -64.50301,
       "posicaoConfirmada": false,
-      "paginas": [],
+      "paginas": [
+        {
+          "url": "https://www.c5n.com/sociedad/cuando-fue-inaugurado-el-reloj-cucu-villa-carlos-paz-y-como-se-volvio-un-icono-n203178",
+          "tipo": "outra"
+        }
+      ],
       "opcoesDePosicao": [
         {
           "origem": "overture:meta",
@@ -40725,8 +40843,8 @@
       ],
       "category": "park",
       "grande": true,
-      "lat": -31.666667,
-      "lng": -64.666667,
+      "lat": -31.66865,
+      "lng": -64.771954,
       "posicaoConfirmada": false,
       "wikipediaTitle": "Quebrada del Condorito National Park",
       "wikipediaLang": "en",
@@ -40757,11 +40875,7 @@
       "mesmoNomeQue": [
         "parque-nacional-quebrada-del-condorito-2"
       ],
-      "posicaoSituacao": "reprovada",
-      "posicaoMotivos": [
-        "fora da cerca da cidade \"Mina Clavero\": a 14 km dela",
-        "ponto arredondado: graus e minutos inteiros, sem os segundos"
-      ],
+      "posicaoSituacao": "em_duvida",
       "posicaoSugerida": {
         "origem": "openstreetmap",
         "lat": -31.66865,
@@ -40831,7 +40945,7 @@
       "mesmoNomeQue": [
         "dique-los-molinos-2"
       ],
-      "posicaoSituacao": "reprovada",
+      "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
         "fora da cerca da cidade \"Villa General Belgrano\": a 12 km dela"
       ]
@@ -40951,8 +41065,8 @@
       ],
       "category": "village",
       "grande": true,
-      "lat": -31.083333,
-      "lng": -64.5,
+      "lat": -31.094618,
+      "lng": -64.482937,
       "posicaoConfirmada": false,
       "wikipediaTitle": "La Falda",
       "wikipediaLang": "en",
@@ -41466,10 +41580,7 @@
           "distanciasM": [671, 1195, 1184, 785, 1603, 2799, 1603, 1603, 2535, 1369, 516, 270, 2454, 387, 565, 487, 2831, 3674, 531, 1955, 2180, 300, 591, 4466, 849, 324, 474, 747, 2956, 3072, 2272, 3411, 295, 911, 0]
         }
       ],
-      "posicaoSituacao": "reprovada",
-      "posicaoMotivos": [
-        "ponto arredondado: graus e minutos inteiros, sem os segundos"
-      ],
+      "posicaoSituacao": "em_duvida",
       "posicaoSugerida": {
         "origem": "openstreetmap",
         "lat": -31.094618,
@@ -42487,6 +42598,10 @@
         },
         {
           "url": "https://es.wikipedia.org/wiki/Catedral_de_Nuestra_Se%C3%B1ora_del_Nahuel_Huapi",
+          "tipo": "outra"
+        },
+        {
+          "url": "",
           "tipo": "outra"
         }
       ],
@@ -43709,7 +43824,12 @@
       "lat": -41.06883,
       "lng": -71.48259,
       "posicaoConfirmada": false,
-      "paginas": [],
+      "paginas": [
+        {
+          "url": "https://www.welcomeargentina.com/bariloche/circuito-chico-nahuel-huapi.html",
+          "tipo": "outra"
+        }
+      ],
       "opcoesDePosicao": [
         {
           "origem": "overture:meta",
@@ -43849,7 +43969,12 @@
       "lat": -41.0758,
       "lng": -71.4764,
       "posicaoConfirmada": true,
-      "paginas": [],
+      "paginas": [
+        {
+          "url": "https://www.welcomeargentina.com/bariloche/aerosilla_cerro_campanario.html",
+          "tipo": "outra"
+        }
+      ],
       "opcoesDePosicao": [
         {
           "origem": "openstreetmap",
@@ -45119,7 +45244,12 @@
       "lat": -41.142017,
       "lng": -71.280521,
       "posicaoConfirmada": false,
-      "paginas": [],
+      "paginas": [
+        {
+          "url": "https://www.interpatagonia.com/coloniasuiza/",
+          "tipo": "outra"
+        }
+      ],
       "opcoesDePosicao": [
         {
           "origem": "openstreetmap",
@@ -45358,7 +45488,7 @@
           "distanciasM": [4682, 0]
         }
       ],
-      "posicaoSituacao": "reprovada",
+      "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
         "fora da cerca da cidade \"San Carlos de Bariloche\": a 7,1 km dela"
       ]
@@ -46190,7 +46320,8 @@
       "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
         "só a própria fonte da posição a apoia (overture:meta)"
-      ]
+      ],
+      "pendente": true
     },
     {
       "slug": "lago-lacar",
@@ -46210,8 +46341,8 @@
       ],
       "category": "park",
       "grande": true,
-      "lat": -40.183333,
-      "lng": -71.533333,
+      "lat": -40.164677,
+      "lng": -71.357212,
       "posicaoConfirmada": false,
       "wikipediaTitle": "Lácar Lake",
       "wikipediaLang": "en",
@@ -46383,11 +46514,7 @@
           "distanciasM": [982, 820, 924, 670, 763, 753, 0, 542, 550, 1074, 0]
         }
       ],
-      "posicaoSituacao": "reprovada",
-      "posicaoMotivos": [
-        "fora da cerca da região \"patagonia-lagos\": a 52 km dela",
-        "ponto arredondado: graus e minutos inteiros, sem os segundos"
-      ],
+      "posicaoSituacao": "em_duvida",
       "posicaoSugerida": {
         "origem": "overture:meta",
         "lat": -40.164677,
@@ -46504,7 +46631,7 @@
       "mesmoNomeQue": [
         "parque-nacional-lanin-3"
       ],
-      "posicaoSituacao": "reprovada",
+      "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
         "fora da cerca da região \"patagonia-lagos\": a 54 km dela"
       ],
@@ -46531,8 +46658,8 @@
       ],
       "category": "park",
       "grande": true,
-      "lat": -39.766667,
-      "lng": -71.35,
+      "lat": -39.776358,
+      "lng": -71.371002,
       "posicaoConfirmada": false,
       "wikipediaTitle": "Huechulafquen Lake",
       "wikipediaLang": "en",
@@ -46622,10 +46749,7 @@
           "distanciasM": [41762, 42804, 42506, 42804, 5784, 0]
         }
       ],
-      "posicaoSituacao": "reprovada",
-      "posicaoMotivos": [
-        "ponto arredondado: graus e minutos inteiros, sem os segundos"
-      ],
+      "posicaoSituacao": "em_duvida",
       "posicaoSugerida": {
         "origem": "openstreetmap",
         "lat": -39.776358,
@@ -46650,7 +46774,12 @@
       "posicaoConfirmada": false,
       "wikipediaTitle": "Cascada Chachín",
       "wikipediaLang": "es",
-      "paginas": [],
+      "paginas": [
+        {
+          "url": "https://www.argentina.travel/actividades/cascada-chachin",
+          "tipo": "outra"
+        }
+      ],
       "opcoesDePosicao": [
         {
           "origem": "overture:meta",
@@ -46697,7 +46826,7 @@
           "distanciasM": [2919, 6781, 0]
         }
       ],
-      "posicaoSituacao": "reprovada",
+      "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
         "fora da cerca da região \"patagonia-lagos\": a 60 km dela"
       ],
@@ -46723,9 +46852,14 @@
       "lat": -40.633757,
       "lng": -71.705017,
       "posicaoConfirmada": false,
-      "paginas": [],
+      "paginas": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Camino_de_los_Siete_Lagos",
+          "tipo": "outra"
+        }
+      ],
       "opcoesDePosicao": [],
-      "posicaoSituacao": "reprovada",
+      "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
         "fora da cerca da cidade \"Villa La Angostura\": a 5,3 km dela"
       ]
@@ -46745,8 +46879,8 @@
       ],
       "category": "park",
       "grande": true,
-      "lat": -42.183333,
-      "lng": -71.683333,
+      "lat": -42.023218,
+      "lng": -71.541683,
       "posicaoConfirmada": false,
       "wikipediaTitle": "Lago Puelo National Park",
       "wikipediaLang": "en",
@@ -46808,11 +46942,7 @@
         "parque-nacional-lago-puelo-2",
         "parque-nacional-lago-puelo-3"
       ],
-      "posicaoSituacao": "reprovada",
-      "posicaoMotivos": [
-        "fora da cerca da região \"patagonia-lagos\": a 109 km dela",
-        "ponto arredondado: graus e minutos inteiros, sem os segundos"
-      ],
+      "posicaoSituacao": "em_duvida",
       "posicaoSugerida": {
         "origem": "overture:meta",
         "lat": -42.023218,
@@ -46832,8 +46962,8 @@
       ],
       "category": "park",
       "grande": true,
-      "lat": -41.9833,
-      "lng": -71.45,
+      "lat": -41.985369,
+      "lng": -71.459599,
       "posicaoConfirmada": false,
       "wikipediaTitle": "Cerro Piltriquitrón",
       "wikipediaLang": "es",
@@ -46953,10 +47083,7 @@
       "mesmoNomeQue": [
         "cerro-piltriquitron-2"
       ],
-      "posicaoSituacao": "reprovada",
-      "posicaoMotivos": [
-        "ponto arredondado: graus e minutos inteiros, sem os segundos"
-      ],
+      "posicaoSituacao": "em_duvida",
       "posicaoSugerida": {
         "origem": "openstreetmap",
         "lat": -41.985369,
@@ -46981,7 +47108,12 @@
       "posicaoConfirmada": true,
       "wikipediaTitle": "Bosque Tallado",
       "wikipediaLang": "es",
-      "paginas": [],
+      "paginas": [
+        {
+          "url": "https://rionegro.gov.ar/articulo/31241/el-bosque-tallado-imperdible-escenario-a-visitar-en-el-bolson",
+          "tipo": "outra"
+        }
+      ],
       "opcoesDePosicao": [
         {
           "origem": "overture:foursquare",
@@ -47207,7 +47339,7 @@
       "mesmoNomeQue": [
         "parque-nacional-los-alerces-2"
       ],
-      "posicaoSituacao": "reprovada",
+      "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
         "fora da cerca da região \"patagonia-lagos\": a 178 km dela"
       ],
@@ -47230,7 +47362,12 @@
       "lat": -42.9041,
       "lng": -71.3187,
       "posicaoConfirmada": false,
-      "paginas": [],
+      "paginas": [
+        {
+          "url": "https://es.wikipedia.org/wiki/La_Trochita",
+          "tipo": "outra"
+        }
+      ],
       "opcoesDePosicao": [
         {
           "origem": "wikipedia:es",
@@ -47682,8 +47819,8 @@
         "Reserva provincial Peninsula de Valdés"
       ],
       "category": "attraction",
-      "lat": -42.5,
-      "lng": -63.933333,
+      "lat": -42.537748,
+      "lng": -64.278927,
       "posicaoConfirmada": false,
       "wikipediaTitle": "Valdés Peninsula",
       "wikipediaLang": "en",
@@ -47829,11 +47966,7 @@
           "distanciasM": [68135, 3547, 66621, 65701, 67172, 65779, 65787, 66073, 0]
         }
       ],
-      "posicaoSituacao": "reprovada",
-      "posicaoMotivos": [
-        "fora da cerca da região \"patagonia-atlantica\": a 70 km dela",
-        "ponto arredondado: graus e minutos inteiros, sem os segundos"
-      ],
+      "posicaoSituacao": "em_duvida",
       "posicaoSugerida": {
         "origem": "overture:foursquare",
         "lat": -42.777369,
@@ -48663,7 +48796,12 @@
       "posicaoConfirmada": false,
       "wikipediaTitle": "Muelle Luis Piedrabuena",
       "wikipediaLang": "es",
-      "paginas": [],
+      "paginas": [
+        {
+          "url": "https://cholilaonline.ar/2022/01/el-muelle-comandante-luis-piedra-buena-cumplio-su-112-aniversario.html",
+          "tipo": "outra"
+        }
+      ],
       "opcoesDePosicao": [
         {
           "origem": "openstreetmap",
@@ -49016,6 +49154,10 @@
         {
           "url": "https://es.wikipedia.org/wiki/Gaiman",
           "tipo": "outra"
+        },
+        {
+          "url": "",
+          "tipo": "outra"
         }
       ],
       "opcoesDePosicao": [
@@ -49137,7 +49279,9 @@
       "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
         "sem posição: sem duas origens independentes de acordo"
-      ]
+      ],
+      "lat": -43.288597,
+      "lng": -65.495296
     },
     {
       "slug": "tunel-de-gaiman-patagonia",
@@ -49249,7 +49393,7 @@
           "distanciasM": [0]
         }
       ],
-      "posicaoSituacao": "reprovada",
+      "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
         "fora da cerca da região \"patagonia-atlantica\": a 28 km dela"
       ],
@@ -49267,7 +49411,12 @@
       "city": "Trelew",
       "baseCity": "Puerto Madryn",
       "nivel": "essencial",
-      "paginas": [],
+      "paginas": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Punta_Tombo",
+          "tipo": "outra"
+        }
+      ],
       "opcoesDePosicao": [],
       "posicaoConfirmada": false,
       "posicaoSituacao": "em_duvida",
@@ -49283,7 +49432,12 @@
       "city": "Puerto Pirámides",
       "baseCity": "Puerto Madryn",
       "nivel": "se sobrar tempo",
-      "paginas": [],
+      "paginas": [
+        {
+          "url": "https://www.welcomeargentina.com/puertopiramides/playa-el-arenal.html",
+          "tipo": "outra"
+        }
+      ],
       "opcoesDePosicao": [],
       "posicaoConfirmada": false,
       "posicaoSituacao": "em_duvida",
@@ -49307,7 +49461,12 @@
       "lat": -42.768166,
       "lng": -65.032398,
       "posicaoConfirmada": false,
-      "paginas": [],
+      "paginas": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Caleta_Vald%C3%A9s",
+          "tipo": "outra"
+        }
+      ],
       "opcoesDePosicao": [
         {
           "origem": "overture:meta",
@@ -49411,7 +49570,12 @@
       "city": "Puerto Pirámides",
       "baseCity": "Puerto Madryn",
       "nivel": "se sobrar tempo",
-      "paginas": [],
+      "paginas": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Punta_Norte_(Chubut)",
+          "tipo": "outra"
+        }
+      ],
       "opcoesDePosicao": [],
       "posicaoConfirmada": false,
       "posicaoSituacao": "em_duvida",
@@ -49464,7 +49628,12 @@
       "lat": -40.806643,
       "lng": -65.079609,
       "posicaoConfirmada": true,
-      "paginas": [],
+      "paginas": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Las_Grutas_(balneario)",
+          "tipo": "outra"
+        }
+      ],
       "opcoesDePosicao": [
         {
           "origem": "openstreetmap",
@@ -50063,7 +50232,12 @@
       "lat": -40.840517,
       "lng": -65.117802,
       "posicaoConfirmada": true,
-      "paginas": [],
+      "paginas": [
+        {
+          "url": "https://rionegro.gov.ar/articulo/52465/vacacionas-en-las-grutas-no-te-pierdas-estas-increibles-playas",
+          "tipo": "outra"
+        }
+      ],
       "opcoesDePosicao": [
         {
           "origem": "openstreetmap",
@@ -50152,7 +50326,7 @@
           "distanciasM": [0]
         }
       ],
-      "posicaoSituacao": "reprovada",
+      "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
         "fora da cerca da região \"patagonia-atlantica\": a 67 km dela"
       ],
@@ -50176,7 +50350,12 @@
       "lat": -50.335659,
       "lng": -72.307388,
       "posicaoConfirmada": false,
-      "paginas": [],
+      "paginas": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Glaciar_Perito_Moreno",
+          "tipo": "outra"
+        }
+      ],
       "opcoesDePosicao": [
         {
           "origem": "overture:meta",
@@ -50721,6 +50900,10 @@
         {
           "url": "https://es.wikipedia.org/wiki/Glaciarium",
           "tipo": "outra"
+        },
+        {
+          "url": "",
+          "tipo": "outra"
         }
       ],
       "opcoesDePosicao": [
@@ -50909,7 +51092,12 @@
       "lat": -50.331219,
       "lng": -72.265015,
       "posicaoConfirmada": false,
-      "paginas": [],
+      "paginas": [
+        {
+          "url": "https://elcalafate.tur.ar/museum/centro-de-interpretacion-historica.htm",
+          "tipo": "outra"
+        }
+      ],
       "opcoesDePosicao": [
         {
           "origem": "overture:foursquare",
@@ -50964,7 +51152,12 @@
       "lat": -50.3266,
       "lng": -72.268335,
       "posicaoConfirmada": false,
-      "paginas": [],
+      "paginas": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Laguna_Nimez",
+          "tipo": "outra"
+        }
+      ],
       "opcoesDePosicao": [
         {
           "origem": "openstreetmap",
@@ -51028,8 +51221,8 @@
       ],
       "category": "park",
       "grande": true,
-      "lat": -50.233333,
-      "lng": -72.766667,
+      "lat": -50.303822,
+      "lng": -72.309795,
       "posicaoConfirmada": false,
       "wikipediaTitle": "Lake Argentino",
       "wikipediaLang": "en",
@@ -51270,11 +51463,7 @@
           "distanciasM": [5718, 584, 1757, 3843, 1452, 3639, 980, 344, 1298, 2259, 1101, 5331, 1777, 3639, 2950, 0]
         }
       ],
-      "posicaoSituacao": "reprovada",
-      "posicaoMotivos": [
-        "fora da cerca da cidade \"El Calafate\": a 16 km dela",
-        "ponto arredondado: graus e minutos inteiros, sem os segundos"
-      ],
+      "posicaoSituacao": "em_duvida",
       "posicaoSugerida": {
         "origem": "openstreetmap",
         "lat": -50.303822,
@@ -51297,7 +51486,12 @@
       "lat": -50.334641,
       "lng": -72.26741,
       "posicaoConfirmada": false,
-      "paginas": [],
+      "paginas": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Glaciar_Upsala",
+          "tipo": "outra"
+        }
+      ],
       "opcoesDePosicao": [
         {
           "origem": "overture:meta",
@@ -52560,7 +52754,12 @@
       "lat": -49.2791,
       "lng": -72.9881,
       "posicaoConfirmada": false,
-      "paginas": [],
+      "paginas": [
+        {
+          "url": "https://es.wikipedia.org/wiki/El_Chalt%C3%A9n",
+          "tipo": "outra"
+        }
+      ],
       "opcoesDePosicao": [
         {
           "origem": "overture:meta",
@@ -52629,6 +52828,10 @@
       "paginas": [
         {
           "url": "https://en.wikipedia.org/wiki/Laguna_Torre",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://argentina.gob.ar/sites/default/files/2019/06/folleto_senderos_zona_norte_pnlg_espanol.pdf",
           "tipo": "outra"
         }
       ],
@@ -52719,7 +52922,12 @@
       "lat": -49.3049,
       "lng": -72.936,
       "posicaoConfirmada": true,
-      "paginas": [],
+      "paginas": [
+        {
+          "url": "https://es.wikipedia.org/wiki/El_Chalt%C3%A9n",
+          "tipo": "outra"
+        }
+      ],
       "opcoesDePosicao": [
         {
           "origem": "openstreetmap",
@@ -52875,7 +53083,12 @@
       "lat": -49.295502,
       "lng": -72.907528,
       "posicaoConfirmada": false,
-      "paginas": [],
+      "paginas": [
+        {
+          "url": "https://argentina.gob.ar/sites/default/files/2019/06/folleto_senderos_zona_norte_pnlg_espanol.pdf",
+          "tipo": "outra"
+        }
+      ],
       "opcoesDePosicao": [
         {
           "origem": "overture:meta",
@@ -52941,6 +53154,10 @@
         },
         {
           "url": "https://es.wikipedia.org/wiki/Lago_del_Desierto",
+          "tipo": "outra"
+        },
+        {
+          "url": "",
           "tipo": "outra"
         }
       ],
@@ -53882,7 +54099,12 @@
       "lat": -54.807304,
       "lng": -68.305119,
       "posicaoConfirmada": false,
-      "paginas": [],
+      "paginas": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Beagle_Channel",
+          "tipo": "outra"
+        }
+      ],
       "opcoesDePosicao": [
         {
           "origem": "openstreetmap",
@@ -54537,7 +54759,12 @@
       "lat": -54.809185,
       "lng": -68.316784,
       "posicaoConfirmada": false,
-      "paginas": [],
+      "paginas": [
+        {
+          "url": "https://www.welcomeargentina.com/ushuaia/glaciar_martial.html",
+          "tipo": "outra"
+        }
+      ],
       "opcoesDePosicao": [
         {
           "origem": "openstreetmap",
@@ -54779,7 +55006,12 @@
       "lat": -54.69,
       "lng": -68.129,
       "posicaoConfirmada": true,
-      "paginas": [],
+      "paginas": [
+        {
+          "url": "https://argentina.travel/actividades/laguna-esmeralda",
+          "tipo": "outra"
+        }
+      ],
       "opcoesDePosicao": [
         {
           "origem": "openstreetmap",
@@ -55338,7 +55570,12 @@
       "lat": -54.90764,
       "lng": -67.38475,
       "posicaoConfirmada": false,
-      "paginas": [],
+      "paginas": [
+        {
+          "url": "https://www.interpatagonia.com/ushuaia/pinguinera-de-isla-martillo-desde-la-estancia-harberton.html",
+          "tipo": "outra"
+        }
+      ],
       "opcoesDePosicao": [
         {
           "origem": "openstreetmap",
@@ -55366,7 +55603,12 @@
       "city": "Los Antiguos",
       "baseCity": "El Calafate",
       "nivel": "recomendado",
-      "paginas": [],
+      "paginas": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Cueva_de_las_Manos",
+          "tipo": "outra"
+        }
+      ],
       "opcoesDePosicao": [
         {
           "origem": "overture:meta",
@@ -55399,9 +55641,9 @@
       ],
       "posicaoConfirmada": false,
       "posicaoSituacao": "em_duvida",
-      "posicaoMotivos": [
-        "sem posição: sem duas origens independentes de acordo"
-      ]
+      "lat": -47.15583,
+      "lng": -70.65722,
+      "posicaoFonte": "https://en.wikipedia.org/wiki/Cueva_de_las_Manos"
     },
     {
       "slug": "cabo-virgenes-estrecho-de-magallanes",
@@ -55416,7 +55658,12 @@
       "lat": -51.626671,
       "lng": -69.248173,
       "posicaoConfirmada": false,
-      "paginas": [],
+      "paginas": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Cabo_V%C3%ADrgenes",
+          "tipo": "outra"
+        }
+      ],
       "opcoesDePosicao": [
         {
           "origem": "overture:meta",
@@ -56101,7 +56348,12 @@
       "posicaoConfirmada": false,
       "wikipediaTitle": "Torreón del Monje",
       "wikipediaLang": "en",
-      "paginas": [],
+      "paginas": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Torre%C3%B3n_del_Monje",
+          "tipo": "outra"
+        }
+      ],
       "opcoesDePosicao": [
         {
           "origem": "openstreetmap",
@@ -56319,6 +56571,10 @@
       "paginas": [
         {
           "url": "https://es.wikipedia.org/wiki/Mar_del_Plata_Aquarium",
+          "tipo": "outra"
+        },
+        {
+          "url": "",
           "tipo": "outra"
         }
       ],
@@ -56912,7 +57168,12 @@
       "posicaoConfirmada": false,
       "wikipediaTitle": "Villa Victoria (Mar del Plata)",
       "wikipediaLang": "es",
-      "paginas": [],
+      "paginas": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Villa_Victoria",
+          "tipo": "outra"
+        }
+      ],
       "opcoesDePosicao": [
         {
           "origem": "overture:meta",
@@ -57105,152 +57366,6 @@
       ]
     },
     {
-      "slug": "museo-del-mar",
-      "name": "Museu do Mar",
-      "localName": "Museo del Mar",
-      "regionId": "pampa-e-costa-atlantica",
-      "city": "Mar del Plata",
-      "baseCity": "Mar del Plata",
-      "nivel": "pouco conhecido",
-      "outrosNomes": [
-        "Mar del Plata Museum of the Sea",
-        "Museum of the Sea",
-        "Museo del Mar en Mar del Plata"
-      ],
-      "category": "museum",
-      "lat": -37.973405,
-      "lng": -57.545477,
-      "posicaoConfirmada": false,
-      "wikipediaTitle": "Mar del Plata Museum of the Sea",
-      "wikipediaLang": "en",
-      "paginas": [
-        {
-          "url": "https://en.wikipedia.org/wiki/Mar_del_Plata_Museum_of_the_Sea",
-          "tipo": "outra"
-        },
-        {
-          "url": "https://es.wikipedia.org/wiki/Museo_del_Mar_(Mar_del_Plata)",
-          "tipo": "outra"
-        }
-      ],
-      "opcoesDePosicao": [
-        {
-          "origem": "wikipedia:en",
-          "nome": "Mar del Plata Museum of the Sea",
-          "lat": -38.011111,
-          "lng": -57.535833,
-          "semelhanca": 1,
-          "id": "Q9047113",
-          "nomeIgual": true,
-          "distanciasM": [0, 7180, 2004, 1000, 269, 810, 5847, 431]
-        },
-        {
-          "origem": "overture:meta",
-          "nome": "Museo del hombre del mar",
-          "lat": -38.074827,
-          "lng": -57.549107,
-          "semelhanca": 0.57,
-          "sites": [],
-          "localidade": "Mar del Plata",
-          "pais": "AR",
-          "categoria": "museum",
-          "id": "34fa4e16-2e64-4567-88e0-92014942a2d6",
-          "nomeIgual": false,
-          "distanciasM": [7180, 0, 8800, 7231, 7323, 6656, 12926, 7409]
-        },
-        {
-          "origem": "overture:meta",
-          "nome": "Departamento en Mar del plata",
-          "lat": -37.995699,
-          "lng": -57.547695,
-          "semelhanca": 0.54,
-          "sites": [
-            "http://www.alamaula.com/a-departamentos-en-alquiler-temporario/mar-del-plata/departamento-en-mar-del-plata/1001129746900910576886009"
-          ],
-          "localidade": "Mar del Plata",
-          "pais": "AR",
-          "categoria": "private_lodging",
-          "id": "b44a2862-b458-48db-82ff-95255080557e",
-          "nomeIgual": false,
-          "distanciasM": [2004, 8800, 0, 1571, 1751, 2810, 4145, 1602]
-        },
-        {
-          "origem": "overture:meta",
-          "nome": "Departamento en Mar del Plata (Alquiler)",
-          "lat": -38.009819,
-          "lng": -57.547127,
-          "semelhanca": 0.54,
-          "sites": [],
-          "localidade": "Mar del Plata",
-          "pais": "AR",
-          "categoria": "private_lodging",
-          "id": "2e07287d-a4cf-43e6-a9ad-04a405019b33",
-          "nomeIgual": false,
-          "distanciasM": [1000, 7231, 1571, 0, 786, 1680, 5702, 673]
-        },
-        {
-          "origem": "overture:meta",
-          "nome": "Departamento en Mar del Plata",
-          "lat": -38.009537,
-          "lng": -57.538158,
-          "semelhanca": 0.54,
-          "sites": [],
-          "localidade": "Mar del Plata",
-          "pais": "AR",
-          "categoria": "private_lodging",
-          "id": "398870fb-3ac4-4ef2-8e0c-b9dcedf2ec34",
-          "nomeIgual": false,
-          "distanciasM": [269, 7323, 1751, 786, 0, 1074, 5658, 163]
-        },
-        {
-          "origem": "overture:meta",
-          "nome": "Departamento en Mar del Plata",
-          "lat": -38.016855,
-          "lng": -57.530151,
-          "semelhanca": 0.54,
-          "sites": [],
-          "localidade": "Mar del Plata",
-          "pais": "AR",
-          "categoria": "private_lodging",
-          "id": "e26b7b8d-099e-4291-918e-2178c6878038",
-          "nomeIgual": false,
-          "distanciasM": [810, 6656, 2810, 1680, 1074, 0, 6541, 1235]
-        },
-        {
-          "origem": "overture:meta",
-          "nome": "Departamentos en Mar Del Plata",
-          "lat": -37.958727,
-          "lng": -57.54163,
-          "semelhanca": 0.54,
-          "sites": [],
-          "localidade": "Mar del Plata",
-          "pais": "AR",
-          "categoria": "professional_service",
-          "id": "5aa770a3-d8d2-4874-83b9-067c032f4765",
-          "nomeIgual": false,
-          "distanciasM": [5847, 12926, 4145, 5702, 5658, 6541, 0, 5550]
-        },
-        {
-          "origem": "overture:meta",
-          "nome": "Biblioteca de museo",
-          "lat": -38.008617,
-          "lng": -57.5396,
-          "semelhanca": 0.51,
-          "sites": [],
-          "localidade": "Mar del Plata",
-          "pais": "AR",
-          "categoria": "library",
-          "id": "eaf6eb6e-388a-442d-9c5e-270f151a4dbd",
-          "nomeIgual": false,
-          "distanciasM": [431, 7409, 1602, 673, 163, 1235, 5550, 0]
-        }
-      ],
-      "posicaoSituacao": "em_duvida",
-      "posicaoMotivos": [
-        "wikipedia:en põe \"Mar del Plata Museum of the Sea\" longe, a 4,3 km"
-      ]
-    },
-    {
       "slug": "banquina-de-pescadores",
       "name": "Banquina de Pescadores e porto",
       "localName": "Banquina de Pescadores",
@@ -57263,7 +57378,12 @@
       "lat": -38.050154,
       "lng": -57.537457,
       "posicaoConfirmada": false,
-      "paginas": [],
+      "paginas": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Mar_del_Plata",
+          "tipo": "outra"
+        }
+      ],
       "opcoesDePosicao": [
         {
           "origem": "overture:meta",
@@ -57304,6 +57424,10 @@
       "paginas": [
         {
           "url": "https://es.wikipedia.org/wiki/Playa_Varese",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://es.wikipedia.org/wiki/Mar_del_Plata",
           "tipo": "outra"
         }
       ],
@@ -57461,7 +57585,12 @@
       "lat": -38.00404,
       "lng": -57.540089,
       "posicaoConfirmada": true,
-      "paginas": [],
+      "paginas": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Mar_del_Plata",
+          "tipo": "outra"
+        }
+      ],
       "opcoesDePosicao": [
         {
           "origem": "openstreetmap",
@@ -58321,7 +58450,7 @@
       "mesmoNomeQue": [
         "laguna-de-los-padres-2"
       ],
-      "posicaoSituacao": "reprovada",
+      "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
         "fora da cerca da cidade \"Mar del Plata\": a 6,7 km dela"
       ],
@@ -58345,7 +58474,12 @@
       "lat": -37.335302,
       "lng": -59.137142,
       "posicaoConfirmada": false,
-      "paginas": [],
+      "paginas": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Piedra_Movediza",
+          "tipo": "outra"
+        }
+      ],
       "opcoesDePosicao": [
         {
           "origem": "openstreetmap",
@@ -58418,7 +58552,12 @@
       "posicaoConfirmada": false,
       "wikipediaTitle": "Calvario de Tandil",
       "wikipediaLang": "es",
-      "paginas": [],
+      "paginas": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Tandil",
+          "tipo": "outra"
+        }
+      ],
       "opcoesDePosicao": [
         {
           "origem": "openstreetmap",
@@ -58558,7 +58697,12 @@
       "lat": -37.32058,
       "lng": -59.13076,
       "posicaoConfirmada": false,
-      "paginas": [],
+      "paginas": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Tandil",
+          "tipo": "outra"
+        }
+      ],
       "opcoesDePosicao": [
         {
           "origem": "overture:meta",
@@ -58619,7 +58763,7 @@
         }
       ],
       "opcoesDePosicao": [],
-      "posicaoSituacao": "reprovada",
+      "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
         "fora da cerca da região \"pampa-e-costa-atlantica\": a 363 km dela"
       ]
@@ -58651,7 +58795,7 @@
         }
       ],
       "opcoesDePosicao": [],
-      "posicaoSituacao": "reprovada",
+      "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
         "fora da cerca da região \"pampa-e-costa-atlantica\": a 356 km dela"
       ]
@@ -58681,6 +58825,10 @@
         },
         {
           "url": "https://es.wikipedia.org/wiki/Parque_provincial_Ernesto_Tornquist",
+          "tipo": "outra"
+        },
+        {
+          "url": "",
           "tipo": "outra"
         }
       ],
@@ -59408,8 +59556,8 @@
       ],
       "category": "village",
       "grande": true,
-      "lat": -37.1,
-      "lng": -56.85,
+      "lat": -37.109947,
+      "lng": -56.853897,
       "posicaoConfirmada": false,
       "wikipediaTitle": "Pinamar",
       "wikipediaLang": "en",
@@ -59983,10 +60131,7 @@
       "mesmoNomeQue": [
         "pinamar-2"
       ],
-      "posicaoSituacao": "reprovada",
-      "posicaoMotivos": [
-        "ponto arredondado: só 2 casa(s) decimal(is)"
-      ],
+      "posicaoSituacao": "em_duvida",
       "posicaoSugerida": {
         "origem": "openstreetmap",
         "lat": -37.109947,
@@ -60468,8 +60613,8 @@
       ],
       "category": "village",
       "grande": true,
-      "lat": -38.266667,
-      "lng": -57.833333,
+      "lat": -38.270433,
+      "lng": -57.838802,
       "posicaoConfirmada": false,
       "wikipediaTitle": "Miramar, Buenos Aires",
       "wikipediaLang": "en",
@@ -60989,10 +61134,7 @@
           "distanciasM": [1421, 582, 1422, 1418, 1953, 634, 2082, 1315, 2800, 1335, 2415, 1230, 2293, 2828, 1539, 1366, 2077, 1293, 921, 1398, 1889, 1316, 1218, 1362, 1268, 1190, 1390, 3159, 1482, 1971, 1528, 5364, 1811, 1881, 0]
         }
       ],
-      "posicaoSituacao": "reprovada",
-      "posicaoMotivos": [
-        "ponto arredondado: graus e minutos inteiros, sem os segundos"
-      ],
+      "posicaoSituacao": "em_duvida",
       "posicaoSugerida": {
         "origem": "openstreetmap",
         "lat": -38.270433,
