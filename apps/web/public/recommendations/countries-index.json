@@ -1,6 +1,6 @@
 {
   "schemaVersion": "bordo-countries-index-v1",
-  "generatedAt": "2026-12-31T22:18:26.103Z",
+  "generatedAt": "2026-12-31T23:26:50.373Z",
   "countries": [
     {
       "code": "ES",
@@ -16,6 +16,21 @@
       "sizeKb": 5513,
       "contentHash": "9201277771397f679981e5b412692a5c844d2833d2be0486df623ba493fb934a",
       "generatedAt": "2026-12-30T15:20:10.557Z"
+    },
+    {
+      "code": "AR",
+      "name": "Argentina",
+      "continent": "América do Sul",
+      "schemaVersion": "bordo-country-master-v2",
+      "hasFullGuide": true,
+      "placesCount": 1107,
+      "regionsCount": 9,
+      "foodCount": 15,
+      "mediaCount": 14,
+      "sizeBytes": 1856049,
+      "sizeKb": 1813,
+      "contentHash": "5c5258b20022af7692b67db8366fba2f5176b3d83e33b97a4ab66f3896c208cf",
+      "generatedAt": "2026-12-31T23:26:50.194Z"
     },
     {
       "code": "AT",
@@ -121,21 +136,6 @@
       "sizeKb": 1160,
       "contentHash": "761cdb52490358acb4b323e72e8226c47d8055f059fc0c46d622cc0072be167e",
       "generatedAt": "2026-12-30T15:19:09.799Z"
-    },
-    {
-      "code": "AR",
-      "name": "Argentina",
-      "continent": "América do Sul",
-      "schemaVersion": "bordo-country-master-v2",
-      "hasFullGuide": true,
-      "placesCount": 331,
-      "regionsCount": 9,
-      "foodCount": 15,
-      "mediaCount": 14,
-      "sizeBytes": 850343,
-      "sizeKb": 830,
-      "contentHash": "babac8d525aaf392719909ef32280507d1469fc9e42088f9a1c05a1b2610026e",
-      "generatedAt": "2026-12-31T20:19:19.383Z"
     },
     {
       "code": "CV",

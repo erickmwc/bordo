@@ -12,7 +12,11 @@ import {
   type CountryRecommendationCatalog,
 } from '@/features/discover/catalog';
 import { guideCityFor } from '@/geocoding/guideCities';
-import { formatCostLabel, guideNotes } from '@/features/discover/catalogCandidates';
+import {
+  formatCostLabel,
+  guideNotes,
+  toCatalogCandidates,
+} from '@/features/discover/catalogCandidates';
 
 const load = (country: string) =>
   JSON.parse(
@@ -279,6 +283,20 @@ describe('Guia da Argentina', () => {
       1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12,
     ]);
     expect(timeZoneOf({ countryCode: 'AR', lng: -58.4 })).toBe('America/Argentina/Buenos_Aires');
+  });
+
+  it('a lista automática vem depois dos curados, com fonte, sem nota e fora do autoplano', () => {
+    const automatic = guide.places.filter((p) => p.automatic);
+    const first = guide.places.findIndex((p) => p.automatic);
+    expect(automatic.length).toBeGreaterThan(500);
+    expect(guide.places.slice(first).every((p) => p.automatic)).toBe(true);
+    for (const p of automatic) {
+      expect(p.summary).toBeTruthy();
+      expect(p.wikipediaUrl).toMatch(/^https:\/\/(pt|es|en)\.wikipedia\.org\/wiki\//);
+      expect(p.scores).toBeUndefined();
+      expect(p.logistics).toBeUndefined();
+    }
+    expect(toCatalogCandidates([guide])).toHaveLength(guide.places.length - automatic.length);
   });
 });
 

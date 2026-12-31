@@ -76,6 +76,33 @@ export function cidadeDoLugar(lugar, base, cidades) {
   return { city, baseCity: base, isOutsideBaseCity: fora, distanceFromBaseKm: fora ? km : 0 };
 }
 
+/** Para o dono ler: 60 lugares espalhados pela lista, já em português. */
+export function textoDaAmostra(prontos, quantos = 60) {
+  const passo = Math.max(1, prontos.length / quantos);
+  const escolhidos = Array.from(
+    { length: Math.min(quantos, prontos.length) },
+    (_, i) => prontos[Math.floor(i * passo)],
+  );
+  return [
+    '# Amostra da lista automática, em português',
+    '',
+    'Textos: Wikipédia (CC BY-SA 4.0). Os marcados com "traduzido" passaram por um tradutor automático.',
+    '',
+    ...escolhidos.flatMap((p) => [
+      `## ${p.name}`,
+      '',
+      [p.city, p.highlight ? 'citado em guia' : null, p.textTranslated ? 'traduzido' : null]
+        .filter(Boolean)
+        .join(' · '),
+      '',
+      p.summary,
+      '',
+      `[artigo](${p.wikipediaUrl})`,
+      '',
+    ]),
+  ].join('\n');
+}
+
 const maisComum = (valores) => {
   const n = new Map();
   for (const v of valores) n.set(v, (n.get(v) ?? 0) + 1);
@@ -144,6 +171,7 @@ async function main([pais]) {
     cercas: lerCercas(pais),
   });
   gravarJson(path.join(guia, 'automatic.json'), { countryCode: pais, places: prontos });
+  fs.writeFileSync(path.join(lista, 'amostra-pt.md'), textoDaAmostra(prontos));
   console.log(`${prontos.length} lugares automáticos no guia`, contagem);
   return 0;
 }
