@@ -28,7 +28,7 @@
    - `ZONE_BY_COUNTRY` e lista de fusos (`reservationTimeZones.ts`), com `Europe/Podgorica`;
    - `WIKI_LANGS_BY_COUNTRY` e `COUNTRY_NAME_EN` (`scripts/enrich-country-master.mjs`);
    - lista de países de `apps/web/test/guides.test.ts`.
-2. Rode `pnpm country:build ME --offline`.
+2. Rode `pnpm coleta:wikidata ME` (código da Wikidata de cada lugar) e depois `pnpm country:build ME --offline`.
 3. Crie um teste do guia de Montenegro: lugares nas 4 regiões, sem `slug` nem foto repetida, sem parênteses em horário, com fonte e selo em todos os lugares dos arquivos de `data/countries/ME/regions/`.
 4. Simule 3 dias em Kotor no Autoplanejar, em maio e em janeiro. Procure visita antes de abrir, dia sem almoço e lugar fechado na época. Se o problema for do guia, corrija o guia. Se for do app, só relate.
 5. Atualize a situação em `CLAUDE.md` e `docs/ROADMAP_ESCALA.md`.

@@ -180,7 +180,10 @@ export interface CountryHistoryItem {
 }
 
 export interface RecommendationPlace {
+  /** Apesar do nome, é o slug do lugar: as viagens salvas o reconhecem por aqui. Não trocar */
   wikidataId: string;
+  /** Código do item na Wikidata ("Q90"), quando a posição e o nome combinaram */
+  wikidata?: string;
   slug?: string;
   name: string;
   localName?: string | null;
