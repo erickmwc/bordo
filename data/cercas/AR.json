@@ -7,20 +7,54 @@
   "nomeNoMapa": {},
   "regioes": {
     "buenos-aires": {
-      "vaoKm": 5,
+      "vaoKm": 9.1,
       "cidades": {
+        "Belén de Escobar (Buenos Aires)": {
+          "caixas": [
+            [-34.3915, -58.8832, -34.2619, -58.7406]
+          ],
+          "margemKm": 5,
+          "divisao": "Buenos Aires"
+        },
         "Buenos Aires": {
           "caixas": [
             [-34.7058, -58.5315, -34.5266, -58.3351]
           ],
           "margemKm": 5,
+          "repetido": true,
           "divisao": "Ciudad Autónoma de Buenos Aires"
+        },
+        "La Plata (Buenos Aires)": {
+          "caixas": [
+            [-34.9539, -57.9941, -34.8876, -57.9131]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "repetido": true,
+          "divisao": "Buenos Aires"
+        },
+        "Luján (Buenos Aires)": {
+          "caixas": [
+            [-34.8044, -59.3384, -34.3746, -58.9542]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Buenos Aires"
+        },
+        "San Antonio de Areco (Buenos Aires)": {
+          "caixas": [
+            [-34.4177, -59.782, -33.9835, -59.2661]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Buenos Aires"
         },
         "San Isidro (Buenos Aires)": {
           "caixas": [
             [-34.5302, -58.5998, -34.4433, -58.4795]
           ],
           "margemKm": 5,
+          "repetido": true,
           "divisao": "Buenos Aires"
         },
         "Tigre (Buenos Aires)": {
@@ -31,141 +65,626 @@
           "divisao": "Buenos Aires"
         }
       },
-      "semCerca": [
-        "Belén de Escobar",
-        "La Plata",
-        "Luján",
-        "San Antonio de Areco"
-      ]
+      "semCerca": []
     },
     "mendoza-e-cuyo": {
-      "vaoKm": 5,
+      "vaoKm": 37.8,
       "cidades": {
+        "Luján de Cuyo (Mendoza)": {
+          "caixas": [
+            [-33.0391, -68.88, -33.0391, -68.88]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Mendoza"
+        },
+        "Maipú (Mendoza)": {
+          "caixas": [
+            [-32.9846, -68.7882, -32.9846, -68.7882]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "repetido": true,
+          "divisao": "Mendoza"
+        },
+        "Malargüe (Mendoza)": {
+          "caixas": [
+            [-35.5246, -69.6167, -35.4468, -69.5495]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Mendoza"
+        },
+        "Mendoza": {
+          "caixas": [
+            [-32.9046, -69.0902, -32.862, -68.8173]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Mendoza"
+        },
         "Merlo (Mendoza)": {
           "caixas": [
-            [-34.7786, -58.8646, -34.6347, -58.6362]
+            [-34.7786, -58.8646, -34.6347, -58.6362],
+            [-32.3953, -65.0932, -32.298, -64.9198]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "repetido": true
+        },
+        "San Juan (Mendoza)": {
+          "caixas": [
+            [-31.5371, -68.5252, -31.5371, -68.5252]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "isolada": true,
+          "repetido": true,
+          "divisao": "San Juan"
+        },
+        "San Luis (Mendoza)": {
+          "caixas": [
+            [-33.3715, -66.4184, -33.2358, -66.2571]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "repetido": true,
+          "divisao": "San Luis"
+        },
+        "San Rafael (Mendoza)": {
+          "caixas": [
+            [-34.6646, -68.394, -34.5859, -68.2607]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "repetido": true
+        },
+        "Tunuyán (Mendoza)": {
+          "caixas": [
+            [-33.5813, -69.0154, -33.5813, -69.0154]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "isolada": true,
+          "divisao": "Mendoza"
+        },
+        "Tupungato (Mendoza)": {
+          "caixas": [
+            [-33.3728, -69.1476, -33.3728, -69.1476]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "isolada": true,
+          "divisao": "Mendoza"
+        },
+        "Uspallata (Mendoza)": {
+          "caixas": [
+            [-32.6101, -69.3504, -32.5836, -69.3348]
+          ],
+          "margemKm": 5,
+          "divisao": "Mendoza"
+        }
+      },
+      "semCerca": [
+        "San Agustín de Valle Fértil"
+      ]
+    },
+    "norte-andino": {
+      "vaoKm": 25.7,
+      "cidades": {
+        "Cachi (Salta)": {
+          "caixas": [
+            [-25.2965, -66.599, -24.8277, -65.8573]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Salta"
+        },
+        "Cafayate (Salta)": {
+          "caixas": [
+            [-26.3528, -66.2086, -25.8668, -65.6163]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Salta"
+        },
+        "Humahuaca (Salta)": {
+          "caixas": [
+            [-23.3467, -65.5499, -23.005, -65.1768]
+          ],
+          "margemKm": 5,
+          "divisao": "Jujuy"
+        },
+        "Iruya (Salta)": {
+          "caixas": [
+            [-23.0483, -65.3511, -22.4651, -64.7321]
+          ],
+          "margemKm": 5,
+          "divisao": "Salta"
+        },
+        "La Rioja (Salta)": {
+          "caixas": [
+            [-29.4803, -66.9321, -29.3796, -66.7766]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "La Rioja"
+        },
+        "Purmamarca (Salta)": {
+          "caixas": [
+            [-23.7999, -65.7414, -23.3749, -65.4242]
+          ],
+          "margemKm": 5,
+          "divisao": "Jujuy"
+        },
+        "Salta": {
+          "caixas": [
+            [-24.8771, -65.4824, -24.7108, -65.3406]
+          ],
+          "margemKm": 5,
+          "divisao": "Salta"
+        },
+        "San Fernando del Valle de Catamarca (Salta)": {
+          "caixas": [
+            [-28.5563, -65.9522, -28.2623, -65.7248]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Catamarca"
+        },
+        "San Miguel de Tucumán (Salta)": {
+          "caixas": [
+            [-26.9103, -65.2749, -26.7838, -65.1587]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Tucumán"
+        },
+        "San Salvador de Jujuy (Salta)": {
+          "caixas": [
+            [-24.2962, -65.725, -23.881, -65.1091]
+          ],
+          "margemKm": 5,
+          "divisao": "Jujuy"
+        },
+        "Tafí del Valle (Salta)": {
+          "caixas": [
+            [-26.9143, -65.9005, -26.6735, -65.623]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Tucumán"
+        },
+        "Tilcara (Salta)": {
+          "caixas": [
+            [-23.8572, -65.5777, -23.4117, -65.0174]
+          ],
+          "margemKm": 5,
+          "divisao": "Jujuy"
+        },
+        "Villa Unión (Salta)": {
+          "caixas": [
+            [-29.3178, -68.2279, -29.3178, -68.2279],
+            [-29.4151, -62.7872, -29.4151, -62.7872],
+            [-27.508, -54.9278, -27.508, -54.9277]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "isolada": true,
+          "repetido": true
+        }
+      },
+      "semCerca": []
+    },
+    "iguazu-e-litoral": {
+      "vaoKm": 5,
+      "cidades": {
+        "Colón (Puerto Iguazú)": {
+          "caixas": [
+            [-34.1257, -61.3286, -33.5807, -60.8114],
+            [-32.3318, -58.3101, -32.2011, -58.1044]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "repetido": true
+        },
+        "Colonia Carlos Pellegrini (Puerto Iguazú)": {
+          "caixas": [
+            [-28.8442, -57.2095, -28.236, -56.712]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Corrientes"
+        },
+        "Corrientes (Puerto Iguazú)": {
+          "caixas": [
+            [-27.682, -58.8853, -27.3673, -58.626]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Corrientes"
+        },
+        "Gualeguaychú (Puerto Iguazú)": {
+          "caixas": [
+            [-33.0744, -58.625, -32.9739, -58.4316]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Entre Ríos"
+        },
+        "Paraná (Puerto Iguazú)": {
+          "caixas": [
+            [-31.8249, -60.6047, -31.6874, -60.3911]
+          ],
+          "margemKm": 5,
+          "divisao": "Entre Ríos"
+        },
+        "Posadas (Puerto Iguazú)": {
+          "caixas": [
+            [-27.5824, -56.0586, -27.3243, -55.8395]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Misiones"
+        },
+        "Puerto Iguazú": {
+          "caixas": [
+            [-25.7613, -54.6582, -25.5346, -54.1616]
+          ],
+          "margemKm": 5,
+          "divisao": "Misiones"
+        },
+        "Rosario (Puerto Iguazú)": {
+          "caixas": [
+            [-33.039, -60.797, -32.8689, -60.6051]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "repetido": true
+        },
+        "San Ignacio (Puerto Iguazú)": {
+          "caixas": [
+            [-27.4094, -55.6197, -27.1591, -55.2772]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "repetido": true,
+          "divisao": "Misiones"
+        },
+        "Santa Fe (Puerto Iguazú)": {
+          "caixas": [
+            [-31.7421, -60.7781, -31.5529, -60.4232]
+          ],
+          "margemKm": 5,
+          "divisao": "Santa Fe"
+        }
+      },
+      "semCerca": []
+    },
+    "cordoba-e-sierras": {
+      "vaoKm": 36.8,
+      "cidades": {
+        "Alta Gracia (Córdoba)": {
+          "caixas": [
+            [-31.7136, -64.5454, -31.6015, -64.2894]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Córdoba"
+        },
+        "Capilla del Monte (Córdoba)": {
+          "caixas": [
+            [-30.8966, -64.5839, -30.7987, -64.4531]
+          ],
+          "margemKm": 5,
+          "divisao": "Córdoba"
+        },
+        "Córdoba": {
+          "caixas": [
+            [-31.5251, -64.3101, -31.3083, -64.0572]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Córdoba"
+        },
+        "Jesús María (Córdoba)": {
+          "caixas": [
+            [-31.017, -64.1526, -30.9624, -64.0131]
+          ],
+          "margemKm": 5,
+          "divisao": "Córdoba"
+        },
+        "La Cumbrecita (Córdoba)": {
+          "caixas": [
+            [-31.9036, -64.7783, -31.8925, -64.7657]
+          ],
+          "margemKm": 5,
+          "divisao": "Córdoba"
+        },
+        "La Falda (Córdoba)": {
+          "caixas": [
+            [-31.1461, -64.652, -31.0804, -64.4607]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Córdoba"
+        },
+        "Mina Clavero (Córdoba)": {
+          "caixas": [
+            [-31.7757, -65.075, -31.5227, -64.8158]
+          ],
+          "margemKm": 5,
+          "divisao": "Córdoba"
+        },
+        "Nono (Córdoba)": {
+          "caixas": [
+            [-31.8902, -65.1186, -31.7336, -64.8389]
+          ],
+          "margemKm": 5,
+          "divisao": "Córdoba"
+        },
+        "Villa Carlos Paz (Córdoba)": {
+          "caixas": [
+            [-31.4676, -64.5949, -31.3739, -64.4273]
+          ],
+          "margemKm": 5,
+          "divisao": "Córdoba"
+        },
+        "Villa General Belgrano (Córdoba)": {
+          "caixas": [
+            [-32.0347, -64.6754, -31.9279, -64.503]
+          ],
+          "margemKm": 5,
+          "divisao": "Córdoba"
+        }
+      },
+      "semCerca": []
+    },
+    "patagonia-lagos": {
+      "vaoKm": 27,
+      "cidades": {
+        "El Bolsón (San Carlos de Bariloche)": {
+          "caixas": [
+            [-41.9921, -71.818, -41.6752, -71.1749]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "repetido": true,
+          "divisao": "Río Negro"
+        },
+        "Esquel (San Carlos de Bariloche)": {
+          "caixas": [
+            [-43.1085, -71.5899, -42.72, -71.0197]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Chubut"
+        },
+        "Junín de los Andes (San Carlos de Bariloche)": {
+          "caixas": [
+            [-40.1069, -71.3717, -39.6173, -70.8142]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Neuquén"
+        },
+        "Neuquén (San Carlos de Bariloche)": {
+          "caixas": [
+            [-38.9961, -68.3862, -38.7035, -67.9963]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Neuquén"
+        },
+        "San Carlos de Bariloche": {
+          "caixas": [
+            [-41.2062, -71.8657, -41.0168, -71.1124]
+          ],
+          "margemKm": 5,
+          "divisao": "Río Negro"
+        },
+        "San Martín de los Andes (San Carlos de Bariloche)": {
+          "caixas": [
+            [-40.2306, -71.386, -40.0293, -71.1928]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Neuquén"
+        },
+        "Trevelin (San Carlos de Bariloche)": {
+          "caixas": [
+            [-43.4608, -71.7341, -42.9524, -71.1597]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Chubut"
+        },
+        "Villa La Angostura (San Carlos de Bariloche)": {
+          "caixas": [
+            [-40.8665, -71.7313, -40.6812, -71.5344]
+          ],
+          "margemKm": 5,
+          "divisao": "Neuquén"
+        },
+        "Villa Traful (San Carlos de Bariloche)": {
+          "caixas": [
+            [-40.6658, -71.4245, -40.6476, -71.3831]
+          ],
+          "margemKm": 5,
+          "divisao": "Neuquén"
+        }
+      },
+      "semCerca": []
+    },
+    "patagonia-atlantica": {
+      "vaoKm": 5,
+      "cidades": {
+        "Camarones (Puerto Madryn)": {
+          "caixas": [
+            [-44.8967, -65.8686, -44.709, -65.6088]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Chubut"
+        },
+        "Gaiman (Puerto Madryn)": {
+          "caixas": [
+            [-43.3549, -65.6291, -43.2502, -65.3967]
+          ],
+          "margemKm": 5,
+          "divisao": "Chubut"
+        },
+        "Las Grutas (Puerto Madryn)": {
+          "caixas": [
+            [-41.2442, -65.7901, -40.7436, -65.0217]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Río Negro"
+        },
+        "Puerto Madryn": {
+          "caixas": [
+            [-42.8769, -65.2087, -42.573, -64.7862]
+          ],
+          "margemKm": 5,
+          "divisao": "Chubut"
+        },
+        "Puerto Pirámides (Puerto Madryn)": {
+          "caixas": [
+            [-42.5767, -64.2892, -42.5673, -64.2686]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Chubut"
+        },
+        "Rawson (Puerto Madryn)": {
+          "caixas": [
+            [-43.4068, -65.3007, -43.1608, -64.8844]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Chubut"
+        },
+        "Trelew (Puerto Madryn)": {
+          "caixas": [
+            [-43.3388, -65.456, -43.1689, -65.1692]
+          ],
+          "margemKm": 5,
+          "divisao": "Chubut"
+        }
+      },
+      "semCerca": []
+    },
+    "patagonia-sul": {
+      "vaoKm": 5,
+      "cidades": {
+        "El Calafate": {
+          "caixas": [
+            [-50.3764, -72.5501, -50.2859, -72.1484]
+          ],
+          "margemKm": 5,
+          "divisao": "Santa Cruz"
+        },
+        "El Chaltén (El Calafate)": {
+          "caixas": [
+            [-49.338, -72.9007, -49.3201, -72.8788]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Santa Cruz"
+        },
+        "Los Antiguos (El Calafate)": {
+          "caixas": [
+            [-46.6468, -71.6757, -46.5266, -71.5887]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Santa Cruz"
+        },
+        "Río Gallegos (El Calafate)": {
+          "caixas": [
+            [-51.7434, -69.3922, -51.5665, -69.0686]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Santa Cruz"
+        },
+        "Tolhuin (El Calafate)": {
+          "caixas": [
+            [-54.748, -67.4049, -54.3872, -67.0015]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Tierra del Fuego"
+        },
+        "Ushuaia (El Calafate)": {
+          "caixas": [
+            [-54.8587, -68.4597, -54.7503, -68.1952]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Tierra del Fuego"
+        }
+      },
+      "semCerca": []
+    },
+    "pampa-e-costa-atlantica": {
+      "vaoKm": 5,
+      "cidades": {
+        "Cariló (Mar del Plata)": {
+          "caixas": [
+            [-37.1611, -56.8998, -37.1611, -56.8998]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Buenos Aires"
+        },
+        "Mar del Plata": {
+          "caixas": [
+            [-38.1271, -57.6591, -37.904, -57.5178]
+          ],
+          "margemKm": 5,
+          "divisao": "Buenos Aires"
+        },
+        "Miramar (Mar del Plata)": {
+          "caixas": [
+            [-38.2877, -57.8772, -38.2188, -57.7763]
+          ],
+          "margemKm": 5,
+          "divisao": "Buenos Aires"
+        },
+        "Pinamar (Mar del Plata)": {
+          "caixas": [
+            [-37.1885, -56.9512, -37.0242, -56.7906]
+          ],
+          "margemKm": 5,
+          "divisao": "Buenos Aires"
+        },
+        "Sierra de la Ventana (Mar del Plata)": {
+          "caixas": [
+            [-38.1526, -61.8139, -38.1143, -61.7766]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Buenos Aires"
+        },
+        "Tandil (Mar del Plata)": {
+          "caixas": [
+            [-37.3979, -59.2221, -37.2594, -59.0483]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Buenos Aires"
+        },
+        "Villa Gesell (Mar del Plata)": {
+          "caixas": [
+            [-37.5496, -57.2233, -37.1848, -56.9087]
           ],
           "margemKm": 5,
           "divisao": "Buenos Aires"
         }
       },
-      "semCerca": [
-        "Luján de Cuyo",
-        "Maipú",
-        "Malargüe",
-        "Mendoza",
-        "San Agustín de Valle Fértil",
-        "San Juan",
-        "San Luis",
-        "San Rafael",
-        "Tunuyán",
-        "Tupungato",
-        "Uspallata"
-      ]
-    },
-    "norte-andino": {
-      "vaoKm": 5,
-      "cidades": {},
-      "semCerca": [
-        "Cachi",
-        "Cafayate",
-        "Humahuaca",
-        "Iruya",
-        "La Rioja",
-        "Purmamarca",
-        "Salta",
-        "San Fernando del Valle de Catamarca",
-        "San Miguel de Tucumán",
-        "San Salvador de Jujuy",
-        "Tafí del Valle",
-        "Tilcara",
-        "Villa Unión"
-      ]
-    },
-    "iguazu-e-litoral": {
-      "vaoKm": 5,
-      "cidades": {},
-      "semCerca": [
-        "Colón",
-        "Colonia Carlos Pellegrini",
-        "Corrientes",
-        "Gualeguaychú",
-        "Paraná",
-        "Posadas",
-        "Puerto Iguazú",
-        "Rosario",
-        "San Ignacio",
-        "Santa Fe"
-      ]
-    },
-    "cordoba-e-sierras": {
-      "vaoKm": 5,
-      "cidades": {},
-      "semCerca": [
-        "Alta Gracia",
-        "Capilla del Monte",
-        "Córdoba",
-        "Jesús María",
-        "La Cumbrecita",
-        "La Falda",
-        "Mina Clavero",
-        "Nono",
-        "Villa Carlos Paz",
-        "Villa General Belgrano"
-      ]
-    },
-    "patagonia-lagos": {
-      "vaoKm": 5,
-      "cidades": {},
-      "semCerca": [
-        "El Bolsón",
-        "Esquel",
-        "Junín de los Andes",
-        "Neuquén",
-        "San Carlos de Bariloche",
-        "San Martín de los Andes",
-        "Trevelin",
-        "Villa La Angostura",
-        "Villa Traful"
-      ]
-    },
-    "patagonia-atlantica": {
-      "vaoKm": 5,
-      "cidades": {},
-      "semCerca": [
-        "Camarones",
-        "Gaiman",
-        "Las Grutas",
-        "Puerto Madryn",
-        "Puerto Pirámides",
-        "Rawson",
-        "Trelew"
-      ]
-    },
-    "patagonia-sul": {
-      "vaoKm": 5,
-      "cidades": {},
-      "semCerca": [
-        "El Calafate",
-        "El Chaltén",
-        "Los Antiguos",
-        "Río Gallegos",
-        "Tolhuin",
-        "Ushuaia"
-      ]
-    },
-    "pampa-e-costa-atlantica": {
-      "vaoKm": 5,
-      "cidades": {},
-      "semCerca": [
-        "Cariló",
-        "Mar del Plata",
-        "Miramar",
-        "Pinamar",
-        "Sierra de la Ventana",
-        "Tandil",
-        "Villa Gesell"
-      ]
+      "semCerca": []
     }
   }
 }
