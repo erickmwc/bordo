@@ -2,6 +2,8 @@
 
 Este arquivo orienta automaticamente o **Claude Code** (e qualquer assistente) ao abrir o repositório `erickmwc/bordo`.
 
+Coleta de países com outras IAs (Codex, Antigravity) e programas rodando no GitHub: `AGENTS.md`.
+
 ## Sobre o dono e comunicação
 - O dono do projeto (`erickmwc`) **não é programador**: explique decisões técnicas, passos de teste e relatórios finais sempre em **português brasileiro simples e direto**.
 
