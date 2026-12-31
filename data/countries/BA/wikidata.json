@@ -1,0 +1,805 @@
+{
+  "fixos": {},
+  "codigos": {
+    "banja-luka-arnaudija": "Q691589",
+    "banja-luka-catedral": "Q135271",
+    "banja-luka-catedral-catolica": "Q785524",
+    "banja-luka-ferhadija": "Q1267134",
+    "banja-luka-gomionica": "Q3320285",
+    "banja-luka-kastel": "Q21746176",
+    "banja-luka-mosteiro-trapista": "Q1282896",
+    "banja-luka-museu-arte-contemporanea": "Q2784755",
+    "banja-luka-museu-republika-srpska": "Q3329959",
+    "banja-luka-parque-mladen": "Q25459066",
+    "banja-luka-petricevac": "Q65155559",
+    "banja-luka-teatro": "Q3527890",
+    "bihac-castelo-ostrozac": "Q2968336",
+    "bihac-garavice": "Q4862813",
+    "bihac-mesquita-fethija": "Q19951168",
+    "bijeljina-mesquita-atik": "Q12036606",
+    "bijeljina-mosteiro-basilio": "Q16084665",
+    "bratunac-hidrelivada": "Q43256658",
+    "bratunac-perucac": "Q932846",
+    "bugojno-basilica-cipuljic": "Q31082706",
+    "busovaca-tisovac": "Q139815121",
+    "cazin-mesquita-gradska": "Q994203",
+    "cazin-radetina": "Q61359859",
+    "cazin-todorovo": "Q31365396",
+    "doboj-fortaleza": "Q3396154",
+    "doboj-goransko-jezero": "Q16086344",
+    "doboj-museu": "Q31183517",
+    "foca-mesquita-aladza": "Q473049",
+    "foca-mesquita-mehmed-kukavica": "Q23835464",
+    "foca-museu": "Q12755799",
+    "foca-piramides-miljevina": "Q20527401",
+    "foca-ponte-princesa": "Q25426016",
+    "fojnica-kozograd": "Q25554880",
+    "fojnica-lago-prokosko": "Q1572368",
+    "fojnica-mosteiro": "Q3509630",
+    "fojnica-tekija-vukeljici": "Q140353439",
+    "gorazde-igreja-sopotnica": "Q16829572",
+    "gorazde-samobor": "Q13090402",
+    "gornji-vakuf-zdrimacka": "Q393437",
+    "gracanica-carsija": "Q1017952",
+    "gracanica-soko": "Q12759029",
+    "gradacac-husejnija": "Q12036608",
+    "gradacac-lagos": "Q5688370",
+    "gradiska-orla": "Q180731",
+    "jajce-cachoeira": "Q1451182",
+    "jajce-catacumbas": "Q31365493",
+    "jajce-convento-franciscano": "Q5483044",
+    "jajce-fortaleza-komotin": "Q4862851",
+    "jajce-jezero": "Q1275581",
+    "jajce-lagos-do-pliva": "Q12639857",
+    "jajce-museu-avnoj": "Q6941106",
+    "kakanj-ponijeri": "Q97256308",
+    "kakanj-tajan": "Q108146924",
+    "kalinovik-cengica-bara": "Q31365089",
+    "kalinovik-gvozno": "Q31082615",
+    "kiseljak-tekija-oglavak": "Q140353350",
+    "kladanj-olovci": "Q19407123",
+    "kladanj-tuholj": "Q60042030",
+    "kladusa-castelo": "Q7918954",
+    "kljuc-nascente-sana": "Q21726237",
+    "konjic-biskup": "Q19407128",
+    "konjic-bunker-de-tito": "Q40405374",
+    "konjic-cachoeira-sistica": "Q12644874",
+    "konjic-diva-grabovica": "Q126123406",
+    "konjic-drezanka": "Q126119628",
+    "konjic-entalhe-madeira": "Q55851203",
+    "konjic-fortaleza-prozor": "Q25556434",
+    "konjic-glavaticevo": "Q3108609",
+    "konjic-komadinovo-vrelo": "Q21728990",
+    "konjic-lago-boracko": "Q1272636",
+    "konjic-lago-jablanica": "Q1541439",
+    "konjic-lago-rama": "Q3390892",
+    "konjic-makljen": "Q16761322",
+    "konjic-mesquita-carsija": "Q61364043",
+    "kostajnica-castanhas": "Q1017897",
+    "kozara-kotlovaca": "Q123124591",
+    "kozara-mosteiro-mostanica": "Q1775688",
+    "kraljeva-sutjeska-mosteiro": "Q931577",
+    "krupa-na-vrbasu": "Q3115436",
+    "krusnica-nascente": "Q21729010",
+    "kupres-lago-kukavicko": "Q6442440",
+    "livno-convento-gorica": "Q3023627",
+    "livno-fortaleza-glamoc": "Q5566582",
+    "livno-lago-busko": "Q776520",
+    "livno-lago-sator": "Q1276237",
+    "maglaj-fortaleza": "Q3403257",
+    "manjaca-serra": "Q2626503",
+    "milici-nova-kasaba": "Q25973196",
+    "mostar-badanj": "Q4840605",
+    "mostar-basilica-cim": "Q5326617",
+    "mostar-basilica-tomislavgrad": "Q19950999",
+    "mostar-boljuni": "Q43951654",
+    "mostar-cachoeira-kocusa": "Q3403227",
+    "mostar-cachoeira-kravica": "Q37472",
+    "mostar-canais-buna": "Q65152497",
+    "mostar-casa-biscevic": "Q19951254",
+    "mostar-casa-corovic": "Q4917086",
+    "mostar-casa-velagic": "Q43951043",
+    "mostar-catedral-catolica": "Q956337",
+    "mostar-cemiterio-partisans": "Q85181",
+    "mostar-centro-pavarotti": "Q7155544",
+    "mostar-ceveljusa": "Q65040226",
+    "mostar-cidadela-pocitelj": "Q3798371",
+    "mostar-colina-aparicoes": "Q139819959",
+    "mostar-convento-siroki-brijeg": "Q16999340",
+    "mostar-cristo-ressuscitado": "Q134579412",
+    "mostar-daorson": "Q43951417",
+    "mostar-fortaleza-blagaj": "Q4923842",
+    "mostar-fortaleza-ljubuski": "Q25556753",
+    "mostar-fortaleza-vidoski": "Q19406973",
+    "mostar-gabela": "Q19544634",
+    "mostar-ginasio-praca-espanhola": "Q3956387",
+    "mostar-gracine": "Q1735363",
+    "mostar-kalufi": "Q19407134",
+    "mostar-krizevac": "Q3817081",
+    "mostar-kulluk": "Q141886832",
+    "mostar-lago-blidinje": "Q884054",
+    "mostar-lago-krenica": "Q6436754",
+    "mostar-medjugorje": "Q19544347",
+    "mostar-mesquita-karadjoz-beg": "Q1729060",
+    "mostar-mesquita-koski-mehmed-pasha": "Q19951166",
+    "mostar-mesquita-pocitelj": "Q3512401",
+    "mostar-mesquita-vucjakovic": "Q13089784",
+    "mostar-mogorjelo": "Q3511638",
+    "mostar-monte-hum": "Q65152565",
+    "mostar-mosteiro-zitomislic": "Q1017902",
+    "mostar-museu-herzegovina": "Q2784739",
+    "mostar-museu-ponte-velha": "Q6941108",
+    "mostar-nascente-bunica": "Q7942698",
+    "mostar-necropole-ricina": "Q97254266",
+    "mostar-nevesinje": "Q194503",
+    "mostar-ovciji-brod": "Q55628198",
+    "mostar-pec-mlini": "Q20526632",
+    "mostar-pocitelj": "Q994359",
+    "mostar-ponte-karadjoz-blagaj": "Q43950681",
+    "mostar-ponte-lucki": "Q24666179",
+    "mostar-ponte-torta": "Q1670506",
+    "mostar-radimlja": "Q43951677",
+    "mostar-rujiste": "Q7378831",
+    "mostar-stari-most": "Q188528",
+    "mostar-stecci-bijaca": "Q19407127",
+    "mostar-torre-da-paz": "Q65152528",
+    "mrkonjic-balkana": "Q4851099",
+    "mrkonjic-kizlaragina": "Q97703816",
+    "mrkonjic-lisina": "Q44976",
+    "neum-fortaleza-hutovo": "Q19951033",
+    "neum-igreja-gradac": "Q31366168",
+    "neum-peninsula-klek": "Q1279786",
+    "neum-praia": "Q320623",
+    "novi-grad-una": "Q209035",
+    "odzak-dobor": "Q12629913",
+    "ozren-mosteiro": "Q12754848",
+    "petrovac-lom": "Q12640323",
+    "prnjavor-drenova": "Q1272974",
+    "prnjavor-stivor": "Q2273320",
+    "prnjavor-stuplje": "Q3320339",
+    "prusac-ajvatovica": "Q3446886",
+    "ribnik-vrelo": "Q21716573",
+    "rogatica-borak": "Q19407129",
+    "rogatica-govjestica": "Q16110042",
+    "rudo-cidade": "Q1018824",
+    "sanski-bliha": "Q4926471",
+    "sanski-dabar": "Q12629460",
+    "sanski-hrustovaca": "Q16110583",
+    "sanski-most-mesquita": "Q19567188",
+    "sarajevo-academia-belas-artes": "Q12784051",
+    "sarajevo-atmejdan-pavilhao": "Q1564389",
+    "sarajevo-bascarsija": "Q629641",
+    "sarajevo-bastiao-amarelo": "Q8502697",
+    "sarajevo-bastiao-branco": "Q1269707",
+    "sarajevo-bentbasa-dariva": "Q3930115",
+    "sarajevo-bezistan-gazi-husrev": "Q1566076",
+    "sarajevo-biblioteca-gazi": "Q13081931",
+    "sarajevo-bijambare": "Q88909569",
+    "sarajevo-bike-park-evolution": "Q137646857",
+    "sarajevo-brusa-bezistan": "Q1564450",
+    "sarajevo-cachoeira-skakavac": "Q3435229",
+    "sarajevo-canion-rakitnica": "Q1379261",
+    "sarajevo-capela-vidovdan": "Q20435981",
+    "sarajevo-casa-cekovic": "Q19951118",
+    "sarajevo-casa-da-sevdah": "Q134303291",
+    "sarajevo-casa-despic": "Q1272929",
+    "sarajevo-casa-svrzo": "Q1397958",
+    "sarajevo-catedral-catolica": "Q1267112",
+    "sarajevo-catedral-ortodoxa": "Q1271286",
+    "sarajevo-caverna-orlovaca": "Q12757258",
+    "sarajevo-cemiterio-alifakovac": "Q19567547",
+    "sarajevo-cemiterio-bare": "Q13081339",
+    "sarajevo-cemiterio-judaico": "Q1568852",
+    "sarajevo-cemiterio-kovaci": "Q19588541",
+    "sarajevo-cervejaria-museu": "Q25425582",
+    "sarajevo-chama-eterna": "Q3490665",
+    "sarajevo-crepoljsko": "Q21732605",
+    "sarajevo-faculdade-islamica": "Q13081882",
+    "sarajevo-galeria-11-07-95": "Q25555141",
+    "sarajevo-gazi-husrev-begova": "Q1255835",
+    "sarajevo-hodidjed": "Q3403130",
+    "sarajevo-hotel-holiday": "Q89212902",
+    "sarajevo-igman-saltos-olimpicos": "Q1657209",
+    "sarajevo-igman-veliko-polje": "Q1110607",
+    "sarajevo-igreja-cirilo-metodio": "Q1564439",
+    "sarajevo-igreja-sokolac": "Q16087010",
+    "sarajevo-igreja-sveti-sava-blazuj": "Q31082489",
+    "sarajevo-igreja-transfiguracao": "Q2080391",
+    "sarajevo-ilidza-termas": "Q123511200",
+    "sarajevo-inat-kuca": "Q1257066",
+    "sarajevo-instituto-bosniaco": "Q4947381",
+    "sarajevo-jahorina": "Q187944",
+    "sarajevo-kazandziluk": "Q19951078",
+    "sarajevo-kino-bosna": "Q33391172",
+    "sarajevo-knezina": "Q3054458",
+    "sarajevo-luburica-polje": "Q19407154",
+    "sarajevo-lukomir": "Q3178918",
+    "sarajevo-memorial-kazani": "Q25387520",
+    "sarajevo-mesquita-ali-pasha": "Q1246674",
+    "sarajevo-mesquita-bascarsija": "Q1257094",
+    "sarajevo-mesquita-cekrekcija": "Q12630328",
+    "sarajevo-mesquita-do-imperador": "Q1628496",
+    "sarajevo-mesquita-ferhadija": "Q1261159",
+    "sarajevo-mesquita-praca": "Q113505857",
+    "sarajevo-mesquita-rei-fahd": "Q959465",
+    "sarajevo-morica-han": "Q1260699",
+    "sarajevo-mosteiro-sokolica": "Q12754864",
+    "sarajevo-museu-1878-1918": "Q123518070",
+    "sarajevo-museu-crimes": "Q41603268",
+    "sarajevo-museu-infancia-em-guerra": "Q28654544",
+    "sarajevo-museu-izetbegovic": "Q20573889",
+    "sarajevo-museu-judaico": "Q1257060",
+    "sarajevo-museu-literatura": "Q43957531",
+    "sarajevo-museu-nacional": "Q568938",
+    "sarajevo-museu-olimpico": "Q42347508",
+    "sarajevo-nascente-paljanska": "Q21734989",
+    "sarajevo-necropole-umoljani": "Q19407124",
+    "sarajevo-nisici": "Q65132790",
+    "sarajevo-olovo-santuario": "Q12629277",
+    "sarajevo-pale-igreja": "Q1899564",
+    "sarajevo-papagajka": "Q13224199",
+    "sarajevo-parque-memorial-vraca": "Q1278015",
+    "sarajevo-pavlovac": "Q21733496",
+    "sarajevo-pionirska-dolina": "Q6593348",
+    "sarajevo-pista-bobsled": "Q7422989",
+    "sarajevo-ponte-da-cabra": "Q198758",
+    "sarajevo-ponte-festina-lente": "Q2118712",
+    "sarajevo-ponte-latina": "Q1277685",
+    "sarajevo-ponte-romana-ilidza": "Q80593",
+    "sarajevo-ponte-seher-cehaja": "Q13091077",
+    "sarajevo-ponte-suada-olga": "Q1266711",
+    "sarajevo-rua-ferhadija": "Q9259086",
+    "sarajevo-sete-irmaos": "Q13090817",
+    "sarajevo-sinagoga-asquenaze": "Q1268899",
+    "sarajevo-steccci-musici": "Q31365132",
+    "sarajevo-sunnyland": "Q42347648",
+    "sarajevo-taslihan": "Q13090746",
+    "sarajevo-teatro-nacional": "Q597948",
+    "sarajevo-tekija-hadzi-sinanova": "Q42057177",
+    "sarajevo-torre-avaz": "Q790278",
+    "sarajevo-torre-relogio": "Q1257048",
+    "sarajevo-tunel-da-esperanca": "Q1400323",
+    "sarajevo-velha-igreja-ortodoxa": "Q1283757",
+    "sarajevo-velika-aleja": "Q59389842",
+    "sarajevo-vijecnica": "Q16831150",
+    "sarajevo-vilsonovo": "Q56707046",
+    "sarajevo-vratnik": "Q43958640",
+    "sarajevo-vrelo-bosne": "Q108146920",
+    "sarajevo-zetra-kosevo": "Q1268862",
+    "sekovici-becani": "Q31082517",
+    "sekovici-lomnica": "Q12754841",
+    "sekovici-papraca": "Q12754849",
+    "sipovo-glogovac": "Q1775273",
+    "sipovo-prasuma-janj": "Q20978287",
+    "sipovo-sokograd": "Q13090499",
+    "srbac-bardaca": "Q108146921",
+    "srebrenica-guber": "Q1140632",
+    "srebrenica-memorial-potocari": "Q6127500",
+    "srebrenica-mesquita-branca": "Q31183580",
+    "srebrenik-bosna-teocak": "Q31082487",
+    "sutjeska-canion-hrcavka": "Q3396120",
+    "sutjeska-gornje-bare": "Q3443189",
+    "sutjeska-lago-donje-bare": "Q3511594",
+    "sutjeska-maglic": "Q837723",
+    "sutjeska-orlovacko": "Q3443249",
+    "teslic-mosteiro-liplje": "Q2405978",
+    "travnik-fortaleza-torican": "Q97241989",
+    "travnik-guca-gora": "Q19951345",
+    "travnik-medresa-elci-ibrahim": "Q13081828",
+    "travnik-mesquita-hadzi-ali-beg": "Q19951162",
+    "travnik-plava-voda": "Q21740804",
+    "travnik-turbes": "Q31365077",
+    "trebinje-castelo-kljuc-gacko": "Q108919886",
+    "trebinje-caverna-vjetrenica": "Q2880621",
+    "trebinje-fortaleza-klobuk": "Q12752832",
+    "trebinje-grebnice": "Q19407132",
+    "trebinje-hercegovacka-gracanica": "Q125940",
+    "trebinje-igreja-velicani": "Q21008791",
+    "trebinje-lago-bilecko": "Q2656960",
+    "trebinje-lago-klinje": "Q3435511",
+    "trebinje-leotar": "Q3448722",
+    "trebinje-mesquita-osman-pasa": "Q12042995",
+    "trebinje-mosteiro-dobricevo": "Q12912271",
+    "trebinje-mosteiro-duzi": "Q15816432",
+    "trebinje-mosteiro-petropavlov": "Q12757244",
+    "trebinje-mosteiro-tvrdos": "Q16761473",
+    "trebinje-mosteiro-zavala": "Q11221505",
+    "trebinje-museu-herzegovina": "Q12755801",
+    "trebinje-ponte-arslanagic": "Q12044655",
+    "trebinje-popovo-polje": "Q3443263",
+    "trebinje-potkuk": "Q19407140",
+    "tuzla-castelo-srebrenik": "Q3396162",
+    "tuzla-gradacac-torre": "Q3403139",
+    "tuzla-ilincica": "Q21726293",
+    "tuzla-lago-modrac": "Q1282719",
+    "tuzla-lagos-panonicos": "Q7131459",
+    "tuzla-mesquita-atik": "Q13081290",
+    "ugljevik-tavna": "Q32592",
+    "una-kulen-vakuf-ostrovica": "Q1678538",
+    "una-martin-brod": "Q1756876",
+    "una-mosteiro-rmanj": "Q11021671",
+    "una-orasac": "Q25555169",
+    "una-strbacki-buk": "Q12981899",
+    "vares-cidade": "Q1017965",
+    "vares-zvijezda": "Q21715432",
+    "visegrad-andricgrad": "Q4759418",
+    "visegrad-banja-vilina": "Q21436558",
+    "visegrad-mosteiro-dobrun": "Q12754824",
+    "visegrad-ponte-drina": "Q210055",
+    "visoko-convento": "Q19406904",
+    "visoko-mile": "Q492690",
+    "visoko-parque-ravne-2": "Q64066244",
+    "visoko-visocica": "Q3395456",
+    "vitez-kruscica": "Q6439588",
+    "vlasenica-kusilat": "Q17998370",
+    "vlasic-galica": "Q21717100",
+    "vlasic-koricanske-stijene": "Q18343762",
+    "vozuca-mosteiro": "Q12754821",
+    "vrbas-bocac": "Q3448825",
+    "vrbas-mosteiro-krupa": "Q3320302",
+    "vrbas-tvrdjava-greben": "Q3048658",
+    "vrbas-tvrdjava-zvecaj": "Q3078448",
+    "zenica-lamela": "Q27031019",
+    "zenica-sinagoga": "Q70104343",
+    "zenica-teatro-nacional": "Q17997300",
+    "zenica-vranduk": "Q1560118",
+    "zepa-ponte": "Q12755750",
+    "zepce-lasva-orasnica": "Q393860",
+    "zvornik-fortaleza": "Q18217435",
+    "zvornik-lago": "Q231499"
+  },
+  "duvidas": {
+    "banja-luka-banj-brdo": {
+      "id": "Q2882527",
+      "motivo": "o item não tem posição"
+    },
+    "banja-luka-seher": {
+      "id": "Q3324890",
+      "motivo": "o nome do item é outro"
+    },
+    "banovici-ciro": {
+      "id": "Q806935",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "bihac-ic-hisar": {
+      "id": "Q25555301",
+      "motivo": "o nome do item é outro"
+    },
+    "bihac-igreja-santo-antonio": {
+      "id": "Q31365330",
+      "motivo": "o nome do item é outro"
+    },
+    "bihac-sokolac": {
+      "id": "Q3489031",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "bijeljina-dvorovi": {
+      "id": "Q3041862",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "bobovac-cidade-real": {
+      "id": "Q33186",
+      "motivo": "o nome do item é outro"
+    },
+    "bosanska-krupa-cidade": {
+      "id": "Q841411",
+      "motivo": "o nome do item é outro"
+    },
+    "brcko-prefeitura": {
+      "id": "Q20526431",
+      "motivo": "o nome do item é outro"
+    },
+    "buzim-fortaleza": {
+      "id": "Q3407103",
+      "motivo": "o nome do item é outro"
+    },
+    "cajnice-santuario": {
+      "id": "Q143601",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "donja-gradina-memorial": {
+      "id": "Q155032",
+      "motivo": "a posição do item fica a 8536 m"
+    },
+    "donji-vakuf-relogio": {
+      "id": "Q19951304",
+      "motivo": "o nome do item é outro"
+    },
+    "drvar-caverna-de-tito": {
+      "id": "Q931125",
+      "motivo": "o nome do item é outro"
+    },
+    "foca-celebici": {
+      "id": "Q3180430",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "foca-cidade": {
+      "id": "Q180333",
+      "motivo": "o nome do item é outro"
+    },
+    "foca-rafting-drina-scepan": {
+      "id": "Q3112259",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "foca-rafting-tara": {
+      "id": "Q730378",
+      "motivo": "a posição do item fica a 4052 m"
+    },
+    "gorazde-pontes": {
+      "id": "Q504058",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "jajce-fortaleza": {
+      "id": "Q56037283",
+      "motivo": "o nome do item é outro"
+    },
+    "jajce-igreja-santa-maria": {
+      "id": "Q19363504",
+      "motivo": "o nome do item é outro"
+    },
+    "jajce-lago-okruglo": {
+      "id": "Q136456935",
+      "motivo": "o nome do item é outro"
+    },
+    "jajce-mirante-cachoeira": {
+      "id": "Q1451182",
+      "motivo": "o nome do item é outro"
+    },
+    "jajce-mitreu": {
+      "id": "Q60745011",
+      "motivo": "o nome do item é outro"
+    },
+    "kladanj-agua-homens": {
+      "id": "Q1018024",
+      "motivo": "o nome do item é outro"
+    },
+    "kljuc-castelo": {
+      "id": "Q25554982",
+      "motivo": "o nome do item é outro"
+    },
+    "konjic-jablanica-ponte": {
+      "id": "Q24259369",
+      "motivo": "o nome do item é outro"
+    },
+    "konjic-mitreu": {
+      "id": "Q60745183",
+      "motivo": "o nome do item é outro"
+    },
+    "konjic-planalto-blidinje": {
+      "id": "Q2906584",
+      "motivo": "a posição do item fica a 6975 m"
+    },
+    "konjic-rafting-neretva": {
+      "id": "Q7898816",
+      "motivo": "a posição do item fica a 14399 m"
+    },
+    "konjic-scit": {
+      "id": "Q12641647",
+      "motivo": "o nome do item é outro"
+    },
+    "kozara-mrakovica": {
+      "id": "Q2418337",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "kraljeva-sutjeska-corte": {
+      "id": "Q65075158",
+      "motivo": "o nome do item é outro"
+    },
+    "kraljeva-sutjeska-mesquita": {
+      "id": "Q1018672",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "kresevo-convento": {
+      "id": "Q19406901",
+      "motivo": "o nome do item é outro"
+    },
+    "kupres-planalto": {
+      "id": "Q583953",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "laktasi-termas": {
+      "id": "Q635944",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "livno-cavalos-selvagens": {
+      "id": "Q1092206",
+      "motivo": "o nome do item é outro"
+    },
+    "livno-cidade-alta": {
+      "id": "Q11214304",
+      "motivo": "o nome do item é outro"
+    },
+    "livno-duman": {
+      "id": "Q19951228",
+      "motivo": "o nome do item é outro"
+    },
+    "mostar-abrasevic": {
+      "id": "Q7072604",
+      "motivo": "o item não tem posição"
+    },
+    "mostar-bruce-lee": {
+      "id": "Q6916897",
+      "motivo": "o nome do item é outro"
+    },
+    "mostar-casa-muslibegovic": {
+      "id": "Q6942850",
+      "motivo": "o nome do item é outro"
+    },
+    "mostar-catedral-ortodoxa": {
+      "id": "Q11199006",
+      "motivo": "o nome do item é outro"
+    },
+    "mostar-estrada-canion-neretva": {
+      "id": "Q190777",
+      "motivo": "a posição do item fica a 62865 m"
+    },
+    "mostar-galeria-aluminij": {
+      "id": "Q4737360",
+      "motivo": "o nome do item é outro"
+    },
+    "mostar-hotel-neretva": {
+      "id": "Q124277520",
+      "motivo": "o nome do item é outro"
+    },
+    "mostar-hutovo-blato": {
+      "id": "Q1639258",
+      "motivo": "a posição do item fica a 2276 m"
+    },
+    "mostar-masna-luka": {
+      "id": "Q12646221",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "mostar-museu-humac": {
+      "id": "Q31199862",
+      "motivo": "o nome do item é outro"
+    },
+    "mostar-stolac": {
+      "id": "Q1026587",
+      "motivo": "o nome do item é outro"
+    },
+    "mostar-tekija-blagaj": {
+      "id": "Q2535058",
+      "motivo": "o nome do item é outro"
+    },
+    "mostar-via-ferrata": {
+      "id": "Q65128270",
+      "motivo": "o nome do item é outro"
+    },
+    "mrkonjic-skakavac": {
+      "id": "Q25212406",
+      "motivo": "o nome do item é outro"
+    },
+    "novi-travnik-smrike": {
+      "id": "Q16085051",
+      "motivo": "o nome do item é outro"
+    },
+    "prijedor-igrejas-centro": {
+      "id": "Q323986",
+      "motivo": "a posição do item fica a 1717 m"
+    },
+    "prijedor-trnopolje": {
+      "id": "Q24588",
+      "motivo": "a posição do item fica a 5633 m"
+    },
+    "prusac-fortaleza": {
+      "id": "Q266241",
+      "motivo": "a posição do item fica a 1362 m"
+    },
+    "rogatica-praca": {
+      "id": "Q110213064",
+      "motivo": "o nome do item é outro"
+    },
+    "samac-tisina": {
+      "id": "Q18785802",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "sanski-grmec": {
+      "id": "Q142166618",
+      "motivo": "o item não tem posição"
+    },
+    "sanski-kamengrad": {
+      "id": "Q20578858",
+      "motivo": "o nome do item é outro"
+    },
+    "sarajevo-avenida-snipers": {
+      "id": "Q3045471",
+      "motivo": "a posição do item fica a 563 m"
+    },
+    "sarajevo-bjelasnica": {
+      "id": "Q879414",
+      "motivo": "a posição do item fica a 2766 m"
+    },
+    "sarajevo-canion-cude": {
+      "id": "Q12634581",
+      "motivo": "o nome do item é outro"
+    },
+    "sarajevo-correio-central": {
+      "id": "Q1564458",
+      "motivo": "o nome do item é outro"
+    },
+    "sarajevo-estrada-umoljani": {
+      "id": "Q3057239",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "sarajevo-galeria-nacional": {
+      "id": "Q13090849",
+      "motivo": "o nome do item é outro"
+    },
+    "sarajevo-igreja-santo-antonio": {
+      "id": "Q123707465",
+      "motivo": "o nome do item é outro"
+    },
+    "sarajevo-markale": {
+      "id": "Q1482369",
+      "motivo": "o nome do item é outro"
+    },
+    "sarajevo-medresa-kursumlija": {
+      "id": "Q134303582",
+      "motivo": "o nome do item é outro"
+    },
+    "sarajevo-memorial-criancas": {
+      "id": "Q25382999",
+      "motivo": "o nome do item é outro"
+    },
+    "sarajevo-monumento-lata-icar": {
+      "id": "Q19895372",
+      "motivo": "o nome do item é outro"
+    },
+    "sarajevo-museu-historico": {
+      "id": "Q1621007",
+      "motivo": "o nome do item é outro"
+    },
+    "sarajevo-ravna-planina": {
+      "id": "Q7296800",
+      "motivo": "a posição do item fica a 178874 m"
+    },
+    "sarajevo-stecci-krupac": {
+      "id": "Q21127583",
+      "motivo": "o nome do item é outro"
+    },
+    "sarajevo-teleferico-trebevic": {
+      "id": "Q11741096",
+      "motivo": "o item não tem posição"
+    },
+    "sarajevo-torre-hum": {
+      "id": "Q24970077",
+      "motivo": "o nome do item é outro"
+    },
+    "sarajevo-trebevic-pico": {
+      "id": "Q612240",
+      "motivo": "a posição do item fica a 1109 m"
+    },
+    "sipovo-janjske-otoke": {
+      "id": "Q31181852",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "sipovo-nascente-pliva": {
+      "id": "Q12758014",
+      "motivo": "o nome do item é outro"
+    },
+    "srebrenica-fortaleza": {
+      "id": "Q19951035",
+      "motivo": "o nome do item é outro"
+    },
+    "srebrenica-parque-drina": {
+      "id": "Q65203551",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "sutjeska-estrada-foca-tjentiste": {
+      "id": "Q1262800",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "sutjeska-kotlanicko": {
+      "id": "Q6434105",
+      "motivo": "o nome do item é outro"
+    },
+    "sutjeska-mirante-perucica": {
+      "id": "Q539439",
+      "motivo": "a posição do item fica a 1316 m"
+    },
+    "sutjeska-monumento-tjentiste": {
+      "id": "Q1253404",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "sutjeska-prijevor": {
+      "id": "Q1811764",
+      "motivo": "a posição do item fica a 3830 m"
+    },
+    "sutjeska-skakavac-perucica": {
+      "id": "Q7533791",
+      "motivo": "o nome do item é outro"
+    },
+    "tesanj-castelo": {
+      "id": "Q3402418",
+      "motivo": "o nome do item é outro"
+    },
+    "teslic-banja-vrucica": {
+      "id": "Q2882554",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "travnik-dolac": {
+      "id": "Q3033849",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "travnik-fortaleza": {
+      "id": "Q12643835",
+      "motivo": "o nome do item é outro"
+    },
+    "travnik-mesquita-colorida": {
+      "id": "Q140467803",
+      "motivo": "o nome do item é outro"
+    },
+    "trebinje-catedral": {
+      "id": "Q56681886",
+      "motivo": "o nome do item é outro"
+    },
+    "trebinje-cidade-antiga": {
+      "id": "Q690052",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "trebinje-orjen": {
+      "id": "Q444851",
+      "motivo": "a posição do item fica a 5968 m"
+    },
+    "tuzla-centro-historico": {
+      "id": "Q174684",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "tuzla-kapija": {
+      "id": "Q2097350",
+      "motivo": "o nome do item é outro"
+    },
+    "una-rafting": {
+      "id": "Q212927",
+      "motivo": "a posição do item fica a 44899 m"
+    },
+    "vares-ponte-pedra": {
+      "id": "Q25555213",
+      "motivo": "o nome do item é outro"
+    },
+    "visegrad-cruzeiro-drina": {
+      "id": "Q186901",
+      "motivo": "a posição do item fica a 65365 m"
+    },
+    "visegrad-dobrun-rzav": {
+      "id": "Q20973114",
+      "motivo": "o nome do item é outro"
+    },
+    "visegrad-kula-marka": {
+      "id": "Q12754309",
+      "motivo": "o item não tem posição"
+    },
+    "visoko-cidade": {
+      "id": "Q3409865",
+      "motivo": "o nome do item é outro"
+    },
+    "visoko-tuneis-ravne": {
+      "id": "Q746765",
+      "motivo": "a posição do item fica a 2517 m"
+    },
+    "vlasic-babanovac": {
+      "id": "Q425929",
+      "motivo": "a posição do item fica a 5526 m"
+    },
+    "vlasic-ilomska": {
+      "id": "Q17370780",
+      "motivo": "a posição do item fica a 1896 m"
+    },
+    "vlasic-paljenik": {
+      "id": "Q425929",
+      "motivo": "o nome do item é outro"
+    },
+    "vrbas-canion": {
+      "id": "Q126712",
+      "motivo": "a posição do item fica a 55919 m"
+    },
+    "vrbas-javorani": {
+      "id": "Q7085049",
+      "motivo": "o nome do item é outro"
+    },
+    "zenica-smetovi": {
+      "id": "Q21738406",
+      "motivo": "a posição do item fica a 1462 m"
+    }
+  }
+}
