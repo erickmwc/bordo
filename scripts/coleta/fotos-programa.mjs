@@ -10,7 +10,6 @@
  * Resultado em data/coleta/<CC>/fotos/: candidatas.json, escolhas.json, revisar.html e, ao medir,
  * medicao.json e folhas/. Não publica nada. Fotos de fora da Wikimedia só entram como sugestão.
  */
-import { spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -21,6 +20,7 @@ import { createWikimedia } from '../../servidor/tarefas/wikimedia.mjs';
 import { ROOT, gravarJson, lerJson } from './comum.mjs';
 import { REGRAS, escolher, nomeDoArquivo } from './escolher-fotos.mjs';
 import { aplicarEscolhas, lerLugares, montarPedido } from './fotos.mjs';
+import { folha, saturacoes } from './navegador.mjs';
 
 const POR_LUGAR = 6;
 const MAX_OPENVERSE = 150;
@@ -48,29 +48,32 @@ async function baixarMiniatura(url, destino) {
   }
 }
 
-/** Saturação média quase zero = foto em preto e branco. Sem ImageMagick, `null`. */
-function pretoEBranco(arquivo) {
-  const r = spawnSync(
-    'convert',
-    [arquivo, '-colorspace', 'HSL', '-channel', 'G', '-separate', '-format', '%[fx:mean]', 'info:'],
-    { encoding: 'utf8' },
-  );
-  const media = r.status === 0 ? Number.parseFloat(r.stdout) : Number.NaN;
-  return Number.isFinite(media) ? media < 0.06 : null;
-}
-
 const miniatura = (pais, url) =>
   path.join(ROOT, 'cache/fotos', pais, 'programa', `${createHash('sha1').update(url).digest('hex')}.jpg`);
 
+/** Marca preto e branco nas candidatas escolhidas, até a escolha parar de mudar. */
 async function marcarCores(pais, lugares) {
-  for (const achado of Object.values(lugares)) {
-    for (const c of achado.candidatas) {
-      if (c.origem !== 'artigo' && !c.citaOLugar) continue;
+  const vistas = new Set();
+  for (let volta = 0; volta < 4; volta++) {
+    const escolhas = escolher(lugares);
+    const novas = [];
+    for (const [slug, n] of Object.entries(escolhas)) {
+      const c = n ? lugares[slug].candidatas[n - 1] : null;
+      if (!c || vistas.has(c.photoUrl)) continue;
+      vistas.add(c.photoUrl);
       const arquivo = miniatura(pais, c.previewUrl);
-      if (!(await baixarMiniatura(c.previewUrl, arquivo))) continue;
-      c.pretoEBranco = pretoEBranco(arquivo) === true;
-      // Só interessa até a primeira que serve
-      if (REGRAS.cuidadosa(c)) break;
+      if (await baixarMiniatura(c.previewUrl, arquivo)) novas.push({ c, arquivo });
+    }
+    if (novas.length === 0) return;
+    try {
+      const cores = saturacoes(novas.map((x) => x.arquivo));
+      novas.forEach(({ c }, i) => {
+        if (cores[i] !== null) c.pretoEBranco = cores[i] < 0.06;
+      });
+    } catch (err) {
+      // Sem navegador, segue sem este teste
+      console.log(`Teste de preto e branco não rodou: ${err.message}`);
+      return;
     }
   }
 }
@@ -162,41 +165,63 @@ ${blocos}
 const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(r,null,1)],{type:'application/json'}));a.download='escolhas.json';a.click()}</script></html>`;
 }
 
-/** Folhas lado a lado (esquerda: programa; direita: escolhida no olho) para julgar as diferenças. */
+/** Folhas lado a lado (P: programa; OLHO: escolhida no olho) para julgar as diferenças. */
 async function montarFolhas(pais, pasta, pares) {
   const dir = path.join(pasta, 'folhas');
   fs.rmSync(dir, { recursive: true, force: true });
   fs.mkdirSync(dir, { recursive: true });
-  const vazio = path.join(ROOT, 'cache/fotos', pais, 'vazio.png');
-  fs.mkdirSync(path.dirname(vazio), { recursive: true });
-  spawnSync('convert', ['-size', '300x200', 'xc:#dddddd', vazio]);
   for (let n = 0; n * PARES_POR_FOLHA < pares.length; n++) {
-    const args = [];
+    const quadros = [];
     for (const par of pares.slice(n * PARES_POR_FOLHA, (n + 1) * PARES_POR_FOLHA)) {
-      for (const [rotulo, url] of [
-        [`${par.n} P ${par.slug.slice(0, 30)}`, par.programa],
+      for (const [legenda, url] of [
+        [`${par.n} P ${par.slug}`, par.programa],
         [`${par.n} OLHO`, par.olho],
       ]) {
-        let arquivo = vazio;
-        if (url && (await baixarMiniatura(url, miniatura(pais, url)))) arquivo = miniatura(pais, url);
-        args.push('-label', url ? rotulo : `${rotulo} (sem foto)`, arquivo);
+        const arquivo = url ? miniatura(pais, url) : null;
+        const baixou = url ? await baixarMiniatura(url, arquivo) : false;
+        quadros.push({
+          legenda: baixou ? legenda : `${legenda} (${url ? 'não baixou' : 'sem foto'})`,
+          arquivo: baixou ? arquivo : null,
+        });
       }
     }
-    const saida = path.join(dir, `folha-${String(n + 1).padStart(2, '0')}.jpg`);
-    const r = spawnSync('montage', [
-      '-pointsize',
-      '15',
-      ...args,
-      '-tile',
-      '4x',
-      '-geometry',
-      '300x200+6+6',
-      '-quality',
-      '70',
-      saida,
-    ], { encoding: 'utf8' });
-    if (r.status !== 0) console.log(`Folha não montada: ${r.stderr || r.error?.message}`);
+    try {
+      folha(quadros, path.join(dir, `folha-${String(n + 1).padStart(2, '0')}.jpg`));
+    } catch (err) {
+      console.log(`Folha não montada: ${err.message}`);
+    }
   }
+}
+
+function paresDiferentes(medicao, lugares, escolhas) {
+  const pares = [];
+  for (const { slug, olho } of medicao.linhas) {
+    const c = escolhas[slug] ? lugares[slug].candidatas[escolhas[slug] - 1] : null;
+    // Só o que o programa poria no app e não é igual ao que foi escolhido no olho
+    if (!c || (olho && nomeDoArquivo(olho) === nomeDoArquivo(c.source))) continue;
+    pares.push({
+      n: pares.length + 1,
+      slug,
+      programa: c.previewUrl,
+      olho: olho?.replace(/\/960px-/, '/500px-').split('?')[0] ?? null,
+    });
+  }
+  return pares;
+}
+
+/** Refaz as folhas de uma medição já feita, sem procurar de novo. */
+async function refazerFolhas(pais) {
+  const pasta = pastaDo(pais);
+  const { lugares } = lerJson(path.join(pasta, 'candidatas.json'));
+  const medicao = lerJson(path.join(pasta, 'medicao.json'));
+  await marcarCores(pais, lugares);
+  const escolhas = escolher(lugares);
+  gravarJson(path.join(pasta, 'escolhas.json'), escolhas);
+  const pretas = Object.values(lugares).flatMap((l) => l.candidatas).filter((c) => c.pretoEBranco).length;
+  const pares = paresDiferentes(medicao, lugares, escolhas);
+  gravarJson(path.join(pasta, 'medicao.json'), { ...medicao, pretoEBranco: pretas, pares });
+  console.log(JSON.stringify({ pais, pretas, pares: pares.length }));
+  await montarFolhas(pais, pasta, pares);
 }
 
 export function medir({ pedido, lugares, registro }) {
@@ -274,18 +299,7 @@ async function rodar(pais, { todos = false, medirJunto = false } = {}) {
 
   if (medirJunto) {
     const medicao = medir({ pedido, lugares, registro });
-    const pares = [];
-    for (const { slug, olho } of medicao.linhas) {
-      const c = escolhas[slug] ? lugares[slug].candidatas[escolhas[slug] - 1] : null;
-      // Só o que o programa poria no app e não é igual ao que foi escolhido no olho
-      if (!c || (olho && nomeDoArquivo(olho) === nomeDoArquivo(c.source))) continue;
-      pares.push({
-        n: pares.length + 1,
-        slug,
-        programa: c.previewUrl,
-        olho: olho?.replace(/\/960px-/, '/500px-').split('?')[0] ?? null,
-      });
-    }
+    const pares = paresDiferentes(medicao, lugares, escolhas);
     gravarJson(path.join(pasta, 'medicao.json'), { ...medicao, pares });
     console.log(JSON.stringify({ pais, ...medicao.resumo }));
     await montarFolhas(pais, pasta, pares);
@@ -304,12 +318,13 @@ function aplicar(pais) {
 
 async function main(args) {
   if (args.includes('--pedido')) {
-    const { paises, medir: medirJunto = false } = lerJson(path.join(ROOT, 'data/coleta/pedido-fotos.json'));
+    const { paises, medir: medirJunto = false, folhas = false } = lerJson(path.join(ROOT, 'data/coleta/pedido-fotos.json'));
     let falhas = 0;
     for (const pais of paises) {
       if (!/^[A-Z]{2}(-[A-Z]{2})?$/.test(pais)) throw new Error('País inválido no pedido');
       try {
-        await rodar(pais, { medirJunto });
+        if (folhas) await refazerFolhas(pais);
+        else await rodar(pais, { medirJunto });
       } catch (err) {
         falhas += 1;
         console.log(`${pais}: ${err.message}`);
