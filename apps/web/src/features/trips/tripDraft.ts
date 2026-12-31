@@ -11,7 +11,7 @@ import {
 import type { Operation } from '@/db/mutations';
 
 export const TRIP_CURRENCIES = [
-  'BRL', 'EUR', 'USD', 'GBP', 'CHF', 'HUF', 'PLN', 'CZK', 'RSD', 'BAM', 'CVE',
+  'BRL', 'EUR', 'USD', 'GBP', 'CHF', 'HUF', 'PLN', 'CZK', 'RSD', 'BAM', 'CVE', 'ARS',
 ];
 
 export interface DraftCity {
