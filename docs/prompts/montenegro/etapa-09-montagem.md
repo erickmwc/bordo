@@ -16,10 +16,7 @@
 1. Para cada lugar, use só a imagem principal do artigo exato da Wikipédia (`wikipediaTitle` + `wikipediaLang`) ou um arquivo do Wikimedia Commons cujo título ou descrição cite o lugar. Se a foto tiver posição, ela precisa estar a até 1 km dele (5 km para lago, parque e cânion).
 2. **Abra e olhe cada imagem.** Mostra mesmo o lugar? Se houver dúvida, fica sem foto.
 3. Nenhuma foto se repete entre lugares.
-4. **Não busque foto a foto daqui:** a Wikimedia limita os pedidos da nuvem. Use o mini servidor:
-   - `pnpm coleta:fotos ME --pedir` e, com o sim do dono, envie só `data/pedidos-fotos.json` para a `main`;
-   - depois de 10 a 20 minutos, `pnpm coleta:fotos ME --receber` monta as folhas em `cache/fotos/ME/folhas/`;
-   - olhe todas, anote o número escolhido (ou `null`) em `cache/fotos/ME/escolhas.json` e rode `--gravar`.
+4. **Não busque foto a foto daqui:** use o programa sem IA, o caminho padrão para escolher fotos (`docs/FOTOS_SEM_IA.md`). O mini servidor (`pnpm coleta:fotos`) fica como reserva.
 5. O resultado fica em `data/countries/ME/photos.json`, no formato dos outros países, com autor e licença. Sem foto boa: `null`. Todos os lugares e obras precisam estar no arquivo.
 
 ## Montagem
