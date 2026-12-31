@@ -921,6 +921,54 @@ async function enrichSingleCulturalMedia(item, countryCode) {
     );
   }
 
+  // Lista automática (sem curadoria): depois dos curados, sem nota, horário nem preço
+  const automaticPath = path.join(countryDir, 'automatic.json');
+  if (fs.existsSync(automaticPath)) {
+    const automaticos = JSON.parse(fs.readFileSync(automaticPath, 'utf8')).places ?? [];
+    for (const p of automaticos) {
+      if (seenSlugs.has(p.slug)) continue;
+      seenSlugs.add(p.slug);
+      const regiao = (overview.regions || []).find((r) => r.id === p.regionId);
+      const foto = curated.places[p.slug];
+      enrichedPlaces.push({
+        wikidataId: p.slug,
+        slug: p.slug,
+        name: p.name,
+        localName: null,
+        city: p.city,
+        baseCity: p.baseCity,
+        countryCode,
+        ...(isRegional ? { guideCode } : {}),
+        regionId: p.regionId,
+        regionName: regiao?.name,
+        isOutsideBaseCity: p.isOutsideBaseCity,
+        distanceFromBaseKm: p.distanceFromBaseKm,
+        estimatedTravelMinutesFromBase: 0,
+        category: p.category,
+        lat: p.lat,
+        lng: p.lng,
+        address: null,
+        sitelinks: p.languages,
+        isUnesco: false,
+        // Abaixo de qualquer curado (24 ou mais); os citados em guia vêm antes dos outros
+        fameScore: (p.highlight ? 12 : 0) + Math.min(11, p.languages),
+        fameTier: 'city_highlight',
+        automatic: true,
+        highlight: p.highlight,
+        textTranslated: p.textTranslated,
+        summary: p.summary,
+        summaryLang: 'pt',
+        practicalTips: null,
+        wikipediaUrl: p.wikipediaUrl,
+        photoUrl: foto?.photoUrl ?? null,
+        photoAuthor: foto?.photoAuthor ?? null,
+        photoLicense: foto?.photoLicense ?? null,
+        ...doMapa(p),
+      });
+    }
+    console.log(`[${guideCode}] ${automaticos.length} lugares da lista automática.`);
+  }
+
   // Ordenar por fama/ícone decrescente como ordem base padrão
   enrichedPlaces.sort((a, b) => b.fameScore - a.fameScore || a.name.localeCompare(b.name));
 

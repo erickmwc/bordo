@@ -394,6 +394,8 @@ export function DiscoverPage() {
     if (sortBy === 'score') {
       list.sort(
         (a, b) =>
+          Number(Boolean(a.place.automatic)) - Number(Boolean(b.place.automatic)) ||
+          Number(Boolean(b.place.highlight)) - Number(Boolean(a.place.highlight)) ||
           b.score.total - a.score.total ||
           b.place.fameScore - a.place.fameScore ||
           a.place.name.localeCompare(b.place.name),
@@ -1445,10 +1447,16 @@ function DiscoverPlaceCard({
 
         {/* Selos esquerda (fama / UNESCO) */}
         <div className="absolute left-2.5 top-2.5 flex flex-wrap gap-1.5 max-w-[70%]">
-          <Badge variant={fameBadgeVariant(displayFameTier(place))} className="bg-surface/95 backdrop-blur-xs">
-            <Sparkles className="h-3 w-3" />
-            {t(`discover.fame.${displayFameTier(place)}`)}
-          </Badge>
+          {place.automatic ? (
+            <Badge variant="default" className="bg-surface/95 backdrop-blur-xs">
+              {t(place.highlight ? 'discover.automatic.highlight' : 'discover.automatic.badge')}
+            </Badge>
+          ) : (
+            <Badge variant={fameBadgeVariant(displayFameTier(place))} className="bg-surface/95 backdrop-blur-xs">
+              <Sparkles className="h-3 w-3" />
+              {t(`discover.fame.${displayFameTier(place)}`)}
+            </Badge>
+          )}
           {place.isUnesco && (
             <Badge variant="amber" className="bg-surface/95 backdrop-blur-xs">
               <Award className="h-3 w-3" />
@@ -1458,15 +1466,17 @@ function DiscoverPlaceCard({
         </div>
 
         {/* Nota personalizada 0-100 no canto superior direito */}
-        <div className="absolute right-2.5 top-2.5">
-          <Badge
-            variant={scoreBadgeVariant(scoreResult)}
-            className="font-bold shadow-sm backdrop-blur-xs"
-            data-testid={`discover-score-badge-${place.wikidataId}`}
-          >
-            {t('discover.score.badge', { score: scoreResult.total })}
-          </Badge>
-        </div>
+        {!place.automatic && (
+          <div className="absolute right-2.5 top-2.5">
+            <Badge
+              variant={scoreBadgeVariant(scoreResult)}
+              className="font-bold shadow-sm backdrop-blur-xs"
+              data-testid={`discover-score-badge-${place.wikidataId}`}
+            >
+              {t('discover.score.badge', { score: scoreResult.total })}
+            </Badge>
+          </div>
+        )}
       </button>
 
       <CardContent className="p-4 flex-1 flex flex-col justify-between gap-3">

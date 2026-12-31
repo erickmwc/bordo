@@ -74,21 +74,23 @@ export function PlaceDetailModal({
                 alt={place.name}
                 className="h-full w-full object-cover"
               />
-              <div className="absolute right-3 top-3">
-                <Badge
-                  variant={
-                    scoreResult.tier === 'perfect'
-                      ? 'seagreen'
-                      : scoreResult.tier === 'caution'
-                        ? 'danger'
-                        : 'terracotta'
-                  }
-                  className="text-xs font-bold px-2.5 py-1 shadow-sm"
-                >
-                  <Sparkles className="h-3.5 w-3.5" />
-                  {t('discover.score.badge', { score: scoreResult.total })}
-                </Badge>
-              </div>
+              {!place.automatic && (
+                <div className="absolute right-3 top-3">
+                  <Badge
+                    variant={
+                      scoreResult.tier === 'perfect'
+                        ? 'seagreen'
+                        : scoreResult.tier === 'caution'
+                          ? 'danger'
+                          : 'terracotta'
+                    }
+                    className="text-xs font-bold px-2.5 py-1 shadow-sm"
+                  >
+                    <Sparkles className="h-3.5 w-3.5" />
+                    {t('discover.score.badge', { score: scoreResult.total })}
+                  </Badge>
+                </div>
+              )}
               {place.isUnesco && (
                 <div className="absolute left-3 top-3">
                   <Badge variant="amber" className="bg-surface/95">
@@ -101,8 +103,25 @@ export function PlaceDetailModal({
           )}
 
           {/* Resumo + endereço */}
-          {place.summary && (
-            <p className="text-sm leading-relaxed text-ink">{place.summary}</p>
+          {place.summary && <p className="text-sm leading-relaxed text-ink">{place.summary}</p>}
+          {place.automatic && (
+            <p className="text-xs text-ink-muted" data-testid="discover-automatic-credit">
+              {t(
+                place.textTranslated
+                  ? 'discover.automatic.creditTranslated'
+                  : 'discover.automatic.credit',
+              )}{' '}
+              {place.wikipediaUrl && (
+                <a
+                  href={place.wikipediaUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="underline underline-offset-2"
+                >
+                  {t('discover.automatic.article')}
+                </a>
+              )}
+            </p>
           )}
           {place.gem?.why && (
             <div
@@ -122,62 +141,68 @@ export function PlaceDetailModal({
               {place.address}
               {place.isOutsideBaseCity && place.baseCity && place.distanceFromBaseKm ? (
                 <span className="text-ink font-medium">
-                  · {t('discover.score.outsideCity', { km: place.distanceFromBaseKm, base: place.baseCity })}
+                  ·{' '}
+                  {t('discover.score.outsideCity', {
+                    km: place.distanceFromBaseKm,
+                    base: place.baseCity,
+                  })}
                 </span>
               ) : null}
             </p>
           )}
 
           {/* Detalhamento da nota 0-100 */}
-          <div className="rounded-2xl border border-line bg-paper/70 p-3.5 space-y-2.5">
-            <div className="flex items-center justify-between gap-2">
-              <p className="text-xs font-semibold text-ink">
-                {t('discover.score.breakdownTitle', { score: scoreResult.total })}
-              </p>
-              <div className="flex flex-wrap gap-1">
-                {scoreResult.reasons.map((r) => (
-                  <Badge key={r} variant="seagreen">
-                    {r}
-                  </Badge>
-                ))}
-                {scoreResult.warnings.map((w) => (
-                  <Badge key={w} variant="danger">
-                    <AlertTriangle className="h-3 w-3" />
-                    {w}
-                  </Badge>
-                ))}
+          {!place.automatic && (
+            <div className="rounded-2xl border border-line bg-paper/70 p-3.5 space-y-2.5">
+              <div className="flex items-center justify-between gap-2">
+                <p className="text-xs font-semibold text-ink">
+                  {t('discover.score.breakdownTitle', { score: scoreResult.total })}
+                </p>
+                <div className="flex flex-wrap gap-1">
+                  {scoreResult.reasons.map((r) => (
+                    <Badge key={r} variant="seagreen">
+                      {r}
+                    </Badge>
+                  ))}
+                  {scoreResult.warnings.map((w) => (
+                    <Badge key={w} variant="danger">
+                      <AlertTriangle className="h-3 w-3" />
+                      {w}
+                    </Badge>
+                  ))}
+                </div>
               </div>
-            </div>
 
-            <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs">
-              <ScoreBar
-                label={t('discover.score.interests')}
-                value={scoreResult.breakdown.interests}
-                max={50}
-              />
-              <ScoreBar
-                label={t('discover.score.seasonality')}
-                value={scoreResult.breakdown.seasonality}
-                max={25}
-              />
-              <ScoreBar
-                label={t('discover.score.fit')}
-                value={scoreResult.breakdown.fit}
-                max={15}
-              />
-              <ScoreBar
-                label={t('discover.score.style')}
-                value={scoreResult.breakdown.style}
-                max={10}
-              />
+              <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs">
+                <ScoreBar
+                  label={t('discover.score.interests')}
+                  value={scoreResult.breakdown.interests}
+                  max={50}
+                />
+                <ScoreBar
+                  label={t('discover.score.seasonality')}
+                  value={scoreResult.breakdown.seasonality}
+                  max={25}
+                />
+                <ScoreBar
+                  label={t('discover.score.fit')}
+                  value={scoreResult.breakdown.fit}
+                  max={15}
+                />
+                <ScoreBar
+                  label={t('discover.score.style')}
+                  value={scoreResult.breakdown.style}
+                  max={10}
+                />
+              </div>
+              {scoreResult.breakdown.penalties > 0 && (
+                <p className="text-[11px] text-terracotta">
+                  {t('discover.score.penalties')}: −{scoreResult.breakdown.penalties}{' '}
+                  {t('discover.score.penaltiesHint')}
+                </p>
+              )}
             </div>
-            {scoreResult.breakdown.penalties > 0 && (
-              <p className="text-[11px] text-terracotta">
-                {t('discover.score.penalties')}: −{scoreResult.breakdown.penalties}{' '}
-                {t('discover.score.penaltiesHint')}
-              </p>
-            )}
-          </div>
+          )}
 
           {/* Nota da estação + calendário dos 12 meses */}
           {place.seasonality && (
@@ -215,10 +240,12 @@ export function PlaceDetailModal({
               <div className="rounded-xl border border-line bg-surface-muted/40 p-3 space-y-1">
                 <p className="font-semibold text-ink flex items-center gap-1.5">
                   <Clock className="h-3.5 w-3.5 text-terracotta" />
-                  {t('discover.score.durationLabel')}: {formatMinutesLabel(place.logistics.durationMinutes)}
+                  {t('discover.score.durationLabel')}:{' '}
+                  {formatMinutesLabel(place.logistics.durationMinutes)}
                 </p>
                 <p className="text-ink-muted">
-                  <strong>{t('discover.score.openingLabel')}:</strong> {place.logistics.openingPattern}
+                  <strong>{t('discover.score.openingLabel')}:</strong>{' '}
+                  {place.logistics.openingPattern}
                 </p>
               </div>
               <div className="rounded-xl border border-line bg-surface-muted/40 p-3 space-y-1">

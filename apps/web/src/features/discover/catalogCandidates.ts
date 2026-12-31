@@ -14,7 +14,8 @@ export function toCatalogCandidates(
   catalogs: readonly CountryRecommendationCatalog[],
 ): CatalogPlaceCandidate[] {
   return catalogs.flatMap((catalog) =>
-    catalog.places.map((p) => ({
+    // Sem curadoria não entra sozinho no roteiro nem no plano de chuva
+    catalog.places.filter((p) => !p.automatic).map((p) => ({
       wikidataId: p.wikidataId,
       name: p.name,
       localName: p.localName ?? null,

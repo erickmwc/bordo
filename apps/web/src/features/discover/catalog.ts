@@ -202,6 +202,12 @@ export interface RecommendationPlace {
   isUnesco: boolean;
   fameScore: number;
   fameTier: FameTier;
+  /** Da lista automática: sem curadoria, com texto da Wikipédia e sem nota, horário ou preço */
+  automatic?: boolean;
+  /** Só nos automáticos: citado num guia de viagem (Wikivoyage) */
+  highlight?: boolean;
+  /** Só nos automáticos: o texto foi traduzido por programa */
+  textTranslated?: boolean;
   /** Só nas joias da curadoria dedicada do país */
   gem?: HiddenGemInfo | null;
   summary: string | null;
