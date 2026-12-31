@@ -1,0 +1,721 @@
+{
+  "pais": "AR",
+  "lugares": [
+    {
+      "slug": "buenos-aires-plaza-de-mayo",
+      "city": "Buenos Aires",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Plaza Victoria",
+          "lat": -34.455645,
+          "lng": -58.552654,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 8,1 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Plaza De Victoria",
+          "lat": -34.452917,
+          "lng": -58.542553,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 8,3 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Plaza La Victoria",
+          "lat": -34.332832,
+          "lng": -58.803787,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 33 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "buenos-aires-casa-rosada",
+      "city": "Buenos Aires",
+      "negadas": [
+        {
+          "origem": "openstreetmap",
+          "nome": "Casa de Gobierno",
+          "lat": -34.886847,
+          "lng": -58.01922,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 35 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "buenos-aires-plaza-dorrego",
+      "city": "Buenos Aires",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Plaza Dorrego",
+          "lat": -34.452974,
+          "lng": -58.542068,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 8,2 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Plaza Coronel Manuel Dorrego",
+          "lat": -34.45289,
+          "lng": -58.542255,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 8,3 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Plaza Dorrego",
+          "lat": -34.773085,
+          "lng": -58.613993,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 11 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "buenos-aires-mercado-san-telmo",
+      "city": "Buenos Aires",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Mercado de Pulgas",
+          "lat": -34.928112,
+          "lng": -57.932892,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 44 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "buenos-aires-caminito",
+      "city": "Buenos Aires",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Caminito",
+          "lat": -34.919569,
+          "lng": -57.956104,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 42 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "buenos-aires-jardin-japones",
+      "city": "Buenos Aires",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Jardín Japonés",
+          "lat": -34.463968,
+          "lng": -58.566257,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 7,7 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Jardín Japonés",
+          "lat": -34.35281,
+          "lng": -58.797974,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 31 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "buenos-aires-rosedal-palermo",
+      "city": "Buenos Aires",
+      "negadas": [
+        {
+          "origem": "openstreetmap",
+          "nome": "El Rosedal",
+          "lat": -34.926344,
+          "lng": -57.959152,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 42 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "buenos-aires-la-biela",
+      "city": "Buenos Aires",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "La Biela",
+          "lat": -34.768883,
+          "lng": -58.439053,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 7,0 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "buenos-aires-las-violetas",
+      "city": "Buenos Aires",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Las Violetas",
+          "lat": -34.612379,
+          "lng": -58.588799,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 5,2 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Las Violetas",
+          "lat": -34.571377,
+          "lng": -58.690529,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 15 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "tigre-museo-de-arte-tigre",
+      "city": "Tigre",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Le Mat",
+          "lat": -34.617071,
+          "lng": -58.512676,
+          "motivo": "fora da cerca da cidade \"Tigre\": a 9,2 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Mat",
+          "lat": -34.940065,
+          "lng": -57.947964,
+          "motivo": "fora da cerca da cidade \"Tigre\": a 61 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Mat & Mat",
+          "lat": -34.637718,
+          "lng": -58.480625,
+          "motivo": "fora da cerca da cidade \"Tigre\": a 11 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "la-plata-museo-de-la-plata",
+      "city": "La Plata",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "La Plata Museo De Ciencias Naturales",
+          "lat": -34.761026,
+          "lng": -58.180534,
+          "motivo": "fora da cerca da região \"buenos-aires\": a 15 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "La Plata Museo De Ciencias Naturales",
+          "lat": -34.750509,
+          "lng": -58.194561,
+          "motivo": "fora da cerca da região \"buenos-aires\": a 14 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "plaza-san-martin",
+      "city": "Buenos Aires",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Plaza del Libertador General San Martin",
+          "lat": -34.651323,
+          "lng": -58.621941,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 8,3 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Plaza San Martin",
+          "lat": -34.560823,
+          "lng": -58.674389,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 13 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Plaza San Martin",
+          "lat": -34.561152,
+          "lng": -58.674667,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 13 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Plaza San Martin",
+          "lat": -34.798182,
+          "lng": -58.394791,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 10 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Plaza San Martin",
+          "lat": -34.720068,
+          "lng": -58.254192,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 7,6 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Plaza San Martin",
+          "lat": -34.50057,
+          "lng": -58.621189,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 8,7 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Plaza San Martín",
+          "lat": -34.915312,
+          "lng": -57.948139,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 42 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Plaza San Martín",
+          "lat": -34.867163,
+          "lng": -58.047569,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 32 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Plaza San Martín",
+          "lat": -34.83539,
+          "lng": -58.184055,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 20 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Plaza General San Martín",
+          "lat": -34.345289,
+          "lng": -58.794724,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 31 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Plaza San Martín",
+          "lat": -34.762554,
+          "lng": -58.357134,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 6,3 km dela"
+        },
+        {
+          "origem": "wikipedia:es",
+          "nome": "Plaza del Libertador General San Martín (Morón)",
+          "lat": -34.651111,
+          "lng": -58.621944,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 8,3 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "iglesia-de-san-ignacio-de-loyola-buenos-aires",
+      "city": "Buenos Aires",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Parroquia San Ignacio de Loyola",
+          "lat": -34.736601,
+          "lng": -58.610287,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 8,0 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "basilica-nuestra-senora-del-pilar",
+      "city": "Buenos Aires",
+      "negadas": [
+        {
+          "origem": "overture:foursquare",
+          "nome": "Iglesia del pilar",
+          "lat": -34.455877,
+          "lng": -58.722748,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 19 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "confiteria-del-molino",
+      "city": "Buenos Aires",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "El Molino",
+          "lat": -34.661816,
+          "lng": -58.690708,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 15 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "El Molino",
+          "lat": -34.566788,
+          "lng": -58.685673,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 14 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "El Molino",
+          "lat": -34.783072,
+          "lng": -58.316811,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 8,8 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "El Molino",
+          "lat": -34.751211,
+          "lng": -58.332016,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 5,1 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Confiteria el Molino",
+          "lat": -34.781767,
+          "lng": -58.312943,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 8,7 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "El Molino",
+          "lat": -34.499525,
+          "lng": -58.628857,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 9,4 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "El Molino",
+          "lat": -34.470999,
+          "lng": -58.522652,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 6,2 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "El Molino",
+          "lat": -34.793106,
+          "lng": -58.295719,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 10 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "El Molino",
+          "lat": -34.703272,
+          "lng": -58.67651,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 13 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "El Molino",
+          "lat": -34.434622,
+          "lng": -58.837725,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 30 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "galeria-guemes",
+      "city": "Buenos Aires",
+      "negadas": [
+        {
+          "origem": "overture:alltheplaces",
+          "nome": "Aeroparque llI",
+          "lat": -34.686007,
+          "lng": -58.613369,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 7,5 km dela"
+        },
+        {
+          "origem": "overture:alltheplaces",
+          "nome": "Starbucks",
+          "lat": -34.686007,
+          "lng": -58.613369,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 7,5 km dela"
+        },
+        {
+          "origem": "overture:alltheplaces",
+          "nome": "Portal Lomas",
+          "lat": -34.791788,
+          "lng": -58.419067,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 9,6 km dela"
+        },
+        {
+          "origem": "overture:alltheplaces",
+          "nome": "Las Lomitas",
+          "lat": -34.765348,
+          "lng": -58.403976,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 6,6 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "La Reconquista",
+          "lat": -34.487257,
+          "lng": -58.642418,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 11 km dela"
+        },
+        {
+          "origem": "overture:alltheplaces",
+          "nome": "Nordelta",
+          "lat": -34.403109,
+          "lng": -58.655407,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 18 km dela"
+        },
+        {
+          "origem": "overture:alltheplaces",
+          "nome": "Starbucks",
+          "lat": -34.403109,
+          "lng": -58.655407,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 18 km dela"
+        },
+        {
+          "origem": "overture:alltheplaces",
+          "nome": "Mastil",
+          "lat": -34.470308,
+          "lng": -58.513924,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 6,3 km dela"
+        },
+        {
+          "origem": "overture:alltheplaces",
+          "nome": "Diagonal 74",
+          "lat": -34.918001,
+          "lng": -57.956703,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 42 km dela"
+        },
+        {
+          "origem": "overture:alltheplaces",
+          "nome": "Pasaje Rodrigo",
+          "lat": -34.913622,
+          "lng": -57.950497,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 42 km dela"
+        },
+        {
+          "origem": "overture:alltheplaces",
+          "nome": "Starbucks",
+          "lat": -34.913622,
+          "lng": -57.950497,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 42 km dela"
+        },
+        {
+          "origem": "overture:alltheplaces",
+          "nome": "Starbucks",
+          "lat": -34.455858,
+          "lng": -58.866142,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 32 km dela"
+        },
+        {
+          "origem": "overture:alltheplaces",
+          "nome": "Hospital Austral",
+          "lat": -34.455858,
+          "lng": -58.866142,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 32 km dela"
+        },
+        {
+          "origem": "overture:alltheplaces",
+          "nome": "Tortugas",
+          "lat": -34.459858,
+          "lng": -58.732338,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 20 km dela"
+        },
+        {
+          "origem": "overture:alltheplaces",
+          "nome": "Starbucks",
+          "lat": -34.459858,
+          "lng": -58.732338,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 20 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "rua-florida",
+      "city": "Buenos Aires",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "La Florida",
+          "lat": -34.793951,
+          "lng": -58.426414,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 9,8 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "La Florida",
+          "lat": -34.246981,
+          "lng": -59.469376,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 92 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "teatro-nacional-cervantes",
+      "city": "Buenos Aires",
+      "negadas": [
+        {
+          "origem": "openstreetmap",
+          "nome": "Teatro Cervantes",
+          "lat": -34.723051,
+          "lng": -58.258535,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 7,3 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "jardim-botanico-de-buenos-aires",
+      "city": "Buenos Aires",
+      "negadas": [
+        {
+          "origem": "openstreetmap",
+          "nome": "Jardín Botánico",
+          "lat": -34.582273,
+          "lng": -59.083254,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 51 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "barrio-chino",
+      "city": "Buenos Aires",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Barrio Chino ( Buenos Aires )",
+          "lat": -34.905909,
+          "lng": -57.955196,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 41 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Barrio Chino ( Buenos Aires )",
+          "lat": -34.903402,
+          "lng": -57.952061,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 41 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "banchero",
+      "city": "Buenos Aires",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Banchero",
+          "lat": -34.443468,
+          "lng": -58.874458,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 33 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "la-cabrera",
+      "city": "Buenos Aires",
+      "negadas": [
+        {
+          "origem": "openstreetmap",
+          "nome": "Cabrera",
+          "lat": -34.459848,
+          "lng": -58.62995,
+          "motivo": "fora da cerca da cidade \"Buenos Aires\": a 12 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "paseo-del-bosque",
+      "city": "La Plata",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Paseo del Bosque",
+          "lat": -34.886614,
+          "lng": -58.07526,
+          "motivo": "fora da cerca da região \"buenos-aires\": a 31 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "temaiken",
+      "city": "Belén de Escobar",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Bioparque Temaiken",
+          "lat": -34.577505,
+          "lng": -58.508049,
+          "motivo": "fora da cerca da cidade \"Belén de Escobar\": a 30 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "parque-de-la-costa",
+      "city": "Tigre",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "PDC",
+          "lat": -34.654081,
+          "lng": -58.498657,
+          "motivo": "fora da cerca da cidade \"Tigre\": a 13 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "parque-pereyra-iraola",
+      "city": "La Plata",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Parque Provincial Pereyra Iraola",
+          "lat": -34.883503,
+          "lng": -58.121578,
+          "motivo": "fora da cerca da região \"buenos-aires\": a 28 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Parque Provincial Pereyra Iraola",
+          "lat": -34.852417,
+          "lng": -58.112095,
+          "motivo": "fora da cerca da região \"buenos-aires\": a 26 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Parque Pereyra Iraola",
+          "lat": -34.852411,
+          "lng": -58.122822,
+          "motivo": "fora da cerca da região \"buenos-aires\": a 25 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Parque  Pereyra Iraola",
+          "lat": -34.848257,
+          "lng": -58.181583,
+          "motivo": "fora da cerca da região \"buenos-aires\": a 21 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Parque Pereyra Iraola",
+          "lat": -34.846979,
+          "lng": -58.15062,
+          "motivo": "fora da cerca da região \"buenos-aires\": a 23 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Parque Pereyra Iraola",
+          "lat": -34.844805,
+          "lng": -58.180164,
+          "motivo": "fora da cerca da região \"buenos-aires\": a 21 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Parque Pereyra Iraola",
+          "lat": -34.843996,
+          "lng": -58.113987,
+          "motivo": "fora da cerca da região \"buenos-aires\": a 25 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Parque Pereyra Iraola",
+          "lat": -34.83769,
+          "lng": -58.132542,
+          "motivo": "fora da cerca da região \"buenos-aires\": a 24 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Parque Pereyra Iraola",
+          "lat": -34.839891,
+          "lng": -58.177219,
+          "motivo": "fora da cerca da região \"buenos-aires\": a 21 km dela"
+        },
+        {
+          "origem": "wikipedia:es",
+          "nome": "Parque Pereyra Iraola",
+          "lat": -34.832536,
+          "lng": -58.103403,
+          "motivo": "fora da cerca da região \"buenos-aires\": a 25 km dela"
+        }
+      ]
+    }
+  ]
+}
