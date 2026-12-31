@@ -2,7 +2,7 @@
   "pais": "AR",
   "atualizadoEm": "2026-12-31",
   "resumo": {
-    "abriu": 140,
+    "abriu": 153,
     "vazia": 0,
     "recusada": 1,
     "bloqueada": 0,
@@ -369,11 +369,29 @@
       "data": "2026-12-31"
     },
     {
+      "slug": "tigre-delta-e-puerto-de-frutos",
+      "url": "https://es.wikipedia.org/wiki/Tigre_(Buenos_Aires)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 21312,
+      "data": "2026-12-31"
+    },
+    {
       "slug": "tigre-museo-de-arte-tigre",
       "url": "https://www.tigre.gob.ar/cultura/museos",
       "tipo": "oficial",
       "estado": "falhou",
       "motivo": "falha de conexão: fetch failed unable to verify the first certificate UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+      "data": "2026-12-31"
+    },
+    {
+      "slug": "tigre-museo-de-arte-tigre",
+      "url": "https://es.wikipedia.org/wiki/Museo_de_Arte_Tigre",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7110,
       "data": "2026-12-31"
     },
     {
@@ -709,12 +727,31 @@
       "data": "2026-12-31"
     },
     {
+      "slug": "centro-cultural-recoleta",
+      "url": "https://en.wikipedia.org/wiki/Centro_Cultural_Recoleta",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9150,
+      "data": "2026-12-31"
+    },
+    {
       "slug": "usina-del-arte",
       "url": "https://es.wikipedia.org/wiki/Usina_del_Arte",
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 17254,
+      "data": "2026-12-31"
+    },
+    {
+      "slug": "ara-presidente-sarmiento",
+      "url": "https://argentina.gob.ar/armada/museos/buque-presidente-sarmiento",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4145,
+      "final": "https://www.argentina.gob.ar/armada/museos/buque-presidente-sarmiento",
       "data": "2026-12-31"
     },
     {
@@ -934,6 +971,15 @@
       "data": "2026-12-31"
     },
     {
+      "slug": "avenida-de-mayo",
+      "url": "https://en.wikipedia.org/wiki/Avenida_de_Mayo",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8741,
+      "data": "2026-12-31"
+    },
+    {
       "slug": "confiteria-del-molino",
       "url": "https://en.wikipedia.org/wiki/Confiter%C3%ADa_del_Molino",
       "tipo": "outra",
@@ -1096,6 +1142,15 @@
       "data": "2026-12-31"
     },
     {
+      "slug": "barrancas-de-belgrano",
+      "url": "https://buenosaires.gob.ar/gcaba_historico/noticias/las-barrancas-de-belgrano-recuperan-su-aspecto-original",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5922,
+      "data": "2026-12-31"
+    },
+    {
       "slug": "barrio-chino",
       "url": "https://en.wikipedia.org/wiki/Barrio_Chino_(Buenos_Aires)",
       "tipo": "outra",
@@ -1159,6 +1214,25 @@
       "data": "2026-12-31"
     },
     {
+      "slug": "el-viejo-almacen",
+      "url": "https://en.wikipedia.org/wiki/San_Telmo,_Buenos_Aires",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 16321,
+      "data": "2026-12-31"
+    },
+    {
+      "slug": "rojo-tango-show",
+      "url": "https://www.faena.com/buenos-aires/event/rojo-tango",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3454,
+      "final": "https://www.faena.com/buenos-aires/things-to-do",
+      "data": "2026-12-31"
+    },
+    {
       "slug": "confiteria-london-city",
       "url": "https://es.wikipedia.org/wiki/London_City_(caf%C3%A9)",
       "tipo": "outra",
@@ -1168,12 +1242,48 @@
       "data": "2026-12-31"
     },
     {
+      "slug": "confiteria-london-city",
+      "url": "https://turismo.buenosaires.gob.ar/es/gastronomico/london-city",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5219,
+      "data": "2026-12-31"
+    },
+    {
+      "slug": "bar-el-federal",
+      "url": "https://turismo.buenosaires.gob.ar/es/gastronomico/bar-el-federal",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4937,
+      "data": "2026-12-31"
+    },
+    {
       "slug": "las-cuartetas",
       "url": "https://es.wikipedia.org/wiki/Las_Cuartetas",
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 4919,
+      "data": "2026-12-31"
+    },
+    {
+      "slug": "banchero",
+      "url": "https://buenosaires.gob.ar/gcaba_historico/noticias/historias-de-mi-comuna-pizzeria-banchero",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3453,
+      "data": "2026-12-31"
+    },
+    {
+      "slug": "la-cabrera",
+      "url": "https://www.the50.com/discovery/Establishments/Argentina/Buenos-Aires/La-Cabrera.html",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 1663,
       "data": "2026-12-31"
     },
     {
@@ -1255,6 +1365,15 @@
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 6633,
+      "data": "2026-12-31"
+    },
+    {
+      "slug": "museo-juan-martin-de-pueyrredon",
+      "url": "https://en.wikipedia.org/wiki/Museo_Pueyrredon",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3025,
       "data": "2026-12-31"
     },
     {
