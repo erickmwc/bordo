@@ -1,0 +1,209 @@
+{
+  "pais": "AR",
+  "versao": "2026-12-16.0",
+  "credito": "© colaboradores do OpenStreetMap, ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+  "ajustes": {},
+  "liberados": {},
+  "nomeNoMapa": {},
+  "regioes": {
+    "buenos-aires": {
+      "vaoKm": 22,
+      "cidades": {
+        "Belén de Escobar (Buenos Aires)": {
+          "caixas": [
+            [-34.3915, -58.8832, -34.2619, -58.7406]
+          ],
+          "margemKm": 5,
+          "divisao": "Buenos Aires"
+        },
+        "Buenos Aires": {
+          "caixas": [
+            [-34.7058, -58.5315, -34.5266, -58.3351]
+          ],
+          "margemKm": 5,
+          "divisao": "Ciudad Autónoma de Buenos Aires"
+        },
+        "La Plata (Buenos Aires)": {
+          "caixas": [
+            [-34.9539, -57.9941, -34.8876, -57.9131]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Buenos Aires"
+        },
+        "Luján (Buenos Aires)": {
+          "caixas": [
+            [-34.8044, -59.3384, -34.3746, -58.9542]
+          ],
+          "margemKm": 5,
+          "divisao": "Buenos Aires"
+        },
+        "San Antonio de Areco (Buenos Aires)": {
+          "caixas": [
+            [-34.4177, -59.782, -33.9835, -59.2661]
+          ],
+          "margemKm": 5,
+          "divisao": "Buenos Aires"
+        },
+        "San Isidro (Buenos Aires)": {
+          "caixas": [
+            [-34.5302, -58.5998, -34.4433, -58.4795]
+          ],
+          "margemKm": 5,
+          "divisao": "Buenos Aires"
+        },
+        "Tigre (Buenos Aires)": {
+          "caixas": [
+            [-34.5347, -58.7341, -34.2648, -58.3914]
+          ],
+          "margemKm": 5,
+          "divisao": "Buenos Aires"
+        }
+      },
+      "semCerca": []
+    },
+    "mendoza-e-cuyo": {
+      "vaoKm": 5,
+      "cidades": {
+        "Merlo (Mendoza)": {
+          "caixas": [
+            [-34.7786, -58.8646, -34.6347, -58.6362]
+          ],
+          "margemKm": 5,
+          "divisao": "Buenos Aires"
+        }
+      },
+      "semCerca": [
+        "Luján de Cuyo",
+        "Maipú",
+        "Malargüe",
+        "Mendoza",
+        "San Agustín de Valle Fértil",
+        "San Juan",
+        "San Luis",
+        "San Rafael",
+        "Tunuyán",
+        "Tupungato",
+        "Uspallata"
+      ]
+    },
+    "norte-andino": {
+      "vaoKm": 5,
+      "cidades": {},
+      "semCerca": [
+        "Cachi",
+        "Cafayate",
+        "Humahuaca",
+        "Iruya",
+        "La Rioja",
+        "Purmamarca",
+        "Salta",
+        "San Fernando del Valle de Catamarca",
+        "San Miguel de Tucumán",
+        "San Salvador de Jujuy",
+        "Tafí del Valle",
+        "Tilcara",
+        "Villa Unión"
+      ]
+    },
+    "iguazu-e-litoral": {
+      "vaoKm": 5,
+      "cidades": {
+        "San Ignacio (Puerto Iguazú)": {
+          "caixas": [
+            [-34.5691, -58.7376, -34.5623, -58.7288]
+          ],
+          "margemKm": 5,
+          "divisao": "Buenos Aires"
+        }
+      },
+      "semCerca": [
+        "Colón",
+        "Colonia Carlos Pellegrini",
+        "Corrientes",
+        "Gualeguaychú",
+        "Paraná",
+        "Posadas",
+        "Puerto Iguazú",
+        "Rosario",
+        "Santa Fe"
+      ]
+    },
+    "cordoba-e-sierras": {
+      "vaoKm": 5,
+      "cidades": {},
+      "semCerca": [
+        "Alta Gracia",
+        "Capilla del Monte",
+        "Córdoba",
+        "Jesús María",
+        "La Cumbrecita",
+        "La Falda",
+        "Mina Clavero",
+        "Nono",
+        "Villa Carlos Paz",
+        "Villa General Belgrano"
+      ]
+    },
+    "patagonia-lagos": {
+      "vaoKm": 5,
+      "cidades": {},
+      "semCerca": [
+        "El Bolsón",
+        "Esquel",
+        "Junín de los Andes",
+        "Neuquén",
+        "San Carlos de Bariloche",
+        "San Martín de los Andes",
+        "Trevelin",
+        "Villa La Angostura",
+        "Villa Traful"
+      ]
+    },
+    "patagonia-atlantica": {
+      "vaoKm": 5,
+      "cidades": {
+        "Rawson (Puerto Madryn)": {
+          "caixas": [
+            [-34.4541, -59.4453, -34.4498, -59.4379]
+          ],
+          "margemKm": 5,
+          "divisao": "Buenos Aires"
+        }
+      },
+      "semCerca": [
+        "Camarones",
+        "Gaiman",
+        "Las Grutas",
+        "Puerto Madryn",
+        "Puerto Pirámides",
+        "Trelew"
+      ]
+    },
+    "patagonia-sul": {
+      "vaoKm": 5,
+      "cidades": {},
+      "semCerca": [
+        "El Calafate",
+        "El Chaltén",
+        "Los Antiguos",
+        "Río Gallegos",
+        "Tolhuin",
+        "Ushuaia"
+      ]
+    },
+    "pampa-e-costa-atlantica": {
+      "vaoKm": 5,
+      "cidades": {},
+      "semCerca": [
+        "Cariló",
+        "Mar del Plata",
+        "Miramar",
+        "Pinamar",
+        "Sierra de la Ventana",
+        "Tandil",
+        "Villa Gesell"
+      ]
+    }
+  }
+}
