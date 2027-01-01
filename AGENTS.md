@@ -26,6 +26,7 @@ Os programas não usam IA e fazem o trabalho repetido. Você escolhe os lugares,
 | 1. Regiões e cidades | você | `data/coleta/<CC>/regioes.json` |
 | 2. Pedido `lista` | programa | `descobertos.json`, `lista-resumida.txt`, `data/cercas/<CC>.json` |
 | 3. Escolha dos lugares, com festas e trilhas (guia básico: sem restaurantes nem cafés) | você | `candidatos.json`, com `paginas` |
+| 3b. `pnpm coleta:cobertura <CC> --regiao <id>`, sem internet, até dar 0 por resolver | programa; você decide | `cobertura.json` |
 | 4. Pedido `posicoes` | programa | posições, `paginas-status.json`, `relatorio-programa.md` |
 | 5. Leitura e fatos | você | `fatos/<regionId>.json` |
 | 6. Pedido `conferir` | programa | o que foi reprovado, em `relatorio-programa.md` |
@@ -36,6 +37,20 @@ Em `candidatos.json`, copie de `descobertos.json` os lugares escolhidos com todo
 **A capital é sempre uma região só dela** em `regioes.json`, com a capital em `cidades` e nada mais; cidades vizinhas e bate-voltas vão para outra região, com as suas `cidades`. Peça a lista da capital primeiro, com `"regiao"`. O que a busca dela achar em outra região já fica guardado ali (campo `achadoEm`), pronto para quando for a vez dela. Por isso escreva todas as regiões antes do primeiro pedido e nunca apague o `descobertos.json` entre uma região e outra. Guias prontos não mudam de região.
 
 **Guia básico não leva restaurante, café nem bar**, nem os históricos (decisão do dono, 01/01/2027; vale para guias novos, a Argentina fica com os dela). Mercado e feira ficam, porque são passeio, e os pratos típicos do país também. Só pesquise restaurantes quando o pedido disser "guia completo".
+
+## Nenhum lugar conhecido some calado
+
+Logo depois de escolher, e antes de tirar a região do `descobertos.json`, rode `pnpm coleta:cobertura <CC> --regiao <id>`. Ele compara a sua escolha com os lugares mais citados e termina com erro enquanto houver algum por resolver:
+
+- **Por decidir:** inclua em `candidatos.json` ou escreva o motivo em `recusados.json`. Lugar que um viajante visitaria entra, mesmo que o texto fique curto. Um motivo pode valer para vários: `{ "slugs": ["a", "b"], "motivo": "bairro residencial, sem atração" }`. Nunca recuse só para zerar a lista.
+- **Fora da cerca:** se forem vários da mesma cidade, ela faltou em `cidades`, no `regioes.json`. Acrescente-a e peça a lista de novo.
+- **Sem fonte:** lugar que caiu por falta de página precisa de 3 sites diferentes tentados, anotados em `"tentou": ["https://...", ...]` no `faltaram.json`. Comece pelos endereços que o programa mostra; depois, turismo oficial da cidade, prefeitura, museu ou parque. Achou fonte, o lugar volta para `candidatos.json`.
+
+Rode de novo depois da conferência dos fatos: é ali que mais lugares caem.
+
+## Fila automática
+
+O Claude faz regiões sozinho, pela fila do painel do dono, nos ramos `claude/fila-<CC>`. Antes de começar um país, rode `pnpm coleta:situacao`: se ele já tiver um desses ramos, parta dele, para não refazer o que está pronto. Enquanto você envia trabalho num ramo, a fila não mexe nesse país.
 
 ## Fotos
 
@@ -65,7 +80,7 @@ O registro do Actions mostra o avanço (base, área e minutos). Só é caso de c
 
 ## Ramo que já existia
 
-Antes de continuar, traga os programas mais novos: `git fetch origin claude/project-thread-ya7rw4` e `git merge origin/claude/project-thread-ya7rw4`. Se o `descobertos.json` foi feito com os programas antigos, apague e peça a lista de novo.
+Antes de continuar, traga os programas mais novos: `git fetch origin main` e `git merge origin/main`. Se o `descobertos.json` foi feito com os programas antigos, apague e peça a lista de novo.
 
 ## Cidade "sem cerca"
 

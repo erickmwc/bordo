@@ -1,5 +1,5 @@
 import { expect, test, type Page } from '@playwright/test';
-import { mockPlacePhotos, SCREENSHOT_DIR } from './support';
+import { mockPlacePhotos, openGuide, SCREENSHOT_DIR } from './support';
 
 const DAY = '2027-04-28';
 
@@ -129,11 +129,10 @@ test.describe('Autoplanejar, filtros, previsão e gestos', () => {
     page,
   }, testInfo) => {
     const tripId = await openDemoTrip(page);
-    await page.goto(`/trips/${tripId}/discover`);
+    await openGuide(page, tripId, 'BA');
     const count = page.getByTestId('discover-results-count');
     const total = async () => Number((await count.textContent())!.match(/[\d.]+/)![0].replace('.', ''));
     await expect(count).toContainText(/\d/);
-    await page.getByTestId('discover-country-select').selectOption('BA');
     await expect(count).toContainText('600');
 
     await page.getByTestId('discover-preferences-toggle').click();
@@ -152,11 +151,9 @@ test.describe('Autoplanejar, filtros, previsão e gestos', () => {
     expect(classics).toBeLessThan(calm);
     await page.getByTestId('pref-theme-art').click();
     await expect.poll(total).toBeLessThan(classics);
-    await page.getByTestId('discover-scoring-panel').scrollIntoViewIfNeeded();
-    await page.screenshot({
-      path: `${SCREENSHOT_DIR}/filtros-${testInfo.project.name}-light.png`,
-      fullPage: true,
-    });
+    await page.screenshot({ path: `${SCREENSHOT_DIR}/filtros-${testInfo.project.name}-light.png` });
+    await page.getByTestId('discover-filters-apply').click();
+    await expect(page.getByTestId('discover-scoring-panel')).toHaveCount(0);
     await page.getByTestId('theme-toggle').click();
     await page.waitForTimeout(300);
     await page.screenshot({
@@ -178,7 +175,7 @@ test.describe('Autoplanejar, filtros, previsão e gestos', () => {
 
   test('guardar ideia avisa na tela e leva ao Banco de Ideias', async ({ page }, testInfo) => {
     const tripId = await openDemoTrip(page);
-    await page.goto(`/trips/${tripId}/discover`);
+    await openGuide(page, tripId, 'HU');
     const button = page.locator('[data-testid^="discover-add-ideas-"]:not([disabled])').nth(6);
     await button.scrollIntoViewIfNeeded();
     const testId = (await button.getAttribute('data-testid'))!;

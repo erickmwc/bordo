@@ -47,7 +47,10 @@ export function toCatalogCandidates(
 export function formatCostLabel(logistics: PlaceLogistics, t: TFunction): string {
   if (logistics.estimatedCost === null) return t('discover.score.costUnknown');
   if (!logistics.estimatedCost || logistics.estimatedCost === '0') return t('discover.score.free');
-  return `${logistics.estimatedCost} ${logistics.currency || ''}`.trim();
+  const cost = String(logistics.estimatedCost).replace(/\d{4,}/g, (digits) =>
+    Number(digits).toLocaleString('pt-BR'),
+  );
+  return `${cost} ${logistics.currency || ''}`.trim();
 }
 
 /** Anotação da parada criada a partir do guia: resumo, aviso de maré e dica. */
