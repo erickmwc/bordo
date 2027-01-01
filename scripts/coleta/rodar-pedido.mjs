@@ -51,7 +51,7 @@ export function passosDaEtapa({ pais, etapa, regiao }, existe) {
     }
     return [
       ['cercar', pais],
-      ['identidade', pais],
+      ['identidade', pais, ...soRegiao],
       ['marcar-posicoes', pais],
       ['baixar', pais, ...soRegiao],
       ['trechos', pais, ...soRegiao],

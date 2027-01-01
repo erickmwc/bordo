@@ -66,7 +66,7 @@ pnpm countries:index                                      # regenerar apenas cou
 pnpm coleta:descobrir <CC> [--comparar] [--minimo 20]     # guia novo: lista inicial do zero (Overture, Wikidata, Wikipédia, Wikivoyage) em descobertos.json
 pnpm coleta:cercas <CC>                                   # guia novo, ANTES da pesquisa: limites do país, das regiões e das cidades (`data/cercas/`); também refaz a lista de conferência
 pnpm coleta:posicoes <CC>                                 # guia novo: posição confirmada, provável, em dúvida ou reprovada, e a trava de 70%
-pnpm coleta:identidade <CC>                               # guia novo: posição, artigo e site de cada candidato, em bases abertas
+pnpm coleta:identidade <CC> [--regiao <id>]               # guia novo: posição, artigo e site de cada candidato, em bases abertas; soma as provas de `descobertos.json`
 pnpm coleta:baixar <CC> [--regiao <id>] [--lote piloto]   # guia novo: texto das páginas dos candidatos (cache/, fora do git)
 pnpm coleta:trechos <CC> [--regiao <id>]                  # guia novo: parágrafos úteis das páginas baixadas, até 1.500 letras por lugar (cache/, fora do git)
 pnpm coleta:conferir <CC> [--arquivo <caminho>]           # guia novo: reprova dado e item de `editorial` sem prova na página baixada

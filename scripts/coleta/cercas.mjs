@@ -361,10 +361,24 @@ export function criarCerca(dados, contorno = []) {
   };
 }
 
-/** O ponto achado numa base serve para este lugar? Fora da cerca, é de um homônimo. */
+/** Até onde um ponto ainda fala do lugar liberado, e não de um homônimo */
+const PERTO_DO_LIBERADO_M = 5000;
+
+/**
+ * O ponto achado numa base serve para este lugar? Fora da cerca, é de um homônimo. O lugar liberado
+ * fica fora dela de propósito: para ele valem também os pontos perto da posição conferida.
+ */
 export function opcaoNaCerca(julgar, lugar, opcao) {
   if (!julgar || !Number.isFinite(opcao.lat)) return true;
-  return julgar({ ...lugar, slug: null, lat: opcao.lat, lng: opcao.lng }).situacao !== 'fora';
+  const foraSemLiberar = ({ lat, lng }) =>
+    julgar({ ...lugar, slug: null, lat, lng }).situacao === 'fora';
+  if (!foraSemLiberar(opcao)) return true;
+  return (
+    Number.isFinite(lugar.lat) &&
+    distanciaM(lugar, opcao) <= PERTO_DO_LIBERADO_M &&
+    foraSemLiberar(lugar) &&
+    julgar(lugar).situacao !== 'fora'
+  );
 }
 
 export const arquivoDasCercas = (pais) => path.join(ROOT, 'data/cercas', `${pais}.json`);
