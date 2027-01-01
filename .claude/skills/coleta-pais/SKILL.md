@@ -42,7 +42,7 @@ O dono contratou uma curadoria. Ele não conhece os lugares e não tem como resp
 
 **Guia básico:** use Sonnet, esforço médio, em tudo, e junte as etapas 2 e 4 numa leitura só, pelos trechos. O caminho está em `AGENTS.md`, "Guia básico: o caminho que gasta menos". A tabela acima é do guia completo.
 
-**Divisão em regiões:** capital e cada cidade grande sozinhas; áreas sem cidade grande, juntas. Regra em `AGENTS.md`, "Padrão das regiões e da busca".
+**Divisão em regiões:** capital, cidade de 1 milhão ou mais e cidade muito popular, cada uma sozinha; o resto, junto. Regra em `AGENTS.md`, "Padrão das regiões e da busca".
 
 O passo a passo de cada etapa e o formato dos arquivos estão em `docs/prompts/montenegro/`. Leia o arquivo da etapa e troque `ME` pelo país do pedido. Exemplos preenchidos: `data/coleta/ME/`.
 

@@ -44,9 +44,12 @@ Decisão do dono em 01/01/2027. Vale para guia básico e completo.
 
 **Como dividir o país (`regioes.json`):**
 
-- **Capital e cada cidade grande: uma região só dela**, com essa cidade sozinha em `cidades`. Cidade grande tem uns 500 mil habitantes ou mais, ou rende sozinha 3 dias ou mais de visita, mesmo sendo menor (Florença, Veneza).
-- **Onde não há cidade grande, junte.** Cidades pequenas, vilas, praias e parques vizinhos formam uma região só, que caiba numa mesma viagem. Não crie região para meia dúzia de lugares. Ilha afastada pode ficar separada.
-- Cidades vizinhas e bate-voltas da cidade grande vão para a região em volta, não para a dela.
+- **Capital, cidade grande e cidade muito popular: cada uma é uma região só dela**, com essa cidade sozinha em `cidades`.
+  - Grande: 1 milhão de habitantes ou mais no município.
+  - Muito popular: qualquer tamanho, quando é um dos principais motivos para visitar o país e rende sozinha 3 dias ou mais (Veneza, Florença). Antes de dividir, procure essas cidades uma a uma no artigo do país no Wikivoyage e na lista do programa. Na dúvida, separe.
+  - Em `regioes.json`, escreva em `porque` o motivo de cada cidade separada: capital, grande ou popular.
+- **Onde não há cidade grande nem muito popular, junte.** Cidades pequenas, vilas, praias e parques vizinhos formam uma região só, que caiba numa mesma viagem. Não crie região para meia dúzia de lugares. Ilha afastada pode ficar separada.
+- Cidades vizinhas e bate-voltas da cidade separada vão para a região em volta, não para a dela.
 - Região com lugares já escolhidos ou no app não muda de divisão nem de `regionId`. As que ainda não têm lugares escolhidos podem ser redivididas por esta regra.
 
 **Como buscar e filtrar:**
