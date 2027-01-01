@@ -3,9 +3,13 @@
  * Procura cada candidato na Overture Maps, no OpenStreetMap e na Wikipédia, para sugerir posição e site. Grava em
  * `candidatos.json` todas as opções achadas, nunca só a escolhida.
  *
- * Uso: pnpm coleta:identidade <CC> [--so-osm] [--pasta <pasta de ensaio>]
+ * Uso: pnpm coleta:identidade <CC> [--regiao <id>] [--so-osm] [--pasta <pasta de ensaio>]
  *
+ * `--regiao` procura só os lugares de uma região e deixa os das outras como estão.
  * `--so-osm` só atualiza as opções do OpenStreetMap e deixa as outras como estão.
+ *
+ * O que `coleta:descobrir` já tinha achado (`descobertos.json`, mesmo `slug`) continua como prova:
+ * a Wikidata e o Wikivoyage só são consultados lá.
  *
  * Antes de procurar, garante as cercas do país, das regiões e das cidades (`coleta:cercas`). O que as
  * bases acharem fora delas é negado e vai para `fora-da-cerca.json`, para conferência.
@@ -24,10 +28,18 @@ import {
   retanguloDoPais,
   tamanhoEmGraus,
 } from './area.mjs';
+import fs from 'node:fs';
 import path from 'node:path';
 import { garantirCercas } from './cercar.mjs';
 import { lerCercas, opcaoNaCerca } from './cercas.mjs';
-import { executar, gravarJson, lerArgumentos, lerCandidatos } from './comum.mjs';
+import {
+  ErroDeUso,
+  executar,
+  gravarJson,
+  lerArgumentos,
+  lerCandidatos,
+  lerJson,
+} from './comum.mjs';
 import { nomesDoLugar } from './nomes.mjs';
 import {
   CREDITO_DO_OSM,
@@ -38,9 +50,11 @@ import { lugaresDaOverture } from './overture.mjs';
 import {
   SEMELHANCA_MINIMA,
   confirmarPosicao,
+  criarBuscaPorNome,
   criarPesos,
   melhorSemelhanca,
   organizarOpcoes,
+  provasGuardadas,
 } from './posicoes.mjs';
 import { IdiomaIndisponivel, buscarTitulos, idiomasDoPais, pesquisar } from './wikipedia.mjs';
 
@@ -48,12 +62,12 @@ import { IdiomaIndisponivel, buscarTitulos, idiomasDoPais, pesquisar } from './w
 const SITE_IGNORADO = /(?:^|\.)(?:tripadvisor|google|goo)\.[a-z.]+$/;
 
 /** País pequeno: um retângulo só. Grande: em volta de cada candidato, ou da cidade dele. */
-function areasDosCandidatos(pais, dados) {
+function areasDosCandidatos(pais, dados, lugares) {
   if (dados.area) return [areaDoGuia(pais, dados.area)];
   const inteiro = retanguloDoPais(pais);
   if (inteiro && tamanhoEmGraus(inteiro) <= AREA_PARA_DIVIDIR) return [areaDoGuia(pais)];
   const cercas = lerCercas(pais);
-  const caixas = dados.lugares.flatMap((l) => {
+  const caixas = lugares.flatMap((l) => {
     if (Number.isFinite(l.lat) && Number.isFinite(l.lng)) return [[l.lat, l.lng, l.lat, l.lng]];
     const cidades = Object.entries(cercas?.regioes[l.regionId]?.cidades ?? {});
     return cidades
@@ -75,8 +89,11 @@ async function porArea(nome, areas, cache, buscar) {
 }
 
 const mapaDasAreas = (areas, cache) =>
-  porArea('openstreetmap', areas, cache, async (area, pasta) =>
-    (await registrosDoOpenStreetMap(area, pasta)).registros,
+  porArea(
+    'openstreetmap',
+    areas,
+    cache,
+    async (area, pasta) => (await registrosDoOpenStreetMap(area, pasta)).registros,
   );
 
 async function overtureDasAreas(areas, cache) {
@@ -204,26 +221,47 @@ function relatar(lugar, opcoes, omitidas, confirmacao, notas) {
   for (const nota of notas) console.log(`  ${nota}`);
 }
 
+/** Slug → opções que `coleta:descobrir` achou, se houve descoberta. */
+function opcoesDaDescoberta(pasta, lugares) {
+  const arquivo = path.join(pasta, 'descobertos.json');
+  if (!fs.existsSync(arquivo)) return new Map();
+  const slugs = new Set(lugares.map((l) => l.slug));
+  return new Map(
+    (lerJson(arquivo).lugares ?? [])
+      .filter((l) => slugs.has(l.slug))
+      .map((l) => [l.slug, l.opcoesDePosicao ?? []]),
+  );
+}
+
+/** Os lugares da região pedida, ou todos. */
+export function lugaresDaRegiao(lugares, regiao) {
+  if (!regiao) return lugares;
+  const daRegiao = lugares.filter((l) => l.regionId === regiao);
+  if (daRegiao.length > 0) return daRegiao;
+  const regioes = [...new Set(lugares.map((l) => l.regionId))].join(', ');
+  throw new ErroDeUso(`Região desconhecida: "${regiao}". Existem: ${regioes}`);
+}
+
 const ehDoOsm = (opcao) => opcao.origem === 'openstreetmap';
 
 /** Troca só as opções do OpenStreetMap; a situação de cada posição sai de `coleta:posicoes`. */
-async function atualizarOsm({ pais, areas, cache, arquivo, dados, julgar }) {
+async function atualizarOsm({ pais, areas, cache, arquivo, dados, lugares, julgar }) {
   const registros = await mapaDasAreas(areas, cache);
-  const doOsm = opcoesDoOpenStreetMap(dados.lugares, registros, { pais });
+  const doOsm = opcoesDoOpenStreetMap(lugares, registros, { pais });
   let achados = 0;
-  for (const lugar of dados.lugares) {
+  for (const lugar of lugares) {
     const novas = doOsm.get(lugar.slug).filter((o) => opcaoNaCerca(julgar, lugar, o));
     if (novas.length > 0) achados++;
     const outras = (lugar.opcoesDePosicao ?? []).filter((o) => !ehDoOsm(o));
     lugar.opcoesDePosicao = organizarOpcoes([...outras, ...novas]).opcoes;
   }
-  if (dados.lugares.some((l) => l.opcoesDePosicao.some(ehDoOsm))) {
+  if (dados.lugares.some((l) => l.opcoesDePosicao?.some(ehDoOsm))) {
     dados.creditoDoOpenStreetMap = CREDITO_DO_OSM;
   }
   gravarJson(arquivo, dados);
   console.log(
     `OpenStreetMap: ${registros.length} registros com nome na área; ` +
-      `${achados} de ${dados.lugares.length} lugares têm opção nele.`,
+      `${achados} de ${lugares.length} lugares têm opção nele.`,
   );
 }
 
@@ -235,13 +273,15 @@ async function main(argv) {
     opcoes: pedido,
   } = lerArgumentos(argv, {
     'so-osm': { type: 'boolean', default: false },
+    regiao: { type: 'string' },
   });
   const { arquivo, dados } = lerCandidatos({ pais, pasta });
+  const lugares = lugaresDaRegiao(dados.lugares, pedido.regiao);
   const julgar = await garantirCercas({ pais, pasta });
-  const areas = areasDosCandidatos(pais, dados);
+  const areas = areasDosCandidatos(pais, dados, lugares);
   console.log(`${areas.length} área(s) para consultar`);
   if (pedido['so-osm']) {
-    await atualizarOsm({ pais, areas, cache, arquivo, dados, julgar });
+    await atualizarOsm({ pais, areas, cache, arquivo, dados, lugares, julgar });
     return 0;
   }
 
@@ -264,18 +304,20 @@ async function main(argv) {
   } catch (erro) {
     falhas.set('openstreetmap', erro.message);
   }
-  const doOsm = opcoesDoOpenStreetMap(dados.lugares, osm, { pais });
+  const doOsm = opcoesDoOpenStreetMap(lugares, osm, { pais });
   const peso = criarPesos(overture.lugares.map((l) => l.nomes));
+  const procurarNaOverture = criarBuscaPorNome(overture.lugares);
+  const descobertas = opcoesDaDescoberta(pasta, lugares);
 
   const idiomas = idiomasDoPais(pais);
-  for (const { wikipediaLang } of dados.lugares) {
+  for (const { wikipediaLang } of lugares) {
     if (wikipediaLang && !idiomas.includes(wikipediaLang)) idiomas.push(wikipediaLang);
   }
-  const wiki = await procurarNaWikipedia({ lugares: dados.lugares, idiomas, areas, peso });
+  const wiki = await procurarNaWikipedia({ lugares, idiomas, areas, peso });
   for (const [origem, motivo] of wiki.falhas) falhas.set(origem, motivo);
 
   let confirmados = 0;
-  for (const lugar of dados.lugares) {
+  for (const lugar of lugares) {
     // Base que não respondeu hoje não apaga o que já tinha sido achado nela
     const antigas = (lugar.opcoesDePosicao ?? []).filter(
       (o) =>
@@ -284,11 +326,19 @@ async function main(argv) {
           .get(lugar.slug)
           .some((nova) => nova.origem === o.origem && nova.nome === o.nome),
     );
-    const achadas = [
-      ...overture.lugares.map((r) => opcaoDaOverture(r, melhorSemelhanca(lugar, r, peso))),
+    const novas = [
+      ...procurarNaOverture(lugar).map((r) => opcaoDaOverture(r, melhorSemelhanca(lugar, r, peso))),
       ...doOsm.get(lugar.slug),
       ...wiki.porSlug.get(lugar.slug),
       ...antigas,
+    ];
+    const achadas = [
+      ...novas,
+      ...provasGuardadas({
+        novas,
+        anteriores: lugar.opcoesDePosicao,
+        descobertas: descobertas.get(lugar.slug),
+      }),
     ];
     // O nome vem antes da cerca: medir a cerca de centenas de milhares de registros levava minutos
     const { opcoes, omitidas } = organizarOpcoes(
@@ -325,31 +375,41 @@ async function main(argv) {
     }
     relatar(lugar, opcoes, omitidas, confirmacao, notas);
   }
-  if (dados.lugares.some((l) => l.opcoesDePosicao.some(ehDoOsm))) {
+  if (dados.lugares.some((l) => l.opcoesDePosicao?.some(ehDoOsm))) {
     dados.creditoDoOpenStreetMap = CREDITO_DO_OSM;
   }
   gravarJson(arquivo, dados);
-  gravarJson(path.join(pasta, 'fora-da-cerca.json'), {
+  const arquivoDeFora = path.join(pasta, 'fora-da-cerca.json');
+  const procurados = new Set(lugares.map((l) => l.slug));
+  // Busca de uma região só: os negados das outras continuam anotados
+  const outrasNegadas =
+    pedido.regiao && fs.existsSync(arquivoDeFora)
+      ? (lerJson(arquivoDeFora).lugares ?? []).filter((l) => !procurados.has(l.slug))
+      : [];
+  gravarJson(arquivoDeFora, {
     pais,
-    lugares: negadas.map(({ homonimas, ...l }) => ({
-      ...l,
-      negadas: homonimas.map(({ origem, nome, lat, lng }) => ({
-        origem,
-        nome,
-        lat,
-        lng,
-        motivo: julgar({
-          ...l,
-          ...dados.lugares.find((d) => d.slug === l.slug),
-          slug: null,
+    lugares: [
+      ...outrasNegadas,
+      ...negadas.map(({ homonimas, ...l }) => ({
+        ...l,
+        negadas: homonimas.map(({ origem, nome, lat, lng }) => ({
+          origem,
+          nome,
           lat,
           lng,
-        }).motivo,
+          motivo: julgar({
+            ...l,
+            ...lugares.find((d) => d.slug === l.slug),
+            slug: null,
+            lat,
+            lng,
+          }).motivo,
+        })),
       })),
-    })),
+    ],
   });
 
-  console.log(`\n${confirmados} de ${dados.lugares.length} posições confirmadas.`);
+  console.log(`\n${confirmados} de ${lugares.length} posições confirmadas.`);
   for (const [origem, motivo] of falhas) {
     console.log(`NÃO CONSULTADA: ${origem.replace(/:$/, '')} (${motivo})`);
   }

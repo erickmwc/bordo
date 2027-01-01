@@ -1,11 +1,15 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { areaDoGuia, dentroDaArea } from '../area.mjs';
+import { lugaresDaRegiao } from '../identidade.mjs';
 import {
   confirmarPosicao,
+  criarBuscaPorNome,
+  criarPesos,
   limiteDoLugar,
   melhorSemelhanca,
   organizarOpcoes,
+  provasGuardadas,
   semelhanca,
 } from '../posicoes.mjs';
 
@@ -110,4 +114,56 @@ test('área: sai do contorno do país e serve para os outros guias', () => {
   for (const pais of ['BA', 'CZ', 'MK', 'ES']) assert.ok(areaDoGuia(pais), pais);
   assert.throws(() => areaDoGuia('BR-AL'), /Acrescente em candidatos\.json/);
   assert.throws(() => areaDoGuia('ME', { south: 43, west: 18, north: 42, east: 20 }), /inválida/);
+});
+
+test('busca por palavra: acha os mesmos registros que a comparação com todos', () => {
+  const registros = [
+    { nomes: ['Crna jezera'] },
+    { nomes: ['Muzej grada', 'City Museum'] },
+    { nomes: ['Restoran Crno jezero'] },
+    { nomes: ['Žabljak, Crno jezero'], localidade: 'Žabljak' },
+    { nomes: ['Црно језеро'] },
+    { nomes: ['Rio'] },
+    { nomes: ['Riosul'] },
+    { nomes: [] },
+  ];
+  const peso = criarPesos(registros.map((r) => r.nomes));
+  const procurar = criarBuscaPorNome(registros);
+  for (const lugar of [
+    { name: 'Lago Negro', localName: 'Crno jezero', baseCity: 'Žabljak' },
+    { name: 'Museu da cidade', localName: 'Muzej', outrosNomes: ['Museum'] },
+    { name: 'Rio' },
+    { name: 'Nada parecido' },
+  ]) {
+    const comTodos = registros.filter((r) => melhorSemelhanca(lugar, r, peso) > 0);
+    const comIndice = procurar(lugar).filter((r) => melhorSemelhanca(lugar, r, peso) > 0);
+    assert.deepEqual(new Set(comIndice), new Set(comTodos));
+  }
+});
+
+test('provas da descoberta: a Wikidata continua valendo depois da nova procura', () => {
+  const daOverture = opcao('overture:meta', 42.4247, 18.7712, { id: 'a' });
+  const daWikidata = opcao('wikidata', 42.4255, 18.772, { id: 'Q1' });
+  const novas = [daOverture];
+  const guardadas = provasGuardadas({
+    novas,
+    descobertas: [
+      { ...daOverture, nome: 'Outro nome' },
+      { ...daWikidata, distanciasM: [0] },
+    ],
+    anteriores: [daWikidata, opcao('overture:meta', 1, 1, { id: 'velha' })],
+  });
+  assert.deepEqual(guardadas, [daWikidata]);
+  assert.equal(confirmarPosicao(PREDIO, opcoes(...novas), 'ME').confirmada, false);
+  assert.equal(confirmarPosicao(PREDIO, opcoes(...novas, ...guardadas), 'ME').confirmada, true);
+});
+
+test('região: escolhe só os lugares dela e recusa a que não existe', () => {
+  const lugares = [
+    { slug: 'a', regionId: 'roma' },
+    { slug: 'b', regionId: 'toscana' },
+  ];
+  assert.deepEqual(lugaresDaRegiao(lugares, 'toscana'), [lugares[1]]);
+  assert.equal(lugaresDaRegiao(lugares, undefined), lugares);
+  assert.throws(() => lugaresDaRegiao(lugares, 'veneto'), /Região desconhecida/);
 });
