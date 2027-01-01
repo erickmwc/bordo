@@ -1,6 +1,6 @@
 {
   "schemaVersion": "bordo-countries-index-v1",
-  "generatedAt": "2027-01-01T22:09:32.661Z",
+  "generatedAt": "2027-01-01T22:46:41.747Z",
   "countries": [
     {
       "code": "ES",
@@ -458,6 +458,39 @@
       ]
     },
     {
+      "code": "CO",
+      "name": "Colômbia",
+      "continent": "América do Sul",
+      "schemaVersion": "bordo-country-master-v2",
+      "hasFullGuide": true,
+      "placesCount": 479,
+      "regionsCount": 10,
+      "foodCount": 28,
+      "mediaCount": 19,
+      "sizeBytes": 1396656,
+      "sizeKb": 1364,
+      "contentHash": "83ccc8dc865ed33c2f9b398750cf970c1f471c4ba13f7f090261256e84b8cf6b",
+      "generatedAt": "2027-01-01T21:55:47.126Z",
+      "cover": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Barrio_Marbella%2C_Cartagena_de_indias_Colombia-2008_02.jpg/960px-Barrio_Marbella%2C_Cartagena_de_indias_Colombia-2008_02.jpg",
+        "author": "Nickeyra",
+        "license": "CC BY-SA 4.0",
+        "place": "Cartagena das Índias"
+      },
+      "cities": [
+        ["Bogotá", 4.602, -74.073, 88],
+        ["Cartagena", 10.423, -75.549, 76],
+        ["Medellín", 6.25, -75.569, 63],
+        ["Villa de Leyva", 5.635, -73.523, 59],
+        ["Popayán", 2.013, -76.605, 45],
+        ["Bucaramanga", 7.378, -72.651, 41],
+        ["Cali", 3.451, -76.534, 36],
+        ["Pereira", 4.716, -75.464, 27],
+        ["San Andrés", 12.551, -81.706, 22],
+        ["Villavicencio", 2.183, -70.383, 22]
+      ]
+    },
+    {
       "code": "AR",
       "name": "Argentina",
       "continent": "América do Sul",
@@ -675,30 +708,6 @@
         ["Budva", 42.278, 18.839, 9],
         ["Cetinje", 42.388, 18.924, 9],
         ["Žabljak", 43.155, 19.12, 7]
-      ]
-    },
-    {
-      "code": "CO",
-      "name": "Colômbia",
-      "continent": "América do Sul",
-      "schemaVersion": "bordo-country-master-v2",
-      "hasFullGuide": false,
-      "placesCount": 88,
-      "regionsCount": 1,
-      "foodCount": 0,
-      "mediaCount": 0,
-      "sizeBytes": 261524,
-      "sizeKb": 255,
-      "contentHash": "a0fb4fccbc15bf7f12416e3f00eaa120df3ddf1db37ed960a407f3f63150afa9",
-      "generatedAt": "2027-01-01T14:02:19.306Z",
-      "cover": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/2017_Bogot%C3%A1_Bas%C3%ADlica_del_Se%C3%B1or_Ca%C3%ADdo_de_Monserrate.jpg/960px-2017_Bogot%C3%A1_Bas%C3%ADlica_del_Se%C3%B1or_Ca%C3%ADdo_de_Monserrate.jpg",
-        "author": "Felipe Restrepo Acosta",
-        "license": "CC BY-SA 4.0",
-        "place": "Morro de Monserrate"
-      },
-      "cities": [
-        ["Bogotá", 4.602, -74.073, 88]
       ]
     },
     {
