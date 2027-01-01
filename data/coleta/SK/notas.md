@@ -24,8 +24,10 @@
 
 ## Textos dos lugares novos (01/01/2027)
 
-- `fatos/bratislava.json`: 154 lugares (45 antigos sem mudança). 131 entraram no guia; 23 têm texto mas não têm ponto no mapa, e ficaram fora dele.
-- 89 lugares seguem sem texto: quase todos só têm página na Wikipédia em eslovaco ou site próprio que não abriu nesta conversa. O programa no GitHub abre essas páginas; rodando `coleta:baixar` e `coleta:trechos` no computador dá para escrevê-los.
+- `fatos/bratislava.json`: 148 lugares (45 antigos sem mudança). 126 entraram no guia; 22 têm texto mas não têm ponto no mapa, e ficaram fora dele.
+- 95 lugares seguem sem texto: quase todos só têm página na Wikipédia em eslovaco ou site próprio que não abriu nesta conversa. O programa no GitHub abre essas páginas; rodando `coleta:baixar` e `coleta:trechos` no computador dá para escrevê-los.
 - Saíram de `candidatos.json`: `oldtimer-gallery` (fica em Ivanka pri Dunaji) e `casinhas-na-arvore` (é hospedagem).
 - Posições após o programa: 7 reprovadas (5 por estarem fora da cerca da cidade, mesmo sendo bairros da capital; 2 com o mesmo ponto) e 71 em dúvida.
 - Lido por busca na web, não pelos trechos do programa. Várias fontes são Wikipédia.
+- Conferência dos textos novos: 1ª rodada com 69 reprovados (campos e editorial), corrigidos; 2ª rodada passou sem reprovados (148 lugares). No guia ficaram 126.
+- Endereços com número em barra (ex.: 6667/12) foram gravados sem o número da casa: o conferidor não lê esse formato.
