@@ -13,7 +13,7 @@ sicilia: 21 cidade(s) com cerca
 puglia: 19 cidade(s) com cerca
 piemonte-e-vale-de-aosta: 15 cidade(s) com cerca
 liguria: 16 cidade(s) com cerca
-trentino-alto-adige-e-friuli: 16 cidade(s) com cerca
+trentino-alto-adige-e-friuli: 21 cidade(s) com cerca
 umbria-e-marche: 19 cidade(s) com cerca
 sardenha: 18 cidade(s) com cerca
 calabria-basilicata-abruzzo-molise: 17 cidade(s) com cerca
@@ -24,8 +24,19 @@ IT: 0 lugar(es) no guia, 0 negado(s), 0 para conferir.
 ## identidade: ok
 
 ```
+  ATENÇÃO: sites diferentes citados: cividale.net, monasterodisantamariainvalle.it
+
+museo-cristiano-e-tesoro-del-duomo-di-cividale-del-friuli (Museo cristiano e tesoro del duomo di Cividale del Friuli)
+  posição CONFIRMADA: overture:foursquare e overture:meta, a 14 m uma da outra
+  5 opção(ões), 4 com o mesmo nome
+  site citado: mucris.com
+
+ponte-del-diavolo (Ponte del Diavolo)
+  posição CONFIRMADA: wikidata e wikivoyage:fr, a 2 m uma da outra
+  11 opção(ões), 11 com o mesmo nome
+  ATENÇÃO: opções de mesmo nome a até 216 km uma da outra
   site citado: paesionline.it
-  5 de mesmo nome NEGADA(S), fora da cerca
+  2 de mesmo nome NEGADA(S), fora da cerca
 
 san-giovanni-d-antro (San Giovanni d'Antro)
   posição CONFIRMADA: openstreetmap e wikidata, a 8 m uma da outra
@@ -39,12 +50,12 @@ santuario-della-beata-vergine-di-castelmonte (santuario della Beata Vergine di C
 
 villa-manin (Villa Manin)
   posição CONFIRMADA: openstreetmap e wikipedia:en, a 59 m uma da outra
-  11 opção(ões), 6 com o mesmo nome
+  12 opção(ões), 6 com o mesmo nome
   site citado: villamanin.it
 
 castello-di-gorizia (castello di Gorizia)
   posição CONFIRMADA: wikipedia:en e wikivoyage:it, a 12 m uma da outra
-  8 opção(ões), 6 com o mesmo nome
+  9 opção(ões), 6 com o mesmo nome
   site citado: it.wikipedia.org
 
 sinagoga-di-gorizia (sinagoga di Gorizia)
@@ -53,13 +64,13 @@ sinagoga-di-gorizia (sinagoga di Gorizia)
 
 duomo-di-gorizia (duomo di Gorizia)
   posição CONFIRMADA: wikipedia:it e wikivoyage:fr, a 19 m uma da outra
-  7 opção(ões), 5 com o mesmo nome
+  8 opção(ões), 5 com o mesmo nome
   site citado: www3.comune.gorizia.it
   1 de mesmo nome NEGADA(S), fora da cerca
 
 museo-della-grande-guerra-di-gorizia (Museo della Grande Guerra di Gorizia)
   posição CONFIRMADA: overture:meta e wikidata, a 45 m uma da outra
-  15 opção(ões), 5 com o mesmo nome
+  21 opção(ões), 5 com o mesmo nome
   ATENÇÃO: opções de mesmo nome a até 158 km uma da outra
   ATENÇÃO: sites diferentes citados: frontedeiricordi.it, museionline.info, linktr.ee, beniculturali.it
 
@@ -69,7 +80,7 @@ piazza-della-transalpina (piazza della Transalpina)
 
 sacrario-militar-de-redipuglia (Sacrario militare di Redipuglia)
   posição CONFIRMADA: wikipedia:en e wikivoyage:it, a 96 m uma da outra
-  17 opção(ões), 9 com o mesmo nome
+  19 opção(ões), 9 com o mesmo nome
   ATENÇÃO: opções de mesmo nome a até 2 km uma da outra
   site citado: sacrarioredipuglia.it
 
@@ -85,36 +96,36 @@ museo-storico-militare-di-palmanova (Museo storico militare di Palmanova)
 
 bolzano (Centro storico)
   posição CONFIRMADA: openstreetmap e wikidata, a 7 m uma da outra
-  40 opção(ões), 22 com o mesmo nome
+  40 opção(ões), 24 com o mesmo nome
   ATENÇÃO: opções de mesmo nome a até 102 km uma da outra
-  ATENÇÃO: sites diferentes citados: renateausserbrunner.it, sg-services.it
-  1 opção(ões) menos parecida(s) não foram gravadas
-  5 de mesmo nome NEGADA(S), fora da cerca
+  ATENÇÃO: sites diferentes citados: renateausserbrunner.it, sg-services.it, vipiteno.com
+  4 opção(ões) menos parecida(s) não foram gravadas
+  3 de mesmo nome NEGADA(S), fora da cerca
 
 trieste (Rivolta di Trieste)
   posição CONFIRMADA: overture:meta e wikidata, a 229 m uma da outra
   40 opção(ões), 16 com o mesmo nome
   ATENÇÃO: opções de mesmo nome a até 19 km uma da outra
-  12 opção(ões) menos parecida(s) não foram gravadas
+  14 opção(ões) menos parecida(s) não foram gravadas
 
 udine (Udine)
   posição CONFIRMADA: openstreetmap e wikidata, a 405 m uma da outra
-  19 opção(ões), 10 com o mesmo nome
+  20 opção(ões), 10 com o mesmo nome
   ATENÇÃO: opções de mesmo nome a até 3 km uma da outra
   site citado: it.wikipedia.org
 
 merano (Merano)
   posição CONFIRMADA: wikidata e wikivoyage:de, a 24 m uma da outra
-  23 opção(ões), 12 com o mesmo nome
+  25 opção(ões), 12 com o mesmo nome
   ATENÇÃO: opções de mesmo nome a até 1 km uma da outra
   site citado: comune.merano.bz.it
 
 bressanone (Centro storico)
   posição CONFIRMADA: openstreetmap e wikipedia:it, a 16 m uma da outra
-  35 opção(ões), 16 com o mesmo nome
+  39 opção(ões), 18 com o mesmo nome
   ATENÇÃO: opções de mesmo nome a até 102 km uma da outra
-  4 de mesmo nome NEGADA(S), fora da cerca
-  artigo preenchido: "Brixen" (en)
+  site citado: vipiteno.com
+  2 de mesmo nome NEGADA(S), fora da cerca
 
 rovereto (Rovereto)
   posição em dúvida: sem duas origens independentes de acordo
@@ -131,7 +142,7 @@ riva-del-garda (Riva del Garda)
 
 cividale-del-friuli (Cividale del Friuli)
   posição CONFIRMADA: wikidata e wikivoyage:fr, a 205 m uma da outra
-  22 opção(ões), 6 com o mesmo nome
+  23 opção(ões), 6 com o mesmo nome
   ATENÇÃO: opções de mesmo nome a até 1 km uma da outra
 
 gorizia (Gorizia)
@@ -141,9 +152,8 @@ gorizia (Gorizia)
 
 pordenone (Pordenone)
   posição em dúvida: sem duas origens independentes de acordo
-  0 opção(ões), 0 com o mesmo nome
-  nada achado; se o lugar tem outro nome, acrescente "outrosNomes": ["..."]
-  8 de mesmo nome NEGADA(S), fora da cerca
+  2 opção(ões), 0 com o mesmo nome
+  7 de mesmo nome NEGADA(S), fora da cerca
   a posição que já estava preenchida foi mantida
 
 palmanova (Palmanova)
@@ -152,21 +162,21 @@ palmanova (Palmanova)
   ATENÇÃO: opções de mesmo nome a até 2 km uma da outra
 
 sterzing (Sterzing)
-  posição em dúvida: sem duas origens independentes de acordo
-  0 opção(ões), 0 com o mesmo nome
-  nada achado; se o lugar tem outro nome, acrescente "outrosNomes": ["..."]
-  10 de mesmo nome NEGADA(S), fora da cerca
-  a posição que já estava preenchida foi mantida
+  posição CONFIRMADA: openstreetmap e wikipedia:en, a 304 m uma da outra
+  12 opção(ões), 8 com o mesmo nome
+  ATENÇÃO: opções de mesmo nome a até 2 km uma da outra
+  artigo preenchido: "Sterzing" (en)
 
 brunico (Centro storico)
   posição CONFIRMADA: openstreetmap e wikivoyage:it, a 17 m uma da outra
-  28 opção(ões), 10 com o mesmo nome
+  31 opção(ões), 12 com o mesmo nome
   ATENÇÃO: opções de mesmo nome a até 102 km uma da outra
-  4 de mesmo nome NEGADA(S), fora da cerca
+  site citado: vipiteno.com
+  2 de mesmo nome NEGADA(S), fora da cerca
 
 ortisei (Ortisei)
   posição CONFIRMADA: overture:meta e wikivoyage:it, a 36 m uma da outra
-  19 opção(ões), 10 com o mesmo nome
+  20 opção(ões), 10 com o mesmo nome
   ATENÇÃO: opções de mesmo nome a até 2 km uma da outra
 
 canazei (Canazei)
@@ -176,24 +186,24 @@ canazei (Canazei)
   site citado: valdifassa.org
 
 madonna-di-campiglio (Madonna di Campiglio)
-  posição em dúvida: sem duas origens independentes de acordo
-  2 opção(ões), 1 com o mesmo nome
-  site citado: groste.it
-  12 de mesmo nome NEGADA(S), fora da cerca
-  a posição que já estava preenchida foi mantida
+  posição CONFIRMADA: openstreetmap e wikipedia:it, a 97 m uma da outra
+  33 opção(ões), 10 com o mesmo nome
+  ATENÇÃO: opções de mesmo nome a até 24 km uma da outra
+  ATENÇÃO: sites diferentes citados: ski.it, groste.it
+  1 de mesmo nome NEGADA(S), fora da cerca
 
 glorenza (Glorenza)
   posição em dúvida: sem duas origens independentes de acordo
   2 opção(ões), 0 com o mesmo nome
-  8 de mesmo nome NEGADA(S), fora da cerca
+  5 de mesmo nome NEGADA(S), fora da cerca
   a posição que já estava preenchida foi mantida
 
 chiusa (Chiusa)
   posição CONFIRMADA: openstreetmap e wikidata, a 48 m uma da outra
-  24 opção(ões), 11 com o mesmo nome
-  ATENÇÃO: opções de mesmo nome a até 64 km uma da outra
-  site citado: chiusa.initaly.top
-  3 de mesmo nome NEGADA(S), fora da cerca
+  25 opção(ões), 12 com o mesmo nome
+  ATENÇÃO: opções de mesmo nome a até 126 km uma da outra
+  ATENÇÃO: sites diferentes citados: chiusa.initaly.top, crabrendola.it
+  2 de mesmo nome NEGADA(S), fora da cerca
 
 arco (Arco)
   posição CONFIRMADA: openstreetmap e wikidata, a 66 m uma da outra
@@ -201,24 +211,22 @@ arco (Arco)
   1 de mesmo nome NEGADA(S), fora da cerca
 
 spilimbergo (Spilimbergo)
-  posição em dúvida: sem duas origens independentes de acordo
-  0 opção(ões), 0 com o mesmo nome
-  nada achado; se o lugar tem outro nome, acrescente "outrosNomes": ["..."]
-  6 de mesmo nome NEGADA(S), fora da cerca
-  a posição que já estava preenchida foi mantida
+  posição CONFIRMADA: openstreetmap e wikipedia:it, a 7 m uma da outra
+  19 opção(ões), 5 com o mesmo nome
+  ATENÇÃO: opções de mesmo nome a até 22 km uma da outra
+  artigo preenchido: "Spilimbergo" (it)
 
 venzone (Venzone)
   posição em dúvida: sem duas origens independentes de acordo
-  1 opção(ões), 0 com o mesmo nome
-  6 de mesmo nome NEGADA(S), fora da cerca
+  10 opção(ões), 4 com o mesmo nome
+  1 de mesmo nome NEGADA(S), fora da cerca
   a posição que já estava preenchida foi mantida
 
 sappada (Sappada)
-  posição em dúvida: sem duas origens independentes de acordo
-  0 opção(ões), 0 com o mesmo nome
-  nada achado; se o lugar tem outro nome, acrescente "outrosNomes": ["..."]
-  7 de mesmo nome NEGADA(S), fora da cerca
-  a posição que já estava preenchida foi mantida
+  posição CONFIRMADA: openstreetmap e wikipedia:pt, a 265 m uma da outra
+  13 opção(ões), 5 com o mesmo nome
+  ATENÇÃO: opções de mesmo nome a até 1 km uma da outra
+  artigo preenchido: "Sappada" (en)
 
 muggia (Muggia)
   posição CONFIRMADA: openstreetmap e wikipedia:pt, a 351 m uma da outra
@@ -229,12 +237,12 @@ polcenigo (Polcenigo)
   posição em dúvida: sem duas origens independentes de acordo
   0 opção(ões), 0 com o mesmo nome
   nada achado; se o lugar tem outro nome, acrescente "outrosNomes": ["..."]
-  6 de mesmo nome NEGADA(S), fora da cerca
+  4 de mesmo nome NEGADA(S), fora da cerca
   a posição que já estava preenchida foi mantida
 
 canale-di-tenno (Canale di Tenno)
   posição em dúvida: sem duas origens independentes de acordo
-  11 opção(ões), 2 com o mesmo nome
+  12 opção(ões), 2 com o mesmo nome
   a posição que já estava preenchida foi mantida
 
 rango (Rango)
@@ -248,21 +256,20 @@ san-lorenzo-in-banale (San Lorenzo in Banale)
 
 vigo-di-fassa (Vigo di Fassa)
   posição CONFIRMADA: openstreetmap e wikidata, a 199 m uma da outra
-  14 opção(ões), 7 com o mesmo nome
-  6 de mesmo nome NEGADA(S), fora da cerca
+  28 opção(ões), 13 com o mesmo nome
+  ATENÇÃO: opções de mesmo nome a até 23 km uma da outra
+  ATENÇÃO: sites diferentes citados: visitfiemme.it, valdifiemme.it
 
 levico-terme (Levico Terme)
   posição CONFIRMADA: openstreetmap e wikipedia:en, a 299 m uma da outra
   34 opção(ões), 8 com o mesmo nome
   ATENÇÃO: opções de mesmo nome a até 2 km uma da outra
-  artigo preenchido: "Levico Terme" (en)
 
 caldaro (Caldaro)
   posição CONFIRMADA: openstreetmap e wikipedia:it, a 59 m uma da outra
   18 opção(ões), 8 com o mesmo nome
   ATENÇÃO: opções de mesmo nome a até 24 km uma da outra
   ATENÇÃO: sites diferentes citados: daskaltern.it, hesta.it
-  artigo preenchido: "Kaltern an der Weinstraße" (en)
 
 san-candido (San Candido)
   posição CONFIRMADA: wikidata e wikivoyage:it, a 98 m uma da outra
@@ -273,46 +280,40 @@ san-candido (San Candido)
 
 dobbiaco (Dobbiaco)
   posição CONFIRMADA: openstreetmap e wikivoyage:it, a 29 m uma da outra
-  20 opção(ões), 10 com o mesmo nome
-  ATENÇÃO: opções de mesmo nome a até 4 km uma da outra
-  1 de mesmo nome NEGADA(S), fora da cerca
+  21 opção(ões), 11 com o mesmo nome
+  ATENÇÃO: opções de mesmo nome a até 70 km uma da outra
 
 castelrotto (Castelrotto)
   posição CONFIRMADA: openstreetmap e wikidata, a 168 m uma da outra
-  13 opção(ões), 6 com o mesmo nome
-  1 de mesmo nome NEGADA(S), fora da cerca
+  14 opção(ões), 7 com o mesmo nome
+  ATENÇÃO: opções de mesmo nome a até 56 km uma da outra
 
 sauris (Sauris)
-  posição em dúvida: sem duas origens independentes de acordo
-  0 opção(ões), 0 com o mesmo nome
-  nada achado; se o lugar tem outro nome, acrescente "outrosNomes": ["..."]
-  4 de mesmo nome NEGADA(S), fora da cerca
+  posição em dúvida: duas origens no mesmo ponto: uma copiou a outra
+  13 opção(ões), 3 com o mesmo nome
   a posição que já estava preenchida foi mantida
 
 trento-cidade (Trento)
   posição CONFIRMADA: openstreetmap e overture:meta, a 22 m uma da outra
-  21 opção(ões), 11 com o mesmo nome
+  23 opção(ões), 11 com o mesmo nome
   ATENÇÃO: opções de mesmo nome a até 14 km uma da outra
   site citado: comune.trento.it
-  posição preenchida: 46.065199, 11.123383
 
 aquileia (Aquileia)
   posição CONFIRMADA: openstreetmap e wikipedia:en, a 109 m uma da outra
-  23 opção(ões), 7 com o mesmo nome
+  24 opção(ões), 7 com o mesmo nome
   ATENÇÃO: opções de mesmo nome a até 1 km uma da outra
   site citado: comune.aquileia.ud.it
-  posição preenchida: 45.769725, 13.371192
 
 grado (Grado)
   posição CONFIRMADA: openstreetmap e overture:meta, a 234 m uma da outra
   18 opção(ões), 8 com o mesmo nome
   ATENÇÃO: opções de mesmo nome a até 1 km uma da outra
   ATENÇÃO: sites diferentes citados: grado.info, viaggitu.com
-  posição preenchida: 45.676193, 13.391474
 
 san-daniele-del-friuli (San Daniele del Friuli)
   posição em dúvida: sem duas origens independentes de acordo
-  18 opção(ões), 4 com o mesmo nome
+  19 opção(ões), 4 com o mesmo nome
   ATENÇÃO: opções de mesmo nome a até 1 km uma da outra
 
 lignano-sabbiadoro (Lignano Sabbiadoro)
@@ -321,9 +322,8 @@ lignano-sabbiadoro (Lignano Sabbiadoro)
   ATENÇÃO: opções de mesmo nome a até 5 km uma da outra
   site citado: lignanosabbiadoro.it
   21 opção(ões) menos parecida(s) não foram gravadas
-  posição preenchida: 45.690159, 13.140766
 
-167 de 192 posições confirmadas.
+171 de 192 posições confirmadas.
 ```
 
 ## marcar-posicoes: ok
@@ -598,17 +598,17 @@ confirmada  cividale-del-friuli | wikidata e wikivoyage:fr concordam, a 205 m
 confirmada  gorizia | overture:meta e wikipedia:en concordam, a 249 m
 REPROVADA   pordenone | fora da cerca da região "trentino-alto-adige-e-friuli": a 49 km dela
 confirmada  palmanova | wikidata e wikivoyage:fr concordam, a 6 m
-REPROVADA   sterzing | fora da cerca da região "trentino-alto-adige-e-friuli": a 19 km dela; ponto arredondado: graus e minutos inteiros, sem os segundos
+REPROVADA   sterzing | ponto arredondado: graus e minutos inteiros, sem os segundos
 confirmada  brunico | openstreetmap e wikivoyage:it concordam, a 17 m
 confirmada  ortisei | overture:meta e wikivoyage:it concordam, a 36 m
 confirmada  canazei | overture:brightquery e wikivoyage:de concordam, a 39 m
-REPROVADA   madonna-di-campiglio | fora da cerca da região "trentino-alto-adige-e-friuli": a 17 km dela
+confirmada  madonna-di-campiglio | openstreetmap e wikipedia:it concordam, a 97 m
 REPROVADA   glorenza | fora da cerca da região "trentino-alto-adige-e-friuli": a 44 km dela
 confirmada  chiusa | openstreetmap e wikidata concordam, a 48 m
 confirmada  arco | openstreetmap e wikidata concordam, a 66 m
-REPROVADA   spilimbergo | fora da cerca da região "trentino-alto-adige-e-friuli": a 23 km dela
+confirmada  spilimbergo | openstreetmap e wikipedia:it concordam, a 7 m
 REPROVADA   venzone | fora da cerca da região "trentino-alto-adige-e-friuli": a 28 km dela
-REPROVADA   sappada | fora da cerca da região "trentino-alto-adige-e-friuli": a 24 km dela
+confirmada  sappada | openstreetmap e wikipedia:pt concordam, a 265 m
 confirmada  muggia | openstreetmap e wikipedia:pt concordam, a 351 m
 REPROVADA   polcenigo | fora da cerca da região "trentino-alto-adige-e-friuli": a 53 km dela
 em dúvida   canale-di-tenno | só a própria fonte da posição a apoia (wikimedia)
@@ -620,24 +620,25 @@ confirmada  caldaro | openstreetmap e wikipedia:it concordam, a 59 m
 confirmada  san-candido | wikidata e wikivoyage:it concordam, a 98 m
 confirmada  dobbiaco | openstreetmap e wikivoyage:it concordam, a 29 m
 confirmada  castelrotto | openstreetmap e wikidata concordam, a 168 m
-REPROVADA   sauris | fora da cerca da região "trentino-alto-adige-e-friuli": a 31 km dela; ponto arredondado: só 3 casa(s) decimal(is)
+REPROVADA   sauris | ponto arredondado: só 3 casa(s) decimal(is)
 confirmada  trento-cidade | openstreetmap e overture:meta concordam, a 22 m
 confirmada  aquileia | openstreetmap e wikipedia:en concordam, a 109 m
 confirmada  grado | openstreetmap e overture:meta concordam, a 234 m
 em dúvida   san-daniele-del-friuli | sem posição: sem duas origens independentes de acordo
 confirmada  lignano-sabbiadoro | openstreetmap e overture:meta concordam, a 377 m
 
-1381 lugar(es) em candidatos.json: 1244 confirmada(s), 1 provável(is), 106 em dúvida, 30 reprovada(s).
-Confirmadas mais prováveis entre os escolhidos para o guia: 1245 de 1381 (90,1%). Passa no mínimo de 70%.
+1381 lugar(es) em candidatos.json: 1247 confirmada(s), 1 provável(is), 106 em dúvida, 27 reprovada(s).
+Confirmadas mais prováveis entre os escolhidos para o guia: 1248 de 1381 (90,3%). Passa no mínimo de 70%.
 ```
 
 ## baixar: ok
 
 ```
-abriu                               catedral-de-trieste  https://en.wikipedia.org/wiki/Trieste_Cathedral
+abriu                               casa-d-arte-futurista-depero  https://it.wikipedia.org/wiki/Casa_d'arte_futurista_Depero
 abriu                               laguna-di-marano  https://it.wikivoyage.org/wiki/Lignano_Sabbiadoro
-abriu                               castello-di-rovereto  https://it.wikipedia.org/wiki/Castello_di_Rovereto
 abriu                               piazza-unita-d-italia  https://en.wikipedia.org/wiki/Piazza_Unit%C3%A0_d%27Italia
+abriu                               castello-di-rovereto  https://it.wikipedia.org/wiki/Castello_di_Rovereto
+abriu                               corno-del-renon  https://www.ritten.com/rittnerhorn
 abriu                               laguna-di-marano  https://it.wikivoyage.org/wiki/Laguna_di_Marano
 abriu                               canal-grande-di-trieste  https://en.wikipedia.org/wiki/Canal_Grande_(Trieste)
 abriu                               museo-civico-di-rovereto  https://it.wikipedia.org/wiki/Museo_civico_di_Rovereto
@@ -645,171 +646,170 @@ abriu                               cattedrale-di-udine  https://it.wikivoyage.o
 abriu                               castello-di-udine  https://it.wikivoyage.org/wiki/Udine
 abriu                               museo-diocesano-e-gallerie-del-tiepolo  https://it.wikivoyage.org/wiki/Udine
 abriu                               museo-etnografico-del-friuli  https://it.wikivoyage.org/wiki/Udine
-abriu                               corno-del-renon  https://www.ritten.com/rittnerhorn
-abriu                               chiesa-di-sant-antonio-nuovo  https://en.wikipedia.org/wiki/Sant%27Antonio_Taumaturgo,_Trieste
 abriu                               castel-beseno  https://it.wikipedia.org/wiki/Castel_Beseno
+abriu                               chiesa-di-sant-antonio-nuovo  https://en.wikipedia.org/wiki/Sant%27Antonio_Taumaturgo,_Trieste
 abriu                               duomo-di-gorizia  https://it.wikivoyage.org/wiki/Gorizia
-abriu                               castel-stenico  https://it.wikipedia.org/wiki/Castello_di_Stenico
 abriu                               risiera-di-san-sabba  https://en.wikipedia.org/wiki/Risiera_di_San_Sabba
+abriu                               castel-stenico  https://it.wikipedia.org/wiki/Castello_di_Stenico
 abriu                               museo-della-grande-guerra-di-gorizia  https://it.wikivoyage.org/wiki/Fogliano_Redipuglia
 abriu                               sacrario-militar-de-redipuglia  https://it.wikivoyage.org/wiki/Fogliano_Redipuglia
-abriu                               museo-revoltella  https://en.wikipedia.org/wiki/Revoltella_Museum
 abriu                               castel-toblino  https://it.wikipedia.org/wiki/Castel_Toblino
-abriu                               piazza-della-transalpina  https://it.wikivoyage.org/wiki/Nova_Gorica
-abriu                               civico-museo-sartorio  https://en.wikipedia.org/wiki/Museo_Sartorio
-abriu                               centro-di-documentazione-stava  https://it.wikipedia.org/wiki/Centro_di_documentazione_Stava
-abriu                               rocca-di-monfalcone  https://it.wikivoyage.org/wiki/Monfalcone
+abriu                               museo-revoltella  https://en.wikipedia.org/wiki/Revoltella_Museum
 abriu                               parco-naturale-puez-odle  http://www.provincia.bz.it/natura/2803/parchi/puez/
+abriu                               piazza-della-transalpina  https://it.wikivoyage.org/wiki/Nova_Gorica
+abriu                               centro-di-documentazione-stava  https://it.wikipedia.org/wiki/Centro_di_documentazione_Stava
+abriu                               civico-museo-sartorio  https://en.wikipedia.org/wiki/Museo_Sartorio
+abriu                               rocca-di-monfalcone  https://it.wikivoyage.org/wiki/Monfalcone
 abriu                               faro-della-vittoria  https://en.wikipedia.org/wiki/Vittoria_Light
 abriu                               castel-tirolo  https://it.wikipedia.org/wiki/Castel_Tirolo
-abriu                               molo-audace  https://en.wikipedia.org/wiki/Molo_Audace
 abriu                               rocca-di-monfalcone  https://it.wikivoyage.org/wiki/Venezia_Giulia
+abriu                               molo-audace  https://en.wikipedia.org/wiki/Molo_Audace
 abriu                               museion  https://it.wikipedia.org/wiki/Museion
+abriu                               parco-naturale-gruppo-di-tessa  http://www.provincia.bz.it/natura/2803/parchi/tessa/default.htm
 abriu                               museo-storico-militare-di-palmanova  https://it.wikivoyage.org/wiki/Palmanova
-abriu                               sinagoga-di-trieste  https://en.wikipedia.org/wiki/Synagogue_of_Trieste
 abriu                               museo-della-val-gardena  https://it.wikipedia.org/wiki/Museo_della_Val_Gardena
+abriu                               sinagoga-di-trieste  https://en.wikipedia.org/wiki/Synagogue_of_Trieste
 abriu                               bressanone  https://it.wikivoyage.org/wiki/Ciclabile_della_Pusteria
 abriu                               brunico  https://it.wikivoyage.org/wiki/Ciclabile_della_Pusteria
 abriu                               san-candido  https://it.wikivoyage.org/wiki/Ciclabile_della_Pusteria
 abriu                               dobbiaco  https://it.wikivoyage.org/wiki/Ciclabile_della_Pusteria
 abriu                               tempio-serbo-ortodosso-della-santissima-trinita-e-di-san-spi  https://en.wikipedia.org/wiki/Saint_Spyridon_Serbian_Orthodox_Church_(Trieste)
 abriu                               museu-das-mulheres-meran  https://it.wikipedia.org/wiki/Museo_delle_Donne
-abriu                               parco-naturale-gruppo-di-tessa  http://www.provincia.bz.it/natura/2803/parchi/tessa/default.htm
 abriu                               riva-del-garda  https://it.wikivoyage.org/wiki/Strada_del_Ponale
 abriu                               santuario-mariano-di-monte-grisa  https://en.wikipedia.org/wiki/Temple_of_Monte_Grisa
 abriu                               museo-archeologico-dell-alto-adige  https://it.wikipedia.org/wiki/Museo_archeologico_dell%27Alto_Adige
 abriu                               ortisei  https://it.wikivoyage.org/wiki/Escursione_alla_Rasciesa_di_Fuori
-abriu                               grotta-gigante  https://en.wikipedia.org/wiki/Grotta_Gigante
 abriu                               duomo-di-bolzano  https://it.wikipedia.org/wiki/Duomo_di_Bolzano
+abriu                               grotta-gigante  https://en.wikipedia.org/wiki/Grotta_Gigante
 abriu                               polcenigo  https://it.wikivoyage.org/wiki/Foresta_del_Cansiglio
 abriu                               sentiero-rilke  https://en.wikipedia.org/wiki/Rilke_trail
 abriu                               duomo-di-bressanone  https://it.wikipedia.org/wiki/Duomo_di_Bressanone
+abriu                               lago-di-caldaro  http://www.provincia.bz.it/agenzia-ambiente/acqua/lago-caldaro.asp
 abriu                               dobbiaco  https://it.wikivoyage.org/wiki/Ciclabile_delle_Dolomiti
 abriu                               castelo-de-duino  https://en.wikipedia.org/wiki/Duino_Castle
 abriu                               castel-firmiano  https://it.wikipedia.org/wiki/Castel_Firmiano
-abriu                               lago-di-caldaro  http://www.provincia.bz.it/agenzia-ambiente/acqua/lago-caldaro.asp
 abriu                               castel-roncolo  https://it.wikipedia.org/wiki/Castel_Roncolo
 abriu                               val-rosandra  https://en.wikipedia.org/wiki/Rosandra_Valley
+abriu                               parco-naturale-adamello-brenta  http://www.pnab.it
 abriu                               museo-di-storia-naturale-di-trieste  https://en.wikipedia.org/wiki/Museo_Civico_di_Storia_Naturale_di_Trieste
 abriu                               castel-mareccio  https://it.wikipedia.org/wiki/Castel_Mareccio
-abriu                               parco-naturale-adamello-brenta  http://www.pnab.it
 abriu                               monumento-alla-vittoria  https://it.wikipedia.org/wiki/Monumento_alla_Vittoria_(Bolzano)
 abriu                               museo-ferroviario-di-trieste-campo-marzio  https://en.wikipedia.org/wiki/Trieste_Campo_Marzio_Railway_Museum
 abriu                               parco-naturale-tre-cime  https://parchi-naturali.provincia.bz.it/parco-naturale-tre-cime.asp
-abriu                               arco-di-riccardo  https://en.wikipedia.org/wiki/Arco_di_Riccardo
 abriu                               museo-civico-di-bolzano  https://it.wikipedia.org/wiki/Museo_civico_(Bolzano)
-abriu                               castello-di-muggia  https://en.wikipedia.org/wiki/Muggia_castle
+abriu                               arco-di-riccardo  https://en.wikipedia.org/wiki/Arco_di_Riccardo
 abriu                               museo-di-scienze-naturali-dell-alto-adige  https://it.wikipedia.org/wiki/Museo_di_scienze_naturali_dell%27Alto_Adige
+abriu                               castello-di-muggia  https://en.wikipedia.org/wiki/Muggia_castle
 abriu                               museo-archeologico-nazionale-di-aquileia  https://en.wikipedia.org/wiki/National_Archaeological_Museum_of_Aquileia
 abriu                               museo-di-scienze-naturali-dell-alto-adige  https://it.wikipedia.org/wiki/Museo_di_scienze_naturali_dell'Alto_Adige
 abriu                               parco-naturale-dello-sciliar-catinaccio  https://parchi-naturali.provincia.bz.it/it/parco-naturale-sciliar-catinaccio
-abriu                               basilica-di-santa-maria-assunta-in-cielo-e-santi-ermagora-e  https://en.wikipedia.org/wiki/Basilica_di_Santa_Maria_Assunta,_Aquileia
 abriu                               chiesa-dei-domenicani  https://it.wikipedia.org/wiki/Chiesa_dei_Domenicani_(Bolzano)
-abriu                               stazione-di-bolzano  https://it.wikipedia.org/wiki/Stazione_di_Bolzano
+abriu                               basilica-di-santa-maria-assunta-in-cielo-e-santi-ermagora-e  https://en.wikipedia.org/wiki/Basilica_di_Santa_Maria_Assunta,_Aquileia
 abriu                               laguna-di-marano  https://en.wikipedia.org/wiki/Marano_Lagoon
+abriu                               stazione-di-bolzano  https://it.wikipedia.org/wiki/Stazione_di_Bolzano
 abriu                               cattedrale-di-udine  https://en.wikipedia.org/wiki/Udine_Cathedral
 abriu                               castelo-de-trauttmansdorff  https://it.wikipedia.org/wiki/Castel_Trauttmansdorff
 abriu                               jardins-do-castelo-de-trauttmansdorf  https://it.wikipedia.org/wiki/Orto_botanico_di_Merano
 abriu                               castello-di-udine  https://en.wikipedia.org/wiki/Udine_Castle
 abriu                               parco-naturale-vedrette-di-ries-aurina  https://parchi-naturali.provincia.bz.it/parco-naturale-vedrette-di-ries-aurina.asp
-abriu                               tempietto-longobardo  https://en.wikipedia.org/wiki/Oratorio_di_Santa_Maria_in_Valle
-abriu                               castello-di-scena  https://it.wikipedia.org/wiki/Castello_di_Scena
 abriu                               lago-di-levico  https://www.trentino.com/it/cultura-e-territorio/natura-e-paesaggio/laghi/lago-di-levico/
 não existe ou site fora do ar       lago-di-ledro  http://camping-al-lago.it/?lang=it  (a página fica redirecionando sem parar)
+abriu                               tempietto-longobardo  https://en.wikipedia.org/wiki/Oratorio_di_Santa_Maria_in_Valle
 recusada pelo site                  lago-di-toblino  http://www.parks.it/biotopo.lago.toblino/index.html  (o robots.txt do site não permite abrir esta página)
 recusada pelo site                  riserva-naturale-delle-falesie-di-duino  http://www.parks.it/riserva.falesie.duino/par.html  (o robots.txt do site não permite abrir esta página)
+abriu                               castello-di-scena  https://it.wikipedia.org/wiki/Castello_di_Scena
 abriu                               villa-manin  https://en.wikipedia.org/wiki/Villa_Manin
 abriu                               touriseum  https://it.wikipedia.org/wiki/Touriseum_e_giardini_di_castel_Trauttmansdorff
 abriu                               cascate-del-varone  https://www.cascata-varone.com/
-abriu                               abbazia-di-novacella  https://it.wikipedia.org/wiki/Abbazia_di_Novacella
-abriu                               castello-di-gorizia  https://en.wikipedia.org/wiki/Gorizia_Castle
 abriu                               cascate-di-riva  https://www.ahrntal.com/reinbach-waterfalls
-abriu                               abadia-de-saben  https://it.wikipedia.org/wiki/Monastero_di_Sabiona
-abriu                               sinagoga-di-gorizia  https://en.wikipedia.org/wiki/Synagogue_of_Gorizia
+abriu                               castello-di-gorizia  https://en.wikipedia.org/wiki/Gorizia_Castle
+abriu                               abbazia-di-novacella  https://it.wikipedia.org/wiki/Abbazia_di_Novacella
 abriu                               catedral-de-trento  https://www.cattedralesanvigilio.it/
-abriu                               castello-del-buonconsiglio  https://buonconsiglio.it
+abriu                               sinagoga-di-gorizia  https://en.wikipedia.org/wiki/Synagogue_of_Gorizia
+abriu                               abadia-de-saben  https://it.wikipedia.org/wiki/Monastero_di_Sabiona
+abriu                               museo-d-arte-moderna-e-contemporanea-di-trento-e-rovereto  https://www.mart.tn.it
 abriu                               piazza-della-transalpina  https://en.wikipedia.org/wiki/Transalpina/Europe_Square
 abriu                               castel-juval  https://it.wikipedia.org/wiki/Castel_Juval
-abriu                               museo-d-arte-moderna-e-contemporanea-di-trento-e-rovereto  https://www.mart.tn.it
-abriu                               sacrario-militar-de-redipuglia  https://en.wikipedia.org/wiki/Redipuglia_War_Memorial
 abriu                               casa-d-arte-futurista-depero  https://www.mart.tn.it/
+abriu                               castello-del-buonconsiglio  https://buonconsiglio.it
+abriu                               sacrario-militar-de-redipuglia  https://en.wikipedia.org/wiki/Redipuglia_War_Memorial
 abriu                               forte-di-fortezza  https://it.wikipedia.org/wiki/Forte_di_Fortezza
+abriu                               muse  https://www.muse.it/
 abriu                               castel-taufers  https://it.wikipedia.org/wiki/Castello_di_Tures
 abriu                               bolzano  https://en.wikipedia.org/wiki/Bolzano_(province)
-não existe ou site fora do ar       castel-beseno  http://www.buonconsiglio.it/index.php/it/castel-beseno  (não é uma página de texto (image/webp))
 abriu                               bolzano  https://en.wikipedia.org/wiki/Bolzano
-abriu                               collegiata-di-san-candido  https://it.wikipedia.org/wiki/Collegiata_di_San_Candido
-abriu                               muse  https://www.muse.it/
-abriu                               castelo-de-miramare  https://it.wikipedia.org/wiki/Castello_di_Miramare
-abriu                               trieste  https://en.wikipedia.org/wiki/Trieste_riots
-abriu                               castel-stenico  http://www.buonconsiglio.it/index.php/it/castello-di-stenico
 abriu                               museo-delle-palafitte-del-lago-di-ledro  http://www.muse.it
-abriu                               catedral-de-trieste  https://it.wikipedia.org/wiki/Cattedrale_di_San_Giusto_(Trieste)
+abriu                               collegiata-di-san-candido  https://it.wikipedia.org/wiki/Collegiata_di_San_Candido
+não existe ou site fora do ar       castel-beseno  http://www.buonconsiglio.it/index.php/it/castel-beseno  (não é uma página de texto (image/webp))
+abriu                               trieste  https://en.wikipedia.org/wiki/Trieste_riots
+abriu                               castelo-de-miramare  https://it.wikipedia.org/wiki/Castello_di_Miramare
 abriu                               udine  https://en.wikipedia.org/wiki/Udine
-abriu                               museo-diocesano-tridentino  http://www.museodiocesanotridentino.it
-abriu                               merano  https://en.wikipedia.org/wiki/Merano
-abriu                               piazza-unita-d-italia  https://it.wikipedia.org/wiki/Piazza_Unit%C3%A0_d%27Italia
+abriu                               catedral-de-trieste  https://it.wikipedia.org/wiki/Cattedrale_di_San_Giusto_(Trieste)
 abriu                               museo-dell-aeronautica-gianni-caproni  http://www.museocaproni.it/
-abriu                               canal-grande-di-trieste  https://it.wikipedia.org/wiki/Canal_Grande_di_Trieste
+abriu                               piazza-unita-d-italia  https://it.wikipedia.org/wiki/Piazza_Unit%C3%A0_d%27Italia
+abriu                               merano  https://en.wikipedia.org/wiki/Merano
+abriu                               museo-diocesano-tridentino  http://www.museodiocesanotridentino.it
 abriu                               gorizia  https://en.wikipedia.org/wiki/Gorizia
-não existe ou site fora do ar       castello-di-arco  http://www.comune.arco.tn.it/aree-tematiche/il-castello  (o site respondeu com erro 404)
+abriu                               canal-grande-di-trieste  https://it.wikipedia.org/wiki/Canal_Grande_di_Trieste
 abriu                               madonna-di-campiglio  https://en.wikipedia.org/wiki/Madonna_di_Campiglio
 abriu                               chiesa-di-sant-antonio-nuovo  https://it.wikipedia.org/wiki/Chiesa_di_Sant%27Antonio_Nuovo
-abriu                               mag-museo-alto-garda  http://www.museoaltogarda.it
-abriu                               rocca-di-riva-del-garda  http://www.museoaltogarda.it
+abriu                               castel-stenico  http://www.buonconsiglio.it/index.php/it/castello-di-stenico
+não existe ou site fora do ar       castello-di-arco  http://www.comune.arco.tn.it/aree-tematiche/il-castello  (o site respondeu com erro 404)
 abriu                               muggia  https://en.wikipedia.org/wiki/Muggia
 abriu                               teatro-romano-di-trieste  https://it.wikipedia.org/wiki/Teatro_romano_di_Trieste
-não existe ou site fora do ar       torre-apponale  http://www.comune.rivadelgarda.tn.it/La-citta/Riva-del-Garda/Monumenti/Torre-Apponale  (o site respondeu com erro 410)
-abriu                               vigo-di-fassa  https://en.wikipedia.org/wiki/Vigo_di_Fassa
 abriu                               castello-di-san-giusto  https://it.wikipedia.org/wiki/Castello_di_San_Giusto
-abriu                               fondazione-opera-campana-dei-caduti  http://www.fondazioneoperacampana.it
+abriu                               mag-museo-alto-garda  http://www.museoaltogarda.it
+abriu                               rocca-di-riva-del-garda  http://www.museoaltogarda.it
+abriu                               vigo-di-fassa  https://en.wikipedia.org/wiki/Vigo_di_Fassa
+não existe ou site fora do ar       torre-apponale  http://www.comune.rivadelgarda.tn.it/La-citta/Riva-del-Garda/Monumenti/Torre-Apponale  (o site respondeu com erro 410)
 abriu                               trento-cidade  https://en.wikipedia.org/wiki/Trento
 abriu                               risiera-di-san-sabba  https://it.wikipedia.org/wiki/Risiera_di_San_Sabba
-abriu                               museo-revoltella  https://it.wikipedia.org/wiki/Museo_Revoltella
 abriu                               aquileia  https://en.wikipedia.org/wiki/Aquileia
-abriu                               museo-storico-italiano-della-guerra  https://museomitag.it/
+abriu                               museo-revoltella  https://it.wikipedia.org/wiki/Museo_Revoltella
+abriu                               spazio-archeologico-sotterraneo-del-sas  http://www.cultura.trentino.it/temi/archeologia
+abriu                               fondazione-opera-campana-dei-caduti  http://www.fondazioneoperacampana.it
 abriu                               grado  https://en.wikipedia.org/wiki/Grado,_Friuli-Venezia_Giulia
 abriu                               civico-museo-sartorio  https://it.wikipedia.org/wiki/Civico_museo_Sartorio
-abriu                               san-daniele-del-friuli  https://en.wikipedia.org/wiki/San_Daniele_del_Friuli
 abriu                               faro-della-vittoria  https://it.wikipedia.org/wiki/Faro_della_Vittoria_(Trieste)
+abriu                               san-daniele-del-friuli  https://en.wikipedia.org/wiki/San_Daniele_del_Friuli
+abriu                               museo-storico-italiano-della-guerra  https://museomitag.it/
 abriu                               molo-audace  https://it.wikipedia.org/wiki/Molo_Audace
 abriu                               lignano-sabbiadoro  https://en.wikipedia.org/wiki/Lignano_Sabbiadoro
-abriu                               castello-di-rovereto  http://www.museodellaguerra.it/home/
+abriu                               castel-toblino  https://www.casteltoblino.it/
 abriu                               museo-civico-di-rovereto  http://www.fondazionemcr.it
 abriu                               sinagoga-di-trieste  https://it.wikipedia.org/wiki/Sinagoga_di_Trieste
-abriu                               castel-toblino  https://www.casteltoblino.it/
-abriu                               spazio-archeologico-sotterraneo-del-sas  http://www.cultura.trentino.it/temi/archeologia
-abriu                               tempio-serbo-ortodosso-della-santissima-trinita-e-di-san-spi  https://it.wikipedia.org/wiki/Tempio_serbo-ortodosso_della_Santissima_Trinit%C3%A0_e_di_San_Spiridione
+abriu                               castello-di-rovereto  http://www.museodellaguerra.it/home/
 abriu                               castel-tirolo  https://www.schlosstirol.it/
+abriu                               tempio-serbo-ortodosso-della-santissima-trinita-e-di-san-spi  https://it.wikipedia.org/wiki/Tempio_serbo-ortodosso_della_Santissima_Trinit%C3%A0_e_di_San_Spiridione
 abriu                               museion  https://www.museion.it/
 abriu                               piazza-della-borsa  https://it.wikipedia.org/wiki/Piazza_della_Borsa_(Trieste)
-abriu                               santuario-mariano-di-monte-grisa  https://it.wikipedia.org/wiki/Santuario_mariano_di_Monte_Grisa
 abriu                               museo-della-val-gardena  https://www.museumgherdeina.it
+abriu                               santuario-mariano-di-monte-grisa  https://it.wikipedia.org/wiki/Santuario_mariano_di_Monte_Grisa
 abriu                               centro-di-documentazione-stava  http://multimedia.stava1985.it/search.html
-abriu                               museu-das-mulheres-meran  http://www.museia.it
-abriu                               grotta-gigante  https://it.wikipedia.org/wiki/Grotta_Gigante
 abriu                               duomo-di-bolzano  http://www.dompfarre.bz.it/
+abriu                               grotta-gigante  https://it.wikipedia.org/wiki/Grotta_Gigante
+abriu                               museu-das-mulheres-meran  http://www.museia.it
 abriu                               museo-archeologico-dell-alto-adige  http://www.iceman.it
 abriu                               sentiero-rilke  https://it.wikipedia.org/wiki/Sentiero_Rilke
+abriu                               castelo-de-duino  https://it.wikipedia.org/wiki/Castello_di_Duino
 abriu                               castel-firmiano  http://www.messner-mountain-museum.it
 abriu                               duomo-di-bressanone  https://www.mybrixen.com/it/infrastructure/show/60-duomo-di-bressanone
-abriu                               castelo-de-duino  https://it.wikipedia.org/wiki/Castello_di_Duino
 abriu                               castel-roncolo  https://www.runkelstein.info/
 abriu                               riserva-naturale-delle-falesie-di-duino  https://it.wikipedia.org/wiki/Riserva_naturale_delle_Falesie_di_Duino
 abriu                               castel-mareccio  http://www.maretsch.info
-abriu                               messner-mountain-museum-juval  https://www.messner-mountain-museum.it/de/juval/museum/
 abriu                               val-rosandra  https://it.wikipedia.org/wiki/Val_Rosandra
+abriu                               messner-mountain-museum-juval  https://www.messner-mountain-museum.it/de/juval/museum/
 abriu                               monumento-alla-vittoria  http://www.monumentoallavittoria.com/
 não existe ou site fora do ar       museo-civico-di-bolzano  http://www.bolzano.net/museocivico.htm  (o site respondeu com erro 404)
 abriu                               museo-di-storia-naturale-di-trieste  https://it.wikipedia.org/wiki/Museo_di_storia_naturale_(Trieste)
-abriu                               castel-juval  https://www.messner-mountain-museum.it/it/juval/museo/
 abriu                               museo-ferroviario-di-trieste-campo-marzio  https://it.wikipedia.org/wiki/Museo_ferroviario_di_Trieste_Campo_Marzio
+abriu                               castel-juval  https://www.messner-mountain-museum.it/it/juval/museo/
 abriu                               museo-di-scienze-naturali-dell-alto-adige  http://www.museonatura.it
 não existe ou site fora do ar       chiesa-dei-domenicani  http://www.bolzano.net/chiesa-domenicani.htm  (o site respondeu com erro 404)
 abriu                               castello-di-scena  http://www.schloss-schenna.com
-abriu                               stazione-di-bolzano  http://www.bolzano-bozen.it/
 abriu                               museo-teatrale-carlo-schmidl  https://it.wikipedia.org/wiki/Civico_museo_teatrale_Carlo_Schmidl
 abriu                               castelo-de-trauttmansdorff  http://www.trauttmansdorff.it
+abriu                               stazione-di-bolzano  http://www.bolzano-bozen.it/
 não existe ou site fora do ar       touriseum  http://www.touriseum.it  (o site respondeu com erro 400)
 abriu                               arco-di-riccardo  https://it.wikipedia.org/wiki/Arco_di_Riccardo
 abriu                               jardins-do-castelo-de-trauttmansdorf  http://www.trauttmansdorff.it/
@@ -818,114 +818,114 @@ abriu                               castello-di-muggia  https://it.wikipedia.org
 não existe ou site fora do ar       forte-di-fortezza  http://www.forte-fortezza.it/  (falha de conexão: fetch failed Hostname/IP does not match certificate's altnames: Host: www.forte-fortezza.it. is not in the cert's altnam)
 abriu                               abbazia-di-novacella  http://www.abbazianovacella.it
 abriu                               castel-taufers  http://www.burgeninstitut.com
-abriu                               collegiata-di-san-candido  https://www.pfarrei-innichen.com/it/duomo-san-candido.php
-vazia                               abadia-de-saben  http://www.kloster-saeben-freunde.de/  (a página não tem texto)
 abriu                               museo-archeologico-nazionale-di-aquileia  https://it.wikipedia.org/wiki/Museo_archeologico_nazionale_di_Aquileia
+vazia                               abadia-de-saben  http://www.kloster-saeben-freunde.de/  (a página não tem texto)
+abriu                               collegiata-di-san-candido  https://www.pfarrei-innichen.com/it/duomo-san-candido.php
 não existe ou site fora do ar       castelo-de-miramare  http://www.castello-miramare.it/  (o endereço do site não foi encontrado)
+abriu                               basilica-di-santa-maria-assunta-in-cielo-e-santi-ermagora-e  https://it.wikipedia.org/wiki/Basilica_di_Santa_Maria_Assunta_(Aquileia)
 abriu                               catedral-de-trieste  http://www.sangiustomartire.it
 abriu                               risiera-di-san-sabba  https://risierasansabba.it/
-abriu                               basilica-di-santa-maria-assunta-in-cielo-e-santi-ermagora-e  https://it.wikipedia.org/wiki/Basilica_di_Santa_Maria_Assunta_(Aquileia)
 abriu                               castello-di-san-giusto  https://castellodisangiustotrieste.it/
-abriu                               civico-museo-sartorio  https://museosartoriotrieste.it/
 abriu                               museo-paleocristiano-di-aquileia  https://it.wikipedia.org/wiki/Museo_paleocristiano_di_Monastero
-abriu                               museo-revoltella  https://www.museorevoltella.it
+abriu                               civico-museo-sartorio  https://museosartoriotrieste.it/
 abriu                               battistero-di-grado  https://it.wikipedia.org/wiki/Battistero_(Grado)
+abriu                               museo-revoltella  https://www.museorevoltella.it
 abriu                               faro-della-vittoria  http://www.farodellavittoria.it/en/
 abriu                               laguna-di-marano  https://it.wikipedia.org/wiki/Laguna_di_Marano
-não existe ou site fora do ar       tempio-serbo-ortodosso-della-santissima-trinita-e-di-san-spi  http://www.comunitaserba.org/index/spiridione  (o site respondeu com erro 404)
-não existe ou site fora do ar       teatro-romano-di-trieste  https://sabapfvg.cultura.gov.it  (o site demorou demais para responder)
 abriu                               cattedrale-di-udine  https://it.wikipedia.org/wiki/Cattedrale_di_Udine
-abriu                               piazza-della-borsa  http://www.lookaway.net/it/webcam/italia/friuli-venezia-giulia/trieste/piazza-della-borsa.html
+não existe ou site fora do ar       teatro-romano-di-trieste  https://sabapfvg.cultura.gov.it  (o site demorou demais para responder)
+não existe ou site fora do ar       tempio-serbo-ortodosso-della-santissima-trinita-e-di-san-spi  http://www.comunitaserba.org/index/spiridione  (o site respondeu com erro 404)
 abriu                               castello-di-udine  https://it.wikipedia.org/wiki/Castello_di_Udine
+abriu                               piazza-della-borsa  http://www.lookaway.net/it/webcam/italia/friuli-venezia-giulia/trieste/piazza-della-borsa.html
+abriu                               museo-diocesano-e-gallerie-del-tiepolo  https://it.wikipedia.org/wiki/Museo_diocesano_e_gallerie_del_Tiepolo
 abriu                               grotta-gigante  http://www.grottagigante.it/
 abriu                               sentiero-rilke  http://www.falesiediduino.it/index.php
-abriu                               museo-diocesano-e-gallerie-del-tiepolo  https://it.wikipedia.org/wiki/Museo_diocesano_e_gallerie_del_Tiepolo
+abriu                               museo-etnografico-del-friuli  https://it.wikipedia.org/wiki/Museo_etnografico_del_Friuli
 abriu                               val-rosandra  http://www.riservavalrosandra.it/
 abriu                               santuario-mariano-di-monte-grisa  http://www.montegrisa.org
-abriu                               museo-etnografico-del-friuli  https://it.wikipedia.org/wiki/Museo_etnografico_del_Friuli
-abriu                               museo-teatrale-carlo-schmidl  https://www.museoschmidl.it
 abriu                               museo-di-storia-naturale-di-trieste  https://www.museostorianaturaletrieste.it/
 não existe ou site fora do ar       arco-di-riccardo  http://www.arcoriccardo-ristorante.it  (o endereço do site não foi encontrado)
+abriu                               tempietto-longobardo  https://it.wikipedia.org/wiki/Tempietto_longobardo
+abriu                               museo-teatrale-carlo-schmidl  https://www.museoschmidl.it
 não existe ou site fora do ar       museo-archeologico-nazionale-di-aquileia  http://www.museoarcheologicoaquileia.beniculturali.it  (o endereço do site não foi encontrado)
 abriu                               castello-di-muggia  https://www.castellodimuggia.com/
 não existe ou site fora do ar       museo-paleocristiano-di-aquileia  https://museoarcheologicoaquileia.beniculturali.it/il-museo-paleocristiano/#page-content  (o endereço do site não foi encontrado)
-abriu                               tempietto-longobardo  https://it.wikipedia.org/wiki/Tempietto_longobardo
 abriu                               basilica-di-santa-maria-assunta-in-cielo-e-santi-ermagora-e  https://www.basilicadiaquileia.it/it/basilica
 abriu                               museo-cristiano-e-tesoro-del-duomo-di-cividale-del-friuli  https://it.wikipedia.org/wiki/Museo_cristiano_e_tesoro_del_duomo_di_Cividale_del_Friuli
-abriu                               cattedrale-di-udine  http://www.cattedraleudine.it
 abriu                               ponte-del-diavolo  https://it.wikipedia.org/wiki/Ponte_del_Diavolo_(Cividale_del_Friuli)
 abriu                               san-giovanni-d-antro  https://it.wikipedia.org/wiki/San_Giovanni_d%27Antro
-abriu                               museo-diocesano-e-gallerie-del-tiepolo  http://www.musdioc-tiepolo.it
 abriu                               san-giovanni-d-antro  https://it.wikipedia.org/wiki/San_Giovanni_d'Antro
+abriu                               cattedrale-di-udine  http://www.cattedraleudine.it
 abriu                               santuario-della-beata-vergine-di-castelmonte  https://it.wikipedia.org/wiki/Santuario_della_Beata_Vergine_di_Castelmonte
 não existe ou site fora do ar       castello-di-udine  https://www.civicimuseiudine.it/it/musei-civici/musei-civici-del-castello/il-castello  (o site demorou demais para responder)
 abriu                               villa-manin  https://it.wikipedia.org/wiki/Villa_Manin
+abriu                               museo-diocesano-e-gallerie-del-tiepolo  http://www.musdioc-tiepolo.it
 abriu                               castello-di-gorizia  https://it.wikipedia.org/wiki/Castello_di_Gorizia
 abriu                               sinagoga-di-gorizia  https://it.wikipedia.org/wiki/Sinagoga_di_Gorizia
-não existe ou site fora do ar       museo-ferroviario-di-trieste-campo-marzio  http://www.museifriuliveneziagiulia.it/  (o site demorou demais para responder)
 abriu                               duomo-di-gorizia  https://it.wikipedia.org/wiki/Cattedrale_dei_Santi_Ilario_e_Taziano
+não existe ou site fora do ar       museo-ferroviario-di-trieste-campo-marzio  http://www.museifriuliveneziagiulia.it/  (o site demorou demais para responder)
 abriu                               piazza-della-transalpina  https://it.wikipedia.org/wiki/Piazza_della_Transalpina
 abriu                               sacrario-militar-de-redipuglia  https://it.wikipedia.org/wiki/Sacrario_militare_di_Redipuglia
 abriu                               rocca-di-monfalcone  https://it.wikipedia.org/wiki/Rocca_di_Monfalcone
 abriu                               trieste  https://it.wikipedia.org/wiki/Rivolta_di_Trieste
-não existe ou site fora do ar       tempietto-longobardo  http://www.comune.cividale-del-friuli.ud.it  (o site demorou demais para responder)
 abriu                               udine  https://it.wikipedia.org/wiki/Udine
 abriu                               merano  https://it.wikipedia.org/wiki/Merano
-não existe ou site fora do ar       museo-cristiano-e-tesoro-del-duomo-di-cividale-del-friuli  http://www.webdiocesi.chiesacattolica.it  (robots.txt respondeu com erro 502)
-não existe ou site fora do ar       museo-etnografico-del-friuli  http://www.civicimuseiudine.it/it/musei-civici/museo-etnografico-del-friuli  (o site demorou demais para responder)
 abriu                               bressanone  https://it.wikipedia.org/wiki/Centro_storico
 abriu                               brunico  https://it.wikipedia.org/wiki/Centro_storico
+não existe ou site fora do ar       museo-etnografico-del-friuli  http://www.civicimuseiudine.it/it/musei-civici/museo-etnografico-del-friuli  (o site demorou demais para responder)
+não existe ou site fora do ar       museo-cristiano-e-tesoro-del-duomo-di-cividale-del-friuli  http://www.webdiocesi.chiesacattolica.it  (robots.txt respondeu com erro 502)
+não existe ou site fora do ar       tempietto-longobardo  http://www.comune.cividale-del-friuli.ud.it  (o site demorou demais para responder)
+abriu                               rovereto  https://it.wikipedia.org/wiki/Rovereto
 abriu                               santuario-della-beata-vergine-di-castelmonte  http://www.santuariocastelmonte.it/
+abriu                               riva-del-garda  https://it.wikipedia.org/wiki/Riva_del_Garda
 abriu                               san-giovanni-d-antro  http://www.grottadantro.it/
 abriu                               villa-manin  http://www.villamanin-eventi.it
-abriu                               rovereto  https://it.wikipedia.org/wiki/Rovereto
-abriu                               riva-del-garda  https://it.wikipedia.org/wiki/Riva_del_Garda
 abriu                               cividale-del-friuli  https://it.wikipedia.org/wiki/Cividale_del_Friuli
 abriu                               gorizia  https://it.wikipedia.org/wiki/Gorizia
 abriu                               pordenone  https://it.wikipedia.org/wiki/Pordenone
-abriu                               ponte-del-diavolo  http://www.cividale.net/Ponte-del-Diavolo.233.0.html
 abriu                               palmanova  https://it.wikipedia.org/wiki/Palmanova
 abriu                               sterzing  https://it.wikipedia.org/wiki/Sterzing
 abriu                               ortisei  https://it.wikipedia.org/wiki/Ortisei
-abriu                               duomo-di-gorizia  http://cattedrale.arcidiocesi.gorizia.it
 abriu                               canazei  https://it.wikipedia.org/wiki/Canazei
+abriu                               ponte-del-diavolo  http://www.cividale.net/Ponte-del-Diavolo.233.0.html
 abriu                               madonna-di-campiglio  https://it.wikipedia.org/wiki/Madonna_di_Campiglio
 abriu                               glorenza  https://it.wikipedia.org/wiki/Glorenza
-não existe ou site fora do ar       sinagoga-di-gorizia  http://www3.comune.gorizia.it/en/node/293  (o site demorou demais para responder)
+abriu                               chiusa  https://it.wikipedia.org/wiki/Chiusa
 não existe ou site fora do ar       castello-di-gorizia  http://www.turismofvg.it/rnode/11466  (o site demorou demais para responder)
 não existe ou site fora do ar       museo-storico-militare-di-palmanova  http://www.turismofvg.it/it/r83860  (o site demorou demais para responder)
-abriu                               chiusa  https://it.wikipedia.org/wiki/Chiusa
-abriu                               sacrario-militar-de-redipuglia  http://www.sacrarioredipuglia.it/
-abriu                               bolzano  https://www.comune.bolzano.bz.it/
+abriu                               duomo-di-gorizia  http://cattedrale.arcidiocesi.gorizia.it
 abriu                               arco  https://it.wikipedia.org/wiki/Arco
-abriu                               rocca-di-monfalcone  http://www.museomonfalcone.it
-não existe ou site fora do ar       museo-della-grande-guerra-di-gorizia  https://musei.regione.fvg.it/index.php?page=it/percorsi/percorso_museo_della_grande_guerra/  (o site demorou demais para responder)
-abriu                               udine  https://www.comune.udine.it/
+não existe ou site fora do ar       sinagoga-di-gorizia  http://www3.comune.gorizia.it/en/node/293  (o site demorou demais para responder)
+abriu                               sacrario-militar-de-redipuglia  http://www.sacrarioredipuglia.it/
 abriu                               spilimbergo  https://it.wikipedia.org/wiki/Spilimbergo
+abriu                               bolzano  https://www.comune.bolzano.bz.it/
 abriu                               venzone  https://it.wikipedia.org/wiki/Venzone
-abriu                               merano  https://www.comune.merano.bz.it
+abriu                               rocca-di-monfalcone  http://www.museomonfalcone.it
+abriu                               udine  https://www.comune.udine.it/
 abriu                               sappada  https://it.wikipedia.org/wiki/Sappada
 abriu                               muggia  https://it.wikipedia.org/wiki/Muggia
-vazia                               canazei  http://www.valdifassa.org/  (a página não tem texto)
+não existe ou site fora do ar       museo-della-grande-guerra-di-gorizia  https://musei.regione.fvg.it/index.php?page=it/percorsi/percorso_museo_della_grande_guerra/  (o site demorou demais para responder)
 abriu                               polcenigo  https://it.wikipedia.org/wiki/Polcenigo
-não existe ou site fora do ar       trieste  https://www.comune.trieste.it/  (o site demorou demais para responder)
-não existe ou site fora do ar       gorizia  https://www.comune.gorizia.it/  (o site demorou demais para responder)
+abriu                               merano  https://www.comune.merano.bz.it
 abriu                               canale-di-tenno  https://it.wikipedia.org/wiki/Canale_di_Tenno
-abriu                               san-lorenzo-in-banale  http://www.comune.sanlorenzodorsino.tn.it/
+não existe ou site fora do ar       trieste  https://www.comune.trieste.it/  (o site demorou demais para responder)
 abriu                               rango  https://it.wikipedia.org/wiki/Rango_(Bleggio_Superiore)
+vazia                               canazei  http://www.valdifassa.org/  (a página não tem texto)
 abriu                               san-lorenzo-in-banale  https://it.wikipedia.org/wiki/San_Lorenzo_in_Banale
 abriu                               vigo-di-fassa  https://it.wikipedia.org/wiki/Vigo_di_Fassa
 abriu                               levico-terme  https://it.wikipedia.org/wiki/Levico_Terme
+não existe ou site fora do ar       gorizia  https://www.comune.gorizia.it/  (o site demorou demais para responder)
+abriu                               san-lorenzo-in-banale  http://www.comune.sanlorenzodorsino.tn.it/
 abriu                               caldaro  https://it.wikipedia.org/wiki/Caldaro
 abriu                               san-candido  https://it.wikipedia.org/wiki/San_Candido
 abriu                               dobbiaco  https://it.wikipedia.org/wiki/Dobbiaco
 abriu                               castelrotto  https://it.wikipedia.org/wiki/Castelrotto
 abriu                               trento-cidade  https://it.wikipedia.org/wiki/Trento
-não existe ou site fora do ar       muggia  http://www.comune.muggia.ts.it  (o site demorou demais para responder)
-abriu                               madonna-di-campiglio  http://www.campiglio.com/
 abriu                               aquileia  https://it.wikipedia.org/wiki/Aquileia
 abriu                               grado  https://it.wikipedia.org/wiki/Grado_(Italia)
+não existe ou site fora do ar       muggia  http://www.comune.muggia.ts.it  (o site demorou demais para responder)
 abriu                               san-daniele-del-friuli  https://it.wikipedia.org/wiki/San_Daniele_del_Friuli
+abriu                               madonna-di-campiglio  http://www.campiglio.com/
 abriu                               lignano-sabbiadoro  https://it.wikipedia.org/wiki/Lignano_Sabbiadoro
 
 192 lugar(es):
