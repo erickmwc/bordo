@@ -6,7 +6,7 @@
     "vazia": 0,
     "recusada": 0,
     "bloqueada": 0,
-    "falhou": 2
+    "falhou": 0
   },
   "paginas": [
     {
@@ -205,22 +205,6 @@
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 55783,
-      "data": "2027-01-01"
-    },
-    {
-      "slug": "pratico-visto",
-      "url": "http://www.portalconsular.itamaraty.gov.br/seu-destino/eslovaquia",
-      "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "falha de conexão: fetch failed read ECONNRESET ECONNRESET",
-      "data": "2027-01-01"
-    },
-    {
-      "slug": "pratico-passaporte",
-      "url": "http://www.portalconsular.itamaraty.gov.br/seu-destino/eslovaquia",
-      "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "falha de conexão: fetch failed read ECONNRESET ECONNRESET",
       "data": "2027-01-01"
     },
     {
