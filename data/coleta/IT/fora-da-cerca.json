@@ -6548,6 +6548,58 @@
           "motivo": "fora da cerca da região \"puglia\": a 33 km dela"
         }
       ]
+    },
+    {
+      "slug": "stromboli",
+      "city": null,
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Mount Stromboli",
+          "lat": 38.637407,
+          "lng": 15.076987,
+          "motivo": "fora da cerca do país: a 16 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "teatro-greco-di-siracusa",
+      "city": null,
+      "negadas": [
+        {
+          "origem": "wikipedia:it",
+          "nome": "Teatro greco di Siracusa",
+          "lat": 37.434,
+          "lng": 15.163,
+          "motivo": "fora da cerca do país: a 6,4 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "teatro-antigo-de-taormina",
+      "city": null,
+      "negadas": [
+        {
+          "origem": "wikipedia:it",
+          "nome": "Teatro greco di Siracusa",
+          "lat": 37.434,
+          "lng": 15.163,
+          "motivo": "fora da cerca do país: a 6,4 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "castellammare-del-golfo",
+      "city": null,
+      "negadas": [
+        {
+          "origem": "openstreetmap",
+          "nome": "Golfo di Castellammare",
+          "lat": 38.107969,
+          "lng": 12.920045,
+          "motivo": "fora da cerca do país: a 7,7 km dela"
+        }
+      ]
     }
   ]
 }

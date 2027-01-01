@@ -3625,7 +3625,7 @@
       "city": "Milano",
       "baseCity": "Milano",
       "isOutsideBaseCity": false,
-      "category": "museum",
+      "category": "monument",
       "isUnesco": false,
       "lat": 45.485801,
       "lng": 9.179034,
@@ -3638,7 +3638,7 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 9,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
         "architectureAndTowns": 4,
@@ -3667,9 +3667,9 @@
           12
         ],
         "avoidMonths": [],
-        "indoor": true,
-        "weatherSensitivity": "low",
-        "goodOnRainyDay": true,
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
         "seasonalNotes": {}
       },
       "tide": null,
@@ -19492,7 +19492,7 @@
       "city": "Varese",
       "baseCity": "Milano",
       "isOutsideBaseCity": true,
-      "category": "museum",
+      "category": "historic_site",
       "isUnesco": false,
       "lat": 45.728727,
       "lng": 8.859508,
@@ -19505,7 +19505,7 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 9,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
         "architectureAndTowns": 4,
@@ -19534,9 +19534,9 @@
           12
         ],
         "avoidMonths": [],
-        "indoor": true,
-        "weatherSensitivity": "low",
-        "goodOnRainyDay": true,
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
         "seasonalNotes": {}
       },
       "tide": null,
