@@ -2,11 +2,11 @@
   "pais": "CO",
   "atualizadoEm": "2027-01-01",
   "resumo": {
-    "abriu": 409,
-    "vazia": 2,
-    "recusada": 6,
+    "abriu": 590,
+    "vazia": 3,
+    "recusada": 10,
     "bloqueada": 0,
-    "falhou": 27
+    "falhou": 31
   },
   "paginas": [
     {
@@ -2824,24 +2824,6 @@
       "data": "2027-01-01"
     },
     {
-      "slug": "casa-museo-quevedo-zornoza",
-      "url": "http://wwwfacebook.com/casamuseoquevedozornozazipaquira",
-      "tipo": "oficial",
-      "estado": "recusada",
-      "motivo": "o robots.txt do site não permite abrir esta página",
-      "data": "2027-01-01"
-    },
-    {
-      "slug": "museo-arqueologico-de-zipaquira",
-      "url": "http://Museoarqueologi.co/",
-      "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 2471,
-      "final": "https://Museoarqueologi.co/",
-      "data": "2027-01-01"
-    },
-    {
       "slug": "salzbergwerk-von-nemocon",
       "url": "https://www.minadesal.com/",
       "tipo": "oficial",
@@ -3122,16 +3104,6 @@
       "data": "2027-01-01"
     },
     {
-      "slug": "farallones-de-sutatausa",
-      "url": "http://caminatasdeportivas.com/",
-      "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 893,
-      "final": "https://caminatasdeportivas.com/",
-      "data": "2027-01-01"
-    },
-    {
       "slug": "villa-de-leyva-2",
       "url": "https://en.wikivoyage.org/wiki/Boyac%C3%A1_(department)",
       "tipo": "outra",
@@ -3192,14 +3164,6 @@
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 14383,
-      "data": "2027-01-01"
-    },
-    {
-      "slug": "museo-el-fosil",
-      "url": "http://www.museoelfosil.com/",
-      "tipo": "oficial",
-      "estado": "recusada",
-      "motivo": "o site recusou o pedido (erro 403)",
       "data": "2027-01-01"
     },
     {
@@ -3265,28 +3229,12 @@
       "data": "2027-01-01"
     },
     {
-      "slug": "museo-luis-alberto-acuna",
-      "url": "http://casamuseoacuna8.wix.com/casamuseoacuna",
-      "tipo": "oficial",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
-      "data": "2027-01-01"
-    },
-    {
       "slug": "casa-del-primer-congreso",
       "url": "https://en.wikivoyage.org/wiki/Villa_de_Leyva",
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 17438,
-      "data": "2027-01-01"
-    },
-    {
-      "slug": "monasterio-de-santo-eccehomo",
-      "url": "http://Www.monasterioeccehomo.com/",
-      "tipo": "oficial",
-      "estado": "falhou",
-      "motivo": "o endereço do site não foi encontrado",
       "data": "2027-01-01"
     },
     {
@@ -3404,15 +3352,6 @@
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 17438,
-      "data": "2027-01-01"
-    },
-    {
-      "slug": "monasterio-la-candelaria",
-      "url": "https://en.wikivoyage.org/wiki/R%C3%A1quira",
-      "tipo": "outra",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 2814,
       "data": "2027-01-01"
     },
     {
@@ -3782,14 +3721,6 @@
       "data": "2027-01-01"
     },
     {
-      "slug": "pantano-de-vargas-2",
-      "url": "https://es.wikipedia.org/wiki/Monumento_a_los_Lanceros_del_Pantano_de_Vargas",
-      "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
-      "data": "2027-01-01"
-    },
-    {
       "slug": "lago-sochagota",
       "url": "https://es.wikipedia.org/wiki/Lago_Sochagota",
       "tipo": "outra",
@@ -4009,6 +3940,1786 @@
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 5665,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "cartagena-das-indias",
+      "url": "http://www.cartagena.gov.co/",
+      "tipo": "oficial",
+      "estado": "recusada",
+      "motivo": "o site pede uma verificação contra robôs",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "cartagena-das-indias",
+      "url": "https://en.wikipedia.org/wiki/Cartagena%2C_Colombia",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 102520,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "cartagena-das-indias",
+      "url": "https://es.wikipedia.org/wiki/Cartagena_de_Indias",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 116264,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "cartagena-das-indias",
+      "url": "https://en.wikivoyage.org/wiki/Western_Costa_Norte",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4159,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "castelo-de-san-felipe-de-barajas",
+      "url": "http://www.fortificacionescartagena.com.co/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 117751,
+      "final": "https://fortificacionescartagena.com.co/en/",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "castelo-de-san-felipe-de-barajas",
+      "url": "https://en.wikipedia.org/wiki/Castillo_San_Felipe_de_Barajas",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8141,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "castelo-de-san-felipe-de-barajas",
+      "url": "https://es.wikipedia.org/wiki/Castillo_San_Felipe_de_Barajas",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 24070,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "castelo-de-san-felipe-de-barajas",
+      "url": "https://en.wikivoyage.org/wiki/Cartagena_(Colombia)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 67083,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "igreja-de-sao-pedro-claver",
+      "url": "https://sanpedroclaver.co/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5076,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "igreja-de-sao-pedro-claver",
+      "url": "https://en.wikipedia.org/wiki/Iglesia_de_San_Pedro_Claver,_Cartagena",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4862,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "igreja-de-sao-pedro-claver",
+      "url": "https://es.wikipedia.org/wiki/Iglesia_de_San_Pedro_Claver_(Cartagena)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5342,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "igreja-de-sao-pedro-claver",
+      "url": "https://en.wikivoyage.org/wiki/Cartagena_(Colombia)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 67083,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "puerta-del-reloj",
+      "url": "http://www.hoteltorredelreloj.com",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 143,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "puerta-del-reloj",
+      "url": "https://es.wikipedia.org/wiki/Torre_del_Reloj_(Cartagena_de_Indias)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5911,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "puerta-del-reloj",
+      "url": "https://pt.wikipedia.org/wiki/Puerta_del_Reloj_(Cartagena)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3844,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "puerta-del-reloj",
+      "url": "https://en.wikivoyage.org/wiki/Cartagena_(Colombia)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 67083,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "palacio-de-la-inquisicion",
+      "url": "http://www.muhca.gov.co",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 2162,
+      "final": "https://www.muhca.gov.co",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "palacio-de-la-inquisicion",
+      "url": "https://en.wikipedia.org/wiki/Palace_of_the_Inquisition_(Cartagena,_Colombia)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9294,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "palacio-de-la-inquisicion",
+      "url": "https://es.wikipedia.org/wiki/Palacio_de_la_Inquisici%C3%B3n_(Cartagena_de_Indias)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3478,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "palacio-de-la-inquisicion",
+      "url": "https://en.wikivoyage.org/wiki/Cartagena_(Colombia)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 67083,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "murallas-de-cartagena",
+      "url": "https://es.wikivoyage.org/wiki/Cartagena_de_Indias",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 29962,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "convento-de-la-popa",
+      "url": "https://en.wikipedia.org/wiki/Convento_de_la_Popa",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6884,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "convento-de-la-popa",
+      "url": "https://es.wikipedia.org/wiki/Convento_de_la_Popa",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6406,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "convento-de-la-popa",
+      "url": "https://de.wikivoyage.org/wiki/Cartagena_de_Indias",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 31216,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "plaza-de-los-coches",
+      "url": "http://ciudalandia.blogspot.com.es/2013/03/cartagena-de-indias-historia-entre.html",
+      "tipo": "oficial",
+      "estado": "recusada",
+      "motivo": "o site recusou o pedido (erro 429)",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "plaza-de-los-coches",
+      "url": "https://it.wikivoyage.org/wiki/Cartagena_de_Indias",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 66852,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "plaza-de-los-coches",
+      "url": "https://en.wikivoyage.org/wiki/Cartagena_(Colombia)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 67083,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "plaza-de-los-coches",
+      "url": "https://de.wikivoyage.org/wiki/Cartagena_de_Indias",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 31216,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "plaza-de-bolivar-4",
+      "url": "https://en.wikivoyage.org/wiki/Cartagena_(Colombia)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 67083,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "plaza-de-bolivar-4",
+      "url": "https://it.wikivoyage.org/wiki/Cartagena_de_Indias",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 66852,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "plaza-de-la-aduana",
+      "url": "https://en.wikivoyage.org/wiki/Cartagena_(Colombia)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 67083,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "plaza-de-la-aduana",
+      "url": "https://it.wikivoyage.org/wiki/Cartagena_de_Indias",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 66852,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "catedral-de-santa-catalina-de-alejandria-de-cartagena-de-ind",
+      "url": "http://www.cartagenacaribe.com/dondeir/sitiosdeinteres/lacatedral.htm",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 1508,
+      "final": "https://www.cartagenacaribe.com/dondeir/sitiosdeinteres/lacatedral.htm",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "catedral-de-santa-catalina-de-alejandria-de-cartagena-de-ind",
+      "url": "https://en.wikipedia.org/wiki/Cartagena_Cathedral,_Colombia",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 15295,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "catedral-de-santa-catalina-de-alejandria-de-cartagena-de-ind",
+      "url": "https://es.wikipedia.org/wiki/Catedral_de_Santa_Catalina_de_Alejandr%C3%ADa_(Cartagena_de_Indias)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 37335,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "iglesia-de-santo-domingo-2",
+      "url": "https://en.wikivoyage.org/wiki/Cartagena_(Colombia)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 67083,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "iglesia-de-santo-domingo-2",
+      "url": "https://it.wikivoyage.org/wiki/Cartagena_de_Indias",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 66852,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "baluarte-de-santo-domingo",
+      "url": "https://en.wikipedia.org/wiki/Bastion_of_Santo_Domingo,_Cartagena",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4992,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "baluarte-de-santo-domingo",
+      "url": "https://es.wikipedia.org/wiki/Basti%C3%B3n_de_Santo_Domingo",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5159,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "museo-naval-del-caribe",
+      "url": "https://museonavaldelcaribe.org/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5079,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "museo-naval-del-caribe",
+      "url": "https://en.wikivoyage.org/wiki/Cartagena_(Colombia)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 67083,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "museo-naval-del-caribe",
+      "url": "https://it.wikivoyage.org/wiki/Cartagena_de_Indias",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 66852,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "museo-naval-del-caribe",
+      "url": "https://de.wikivoyage.org/wiki/Cartagena_de_Indias",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 31216,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "museo-del-oro-zenu",
+      "url": "https://www.banrepcultural.org/cartagena/museo-del-oro-zenu",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 2458,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "museo-de-arte-moderno-cartagena",
+      "url": "http://mamcartagena.org",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3112,
+      "final": "https://mamcartagena.org",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "teatro-heredia",
+      "url": "https://murallas.com",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "teatro-heredia",
+      "url": "https://es.wikipedia.org/wiki/Teatro_Heredia",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6585,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "bovedas",
+      "url": "https://en.wikivoyage.org/wiki/Cartagena_(Colombia)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 67083,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "bovedas",
+      "url": "https://it.wikivoyage.org/wiki/Cartagena_de_Indias",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 66852,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "portal-de-los-dulces",
+      "url": "https://en.wikivoyage.org/wiki/Cartagena_(Colombia)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 67083,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "portal-de-los-dulces",
+      "url": "https://it.wikivoyage.org/wiki/Cartagena_de_Indias",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 66852,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "casa-de-rafael-nunez",
+      "url": "https://en.wikivoyage.org/wiki/Cartagena_(Colombia)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 67083,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "casa-de-rafael-nunez",
+      "url": "https://it.wikivoyage.org/wiki/Cartagena_de_Indias",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 66852,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "fuerte-de-san-sebastian-del-pastelillo",
+      "url": "https://en.wikipedia.org/wiki/San_Sebasti%C3%A1n_del_Pastelillo_Fort",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5220,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "fuerte-de-san-sebastian-del-pastelillo",
+      "url": "https://es.wikipedia.org/wiki/Fuerte_de_San_Sebasti%C3%A1n_del_Pastelillo",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5428,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "monumento-india-catalina",
+      "url": "https://en.wikivoyage.org/wiki/Cartagena_(Colombia)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 67083,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "monumento-india-catalina",
+      "url": "https://it.wikivoyage.org/wiki/Cartagena_de_Indias",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 66852,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "botas-viejas",
+      "url": "http://www.colombia.com/turismo/sitios-turisticos/cartagena/sdi/72539/monumento-a-los-zapatos-viejos",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5698,
+      "final": "https://www.colombia.com/turismo/sitios-turisticos/cartagena/atractivos-turisticos/sdi463/72539/monumento-a-los-zapatos-viejos",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "bocagrande",
+      "url": "https://de.wikivoyage.org/wiki/Cartagena_de_Indias",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 31216,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "ilha-tierra-bomba",
+      "url": "https://en.wikipedia.org/wiki/Tierra_Bomba_Island",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3433,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "ilha-tierra-bomba",
+      "url": "https://es.wikipedia.org/wiki/Isla_Tierra_Bomba",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 35264,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "ilha-tierra-bomba",
+      "url": "https://es.wikivoyage.org/wiki/Cartagena_de_Indias",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 29962,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "playa-blanca-cartagena",
+      "url": "http://www.playablancacartagena.com/",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "o endereço do site não foi encontrado",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "playa-blanca-cartagena",
+      "url": "https://it.wikivoyage.org/wiki/Cartagena_de_Indias",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 66852,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "playa-blanca-cartagena",
+      "url": "https://en.wikivoyage.org/wiki/Cartagena_(Colombia)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 67083,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "islas-del-rosario",
+      "url": "https://it.wikivoyage.org/wiki/Cartagena_de_Indias",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 66852,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "islas-del-rosario",
+      "url": "https://en.wikivoyage.org/wiki/Cartagena_(Colombia)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 67083,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "islas-del-rosario",
+      "url": "https://de.wikivoyage.org/wiki/Cartagena_de_Indias",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 31216,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "islas-del-rosario",
+      "url": "https://es.wikivoyage.org/wiki/Cartagena_de_Indias",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 29962,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "jardin-botanico-de-cartagena-guillermo-pineres",
+      "url": "http://www.jbgp.org.co",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 1860,
+      "final": "https://www.jbgp.org.co",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "jardin-botanico-de-cartagena-guillermo-pineres",
+      "url": "https://en.wikipedia.org/wiki/Cartagena_Botanical_Garden",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11633,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "jardin-botanico-de-cartagena-guillermo-pineres",
+      "url": "https://es.wikipedia.org/wiki/Jard%C3%ADn_Bot%C3%A1nico_de_Cartagena_de_Indias",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 13649,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "jardin-botanico-de-cartagena-guillermo-pineres",
+      "url": "https://de.wikivoyage.org/wiki/Cartagena_de_Indias",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 31216,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "el-totumo",
+      "url": "https://en.wikipedia.org/wiki/El_Totumo",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5663,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "el-totumo",
+      "url": "https://es.wikipedia.org/wiki/Volc%C3%A1n_del_Totumo",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4534,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "el-totumo",
+      "url": "https://de.wikivoyage.org/wiki/Regi%C3%B3n_Caribe",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 21143,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "palenque-de-sao-basilio",
+      "url": "https://en.wikipedia.org/wiki/San_Basilio_de_Palenque",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 19252,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "palenque-de-sao-basilio",
+      "url": "https://es.wikipedia.org/wiki/San_Basilio_de_Palenque",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 22878,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "santa-marta-2",
+      "url": "http://www.santamarta-magdalena.gov.co/",
+      "tipo": "oficial",
+      "estado": "vazia",
+      "motivo": "a página não tem texto",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "santa-marta-2",
+      "url": "https://en.wikipedia.org/wiki/Santa_Marta",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 20134,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "santa-marta-2",
+      "url": "https://es.wikipedia.org/wiki/Santa_Marta_(Colombia)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 67340,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "santa-marta-2",
+      "url": "https://en.wikivoyage.org/wiki/Magdalena_Department",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8084,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "parque-nacional-natural-tayrona",
+      "url": "https://old.parquesnacionales.gov.co/portal/es/ecoturismo/parques/region-caribe/parque-nacional-natural-tayrona/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9452,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "parque-nacional-natural-tayrona",
+      "url": "https://en.wikipedia.org/wiki/Tayrona_National_Natural_Park",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 12863,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "parque-nacional-natural-tayrona",
+      "url": "https://es.wikipedia.org/wiki/Parque_nacional_natural_Tayrona",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11068,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "parque-nacional-natural-tayrona",
+      "url": "https://de.wikivoyage.org/wiki/Santa_Marta",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 17709,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "cabo-san-juan-del-guia",
+      "url": "https://en.wikivoyage.org/wiki/Tayrona_National_Park",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 17752,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "cabo-san-juan-del-guia",
+      "url": "https://de.wikivoyage.org/wiki/Tayrona_Nationalpark",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 18557,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "buritica-200",
+      "url": "https://ciudad-perdida.co/ciudad-perdida-4-dias-y-3-noches",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "navegador",
+      "caracteres": 482,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "buritica-200",
+      "url": "https://en.wikipedia.org/wiki/Ciudad_Perdida",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 15101,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "buritica-200",
+      "url": "https://es.wikipedia.org/wiki/Ciudad_Perdida",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11069,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "buritica-200",
+      "url": "https://en.wikivoyage.org/wiki/Ciudad_Perdida_de_Teyuna",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 13126,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "quinta-de-san-pedro-alejandrino",
+      "url": "https://www.museobolivariano.org.co",
+      "tipo": "oficial",
+      "estado": "recusada",
+      "motivo": "o site pede uma verificação contra robôs",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "quinta-de-san-pedro-alejandrino",
+      "url": "https://en.wikipedia.org/wiki/Quinta_de_San_Pedro_Alejandrino",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7119,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "quinta-de-san-pedro-alejandrino",
+      "url": "https://es.wikipedia.org/wiki/Quinta_de_San_Pedro_Alejandrino",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 22066,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "quinta-de-san-pedro-alejandrino",
+      "url": "https://it.wikivoyage.org/wiki/Santa_Marta_(Colombia)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 12162,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "casa-de-la-aduana",
+      "url": "https://www.banrepcultural.org/santa-marta/museo-del-oro-tairona",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 565,
+      "final": "https://www.banrepcultural.org/7f7c01e221604f25/?ssa=838ecfeb-cb43-46d4-b762-5c0bdd0710d2&ssb=35220376703&ssc=https%3A%2F%2Fwww.banrepcultural.org%2Fsanta-marta%2Fmuseo-del-oro-tairona&ssi=21485a69-c583-4078-9127-bb5a65981645&ssk=support@shieldsquare.com&ssm=22533974116466236108605582265718&ssn=6048ef005c076f4bc8d36440bee9d344fc7e6651b179-d1d2-47f3-a0e1e9&sso=8b246146-7669af186f8e54d1bb95ed42f9b668dfa950a36bdffa60c8&ssp=28138142011798827893179884008572492&ssq=93580691668208189639816682176384374579439&ssr=NTIuMTc2LjEyNS4xMjY=&sst=Mozilla/5.0%20(compatible;%20ColetaGuia/1.0)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA2NjUxYjE3OS1kMWQyLTQ3ZjMtYTE0Ni03NjY5YWYxODZmOGUxLTE3OTg4MTY2ODI4NDgwLTAwNjAwYTNmYTAxODkwMTJhNjcxMCIsImNkb20iOiJodHRwczovL3d3dy5iYW5yZXBjdWx0dXJhbC5vcmciLCJ1em14IjoiN2ZjMDAwN2JiOTBmMDktNmM1ZC00YTljLTgwNzYtMzI5ZDY5MjdkOTNlMS0xNzk4ODE2NjgyODQ4MC0wMTQ1ZjAwZTJmM2RmN2YyYjM3MTAiLCJyZCI6ImJhbnJlcGN1bHR1cmFsLm9yZyJ9",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "casa-de-la-aduana",
+      "url": "https://en.wikipedia.org/wiki/Casa_de_la_Aduana",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4277,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "casa-de-la-aduana",
+      "url": "https://es.wikipedia.org/wiki/Casa_de_la_Aduana",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5426,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "casa-de-la-aduana",
+      "url": "https://de.wikivoyage.org/wiki/Santa_Marta",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 17709,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "catedral-basilica-de-santa-marta",
+      "url": "https://es.wikipedia.org/wiki/Catedral_bas%C3%ADlica_de_Santa_Marta",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6021,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "catedral-basilica-de-santa-marta",
+      "url": "https://it.wikivoyage.org/wiki/Santa_Marta_(Colombia)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 12162,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "catedral-basilica-de-santa-marta",
+      "url": "https://de.wikivoyage.org/wiki/Santa_Marta",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 17709,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "parque-de-los-novios-2",
+      "url": "http://www.parquesnacionales.gov.co/PNN/portel/libreria/php/decide.php?patron=01.02291709",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "o site respondeu com erro 404",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "parque-de-los-novios-2",
+      "url": "https://es.wikipedia.org/wiki/Parque_de_Los_Novios_(Santa_Marta)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6174,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "parque-de-los-novios-2",
+      "url": "https://de.wikivoyage.org/wiki/Santa_Marta",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 17709,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "taganga",
+      "url": "https://es.wikipedia.org/wiki/Taganga",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 25789,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "taganga",
+      "url": "https://en.wikipedia.org/wiki/Taganga",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 29789,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "taganga",
+      "url": "https://de.wikivoyage.org/wiki/Santa_Marta",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 17709,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "taganga",
+      "url": "https://en.wikivoyage.org/wiki/Magdalena_Department",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8084,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "minca",
+      "url": "https://es.wikipedia.org/wiki/Minca_(Santa_Marta)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5713,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "minca",
+      "url": "https://en.wikivoyage.org/wiki/Magdalena_Department",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8084,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "acuario-y-museo-del-mar-del-rodadero",
+      "url": "https://en.wikipedia.org/wiki/Rodadero_Sea_Aquarium_and_Museum",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5147,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "acuario-y-museo-del-mar-del-rodadero",
+      "url": "https://es.wikipedia.org/wiki/Acuario_y_museo_del_mar_del_Rodadero",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4284,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "acuario-y-museo-del-mar-del-rodadero",
+      "url": "https://de.wikivoyage.org/wiki/Santa_Marta",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 17709,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "cienaga-grande-de-santa-marta",
+      "url": "https://en.wikivoyage.org/wiki/Ci%C3%A9naga",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7712,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "barranquilla",
+      "url": "https://baq.com.co/",
+      "tipo": "oficial",
+      "estado": "recusada",
+      "motivo": "o site pede uma verificação contra robôs",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "barranquilla",
+      "url": "https://en.wikipedia.org/wiki/Barranquilla",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 148476,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "barranquilla",
+      "url": "https://es.wikipedia.org/wiki/Barranquilla",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 210568,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "barranquilla",
+      "url": "https://en.wikivoyage.org/wiki/Western_Costa_Norte",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4159,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "gran-malecon",
+      "url": "https://granmalecon.com",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 2005,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "gran-malecon",
+      "url": "https://es.wikipedia.org/wiki/Gran_Malec%C3%B3n",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 22038,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "gran-malecon",
+      "url": "https://en.wikivoyage.org/wiki/Barranquilla",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 21232,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "gran-malecon",
+      "url": "https://de.wikivoyage.org/wiki/Barranquilla",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 14709,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "museo-del-carnaval",
+      "url": "http://www.museocarnavaldebarranquilla.org",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7037,
+      "final": "https://museocarnavaldebarranquilla.org/",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "museo-del-carnaval",
+      "url": "https://es.wikipedia.org/wiki/Museo_del_Carnaval_(Barranquilla)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6675,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "museo-del-carnaval",
+      "url": "https://it.wikivoyage.org/wiki/Barranquilla",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 18914,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "catedral-metropolitana-maria-reina-de-barranquilla",
+      "url": "http://www.cec.org.co/iglesia-colombiana/jurisdicciones/arquidiocesis/90-arquidiocesis-de-barranquilla",
+      "tipo": "oficial",
+      "estado": "recusada",
+      "motivo": "o site pede uma verificação contra robôs",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "catedral-metropolitana-maria-reina-de-barranquilla",
+      "url": "https://en.wikipedia.org/wiki/Queen_Mary_Cathedral,_Barranquilla",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4228,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "catedral-metropolitana-maria-reina-de-barranquilla",
+      "url": "https://es.wikipedia.org/wiki/Catedral_metropolitana_de_Barranquilla",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 37785,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "catedral-metropolitana-maria-reina-de-barranquilla",
+      "url": "https://de.wikivoyage.org/wiki/Barranquilla",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 14709,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "ventana-al-mundo",
+      "url": "https://en.wikipedia.org/wiki/Ventana_al_Mundo,_Barranquilla",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4241,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "ventana-al-mundo",
+      "url": "https://es.wikipedia.org/wiki/Ventana_al_Mundo",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5637,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "ventana-al-mundo",
+      "url": "https://it.wikivoyage.org/wiki/Barranquilla",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 18914,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "barrio-abajo",
+      "url": "https://es.wikipedia.org/wiki/Barrio_Abajo",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11186,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "barrio-abajo",
+      "url": "https://es.wikivoyage.org/wiki/Barranquilla",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 28498,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "teatro-amira-de-la-rosa",
+      "url": "http://www.amiradelarosa.org/",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "o endereço do site não foi encontrado",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "teatro-amira-de-la-rosa",
+      "url": "https://es.wikipedia.org/wiki/Teatro_Amira_de_la_Rosa",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9509,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "teatro-amira-de-la-rosa",
+      "url": "https://it.wikivoyage.org/wiki/Barranquilla",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 18914,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "teatro-amira-de-la-rosa",
+      "url": "https://en.wikivoyage.org/wiki/Barranquilla",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 21232,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "bocas-de-ceniza",
+      "url": "https://en.wikivoyage.org/wiki/Barranquilla",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 21232,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "bocas-de-ceniza",
+      "url": "https://es.wikivoyage.org/wiki/Barranquilla",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 28498,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "castillo-de-san-antonio-de-salgar",
+      "url": "http://www.colombia.travel/es/reuniones/barranquilla/castillo-de-salgar",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 12341,
+      "final": "https://colombia.travel/es/reuniones/barranquilla",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "castillo-de-san-antonio-de-salgar",
+      "url": "https://es.wikipedia.org/wiki/Castillo_de_San_Antonio_de_Salgar",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11794,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "castillo-de-san-antonio-de-salgar",
+      "url": "https://en.wikivoyage.org/wiki/Barranquilla",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 21232,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "muelle-de-puerto-colombia",
+      "url": "http://www.puertocolombia-atlantico.gov.co/index.shtml",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "o site respondeu com erro 404",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "muelle-de-puerto-colombia",
+      "url": "https://es.wikipedia.org/wiki/Muelle_de_Puerto_Colombia",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8382,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "zoologico-de-barranquilla",
+      "url": "http://www.zoobaq.org",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "navegador",
+      "caracteres": 392,
+      "final": "https://zoobaq.org/",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "zoologico-de-barranquilla",
+      "url": "https://es.wikipedia.org/wiki/Zool%C3%B3gico_de_Barranquilla",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7132,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "zoologico-de-barranquilla",
+      "url": "https://en.wikivoyage.org/wiki/Barranquilla",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 21232,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "zoologico-de-barranquilla",
+      "url": "https://de.wikivoyage.org/wiki/Barranquilla",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 14709,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "parque-cultural-del-caribe",
+      "url": "https://es.wikipedia.org/wiki/Parque_Cultural_del_Caribe",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11094,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "parque-cultural-del-caribe",
+      "url": "https://it.wikivoyage.org/wiki/Barranquilla",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 18914,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "museo-del-atlantico",
+      "url": "https://es.wikipedia.org/wiki/Museo_del_Atl%C3%A1ntico",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5471,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "museo-del-atlantico",
+      "url": "https://de.wikivoyage.org/wiki/Barranquilla",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 14709,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "museo-del-atlantico",
+      "url": "https://it.wikivoyage.org/wiki/Barranquilla",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 18914,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "iglesia-de-san-nicolas-de-tolentino",
+      "url": "https://es.wikipedia.org/wiki/Iglesia_de_San_Nicol%C3%A1s_de_Tolentino_(Barranquilla)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 31414,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "iglesia-de-san-nicolas-de-tolentino",
+      "url": "https://it.wikivoyage.org/wiki/Barranquilla",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 18914,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "cabo-de-la-vela-2",
+      "url": "https://en.wikipedia.org/wiki/Cabo_de_la_Vela",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9551,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "cabo-de-la-vela-2",
+      "url": "https://es.wikipedia.org/wiki/Cabo_de_la_Vela",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11882,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "cabo-de-la-vela-2",
+      "url": "https://en.wikivoyage.org/wiki/Costa_Norte_(Colombia)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6079,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "punta-gallinas",
+      "url": "https://en.wikipedia.org/wiki/Punta_Gallinas",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3722,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "punta-gallinas",
+      "url": "https://es.wikipedia.org/wiki/Punta_Gallinas",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5266,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "punta-gallinas",
+      "url": "https://en.wikivoyage.org/wiki/Costa_Norte_(Colombia)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6079,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "cerro-pilon-de-azucar",
+      "url": "https://en.wikivoyage.org/wiki/Cabo_de_la_Vela",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7706,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "dunas-de-taroa",
+      "url": "https://en.wikivoyage.org/wiki/Punta_Gallinas",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5904,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "desierto-de-la-guajira",
+      "url": "https://en.wikipedia.org/wiki/La_Guajira_Desert",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6295,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "desierto-de-la-guajira",
+      "url": "https://es.wikipedia.org/wiki/Desierto_de_La_Guajira",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7115,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "desierto-de-la-guajira",
+      "url": "https://de.wikivoyage.org/wiki/Regi%C3%B3n_Caribe",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 21143,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "salina-de-manaure",
+      "url": "https://de.wikivoyage.org/wiki/Regi%C3%B3n_Caribe",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 21143,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "santuario-de-fauna-y-flora-los-flamencos",
+      "url": "https://old.parquesnacionales.gov.co/portal/es/ecoturismo/parques/region-caribe/santuario-de-fauna-y-flora-los-flamencos/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5094,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "santuario-de-fauna-y-flora-los-flamencos",
+      "url": "https://en.wikipedia.org/wiki/Los_Flamencos_Sanctuary",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8473,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "santuario-de-fauna-y-flora-los-flamencos",
+      "url": "https://es.wikipedia.org/wiki/Santuario_de_fauna_y_flora_los_Flamencos",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10979,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "parque-nacional-natural-macuira",
+      "url": "http://www.parquesnacionales.gov.co/PNN/portel/libreria/php/decide.php?patron=01.020219",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "o site respondeu com erro 404",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "parque-nacional-natural-macuira",
+      "url": "https://es.wikipedia.org/wiki/Parque_nacional_natural_Macuira",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6793,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "parque-nacional-natural-bahia-portete-kaurrele",
+      "url": "https://en.wikipedia.org/wiki/Bah%C3%ADa_Portete_%E2%80%93_Kaurrele_National_Natural_Park",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 14028,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "parque-nacional-natural-bahia-portete-kaurrele",
+      "url": "https://es.wikipedia.org/wiki/Parque_nacional_natural_Bah%C3%ADa_Portete_-_Kaurrele",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10460,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "parque-nacional-natural-bahia-portete-kaurrele",
+      "url": "https://en.wikivoyage.org/wiki/Bahia_Portete_National_Natural_Park",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5273,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "riohacha",
+      "url": "https://www.riohacha-laguajira.gov.co/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8550,
+      "final": "https://www.riohacha-laguajira.gov.co/Paginas/Inicio.aspx",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "riohacha",
+      "url": "https://en.wikipedia.org/wiki/Riohacha",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 15915,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "riohacha",
+      "url": "https://es.wikipedia.org/wiki/Riohacha",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 39165,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "riohacha",
+      "url": "https://en.wikivoyage.org/wiki/La_Guajira",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5091,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "valledupar",
+      "url": "http://www.valledupar.gov.co/",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "o endereço do site não foi encontrado",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "valledupar",
+      "url": "https://en.wikipedia.org/wiki/Valledupar",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 39914,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "valledupar",
+      "url": "https://es.wikipedia.org/wiki/Valledupar",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 69067,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "valledupar",
+      "url": "https://de.wikivoyage.org/wiki/Regi%C3%B3n_Caribe",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 21143,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "mezquita-de-omar-ibn-al-jattab",
+      "url": "http://visitandolamezquita.blogspot.de/",
+      "tipo": "oficial",
+      "estado": "recusada",
+      "motivo": "o site recusou o pedido (erro 429)",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "mezquita-de-omar-ibn-al-jattab",
+      "url": "https://en.wikipedia.org/wiki/Mosque_of_Omar_Ibn_Al-Khattab",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7266,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "mezquita-de-omar-ibn-al-jattab",
+      "url": "https://es.wikipedia.org/wiki/Mezquita_de_Omar_Ibn_Al-Jattab",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5017,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "mezquita-de-omar-ibn-al-jattab",
+      "url": "https://en.wikivoyage.org/wiki/Maicao",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4970,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "centro-historico-de-santa-cruz-de-mompox",
+      "url": "http://santacruzdemompos-bolivar.gov.co/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "navegador",
+      "caracteres": 4205,
+      "final": "https://santacruzdemompos-bolivar.gov.co/",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "centro-historico-de-santa-cruz-de-mompox",
+      "url": "https://es.wikipedia.org/wiki/Centro_hist%C3%B3rico_de_Santa_Cruz_de_Momp%C3%B3s",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5306,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "centro-historico-de-santa-cruz-de-mompox",
+      "url": "https://pt.wikipedia.org/wiki/Centro_Hist%C3%B3rico_de_Santa_Cruz_de_Mompox",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4692,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "centro-historico-de-santa-cruz-de-mompox",
+      "url": "https://en.wikivoyage.org/wiki/Western_Costa_Norte",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4159,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "rincon-del-mar",
+      "url": "https://www.centrodebuceorincondelmar.com",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 1062,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "rincon-del-mar",
+      "url": "https://en.wikivoyage.org/wiki/Rinc%C3%B3n_del_Mar",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4092,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "parque-nacional-los-katios",
+      "url": "https://pt.wikipedia.org/wiki/Parque_Nacional_Los_Katios",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4641,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "parque-nacional-los-katios",
+      "url": "https://en.wikipedia.org/wiki/Los_Kat%C3%ADos_National_Park",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 13313,
       "data": "2027-01-01"
     }
   ]
