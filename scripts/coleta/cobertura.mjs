@@ -12,7 +12,7 @@
  */
 import fs from 'node:fs';
 import path from 'node:path';
-import { cercaDoPais, lerCercas, regiaoDoPonto } from './cercas.mjs';
+import { lerCercas, regiaoDoPonto } from './cercas.mjs';
 import {
   ErroDeUso,
   executar,
@@ -177,6 +177,23 @@ export function lugaresDaRegiao(regionId, descobertos, guardados = []) {
   return [...guardados, ...daqui.filter((l) => !slugs.has(l.slug))];
 }
 
+/**
+ * Diz se o lugar está longe de todas as cidades escritas em `regioes.json`. As cercas deixam de lado
+ * a cidade afastada das outras (`isolada`), como La Plata na região de Buenos Aires; aqui ela conta.
+ */
+export function criarAviso(cercas) {
+  const regioes = Object.entries(cercas?.regioes ?? {}).map(([regionId, regiao]) => {
+    const cidades = Object.entries(regiao.cidades ?? {});
+    const juntas = cidades.map(([nome, cidade]) => [nome, { ...cidade, isolada: false }]);
+    return [regionId, { ...regiao, cidades: Object.fromEntries(juntas) }];
+  });
+  const comIsoladas = { ...cercas, regioes: Object.fromEntries(regioes) };
+  return (lugar, regionId) =>
+    Boolean(comIsoladas.regioes[regionId]) &&
+    !cercas.liberados?.[lugar.slug] &&
+    !regiaoDoPonto(comIsoladas, lugar, regionId);
+}
+
 const linha = (l, resto = '') => `  ${nota(l)} | ${l.tipo} | ${l.name} | ${l.slug}${resto}`;
 
 async function main(argv) {
@@ -195,13 +212,7 @@ async function main(argv) {
   if (opcoes.regiao && !comEscolha.includes(opcoes.regiao)) {
     throw new ErroDeUso(`Nenhum lugar escolhido na região "${opcoes.regiao}"`);
   }
-  const cercas = lerCercas(pais);
-  const julgar = cercaDoPais(pais);
-  const foraDaCerca = (l, regionId) =>
-    Boolean(cercas?.regioes?.[regionId]) &&
-    !cercas.liberados?.[l.slug] &&
-    (!regiaoDoPonto(cercas, l, regionId) || julgar?.(l).situacao === 'fora');
-
+  const foraDaCerca = criarAviso(lerCercas(pais));
   // O país inteiro, com o que já estava no guia: o lugar pode ter ido para a região vizinha
   const jaTemos = [...candidatos, ...lugaresDoGuia(pais)];
   let pendentes = 0;

@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import {
   conferirCobertura,
+  criarAviso,
   exigeDecisao,
   lerAnotacoes,
   lugaresDaRegiao,
@@ -108,6 +109,22 @@ test('usa os guardados quando a região já saiu da lista nova', () => {
     'b',
   ]);
   assert.deepEqual(slugs(lugaresDaRegiao('caribe', [lugar('c', 60)], guardados)), ['c']);
+});
+
+test('avisa de cidade que falta, mas não da cidade afastada que já está na região', () => {
+  const fora = criarAviso({
+    regioes: {
+      ba: {
+        cidades: {
+          'Buenos Aires': { caixas: [[-34.7, -58.5, -34.5, -58.3]] },
+          'La Plata': { caixas: [[-34.95, -57.99, -34.88, -57.91]], isolada: true },
+        },
+      },
+    },
+  });
+  assert.equal(fora({ slug: 'a', lat: -34.91, lng: -57.95 }, 'ba'), false);
+  assert.equal(fora({ slug: 'b', lat: -33.68, lng: -59.66 }, 'ba'), true);
+  assert.equal(criarAviso(null)({ slug: 'b', lat: 1, lng: 1 }, 'ba'), false);
 });
 
 test('o pedido confere a cobertura só quando há lista do programa', () => {
