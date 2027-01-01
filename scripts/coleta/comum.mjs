@@ -73,6 +73,22 @@ export function gravarJson(arquivo, dados) {
   fs.renameSync(`${arquivo}.novo`, arquivo);
 }
 
+/** Os lugares do guia que já existe em `data/countries/<CC>`, sem repetir `slug`. */
+export function lugaresDoGuia(pais) {
+  const pasta = path.join(ROOT, 'data/countries', pais);
+  const regioes = path.join(pasta, 'regions');
+  const arquivos = [
+    path.join(pasta, 'full.json'),
+    ...(fs.existsSync(regioes)
+      ? fs.readdirSync(regioes).map((nome) => path.join(regioes, nome))
+      : []),
+  ].filter((arquivo) => arquivo.endsWith('.json') && fs.existsSync(arquivo));
+  const porSlug = new Map(
+    arquivos.flatMap((arquivo) => (lerJson(arquivo).places ?? []).map((l) => [l.slug, l])),
+  );
+  return [...porSlug.values()];
+}
+
 /** A lista escolhida; antes de ela existir, a que `coleta:descobrir` montou. */
 export function lerLista({ pais, pasta }) {
   const nomes = ['candidatos.json', 'descobertos.json'].filter((n) =>

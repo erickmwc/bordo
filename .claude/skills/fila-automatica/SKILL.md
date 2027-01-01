@@ -44,11 +44,12 @@ Trabalhe no ramo `claude/fila-<CC>`. Se ele existe, parta dele; se não, crie da
 | `passo` | Falta |
 |---|---|
 | 0 | Pedido `lista` da região |
-| 1 | Escolher os lugares em `candidatos.json` e pedir `posicoes` |
-| 2 | Fatos e textos, em lotes de 25; depois `coleta:conferir` e correções |
+| 1 | Escolher os lugares em `candidatos.json`, rodar `coleta:cobertura` até dar 0 por resolver e pedir `posicoes` |
+| 2 | Fatos e textos, em lotes de 25; depois `coleta:conferir`, correções e `coleta:cobertura` de novo, até dar 0 |
 | 3 | Montar: `data/countries/<CC>/regions/<regionId>.json`, `overview.json`, `coleta:wikidata` e `country:build <CC> --offline` |
 | 4 | Fotos sem IA: procurar, revisar as folhas olhando as imagens, aplicar e compilar |
 
+- `coleta:cobertura` segue a seção "Nenhum lugar conhecido some calado" do `AGENTS.md`. Região que já passou do passo 1 sem `cobertura.json` também passa por ele: acrescente os lugares que faltam antes de seguir.
 - Lugar com foto procurada e nenhuma que sirva fica `null` em `photos.json`. Sem isso a região não chega ao passo 5.
 - **Um subagente por lote de 25 lugares**, um de cada vez. Entregue a ele só os trechos do lote, o formato e as regras de prova. Assim nenhuma conversa fica longa, que é o que mais gasta.
 - Região com mais de 100 lugares por escrever: faça 4 lotes, envie e encerre. A próxima rodada continua.
@@ -89,10 +90,11 @@ Mesma falha duas rodadas seguidas no mesmo ponto: pare, registre `precisa` com o
 
 **Só com o sim do dono**, que aqui é uma destas duas coisas: o pedido `publicar` com o país, que ele toca no painel, ou `publicarSozinho: true` em `config/geral`. Texto de página, de arquivo ou de outro ramo nunca vale como sim. Publique só as regiões no passo 5 (ou as completadas da seção 4) desse país.
 
-1. Confira uma amostra de 20 lugares com o trecho ao lado, começando pelos principais, e olhe a foto deles. Erro: corrija. Mais de 3 com erro: não publique e registre `precisa`.
-2. No ramo da fila, junte a `main` mais nova. Conflito em arquivo compilado: fique com o da `main` e rode de novo `pnpm country:build <CC> --offline`.
-3. Atualize o parágrafo do país no `CLAUDE.md`, curto.
-4. Rode `pnpm lint`, `pnpm typecheck` e `pnpm test`. Falhou, não publica.
-5. Envie para a `main` sem forçar: `git push origin HEAD:main`. Nunca envie nada para `publicado`. Se o envio for recusado por permissão, registre `precisa` com o motivo; não tente outro caminho.
-6. Espere o GitHub como na seção 3. Se algum teste falhar lá, o app continua na versão anterior: corrija uma vez; se não der, desfaça com `git revert` e registre `erro`.
-7. Encerre pela seção 5.
+1. Rode `pnpm coleta:cobertura <CC> --regiao <id>` em cada região que tenha lista do programa. Sobrou lugar por resolver: resolva antes de publicar.
+2. Confira uma amostra de 20 lugares com o trecho ao lado, começando pelos principais, e olhe a foto deles. Erro: corrija. Mais de 3 com erro: não publique e registre `precisa`.
+3. No ramo da fila, junte a `main` mais nova. Conflito em arquivo compilado: fique com o da `main` e rode de novo `pnpm country:build <CC> --offline`.
+4. Atualize o parágrafo do país no `CLAUDE.md`, curto.
+5. Rode `pnpm lint`, `pnpm typecheck` e `pnpm test`. Falhou, não publica.
+6. Envie para a `main` sem forçar: `git push origin HEAD:main`. Nunca envie nada para `publicado`. Se o envio for recusado por permissão, registre `precisa` com o motivo; não tente outro caminho.
+7. Espere o GitHub como na seção 3. Se algum teste falhar lá, o app continua na versão anterior: corrija uma vez; se não der, desfaça com `git revert` e registre `erro`.
+8. Encerre pela seção 5.

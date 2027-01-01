@@ -68,6 +68,7 @@ pnpm maps:build --out offline-maps                         # recortar os mapas o
 pnpm countries:index                                      # regenerar apenas countries-index.json
 pnpm coleta:descobrir <CC> [--comparar] [--minimo 20]     # guia novo: lista inicial do zero (Overture, Wikidata, Wikipédia, Wikivoyage) em descobertos.json
 pnpm coleta:cercas <CC>                                   # guia novo, ANTES da pesquisa: limites do país, das regiões e das cidades (`data/cercas/`); também refaz a lista de conferência
+pnpm coleta:cobertura <CC> [--regiao <id>]                # guia novo, depois da escolha: lugares conhecidos que ficaram de fora sem motivo ou sem 3 sites tentados
 pnpm coleta:posicoes <CC>                                 # guia novo: posição confirmada, provável, em dúvida ou reprovada, e a trava de 70%
 pnpm coleta:identidade <CC> [--regiao <id>]               # guia novo: posição, artigo e site de cada candidato, em bases abertas; soma as provas de `descobertos.json`
 pnpm coleta:baixar <CC> [--regiao <id>] [--lote piloto]   # guia novo: texto das páginas dos candidatos (cache/, fora do git)

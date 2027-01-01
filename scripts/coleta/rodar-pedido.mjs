@@ -41,6 +41,10 @@ export function validarPedido(pedido) {
 /** `[programa, ...opções]` de cada passo da etapa. `existe` diz se há um arquivo na pasta do país. */
 export function passosDaEtapa({ pais, etapa, regiao }, existe) {
   const soRegiao = regiao ? ['--regiao', regiao] : [];
+  const cobertura =
+    existe('candidatos.json') && (existe('descobertos.json') || existe('cobertura.json'))
+      ? [['cobertura', pais, ...soRegiao]]
+      : [];
   if (etapa === 'lista') {
     return [
       ...(existe('regioes.json') ? [['cercar', pais]] : []),
@@ -53,6 +57,7 @@ export function passosDaEtapa({ pais, etapa, regiao }, existe) {
       throw new ErroDeUso('Falta candidatos.json: escolha os lugares antes de pedir as posições');
     }
     return [
+      ...cobertura,
       ['cercar', pais],
       ['identidade', pais, ...soRegiao],
       ['marcar-posicoes', pais],
@@ -66,6 +71,8 @@ export function passosDaEtapa({ pais, etapa, regiao }, existe) {
   return [
     ['baixar', pais, ...soRegiao],
     ['conferir', pais],
+    // De novo: quem caiu por falta de fonte precisa de outra tentativa
+    ...cobertura,
   ];
 }
 
