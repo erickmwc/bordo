@@ -40,6 +40,10 @@ O dono contratou uma curadoria. Ele não conhece os lugares e não tem como resp
 | 3. Conferência | Opus, alto | `conferencia/<regionId>.json`, `decisoes.json`, `joias.json` |
 | 4. Guia | Sonnet, médio | `data/countries/<CC>/regions/<regionId>.json`, fotos e pacote compilado |
 
+**Guia básico:** use Sonnet, esforço médio, em tudo, e junte as etapas 2 e 4 numa leitura só, pelos trechos. O caminho está em `AGENTS.md`, "Guia básico: o caminho que gasta menos". A tabela acima é do guia completo.
+
+**Capital:** sempre numa região só dela, nos dois tipos de guia (regra em `AGENTS.md`).
+
 O passo a passo de cada etapa e o formato dos arquivos estão em `docs/prompts/montenegro/`. Leia o arquivo da etapa e troque `ME` pelo país do pedido. Exemplos preenchidos: `data/coleta/ME/`.
 
 | Etapa | Leia |

@@ -14,7 +14,7 @@
 import { spawn } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
-import { cercaDoPais } from './cercas.mjs';
+import { cercaDoPais, lerCercas, regiaoDoPonto } from './cercas.mjs';
 import { ErroDeUso, ROOT, executar, lerJson } from './comum.mjs';
 
 export const ETAPAS = ['lista', 'posicoes', 'conferir'];
@@ -80,6 +80,20 @@ const linhaDoLugar = (l) =>
   ]
     .map((campo) => String(campo).replace(/[\r\n|]+/g, ' '))
     .join(' | ');
+
+/**
+ * Juiz da lista resumida. O de `cercas.mjs` não nega nada em região com menos de três áreas, como a
+ * capital sozinha; aqui o que está longe dela também vai para a seção separada.
+ */
+export function juizDaLista(cercas, julgar) {
+  if (!cercas || !julgar) return null;
+  return (l) =>
+    cercas.regioes?.[l.regionId] &&
+    !cercas.liberados?.[l.slug] &&
+    !regiaoDoPonto(cercas, l, l.regionId)
+      ? { situacao: 'fora' }
+      : julgar(l);
+}
 
 /** Os `limite` primeiros de cada região, e quantos sobraram. */
 function cortarPorRegiao(lugares, limite) {
@@ -207,7 +221,9 @@ async function main() {
     .find(({ lugares }) => lugares.length > 0);
   if (achado) {
     const descoberta = achado.nome === 'descobertos.json';
-    const julgar = descoberta ? cercaDoPais(pedido.pais) : null;
+    const julgar = descoberta
+      ? juizDaLista(lerCercas(pedido.pais), cercaDoPais(pedido.pais))
+      : null;
     fs.writeFileSync(
       path.join(pasta, 'lista-resumida.txt'),
       resumirLista(achado.lugares, { descoberta, julgar }),

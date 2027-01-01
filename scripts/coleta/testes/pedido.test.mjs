@@ -1,7 +1,9 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { juntarCaixas } from '../area.mjs';
-import { passosDaEtapa, resumirLista, validarPedido } from '../rodar-pedido.mjs';
+import { criarCerca, regiaoDoPonto } from '../cercas.mjs';
+import { juntarListas, repartirPorRegiao } from '../descobrir.mjs';
+import { juizDaLista, passosDaEtapa, resumirLista, validarPedido } from '../rodar-pedido.mjs';
 
 const nomes = (passos) => passos.map(([programa]) => programa);
 
@@ -95,4 +97,53 @@ test('descoberta: restaurante sai; cidades e lugares fora da cerca vão para o f
   assert.match(linhas.slice(5).join('\n'), /FORA DA CERCA.*\n.*longe\n\(mais 1 .*restaurantes/);
   // Os já escolhidos aparecem todos
   assert.equal(resumirLista(lugares, { julgar }).trim().split('\n').length, 5);
+});
+
+const CERCAS = {
+  regioes: {
+    capital: { cidades: { Capital: { caixas: [[10, 10, 10.1, 10.1]] } } },
+    costa: { cidades: { Porto: { caixas: [[10.3, 10, 10.4, 10.1]] } } },
+  },
+};
+
+test('o que a busca da capital acha fora dela serve para a outra região', () => {
+  assert.equal(regiaoDoPonto(CERCAS, { lat: 10.05, lng: 10.05 }), 'capital');
+  assert.equal(regiaoDoPonto(CERCAS, { lat: 12, lng: 10.05 }), null);
+  const lugar = (slug, lat) => ({ slug, name: slug, lat, lng: 10.05, importancia: { nota: 50 } });
+  const daCapital = repartirPorRegiao(
+    [lugar('museu', 10.05), lugar('farol', 10.35), lugar('ilha', 10.42), lugar('serra', 12)],
+    'capital',
+    CERCAS,
+  );
+  const regioes = (lista) => Object.fromEntries(lista.map((l) => [l.slug, l.regionId]));
+  assert.deepEqual(regioes(daCapital), {
+    museu: 'capital',
+    farol: 'costa',
+    ilha: 'costa',
+    serra: 'capital',
+  });
+  // A busca da costa refaz o farol, e a ilha que só a da capital achou continua
+  const daCosta = repartirPorRegiao([lugar('farol', 10.35)], 'costa', CERCAS);
+  const juntas = juntarListas(juntarListas([], daCapital, 'capital'), daCosta, 'costa');
+  assert.equal(juntas.length, 4);
+  assert.equal(juntas.find((l) => l.slug === 'farol').achadoEm, undefined);
+  // Repetir a busca da capital não duplica nada
+  const outraVez = repartirPorRegiao(
+    [lugar('museu', 10.05), lugar('ilha', 10.42)],
+    'capital',
+    CERCAS,
+  );
+  assert.deepEqual(
+    juntarListas(juntas, outraVez, 'capital')
+      .map((l) => l.slug)
+      .sort(),
+    ['farol', 'ilha', 'museu'],
+  );
+});
+
+test('capital sozinha na região: o que está longe dela vai para a seção separada', () => {
+  const julgar = juizDaLista(CERCAS, criarCerca(CERCAS));
+  const lugar = (lat) => ({ slug: 'x', regionId: 'capital', lat, lng: 10.05 });
+  assert.equal(julgar(lugar(10.05)).situacao, 'dentro');
+  assert.equal(julgar(lugar(12)).situacao, 'fora');
 });
