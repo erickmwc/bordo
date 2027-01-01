@@ -182,6 +182,94 @@
       "verification": "com_fonte"
     },
     {
+      "slug": "chiavenna",
+      "name": "Chiavenna",
+      "localName": "Chiavenna",
+      "regionId": "lombardia",
+      "city": "Chiavenna",
+      "baseCity": "Milano",
+      "isOutsideBaseCity": true,
+      "category": "village",
+      "isUnesco": false,
+      "lat": 46.320068,
+      "lng": 9.400743,
+      "address": "",
+      "wikipediaTitle": "",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Chiavenna Lombardia Italy",
+      "gem": null,
+      "summary": "A Via Spluga, de cerca de 75 km, liga Thusis, na Suíça, a Chiavenna pelo passo de Spluga, em meio a paisagens naturais.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 5,
+        "museums": 0,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 2,
+        "architectureAndTowns": 8,
+        "foodAndCoffee": 1,
+        "adventureAndSports": 2,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 1,
+        "iconicMustSee": 7,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 6,
+        "budgetTier": "medium",
+        "physicalEffort": 3,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 45,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "",
+        "pairWellWithSlugs": []
+      },
+      "sources": [
+        "https://en.wikivoyage.org/wiki/Via_Spluga"
+      ],
+      "checkedAt": "2027-01-01",
+      "verification": "com_fonte"
+    },
+    {
       "slug": "menaggio",
       "name": "Menaggio",
       "localName": "Menaggio",
@@ -441,6 +529,94 @@
       },
       "sources": [
         "https://it.wikivoyage.org/wiki/Pista_ciclabile_del_Garda"
+      ],
+      "checkedAt": "2027-01-01",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "monte-isola",
+      "name": "Monte Isola",
+      "localName": "Monte Isola",
+      "regionId": "lombardia",
+      "city": "Monte Isola",
+      "baseCity": "Milano",
+      "isOutsideBaseCity": true,
+      "category": "village",
+      "isUnesco": false,
+      "lat": 45.715946,
+      "lng": 10.079845,
+      "address": "",
+      "wikipediaTitle": "Montisola",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Monte Isola Lombardia Italy",
+      "gem": null,
+      "summary": "Os Oldofredi, senhores de Iseo, ergueram duas fortalezas na ilha entre os séculos 11 e 12. Há várias igrejas construídas entre os séculos 15 e 17, com afrescos, estátuas e altares de arte popular.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 5,
+        "museums": 0,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 2,
+        "architectureAndTowns": 8,
+        "foodAndCoffee": 1,
+        "adventureAndSports": 2,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 1,
+        "iconicMustSee": 5,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 6,
+        "budgetTier": "medium",
+        "physicalEffort": 3,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 45,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "",
+        "pairWellWithSlugs": []
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Montisola"
       ],
       "checkedAt": "2027-01-01",
       "verification": "com_fonte"
@@ -730,10 +906,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -771,7 +947,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -786,7 +962,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -963,7 +1139,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -1051,7 +1227,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -1083,10 +1259,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -1124,7 +1300,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -1139,7 +1315,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -1171,10 +1347,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -1212,7 +1388,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -1227,7 +1403,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -1403,7 +1579,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -2285,7 +2461,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -2373,7 +2549,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -2461,7 +2637,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -2549,7 +2725,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -2638,7 +2814,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -2726,7 +2902,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -2814,7 +2990,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -2902,7 +3078,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -2990,7 +3166,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -3078,7 +3254,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -3166,7 +3342,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -3254,7 +3430,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -3342,7 +3518,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -3430,7 +3606,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -3518,7 +3694,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -3606,7 +3782,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -3639,7 +3815,7 @@
       "scores": {
         "historyAndCulture": 9,
         "museums": 3,
-        "panoramicsAndPhoto": 8,
+        "panoramicsAndPhoto": 6,
         "natureAndOutdoors": 2,
         "architectureAndTowns": 4,
         "foodAndCoffee": 1,
@@ -3691,10 +3867,10 @@
           "morning",
           "afternoon"
         ],
-        "crowdingLevel": "high",
+        "crowdingLevel": "medium",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -3782,7 +3958,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -3871,7 +4047,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -3959,7 +4135,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -4047,7 +4223,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -4135,7 +4311,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -4223,7 +4399,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -4312,7 +4488,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -4400,7 +4576,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -4432,10 +4608,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -4473,7 +4649,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -4488,7 +4664,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -4520,10 +4696,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -4561,7 +4737,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -4576,7 +4752,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -4785,10 +4961,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -4826,7 +5002,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -4841,7 +5017,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -4961,8 +5137,8 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
+        "museums": 3,
+        "panoramicsAndPhoto": 6,
         "natureAndOutdoors": 2,
         "architectureAndTowns": 4,
         "foodAndCoffee": 1,
@@ -5002,19 +5178,19 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
       },
       "logistics": {
-        "durationMinutes": 45,
+        "durationMinutes": 90,
         "tripBlock": "short",
         "bestTimeOfDay": [
           "morning",
           "afternoon"
         ],
-        "crowdingLevel": "high",
+        "crowdingLevel": "medium",
         "estimatedCost": null,
         "currency": "EUR",
         "advanceBooking": "none",
@@ -5049,8 +5225,8 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
+        "museums": 3,
+        "panoramicsAndPhoto": 6,
         "natureAndOutdoors": 2,
         "architectureAndTowns": 4,
         "foodAndCoffee": 1,
@@ -5090,19 +5266,19 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
       },
       "logistics": {
-        "durationMinutes": 45,
+        "durationMinutes": 90,
         "tripBlock": "short",
         "bestTimeOfDay": [
           "morning",
           "afternoon"
         ],
-        "crowdingLevel": "high",
+        "crowdingLevel": "medium",
         "estimatedCost": null,
         "currency": "EUR",
         "advanceBooking": "none",
@@ -5137,8 +5313,8 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
+        "museums": 3,
+        "panoramicsAndPhoto": 6,
         "natureAndOutdoors": 2,
         "architectureAndTowns": 4,
         "foodAndCoffee": 1,
@@ -5178,19 +5354,19 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
       },
       "logistics": {
-        "durationMinutes": 45,
+        "durationMinutes": 90,
         "tripBlock": "short",
         "bestTimeOfDay": [
           "morning",
           "afternoon"
         ],
-        "crowdingLevel": "high",
+        "crowdingLevel": "medium",
         "estimatedCost": null,
         "currency": "EUR",
         "advanceBooking": "none",
@@ -5225,8 +5401,8 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
+        "museums": 3,
+        "panoramicsAndPhoto": 6,
         "natureAndOutdoors": 2,
         "architectureAndTowns": 4,
         "foodAndCoffee": 1,
@@ -5266,19 +5442,19 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
       },
       "logistics": {
-        "durationMinutes": 45,
+        "durationMinutes": 90,
         "tripBlock": "short",
         "bestTimeOfDay": [
           "morning",
           "afternoon"
         ],
-        "crowdingLevel": "high",
+        "crowdingLevel": "medium",
         "estimatedCost": null,
         "currency": "EUR",
         "advanceBooking": "none",
@@ -5313,271 +5489,7 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 2,
-        "relaxAndSlow": 3,
-        "nightlifeAndVibe": 1,
-        "iconicMustSee": 7,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          4,
-          5,
-          6,
-          9,
-          10
-        ],
-        "okMonths": [
-          1,
-          2,
-          3,
-          7,
-          8,
-          11,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 7,
-        "couple": 8,
-        "familyKids": 6,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 90,
-        "tripBlock": "short",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "high",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://en.wikipedia.org/wiki/Porta_Venezia"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "porta-ticinese",
-      "name": "porta Ticinese",
-      "localName": "porta Ticinese",
-      "regionId": "lombardia",
-      "city": "Milano",
-      "baseCity": "Milano",
-      "isOutsideBaseCity": false,
-      "category": "historic_site",
-      "isUnesco": false,
-      "lat": 45.45245,
-      "lng": 9.18024,
-      "address": "",
-      "wikipediaTitle": "Porta Ticinese",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "porta Ticinese Lombardia Italy",
-      "gem": null,
-      "summary": "A porta medieval, do século 12, é um dos poucos restos das muralhas da cidade ainda no lugar.",
-      "practicalTips": "",
-      "scores": {
-        "historyAndCulture": 9,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 2,
-        "relaxAndSlow": 3,
-        "nightlifeAndVibe": 1,
-        "iconicMustSee": 7,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          4,
-          5,
-          6,
-          9,
-          10
-        ],
-        "okMonths": [
-          1,
-          2,
-          3,
-          7,
-          8,
-          11,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 7,
-        "couple": 8,
-        "familyKids": 6,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 90,
-        "tripBlock": "short",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "high",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://en.wikipedia.org/wiki/Porta_Ticinese"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "porta-romana",
-      "name": "Porta Romana",
-      "localName": "Porta Romana",
-      "regionId": "lombardia",
-      "city": "Milano",
-      "baseCity": "Milano",
-      "isOutsideBaseCity": false,
-      "category": "historic_site",
-      "isUnesco": false,
-      "lat": 45.45224,
-      "lng": 9.20205,
-      "address": "",
-      "wikipediaTitle": "Porta Romana (Milan)",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "Porta Romana Lombardia Italy",
-      "gem": null,
-      "summary": "Antigo portão da cidade, na forma atual vem das muralhas espanholas do século 16.",
-      "practicalTips": "",
-      "scores": {
-        "historyAndCulture": 9,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 2,
-        "relaxAndSlow": 3,
-        "nightlifeAndVibe": 1,
-        "iconicMustSee": 7,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          4,
-          5,
-          6,
-          9,
-          10
-        ],
-        "okMonths": [
-          1,
-          2,
-          3,
-          7,
-          8,
-          11,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 7,
-        "couple": 8,
-        "familyKids": 6,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 90,
-        "tripBlock": "short",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "high",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://en.wikipedia.org/wiki/Porta_Romana_(Milan)"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "arco-della-pace",
-      "name": "Arco della Pace",
-      "localName": "Arco della Pace",
-      "regionId": "lombardia",
-      "city": "Milano",
-      "baseCity": "Milano",
-      "isOutsideBaseCity": false,
-      "category": "monument",
-      "isUnesco": false,
-      "lat": 45.47569,
-      "lng": 9.17244,
-      "address": "",
-      "wikipediaTitle": "Porta Sempione",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "Arco della Pace Lombardia Italy",
-      "gem": null,
-      "summary": "O arco foi projetado em 1807 por Luigi Cagnola, sob Napoleão, na entrada da nova estrada do Sempione.",
-      "practicalTips": "",
-      "scores": {
-        "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
         "architectureAndTowns": 4,
@@ -5618,19 +5530,283 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
       },
       "logistics": {
-        "durationMinutes": 45,
+        "durationMinutes": 90,
         "tripBlock": "short",
         "bestTimeOfDay": [
           "morning",
           "afternoon"
         ],
         "crowdingLevel": "high",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "recommended",
+        "autoSuggest": true,
+        "openingPattern": "",
+        "pairWellWithSlugs": []
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Porta_Venezia"
+      ],
+      "checkedAt": "2027-01-01",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "porta-ticinese",
+      "name": "porta Ticinese",
+      "localName": "porta Ticinese",
+      "regionId": "lombardia",
+      "city": "Milano",
+      "baseCity": "Milano",
+      "isOutsideBaseCity": false,
+      "category": "historic_site",
+      "isUnesco": false,
+      "lat": 45.45245,
+      "lng": 9.18024,
+      "address": "",
+      "wikipediaTitle": "Porta Ticinese",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "porta Ticinese Lombardia Italy",
+      "gem": null,
+      "summary": "A porta medieval, do século 12, é um dos poucos restos das muralhas da cidade ainda no lugar.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 9,
+        "museums": 3,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 2,
+        "architectureAndTowns": 4,
+        "foodAndCoffee": 1,
+        "adventureAndSports": 2,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 1,
+        "iconicMustSee": 7,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 6,
+        "budgetTier": "medium",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 90,
+        "tripBlock": "short",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "recommended",
+        "autoSuggest": true,
+        "openingPattern": "",
+        "pairWellWithSlugs": []
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Porta_Ticinese"
+      ],
+      "checkedAt": "2027-01-01",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "porta-romana",
+      "name": "Porta Romana",
+      "localName": "Porta Romana",
+      "regionId": "lombardia",
+      "city": "Milano",
+      "baseCity": "Milano",
+      "isOutsideBaseCity": false,
+      "category": "historic_site",
+      "isUnesco": false,
+      "lat": 45.45224,
+      "lng": 9.20205,
+      "address": "",
+      "wikipediaTitle": "Porta Romana (Milan)",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Porta Romana Lombardia Italy",
+      "gem": null,
+      "summary": "Antigo portão da cidade, na forma atual vem das muralhas espanholas do século 16.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 9,
+        "museums": 3,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 2,
+        "architectureAndTowns": 4,
+        "foodAndCoffee": 1,
+        "adventureAndSports": 2,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 1,
+        "iconicMustSee": 7,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 6,
+        "budgetTier": "medium",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 90,
+        "tripBlock": "short",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "recommended",
+        "autoSuggest": true,
+        "openingPattern": "",
+        "pairWellWithSlugs": []
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Porta_Romana_(Milan)"
+      ],
+      "checkedAt": "2027-01-01",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "arco-della-pace",
+      "name": "Arco della Pace",
+      "localName": "Arco della Pace",
+      "regionId": "lombardia",
+      "city": "Milano",
+      "baseCity": "Milano",
+      "isOutsideBaseCity": false,
+      "category": "monument",
+      "isUnesco": false,
+      "lat": 45.47569,
+      "lng": 9.17244,
+      "address": "",
+      "wikipediaTitle": "Porta Sempione",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Arco della Pace Lombardia Italy",
+      "gem": null,
+      "summary": "O arco foi projetado em 1807 por Luigi Cagnola, sob Napoleão, na entrada da nova estrada do Sempione.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 9,
+        "museums": 3,
+        "panoramicsAndPhoto": 6,
+        "natureAndOutdoors": 2,
+        "architectureAndTowns": 4,
+        "foodAndCoffee": 1,
+        "adventureAndSports": 2,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 1,
+        "iconicMustSee": 7,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 6,
+        "budgetTier": "medium",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 90,
+        "tripBlock": "short",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
         "estimatedCost": null,
         "currency": "EUR",
         "advanceBooking": "none",
@@ -6193,10 +6369,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -6234,7 +6410,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -6249,7 +6425,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -6281,10 +6457,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -6322,7 +6498,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -6337,7 +6513,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -6369,10 +6545,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -6410,7 +6586,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -6425,7 +6601,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -6457,10 +6633,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -6498,7 +6674,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -6513,7 +6689,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -6545,10 +6721,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -6586,7 +6762,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -6601,7 +6777,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -6633,10 +6809,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -6674,7 +6850,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -6689,7 +6865,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -6721,10 +6897,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -6762,7 +6938,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -6777,7 +6953,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -6809,10 +6985,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -6850,7 +7026,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -6865,7 +7041,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -6897,10 +7073,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -6938,7 +7114,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -6953,7 +7129,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -7041,7 +7217,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -7136,6 +7312,94 @@
       },
       "sources": [
         "https://en.wikipedia.org/wiki/Idroscalo"
+      ],
+      "checkedAt": "2027-01-01",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "parco-agricolo-sud-milano",
+      "name": "parco agricolo Sud Milano",
+      "localName": "parco agricolo Sud Milano",
+      "regionId": "lombardia",
+      "city": "Milano",
+      "baseCity": "Milano",
+      "isOutsideBaseCity": false,
+      "category": "nature",
+      "isUnesco": false,
+      "lat": 45.413876,
+      "lng": 9.177589,
+      "address": "",
+      "wikipediaTitle": "Parco Agricolo Sud Milano",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "parco agricolo Sud Milano Lombardia Italy",
+      "gem": null,
+      "summary": "Criado em 1990 para preservar o patrimônio natural e histórico da planície do Pó, tem 47 mil hectares em meia-lua.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 5,
+        "museums": 0,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 8,
+        "architectureAndTowns": 4,
+        "foodAndCoffee": 1,
+        "adventureAndSports": 2,
+        "relaxAndSlow": 6,
+        "nightlifeAndVibe": 1,
+        "iconicMustSee": 5,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 6,
+        "budgetTier": "medium",
+        "physicalEffort": 3,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 45,
+        "tripBlock": "short",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "",
+        "pairWellWithSlugs": []
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Parco_Agricolo_Sud_Milano"
       ],
       "checkedAt": "2027-01-01",
       "verification": "com_fonte"
@@ -7745,7 +8009,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -7865,10 +8129,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -7906,7 +8170,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -7921,7 +8185,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -8305,10 +8569,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -8346,7 +8610,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -8361,7 +8625,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -8393,10 +8657,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -8434,7 +8698,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -8449,7 +8713,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -8482,10 +8746,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -8523,7 +8787,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -8538,7 +8802,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -8658,10 +8922,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -8699,7 +8963,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -8714,7 +8978,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -9771,7 +10035,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -9803,8 +10067,8 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
+        "museums": 3,
+        "panoramicsAndPhoto": 6,
         "natureAndOutdoors": 2,
         "architectureAndTowns": 4,
         "foodAndCoffee": 1,
@@ -9844,19 +10108,19 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
       },
       "logistics": {
-        "durationMinutes": 45,
+        "durationMinutes": 90,
         "tripBlock": "short",
         "bestTimeOfDay": [
           "morning",
           "afternoon"
         ],
-        "crowdingLevel": "high",
+        "crowdingLevel": "medium",
         "estimatedCost": null,
         "currency": "EUR",
         "advanceBooking": "none",
@@ -9979,10 +10243,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -10020,7 +10284,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -10035,7 +10299,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -10067,10 +10331,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -10108,7 +10372,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -10123,7 +10387,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -10155,10 +10419,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -10196,7 +10460,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -10211,7 +10475,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -10243,10 +10507,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -10284,7 +10548,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -10299,7 +10563,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -10331,10 +10595,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -10372,7 +10636,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -10387,7 +10651,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -10476,7 +10740,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -10564,7 +10828,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -10596,10 +10860,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -10637,7 +10901,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -10652,7 +10916,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -10684,10 +10948,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -10725,7 +10989,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -10740,7 +11004,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -11271,7 +11535,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -11359,7 +11623,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -11391,10 +11655,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -11432,7 +11696,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -11447,7 +11711,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -11479,10 +11743,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -11520,7 +11784,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -11535,7 +11799,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -11567,10 +11831,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -11608,7 +11872,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -11623,7 +11887,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -11655,10 +11919,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -11696,7 +11960,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -11711,7 +11975,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -11743,10 +12007,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -11784,7 +12048,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -11799,7 +12063,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -11920,8 +12184,8 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
+        "museums": 3,
+        "panoramicsAndPhoto": 6,
         "natureAndOutdoors": 2,
         "architectureAndTowns": 4,
         "foodAndCoffee": 1,
@@ -11961,19 +12225,19 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
       },
       "logistics": {
-        "durationMinutes": 45,
+        "durationMinutes": 90,
         "tripBlock": "short",
         "bestTimeOfDay": [
           "morning",
           "afternoon"
         ],
-        "crowdingLevel": "high",
+        "crowdingLevel": "medium",
         "estimatedCost": null,
         "currency": "EUR",
         "advanceBooking": "none",
@@ -12008,10 +12272,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -12049,7 +12313,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -12064,7 +12328,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -12152,7 +12416,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -12360,8 +12624,8 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
+        "museums": 3,
+        "panoramicsAndPhoto": 6,
         "natureAndOutdoors": 2,
         "architectureAndTowns": 4,
         "foodAndCoffee": 1,
@@ -12401,19 +12665,19 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
       },
       "logistics": {
-        "durationMinutes": 45,
+        "durationMinutes": 90,
         "tripBlock": "short",
         "bestTimeOfDay": [
           "morning",
           "afternoon"
         ],
-        "crowdingLevel": "high",
+        "crowdingLevel": "medium",
         "estimatedCost": null,
         "currency": "EUR",
         "advanceBooking": "none",
@@ -12504,7 +12768,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -12536,10 +12800,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -12577,7 +12841,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -12592,7 +12856,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -12680,7 +12944,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -13067,10 +13331,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -13108,7 +13372,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -13123,7 +13387,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -13211,7 +13475,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -13420,10 +13684,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -13461,7 +13725,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -13476,7 +13740,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -13652,7 +13916,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -13685,183 +13949,7 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 2,
-        "relaxAndSlow": 3,
-        "nightlifeAndVibe": 1,
-        "iconicMustSee": 7,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          4,
-          5,
-          6,
-          9,
-          10
-        ],
-        "okMonths": [
-          1,
-          2,
-          3,
-          7,
-          8,
-          11,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 7,
-        "couple": 8,
-        "familyKids": 6,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 90,
-        "tripBlock": "short",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "high",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://it.wikipedia.org/wiki/Casa_del_Mantegna"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "palazzo-della-ragione-2",
-      "name": "Palazzo della Ragione",
-      "localName": "Palazzo della Ragione",
-      "regionId": "lombardia",
-      "city": "Mantova",
-      "baseCity": "Milano",
-      "isOutsideBaseCity": true,
-      "category": "historic_site",
-      "isUnesco": false,
-      "lat": 45.158354,
-      "lng": 10.795152,
-      "address": "",
-      "wikipediaTitle": "Palazzo della Ragione (Mantova)",
-      "wikipediaLang": "it",
-      "commonsSearchQuery": "Palazzo della Ragione Lombardia Italy",
-      "gem": null,
-      "summary": "Foi feito em madeira em 1198 e 1199, na época das obras de Alberto Pitentino que transformaram os pântanos em lagos ao redor de Mântua.",
-      "practicalTips": "",
-      "scores": {
-        "historyAndCulture": 9,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 2,
-        "relaxAndSlow": 3,
-        "nightlifeAndVibe": 1,
-        "iconicMustSee": 7,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          4,
-          5,
-          6,
-          9,
-          10
-        ],
-        "okMonths": [
-          1,
-          2,
-          3,
-          7,
-          8,
-          11,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 7,
-        "couple": 8,
-        "familyKids": 6,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 90,
-        "tripBlock": "short",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "high",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://it.wikivoyage.org/wiki/Mantova"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "torre-dell-orologio-lombardia",
-      "name": "Torre dell'Orologio",
-      "localName": "Torre dell'Orologio",
-      "regionId": "lombardia",
-      "city": "Mantova",
-      "baseCity": "Milano",
-      "isOutsideBaseCity": true,
-      "category": "monument",
-      "isUnesco": false,
-      "lat": 45.158269,
-      "lng": 10.79473,
-      "address": "",
-      "wikipediaTitle": "Torre dell'Orologio, Mantua",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "Torre dell'Orologio Lombardia Italy",
-      "gem": null,
-      "summary": "A torre quadrada foi construída em 1472 e 1473 por Luca Fancelli para Ludovico III Gonzaga. Dentro está o Museu do Tempo, com peças antigas do relógio, e do alto se vê a cidade.",
-      "practicalTips": "",
-      "scores": {
-        "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
         "architectureAndTowns": 4,
@@ -13902,19 +13990,195 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
       },
       "logistics": {
-        "durationMinutes": 45,
+        "durationMinutes": 90,
         "tripBlock": "short",
         "bestTimeOfDay": [
           "morning",
           "afternoon"
         ],
         "crowdingLevel": "high",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "recommended",
+        "autoSuggest": true,
+        "openingPattern": "",
+        "pairWellWithSlugs": []
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Casa_del_Mantegna"
+      ],
+      "checkedAt": "2027-01-01",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "palazzo-della-ragione-2",
+      "name": "Palazzo della Ragione",
+      "localName": "Palazzo della Ragione",
+      "regionId": "lombardia",
+      "city": "Mantova",
+      "baseCity": "Milano",
+      "isOutsideBaseCity": true,
+      "category": "historic_site",
+      "isUnesco": false,
+      "lat": 45.158354,
+      "lng": 10.795152,
+      "address": "",
+      "wikipediaTitle": "Palazzo della Ragione (Mantova)",
+      "wikipediaLang": "it",
+      "commonsSearchQuery": "Palazzo della Ragione Lombardia Italy",
+      "gem": null,
+      "summary": "Foi feito em madeira em 1198 e 1199, na época das obras de Alberto Pitentino que transformaram os pântanos em lagos ao redor de Mântua.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 9,
+        "museums": 3,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 2,
+        "architectureAndTowns": 4,
+        "foodAndCoffee": 1,
+        "adventureAndSports": 2,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 1,
+        "iconicMustSee": 7,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 6,
+        "budgetTier": "medium",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 90,
+        "tripBlock": "short",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "recommended",
+        "autoSuggest": true,
+        "openingPattern": "",
+        "pairWellWithSlugs": []
+      },
+      "sources": [
+        "https://it.wikivoyage.org/wiki/Mantova"
+      ],
+      "checkedAt": "2027-01-01",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "torre-dell-orologio-lombardia",
+      "name": "Torre dell'Orologio",
+      "localName": "Torre dell'Orologio",
+      "regionId": "lombardia",
+      "city": "Mantova",
+      "baseCity": "Milano",
+      "isOutsideBaseCity": true,
+      "category": "monument",
+      "isUnesco": false,
+      "lat": 45.158269,
+      "lng": 10.79473,
+      "address": "",
+      "wikipediaTitle": "Torre dell'Orologio, Mantua",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Torre dell'Orologio Lombardia Italy",
+      "gem": null,
+      "summary": "A torre quadrada foi construída em 1472 e 1473 por Luca Fancelli para Ludovico III Gonzaga. Dentro está o Museu do Tempo, com peças antigas do relógio, e do alto se vê a cidade.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 9,
+        "museums": 3,
+        "panoramicsAndPhoto": 6,
+        "natureAndOutdoors": 2,
+        "architectureAndTowns": 4,
+        "foodAndCoffee": 1,
+        "adventureAndSports": 2,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 1,
+        "iconicMustSee": 7,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 6,
+        "budgetTier": "medium",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 90,
+        "tripBlock": "short",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
         "estimatedCost": null,
         "currency": "EUR",
         "advanceBooking": "none",
@@ -14181,7 +14445,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -14269,7 +14533,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -14357,7 +14621,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -14389,10 +14653,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -14430,7 +14694,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -14445,7 +14709,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -14565,10 +14829,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -14606,7 +14870,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -14621,7 +14885,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -14742,10 +15006,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -14783,7 +15047,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -14798,7 +15062,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -14918,10 +15182,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -14959,7 +15223,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -14974,7 +15238,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -15006,10 +15270,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -15047,7 +15311,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -15062,7 +15326,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -15150,7 +15414,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -15182,8 +15446,8 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
+        "museums": 3,
+        "panoramicsAndPhoto": 6,
         "natureAndOutdoors": 2,
         "architectureAndTowns": 4,
         "foodAndCoffee": 1,
@@ -15223,19 +15487,19 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
       },
       "logistics": {
-        "durationMinutes": 45,
+        "durationMinutes": 90,
         "tripBlock": "short",
         "bestTimeOfDay": [
           "morning",
           "afternoon"
         ],
-        "crowdingLevel": "high",
+        "crowdingLevel": "medium",
         "estimatedCost": null,
         "currency": "EUR",
         "advanceBooking": "none",
@@ -15767,7 +16031,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -15799,95 +16063,7 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 2,
-        "relaxAndSlow": 3,
-        "nightlifeAndVibe": 1,
-        "iconicMustSee": 7,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          4,
-          5,
-          6,
-          9,
-          10
-        ],
-        "okMonths": [
-          1,
-          2,
-          3,
-          7,
-          8,
-          11,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 7,
-        "couple": 8,
-        "familyKids": 6,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 90,
-        "tripBlock": "short",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "high",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://it.wikipedia.org/wiki/Faro_Voltiano"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "the-life-electric",
-      "name": "The Life Electric",
-      "localName": "The Life Electric",
-      "regionId": "lombardia",
-      "city": "Como",
-      "baseCity": "Milano",
-      "isOutsideBaseCity": true,
-      "category": "monument",
-      "isUnesco": false,
-      "lat": 45.815369,
-      "lng": 9.080251,
-      "address": "",
-      "wikipediaTitle": "Life Electric",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "The Life Electric Lombardia Italy",
-      "gem": null,
-      "summary": "A forma, segundo o arquiteto, vem da tensão elétrica entre os dois polos de uma pilha, em homenagem a Volta.",
-      "practicalTips": "",
-      "scores": {
-        "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
         "architectureAndTowns": 4,
@@ -15928,13 +16104,13 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
       },
       "logistics": {
-        "durationMinutes": 45,
+        "durationMinutes": 90,
         "tripBlock": "short",
         "bestTimeOfDay": [
           "morning",
@@ -15943,42 +16119,42 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
       },
       "sources": [
-        "https://en.wikipedia.org/wiki/Life_Electric"
+        "https://it.wikipedia.org/wiki/Faro_Voltiano"
       ],
       "checkedAt": "2027-01-01",
       "verification": "com_fonte"
     },
     {
-      "slug": "villa-olmo",
-      "name": "Villa Olmo",
-      "localName": "Villa Olmo",
+      "slug": "the-life-electric",
+      "name": "The Life Electric",
+      "localName": "The Life Electric",
       "regionId": "lombardia",
       "city": "Como",
       "baseCity": "Milano",
       "isOutsideBaseCity": true,
-      "category": "historic_site",
+      "category": "monument",
       "isUnesco": false,
-      "lat": 45.81905,
-      "lng": 9.065386,
+      "lat": 45.815369,
+      "lng": 9.080251,
       "address": "",
-      "wikipediaTitle": "Villa Olmo",
+      "wikipediaTitle": "Life Electric",
       "wikipediaLang": "en",
-      "commonsSearchQuery": "Villa Olmo Lombardia Italy",
+      "commonsSearchQuery": "The Life Electric Lombardia Italy",
       "gem": null,
-      "summary": "A villa foi encomendada em 1780 por Innocenzo Odescalchi. Em 1859 Garibaldi hospedou-se ali e apaixonou-se por Giuseppina Raimondi, filha do marquês.",
+      "summary": "A forma, segundo o arquiteto, vem da tensão elétrica entre os dois polos de uma pilha, em homenagem a Volta.",
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
+        "museums": 3,
+        "panoramicsAndPhoto": 6,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -16016,7 +16192,95 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 90,
+        "tripBlock": "short",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "",
+        "pairWellWithSlugs": []
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Life_Electric"
+      ],
+      "checkedAt": "2027-01-01",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "villa-olmo",
+      "name": "Villa Olmo",
+      "localName": "Villa Olmo",
+      "regionId": "lombardia",
+      "city": "Como",
+      "baseCity": "Milano",
+      "isOutsideBaseCity": true,
+      "category": "historic_site",
+      "isUnesco": false,
+      "lat": 45.81905,
+      "lng": 9.065386,
+      "address": "",
+      "wikipediaTitle": "Villa Olmo",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Villa Olmo Lombardia Italy",
+      "gem": null,
+      "summary": "A villa foi encomendada em 1780 por Innocenzo Odescalchi. Em 1859 Garibaldi hospedou-se ali e apaixonou-se por Giuseppina Raimondi, filha do marquês.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 9,
+        "museums": 3,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 2,
+        "architectureAndTowns": 4,
+        "foodAndCoffee": 1,
+        "adventureAndSports": 2,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 1,
+        "iconicMustSee": 7,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 6,
+        "budgetTier": "medium",
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -16031,7 +16295,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -16063,10 +16327,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -16104,7 +16368,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -16119,7 +16383,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -16151,10 +16415,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -16192,7 +16456,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -16207,7 +16471,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -16327,8 +16591,8 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
+        "museums": 3,
+        "panoramicsAndPhoto": 6,
         "natureAndOutdoors": 2,
         "architectureAndTowns": 4,
         "foodAndCoffee": 1,
@@ -16368,19 +16632,19 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
       },
       "logistics": {
-        "durationMinutes": 45,
+        "durationMinutes": 90,
         "tripBlock": "short",
         "bestTimeOfDay": [
           "morning",
           "afternoon"
         ],
-        "crowdingLevel": "high",
+        "crowdingLevel": "medium",
         "estimatedCost": null,
         "currency": "EUR",
         "advanceBooking": "none",
@@ -16592,8 +16856,8 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
+        "museums": 3,
+        "panoramicsAndPhoto": 6,
         "natureAndOutdoors": 2,
         "architectureAndTowns": 4,
         "foodAndCoffee": 1,
@@ -16633,19 +16897,19 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
       },
       "logistics": {
-        "durationMinutes": 45,
+        "durationMinutes": 90,
         "tripBlock": "short",
         "bestTimeOfDay": [
           "morning",
           "afternoon"
         ],
-        "crowdingLevel": "high",
+        "crowdingLevel": "medium",
         "estimatedCost": null,
         "currency": "EUR",
         "advanceBooking": "none",
@@ -16824,7 +17088,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -16857,10 +17121,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -16898,7 +17162,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -16913,7 +17177,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -17002,7 +17266,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -17090,7 +17354,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -17388,10 +17652,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -17429,7 +17693,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -17444,7 +17708,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -17564,10 +17828,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -17605,7 +17869,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -17620,7 +17884,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -17653,8 +17917,8 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
+        "museums": 3,
+        "panoramicsAndPhoto": 6,
         "natureAndOutdoors": 2,
         "architectureAndTowns": 4,
         "foodAndCoffee": 1,
@@ -17694,19 +17958,19 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
       },
       "logistics": {
-        "durationMinutes": 45,
+        "durationMinutes": 90,
         "tripBlock": "short",
         "bestTimeOfDay": [
           "morning",
           "afternoon"
         ],
-        "crowdingLevel": "high",
+        "crowdingLevel": "medium",
         "estimatedCost": null,
         "currency": "EUR",
         "advanceBooking": "none",
@@ -17829,8 +18093,8 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
+        "museums": 3,
+        "panoramicsAndPhoto": 6,
         "natureAndOutdoors": 2,
         "architectureAndTowns": 4,
         "foodAndCoffee": 1,
@@ -17870,19 +18134,19 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
       },
       "logistics": {
-        "durationMinutes": 45,
+        "durationMinutes": 90,
         "tripBlock": "short",
         "bestTimeOfDay": [
           "morning",
           "afternoon"
         ],
-        "crowdingLevel": "high",
+        "crowdingLevel": "medium",
         "estimatedCost": null,
         "currency": "EUR",
         "advanceBooking": "none",
@@ -18094,10 +18358,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -18135,7 +18399,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -18150,7 +18414,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -18182,10 +18446,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -18223,7 +18487,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -18238,7 +18502,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -18270,10 +18534,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -18311,7 +18575,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -18326,7 +18590,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -18414,7 +18678,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -18446,10 +18710,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -18487,7 +18751,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -18502,7 +18766,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -18534,10 +18798,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -18575,7 +18839,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -18590,7 +18854,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -18887,10 +19151,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -18928,7 +19192,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -18943,7 +19207,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -19031,7 +19295,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -19296,7 +19560,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -19384,7 +19648,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -19472,7 +19736,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -19649,7 +19913,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -19744,6 +20008,94 @@
       },
       "sources": [
         "https://www.montegeneroso.ch"
+      ],
+      "checkedAt": "2027-01-01",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "lago-de-lugano",
+      "name": "Lago de Lugano",
+      "localName": "lago di Lugano",
+      "regionId": "lombardia",
+      "city": "Como",
+      "baseCity": "Milano",
+      "isOutsideBaseCity": true,
+      "category": "nature",
+      "isUnesco": false,
+      "lat": 45.969645,
+      "lng": 8.991961,
+      "address": "",
+      "wikipediaTitle": "Lake Lugano",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "lago di Lugano Lombardia Italy",
+      "gem": null,
+      "summary": "A região foi palco da guerra entre Como e Milão pelo controle das rotas alpinas, de 1218 a 1227.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 5,
+        "museums": 0,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 8,
+        "architectureAndTowns": 4,
+        "foodAndCoffee": 1,
+        "adventureAndSports": 2,
+        "relaxAndSlow": 6,
+        "nightlifeAndVibe": 1,
+        "iconicMustSee": 7,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 6,
+        "budgetTier": "medium",
+        "physicalEffort": 3,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 45,
+        "tripBlock": "short",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "",
+        "pairWellWithSlugs": []
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lake_Lugano"
       ],
       "checkedAt": "2027-01-01",
       "verification": "com_fonte"
@@ -19945,10 +20297,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -19986,7 +20338,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -20001,7 +20353,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -20090,7 +20442,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -20266,7 +20618,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -20355,7 +20707,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -20443,7 +20795,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -20707,7 +21059,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -20883,7 +21235,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -20915,10 +21267,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -20956,7 +21308,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -20971,7 +21323,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -21268,10 +21620,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -21309,7 +21661,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -21324,7 +21676,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -21500,7 +21852,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -21589,7 +21941,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -21885,10 +22237,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -21926,7 +22278,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -21941,7 +22293,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -22414,10 +22766,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -22455,7 +22807,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -22470,7 +22822,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -22502,10 +22854,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -22543,7 +22895,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -22558,7 +22910,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -22678,10 +23030,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -22719,7 +23071,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -22734,7 +23086,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -22822,7 +23174,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -22911,7 +23263,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -22999,7 +23351,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "recommended",
+        "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
