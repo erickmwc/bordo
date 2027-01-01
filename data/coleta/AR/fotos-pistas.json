@@ -1,43 +1,397 @@
 {
- "manzana-jesuitica": {"cat": ["Manzana Jesuítica", "Jesuit Block and Estancias of Córdoba"], "q": ["Manzana Jesuítica Córdoba", "Iglesia de la Compañía de Jesús Córdoba Argentina"], "perto": 150, "km": 1},
- "puerto-iguazu-parque-nacional-iguazu": {"cat": ["Iguazú National Park", "Iguazu Falls"], "q": ["Cataratas del Iguazú Argentina Garganta del Diablo", "Iguazu Falls Argentina"], "km": 40},
- "mar-del-plata": {"cat": ["Views of Mar del Plata", "Beaches of Mar del Plata"], "q": ["Mar del Plata Playa Bristol Casino", "Mar del Plata vista aérea costa"], "km": 15},
- "buenos-aires-museo-nacional-bellas-artes": {"cat": ["Museo Nacional de Bellas Artes (Buenos Aires)"], "q": ["Museo Nacional de Bellas Artes Buenos Aires fachada", "Museo Nacional de Bellas Artes Buenos Aires edificio"], "perto": 150, "km": 0.5},
- "parque-nacional-los-alerces": {"cat": ["Los Alerces National Park", "Parque Nacional Los Alerces"], "q": ["Parque Nacional Los Alerces lago", "Los Alerces lago Futalaufquen", "Lago Verde Río Arrayanes Chubut"], "km": 60},
- "la-rioja-parque-nacional-talampaya": {"cat": ["Talampaya National Park", "Parque Nacional Talampaya"], "q": ["Talampaya cañón"], "km": 60},
- "mendoza-parque-provincial-aconcagua": {"cat": ["Aconcagua Provincial Park", "Aconcagua"], "q": ["Parque Provincial Aconcagua Horcones", "Aconcagua mountain Argentina"], "km": 40},
- "quebrada-de-las-conchas": {"cat": ["Quebrada de las Conchas", "Quebrada de Cafayate"], "q": ["Quebrada de las Conchas Cafayate", "Garganta del Diablo Quebrada de Cafayate"], "km": 60},
- "la-trochita": {"cat": ["La Trochita"], "q": ["La Trochita locomotora Esquel", "Old Patagonian Express steam train"], "km": 300},
- "mendoza-1884-restaurante": {"cat": [], "q": ["1884 restaurante Francis Mallmann Mendoza", "Bodega Escorihuela Gascón Godoy Cruz"], "km": 1},
- "banquina-de-pescadores": {"cat": ["Port of Mar del Plata"], "q": ["Banquina de pescadores Mar del Plata lanchas amarillas", "Puerto de Mar del Plata lanchas pesqueras"], "km": 3},
- "lujan-de-cuyo-bodega-catena-zapata": {"cat": ["Catena Zapata", "Bodega Catena Zapata"], "q": ["Catena Zapata winery"], "km": 5},
- "bodega-la-rural": {"cat": ["Bodega La Rural"], "q": ["Bodega La Rural Museo del Vino Maipú Rutini"], "km": 5},
- "cuesta-del-obispo": {"cat": ["Cuesta del Obispo"], "q": ["Cuesta del Obispo Salta"], "km": 25},
- "punta-bandera-glaciar-upsala": {"cat": ["Upsala Glacier"], "q": ["Glaciar Upsala Lago Argentino"], "km": 70},
- "pinguineria-sulla-isla-martillo": {"cat": ["Martillo Island", "Isla Martillo"], "q": ["Isla Martillo pingüinos", "Martillo Island penguins Beagle"], "km": 5},
- "buenos-aires-la-brigada": {"cat": [], "q": ["La Brigada parrilla San Telmo"], "km": 0.3},
- "san-luis-sierra-de-las-quijadas": {"cat": ["Sierra de las Quijadas National Park", "Parque Nacional Sierra de las Quijadas"], "q": ["Sierra de las Quijadas Potrero de la Aguada"], "km": 60},
- "salta-pena-balderrama": {"cat": [], "q": ["Peña Balderrama Salta"], "km": 1},
- "piedra-movediza": {"cat": ["Piedra Movediza"], "q": ["Piedra Movediza Tandil réplica"], "perto": 200, "km": 1},
- "salta-teleferico-san-bernardo": {"cat": ["Cerro San Bernardo", "Teleférico San Bernardo"], "q": ["Teleférico Cerro San Bernardo Salta"], "km": 5},
- "archivo-provincial-de-la-memoria-de-cordoba": {"cat": ["Archivo Provincial de la Memoria (Córdoba)"], "q": ["Archivo Provincial de la Memoria Córdoba pasaje Santa Catalina"], "perto": 60, "km": 0.3},
- "cascada-del-nant-y-fall": {"cat": ["Nant y Fall"], "q": ["Cascadas Nant y Fall Trevelin"], "perto": 500, "km": 5},
- "las-cuartetas": {"cat": ["Las Cuartetas"], "q": ["Pizzería Las Cuartetas Buenos Aires"], "km": 0.3},
- "cafayate-bodega-amalaya": {"cat": [], "q": ["Bodega Amalaya Cafayate"], "km": 3},
- "lujan-de-cuyo-bodega-norton": {"cat": ["Bodega Norton"], "q": ["Bodega Norton Mendoza winery"], "km": 5},
- "bodegas-lopez": {"cat": ["Bodegas López"], "q": ["Bodegas López Maipú Mendoza"], "km": 3},
- "maipu-casa-vigil": {"cat": [], "q": ["Casa Vigil Chachingo bodega"], "km": 3},
- "chorrillo-del-salto": {"cat": ["Chorrillo del Salto"], "q": ["Chorrillo del Salto El Chaltén cascada"], "perto": 400, "km": 2},
- "buenos-aires-el-globo": {"cat": [], "q": ["Restaurante El Globo Hipólito Yrigoyen Buenos Aires"], "km": 0.3},
- "buenos-aires-el-imparcial": {"cat": ["El Imparcial (restaurant)"], "q": ["Restaurante El Imparcial Buenos Aires Yrigoyen Salta"], "km": 0.3},
- "buenos-aires-el-puentecito": {"cat": [], "q": ["El Puentecito Barracas restaurante"], "km": 0.3},
- "la-cabrera": {"cat": [], "q": ["La Cabrera parrilla Palermo Buenos Aires"], "km": 0.3},
- "museo-nacional-del-vino-y-la-vendimia": {"cat": ["Museo Nacional del Vino y la Vendimia"], "q": ["Museo del Vino Bodega Giol Maipú"], "perto": 100, "km": 2},
- "lujan-de-cuyo-susana-balbo-wines": {"cat": [], "q": ["Susana Balbo winery Mendoza"], "km": 3},
- "cerro-lopez": {"cat": ["Cerro López"], "q": ["Cerro López Bariloche montaña", "Refugio López Bariloche"], "km": 10},
- "celda-de-san-martin": {"cat": ["Celda de San Martín", "Convento de Santo Domingo (San Juan)"], "q": ["Celda de San Martín San Juan convento Santo Domingo"], "perto": 80, "km": 0.5},
- "museo-anatomico-dr-pedro-ara": {"cat": ["Museo Anatómico Pedro Ara"], "q": ["Museo Anatómico Pedro Ara Córdoba"], "km": 1},
- "museo-provincial-de-bellas-artes-dr-juan-ramon-vidal": {"cat": ["Museo Provincial de Bellas Artes Dr. Juan Ramón Vidal"], "q": ["Museo de Bellas Artes Juan Ramón Vidal Corrientes"], "perto": 60, "km": 0.5},
- "piedras-coloradas": {"cat": [], "q": ["Piedras Coloradas Las Grutas playa"], "perto": 600, "km": 5},
- "rojo-tango-show": {"cat": [], "q": ["Rojo Tango Faena Buenos Aires"], "km": 0.5}
+ "manzana-jesuitica": {
+  "cat": [
+   "Manzana Jesuítica",
+   "Jesuit Block and Estancias of Córdoba"
+  ],
+  "q": [
+   "Manzana Jesuítica Córdoba",
+   "Iglesia de la Compañía de Jesús Córdoba Argentina"
+  ],
+  "perto": 150,
+  "km": 1
+ },
+ "puerto-iguazu-parque-nacional-iguazu": {
+  "cat": [
+   "Iguazú National Park",
+   "Iguazu Falls"
+  ],
+  "q": [
+   "Cataratas del Iguazú Argentina Garganta del Diablo",
+   "Iguazu Falls Argentina"
+  ],
+  "km": 40
+ },
+ "mar-del-plata": {
+  "cat": [
+   "Views of Mar del Plata",
+   "Beaches of Mar del Plata"
+  ],
+  "q": [
+   "Mar del Plata Playa Bristol Casino",
+   "Mar del Plata vista aérea costa"
+  ],
+  "km": 15
+ },
+ "buenos-aires-museo-nacional-bellas-artes": {
+  "cat": [
+   "Museo Nacional de Bellas Artes (Buenos Aires)"
+  ],
+  "q": [
+   "Museo Nacional de Bellas Artes Buenos Aires fachada",
+   "Museo Nacional de Bellas Artes Buenos Aires edificio"
+  ],
+  "perto": 150,
+  "km": 0.5
+ },
+ "parque-nacional-los-alerces": {
+  "cat": [
+   "Los Alerces National Park",
+   "Parque Nacional Los Alerces"
+  ],
+  "q": [
+   "Parque Nacional Los Alerces lago",
+   "Los Alerces lago Futalaufquen",
+   "Lago Verde Río Arrayanes Chubut"
+  ],
+  "km": 60
+ },
+ "la-rioja-parque-nacional-talampaya": {
+  "cat": [
+   "Talampaya National Park",
+   "Parque Nacional Talampaya"
+  ],
+  "q": [
+   "Talampaya cañón",
+   "Talampaya",
+   "Talampaya La Rioja"
+  ],
+  "km": 120
+ },
+ "mendoza-parque-provincial-aconcagua": {
+  "cat": [
+   "Aconcagua Provincial Park",
+   "Aconcagua"
+  ],
+  "q": [
+   "Parque Provincial Aconcagua Horcones",
+   "Aconcagua mountain Argentina"
+  ],
+  "km": 40
+ },
+ "quebrada-de-las-conchas": {
+  "cat": [
+   "Quebrada de las Conchas",
+   "Quebrada de Cafayate"
+  ],
+  "q": [
+   "Quebrada de las Conchas Cafayate",
+   "Garganta del Diablo Quebrada de Cafayate"
+  ],
+  "km": 60
+ },
+ "la-trochita": {
+  "cat": [
+   "La Trochita"
+  ],
+  "q": [
+   "La Trochita locomotora Esquel",
+   "Old Patagonian Express steam train"
+  ],
+  "km": 300
+ },
+ "mendoza-1884-restaurante": {
+  "cat": [],
+  "q": [
+   "1884 restaurante Francis Mallmann Mendoza",
+   "Bodega Escorihuela Gascón Godoy Cruz"
+  ],
+  "km": 1
+ },
+ "banquina-de-pescadores": {
+  "cat": [
+   "Port of Mar del Plata"
+  ],
+  "q": [
+   "Banquina de pescadores Mar del Plata lanchas amarillas",
+   "Puerto de Mar del Plata lanchas pesqueras"
+  ],
+  "km": 3
+ },
+ "lujan-de-cuyo-bodega-catena-zapata": {
+  "cat": [
+   "Catena Zapata",
+   "Bodega Catena Zapata"
+  ],
+  "q": [
+   "Catena Zapata winery",
+   "Catena Zapata",
+   "Bodega Catena pirámide Agrelo"
+  ],
+  "km": 15
+ },
+ "bodega-la-rural": {
+  "cat": [
+   "Bodega La Rural"
+  ],
+  "q": [
+   "Bodega La Rural Museo del Vino Maipú Rutini",
+   "Museo del Vino La Rural Coquimbito",
+   "Bodega Rutini Maipú"
+  ],
+  "km": 8
+ },
+ "cuesta-del-obispo": {
+  "cat": [
+   "Cuesta del Obispo"
+  ],
+  "q": [
+   "Cuesta del Obispo Salta"
+  ],
+  "km": 25
+ },
+ "punta-bandera-glaciar-upsala": {
+  "cat": [
+   "Upsala Glacier"
+  ],
+  "q": [
+   "Glaciar Upsala Lago Argentino"
+  ],
+  "km": 70
+ },
+ "pinguineria-sulla-isla-martillo": {
+  "cat": [
+   "Martillo Island",
+   "Isla Martillo"
+  ],
+  "q": [
+   "Isla Martillo pingüinos",
+   "Martillo Island penguins Beagle"
+  ],
+  "km": 5
+ },
+ "buenos-aires-la-brigada": {
+  "cat": [],
+  "q": [
+   "La Brigada parrilla San Telmo"
+  ],
+  "km": 0.3
+ },
+ "san-luis-sierra-de-las-quijadas": {
+  "cat": [
+   "Sierra de las Quijadas National Park",
+   "Parque Nacional Sierra de las Quijadas"
+  ],
+  "q": [
+   "Sierra de las Quijadas Potrero de la Aguada"
+  ],
+  "km": 60
+ },
+ "salta-pena-balderrama": {
+  "cat": [],
+  "q": [
+   "Peña Balderrama Salta"
+  ],
+  "km": 1
+ },
+ "piedra-movediza": {
+  "cat": [
+   "Piedra Movediza"
+  ],
+  "q": [
+   "Piedra Movediza Tandil réplica"
+  ],
+  "perto": 200,
+  "km": 1
+ },
+ "salta-teleferico-san-bernardo": {
+  "cat": [
+   "Cerro San Bernardo",
+   "Teleférico San Bernardo"
+  ],
+  "q": [
+   "Teleférico Cerro San Bernardo Salta"
+  ],
+  "km": 5
+ },
+ "archivo-provincial-de-la-memoria-de-cordoba": {
+  "cat": [
+   "Archivo Provincial de la Memoria (Córdoba)"
+  ],
+  "q": [
+   "Archivo Provincial de la Memoria Córdoba pasaje Santa Catalina"
+  ],
+  "perto": 60,
+  "km": 0.3
+ },
+ "cascada-del-nant-y-fall": {
+  "cat": [
+   "Nant y Fall"
+  ],
+  "q": [
+   "Cascadas Nant y Fall Trevelin"
+  ],
+  "perto": 500,
+  "km": 5
+ },
+ "las-cuartetas": {
+  "cat": [
+   "Las Cuartetas"
+  ],
+  "q": [
+   "Pizzería Las Cuartetas Buenos Aires"
+  ],
+  "km": 0.3
+ },
+ "cafayate-bodega-amalaya": {
+  "cat": [],
+  "q": [
+   "Bodega Amalaya Cafayate"
+  ],
+  "km": 3
+ },
+ "lujan-de-cuyo-bodega-norton": {
+  "cat": [
+   "Bodega Norton"
+  ],
+  "q": [
+   "Bodega Norton Mendoza winery",
+   "Bodega Norton Perdriel"
+  ],
+  "km": 15
+ },
+ "bodegas-lopez": {
+  "cat": [
+   "Bodegas López"
+  ],
+  "q": [
+   "Bodegas López Maipú Mendoza",
+   "Bodega López Maipú vino"
+  ],
+  "km": 8
+ },
+ "maipu-casa-vigil": {
+  "cat": [],
+  "q": [
+   "Casa Vigil Chachingo bodega"
+  ],
+  "km": 3
+ },
+ "chorrillo-del-salto": {
+  "cat": [
+   "Chorrillo del Salto"
+  ],
+  "q": [
+   "Chorrillo del Salto El Chaltén cascada",
+   "Chorrillo del Salto Chaltén"
+  ],
+  "perto": 1500,
+  "km": 8
+ },
+ "buenos-aires-el-globo": {
+  "cat": [],
+  "q": [
+   "Restaurante El Globo Hipólito Yrigoyen Buenos Aires"
+  ],
+  "km": 0.3
+ },
+ "buenos-aires-el-imparcial": {
+  "cat": [
+   "El Imparcial (restaurant)"
+  ],
+  "q": [
+   "Restaurante El Imparcial Buenos Aires Yrigoyen Salta"
+  ],
+  "km": 0.3
+ },
+ "buenos-aires-el-puentecito": {
+  "cat": [],
+  "q": [
+   "El Puentecito Barracas restaurante"
+  ],
+  "km": 0.3
+ },
+ "la-cabrera": {
+  "cat": [],
+  "q": [
+   "La Cabrera parrilla Palermo Buenos Aires"
+  ],
+  "km": 0.3
+ },
+ "museo-nacional-del-vino-y-la-vendimia": {
+  "cat": [
+   "Museo Nacional del Vino y la Vendimia"
+  ],
+  "q": [
+   "Museo del Vino Bodega Giol Maipú",
+   "Bodega Giol Maipú Mendoza",
+   "Museo del Vino Maipú Mendoza"
+  ],
+  "perto": 300,
+  "km": 8
+ },
+ "lujan-de-cuyo-susana-balbo-wines": {
+  "cat": [],
+  "q": [
+   "Susana Balbo winery Mendoza"
+  ],
+  "km": 3
+ },
+ "cerro-lopez": {
+  "cat": [
+   "Cerro López"
+  ],
+  "q": [
+   "Cerro López Bariloche montaña",
+   "Refugio López Bariloche"
+  ],
+  "km": 10
+ },
+ "celda-de-san-martin": {
+  "cat": [
+   "Celda de San Martín",
+   "Convento de Santo Domingo (San Juan)"
+  ],
+  "q": [
+   "Celda de San Martín San Juan convento Santo Domingo",
+   "Convento de Santo Domingo San Juan Argentina",
+   "Celda Sanmartiniana San Juan"
+  ],
+  "perto": 80,
+  "km": 1.5
+ },
+ "museo-anatomico-dr-pedro-ara": {
+  "cat": [
+   "Museo Anatómico Pedro Ara"
+  ],
+  "q": [
+   "Museo Anatómico Pedro Ara Córdoba"
+  ],
+  "km": 1
+ },
+ "museo-provincial-de-bellas-artes-dr-juan-ramon-vidal": {
+  "cat": [
+   "Museo Provincial de Bellas Artes Dr. Juan Ramón Vidal"
+  ],
+  "q": [
+   "Museo de Bellas Artes Juan Ramón Vidal Corrientes"
+  ],
+  "perto": 60,
+  "km": 0.5
+ },
+ "piedras-coloradas": {
+  "cat": [],
+  "q": [
+   "Piedras Coloradas Las Grutas playa"
+  ],
+  "perto": 600,
+  "km": 5
+ },
+ "rojo-tango-show": {
+  "cat": [],
+  "q": [
+   "Rojo Tango Faena Buenos Aires"
+  ],
+  "km": 0.5
+ }
 }

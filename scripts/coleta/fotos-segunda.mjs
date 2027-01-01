@@ -5,8 +5,9 @@
  */
 import fs from 'node:fs';
 import path from 'node:path';
+import { setTimeout as sleep } from 'node:timers/promises';
 import { citesPlace, readFile } from '../../servidor/tarefas/candidatas.mjs';
-import { createWikimedia } from '../../servidor/tarefas/wikimedia.mjs';
+import { SearchBusy, createWikimedia } from '../../servidor/tarefas/wikimedia.mjs';
 import { ROOT, distanciaM, gravarJson, lerJson } from './comum.mjs';
 import { nomeDoArquivo } from './escolher-fotos.mjs';
 import { lerLugares } from './fotos.mjs';
@@ -14,6 +15,8 @@ import { folha } from './navegador.mjs';
 
 const POR_LUGAR = 8;
 const LUGARES_POR_FOLHA = 7;
+/** Menos candidatas que isto: uma nova rodada procura de novo */
+const POUCAS = 3;
 const PROPS = {
   prop: 'imageinfo|coordinates',
   iiprop: 'url|extmetadata|size|mime',
@@ -26,13 +29,21 @@ const PROPS = {
 async function procurar(wiki, lugar, pista) {
   const achados = [];
   const tentar = async (de, params) => {
-    try {
-      // Uma página de resultados basta; seguir as continuações multiplicaria as consultas
-      const body = await wiki.ask('commons.wikimedia.org', { action: 'query', ...params, ...PROPS });
-      const pages = [...(body.query?.pages ?? [])].sort((a, b) => (a.index ?? 0) - (b.index ?? 0));
-      for (const page of pages) achados.push({ page, de });
-    } catch (err) {
-      console.log(`${lugar.slug} (${de}): ${err.message}`);
+    // A busca da Wikimedia avisa quando está ocupada: espera e tenta de novo, até quatro vezes
+    for (let vez = 1; vez <= 4; vez++) {
+      try {
+        // Uma página de resultados basta; seguir as continuações multiplicaria as consultas
+        const body = await wiki.ask('commons.wikimedia.org', { action: 'query', ...params, ...PROPS });
+        const pages = [...(body.query?.pages ?? [])].sort((a, b) => (a.index ?? 0) - (b.index ?? 0));
+        for (const page of pages) achados.push({ page, de });
+        return;
+      } catch (err) {
+        if (!(err instanceof SearchBusy) || vez === 4) {
+          console.log(`${lugar.slug} (${de}): ${err.message}`);
+          return;
+        }
+        await sleep(20_000 * vez);
+      }
     }
   };
   const busca = (termo) => ({
@@ -90,20 +101,28 @@ function ordenar(lugar, pista, achados, usadas) {
 export async function segundaBusca(pais, { registro, baixar, miniatura }) {
   const pistas = lerJson(path.join(ROOT, 'data/coleta', pais, 'fotos-pistas.json'));
   const pasta = path.join(ROOT, 'data/coleta', pais, 'fotos', 'segunda');
-  fs.rmSync(pasta, { recursive: true, force: true });
   fs.mkdirSync(pasta, { recursive: true });
+  const arquivoCandidatas = path.join(pasta, 'candidatas.json');
+  const lugares = fs.existsSync(arquivoCandidatas) ? lerJson(arquivoCandidatas).lugares : {};
+  const rodada = fs.readdirSync(pasta).some((f) => f.startsWith('linhas-1-')) ? 2 : 1;
   const usadas = new Set(
     Object.values(registro.places)
       .filter((f) => f?.photoUrl)
       .map((f) => nomeDoArquivo(f.photoUrl)),
   );
-  const fichas = lerLugares(pais).filter((l) => pistas[l.slug] && !registro.places[l.slug]?.photoUrl);
+  const fichas = lerLugares(pais).filter(
+    (l) =>
+      pistas[l.slug] &&
+      !registro.places[l.slug]?.photoUrl &&
+      (lugares[l.slug]?.candidatas.length ?? 0) < POUCAS,
+  );
   const wiki = createWikimedia();
-  const lugares = {};
+  const novos = [];
   for (const lugar of fichas) {
     const pista = pistas[lugar.slug];
     const achados = await procurar(wiki, lugar, pista);
-    lugares[lugar.slug] = {
+    const antes = lugares[lugar.slug]?.candidatas.length ?? 0;
+    const depois = {
       candidatas: ordenar(lugar, pista, achados, usadas).map((c) => ({
         photoUrl: c.photoUrl,
         previewUrl: c.previewUrl,
@@ -116,11 +135,15 @@ export async function segundaBusca(pais, { registro, baixar, miniatura }) {
         distanciaKm: c.km === null ? null : Number(c.km.toFixed(2)),
       })),
     };
-    console.log(`${lugar.slug}: ${achados.length} arquivos, ${lugares[lugar.slug].candidatas.length} candidatas`);
-    gravarJson(path.join(pasta, 'candidatas.json'), { lugares });
+    console.log(`${lugar.slug}: ${achados.length} arquivos, ${depois.candidatas.length} candidatas`);
+    if (!lugares[lugar.slug] || depois.candidatas.length > antes) {
+      lugares[lugar.slug] = depois;
+      novos.push(lugar.slug);
+    }
+    gravarJson(arquivoCandidatas, { lugares });
   }
 
-  const linhas = Object.entries(lugares).filter(([, l]) => l.candidatas.length > 0);
+  const linhas = novos.map((slug) => [slug, lugares[slug]]).filter(([, l]) => l.candidatas.length > 0);
   for (let n = 0; n * LUGARES_POR_FOLHA < linhas.length; n++) {
     const quadros = [];
     for (const [i, [slug, { candidatas }]] of linhas
@@ -138,13 +161,13 @@ export async function segundaBusca(pais, { registro, baixar, miniatura }) {
         });
       }
     }
-    folha(quadros, path.join(pasta, `linhas-${String(n + 1).padStart(2, '0')}.jpg`), {
+    folha(quadros, path.join(pasta, `linhas-${rodada}-${String(n + 1).padStart(2, '0')}.jpg`), {
       colunas: POR_LUGAR + 1,
       largura: 200,
       altura: 134,
     });
   }
-  gravarJson(path.join(pasta, 'indice.json'), {
+  gravarJson(path.join(pasta, `indice-${rodada}.json`), {
     linhas: linhas.map(([slug]) => slug),
     nada: Object.entries(lugares)
       .filter(([, l]) => l.candidatas.length === 0)
