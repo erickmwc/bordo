@@ -200,7 +200,7 @@ potenza (Potenza)
   8 opção(ões), 0 com o mesmo nome
 
 reggio-calabria-cidade (Reggio Calabria)
-  posição em dúvida: há mais de um lugar com este nome e duas origens
+  posição CONFIRMADA: openstreetmap e overture:meta, a 553 m uma da outra
   40 opção(ões), 17 com o mesmo nome
   ATENÇÃO: opções de mesmo nome a até 14 km uma da outra
   ATENÇÃO: sites diferentes citados: oldwildwest.it, forfungroup.it
@@ -229,7 +229,7 @@ pizzo (Pizzo)
   ATENÇÃO: opções de mesmo nome a até 9 km uma da outra
 
 gerace-vila (Gerace)
-  posição em dúvida: há mais de um lugar com este nome e duas origens
+  posição CONFIRMADA: openstreetmap e overture:meta, a 201 m uma da outra
   21 opção(ões), 7 com o mesmo nome
   ATENÇÃO: opções de mesmo nome a até 7 km uma da outra
   site citado: comune.gerace.rc.it
@@ -323,7 +323,7 @@ roccascalegna (Roccascalegna)
   ATENÇÃO: opções de mesmo nome a até 7 km uma da outra
   site citado: comune.roccascalegna.ch.it
 
-109 de 128 posições confirmadas.
+111 de 128 posições confirmadas.
 ```
 
 ## marcar-posicoes: ok
@@ -336,7 +336,7 @@ em dúvida   porto-flavia | overture:microsoft põe "Porto Flavia" longe, a 428 
 confirmada  masua | openstreetmap e wikivoyage:de concordam, a 9 m
 confirmada  scoglio-pan-di-zucchero | overture:meta e wikipedia:it concordam, a 5 m
 confirmada  museo-archeologico-villa-sulcis | overture:meta e wikidata concordam, a 5 m
-REPROVADA   isola-di-sant-antioco | ponto arredondado: graus e minutos inteiros, sem os segundos
+confirmada  isola-di-sant-antioco | openstreetmap e wikipedia:en concordam, a 61 m
 confirmada  basilica-di-sant-antioco-martire | wikidata e wikivoyage:de concordam, a 4 m
 em dúvida   catacombe-di-sant-antioco | só a própria fonte da posição a apoia (wikimedia, wikivoyage)
 confirmada  museo-archeologico-comunale-ferruccio-barreca | overture:meta e wikidata concordam, a 13 m
@@ -602,12 +602,12 @@ confirmada  castello-monforte | overture:meta e wikidata concordam, a 15 m
 em dúvida   anfiteatro-romano-di-larino | overture:meta põe "Anfiteatro Romano di Larino." longe, a 917 m
 confirmada  museo-della-zampogna | overture:meta e wikipedia:en concordam, a 13 m
 em dúvida   potenza | sem posição: sem duas origens independentes de acordo
-em dúvida   reggio-calabria-cidade | sem posição: há mais de um lugar com este nome e duas origens
+confirmada  reggio-calabria-cidade | openstreetmap e overture:meta concordam, a 553 m
 confirmada  cosenza-cidade | openstreetmap e overture:brightquery concordam, a 199 m
 confirmada  tropea | openstreetmap e wikipedia:en concordam, a 13 m
 confirmada  scilla | openstreetmap e wikipedia:pt concordam, a 216 m
 confirmada  pizzo | openstreetmap e wikipedia:it concordam, a 460 m
-em dúvida   gerace-vila | sem posição: há mais de um lugar com este nome e duas origens
+confirmada  gerace-vila | openstreetmap e overture:meta concordam, a 201 m
 confirmada  stilo | openstreetmap e wikipedia:pt concordam, a 710 m
 em dúvida   altomonte | sem posição: sem duas origens independentes de acordo
 confirmada  morano-calabro | openstreetmap e wikipedia:it concordam, a 701 m
@@ -627,218 +627,218 @@ confirmada  pacentro | openstreetmap e wikipedia:it concordam, a 63 m
 confirmada  vasto-cidade | openstreetmap e wikipedia:en concordam, a 857 m
 confirmada  roccascalegna | openstreetmap e wikipedia:it concordam, a 47 m
 
-2695 lugar(es) em candidatos.json: 2436 confirmada(s), 2 provável(is), 210 em dúvida, 47 reprovada(s).
-Confirmadas mais prováveis entre os escolhidos para o guia: 2438 de 2695 (90,4%). Passa no mínimo de 70%.
+2695 lugar(es) em candidatos.json: 2442 confirmada(s), 2 provável(is), 211 em dúvida, 40 reprovada(s).
+Confirmadas mais prováveis entre os escolhidos para o guia: 2444 de 2695 (90,6%). Passa no mínimo de 70%.
 ```
 
 ## baixar: ok
 
 ```
-abriu                               grotta-di-marina-di-maratea  https://it.wikivoyage.org/wiki/Maratea
-abriu                               chiesa-degli-ottimati  https://it.wikipedia.org/wiki/Chiesa_degli_Ottimati
-abriu                               templo-de-juno-lacinia  https://en.wikipedia.org/wiki/Temple_of_Juno_Lacinia_(Crotone)
-abriu                               porto-di-maratea  https://it.wikivoyage.org/wiki/Aieta
+abriu                               cripta-del-peccato-originale  https://it.wikivoyage.org/wiki/Parco_della_Murgia_Materana
 abriu                               teatro-francesco-cilea  https://it.wikipedia.org/wiki/Teatro_Francesco_Cilea
 abriu                               grotta-del-romito  https://en.wikipedia.org/wiki/Romito_Cave
-abriu                               isola-di-dino  https://it.wikivoyage.org/wiki/Praia_a_Mare
+abriu                               statua-del-redentore  https://it.wikivoyage.org/wiki/Maratea
+abriu                               grotta-di-marina-di-maratea  https://it.wikivoyage.org/wiki/Maratea
 abriu                               castello-aragonese-calabria-basilicata-abruzzo-molise  https://it.wikipedia.org/wiki/Castello_aragonese_(Reggio_Calabria)
 abriu                               parque-nacional-de-gran-sasso-e-monti-della-laga  https://en.wikipedia.org/wiki/Gran_Sasso_and_Monti_della_Laga_National_Park
-abriu                               scogli-coreca  https://it.wikivoyage.org/wiki/Amantea
-abriu                               grotte-di-coreca  https://it.wikivoyage.org/wiki/Amantea
+abriu                               porto-di-maratea  https://it.wikivoyage.org/wiki/Aieta
 abriu                               scogli-coreca  https://it.wikipedia.org/wiki/Scogli_Coreca
 abriu                               parque-nacional-dos-abruzos  https://en.wikipedia.org/wiki/Abruzzo%2C_Lazio_and_Molise_National_Park
-abriu                               castello-di-san-niceto  https://it.wikivoyage.org/wiki/Reggio_Calabria
+abriu                               isola-di-dino  https://it.wikivoyage.org/wiki/Praia_a_Mare
 abriu                               grotte-di-coreca  https://it.wikipedia.org/wiki/Grotte_di_Coreca
 abriu                               parque-nacional-de-majella  https://en.wikipedia.org/wiki/Maiella_National_Park
+abriu                               scogli-coreca  https://it.wikivoyage.org/wiki/Amantea
+abriu                               grotte-di-coreca  https://it.wikivoyage.org/wiki/Amantea
+abriu                               castello-di-san-niceto  https://it.wikipedia.org/wiki/Castello_di_Santo_Niceto
+abriu                               parco-naturale-regionale-sirente-velino  https://en.wikipedia.org/wiki/Sirente-Velino_Regional_Park
+abriu                               castello-di-san-niceto  https://it.wikivoyage.org/wiki/Reggio_Calabria
+abriu                               faro-di-scilla  https://it.wikipedia.org/wiki/Faro_di_Scilla
+abriu                               corno-grande  https://en.wikipedia.org/wiki/Corno_Grande
 abriu                               faro-di-scilla  https://it.wikivoyage.org/wiki/Scilla_(Italia)
 abriu                               stazione-di-scilla  https://it.wikivoyage.org/wiki/Scilla_(Italia)
 abriu                               castello-ruffo  https://it.wikivoyage.org/wiki/Scilla_(Italia)
-abriu                               castello-di-san-niceto  https://it.wikipedia.org/wiki/Castello_di_Santo_Niceto
-abriu                               parco-naturale-regionale-sirente-velino  https://en.wikipedia.org/wiki/Sirente-Velino_Regional_Park
-abriu                               castello-murat  https://it.wikivoyage.org/wiki/Pizzo_(Italia)
-abriu                               chiesetta-di-piedigrotta  https://it.wikivoyage.org/wiki/Pizzo_(Italia)
-abriu                               faro-di-scilla  https://it.wikipedia.org/wiki/Faro_di_Scilla
-abriu                               corno-grande  https://en.wikipedia.org/wiki/Corno_Grande
 não existe ou site fora do ar       cattedrale-di-matera  http://www.diocesimaterairsina.it/basilica-cattedrale-orari-di-apertura/  (o site demorou demais para responder)
-recusada pelo site                  parco-della-murgia-materana  http://www.parcomurgia.it  (o robots.txt do site não permite abrir esta página)
-abriu                               cattedrale-di-santa-maria-assunta-calabria-basilicata-abruzzo-molise  https://it.wikivoyage.org/wiki/Crotone
 abriu                               stazione-di-scilla  https://it.wikipedia.org/wiki/Stazione_di_Scilla
 abriu                               rocca-calascio  https://en.wikipedia.org/wiki/Castle_of_Rocca_Calascio
+abriu                               castello-murat  https://it.wikivoyage.org/wiki/Pizzo_(Italia)
+abriu                               chiesetta-di-piedigrotta  https://it.wikivoyage.org/wiki/Pizzo_(Italia)
+recusada pelo site                  parco-della-murgia-materana  http://www.parcomurgia.it  (o robots.txt do site não permite abrir esta página)
 abriu                               castello-ruffo  https://it.wikipedia.org/wiki/Castello_Ruffo_di_Scilla
 abriu                               basilica-de-santa-maria-de-collemaggio  https://en.wikipedia.org/wiki/Santa_Maria_di_Collemaggio
+abriu                               cattedrale-di-santa-maria-assunta-calabria-basilicata-abruzzo-molise  https://it.wikivoyage.org/wiki/Crotone
 abriu                               cripta-del-peccato-originale  http://www.criptadelpeccatooriginale.it/index.php?lang=it
-abriu                               certosa-di-serra-san-bruno  https://it.wikivoyage.org/wiki/Parco_naturale_regionale_delle_Serre
-abriu                               cattolica-di-stilo  https://it.wikivoyage.org/wiki/Stilo_(Italia)
 abriu                               castello-murat  https://it.wikipedia.org/wiki/Castello_di_Pizzo
 abriu                               basilica-di-san-bernardino  https://en.wikipedia.org/wiki/Basilica_of_San_Bernardino
-abriu                               museo-archeologico-nazionale-di-crotone  https://it.wikivoyage.org/wiki/Isola_di_Capo_Rizzuto
-abriu                               templo-de-juno-lacinia  https://it.wikivoyage.org/wiki/Isola_di_Capo_Rizzuto
+abriu                               certosa-di-serra-san-bruno  https://it.wikivoyage.org/wiki/Parco_naturale_regionale_delle_Serre
 abriu                               chiesetta-di-piedigrotta  https://it.wikipedia.org/wiki/Chiesetta_di_Piedigrotta
 abriu                               forte-spagnolo  https://en.wikipedia.org/wiki/Forte_Spagnolo,_L%27Aquila
+abriu                               cattolica-di-stilo  https://it.wikivoyage.org/wiki/Stilo_(Italia)
 abriu                               chiesa-rupestre-di-san-pietro-barisano  https://www.oltrelartematera.it/chiese-rupestri/san-pietro-barisano/
 abriu                               museo-nazionale-d-arte-medievale-e-moderna-della-basilicata  https://www.museonazionaledimatera.it/
-abriu                               castello-di-santa-severina  https://it.wikivoyage.org/wiki/Santa_Severina
 abriu                               capo-vaticano  https://it.wikipedia.org/wiki/Capo_Vaticano
 abriu                               museo-nazionale-d-abruzzo  https://en.wikipedia.org/wiki/Museo_Nazionale_d%27Abruzzo
+abriu                               museo-archeologico-nazionale-di-crotone  https://it.wikivoyage.org/wiki/Isola_di_Capo_Rizzuto
+abriu                               templo-de-juno-lacinia  https://it.wikivoyage.org/wiki/Isola_di_Capo_Rizzuto
 recusada pelo site                  castello-tramontano  https://www.aptbasilicata.it/Castello-Tramontano.548.0.html  (o site recusou o pedido (erro 403))
+abriu                               faro-di-capo-vaticano  https://it.wikipedia.org/wiki/Faro_di_Capo_Vaticano
+abriu                               amiterno  https://en.wikipedia.org/wiki/Amiternum
 abriu                               castello-tramontano  https://fr.wikivoyage.org/wiki/Matera
+abriu                               castello-di-santa-severina  https://it.wikivoyage.org/wiki/Santa_Severina
 não existe ou site fora do ar       parco-nazionale-del-pollino  http://www.parcopollino.gov.it/  (o endereço do site não foi encontrado)
+abriu                               cattedrale-di-santa-maria-assunta-calabria-basilicata-abruzzo-molise  https://it.wikipedia.org/wiki/Cattedrale_di_Santa_Maria_Assunta_(Crotone)
+abriu                               alba-fucens  https://en.wikipedia.org/wiki/Alba_Fucens
 abriu                               duomo-di-cosenza  https://it.wikivoyage.org/wiki/Cosenza
 abriu                               museo-dei-brettii-e-degli-enotri  https://it.wikivoyage.org/wiki/Cosenza
 abriu                               galleria-nazionale-di-cosenza  https://it.wikivoyage.org/wiki/Cosenza
-abriu                               faro-di-capo-vaticano  https://it.wikipedia.org/wiki/Faro_di_Capo_Vaticano
-abriu                               amiterno  https://en.wikipedia.org/wiki/Amiternum
 abriu                               parco-nazionale-della-sila  https://www.parcosila.it/
-abriu                               parco-archeologico-dei-tauriani  https://it.wikivoyage.org/wiki/Palmi
-abriu                               cattedrale-di-santa-maria-assunta-calabria-basilicata-abruzzo-molise  https://it.wikipedia.org/wiki/Cattedrale_di_Santa_Maria_Assunta_(Crotone)
-abriu                               alba-fucens  https://en.wikipedia.org/wiki/Alba_Fucens
-recusada pelo site                  parco-nazionale-dell-aspromonte  https://www.parconazionaleaspromonte.it/  (o robots.txt do site não permite abrir esta página)
-abriu                               parco-naturale-regionale-sirente-velino  https://it.wikivoyage.org/wiki/Parco_naturale_regionale_Sirente-Velino
 abriu                               certosa-di-serra-san-bruno  https://it.wikipedia.org/wiki/Certosa_di_Serra_San_Bruno
+recusada pelo site                  parco-nazionale-dell-aspromonte  https://www.parconazionaleaspromonte.it/  (o robots.txt do site não permite abrir esta página)
 abriu                               guerriero-di-capestrano  https://en.wikipedia.org/wiki/Warrior_of_Capestrano
-abriu                               grotta-di-marina-di-maratea  http://www.mondomaratea.it/
-não existe ou site fora do ar       porto-di-maratea  http://www.portoturisticomaratea.com  (o endereço do site não foi encontrado)
-abriu                               corno-grande  https://it.wikivoyage.org/wiki/Aquilano
+abriu                               parco-archeologico-dei-tauriani  https://it.wikivoyage.org/wiki/Palmi
 abriu                               cattolica-di-stilo  https://it.wikipedia.org/wiki/Cattolica_di_Stilo
 abriu                               museo-archeologico-nazionale-d-abruzzo  https://en.wikipedia.org/wiki/Museo_Archeologico_Nazionale_d%27Abruzzo
-abriu                               corno-grande  https://it.wikivoyage.org/wiki/Appennino_abruzzese
+abriu                               parco-naturale-regionale-sirente-velino  https://it.wikivoyage.org/wiki/Parco_naturale_regionale_Sirente-Velino
+abriu                               grotta-di-marina-di-maratea  http://www.mondomaratea.it/
+não existe ou site fora do ar       porto-di-maratea  http://www.portoturisticomaratea.com  (o endereço do site não foi encontrado)
 abriu                               locri-epizefiri  https://it.wikipedia.org/wiki/Locri_Epizefiri
 abriu                               museo-delle-genti-d-abruzzo  https://en.wikipedia.org/wiki/Museo_delle_Genti_d%27Abruzzo
-abriu                               isola-di-dino  http://www.isoladino.it/
-abriu                               fontana-delle-99-cannelle  https://it.wikivoyage.org/wiki/L'Aquila
-abriu                               forte-spagnolo  https://it.wikivoyage.org/wiki/L'Aquila
+abriu                               corno-grande  https://it.wikivoyage.org/wiki/Aquilano
 abriu                               museo-archeologico-nazionale-di-crotone  https://it.wikipedia.org/wiki/Museo_archeologico_nazionale_di_Crotone
 abriu                               museo-casa-natale-gabriele-d-annunzio  https://en.wikipedia.org/wiki/Birthplace_of_Gabriele_D%27Annunzio_Museum
-abriu                               fontana-delle-99-cannelle  https://it.wikivoyage.org/wiki/Riserva_regionale_Montagne_della_Duchessa
+abriu                               corno-grande  https://it.wikivoyage.org/wiki/Appennino_abruzzese
 abriu                               torre-di-capo-nao  https://it.wikipedia.org/wiki/Torre_di_Nao
+abriu                               fontana-delle-99-cannelle  https://it.wikivoyage.org/wiki/L'Aquila
+abriu                               forte-spagnolo  https://it.wikivoyage.org/wiki/L'Aquila
 abriu                               cattedrale-di-san-cetteo  https://en.wikipedia.org/wiki/Pescara_Cathedral
-abriu                               fontana-delle-99-cannelle  https://it.wikivoyage.org/wiki/Italia_centrale
+abriu                               isola-di-dino  http://www.isoladino.it/
 abriu                               castello-di-carlo-v  https://it.wikipedia.org/wiki/Castello_di_Carlo_V_(Crotone)
 abriu                               cattedrale-di-san-giustino  https://en.wikipedia.org/wiki/Chieti_Cathedral
-abriu                               museo-casa-natale-gabriele-d-annunzio  https://it.wikivoyage.org/wiki/Pescara
+abriu                               fontana-delle-99-cannelle  https://it.wikivoyage.org/wiki/Riserva_regionale_Montagne_della_Duchessa
 abriu                               castello-di-santa-severina  https://it.wikipedia.org/wiki/Castello_di_Santa_Severina
 abriu                               duomo-di-atri  https://en.wikipedia.org/wiki/Atri_Cathedral
-abriu                               basilica-concattedrale-di-santa-maria-assunta  https://it.wikivoyage.org/wiki/Gerace
+abriu                               fontana-delle-99-cannelle  https://it.wikivoyage.org/wiki/Italia_centrale
 abriu                               duomo-di-cosenza  https://it.wikipedia.org/wiki/Duomo_di_Cosenza
 abriu                               cattedrale-di-san-panfilo  https://en.wikipedia.org/wiki/Sulmona_Cathedral
-abriu                               duomo-di-atri  https://it.wikivoyage.org/wiki/Atri
+abriu                               museo-casa-natale-gabriele-d-annunzio  https://it.wikivoyage.org/wiki/Pescara
 abriu                               museo-dei-brettii-e-degli-enotri  https://it.wikipedia.org/wiki/Museo_dei_Brettii_e_degli_Enotri
 abriu                               abbazia-di-san-clemente-a-casauria  https://en.wikipedia.org/wiki/Abbey_of_San_Clemente_a_Casauria
-não existe ou site fora do ar       museu-nacional-da-magna-grecia  https://www.museoarcheologicoreggiocalabria.it/  (o site demorou demais para responder)
-abriu                               cattedrale-di-san-panfilo  https://it.wikivoyage.org/wiki/Sulmona
-abriu                               eremo-di-sant-onofrio-al-morrone  https://it.wikivoyage.org/wiki/Sulmona
+abriu                               basilica-concattedrale-di-santa-maria-assunta  https://it.wikivoyage.org/wiki/Gerace
 abriu                               galleria-nazionale-di-cosenza  https://it.wikipedia.org/wiki/Galleria_nazionale_di_Cosenza
 abriu                               abbazia-di-san-liberatore-a-maiella  https://en.wikipedia.org/wiki/San_Liberatore_a_Maiella
-abriu                               duomo-di-reggio-calabria  http://www.cattedralereggiocalabria.it/index.php
-abriu                               chiesa-degli-ottimati  http://www.gesuitireggiocalabria.it/
-abriu                               abbazia-di-san-clemente-a-casauria  https://it.wikivoyage.org/wiki/Castiglione_a_Casauria
+abriu                               duomo-di-atri  https://it.wikivoyage.org/wiki/Atri
+não existe ou site fora do ar       museu-nacional-da-magna-grecia  https://www.museoarcheologicoreggiocalabria.it/  (o site demorou demais para responder)
 abriu                               mab-museo-all-aperto-bilotti  https://it.wikipedia.org/wiki/Museo_all%27aperto_Bilotti
 abriu                               abbazia-di-san-giovanni-in-venere  https://en.wikipedia.org/wiki/San_Giovanni_in_Venere_Abbey
-não existe ou site fora do ar       teatro-francesco-cilea  http://www.reggiocal.it/on-line/Home/AreeTematiche/Cultura/articolo102240.html  (o site respondeu com erro 404)
-abriu                               abbazia-di-san-liberatore-a-maiella  https://it.wikivoyage.org/wiki/Fara_Filiorum_Petri
+abriu                               cattedrale-di-san-panfilo  https://it.wikivoyage.org/wiki/Sulmona
+abriu                               eremo-di-sant-onofrio-al-morrone  https://it.wikivoyage.org/wiki/Sulmona
+abriu                               duomo-di-reggio-calabria  http://www.cattedralereggiocalabria.it/index.php
 abriu                               mab-museo-all-aperto-bilotti  https://it.wikipedia.org/wiki/Museo_all'aperto_Bilotti
 abriu                               eremo-di-sant-onofrio-al-morrone  https://en.wikipedia.org/wiki/Hermitage_of_Sant%27Onofrio_al_Morrone
-abriu                               stazione-di-scilla  https://www.fspark.it/it/parcheggi/sud-italia/scilla.html
-abriu                               abbazia-di-san-giovanni-in-venere  https://it.wikivoyage.org/wiki/Litorale_adriatico_abruzzese
+abriu                               abbazia-di-san-clemente-a-casauria  https://it.wikivoyage.org/wiki/Castiglione_a_Casauria
+abriu                               chiesa-degli-ottimati  http://www.gesuitireggiocalabria.it/
 abriu                               grotta-del-romito  https://it.wikipedia.org/wiki/Grotta_del_Romito
-abriu                               castello-ruffo  http://www.scilla.it/
 abriu                               lago-di-scanno  https://en.wikipedia.org/wiki/Lago_di_Scanno
-abriu                               gole-di-celano  https://it.wikivoyage.org/wiki/Celano
+abriu                               abbazia-di-san-liberatore-a-maiella  https://it.wikivoyage.org/wiki/Fara_Filiorum_Petri
+não existe ou site fora do ar       teatro-francesco-cilea  http://www.reggiocal.it/on-line/Home/AreeTematiche/Cultura/articolo102240.html  (o site respondeu com erro 404)
 abriu                               parco-archeologico-dei-tauriani  https://it.wikipedia.org/wiki/Parco_archeologico_dei_Tauriani
 abriu                               lago-di-barrea  https://en.wikipedia.org/wiki/Lake_Barrea
-abriu                               castello-murat  https://www.castellomurat.it/
-abriu                               chiesetta-di-piedigrotta  https://www.chiesadipiedigrotta.it/
-abriu                               gole-di-celano  https://it.wikivoyage.org/wiki/Marsica
+abriu                               abbazia-di-san-giovanni-in-venere  https://it.wikivoyage.org/wiki/Litorale_adriatico_abruzzese
+abriu                               stazione-di-scilla  https://www.fspark.it/it/parcheggi/sud-italia/scilla.html
 abriu                               concattedrale-di-maria-santissima-di-romania  https://it.wikipedia.org/wiki/Concattedrale_di_Maria_Santissima_di_Romania
 abriu                               duomo-di-vasto  https://en.wikipedia.org/wiki/Vasto_Cathedral
-abriu                               riserva-naturale-guidata-gole-del-sagittario  https://it.wikivoyage.org/wiki/Anversa_degli_Abruzzi
+abriu                               gole-di-celano  https://it.wikivoyage.org/wiki/Celano
+abriu                               castello-ruffo  http://www.scilla.it/
 abriu                               parque-nacional-de-gran-sasso-e-monti-della-laga  https://it.wikipedia.org/wiki/Parco_nazionale_del_Gran_Sasso_e_Monti_della_Laga
 abriu                               palazzo-d-avalos-calabria-basilicata-abruzzo-molise  https://en.wikipedia.org/wiki/Palazzo_D%27Avalos
-abriu                               riserva-naturale-guidata-gole-del-sagittario  https://it.wikivoyage.org/wiki/Scanno
+abriu                               gole-di-celano  https://it.wikivoyage.org/wiki/Marsica
 abriu                               parque-nacional-dos-abruzos  https://it.wikipedia.org/wiki/Parco_nazionale_d'Abruzzo%2C_Lazio_e_Molise
 abriu                               castello-caldoresco  https://en.wikipedia.org/wiki/Castello_Caldoresco
-abriu                               lago-di-barrea  https://it.wikivoyage.org/wiki/Parco_nazionale_d'Abruzzo%2C_Lazio_e_Molise
+abriu                               riserva-naturale-guidata-gole-del-sagittario  https://it.wikivoyage.org/wiki/Anversa_degli_Abruzzi
+abriu                               castello-murat  https://www.castellomurat.it/
+abriu                               chiesetta-di-piedigrotta  https://www.chiesadipiedigrotta.it/
 abriu                               parque-nacional-de-majella  https://it.wikipedia.org/wiki/Parco_nazionale_della_Maiella
 abriu                               castello-piccolomini  https://en.wikipedia.org/wiki/Castello_Piccolomini_(Ortucchio)
-abriu                               area-marina-protetta-torre-del-cerrano  https://it.wikivoyage.org/wiki/Pineto
+abriu                               riserva-naturale-guidata-gole-del-sagittario  https://it.wikivoyage.org/wiki/Scanno
 abriu                               parco-naturale-regionale-sirente-velino  https://it.wikipedia.org/wiki/Parco_naturale_regionale_Sirente-Velino
 abriu                               cattedrale-di-isernia  https://en.wikipedia.org/wiki/Isernia_Cathedral
+abriu                               lago-di-barrea  https://it.wikivoyage.org/wiki/Parco_nazionale_d'Abruzzo%2C_Lazio_e_Molise
+abriu                               corno-grande  https://it.wikipedia.org/wiki/Corno_Grande
+abriu                               sepino  https://en.wikipedia.org/wiki/Saepinum
+abriu                               area-marina-protetta-torre-del-cerrano  https://it.wikivoyage.org/wiki/Pineto
+abriu                               rocca-calascio  https://it.wikipedia.org/wiki/Castello_di_Rocca_Calascio
+abriu                               pontificia-fonderia-di-campane-marinelli  https://en.wikipedia.org/wiki/Pontificia_Fonderia_Marinelli
 abriu                               riserva-naturale-guidata-punta-aderci  https://it.wikivoyage.org/wiki/Vasto
 abriu                               duomo-di-vasto  https://it.wikivoyage.org/wiki/Vasto
 abriu                               palazzo-d-avalos-calabria-basilicata-abruzzo-molise  https://it.wikivoyage.org/wiki/Vasto
 abriu                               castello-caldoresco  https://it.wikivoyage.org/wiki/Vasto
-abriu                               corno-grande  https://it.wikipedia.org/wiki/Corno_Grande
-abriu                               sepino  https://en.wikipedia.org/wiki/Saepinum
-não existe ou site fora do ar       cattedrale-di-santa-maria-assunta-calabria-basilicata-abruzzo-molise  http://www.diocesidicrotonesantaseverina.it/DIOCESI/index.php?option=com_content&view=article&id=43:cattedrale-crotone&catid=19&Itemid=130  (o site demorou demais para responder)
-não existe ou site fora do ar       certosa-di-serra-san-bruno  http://www.certosini.info/  (o site demorou demais para responder)
-abriu                               rocca-calascio  https://it.wikipedia.org/wiki/Castello_di_Rocca_Calascio
-abriu                               riserva-naturale-guidata-punta-aderci  https://it.wikivoyage.org/wiki/Riserva_naturale_guidata_Punta_Aderci
-abriu                               pontificia-fonderia-di-campane-marinelli  https://en.wikipedia.org/wiki/Pontificia_Fonderia_Marinelli
-abriu                               castello-piccolomini  https://it.wikivoyage.org/wiki/Ortucchio
 abriu                               basilica-de-santa-maria-de-collemaggio  https://it.wikipedia.org/wiki/Basilica_di_Santa_Maria_di_Collemaggio
 abriu                               nuova-abbazia-di-san-vincenzo-al-volturno  https://en.wikipedia.org/wiki/San_Vincenzo_al_Volturno
-abriu                               cattedrale-di-isernia  https://it.wikivoyage.org/wiki/Isernia
+abriu                               riserva-naturale-guidata-punta-aderci  https://it.wikivoyage.org/wiki/Riserva_naturale_guidata_Punta_Aderci
 abriu                               basilica-di-san-bernardino  https://it.wikipedia.org/wiki/Basilica_di_San_Bernardino
 abriu                               castello-monforte  https://en.wikipedia.org/wiki/Castello_Monforte
-abriu                               sepino  https://it.wikivoyage.org/wiki/Sepino
+abriu                               castello-piccolomini  https://it.wikivoyage.org/wiki/Ortucchio
+não existe ou site fora do ar       cattedrale-di-santa-maria-assunta-calabria-basilicata-abruzzo-molise  http://www.diocesidicrotonesantaseverina.it/DIOCESI/index.php?option=com_content&view=article&id=43:cattedrale-crotone&catid=19&Itemid=130  (o site demorou demais para responder)
 abriu                               fontana-delle-99-cannelle  https://it.wikipedia.org/wiki/Fontana_delle_99_cannelle
 abriu                               museo-della-zampogna  https://en.wikipedia.org/wiki/Museo_della_Zampogna
-abriu                               museo-dei-misteri  https://it.wikivoyage.org/wiki/Campobasso
+abriu                               cattedrale-di-isernia  https://it.wikivoyage.org/wiki/Isernia
+não existe ou site fora do ar       certosa-di-serra-san-bruno  http://www.certosini.info/  (o site demorou demais para responder)
 abriu                               forte-spagnolo  https://it.wikipedia.org/wiki/Forte_spagnolo
 abriu                               potenza  https://en.wikipedia.org/wiki/Potenza
-abriu                               museo-dei-misteri  https://it.wikivoyage.org/wiki/Molise
+abriu                               sepino  https://it.wikivoyage.org/wiki/Sepino
 abriu                               museo-nazionale-d-abruzzo  https://it.wikipedia.org/wiki/Museo_nazionale_d%27Abruzzo
-não existe ou site fora do ar       museo-archeologico-nazionale-di-crotone  https://musei.calabria.beniculturali.it/musei?mid=82&nome=museo-archeologico-nazionale-di-crotone  (o site demorou demais para responder)
-não existe ou site fora do ar       galleria-nazionale-di-cosenza  https://musei.calabria.beniculturali.it/musei?mid=80&nome=galleria-nazionale-di-cosenza  (o site demorou demais para responder)
 abriu                               reggio-calabria-cidade  https://en.wikipedia.org/wiki/Reggio_Calabria
-abriu                               templo-de-juno-lacinia  https://pt.wikipedia.org/wiki/Templo_de_Juno_Lac%C3%ADnia_(Crotone)
-abriu                               pontificia-fonderia-di-campane-marinelli  https://it.wikivoyage.org/wiki/Agnone
+abriu                               museo-dei-misteri  https://it.wikivoyage.org/wiki/Campobasso
 abriu                               amiterno  https://it.wikipedia.org/wiki/Amiternum
 abriu                               cosenza-cidade  https://en.wikipedia.org/wiki/Cosenza
-abriu                               torre-di-capo-nao  http://www.calabriatours.org/castelli/torre_capo_nao.htm
-abriu                               castello-di-carlo-v  https://www.castellocarlovcrotone.it
-abriu                               nuova-abbazia-di-san-vincenzo-al-volturno  https://it.wikivoyage.org/wiki/Castel_San_Vincenzo
+abriu                               museo-dei-misteri  https://it.wikivoyage.org/wiki/Molise
 abriu                               alba-fucens  https://it.wikipedia.org/wiki/Alba_Fucens
 abriu                               tropea  https://en.wikipedia.org/wiki/Tropea
-abriu                               anfiteatro-romano-di-larino  https://it.wikivoyage.org/wiki/Larino
+abriu                               pontificia-fonderia-di-campane-marinelli  https://it.wikivoyage.org/wiki/Agnone
 abriu                               guerriero-di-capestrano  https://it.wikipedia.org/wiki/Guerriero_di_Capestrano
 abriu                               scilla  https://en.wikipedia.org/wiki/Scilla,_Calabria
-abriu                               museo-della-zampogna  https://it.wikivoyage.org/wiki/Scapoli
+abriu                               nuova-abbazia-di-san-vincenzo-al-volturno  https://it.wikivoyage.org/wiki/Castel_San_Vincenzo
+não existe ou site fora do ar       museo-archeologico-nazionale-di-crotone  https://musei.calabria.beniculturali.it/musei?mid=82&nome=museo-archeologico-nazionale-di-crotone  (o site demorou demais para responder)
+não existe ou site fora do ar       galleria-nazionale-di-cosenza  https://musei.calabria.beniculturali.it/musei?mid=80&nome=galleria-nazionale-di-cosenza  (o site demorou demais para responder)
+abriu                               templo-de-juno-lacinia  https://pt.wikipedia.org/wiki/Templo_de_Juno_Lac%C3%ADnia_(Crotone)
 abriu                               museo-archeologico-nazionale-d-abruzzo  https://it.wikipedia.org/wiki/Museo_archeologico_nazionale_d%27Abruzzo
-não existe ou site fora do ar       museo-dei-brettii-e-degli-enotri  http://www.comune.cosenza.gov.it/pagina628_museo-dei-brettii-e-degli-enotri.html  (o endereço do site não foi encontrado)
 abriu                               pizzo  https://en.wikipedia.org/wiki/Pizzo,_Calabria
+abriu                               anfiteatro-romano-di-larino  https://it.wikivoyage.org/wiki/Larino
 abriu                               museo-delle-genti-d-abruzzo  https://it.wikipedia.org/wiki/Museo_delle_genti_d%27Abruzzo
 abriu                               gerace-vila  https://en.wikipedia.org/wiki/Gerace
+abriu                               museo-della-zampogna  https://it.wikivoyage.org/wiki/Scapoli
+abriu                               torre-di-capo-nao  http://www.calabriatours.org/castelli/torre_capo_nao.htm
+abriu                               castello-di-carlo-v  https://www.castellocarlovcrotone.it
+não existe ou site fora do ar       museo-dei-brettii-e-degli-enotri  http://www.comune.cosenza.gov.it/pagina628_museo-dei-brettii-e-degli-enotri.html  (o endereço do site não foi encontrado)
 abriu                               museo-casa-natale-gabriele-d-annunzio  https://it.wikipedia.org/wiki/Museo_casa_natale_Gabriele_D%27Annunzio
 abriu                               stilo  https://en.wikipedia.org/wiki/Stilo
-não existe ou site fora do ar       castello-di-santa-severina  https://cultura.gov.it/luogo/castello-di-santa-severina  (o site demorou demais para responder)
-não existe ou site fora do ar       abbazia-di-san-clemente-a-casauria  https://cultura.gov.it/luogo/abbazia-di-san-clemente-a-casauria  (o site demorou demais para responder)
 abriu                               cattedrale-di-san-cetteo  https://it.wikipedia.org/wiki/Cattedrale_di_San_Cetteo
 abriu                               altomonte  https://en.wikipedia.org/wiki/Altomonte
 abriu                               cattedrale-di-san-giustino  https://it.wikipedia.org/wiki/Cattedrale_di_San_Giustino
 abriu                               morano-calabro  https://en.wikipedia.org/wiki/Morano_Calabro
-abriu                               grotta-del-romito  https://www.comune.papasidero.cs.it
 abriu                               basilica-concattedrale-di-santa-maria-assunta  https://it.wikipedia.org/wiki/Duomo_di_Gerace
 abriu                               castelmezzano  https://en.wikipedia.org/wiki/Castelmezzano
-abriu                               pietrapertosa  https://en.wikipedia.org/wiki/Pietrapertosa
 abriu                               duomo-di-atri  https://it.wikipedia.org/wiki/Duomo_di_Atri
+abriu                               pietrapertosa  https://en.wikipedia.org/wiki/Pietrapertosa
+não existe ou site fora do ar       castello-di-santa-severina  https://cultura.gov.it/luogo/castello-di-santa-severina  (o site demorou demais para responder)
+não existe ou site fora do ar       abbazia-di-san-clemente-a-casauria  https://cultura.gov.it/luogo/abbazia-di-san-clemente-a-casauria  (o site demorou demais para responder)
 abriu                               cattedrale-di-san-panfilo  https://it.wikipedia.org/wiki/Cattedrale_di_San_Panfilo
 abriu                               venosa  https://en.wikipedia.org/wiki/Venosa
 abriu                               abbazia-di-san-clemente-a-casauria  https://it.wikipedia.org/wiki/Abbazia_di_San_Clemente_a_Casauria
 abriu                               melfi  https://en.wikipedia.org/wiki/Melfi
+abriu                               grotta-del-romito  https://www.comune.papasidero.cs.it
 abriu                               abbazia-di-san-liberatore-a-maiella  https://it.wikipedia.org/wiki/Abbazia_di_San_Liberatore_a_Maiella
 abriu                               l-aquila-cidade  https://en.wikipedia.org/wiki/L'Aquila
-não existe ou site fora do ar       museo-e-parco-archeologico-nazionale-di-scolacium  https://www.beniculturali.it/luogo/museo-e-parco-archeologico-nazionale-di-scolacium  (o site demorou demais para responder)
 abriu                               abbazia-di-san-giovanni-in-venere  https://it.wikipedia.org/wiki/Abbazia_di_San_Giovanni_in_Venere
 abriu                               pescara  https://en.wikipedia.org/wiki/Pescara
-não existe ou site fora do ar       mab-museo-all-aperto-bilotti  http://www.cosenzaturismo.it  (o site demorou demais para responder)
-abriu                               parco-archeologico-dei-tauriani  https://www.parcoarcheologicodeitauriani.org/
 abriu                               eremo-di-sant-onofrio-al-morrone  https://it.wikipedia.org/wiki/Eremo_di_Sant%27Onofrio_al_Morrone
 abriu                               chieti  https://en.wikipedia.org/wiki/Chieti
 abriu                               lago-di-scanno  https://it.wikipedia.org/wiki/Lago_di_Scanno
+não existe ou site fora do ar       mab-museo-all-aperto-bilotti  http://www.cosenzaturismo.it  (o site demorou demais para responder)
 abriu                               teramo  https://en.wikipedia.org/wiki/Teramo
+abriu                               parco-archeologico-dei-tauriani  https://www.parcoarcheologicodeitauriani.org/
 abriu                               gole-di-celano  https://it.wikipedia.org/wiki/Gole_di_Celano
 abriu                               sulmona  https://en.wikipedia.org/wiki/Sulmona
+não existe ou site fora do ar       museo-e-parco-archeologico-nazionale-di-scolacium  https://www.beniculturali.it/luogo/museo-e-parco-archeologico-nazionale-di-scolacium  (o site demorou demais para responder)
 abriu                               riserva-naturale-guidata-gole-del-sagittario  https://it.wikipedia.org/wiki/Riserva_naturale_guidata_Gole_del_Sagittario
 abriu                               scanno  https://en.wikipedia.org/wiki/Scanno
 abriu                               lago-di-barrea  https://it.wikipedia.org/wiki/Lago_di_Barrea
@@ -853,75 +853,75 @@ abriu                               duomo-di-vasto  https://it.wikipedia.org/wik
 abriu                               roccascalegna  https://en.wikipedia.org/wiki/Roccascalegna
 recusada pelo site                  parque-nacional-de-gran-sasso-e-monti-della-laga  https://www.gransassolagapark.it/  (o robots.txt do site não permite abrir esta página)
 recusada pelo site                  parque-nacional-dos-abruzos  http://www.parcoabruzzo.it/pagina.php?id=506  (o robots.txt do site não permite abrir esta página)
-não existe ou site fora do ar       abbazia-di-san-liberatore-a-maiella  http://www.beniculturali.it/mibac/opencms/MiBAC/sito-MiBAC/Luogo/MibacUnif/Luoghi-della-Cultura/visualizza_asset.html?id=155967&pagename=57  (o site demorou demais para responder)
-não existe ou site fora do ar       cisternone-romano  http://www.beniculturali.it/mibac/opencms/MiBAC/sito-MiBAC/Luogo/MibacUnif/Luoghi-della-Cultura/visualizza_asset.html?id=161809&pagename=57  (o site demorou demais para responder)
 abriu                               palazzo-d-avalos-calabria-basilicata-abruzzo-molise  https://it.wikipedia.org/wiki/Palazzo_d%27Avalos_(Vasto)
 abriu                               parque-nacional-de-majella  https://www.parcomajella.it/
+abriu                               castello-caldoresco  https://it.wikipedia.org/wiki/Castello_Caldoresco
 recusada pelo site                  parco-naturale-regionale-sirente-velino  http://www.parcosirentevelino.it  (o robots.txt do site não permite abrir esta página)
 recusada pelo site                  gole-di-celano  http://www.parcosirentevelino.it/itinerari_dettaglio.php?id_iti=1305  (o robots.txt do site não permite abrir esta página)
 abriu                               rocca-calascio  https://es.wikivoyage.org/wiki/Abruzos
-abriu                               castello-caldoresco  https://it.wikipedia.org/wiki/Castello_Caldoresco
+abriu                               castello-piccolomini  https://it.wikipedia.org/wiki/Castello_Piccolomini_(Ortucchio)
+abriu                               basilica-de-santa-maria-de-collemaggio  http://www.santamariadicollemaggio.it/
 não existe ou site fora do ar       concattedrale-di-maria-santissima-di-romania  http://www.comune.tropea.vv.it  (o site demorou demais para responder)
+abriu                               cisternone-romano  https://it.wikipedia.org/wiki/Cisternone_romano
+não existe ou site fora do ar       museo-nazionale-d-abruzzo  https://museonazionaledabruzzo.it/  (o site demorou demais para responder)
 abriu                               basilica-di-san-bernardino  http://www.basilicasanbernardino.it/
+recusada pelo site                  alba-fucens  http://www.albafucens.info/  (o site pede uma verificação contra robôs)
 não existe ou site fora do ar       amiterno  http://www.archeoabruzzo.beniculturali.it  (o endereço do site não foi encontrado)
 não existe ou site fora do ar       museo-archeologico-nazionale-d-abruzzo  http://www.archeoabruzzo.beniculturali.it/manda1.html  (o endereço do site não foi encontrado)
-abriu                               basilica-de-santa-maria-de-collemaggio  http://www.santamariadicollemaggio.it/
-recusada pelo site                  alba-fucens  http://www.albafucens.info/  (o site pede uma verificação contra robôs)
-abriu                               castello-piccolomini  https://it.wikipedia.org/wiki/Castello_Piccolomini_(Ortucchio)
-não existe ou site fora do ar       museo-casa-natale-gabriele-d-annunzio  http://www.casadannunzio.beniculturali.it  (o endereço do site não foi encontrado)
-abriu                               museo-nazionale-d-abruzzo  https://museonazionaledabruzzo.it/
-não existe ou site fora do ar       cattedrale-di-san-cetteo  http://www.diocesipescara.it/diocesi/monumenti/cattedrale_sancetteo  (o site respondeu com erro 404)
-abriu                               cisternone-romano  https://it.wikipedia.org/wiki/Cisternone_romano
-abriu                               cattedrale-di-san-giustino  http://www.museionline.info/comuni/cattedrale-di-san-giustino-chieti
-recusada pelo site                  basilica-concattedrale-di-santa-maria-assunta  https://www.comune.gerace.rc.it/la-cattedrale  (o robots.txt do site não permite abrir esta página)
+não existe ou site fora do ar       abbazia-di-san-liberatore-a-maiella  http://www.beniculturali.it/mibac/opencms/MiBAC/sito-MiBAC/Luogo/MibacUnif/Luoghi-della-Cultura/visualizza_asset.html?id=155967&pagename=57  (o site demorou demais para responder)
+não existe ou site fora do ar       cisternone-romano  http://www.beniculturali.it/mibac/opencms/MiBAC/sito-MiBAC/Luogo/MibacUnif/Luoghi-della-Cultura/visualizza_asset.html?id=161809&pagename=57  (o site demorou demais para responder)
 abriu                               cattedrale-di-isernia  https://it.wikipedia.org/wiki/Cattedrale_di_San_Pietro_Apostolo_(Isernia)
-abriu                               duomo-di-atri  http://www.cattedraleatri.it/
+não existe ou site fora do ar       museo-casa-natale-gabriele-d-annunzio  http://www.casadannunzio.beniculturali.it  (o endereço do site não foi encontrado)
+não existe ou site fora do ar       cattedrale-di-san-cetteo  http://www.diocesipescara.it/diocesi/monumenti/cattedrale_sancetteo  (o site respondeu com erro 404)
+abriu                               cattedrale-di-san-giustino  http://www.museionline.info/comuni/cattedrale-di-san-giustino-chieti
 abriu                               sepino  https://it.wikipedia.org/wiki/Saepinum
+recusada pelo site                  basilica-concattedrale-di-santa-maria-assunta  https://www.comune.gerace.rc.it/la-cattedrale  (o robots.txt do site não permite abrir esta página)
 abriu                               museo-dei-misteri  https://it.wikipedia.org/wiki/Museo_dei_misteri
+abriu                               duomo-di-atri  http://www.cattedraleatri.it/
 abriu                               nuova-abbazia-di-san-vincenzo-al-volturno  https://it.wikipedia.org/wiki/Abbazia_di_San_Vincenzo_al_Volturno
 abriu                               castello-monforte  https://it.wikipedia.org/wiki/Castello_Monforte
-não existe ou site fora do ar       cattedrale-di-san-panfilo  https://cattedraledisanpanfilo.it/  (o site demorou demais para responder)
 abriu                               anfiteatro-romano-di-larino  https://it.wikipedia.org/wiki/Anfiteatro_romano_di_Larino
-abriu                               eremo-di-sant-onofrio-al-morrone  https://fondoambiente.it/luoghi/eremo-di-sant-onofrio-al-morrone?ldc
 abriu                               museo-della-zampogna  https://it.wikipedia.org/wiki/Museo_della_zampogna
+não existe ou site fora do ar       cattedrale-di-san-panfilo  https://cattedraledisanpanfilo.it/  (o site demorou demais para responder)
 abriu                               potenza  https://it.wikipedia.org/wiki/Potenza
-não existe ou site fora do ar       museo-delle-genti-d-abruzzo  http://www.gentidabruzzo.it/biblioteca  (o site demorou demais para responder)
+abriu                               eremo-di-sant-onofrio-al-morrone  https://fondoambiente.it/luoghi/eremo-di-sant-onofrio-al-morrone?ldc
 abriu                               reggio-calabria-cidade  https://it.wikipedia.org/wiki/Reggio_Calabria
-abriu                               abbazia-di-san-giovanni-in-venere  http://www.sangiovanninvenere.it/
 abriu                               cosenza-cidade  https://it.wikipedia.org/wiki/Cosenza
-não existe ou site fora do ar       riserva-naturale-guidata-gole-del-sagittario  http://www.wwf.it/sagittario.nt  (o site respondeu com erro 404)
-recusada pelo site                  area-marina-protetta-torre-del-cerrano  https://www.torredelcerrano.it/  (o robots.txt do site não permite abrir esta página)
+não existe ou site fora do ar       museo-delle-genti-d-abruzzo  http://www.gentidabruzzo.it/biblioteca  (o site demorou demais para responder)
 abriu                               tropea  https://it.wikipedia.org/wiki/Tropea
-não existe ou site fora do ar       lago-di-scanno  http://www.comune.scanno.aq.it/c066093/zf/index.php/servizi-aggiuntivi/index/index/idtesto/20005  (falha de conexão: fetch failed read ECONNRESET ECONNRESET)
-abriu                               riserva-naturale-guidata-punta-aderci  http://www.puntaderci.it/
+não existe ou site fora do ar       riserva-naturale-guidata-gole-del-sagittario  http://www.wwf.it/sagittario.nt  (o site respondeu com erro 404)
 abriu                               scilla  https://it.wikipedia.org/wiki/Scilla_(Italia)
 abriu                               pizzo  https://it.wikipedia.org/wiki/Pizzo_(Italia)
-abriu                               palazzo-d-avalos-calabria-basilicata-abruzzo-molise  http://www.museipalazzodavalos.it
-abriu                               duomo-di-vasto  http://www.turismovasto.it
-recusada pelo site                  castello-piccolomini  http://www.regione.abruzzo.it/xcultura/index.asp?modello=castelloaq&servizio=xList&stileDiv=monoLeft&template=intIndex&b=menuCast2169&tom=169 {{dead link|dicembre 2020}}  (o site recusou o pedido (erro 403))
+não existe ou site fora do ar       lago-di-scanno  http://www.comune.scanno.aq.it/c066093/zf/index.php/servizi-aggiuntivi/index/index/idtesto/20005  (falha de conexão: fetch failed read ECONNRESET ECONNRESET)
+abriu                               abbazia-di-san-giovanni-in-venere  http://www.sangiovanninvenere.it/
+recusada pelo site                  area-marina-protetta-torre-del-cerrano  https://www.torredelcerrano.it/  (o robots.txt do site não permite abrir esta página)
 abriu                               gerace-vila  https://it.wikipedia.org/wiki/Gerace
-não existe ou site fora do ar       sepino  http://archeologicamolise.beniculturali.it/index.php?it/185/sepino-la-citt-romana  (o endereço do site não foi encontrado)
-abriu                               museo-dei-misteri  http://www.misterietradizioni.com
+abriu                               riserva-naturale-guidata-punta-aderci  http://www.puntaderci.it/
 abriu                               stilo  https://it.wikipedia.org/wiki/Stilo
+abriu                               duomo-di-vasto  http://www.turismovasto.it
 abriu                               altomonte  https://it.wikipedia.org/wiki/Altomonte
+abriu                               palazzo-d-avalos-calabria-basilicata-abruzzo-molise  http://www.museipalazzodavalos.it
 abriu                               morano-calabro  https://it.wikipedia.org/wiki/Morano_Calabro
-abriu                               pontificia-fonderia-di-campane-marinelli  http://www.museocampanemarinelli.it
+recusada pelo site                  castello-piccolomini  http://www.regione.abruzzo.it/xcultura/index.asp?modello=castelloaq&servizio=xList&stileDiv=monoLeft&template=intIndex&b=menuCast2169&tom=169 {{dead link|dicembre 2020}}  (o site recusou o pedido (erro 403))
+não existe ou site fora do ar       sepino  http://archeologicamolise.beniculturali.it/index.php?it/185/sepino-la-citt-romana  (o endereço do site não foi encontrado)
 abriu                               castelmezzano  https://it.wikipedia.org/wiki/Castelmezzano
 abriu                               cattedrale-di-isernia  https://www.cattedraleisernia.org/
-não existe ou site fora do ar       castello-monforte  http://www.centrostoricocb.it/pagine/castello.htm  (o site respondeu com erro 404)
+abriu                               museo-dei-misteri  http://www.misterietradizioni.com
 abriu                               pietrapertosa  https://it.wikipedia.org/wiki/Pietrapertosa
 abriu                               venosa  https://it.wikipedia.org/wiki/Venosa
-abriu                               lago-di-barrea  http://www.lagodibarrea.com/
 abriu                               melfi  https://it.wikipedia.org/wiki/Melfi
+abriu                               pontificia-fonderia-di-campane-marinelli  http://www.museocampanemarinelli.it
 abriu                               l-aquila-cidade  https://it.wikipedia.org/wiki/L'Aquila
-abriu                               museo-della-zampogna  http://museodellazampogna.it
-não existe ou site fora do ar       nuova-abbazia-di-san-vincenzo-al-volturno  https://complessomonumentalesanvincenzoalvolturno.cultura.gov.it  (o site demorou demais para responder)
+não existe ou site fora do ar       castello-monforte  http://www.centrostoricocb.it/pagine/castello.htm  (o site demorou demais para responder)
 abriu                               pescara  https://it.wikipedia.org/wiki/Pescara
-não existe ou site fora do ar       anfiteatro-romano-di-larino  https://sabapmolise.cultura.gov.it/la-soprintendenza/aree-e-siti-in-consegna/area-archeologica-di-larino-cb/  (o site demorou demais para responder)
+abriu                               lago-di-barrea  http://www.lagodibarrea.com/
+não existe ou site fora do ar       nuova-abbazia-di-san-vincenzo-al-volturno  https://complessomonumentalesanvincenzoalvolturno.cultura.gov.it  (o site demorou demais para responder)
 abriu                               chieti  https://it.wikipedia.org/wiki/Chieti
 abriu                               teramo  https://it.wikipedia.org/wiki/Teramo
 abriu                               sulmona  https://it.wikipedia.org/wiki/Sulmona
+abriu                               museo-della-zampogna  http://museodellazampogna.it
 abriu                               scanno  https://it.wikipedia.org/wiki/Scanno
+não existe ou site fora do ar       anfiteatro-romano-di-larino  https://sabapmolise.cultura.gov.it/la-soprintendenza/aree-e-siti-in-consegna/area-archeologica-di-larino-cb/  (o site demorou demais para responder)
 abriu                               santo-stefano-di-sessanio  https://it.wikipedia.org/wiki/Santo_Stefano_di_Sessanio
 abriu                               pescocostanzo  https://it.wikipedia.org/wiki/Pescocostanzo
 abriu                               pacentro  https://it.wikipedia.org/wiki/Pacentro
@@ -929,11 +929,11 @@ abriu                               vasto-cidade  https://it.wikipedia.org/wiki/
 abriu                               roccascalegna  https://it.wikipedia.org/wiki/Roccascalegna
 
 128 lugar(es):
-  abriu: 388
+  abriu: 387
   vazia: 0
   recusada pelo site: 11
   bloqueada pela rede deste ambiente: 0
-  não existe ou site fora do ar: 30
+  não existe ou site fora do ar: 31
 ```
 
 ## trechos: ok

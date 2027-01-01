@@ -2,11 +2,11 @@
   "pais": "IT",
   "atualizadoEm": "2027-01-01",
   "resumo": {
-    "abriu": 9104,
+    "abriu": 9103,
     "vazia": 20,
     "recusada": 150,
     "bloqueada": 0,
-    "falhou": 563
+    "falhou": 564
   },
   "paginas": [
     {
@@ -84888,7 +84888,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 11762,
+      "caracteres": 11791,
       "data": "2027-01-01"
     },
     {
@@ -86967,10 +86967,8 @@
       "slug": "museo-nazionale-d-abruzzo",
       "url": "https://museonazionaledabruzzo.it/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 5193,
-      "final": "https://museonazionaledabruzzo.it/en/welcome/",
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2027-01-01"
     },
     {
@@ -88075,7 +88073,7 @@
       "url": "http://www.centrostoricocb.it/pagine/castello.htm",
       "tipo": "oficial",
       "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "motivo": "o site demorou demais para responder",
       "data": "2027-01-01"
     },
     {
