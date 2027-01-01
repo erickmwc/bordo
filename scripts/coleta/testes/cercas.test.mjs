@@ -74,6 +74,16 @@ test('lugar liberado à mão passa pela cerca da cidade, mas nunca vai parar em 
   assert.equal(julgar({ ...RABAT, lat: 34.008, lng: -6.854 }).situacao, 'fora');
 });
 
+test('lugar liberado: valem as provas perto da posição conferida, e não as do homônimo', () => {
+  const julgar = criarCerca({ regioes: REGIOES, liberados: { rabat: 'conferido' } });
+  const rural = { ...RABAT, lat: 35.99, lng: 14.33 };
+  const aoLado = { lat: 35.9905, lng: 14.3302 };
+  assert.equal(opcaoNaCerca(julgar, rural, aoLado), true);
+  assert.equal(opcaoNaCerca(julgar, rural, { lat: 36.0436, lng: 14.2431 }), false);
+  assert.equal(opcaoNaCerca(julgar, { ...rural, slug: 'outro' }, aoLado), false);
+  assert.equal(opcaoNaCerca(julgar, RABAT, aoLado), false);
+});
+
 test('homônimos à mesma distância da base: nenhum é negado', () => {
   const { r } = cercarCidades(
     {

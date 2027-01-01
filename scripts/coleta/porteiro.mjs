@@ -67,6 +67,16 @@ function vazio(valor) {
 }
 
 /** O endereço é do lugar, a página foi baixada e o trecho está nela. */
+/** Diz até onde o trecho bate e o que a página traz dali em diante, para achar o motivo. */
+function ondeParou(texto, trecho) {
+  const pagina = compactar(texto);
+  const alvo = compactar(trecho);
+  let n = 0;
+  while (n < alvo.length && pagina.includes(alvo.slice(0, n + 1))) n += 1;
+  const fim = n > 0 ? pagina.indexOf(alvo.slice(0, n)) + n : 0;
+  return `bate ${n} de ${alvo.length} letras; depois vem: ${n > 8 ? pagina.slice(fim, fim + 40).replace(/\|/g, '/') : '?'}; página com ${pagina.length} letras`;
+}
+
 function problemasDaProva({ trecho, url }, { candidato, copias }) {
   const problemas = [];
   if (trecho.replace(/\s+/g, ' ').trim().length < TRECHO_MINIMO) {
@@ -80,7 +90,9 @@ function problemasDaProva({ trecho, url }, { candidato, copias }) {
   if (!copia) {
     problemas.push(`a página não foi baixada (rode pnpm coleta:baixar): ${url}`);
   } else if (!compactar(copia.texto).includes(compactar(trecho))) {
-    problemas.push(`o trecho não existe na página baixada: "${trecho.trim().slice(0, 80)}"`);
+    problemas.push(
+      `o trecho não existe na página baixada: "${trecho.trim().slice(0, 80)}" [${ondeParou(copia.texto, trecho)}]`,
+    );
   }
   return problemas;
 }

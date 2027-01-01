@@ -1,0 +1,2561 @@
+{
+ "schemaVersion": "bordo-country-master-v2",
+ "part": "region_places",
+ "countryCode": "AR",
+ "checkedAt": "2026-12-31",
+ "regionId": "patagonia-sul",
+ "places": [
+  {
+   "slug": "glaciar-perito-moreno",
+   "name": "Glaciar Perito Moreno",
+   "localName": "Glaciar Perito Moreno",
+   "regionId": "patagonia-sul",
+   "city": "El Calafate",
+   "baseCity": "El Calafate",
+   "isOutsideBaseCity": false,
+   "category": "park",
+   "isUnesco": false,
+   "lat": -50.335659,
+   "lng": -72.307388,
+   "address": "",
+   "wikipediaTitle": "",
+   "wikipediaLang": "",
+   "commonsSearchQuery": "Glaciar Perito Moreno El Calafate",
+   "gem": null,
+   "summary": "A última ruptura citada foi em 2018. A frente de avanço tem 5 quilômetros de largura.",
+   "practicalTips": "",
+   "scores": {
+    "historyAndCulture": 4,
+    "museums": 0,
+    "panoramicsAndPhoto": 9,
+    "natureAndOutdoors": 9,
+    "architectureAndTowns": 4,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 4,
+    "relaxAndSlow": 7,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 9,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     11,
+     12
+    ],
+    "okMonths": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "high",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 6,
+    "seniors": 5,
+    "budgetTier": "low",
+    "physicalEffort": 3,
+    "needsCar": false,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 150,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "high",
+    "estimatedCost": null,
+    "currency": "ARS",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": []
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Glaciar_Perito_Moreno"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "el-calafate",
+   "name": "El Calafate",
+   "localName": "El Calafate",
+   "regionId": "patagonia-sul",
+   "city": "El Calafate",
+   "baseCity": "El Calafate",
+   "isOutsideBaseCity": false,
+   "category": "village",
+   "isUnesco": false,
+   "lat": -50.337778,
+   "lng": -72.26,
+   "address": "",
+   "wikipediaTitle": "El Calafate",
+   "wikipediaLang": "en",
+   "commonsSearchQuery": "El Calafate El Calafate",
+   "gem": null,
+   "summary": "A localidade surgiu nas primeiras décadas do século XX. Porta de acesso ao Parque Nacional Los Glaciares.",
+   "practicalTips": "",
+   "scores": {
+    "historyAndCulture": 4,
+    "museums": 0,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 2,
+    "architectureAndTowns": 8,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 1,
+    "relaxAndSlow": 7,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     11,
+     12
+    ],
+    "okMonths": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 6,
+    "seniors": 6,
+    "budgetTier": "low",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 120,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "medium",
+    "estimatedCost": null,
+    "currency": "ARS",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": []
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/El_Calafate"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "glaciarium",
+   "name": "Glaciarium",
+   "localName": "Glaciarium",
+   "regionId": "patagonia-sul",
+   "city": "El Calafate",
+   "baseCity": "El Calafate",
+   "isOutsideBaseCity": false,
+   "category": "museum",
+   "isUnesco": false,
+   "lat": -50.336662,
+   "lng": -72.339771,
+   "address": "",
+   "wikipediaTitle": "Glaciarium (museum)",
+   "wikipediaLang": "en",
+   "commonsSearchQuery": "Glaciarium El Calafate",
+   "gem": null,
+   "summary": "Museu do gelo inaugurado em 2011.",
+   "practicalTips": "",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 9,
+    "panoramicsAndPhoto": 3,
+    "natureAndOutdoors": 2,
+    "architectureAndTowns": 4,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 1,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     11,
+     12
+    ],
+    "okMonths": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 6,
+    "seniors": 6,
+    "budgetTier": "low",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 75,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "medium",
+    "estimatedCost": null,
+    "currency": "ARS",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": []
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Glaciarium"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "centro-de-interpretacion-calafate",
+   "name": "Centro de Interpretação Histórica",
+   "localName": "Centro de Interpretación Calafate",
+   "regionId": "patagonia-sul",
+   "city": "El Calafate",
+   "baseCity": "El Calafate",
+   "isOutsideBaseCity": false,
+   "category": "museum",
+   "isUnesco": false,
+   "lat": -50.331219,
+   "lng": -72.265015,
+   "address": "",
+   "wikipediaTitle": "",
+   "wikipediaLang": "",
+   "commonsSearchQuery": "Centro de Interpretación Calafate El Calafate",
+   "gem": null,
+   "summary": "Conta a história da Patagônia. Esqueletos gigantes de dinossauros e megafauna.",
+   "practicalTips": "",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 9,
+    "panoramicsAndPhoto": 3,
+    "natureAndOutdoors": 2,
+    "architectureAndTowns": 4,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 1,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     11,
+     12
+    ],
+    "okMonths": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 6,
+    "seniors": 6,
+    "budgetTier": "low",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 75,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "medium",
+    "estimatedCost": null,
+    "currency": "ARS",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": []
+   },
+   "sources": [
+    "https://elcalafate.tur.ar/museum/centro-de-interpretacion-historica.htm"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "laguna-nimez",
+   "name": "Laguna Nimez",
+   "localName": "Laguna Nimez",
+   "regionId": "patagonia-sul",
+   "city": "El Calafate",
+   "baseCity": "El Calafate",
+   "isOutsideBaseCity": false,
+   "category": "park",
+   "isUnesco": false,
+   "lat": -50.3266,
+   "lng": -72.268335,
+   "address": "",
+   "wikipediaTitle": "",
+   "wikipediaLang": "",
+   "commonsSearchQuery": "Laguna Nimez El Calafate",
+   "gem": null,
+   "summary": "Reserva criada em 1986. O principal interesse são as aves.",
+   "practicalTips": "",
+   "scores": {
+    "historyAndCulture": 4,
+    "museums": 0,
+    "panoramicsAndPhoto": 9,
+    "natureAndOutdoors": 9,
+    "architectureAndTowns": 4,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 4,
+    "relaxAndSlow": 7,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     11,
+     12
+    ],
+    "okMonths": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "high",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 6,
+    "seniors": 5,
+    "budgetTier": "low",
+    "physicalEffort": 3,
+    "needsCar": false,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 150,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "medium",
+    "estimatedCost": null,
+    "currency": "ARS",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": []
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Laguna_Nimez"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "lago-argentino",
+   "name": "Lago Argentino",
+   "localName": "Lago Argentino",
+   "regionId": "patagonia-sul",
+   "city": "El Calafate",
+   "baseCity": "El Calafate",
+   "isOutsideBaseCity": false,
+   "category": "attraction",
+   "isUnesco": false,
+   "lat": -50.303822,
+   "lng": -72.309795,
+   "address": "",
+   "wikipediaTitle": "Lake Argentino",
+   "wikipediaLang": "en",
+   "commonsSearchQuery": "Lago Argentino El Calafate",
+   "gem": null,
+   "summary": "Lago de 1415 km² onde desaguam várias geleiras.",
+   "practicalTips": "",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 0,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 2,
+    "architectureAndTowns": 4,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 1,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     11,
+     12
+    ],
+    "okMonths": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 6,
+    "seniors": 6,
+    "budgetTier": "low",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 60,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "medium",
+    "estimatedCost": null,
+    "currency": "ARS",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": []
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Lago_Argentino"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "punta-bandera-glaciar-upsala",
+   "name": "Glaciar Upsala",
+   "localName": "Punta Bandera, Glaciar Upsala",
+   "regionId": "patagonia-sul",
+   "city": "El Calafate",
+   "baseCity": "El Calafate",
+   "isOutsideBaseCity": false,
+   "category": "attraction",
+   "isUnesco": false,
+   "lat": -50.334641,
+   "lng": -72.26741,
+   "address": "",
+   "wikipediaTitle": "",
+   "wikipediaLang": "",
+   "commonsSearchQuery": "Punta Bandera, Glaciar Upsala El Calafate",
+   "gem": null,
+   "summary": "Geleira com cerca de 53,7 km de comprimento.",
+   "practicalTips": "",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 0,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 2,
+    "architectureAndTowns": 4,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 1,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     11,
+     12
+    ],
+    "okMonths": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 6,
+    "seniors": 6,
+    "budgetTier": "low",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 60,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "medium",
+    "estimatedCost": null,
+    "currency": "ARS",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": []
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Glaciar_Upsala"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "monte-fitz-roy",
+   "name": "Monte Fitz Roy",
+   "localName": "Monte Fitz Roy",
+   "regionId": "patagonia-sul",
+   "city": "El Chaltén",
+   "baseCity": "El Calafate",
+   "isOutsideBaseCity": true,
+   "category": "viewpoint",
+   "isUnesco": false,
+   "lat": -49.271278,
+   "lng": -73.043222,
+   "address": "",
+   "wikipediaTitle": "Fitz Roy",
+   "wikipediaLang": "en",
+   "commonsSearchQuery": "Monte Fitz Roy El Chaltén",
+   "gem": null,
+   "summary": "Montanha de 3405 m.",
+   "practicalTips": "",
+   "scores": {
+    "historyAndCulture": 4,
+    "museums": 0,
+    "panoramicsAndPhoto": 9,
+    "natureAndOutdoors": 9,
+    "architectureAndTowns": 4,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 1,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 9,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     11,
+     12
+    ],
+    "okMonths": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "high",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 6,
+    "seniors": 5,
+    "budgetTier": "low",
+    "physicalEffort": 2,
+    "needsCar": true,
+    "publicTransportAccess": "limited",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 60,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "high",
+    "estimatedCost": null,
+    "currency": "ARS",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": []
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Monte_Fitz_Roy"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "cerro-torre",
+   "name": "Cerro Torre",
+   "localName": "Cerro Torre",
+   "regionId": "patagonia-sul",
+   "city": "El Chaltén",
+   "baseCity": "El Calafate",
+   "isOutsideBaseCity": true,
+   "category": "viewpoint",
+   "isUnesco": false,
+   "lat": -49.29292,
+   "lng": -73.09792,
+   "address": "",
+   "wikipediaTitle": "Cerro Torre",
+   "wikipediaLang": "en",
+   "commonsSearchQuery": "Cerro Torre El Chaltén",
+   "gem": null,
+   "summary": "Por muito tempo foi considerado a montanha mais difícil de escalar. Montanha de 3133 m.",
+   "practicalTips": "",
+   "scores": {
+    "historyAndCulture": 4,
+    "museums": 0,
+    "panoramicsAndPhoto": 9,
+    "natureAndOutdoors": 9,
+    "architectureAndTowns": 4,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 1,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     11,
+     12
+    ],
+    "okMonths": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "high",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 6,
+    "seniors": 5,
+    "budgetTier": "low",
+    "physicalEffort": 2,
+    "needsCar": true,
+    "publicTransportAccess": "limited",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 60,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "medium",
+    "estimatedCost": null,
+    "currency": "ARS",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": []
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Cerro_Torre"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "laguna-de-los-tres",
+   "name": "Trilha Laguna de los Tres",
+   "localName": "Laguna de los Tres",
+   "regionId": "patagonia-sul",
+   "city": "El Chaltén",
+   "baseCity": "El Calafate",
+   "isOutsideBaseCity": true,
+   "category": "attraction",
+   "isUnesco": false,
+   "lat": -49.2791,
+   "lng": -72.9881,
+   "address": "",
+   "wikipediaTitle": "",
+   "wikipediaLang": "",
+   "commonsSearchQuery": "Laguna de los Tres El Chaltén",
+   "gem": null,
+   "summary": "Lagoa aos pés do Fitz Roy.",
+   "practicalTips": "",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 0,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 2,
+    "architectureAndTowns": 4,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 1,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 9,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     11,
+     12
+    ],
+    "okMonths": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 6,
+    "seniors": 6,
+    "budgetTier": "low",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 60,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "high",
+    "estimatedCost": null,
+    "currency": "ARS",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": []
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/El_Chalt%C3%A9n"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "laguna-torre",
+   "name": "Trilha Laguna Torre",
+   "localName": "Laguna Torre",
+   "regionId": "patagonia-sul",
+   "city": "El Chaltén",
+   "baseCity": "El Calafate",
+   "isOutsideBaseCity": true,
+   "category": "attraction",
+   "isUnesco": false,
+   "lat": -49.325,
+   "lng": -73.0008,
+   "address": "",
+   "wikipediaTitle": "Laguna Torre",
+   "wikipediaLang": "en",
+   "commonsSearchQuery": "Laguna Torre El Chaltén",
+   "gem": null,
+   "summary": "A lagoa é a meta de muitas caminhadas que levam quase o dia inteiro.",
+   "practicalTips": "",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 0,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 2,
+    "architectureAndTowns": 4,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 1,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     11,
+     12
+    ],
+    "okMonths": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 6,
+    "seniors": 6,
+    "budgetTier": "low",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 60,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "medium",
+    "estimatedCost": null,
+    "currency": "ARS",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": []
+   },
+   "sources": [
+    "https://www.welcomeargentina.com/elchalten/laguna_torre_trekking.html"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "laguna-capri",
+   "name": "Laguna Capri",
+   "localName": "Laguna Capri",
+   "regionId": "patagonia-sul",
+   "city": "El Chaltén",
+   "baseCity": "El Calafate",
+   "isOutsideBaseCity": true,
+   "category": "attraction",
+   "isUnesco": false,
+   "lat": -49.3049,
+   "lng": -72.936,
+   "address": "",
+   "wikipediaTitle": "",
+   "wikipediaLang": "",
+   "commonsSearchQuery": "Laguna Capri El Chaltén",
+   "gem": null,
+   "summary": "Lagoa de águas bonitas, com margem boa para sentar e descansar.",
+   "practicalTips": "",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 0,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 2,
+    "architectureAndTowns": 4,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 1,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     11,
+     12
+    ],
+    "okMonths": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 6,
+    "seniors": 6,
+    "budgetTier": "low",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 60,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "medium",
+    "estimatedCost": null,
+    "currency": "ARS",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": []
+   },
+   "sources": [
+    "https://www.welcomeargentina.com/elchalten/trekking-laguna-capri.html"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "chorrillo-del-salto",
+   "name": "Chorrillo del Salto",
+   "localName": "Chorrillo del Salto",
+   "regionId": "patagonia-sul",
+   "city": "El Chaltén",
+   "baseCity": "El Calafate",
+   "isOutsideBaseCity": true,
+   "category": "attraction",
+   "isUnesco": false,
+   "lat": -49.295502,
+   "lng": -72.907528,
+   "address": "",
+   "wikipediaTitle": "",
+   "wikipediaLang": "",
+   "commonsSearchQuery": "Chorrillo del Salto El Chaltén",
+   "gem": null,
+   "summary": "Caminhada por um lugar úmido até o salto.",
+   "practicalTips": "",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 0,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 2,
+    "architectureAndTowns": 4,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 1,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     11,
+     12
+    ],
+    "okMonths": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 6,
+    "seniors": 6,
+    "budgetTier": "low",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 60,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "medium",
+    "estimatedCost": null,
+    "currency": "ARS",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": []
+   },
+   "sources": [
+    "https://www.welcomeargentina.com/elchalten/chorrillo-a-la-vista.html"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "lago-del-desierto",
+   "name": "Lago del Desierto",
+   "localName": "Lago del Desierto",
+   "regionId": "patagonia-sul",
+   "city": "El Chaltén",
+   "baseCity": "El Calafate",
+   "isOutsideBaseCity": true,
+   "category": "attraction",
+   "isUnesco": false,
+   "lat": -49.036944,
+   "lng": -72.863611,
+   "address": "",
+   "wikipediaTitle": "Del Desierto Lake",
+   "wikipediaLang": "en",
+   "commonsSearchQuery": "Lago del Desierto El Chaltén",
+   "gem": null,
+   "summary": "Fica no departamento Lago Argentino, em Santa Cruz.",
+   "practicalTips": "",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 0,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 2,
+    "architectureAndTowns": 4,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 1,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     11,
+     12
+    ],
+    "okMonths": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 6,
+    "seniors": 6,
+    "budgetTier": "low",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 60,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "medium",
+    "estimatedCost": null,
+    "currency": "ARS",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": []
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Lago_del_Desierto"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "glaciar-viedma",
+   "name": "Glaciar Viedma",
+   "localName": "Glaciar Viedma",
+   "regionId": "patagonia-sul",
+   "city": "El Chaltén",
+   "baseCity": "El Calafate",
+   "isOutsideBaseCity": true,
+   "category": "attraction",
+   "isUnesco": false,
+   "lat": -49.458938,
+   "lng": -73.194657,
+   "address": "",
+   "wikipediaTitle": "Viedma Glacier",
+   "wikipediaLang": "en",
+   "commonsSearchQuery": "Glaciar Viedma El Chaltén",
+   "gem": null,
+   "summary": "Uma das principais atrações de El Chaltén.",
+   "practicalTips": "",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 0,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 2,
+    "architectureAndTowns": 4,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 1,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     11,
+     12
+    ],
+    "okMonths": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 6,
+    "seniors": 6,
+    "budgetTier": "low",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 60,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "medium",
+    "estimatedCost": null,
+    "currency": "ARS",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": []
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Glaciar_Viedma"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "parque-nacional-da-terra-do-fogo",
+   "name": "Parque Nacional Tierra del Fuego",
+   "localName": "Parque Nacional Tierra del Fuego",
+   "regionId": "patagonia-sul",
+   "city": "Ushuaia",
+   "baseCity": "El Calafate",
+   "isOutsideBaseCity": true,
+   "category": "park",
+   "isUnesco": false,
+   "lat": -54.666944,
+   "lng": -68.5,
+   "address": "",
+   "wikipediaTitle": "Tierra del Fuego National Park",
+   "wikipediaLang": "en",
+   "commonsSearchQuery": "Parque Nacional Tierra del Fuego Ushuaia",
+   "gem": null,
+   "summary": "Parque criado em 1960. Trilhas habilitadas para observar a natureza.",
+   "practicalTips": "",
+   "scores": {
+    "historyAndCulture": 4,
+    "museums": 0,
+    "panoramicsAndPhoto": 9,
+    "natureAndOutdoors": 9,
+    "architectureAndTowns": 4,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 4,
+    "relaxAndSlow": 7,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 9,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     11,
+     12
+    ],
+    "okMonths": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "high",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 6,
+    "seniors": 5,
+    "budgetTier": "low",
+    "physicalEffort": 3,
+    "needsCar": true,
+    "publicTransportAccess": "limited",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 150,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "high",
+    "estimatedCost": null,
+    "currency": "ARS",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": []
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Parque_nacional_Tierra_del_Fuego"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "tren-del-fin-del-mundo",
+   "name": "Trem do Fim do Mundo",
+   "localName": "Tren del Fin del Mundo",
+   "regionId": "patagonia-sul",
+   "city": "Ushuaia",
+   "baseCity": "El Calafate",
+   "isOutsideBaseCity": true,
+   "category": "experience",
+   "isUnesco": false,
+   "lat": -54.833103,
+   "lng": -68.423626,
+   "address": "",
+   "wikipediaTitle": "Southern Fuegian Railway",
+   "wikipediaLang": "en",
+   "commonsSearchQuery": "Tren del Fin del Mundo Ushuaia",
+   "gem": null,
+   "summary": "Nasceu como trem de carga para o presídio de Ushuaia. Hoje é um trem histórico até o Parque Nacional.",
+   "practicalTips": "",
+   "scores": {
+    "historyAndCulture": 4,
+    "museums": 0,
+    "panoramicsAndPhoto": 3,
+    "natureAndOutdoors": 2,
+    "architectureAndTowns": 4,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 1,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     11,
+     12
+    ],
+    "okMonths": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 6,
+    "seniors": 6,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 120,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "medium",
+    "estimatedCost": null,
+    "currency": "ARS",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": []
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Southern_Fuegian_Railway"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "beagle-channel",
+   "name": "Canal de Beagle",
+   "localName": "Beagle Channel",
+   "regionId": "patagonia-sul",
+   "city": "Ushuaia",
+   "baseCity": "El Calafate",
+   "isOutsideBaseCity": true,
+   "category": "experience",
+   "isUnesco": false,
+   "lat": -54.807304,
+   "lng": -68.305119,
+   "address": "",
+   "wikipediaTitle": "",
+   "wikipediaLang": "",
+   "commonsSearchQuery": "Beagle Channel Ushuaia",
+   "gem": null,
+   "summary": "O canal leva o nome do navio HMS Beagle. Área de destaque para ver golfinhos raros.",
+   "practicalTips": "",
+   "scores": {
+    "historyAndCulture": 4,
+    "museums": 0,
+    "panoramicsAndPhoto": 3,
+    "natureAndOutdoors": 2,
+    "architectureAndTowns": 4,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 1,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 9,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     11,
+     12
+    ],
+    "okMonths": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 6,
+    "seniors": 6,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 120,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "high",
+    "estimatedCost": null,
+    "currency": "ARS",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": []
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Beagle_Channel"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "farol-les-eclaireurs",
+   "name": "Farol Les Éclaireurs",
+   "localName": "Faro Les Éclaireurs",
+   "regionId": "patagonia-sul",
+   "city": "Ushuaia",
+   "baseCity": "El Calafate",
+   "isOutsideBaseCity": true,
+   "category": "monument",
+   "isUnesco": false,
+   "lat": -54.8715,
+   "lng": -68.08321,
+   "address": "",
+   "wikipediaTitle": "Les Eclaireurs Lighthouse",
+   "wikipediaLang": "en",
+   "commonsSearchQuery": "Faro Les Éclaireurs Ushuaia",
+   "gem": null,
+   "summary": "Em serviço desde 1920. Fica num ilhote do canal de Beagle.",
+   "practicalTips": "",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 0,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 2,
+    "architectureAndTowns": 4,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 1,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     11,
+     12
+    ],
+    "okMonths": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 6,
+    "seniors": 6,
+    "budgetTier": "low",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 20,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "medium",
+    "estimatedCost": null,
+    "currency": "ARS",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": []
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Faro_Les_%C3%89claireurs"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "museu-maritimo-de-ushuaia",
+   "name": "Museu Marítimo e Presídio de Ushuaia",
+   "localName": "Museo Marítimo y del Presidio de Ushuaia",
+   "regionId": "patagonia-sul",
+   "city": "Ushuaia",
+   "baseCity": "El Calafate",
+   "isOutsideBaseCity": true,
+   "category": "museum",
+   "isUnesco": false,
+   "lat": -54.803552,
+   "lng": -68.297984,
+   "address": "",
+   "wikipediaTitle": "Museo Marítimo y del Presidio de Ushuaia",
+   "wikipediaLang": "es",
+   "commonsSearchQuery": "Museo Marítimo y del Presidio de Ushuaia Ushuaia",
+   "gem": null,
+   "summary": "O antigo presídio fechou em 1947. Visita a pavilhões e celas.",
+   "practicalTips": "",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 9,
+    "panoramicsAndPhoto": 3,
+    "natureAndOutdoors": 2,
+    "architectureAndTowns": 4,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 1,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 9,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     11,
+     12
+    ],
+    "okMonths": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 6,
+    "seniors": 6,
+    "budgetTier": "low",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 75,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "high",
+    "estimatedCost": null,
+    "currency": "ARS",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": []
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Museo_Mar%C3%ADtimo_y_del_Presidio_de_Ushuaia"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "museu-do-fim-do-mundo",
+   "name": "Museu do Fim do Mundo",
+   "localName": "Museo del Fin del Mundo",
+   "regionId": "patagonia-sul",
+   "city": "Ushuaia",
+   "baseCity": "El Calafate",
+   "isOutsideBaseCity": true,
+   "category": "museum",
+   "isUnesco": false,
+   "lat": -54.806048,
+   "lng": -68.300063,
+   "address": "",
+   "wikipediaTitle": "Museo del Fin del Mundo",
+   "wikipediaLang": "es",
+   "commonsSearchQuery": "Museo del Fin del Mundo Ushuaia",
+   "gem": null,
+   "summary": "Inaugurado como museu territorial em 1979. Seis salas de exposição e biblioteca.",
+   "practicalTips": "",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 9,
+    "panoramicsAndPhoto": 3,
+    "natureAndOutdoors": 2,
+    "architectureAndTowns": 4,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 1,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     11,
+     12
+    ],
+    "okMonths": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 6,
+    "seniors": 6,
+    "budgetTier": "low",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 75,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "medium",
+    "estimatedCost": null,
+    "currency": "ARS",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": []
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Museo_del_Fin_del_Mundo"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "museo-acatushun",
+   "name": "Museu Acatushún",
+   "localName": "Museo Acatushun",
+   "regionId": "patagonia-sul",
+   "city": "Ushuaia",
+   "baseCity": "El Calafate",
+   "isOutsideBaseCity": true,
+   "category": "museum",
+   "isUnesco": false,
+   "lat": -54.8741682,
+   "lng": -67.3316917,
+   "address": "",
+   "wikipediaTitle": "Museo Acatushun",
+   "wikipediaLang": "es",
+   "commonsSearchQuery": "Museo Acatushun Ushuaia",
+   "gem": null,
+   "summary": "Museu de história natural de aves e mamíferos marinhos. Na estância Harberton, a 85 km de Ushuaia.",
+   "practicalTips": "",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 9,
+    "panoramicsAndPhoto": 3,
+    "natureAndOutdoors": 2,
+    "architectureAndTowns": 4,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 1,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     11,
+     12
+    ],
+    "okMonths": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 6,
+    "seniors": 6,
+    "budgetTier": "low",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 75,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "medium",
+    "estimatedCost": null,
+    "currency": "ARS",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": []
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Museo_Acatushun"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "glaciar-martial",
+   "name": "Glaciar Martial",
+   "localName": "Glaciar Martial",
+   "regionId": "patagonia-sul",
+   "city": "Ushuaia",
+   "baseCity": "El Calafate",
+   "isOutsideBaseCity": true,
+   "category": "viewpoint",
+   "isUnesco": false,
+   "lat": -54.809185,
+   "lng": -68.316784,
+   "address": "",
+   "wikipediaTitle": "",
+   "wikipediaLang": "",
+   "commonsSearchQuery": "Glaciar Martial Ushuaia",
+   "gem": null,
+   "summary": "Vista privilegiada da baía.",
+   "practicalTips": "",
+   "scores": {
+    "historyAndCulture": 4,
+    "museums": 0,
+    "panoramicsAndPhoto": 9,
+    "natureAndOutdoors": 9,
+    "architectureAndTowns": 4,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 1,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     11,
+     12
+    ],
+    "okMonths": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "high",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 6,
+    "seniors": 5,
+    "budgetTier": "low",
+    "physicalEffort": 2,
+    "needsCar": true,
+    "publicTransportAccess": "limited",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 60,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "medium",
+    "estimatedCost": null,
+    "currency": "ARS",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": []
+   },
+   "sources": [
+    "https://www.welcomeargentina.com/ushuaia/glaciar_martial.html"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "laguna-esmeralda",
+   "name": "Laguna Esmeralda",
+   "localName": "Laguna Esmeralda",
+   "regionId": "patagonia-sul",
+   "city": "Ushuaia",
+   "baseCity": "El Calafate",
+   "isOutsideBaseCity": true,
+   "category": "attraction",
+   "isUnesco": false,
+   "lat": -54.69,
+   "lng": -68.129,
+   "address": "",
+   "wikipediaTitle": "",
+   "wikipediaLang": "",
+   "commonsSearchQuery": "Laguna Esmeralda Ushuaia",
+   "gem": null,
+   "summary": "Trilha até uma lagoa que reflete os cerros nevados.",
+   "practicalTips": "",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 0,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 2,
+    "architectureAndTowns": 4,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 1,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     11,
+     12
+    ],
+    "okMonths": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 6,
+    "seniors": 6,
+    "budgetTier": "low",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 60,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "medium",
+    "estimatedCost": null,
+    "currency": "ARS",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": []
+   },
+   "sources": [
+    "https://argentina.travel/actividades/laguna-esmeralda"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "cerro-castor",
+   "name": "Cerro Castor",
+   "localName": "Cerro Castor",
+   "regionId": "patagonia-sul",
+   "city": "Ushuaia",
+   "baseCity": "El Calafate",
+   "isOutsideBaseCity": true,
+   "category": "attraction",
+   "isUnesco": false,
+   "lat": -54.716,
+   "lng": -68.019,
+   "address": "",
+   "wikipediaTitle": "Cerro Castor",
+   "wikipediaLang": "en",
+   "commonsSearchQuery": "Cerro Castor Ushuaia",
+   "gem": null,
+   "summary": "Centro de esqui a 26 km de Ushuaia.",
+   "practicalTips": "",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 0,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 2,
+    "architectureAndTowns": 4,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 8,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     7,
+     8
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     9,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 6,
+    "seniors": 6,
+    "budgetTier": "low",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 60,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "medium",
+    "estimatedCost": null,
+    "currency": "ARS",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": []
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Cerro_Castor"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "estancia-harberton",
+   "name": "Estância Harberton",
+   "localName": "Estancia Harberton",
+   "regionId": "patagonia-sul",
+   "city": "Ushuaia",
+   "baseCity": "El Calafate",
+   "isOutsideBaseCity": true,
+   "category": "attraction",
+   "isUnesco": false,
+   "lat": -54.877762,
+   "lng": -67.329385,
+   "address": "",
+   "wikipediaTitle": "Estancia Harberton",
+   "wikipediaLang": "en",
+   "commonsSearchQuery": "Estancia Harberton Ushuaia",
+   "gem": null,
+   "summary": "A primeira estância da Terra do Fogo. Perto fica o museu Acatushun.",
+   "practicalTips": "",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 0,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 2,
+    "architectureAndTowns": 4,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 1,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     11,
+     12
+    ],
+    "okMonths": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 6,
+    "seniors": 6,
+    "budgetTier": "low",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 60,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "medium",
+    "estimatedCost": null,
+    "currency": "ARS",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": []
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Estancia_Harberton"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "pinguineria-sulla-isla-martillo",
+   "name": "Ilha Martillo (pinguins)",
+   "localName": "Pinguineria sulla Isla Martillo",
+   "regionId": "patagonia-sul",
+   "city": "Ushuaia",
+   "baseCity": "El Calafate",
+   "isOutsideBaseCity": true,
+   "category": "park",
+   "isUnesco": false,
+   "lat": -54.90764,
+   "lng": -67.38475,
+   "address": "",
+   "wikipediaTitle": "",
+   "wikipediaLang": "",
+   "commonsSearchQuery": "Pinguineria sulla Isla Martillo Ushuaia",
+   "gem": null,
+   "summary": "Ilha do canal de Beagle com pinguins-de-magalhães e a única colônia de papuas da América do Sul.",
+   "practicalTips": "",
+   "scores": {
+    "historyAndCulture": 4,
+    "museums": 0,
+    "panoramicsAndPhoto": 9,
+    "natureAndOutdoors": 9,
+    "architectureAndTowns": 4,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 4,
+    "relaxAndSlow": 7,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     11,
+     12
+    ],
+    "okMonths": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "high",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 6,
+    "seniors": 5,
+    "budgetTier": "low",
+    "physicalEffort": 3,
+    "needsCar": true,
+    "publicTransportAccess": "limited",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 150,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "medium",
+    "estimatedCost": null,
+    "currency": "ARS",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": []
+   },
+   "sources": [
+    "https://www.interpatagonia.com/ushuaia/pinguinera-de-isla-martillo-desde-la-estancia-harberton.html"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "cueva-de-las-manos",
+   "name": "Cueva de las Manos",
+   "localName": "Cueva de las Manos",
+   "regionId": "patagonia-sul",
+   "city": "Los Antiguos",
+   "baseCity": "El Calafate",
+   "isOutsideBaseCity": true,
+   "category": "attraction",
+   "isUnesco": true,
+   "lat": -47.15583,
+   "lng": -70.65722,
+   "address": "",
+   "wikipediaTitle": "",
+   "wikipediaLang": "",
+   "commonsSearchQuery": "Cueva de las Manos Los Antiguos",
+   "gem": null,
+   "summary": "Patrimônio da Humanidade pela Unesco desde 1999. As inscrições mais antigas são de 7350 a. C.",
+   "practicalTips": "",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 0,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 2,
+    "architectureAndTowns": 4,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 1,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     11,
+     12
+    ],
+    "okMonths": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 6,
+    "seniors": 6,
+    "budgetTier": "low",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 60,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "medium",
+    "estimatedCost": null,
+    "currency": "ARS",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": []
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Cueva_de_las_Manos"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "cabo-virgenes-estrecho-de-magallanes",
+   "name": "Cabo Vírgenes",
+   "localName": "Cabo Virgenes Estrecho De Magallanes",
+   "regionId": "patagonia-sul",
+   "city": "Río Gallegos",
+   "baseCity": "El Calafate",
+   "isOutsideBaseCity": true,
+   "category": "park",
+   "isUnesco": false,
+   "lat": -51.626671,
+   "lng": -69.248173,
+   "address": "",
+   "wikipediaTitle": "",
+   "wikipediaLang": "",
+   "commonsSearchQuery": "Cabo Virgenes Estrecho De Magallanes Río Gallegos",
+   "gem": null,
+   "summary": "Farol da Marinha, a 134 km de Río Gallegos.",
+   "practicalTips": "",
+   "scores": {
+    "historyAndCulture": 4,
+    "museums": 0,
+    "panoramicsAndPhoto": 9,
+    "natureAndOutdoors": 9,
+    "architectureAndTowns": 4,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 4,
+    "relaxAndSlow": 7,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 3,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     1,
+     2,
+     3,
+     11,
+     12
+    ],
+    "okMonths": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "high",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 6,
+    "seniors": 5,
+    "budgetTier": "low",
+    "physicalEffort": 3,
+    "needsCar": true,
+    "publicTransportAccess": "limited",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 150,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "medium",
+    "estimatedCost": null,
+    "currency": "ARS",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": []
+   },
+   "sources": [
+    "https://es.wikipedia.org/wiki/Cabo_V%C3%ADrgenes"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  }
+ ]
+}

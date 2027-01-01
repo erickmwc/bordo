@@ -1,0 +1,1187 @@
+{
+ "schemaVersion": "bordo-country-master-v2",
+ "part": "region_places",
+ "countryCode": "MK",
+ "checkedAt": "2026-12-31",
+ "regionId": "centro-e-leste",
+ "places": [
+  {
+   "slug": "stobi",
+   "name": "Cidade antiga de Stobi",
+   "localName": "Стоби",
+   "regionId": "centro-e-leste",
+   "city": "Kavadarci",
+   "baseCity": "Kavadarci",
+   "isOutsideBaseCity": false,
+   "category": "monument",
+   "isUnesco": false,
+   "lat": 41.551667,
+   "lng": 21.975,
+   "address": "",
+   "wikipediaTitle": null,
+   "wikipediaLang": null,
+   "commonsSearchQuery": "Стоби",
+   "gem": null,
+   "summary": "Foi capital da província romana da Macedônia Salutar. O Grande Palácio, junto à muralha leste.",
+   "practicalTips": "Para todos; pouca sombra.",
+   "scores": {
+    "historyAndCulture": 7,
+    "museums": 0,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 2,
+    "architectureAndTowns": 6,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 1,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 9,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 8,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "walk",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 45,
+    "tripBlock": "short",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "medium",
+    "estimatedCost": 120,
+    "currency": "MKD",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "abril a setembro 8h30-20h00; outubro a março 8h30-16h30",
+    "pairWellWithSlugs": [
+     "vinicola-tikves",
+     "vinicola-stobi"
+    ]
+   },
+   "sources": [
+    "https://tourismmacedonia.gov.mk/wp-content/uploads/2018/09/Undiscovered-tourism-treasure.pdf",
+    "https://en.wikivoyage.org/wiki/Stobi",
+    "https://en.wikipedia.org/wiki/Stobi"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "vinicola-tikves",
+   "name": "Vinícola Tikveš (Kavadarci)",
+   "localName": "Тиквеш",
+   "regionId": "centro-e-leste",
+   "city": "Kavadarci",
+   "baseCity": "Kavadarci",
+   "isOutsideBaseCity": true,
+   "category": "experience",
+   "isUnesco": false,
+   "lat": 41.43504,
+   "lng": 22.008888,
+   "address": "",
+   "wikipediaTitle": null,
+   "wikipediaLang": null,
+   "commonsSearchQuery": "Тиквеш",
+   "gem": null,
+   "summary": "Kavadarci tem a maior vinícola do sudeste da Europa.",
+   "practicalTips": "Para quem bebe vinho; combinar visita antes.",
+   "scores": {
+    "historyAndCulture": 5,
+    "museums": 1,
+    "panoramicsAndPhoto": 2,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 2,
+    "foodAndCoffee": 3,
+    "adventureAndSports": 1,
+    "relaxAndSlow": 4,
+    "nightlifeAndVibe": 5,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 8,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": true,
+    "publicTransportAccess": "none",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 90,
+    "tripBlock": "medium",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "MKD",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": [
+     "stobi",
+     "vinicola-stobi"
+    ]
+   },
+   "sources": [
+    "https://tourismmacedonia.gov.mk/wp-content/uploads/2018/09/Undiscovered-tourism-treasure.pdf",
+    "https://en.wikipedia.org/wiki/Kavadarci"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "kratovo",
+   "name": "Kratovo",
+   "localName": "Кратово",
+   "regionId": "centro-e-leste",
+   "city": "Kratovo",
+   "baseCity": "Kratovo",
+   "isOutsideBaseCity": false,
+   "category": "village",
+   "isUnesco": false,
+   "lat": 42.07935,
+   "lng": 22.182442,
+   "address": "",
+   "wikipediaTitle": null,
+   "wikipediaLang": null,
+   "commonsSearchQuery": "Кратово",
+   "gem": null,
+   "summary": "Fica dentro da cratera de um vulcão extinto.",
+   "practicalTips": "Para meio dia junto com Kuklica.",
+   "scores": {
+    "historyAndCulture": 5,
+    "museums": 1,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 4,
+    "architectureAndTowns": 8,
+    "foodAndCoffee": 4,
+    "adventureAndSports": 1,
+    "relaxAndSlow": 8,
+    "nightlifeAndVibe": 1,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 5,
+    "budgetTier": "medium",
+    "physicalEffort": 3,
+    "needsCar": false,
+    "publicTransportAccess": "walk",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 120,
+    "tripBlock": "medium",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "MKD",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": [
+     "kuklica"
+    ]
+   },
+   "sources": [
+    "https://tourismmacedonia.gov.mk/wp-content/uploads/2018/09/Undiscovered-tourism-treasure.pdf",
+    "https://en.wikivoyage.org/wiki/North_Macedonia"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "kuklica",
+   "name": "Cidade de pedra de Kuklica",
+   "localName": "Куклица",
+   "regionId": "centro-e-leste",
+   "city": "Kratovo",
+   "baseCity": "Kratovo",
+   "isOutsideBaseCity": true,
+   "category": "park",
+   "isUnesco": false,
+   "lat": 42.124443,
+   "lng": 22.050278,
+   "address": "",
+   "wikipediaTitle": null,
+   "wikipediaLang": null,
+   "commonsSearchQuery": "Куклица",
+   "gem": null,
+   "summary": "Mais de 120 pilares naturais de pedra, com mais de 10 milhões de anos.",
+   "practicalTips": "Para todos; caminhada curta.",
+   "scores": {
+    "historyAndCulture": 1,
+    "museums": 0,
+    "panoramicsAndPhoto": 8,
+    "natureAndOutdoors": 10,
+    "architectureAndTowns": 0,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 6,
+    "relaxAndSlow": 8,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "high",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 4,
+    "seniors": 2,
+    "budgetTier": "medium",
+    "physicalEffort": 4,
+    "needsCar": true,
+    "publicTransportAccess": "none",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 180,
+    "tripBlock": "long",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "MKD",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": [
+     "kratovo"
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tourism_in_North_Macedonia",
+    "https://tourismmacedonia.gov.mk/wp-content/uploads/2018/09/Undiscovered-tourism-treasure.pdf"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "mosteiro-de-osogovo",
+   "name": "Mosteiro de São Joaquim de Osogovo",
+   "localName": "Св. Јоаким Осоговски",
+   "regionId": "centro-e-leste",
+   "city": "Kriva Palanka",
+   "baseCity": "Kriva Palanka",
+   "isOutsideBaseCity": true,
+   "category": "church",
+   "isUnesco": false,
+   "lat": 42.209042,
+   "lng": 22.3627,
+   "address": "",
+   "wikipediaTitle": null,
+   "wikipediaLang": null,
+   "commonsSearchQuery": "Св. Јоаким Осоговски",
+   "gem": null,
+   "summary": "O leste tem poucos turistas, mas abriga o observatório de Kokino e o mosteiro de Osogovo.",
+   "practicalTips": "Para quem passa rumo à Bulgária.",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 1,
+    "panoramicsAndPhoto": 4,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 7,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 4,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 8,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": true,
+    "publicTransportAccess": "none",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 40,
+    "tripBlock": "short",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "MKD",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": []
+   },
+   "sources": [
+    "https://en.wikivoyage.org/wiki/North_Macedonia",
+    "https://tourismmacedonia.gov.mk/wp-content/uploads/2018/09/Undiscovered-tourism-treasure.pdf"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "lago-dojran",
+   "name": "Lago Dojran",
+   "localName": "Дојранско Езеро",
+   "regionId": "centro-e-leste",
+   "city": "Dojran",
+   "baseCity": "Dojran",
+   "isOutsideBaseCity": true,
+   "category": "park",
+   "isUnesco": false,
+   "lat": 41.184078,
+   "lng": 22.722755,
+   "address": "",
+   "wikipediaTitle": null,
+   "wikipediaLang": null,
+   "commonsSearchQuery": "Дојранско Езеро",
+   "gem": null,
+   "summary": "A cidade é conhecida por abrigar o terceiro grande lago do país.",
+   "practicalTips": "Verão.",
+   "scores": {
+    "historyAndCulture": 1,
+    "museums": 0,
+    "panoramicsAndPhoto": 8,
+    "natureAndOutdoors": 10,
+    "architectureAndTowns": 0,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 6,
+    "relaxAndSlow": 8,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "high",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 4,
+    "seniors": 2,
+    "budgetTier": "medium",
+    "physicalEffort": 4,
+    "needsCar": true,
+    "publicTransportAccess": "none",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 180,
+    "tripBlock": "long",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "MKD",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": []
+   },
+   "sources": [
+    "https://tourismmacedonia.gov.mk/wp-content/uploads/2018/09/Undiscovered-tourism-treasure.pdf",
+    "https://en.wikivoyage.org/wiki/North_Macedonia"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "vinicola-popova-kula",
+   "name": "Vinícola Popova Kula (Demir Kapija)",
+   "localName": "Попова Кула",
+   "regionId": "centro-e-leste",
+   "city": "Demir Kapija",
+   "baseCity": "Demir Kapija",
+   "isOutsideBaseCity": true,
+   "category": "restaurant",
+   "isUnesco": false,
+   "lat": 41.410446,
+   "lng": 22.226215,
+   "address": "",
+   "wikipediaTitle": null,
+   "wikipediaLang": null,
+   "commonsSearchQuery": "Попова Кула",
+   "gem": null,
+   "summary": "O hotel da vinícola tem um bom restaurante próprio.",
+   "practicalTips": "Almoço com vinho.",
+   "scores": {
+    "historyAndCulture": 1,
+    "museums": 0,
+    "panoramicsAndPhoto": 1,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 1,
+    "foodAndCoffee": 10,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 6,
+    "nightlifeAndVibe": 4,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 8,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": true,
+    "publicTransportAccess": "none",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 75,
+    "tripBlock": "medium",
+    "bestTimeOfDay": [
+     "evening"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "MKD",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": []
+   },
+   "sources": [
+    "https://www.inyourpocket.com/north-macedonia/tikves/venues/popova-kula-winery",
+    "https://en.wikipedia.org/wiki/Demir_Kapija"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "vinicola-stobi",
+   "name": "Vinícola Stobi",
+   "localName": "Винарија Стоби",
+   "regionId": "centro-e-leste",
+   "city": "Kavadarci",
+   "baseCity": "Kavadarci",
+   "isOutsideBaseCity": true,
+   "category": "experience",
+   "isUnesco": false,
+   "lat": 41.581688,
+   "lng": 21.936134,
+   "address": "",
+   "wikipediaTitle": null,
+   "wikipediaLang": null,
+   "commonsSearchQuery": "Винарија Стоби",
+   "gem": null,
+   "summary": "Oferece degustações privadas, só com reserva antes.",
+   "practicalTips": "Reserva: precisa reservar. Junto com Stobi.",
+   "scores": {
+    "historyAndCulture": 5,
+    "museums": 1,
+    "panoramicsAndPhoto": 2,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 2,
+    "foodAndCoffee": 3,
+    "adventureAndSports": 1,
+    "relaxAndSlow": 4,
+    "nightlifeAndVibe": 5,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 8,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": true,
+    "publicTransportAccess": "none",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 90,
+    "tripBlock": "medium",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "MKD",
+    "advanceBooking": "required",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": [
+     "stobi",
+     "vinicola-tikves"
+    ]
+   },
+   "sources": [
+    "http://www.stobiwinery.mk/"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "cachoeira-de-smolare",
+   "name": "Cachoeira de Smolare",
+   "localName": "Смоларски водопад",
+   "regionId": "centro-e-leste",
+   "city": "Strumica",
+   "baseCity": "Strumica",
+   "isOutsideBaseCity": true,
+   "category": "park",
+   "isUnesco": false,
+   "lat": 41.388435,
+   "lng": 22.897482,
+   "address": "",
+   "wikipediaTitle": null,
+   "wikipediaLang": null,
+   "commonsSearchQuery": "Смоларски водопад",
+   "gem": null,
+   "summary": "As cachoeiras de Smolare e Kolešino, no município de Novo Selo, são as mais conhecidas.",
+   "practicalTips": "Caminhada curta.",
+   "scores": {
+    "historyAndCulture": 1,
+    "museums": 0,
+    "panoramicsAndPhoto": 8,
+    "natureAndOutdoors": 10,
+    "architectureAndTowns": 0,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 6,
+    "relaxAndSlow": 8,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "high",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 4,
+    "seniors": 2,
+    "budgetTier": "medium",
+    "physicalEffort": 4,
+    "needsCar": true,
+    "publicTransportAccess": "none",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 180,
+    "tripBlock": "long",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "MKD",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": [
+     "cachoeira-de-kolesino",
+     "mosteiro-de-veljusa"
+    ]
+   },
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Strumica",
+    "https://tourismmacedonia.gov.mk/wp-content/uploads/2018/09/Undiscovered-tourism-treasure.pdf"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "cachoeira-de-kolesino",
+   "name": "Cachoeira de Kolešino",
+   "localName": "Колешински водопад",
+   "regionId": "centro-e-leste",
+   "city": "Strumica",
+   "baseCity": "Strumica",
+   "isOutsideBaseCity": true,
+   "category": "park",
+   "isUnesco": false,
+   "lat": 41.38121,
+   "lng": 22.806482,
+   "address": "",
+   "wikipediaTitle": null,
+   "wikipediaLang": null,
+   "commonsSearchQuery": "Колешински водопад",
+   "gem": null,
+   "summary": "As cachoeiras de Smolare e Kolešino, no município de Novo Selo, são as mais conhecidas.",
+   "practicalTips": "Junto com Smolare.",
+   "scores": {
+    "historyAndCulture": 1,
+    "museums": 0,
+    "panoramicsAndPhoto": 8,
+    "natureAndOutdoors": 10,
+    "architectureAndTowns": 0,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 6,
+    "relaxAndSlow": 8,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "high",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 4,
+    "seniors": 2,
+    "budgetTier": "medium",
+    "physicalEffort": 4,
+    "needsCar": true,
+    "publicTransportAccess": "none",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 180,
+    "tripBlock": "long",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "MKD",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": [
+     "cachoeira-de-smolare",
+     "mosteiro-de-veljusa"
+    ]
+   },
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Strumica",
+    "https://tourismmacedonia.gov.mk/wp-content/uploads/2018/09/Undiscovered-tourism-treasure.pdf"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "mosteiro-de-veljusa",
+   "name": "Mosteiro de Veljusa",
+   "localName": "Вељуса",
+   "regionId": "centro-e-leste",
+   "city": "Strumica",
+   "baseCity": "Strumica",
+   "isOutsideBaseCity": true,
+   "category": "church",
+   "isUnesco": false,
+   "lat": 41.483299,
+   "lng": 22.5667,
+   "address": "",
+   "wikipediaTitle": null,
+   "wikipediaLang": null,
+   "commonsSearchQuery": "Вељуса",
+   "gem": null,
+   "summary": "Construído em 1080; é um dos mosteiros mais importantes do país.",
+   "practicalTips": "Para quem está em Strumica.",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 1,
+    "panoramicsAndPhoto": 4,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 7,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 4,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 8,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": true,
+    "publicTransportAccess": "none",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 40,
+    "tripBlock": "short",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "MKD",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": [
+     "cachoeira-de-smolare",
+     "cachoeira-de-kolesino"
+    ]
+   },
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Strumica",
+    "https://tourismmacedonia.gov.mk/wp-content/uploads/2018/09/Undiscovered-tourism-treasure.pdf"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "mosteiro-de-lesnovo",
+   "name": "Mosteiro de Lesnovo",
+   "localName": "Лесновски манастир",
+   "regionId": "centro-e-leste",
+   "city": "Probištip",
+   "baseCity": "Probištip",
+   "isOutsideBaseCity": true,
+   "category": "church",
+   "isUnesco": false,
+   "lat": 42.01292,
+   "lng": 22.227224,
+   "address": "",
+   "wikipediaTitle": null,
+   "wikipediaLang": null,
+   "commonsSearchQuery": "Лесновски манастир",
+   "gem": null,
+   "summary": "Fica numa região isolada, procurada por eremitas no século XI.",
+   "practicalTips": "Junto com Kratovo.",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 1,
+    "panoramicsAndPhoto": 4,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 7,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 4,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 8,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": true,
+    "publicTransportAccess": "none",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 40,
+    "tripBlock": "short",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "MKD",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": []
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lesnovo_Monastery",
+    "https://tourismmacedonia.gov.mk/wp-content/uploads/2018/09/Undiscovered-tourism-treasure.pdf"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "fortaleza-de-vinica",
+   "name": "Fortaleza de Vinica (Viničko Kale)",
+   "localName": "Виничко кале",
+   "regionId": "centro-e-leste",
+   "city": "Vinica",
+   "baseCity": "Vinica",
+   "isOutsideBaseCity": false,
+   "category": "monument",
+   "isUnesco": false,
+   "lat": 41.877693,
+   "lng": 22.5021,
+   "address": "",
+   "wikipediaTitle": null,
+   "wikipediaLang": null,
+   "commonsSearchQuery": "Виничко кале",
+   "gem": null,
+   "summary": "Nos ícones de terracota achados ali aparece o antigo nome da cidade.",
+   "practicalTips": "Para quem gosta de arqueologia.",
+   "scores": {
+    "historyAndCulture": 7,
+    "museums": 0,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 2,
+    "architectureAndTowns": 6,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 1,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 3,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 8,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "walk",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 45,
+    "tripBlock": "short",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "MKD",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": []
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vinica,_North_Macedonia",
+    "https://tourismmacedonia.gov.mk/wp-content/uploads/2018/09/Undiscovered-tourism-treasure.pdf"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  }
+ ]
+}

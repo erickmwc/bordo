@@ -39,6 +39,7 @@ export const COUNTRY_DEFAULT_CURRENCY: Record<string, string> = {
   ME: 'EUR',
   CV: 'CVE',
   MT: 'EUR',
+  MK: 'MKD',
   BA: 'BAM',
   AR: 'ARS',
   UY: 'UYU',
