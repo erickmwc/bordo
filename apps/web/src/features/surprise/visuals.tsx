@@ -73,7 +73,14 @@ export function WaxSeal({ text = 'DL', className }: { text?: string; className?:
       >
         {text}
       </text>
-      <path d="M20 30c5-11 15-17 26-18" stroke="#e9a184" strokeWidth="3" strokeLinecap="round" fill="none" opacity=".45" />
+      <path
+        d="M20 30c5-11 15-17 26-18"
+        stroke="#e9a184"
+        strokeWidth="3"
+        strokeLinecap="round"
+        fill="none"
+        opacity=".45"
+      />
     </svg>
   );
 }

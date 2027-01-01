@@ -33,7 +33,10 @@ export function DossierReveal({
     const close = async () => {
       const accepted = await confirmAction({
         title: t('surprise.handover.confirmTitle', { name }),
-        description: t('surprise.handover.confirmText', { amount: formatCents(leftover, currency), name }),
+        description: t('surprise.handover.confirmText', {
+          amount: formatCents(leftover, currency),
+          name,
+        }),
         confirmLabel: t('surprise.handover.action'),
       });
       if (!accepted) return;
@@ -49,7 +52,11 @@ export function DossierReveal({
           flightNumber={dossier.number}
           onChanged={reload}
         />
-        <Section title={t('surprise.handover.title')} hint={t('surprise.handover.hint', { name })} className="lg:col-span-2">
+        <Section
+          title={t('surprise.handover.title')}
+          hint={t('surprise.handover.hint', { name })}
+          className="lg:col-span-2"
+        >
           <Button disabled={closing} onClick={() => void close()} data-testid="handover-btn">
             {t('surprise.handover.action')}
           </Button>
@@ -60,10 +67,15 @@ export function DossierReveal({
 
   if (dossier.reveal.done) {
     return (
-      <Section title={t('surprise.revealing.done')} hint={t('surprise.revealing.doneHint', { name })}>
+      <Section
+        title={t('surprise.revealing.done')}
+        hint={t('surprise.revealing.doneHint', { name })}
+      >
         {dossier.guesses && dossier.guesses.length > 0 && (
           <>
-            <h3 className="font-serif text-lg font-semibold text-ink">{t('surprise.guesses.of', { name })}</h3>
+            <h3 className="font-serif text-lg font-semibold text-ink">
+              {t('surprise.guesses.of', { name })}
+            </h3>
             <GuessList guesses={dossier.guesses} />
           </>
         )}
@@ -88,8 +100,15 @@ export function DossierReveal({
       <Section title={t('surprise.revealing.title')} hint={t('surprise.revealing.hint', { name })}>
         <div className="flex flex-col items-center gap-4 rounded-xl bg-surface-muted px-5 py-8 text-center">
           <WaxSeal className="h-20 w-20" />
-          <p className="text-sm text-ink-muted">{ready ? dossier.destination : t('surprise.revealing.notReady')}</p>
-          <Button size="lg" disabled={!ready || busy} onClick={() => void revealNow()} data-testid="reveal-now">
+          <p className="text-sm text-ink-muted">
+            {ready ? dossier.destination : t('surprise.revealing.notReady')}
+          </p>
+          <Button
+            size="lg"
+            disabled={!ready || busy}
+            onClick={() => void revealNow()}
+            data-testid="reveal-now"
+          >
             {t('surprise.revealing.now')}
           </Button>
         </div>
@@ -114,9 +133,17 @@ function Schedule({
     return (
       <Section
         title={t('surprise.revealing.scheduled')}
-        hint={t('surprise.revealing.scheduledFor', { date: formatShortDate(scheduled.date), time: clock(scheduled.time), name: dossier.passenger })}
+        hint={t('surprise.revealing.scheduledFor', {
+          date: formatShortDate(scheduled.date),
+          time: clock(scheduled.time),
+          name: dossier.passenger,
+        })}
       >
-        <Button variant="secondary" disabled={busy} onClick={() => void change('POST', '/dossie/revelar', { mode: 'cancel' })}>
+        <Button
+          variant="secondary"
+          disabled={busy}
+          onClick={() => void change('POST', '/dossie/revelar', { mode: 'cancel' })}
+        >
           {t('surprise.revealing.cancel')}
         </Button>
       </Section>
@@ -133,7 +160,13 @@ function Schedule({
       >
         <div className="grid grid-cols-2 gap-4">
           <Field label={t('surprise.clues.opensOn')}>
-            <Input type="date" required value={date} min={dossier.today} onChange={(e) => setDate(e.target.value)} />
+            <Input
+              type="date"
+              required
+              value={date}
+              min={dossier.today}
+              onChange={(e) => setDate(e.target.value)}
+            />
           </Field>
           <Field label={t('surprise.clues.opensAt')}>
             <Input type="time" required value={time} onChange={(e) => setTime(e.target.value)} />

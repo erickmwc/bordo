@@ -6,7 +6,15 @@ import { cn } from '@/lib/utils';
 import { request } from './api';
 
 /** As fotos não têm endereço público: cada uma é pedida ao serviço com a chave de quem está vendo. */
-export function SecretPhoto({ id, alt, className }: { id: string; alt: string; className?: string }) {
+export function SecretPhoto({
+  id,
+  alt,
+  className,
+}: {
+  id: string;
+  alt: string;
+  className?: string;
+}) {
   const [photo, setPhoto] = useState<string | null>(null);
   const [failed, setFailed] = useState(false);
   useEffect(() => {
@@ -19,7 +27,8 @@ export function SecretPhoto({ id, alt, className }: { id: string; alt: string; c
       active = false;
     };
   }, [id]);
-  if (failed) return <div className={cn('bg-surface-muted', className)} role="img" aria-label={alt} />;
+  if (failed)
+    return <div className={cn('bg-surface-muted', className)} role="img" aria-label={alt} />;
   if (!photo) return <Skeleton className={className} />;
   return <img src={photo} alt={alt} className={className} />;
 }

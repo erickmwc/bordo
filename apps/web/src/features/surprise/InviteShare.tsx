@@ -19,7 +19,13 @@ export function InviteShare({ invite, name }: { invite: string; name: string }) 
   };
   return (
     <div className="space-y-3">
-      <Input readOnly value={url} onFocus={(e) => e.target.select()} aria-label={t('surprise.invite.link')} data-testid="invite-link" />
+      <Input
+        readOnly
+        value={url}
+        onFocus={(e) => e.target.select()}
+        aria-label={t('surprise.invite.link')}
+        data-testid="invite-link"
+      />
       <div className="flex flex-wrap gap-2">
         <Button variant="secondary" onClick={() => void copy()}>
           <Copy className="h-4 w-4" />
@@ -27,7 +33,11 @@ export function InviteShare({ invite, name }: { invite: string; name: string }) 
         </Button>
         {'share' in navigator && (
           <Button
-            onClick={() => void navigator.share({ text: t('surprise.invite.message', { name }), url }).catch(() => {})}
+            onClick={() =>
+              void navigator
+                .share({ text: t('surprise.invite.message', { name }), url })
+                .catch(() => {})
+            }
           >
             <Share2 className="h-4 w-4" />
             {t('surprise.invite.share')}

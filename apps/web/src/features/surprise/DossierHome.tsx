@@ -4,7 +4,13 @@ import { useCallback, useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Button } from '@/components/ui/button';
 import { Dialog, DialogContent } from '@/components/ui/dialog';
-import { request, SurpriseError, type Dossier, type PassengerView, type SurpriseState } from './api';
+import {
+  request,
+  SurpriseError,
+  type Dossier,
+  type PassengerView,
+  type SurpriseState,
+} from './api';
 import { DossierClues } from './DossierClues';
 import { DossierMoney } from './DossierMoney';
 import { DossierPrepare } from './DossierPrepare';
@@ -20,14 +26,25 @@ export interface DossierTabProps {
   dossier: Dossier;
   currency: string;
   /** Muda algo no serviço; a resposta é a pasta atualizada */
-  change: (method: 'POST' | 'PUT' | 'DELETE', path: string, body?: unknown, inline?: boolean) => Promise<boolean>;
+  change: (
+    method: 'POST' | 'PUT' | 'DELETE',
+    path: string,
+    body?: unknown,
+    inline?: boolean,
+  ) => Promise<boolean>;
   reload: () => Promise<void>;
   busy: boolean;
   error: string | null;
 }
 
 /** A pasta de quem planeja: só abre com o PIN, e fecha sozinha. */
-export function DossierHome({ surprise, unlocked }: { surprise: SurpriseState; unlocked: boolean }) {
+export function DossierHome({
+  surprise,
+  unlocked,
+}: {
+  surprise: SurpriseState;
+  unlocked: boolean;
+}) {
   const { t } = useTranslation();
   if (!unlocked) {
     return (
@@ -71,14 +88,24 @@ function OpenDossier({ surprise }: { surprise: SurpriseState }) {
   );
 
   if (!dossier) return <LoadState error={problem} onRetry={() => void load()} />;
-  const props: DossierTabProps = { dossier, change, busy, error, currency: surprise.currency, reload: load };
+  const props: DossierTabProps = {
+    dossier,
+    change,
+    busy,
+    error,
+    currency: surprise.currency,
+    reload: load,
+  };
   const returned = dossier.phase === 'return';
   const tabs = [
     { key: 'trip', view: <DossierTrip {...props} /> },
     { key: 'clues', view: <DossierClues {...props} /> },
     { key: 'prepare', view: <DossierPrepare {...props} /> },
     { key: 'money', view: <DossierMoney {...props} /> },
-    { key: returned ? 'return' : 'reveal', view: <DossierReveal {...props} meId={surprise.me.id} /> },
+    {
+      key: returned ? 'return' : 'reveal',
+      view: <DossierReveal {...props} meId={surprise.me.id} />,
+    },
   ];
 
   return (
@@ -99,7 +126,11 @@ function OpenDossier({ surprise }: { surprise: SurpriseState }) {
             variant="secondary"
             size="sm"
             data-testid="dossier-mirror"
-            onClick={() => void run(async () => setMirror(await request<PassengerView>('GET', '/dossie/espelho')))}
+            onClick={() =>
+              void run(async () =>
+                setMirror(await request<PassengerView>('GET', '/dossie/espelho')),
+              )
+            }
           >
             <Eye className="h-4 w-4" />
             {t('surprise.dossier.seeAs', { name: dossier.passenger })}
@@ -142,7 +173,13 @@ function OpenDossier({ surprise }: { surprise: SurpriseState }) {
             description={t('surprise.dossier.mirrorHint', { name: dossier.passenger })}
             data-testid="dossier-mirror-view"
           >
-            <PassengerHome view={mirror} roundId={surprise.roundId} meId="" currency={surprise.currency} mirror />
+            <PassengerHome
+              view={mirror}
+              roundId={surprise.roundId}
+              meId=""
+              currency={surprise.currency}
+              mirror
+            />
           </DialogContent>
         )}
       </Dialog>

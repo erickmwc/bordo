@@ -19,7 +19,12 @@ import { useAction } from './useAction';
 import { Section } from './visuals';
 
 const draftOf = (d: Dossier) => ({
-  ...{ destination: d.destination, code: d.code, startDate: d.startDate ?? '', endDate: d.endDate ?? '' },
+  ...{
+    destination: d.destination,
+    code: d.code,
+    startDate: d.startDate ?? '',
+    endDate: d.endDate ?? '',
+  },
   ...{ departureTime: d.departureTime ?? '', notes: d.notes },
 });
 
@@ -52,27 +57,61 @@ function TripForm({ dossier, change, busy, error }: DossierTabProps) {
       >
         <div className="grid grid-cols-[1fr_7rem] gap-4">
           <Field label={t('surprise.dossier.form.destination')}>
-            <Input value={draft.destination} maxLength={80} onChange={(e) => set({ destination: e.target.value })} data-testid="dossier-destination" />
+            <Input
+              value={draft.destination}
+              maxLength={80}
+              onChange={(e) => set({ destination: e.target.value })}
+              data-testid="dossier-destination"
+            />
           </Field>
           <Field label={t('surprise.dossier.form.code')}>
-            <Input value={draft.code} maxLength={3} placeholder={dossier.reveal.code} className="uppercase" onChange={(e) => set({ code: e.target.value })} />
+            <Input
+              value={draft.code}
+              maxLength={3}
+              placeholder={dossier.reveal.code}
+              className="uppercase"
+              onChange={(e) => set({ code: e.target.value })}
+            />
           </Field>
         </div>
         <div className="grid gap-4 sm:grid-cols-3">
           <Field label={t('surprise.dossier.form.start')}>
-            <Input type="date" value={draft.startDate} onChange={(e) => set({ startDate: e.target.value })} data-testid="dossier-start" />
+            <Input
+              type="date"
+              value={draft.startDate}
+              onChange={(e) => set({ startDate: e.target.value })}
+              data-testid="dossier-start"
+            />
           </Field>
           <Field label={t('surprise.dossier.form.end')}>
-            <Input type="date" value={draft.endDate} min={draft.startDate} onChange={(e) => set({ endDate: e.target.value })} data-testid="dossier-end" />
+            <Input
+              type="date"
+              value={draft.endDate}
+              min={draft.startDate}
+              onChange={(e) => set({ endDate: e.target.value })}
+              data-testid="dossier-end"
+            />
           </Field>
           <Field label={t('surprise.dossier.form.leaveHome')}>
-            <Input type="time" value={draft.departureTime} onChange={(e) => set({ departureTime: e.target.value })} data-testid="dossier-departure" />
+            <Input
+              type="time"
+              value={draft.departureTime}
+              onChange={(e) => set({ departureTime: e.target.value })}
+              data-testid="dossier-departure"
+            />
           </Field>
         </div>
         <Field label={t('surprise.dossier.form.notes')}>
-          <Textarea value={draft.notes} maxLength={4000} placeholder={t('surprise.dossier.form.notesPlaceholder')} onChange={(e) => set({ notes: e.target.value })} />
+          <Textarea
+            value={draft.notes}
+            maxLength={4000}
+            placeholder={t('surprise.dossier.form.notesPlaceholder')}
+            onChange={(e) => set({ notes: e.target.value })}
+          />
         </Field>
-        <p className="text-xs text-ink-muted">{t('surprise.dossier.form.visible', { name: dossier.passenger })}</p>
+        <p className="text-xs text-ink-muted">
+          {t('surprise.dossier.form.visible', { name: dossier.passenger })}
+        </p>
         {error && (
           <p className="text-sm text-danger" role="alert">
             {error}
@@ -92,7 +131,9 @@ function LinkedTrip({ dossier, reload }: DossierTabProps) {
   const navigate = useNavigate();
   const { busy, run } = useAction();
   const seal = useLiveQuery(readSeal);
-  const trips = useLiveQuery(() => db.trips.filter((tr) => !tr.deletedAt && !tr.isDemo).sortBy('startDate')) ?? [];
+  const trips =
+    useLiveQuery(() => db.trips.filter((tr) => !tr.deletedAt && !tr.isDemo).sortBy('startDate')) ??
+    [];
   const [mode, setMode] = useState<ItineraryMode>(dossier.itinerary?.mode ?? 'all');
   useEffect(() => setMode(dossier.itinerary?.mode ?? 'all'), [dossier.itinerary?.mode]);
 
@@ -147,7 +188,9 @@ function LinkedTrip({ dossier, reload }: DossierTabProps) {
           key={value}
           className={cn(
             'flex cursor-pointer gap-3 rounded-xl border p-3 text-sm',
-            mode === value ? 'border-terracotta bg-terracotta/10' : 'border-line hover:bg-surface-muted',
+            mode === value
+              ? 'border-terracotta bg-terracotta/10'
+              : 'border-line hover:bg-surface-muted',
           )}
         >
           <input
@@ -163,7 +206,9 @@ function LinkedTrip({ dossier, reload }: DossierTabProps) {
             }}
           />
           <span>
-            <span className="block font-medium text-ink">{t(`surprise.linked.modes.${value}.title`)}</span>
+            <span className="block font-medium text-ink">
+              {t(`surprise.linked.modes.${value}.title`)}
+            </span>
             <span className="text-ink-muted">{t(`surprise.linked.modes.${value}.text`)}</span>
           </span>
         </label>
@@ -172,39 +217,45 @@ function LinkedTrip({ dossier, reload }: DossierTabProps) {
   );
 
   if (!linked) {
-    // O roteiro já foi mandado por outro aparelho: aqui não há viagem para editar
-    const elsewhere = dossier.itinerary !== null;
+    // Mandado por outro aparelho, ou a viagem foi excluída daqui: dá para ligar outra no lugar
     return (
-      <Section title={t('surprise.linked.title')} hint={t(elsewhere ? 'surprise.linked.elsewhere' : 'surprise.linked.hint')}>
-        {!elsewhere && (
-          <div className="space-y-5">
-            {modes}
-            <div className="flex flex-wrap items-end gap-3">
-              <Button onClick={createTrip} disabled={busy || !dossier.startDate} data-testid="linked-create">
-                <Plus className="h-4 w-4" />
-                {t('surprise.linked.create')}
-              </Button>
-              {trips.length > 0 && (
-                <Select
-                  aria-label={t('surprise.linked.choose')}
-                  value=""
-                  disabled={busy}
-                  className="w-auto min-w-52 flex-1"
-                  data-testid="linked-choose"
-                  onChange={(e) => void link(e.target.value, mode)}
-                >
-                  <option value="">{t('surprise.linked.choose')}</option>
-                  {trips.map((tr) => (
-                    <option key={tr.id} value={tr.id}>
-                      {tr.title}
-                    </option>
-                  ))}
-                </Select>
-              )}
-            </div>
-            {!dossier.startDate && <p className="text-sm text-ink-muted">{t('surprise.linked.datesFirst')}</p>}
+      <Section
+        title={t('surprise.linked.title')}
+        hint={t(dossier.itinerary ? 'surprise.linked.elsewhere' : 'surprise.linked.hint')}
+      >
+        <div className="space-y-5">
+          {modes}
+          <div className="flex flex-wrap items-end gap-3">
+            <Button
+              onClick={createTrip}
+              disabled={busy || !dossier.startDate}
+              data-testid="linked-create"
+            >
+              <Plus className="h-4 w-4" />
+              {t('surprise.linked.create')}
+            </Button>
+            {trips.length > 0 && (
+              <Select
+                aria-label={t('surprise.linked.choose')}
+                value=""
+                disabled={busy}
+                className="w-auto min-w-52 flex-1"
+                data-testid="linked-choose"
+                onChange={(e) => void link(e.target.value, mode)}
+              >
+                <option value="">{t('surprise.linked.choose')}</option>
+                {trips.map((tr) => (
+                  <option key={tr.id} value={tr.id}>
+                    {tr.title}
+                  </option>
+                ))}
+              </Select>
+            )}
           </div>
-        )}
+          {!dossier.startDate && (
+            <p className="text-sm text-ink-muted">{t('surprise.linked.datesFirst')}</p>
+          )}
+        </div>
       </Section>
     );
   }
@@ -223,7 +274,9 @@ function LinkedTrip({ dossier, reload }: DossierTabProps) {
           className="flex items-center justify-between gap-3 rounded-xl border border-line bg-surface-elevated p-4 hover:bg-surface-muted"
         >
           <span className="min-w-0">
-            <span className="block truncate font-serif text-lg font-semibold text-ink">{linked.title}</span>
+            <span className="block truncate font-serif text-lg font-semibold text-ink">
+              {linked.title}
+            </span>
             <span className="text-sm text-ink-muted">
               {formatShortDate(linked.startDate)} — {formatShortDate(linked.endDate)}
             </span>

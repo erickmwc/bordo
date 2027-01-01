@@ -16,7 +16,8 @@ export function TelegramBody({ kind, content }: { kind: TelegramKind; content: T
     <div className="space-y-3">
       {kind === 'weather' && content.min !== null && content.max !== null && (
         <p className="font-serif text-3xl font-semibold tabular-nums text-ink">
-          {content.min}° <span className="text-base font-normal text-ink-muted">{t('surprise.telegrams.to')}</span>{' '}
+          {content.min}°{' '}
+          <span className="text-base font-normal text-ink-muted">{t('surprise.telegrams.to')}</span>{' '}
           {content.max}°
         </p>
       )}
@@ -52,7 +53,10 @@ function TearStrip({ onTorn }: { onTorn: () => void }) {
 
   const move = (clientX: number) => {
     if (start.current === null || !strip.current) return;
-    const next = Math.max(0, Math.min(1, (clientX - start.current) / (strip.current.clientWidth * 0.75)));
+    const next = Math.max(
+      0,
+      Math.min(1, (clientX - start.current) / (strip.current.clientWidth * 0.75)),
+    );
     setPulled(next);
     if (next === 1) {
       start.current = null;
@@ -76,7 +80,10 @@ function TearStrip({ onTorn }: { onTorn: () => void }) {
       onPointerCancel={release}
       className="relative h-12 cursor-grab touch-pan-y select-none overflow-hidden rounded-lg border-2 border-dashed border-terracotta/60 bg-terracotta/10 active:cursor-grabbing"
     >
-      <div className="absolute inset-y-0 left-0 bg-terracotta/25" style={{ width: `${pulled * 100}%` }} />
+      <div
+        className="absolute inset-y-0 left-0 bg-terracotta/25"
+        style={{ width: `${pulled * 100}%` }}
+      />
       <div className="absolute inset-0 flex items-center justify-center text-sm font-medium text-terracotta-ink">
         {t('surprise.telegrams.tear')}
       </div>
@@ -89,7 +96,10 @@ function TearStrip({ onTorn }: { onTorn: () => void }) {
   );
 }
 
-function opensLabel(t: ReturnType<typeof useTranslation>['t'], telegram: PassengerTelegram): string {
+function opensLabel(
+  t: ReturnType<typeof useTranslation>['t'],
+  telegram: PassengerTelegram,
+): string {
   const time = clock(telegram.opensAt);
   if (telegram.daysToOpen === 0) return t('surprise.telegrams.opensToday', { time });
   if (telegram.daysToOpen === 1) return t('surprise.telegrams.opensTomorrow', { time });
@@ -98,7 +108,13 @@ function opensLabel(t: ReturnType<typeof useTranslation>['t'], telegram: Passeng
   });
 }
 
-export function Telegrams({ telegrams, mirror }: { telegrams: PassengerTelegram[]; mirror: boolean }) {
+export function Telegrams({
+  telegrams,
+  mirror,
+}: {
+  telegrams: PassengerTelegram[];
+  mirror: boolean;
+}) {
   const { t } = useTranslation();
   const { busy, run } = useAction();
   const open = (id: string) =>
@@ -107,7 +123,11 @@ export function Telegrams({ telegrams, mirror }: { telegrams: PassengerTelegram[
       await refreshSurprise();
     });
   return (
-    <Section title={t('surprise.telegrams.title')} hint={t('surprise.telegrams.hint')} testId="surprise-telegrams">
+    <Section
+      title={t('surprise.telegrams.title')}
+      hint={t('surprise.telegrams.hint')}
+      testId="surprise-telegrams"
+    >
       <ul className="space-y-3">
         {telegrams.map((telegram) => (
           <li

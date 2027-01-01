@@ -10,6 +10,7 @@ const SERVICE = 'http://127.0.0.1:8095/api/surpresas';
 const HOUR = 3_600_000;
 /** O que o passageiro não pode receber antes da revelação, nem escondido na página */
 const SECRETS = /\bporto\b|livraria/i;
+const PHOTO = 'public/pwa-192.png';
 const PIN = '4821';
 const PARTNER_PIN = '7319';
 
@@ -28,12 +29,18 @@ async function openDevice(
   const context = await browser.newContext({
     ...{ viewport, colorScheme, timezoneId: 'America/Recife', locale: 'pt-BR' },
   });
-  await context.addInitScript((theme) => localStorage.setItem('bordo_theme_preference', theme), colorScheme);
+  await context.addInitScript(
+    (theme) => localStorage.setItem('bordo_theme_preference', theme),
+    colorScheme,
+  );
   const page = await context.newPage();
   const received: string[] = [];
   page.on('response', (response) => {
     if (response.url().includes('/api/surpresas/')) {
-      void response.text().then((text) => received.push(text), () => {});
+      void response.text().then(
+        (text) => received.push(text),
+        () => {},
+      );
     }
   });
   return { page, received };
@@ -168,6 +175,10 @@ test('uma viagem surpresa inteira, sem vazar o destino', async ({ browser }) => 
     await page.getByTestId('surprise-guess-input').fill('Lisboa');
     await page.getByTestId('surprise-seal-guess').click();
     await expect(page.getByTestId('sealed-guesses')).toContainText('1');
+    await page.getByTestId('surprise-edit-wishes').click();
+    await page.getByPlaceholder('Acampar').fill('Frio demais');
+    await page.getByTestId('surprise-save-wishes').click();
+    await expect(page.getByText('Frio demais')).toBeVisible();
     await expect(page.getByText('Sapato para ladeira')).toHaveCount(0);
     await shot(page, '10-bilhete-celular');
     await noLeak();
@@ -239,6 +250,8 @@ test('uma viagem surpresa inteira, sem vazar o destino', async ({ browser }) => 
     }
     await page.getByTestId('surprise-send-report').click();
     await expect(page.getByText('Corrigir boletim')).toBeVisible();
+    await page.getByTestId('surprise-photo-input').setInputFiles(PHOTO);
+    await expect(page.getByTestId('surprise-photos').getByRole('img')).toBeVisible();
     await page.waitForTimeout(2500);
     await shot(page, '20-volta-celular');
 
@@ -267,7 +280,13 @@ test('um dia por vez, sem internet e no tema escuro', async ({ browser }) => {
   const host = await openDevice(browser, { width: 390, height: 844 }, 'dark');
   const guest = await openDevice(browser, { width: 390, height: 844 }, 'dark');
   const { page } = host;
-  const call = async (method: string, route: string, body?: object, token?: string, dossier?: string) => {
+  const call = async (
+    method: string,
+    route: string,
+    body?: object,
+    token?: string,
+    dossier?: string,
+  ) => {
     const response = await fetch(`${SERVICE}${route}`, {
       method,
       body: body && JSON.stringify(body),
@@ -279,7 +298,14 @@ test('um dia por vez, sem internet e no tema escuro', async ({ browser }) => {
 
   // O primeiro roteiro já passou pelos formulários: aqui a dupla nasce pelo serviço
   const space = await call('POST', '/espacos', {
-    ...{ myName: 'Ana', partnerName: 'Beto', homeCity: 'Recife', homeCode: 'REC', pin: PIN, iAmHost: true },
+    ...{
+      myName: 'Ana',
+      partnerName: 'Beto',
+      homeCity: 'Recife',
+      homeCode: 'REC',
+      pin: PIN,
+      iAmHost: true,
+    },
     ...{ tripsPerYear: 1, deadlineDay: 10, currency: 'BRL', timeZone: 'America/Recife' },
     ...{ myMonthly: 0, partnerMonthly: 0 },
   });

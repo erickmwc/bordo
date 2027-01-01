@@ -26,7 +26,10 @@ export interface PackingGroup {
 }
 
 /** Lista pronta por grupo, sem repetir item que duas condições pedem. */
-export function packingGroups(t: TFunction, packing: Pick<Packing, 'conditions' | 'extras'>): PackingGroup[] {
+export function packingGroups(
+  t: TFunction,
+  packing: Pick<Packing, 'conditions' | 'extras'>,
+): PackingGroup[] {
   const used = new Set<string>();
   const groups = ['basics', ...packing.conditions].map((key) => ({
     key,
@@ -38,7 +41,8 @@ export function packingGroups(t: TFunction, packing: Pick<Packing, 'conditions' 
     }),
   }));
   const extras = packing.extras.map((label) => ({ key: `extra:${label}`, label }));
-  return [...groups, { key: 'extras', title: t('surprise.packing.conditions.extras'), items: extras }].filter(
-    (group) => group.items.length > 0,
-  );
+  return [
+    ...groups,
+    { key: 'extras', title: t('surprise.packing.conditions.extras'), items: extras },
+  ].filter((group) => group.items.length > 0);
 }

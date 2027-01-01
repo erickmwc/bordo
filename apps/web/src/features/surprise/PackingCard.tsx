@@ -16,7 +16,8 @@ export function PackingCard({ packing, mirror }: { packing: Packing; mirror: boo
   const toggle = async (key: string) => {
     const next = checked.includes(key) ? checked.filter((k) => k !== key) : [...checked, key];
     setChecked(next);
-    if (!(await run(() => request('PUT', '/mala/marcados', { checked: next })))) setChecked(checked);
+    if (!(await run(() => request('PUT', '/mala/marcados', { checked: next }))))
+      setChecked(checked);
   };
 
   return (
@@ -30,7 +31,10 @@ export function PackingCard({ packing, mirror }: { packing: Packing; mirror: boo
           <fieldset key={group.key} className="mb-5 break-inside-avoid">
             <legend className="mb-1 text-xs font-semibold text-ink-muted">{group.title}</legend>
             {group.items.map((item) => (
-              <label key={item.key} className="flex min-h-10 cursor-pointer items-center gap-3 text-sm text-ink">
+              <label
+                key={item.key}
+                className="flex min-h-10 cursor-pointer items-center gap-3 text-sm text-ink"
+              >
                 <input
                   type="checkbox"
                   className="h-5 w-5 shrink-0 accent-[var(--color-seagreen)]"
@@ -38,7 +42,9 @@ export function PackingCard({ packing, mirror }: { packing: Packing; mirror: boo
                   disabled={mirror}
                   onChange={() => void toggle(item.key)}
                 />
-                <span className={checked.includes(item.key) ? 'text-ink-muted line-through' : ''}>{item.label}</span>
+                <span className={checked.includes(item.key) ? 'text-ink-muted line-through' : ''}>
+                  {item.label}
+                </span>
               </label>
             ))}
           </fieldset>

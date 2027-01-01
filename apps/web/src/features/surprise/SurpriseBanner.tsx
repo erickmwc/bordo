@@ -12,8 +12,12 @@ export function SurpriseBanner() {
   let text = t('surprise.banner.invite');
   if (view?.role === 'host') text = t('surprise.banner.host', { name: view.passenger });
   else if (view?.role === 'passenger') {
-    if (view.reveal) text = t(view.reveal.seen ? 'surprise.banner.revealed' : 'surprise.banner.reveal', { place: view.reveal.destination });
-    else if (view.daysToGo !== null && view.daysToGo >= 0) text = t('surprise.banner.countdown', { count: view.daysToGo });
+    if (view.reveal)
+      text = t(view.reveal.seen ? 'surprise.banner.revealed' : 'surprise.banner.reveal', {
+        place: view.reveal.destination,
+      });
+    else if (view.daysToGo !== null && view.daysToGo >= 0)
+      text = t('surprise.banner.countdown', { count: view.daysToGo });
     else text = t('surprise.banner.waiting', { name: view.host });
   }
   return (
@@ -24,7 +28,9 @@ export function SurpriseBanner() {
     >
       <WaxSeal className="h-12 w-12 shrink-0" />
       <span className="min-w-0 flex-1">
-        <span className="block font-serif text-lg font-semibold text-ink">{t('surprise.title')}</span>
+        <span className="block font-serif text-lg font-semibold text-ink">
+          {t('surprise.title')}
+        </span>
         <span className="text-sm text-ink-muted">{text}</span>
       </span>
       <ArrowRight className="h-5 w-5 shrink-0 text-terracotta transition-transform group-hover:translate-x-1" />

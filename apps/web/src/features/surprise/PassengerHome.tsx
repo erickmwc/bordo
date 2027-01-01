@@ -56,7 +56,9 @@ export function PassengerHome({
 
   return (
     <div className="grid items-start gap-6 lg:grid-cols-[minmax(0,26rem)_minmax(0,1fr)]">
-      {revealing && <RevealSequence view={view} reveal={reveal} onDone={() => void finishReveal()} />}
+      {revealing && (
+        <RevealSequence view={view} reveal={reveal} onDone={() => void finishReveal()} />
+      )}
       <div className="space-y-4 lg:sticky lg:top-20">
         <BoardingPass view={view} mirror={mirror} />
         {reveal && !mirror && (
@@ -90,7 +92,10 @@ export function PassengerHome({
           )
         ) : (
           <>
-            <Section title={t('surprise.mission.title')} hint={t('surprise.mission.hint', { name: view.host })}>
+            <Section
+              title={t('surprise.mission.title')}
+              hint={t('surprise.mission.hint', { name: view.host })}
+            >
               <Mission mission={view.mission} />
             </Section>
             <Preferences view={view} mirror={mirror} />
@@ -111,11 +116,17 @@ function Mission({ mission }: { mission: PassengerView['mission'] }) {
           key={step.key}
           className={cn(
             'flex min-h-24 items-center justify-center rounded-xl border p-3 text-center text-sm',
-            step.done ? 'border-line bg-surface-elevated' : 'border-dashed border-line-strong text-ink-muted',
+            step.done
+              ? 'border-line bg-surface-elevated'
+              : 'border-dashed border-line-strong text-ink-muted',
           )}
         >
           {step.done ? (
-            <InkStamp ink="seagreen" tilt={tiltOf(step.key, 9)} className="!whitespace-normal text-center">
+            <InkStamp
+              ink="seagreen"
+              tilt={tiltOf(step.key, 9)}
+              className="!whitespace-normal text-center"
+            >
               {t(`surprise.mission.steps.${step.key}`)}
             </InkStamp>
           ) : (
@@ -145,7 +156,9 @@ export function WishList({ vetoes, wishes }: { vetoes: string[]; wishes: string[
             {list.filter(Boolean).map((item) => (
               <li key={item}>{item}</li>
             ))}
-            {!list.some(Boolean) && <li className="text-ink-muted">{t('surprise.preferences.none')}</li>}
+            {!list.some(Boolean) && (
+              <li className="text-ink-muted">{t('surprise.preferences.none')}</li>
+            )}
           </ul>
         </div>
       ))}
@@ -160,10 +173,17 @@ function Preferences({ view, mirror }: { view: PassengerView; mirror: boolean })
   return (
     <Section
       title={t('surprise.preferences.title')}
-      hint={t(filled ? 'surprise.preferences.filledHint' : 'surprise.preferences.emptyHint', { name: view.host })}
+      hint={t(filled ? 'surprise.preferences.filledHint' : 'surprise.preferences.emptyHint', {
+        name: view.host,
+      })}
       action={
         !mirror && (
-          <Button size="sm" variant="secondary" onClick={() => setEditing(true)} data-testid="surprise-edit-wishes">
+          <Button
+            size="sm"
+            variant="secondary"
+            onClick={() => setEditing(true)}
+            data-testid="surprise-edit-wishes"
+          >
             {t(filled ? 'common.edit' : 'surprise.preferences.fill')}
           </Button>
         )
@@ -203,7 +223,9 @@ function PreferencesForm({ view, onDone }: { view: PassengerView; onDone: () => 
     >
       {(['vetoes', 'wishes'] as const).map((kind) => (
         <fieldset key={kind} className="space-y-2">
-          <legend className="text-sm font-semibold text-ink">{t(`surprise.preferences.${kind}`)}</legend>
+          <legend className="text-sm font-semibold text-ink">
+            {t(`surprise.preferences.${kind}`)}
+          </legend>
           {values[kind].map((value, i) => (
             <Input
               key={i}
@@ -212,7 +234,10 @@ function PreferencesForm({ view, onDone }: { view: PassengerView; onDone: () => 
               aria-label={`${t(`surprise.preferences.${kind}`)} ${i + 1}`}
               placeholder={t(`surprise.preferences.examples.${kind}${i + 1}`)}
               onChange={(e) =>
-                setValues({ ...values, [kind]: values[kind].map((v, j) => (j === i ? e.target.value : v)) })
+                setValues({
+                  ...values,
+                  [kind]: values[kind].map((v, j) => (j === i ? e.target.value : v)),
+                })
               }
             />
           ))}
@@ -273,7 +298,10 @@ function SealedGuesses({ count, host, mirror }: { count: number; host: string; m
         )}
       </div>
       <Dialog open={open} onOpenChange={setOpen}>
-        <DialogContent title={t('surprise.guesses.add')} description={t('surprise.guesses.formHint')}>
+        <DialogContent
+          title={t('surprise.guesses.add')}
+          description={t('surprise.guesses.formHint')}
+        >
           <form
             className="space-y-4"
             onSubmit={(e) => {
@@ -291,7 +319,12 @@ function SealedGuesses({ count, host, mirror }: { count: number; host: string; m
                 data-testid="surprise-guess-input"
               />
             </Field>
-            <Button type="submit" className="w-full" disabled={busy || !guess.trim()} data-testid="surprise-seal-guess">
+            <Button
+              type="submit"
+              className="w-full"
+              disabled={busy || !guess.trim()}
+              data-testid="surprise-seal-guess"
+            >
               {t('surprise.guesses.seal')}
             </Button>
           </form>
@@ -333,7 +366,11 @@ function TripCard({
   const tripId = useImportedTripId(roundId);
   if (!reveal.hasItinerary) {
     return (
-      <Section title={reveal.destination} hint={t('surprise.trip.noItinerary', { name: host })} testId="surprise-trip" />
+      <Section
+        title={reveal.destination}
+        hint={t('surprise.trip.noItinerary', { name: host })}
+        testId="surprise-trip"
+      />
     );
   }
   return (
@@ -360,7 +397,9 @@ function TripCard({
               <span className="shrink-0 whitespace-nowrap font-medium tabular-nums text-ink">
                 {formatWeekdayShort(day.date)}, {formatShortDate(day.date)}
               </span>
-              <span className="min-w-0 flex-1 text-ink-muted">{day.hint || (!day.released && t('surprise.trip.daySealed'))}</span>
+              <span className="min-w-0 flex-1 text-ink-muted">
+                {day.hint || (!day.released && t('surprise.trip.daySealed'))}
+              </span>
               {day.released ? (
                 <Check className="h-5 w-5 text-seagreen" aria-label={t('surprise.trip.dayOpen')} />
               ) : (

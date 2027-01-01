@@ -250,7 +250,10 @@ export const isOfflineError = (err: unknown) =>
 const TIMEOUT_MS = 20_000;
 type Method = 'GET' | 'POST' | 'PUT' | 'DELETE';
 
-const credentials: { token: string | null; dossier: string | null } = { token: null, dossier: null };
+const credentials: { token: string | null; dossier: string | null } = {
+  token: null,
+  dossier: null,
+};
 
 export function setToken(token: string | null): void {
   credentials.token = token;
@@ -288,7 +291,8 @@ export async function request<T = Record<string, never>>(
   const data = (await res.json().catch(() => null)) as (T & { erro?: string }) | null;
   if (res.ok && data) return data;
   // Sem o serviço atrás do site (versão antiga do servidor), a resposta não é dele
-  if (!data?.erro) throw new SurpriseError(res.ok || res.status >= 502 ? 'offline' : 'falhaNoServidor');
+  if (!data?.erro)
+    throw new SurpriseError(res.ok || res.status >= 502 ? 'offline' : 'falhaNoServidor');
   const { erro, ...details } = data;
   if (erro === 'pastaTrancada') credentials.dossier = null;
   throw new SurpriseError(erro, details as Record<string, string | number>);

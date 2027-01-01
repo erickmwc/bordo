@@ -56,17 +56,28 @@ export const saveImported = (imported: ImportedTrip) => write(IMPORTED_KEY, impo
 export const clearSurprise = () =>
   db.sync_meta.bulkDelete([SESSION_KEY, LAST_STATE_KEY, IMPORTED_KEY, SEAL_KEY]);
 
-const toHex = (bytes: Uint8Array) => [...bytes].map((b) => b.toString(16).padStart(2, '0')).join('');
+const toHex = (bytes: Uint8Array) =>
+  [...bytes].map((b) => b.toString(16).padStart(2, '0')).join('');
 
 /**
  * Cópia embaralhada do PIN, só para abrir a viagem lacrada sem internet. Não é um cofre: protege
  * de quem pega o celular emprestado, e o segredo de verdade continua no serviço.
  */
-export async function hashPin(pin: string, salt = toHex(crypto.getRandomValues(new Uint8Array(16)))) {
+export async function hashPin(
+  pin: string,
+  salt = toHex(crypto.getRandomValues(new Uint8Array(16))),
+) {
   // `crypto.subtle` só existe em endereço seguro (https ou a própria máquina)
   if (!crypto.subtle) return null;
   const encoder = new TextEncoder();
-  const key = await crypto.subtle.importKey('raw', encoder.encode(pin), 'PBKDF2', false, ['deriveBits']);
-  const params = { name: 'PBKDF2', hash: 'SHA-256', salt: encoder.encode(salt), iterations: 200_000 };
+  const key = await crypto.subtle.importKey('raw', encoder.encode(pin), 'PBKDF2', false, [
+    'deriveBits',
+  ]);
+  const params = {
+    name: 'PBKDF2',
+    hash: 'SHA-256',
+    salt: encoder.encode(salt),
+    iterations: 200_000,
+  };
   return { salt, hash: toHex(new Uint8Array(await crypto.subtle.deriveBits(params, key, 256))) };
 }

@@ -16,7 +16,12 @@ import { preparePhoto } from './SecretPhoto';
 import { TelegramBody } from './Telegrams';
 import { clock, Section } from './visuals';
 
-const STATUS_VARIANT = { scheduled: 'default', ready: 'amber', opened: 'seagreen', outside: 'danger' } as const;
+const STATUS_VARIANT = {
+  scheduled: 'default',
+  ready: 'amber',
+  opened: 'seagreen',
+  outside: 'danger',
+} as const;
 
 export function DossierClues(props: DossierTabProps) {
   const { dossier } = props;
@@ -63,12 +68,20 @@ function ScheduledTelegrams(props: DossierTabProps) {
             <li key={telegram.id} className="py-4 first:pt-0" data-testid="dossier-telegram">
               <div className="mb-2 flex items-center justify-between gap-2">
                 <p className="text-sm text-ink-muted">
-                  {t(`surprise.telegrams.kinds.${telegram.kind}`)}, {formatShortDate(telegram.opensOn)}{' '}
-                  {clock(telegram.opensAt)}
+                  {t(`surprise.telegrams.kinds.${telegram.kind}`)},{' '}
+                  {formatShortDate(telegram.opensOn)} {clock(telegram.opensAt)}
                 </p>
                 <div className="flex items-center gap-1">
-                  <Badge variant={STATUS_VARIANT[telegram.status]}>{t(`surprise.clues.status.${telegram.status}`)}</Badge>
-                  <Button variant="ghost" size="icon" disabled={busy} onClick={() => void remove(telegram.id)} aria-label={t('common.delete')}>
+                  <Badge variant={STATUS_VARIANT[telegram.status]}>
+                    {t(`surprise.clues.status.${telegram.status}`)}
+                  </Badge>
+                  <Button
+                    variant="ghost"
+                    size="icon"
+                    disabled={busy}
+                    onClick={() => void remove(telegram.id)}
+                    aria-label={t('common.delete')}
+                  >
                     <Trash2 className="h-4 w-4 text-ink-muted" />
                   </Button>
                 </div>
@@ -89,7 +102,13 @@ function ScheduledTelegrams(props: DossierTabProps) {
 
 const KINDS: TelegramKind[] = ['weather', 'clothes', 'time', 'free'];
 
-function TelegramForm({ dossier, change, busy, error, onDone }: DossierTabProps & { onDone: () => void }) {
+function TelegramForm({
+  dossier,
+  change,
+  busy,
+  error,
+  onDone,
+}: DossierTabProps & { onDone: () => void }) {
   const { t } = useTranslation();
   const earliest = [dossier.clueWindowStart!, dossier.today].sort().at(-1)!;
   const [draft, setDraft] = useState({
@@ -103,7 +122,9 @@ function TelegramForm({ dossier, change, busy, error, onDone }: DossierTabProps 
     const body = {
       ...{ kind, text: draft.text, link: draft.link, photo: draft.photo || undefined },
       ...{ opensOn: draft.opensOn, opensAt: draft.opensAt },
-      ...(kind === 'weather' ? { min: Number(draft.min || NaN), max: Number(draft.max || NaN) } : {}),
+      ...(kind === 'weather'
+        ? { min: Number(draft.min || NaN), max: Number(draft.max || NaN) }
+        : {}),
     };
     if (await change('POST', '/dossie/telegramas', body, true)) onDone();
   };
@@ -116,7 +137,11 @@ function TelegramForm({ dossier, change, busy, error, onDone }: DossierTabProps 
       }}
     >
       <Field label={t('surprise.clues.kind')}>
-        <Select value={kind} onChange={(e) => set({ kind: e.target.value as TelegramKind })} data-testid="telegram-kind">
+        <Select
+          value={kind}
+          onChange={(e) => set({ kind: e.target.value as TelegramKind })}
+          data-testid="telegram-kind"
+        >
           {KINDS.map((k) => (
             <option key={k} value={k}>
               {t(`surprise.telegrams.kinds.${k}`)}
@@ -127,10 +152,24 @@ function TelegramForm({ dossier, change, busy, error, onDone }: DossierTabProps 
       {kind === 'weather' && (
         <div className="grid grid-cols-2 gap-4">
           <Field label={t('surprise.clues.min')}>
-            <Input type="number" required min={-50} max={55} value={draft.min} onChange={(e) => set({ min: e.target.value })} />
+            <Input
+              type="number"
+              required
+              min={-50}
+              max={55}
+              value={draft.min}
+              onChange={(e) => set({ min: e.target.value })}
+            />
           </Field>
           <Field label={t('surprise.clues.max')}>
-            <Input type="number" required min={-50} max={55} value={draft.max} onChange={(e) => set({ max: e.target.value })} />
+            <Input
+              type="number"
+              required
+              min={-50}
+              max={55}
+              value={draft.max}
+              onChange={(e) => set({ max: e.target.value })}
+            />
           </Field>
         </div>
       )}
@@ -141,18 +180,47 @@ function TelegramForm({ dossier, change, busy, error, onDone }: DossierTabProps 
             : t('surprise.errors.semHoraDeSaida')}
         </p>
       )}
-      <Field label={t(kind === 'free' || kind === 'clothes' ? 'surprise.clues.text' : 'surprise.clues.extraText')}>
-        <Textarea value={draft.text} maxLength={600} placeholder={t(`surprise.clues.examples.${kind}`)} onChange={(e) => set({ text: e.target.value })} data-testid="telegram-text" />
+      <Field
+        label={t(
+          kind === 'free' || kind === 'clothes'
+            ? 'surprise.clues.text'
+            : 'surprise.clues.extraText',
+        )}
+      >
+        <Textarea
+          value={draft.text}
+          maxLength={600}
+          placeholder={t(`surprise.clues.examples.${kind}`)}
+          onChange={(e) => set({ text: e.target.value })}
+          data-testid="telegram-text"
+        />
       </Field>
       {kind === 'free' && (
         <>
           <Field label={t('surprise.clues.link')}>
-            <Input type="url" value={draft.link} maxLength={300} placeholder="https://" onChange={(e) => set({ link: e.target.value })} />
+            <Input
+              type="url"
+              value={draft.link}
+              maxLength={300}
+              placeholder="https://"
+              onChange={(e) => set({ link: e.target.value })}
+            />
           </Field>
           {draft.photo ? (
             <div className="relative">
-              <img src={draft.photo} alt={t('surprise.telegrams.photoAlt')} className="max-h-52 w-full rounded-xl object-cover" />
-              <Button type="button" size="icon" variant="secondary" className="absolute right-2 top-2" aria-label={t('surprise.photos.remove')} onClick={() => set({ photo: '' })}>
+              <img
+                src={draft.photo}
+                alt={t('surprise.telegrams.photoAlt')}
+                className="max-h-52 w-full rounded-xl object-cover"
+              />
+              <Button
+                type="button"
+                size="icon"
+                variant="secondary"
+                className="absolute right-2 top-2"
+                aria-label={t('surprise.photos.remove')}
+                onClick={() => set({ photo: '' })}
+              >
                 <X className="h-4 w-4" />
               </Button>
             </div>
@@ -168,20 +236,39 @@ function TelegramForm({ dossier, change, busy, error, onDone }: DossierTabProps 
                   const file = e.target.files?.[0];
                   if (!file) return;
                   setPhotoFailed(false);
-                  void preparePhoto(file).then((photo) => set({ photo }), () => setPhotoFailed(true));
+                  void preparePhoto(file).then(
+                    (photo) => set({ photo }),
+                    () => setPhotoFailed(true),
+                  );
                 }}
               />
             </label>
           )}
-          {photoFailed && <p className="text-sm text-danger">{t('surprise.errors.fotoInvalida')}</p>}
+          {photoFailed && (
+            <p className="text-sm text-danger">{t('surprise.errors.fotoInvalida')}</p>
+          )}
         </>
       )}
       <div className="grid grid-cols-2 gap-4">
         <Field label={t('surprise.clues.opensOn')}>
-          <Input type="date" required value={draft.opensOn} min={dossier.clueWindowStart!} max={dossier.startDate!} onChange={(e) => set({ opensOn: e.target.value })} data-testid="telegram-date" />
+          <Input
+            type="date"
+            required
+            value={draft.opensOn}
+            min={dossier.clueWindowStart!}
+            max={dossier.startDate!}
+            onChange={(e) => set({ opensOn: e.target.value })}
+            data-testid="telegram-date"
+          />
         </Field>
         <Field label={t('surprise.clues.opensAt')}>
-          <Input type="time" required value={draft.opensAt} onChange={(e) => set({ opensAt: e.target.value })} data-testid="telegram-time" />
+          <Input
+            type="time"
+            required
+            value={draft.opensAt}
+            onChange={(e) => set({ opensAt: e.target.value })}
+            data-testid="telegram-time"
+          />
         </Field>
       </div>
       {error && (
@@ -205,14 +292,27 @@ const packingDraft = ({ packing }: Dossier) => ({
 function PackingEditor({ dossier, change, busy, error }: DossierTabProps) {
   const { t } = useTranslation();
   const [draft, setDraft] = useState(() => packingDraft(dossier));
-  const extras = draft.extras.split('\n').map((e) => e.trim()).filter(Boolean);
-  const total = packingGroups(t, { conditions: draft.conditions, extras }).reduce((n, g) => n + g.items.length, 0);
+  const extras = draft.extras
+    .split('\n')
+    .map((e) => e.trim())
+    .filter(Boolean);
+  const total = packingGroups(t, { conditions: draft.conditions, extras }).reduce(
+    (n, g) => n + g.items.length,
+    0,
+  );
   const save = (releaseNow: boolean) =>
-    change('PUT', '/dossie/mala', { conditions: draft.conditions, extras, releaseOn: draft.releaseOn, releaseNow }, true);
+    change(
+      'PUT',
+      '/dossie/mala',
+      { conditions: draft.conditions, extras, releaseOn: draft.releaseOn, releaseNow },
+      true,
+    );
   const toggle = (key: string) =>
     setDraft((d) => ({
       ...d,
-      conditions: d.conditions.includes(key) ? d.conditions.filter((c) => c !== key) : [...d.conditions, key],
+      conditions: d.conditions.includes(key)
+        ? d.conditions.filter((c) => c !== key)
+        : [...d.conditions, key],
     }));
   const { packing } = dossier;
   return (
@@ -243,7 +343,9 @@ function PackingEditor({ dossier, change, busy, error }: DossierTabProps) {
                 onClick={() => toggle(key)}
                 className={cn(
                   'min-h-10 rounded-full border px-4 text-sm cursor-pointer',
-                  on ? 'border-seagreen bg-seagreen-soft font-medium text-seagreen-ink' : 'border-line text-ink hover:bg-surface-muted',
+                  on
+                    ? 'border-seagreen bg-seagreen-soft font-medium text-seagreen-ink'
+                    : 'border-line text-ink hover:bg-surface-muted',
                 )}
               >
                 {t(`surprise.packing.conditions.${key}`)}
@@ -252,17 +354,33 @@ function PackingEditor({ dossier, change, busy, error }: DossierTabProps) {
           })}
         </div>
         <Field label={t('surprise.packing.extras')}>
-          <Textarea value={draft.extras} placeholder={t('surprise.packing.extrasPlaceholder')} onChange={(e) => setDraft({ ...draft, extras: e.target.value })} />
+          <Textarea
+            value={draft.extras}
+            placeholder={t('surprise.packing.extrasPlaceholder')}
+            onChange={(e) => setDraft({ ...draft, extras: e.target.value })}
+          />
         </Field>
         <Field label={t('surprise.packing.releaseOn')} error={error}>
-          <Input type="date" value={draft.releaseOn} min={dossier.clueWindowStart!} max={dossier.startDate!} onChange={(e) => setDraft({ ...draft, releaseOn: e.target.value })} />
+          <Input
+            type="date"
+            value={draft.releaseOn}
+            min={dossier.clueWindowStart!}
+            max={dossier.startDate!}
+            onChange={(e) => setDraft({ ...draft, releaseOn: e.target.value })}
+          />
         </Field>
         <div className="flex flex-wrap gap-2">
           <Button type="submit" disabled={busy}>
             {t('common.save')}
           </Button>
           {!packing.released && dossier.today >= dossier.clueWindowStart! && (
-            <Button type="button" variant="secondary" disabled={busy} onClick={() => void save(true)} data-testid="packing-release">
+            <Button
+              type="button"
+              variant="secondary"
+              disabled={busy}
+              onClick={() => void save(true)}
+              data-testid="packing-release"
+            >
               {t('surprise.packing.releaseNow')}
             </Button>
           )}

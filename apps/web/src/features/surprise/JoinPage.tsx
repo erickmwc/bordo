@@ -33,7 +33,9 @@ export function JoinPage() {
 
   useEffect(() => {
     void readSession().then((session) => setAlreadyIn(session !== null));
-    request<Invite>('POST', '/convites/ver', { invite: token }).then(setInvite, (err) => setProblem(errorText(t, err)));
+    request<Invite>('POST', '/convites/ver', { invite: token }).then(setInvite, (err) =>
+      setProblem(errorText(t, err)),
+    );
   }, [token, t]);
 
   const ready = pin.length === 4 && (invite?.hasPin || again.length === 4);
@@ -42,7 +44,10 @@ export function JoinPage() {
     setProblem(null);
     const entered = await run(
       async () => {
-        const { token: session } = await request<{ token: string }>('POST', '/convites/aceitar', { invite: token, pin });
+        const { token: session } = await request<{ token: string }>('POST', '/convites/aceitar', {
+          invite: token,
+          pin,
+        });
         await enterWith(session);
       },
       { inline: true },
@@ -74,9 +79,13 @@ export function JoinPage() {
             }}
           >
             <div>
-              <h1 className="font-serif text-2xl font-semibold text-ink">{t('surprise.join.title', { name: invite.name })}</h1>
+              <h1 className="font-serif text-2xl font-semibold text-ink">
+                {t('surprise.join.title', { name: invite.name })}
+              </h1>
               <p className="mt-2 text-sm text-ink-muted">
-                {t(invite.hasPin ? 'surprise.join.again' : 'surprise.join.first', { name: invite.partnerName })}
+                {t(invite.hasPin ? 'surprise.join.again' : 'surprise.join.first', {
+                  name: invite.partnerName,
+                })}
               </p>
             </div>
             <div className={invite.hasPin ? 'mx-auto max-w-44' : 'grid grid-cols-2 gap-3'}>
@@ -86,16 +95,30 @@ export function JoinPage() {
                 onChange={setPin}
                 testId="join-pin"
               />
-              {!invite.hasPin && <PinInput value={again} label={t('surprise.pin.again')} onChange={setAgain} testId="join-pin-again" />}
+              {!invite.hasPin && (
+                <PinInput
+                  value={again}
+                  label={t('surprise.pin.again')}
+                  onChange={setAgain}
+                  testId="join-pin-again"
+                />
+              )}
             </div>
-            {!invite.hasPin && <p className="text-xs text-ink-muted">{t('surprise.join.pinHint')}</p>}
+            {!invite.hasPin && (
+              <p className="text-xs text-ink-muted">{t('surprise.join.pinHint')}</p>
+            )}
             {(problem ?? error) && (
               <p className="text-sm text-danger" role="alert">
                 {problem ?? error}
               </p>
             )}
             {alreadyIn && <p className="text-sm text-ink">{t('surprise.join.replaces')}</p>}
-            <Button type="submit" className="w-full" disabled={busy || !ready} data-testid="join-enter">
+            <Button
+              type="submit"
+              className="w-full"
+              disabled={busy || !ready}
+              data-testid="join-enter"
+            >
               {t('surprise.join.enter')}
             </Button>
           </form>

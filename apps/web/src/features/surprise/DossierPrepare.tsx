@@ -41,7 +41,10 @@ export function DossierPrepare({ dossier, change, busy }: DossierTabProps) {
       >
         <WishList vetoes={dossier.vetoes} wishes={dossier.wishes} />
       </Section>
-      <Section title={t('surprise.mission.title')} hint={t('surprise.mission.hostHint', { name: dossier.passenger })}>
+      <Section
+        title={t('surprise.mission.title')}
+        hint={t('surprise.mission.hostHint', { name: dossier.passenger })}
+      >
         <div className="divide-y divide-line">
           {dossier.mission.map(({ key, done }) => (
             <CheckRow
@@ -55,7 +58,11 @@ export function DossierPrepare({ dossier, change, busy }: DossierTabProps) {
           ))}
         </div>
       </Section>
-      <Section title={t('surprise.antiSpoiler.title')} hint={t('surprise.antiSpoiler.hint')} className="lg:col-span-2">
+      <Section
+        title={t('surprise.antiSpoiler.title')}
+        hint={t('surprise.antiSpoiler.hint')}
+        className="lg:col-span-2"
+      >
         <div className="grid gap-x-8 md:grid-cols-2">
           {dossier.antiSpoiler.map(({ key, done }) => (
             <CheckRow
@@ -70,11 +77,15 @@ export function DossierPrepare({ dossier, change, busy }: DossierTabProps) {
             label={t('surprise.antiSpoiler.visa')}
             checked={dossier.visa === 'yes'}
             disabled={busy}
-            onChange={(next) => void change('PUT', '/dossie/sem-spoiler', { visa: next ? 'yes' : null })}
+            onChange={(next) =>
+              void change('PUT', '/dossie/sem-spoiler', { visa: next ? 'yes' : null })
+            }
           />
         </div>
         {dossier.visa === 'yes' && (
-          <p className="mt-3 rounded-xl bg-amber-soft p-4 text-sm text-ink">{t('surprise.antiSpoiler.visaWarning', { name: dossier.passenger })}</p>
+          <p className="mt-3 rounded-xl bg-amber-soft p-4 text-sm text-ink">
+            {t('surprise.antiSpoiler.visaWarning', { name: dossier.passenger })}
+          </p>
         )}
       </Section>
     </div>

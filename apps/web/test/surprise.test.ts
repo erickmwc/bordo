@@ -4,13 +4,26 @@ import { db } from '@/db/database';
 import { createRecord, softDeleteRecord } from '@/db/mutations';
 import { centsToInput, parseCents } from '@/features/surprise/amounts';
 import { buildCalendarFile } from '@/features/surprise/calendarFile';
-import { clearSurprise, hashPin, readSeal, saveSeal, saveSession } from '@/features/surprise/localState';
+import {
+  clearSurprise,
+  hashPin,
+  readSeal,
+  saveSeal,
+  saveSession,
+} from '@/features/surprise/localState';
 import { PACKING_CONDITIONS, packingGroups } from '@/features/surprise/packingList';
 import { buildTripPackage, importPart } from '@/features/surprise/tripPackage';
 import i18n from '@/i18n';
 // @ts-expect-error módulo do servidor, em JavaScript puro
 import { PACKING_CONDITIONS as SERVER_LIST } from '../../../servidor/surpresas/regras.mjs';
-import { cashExpenseData, destinationData, itemData, lotData, TRIP_ID, tripData } from './factories';
+import {
+  cashExpenseData,
+  destinationData,
+  itemData,
+  lotData,
+  TRIP_ID,
+  tripData,
+} from './factories';
 
 const wipe = () => Promise.all(db.tables.map((table) => table.clear()));
 beforeEach(wipe);
@@ -18,9 +31,29 @@ beforeEach(wipe);
 /** Duas cidades, três dias com passeio, uma ideia sem dia e uma reserva */
 async function createSecretTrip() {
   await createRecord('trips', tripData({ title: 'Lisboa e Porto', endDate: '2027-04-20' }));
-  await createRecord('destinations', destinationData({ name: 'Lisboa', countryCode: 'PT', arrivalDate: '2027-04-17', departureDate: '2027-04-19' }));
-  await createRecord('destinations', destinationData({ name: 'Porto', countryCode: 'PT', arrivalDate: '2027-04-19', departureDate: '2027-04-20', orderKey: 'a1' }));
-  const first = await createRecord('itinerary_items', itemData({ title: 'Torre de Belém', date: '2027-04-17', cost: '15.00', currency: 'EUR' }));
+  await createRecord(
+    'destinations',
+    destinationData({
+      name: 'Lisboa',
+      countryCode: 'PT',
+      arrivalDate: '2027-04-17',
+      departureDate: '2027-04-19',
+    }),
+  );
+  await createRecord(
+    'destinations',
+    destinationData({
+      name: 'Porto',
+      countryCode: 'PT',
+      arrivalDate: '2027-04-19',
+      departureDate: '2027-04-20',
+      orderKey: 'a1',
+    }),
+  );
+  const first = await createRecord(
+    'itinerary_items',
+    itemData({ title: 'Torre de Belém', date: '2027-04-17', cost: '15.00', currency: 'EUR' }),
+  );
   await createRecord('itinerary_items', itemData({ title: 'Livraria Lello', date: '2027-04-19' }));
   await createRecord('itinerary_items', itemData({ title: 'Ideia: Sintra', date: null }));
   return first.id;
@@ -41,7 +74,13 @@ describe('roteiro mandado para a surpresa', () => {
   it('no modo dia a dia cada parte só traz o que já pode ser visto', async () => {
     await createSecretTrip();
     const pack = (await buildTripPackage(TRIP_ID, 'daily', 'BRL'))!;
-    expect(pack.parts.map((p) => p.date)).toEqual([null, '2027-04-17', '2027-04-18', '2027-04-19', '2027-04-20']);
+    expect(pack.parts.map((p) => p.date)).toEqual([
+      null,
+      '2027-04-17',
+      '2027-04-18',
+      '2027-04-19',
+      '2027-04-20',
+    ]);
     const [base, day1, , day3] = pack.parts;
     for (const secret of ['Porto"', 'Torre', 'Lello', 'Sintra']) {
       expect(names(base).replace('Lisboa e Porto"', '')).not.toContain(secret);
@@ -97,7 +136,10 @@ describe('roteiro recebido', () => {
     await createSecretTrip();
     const pack = (await buildTripPackage(TRIP_ID, 'all', 'BRL'))!;
     await wipe();
-    const rows = JSON.parse(JSON.stringify(pack.parts[0]!.rows)) as Record<string, Array<Record<string, unknown>>>;
+    const rows = JSON.parse(JSON.stringify(pack.parts[0]!.rows)) as Record<
+      string,
+      Array<Record<string, unknown>>
+    >;
     rows['itinerary_items']![0]!['links'] = [
       { label: 'mau', url: 'javascript:alert(1)' },
       { label: 'bom', url: 'https://exemplo.pt' },
@@ -114,7 +156,14 @@ describe('roteiro recebido', () => {
 });
 
 describe('o que fica no aparelho', () => {
-  const seal = { tripId: TRIP_ID, roundId: 'r', mode: 'all', digest: null, sealed: true, pin: null } as const;
+  const seal = {
+    tripId: TRIP_ID,
+    roundId: 'r',
+    mode: 'all',
+    digest: null,
+    sealed: true,
+    pin: null,
+  } as const;
 
   it('o backup leva o lacre da viagem, mas não a chave de entrada', async () => {
     await saveSeal(seal);
@@ -142,13 +191,22 @@ describe('o que fica no aparelho', () => {
 describe('textos e contas', () => {
   it('a lista da mala conhece todas as condições do serviço e não repete itens', () => {
     expect([...PACKING_CONDITIONS].sort()).toEqual([...(SERVER_LIST as string[])].sort());
-    const items = packingGroups(i18n.t, { conditions: PACKING_CONDITIONS, extras: ['Livro'] }).flatMap((g) => g.items);
+    const items = packingGroups(i18n.t, {
+      conditions: PACKING_CONDITIONS,
+      extras: ['Livro'],
+    }).flatMap((g) => g.items);
     expect(new Set(items.map((i) => i.key)).size).toBe(items.length);
     expect(items.some((i) => i.label.includes('surprise.'))).toBe(false);
   });
 
   it('o evento da agenda vai da ida à volta sem dizer o lugar', async () => {
-    const file = buildCalendarFile({ uid: 'u', start: '2027-04-17', end: '2027-04-20', title: 'Viagem; surpresa', description: 'a, b' });
+    const file = buildCalendarFile({
+      uid: 'u',
+      start: '2027-04-17',
+      end: '2027-04-20',
+      title: 'Viagem; surpresa',
+      description: 'a, b',
+    });
     const text = await file.text();
     expect(text).toContain('DTSTART;VALUE=DATE:20270417');
     expect(text).toContain('DTEND;VALUE=DATE:20270421');

@@ -111,7 +111,8 @@ export async function buildTripPackage(
 ): Promise<TripPackage | null> {
   const trip = await db.trips.get(tripId);
   if (!trip || trip.deletedAt) return null;
-  const active = <T extends { deletedAt?: string | null }>(rows: T[]) => rows.filter((r) => !r.deletedAt);
+  const active = <T extends { deletedAt?: string | null }>(rows: T[]) =>
+    rows.filter((r) => !r.deletedAt);
   const byTrip = { tripId };
   const [destinations, notes, items, reservations, checklists, checklistItems, expenses] =
     await Promise.all([
@@ -124,8 +125,11 @@ export async function buildTripPackage(
       db.expenses.where(byTrip).sortBy('occurredAt').then(active),
     ]);
   const places = new Map(
-    (await db.places.bulkGet([...new Set([...items, ...reservations].flatMap((r) => r.placeId ?? []))]))
-      .flatMap((place) => (place && !place.deletedAt ? [[place.id, place] as const] : [])),
+    (
+      await db.places.bulkGet([
+        ...new Set([...items, ...reservations].flatMap((r) => r.placeId ?? [])),
+      ])
+    ).flatMap((place) => (place && !place.deletedAt ? [[place.id, place] as const] : [])),
   );
   const placesOf = (rows: ReadonlyArray<{ placeId: string | null }>) =>
     [...new Set(rows.flatMap((r) => r.placeId ?? []))].flatMap((id) => places.get(id) ?? []);
@@ -188,7 +192,9 @@ export async function buildTripPackage(
 }
 
 function dayStart(date: string, destinations: readonly Destination[]): number {
-  const city = destinations.find((d) => date >= d.arrivalDate && date < d.departureDate) ?? destinations.at(-1);
+  const city =
+    destinations.find((d) => date >= d.arrivalDate && date < d.departureDate) ??
+    destinations.at(-1);
   const zone = (city && timeZoneOf(city)) ?? Intl.DateTimeFormat().resolvedOptions().timeZone;
   return fromZonedTime(`${date}T00:00:00`, zone).getTime();
 }

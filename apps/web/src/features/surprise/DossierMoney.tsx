@@ -31,12 +31,21 @@ export function DossierMoney({ dossier, currency, change, busy, error }: Dossier
   ];
   return (
     <div className="grid items-start gap-6 lg:grid-cols-[1.3fr_1fr]">
-      <Section title={t('surprise.money.title')} hint={t('surprise.money.hint')} testId="dossier-money">
+      <Section
+        title={t('surprise.money.title')}
+        hint={t('surprise.money.hint')}
+        testId="dossier-money"
+      >
         <dl className="mb-5 grid grid-cols-3 gap-3 border-b border-line pb-5">
           {totals.map(({ key, value }) => (
             <div key={key}>
               <dt className="text-xs text-ink-muted">{t(`surprise.money.${key}`)}</dt>
-              <dd className={cn('mt-1 font-serif text-lg font-semibold tabular-nums sm:text-2xl', value < 0 ? 'text-danger' : 'text-ink')}>
+              <dd
+                className={cn(
+                  'mt-1 font-serif text-lg font-semibold tabular-nums sm:text-2xl',
+                  value < 0 ? 'text-danger' : 'text-ink',
+                )}
+              >
                 {money(value)}
               </dd>
             </div>
@@ -59,7 +68,13 @@ export function DossierMoney({ dossier, currency, change, busy, error }: Dossier
                 {e.fromTrip ? (
                   <span className="w-11" />
                 ) : (
-                  <Button variant="ghost" size="icon" disabled={busy} aria-label={t('common.delete')} onClick={() => void change('DELETE', `/dossie/gastos/${e.id}`)}>
+                  <Button
+                    variant="ghost"
+                    size="icon"
+                    disabled={busy}
+                    aria-label={t('common.delete')}
+                    onClick={() => void change('DELETE', `/dossie/gastos/${e.id}`)}
+                  >
                     <Trash2 className="h-4 w-4 text-ink-muted" />
                   </Button>
                 )}
@@ -73,17 +88,31 @@ export function DossierMoney({ dossier, currency, change, busy, error }: Dossier
           className="space-y-4"
           onSubmit={(e) => {
             e.preventDefault();
-            void change('POST', '/dossie/gastos', { ...draft, amount: cents }, true).then((ok) => ok && setDraft(empty));
+            void change('POST', '/dossie/gastos', { ...draft, amount: cents }, true).then(
+              (ok) => ok && setDraft(empty),
+            );
           }}
         >
           <Field label={t('surprise.money.description')}>
-            <Input required maxLength={120} value={draft.description} onChange={(e) => setDraft({ ...draft, description: e.target.value })} />
+            <Input
+              required
+              maxLength={120}
+              value={draft.description}
+              onChange={(e) => setDraft({ ...draft, description: e.target.value })}
+            />
           </Field>
           <Field label={t('surprise.savings.amount', { currency })}>
-            <AmountInput value={draft.amount} currency={currency} onValueChange={(amount) => setDraft({ ...draft, amount })} />
+            <AmountInput
+              value={draft.amount}
+              currency={currency}
+              onValueChange={(amount) => setDraft({ ...draft, amount })}
+            />
           </Field>
           <Field label={t('surprise.money.kind')} error={error}>
-            <Select value={draft.category} onChange={(e) => setDraft({ ...draft, category: e.target.value as ExpenseKind })}>
+            <Select
+              value={draft.category}
+              onChange={(e) => setDraft({ ...draft, category: e.target.value as ExpenseKind })}
+            >
               {KINDS.map((k) => (
                 <option key={k} value={k}>
                   {t(`surprise.money.kinds.${k}`)}

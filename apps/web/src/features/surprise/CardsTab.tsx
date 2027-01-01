@@ -41,12 +41,16 @@ export function CardsTab() {
       description: t('surprise.cards.useText', { card: text, name: data.partner.name }),
       confirmLabel: t('surprise.cards.use'),
     });
-    if (accepted) await run(async () => setData(await request<Cards>('POST', `/cartas/${id}/usar`, {})));
+    if (accepted)
+      await run(async () => setData(await request<Cards>('POST', `/cartas/${id}/usar`, {})));
   };
 
   return (
     <div className="grid items-start gap-6 lg:grid-cols-2">
-      <Section title={t('surprise.cards.title')} hint={t(data.canUse ? 'surprise.cards.hintTrip' : 'surprise.cards.hint')}>
+      <Section
+        title={t('surprise.cards.title')}
+        hint={t(data.canUse ? 'surprise.cards.hintTrip' : 'surprise.cards.hint')}
+      >
         {data.mine.length === 0 ? (
           <p className="rounded-xl border border-dashed border-line-strong p-8 text-center text-sm text-ink-muted">
             {t('surprise.cards.empty')}
@@ -65,13 +69,23 @@ export function CardsTab() {
                 style={{ transform: `rotate(${tiltOf(card.id, 2)}deg)` }}
               >
                 <span className="text-sm font-semibold">{t('surprise.cards.joker')}</span>
-                <span className="font-serif text-lg font-semibold leading-snug">{textOf(card)}</span>
+                <span className="font-serif text-lg font-semibold leading-snug">
+                  {textOf(card)}
+                </span>
                 {card.used ? (
-                  <InkStamp className="absolute bottom-6 left-1/2 -translate-x-1/2 bg-white !text-[#1c2a30]" tilt={-12}>
+                  <InkStamp
+                    className="absolute bottom-6 left-1/2 -translate-x-1/2 bg-white !text-[#1c2a30]"
+                    tilt={-12}
+                  >
                     {t('surprise.cards.used')}
                   </InkStamp>
                 ) : data.canUse ? (
-                  <Button size="sm" variant="secondary" disabled={busy} onClick={() => void play(card.id, textOf(card))}>
+                  <Button
+                    size="sm"
+                    variant="secondary"
+                    disabled={busy}
+                    onClick={() => void play(card.id, textOf(card))}
+                  >
                     {t('surprise.cards.use')}
                   </Button>
                 ) : (
@@ -89,7 +103,10 @@ export function CardsTab() {
       <Section title={t('surprise.cards.deck')} hint={t('surprise.cards.deckHint')}>
         <ul className="divide-y divide-line">
           {data.deck.map((card) => (
-            <li key={card.id} className="flex min-h-12 items-center justify-between gap-3 text-sm text-ink">
+            <li
+              key={card.id}
+              className="flex min-h-12 items-center justify-between gap-3 text-sm text-ink"
+            >
               {textOf(card)}
               {!card.preset && (
                 <Button
@@ -97,7 +114,11 @@ export function CardsTab() {
                   size="icon"
                   disabled={busy}
                   aria-label={t('surprise.cards.remove', { card: textOf(card) })}
-                  onClick={() => void run(async () => setData(await request<Cards>('DELETE', `/baralho/${card.id}`)))}
+                  onClick={() =>
+                    void run(async () =>
+                      setData(await request<Cards>('DELETE', `/baralho/${card.id}`)),
+                    )
+                  }
                 >
                   <X className="h-4 w-4 text-ink-muted" />
                 </Button>
@@ -123,7 +144,13 @@ export function CardsTab() {
             placeholder={t('surprise.cards.addPlaceholder')}
             onChange={(e) => setDraft(e.target.value)}
           />
-          <Button type="submit" variant="secondary" size="icon" disabled={busy || !draft.trim()} aria-label={t('surprise.cards.add')}>
+          <Button
+            type="submit"
+            variant="secondary"
+            size="icon"
+            disabled={busy || !draft.trim()}
+            aria-label={t('surprise.cards.add')}
+          >
             <Plus className="h-5 w-5" />
           </Button>
         </form>

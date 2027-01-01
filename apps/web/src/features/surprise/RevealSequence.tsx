@@ -36,7 +36,9 @@ export function RevealSequence({
         >
           <div className="my-auto flex w-full max-w-xl flex-col items-center gap-8 text-center">
             <div>
-              <p className="text-sm tabular-nums tracking-wider text-[#a9c4c6]">{flightOf(view.number)}</p>
+              <p className="text-sm tabular-nums tracking-wider text-[#a9c4c6]">
+                {flightOf(view.number)}
+              </p>
               <DialogPrimitive.Title className="mt-2 font-serif text-3xl font-semibold sm:text-4xl">
                 {step === 'guesses'
                   ? t('surprise.reveal.guessesTitle')
@@ -48,7 +50,11 @@ export function RevealSequence({
             {(step === 'scratch' || step === 'board') && (
               <>
                 <div className="relative w-full rounded-2xl bg-black/25 px-4 py-8 sm:px-8">
-                  <SplitFlap text={reveal.destination} spinning={step === 'board'} onSettled={boardSettled} />
+                  <SplitFlap
+                    text={reveal.destination}
+                    spinning={step === 'board'}
+                    onSettled={boardSettled}
+                  />
                   {step === 'scratch' && <ScratchLayer onScratched={showBoard} />}
                 </div>
                 {step === 'scratch' ? (
@@ -68,7 +74,11 @@ export function RevealSequence({
                             {t('surprise.reveal.openGuesses', { count: reveal.guesses.length })}
                           </StageButton>
                         )}
-                        <StageButton onClick={onDone} quiet={reveal.guesses.length > 0} testId="reveal-done">
+                        <StageButton
+                          onClick={onDone}
+                          quiet={reveal.guesses.length > 0}
+                          testId="reveal-done"
+                        >
                           {t('surprise.reveal.seeTrip')}
                         </StageButton>
                       </div>
@@ -120,14 +130,19 @@ function StageButton({
       data-testid={testId}
       className={cn(
         'min-h-12 rounded-xl px-6 font-medium cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#f6f1e7]',
-        quiet ? 'border border-white/35 hover:bg-white/10' : 'bg-[#d9643a] text-[#fffdf8] hover:bg-[#c1542d]',
+        quiet
+          ? 'border border-white/35 hover:bg-white/10'
+          : 'bg-[#d9643a] text-[#fffdf8] hover:bg-[#c1542d]',
       )}
       {...props}
     />
   );
 }
 
-function StageLink({ testId, ...props }: React.ComponentPropsWithoutRef<'button'> & { testId?: string }) {
+function StageLink({
+  testId,
+  ...props
+}: React.ComponentPropsWithoutRef<'button'> & { testId?: string }) {
   return (
     <button
       type="button"
@@ -150,7 +165,12 @@ function Envelope({ onOpen }: { onOpen: () => void }) {
   const half = (side: 'left' | 'right') => (
     <span
       className={cn('absolute inset-0', broken && `surprise-seal-breaks-${side}`)}
-      style={{ clipPath: side === 'left' ? 'polygon(0 0, 56% 0, 44% 34%, 58% 62%, 46% 100%, 0 100%)' : 'polygon(56% 0, 100% 0, 100% 100%, 46% 100%, 58% 62%, 44% 34%)' }}
+      style={{
+        clipPath:
+          side === 'left'
+            ? 'polygon(0 0, 56% 0, 44% 34%, 58% 62%, 46% 100%, 0 100%)'
+            : 'polygon(56% 0, 100% 0, 100% 100%, 46% 100%, 58% 62%, 44% 34%)',
+      }}
     >
       <WaxSeal className="h-full w-full drop-shadow-lg" />
     </span>
@@ -224,16 +244,25 @@ function SplitFlap({
       aria-hidden={done < total}
       data-testid={done >= total ? 'reveal-destination' : undefined}
       className="flex flex-wrap justify-center gap-x-[0.5em] gap-y-2 font-serif font-bold"
-      style={{ fontSize: `clamp(1.05rem, ${Math.min(13, 74 / longest)}vw, ${Math.min(3.4, 27 / longest)}rem)` }}
+      style={{
+        fontSize: `clamp(1.05rem, ${Math.min(13, 74 / longest)}vw, ${Math.min(3.4, 27 / longest)}rem)`,
+      }}
     >
       {words.map((word, w) => (
         <span key={w} className="flex gap-[0.08em]">
           {[...word].map((letter, l) => {
             index += 1;
             const stopped = index < done;
-            const shown = stopped ? letter : spinning ? LETTERS[(tick * 7 + index * 11) % LETTERS.length] : '';
+            const shown = stopped
+              ? letter
+              : spinning
+                ? LETTERS[(tick * 7 + index * 11) % LETTERS.length]
+                : '';
             return (
-              <span key={l} className={cn('surprise-flap', spinning && !stopped && 'surprise-flap-turns')}>
+              <span
+                key={l}
+                className={cn('surprise-flap', spinning && !stopped && 'surprise-flap-turns')}
+              >
                 {shown}
               </span>
             );
@@ -346,7 +375,10 @@ function Confetti() {
     [],
   );
   return (
-    <div className="pointer-events-none fixed inset-0 overflow-hidden motion-reduce:hidden" aria-hidden="true">
+    <div
+      className="pointer-events-none fixed inset-0 overflow-hidden motion-reduce:hidden"
+      aria-hidden="true"
+    >
       {pieces.map((piece, i) => (
         <svg
           key={i}
@@ -354,7 +386,11 @@ function Confetti() {
           className="surprise-confetti absolute top-0 w-5"
           style={{ ...piece.style, left: `${piece.left}%`, color: piece.color }}
         >
-          {piece.plane ? <path d={PLANE_PATH} fill="currentColor" /> : <rect x="-6" y="-3" width="12" height="6" rx="1" fill="currentColor" />}
+          {piece.plane ? (
+            <path d={PLANE_PATH} fill="currentColor" />
+          ) : (
+            <rect x="-6" y="-3" width="12" height="6" rx="1" fill="currentColor" />
+          )}
         </svg>
       ))}
     </div>

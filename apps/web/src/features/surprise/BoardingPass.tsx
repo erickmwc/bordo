@@ -43,13 +43,35 @@ function RouteLine({ progress, waiting }: { progress: number; waiting: boolean }
 
   return (
     <svg viewBox="0 0 200 64" className="w-full min-w-0 flex-1 overflow-visible" aria-hidden="true">
-      <path ref={line} d={ROUTE} fill="none" stroke="var(--color-ink-muted)" strokeWidth="2.6" strokeDasharray="0.1 7" strokeLinecap="round" />
+      <path
+        ref={line}
+        d={ROUTE}
+        fill="none"
+        stroke="var(--color-ink-muted)"
+        strokeWidth="2.6"
+        strokeDasharray="0.1 7"
+        strokeLinecap="round"
+      />
       <circle cx="12" cy="52" r="3" fill="var(--color-terracotta)" />
-      <circle cx="188" cy="52" r="3" fill="var(--color-surface)" stroke="var(--color-terracotta)" strokeWidth="2" />
+      <circle
+        cx="188"
+        cy="52"
+        r="3"
+        fill="var(--color-surface)"
+        stroke="var(--color-terracotta)"
+        strokeWidth="2"
+      />
       {waiting ? (
         <g className="surprise-holding" style={{ transformOrigin: '100px 22px' }}>
           <path d={PLANE_PATH} transform="translate(100,22) scale(1.4)" fill="var(--color-ink)" />
-          <text x="100" y="52" textAnchor="middle" fontSize="9" letterSpacing="1.5" fill="var(--color-ink-muted)">
+          <text
+            x="100"
+            y="52"
+            textAnchor="middle"
+            fontSize="9"
+            letterSpacing="1.5"
+            fill="var(--color-ink-muted)"
+          >
             {t('surprise.pass.holding')}
           </text>
         </g>
@@ -62,7 +84,15 @@ function RouteLine({ progress, waiting }: { progress: number; waiting: boolean }
   );
 }
 
-function Airport({ code, city, align }: { code: ReactNode; city: ReactNode; align: 'left' | 'right' }) {
+function Airport({
+  code,
+  city,
+  align,
+}: {
+  code: ReactNode;
+  city: ReactNode;
+  align: 'left' | 'right';
+}) {
   return (
     <div className={cn('w-24 shrink-0 sm:w-28', align === 'right' && 'text-right')}>
       <div className="font-serif text-4xl font-bold leading-none text-ink sm:text-5xl">{code}</div>
@@ -89,7 +119,12 @@ function Barcode({ seed }: { seed: string }) {
     return bar;
   });
   return (
-    <svg viewBox={`0 0 ${x} 34`} preserveAspectRatio="none" className="h-9 w-40 text-ink" aria-hidden="true">
+    <svg
+      viewBox={`0 0 ${x} 34`}
+      preserveAspectRatio="none"
+      className="h-9 w-40 text-ink"
+      aria-hidden="true"
+    >
       {bars}
     </svg>
   );
@@ -134,7 +169,11 @@ export function BoardingPass({ view, mirror = false }: { view: PassengerView; mi
                 reveal ? (
                   reveal.code
                 ) : (
-                  <span className="surprise-redacted w-[1.9em]" role="img" aria-label={t('surprise.pass.hidden')} />
+                  <span
+                    className="surprise-redacted w-[1.9em]"
+                    role="img"
+                    aria-label={t('surprise.pass.hidden')}
+                  />
                 )
               }
               city={reveal ? reveal.destination : t('surprise.pass.confidential')}
@@ -142,16 +181,26 @@ export function BoardingPass({ view, mirror = false }: { view: PassengerView; mi
           </div>
 
           {/* Sem a hora de sair, sobra embaixo o lugar do carimbo */}
-          <dl className={cn('mt-6 grid grid-cols-2 gap-x-4 gap-y-4', dates && !view.boarding && 'pb-14')}>
+          <dl
+            className={cn(
+              'mt-6 grid grid-cols-2 gap-x-4 gap-y-4',
+              dates && !view.boarding && 'pb-14',
+            )}
+          >
             <Detail label={t('surprise.pass.passenger')}>{view.passenger}</Detail>
-            <Detail label={t('surprise.pass.seat')}>{t('surprise.pass.nextTo', { name: view.host })}</Detail>
+            <Detail label={t('surprise.pass.seat')}>
+              {t('surprise.pass.nextTo', { name: view.host })}
+            </Detail>
             <Detail label={t('surprise.pass.departure')}>
               {dates ? longDate(dates.start) : t('surprise.pass.toBeSet')}
             </Detail>
             <Detail label={t('surprise.pass.return')}>{dates ? longDate(dates.end) : '—'}</Detail>
             {view.boarding && (
               <Detail label={t('surprise.pass.leaveHome')} wide>
-                <span className="font-serif text-2xl text-terracotta-ink" data-testid="pass-boarding">
+                <span
+                  className="font-serif text-2xl text-terracotta-ink"
+                  data-testid="pass-boarding"
+                >
                   {clock(view.boarding)}
                 </span>
               </Detail>
@@ -163,10 +212,15 @@ export function BoardingPass({ view, mirror = false }: { view: PassengerView; mi
               key={datesStamp?.key}
               tilt={-8}
               ink={reveal ? 'seagreen' : 'terracotta'}
-              className={cn('absolute bottom-5 right-5 bg-surface/70', datesStamp?.fresh && !mirror && 'surprise-stamp-falls')}
+              className={cn(
+                'absolute bottom-5 right-5 bg-surface/70',
+                datesStamp?.fresh && !mirror && 'surprise-stamp-falls',
+              )}
               sub={reveal || !dates ? undefined : formatShortDate(dates.start)}
             >
-              {t(`surprise.pass.stamp.${reveal ? 'revealed' : datesStamp?.changed ? 'changed' : 'set'}`)}
+              {t(
+                `surprise.pass.stamp.${reveal ? 'revealed' : datesStamp?.changed ? 'changed' : 'set'}`,
+              )}
             </InkStamp>
           )}
         </div>
@@ -198,7 +252,11 @@ function Countdown({ days }: { days: number | null }) {
     return <p className="text-center text-sm text-ink-muted">{t('surprise.countdown.waiting')}</p>;
   }
   if (days <= 0) {
-    return <p className="text-center font-serif text-2xl font-semibold text-ink">{t('surprise.countdown.today')}</p>;
+    return (
+      <p className="text-center font-serif text-2xl font-semibold text-ink">
+        {t('surprise.countdown.today')}
+      </p>
+    );
   }
   return (
     <p className="text-center text-sm text-ink-muted" data-testid="surprise-countdown">

@@ -55,7 +55,15 @@ export function HomecomingSections(props: HomecomingProps) {
   );
 }
 
-function Punches({ grade, value, onChange }: { grade: GradeKey; value: number; onChange?: (v: number) => void }) {
+function Punches({
+  grade,
+  value,
+  onChange,
+}: {
+  grade: GradeKey;
+  value: number;
+  onChange?: (v: number) => void;
+}) {
   const { t } = useTranslation();
   const label = t(`surprise.report.grades.${grade}`);
   return (
@@ -96,7 +104,9 @@ export function ReportView({ report }: { report: TripReport }) {
           <Punches key={grade} grade={grade} value={report[grade]} />
         ))}
       </div>
-      {report.comment && <p className="mt-3 whitespace-pre-line font-serif text-lg text-ink">“{report.comment}”</p>}
+      {report.comment && (
+        <p className="mt-3 whitespace-pre-line font-serif text-lg text-ink">“{report.comment}”</p>
+      )}
     </div>
   );
 }
@@ -166,9 +176,15 @@ function Receipt({ homecoming, currency, flightNumber }: HomecomingProps) {
       }
     >
       <div className="overflow-hidden rounded-t-md border-t-8 border-ink/80 pt-0">
-        <div key={printed} className="surprise-receipt surprise-prints mx-auto max-w-sm space-y-1.5 px-5 pb-8 pt-5 text-[13px] leading-relaxed">
+        <div
+          key={printed}
+          className="surprise-receipt surprise-prints mx-auto max-w-sm space-y-1.5 px-5 pb-8 pt-5 text-[13px] leading-relaxed"
+        >
           <p className="pb-2 text-center font-bold">
-            {t('surprise.receipt.header', { flight: flightOf(flightNumber), place: stamp.destination })}
+            {t('surprise.receipt.header', {
+              flight: flightOf(flightNumber),
+              place: stamp.destination,
+            })}
           </p>
           <div className="space-y-1.5 border-y border-dashed border-black/30 py-3">
             {receipt.expenses.length === 0 && <p>{t('surprise.receipt.empty')}</p>}
@@ -221,7 +237,11 @@ function TripPhotos({ homecoming, role, meId, onChanged = refreshSurprise }: Hom
             className="relative bg-white p-2 pb-6 shadow-[var(--shadow-paper-md)]"
             style={{ transform: `rotate(${tiltOf(photo.id, 2)}deg)` }}
           >
-            <SecretPhoto id={photo.id} alt={t('surprise.photos.alt')} className="aspect-square w-full object-cover" />
+            <SecretPhoto
+              id={photo.id}
+              alt={t('surprise.photos.alt')}
+              className="aspect-square w-full object-cover"
+            />
             {!readOnly && photo.memberId === meId && (
               <button
                 type="button"

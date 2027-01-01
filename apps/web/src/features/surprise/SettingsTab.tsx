@@ -16,7 +16,13 @@ import { useAction } from './useAction';
 import { useLoad } from './useLoad';
 import { Section } from './visuals';
 
-export function SettingsTab({ meId, partner }: { meId: string; partner: { name: string; joined: boolean } }) {
+export function SettingsTab({
+  meId,
+  partner,
+}: {
+  meId: string;
+  partner: { name: string; joined: boolean };
+}) {
   const { data, error, reload } = useLoad<SurpriseSettings>('/ajustes');
   if (!data) return <LoadState error={error} onRetry={reload} />;
   return (
@@ -42,7 +48,9 @@ function SettingsForm({ settings, meId }: { settings: SurpriseSettings; meId: st
     monthly: Object.fromEntries(settings.members.map((m) => [m.id, centsToInput(m.monthly)])),
   });
   const set = (patch: Partial<typeof form>) => setForm((f) => ({ ...f, ...patch }));
-  const monthly = Object.fromEntries(Object.entries(form.monthly).map(([id, raw]) => [id, parseCents(raw, 0)]));
+  const monthly = Object.fromEntries(
+    Object.entries(form.monthly).map(([id, raw]) => [id, parseCents(raw, 0)]),
+  );
   const save = async () => {
     const saved = await run(
       async () => {
@@ -64,10 +72,21 @@ function SettingsForm({ settings, meId }: { settings: SurpriseSettings; meId: st
       >
         <div className="grid grid-cols-[1fr_7rem] gap-4">
           <Field label={t('surprise.setup.homeCity')}>
-            <Input required maxLength={40} value={form.homeCity} onChange={(e) => set({ homeCity: e.target.value })} />
+            <Input
+              required
+              maxLength={40}
+              value={form.homeCity}
+              onChange={(e) => set({ homeCity: e.target.value })}
+            />
           </Field>
           <Field label={t('surprise.setup.homeCode')}>
-            <Input required maxLength={3} className="uppercase" value={form.homeCode} onChange={(e) => set({ homeCode: e.target.value })} />
+            <Input
+              required
+              maxLength={3}
+              className="uppercase"
+              value={form.homeCode}
+              onChange={(e) => set({ homeCode: e.target.value })}
+            />
           </Field>
         </div>
         {settings.members.map((m) => (
@@ -81,21 +100,37 @@ function SettingsForm({ settings, meId }: { settings: SurpriseSettings; meId: st
         ))}
         <div className="grid grid-cols-2 gap-4">
           <Field label={t('surprise.setup.tripsPerYear')}>
-            <Select value={form.tripsPerYear} onChange={(e) => set({ tripsPerYear: Number(e.target.value) })}>
+            <Select
+              value={form.tripsPerYear}
+              onChange={(e) => set({ tripsPerYear: Number(e.target.value) })}
+            >
               {[1, 2, 3, 4].map((n) => (
                 <option key={n}>{n}</option>
               ))}
             </Select>
           </Field>
           <Field label={t('surprise.setup.deadlineDay')}>
-            <Input type="number" min={1} max={28} required value={form.deadlineDay} onChange={(e) => set({ deadlineDay: Number(e.target.value) })} />
+            <Input
+              type="number"
+              min={1}
+              max={28}
+              required
+              value={form.deadlineDay}
+              onChange={(e) => set({ deadlineDay: Number(e.target.value) })}
+            />
           </Field>
         </div>
         <Field
-          label={t('surprise.settings.passport', { name: settings.members.find((m) => m.id === meId)?.name })}
+          label={t('surprise.settings.passport', {
+            name: settings.members.find((m) => m.id === meId)?.name,
+          })}
           error={error}
         >
-          <Input type="date" value={form.passportExpiry} onChange={(e) => set({ passportExpiry: e.target.value })} />
+          <Input
+            type="date"
+            value={form.passportExpiry}
+            onChange={(e) => set({ passportExpiry: e.target.value })}
+          />
         </Field>
         <Button type="submit" disabled={busy || Object.values(monthly).includes(null)}>
           {t('common.save')}
@@ -117,8 +152,15 @@ function Devices({ partner }: { partner: { name: string; joined: boolean } }) {
         <Button variant="secondary" disabled={busy} onClick={() => create(false)}>
           {t('surprise.devices.mine')}
         </Button>
-        <Button variant="secondary" disabled={busy} onClick={() => create(true)} data-testid="invite-partner">
-          {t(partner.joined ? 'surprise.devices.partner' : 'surprise.devices.invite', { name: partner.name })}
+        <Button
+          variant="secondary"
+          disabled={busy}
+          onClick={() => create(true)}
+          data-testid="invite-partner"
+        >
+          {t(partner.joined ? 'surprise.devices.partner' : 'surprise.devices.invite', {
+            name: partner.name,
+          })}
         </Button>
       </div>
       <Dialog open={invite !== null} onOpenChange={(open) => !open && setInvite(null)}>
@@ -160,7 +202,11 @@ function PinForm() {
           </Field>
         </div>
         {error && <p className="text-sm text-danger">{error}</p>}
-        <Button type="submit" variant="secondary" disabled={busy || current.length !== 4 || next.length !== 4}>
+        <Button
+          type="submit"
+          variant="secondary"
+          disabled={busy || current.length !== 4 || next.length !== 4}
+        >
           {t('surprise.pin.change')}
         </Button>
       </form>
@@ -192,7 +238,10 @@ function LeaveCard() {
         </Button>
       </div>
       <Dialog open={deleting} onOpenChange={setDeleting}>
-        <DialogContent title={t('surprise.leave.delete')} description={t('surprise.leave.deleteText')}>
+        <DialogContent
+          title={t('surprise.leave.delete')}
+          description={t('surprise.leave.deleteText')}
+        >
           <form
             className="space-y-4"
             onSubmit={(e) => {
@@ -202,7 +251,12 @@ function LeaveCard() {
           >
             <PinInput value={pin} label={t('surprise.pin.label')} onChange={setPin} />
             {error && <p className="text-sm text-danger">{error}</p>}
-            <Button type="submit" variant="danger" className="w-full" disabled={busy || pin.length !== 4}>
+            <Button
+              type="submit"
+              variant="danger"
+              className="w-full"
+              disabled={busy || pin.length !== 4}
+            >
               {t('surprise.leave.deleteForever')}
             </Button>
           </form>

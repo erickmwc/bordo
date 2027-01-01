@@ -131,7 +131,9 @@ let pinCopy: TripSeal['pin'] = null;
 /** Abre a pasta com o PIN. Sem internet, abre só a viagem lacrada deste aparelho. */
 export async function unlock(pin: string): Promise<void> {
   try {
-    const { dossierToken } = await request<{ dossierToken: string }>('POST', '/dossie/abrir', { pin });
+    const { dossierToken } = await request<{ dossierToken: string }>('POST', '/dossie/abrir', {
+      pin,
+    });
     setDossierToken(dossierToken);
     pinCopy = await hashPin(pin);
     const seal = await readSeal();
@@ -241,10 +243,9 @@ async function importReleasedTrip(surprise: SurpriseState): Promise<void> {
   // Viagem que o passageiro apagou não volta
   if (done.length > 0 && !(await isTripHere(previous!.tripId))) return;
 
-  const { parts } = await request<{ parts: Array<{ id: string; rows: { trips?: Array<{ id: string }> } }> }>(
-    'GET',
-    '/roteiro',
-  );
+  const { parts } = await request<{
+    parts: Array<{ id: string; rows: { trips?: Array<{ id: string }> } }>;
+  }>('GET', '/roteiro');
   let tripId = done.length > 0 ? previous!.tripId : '';
   const imported = [...done];
   for (const part of parts) {

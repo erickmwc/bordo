@@ -14,7 +14,10 @@ export function errorText(t: TFunction, err: unknown): string {
   const details = { ...err.details };
   if (typeof details['from'] === 'string') details['from'] = formatShortDate(details['from']);
   const count = Number(details['left'] ?? details['minutes'] ?? 0);
-  return t([`surprise.errors.${err.code}`, 'surprise.errors.pedidoInvalido'], { ...details, count });
+  return t([`surprise.errors.${err.code}`, 'surprise.errors.pedidoInvalido'], {
+    ...details,
+    count,
+  });
 }
 
 /**
