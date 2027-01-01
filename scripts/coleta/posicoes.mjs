@@ -94,6 +94,61 @@ export function melhorSemelhanca(lugar, registro, peso) {
   return melhor;
 }
 
+/** Começo igual que `parecidas` exige: serve de chave para achar "jezera" a partir de "jezero" */
+const COMECO = 5;
+
+/**
+ * Devolve uma função que dá os registros com alguma palavra em comum com o lugar. Os outros têm
+ * semelhança 0. Comparar cada lugar com todos os registros de uma região levava horas.
+ */
+export function criarBuscaPorNome(registros) {
+  const porPalavra = new Map();
+  const porComeco = new Map();
+  for (const registro of registros) {
+    for (const palavra of new Set(registro.nomes.flatMap((n) => [...palavrasDoNome(n)]))) {
+      if (!porPalavra.has(palavra)) {
+        porPalavra.set(palavra, []);
+        const comeco = palavra.slice(0, COMECO);
+        if (!porComeco.has(comeco)) porComeco.set(comeco, []);
+        porComeco.get(comeco).push(palavra);
+      }
+      porPalavra.get(palavra).push(registro);
+    }
+  }
+  return (lugar) => {
+    const achados = new Set();
+    for (const p of new Set(nomesDoLugar(lugar).flatMap((n) => [...palavrasDoNome(n)]))) {
+      for (const q of porComeco.get(p.slice(0, COMECO)) ?? []) {
+        if (q !== p && !parecidas(p, q)) continue;
+        for (const registro of porPalavra.get(q)) achados.add(registro);
+      }
+    }
+    return [...achados];
+  };
+}
+
+/** Bases que só `coleta:descobrir` consulta: procurar de novo não as traz de volta. */
+const SO_DA_DESCOBERTA = /^(?:wikidata|wikivoyage|commons)(?::|$)/;
+const mesmaOpcao = (a, b) =>
+  a.origem === b.origem && (a.id && b.id ? a.id === b.id : a.nome === b.nome);
+
+/**
+ * Opções que a procura de agora não achou, mas que continuam valendo como prova: as que
+ * `coleta:descobrir` juntou (`descobertas`) e as que o lugar já tinha de bases não consultadas aqui.
+ */
+export function provasGuardadas({ novas, anteriores = [], descobertas = [] }) {
+  const guardadas = [];
+  for (const opcao of [
+    ...descobertas,
+    ...anteriores.filter((o) => SO_DA_DESCOBERTA.test(o.origem)),
+  ]) {
+    if ([...novas, ...guardadas].some((o) => mesmaOpcao(o, opcao))) continue;
+    const { distanciasM: _, ...prova } = opcao;
+    guardadas.push(prova);
+  }
+  return guardadas;
+}
+
 /** Ordena, numera e mede as distâncias entre todas as opções. */
 export function organizarOpcoes(achadas) {
   const boas = achadas
