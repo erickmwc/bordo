@@ -24,112 +24,161 @@ IT: 0 lugar(es) no guia, 0 negado(s), 0 para conferir.
 ## descobrir: ok
 
 ```
-1 área(s) para consultar
+3 área(s) para consultar
 
---- área 1 de 1: 40.03,13.58,41.57,15.46
+--- área 1 de 3: 40.13,15.73,41.62,18.40
 overture-lugares: consultando...
-overture-lugares: 373036 registro(s) na área (11 s)
+overture-lugares: 231774 registro(s) na área (11 s)
 wikipedia-en: consultando...
-wikipedia-en: 1412 registro(s) na área (6 s)
+wikipedia-en: 549 registro(s) na área (3 s)
 wikipedia-it: consultando...
-wikipedia-it: 4667 registro(s) na área (16 s)
+wikipedia-it: 1861 registro(s) na área (7 s)
 wikipedia-pt: consultando...
-wikipedia-pt: 667 registro(s) na área (3 s)
+wikipedia-pt: 246 registro(s) na área (1 s)
 wikivoyage-en: consultando...
-wikivoyage-en: 47 registro(s) na área (3 s)
+wikivoyage-en: 48 registro(s) na área (3 s)
 wikivoyage-pt: consultando...
-wikivoyage-pt: 4 registro(s) na área (1 s)
+wikivoyage-pt: 11 registro(s) na área (1 s)
 wikivoyage-de: consultando...
-wikivoyage-de: 38 registro(s) na área (2 s)
+wikivoyage-de: 29 registro(s) na área (1 s)
 wikivoyage-fr: consultando...
-wikivoyage-fr: 10 registro(s) na área (1 s)
+wikivoyage-fr: 6 registro(s) na área (1 s)
 wikivoyage-es: consultando...
-wikivoyage-es: 11 registro(s) na área (2 s)
+wikivoyage-es: 5 registro(s) na área (1 s)
 wikivoyage-it: consultando...
-wikivoyage-it: 124 registro(s) na área (8 s)
+wikivoyage-it: 86 registro(s) na área (4 s)
 wikidata: consultando...
-wikidata: 17680 registro(s) na área (142 s)
+wikidata: 7847 registro(s) na área (60 s)
 
-Juntando 88456 registro(s) em lugares...
-openstreetmap: consultando a área 1 de 1...
-openstreetmap: 43215 registro(s) com nome na área
+--- área 2 de 3: 39.44,16.77,40.94,18.87
+overture-lugares: consultando...
+overture-lugares: 133341 registro(s) na área (7 s)
+wikipedia-en: consultando...
+wikipedia-en: 332 registro(s) na área (1 s)
+wikipedia-it: consultando...
+wikipedia-it: 1115 registro(s) na área (4 s)
+wikipedia-pt: consultando...
+wikipedia-pt: 171 registro(s) na área (1 s)
+wikivoyage-en: consultando...
+wikivoyage-en: 26 registro(s) na área (1 s)
+wikivoyage-pt: consultando...
+wikivoyage-pt: 6 registro(s) na área (1 s)
+wikivoyage-de: consultando...
+wikivoyage-de: 18 registro(s) na área (1 s)
+wikivoyage-fr: consultando...
+wikivoyage-fr: 1 registro(s) na área (1 s)
+wikivoyage-es: consultando...
+wikivoyage-es: 4 registro(s) na área (1 s)
+wikivoyage-it: consultando...
+wikivoyage-it: 44 registro(s) na área (3 s)
+wikidata: consultando...
+wikidata: 4613 registro(s) na área (32 s)
 
-22419 lugar(es) na lista:
-  cidade ou vila: 6038
-  templo ou igreja: 3246
-  parque: 1942
-  comida e bebida: 1382
-  museu: 1303
-  atração: 1164
-  lugar histórico: 1005
-  palácio: 734
-  outro: 663
-  praia: 618
-  parque de diversões: 468
-  serra ou montanha: 382
-  área protegida: 369
-  fortificação: 357
-  sítio arqueológico: 355
-  trilha: 300
-  praça: 230
-  monumento: 146
-  passeio ou atividade: 139
-  torre: 120
-  castelo: 116
-  mercado: 111
-  jardim: 103
-  teatro ou ópera: 101
-  bairro: 93
-  loja ou feira: 88
-  lago: 87
-  vale: 75
-  natureza: 73
-  animais: 69
-  ruínas: 60
-  ponte: 56
-  fonte: 47
-  ilha: 45
-  memorial: 45
-  caverna: 40
-  cachoeira: 35
-  cemitério: 34
-  fortificação ou palácio: 27
+--- área 3 de 3: 40.81,15.45,42.30,16.82
+overture-lugares: consultando...
+overture-lugares: 83191 registro(s) na área (5 s)
+wikipedia-en: consultando...
+wikipedia-en: 199 registro(s) na área (1 s)
+wikipedia-it: consultando...
+wikipedia-it: 794 registro(s) na área (4 s)
+wikipedia-pt: consultando...
+wikipedia-pt: 89 registro(s) na área (1 s)
+wikivoyage-en: consultando...
+wikivoyage-en: 23 registro(s) na área (1 s)
+wikivoyage-pt: consultando...
+wikivoyage-pt: 2 registro(s) na área (1 s)
+wikivoyage-de: consultando...
+wikivoyage-de: 16 registro(s) na área (1 s)
+wikivoyage-fr: consultando...
+wikivoyage-fr: 2 registro(s) na área (1 s)
+wikivoyage-es: consultando...
+wikivoyage-es: 2 registro(s) na área (1 s)
+wikivoyage-it: consultando...
+wikivoyage-it: 32 registro(s) na área (1 s)
+wikidata: consultando...
+wikidata: 2635 registro(s) na área (25 s)
+
+Juntando 64459 registro(s) em lugares...
+openstreetmap: consultando a área 1 de 3...
+openstreetmap: consultando a área 2 de 3...
+openstreetmap: consultando a área 3 de 3...
+openstreetmap: 35855 registro(s) com nome na área
+
+21018 lugar(es) na lista:
+  cidade ou vila: 4765
+  templo ou igreja: 2973
+  parque: 1735
+  comida e bebida: 1706
+  atração: 1359
+  museu: 1283
+  lugar histórico: 950
+  praia: 890
+  palácio: 649
+  outro: 477
+  área protegida: 418
+  fortificação: 372
+  serra ou montanha: 358
+  parque de diversões: 358
+  trilha: 285
+  praça: 274
+  torre: 229
+  passeio ou atividade: 220
+  sítio arqueológico: 185
+  monumento: 133
+  castelo: 126
+  mercado: 119
+  loja ou feira: 119
+  lago: 98
+  teatro ou ópera: 96
+  caverna: 91
+  jardim: 81
+  animais: 74
+  vale: 73
+  natureza: 68
+  bairro: 68
+  memorial: 66
+  ponte: 61
+  cemitério: 32
+  cachoeira: 31
+  farol: 29
   baía: 22
-  mosteiro: 17
-  estátua: 15
-  farol: 15
-  edifício histórico: 15
-  cachoeira ou fonte termal: 13
-  vulcão: 12
+  fonte: 22
+  fortificação ou palácio: 21
+  mosteiro: 16
+  edifício histórico: 12
+  centro cultural: 11
+  ilha: 10
   ponta ou cabo: 9
-  centro cultural: 9
+  cachoeira ou fonte termal: 8
+  mirante: 7
+  estátua: 5
   planalto: 5
-  mirante: 4
+  parque nacional: 4
   cânion: 4
-  parque nacional: 3
-  zoológico: 2
+  galeria: 2
+  ciência: 2
   represa: 2
-  fonte termal: 2
+  zoológico: 1
   aquário: 1
-  ciência: 1
-  galeria: 1
+  ruínas: 1
+  salinas: 1
   arte na rua: 1
 
 Registros descartados:
-  comércio comum: 338176
-  fechado ou extinto: 12982
-  só numa base, sem sinal de ser atração: 8312
-  só um nome no mapa: 7396
-  divisão administrativa: 2418
-  empresa ou órgão: 1378
-  transporte: 1145
-  sem posição em nenhuma base: 1085
-  hospedagem: 908
-  fora do país: 848
-  não é um lugar: 426
-  registro pouco confiável: 319
-  escola, hospital ou repartição: 151
-  sem nome: 126
-  esporte: 31
+  comércio comum: 257708
+  fechado ou extinto: 8541
+  só numa base, sem sinal de ser atração: 6295
+  só um nome no mapa: 5246
+  divisão administrativa: 1286
+  sem posição em nenhuma base: 1237
+  empresa ou órgão: 958
+  transporte: 728
+  hospedagem: 713
+  não é um lugar: 266
+  registro pouco confiável: 236
+  sem nome: 183
+  fora do país: 103
+  escola, hospital ou repartição: 90
+  esporte: 25
   nome que não diz qual lugar é: 13
 ```
