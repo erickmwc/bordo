@@ -44,8 +44,38 @@
       "semCerca": []
     },
     "boyaca-e-cundinamarca": {
-      "vaoKm": 13.2,
+      "vaoKm": 7.2,
       "cidades": {
+        "Aquitania (Villa de Leyva)": {
+          "caixas": [
+            [5.196, -73.0467, 5.6451, -72.6524],
+            [5.7582, -75.0751, 5.9758, -74.8444]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "repetido": true
+        },
+        "Chía (Villa de Leyva)": {
+          "caixas": [
+            [4.8208, -74.0947, 4.9179, -73.9815]
+          ],
+          "margemKm": 5,
+          "divisao": "Cundinamarca"
+        },
+        "Chocontá (Villa de Leyva)": {
+          "caixas": [
+            [4.9835, -73.7781, 5.2431, -73.5367]
+          ],
+          "margemKm": 5,
+          "divisao": "Cundinamarca"
+        },
+        "Cogua (Villa de Leyva)": {
+          "caixas": [
+            [5.0363, -74.046, 5.1804, -73.9063]
+          ],
+          "margemKm": 5,
+          "divisao": "Cundinamarca"
+        },
         "El Cocuy (Villa de Leyva)": {
           "caixas": [
             [6.2704, -72.5178, 6.44, -72.3149]
@@ -54,11 +84,33 @@
           "isolada": true,
           "divisao": "Boyacá"
         },
+        "Fúquene (Villa de Leyva)": {
+          "caixas": [
+            [5.3389, -73.8252, 5.4792, -73.7172]
+          ],
+          "margemKm": 5,
+          "divisao": "Cundinamarca"
+        },
+        "Guasca (Villa de Leyva)": {
+          "caixas": [
+            [4.6809, -73.9627, 4.923, -73.7366]
+          ],
+          "margemKm": 5,
+          "divisao": "Cundinamarca"
+        },
         "Guatavita (Villa de Leyva)": {
           "caixas": [
             [4.8235, -73.9083, 4.9893, -73.6851]
           ],
           "margemKm": 5,
+          "divisao": "Cundinamarca"
+        },
+        "La Calera (Villa de Leyva)": {
+          "caixas": [
+            [4.59, -74.0314, 4.8232, -73.7909]
+          ],
+          "margemKm": 5,
+          "repetido": true,
           "divisao": "Cundinamarca"
         },
         "Monguí (Villa de Leyva)": {
@@ -70,6 +122,21 @@
           "repetido": true,
           "divisao": "Boyacá"
         },
+        "Nemocón (Villa de Leyva)": {
+          "caixas": [
+            [5.0277, -73.9356, 5.1611, -73.8288]
+          ],
+          "margemKm": 5,
+          "divisao": "Cundinamarca"
+        },
+        "Paipa (Villa de Leyva)": {
+          "caixas": [
+            [5.6589, -73.2247, 6.0032, -73.0508]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Boyacá"
+        },
         "Ráquira (Villa de Leyva)": {
           "caixas": [
             [5.4048, -73.7435, 5.5899, -73.5361]
@@ -77,9 +144,46 @@
           "margemKm": 5,
           "divisao": "Boyacá"
         },
+        "Sáchica (Villa de Leyva)": {
+          "caixas": [
+            [5.5219, -73.582, 5.6324, -73.4984]
+          ],
+          "margemKm": 5,
+          "divisao": "Boyacá"
+        },
+        "Socotá (Villa de Leyva)": {
+          "caixas": [
+            [5.7645, -72.6574, 6.1192, -72.4155]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Boyacá"
+        },
         "Sogamoso (Villa de Leyva)": {
           "caixas": [
             [5.5836, -72.9711, 5.7678, -72.7708]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Boyacá"
+        },
+        "Suesca (Villa de Leyva)": {
+          "caixas": [
+            [5.0353, -73.8709, 5.2328, -73.6844]
+          ],
+          "margemKm": 5,
+          "divisao": "Cundinamarca"
+        },
+        "Tocancipá (Villa de Leyva)": {
+          "caixas": [
+            [4.9137, -73.9911, 5.028, -73.8742]
+          ],
+          "margemKm": 5,
+          "divisao": "Cundinamarca"
+        },
+        "Tota (Villa de Leyva)": {
+          "caixas": [
+            [5.3595, -73.0719, 5.5929, -72.9207]
           ],
           "margemKm": 5,
           "isolada": true,
