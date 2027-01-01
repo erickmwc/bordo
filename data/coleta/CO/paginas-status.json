@@ -2,8 +2,8 @@
   "pais": "CO",
   "atualizadoEm": "2027-01-01",
   "resumo": {
-    "abriu": 293,
-    "vazia": 0,
+    "abriu": 291,
+    "vazia": 1,
     "recusada": 2,
     "bloqueada": 0,
     "falhou": 17
@@ -123,10 +123,8 @@
       "slug": "catedral-primacial-de-bogota",
       "url": "http://catedraldebogota.org",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "navegador",
-      "caracteres": 4070,
-      "final": "https://catedraldebogota.org",
+      "estado": "vazia",
+      "motivo": "a página depende de JavaScript e o navegador não abriu",
       "data": "2027-01-01"
     },
     {
@@ -627,8 +625,8 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 543,
-      "final": "https://www.banrepcultural.org/7f7c01e221604f25/?ssa=5ec4537e-018f-4734-8725-03e1d38d2dee&ssb=95046392677&ssc=https%3A%2F%2Fwww.banrepcultural.org%2Fmuseo-botero&ssi=57332003-c583-4721-8c1c-6eda11828ff5&ssk=support@shieldsquare.com&ssm=21752835720119380102964433078708&ssn=5862e95e72692cc2063dec840fc249ce384d97152163-1818-491d-8c4565&sso=f7a797d6-1cb561228c729c84dad6b680bc955400a34200f15c02a2fe&ssp=98400029651798828033179883726993454&ssq=91890210486154398695404861408120799224358&ssr=MTcyLjIxMC43LjExMg==&sst=Mozilla/5.0%20(compatible;%20ColetaGuia/1.0)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwN2M0OTY0YTEtZmEzNy00ODkwLThlM2QtYWJkY2M5N2U1ODk4MS0xNzk4ODA0ODYxNzMzMC0wMTRhMmEwZThlZGRkNjAwZmNlMTAiLCJyZCI6ImJhbnJlcGN1bHR1cmFsLm9yZyIsIl9fdXptZiI6IjdmOTAwMDk3MTUyMTYzLTE4MTgtNDkxZC04N2Q2LTFjYjU2MTIyOGM3MjEtMTc5ODgwNDg2MTczNDAtMDA2NjU5ZDRmZmRkMzAyYTkzYTEwIiwiY2RvbSI6Imh0dHBzOi8vd3d3LmJhbnJlcGN1bHR1cmFsLm9yZyJ9",
+      "caracteres": 544,
+      "final": "https://www.banrepcultural.org/7f7c01e221604f25/?ssa=71368ef2-77b3-4c42-8159-6bfe5b519ae6&ssb=80707301793&ssc=https%3A%2F%2Fwww.banrepcultural.org%2Fmuseo-botero&ssi=873218c1-c583-4613-9b88-778f802db3e1&ssk=support@shieldsquare.com&ssm=79178297882511090109947393688280&ssn=b91e5492cf4e1822c4d626b34739c85682e28182b6be-487c-435b-adc0db&sso=aa68b96b-008977d29ca3b08379172044f55685ff8a6d07c35cc5147e&ssp=12396529701798814825179889139075166&ssq=56342330803051426705108030394381581732594&ssr=MTM2LjExMi4xNy4xMDQ=&sst=Mozilla/5.0%20(compatible;%20ColetaGuia/1.0)&ssu=&ssv=&ssw=&ssx=eyJjZG9tIjoiaHR0cHM6Ly93d3cuYmFucmVwY3VsdHVyYWwub3JnIiwiX191em1mIjoiN2Y5MDAwODE4MmI2YmUtNDg3Yy00MzViLWE5NmItMDA4OTc3ZDI5Y2EzMS0xNzk4ODA4MDMwNjQ4MC0wMDYzMzBkNWJiOGNkOWI0YWNmMTAiLCJyZCI6ImJhbnJlcGN1bHR1cmFsLm9yZyIsInV6bXgiOiI3ZmMwMDAzYTk3NjExYi1lNjhhLTQyNjAtOTc1Zi0zY2JlMjNlMGI4YzExLTE3OTg4MDgwMzA2NDgwLTAxNDRmZjcyZTViZjgzNzEwNzQxMCJ9",
       "data": "2027-01-01"
     },
     {
@@ -664,8 +662,8 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 566,
-      "final": "https://www.banrepcultural.org/7f7c01e221604f25/?ssa=7ef47ae5-6c99-4769-b2a9-118dfd62d75f&ssb=07366398742&ssc=https%3A%2F%2Fwww.banrepcultural.org%2Fmuseos-y-colecciones%2Fcasa-de-moneda&ssi=90e71cb8-c583-4e76-a1fd-22067e69a4a1&ssk=support@shieldsquare.com&ssm=92625513553492720104881940014559&ssn=30c28c1072080368fd5e7ef4ebb331c70614d324dd18-3ff2-4908-a2272c&sso=4b4e25b4-d1d6a85ef15dddb0f4e56c27633f4f8742021394bf2013e0&ssp=78393678931798899075179887875917962&ssq=30506350486593812424804865618135489023633&ssr=MTcyLjIxMC43LjExMg==&sst=Mozilla/5.0%20(compatible;%20ColetaGuia/1.0)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwODFjMDkxOTAtZjcwYS00MmJjLWFhYWEtODY5ZjEzYzhmOTNhMS0xNzk4ODA0ODY1NzEwMC0wMTQ5ZjBhMzFhOGM4MjAwMmIwMTAiLCJyZCI6ImJhbnJlcGN1bHR1cmFsLm9yZyIsIl9fdXptZiI6IjdmOTAwMGQzMjRkZDE4LTNmZjItNDkwOC1hNWI0LWQxZDZhODVlZjE1ZDEtMTc5ODgwNDg2NTcxMTAtMDA2OWJlZWQ3MjVlN2I2YTA3MTEwIiwiY2RvbSI6Imh0dHBzOi8vd3d3LmJhbnJlcGN1bHR1cmFsLm9yZyJ9",
+      "caracteres": 567,
+      "final": "https://www.banrepcultural.org/7f7c01e221604f25/?ssa=bbe7b2d5-fa56-4038-8d0e-fa48234728e7&ssb=93128388280&ssc=https%3A%2F%2Fwww.banrepcultural.org%2Fmuseos-y-colecciones%2Fcasa-de-moneda&ssi=46d5fcde-c583-4021-812f-72124e51fdb5&ssk=support@shieldsquare.com&ssm=98919798332664500106306494405840&ssn=f47fa2237629e167d02621505901118f4639ea4e08dd-3256-4b97-9b803b&sso=4f327a1f-cbc11927efef0c039f559eab68591f4ed1e98352b72a7228&ssp=43492203091798821776179881910347664&ssq=75178690803440034283208034730425662519274&ssr=MTM2LjExMi4xNy4xMDQ=&sst=Mozilla/5.0%20(compatible;%20ColetaGuia/1.0)&ssu=&ssv=&ssw=&ssx=eyJjZG9tIjoiaHR0cHM6Ly93d3cuYmFucmVwY3VsdHVyYWwub3JnIiwiX191em1mIjoiN2Y5MDAwZWE0ZTA4ZGQtMzI1Ni00Yjk3LTlhMWYtY2JjMTE5MjdlZmVmMS0xNzk4ODA4MDM0NjUyMC0wMDZjMjUzNTI3MTlmNWQ2NTk3MTAiLCJyZCI6ImJhbnJlcGN1bHR1cmFsLm9yZyIsInV6bXgiOiI3ZmMwMDA1MmY2ODMyYS04NDRiLTRhMTEtYWYwMS1mMWM3MDdjNDdiNDExLTE3OTg4MDgwMzQ2NTIwLTAxNGRlZjQ5NGFiNmI5NWI5MmExMCJ9",
       "data": "2027-01-01"
     },
     {
@@ -775,8 +773,8 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 551,
-      "final": "https://www.banrepcultural.org/7f7c01e221604f25/?ssa=a99b999b-4c19-4bb4-af0c-537928f162cc&ssb=88038345687&ssc=https%3A%2F%2Fwww.banrepcultural.org%2Fbogota%2Fmuseo-de-arte&ssi=7bf62e44-c583-4660-bd23-b1083b360390&ssk=support@shieldsquare.com&ssm=14752693935405745102700332506293&ssn=6ddfb4bd34e44b6198a6d7a6ef7e041a0fd0047b0366-df05-49d5-8187af&sso=005943b6-58f051b0031347d82910e266d7de5cf2a3417cb4ace602fd&ssp=55259952761798881942179888349391460&ssq=98140120486988633717504869528448642429836&ssr=MTcyLjIxMC43LjExMg==&sst=Mozilla/5.0%20(compatible;%20ColetaGuia/1.0)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwNWY2OGM3NzktOTZjOS00MWY4LWEwOWItZTU4MzU4M2Y4YzU5MS0xNzk4ODA0ODY5NzA1MC0wMTQyODNiYWY4NjY5YWQxMGM2MTAiLCJyZCI6ImJhbnJlcGN1bHR1cmFsLm9yZyIsIl9fdXptZiI6IjdmOTAwMDA0N2IwMzY2LWRmMDUtNDlkNS04M2I2LTU4ZjA1MWIwMDMxMzEtMTc5ODgwNDg2OTcwNTAtMDA2ZGRiZjE0ODdmNWU0MWFhNDEwIiwiY2RvbSI6Imh0dHBzOi8vd3d3LmJhbnJlcGN1bHR1cmFsLm9yZyJ9",
+      "caracteres": 552,
+      "final": "https://www.banrepcultural.org/7f7c01e221604f25/?ssa=857cab2e-de46-4029-bd5b-6e32937c679a&ssb=09807308275&ssc=https%3A%2F%2Fwww.banrepcultural.org%2Fbogota%2Fmuseo-de-arte&ssi=2e4baab7-c583-47cb-82de-46d8e6bf8c62&ssk=support@shieldsquare.com&ssm=00462345548838170103099316897490&ssn=490a09fa7013337f4f5962b1af99a9084e2034229d87-024d-4fb8-a661d7&sso=4c048b27-96e11ab560c5db6769bbce0461c55f1d3c83970a935588c9&ssp=48386528371798847554179888660851963&ssq=64043700803848457594708038719627938663553&ssr=MTM2LjExMi4xNy4xMDQ=&sst=Mozilla/5.0%20(compatible;%20ColetaGuia/1.0)&ssu=&ssv=&ssw=&ssx=eyJjZG9tIjoiaHR0cHM6Ly93d3cuYmFucmVwY3VsdHVyYWwub3JnIiwiX191em1mIjoiN2Y5MDAwMzQyMjlkODctMDI0ZC00ZmI4LWFiMjctOTZlMTFhYjU2MGM1MS0xNzk4ODA4MDM4NjU4MC0wMDY4MzdhODAyZTVhZDViY2JmMTAiLCJyZCI6ImJhbnJlcGN1bHR1cmFsLm9yZyIsInV6bXgiOiI3ZmMwMDAyYTg0YjkwMC0xYWUyLTRlNWYtOWFhZi02ZjczMWYyOTA3ODkxLTE3OTg4MDgwMzg2NTgwLTAxNDc3NzkzNmJlODFhMDZhN2IxMCJ9",
       "data": "2027-01-01"
     },
     {
@@ -991,7 +989,7 @@
       "url": "http://musa.com.co",
       "tipo": "oficial",
       "estado": "falhou",
-      "motivo": "robots.txt respondeu com erro 503",
+      "motivo": "o site demorou demais para responder",
       "data": "2027-01-01"
     },
     {
@@ -1438,6 +1436,15 @@
       "data": "2027-01-01"
     },
     {
+      "slug": "museo-de-bogota",
+      "url": "https://idpc.gov.co/museo-de-bogota/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8455,
+      "data": "2027-01-01"
+    },
+    {
       "slug": "fundacion-museo-internacional-de-la-esmeralda",
       "url": "http://www.museodelaesmeralda.com.co/",
       "tipo": "oficial",
@@ -1454,43 +1461,6 @@
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 6442,
-      "data": "2027-01-01"
-    },
-    {
-      "slug": "basilica-do-senhor-de-monserrate",
-      "url": "http://www.cerromonserrate.com/",
-      "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 3312,
-      "final": "https://monserrate.co/en/",
-      "data": "2027-01-01"
-    },
-    {
-      "slug": "basilica-do-senhor-de-monserrate",
-      "url": "https://en.wikipedia.org/wiki/Monserrate_Sanctuary",
-      "tipo": "outra",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 11301,
-      "data": "2027-01-01"
-    },
-    {
-      "slug": "basilica-do-senhor-de-monserrate",
-      "url": "https://es.wikipedia.org/wiki/Bas%C3%ADlica_del_Se%C3%B1or_de_Monserrate",
-      "tipo": "outra",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 8813,
-      "data": "2027-01-01"
-    },
-    {
-      "slug": "basilica-do-senhor-de-monserrate",
-      "url": "https://it.wikivoyage.org/wiki/Bogot%C3%A1",
-      "tipo": "outra",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 27639,
       "data": "2027-01-01"
     },
     {
@@ -1943,7 +1913,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 3158,
+      "caracteres": 3164,
       "final": "https://monserrate.co/en/",
       "data": "2027-01-01"
     },
@@ -1972,6 +1942,33 @@
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 14635,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "morro-de-monserrate",
+      "url": "https://en.wikipedia.org/wiki/Monserrate_Sanctuary",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11301,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "morro-de-monserrate",
+      "url": "https://es.wikipedia.org/wiki/Bas%C3%ADlica_del_Se%C3%B1or_de_Monserrate",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8813,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "morro-de-monserrate",
+      "url": "https://it.wikivoyage.org/wiki/Bogot%C3%A1",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 27639,
       "data": "2027-01-01"
     },
     {
@@ -2018,7 +2015,7 @@
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 10725,
-      "final": "https://www.davibank.com/",
+      "final": "https://www.davibank.com/personas",
       "data": "2027-01-01"
     },
     {
@@ -2261,7 +2258,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 9086,
+      "caracteres": 9072,
       "final": "https://bogota.gov.co/",
       "data": "2027-01-01"
     },
@@ -2526,7 +2523,7 @@
       "url": "http://www.teatrojorgeeliecer.gov.co/",
       "tipo": "oficial",
       "estado": "falhou",
-      "motivo": "o site respondeu com erro 522",
+      "motivo": "robots.txt respondeu com erro 522",
       "data": "2027-01-01"
     },
     {
@@ -2719,24 +2716,6 @@
       "data": "2027-01-01"
     },
     {
-      "slug": "monumento-a-los-heroes",
-      "url": "https://es.wikipedia.org/wiki/Monumento_a_Los_H%C3%A9roes_(Bogot%C3%A1)",
-      "tipo": "outra",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 12307,
-      "data": "2027-01-01"
-    },
-    {
-      "slug": "monumento-a-los-heroes",
-      "url": "https://es.wikivoyage.org/wiki/Bogot%C3%A1",
-      "tipo": "outra",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 49822,
-      "data": "2027-01-01"
-    },
-    {
       "slug": "teatro-mayor-julio-mario-santo-domingo",
       "url": "http://www.teatromayor.org/",
       "tipo": "oficial",
@@ -2780,6 +2759,15 @@
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 7845,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "transmicable-cable-car",
+      "url": "https://es.wikipedia.org/wiki/TransMiCable",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 15266,
       "data": "2027-01-01"
     },
     {
