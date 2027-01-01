@@ -43,6 +43,7 @@ importancia | tipo | nome | regiao | posicao | slug
 80 | serra ou montanha | Morro de Guadalupe | bogota | confirmada | morro-de-guadalupe
 80 | lago | Laguna de Guatavita | boyaca-e-cundinamarca | confirmada | laguna-de-guatavita
 79 | ponte | puente de Occidente | medellin-e-antioquia | confirmada | puente-de-occidente
+79 | serra ou montanha | Sierra Nevada de Santa Marta | caribe | reprovada | sierra-nevada-de-santa-marta
 78 | ponte | puente de Boyacá | boyaca-e-cundinamarca | confirmada | puente-de-boyaca-2
 78 | torre | Puerta del Reloj | caribe | confirmada | puerta-del-reloj
 78 | museu | Museo de Arte Moderno de Medellín | medellin-e-antioquia | confirmada | museo-de-arte-moderno-de-medellin
@@ -92,6 +93,7 @@ importancia | tipo | nome | regiao | posicao | slug
 71 | palácio | Palacio de la Cultura Rafael Uribe Uribe | medellin-e-antioquia | confirmada | palacio-de-la-cultura-rafael-uribe-uribe
 71 | templo ou igreja | Catedral de Nuestra Señora del Rosario del Palmar | cali-e-pacifico | confirmada | catedral-de-nuestra-senora-del-rosario-del-palmar
 71 | cidade ou vila | Puerto Nariño | amazonia-e-llanos | confirmada | puerto-narino
+71 | cidade ou vila | Palomino | caribe | reprovada | palomino
 70 | palácio | Palacio de San Carlos | bogota | confirmada | palacio-de-san-carlos
 70 | museu | Catedral de Sal de Zipaquirá | boyaca-e-cundinamarca | confirmada | catedral-de-sal
 70 | templo ou igreja | Catedral Basílica Metropolitana Santiago de Tunja | boyaca-e-cundinamarca | confirmada | catedral-basilica-metropolitana-santiago-de-tunja
@@ -134,6 +136,7 @@ importancia | tipo | nome | regiao | posicao | slug
 67 | templo ou igreja | Capilla de San Antonio | cali-e-pacifico | confirmada | capilla-de-san-antonio
 67 | sítio arqueológico | Morro do Tulcán | sul-andino | confirmada | morro-do-tulcan
 67 | parque nacional | Parque nacional natural Puracé | sul-andino | em_duvida | parque-nacional-natural-purace
+67 | museu | Casa del Telegrafista | caribe | reprovada | casa-del-telegrafista
 66 | templo ou igreja | Capilla del Sagrario de la Catedral de Bogotá | bogota | confirmada | capilla-del-sagrario-de-la-catedral-de-bogota
 66 | templo ou igreja | iglesia de Nuestra Señora de Lourdes | bogota | confirmada | iglesia-de-nuestra-senora-de-lourdes
 66 | templo ou igreja | iglesia de Nuestra Señora de la Candelaria | bogota | confirmada | iglesia-de-nuestra-senora-de-la-candelaria
@@ -187,7 +190,6 @@ importancia | tipo | nome | regiao | posicao | slug
 61 | atração | Humedal de Córdoba | bogota | confirmada | humedal-de-cordoba
 61 | parque | Parque de Los Novios | caribe | confirmada | parque-de-los-novios-2
 61 | museu | Museo del Atlántico | caribe | confirmada | museo-del-atlantico
-61 | museu | Museo Casa de la Memoria Indómita | medellin-e-antioquia | confirmada | museo-casa-de-la-memoria-indomita
 61 | centro cultural | Centro Cultural de Cali | cali-e-pacifico | confirmada | centro-cultural-de-cali
 61 | museu | Museo Aéreo Fénix | cali-e-pacifico | confirmada | museo-aereo-fenix
 61 | parque | Parque Artesanal Loma de la Cruz | cali-e-pacifico | confirmada | parque-artesanal-loma-de-la-cruz
@@ -255,10 +257,11 @@ importancia | tipo | nome | regiao | posicao | slug
 50 | museu | Casa Gardeliana | medellin-e-antioquia | confirmada | casa-gardeliana
 50 | museu | Museo Pedro Nel Gómez | medellin-e-antioquia | confirmada | museo-pedro-nel-gomez
 50 | museu | Museo de Arte del Tolima | eixo-cafeeiro | confirmada | museo-de-arte-del-tolima
-50 | parque | Parque Olaya Herrera | eixo-cafeeiro | confirmada | parque-olaya-herrera
 50 | memorial | Monumento a Sebastián de Belalcázar | cali-e-pacifico | em_duvida | monumento-a-sebastian-de-belalcazar
 50 | museu | Museo Taminango | sul-andino | reprovada | museo-taminango
 50 | lugar histórico | San Juan de Pasto | sul-andino | reprovada | san-juan-de-pasto
+50 | atração | Biblioteca Bartolomé Calvo | caribe | confirmada | biblioteca-bartolome-calvo
+50 | museu | Museo Mapuka | caribe | reprovada | museo-mapuka
 49 | teatro ou ópera | Teatro Colón | bogota | confirmada | teatro-colon
 49 | área protegida | Santuário de Fauna e Flora de Iguaque | boyaca-e-cundinamarca | em_duvida | santuario-de-fauna-e-flora-de-iguaque
 49 | lugar histórico | Bocas de Ceniza | caribe | em_duvida | bocas-de-ceniza
@@ -269,7 +272,6 @@ importancia | tipo | nome | regiao | posicao | slug
 49 | monumento | Faro de Buga | cali-e-pacifico | confirmada | faro-de-buga
 49 | atração | Caño de Las Piedras | amazonia-e-llanos | em_duvida | cano-de-las-piedras
 49 | parque | Parque Ecologico Mundo Amazonico | amazonia-e-llanos | reprovada | parque-ecologico-mundo-amazonico
-49 | serra ou montanha | Alto El Nudo | eixo-cafeeiro | confirmada | alto-el-nudo
 49 | serra ou montanha | Cerro Morro Gacho | eixo-cafeeiro | confirmada | cerro-morro-gacho
 48 | serra ou montanha | Serrania de la Macarena | amazonia-e-llanos | em_duvida | serrania-de-la-macarena
 47 | atração | Páramo de Ocetá | boyaca-e-cundinamarca | em_duvida | paramo-de-oceta
@@ -295,9 +297,7 @@ importancia | tipo | nome | regiao | posicao | slug
 45 | passeio ou atividade | Ciénaga Grande de Santa Marta | caribe | em_duvida | cienaga-grande-de-santa-marta
 45 | praia | Rincón del Mar | caribe | confirmada | rincon-del-mar
 45 | museu | Casa Museo Otraparte | medellin-e-antioquia | confirmada | casa-museo-otraparte
-45 | atração | Centro Cultural Lucy Tejada | eixo-cafeeiro | confirmada | centro-cultural-lucy-tejada
 45 | parque de diversões | Ecoparque Los Yarumos | eixo-cafeeiro | em_duvida | ecoparque-los-yarumos
-45 | museu | Museo de Arte de Pereira | eixo-cafeeiro | em_duvida | museo-de-arte-de-pereira
 45 | parque | Parque de la Vida | eixo-cafeeiro | confirmada | parque-de-la-vida
 45 | templo ou igreja | Capilla Santa Barbara | santander | confirmada | capilla-santa-barbara
 45 | centro cultural | Centro Cultural del Oriente | santander | em_duvida | centro-cultural-del-oriente
@@ -321,9 +321,6 @@ importancia | tipo | nome | regiao | posicao | slug
 44 | atração | Casa Museo Isleña | san-andres-e-providencia | em_duvida | casa-museo-islena
 44 | museu | Museo Etnográfico Madre Laura | medellin-e-antioquia | confirmada | museo-etnografico-madre-laura
 44 | praça | Plazuela Nutibara | medellin-e-antioquia | em_duvida | plazuela-nutibara
-44 | jardim | Jardín Botánico San Jorge | eixo-cafeeiro | em_duvida | jardin-botanico-san-jorge
-44 | parque | Parque Consota | eixo-cafeeiro | confirmada | parque-consota
-44 | templo ou igreja | Parroquia de San Francisco de Asís | eixo-cafeeiro | confirmada | parroquia-de-san-francisco-de-asis
 44 | templo ou igreja | Catedral de la Inmaculada Concepcion | santander | confirmada | catedral-de-la-inmaculada-concepcion
 44 | museu | Museo de Arte Moderno Ramirez Villamizar | santander | confirmada | museo-de-arte-moderno-ramirez-villamizar
 44 | lugar histórico | Rio Fonce | santander | em_duvida | rio-fonce-2
@@ -332,7 +329,6 @@ importancia | tipo | nome | regiao | posicao | slug
 44 | templo ou igreja | Iglesia Santo Domingo | sul-andino | confirmada | iglesia-santo-domingo
 44 | lugar histórico | Parroquia San José de Isnos | sul-andino | em_duvida | parroquia-san-jose-de-isnos
 44 | parque | Parque Las Malokas | amazonia-e-llanos | em_duvida | parque-las-malokas
-44 | parque nacional | Parque Nacional Natural Sierra de la Macarena | amazonia-e-llanos | reprovada | parque-nacional-natural-sierra-de-la-macarena
 44 | lugar histórico | San Gil, Santander | santander | em_duvida | san-gil-santander
 43 | atração | Morgan's Cave | san-andres-e-providencia | confirmada | morgan-s-cave
 43 | parque | Pueblito Paisa | medellin-e-antioquia | em_duvida | pueblito-paisa-2
@@ -357,8 +353,6 @@ importancia | tipo | nome | regiao | posicao | slug
 40 | praia | Playas De San Luis | san-andres-e-providencia | em_duvida | playas-de-san-luis
 40 | praia | Playa Manzanillo | san-andres-e-providencia | provavel | playa-manzanillo-2
 40 | templo ou igreja | Catedral Nuestra Señora de Las Mercedes | medellin-e-antioquia | confirmada | catedral-nuestra-senora-de-las-mercedes
-40 | museu | Museo de Arte Religioso Francisco Cristobal Toro | medellin-e-antioquia | em_duvida | museo-de-arte-religioso-francisco-cristobal-toro
-40 | museu | Museo Juan Del Corral | medellin-e-antioquia | em_duvida | museo-juan-del-corral
 40 | cachoeira | Salto del Tequendamita | medellin-e-antioquia | confirmada | salto-del-tequendamita
 40 | praça | Plaza Bolívar | eixo-cafeeiro | confirmada | plaza-bolivar
 40 | museu | Academia de Historia de Santander | santander | em_duvida | academia-de-historia-de-santander
@@ -377,10 +371,6 @@ importancia | tipo | nome | regiao | posicao | slug
 39 | templo ou igreja | Iglesia de la Veracruz | medellin-e-antioquia | confirmada | iglesia-de-la-veracruz-2
 39 | lugar histórico | Cañon del Combeima | eixo-cafeeiro | em_duvida | canon-del-combeima
 39 | templo ou igreja | Catedral de Nuestra Señora de la Pobreza de Pereira | eixo-cafeeiro | confirmada | catedral-de-nuestra-senora-de-la-pobreza-de-pereira
-39 | lugar histórico | Cementerio Libre | eixo-cafeeiro | em_duvida | cementerio-libre
-39 | parque | Parque El Lago | eixo-cafeeiro | confirmada | parque-el-lago
-39 | parque | Parque Salento - Quindio | eixo-cafeeiro | confirmada | parque-salento-quindio
-39 | templo ou igreja | Capilla de San Antonio | santander | confirmada | capilla-de-san-antonio-2
 39 | passeio ou atividade | Cascadas De Juan Curi | santander | confirmada | cascadas-de-juan-curi
 39 | lugar histórico | Paramo de Santurban | santander | confirmada | paramo-de-santurban
 39 | parque | Parque Mercedes Abrego | santander | confirmada | parque-mercedes-abrego
@@ -465,8 +455,6 @@ importancia | tipo | nome | regiao | posicao | slug
 20 | atração | Cocoplum Bay | san-andres-e-providencia | confirmada | cocoplum-bay
 20 | praia | Playa Charquitos | san-andres-e-providencia | em_duvida | playa-charquitos
 20 | praça | Plaza Minorista José María Villa | medellin-e-antioquia | confirmada | plaza-minorista-jose-maria-villa
-20 | parque | Plazuela de San Ignacio | medellin-e-antioquia | confirmada | plazuela-de-san-ignacio
-20 | caverna | Cueva del Esplendor | medellin-e-antioquia | em_duvida | cueva-del-esplendor
 20 | atração | Cerro Cristo Rey | amazonia-e-llanos | em_duvida | cerro-cristo-rey
 20 | mercado | Fischmarkt Tabatinga | amazonia-e-llanos | reprovada | fischmarkt-tabatinga
 20 | atração | Leticia Markthalle | amazonia-e-llanos | reprovada | leticia-markthalle

@@ -4,54 +4,41 @@
 
 ```
 
-amazonia-e-llanos: 19 mais citados, 14 escolhidos, 5 fora com motivo, 0 por resolver
+amazonia-e-llanos: 19 mais citados, 13 escolhidos, 5 fora com motivo, 1 por resolver
+ SEM FONTE: abra outros sites (3 no total) e anote em "tentou"
+  44 | parque nacional | Parque Nacional Natural Sierra de la Macarena | parque-nacional-natural-sierra-de-la-macarena
+      motivo: Nenhuma página aberta (não-blog) trouxe parágrafo descritivo utilizável para este lugar.
 
-bogota: 84 mais citados, 67 escolhidos, 5 fora com motivo, 3 por resolver
- POR DECIDIR: inclua em candidatos.json ou escreva o motivo em recusados.json
-  80 | cidade ou vila | Los Mártires | los-martires
-  69 | parque de diversões | Américas - Avenida Boyacá | americas-avenida-boyaca
-  64 | serra ou montanha | Savana de Bogotá | savana-de-bogota | fora da cerca: falta a cidade em regioes.json?
+bogota: 84 mais citados, 67 escolhidos, 8 fora com motivo, 0 por resolver
  SÓ PARA OLHAR, sem precisar explicar: Páramo de Sumapaz; iglesia de La Capuchina; North Point; Instituto Caro y Cuervo; Parque Metropolitano Biblioteca El Tintal; Pepe Sierra; Torres de Fenicia; Torres Atrio; Colegio Mayor de San Bartolomé
 
-boyaca-e-cundinamarca: 25 mais citados, 21 escolhidos, 0 fora com motivo, 2 por resolver
- POR DECIDIR: inclua em candidatos.json ou escreva o motivo em recusados.json
-  50 | praça | El Santo Villa De Leyva | el-santo-villa-de-leyva
-  45 | natureza | Paramo de Oceta | paramo-de-oceta-2
+boyaca-e-cundinamarca: 25 mais citados, 21 escolhidos, 2 fora com motivo, 0 por resolver
  SÓ PARA OLHAR, sem precisar explicar: Cordilheira Oriental; Reserva Natural Cañón del Río Claro
 
 cali-e-pacifico: 32 mais citados, 30 escolhidos, 1 fora com motivo, 0 por resolver
  SÓ PARA OLHAR, sem precisar explicar: Estadio Francisco Rivera Escobar
 
-caribe: 50 mais citados, 37 escolhidos, 0 fora com motivo, 5 por resolver
- POR DECIDIR: inclua em candidatos.json ou escreva o motivo em recusados.json
-  79 | serra ou montanha | Sierra Nevada de Santa Marta | sierra-nevada-de-santa-marta
-  71 | cidade ou vila | Palomino | palomino | fora da cerca: falta a cidade em regioes.json?
-  67 | museu | Casa del Telegrafista | casa-del-telegrafista
-  50 | atração | Biblioteca Bartolomé Calvo | biblioteca-bartolome-calvo
-  50 | museu | Museo Mapuka | museo-mapuka
+caribe: 50 mais citados, 42 escolhidos, 0 fora com motivo, 0 por resolver
  SÓ PARA OLHAR, sem precisar explicar: Ponte Laureano Gómez; iglesia de San Roque; Iglesia de la Inmaculada Concepción; Plaza de San Nicolás; Parque nacional natural Sierra Nevada de Santa Marta; Museo Romántico; Paseo de Bolívar; Quebrada Valencia
 
-eixo-cafeeiro: 25 mais citados, 21 escolhidos, 2 fora com motivo, 0 por resolver
+eixo-cafeeiro: 25 mais citados, 19 escolhidos, 2 fora com motivo, 2 por resolver
+ SEM FONTE: abra outros sites (3 no total) e anote em "tentou"
+  50 | parque | Parque Olaya Herrera | parque-olaya-herrera
+      motivo: A página baixada (Wikivoyage de Pereira) cita apenas o aeroporto homônimo, sem descrição do parque.
+      ainda não tentada: http://www.argomediatech.com
+      ainda não tentada: https://es.wikivoyage.org/wiki/Pereira
+  49 | serra ou montanha | Alto El Nudo | alto-el-nudo
+      motivo: A página do Wikivoyage não descreve este morro.
  SÓ PARA OLHAR, sem precisar explicar: Cordilheira Ocidental; Universidad Tecnológica De Pereira
 
-medellin-e-antioquia: 32 mais citados, 30 escolhidos, 1 fora com motivo, 0 por resolver
+medellin-e-antioquia: 32 mais citados, 29 escolhidos, 1 fora com motivo, 1 por resolver
+ SEM FONTE: abra outros sites (3 no total) e anote em "tentou"
+  61 | museu | Museo Casa de la Memoria Indómita | museo-casa-de-la-memoria-indomita
+      motivo: A página baixada não traz trecho descritivo sobre este museu (citou outro museu no mesmo artigo).
+      ainda não tentada: http://www.museocasadelamemoria.org
  SÓ PARA OLHAR, sem precisar explicar: Hospital Pablo Tobón Uribe
 
-san-andres-e-providencia: 21 mais citados, 11 escolhidos, 0 fora com motivo, 9 por resolver
- POR DECIDIR: inclua em candidatos.json ou escreva o motivo em recusados.json
-  45 | atração | Nene's Marina | nene-s-marina
-  43 | atração | Felipe's Diving | felipe-s-diving
-  40 | atração | Tonino's Marina | tonino-s-marina
-  39 | lugar histórico | Edificio Villa del mar | edificio-villa-del-mar
-  39 | praia | San Luis Beach | san-luis-beach
-  39 | praia | San Luis, Sound Bay | san-luis-sound-bay
-  39 | praia | Schooner Bight | schooner-bight
-  39 | praia | Sprat Bight | sprat-bight
- SEM FONTE: abra outros sites (3 no total) e anote em "tentou"
-  45 | lugar histórico | Hoyo Soplador | hoyo-soplador
-      motivo: A página do Foursquare pediu login e a página do Wikiviajes não descreve o Hoyo Soplador (o fenômeno já é descrito na entrada de Punta Sur).
-      ainda não tentada: http://4sq.com/cRMt1k
-      ainda não tentada: https://es.wikivoyage.org/wiki/Isla_de_San_Andr%C3%A9s
+san-andres-e-providencia: 21 mais citados, 11 escolhidos, 9 fora com motivo, 0 por resolver
  SÓ PARA OLHAR, sem precisar explicar: Parque nacional natural Chingaza
 
 santander: 25 mais citados, 24 escolhidos, 1 fora com motivo, 0 por resolver
@@ -59,52 +46,165 @@ santander: 25 mais citados, 24 escolhidos, 1 fora com motivo, 0 por resolver
 sul-andino: 35 mais citados, 32 escolhidos, 0 fora com motivo, 0 por resolver
  SÓ PARA OLHAR, sem precisar explicar: Florencia; Nuestra Señora de Fátima; Universidad del Cauca
 
-19 lugar(es) por resolver.
+4 lugar(es) por resolver.
 ```
 
 ## cercar: ok
 
 ```
-bogota: 1 cidade(s) com cerca
 caribe: 18 cidade(s) com cerca
-boyaca-e-cundinamarca: 22 cidade(s) com cerca
-san-andres-e-providencia: 2 cidade(s) com cerca
-medellin-e-antioquia: 6 cidade(s) com cerca
+sul-andino: 8 cidade(s) com cerca
 eixo-cafeeiro: 7 cidade(s) com cerca
+amazonia-e-llanos: 3 cidade(s) com cerca
+medellin-e-antioquia: 6 cidade(s) com cerca
+san-andres-e-providencia: 2 cidade(s) com cerca
+boyaca-e-cundinamarca: 22 cidade(s) com cerca
+bogota: 1 cidade(s) com cerca
 santander: 6 cidade(s) com cerca
 cali-e-pacifico: 4 cidade(s) com cerca
-sul-andino: 8 cidade(s) com cerca
-amazonia-e-llanos: 3 cidade(s) com cerca
-NEGADO   villa-de-leyva-2 | fora da cerca da cidade "Villa de Leyva": a 13 km dela
+NEGADO   parque-arqueologico-de-san-agustin | fora da cerca da cidade "Popayán": a 47 km dela
+NEGADO   parque-arqueologico-nacional-de-tierradentro | fora da cerca da cidade "Popayán": a 39 km dela
+NEGADO   cano-cristales | fora da cerca da cidade "Villavicencio": a 186 km dela
+NEGADO   galeras | fora da cerca da cidade "Popayán": a 138 km dela
+NEGADO   guatape | fora da cerca da cidade "Medellín": a 34 km dela
+NEGADO   nevado-del-huila | fora da cerca da cidade "Popayán": a 56 km dela
+NEGADO   nevado-del-ruiz | fora da cerca da cidade "Pereira": a 5,7 km dela
+NEGADO   nevado-del-tolima | fora da cerca da cidade "Pereira": a 5,1 km dela
+NEGADO   puerto-narino | fora da cerca da cidade "Villavicencio": a 913 km dela
+NEGADO   santuario-de-las-lajas | fora da cerca da cidade "Popayán": a 190 km dela
+NEGADO   villa-del-rosario | fora da cerca da cidade "Bucaramanga": a 89 km dela
+NEGADO   piedra-del-penol | fora da cerca da cidade "Medellín": a 32 km dela
 NEGADO   parque-nacional-los-katios | fora da cerca da região "caribe": a 244 km dela
+NEGADO   macizo-colombiano | fora da cerca da cidade "Popayán": a 62 km dela
+NEGADO   parque-nacional-natural-cueva-de-los-guacharos | fora da cerca da cidade "Popayán": a 89 km dela
+NEGADO   parque-nacional-natural-purace | fora da cerca da cidade "Popayán": a 7,3 km dela
+NEGADO   parque-nacional-natural-amacayacu | fora da cerca da cidade "Villavicencio": a 889 km dela
+NEGADO   parque-nacional-natural-las-orquideas | fora da cerca da cidade "Medellín": a 44 km dela
+NEGADO   hacienda-napoles | fora da cerca da cidade "Medellín": a 87 km dela
+NEGADO   parque-nacional-natural-munchique | fora da cerca da cidade "Popayán": a 37 km dela
+NEGADO   puente-de-occidente | fora da cerca da cidade "Medellín": a 24 km dela
+NEGADO   puente-internacional-simon-bolivar | fora da cerca da cidade "Bucaramanga": a 90 km dela
+NEGADO   lagoa-da-cocha | fora da cerca da cidade "Popayán": a 141 km dela
+NEGADO   parque-nacional-natural-utria | fora da cerca da cidade "Cali": a 280 km dela
+NEGADO   catedral-basilica-de-la-inmaculada-concepcion-de-santa-fe-de | fora da cerca da cidade "Medellín": a 24 km dela
+NEGADO   santuario-de-flora-isla-de-la-corota | fora da cerca da cidade "Popayán": a 138 km dela
+NEGADO   museu-do-ouro-de-quimbaya | fora da cerca da cidade "Pereira": a 10 km dela
+NEGADO   nevado-del-cumbal | fora da cerca da cidade "Popayán": a 195 km dela
+NEGADO   parroquia-san-jose-catedral | fora da cerca da cidade "Bucaramanga": a 91 km dela
+NEGADO   san-juan-de-pasto | fora da cerca da cidade "Popayán": a 135 km dela
+NEGADO   sierra-nevada-de-santa-marta | fora da cerca da região "caribe": a 61 km dela
+NEGADO   templo-historico-de-cucuta | fora da cerca da cidade "Bucaramanga": a 90 km dela
+NEGADO   panaca | fora da cerca da cidade "Pereira": a 6,2 km dela
+NEGADO   hacienda-el-paraiso | fora da cerca da cidade "Cali": a 31 km dela
+NEGADO   catedral-de-nuestra-senora-del-rosario-del-palmar | fora da cerca da cidade "Cali": a 18 km dela
+NEGADO   torre-del-reloj | fora da cerca da cidade "Bucaramanga": a 91 km dela
+NEGADO   museo-juan-lorenzo-lucero | fora da cerca da cidade "Popayán": a 134 km dela
+NEGADO   museo-rosero | fora da cerca da cidade "Popayán": a 134 km dela
+NEGADO   villa-de-leyva-2 | fora da cerca da cidade "Villa de Leyva": a 13 km dela
+NEGADO   embalse-del-calima | fora da cerca da cidade "Cali": a 38 km dela
+NEGADO   parque-nacional-del-cafe | fora da cerca da cidade "Pereira": a 14 km dela
+NEGADO   parque-nacional-natural-uramba-bahia-malaga | fora da cerca da cidade "Cali": a 82 km dela
+NEGADO   embalse-penol-guatape | fora da cerca da cidade "Medellín": a 31 km dela
+NEGADO   parque-nacional-natural-tatama | fora da cerca da cidade "Pereira": a 32 km dela
+NEGADO   parque-nacional-natural-tinigua | fora da cerca da cidade "Popayán": a 249 km dela
+NEGADO   basilica-de-la-inmaculada-concepcion | fora da cerca da cidade "Medellín": a 64 km dela
+NEGADO   parque-nacional-del-chicamocha | fora da cerca da cidade "Bucaramanga": a 31 km dela
+NEGADO   salto-de-bordones | fora da cerca da cidade "Popayán": a 41 km dela
+NEGADO   catedral-de-neiva | fora da cerca da cidade "Popayán": a 128 km dela
+NEGADO   cerro-tasajero | fora da cerca da cidade "Bucaramanga": a 105 km dela
+NEGADO   laguna-de-cumbal | fora da cerca da cidade "Popayán": a 191 km dela
+NEGADO   basilica-menor-del-senor-de-los-milagros-de-buga | fora da cerca da cidade "Cali": a 43 km dela
+NEGADO   casa-del-telegrafista | fora da cerca da região "caribe": a 98 km dela
+NEGADO   conservatorio-del-tolima | fora da cerca da cidade "Pereira": a 28 km dela
+NEGADO   palomino | fora da cerca da região "caribe": a 89 km dela
+NEGADO   puente-internacional-francisco-de-paula-santander | fora da cerca da cidade "Bucaramanga": a 97 km dela
+NEGADO   volcan-pan-de-azucar | fora da cerca da cidade "Popayán": a 82 km dela
+NEGADO   casa-de-santander | fora da cerca da cidade "Bucaramanga": a 90 km dela
+NEGADO   parque-santander | fora da cerca da cidade "Bucaramanga": a 91 km dela
+NEGADO   represa-de-betania | fora da cerca da cidade "Popayán": a 106 km dela
+NEGADO   templo-de-san-juan-bautista | fora da cerca da cidade "Popayán": a 134 km dela
+NEGADO   biblioteca-publica-julio-perez-ferrero | fora da cerca da cidade "Bucaramanga": a 91 km dela
+NEGADO   museo-aereo-fenix | fora da cerca da cidade "Cali": a 8,2 km dela
+NEGADO   parque-de-los-fundadores | fora da cerca da cidade "Pereira": a 13 km dela
+NEGADO   parque-santander-2 | fora da cerca da cidade "Villavicencio": a 975 km dela
+NEGADO   laguna-telpis | fora da cerca da cidade "Popayán": a 143 km dela
+NEGADO   museo-alfonso-zambrano-payan | fora da cerca da cidade "Popayán": a 134 km dela
+NEGADO   museo-arqueologico-de-palmira | fora da cerca da cidade "Cali": a 17 km dela
+NEGADO   museo-de-arte-del-tolima | fora da cerca da cidade "Pereira": a 28 km dela
+NEGADO   museo-luis-duque-gomez | fora da cerca da cidade "Popayán": a 48 km dela
+NEGADO   museo-taminango | fora da cerca da cidade "Popayán": a 134 km dela
+NEGADO   parque-el-gallineral | fora da cerca da cidade "Bucaramanga": a 57 km dela
+NEGADO   serrania-de-la-macarena | fora da cerca da cidade "Villavicencio": a 179 km dela
+NEGADO   sotara | fora da cerca da cidade "Popayán": a 23 km dela
+NEGADO   cerro-bravo | fora da cerca da cidade "Pereira": a 22 km dela
+NEGADO   cerro-machin | fora da cerca da cidade "Pereira": a 20 km dela
+NEGADO   parque-nacional-serrania-de-los-yariguies | fora da cerca da cidade "Bucaramanga": a 64 km dela
+NEGADO   catedral-basilica-nuestra-senora-del-rosario-de-manizales | fora da cerca da cidade "Pereira": a 18 km dela
+NEGADO   parque-nacional-natural-las-hermosas | fora da cerca da cidade "Cali": a 56 km dela
+NEGADO   serrania-la-lindosa | fora da cerca da cidade "Villavicencio": a 169 km dela
+NEGADO   cerro-tusa | fora da cerca da cidade "Medellín": a 23 km dela
+NEGADO   sitio-arqueologico-serrania-la-lindosa | fora da cerca da cidade "Villavicencio": a 169 km dela
+NEGADO   parque-nacional-natural-tama | fora da cerca da cidade "Bucaramanga": a 91 km dela
+NEGADO   area-natural-unica-los-estoraques | fora da cerca da cidade "Bucaramanga": a 108 km dela
+NEGADO   canon-del-chicamocha-2 | fora da cerca da cidade "Bucaramanga": a 28 km dela
+NEGADO   salto-del-tequendamita | fora da cerca da cidade "Medellín": a 9,1 km dela
+NEGADO   catedral-de-santa-ana | fora da cerca da cidade "Bucaramanga": a 109 km dela
+NEGADO   isla-de-los-micos | fora da cerca da cidade "Villavicencio": a 950 km dela
+NEGADO   basilica-menor-del-senor-de-los-milagros | fora da cerca da cidade "Medellín": a 9,8 km dela
+NEGADO   capilla-de-nuestra-senora-de-chiquinquira | fora da cerca da cidade "Medellín": a 15 km dela
+NEGADO   concatedral-de-san-nicolas-el-magno-de-rionegro | fora da cerca da cidade "Medellín": a 11 km dela
+NEGADO   paramo-de-santurban | fora da cerca da cidade "Bucaramanga": a 18 km dela
+NEGADO   paramo-de-sonson | fora da cerca da cidade "Medellín": a 55 km dela
+NEGADO   basilica-menor-de-nuestra-senora-del-rosario-de-chiquinquira-2 | fora da cerca da cidade "Bucaramanga": a 93 km dela
+NEGADO   catedral-de-santa-clara | fora da cerca da cidade "Bucaramanga": a 46 km dela
+NEGADO   mesa-de-los-santos | fora da cerca da cidade "Bucaramanga": a 14 km dela
+NEGADO   museo-anton-garcia-de-bonilla | fora da cerca da cidade "Bucaramanga": a 110 km dela
+NEGADO   museo-arqueologico-regional-del-huila | fora da cerca da cidade "Popayán": a 128 km dela
+NEGADO   museo-casa-colonial-de-pamplona | fora da cerca da cidade "Bucaramanga": a 45 km dela
+NEGADO   museo-del-oro-narino | fora da cerca da cidade "Popayán": a 135 km dela
+NEGADO   plaza-de-narino | fora da cerca da cidade "Popayán": a 134 km dela
+NEGADO   casa-de-la-convencion | fora da cerca da cidade "Medellín": a 11 km dela
+NEGADO   ecoparque-comfanorte | fora da cerca da cidade "Bucaramanga": a 90 km dela
+NEGADO   jardin-botanico-de-la-macarena | fora da cerca da cidade "Villavicencio": a 195 km dela
+NEGADO   norte-de-santander-and-city-of-cucuta-museum | fora da cerca da cidade "Bucaramanga": a 91 km dela
+NEGADO   parque-colon | fora da cerca da cidade "Bucaramanga": a 91 km dela
+NEGADO   quinta-teresa | fora da cerca da cidade "Bucaramanga": a 91 km dela
+NEGADO   alto-de-los-idolos | fora da cerca da cidade "Popayán": a 47 km dela
+NEGADO   cano-de-las-piedras | fora da cerca da cidade "Villavicencio": a 194 km dela
+NEGADO   canon-del-combeima | fora da cerca da cidade "Pereira": a 15 km dela
+NEGADO   capilla-santa-barbara | fora da cerca da cidade "Bucaramanga": a 48 km dela
+NEGADO   cascadas-de-juan-curi | fora da cerca da cidade "Bucaramanga": a 77 km dela
+NEGADO   catedral-de-la-inmaculada-concepcion | fora da cerca da cidade "Bucaramanga": a 48 km dela
+NEGADO   catedral-nuestra-senora-de-las-mercedes | fora da cerca da cidade "Medellín": a 42 km dela
+NEGADO   centro-de-interpretacion-natutama | fora da cerca da cidade "Villavicencio": a 911 km dela
+NEGADO   columna-de-padilla | fora da cerca da cidade "Bucaramanga": a 90 km dela
+NEGADO   ecoparque-los-yarumos | fora da cerca da cidade "Pereira": a 18 km dela
+NEGADO   faro-de-buga | fora da cerca da cidade "Cali": a 42 km dela
+NEGADO   fischmarkt-tabatinga | fora da cerca da cidade "Villavicencio": a 976 km dela
+NEGADO   jardin-botanico-de-neiva-bertha-hernandez-de-ospina-park | fora da cerca da cidade "Popayán": a 129 km dela
+NEGADO   leticia-markthalle | fora da cerca da cidade "Villavicencio": a 975 km dela
+NEGADO   museo-de-arte-moderno-ramirez-villamizar | fora da cerca da cidade "Bucaramanga": a 46 km dela
+NEGADO   museo-de-la-cana | fora da cerca da cidade "Cali": a 28 km dela
+NEGADO   museo-etnografico-del-banco-de-la-republica | fora da cerca da cidade "Villavicencio": a 975 km dela
+NEGADO   museo-mapuka | fora da cerca da região "caribe": a 47 km dela
+NEGADO   parque-de-la-vida | fora da cerca da cidade "Pereira": a 13 km dela
+NEGADO   parque-ecologico-mundo-amazonico | fora da cerca da cidade "Villavicencio": a 975 km dela
+NEGADO   parque-mercedes-abrego | fora da cerca da cidade "Bucaramanga": a 91 km dela
+NEGADO   parroquia-san-jose-de-isnos | fora da cerca da cidade "Popayán": a 46 km dela
+NEGADO   plaza-bolivar | fora da cerca da cidade "Pereira": a 28 km dela
+NEGADO   reserva-natural-marasha | fora da cerca da cidade "Villavicencio": a 973 km dela
+NEGADO   rio-fonce-2 | fora da cerca da cidade "Bucaramanga": a 56 km dela
+NEGADO   rio-suarez | fora da cerca da cidade "Bucaramanga": a 66 km dela
+NEGADO   san-gil-santander | fora da cerca da cidade "Bucaramanga": a 57 km dela
+NEGADO   templo-de-san-felipe | fora da cerca da cidade "Popayán": a 135 km dela
+NEGADO   viewpoint-barranco-da-comara | fora da cerca da cidade "Villavicencio": a 979 km dela
 
-CO: 240 lugar(es) no guia, 2 negado(s), 8 para conferir.
+CO: 479 lugar(es) no guia, 136 negado(s), 8 para conferir.
 ```
 
 ## identidade: ok
 
 ```
-museo-alfonso-zambrano-payan (Museo Alfonso Zambrano Payán)
-  posição em dúvida: sem duas origens independentes de acordo
-  0 opção(ões), 0 com o mesmo nome
-  nada achado; se o lugar tem outro nome, acrescente "outrosNomes": ["..."]
-  2 de mesmo nome NEGADA(S), fora da cerca
-  a posição que já estava preenchida foi mantida
-
-volcan-pan-de-azucar (Volcán Pan de Azúcar)
-  posição em dúvida: sem duas origens independentes de acordo
-  1 opção(ões), 0 com o mesmo nome
-  5 de mesmo nome NEGADA(S), fora da cerca
-  a posição que já estava preenchida foi mantida
-
-museo-luis-duque-gomez (Museo Luis Duque Gómez)
-  posição CONFIRMADA: overture:meta e wikidata, a 8 m uma da outra
-  16 opção(ões), 12 com o mesmo nome
-  ATENÇÃO: opções de mesmo nome a até 9 km uma da outra
-  ATENÇÃO: sites diferentes citados: sanagustinhuilacolombia.com.co, colombia.travel
-  5 de mesmo nome NEGADA(S), fora da cerca
-
-salto-de-bordones (Salto de Bordones)
   posição CONFIRMADA: wikidata e wikivoyage:de, a 23 m uma da outra
   9 opção(ões), 7 com o mesmo nome
   ATENÇÃO: opções de mesmo nome a até 10 km uma da outra
@@ -265,12 +365,6 @@ parque-las-malokas (Parque Las Malokas)
   1 opção(ões), 1 com o mesmo nome
   a posição que já estava preenchida foi mantida
 
-parque-nacional-natural-sierra-de-la-macarena (Parque Nacional Natural Sierra de la Macarena)
-  posição em dúvida: sem duas origens independentes de acordo
-  1 opção(ões), 0 com o mesmo nome
-  2 de mesmo nome NEGADA(S), fora da cerca
-  a posição que já estava preenchida foi mantida
-
 museo-etnografico-del-banco-de-la-republica (Museo Etnográfico del Banco de la República)
   posição em dúvida: sem duas origens independentes de acordo
   0 opção(ões), 0 com o mesmo nome
@@ -346,11 +440,6 @@ viewpoint-barranco-da-comara (viewpoint Barranco da Comara)
   1 de mesmo nome NEGADA(S), fora da cerca
   a posição que já estava preenchida foi mantida
 
-alto-el-nudo (Alto El Nudo)
-  posição CONFIRMADA: openstreetmap e wikivoyage:en, a 38 m uma da outra
-  7 opção(ões), 4 com o mesmo nome
-  ATENÇÃO: opções de mesmo nome a até 1 km uma da outra
-
 cerro-morro-gacho (Cerro Morro Gacho)
   posição CONFIRMADA: openstreetmap e overture:meta, a 197 m uma da outra
   5 opção(ões), 4 com o mesmo nome
@@ -383,12 +472,56 @@ puerto-narino (Puerto Nariño)
   ATENÇÃO: opções de mesmo nome a até 3 km uma da outra
   3 de mesmo nome NEGADA(S), fora da cerca
 
-339 de 491 posições confirmadas.
+sierra-nevada-de-santa-marta (Sierra Nevada de Santa Marta)
+  posição em dúvida: sem duas origens independentes de acordo
+  5 opção(ões), 0 com o mesmo nome
+  19 de mesmo nome NEGADA(S), fora da cerca
+  a posição que já estava preenchida foi mantida
+
+palomino (Palomino)
+  posição em dúvida: sem duas origens independentes de acordo
+  0 opção(ões), 0 com o mesmo nome
+  nada achado; se o lugar tem outro nome, acrescente "outrosNomes": ["..."]
+  8 de mesmo nome NEGADA(S), fora da cerca
+  a posição que já estava preenchida foi mantida
+
+casa-del-telegrafista (Casa del Telegrafista)
+  posição em dúvida: sem duas origens independentes de acordo
+  0 opção(ões), 0 com o mesmo nome
+  nada achado; se o lugar tem outro nome, acrescente "outrosNomes": ["..."]
+  6 de mesmo nome NEGADA(S), fora da cerca
+  a posição que já estava preenchida foi mantida
+
+biblioteca-bartolome-calvo (Biblioteca Bartolomé Calvo)
+  posição CONFIRMADA: openstreetmap e wikidata, a 3 m uma da outra
+  10 opção(ões), 9 com o mesmo nome
+  site citado: banrepcultural.org
+
+museo-mapuka (Museo Mapuka)
+  posição em dúvida: sem duas origens independentes de acordo
+  0 opção(ões), 0 com o mesmo nome
+  nada achado; se o lugar tem outro nome, acrescente "outrosNomes": ["..."]
+  3 de mesmo nome NEGADA(S), fora da cerca
+  a posição que já estava preenchida foi mantida
+
+330 de 479 posições confirmadas.
 ```
 
 ## marcar-posicoes: ok
 
 ```
+confirmada  casa-de-la-aduana | overture:meta e wikidata concordam, a 2 m
+confirmada  catedral-basilica-de-santa-marta | overture:meta e wikidata concordam, a 166 m
+confirmada  parque-de-los-novios-2 | openstreetmap e overture:meta concordam, a 3 m
+confirmada  taganga | wikipedia:es e wikivoyage:de concordam, a 91 m
+confirmada  minca | openstreetmap e wikidata concordam, a 108 m
+confirmada  acuario-y-museo-del-mar-del-rodadero | overture:meta e wikidata concordam, a 61 m
+em dúvida   cienaga-grande-de-santa-marta | só a própria fonte da posição a apoia (overture:meta)
+confirmada  barranquilla | overture:meta e wikipedia:pt concordam, a 659 m
+confirmada  gran-malecon | overture:meta e wikidata concordam, a 870 m
+confirmada  museo-del-carnaval | openstreetmap e wikidata concordam, a 9 m
+confirmada  catedral-metropolitana-maria-reina-de-barranquilla | overture:meta e wikidata concordam, a 21 m
+confirmada  ventana-al-mundo | overture:foursquare e wikipedia:en concordam, a 4 m
 em dúvida   barrio-abajo | overture:meta põe "Barrio abajo" longe, a 1,5 km
 confirmada  teatro-amira-de-la-rosa | overture:meta e wikidata concordam, a 4 m
 em dúvida   bocas-de-ceniza | só a própria fonte da posição a apoia (overture:meta)
@@ -450,7 +583,6 @@ confirmada  parque-explora | openstreetmap e overture:meta concordam, a 14 m
 confirmada  basilica-menor-de-nuestra-senora-de-la-candelaria | overture:foursquare e wikidata concordam, a 136 m
 confirmada  plaza-botero | overture:meta e wikivoyage:de concordam, a 7 m
 confirmada  cerro-nutibara | openstreetmap e overture:meta concordam, a 15 m
-confirmada  museo-casa-de-la-memoria-indomita | overture:meta e wikidata concordam, a 9 m
 confirmada  plaza-de-cisneros | overture:meta e wikipedia:en concordam, a 12 m
 confirmada  museo-cementerio-san-pedro | overture:meta e wikidata concordam, a 76 m
 provável    teatro-metropolitano-de-medellin | apoiada por overture:meta "Teatro Metropolitano" a 31 m
@@ -483,7 +615,6 @@ confirmada  cerro-de-las-tres-cruces-2 | openstreetmap e wikipedia:es concordam,
 confirmada  cerro-el-picacho | overture:meta e wikidata concordam, a 21 m
 confirmada  parque-ecologico-piedras-blancas | overture:meta e wikipedia:es concordam, a 834 m
 confirmada  plaza-minorista-jose-maria-villa | openstreetmap e wikivoyage:de concordam, a 3 m
-confirmada  plazuela-de-san-ignacio | overture:meta e wikidata concordam, a 6 m
 confirmada  puente-de-occidente | openstreetmap e wikidata concordam, a 19 m
 REPROVADA   hacienda-napoles | fora da cerca da região "medellin-e-antioquia": a 36 km dela
 em dúvida   parque-nacional-natural-las-orquideas | openstreetmap põe "Parque Nacional Natural Las Orquídeas" longe, a 22,8 km
@@ -493,8 +624,6 @@ confirmada  basilica-de-la-inmaculada-concepcion | overture:meta e wikidata conc
 em dúvida   embalse-penol-guatape | só a própria fonte da posição a apoia (overture:meta, wikimedia)
 confirmada  parque-de-los-petroglifos-de-itagui | overture:meta e wikivoyage:de concordam, a 6 m
 confirmada  catedral-nuestra-senora-de-las-mercedes | openstreetmap e overture:meta concordam, a 10 m
-em dúvida   museo-de-arte-religioso-francisco-cristobal-toro | só a própria fonte da posição a apoia (overture:meta)
-em dúvida   museo-juan-del-corral | só a própria fonte da posição a apoia (overture:meta)
 confirmada  salto-del-tequendamita | openstreetmap e wikidata concordam, a 14 m
 confirmada  basilica-menor-del-senor-de-los-milagros | overture:meta e wikidata concordam, a 10 m
 confirmada  concatedral-de-san-nicolas-el-magno-de-rionegro | overture:meta e wikidata concordam, a 49 m
@@ -502,7 +631,6 @@ confirmada  capilla-de-nuestra-senora-de-chiquinquira | overture:meta e wikidata
 confirmada  cerro-tusa | openstreetmap e wikidata concordam, a 58 m
 confirmada  casa-de-la-convencion | overture:meta e wikidata concordam, a 7 m
 REPROVADA   paramo-de-sonson | ponto arredondado: graus e minutos inteiros, sem os segundos
-em dúvida   cueva-del-esplendor | só a própria fonte da posição a apoia (wikivoyage)
 confirmada  nevado-del-ruiz | overture:meta e wikipedia:pt concordam, a 3 m
 REPROVADA   parque-nacional-natural-los-nevados | ponto arredondado: graus e minutos inteiros, sem os segundos
 confirmada  nevado-del-tolima | openstreetmap e wikipedia:en concordam, a 56 m
@@ -520,24 +648,15 @@ em dúvida   nevado-el-cisne | overture:meta põe "Nevado El Cisne" longe, a 7,9
 confirmada  parque-de-los-fundadores | openstreetmap e wikidata concordam, a 9 m
 confirmada  conservatorio-del-tolima | wikidata e wikivoyage:en concordam, a 9 m
 confirmada  museo-de-arte-del-tolima | overture:meta e wikivoyage:en concordam, a 9 m
-confirmada  parque-olaya-herrera | openstreetmap e overture:meta concordam, a 8 m
 confirmada  catedral-basilica-nuestra-senora-del-rosario-de-manizales | overture:meta e wikidata concordam, a 14 m
-confirmada  centro-cultural-lucy-tejada | openstreetmap e overture:meta concordam, a 35 m
 em dúvida   ecoparque-los-yarumos | só a própria fonte da posição a apoia (overture:meta)
-em dúvida   museo-de-arte-de-pereira | openstreetmap põe "Museo de Arte de Pereira" longe, a 1,1 km
 confirmada  parque-de-la-vida | overture:meta e wikivoyage:en concordam, a 29 m
-em dúvida   jardin-botanico-san-jorge | só a própria fonte da posição a apoia (overture:meta)
-confirmada  parque-consota | openstreetmap e wikivoyage:en concordam, a 58 m
 confirmada  cerro-bravo | openstreetmap e overture:meta concordam, a 119 m
 provável    cerro-machin | apoiada por openstreetmap "Volcán Cerro Machín" a 506 m
 confirmada  plaza-bolivar | openstreetmap e wikivoyage:en concordam, a 7 m
 em dúvida   canon-del-combeima | wikipedia:es põe "Cañón del Combeima" longe, a 4,3 km
 confirmada  catedral-de-nuestra-senora-de-la-pobreza-de-pereira | overture:meta e wikidata concordam, a 21 m
-em dúvida   cementerio-libre | só a própria fonte da posição a apoia (overture:meta)
-confirmada  parque-el-lago | openstreetmap e wikivoyage:en concordam, a 11 m
-confirmada  parque-salento-quindio | overture:meta e wikipedia:es concordam, a 128 m
 em dúvida   bolivar-desnudo | só a própria fonte da posição a apoia (overture:meta)
-confirmada  parroquia-de-san-francisco-de-asis | openstreetmap e overture:foursquare concordam, a 17 m
 confirmada  templo-historico-de-cucuta | overture:meta e wikidata concordam, a 72 m
 confirmada  puente-internacional-simon-bolivar | openstreetmap e wikipedia:en concordam, a 6 m
 confirmada  parroquia-san-jose-catedral | overture:meta e wikidata concordam, a 7 m
@@ -562,7 +681,6 @@ em dúvida   academia-de-historia-de-santander | só a própria fonte da posiç�
 REPROVADA   area-natural-unica-los-estoraques | ponto arredondado: graus e minutos inteiros, sem os segundos
 REPROVADA   parque-nacional-natural-tama | fora da cerca da região "santander": a 28 km dela
 em dúvida   canon-del-chicamocha-2 | overture:meta põe "Cañon del Chicamocha" longe, a 1,6 km
-confirmada  capilla-de-san-antonio-2 | overture:meta e wikivoyage:en concordam, a 19 m
 confirmada  cascadas-de-juan-curi | overture:meta e wikivoyage:en concordam, a 18 m
 confirmada  paramo-de-santurban | overture:meta e wikipedia:es concordam, a 5 m
 confirmada  parque-mercedes-abrego | openstreetmap e overture:meta concordam, a 14 m
@@ -668,7 +786,6 @@ em dúvida   serrania-de-la-macarena | openstreetmap põe "Serrania De La Macare
 confirmada  jardin-botanico-de-la-macarena | wikidata e wikivoyage:en concordam, a 22 m
 confirmada  parque-los-fundadores | overture:meta e wikivoyage:en concordam, a 45 m
 em dúvida   parque-las-malokas | só a própria fonte da posição a apoia (overture:meta)
-REPROVADA   parque-nacional-natural-sierra-de-la-macarena | fora da cerca da região "amazonia-e-llanos": a 37 km dela
 REPROVADA   museo-etnografico-del-banco-de-la-republica | fora da cerca da região "amazonia-e-llanos": a 65 km dela
 REPROVADA   reserva-natural-marasha | fora da cerca da região "amazonia-e-llanos": a 64 km dela
 em dúvida   catedral-de-nuestra-senora-del-carmen-de-villavicencio | overture:meta põe "Catedral Nuestra Señora Del Carmen villavicencio" longe, a 3,8 km
@@ -680,203 +797,204 @@ em dúvida   cerro-cristo-rey | só a própria fonte da posição a apoia (wikiv
 REPROVADA   fischmarkt-tabatinga | fora da cerca da região "amazonia-e-llanos": a 67 km dela
 REPROVADA   leticia-markthalle | fora da cerca da região "amazonia-e-llanos": a 65 km dela
 REPROVADA   viewpoint-barranco-da-comara | fora da cerca da região "amazonia-e-llanos": a 68 km dela
-confirmada  alto-el-nudo | openstreetmap e wikivoyage:en concordam, a 38 m
 confirmada  cerro-morro-gacho | openstreetmap e overture:meta concordam, a 197 m
 confirmada  villa-del-rosario | overture:meta e overture:microsoft concordam, a 98 m
 em dúvida   san-gil-santander | só a própria fonte da posição a apoia (overture:meta)
 REPROVADA   san-juan-de-pasto | fora da cerca da região "sul-andino": a 89 km dela
 confirmada  puerto-narino | openstreetmap e wikidata concordam, a 178 m
+REPROVADA   sierra-nevada-de-santa-marta | fora da cerca da região "caribe": a 61 km dela
+REPROVADA   palomino | fora da cerca da região "caribe": a 89 km dela
+REPROVADA   casa-del-telegrafista | fora da cerca da região "caribe": a 98 km dela
+confirmada  biblioteca-bartolome-calvo | openstreetmap e wikidata concordam, a 3 m
+REPROVADA   museo-mapuka | fora da cerca da região "caribe": a 47 km dela
 
-491 lugar(es) em candidatos.json: 334 confirmada(s), 6 provável(is), 97 em dúvida, 54 reprovada(s).
-Confirmadas mais prováveis entre os escolhidos para o guia: 340 de 491 (69,2%). NÃO PASSA no mínimo de 70%.
+479 lugar(es) em candidatos.json: 325 confirmada(s), 6 provável(is), 91 em dúvida, 57 reprovada(s).
+Confirmadas mais prováveis entre os escolhidos para o guia: 331 de 479 (69,1%). NÃO PASSA no mínimo de 70%.
 ```
 
 ## baixar: ok
 
 ```
-abriu                               parque-de-los-deseos  http://www.fundacionepm.org.co/site/programas/parque-deseos
-abriu                               museo-anton-garcia-de-bonilla  https://en.wikipedia.org/wiki/Ant%C3%B3n_Garc%C3%ADa_de_Bonilla_Museum
-abriu                               museo-de-antioquia  https://es.wikipedia.org/wiki/Museo_de_Antioquia
-abriu                               museo-cementerio-san-pedro  http://www.cementeriosanpedro.org.co
-abriu                               zoologico-de-cali  https://en.wikipedia.org/wiki/Cali_Zoo
-não existe ou site fora do ar       museo-casa-de-la-memoria-indomita  http://www.museocasadelamemoria.org  (o endereço do site não foi encontrado)
-abriu                               museo-de-arte-moderno-de-medellin  https://es.wikipedia.org/wiki/Museo_de_Arte_Moderno_de_Medell%C3%ADn
-abriu                               jardin-botanico-de-medellin  http://www.botanicomedellin.org/
-abriu                               teatro-metropolitano-de-medellin  http://www.teatrometropolitano.com
-abriu                               museo-la-tertulia  https://en.wikipedia.org/wiki/La_Tertulia_Museum
-abriu                               teatro-pablo-tobon-uribe  https://es.wikipedia.org/wiki/Teatro_Pablo_Tob%C3%B3n_Uribe
-recusada pelo site                  museo-el-castillo  http://www.museoelcastillo.com/  (o site pede uma verificação contra robôs)
-não existe ou site fora do ar       casa-gardeliana  http://www.casagardeliana.com  (o endereço do site não foi encontrado)
-abriu                               parque-nacional-natural-utria  https://en.wikipedia.org/wiki/Utr%C3%ADa_National_Natural_Park
-abriu                               palacio-de-la-cultura-rafael-uribe-uribe  https://es.wikipedia.org/wiki/Palacio_de_la_Cultura_Rafael_Uribe_Uribe
-abriu                               museo-pedro-nel-gomez  http://www.museopedronelgomez.org/
-abriu                               catedral-metropolitana-de-cali  https://en.wikipedia.org/wiki/St._Peter_the_Apostle_Cathedral,_Cali
-abriu                               cerro-el-volador  https://es.wikipedia.org/wiki/Cerro_El_Volador
-abriu                               comuna-n-o-13-san-javier  https://pt.wikivoyage.org/wiki/Medell%C3%ADn
-abriu                               pueblito-paisa-2  https://pt.wikivoyage.org/wiki/Medell%C3%ADn
-abriu                               casa-museo-otraparte  https://www.otraparte.org/
-abriu                               iglesia-de-la-veracruz-2  http://medellinliving.com/iglesia-de-la-veracruz/
-abriu                               el-gato-del-rio  https://en.wikipedia.org/wiki/El_Gato_del_R%C3%ADo
-abriu                               museo-etnografico-miguel-angel-builes  https://es.wikipedia.org/wiki/Museo_Etnogr%C3%A1fico_Miguel_%C3%81ngel_Builes
-abriu                               monumento-a-cristo-rey  https://en.wikipedia.org/wiki/Cristo_Rey_(Colombian_statue)
-abriu                               teatro-lido  http://www.udem.edu.co
-abriu                               parque-de-los-deseos  https://es.wikipedia.org/wiki/Parque_de_los_Deseos
-abriu                               arena-canaveralejo  https://en.wikipedia.org/wiki/Plaza_de_Toros_Ca%C3%B1averalejo
-abriu                               parque-explora  https://es.wikipedia.org/wiki/Parque_Explora
-abriu                               parque-nacional-natural-uramba-bahia-malaga  https://en.wikipedia.org/wiki/Uramba_Bah%C3%ADa_M%C3%A1laga_National_Natural_Park
-abriu                               basilica-menor-de-nuestra-senora-de-la-candelaria  https://es.wikipedia.org/wiki/Bas%C3%ADlica_de_Nuestra_Se%C3%B1ora_de_la_Candelaria_(Medell%C3%ADn)
-abriu                               planetario-de-medellin  http://www.planetariomedellin.org/
-abriu                               museo-del-agua-epm  http://www.museodelaguaepm.com.co
-recusada pelo site                  parques-del-rio  http://parquesdelriomedellin.placeweb.site  (o robots.txt do site não permite abrir esta página)
-abriu                               embalse-del-calima  https://en.wikipedia.org/wiki/Calima_Lake
-recusada pelo site                  parque-ecoturistico-arvi  https://parquearvi.org/Paginas/index.aspx  (o site recusou o pedido (erro 403))
-abriu                               plaza-botero  https://es.wikipedia.org/wiki/Plaza_Botero
-não existe ou site fora do ar       museo-entomologico-francisco-luis-gallego  http://ciencias.medellin.unal.edu.co/museos/entomologico/  (o site respondeu com erro 404)
-abriu                               museo-del-oro-calima  https://en.wikipedia.org/wiki/Calima_Gold_Museum
-abriu                               cerro-nutibara  https://es.wikipedia.org/wiki/Cerro_Nutibara
-abriu                               museo-universitario-universidad-de-antioquia  https://www.udea.edu.co/wps/portal/udea/web/inicio/cultura/museo-universitario
 não existe ou site fora do ar       embalse-penol-guatape  http://www.guatape-antioquia.gov.co/sitio.shtml?apc=mGSitios  (o endereço do site não foi encontrado)
-abriu                               torre-de-cali  https://en.wikipedia.org/wiki/Cali_Tower
-abriu                               hacienda-napoles  https://haciendanapoles.com/
-abriu                               plaza-de-cisneros  https://es.wikipedia.org/wiki/Plaza_de_Cisneros
+não existe ou site fora do ar       hacienda-napoles  https://haciendanapoles.com/  (robots.txt respondeu com erro 502)
+abriu                               parque-nacional-serrania-de-los-yariguies  https://en.wikipedia.org/wiki/Yarigu%C3%ADes_National_Park
+abriu                               ilhota-cordoba  https://es.wikipedia.org/wiki/Islote_C%C3%B3rdoba
 abriu                               basilica-menor-del-senor-de-los-milagros  https://parroquiasanpedro.org/
+abriu                               area-natural-unica-los-estoraques  https://en.wikipedia.org/wiki/Los_Estoraques_Unique_Natural_Area
+abriu                               cayo-rocoso  https://es.wikipedia.org/wiki/Cayo_Rocoso
 abriu                               parque-de-los-petroglifos-de-itagui  http://www.corporacionsipah.org/
-abriu                               parque-nacional-natural-las-hermosas  https://en.wikipedia.org/wiki/Las_Hermosas_National_Natural_Park
-abriu                               museo-cementerio-san-pedro  https://es.wikipedia.org/wiki/Cementerio_Museo_San_Pedro
-abriu                               nevado-del-ruiz  http://www.caminatasdeportivas.com/
 abriu                               concatedral-de-san-nicolas-el-magno-de-rionegro  http://diosonrio.org.co/diocesis/patrona-de-la-diocesis
-abriu                               parque-arqueologico-de-san-agustin  https://en.wikipedia.org/wiki/San_Agust%C3%ADn_Archaeological_Park
-abriu                               teatro-metropolitano-de-medellin  https://es.wikipedia.org/wiki/Teatro_Metropolitano_de_Medell%C3%ADn
-abriu                               santuario-de-las-lajas  https://en.wikipedia.org/wiki/Sanctuary_of_Las_Lajas
-abriu                               viaducto-cesar-gaviria-trujillo  http://pereira.gov.co
-abriu                               jardin-botanico-de-medellin  https://es.wikipedia.org/wiki/Jard%C3%ADn_bot%C3%A1nico_de_Medell%C3%ADn
+abriu                               parque-nacional-natural-tama  https://en.wikipedia.org/wiki/Tam%C3%A1_National_Natural_Park
+abriu                               nevado-del-ruiz  http://www.caminatasdeportivas.com/
+abriu                               big-pond  https://es.wikipedia.org/wiki/Big_Pond
 abriu                               valle-de-cocora  http://www.valledelcocora.com.co/
 abriu                               panaca  https://panaca.co
-recusada pelo site                  centro-cultural-lucy-tejada  http://www.pereira.gov.co/Cultura/Paginas/Resena-Escenarios-y-Bienes-Culturales.aspx  (o site recusou o pedido (erro 403))
-abriu                               galeras  https://en.wikipedia.org/wiki/Galeras
+abriu                               canon-del-chicamocha-2  https://en.wikipedia.org/wiki/Chicamocha_Canyon
+abriu                               punta-sur-isla-de-san-andres  https://es.wikipedia.org/wiki/Punta_Sur_(San_Andr%C3%A9s_y_Providencia)
+abriu                               viaducto-cesar-gaviria-trujillo  http://pereira.gov.co
 abriu                               bioparque-ukumari  https://ukumari.org/
-abriu                               museo-el-castillo  https://es.wikipedia.org/wiki/Museo_El_Castillo
 abriu                               parque-nacional-del-cafe  https://parquedelcafe.co/
+abriu                               museo-casa-colonial-de-pamplona  https://en.wikipedia.org/wiki/Pamplona_Colonial_House_Museum
+abriu                               medellin  https://es.wikipedia.org/wiki/Medell%C3%ADn
 abriu                               conservatorio-del-tolima  http://www.conservatoriodeltolima.edu.co
-abriu                               nevado-del-huila  https://en.wikipedia.org/wiki/Nevado_del_Huila
-abriu                               planetario-de-medellin  https://es.wikipedia.org/wiki/Planetario_de_Medell%C3%ADn
-abriu                               parque-arqueologico-nacional-de-tierradentro  https://en.wikipedia.org/wiki/Tierradentro
-abriu                               parque-biblioteca-espana  https://es.wikipedia.org/wiki/Parque_Biblioteca_Santo_Domingo_Savio
-abriu                               parque-olaya-herrera  http://www.argomediatech.com
+abriu                               catedral-de-santa-ana  https://en.wikipedia.org/wiki/St._Anne%27s_Cathedral,_Oca%C3%B1a
+abriu                               guatape  https://es.wikipedia.org/wiki/Guatap%C3%A9
 abriu                               museo-de-arte-del-tolima  https://museodeartedeltolima.com.co/
-abriu                               lagoa-da-cocha  https://en.wikipedia.org/wiki/Laguna_de_la_Cocha
-abriu                               iglesia-del-sagrado-corazon-de-jesus  https://es.wikipedia.org/wiki/Iglesia_del_Sagrado_Coraz%C3%B3n_de_Jes%C3%BAs_(Medell%C3%ADn)
-abriu                               catedral-basilica-nuestra-senora-del-rosario-de-manizales  http://www.sanpieroagrado.it/
 recusada pelo site                  parque-de-la-vida  http://fincasquindioya.com/parque-vida-armenia-paraiso-ciudad/  (o site pede uma verificação contra robôs)
-não existe ou site fora do ar       jardin-botanico-san-jorge  http://www.jardinbotanicosanjorge.org/portal/  (o endereço do site não foi encontrado)
-abriu                               volcan-purace  https://en.wikipedia.org/wiki/Purac%C3%A9
-abriu                               iglesia-de-la-veracruz-2  https://es.wikipedia.org/wiki/Iglesia_de_la_Veracruz_(Medell%C3%ADn)
-abriu                               parque-nacional-natural-munchique  https://en.wikipedia.org/wiki/Munchique_National_Natural_Park
-abriu                               teatro-lido  https://es.wikipedia.org/wiki/Teatro_Lido
+abriu                               catedral-basilica-nuestra-senora-del-rosario-de-manizales  http://www.sanpieroagrado.it/
+abriu                               norte-de-santander-and-city-of-cucuta-museum  https://en.wikipedia.org/wiki/Norte_de_Santander_and_City_of_Cucut%C3%A1_Museum
+abriu                               santa-elena  https://es.wikipedia.org/wiki/Santa_Elena_(Medell%C3%ADn)
 abriu                               catedral-de-nuestra-senora-de-la-pobreza-de-pereira  http://diocesisdepereira.org.co/parroquia/nuestra-senora-de-la-pobreza/
-abriu                               parque-nacional-natural-cueva-de-los-guacharos  https://en.wikipedia.org/wiki/Cueva_de_los_Gu%C3%A1charos
-abriu                               museo-del-agua-epm  https://es.wikipedia.org/wiki/Museo_del_Agua_(Medell%C3%ADn)
-abriu                               parroquia-de-san-francisco-de-asis  http://www.arquidiocesisdemanizales.com
-abriu                               macizo-colombiano  https://en.wikipedia.org/wiki/Colombian_Massif
-abriu                               parque-de-bolivar  https://es.wikipedia.org/wiki/Parque_de_Bol%C3%ADvar_(Medell%C3%ADn)
-não existe ou site fora do ar       museo-de-arte-de-pereira  https://museoartepereira.co/  (o site demorou demais para responder)
+abriu                               catedral-metropolitana-de-medellin  https://es.wikipedia.org/wiki/Catedral_metropolitana_de_Medell%C3%ADn
 recusada pelo site                  parroquia-san-jose-catedral  https://diocesisdecucuta.com/diocesis2/parroquia-san-jose-catedral/  (o site pede uma verificação contra robôs)
-abriu                               santuario-de-flora-isla-de-la-corota  https://en.wikipedia.org/wiki/La_Corota_Island_Flora_Sanctuary
-abriu                               parque-de-los-pies-descalzos  https://es.wikipedia.org/wiki/Parque_de_los_Pies_Descalzos
-abriu                               catedral-basilica-de-nuestra-senora-de-la-asuncion-de-popaya  https://en.wikipedia.org/wiki/Cathedral_Basilica_of_Our_Lady_of_the_Assumption,_Popay%C3%A1n
-não existe ou site fora do ar       basilica-menor-de-nuestra-senora-del-rosario-de-chiquinquira-2  https://diocesisdecucuta.com/diocesis2/parroquia-san-luis-gonzaga/  (o site respondeu com erro 404)
-abriu                               parque-ecoturistico-arvi  https://es.wikipedia.org/wiki/Parque_ecotur%C3%ADstico_Arv%C3%AD
+abriu                               museo-anton-garcia-de-bonilla  https://en.wikipedia.org/wiki/Ant%C3%B3n_Garc%C3%ADa_de_Bonilla_Museum
+abriu                               zoologico-de-cali  https://en.wikipedia.org/wiki/Cali_Zoo
+abriu                               museo-de-antioquia  https://es.wikipedia.org/wiki/Museo_de_Antioquia
+recusada pelo site                  basilica-menor-de-nuestra-senora-del-rosario-de-chiquinquira-2  https://diocesisdecucuta.com/diocesis2/parroquia-san-luis-gonzaga/  (o site pede uma verificação contra robôs)
 abriu                               templo-historico-de-cucuta  http://villadelrosario-nortedesantander.gov.co/index.shtml#2
-abriu                               morro-do-tulcan  https://en.wikipedia.org/wiki/Morro_del_Tulc%C3%A1n
-abriu                               parques-del-rio  https://es.wikipedia.org/wiki/Parques_del_R%C3%ADo_Medell%C3%ADn
-abriu                               parque-nacional-natural-purace  https://en.wikipedia.org/wiki/Purac%C3%A9_National_Natural_Park
-abriu                               museo-universitario-universidad-de-antioquia  https://es.wikipedia.org/wiki/Museo_Universitario_Universidad_de_Antioquia
+abriu                               museo-la-tertulia  https://en.wikipedia.org/wiki/La_Tertulia_Museum
+abriu                               museo-de-arte-moderno-de-medellin  https://es.wikipedia.org/wiki/Museo_de_Arte_Moderno_de_Medell%C3%ADn
 vazia                               casa-de-santander  https://outlook.office.com/book/ActividadesEducativasMuseoCasaNataldelGeneralSantander@museonacional.gov.co/  (a página não tem texto)
+abriu                               teatro-pablo-tobon-uribe  https://es.wikipedia.org/wiki/Teatro_Pablo_Tob%C3%B3n_Uribe
+abriu                               parque-nacional-natural-utria  https://en.wikipedia.org/wiki/Utr%C3%ADa_National_Natural_Park
 abriu                               parque-santander  http://wikimapia.org/1726337/es/Parque-Santander
-abriu                               catedral-de-neiva  https://en.wikipedia.org/wiki/Immaculate_Conception_Cathedral,_Neiva
-abriu                               monumento-a-la-raza  https://es.wikipedia.org/wiki/Monumento_a_la_Raza_(Medell%C3%ADn)
 abriu                               museo-casa-de-bolivar  http://www.bucaramanga.gov.co
-abriu                               nevado-del-cumbal  https://en.wikipedia.org/wiki/Cumbal_Volcano
-abriu                               museo-entomologico-francisco-luis-gallego  https://es.wikipedia.org/wiki/Museo_Entomol%C3%B3gico_Francisco_Luis_Gallego
-abriu                               museo-arqueologico-regional-del-huila  https://en.wikipedia.org/wiki/Neiva_Regional_Archaeological_Museum
 abriu                               parque-nacional-del-chicamocha  https://parquesdesantander.com/espacios-de-arriendo/
 não existe ou site fora do ar       parque-el-gallineral  http://www.gallineral.sangil.com.co  (o endereço do site não foi encontrado)
-abriu                               plaza-de-san-antonio  https://es.wikipedia.org/wiki/Plaza_de_San_Antonio_(Medell%C3%ADn)
-abriu                               sotara  https://en.wikipedia.org/wiki/Sotar%C3%A1_(volcano)
-abriu                               teatro-al-aire-libre-carlos-vieco  https://es.wikipedia.org/wiki/Teatro_al_aire_libre_Carlos_Vieco
+abriu                               palacio-de-la-cultura-rafael-uribe-uribe  https://es.wikipedia.org/wiki/Palacio_de_la_Cultura_Rafael_Uribe_Uribe
+abriu                               catedral-metropolitana-de-cali  https://en.wikipedia.org/wiki/St._Peter_the_Apostle_Cathedral,_Cali
+abriu                               el-gato-del-rio  https://en.wikipedia.org/wiki/El_Gato_del_R%C3%ADo
+abriu                               cerro-el-volador  https://es.wikipedia.org/wiki/Cerro_El_Volador
 abriu                               biblioteca-publica-julio-perez-ferrero  http://www.bibliocucuta.org/
-abriu                               cano-cristales  https://en.wikipedia.org/wiki/Ca%C3%B1o_Cristales
 não existe ou site fora do ar       capilla-santa-barbara  http://www.minube.com/rincon/iglesias-de-santa-barbara-a63724  (o site respondeu com erro 410)
+abriu                               monumento-a-cristo-rey  https://en.wikipedia.org/wiki/Cristo_Rey_(Colombian_statue)
+abriu                               museo-etnografico-miguel-angel-builes  https://es.wikipedia.org/wiki/Museo_Etnogr%C3%A1fico_Miguel_%C3%81ngel_Builes
+abriu                               arena-canaveralejo  https://en.wikipedia.org/wiki/Plaza_de_Toros_Ca%C3%B1averalejo
+abriu                               parque-de-los-deseos  https://es.wikipedia.org/wiki/Parque_de_los_Deseos
 abriu                               villa-del-rosario  http://www.villadelrosario-nortedesantander.gov.co
-abriu                               cerro-de-las-tres-cruces-2  https://es.wikipedia.org/wiki/Cerro_de_las_Tres_Cruces_(Medell%C3%ADn)
-abriu                               bioparque-los-ocarros  https://en.wikipedia.org/wiki/Bioparque_Los_Ocarros
-abriu                               cerro-el-picacho  https://es.wikipedia.org/wiki/Cerro_El_Picacho_(Medell%C3%ADn)
-abriu                               parque-nacional-natural-amacayacu  https://en.wikipedia.org/wiki/Amacayacu_National_Park
-abriu                               parque-ecologico-piedras-blancas  https://es.wikipedia.org/wiki/Parque_ecol%C3%B3gico_Piedras_Blancas
+abriu                               parque-explora  https://es.wikipedia.org/wiki/Parque_Explora
+abriu                               parque-nacional-natural-uramba-bahia-malaga  https://en.wikipedia.org/wiki/Uramba_Bah%C3%ADa_M%C3%A1laga_National_Natural_Park
 abriu                               centro-cultural-del-oriente  http://www.centroculturaldeloriente.co/
-abriu                               serrania-de-la-macarena  https://en.wikipedia.org/wiki/Serran%C3%ADa_de_la_Macarena
-abriu                               puente-de-occidente  https://es.wikipedia.org/wiki/Puente_de_Occidente
+abriu                               embalse-del-calima  https://en.wikipedia.org/wiki/Calima_Lake
+abriu                               basilica-menor-de-nuestra-senora-de-la-candelaria  https://es.wikipedia.org/wiki/Bas%C3%ADlica_de_Nuestra_Se%C3%B1ora_de_la_Candelaria_(Medell%C3%ADn)
+abriu                               museo-del-oro-calima  https://en.wikipedia.org/wiki/Calima_Gold_Museum
+abriu                               plaza-botero  https://es.wikipedia.org/wiki/Plaza_Botero
 abriu                               museo-de-arte-moderno-ramirez-villamizar  http://www.mamramirezvillamizar.com/
-abriu                               catedral-de-nuestra-senora-del-carmen-de-villavicencio  https://en.wikipedia.org/wiki/Our_Lady_of_Mount_Carmel_Cathedral,_Villavicencio
-abriu                               hacienda-napoles  https://es.wikipedia.org/wiki/Hacienda_N%C3%A1poles
-abriu                               sitio-arqueologico-serrania-la-lindosa  https://en.wikipedia.org/wiki/Serran%C3%ADa_de_la_Lindosa
-abriu                               parque-nacional-natural-las-orquideas  https://es.wikipedia.org/wiki/Parque_nacional_natural_Las_Orqu%C3%ADdeas
-abriu                               catedral-de-la-sagrada-familia  https://www.catedraldebucaramanga.com/
+abriu                               torre-de-cali  https://en.wikipedia.org/wiki/Cali_Tower
+abriu                               cerro-nutibara  https://es.wikipedia.org/wiki/Cerro_Nutibara
+não existe ou site fora do ar       catedral-de-la-inmaculada-concepcion  http://baricharadigital.gov.co/barichara  (o endereço do site não foi encontrado)
 não existe ou site fora do ar       museo-casa-colonial-de-pamplona  http://www.casacolonialpamplona.com/  (o endereço do site não foi encontrado)
-abriu                               villa-del-rosario  https://en.wikipedia.org/wiki/Villa_del_Rosario,_Norte_de_Santander
-abriu                               piedra-del-penol  https://es.wikipedia.org/wiki/Piedra_del_Pe%C3%B1ol
-abriu                               puerto-narino  https://en.wikipedia.org/wiki/Puerto_Nari%C3%B1o
+abriu                               catedral-de-la-sagrada-familia  https://www.catedraldebucaramanga.com/
 não existe ou site fora do ar       norte-de-santander-and-city-of-cucuta-museum  http://www.museonortedesantander.com/  (o endereço do site não foi encontrado)
 recusada pelo site                  parque-colon  http://www.reynosablogs.com/2010/11/parque-industrial-colonial.html  (o robots.txt do site não permite abrir esta página)
+abriu                               plaza-de-cisneros  https://es.wikipedia.org/wiki/Plaza_de_Cisneros
+abriu                               parque-nacional-natural-las-hermosas  https://en.wikipedia.org/wiki/Las_Hermosas_National_Natural_Park
 abriu                               zoologico-de-cali  http://www.zoologicodecali.com.co
-abriu                               catedral-basilica-de-la-inmaculada-concepcion-de-santa-fe-de  https://es.wikipedia.org/wiki/Catedral_bas%C3%ADlica_de_la_Inmaculada_Concepci%C3%B3n_(Santa_Fe_de_Antioquia)
-abriu                               basilica-de-la-inmaculada-concepcion  https://es.wikipedia.org/wiki/Bas%C3%ADlica_de_la_Inmaculada_Concepci%C3%B3n_(Jard%C3%ADn)
-abriu                               jardin-botanico-eloy-valenzuela  http://www.cdmb.gov.co/
+abriu                               parque-arqueologico-de-san-agustin  https://en.wikipedia.org/wiki/San_Agust%C3%ADn_Archaeological_Park
+abriu                               museo-cementerio-san-pedro  https://es.wikipedia.org/wiki/Cementerio_Museo_San_Pedro
 abriu                               museo-la-tertulia  http://www.museolatertulia.com
-abriu                               embalse-penol-guatape  https://es.wikipedia.org/wiki/Embalse_Pe%C3%B1ol-Guatap%C3%A9
 não existe ou site fora do ar       teatro-jorge-isaacs  http://www.teatrojorgeisaacs.com.co  (o endereço do site não foi encontrado)
+abriu                               santuario-de-las-lajas  https://en.wikipedia.org/wiki/Sanctuary_of_Las_Lajas
 não existe ou site fora do ar       teatro-municipal-enrique-buenaventura  http://www.teatromunicipal.gov.co/  (o endereço do site não foi encontrado)
-não existe ou site fora do ar       catedral-de-la-inmaculada-concepcion  http://baricharadigital.gov.co/barichara  (o endereço do site não foi encontrado)
+abriu                               teatro-metropolitano-de-medellin  https://es.wikipedia.org/wiki/Teatro_Metropolitano_de_Medell%C3%ADn
+recusada pelo site                  el-gato-del-rio  http://www.cali.gov.co/publicaciones.php?id=1392  (o site recusou o pedido (erro 403))
+abriu                               galeras  https://en.wikipedia.org/wiki/Galeras
+abriu                               jardin-botanico-de-medellin  https://es.wikipedia.org/wiki/Jard%C3%ADn_bot%C3%A1nico_de_Medell%C3%ADn
+recusada pelo site                  centro-cultural-de-cali  https://www.cali.gov.co/  (o site recusou o pedido (erro 403))
 não existe ou site fora do ar       catedral-de-nuestra-senora-del-rosario-del-palmar  http://www.palmiguia.com/lecturas/cronicas-y-relatos/45-historia-de-la-virgen-del-rosario-del-palmar-y-de-la-catedral-de-palmira  (robots.txt respondeu com erro 525)
-abriu                               parque-de-los-petroglifos-de-itagui  https://es.wikipedia.org/wiki/Parque_de_los_Petroglifos_de_Itag%C3%BC%C3%AD
-abriu                               salto-del-tequendamita  https://es.wikipedia.org/wiki/Salto_del_Tequendamita
-abriu                               basilica-menor-del-senor-de-los-milagros  https://es.wikipedia.org/wiki/Bas%C3%ADlica_menor_del_Se%C3%B1or_de_los_Milagros_(San_Pedro_de_los_Milagros)
-abriu                               hacienda-el-paraiso  http://www.inciva.org/content/view/48/
-abriu                               concatedral-de-san-nicolas-el-magno-de-rionegro  https://es.wikipedia.org/wiki/Concatedral_de_San_Nicol%C3%A1s_el_Magno_(Rionegro)
-abriu                               el-gato-del-rio  http://www.cali.gov.co/publicaciones.php?id=1392
+abriu                               nevado-del-huila  https://en.wikipedia.org/wiki/Nevado_del_Huila
+abriu                               museo-el-castillo  https://es.wikipedia.org/wiki/Museo_El_Castillo
+abriu                               parque-arqueologico-nacional-de-tierradentro  https://en.wikipedia.org/wiki/Tierradentro
+abriu                               planetario-de-medellin  https://es.wikipedia.org/wiki/Planetario_de_Medell%C3%ADn
+abriu                               jardin-botanico-eloy-valenzuela  http://www.cdmb.gov.co/
+abriu                               lagoa-da-cocha  https://en.wikipedia.org/wiki/Laguna_de_la_Cocha
+abriu                               parque-biblioteca-espana  https://es.wikipedia.org/wiki/Parque_Biblioteca_Santo_Domingo_Savio
 abriu                               complejo-religioso-de-san-francisco  http://www.franciscanos.co
-abriu                               centro-cultural-de-cali  https://www.cali.gov.co/
-abriu                               capilla-de-nuestra-senora-de-chiquinquira  https://es.wikipedia.org/wiki/Capilla_de_Nuestra_Se%C3%B1ora_de_Chiquinquir%C3%A1_(La_Ceja)
+abriu                               volcan-purace  https://en.wikipedia.org/wiki/Purac%C3%A9
+abriu                               iglesia-del-sagrado-corazon-de-jesus  https://es.wikipedia.org/wiki/Iglesia_del_Sagrado_Coraz%C3%B3n_de_Jes%C3%BAs_(Medell%C3%ADn)
+abriu                               parque-nacional-natural-munchique  https://en.wikipedia.org/wiki/Munchique_National_Natural_Park
+abriu                               iglesia-de-la-veracruz-2  https://es.wikipedia.org/wiki/Iglesia_de_la_Veracruz_(Medell%C3%ADn)
+abriu                               museo-de-ciencias-naturales-federico-carlos-lehman  http://inciva.gov.co/patrimonios-turisticos/museo-de-ciencias-naturales-federico-carlos-Lehmann-cali
+abriu                               hacienda-el-paraiso  http://www.inciva.org/content/view/48/
 recusada pelo site                  arena-canaveralejo  http://www.plazatoros.com/  (o site pede uma verificação contra robôs)
 abriu                               museo-aereo-fenix  https://museoaereofenix.org/
-abriu                               museo-de-ciencias-naturales-federico-carlos-lehman  http://inciva.gov.co/patrimonios-turisticos/museo-de-ciencias-naturales-federico-carlos-Lehmann-cali
-abriu                               cerro-tusa  https://es.wikipedia.org/wiki/Cerro_Tusa
-abriu                               parque-arqueologico-de-san-agustin  http://www.icanh.gov.co
+abriu                               parque-nacional-natural-cueva-de-los-guacharos  https://en.wikipedia.org/wiki/Cueva_de_los_Gu%C3%A1charos
+abriu                               teatro-lido  https://es.wikipedia.org/wiki/Teatro_Lido
+abriu                               hacienda-canasgordas  http://www.haciendacanasgordas.org
+recusada pelo site                  parque-arqueologico-de-san-agustin  http://www.icanh.gov.co  (o site recusou o pedido (erro 403))
 abriu                               museo-arqueologico-de-palmira  https://mapfellg.com
 recusada pelo site                  parque-arqueologico-nacional-de-tierradentro  https://www.worldheritagesite.org/list/Tierradentro  (o site pede uma verificação contra robôs)
 não existe ou site fora do ar       volcan-purace  http://www.volcano.si.edu/world/volcano.cfm?vnum=1501-06%3D%22%3EPurac%C3%A9%3C%2Fa%3E  (o endereço do site não foi encontrado)
-abriu                               hacienda-canasgordas  http://www.haciendacanasgordas.org
-abriu                               museo-rosero  https://museoluciorosero.wixsite.com/museoluciorosero
-abriu                               casa-de-la-convencion  https://es.wikipedia.org/wiki/Casa_de_la_Convenci%C3%B3n
+abriu                               macizo-colombiano  https://en.wikipedia.org/wiki/Colombian_Massif
+abriu                               museo-del-agua-epm  https://es.wikipedia.org/wiki/Museo_del_Agua_(Medell%C3%ADn)
+abriu                               santuario-de-flora-isla-de-la-corota  https://en.wikipedia.org/wiki/La_Corota_Island_Flora_Sanctuary
+abriu                               parque-de-bolivar  https://es.wikipedia.org/wiki/Parque_de_Bol%C3%ADvar_(Medell%C3%ADn)
 abriu                               santuario-de-las-lajas  http://www.laslajas.org
+abriu                               museo-rosero  https://museoluciorosero.wixsite.com/museoluciorosero
 abriu                               museo-juan-lorenzo-lucero  https://museojuanlorenzo.com/
-não existe ou site fora do ar       casa-de-hacienda-coconuco  https://haciendacoconuco.com/  (falha de conexão: fetch failed Client network socket disconnected before secure TLS connection was established ECONNRESET)
-não existe ou site fora do ar       national-museum-guillermo-valencia  http://www.redmuseoscauca.com/es/museos/museo-nacional-guillermo-valencia  (o endereço do site não foi encontrado)
-abriu                               paramo-de-sonson  https://es.wikipedia.org/wiki/P%C3%A1ramo_de_Sons%C3%B3n
+não existe ou site fora do ar       puente-del-humilladero  http://www.viajesycosasasi.com/el-puente-del-humilladero-popayan-colombia/  (robots.txt respondeu com erro 502)
 abriu                               museo-taminango  http://www.museotaminango.com/
-não existe ou site fora do ar       cano-cristales  https://www.trips.place/tours/cano-cristales-2-noches-3-dias-con-vuelo-directo-desde-bogota/  (falha de conexão: fetch failed 00BD0FB7B17F0000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:../deps/openssl/ope)
-abriu                               puente-del-humilladero  http://www.viajesycosasasi.com/el-puente-del-humilladero-popayan-colombia/
+não existe ou site fora do ar       national-museum-guillermo-valencia  http://www.redmuseoscauca.com/es/museos/museo-nacional-guillermo-valencia  (o endereço do site não foi encontrado)
+não existe ou site fora do ar       cano-cristales  https://www.trips.place/tours/cano-cristales-2-noches-3-dias-con-vuelo-directo-desde-bogota/  (falha de conexão: fetch failed 00DDAEF75C7F0000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:../deps/openssl/ope)
+abriu                               catedral-basilica-de-nuestra-senora-de-la-asuncion-de-popaya  https://en.wikipedia.org/wiki/Cathedral_Basilica_of_Our_Lady_of_the_Assumption,_Popay%C3%A1n
 abriu                               bioparque-los-ocarros  http://www.colombiatudestino.com/colombia/meta/losocarros/index.php
+abriu                               parque-de-los-pies-descalzos  https://es.wikipedia.org/wiki/Parque_de_los_Pies_Descalzos
 abriu                               parque-ecologico-mundo-amazonico  http://www.amazoniapark.blogspot.com/
-abriu                               parque-nacional-natural-los-nevados  https://es.wikipedia.org/wiki/Parque_nacional_natural_Los_Nevados
-abriu                               centro-de-interpretacion-natutama  https://fundacionnatutama.org/
-abriu                               san-juan-de-pasto  http://www.pasto.gov.co/
+abriu                               morro-do-tulcan  https://en.wikipedia.org/wiki/Morro_del_Tulc%C3%A1n
+abriu                               parque-ecoturistico-arvi  https://es.wikipedia.org/wiki/Parque_ecotur%C3%ADstico_Arv%C3%AD
 abriu                               jardin-botanico-de-la-macarena  http://www.vivos4life.org/
+abriu                               parque-nacional-natural-purace  https://en.wikipedia.org/wiki/Purac%C3%A9_National_Natural_Park
+abriu                               parques-del-rio  https://es.wikipedia.org/wiki/Parques_del_R%C3%ADo_Medell%C3%ADn
+abriu                               catedral-de-neiva  https://en.wikipedia.org/wiki/Immaculate_Conception_Cathedral,_Neiva
+abriu                               museo-universitario-universidad-de-antioquia  https://es.wikipedia.org/wiki/Museo_Universitario_Universidad_de_Antioquia
+abriu                               nevado-del-cumbal  https://en.wikipedia.org/wiki/Cumbal_Volcano
+abriu                               monumento-a-la-raza  https://es.wikipedia.org/wiki/Monumento_a_la_Raza_(Medell%C3%ADn)
+abriu                               parque-los-fundadores  http://www.turismovillavicencio.gov.co/site/villavicencio/parquesvillavo/item/8-parque-los-fundadores
+abriu                               centro-de-interpretacion-natutama  https://fundacionnatutama.org/
+abriu                               museo-arqueologico-regional-del-huila  https://en.wikipedia.org/wiki/Neiva_Regional_Archaeological_Museum
+abriu                               museo-entomologico-francisco-luis-gallego  https://es.wikipedia.org/wiki/Museo_Entomol%C3%B3gico_Francisco_Luis_Gallego
+abriu                               san-juan-de-pasto  http://www.pasto.gov.co/
+abriu                               casa-de-hacienda-coconuco  https://haciendacoconuco.com/
+não existe ou site fora do ar       palomino  http://www.dibulla-laguajira.gov.co/  (o site demorou demais para responder)
+abriu                               sotara  https://en.wikipedia.org/wiki/Sotar%C3%A1_(volcano)
+abriu                               plaza-de-san-antonio  https://es.wikipedia.org/wiki/Plaza_de_San_Antonio_(Medell%C3%ADn)
+abriu                               cano-cristales  https://en.wikipedia.org/wiki/Ca%C3%B1o_Cristales
+abriu                               teatro-al-aire-libre-carlos-vieco  https://es.wikipedia.org/wiki/Teatro_al_aire_libre_Carlos_Vieco
+abriu                               puerto-narino  http://www.puertonarino-amazonas.gov.co/
+abriu                               bioparque-los-ocarros  https://en.wikipedia.org/wiki/Bioparque_Los_Ocarros
+abriu                               cerro-de-las-tres-cruces-2  https://es.wikipedia.org/wiki/Cerro_de_las_Tres_Cruces_(Medell%C3%ADn)
+abriu                               parque-nacional-natural-amacayacu  https://en.wikipedia.org/wiki/Amacayacu_National_Park
+abriu                               cerro-el-picacho  https://es.wikipedia.org/wiki/Cerro_El_Picacho_(Medell%C3%ADn)
+abriu                               serrania-de-la-macarena  https://en.wikipedia.org/wiki/Serran%C3%ADa_de_la_Macarena
+abriu                               parque-ecologico-piedras-blancas  https://es.wikipedia.org/wiki/Parque_ecol%C3%B3gico_Piedras_Blancas
+abriu                               catedral-de-nuestra-senora-del-carmen-de-villavicencio  https://en.wikipedia.org/wiki/Our_Lady_of_Mount_Carmel_Cathedral,_Villavicencio
+abriu                               puente-de-occidente  https://es.wikipedia.org/wiki/Puente_de_Occidente
+abriu                               sitio-arqueologico-serrania-la-lindosa  https://en.wikipedia.org/wiki/Serran%C3%ADa_de_la_Lindosa
+abriu                               hacienda-napoles  https://es.wikipedia.org/wiki/Hacienda_N%C3%A1poles
+abriu                               museo-mapuka  http://www.uninorte.edu.co/web/mapuka
+abriu                               villa-del-rosario  https://en.wikipedia.org/wiki/Villa_del_Rosario,_Norte_de_Santander
+abriu                               parque-nacional-natural-las-orquideas  https://es.wikipedia.org/wiki/Parque_nacional_natural_Las_Orqu%C3%ADdeas
+abriu                               puerto-narino  https://en.wikipedia.org/wiki/Puerto_Nari%C3%B1o
+abriu                               piedra-del-penol  https://es.wikipedia.org/wiki/Piedra_del_Pe%C3%B1ol
+abriu                               sierra-nevada-de-santa-marta  https://en.wikipedia.org/wiki/Sierra_Nevada_de_Santa_Marta
+abriu                               catedral-basilica-de-la-inmaculada-concepcion-de-santa-fe-de  https://es.wikipedia.org/wiki/Catedral_bas%C3%ADlica_de_la_Inmaculada_Concepci%C3%B3n_(Santa_Fe_de_Antioquia)
+abriu                               palomino  https://en.wikipedia.org/wiki/Palomino%2C_Colombia
+abriu                               basilica-de-la-inmaculada-concepcion  https://es.wikipedia.org/wiki/Bas%C3%ADlica_de_la_Inmaculada_Concepci%C3%B3n_(Jard%C3%ADn)
+abriu                               casa-del-telegrafista  https://en.wikipedia.org/wiki/Casa_del_Telegrafista
+abriu                               embalse-penol-guatape  https://es.wikipedia.org/wiki/Embalse_Pe%C3%B1ol-Guatap%C3%A9
+abriu                               biblioteca-bartolome-calvo  https://en.wikipedia.org/wiki/Bartolom%C3%A9_Calvo_Library
+abriu                               parque-de-los-petroglifos-de-itagui  https://es.wikipedia.org/wiki/Parque_de_los_Petroglifos_de_Itag%C3%BC%C3%AD
+abriu                               salto-del-tequendamita  https://es.wikipedia.org/wiki/Salto_del_Tequendamita
+abriu                               basilica-menor-del-senor-de-los-milagros  https://es.wikipedia.org/wiki/Bas%C3%ADlica_menor_del_Se%C3%B1or_de_los_Milagros_(San_Pedro_de_los_Milagros)
+abriu                               concatedral-de-san-nicolas-el-magno-de-rionegro  https://es.wikipedia.org/wiki/Concatedral_de_San_Nicol%C3%A1s_el_Magno_(Rionegro)
+abriu                               capilla-de-nuestra-senora-de-chiquinquira  https://es.wikipedia.org/wiki/Capilla_de_Nuestra_Se%C3%B1ora_de_Chiquinquir%C3%A1_(La_Ceja)
+abriu                               cerro-tusa  https://es.wikipedia.org/wiki/Cerro_Tusa
+abriu                               casa-de-la-convencion  https://es.wikipedia.org/wiki/Casa_de_la_Convenci%C3%B3n
+abriu                               paramo-de-sonson  https://es.wikipedia.org/wiki/P%C3%A1ramo_de_Sons%C3%B3n
+abriu                               parque-nacional-natural-los-nevados  https://es.wikipedia.org/wiki/Parque_nacional_natural_Los_Nevados
 abriu                               nevado-del-tolima  https://es.wikipedia.org/wiki/Nevado_del_Tolima
 abriu                               valle-de-cocora  https://es.wikipedia.org/wiki/Valle_de_Cocora
-abriu                               parque-los-fundadores  http://www.turismovillavicencio.gov.co/site/villavicencio/parquesvillavo/item/8-parque-los-fundadores
 abriu                               viaducto-cesar-gaviria-trujillo  https://es.wikipedia.org/wiki/Viaducto_C%C3%A9sar_Gaviria_Trujillo
-abriu                               puerto-narino  http://www.puertonarino-amazonas.gov.co/
 abriu                               museu-do-ouro-de-quimbaya  https://es.wikipedia.org/wiki/Museo_del_Oro_Quimbaya
 abriu                               nevado-de-santa-isabel  https://es.wikipedia.org/wiki/Nevado_de_Santa_Isabel
 abriu                               panaca  https://es.wikipedia.org/wiki/Parque_nacional_de_la_Cultura_Agropecuaria
@@ -986,24 +1104,27 @@ abriu                               serrania-la-lindosa  https://es.wikipedia.or
 abriu                               isla-de-los-micos  https://es.wikipedia.org/wiki/Isla_de_los_Micos
 abriu                               villa-del-rosario  https://es.wikipedia.org/wiki/Villa_del_Rosario_(Norte_de_Santander)
 abriu                               puerto-narino  https://es.wikipedia.org/wiki/Puerto_Nari%C3%B1o
+abriu                               sierra-nevada-de-santa-marta  https://es.wikipedia.org/wiki/Sierra_Nevada_de_Santa_Marta
+abriu                               palomino  https://es.wikipedia.org/wiki/Palomino_(La_Guajira)
+abriu                               casa-del-telegrafista  https://es.wikipedia.org/wiki/Casa_del_Telegrafista
+abriu                               biblioteca-bartolome-calvo  https://es.wikipedia.org/wiki/Biblioteca_Bartolom%C3%A9_Calvo
 
-491 lugar(es):
-  abriu: 1242
+479 lugar(es):
+  abriu: 1236
   vazia: 2
-  recusada pelo site: 17
+  recusada pelo site: 23
   bloqueada pela rede deste ambiente: 0
-  não existe ou site fora do ar: 66
-  sem nenhuma página na lista: plazuela-de-san-ignacio
+  não existe ou site fora do ar: 62
 ```
 
 ## trechos: ok
 
 ```
-491 lugar(es):
-  com trechos: 395
-    com história: 364
-    com o que se vê: 281
-  com página, mas sem parágrafo útil: 94
-  sem página baixada: 2
+479 lugar(es):
+  com trechos: 397
+    com história: 366
+    com o que se vê: 282
+  com página, mas sem parágrafo útil: 82
+  sem página baixada: 0
 Gravado em cache/coleta/CO/trechos.json
 ```

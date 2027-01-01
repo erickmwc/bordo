@@ -66,21 +66,6 @@
   },
   "nomeNoMapa": {},
   "regioes": {
-    "bogota": {
-      "vaoKm": 5,
-      "inteira": [3.7301, -74.451, 4.837, -73.9859],
-      "cidades": {
-        "Bogotá": {
-          "caixas": [
-            [4.6534, -74.0836, 4.6534, -74.0836]
-          ],
-          "margemKm": 10,
-          "soPonto": true,
-          "divisao": "Bogotá, Distrito Capital"
-        }
-      },
-      "semCerca": []
-    },
     "caribe": {
       "vaoKm": 11.7,
       "cidades": {
@@ -233,6 +218,248 @@
           "margemKm": 5,
           "isolada": true,
           "repetido": true
+        }
+      },
+      "semCerca": []
+    },
+    "sul-andino": {
+      "vaoKm": 27,
+      "cidades": {
+        "Inzá (Popayán)": {
+          "caixas": [
+            [2.3191, -76.3285, 2.6786, -75.956]
+          ],
+          "margemKm": 5,
+          "divisao": "Cauca"
+        },
+        "Ipiales (Popayán)": {
+          "caixas": [
+            [0.8237, -77.6349, 0.8237, -77.6348]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "isolada": true,
+          "divisao": "Nariño"
+        },
+        "Neiva (Popayán)": {
+          "caixas": [
+            [2.886, -75.3093, 2.9866, -75.2364]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "repetido": true,
+          "divisao": "Huila"
+        },
+        "Pasto (Popayán)": {
+          "caixas": [
+            [0.8215, -77.384, 1.3536, -77.0266]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Nariño"
+        },
+        "Popayán": {
+          "caixas": [
+            [2.3114, -76.7733, 2.5735, -76.3853]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Cauca"
+        },
+        "San Agustín (Popayán)": {
+          "caixas": [
+            [1.6618, -76.6247, 2.1918, -76.1946]
+          ],
+          "margemKm": 5,
+          "repetido": true
+        },
+        "Silvia (Popayán)": {
+          "caixas": [
+            [2.5173, -76.5163, 2.7897, -76.1742]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Cauca"
+        },
+        "Villavieja (Popayán)": {
+          "caixas": [
+            [3.1317, -75.2756, 3.4358, -75.0079]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Huila"
+        }
+      },
+      "semCerca": []
+    },
+    "eixo-cafeeiro": {
+      "vaoKm": 5,
+      "cidades": {
+        "Armenia (Pereira)": {
+          "caixas": [
+            [4.3947, -75.7969, 4.5885, -75.6324],
+            [4.9624, -75.7631, 4.9863, -75.7362]
+          ],
+          "margemKm": 5,
+          "repetido": true
+        },
+        "Filandia (Pereira)": {
+          "caixas": [
+            [4.6063, -75.7472, 4.7214, -75.5645]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Quindío"
+        },
+        "Ibagué (Pereira)": {
+          "caixas": [
+            [4.2565, -75.5221, 4.7007, -74.9657]
+          ],
+          "margemKm": 5,
+          "divisao": "Tolima"
+        },
+        "Manizales (Pereira)": {
+          "caixas": [
+            [4.9822, -75.6781, 5.1663, -75.3279]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Caldas"
+        },
+        "Pereira": {
+          "caixas": [
+            [4.6632, -75.9359, 4.9061, -75.3755]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Risaralda"
+        },
+        "Salento (Pereira)": {
+          "caixas": [
+            [4.4721, -75.6425, 4.7159, -75.3832]
+          ],
+          "margemKm": 5,
+          "divisao": "Quindío"
+        },
+        "Santa Rosa de Cabal (Pereira)": {
+          "caixas": [
+            [4.698, -75.7178, 4.975, -75.3755]
+          ],
+          "margemKm": 5,
+          "divisao": "Risaralda"
+        }
+      },
+      "semCerca": []
+    },
+    "amazonia-e-llanos": {
+      "vaoKm": 5,
+      "cidades": {
+        "Leticia (Villavicencio)": {
+          "caixas": [
+            [-4.2268, -69.9482, -4.1898, -69.9279]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "repetido": true
+        },
+        "San José del Guaviare (Villavicencio)": {
+          "caixas": [
+            [2.5716, -72.6427, 2.5716, -72.6426]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "isolada": true,
+          "divisao": "Guaviare"
+        },
+        "Villavicencio": {
+          "caixas": [
+            [3.935, -73.7682, 4.2885, -73.175]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Meta"
+        }
+      },
+      "semCerca": []
+    },
+    "medellin-e-antioquia": {
+      "vaoKm": 34.9,
+      "cidades": {
+        "Guatapé (Medellín)": {
+          "caixas": [
+            [6.1695, -75.1966, 6.336, -75.1164]
+          ],
+          "margemKm": 5,
+          "divisao": "Antioquia"
+        },
+        "Jardín (Medellín)": {
+          "caixas": [
+            [5.4799, -75.9061, 5.6553, -75.7299],
+            [6.401, -74.943, 6.4443, -74.9067],
+            [5.9155, -75.0735, 5.9442, -75.0519],
+            [6.1136, -75.1483, 6.1351, -75.135]
+          ],
+          "margemKm": 5,
+          "repetido": true
+        },
+        "Jericó (Medellín)": {
+          "caixas": [
+            [5.6536, -75.8375, 5.8742, -75.6655]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "repetido": true,
+          "divisao": "Antioquia"
+        },
+        "Medellín": {
+          "caixas": [
+            [6.1638, -75.7193, 6.3738, -75.4723]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Antioquia"
+        },
+        "Puerto Triunfo (Medellín)": {
+          "caixas": [
+            [5.8592, -74.8468, 6.0575, -74.5627],
+            [5.8557, -74.6776, 5.8965, -74.6235]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "repetido": true,
+          "divisao": "Antioquia"
+        },
+        "Santa Fe de Antioquia (Medellín)": {
+          "caixas": [
+            [6.3963, -76.0389, 6.683, -75.797]
+          ],
+          "margemKm": 5,
+          "divisao": "Antioquia"
+        }
+      },
+      "semCerca": []
+    },
+    "san-andres-e-providencia": {
+      "vaoKm": 5,
+      "cidades": {
+        "Providencia (San Andrés)": {
+          "caixas": [
+            [6.4792, -75.0153, 6.549, -74.8793],
+            [1.1711, -77.6232, 1.3074, -77.5717],
+            [5.8257, -73.6652, 5.8283, -73.6608],
+            [4.6386, -73.5917, 4.6404, -73.5897]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "repetido": true
+        },
+        "San Andrés": {
+          "caixas": [
+            [12.4803, -81.7356, 12.5949, -81.6871]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Archipiélago de San Andrés, Providencia y Santa Catalina"
         }
       },
       "semCerca": []
@@ -408,143 +635,17 @@
       },
       "semCerca": []
     },
-    "san-andres-e-providencia": {
+    "bogota": {
       "vaoKm": 5,
+      "inteira": [3.7301, -74.451, 4.837, -73.9859],
       "cidades": {
-        "Providencia (San Andrés)": {
+        "Bogotá": {
           "caixas": [
-            [6.4792, -75.0153, 6.549, -74.8793],
-            [1.1711, -77.6232, 1.3074, -77.5717],
-            [5.8257, -73.6652, 5.8283, -73.6608],
-            [4.6386, -73.5917, 4.6404, -73.5897]
+            [4.6534, -74.0836, 4.6534, -74.0836]
           ],
-          "margemKm": 5,
-          "isolada": true,
-          "repetido": true
-        },
-        "San Andrés": {
-          "caixas": [
-            [12.4803, -81.7356, 12.5949, -81.6871]
-          ],
-          "margemKm": 5,
-          "repetido": true,
-          "divisao": "Archipiélago de San Andrés, Providencia y Santa Catalina"
-        }
-      },
-      "semCerca": []
-    },
-    "medellin-e-antioquia": {
-      "vaoKm": 34.9,
-      "cidades": {
-        "Guatapé (Medellín)": {
-          "caixas": [
-            [6.1695, -75.1966, 6.336, -75.1164]
-          ],
-          "margemKm": 5,
-          "divisao": "Antioquia"
-        },
-        "Jardín (Medellín)": {
-          "caixas": [
-            [5.4799, -75.9061, 5.6553, -75.7299],
-            [6.401, -74.943, 6.4443, -74.9067],
-            [5.9155, -75.0735, 5.9442, -75.0519],
-            [6.1136, -75.1483, 6.1351, -75.135]
-          ],
-          "margemKm": 5,
-          "repetido": true
-        },
-        "Jericó (Medellín)": {
-          "caixas": [
-            [5.6536, -75.8375, 5.8742, -75.6655]
-          ],
-          "margemKm": 5,
-          "isolada": true,
-          "repetido": true,
-          "divisao": "Antioquia"
-        },
-        "Medellín": {
-          "caixas": [
-            [6.1638, -75.7193, 6.3738, -75.4723]
-          ],
-          "margemKm": 5,
-          "repetido": true,
-          "divisao": "Antioquia"
-        },
-        "Puerto Triunfo (Medellín)": {
-          "caixas": [
-            [5.8592, -74.8468, 6.0575, -74.5627],
-            [5.8557, -74.6776, 5.8965, -74.6235]
-          ],
-          "margemKm": 5,
-          "isolada": true,
-          "repetido": true,
-          "divisao": "Antioquia"
-        },
-        "Santa Fe de Antioquia (Medellín)": {
-          "caixas": [
-            [6.3963, -76.0389, 6.683, -75.797]
-          ],
-          "margemKm": 5,
-          "divisao": "Antioquia"
-        }
-      },
-      "semCerca": []
-    },
-    "eixo-cafeeiro": {
-      "vaoKm": 5,
-      "cidades": {
-        "Armenia (Pereira)": {
-          "caixas": [
-            [4.3947, -75.7969, 4.5885, -75.6324],
-            [4.9624, -75.7631, 4.9863, -75.7362]
-          ],
-          "margemKm": 5,
-          "repetido": true
-        },
-        "Filandia (Pereira)": {
-          "caixas": [
-            [4.6063, -75.7472, 4.7214, -75.5645]
-          ],
-          "margemKm": 5,
-          "repetido": true,
-          "divisao": "Quindío"
-        },
-        "Ibagué (Pereira)": {
-          "caixas": [
-            [4.2565, -75.5221, 4.7007, -74.9657]
-          ],
-          "margemKm": 5,
-          "divisao": "Tolima"
-        },
-        "Manizales (Pereira)": {
-          "caixas": [
-            [4.9822, -75.6781, 5.1663, -75.3279]
-          ],
-          "margemKm": 5,
-          "repetido": true,
-          "divisao": "Caldas"
-        },
-        "Pereira": {
-          "caixas": [
-            [4.6632, -75.9359, 4.9061, -75.3755]
-          ],
-          "margemKm": 5,
-          "repetido": true,
-          "divisao": "Risaralda"
-        },
-        "Salento (Pereira)": {
-          "caixas": [
-            [4.4721, -75.6425, 4.7159, -75.3832]
-          ],
-          "margemKm": 5,
-          "divisao": "Quindío"
-        },
-        "Santa Rosa de Cabal (Pereira)": {
-          "caixas": [
-            [4.698, -75.7178, 4.975, -75.3755]
-          ],
-          "margemKm": 5,
-          "divisao": "Risaralda"
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Bogotá, Distrito Capital"
         }
       },
       "semCerca": []
@@ -638,107 +739,6 @@
           ],
           "margemKm": 5,
           "divisao": "Valle del Cauca"
-        }
-      },
-      "semCerca": []
-    },
-    "sul-andino": {
-      "vaoKm": 27,
-      "cidades": {
-        "Inzá (Popayán)": {
-          "caixas": [
-            [2.3191, -76.3285, 2.6786, -75.956]
-          ],
-          "margemKm": 5,
-          "divisao": "Cauca"
-        },
-        "Ipiales (Popayán)": {
-          "caixas": [
-            [0.8237, -77.6349, 0.8237, -77.6348]
-          ],
-          "margemKm": 10,
-          "soPonto": true,
-          "isolada": true,
-          "divisao": "Nariño"
-        },
-        "Neiva (Popayán)": {
-          "caixas": [
-            [2.886, -75.3093, 2.9866, -75.2364]
-          ],
-          "margemKm": 5,
-          "isolada": true,
-          "repetido": true,
-          "divisao": "Huila"
-        },
-        "Pasto (Popayán)": {
-          "caixas": [
-            [0.8215, -77.384, 1.3536, -77.0266]
-          ],
-          "margemKm": 5,
-          "isolada": true,
-          "divisao": "Nariño"
-        },
-        "Popayán": {
-          "caixas": [
-            [2.3114, -76.7733, 2.5735, -76.3853]
-          ],
-          "margemKm": 5,
-          "repetido": true,
-          "divisao": "Cauca"
-        },
-        "San Agustín (Popayán)": {
-          "caixas": [
-            [1.6618, -76.6247, 2.1918, -76.1946]
-          ],
-          "margemKm": 5,
-          "repetido": true
-        },
-        "Silvia (Popayán)": {
-          "caixas": [
-            [2.5173, -76.5163, 2.7897, -76.1742]
-          ],
-          "margemKm": 5,
-          "repetido": true,
-          "divisao": "Cauca"
-        },
-        "Villavieja (Popayán)": {
-          "caixas": [
-            [3.1317, -75.2756, 3.4358, -75.0079]
-          ],
-          "margemKm": 5,
-          "isolada": true,
-          "divisao": "Huila"
-        }
-      },
-      "semCerca": []
-    },
-    "amazonia-e-llanos": {
-      "vaoKm": 5,
-      "cidades": {
-        "Leticia (Villavicencio)": {
-          "caixas": [
-            [-4.2268, -69.9482, -4.1898, -69.9279]
-          ],
-          "margemKm": 5,
-          "isolada": true,
-          "repetido": true
-        },
-        "San José del Guaviare (Villavicencio)": {
-          "caixas": [
-            [2.5716, -72.6427, 2.5716, -72.6426]
-          ],
-          "margemKm": 10,
-          "soPonto": true,
-          "isolada": true,
-          "divisao": "Guaviare"
-        },
-        "Villavicencio": {
-          "caixas": [
-            [3.935, -73.7682, 4.2885, -73.175]
-          ],
-          "margemKm": 5,
-          "repetido": true,
-          "divisao": "Meta"
         }
       },
       "semCerca": []
