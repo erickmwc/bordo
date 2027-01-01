@@ -2,11 +2,11 @@
   "pais": "IT",
   "atualizadoEm": "2027-01-01",
   "resumo": {
-    "abriu": 5555,
-    "vazia": 9,
-    "recusada": 103,
+    "abriu": 5550,
+    "vazia": 10,
+    "recusada": 102,
     "bloqueada": 0,
-    "falhou": 349
+    "falhou": 351
   },
   "paginas": [
     {
@@ -47574,7 +47574,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 19275,
+      "caracteres": 19245,
       "final": "https://www.volcanodiscovery.com/",
       "data": "2027-01-01"
     },
@@ -47824,9 +47824,8 @@
       "slug": "cattedrale-di-san-giovanni-battista",
       "url": "https://www.cattedralesangiovanni.it/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 4240,
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2027-01-01"
     },
     {
@@ -48681,9 +48680,8 @@
       "slug": "museu-arqueologico-de-aidone",
       "url": "https://parchiarcheologici.regione.sicilia.it/morgantina-villa-romana-casale/en/biglietti/museo-archeologico-di-aidone/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "navegador",
-      "caracteres": 227,
+      "estado": "vazia",
+      "motivo": "a página não tem texto",
       "data": "2027-01-01"
     },
     {
@@ -49367,8 +49365,9 @@
       "slug": "gole-dell-alcantara",
       "url": "https://www.golealcantara.it/",
       "tipo": "oficial",
-      "estado": "vazia",
-      "motivo": "a página não tem texto",
+      "estado": "abriu",
+      "via": "navegador",
+      "caracteres": 206,
       "data": "2027-01-01"
     },
     {
@@ -49689,10 +49688,8 @@
       "slug": "catedral-de-san-giorgio",
       "url": "http://www.duomosangiorgioragusa.it/duomo-san-giorgio/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 3942,
-      "final": "https://duomosangiorgioragusa.it/duomo-san-giorgio/",
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2027-01-01"
     },
     {
@@ -50455,10 +50452,8 @@
       "slug": "argimusco",
       "url": "http://www.argimusco.net/it/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 1007,
-      "final": "https://www.argimusco.net/it/",
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2027-01-01"
     },
     {
@@ -51467,8 +51462,10 @@
       "slug": "castello-incantato",
       "url": "http://www.castelloincantato.com/",
       "tipo": "oficial",
-      "estado": "falhou",
-      "motivo": "o site demorou demais para responder",
+      "estado": "abriu",
+      "via": "navegador",
+      "caracteres": 4259,
+      "final": "https://castelloincantato.com/",
       "data": "2027-01-01"
     },
     {
@@ -52004,7 +52001,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 5498,
+      "caracteres": 5467,
       "data": "2027-01-01"
     },
     {
@@ -53465,10 +53462,8 @@
       "slug": "museu-do-papiro-de-siracusa",
       "url": "http://www.museodelpapiro.it",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "navegador",
-      "caracteres": 207,
-      "final": "https://www.museodelpapiro.it",
+      "estado": "vazia",
+      "motivo": "a página não tem texto",
       "data": "2027-01-01"
     },
     {
@@ -53566,7 +53561,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 1304,
+      "caracteres": 1312,
       "final": "https://www.skylinewebcams.com/en.html",
       "data": "2027-01-01"
     },
@@ -53775,32 +53770,6 @@
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 24588,
-      "data": "2027-01-01"
-    },
-    {
-      "slug": "parque-nacional-de-pantelleria",
-      "url": "https://www.parconazionalepantelleria.it",
-      "tipo": "oficial",
-      "estado": "recusada",
-      "motivo": "o robots.txt do site não permite abrir esta página",
-      "data": "2027-01-01"
-    },
-    {
-      "slug": "parque-nacional-de-pantelleria",
-      "url": "https://en.wikipedia.org/wiki/Pantelleria_National_Park",
-      "tipo": "outra",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 4945,
-      "data": "2027-01-01"
-    },
-    {
-      "slug": "parque-nacional-de-pantelleria",
-      "url": "https://it.wikipedia.org/wiki/Parco_nazionale_dell%27Isola_di_Pantelleria",
-      "tipo": "outra",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 12095,
       "data": "2027-01-01"
     },
     {
