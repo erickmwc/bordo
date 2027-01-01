@@ -2,11 +2,11 @@
   "pais": "CO",
   "atualizadoEm": "2027-01-01",
   "resumo": {
-    "abriu": 411,
-    "vazia": 1,
+    "abriu": 409,
+    "vazia": 2,
     "recusada": 6,
     "bloqueada": 0,
-    "falhou": 25
+    "falhou": 27
   },
   "paginas": [
     {
@@ -2847,7 +2847,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 1804,
+      "caracteres": 1800,
       "final": "https://minadesal.com/",
       "data": "2027-01-01"
     },
@@ -3221,6 +3221,15 @@
       "data": "2027-01-01"
     },
     {
+      "slug": "casa-museo-antonio-narino-villa-de-leyva",
+      "url": "https://es.wikipedia.org/wiki/Casa_Museo_Antonio_Nari%C3%B1o",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8241,
+      "data": "2027-01-01"
+    },
+    {
       "slug": "casa-museo-capitan-antonio-ricaurte",
       "url": "https://www.fac.mil.co/",
       "tipo": "oficial",
@@ -3419,9 +3428,8 @@
       "slug": "tunja",
       "url": "https://www.tunja-boyaca.gov.co",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "navegador",
-      "caracteres": 8983,
+      "estado": "vazia",
+      "motivo": "a página depende de JavaScript e o navegador não abriu",
       "data": "2027-01-01"
     },
     {
@@ -3457,7 +3465,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 15243,
+      "caracteres": 15194,
       "final": "https://www.colombia.com",
       "data": "2027-01-01"
     },
@@ -3493,7 +3501,7 @@
       "url": "http://www.arquidiocesisdetunja.org/",
       "tipo": "oficial",
       "estado": "falhou",
-      "motivo": "o site respondeu com erro 500",
+      "motivo": "robots.txt respondeu com erro 500",
       "data": "2027-01-01"
     },
     {
@@ -3572,10 +3580,8 @@
       "slug": "iglesia-de-santo-domingo",
       "url": "http://www.arquidiocesisdetunja.org",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 158,
-      "final": "https://arquidiocesisdetunja.org/",
+      "estado": "falhou",
+      "motivo": "robots.txt respondeu com erro 500",
       "data": "2027-01-01"
     },
     {
@@ -3695,15 +3701,6 @@
       "data": "2027-01-01"
     },
     {
-      "slug": "casa-museo-juan-de-castellanos",
-      "url": "https://es.wikipedia.org/wiki/Casa_Museo_Juan_de_Castellanos",
-      "tipo": "outra",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 4176,
-      "data": "2027-01-01"
-    },
-    {
       "slug": "paredon-de-los-martires",
       "url": "https://es.wikipedia.org/wiki/Pared%C3%B3n_de_los_M%C3%A1rtires",
       "tipo": "outra",
@@ -3782,6 +3779,14 @@
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 9354,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "pantano-de-vargas-2",
+      "url": "https://es.wikipedia.org/wiki/Monumento_a_los_Lanceros_del_Pantano_de_Vargas",
+      "tipo": "outra",
+      "estado": "falhou",
+      "motivo": "o site respondeu com erro 404",
       "data": "2027-01-01"
     },
     {
