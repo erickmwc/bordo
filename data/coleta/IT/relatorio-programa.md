@@ -1,4 +1,4 @@
-# Relatório do programa: IT, etapa lista
+# Relatório do programa: IT, etapa posicoes
 
 ## cercar: ok
 
@@ -21,115 +21,936 @@ calabria-basilicata-abruzzo-molise: 17 cidade(s) com cerca
 IT: 0 lugar(es) no guia, 0 negado(s), 0 para conferir.
 ```
 
-## descobrir: ok
+## identidade: ok
 
 ```
-1 área(s) para consultar
+  8 opção(ões), 5 com o mesmo nome
+  ATENÇÃO: opções de mesmo nome a até 3 km uma da outra
+  ATENÇÃO: sites diferentes citados: casavacanzeilduomo.it, ilsentierodeglidei.net
+  a posição que já estava preenchida foi mantida
 
---- área 1 de 1: 40.03,13.58,41.57,15.46
-overture-lugares: consultando...
-overture-lugares: 373036 registro(s) na área (11 s)
-wikipedia-en: consultando...
-wikipedia-en: 1412 registro(s) na área (6 s)
-wikipedia-it: consultando...
-wikipedia-it: 4667 registro(s) na área (16 s)
-wikipedia-pt: consultando...
-wikipedia-pt: 667 registro(s) na área (3 s)
-wikivoyage-en: consultando...
-wikivoyage-en: 47 registro(s) na área (3 s)
-wikivoyage-pt: consultando...
-wikivoyage-pt: 4 registro(s) na área (1 s)
-wikivoyage-de: consultando...
-wikivoyage-de: 38 registro(s) na área (2 s)
-wikivoyage-fr: consultando...
-wikivoyage-fr: 10 registro(s) na área (1 s)
-wikivoyage-es: consultando...
-wikivoyage-es: 11 registro(s) na área (2 s)
-wikivoyage-it: consultando...
-wikivoyage-it: 124 registro(s) na área (8 s)
-wikidata: consultando...
-wikidata: 17680 registro(s) na área (142 s)
+gruta-esmeralda (grotta dello Smeraldo)
+  posição CONFIRMADA: overture:meta e wikipedia:it, a 4 m uma da outra
+  6 opção(ões), 6 com o mesmo nome
+  site citado: it.wikipedia.org
 
-Juntando 88456 registro(s) em lugares...
-openstreetmap: consultando a área 1 de 1...
-openstreetmap: 43215 registro(s) com nome na área
+capo-conca (capo Conca)
+  posição CONFIRMADA: overture:meta e wikidata, a 744 m uma da outra
+  5 opção(ões), 3 com o mesmo nome
+  ATENÇÃO: sites diferentes citados: torrecapodiconca.it, capodiconca.it
 
-22419 lugar(es) na lista:
-  cidade ou vila: 6038
-  templo ou igreja: 3246
-  parque: 1942
-  comida e bebida: 1382
-  museu: 1303
-  atração: 1164
-  lugar histórico: 1005
-  palácio: 734
-  outro: 663
-  praia: 618
-  parque de diversões: 468
-  serra ou montanha: 382
-  área protegida: 369
-  fortificação: 357
-  sítio arqueológico: 355
-  trilha: 300
-  praça: 230
-  monumento: 146
-  passeio ou atividade: 139
-  torre: 120
-  castelo: 116
-  mercado: 111
-  jardim: 103
-  teatro ou ópera: 101
-  bairro: 93
-  loja ou feira: 88
-  lago: 87
-  vale: 75
-  natureza: 73
-  animais: 69
-  ruínas: 60
-  ponte: 56
-  fonte: 47
-  ilha: 45
-  memorial: 45
-  caverna: 40
-  cachoeira: 35
-  cemitério: 34
-  fortificação ou palácio: 27
-  baía: 22
-  mosteiro: 17
-  estátua: 15
-  farol: 15
-  edifício histórico: 15
-  cachoeira ou fonte termal: 13
-  vulcão: 12
-  ponta ou cabo: 9
-  centro cultural: 9
-  planalto: 5
-  mirante: 4
-  cânion: 4
-  parque nacional: 3
-  zoológico: 2
-  represa: 2
-  fonte termal: 2
-  aquário: 1
-  ciência: 1
-  galeria: 1
-  arte na rua: 1
+spiaggia-di-fornillo (spiaggia di Fornillo)
+  posição CONFIRMADA: overture:meta e wikivoyage:de, a 19 m uma da outra
+  7 opção(ões), 6 com o mesmo nome
+  ATENÇÃO: sites diferentes citados: beachoo.com, fornillobeach.com
 
-Registros descartados:
-  comércio comum: 338176
-  fechado ou extinto: 12982
-  só numa base, sem sinal de ser atração: 8312
-  só um nome no mapa: 7396
-  divisão administrativa: 2418
-  empresa ou órgão: 1378
-  transporte: 1145
-  sem posição em nenhuma base: 1085
-  hospedagem: 908
-  fora do país: 848
-  não é um lugar: 426
-  registro pouco confiável: 319
-  escola, hospital ou repartição: 151
-  sem nome: 126
-  esporte: 31
-  nome que não diz qual lugar é: 13
+spiaggia-grande (Spiaggia Grande)
+  posição CONFIRMADA: openstreetmap e wikivoyage:de, a 18 m uma da outra
+  5 opção(ões), 4 com o mesmo nome
+  site citado: positanonline.it
+
+sorrento (Sorrento)
+  posição CONFIRMADA: openstreetmap e wikipedia:pt, a 171 m uma da outra
+  40 opção(ões), 14 com o mesmo nome
+  ATENÇÃO: opções de mesmo nome a até 6 km uma da outra
+  ATENÇÃO: sites diferentes citados: sorrentoshop.com, costieraamalfitana.com, sorrentobylocal.blogspot.com, coppolaimmobiliare.com
+  113 opção(ões) menos parecida(s) não foram gravadas
+
+peninsula-sorrentina (Penisola sorrentina)
+  posição em dúvida: duas origens no mesmo ponto: uma copiou a outra
+  26 opção(ões), 8 com o mesmo nome
+  ATENÇÃO: opções de mesmo nome a até 3 km uma da outra
+  ATENÇÃO: sites diferentes citados: it.m.wikipedia.org, penisolasorrentina.info
+  a posição que já estava preenchida foi mantida
+
+museu-correale (Museo Correale di Terranova)
+  posição CONFIRMADA: wikipedia:it e wikivoyage:it, a 7 m uma da outra
+  6 opção(ões), 5 com o mesmo nome
+  site citado: museocorreale.it
+
+villa-comunale-salve-d-esposito (Villa Comunale Salve D'Esposito)
+  posição CONFIRMADA: wikidata e wikivoyage:it, a 11 m uma da outra
+  40 opção(ões), 23 com o mesmo nome
+  ATENÇÃO: opções de mesmo nome a até 95 km uma da outra
+  ATENÇÃO: sites diferentes citados: comune.castellammare-di-stabia.napoli.it, portanapoli.com, comune.napoli.it, comune.sorrento.na.it, livesalerno.com
+  26 opção(ões) menos parecida(s) não foram gravadas
+
+piazza-torquato-tasso (Piazza Torquato Tasso)
+  posição CONFIRMADA: openstreetmap e wikidata, a 11 m uma da outra
+  12 opção(ões), 5 com o mesmo nome
+
+castellammare-di-stabia (Castellammare di Stabia)
+  posição CONFIRMADA: openstreetmap e wikidata, a 50 m uma da outra
+  40 opção(ões), 17 com o mesmo nome
+  ATENÇÃO: opções de mesmo nome a até 7 km uma da outra
+  site citado: tim.it
+  42 opção(ões) menos parecida(s) não foram gravadas
+
+scavi-archeologici-di-stabia (scavi archeologici di Stabia)
+  posição CONFIRMADA: overture:meta e wikipedia:en, a 13 m uma da outra
+  26 opção(ões), 9 com o mesmo nome
+  ATENÇÃO: opções de mesmo nome a até 15 km uma da outra
+  ATENÇÃO: sites diferentes citados: cir.campania.beniculturali.it, pompeiisites.org
+
+area-naturale-marina-protetta-punta-campanella (Area naturale marina protetta Punta Campanella)
+  posição em dúvida: overture:meta põe "Area Naturale Marina Protetta Punta Campanella" longe, a 1,7 km
+  17 opção(ões), 7 com o mesmo nome
+  ATENÇÃO: opções de mesmo nome a até 3 km uma da outra
+  site citado: positano.com
+  a posição que já estava preenchida foi mantida
+
+area-naturale-baia-di-ieranto (Area naturale Baia di Ieranto)
+  posição CONFIRMADA: overture:meta e wikivoyage:it, a 90 m uma da outra
+  9 opção(ões), 7 com o mesmo nome
+  ATENÇÃO: opções de mesmo nome a até 6 km uma da outra
+
+isquia (isola d'Ischia)
+  posição CONFIRMADA: overture:meta e wikipedia:en, a 11 m uma da outra
+  40 opção(ões), 13 com o mesmo nome
+  ATENÇÃO: opções de mesmo nome a até 5 km uma da outra
+  ATENÇÃO: sites diferentes citados: it.wikipedia.org, ischia.info
+  4 opção(ões) menos parecida(s) não foram gravadas
+
+castello-aragonese (Castello aragonese)
+  posição CONFIRMADA: overture:meta e wikivoyage:en, a 22 m uma da outra
+  22 opção(ões), 11 com o mesmo nome
+  ATENÇÃO: opções de mesmo nome a até 54 km uma da outra
+  ATENÇÃO: sites diferentes citados: castellodaragona.it, cales.it
+
+borgo-di-ischia-ponte (Borgo di Ischia Ponte)
+  posição em dúvida: sem duas origens independentes de acordo
+  6 opção(ões), 3 com o mesmo nome
+  site citado: borgoischiaponte.it
+  a posição que já estava preenchida foi mantida
+
+forio-d-ischia (Forio d'Ischia)
+  posição em dúvida: sem duas origens independentes de acordo
+  9 opção(ões), 2 com o mesmo nome
+  a posição que já estava preenchida foi mantida
+
+monte-epomeo (Monte Epomeo)
+  posição CONFIRMADA: wikipedia:it e wikivoyage:en, a 2 m uma da outra
+  7 opção(ões), 7 com o mesmo nome
+
+museo-archeologico-di-pithecusae (Museo archeologico di Pithecusae)
+  posição CONFIRMADA: wikidata e wikivoyage:en, a 6 m uma da outra
+  7 opção(ões), 6 com o mesmo nome
+  site citado: pithecusae.it
+
+giardini-ravino (Giardini Ravino)
+  posição CONFIRMADA: openstreetmap e wikivoyage:en, a 3 m uma da outra
+  7 opção(ões), 7 com o mesmo nome
+  ATENÇÃO: opções de mesmo nome a até 3 km uma da outra
+
+spiaggia-di-citara (spiaggia di Citara)
+  posição CONFIRMADA: overture:meta e wikivoyage:en, a 99 m uma da outra
+  15 opção(ões), 6 com o mesmo nome
+
+terme-di-cavascura (Terme di Cavascura)
+  posição CONFIRMADA: overture:meta e wikidata, a 4 m uma da outra
+  3 opção(ões), 3 com o mesmo nome
+  site citado: cavascura.it
+
+vivara (isola di Vivara)
+  posição CONFIRMADA: openstreetmap e overture:meta, a 49 m uma da outra
+  14 opção(ões), 10 com o mesmo nome
+  ATENÇÃO: opções de mesmo nome a até 7 km uma da outra
+  ATENÇÃO: sites diferentes citados: lidovivara.com, isoladivivara.it
+  2 de mesmo nome NEGADA(S), fora da cerca
+
+benevento (Benevento)
+  posição CONFIRMADA: openstreetmap e wikipedia:pt, a 385 m uma da outra
+  40 opção(ões), 14 com o mesmo nome
+  ATENÇÃO: opções de mesmo nome a até 19 km uma da outra
+  1 opção(ões) menos parecida(s) não foram gravadas
+  artigo preenchido: "Benevento" (en)
+
+arco-de-trajano (Arco di Traiano)
+  posição CONFIRMADA: openstreetmap e overture:meta, a 2 m uma da outra
+  13 opção(ões), 7 com o mesmo nome
+  site citado: es.wikipedia.org
+
+teatro-romano-di-benevento (teatro romano di Benevento)
+  posição CONFIRMADA: wikipedia:en e wikivoyage:it, a 11 m uma da outra
+  16 opção(ões), 6 com o mesmo nome
+  site citado: museionline.info
+
+duomo-di-benevento (duomo di Benevento)
+  posição CONFIRMADA: overture:meta e wikidata, a 5 m uma da outra
+  40 opção(ões), 10 com o mesmo nome
+  ATENÇÃO: opções de mesmo nome a até 54 km uma da outra
+  site citado: comune.benevento.it
+  28 opção(ões) menos parecida(s) não foram gravadas
+
+rocca-dei-rettori (Rocca dei Rettori)
+  posição CONFIRMADA: overture:meta e wikipedia:en, a 2 m uma da outra
+  12 opção(ões), 8 com o mesmo nome
+  site citado: beneventoturismo.it
+
+ponte-leproso (Ponte Leproso)
+  posição CONFIRMADA: openstreetmap e overture:foursquare, a 2 m uma da outra
+  6 opção(ões), 6 com o mesmo nome
+
+obelischi-egizi-di-benevento (obelischi egizi di Benevento)
+  posição em dúvida: duas origens no mesmo ponto: uma copiou a outra
+  4 opção(ões), 3 com o mesmo nome
+  a posição que já estava preenchida foi mantida
+
+museo-d-arte-contemporanea-sannio (Museo d'arte contemporanea Sannio)
+  posição CONFIRMADA: overture:meta e wikidata, a 38 m uma da outra
+  8 opção(ões), 4 com o mesmo nome
+  site citado: retemuseale.provincia.benevento.it
+
+avellino (Avellino)
+  posição CONFIRMADA: wikidata e wikivoyage:it, a 119 m uma da outra
+  17 opção(ões), 10 com o mesmo nome
+  ATENÇÃO: opções de mesmo nome a até 55 km uma da outra
+  site citado: alleanza.it
+
+santuario-di-san-gerardo-maiella (santuario di san Gerardo Maiella)
+  posição CONFIRMADA: openstreetmap e wikidata, a 15 m uma da outra
+  12 opção(ões), 5 com o mesmo nome
+  site citado: sangerardo.eu
+
+museo-irpino (Museo irpino)
+  posição CONFIRMADA: overture:foursquare e wikivoyage:it, a 14 m uma da outra
+  5 opção(ões), 5 com o mesmo nome
+  site citado: museoirpino.it
+
+parco-regionale-del-taburno-camposauro (parco regionale del Taburno - Camposauro)
+  posição CONFIRMADA: overture:meta e wikidata, a 806 m uma da outra
+  9 opção(ões), 5 com o mesmo nome
+  ATENÇÃO: opções de mesmo nome a até 2 km uma da outra
+  site citado: parcotaburno.it
+
+taburno-camposauro (Taburno Camposauro)
+  posição em dúvida: duas origens no mesmo ponto: uma copiou a outra
+  30 opção(ões), 6 com o mesmo nome
+  ATENÇÃO: opções de mesmo nome a até 2 km uma da outra
+  site citado: enteparcotaburno.it
+  a posição que já estava preenchida foi mantida
+
+parco-regionale-monti-picentini (parco regionale Monti Picentini)
+  posição em dúvida: duas origens no mesmo ponto: uma copiou a outra
+  11 opção(ões), 4 com o mesmo nome
+  ATENÇÃO: opções de mesmo nome a até 16 km uma da outra
+  site citado: parcoregionalemontipicentini.it
+  a posição que já estava preenchida foi mantida
+
+parco-regionale-del-partenio (parco regionale del Partenio)
+  posição em dúvida: duas origens no mesmo ponto: uma copiou a outra
+  11 opção(ões), 6 com o mesmo nome
+  ATENÇÃO: opções de mesmo nome a até 12 km uma da outra
+  a posição que já estava preenchida foi mantida
+
+riserva-naturale-cratere-degli-astroni (Riserva naturale Cratere degli Astroni)
+  posição CONFIRMADA: openstreetmap e overture:meta, a 319 m uma da outra
+  14 opção(ões), 7 com o mesmo nome
+  ATENÇÃO: opções de mesmo nome a até 2 km uma da outra
+  ATENÇÃO: sites diferentes citados: wwf.it, crateredegliastroni.org
+
+acquedotto-romano-del-serino (acquedotto romano del Serino)
+  posição CONFIRMADA: overture:meta e wikipedia:en, a 3 m uma da outra
+  6 opção(ões), 5 com o mesmo nome
+  ATENÇÃO: opções de mesmo nome a até 16 km uma da outra
+  site citado: verginisanita.it
+
+capri (Capri)
+  posição em dúvida: sem duas origens independentes de acordo
+  23 opção(ões), 0 com o mesmo nome
+  5 de mesmo nome NEGADA(S), fora da cerca
+
+anacapri (Anacapri)
+  posição em dúvida: sem duas origens independentes de acordo
+  0 opção(ões), 0 com o mesmo nome
+  nada achado; se o lugar tem outro nome, acrescente "outrosNomes": ["..."]
+  3 de mesmo nome NEGADA(S), fora da cerca
+
+procida (Procida)
+  posição em dúvida: sem duas origens independentes de acordo
+  5 opção(ões), 1 com o mesmo nome
+  4 de mesmo nome NEGADA(S), fora da cerca
+
+ischia-ilha (Ischia)
+  posição em dúvida: há mais de um lugar com este nome e duas origens
+  24 opção(ões), 9 com o mesmo nome
+  ATENÇÃO: opções de mesmo nome a até 5 km uma da outra
+  site citado: ischia.info
+
+grotta-azzurra (Gruta Azul)
+  posição em dúvida: sem duas origens independentes de acordo
+  0 opção(ões), 0 com o mesmo nome
+  nada achado; se o lugar tem outro nome, acrescente "outrosNomes": ["..."]
+  6 de mesmo nome NEGADA(S), fora da cerca
+
+faraglioni (Faraglioni de Capri)
+  posição em dúvida: sem duas origens independentes de acordo
+  0 opção(ões), 0 com o mesmo nome
+  nada achado; se o lugar tem outro nome, acrescente "outrosNomes": ["..."]
+  2 de mesmo nome NEGADA(S), fora da cerca
+
+villa-jovis (Villa Jovis)
+  posição em dúvida: sem duas origens independentes de acordo
+  1 opção(ões), 1 com o mesmo nome
+  site citado: villajovis.com
+  6 de mesmo nome NEGADA(S), fora da cerca
+
+certosa-di-san-giacomo (Certosa di San Giacomo)
+  posição em dúvida: sem duas origens independentes de acordo
+  4 opção(ões), 1 com o mesmo nome
+  site citado: certosasangiacomo.it
+  3 de mesmo nome NEGADA(S), fora da cerca
+
+villa-san-michele (Villa San Michele)
+  posição em dúvida: sem duas origens independentes de acordo
+  28 opção(ões), 1 com o mesmo nome
+  3 de mesmo nome NEGADA(S), fora da cerca
+
+certosa-di-padula (Cartuxa de Padula)
+  posição em dúvida: sem duas origens independentes de acordo
+  0 opção(ões), 0 com o mesmo nome
+  nada achado; se o lugar tem outro nome, acrescente "outrosNomes": ["..."]
+
+agropoli (Agropoli)
+  posição CONFIRMADA: openstreetmap e overture:meta, a 486 m uma da outra
+  13 opção(ões), 6 com o mesmo nome
+  ATENÇÃO: opções de mesmo nome a até 1 km uma da outra
+  site citado: visitcilento.com
+  posição preenchida: 40.346907, 14.996552
+
+palinuro (Palinuro)
+  posição em dúvida: sem duas origens independentes de acordo
+  1 opção(ões), 1 com o mesmo nome
+  5 de mesmo nome NEGADA(S), fora da cerca
+
+209 de 237 posições confirmadas.
+```
+
+## marcar-posicoes: ok
+
+```
+confirmada  chiesa-di-san-pietro-in-mavino | overture:meta e wikidata concordam, a 8 m
+confirmada  villa-romana-di-desenzano-del-garda | wikidata e wikivoyage:fr concordam, a 35 m
+confirmada  museo-civico-archeologico-giovanni-rambotti | overture:meta e wikidata concordam, a 33 m
+confirmada  vittoriale-degli-italiani | openstreetmap e wikidata concordam, a 7 m
+confirmada  giardino-botanico-andre-heller | overture:meta e wikivoyage:en concordam, a 6 m
+confirmada  duomo-di-salo | overture:meta e wikidata concordam, a 23 m
+confirmada  museo-di-salo | openstreetmap e wikidata concordam, a 5 m
+confirmada  isola-di-garda | overture:meta e wikipedia:it concordam, a 38 m
+confirmada  museo-della-carta-di-toscolano-maderno | overture:meta e wikidata concordam, a 22 m
+confirmada  rocca-d-anfo | overture:meta e wikivoyage:it concordam, a 56 m
+confirmada  lago-de-iseo | overture:meta e wikidata concordam, a 672 m
+confirmada  torbiere-d-iseo | wikidata e wikivoyage:en concordam, a 229 m
+confirmada  peschiera-maraglio | openstreetmap e overture:meta concordam, a 50 m
+em dúvida   lago-de-idro | overture:meta põe "Lago d'Idro" longe, a 1,6 km
+em dúvida   arte-rupestre-do-vale-camonica | só a própria fonte da posição a apoia (wikimedia)
+em dúvida   vale-camonica | só a própria fonte da posição a apoia (overture:meta, wikimedia)
+confirmada  museo-nazionale-della-preistoria-della-valle-camonica | overture:foursquare e overture:meta concordam, a 16 m
+confirmada  museo-archeologico-nazionale-della-valle-camonica | overture:meta e wikipedia:en concordam, a 17 m
+confirmada  parco-archeologico-nazionale-dei-massi-di-cemmo | openstreetmap e overture:microsoft concordam, a 56 m
+provável    parco-regionale-dell-adamello | apoiada por overture:meta "Parco regionale dell'Adamello" a 835 m e wikivoyage:it "Parco regionale dell'Adamello" a 835 m
+em dúvida   adamello | overture:meta põe "Adamello" longe, a 1,2 km
+confirmada  castello-di-breno | wikidata e wikivoyage:it concordam, a 10 m
+confirmada  valtellina | overture:meta e wikivoyage:fr concordam, a 28 m
+confirmada  santuario-della-madonna-di-tirano | wikidata e wikivoyage:it concordam, a 5 m
+confirmada  tirano | openstreetmap e wikidata concordam, a 339 m
+confirmada  lago-de-livigno | overture:meta e wikipedia:pt concordam, a 2 m
+em dúvida   parco-nazionale-dello-stelvio | só a própria fonte da posição a apoia (overture:meta, wikimedia)
+confirmada  passo-dello-stelvio | wikipedia:it e wikivoyage:it concordam, a 13 m
+confirmada  passo-di-gavia | overture:meta e wikipedia:en concordam, a 5 m
+confirmada  val-di-mello | overture:meta e wikidata concordam, a 226 m
+confirmada  castel-masegra | wikidata e wikivoyage:fr concordam, a 3 m
+confirmada  palazzo-besta | openstreetmap e wikivoyage:fr concordam, a 3 m
+confirmada  palazzo-salis | wikidata e wikivoyage:fr concordam, a 2 m
+confirmada  museo-valtellinese-di-storia-e-arte | wikidata e wikivoyage:en concordam, a 8 m
+confirmada  lago-de-mezzola | openstreetmap e wikidata concordam, a 100 m
+confirmada  passo-di-san-marco | overture:meta e wikidata concordam, a 10 m
+confirmada  pizzo-coca | openstreetmap e wikidata concordam, a 14 m
+REPROVADA   val-taleggio | ponto arredondado: graus e minutos inteiros, sem os segundos
+confirmada  val-codera | overture:meta e wikidata concordam, a 162 m
+confirmada  cornello | overture:foursquare e wikidata concordam, a 13 m
+confirmada  brescia | openstreetmap e wikipedia:it concordam, a 103 m
+confirmada  pavia | openstreetmap e wikipedia:it concordam, a 85 m
+confirmada  vigevano | openstreetmap e wikipedia:en concordam, a 45 m
+confirmada  sirmione | openstreetmap e wikipedia:pt concordam, a 61 m
+confirmada  sabbioneta | openstreetmap e wikipedia:it concordam, a 121 m
+confirmada  desenzano-del-garda | openstreetmap e wikipedia:it concordam, a 315 m
+confirmada  salo | openstreetmap e wikipedia:pt concordam, a 394 m
+confirmada  gardone-riviera | openstreetmap e wikipedia:it concordam, a 631 m
+confirmada  gargnano | openstreetmap e overture:meta concordam, a 66 m
+confirmada  iseo | openstreetmap e wikipedia:it concordam, a 398 m
+confirmada  sarnico | openstreetmap e wikipedia:en concordam, a 574 m
+confirmada  lovere | openstreetmap e wikipedia:en concordam, a 633 m
+confirmada  clusone | openstreetmap e overture:brightquery concordam, a 174 m
+confirmada  bienno | openstreetmap e wikipedia:it concordam, a 132 m
+confirmada  capo-di-ponte | openstreetmap e wikipedia:it concordam, a 77 m
+confirmada  ponte-di-legno | openstreetmap e wikipedia:pt concordam, a 110 m
+confirmada  sondrio | openstreetmap e wikipedia:it concordam, a 208 m
+confirmada  morbegno | openstreetmap e wikipedia:pt concordam, a 279 m
+confirmada  brera | openstreetmap e wikipedia:it concordam, a 39 m
+em dúvida   navigli | sem posição: sem duas origens independentes de acordo
+em dúvida   napoles | overture:meta põe "Napoli" longe, a 1,6 km
+confirmada  spaccanapoli | overture:meta e wikidata concordam, a 91 m
+confirmada  museu-arqueologico-nacional-de-napoles | openstreetmap e wikidata concordam, a 8 m
+confirmada  reggia-di-capodimonte | openstreetmap e overture:meta concordam, a 4 m
+confirmada  capela-de-sansevero | openstreetmap e wikivoyage:en concordam, a 4 m
+confirmada  palacio-real-campania | overture:meta e wikipedia:en concordam, a 17 m
+confirmada  piazza-del-plebiscito | openstreetmap e wikipedia:it concordam, a 19 m
+confirmada  castel-nuovo | openstreetmap e wikivoyage:en concordam, a 8 m
+confirmada  castelo-do-ovo | openstreetmap e wikipedia:en concordam, a 3 m
+confirmada  teatro-san-carlo | openstreetmap e wikidata concordam, a 11 m
+confirmada  catedral-de-napoles | wikidata e wikivoyage:en concordam, a 4 m
+confirmada  basilica-de-sao-francisco-de-paula | overture:meta e wikipedia:en concordam, a 2 m
+confirmada  basilica-de-santa-clara | openstreetmap e wikivoyage:fr concordam, a 10 m
+confirmada  basilica-di-san-lorenzo-maggiore | openstreetmap e wikidata concordam, a 7 m
+confirmada  igreja-de-sao-domingos-maior | overture:meta e wikivoyage:fr concordam, a 5 m
+confirmada  san-paolo-maggiore | openstreetmap e overture:foursquare concordam, a 11 m
+confirmada  igreja-de-gesu-nuovo | openstreetmap e wikidata concordam, a 4 m
+confirmada  basilica-santuario-di-santa-maria-del-carmine-maggiore | overture:meta e wikipedia:en concordam, a 8 m
+confirmada  chiesa-di-sant-anna-dei-lombardi | overture:foursquare e wikidata concordam, a 11 m
+confirmada  chiesa-di-san-gregorio-armeno | overture:meta e wikivoyage:fr concordam, a 12 m
+confirmada  igreja-dos-girolamini | wikidata e wikivoyage:en concordam, a 9 m
+confirmada  san-giorgio-maggiore | openstreetmap e wikidata concordam, a 2 m
+confirmada  chiesa-di-santa-maria-di-piedigrotta | overture:meta e wikidata concordam, a 10 m
+confirmada  basilica-della-santissima-annunziata-maggiore | overture:meta e wikipedia:en concordam, a 12 m
+confirmada  basilica-di-santa-maria-della-sanita | openstreetmap e wikipedia:en concordam, a 3 m
+confirmada  chiesa-di-san-giovanni-a-carbonara | openstreetmap e wikidata concordam, a 9 m
+confirmada  basilica-di-santa-restituta | openstreetmap e wikidata concordam, a 2 m
+confirmada  chiesa-di-sant-angelo-a-nilo | openstreetmap e overture:meta concordam, a 3 m
+confirmada  chiesa-di-sant-eligio-maggiore | overture:meta e wikidata concordam, a 2 m
+confirmada  castel-sant-elmo | openstreetmap e wikidata concordam, a 12 m
+confirmada  certosa-di-san-martino | openstreetmap e wikipedia:en concordam, a 13 m
+confirmada  museu-nacional-de-san-martino | wikipedia:en e wikivoyage:it concordam, a 35 m
+confirmada  villa-floridiana | openstreetmap e overture:meta concordam, a 3 m
+confirmada  villa-pignatelli | openstreetmap e wikidata concordam, a 5 m
+confirmada  catacumbas-de-sao-januario | overture:meta e wikidata concordam, a 99 m
+confirmada  pio-monte-della-misericordia | overture:meta e wikidata concordam, a 13 m
+confirmada  museo-del-tesoro-di-san-gennaro | wikipedia:it e wikivoyage:it concordam, a 10 m
+confirmada  museo-civico-gaetano-filangieri | wikipedia:en e wikivoyage:en concordam, a 11 m
+confirmada  palazzo-zevallos-stigliano | overture:meta e wikivoyage:it concordam, a 6 m
+confirmada  bosco-di-capodimonte | overture:meta e wikipedia:en concordam, a 26 m
+confirmada  palazzo-delle-arti-di-napoli | overture:meta e wikipedia:it concordam, a 3 m
+confirmada  museo-d-arte-contemporanea-donnaregina | wikipedia:en e wikivoyage:en concordam, a 49 m
+confirmada  napoli-sotterranea | wikidata e wikivoyage:it concordam, a 9 m
+confirmada  museo-nazionale-ferroviario-di-pietrarsa | overture:meta e wikidata concordam, a 86 m
+confirmada  parco-vergiliano-a-piedigrotta | wikidata e wikivoyage:en concordam, a 24 m
+confirmada  stazione-zoologica-anton-dohrn | openstreetmap e wikidata concordam, a 12 m
+confirmada  castel-capuano | wikipedia:it e wikivoyage:en concordam, a 3 m
+confirmada  porta-capuana | openstreetmap e wikidata concordam, a 2 m
+confirmada  port-alba | openstreetmap e overture:meta concordam, a 18 m
+confirmada  porta-nolana | openstreetmap e overture:meta concordam, a 2 m
+confirmada  galleria-umberto-i | openstreetmap e overture:meta concordam, a 13 m
+confirmada  hospicio-real-para-os-pobres | openstreetmap e wikidata concordam, a 2 m
+confirmada  palacio-donn-anna | openstreetmap e wikipedia:en concordam, a 8 m
+confirmada  palazzo-dello-spagnolo | overture:meta e wikidata concordam, a 3 m
+confirmada  monte-di-pieta | overture:meta e wikidata concordam, a 34 m
+confirmada  palazzo-san-felice | openstreetmap e wikidata concordam, a 3 m
+confirmada  crypta-neapolitana | wikipedia:en e wikivoyage:de concordam, a 13 m
+confirmada  catacombe-di-san-gaudioso | overture:meta e wikipedia:en concordam, a 13 m
+em dúvida   tunnel-borbonico | overture:foursquare põe "Tunnel Borbonico" longe, a 378 m
+confirmada  cimitero-delle-fontanelle | overture:meta e wikivoyage:en concordam, a 9 m
+confirmada  centro-storico-di-napoli | overture:foursquare e wikidata concordam, a 192 m
+confirmada  quartieri-spagnoli | openstreetmap e wikidata concordam, a 72 m
+confirmada  vomero | openstreetmap e wikidata concordam, a 126 m
+confirmada  rione-sanita | overture:meta e wikipedia:en concordam, a 204 m
+confirmada  posillipo | openstreetmap e wikivoyage:en concordam, a 3 m
+confirmada  chiaia | openstreetmap e wikidata concordam, a 239 m
+confirmada  via-toledo | overture:meta e wikipedia:en concordam, a 5 m
+confirmada  piazza-dei-martiri-2 | openstreetmap e wikidata concordam, a 6 m
+confirmada  piazza-trieste-e-trento | overture:meta e wikidata concordam, a 17 m
+confirmada  piazza-san-domenico-maggiore | openstreetmap e wikidata concordam, a 7 m
+confirmada  piazzetta-nilo | openstreetmap e wikidata concordam, a 7 m
+confirmada  fontana-del-gigante | openstreetmap e overture:meta concordam, a 3 m
+confirmada  obelisco-dell-immacolata | overture:meta e wikidata concordam, a 13 m
+confirmada  statua-del-dio-nilo | openstreetmap e overture:meta concordam, a 3 m
+confirmada  villa-comunale-di-napoli | overture:meta e wikipedia:en concordam, a 169 m
+confirmada  orto-botanico-di-napoli | overture:meta e wikivoyage:it concordam, a 7 m
+confirmada  parco-virgiliano | overture:meta e wikidata concordam, a 54 m
+confirmada  porto-di-napoli | overture:meta e wikidata concordam, a 652 m
+confirmada  parco-sommerso-di-gaiola | overture:meta e wikidata concordam, a 25 m
+confirmada  isolotto-di-megaride | overture:meta e wikidata concordam, a 36 m
+confirmada  isola-di-nisida | openstreetmap e wikidata concordam, a 174 m
+confirmada  pompeia | overture:meta e wikivoyage:fr concordam, a 120 m
+confirmada  vila-dos-misterios | wikidata e wikivoyage:de concordam, a 7 m
+confirmada  vila-dos-papiros | overture:meta e wikivoyage:en concordam, a 5 m
+confirmada  casa-do-poeta-tragico | overture:meta e wikivoyage:en concordam, a 2 m
+confirmada  teatro-de-pompeia | openstreetmap e overture:meta concordam, a 2 m
+confirmada  templo-de-isis | overture:meta e wikidata concordam, a 4 m
+confirmada  templo-de-jupiter | overture:meta e wikidata concordam, a 2 m
+confirmada  macelo-de-pompeia | overture:meta e wikidata concordam, a 7 m
+confirmada  forum-de-pompeia | overture:meta e wikidata concordam, a 19 m
+confirmada  casa-dos-vettii | wikidata e wikivoyage:en concordam, a 14 m
+confirmada  terme-suburbane-di-pompei | overture:meta e wikidata concordam, a 12 m
+confirmada  terme-del-foro | openstreetmap e overture:meta concordam, a 7 m
+confirmada  casa-do-fauno | wikidata e wikivoyage:en concordam, a 9 m
+confirmada  terme-stabiane | wikidata e wikivoyage:de concordam, a 6 m
+confirmada  anfiteatro-de-pompeia | openstreetmap e wikidata concordam, a 18 m
+em dúvida   templo-de-apolo | overture:brightquery põe "Temple Of Apollo" longe, a 37,4 km
+confirmada  tempio-di-venere | overture:meta e wikidata concordam, a 16 m
+confirmada  palestra-grande | openstreetmap e overture:meta concordam, a 2 m
+confirmada  orto-dei-fuggiaschi | openstreetmap e wikidata concordam, a 8 m
+confirmada  lupanar | openstreetmap e wikipedia:en concordam, a 2 m
+confirmada  villa-di-poppea | wikidata e wikivoyage:de concordam, a 34 m
+confirmada  villa-arianna | overture:meta e wikivoyage:de concordam, a 15 m
+confirmada  basilica-de-nossa-senhora-do-rosario-de-pompeia | wikidata e wikivoyage:fr concordam, a 12 m
+confirmada  herculano | overture:meta e wikivoyage:de concordam, a 15 m
+confirmada  casa-dei-cervi | openstreetmap e overture:foursquare concordam, a 5 m
+confirmada  casa-del-tramezzo-di-legno | wikipedia:it e wikivoyage:de concordam, a 2 m
+confirmada  casa-sannitica | openstreetmap e overture:meta concordam, a 2 m
+confirmada  casa-dello-scheletro | openstreetmap e wikivoyage:de concordam, a 4 m
+confirmada  casa-dell-atrio-a-mosaico | overture:meta e wikipedia:it concordam, a 2 m
+confirmada  reggia-di-portici | overture:meta e wikidata concordam, a 13 m
+confirmada  villa-campolieto | openstreetmap e wikidata concordam, a 8 m
+confirmada  villa-delle-ginestre | openstreetmap e wikidata concordam, a 4 m
+confirmada  observatorio-do-vesuvio | overture:meta e wikipedia:en concordam, a 9 m
+confirmada  vesuvio | openstreetmap e wikidata concordam, a 4 m
+confirmada  parco-nazionale-del-vesuvio | overture:meta e wikidata concordam, a 203 m
+confirmada  pozzuoli | openstreetmap e wikipedia:it concordam, a 53 m
+confirmada  anfiteatro-flaviano | openstreetmap e wikivoyage:de concordam, a 5 m
+confirmada  macelo-de-pozzuoli | overture:meta e wikidata concordam, a 24 m
+confirmada  solfatara-di-pozzuoli | wikidata e wikivoyage:it concordam, a 178 m
+confirmada  rione-terra | openstreetmap e overture:meta concordam, a 19 m
+confirmada  catedral-de-pozzuoli | openstreetmap e wikipedia:en concordam, a 5 m
+confirmada  campi-flegrei | overture:meta e wikipedia:it concordam, a 76 m
+confirmada  baias | openstreetmap e wikivoyage:de concordam, a 52 m
+confirmada  museo-archeologico-dei-campi-flegrei | overture:meta e wikidata concordam, a 9 m
+confirmada  piscina-mirabilis | openstreetmap e wikivoyage:de concordam, a 5 m
+confirmada  bacoli | openstreetmap e wikidata concordam, a 361 m
+confirmada  cumas | overture:meta e wikidata concordam, a 266 m
+confirmada  capo-miseno | openstreetmap e overture:meta concordam, a 19 m
+confirmada  castello-aragonese-2 | overture:meta e wikipedia:it concordam, a 9 m
+confirmada  casina-vanvitelliana | openstreetmap e overture:meta concordam, a 4 m
+confirmada  lago-fusaro | openstreetmap e wikipedia:it concordam, a 20 m
+confirmada  lago-d-averno | openstreetmap e wikipedia:it concordam, a 41 m
+confirmada  caserta | openstreetmap e overture:brightquery concordam, a 283 m
+confirmada  reggia-di-caserta | openstreetmap e overture:meta concordam, a 3 m
+confirmada  acquedotto-carolino | overture:meta e wikidata concordam, a 6 m
+confirmada  belvedere-di-san-leucio | openstreetmap e wikidata concordam, a 23 m
+confirmada  san-leucio | openstreetmap e wikipedia:it concordam, a 196 m
+confirmada  mitreo-di-santa-maria-capua-vetere | overture:meta e wikidata concordam, a 3 m
+confirmada  anfiteatro-campano | openstreetmap e wikidata concordam, a 22 m
+confirmada  duomo-di-capua | openstreetmap e wikidata concordam, a 5 m
+confirmada  museo-provinciale-campano-di-capua | overture:meta e wikidata concordam, a 2 m
+confirmada  oasi-bosco-di-san-silvestro | openstreetmap e wikidata concordam, a 443 m
+confirmada  pesto | openstreetmap e overture:meta concordam, a 94 m
+confirmada  museo-archeologico-nazionale-di-paestum | overture:meta e wikipedia:it concordam, a 4 m
+confirmada  eleia | overture:meta e wikivoyage:de concordam, a 128 m
+confirmada  tempio-di-nettuno | wikidata e wikivoyage:it concordam, a 10 m
+confirmada  templo-de-atena | overture:meta e wikipedia:en concordam, a 5 m
+confirmada  santa-maria-di-castellabate | wikidata e wikivoyage:de concordam, a 210 m
+confirmada  acciaroli | openstreetmap e wikidata concordam, a 133 m
+confirmada  foce-del-sele | openstreetmap e wikidata concordam, a 60 m
+confirmada  museo-archeologico-della-media-valle-del-sele | overture:meta e wikipedia:it concordam, a 23 m
+REPROVADA   parque-nacional-do-cilento-e-do-vale-de-diano-com-os-sitios | ponto arredondado: só 1 casa(s) decimal(is)
+confirmada  calore-lucano | overture:meta e wikidata concordam, a 65 m
+em dúvida   oasi-di-persano | só a própria fonte da posição a apoia (overture:meta, wikimedia)
+confirmada  salerno | openstreetmap e wikidata concordam, a 21 m
+confirmada  catedral-de-salerno | wikipedia:it e wikivoyage:de concordam, a 8 m
+confirmada  castello-di-arechi | overture:meta e wikivoyage:de concordam, a 10 m
+confirmada  giardino-della-minerva | openstreetmap e wikivoyage:de concordam, a 13 m
+confirmada  museo-diocesano-di-salerno | wikipedia:it e wikivoyage:de concordam, a 8 m
+confirmada  pinacoteca-provinciale | overture:meta e wikidata concordam, a 22 m
+confirmada  museo-roberto-papi | openstreetmap e wikidata concordam, a 2 m
+confirmada  museo-archeologico-provinciale-di-salerno | overture:meta e wikidata concordam, a 11 m
+confirmada  lungomare-trieste | overture:meta e wikidata concordam, a 33 m
+confirmada  acquedotto-medievale-di-salerno | openstreetmap e overture:meta concordam, a 12 m
+confirmada  forte-la-carnale | openstreetmap e overture:meta concordam, a 15 m
+em dúvida   costa-amalfitana | sem fonte anotada: o único apoio, overture:meta "Costiera Amalfitana" a 929 m, pode ser a própria fonte
+confirmada  amalfi | overture:meta e wikipedia:pt concordam, a 37 m
+confirmada  duomo-di-amalfi | openstreetmap e wikidata concordam, a 32 m
+confirmada  chiostro-del-paradiso | wikidata e wikivoyage:en concordam, a 2 m
+confirmada  museo-della-carta | overture:meta e wikivoyage:de concordam, a 9 m
+confirmada  positano | openstreetmap e wikivoyage:de concordam, a 73 m
+confirmada  ravello | openstreetmap e wikidata concordam, a 64 m
+confirmada  duomo-di-ravello | openstreetmap e wikivoyage:de concordam, a 5 m
+confirmada  villa-rufolo | openstreetmap e wikivoyage:de concordam, a 2 m
+confirmada  villa-cimbrone | wikidata e wikivoyage:de concordam, a 4 m
+em dúvida   atrani-costiera-amalfitana | só a própria fonte da posição a apoia (overture:meta)
+confirmada  praiano | openstreetmap e wikivoyage:de concordam, a 88 m
+confirmada  minori | openstreetmap e wikivoyage:de concordam, a 35 m
+confirmada  cetara | openstreetmap e wikivoyage:de concordam, a 50 m
+confirmada  vietri-sul-mare | openstreetmap e wikivoyage:de concordam, a 18 m
+confirmada  museo-civico-e-della-ceramica | overture:meta e wikidata concordam, a 7 m
+em dúvida   riserva-statale-valle-delle-ferriere | só a própria fonte da posição a apoia (overture:meta, wikimedia)
+confirmada  fiordo-di-furore | wikidata e wikivoyage:de concordam, a 11 m
+em dúvida   sentiero-degli-dei | overture:meta põe "Sentiero Degli Dei" longe, a 622 m
+confirmada  gruta-esmeralda | overture:meta e wikipedia:it concordam, a 4 m
+confirmada  capo-conca | overture:meta e wikidata concordam, a 744 m
+confirmada  spiaggia-di-fornillo | overture:meta e wikivoyage:de concordam, a 19 m
+confirmada  spiaggia-grande | openstreetmap e wikivoyage:de concordam, a 18 m
+confirmada  sorrento | openstreetmap e wikipedia:pt concordam, a 171 m
+em dúvida   peninsula-sorrentina | só a própria fonte da posição a apoia (overture:meta, wikimedia)
+confirmada  museu-correale | wikipedia:it e wikivoyage:it concordam, a 7 m
+confirmada  villa-comunale-salve-d-esposito | wikidata e wikivoyage:it concordam, a 11 m
+confirmada  piazza-torquato-tasso | openstreetmap e wikidata concordam, a 11 m
+confirmada  castellammare-di-stabia | openstreetmap e wikidata concordam, a 50 m
+confirmada  scavi-archeologici-di-stabia | overture:meta e wikipedia:en concordam, a 13 m
+em dúvida   area-naturale-marina-protetta-punta-campanella | overture:meta põe "Area Naturale Marina Protetta Punta Campanella" longe, a 1,7 km
+confirmada  area-naturale-baia-di-ieranto | overture:meta e wikivoyage:it concordam, a 90 m
+confirmada  isquia | overture:meta e wikipedia:en concordam, a 11 m
+confirmada  castello-aragonese | overture:meta e wikivoyage:en concordam, a 22 m
+em dúvida   borgo-di-ischia-ponte | só a própria fonte da posição a apoia (overture:meta)
+em dúvida   forio-d-ischia | wikipedia:it põe "Forio" longe, a 591 m
+confirmada  monte-epomeo | wikipedia:it e wikivoyage:en concordam, a 2 m
+confirmada  museo-archeologico-di-pithecusae | wikidata e wikivoyage:en concordam, a 6 m
+confirmada  giardini-ravino | openstreetmap e wikivoyage:en concordam, a 3 m
+confirmada  spiaggia-di-citara | overture:meta e wikivoyage:en concordam, a 99 m
+confirmada  terme-di-cavascura | overture:meta e wikidata concordam, a 4 m
+confirmada  vivara | openstreetmap e overture:meta concordam, a 49 m
+confirmada  benevento | openstreetmap e wikipedia:pt concordam, a 385 m
+confirmada  arco-de-trajano | openstreetmap e overture:meta concordam, a 2 m
+confirmada  teatro-romano-di-benevento | wikipedia:en e wikivoyage:it concordam, a 11 m
+confirmada  duomo-di-benevento | overture:meta e wikidata concordam, a 5 m
+confirmada  rocca-dei-rettori | overture:meta e wikipedia:en concordam, a 2 m
+confirmada  ponte-leproso | openstreetmap e overture:foursquare concordam, a 2 m
+em dúvida   obelischi-egizi-di-benevento | só a própria fonte da posição a apoia (wikimedia, wikivoyage)
+confirmada  museo-d-arte-contemporanea-sannio | overture:meta e wikidata concordam, a 38 m
+confirmada  avellino | wikidata e wikivoyage:it concordam, a 119 m
+confirmada  santuario-di-san-gerardo-maiella | openstreetmap e wikidata concordam, a 15 m
+confirmada  museo-irpino | overture:foursquare e wikivoyage:it concordam, a 14 m
+confirmada  parco-regionale-del-taburno-camposauro | overture:meta e wikidata concordam, a 806 m
+em dúvida   taburno-camposauro | só a própria fonte da posição a apoia (overture:meta, wikimedia)
+em dúvida   parco-regionale-monti-picentini | só a própria fonte da posição a apoia (overture:meta, wikimedia)
+em dúvida   parco-regionale-del-partenio | só a própria fonte da posição a apoia (overture:meta, wikimedia)
+confirmada  riserva-naturale-cratere-degli-astroni | openstreetmap e overture:meta concordam, a 319 m
+confirmada  acquedotto-romano-del-serino | overture:meta e wikipedia:en concordam, a 3 m
+em dúvida   capri | sem posição: sem duas origens independentes de acordo
+em dúvida   anacapri | sem posição: nenhuma base aberta tem este nome
+em dúvida   procida | sem posição: sem duas origens independentes de acordo
+em dúvida   ischia-ilha | sem posição: há mais de um lugar com este nome e duas origens
+em dúvida   grotta-azzurra | sem posição: nenhuma base aberta tem este nome
+em dúvida   faraglioni | sem posição: nenhuma base aberta tem este nome
+em dúvida   villa-jovis | sem posição: sem duas origens independentes de acordo
+em dúvida   certosa-di-san-giacomo | sem posição: sem duas origens independentes de acordo
+em dúvida   villa-san-michele | sem posição: sem duas origens independentes de acordo
+em dúvida   certosa-di-padula | sem posição: nenhuma base aberta tem este nome
+confirmada  agropoli | openstreetmap e overture:meta concordam, a 486 m
+em dúvida   palinuro | sem posição: sem duas origens independentes de acordo
+
+1032 lugar(es) em candidatos.json: 933 confirmada(s), 1 provável(is), 88 em dúvida, 10 reprovada(s).
+Confirmadas mais prováveis entre os escolhidos para o guia: 934 de 1032 (90,5%). Passa no mínimo de 70%.
+```
+
+## baixar: ok
+
+```
+abriu                               orto-dei-fuggiaschi  https://en.wikipedia.org/wiki/Garden_of_the_Fugitives
+não existe ou site fora do ar       monte-di-pieta  http://www.incampania.com/beniculturali.cfm?s=5&Menu_ID=211&Sub_ID=213&Info_ID=4298  (o site demorou demais para responder)
+abriu                               templo-de-jupiter  https://it.wikipedia.org/wiki/Tempio_di_Giove_(Pompei)
+abriu                               lupanar  https://en.wikipedia.org/wiki/Lupanar
+abriu                               teatro-de-pompeia  http://www.teatrostabilenapoli.it/pompeii-theatrum-mundi/biglietteria
+abriu                               macelo-de-pompeia  https://it.wikipedia.org/wiki/Macellum_(Pompei)
+abriu                               villa-di-poppea  https://en.wikipedia.org/wiki/Villa_Poppaea
+abriu                               teatro-de-pompeia  https://pt.wikipedia.org/wiki/Teatro_de_Pompeia
+abriu                               basilica-de-nossa-senhora-do-rosario-de-pompeia  https://en.wikipedia.org/wiki/Shrine_of_the_Virgin_of_the_Rosary_of_Pompei
+abriu                               forum-de-pompeia  https://it.wikipedia.org/wiki/Foro_di_Pompei
+abriu                               forum-de-pompeia  https://pt.wikipedia.org/wiki/F%C3%B3rum_de_Pompeia
+abriu                               herculano  https://en.wikipedia.org/wiki/Herculaneum
+abriu                               casa-dos-vettii  https://it.wikipedia.org/wiki/Casa_dei_Vettii
+abriu                               anfiteatro-de-pompeia  https://pt.wikipedia.org/wiki/Anfiteatro_de_Pompeia
+abriu                               reggia-di-portici  https://en.wikipedia.org/wiki/Royal_Palace_of_Portici
+abriu                               terme-suburbane-di-pompei  https://it.wikipedia.org/wiki/Terme_Suburbane_(Pompei)
+abriu                               eleia  https://pt.wikipedia.org/wiki/Eleia
+abriu                               observatorio-do-vesuvio  https://en.wikipedia.org/wiki/Vesuvius_Observatory
+abriu                               terme-del-foro  https://it.wikipedia.org/wiki/Terme_del_Foro_(Pompei)
+abriu                               isquia  https://pt.wikipedia.org/wiki/%C3%8Dsquia
+abriu                               pompeia  http://www.pompeiisites.org
+abriu                               forum-de-pompeia  http://www.pompeiisites.org
+abriu                               terme-suburbane-di-pompei  http://www.pompeiisites.org
+abriu                               vesuvio  https://en.wikipedia.org/wiki/Mount_Vesuvius
+abriu                               casa-do-fauno  https://it.wikipedia.org/wiki/Casa_del_Fauno
+abriu                               casa-do-poeta-tragico  https://pompeiisites.org/sito_archeologico/casa-del-poeta-tragico/
+abriu                               basilica-de-nossa-senhora-do-rosario-de-pompeia  http://www.santuario.it/
+abriu                               parco-nazionale-del-vesuvio  https://en.wikipedia.org/wiki/Vesuvius_National_Park
+abriu                               terme-stabiane  https://it.wikipedia.org/wiki/Terme_Stabiane
+abriu                               herculano  https://ercolano.cultura.gov.it/
+abriu                               anfiteatro-flaviano  https://en.wikipedia.org/wiki/Flavian_Amphitheater_(Pozzuoli)
+abriu                               anfiteatro-de-pompeia  https://it.wikipedia.org/wiki/Anfiteatro_romano_di_Pompei
+abriu                               templo-de-isis  http://pompeiisites.org/en/archaeological-site/temple-of-isis/
+abriu                               macelo-de-pozzuoli  https://en.wikipedia.org/wiki/Macellum_of_Pozzuoli
+abriu                               templo-de-apolo  https://it.wikipedia.org/wiki/Tempio_di_Apollo_(Pompei)
+abriu                               solfatara-di-pozzuoli  https://en.wikipedia.org/wiki/Solfatara_(volcano)
+abriu                               templo-de-jupiter  http://pompeiisites.org
+abriu                               tempio-di-venere  https://it.wikipedia.org/wiki/Tempio_di_Venere_(Pompei)
+abriu                               rione-terra  https://en.wikipedia.org/wiki/Rione_Terra
+abriu                               palestra-grande  https://it.wikipedia.org/wiki/Palestra_Grande
+abriu                               macelo-de-pompeia  http://pompeiisites.org/sito_archeologico/macellum/
+abriu                               catedral-de-pozzuoli  https://en.wikipedia.org/wiki/Pozzuoli_Cathedral
+abriu                               lupanar  https://it.wikipedia.org/wiki/Lupanare
+abriu                               casa-dos-vettii  https://pompeiisites.org/sito_archeologico/casa-dei-vettii/
+abriu                               campi-flegrei  https://en.wikipedia.org/wiki/Phlegraean_Fields
+abriu                               villa-di-poppea  https://it.wikipedia.org/wiki/Villa_di_Poppea
+abriu                               terme-del-foro  http://pompeiisites.org/en/archaeological-site/forum-baths/
+abriu                               baias  https://en.wikipedia.org/wiki/Baiae
+abriu                               basilica-de-nossa-senhora-do-rosario-de-pompeia  https://it.wikipedia.org/wiki/Santuario_della_Beata_Vergine_del_Rosario_di_Pompei
+abriu                               piscina-mirabilis  https://en.wikipedia.org/wiki/Piscina_Mirabilis
+abriu                               herculano  https://it.wikipedia.org/wiki/Scavi_archeologici_di_Ercolano
+abriu                               tempio-di-venere  http://pompeiisites.org/en/archaeological-site/comitium-and-municipal-buildings/
+abriu                               cumas  https://en.wikipedia.org/wiki/Cumae
+abriu                               casa-dei-cervi  https://it.wikipedia.org/wiki/Casa_dei_Cervi
+abriu                               villa-di-poppea  https://pompeiisites.org/oplontis/villa-di-poppea/
+abriu                               capo-miseno  https://en.wikipedia.org/wiki/Cape_Miseno
+abriu                               casa-del-tramezzo-di-legno  https://it.wikipedia.org/wiki/Casa_del_Tramezzo_di_Legno
+abriu                               casina-vanvitelliana  https://en.wikipedia.org/wiki/Casina_Vanvitelliana
+abriu                               casa-sannitica  https://it.wikipedia.org/wiki/Casa_Sannitica
+abriu                               villa-arianna  http://pompeiisites.org/en/stabiae-en-2/villa-arianna/
+não existe ou site fora do ar       casa-del-tramezzo-di-legno  http://www.ercolano.beniculturali.it  (o site demorou demais para responder)
+abriu                               lago-fusaro  https://en.wikipedia.org/wiki/Fusaro_Lake
+abriu                               reggia-di-portici  https://www.museireggiadiportici.it/it/scopri/reggia-di-portici.html
+abriu                               casa-dello-scheletro  https://it.wikipedia.org/wiki/Casa_dello_Scheletro
+abriu                               scavi-archeologici-di-stabia  https://pompeiisites.org/stabiae/
+abriu                               villa-campolieto  http://www.villevesuviane.net
+abriu                               lago-d-averno  https://en.wikipedia.org/wiki/Lake_Avernus
+abriu                               casa-dell-atrio-a-mosaico  https://it.wikipedia.org/wiki/Casa_dell%27Atrio_a_Mosaico
+abriu                               villa-delle-ginestre  http://villevesuviane.net/le-ville/villa-delle-ginestre/
+abriu                               caserta  https://en.wikipedia.org/wiki/Caserta
+abriu                               casa-dell-atrio-a-mosaico  https://it.wikipedia.org/wiki/Casa_dell'Atrio_a_Mosaico
+abriu                               reggia-di-caserta  https://en.wikipedia.org/wiki/Royal_Palace_of_Caserta
+abriu                               reggia-di-portici  https://it.wikipedia.org/wiki/Reggia_di_Portici
+abriu                               observatorio-do-vesuvio  http://www.ov.ingv.it
+abriu                               parco-nazionale-del-vesuvio  https://www.parconazionaledelvesuvio.it/
+abriu                               acquedotto-carolino  https://en.wikipedia.org/wiki/Aqueduct_of_Vanvitelli
+abriu                               villa-campolieto  https://it.wikipedia.org/wiki/Villa_Campolieto
+não existe ou site fora do ar       anfiteatro-flaviano  https://pafleg.cultura.gov.it/it/4388/localit/66/anfiteatro-flavio  (o site respondeu com erro 404)
+não existe ou site fora do ar       solfatara-di-pozzuoli  https://parcodeicampiflegrei.it/27-conoscere-il-parco/siti-naturalistici-e-paesaggistici/aree-del-parco/53-solfatara.html  (o site respondeu com erro 404)
+não existe ou site fora do ar       macelo-de-pozzuoli  https://pafleg.cultura.gov.it/it/4388/localit/67/macellum-tempio-di-serapide  (o site respondeu com erro 404)
+abriu                               san-leucio  https://en.wikipedia.org/wiki/San_Leucio
+abriu                               villa-delle-ginestre  https://it.wikipedia.org/wiki/Villa_delle_Ginestre
+abriu                               rione-terra  http://www.rioneterra.it/
+não existe ou site fora do ar       castello-aragonese-2  https://pafleg.cultura.gov.it/it/4388/localit/55/museo-archeologico-dei-campi-flegrei-e-castello  (o site respondeu com erro 404)
+abriu                               anfiteatro-campano  https://en.wikipedia.org/wiki/Amphitheatre_of_ancient_Capua
+abriu                               observatorio-do-vesuvio  https://it.wikipedia.org/wiki/Osservatorio_Vesuviano
+abriu                               catedral-de-pozzuoli  http://www.cattedralepozzuoli.it/
+não existe ou site fora do ar       piscina-mirabilis  https://www.historyofbacoli.it/monumenti1/piscina-mirabile  (robots.txt respondeu com erro 530)
+não existe ou site fora do ar       cumas  http://cir.campania.beniculturali.it/archeocuma/  (o endereço do site não foi encontrado)
+não existe ou site fora do ar       forte-la-carnale  http://cir.campania.beniculturali.it/salerno  (o endereço do site não foi encontrado)
+não existe ou site fora do ar       museo-archeologico-dei-campi-flegrei  http://www.pafleg.it/it/4388/localita/55/museo-archeologico-dei-campi-flegrei-nel  (o endereço do site não foi encontrado)
+abriu                               duomo-di-capua  https://en.wikipedia.org/wiki/Capua_Cathedral
+abriu                               vesuvio  https://it.wikipedia.org/wiki/Vesuvio
+abriu                               museo-provinciale-campano-di-capua  https://en.wikipedia.org/wiki/Museo_Campano
+abriu                               parco-nazionale-del-vesuvio  https://it.wikipedia.org/wiki/Parco_nazionale_del_Vesuvio
+abriu                               caserta  http://www.comune.caserta.it
+abriu                               reggia-di-caserta  http://reggiadicaserta.cultura.gov.it/
+recusada pelo site                  san-leucio  http://www.sanleucionline.it  (o site recusou o pedido (erro 403))
+abriu                               belvedere-di-san-leucio  https://www.belvederedisanleucio.it/
+abriu                               pesto  https://en.wikipedia.org/wiki/Paestum
+abriu                               anfiteatro-flaviano  https://it.wikipedia.org/wiki/Anfiteatro_Flavio_(Pozzuoli)
+abriu                               mitreo-di-santa-maria-capua-vetere  https://museicampania.cultura.gov.it/mitreo-di-santa-maria-capua-vetere-modalita-di-accesso-e-prenotazione/
+abriu                               museo-archeologico-nazionale-di-paestum  https://en.wikipedia.org/wiki/National_Archaeological_Museum_of_Paestum
+abriu                               macelo-de-pozzuoli  https://it.wikipedia.org/wiki/Macellum_di_Pozzuoli
+abriu                               museo-archeologico-della-media-valle-del-sele  https://museicampania.cultura.gov.it/
+abriu                               eleia  https://en.wikipedia.org/wiki/Velia
+abriu                               solfatara-di-pozzuoli  https://it.wikipedia.org/wiki/Solfatara_di_Pozzuoli
+abriu                               museo-provinciale-campano-di-capua  https://www.museocampanocapua.it/
+abriu                               tempio-di-nettuno  https://en.wikipedia.org/wiki/Second_Temple_of_Hera_(Paestum)
+abriu                               rione-terra  https://it.wikipedia.org/wiki/Rione_Terra
+abriu                               catedral-de-pozzuoli  https://it.wikipedia.org/wiki/Cattedrale_di_Pozzuoli
+abriu                               templo-de-atena  https://en.wikipedia.org/wiki/Temple_of_Athena_(Paestum)
+abriu                               santa-maria-di-castellabate  https://en.wikipedia.org/wiki/Santa_Maria_di_Castellabate
+abriu                               campi-flegrei  https://it.wikipedia.org/wiki/Campi_Flegrei
+abriu                               pesto  https://parchipaestumvelia.cultura.gov.it/
+abriu                               eleia  https://parchipaestumvelia.cultura.gov.it/
+não existe ou site fora do ar       museo-archeologico-nazionale-di-paestum  http://www.museopaestum.beniculturali.it  (o endereço do site não foi encontrado)
+abriu                               baias  https://it.wikipedia.org/wiki/Baia_(Bacoli)
+abriu                               acciaroli  https://en.wikipedia.org/wiki/Acciaroli
+abriu                               museo-archeologico-dei-campi-flegrei  https://it.wikipedia.org/wiki/Museo_archeologico_dei_Campi_Flegrei
+abriu                               parque-nacional-do-cilento-e-do-vale-de-diano-com-os-sitios  https://en.wikipedia.org/wiki/Parco_Nazionale_del_Cilento,_Vallo_di_Diano_e_Alburni
+abriu                               templo-de-atena  http://www.paestumsites.it/
+vazia                               oasi-bosco-di-san-silvestro  http://www.laghiandaia.info/  (a página não tem texto)
+abriu                               calore-lucano  https://en.wikipedia.org/wiki/Calore_Lucano
+abriu                               piscina-mirabilis  https://it.wikipedia.org/wiki/Piscina_mirabilis
+abriu                               parque-nacional-do-cilento-e-do-vale-de-diano-com-os-sitios  https://www.cilentoediano.it
+abriu                               acciaroli  http://www.acciaroli.it/
+abriu                               salerno  https://en.wikipedia.org/wiki/Salerno
+abriu                               cumas  https://it.wikipedia.org/wiki/Cuma
+abriu                               catedral-de-salerno  https://en.wikipedia.org/wiki/Salerno_Cathedral
+abriu                               salerno  http://www.comune.salerno.it
+abriu                               acquedotto-medievale-di-salerno  http://www.comune.salerno.it
+abriu                               capo-miseno  https://it.wikipedia.org/wiki/Capo_Miseno
+não existe ou site fora do ar       oasi-di-persano  http://www.wwf.it/client/render.aspx?content=0&root=2412  (o site respondeu com erro 404)
+abriu                               castello-di-arechi  https://en.wikipedia.org/wiki/Arechi_Castle
+abriu                               castello-aragonese-2  https://it.wikipedia.org/wiki/Castello_Aragonese_(Baia)
+abriu                               catedral-de-salerno  http://www.cattedraledisalerno.it/
+abriu                               giardino-della-minerva  https://en.wikipedia.org/wiki/Minerva%27s_Garden_(Salerno)
+abriu                               casina-vanvitelliana  https://it.wikipedia.org/wiki/Casina_Vanvitelliana
+não existe ou site fora do ar       riserva-naturale-cratere-degli-astroni  http://www.wwf.it/noi_facciamo/difendiamo_le_specie_animali_e_vegetali/difendiamo_gli_ambienti_naturali/oasi/campania/cratere_degli_astroni/  (o site respondeu com erro 404)
+recusada pelo site                  castello-di-arechi  http://www.ilcastellodiarechi.it  (o robots.txt do site não permite abrir esta página)
+abriu                               costa-amalfitana  https://en.wikipedia.org/wiki/Amalfi_Coast
+abriu                               lago-fusaro  https://it.wikipedia.org/wiki/Lago_Fusaro
+abriu                               duomo-di-amalfi  https://en.wikipedia.org/wiki/Amalfi_Cathedral
+abriu                               lago-d-averno  https://it.wikipedia.org/wiki/Lago_d%27Averno
+abriu                               villa-rufolo  https://en.wikipedia.org/wiki/Villa_Rufolo
+abriu                               caserta  https://it.wikipedia.org/wiki/Caserta
+abriu                               museo-diocesano-di-salerno  http://museodiocesanodisalerno.it/
+abriu                               villa-cimbrone  https://en.wikipedia.org/wiki/Villa_Cimbrone
+abriu                               reggia-di-caserta  https://it.wikipedia.org/wiki/Reggia_di_Caserta
+abriu                               acquedotto-carolino  https://it.wikipedia.org/wiki/Acquedotto_Carolino
+abriu                               museo-civico-e-della-ceramica  https://en.wikipedia.org/wiki/City_Museum_and_Ceramics_Gallery_(Ariano_Irpino)
+não existe ou site fora do ar       pinacoteca-provinciale  https://cultura.comune.salerno.it/it/luogo/Pinacoteca-Provinciale  (o site respondeu com erro 404)
+abriu                               giardino-della-minerva  http://www.giardinodellaminerva.it
+abriu                               gruta-esmeralda  https://en.wikipedia.org/wiki/Grotta_dello_Smeraldo
+abriu                               belvedere-di-san-leucio  https://it.wikipedia.org/wiki/Belvedere_di_San_Leucio
+abriu                               museo-roberto-papi  http://www.fondazionescuolamedicasalernitana.org/
+não existe ou site fora do ar       lungomare-trieste  http://www.livesalerno.com/it/lungomare-di-salerno  (robots.txt respondeu com erro 503)
+recusada pelo site                  costa-amalfitana  http://www.amalficoastweb.com/index_italiano.html  (o robots.txt do site não permite abrir esta página)
+abriu                               peninsula-sorrentina  https://en.wikipedia.org/wiki/Sorrento_Peninsula
+abriu                               san-leucio  https://it.wikipedia.org/wiki/San_Leucio_(Caserta)
+abriu                               museu-correale  https://en.wikipedia.org/wiki/Museum_Correale
+abriu                               mitreo-di-santa-maria-capua-vetere  https://it.wikipedia.org/wiki/Mitreo_di_Santa_Maria_Capua_Vetere
+abriu                               amalfi  http://www.comune.amalfi.sa.it/
+abriu                               piazza-torquato-tasso  https://en.wikipedia.org/wiki/Piazza_Tasso,_Sorrento
+abriu                               anfiteatro-campano  https://it.wikipedia.org/wiki/Anfiteatro_campano
+não existe ou site fora do ar       duomo-di-amalfi  http://www.parrocchiaamalfi.com/cattedrale/cattedrale/  (o site respondeu com erro 500)
+abriu                               piazza-torquato-tasso  https://en.wikipedia.org/wiki/Piazza_Tasso%2C_Sorrento
+abriu                               duomo-di-capua  https://it.wikipedia.org/wiki/Duomo_di_Capua
+abriu                               castellammare-di-stabia  https://en.wikipedia.org/wiki/Castellammare_di_Stabia
+abriu                               museo-provinciale-campano-di-capua  https://it.wikipedia.org/wiki/Museo_provinciale_campano_di_Capua
+abriu                               chiostro-del-paradiso  http://museodiocesanoamalfi.it/app/it/il-chiostro-del-paradiso/
+abriu                               scavi-archeologici-di-stabia  https://en.wikipedia.org/wiki/Excavation_of_Stabiae
+abriu                               oasi-bosco-di-san-silvestro  https://it.wikipedia.org/wiki/Oasi_Bosco_di_San_Silvestro
+abriu                               museo-della-carta  http://www.museodellacarta.it
+abriu                               isquia  https://en.wikipedia.org/wiki/Ischia
+abriu                               ischia-ilha  https://en.wikipedia.org/wiki/Ischia
+abriu                               duomo-di-ravello  https://www.duomoravello.it/
+abriu                               pesto  https://it.wikipedia.org/wiki/Paestum
+abriu                               villa-rufolo  http://villarufolo.it/
+abriu                               castello-aragonese  https://en.wikipedia.org/wiki/Aragonese_Castle
+abriu                               museo-archeologico-nazionale-di-paestum  https://it.wikipedia.org/wiki/Museo_archeologico_nazionale_di_Paestum
+abriu                               monte-epomeo  https://en.wikipedia.org/wiki/Mount_Epomeo
+abriu                               tempio-di-nettuno  https://it.wikipedia.org/wiki/Tempio_di_Nettuno_(Paestum)
+não existe ou site fora do ar       villa-cimbrone  http://www.villacimbrone.com/en  (o site respondeu com erro 404)
+abriu                               giardini-ravino  https://en.wikipedia.org/wiki/Giardini_Ravino
+não existe ou site fora do ar       museo-archeologico-provinciale-di-salerno  http://www.museibiblioteche.provincia.salerno.it/index.php?option=com_content&view=article&id=8&Itemid=113&lang=it  (o site demorou demais para responder)
+abriu                               templo-de-atena  https://it.wikipedia.org/wiki/Tempio_di_Atena_(Paestum)
+abriu                               spiaggia-di-citara  https://en.wikipedia.org/wiki/Citara
+abriu                               santa-maria-di-castellabate  https://it.wikipedia.org/wiki/Santa_Maria_di_Castellabate
+abriu                               vivara  https://en.wikipedia.org/wiki/Vivara
+abriu                               acciaroli  https://it.wikipedia.org/wiki/Acciaroli
+abriu                               atrani-costiera-amalfitana  http://www.amalficoast.it/paesi/atrani-3.aspx
+abriu                               arco-de-trajano  https://en.wikipedia.org/wiki/Arch_of_Trajan_(Benevento)
+abriu                               museo-archeologico-della-media-valle-del-sele  https://it.wikipedia.org/wiki/Museo_archeologico_nazionale_di_Eboli_e_della_media_valle_del_Sele
+abriu                               museo-civico-e-della-ceramica  https://museoceramicaariano.it/
+abriu                               riserva-statale-valle-delle-ferriere  https://www.lavalledelleferriere.com/
+não existe ou site fora do ar       fiordo-di-furore  http://www.ilfiordodifurore.com/fiordo_di_furore.html  (o site respondeu com erro 404)
+abriu                               teatro-romano-di-benevento  https://en.wikipedia.org/wiki/Roman_Theatre,_Benevento
+não existe ou site fora do ar       capo-conca  http://www.torrecapodiconca.it/  (o endereço do site não foi encontrado)
+abriu                               parque-nacional-do-cilento-e-do-vale-de-diano-com-os-sitios  https://it.wikipedia.org/wiki/Parco_nazionale_del_Cilento,_Vallo_di_Diano_e_Alburni
+abriu                               calore-lucano  https://it.wikipedia.org/wiki/Calore_Lucano
+abriu                               duomo-di-benevento  https://en.wikipedia.org/wiki/Benevento_Cathedral
+abriu                               spiaggia-di-fornillo  https://www.fornillobeach.com
+abriu                               rocca-dei-rettori  https://en.wikipedia.org/wiki/Rocca_dei_Rettori
+abriu                               oasi-di-persano  https://it.wikipedia.org/wiki/Oasi_di_Persano
+abriu                               spiaggia-grande  http://www.positanonline.it/
+abriu                               santuario-di-san-gerardo-maiella  https://en.wikipedia.org/wiki/Sanctuary_of_San_Gerardo_Maiella
+abriu                               salerno  https://it.wikipedia.org/wiki/Salerno
+abriu                               taburno-camposauro  https://en.wikipedia.org/wiki/Taburno_Camposauro
+abriu                               peninsula-sorrentina  http://www.penisolasorrentina.info/
+abriu                               catedral-de-salerno  https://it.wikipedia.org/wiki/Cattedrale_di_Salerno
+abriu                               parco-regionale-monti-picentini  https://en.wikipedia.org/wiki/Monti_Picentini_Regional_Park
+abriu                               castello-di-arechi  https://it.wikipedia.org/wiki/Castello_di_Arechi
+abriu                               museu-correale  https://www.museocorreale.it/
+abriu                               acquedotto-romano-del-serino  https://en.wikipedia.org/wiki/Aqua_Augusta_(Naples)
+abriu                               giardino-della-minerva  https://it.wikipedia.org/wiki/Giardino_della_Minerva
+abriu                               villa-comunale-salve-d-esposito  http://www.comune.sorrento.na.it
+abriu                               capri  https://en.wikipedia.org/wiki/Capri
+abriu                               museo-diocesano-di-salerno  https://it.wikipedia.org/wiki/Museo_diocesano_di_Salerno
+abriu                               castellammare-di-stabia  https://comune.castellammare-di-stabia.napoli.it/
+abriu                               anacapri  https://en.wikipedia.org/wiki/Anacapri
+abriu                               pinacoteca-provinciale  https://it.wikipedia.org/wiki/Pinacoteca_provinciale_di_Salerno
+abriu                               museo-roberto-papi  https://it.wikipedia.org/wiki/Museo_Roberto_Papi
+abriu                               procida  https://en.wikipedia.org/wiki/Procida
+abriu                               area-naturale-marina-protetta-punta-campanella  http://www.puntacampanella.org
+abriu                               grotta-azzurra  https://en.wikipedia.org/wiki/Blue_Grotto_(Capri)
+abriu                               castello-aragonese  https://www.castelloaragoneseischia.com/
+abriu                               museo-archeologico-provinciale-di-salerno  https://it.wikipedia.org/wiki/Museo_archeologico_provinciale_di_Salerno
+abriu                               faraglioni  https://en.wikipedia.org/wiki/Faraglioni
+abriu                               lungomare-trieste  https://it.wikipedia.org/wiki/Lungomare_Trieste
+abriu                               borgo-di-ischia-ponte  http://www.borgoischiaponte.it/
+abriu                               villa-jovis  https://en.wikipedia.org/wiki/Villa_Jovis
+abriu                               acquedotto-medievale-di-salerno  https://it.wikipedia.org/wiki/Acquedotto_medievale_di_Salerno
+abriu                               certosa-di-san-giacomo  https://en.wikipedia.org/wiki/Certosa_di_San_Giacomo
+abriu                               forte-la-carnale  https://it.wikipedia.org/wiki/Forte_La_Carnale
+abriu                               museo-archeologico-di-pithecusae  http://www.pithecusae.it/
+abriu                               villa-san-michele  https://en.wikipedia.org/wiki/Villa_San_Michele
+abriu                               costa-amalfitana  https://it.wikipedia.org/wiki/Costiera_amalfitana
+abriu                               certosa-di-padula  https://en.wikipedia.org/wiki/Padula_Charterhouse
+abriu                               duomo-di-amalfi  https://it.wikipedia.org/wiki/Duomo_di_Amalfi
+não existe ou site fora do ar       sentiero-degli-dei  https://ilsentierodeglidei.net/  (o site demorou demais para responder)
+abriu                               giardini-ravino  https://www.ravino.it/
+recusada pelo site                  terme-di-cavascura  https://www.cavascura.it/terme  (o site pede uma verificação contra robôs)
+abriu                               agropoli  https://en.wikipedia.org/wiki/Agropoli
+abriu                               chiostro-del-paradiso  https://it.wikipedia.org/wiki/Chiostro_del_Paradiso
+não existe ou site fora do ar       teatro-romano-di-benevento  http://www.archeosa.beniculturali.it/  (o endereço do site não foi encontrado)
+abriu                               vivara  http://www.isoladivivara.it/
+abriu                               palinuro  https://en.wikipedia.org/wiki/Palinuro
+abriu                               museo-della-carta  https://it.wikipedia.org/wiki/Museo_della_carta_(Amalfi)
+não existe ou site fora do ar       rocca-dei-rettori  http://www.beneventoturismo.it/rocca-dei-rettori  (falha de conexão: fetch failed other side closed UND_ERR_SOCKET)
+abriu                               duomo-di-ravello  https://it.wikipedia.org/wiki/Duomo_di_Ravello
+abriu                               duomo-di-benevento  http://www.diocesidibenevento.it/cattedrale/
+abriu                               villa-rufolo  https://it.wikipedia.org/wiki/Villa_Rufolo
+abriu                               museo-d-arte-contemporanea-sannio  https://retemuseale.provincia.benevento.it/museo-arcos
+abriu                               villa-cimbrone  https://it.wikipedia.org/wiki/Villa_Cimbrone
+abriu                               museo-civico-e-della-ceramica  https://it.wikipedia.org/wiki/Museo_civico_e_della_ceramica_(Ariano_Irpino)
+abriu                               museo-irpino  https://www.museoirpino.it
+abriu                               parco-regionale-del-taburno-camposauro  http://www.enteparcotaburno.it/
+abriu                               taburno-camposauro  http://www.enteparcotaburno.it/
+abriu                               riserva-statale-valle-delle-ferriere  https://it.wikipedia.org/wiki/Riserva_statale_Valle_delle_Ferriere
+abriu                               parco-regionale-monti-picentini  http://www.parcoregionalemontipicentini.it/
+abriu                               gruta-esmeralda  https://it.wikipedia.org/wiki/Grotta_dello_Smeraldo
+abriu                               peninsula-sorrentina  https://it.wikipedia.org/wiki/Penisola_sorrentina
+abriu                               museu-correale  https://it.wikipedia.org/wiki/Museo_Correale_di_Terranova
+abriu                               acquedotto-romano-del-serino  http://www.verginisanita.it
+abriu                               castellammare-di-stabia  https://it.wikipedia.org/wiki/Castellammare_di_Stabia
+não existe ou site fora do ar       parco-regionale-del-partenio  http://www.parcopartenio.it/sito/  (falha de conexão: fetch failed read ECONNRESET ECONNRESET)
+abriu                               scavi-archeologici-di-stabia  https://it.wikipedia.org/wiki/Scavi_archeologici_di_Stabia
+não existe ou site fora do ar       santuario-di-san-gerardo-maiella  http://www.sangerardo.eu  (o site demorou demais para responder)
+abriu                               area-naturale-marina-protetta-punta-campanella  https://it.wikipedia.org/wiki/Punta_Campanella
+abriu                               area-naturale-baia-di-ieranto  https://it.wikipedia.org/wiki/Area_naturale_Baia_di_Ieranto
+abriu                               castello-aragonese  https://it.wikipedia.org/wiki/Castello_Aragonese_(Ischia)
+abriu                               monte-epomeo  https://it.wikipedia.org/wiki/Monte_Epomeo
+abriu                               museo-archeologico-di-pithecusae  https://it.wikipedia.org/wiki/Museo_archeologico_di_Pithecusae
+abriu                               giardini-ravino  https://it.wikipedia.org/wiki/Giardini_Ravino
+abriu                               vivara  https://it.wikipedia.org/wiki/Isola_di_Vivara
+abriu                               arco-de-trajano  https://it.wikipedia.org/wiki/Arco_di_Traiano_(Benevento)
+abriu                               teatro-romano-di-benevento  https://it.wikipedia.org/wiki/Teatro_romano_di_Benevento
+abriu                               duomo-di-benevento  https://it.wikipedia.org/wiki/Duomo_di_Benevento
+abriu                               rocca-dei-rettori  https://it.wikipedia.org/wiki/Rocca_dei_Rettori
+abriu                               ponte-leproso  https://it.wikipedia.org/wiki/Ponte_Leproso
+abriu                               obelischi-egizi-di-benevento  https://it.wikipedia.org/wiki/Obelischi_egizi_di_Benevento
+abriu                               museo-d-arte-contemporanea-sannio  https://it.wikipedia.org/wiki/Museo_d%27arte_contemporanea_Sannio
+abriu                               museo-d-arte-contemporanea-sannio  https://it.wikipedia.org/wiki/Museo_d'arte_contemporanea_Sannio
+abriu                               santuario-di-san-gerardo-maiella  https://it.wikipedia.org/wiki/Santuario_di_San_Gerardo_Maiella
+abriu                               museo-irpino  https://it.wikipedia.org/wiki/Museo_irpino
+abriu                               parco-regionale-del-taburno-camposauro  https://it.wikipedia.org/wiki/Parco_regionale_del_Taburno_-_Camposauro
+abriu                               taburno-camposauro  https://it.wikipedia.org/wiki/Taburno_Camposauro
+abriu                               parco-regionale-monti-picentini  https://it.wikipedia.org/wiki/Parco_regionale_Monti_Picentini
+abriu                               parco-regionale-del-partenio  https://it.wikipedia.org/wiki/Parco_regionale_del_Partenio
+abriu                               riserva-naturale-cratere-degli-astroni  https://it.wikipedia.org/wiki/Riserva_naturale_Cratere_degli_Astroni
+abriu                               acquedotto-romano-del-serino  https://it.wikipedia.org/wiki/Acquedotto_romano_del_Serino
+
+237 lugar(es):
+  abriu: 786
+  vazia: 2
+  recusada pelo site: 14
+  bloqueada pela rede deste ambiente: 0
+  não existe ou site fora do ar: 44
+```
+
+## trechos: ok
+
+```
+237 lugar(es):
+  com trechos: 223
+    com história: 218
+    com o que se vê: 171
+  com página, mas sem parágrafo útil: 14
+  sem página baixada: 0
+Gravado em cache/coleta/IT/trechos-campania.json
+```
+
+## amostras: ok
+
+```
+229 lugar(es) com frases, 8 sem.
+Gravado em data/coleta/IT/leitura/campania.json
 ```
