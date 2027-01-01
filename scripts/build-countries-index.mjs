@@ -70,6 +70,7 @@ const CHOSEN_COVER = {
   HU: 'budapeste-parlamento-da-hungria',
   ES: 'segovia-alcazar',
   'BR-AL': 'roteiro-mirante-do-gunga',
+  SI: 'bled-lago',
 };
 
 function median(values) {
