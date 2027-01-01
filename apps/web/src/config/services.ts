@@ -40,3 +40,21 @@ export const PHOTOS_BASE_URL = import.meta.env.VITE_FOTOS_URL?.trim() || null;
 export function photoSrc(url: string): string {
   return mirroredPhotoUrl(url, PHOTOS_BASE_URL);
 }
+
+/** Casa oficial do Bordo: a única com o serviço das viagens surpresa. */
+const OFFICIAL_SITE_URL = 'https://bordo.painel.central.nom.br';
+
+/**
+ * Serviço das viagens surpresa, que segura o destino até a hora da revelação. O APK e a reserva no
+ * GitHub usam o do site oficial; em `http://` (desenvolvimento e testes), o da própria máquina.
+ */
+export const SURPRISE_API_URL =
+  import.meta.env.VITE_SURPRESAS_URL?.trim().replace(/\/$/, '') ||
+  (!Capacitor.isNativePlatform() && window.location.protocol === 'http:'
+    ? '/api/surpresas'
+    : `${OFFICIAL_SITE_URL}/api/surpresas`);
+
+/** Endereço que vai nos convites: sempre o de onde o serviço responde. */
+export const SURPRISE_SITE_URL = SURPRISE_API_URL.startsWith('/')
+  ? window.location.origin
+  : new URL(SURPRISE_API_URL).origin;

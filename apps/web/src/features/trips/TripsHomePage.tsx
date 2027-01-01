@@ -1,6 +1,6 @@
 import { differenceInCalendarDays, parseISO } from 'date-fns';
 import { useLiveQuery } from 'dexie-react-hooks';
-import { Calendar, Compass, MapPin, Plus, Sparkles } from 'lucide-react';
+import { Calendar, Compass, LockKeyhole, MapPin, Plus, Sparkles } from 'lucide-react';
 import { useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link, useNavigate } from 'react-router';
@@ -18,6 +18,9 @@ import { Button } from '@/components/ui/button';
 import { Skeleton } from '@/components/ui/skeleton';
 import { db } from '@/db/database';
 import { loadOrResetDemoTrip } from '@/db/demo';
+import { SurpriseBanner } from '@/features/surprise/SurpriseBanner';
+import { useSurpriseStore } from '@/features/surprise/surpriseStore';
+import { useSealedTripId } from '@/features/surprise/useTripSeal';
 import { useToday } from '@/lib/useToday';
 import { NewTripWizardModal } from './NewTripWizardModal';
 
@@ -43,6 +46,8 @@ export function TripsHomePage() {
   );
 
   const todayStr = useToday();
+  const sealedTripId = useSealedTripId();
+  const { unlocked } = useSurpriseStore();
 
   const destsByTrip = useMemo(() => {
     const map = new Map<string, Destination[]>();
@@ -82,7 +87,10 @@ export function TripsHomePage() {
   };
 
   const renderTripCard = (trip: Trip, status: 'ongoing' | 'upcoming' | 'past') => {
-    const tripDests = destsByTrip.get(trip.id) ?? [];
+    // Viagem surpresa em segredo: sem nome nem cidades até a pasta ser aberta
+    const sealed = trip.id === sealedTripId;
+    const masked = sealed && !unlocked;
+    const tripDests = masked ? [] : (destsByTrip.get(trip.id) ?? []);
     const totalDays = getTripDates(trip.startDate, trip.endDate).length;
     const accent = getDayColorHex(0, trip.colorSeed);
     const accent2 = getDayColorHex(1, trip.colorSeed);
@@ -116,6 +124,12 @@ export function TripsHomePage() {
             <span className="inline-flex items-center gap-1 rounded-full bg-black/25 px-2.5 py-0.5 text-xs font-semibold backdrop-blur-xs tabular-nums">
               {countdownLabel}
             </span>
+            {sealed && (
+              <span className="inline-flex items-center gap-1 rounded-full bg-black/25 px-2.5 py-0.5 text-xs font-semibold">
+                <LockKeyhole className="h-3 w-3" />
+                {t('surprise.sealed.badge')}
+              </span>
+            )}
             {trip.isDemo && (
               <span className="rounded-full bg-white/25 px-2 py-0.5 text-[11px] font-semibold">
                 {t('trips.demoBadge')}
@@ -124,7 +138,7 @@ export function TripsHomePage() {
           </div>
           <div>
             <h3 className="font-serif text-xl font-bold leading-tight drop-shadow-xs line-clamp-2">
-              {trip.title}
+              {masked ? t('surprise.title') : trip.title}
             </h3>
           </div>
         </div>
@@ -137,8 +151,12 @@ export function TripsHomePage() {
             </span>
             <span>·</span>
             <span>{t('trips.countdown.daysCount', { count: totalDays })}</span>
-            <span>·</span>
-            <Badge className="text-[10px] py-0">{trip.baseCurrency}</Badge>
+            {!masked && (
+              <>
+                <span>·</span>
+                <Badge className="text-[10px] py-0">{trip.baseCurrency}</Badge>
+              </>
+            )}
           </div>
 
           {tripDests.length > 0 && (
@@ -181,7 +199,9 @@ export function TripsHomePage() {
         </div>
       </section>
 
-      {trips === undefined ? (
+      <SurpriseBanner />
+
+      {trips === undefined || sealedTripId === undefined ? (
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           <Skeleton className="h-60" />
           <Skeleton className="h-60" />

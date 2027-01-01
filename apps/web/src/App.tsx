@@ -9,6 +9,8 @@ import { backfillDemoPlacePhotos } from './db/demo';
 import { protectLocalData, purgeDeletedFiles } from './db/maintenance';
 import { warmRecommendationsCache } from './features/discover/catalog';
 import { TripsHomePage } from './features/trips/TripsHomePage';
+import { SealedTripGate } from './features/surprise/SealedTripGate';
+import { refreshSurprise, watchVisibility } from './features/surprise/surpriseStore';
 import { syncEngine } from './sync/engine';
 
 // Cada tela é um arquivo à parte: o app abre lendo só o necessário e busca as demais em seguida.
@@ -23,6 +25,8 @@ const loadPage = {
   Discover: () => import('./features/discover/DiscoverPage'),
   Expenses: () => import('./features/expenses/ExpensesPage'),
   Book: () => import('./features/book/TripBookPage'),
+  Surprise: () => import('./features/surprise/SurprisePage'),
+  SurpriseInvite: () => import('./features/surprise/JoinPage'),
   Settings: () => import('./features/settings/SettingsPage'),
 };
 
@@ -36,6 +40,8 @@ const OfflineMapsPage = lazy(() => loadPage.OfflineMaps().then((m) => ({ default
 const DiscoverPage = lazy(() => loadPage.Discover().then((m) => ({ default: m.DiscoverPage })));
 const ExpensesPage = lazy(() => loadPage.Expenses().then((m) => ({ default: m.ExpensesPage })));
 const TripBookPage = lazy(() => loadPage.Book().then((m) => ({ default: m.TripBookPage })));
+const SurprisePage = lazy(() => loadPage.Surprise().then((m) => ({ default: m.SurprisePage })));
+const JoinPage = lazy(() => loadPage.SurpriseInvite().then((m) => ({ default: m.JoinPage })));
 const SettingsPage = lazy(() => loadPage.Settings().then((m) => ({ default: m.SettingsPage })));
 const DesignSystemPage = lazy(() =>
   import('./features/design-system/DesignSystemPage').then((m) => ({
@@ -93,6 +99,7 @@ async function runStartupTasks(texts: {
     purgeDeletedFiles(),
     protectLocalData(),
     warmRecommendationsCache(),
+    refreshSurprise(),
     import('./features/capture/gpsTracker').then((m) => m.gpsTracker.resume(texts)),
   ]);
   for (const result of results) {
@@ -103,6 +110,8 @@ async function runStartupTasks(texts: {
 export function App() {
   const { t } = useTranslation();
   const [status, setStatus] = useState<'opening' | 'ready' | 'failed'>('opening');
+
+  useEffect(() => watchVisibility(), []);
 
   useEffect(() => {
     let active = true;
@@ -137,16 +146,20 @@ export function App() {
           <Suspense fallback={<LoadingScreen />}>
             <Routes>
               <Route path="/" element={<TripsHomePage />} />
-              <Route path="/trips/:tripId" element={<ItineraryPage />} />
-              <Route path="/trips/:tripId/today" element={<TodayPage />} />
-              <Route path="/trips/:tripId/overview" element={<OverviewPage />} />
-              <Route path="/trips/:tripId/reservations" element={<ReservationsPage />} />
-              <Route path="/trips/:tripId/documents" element={<DocumentsPage />} />
-              <Route path="/trips/:tripId/checklists" element={<ChecklistsPage />} />
-              <Route path="/trips/:tripId/offline-maps" element={<OfflineMapsPage />} />
-              <Route path="/trips/:tripId/discover" element={<DiscoverPage />} />
-              <Route path="/trips/:tripId/expenses" element={<ExpensesPage />} />
-              <Route path="/trips/:tripId/book" element={<TripBookPage />} />
+              <Route element={<SealedTripGate />}>
+                <Route path="/trips/:tripId" element={<ItineraryPage />} />
+                <Route path="/trips/:tripId/today" element={<TodayPage />} />
+                <Route path="/trips/:tripId/overview" element={<OverviewPage />} />
+                <Route path="/trips/:tripId/reservations" element={<ReservationsPage />} />
+                <Route path="/trips/:tripId/documents" element={<DocumentsPage />} />
+                <Route path="/trips/:tripId/checklists" element={<ChecklistsPage />} />
+                <Route path="/trips/:tripId/offline-maps" element={<OfflineMapsPage />} />
+                <Route path="/trips/:tripId/discover" element={<DiscoverPage />} />
+                <Route path="/trips/:tripId/expenses" element={<ExpensesPage />} />
+                <Route path="/trips/:tripId/book" element={<TripBookPage />} />
+              </Route>
+              <Route path="/surpresa/convite" element={<JoinPage />} />
+              <Route path="/surpresa/:tab?" element={<SurprisePage />} />
               <Route path="/design" element={<DesignSystemPage />} />
               <Route path="/settings" element={<SettingsPage />} />
               <Route path="*" element={<Navigate to="/" replace />} />
