@@ -23,7 +23,7 @@ trap limpar EXIT
 
 publicar() { # publicar "mensagem": manda a versão da pasta "autor" para o GitHub de mentira
   git -C "$TESTE/autor" commit --quiet --no-gpg-sign -am "$1"
-  git -C "$TESTE/autor" push --quiet origin HEAD:publicado
+  git -C "$TESTE/autor" push --quiet origin HEAD:refs/heads/publicado
 }
 esperar_cabecalho() {
   for _ in $(seq 20); do

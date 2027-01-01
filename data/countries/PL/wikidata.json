@@ -1,0 +1,984 @@
+{
+  "fixos": {},
+  "codigos": {
+    "auschwitz-birkenau": "Q819729",
+    "belzec-memorial": "Q160143",
+    "bialowieza-bisoes": "Q9307818",
+    "bialystok-espirito-santo": "Q4967697",
+    "bialystok-museu-siberia": "Q9534463",
+    "bialystok-palacio-branicki": "Q2376970",
+    "bialystok-skansen-podlasie": "Q9170563",
+    "bieszczady-carynska": "Q11826251",
+    "bieszczady-tarnica": "Q577655",
+    "bieszczady-trenzinho-florestal": "Q4904682",
+    "biskupin-aldeia-fortificada": "Q112010662",
+    "blizne-igreja-madeira": "Q3386955",
+    "bochnia-mina-de-sal": "Q4936252",
+    "bohoniki-mesquita": "Q11243005",
+    "bolestraszyce-arboreto": "Q9158891",
+    "bolkow-castelo": "Q891409",
+    "brzeg-castelo": "Q9386548",
+    "bydgoszcz-exploseum": "Q9257141",
+    "bydgoszcz-moinhos-rother": "Q11788205",
+    "bydgoszcz-torre-dagua": "Q9373811",
+    "bydgoszcz-vale-da-morte": "Q554408",
+    "bystrzyca-klodzka": "Q991022",
+    "bytow-castelo": "Q9386613",
+    "chelm-tuneis-de-giz": "Q2916845",
+    "chelmno-cidade-dos-namorados": "Q161962",
+    "chojnik-castelo": "Q511254",
+    "ciechocinek-teznie": "Q9363872",
+    "cieplice-termas": "Q993942",
+    "cracovia-basilica-santa-maria": "Q1143171",
+    "cracovia-collegium-maius": "Q919596",
+    "cracovia-czartoryski": "Q1450630",
+    "cracovia-fabrica-schindler": "Q286522",
+    "cracovia-hotel-forum": "Q9261847",
+    "cracovia-igreja-franciscanos": "Q1328725",
+    "cracovia-jama-michalika": "Q672804",
+    "cracovia-kazimierz": "Q93706",
+    "cracovia-kopiec-kosciuszko": "Q641398",
+    "cracovia-kopiec-krakus": "Q722446",
+    "cracovia-manggha": "Q572206",
+    "cracovia-mocak": "Q11787222",
+    "cracovia-mogila-wanda": "Q1775664",
+    "cracovia-museu-aviacao": "Q377904",
+    "cracovia-museu-nacional": "Q195311",
+    "cracovia-plaszow": "Q160408",
+    "cracovia-praca-herois-gueto": "Q5101454",
+    "cracovia-rynek-glowny": "Q770631",
+    "cracovia-stary-kleparz": "Q9324454",
+    "cracovia-subsolo-rynek": "Q5420576",
+    "cracovia-sukiennice-galeria": "Q7635861",
+    "cracovia-tyniec": "Q334336",
+    "cracovia-vitrais": "Q6944430",
+    "cracovia-zakrzowek": "Q127041629",
+    "czerniejewo-palacio": "Q11814937",
+    "czersk-castelo": "Q9386588",
+    "czocha-castelo": "Q1014312",
+    "czorsztyn-castelo": "Q723398",
+    "darlowo-castelo": "Q2243270",
+    "debno-igreja-unesco": "Q11747195",
+    "dobrzyca-palacio": "Q11814940",
+    "duszatyn-lagos": "Q11726054",
+    "dziekanowice-skansen": "Q9373082",
+    "energylandia-parque": "Q23805582",
+    "fojutowo-aqueduto": "Q30038864",
+    "gdansk-basilica-santa-maria": "Q933903",
+    "gdansk-centro-solidariedade": "Q534403",
+    "gdansk-correio-polones": "Q564388",
+    "gdansk-corte-artus": "Q715753",
+    "gdansk-farol-nowy-port": "Q11753140",
+    "gdansk-fortaleza-wisloujscie": "Q1409002",
+    "gdansk-ilha-celeiros": "Q1680081",
+    "gdansk-museu-nacional-memling": "Q1968661",
+    "gdansk-museu-segunda-guerra": "Q11129717",
+    "gdansk-oliwa": "Q1236685",
+    "gdansk-prefeitura-torre": "Q2135657",
+    "gdansk-westerplatte": "Q517081",
+    "gdansk-zoo": "Q4384936",
+    "gdynia-aquario": "Q623152",
+    "gdynia-museu-emigracao": "Q15966273",
+    "gdynia-museu-marinha": "Q11787061",
+    "gdynia-porto-navios": "Q349091",
+    "gietrzwald-santuario": "Q141531683",
+    "gniew-castelo": "Q5574254",
+    "gniezno-depositos-locomotivas": "Q600485",
+    "gniezno-museu-origens": "Q11787130",
+    "golub-dobrzyn-castelo": "Q2379846",
+    "goluchow-castelo-bisoes": "Q9386639",
+    "gory-stolowe-bledne-skaly": "Q9183625",
+    "gory-stolowe-cem-curvas": "Q1259860",
+    "gory-stolowe-szczeliniec": "Q478005",
+    "gostyn-basilica": "Q9167784",
+    "grabarka-monte-das-cruzes": "Q2083685",
+    "grodziec-castelo": "Q491322",
+    "gross-rosen-memorial": "Q160268",
+    "grudziadz-celeiros": "Q9340251",
+    "grunwald-campo-de-batalha": "Q24943181",
+    "gryfino-floresta-torta": "Q1602409",
+    "hajnowka-catedral": "Q1138724",
+    "hel-farol-rozewie": "Q11753144",
+    "hel-museu-defesa-costeira": "Q11787102",
+    "hel-puck-porto": "Q628962",
+    "henrykow-abadia": "Q1775330",
+    "janow-podlaski-cavalos": "Q22976646",
+    "janowiec-castelo": "Q9386646",
+    "jawor-igreja-da-paz": "Q13586340",
+    "kadzidlowo-animais": "Q11811318",
+    "kalisz-cidade-antiga": "Q52842",
+    "kalisz-zawodzie": "Q11834468",
+    "kalwaria-zebrzydowska": "Q1280433",
+    "kamien-pomorski-catedral": "Q1236632",
+    "kamieniec-palacio": "Q2241816",
+    "karpacz-igreja-wang": "Q1893280",
+    "karpacz-sniezka": "Q617511",
+    "klodawa-mina-de-sal": "Q6454933",
+    "klodzko-fortaleza": "Q6454959",
+    "kluki-aldeia-slowinski": "Q3501614",
+    "kolobrzeg-porto-farol": "Q110011",
+    "kornik-castelo-arboreto": "Q524338",
+    "kowary-miniaturas": "Q11811427",
+    "kozlowka-palacio": "Q110386531",
+    "krasiczyn-castelo": "Q2969507",
+    "krasnobrod-lago": "Q999623",
+    "krzeszow-abadia": "Q1457087",
+    "ksiaz-castelo": "Q738109",
+    "kudowa-capela-dos-cranios": "Q2879740",
+    "lad-abadia": "Q1775555",
+    "lanckorona-vila-de-madeira": "Q3493672",
+    "lancut-castelo": "Q773316",
+    "lapszanka-estrada-panoramica": "Q11829767",
+    "leba-farol-stilo": "Q10971018",
+    "leczyca-tum": "Q5146985",
+    "lesko-sinagoga": "Q2739495",
+    "lichen-basilica": "Q810129",
+    "lidzbark-castelo": "Q5420724",
+    "lipnica-murowana-igreja": "Q11747061",
+    "lodz-cemiterio-judaico": "Q115094",
+    "lodz-ksiezy-mlyn": "Q684754",
+    "lodz-manufaktura-poznanski": "Q4578195",
+    "lodz-museu-cinema": "Q1954551",
+    "lodz-museu-textil": "Q5061472",
+    "lodz-orientarium": "Q4574102",
+    "lodz-palmiarnia": "Q4573274",
+    "lodz-radegast": "Q439432",
+    "lubiaz-abadia": "Q1775543",
+    "lublin-dominicanos": "Q9167815",
+    "lublin-krakowskie-csk": "Q9186420",
+    "lublin-majdanek": "Q160135",
+    "lublin-parque-saxao": "Q11811491",
+    "lublin-skansen": "Q11787254",
+    "lublin-torre-trinitaria": "Q9373790",
+    "lublin-yeshiva": "Q2890120",
+    "lubostron-palacio": "Q11814989",
+    "malbork-castelo": "Q71279",
+    "miedzygorze-cachoeira": "Q124619260",
+    "miedzyzdroje-pier": "Q11784887",
+    "milicz-lagoas": "Q6851857",
+    "modlin-fortaleza": "Q33385251",
+    "moszna-palacio": "Q1133188",
+    "muzakowski-parque": "Q156308",
+    "naleczow-estancia": "Q1916952",
+    "niechorze-trzesacz": "Q11321434",
+    "niedzica-castelo": "Q2147028",
+    "nowogrod-skansen-kurpie": "Q9337622",
+    "nowy-sacz-skansen": "Q7767843",
+    "nowy-wisnicz-castelo": "Q6334063",
+    "odrzykon-castelo": "Q9386522",
+    "ojcow-caverna-wierzchowska": "Q11721281",
+    "olsztyn-cidade-velha": "Q82765",
+    "olsztynek-skansen": "Q1454536",
+    "opinogora-romantismo": "Q11787194",
+    "opole-skansen": "Q212560",
+    "osiek-skansen": "Q11787046",
+    "osowiec-fortaleza": "Q2503140",
+    "ostrow-lednicki-ilha": "Q4180580",
+    "paczkow-muralhas": "Q988574",
+    "pilchowice-represa": "Q9386982",
+    "pniewo-bunkers": "Q313960",
+    "polanica-parque": "Q403100",
+    "poznan-citadela": "Q53207",
+    "poznan-genius-loci": "Q9307806",
+    "poznan-igreja-fara": "Q11032351",
+    "poznan-insurreicao-1918": "Q11787146",
+    "poznan-junho-1956": "Q11823368",
+    "poznan-lago-malta": "Q2311941",
+    "poznan-lago-rusalka": "Q6979920",
+    "poznan-lago-strzeszyn": "Q11726808",
+    "poznan-morasko-meteoritos": "Q1751642",
+    "poznan-museu-do-croissant": "Q16596910",
+    "poznan-museu-instrumentos": "Q971100",
+    "poznan-museu-nacional": "Q194533",
+    "poznan-novo-zoo": "Q11793657",
+    "poznan-porta-posnania": "Q11713349",
+    "poznan-prefeitura-museu": "Q53211",
+    "poznan-srodka": "Q733107",
+    "poznan-stary-browar": "Q386489",
+    "poznan-tanques": "Q6944403",
+    "poznan-termas-maltanskie": "Q9357477",
+    "pulawy-czartoryski": "Q24943756",
+    "radruz-igreja-madeira": "Q421806",
+    "rapa-piramide": "Q2119708",
+    "reszel-castelo": "Q9386726",
+    "rydzyna-castelo": "Q7384934",
+    "ryn-castelo": "Q1095347",
+    "rzeszow-tuneis": "Q20032934",
+    "sandomierz-cidade": "Q33714468",
+    "sanok-skansen": "Q773526",
+    "sekowa-igreja-madeira": "Q11746661",
+    "sleza-montanha-sagrada": "Q387148",
+    "smielow-mickiewicz": "Q11815070",
+    "smolnik-igreja-madeira": "Q9187803",
+    "snieznik-torre": "Q1397501",
+    "sobibor-memorial": "Q152658",
+    "sokole-gory-escalada": "Q2298073",
+    "sopot-opera-floresta": "Q1445398",
+    "srebrna-gora-fortaleza": "Q1408976",
+    "stanczyki-viadutos": "Q539179",
+    "sulejow-abadia": "Q1480940",
+    "suwalki-parque-hancza": "Q5619647",
+    "swidnica-igreja-da-paz": "Q1456840",
+    "swiebodzin-cristo-rei": "Q805442",
+    "swinoujscie-farol": "Q2617672",
+    "szczawnica-homole": "Q9381331",
+    "szczebrzeszyn-desfiladeiros": "Q436",
+    "szczecin-castelo-duques": "Q442169",
+    "szczecin-filarmonica": "Q11815195",
+    "szklarska-cachoeira-kamienczyk": "Q139934",
+    "szklarska-cachoeira-szklarka": "Q3866644",
+    "szklarska-curva-da-morte": "Q9386144",
+    "sztynort-palacio": "Q32053037",
+    "szymbark-casa-invertida": "Q2367192",
+    "tatras-cinco-lagos": "Q16540447",
+    "tatras-rusinowa-polana": "Q2176811",
+    "tatras-rysy": "Q672936",
+    "tenczyn-castelo": "Q6380677",
+    "toca-do-lobo": "Q157153",
+    "torun-casa-copernico": "Q4165354",
+    "torun-castelo-teutonico": "Q9386586",
+    "torun-museu-pao-de-mel": "Q6944422",
+    "treblinka-memorial": "Q30524433",
+    "trzy-korony-trilha": "Q7849064",
+    "turzansk-komancza": "Q9187810",
+    "tykocin-castelo-centro": "Q5734420",
+    "tykocin-sinagoga": "Q5735403",
+    "ustka-porto-praia": "Q551449",
+    "varsovia-bulevares-vistula": "Q18423608",
+    "varsovia-buw-jardim": "Q111841051",
+    "varsovia-castelo-real": "Q756098",
+    "varsovia-cidadela-museu-exercito": "Q693608",
+    "varsovia-copernico": "Q1138064",
+    "varsovia-elektrownia-powisle": "Q9252505",
+    "varsovia-estadio-nacional": "Q179693",
+    "varsovia-fabryka-norblina": "Q9386234",
+    "varsovia-fotoplastikon": "Q9261973",
+    "varsovia-hala-koszyki": "Q9285175",
+    "varsovia-hala-mirowska": "Q33545722",
+    "varsovia-instituto-historico-judaico": "Q1574347",
+    "varsovia-kopiec-powstania": "Q782964",
+    "varsovia-lazienki": "Q345279",
+    "varsovia-marie-curie": "Q3559646",
+    "varsovia-museu-arte-moderna": "Q1956218",
+    "varsovia-museu-de-varsovia": "Q202277",
+    "varsovia-museu-ferroviario": "Q1311825",
+    "varsovia-museu-historia-polonia": "Q6940996",
+    "varsovia-museu-levante": "Q574328",
+    "varsovia-museu-nacional": "Q153306",
+    "varsovia-neon-museum": "Q11790623",
+    "varsovia-palacio-cultura": "Q167566",
+    "varsovia-pavilhao-dez": "Q1136879",
+    "varsovia-pawilony-nowy-swiat": "Q56328187",
+    "varsovia-polin": "Q429069",
+    "varsovia-powazki": "Q168886",
+    "varsovia-powsin-jardim-botanico": "Q8343771",
+    "varsovia-sinagoga-nozyk": "Q2915221",
+    "varsovia-szucha-mausoleu": "Q444092",
+    "varsovia-varso-tower": "Q28320872",
+    "varsovia-wilanow": "Q47473",
+    "wadowice-casa-joao-paulo": "Q5885537",
+    "walbrzych-palmiarnia": "Q11802395",
+    "walbrzych-stara-kopalnia": "Q11787155",
+    "wdzydze-skansen": "Q10980679",
+    "wejherowo-calvario": "Q10968379",
+    "wieliczka-mina-de-sal": "Q454019",
+    "wielka-sowa-torre": "Q989527",
+    "wlodawa-tres-culturas": "Q749652",
+    "wojanow-vale-dos-palacios": "Q11815054",
+    "wojciechow-ferreiros": "Q9373743",
+    "wojslawice-arboreto": "Q2859710",
+    "wolin-lago-turquesa": "Q11726864",
+    "wolsztyn-trens-a-vapor": "Q601440",
+    "wroclaw-cemiterio-judaico": "Q114597",
+    "wroclaw-hala-targowa": "Q1093429",
+    "wroclaw-hydropolis": "Q48840882",
+    "wroclaw-ilha-slodowa": "Q7667302",
+    "wroclaw-jardim-botanico": "Q3886274",
+    "wroclaw-mostek-pokutnic": "Q11785980",
+    "wroclaw-museu-arquitetura": "Q6940763",
+    "wroclaw-museu-nacional": "Q1329563",
+    "wroclaw-ostrow-tumski": "Q2657474",
+    "wroclaw-panorama-raclawice": "Q1753248",
+    "wroclaw-pavilhao-quatro-cupulas": "Q11814615",
+    "wroclaw-salao-centenario": "Q155743",
+    "wroclaw-sinagoga-quatro-templos": "Q481571",
+    "wroclaw-sky-tower": "Q2740354",
+    "wroclaw-torre-santa-isabel": "Q1330584",
+    "wroclaw-zajezdnia": "Q48841505",
+    "wroclaw-zoo-afrykarium": "Q220237",
+    "wygielzow-skansen": "Q5015814",
+    "zakopane-gubalowka": "Q913060",
+    "zakopane-kasprowy-wierch": "Q1735189",
+    "zakopane-morskie-oko": "Q163246",
+    "zakopane-vale-chocholowska": "Q9208740",
+    "zakopane-wielka-krokiew": "Q1636036",
+    "zamosc-sinagoga-rotunda": "Q8065943",
+    "zubrzyca-skansen-orava": "Q7219747"
+  },
+  "duvidas": {
+    "aldeias-venezianas-abertas": {
+      "id": "Q5740753",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "antonin-palacio-de-caca": {
+      "id": "Q363798",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "augustow-canal": {
+      "id": "Q464763",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "babia-gora-diablak": {
+      "id": "Q595780",
+      "motivo": "a posição do item fica a 1927 m"
+    },
+    "bialowieza-reserva-integral": {
+      "id": "Q6870388",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "bialystok-esperanto-comida": {
+      "id": "Q761",
+      "motivo": "a posição do item fica a 666 m"
+    },
+    "biebrza-estrada-dos-alces": {
+      "id": "Q609383",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "biecz-pequena-carcassonne": {
+      "id": "Q460971",
+      "motivo": "a posição do item fica a 1114 m"
+    },
+    "bieszczady-polonina-wetlinska": {
+      "id": "Q613888",
+      "motivo": "a posição do item fica a 11622 m"
+    },
+    "bobrka-petroleo": {
+      "id": "Q2933702",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "boleslawiec-ceramica": {
+      "id": "Q156828",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "bukowiec-parque": {
+      "id": "Q11814925",
+      "motivo": "o nome do item é outro"
+    },
+    "bydgoszcz-canal-lemara": {
+      "id": "Q740222",
+      "motivo": "a posição do item fica a 10286 m"
+    },
+    "bydgoszcz-ilha-dos-moinhos": {
+      "id": "Q9380311",
+      "motivo": "o nome do item é outro"
+    },
+    "bydgoszcz-museu-do-sabao": {
+      "id": "Q9365103",
+      "motivo": "o nome do item é outro"
+    },
+    "bydgoszcz-myslecinek": {
+      "id": "Q6949453",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "bydgoszcz-opera-catedral": {
+      "id": "Q2333388",
+      "motivo": "o nome do item é outro"
+    },
+    "cassubia-estrada-lagos": {
+      "id": "Q222505",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "chotyniec-igreja-madeira": {
+      "id": "Q9186871",
+      "motivo": "o nome do item é outro"
+    },
+    "cracovia-dragao-bulevares": {
+      "id": "Q836876",
+      "motivo": "o nome do item é outro"
+    },
+    "cracovia-museu-obwarzanek": {
+      "id": "Q111046463",
+      "motivo": "o item não tem posição"
+    },
+    "cracovia-nowa-huta": {
+      "id": "Q1433149",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "cracovia-nowa-huta-subterranea": {
+      "id": "Q1433149",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "cracovia-plac-nowy": {
+      "id": "Q147372",
+      "motivo": "o item não tem posição"
+    },
+    "cracovia-planty-barbaca": {
+      "id": "Q807309",
+      "motivo": "o nome do item é outro"
+    },
+    "cracovia-sinagogas-szeroka": {
+      "id": "Q3618",
+      "motivo": "o nome do item é outro"
+    },
+    "cracovia-wawel": {
+      "id": "Q18820",
+      "motivo": "o nome do item é outro"
+    },
+    "deserto-bledowska": {
+      "id": "Q117750",
+      "motivo": "a posição do item fica a 2798 m"
+    },
+    "dunajec-passeio-de-balsa": {
+      "id": "Q5314051",
+      "motivo": "a posição do item fica a 6487 m"
+    },
+    "duszniki-museu-do-papel": {
+      "id": "Q1414479",
+      "motivo": "o nome do item é outro"
+    },
+    "elblag-canal-rampas": {
+      "id": "Q5637",
+      "motivo": "a posição do item fica a 5381 m"
+    },
+    "elblag-cidade-velha": {
+      "id": "Q104712",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "foz-do-warta": {
+      "id": "Q618092",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "frombork-catedral-copernico": {
+      "id": "Q497115",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "gdansk-bar-neptun": {
+      "id": "Q767022",
+      "motivo": "o item não tem posição"
+    },
+    "gdansk-estaleiro-elektrykow": {
+      "id": "Q1736541",
+      "motivo": "o item não é um lugar"
+    },
+    "gdansk-guindaste-zuraw": {
+      "id": "Q253930",
+      "motivo": "o nome do item é outro"
+    },
+    "gdansk-hevelianum-gradowa": {
+      "id": "Q9186262",
+      "motivo": "o nome do item é outro"
+    },
+    "gdansk-museu-maritimo-soldek": {
+      "id": "Q4845346",
+      "motivo": "o nome do item é outro"
+    },
+    "gdansk-praia-brzezno": {
+      "id": "Q24945334",
+      "motivo": "o nome do item é outro"
+    },
+    "gdansk-rota-real-dlugi-targ": {
+      "id": "Q679506",
+      "motivo": "o nome do item é outro"
+    },
+    "gdansk-wrzeszcz": {
+      "id": "Q541765",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "gdansk-zaspa-murais": {
+      "id": "Q4188196",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "gdynia-kamienna-gora": {
+      "id": "Q11734386",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "gizycko-fortaleza-boyen": {
+      "id": "Q1408436",
+      "motivo": "o nome do item é outro"
+    },
+    "gizycko-ponte-torre": {
+      "id": "Q31128357",
+      "motivo": "o nome do item é outro"
+    },
+    "gniezno-catedral": {
+      "id": "Q1236543",
+      "motivo": "o nome do item é outro"
+    },
+    "haczow-igreja-madeira": {
+      "id": "Q995762",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "hala-izerska": {
+      "id": "Q11708381",
+      "motivo": "o nome do item é outro"
+    },
+    "hel-jastarnia-kitesurf": {
+      "id": "Q497154",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "hel-peninsula-praias": {
+      "id": "Q5606",
+      "motivo": "a posição do item fica a 3752 m"
+    },
+    "inowroclaw-teznia": {
+      "id": "Q378821",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "jelenia-gora-igreja-da-graca": {
+      "id": "Q147934",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "kalwaria-paclawska": {
+      "id": "Q2131857",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "kampinos-granica": {
+      "id": "Q619061",
+      "motivo": "a posição do item fica a 8639 m"
+    },
+    "kartuzy-mosteiro": {
+      "id": "Q640355",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "kazimierz-dolny": {
+      "id": "Q774098",
+      "motivo": "o nome do item é outro"
+    },
+    "kolorowe-jeziorka": {
+      "id": "Q2320341",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "konstancin-teznia": {
+      "id": "Q985687",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "krosno-vidro": {
+      "id": "Q826068",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "kruszwica-torre-dos-ratos": {
+      "id": "Q166717",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "kruszyniany-tatara": {
+      "id": "Q837715",
+      "motivo": "o nome do item é outro"
+    },
+    "krutynia-caiaque": {
+      "id": "Q2072664",
+      "motivo": "a posição do item fica a 1493 m"
+    },
+    "krynica-morska-lagoa": {
+      "id": "Q935756",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "krynica-zdroj-torre": {
+      "id": "Q259497",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "ladek-termas": {
+      "id": "Q995889",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "lagow-castelo": {
+      "id": "Q345189",
+      "motivo": "o nome do item é outro"
+    },
+    "legnica-castelo-legnickie-pole": {
+      "id": "Q9386545",
+      "motivo": "o nome do item é outro"
+    },
+    "lezajsk-orgao": {
+      "id": "Q614145",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "lodz-ec1": {
+      "id": "Q5322797",
+      "motivo": "o item não tem posição"
+    },
+    "lodz-piotrkowska": {
+      "id": "Q1095484",
+      "motivo": "a posição do item fica a 842 m"
+    },
+    "lowicz-maurzyce": {
+      "id": "Q109992",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "lublin-castelo-capela": {
+      "id": "Q2604117",
+      "motivo": "a posição do item fica a 5537 m"
+    },
+    "lublin-cidade-velha": {
+      "id": "Q37333",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "lwowek-pedras-suicas": {
+      "id": "Q219382",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "mamerki-bunkers": {
+      "id": "Q6745614",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "mikolajki-lagos-masuria": {
+      "id": "Q984462",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "mikoszewo-focas": {
+      "id": "Q9308911",
+      "motivo": "a posição do item fica a 2448 m"
+    },
+    "muczne-bisoes": {
+      "id": "Q2053061",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "narew-parque": {
+      "id": "Q622739",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "nieborow-arkadia": {
+      "id": "Q4562906",
+      "motivo": "o nome do item é outro"
+    },
+    "ojcow-pieskowa-skala": {
+      "id": "Q619007",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "osieczna-moinhos": {
+      "id": "Q382587",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "osowka-cidade-subterranea": {
+      "id": "Q320076",
+      "motivo": "a posição do item fica a 3289 m"
+    },
+    "otwock-rio-swider": {
+      "id": "Q387328",
+      "motivo": "o item não tem posição"
+    },
+    "palmiry-memorial": {
+      "id": "Q9388656",
+      "motivo": "a posição do item fica a 539 m"
+    },
+    "parque-nacional-wielkopolska": {
+      "id": "Q101635",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "pelplin-catedral": {
+      "id": "Q641751",
+      "motivo": "a posição do item fica a 471 m"
+    },
+    "plock-colina-tumska": {
+      "id": "Q1434756",
+      "motivo": "o nome do item é outro"
+    },
+    "pobiedziska-miniaturas": {
+      "id": "Q50992",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "polesie-parque": {
+      "id": "Q625105",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "poznan-bar-apetyt": {
+      "id": "Q767022",
+      "motivo": "o item não tem posição"
+    },
+    "poznan-bares-taczaka": {
+      "id": "Q9365978",
+      "motivo": "o nome do item é outro"
+    },
+    "poznan-cafe-rogal": {
+      "id": "Q43422",
+      "motivo": "o item não tem posição"
+    },
+    "poznan-castelo-imperial-enigma": {
+      "id": "Q322605",
+      "motivo": "o nome do item é outro"
+    },
+    "poznan-castelo-real": {
+      "id": "Q52961",
+      "motivo": "o nome do item é outro"
+    },
+    "poznan-catedral-ostrow-tumski": {
+      "id": "Q2064095",
+      "motivo": "o nome do item é outro"
+    },
+    "poznan-fort-vii": {
+      "id": "Q165076",
+      "motivo": "o nome do item é outro"
+    },
+    "poznan-jezyce": {
+      "id": "Q6190647",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "poznan-mercado-velho": {
+      "id": "Q179523",
+      "motivo": "o nome do item é outro"
+    },
+    "pranie-galczynski": {
+      "id": "Q112010671",
+      "motivo": "o nome do item é outro"
+    },
+    "przemysl-fortaleza": {
+      "id": "Q208473",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "pultusk-mercado": {
+      "id": "Q62937",
+      "motivo": "a posição do item fica a 1334 m"
+    },
+    "rogalin-palacio-carvalhos": {
+      "id": "Q2161540",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "rota-dos-piast": {
+      "id": "Q9351830",
+      "motivo": "o item não tem posição"
+    },
+    "roztocze-zwierzyniec": {
+      "id": "Q626392",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "sanok-castelo-beksinski": {
+      "id": "Q1629927",
+      "motivo": "o nome do item é outro"
+    },
+    "sierpc-skansen": {
+      "id": "Q11787256",
+      "motivo": "a posição do item fica a 2510 m"
+    },
+    "slowinski-czolpino-dunas": {
+      "id": "Q11320229",
+      "motivo": "o nome do item é outro"
+    },
+    "slowinski-dunas-leba": {
+      "id": "Q1572525",
+      "motivo": "a posição do item fica a 14566 m"
+    },
+    "solina-barragem-gondola": {
+      "id": "Q7558147",
+      "motivo": "o nome do item é outro"
+    },
+    "sopot-pier-monciak": {
+      "id": "Q3177824",
+      "motivo": "o nome do item é outro"
+    },
+    "stary-sacz-praca": {
+      "id": "Q1280257",
+      "motivo": "o nome do item é outro"
+    },
+    "strzelno-igreja-romanica": {
+      "id": "Q1005414",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "studzieniczna-santuario": {
+      "id": "Q636179",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "stutthof-memorial": {
+      "id": "Q326193",
+      "motivo": "o nome do item é outro"
+    },
+    "suprasl-icones": {
+      "id": "Q2987314",
+      "motivo": "o nome do item é outro"
+    },
+    "swieradow-sky-walk": {
+      "id": "Q387561",
+      "motivo": "o nome do item é outro"
+    },
+    "swieta-lipka-orgao": {
+      "id": "Q387735",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "szamotuly-castelo": {
+      "id": "Q16619092",
+      "motivo": "o nome do item é outro"
+    },
+    "szczecin-tuneis-subterraneos": {
+      "id": "Q247642",
+      "motivo": "o nome do item é outro"
+    },
+    "szklarska-szrenica": {
+      "id": "Q1424223",
+      "motivo": "o nome do item é outro"
+    },
+    "tanew-cachoeiras": {
+      "id": "Q9309005",
+      "motivo": "o nome do item é outro"
+    },
+    "tarnow-cidade-velha": {
+      "id": "Q106281",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "termas-bukovina": {
+      "id": "Q9357417",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "tomaszow-fontes-azuis": {
+      "id": "Q9309014",
+      "motivo": "o nome do item é outro"
+    },
+    "torun-cidade-velha": {
+      "id": "Q9390606",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "torun-igreja-sao-joao": {
+      "id": "Q1087400",
+      "motivo": "o nome do item é outro"
+    },
+    "torun-torre-inclinada": {
+      "id": "Q2234463",
+      "motivo": "o nome do item é outro"
+    },
+    "trzebnica-santuario": {
+      "id": "Q717942",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "uniejow-castelo-termas": {
+      "id": "Q500552",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "varsovia-bar-prasowy": {
+      "id": "Q1750272",
+      "motivo": "o item não tem posição"
+    },
+    "varsovia-cemiterio-judaico": {
+      "id": "Q1716786",
+      "motivo": "o nome do item é outro"
+    },
+    "varsovia-cidade-nova-barbaca": {
+      "id": "Q1108280",
+      "motivo": "o nome do item é outro"
+    },
+    "varsovia-cidade-velha": {
+      "id": "Q1139084",
+      "motivo": "o nome do item é outro"
+    },
+    "varsovia-jardim-saxao": {
+      "id": "Q2304363",
+      "motivo": "o nome do item é outro"
+    },
+    "varsovia-memorias-do-gueto": {
+      "id": "Q633284",
+      "motivo": "o nome do item é outro"
+    },
+    "varsovia-nocny-market": {
+      "id": "Q7970962",
+      "motivo": "a posição do item fica a 1242 m"
+    },
+    "varsovia-paczki-gorczewska": {
+      "id": "Q2186681",
+      "motivo": "o item não tem posição"
+    },
+    "varsovia-praga-koneser": {
+      "id": "Q9186392",
+      "motivo": "o nome do item é outro"
+    },
+    "varsovia-rota-real": {
+      "id": "Q1786375",
+      "motivo": "o nome do item é outro"
+    },
+    "varsovia-saska-kepa": {
+      "id": "Q7425174",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "varsovia-wedel": {
+      "id": "Q1273613",
+      "motivo": "o item não tem posição"
+    },
+    "varsovia-zoo-vila-zabinski": {
+      "id": "Q220261",
+      "motivo": "o nome do item é outro"
+    },
+    "wambierzyce-basilica": {
+      "id": "Q1012752",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "wigry-mosteiro": {
+      "id": "Q620407",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "wojnowo-velhos-crentes": {
+      "id": "Q1751402",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "wolin-parque-falesias": {
+      "id": "Q620392",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "wroclaw-bar-mis": {
+      "id": "Q767022",
+      "motivo": "o item não tem posição"
+    },
+    "wroclaw-jardim-japones": {
+      "id": "Q3886511",
+      "motivo": "o nome do item é outro"
+    },
+    "wroclaw-nadodrze": {
+      "id": "Q11788895",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "wroclaw-palacio-real": {
+      "id": "Q444070",
+      "motivo": "o nome do item é outro"
+    },
+    "wroclaw-prefeitura-velha-cervejaria": {
+      "id": "Q2255495",
+      "motivo": "o item não é um lugar"
+    },
+    "wroclaw-ruska-neons": {
+      "id": "Q9365912",
+      "motivo": "o nome do item é outro"
+    },
+    "wroclaw-rynek-anoes": {
+      "id": "Q1548947",
+      "motivo": "o nome do item é outro"
+    },
+    "wroclaw-universidade-aula-leopoldina": {
+      "id": "Q315658",
+      "motivo": "o nome do item é outro"
+    },
+    "zabkowice-torre-inclinada": {
+      "id": "Q246693",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "zagorze-castelo-grodno": {
+      "id": "Q951156",
+      "motivo": "o nome do item é outro"
+    },
+    "zakopane-koscieliska": {
+      "id": "Q11694533",
+      "motivo": "o nome do item é outro"
+    },
+    "zakopane-strazyska-giewont": {
+      "id": "Q1523423",
+      "motivo": "a posição do item fica a 2195 m"
+    },
+    "zalipie-aldeia-pintada": {
+      "id": "Q1394010",
+      "motivo": "a posição do item fica a 1052 m"
+    },
+    "zamosc-bastiao-arsenal": {
+      "id": "Q3078452",
+      "motivo": "o nome do item é outro"
+    },
+    "zamosc-cidade-ideal": {
+      "id": "Q3678597",
+      "motivo": "a posição do item fica a 548 m"
+    },
+    "zelazowa-wola-casa-chopin": {
+      "id": "Q393087",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "zloty-stok-mina-de-ouro": {
+      "id": "Q249122",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    },
+    "zyrardow-osada-fabril": {
+      "id": "Q393251",
+      "motivo": "o item é a cidade ou o bairro, não o lugar"
+    }
+  }
+}

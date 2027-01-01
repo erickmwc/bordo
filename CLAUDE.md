@@ -71,6 +71,7 @@ pnpm coleta:baixar <CC> [--regiao <id>] [--lote piloto]   # guia novo: texto das
 pnpm coleta:trechos <CC> [--regiao <id>]                  # guia novo: parágrafos úteis das páginas baixadas, até 1.500 letras por lugar (cache/, fora do git)
 pnpm coleta:conferir <CC> [--arquivo <caminho>]           # guia novo: reprova dado e item de `editorial` sem prova na página baixada
 pnpm coleta:fotos <CC> --pedir | --receber | --gravar     # guia novo: fotos candidatas pelo mini servidor
+pnpm coleta:wikidata <CC>                                 # guia pronto: código da Wikidata de cada lugar (`data/countries/<CC>/wikidata.json`); depois, `country:build --offline`
 ```
 
 ## Dados de países
@@ -79,5 +80,6 @@ pnpm coleta:fotos <CC> --pedir | --receber | --gravar     # guia novo: fotos can
 - Conferência de posições (`pnpm coleta:posicoes <CC>`): `confirmada`, `provavel`, `em_duvida` ou `reprovada`, com trava de 70% entre os escolhidos. Regras e medições em `docs/POSICOES_ETAPA_1B.md`.
 - Fontes brutas: `data/countries/<CC>/full.json` (ou `overview.json` + `regions/*.json`).
 - Coleta com prova (guias novos, a começar por `ME`): `data/coleta/<CC>/`, com os programas em `scripts/coleta/` e o passo a passo em `docs/prompts/montenegro/`. Em `candidatos.json`, `outrosNomes` (lista, no lugar) e `area` (south, west, north, east, no guia) são opcionais.
+- **Código da Wikidata:** campo `wikidata` ("Q90") do guia, vindo de `data/countries/<CC>/wikidata.json`. Só entra quando posição, nome e tipo combinam; o resto fica em `duvidas`, e `fixos`, escrito à mão, vale mais (`null` = não existe). Não confunda com `wikidataId`, que apesar do nome guarda o slug: as viagens salvas reconhecem os lugares por ele, então nunca o troque.
 - Pacotes compilados para o app: `apps/web/public/recommendations/<CC>.json` + `countries-index.json`.
 - Antes de publicar qualquer mudança de UI, sempre testar `pnpm lint`, `pnpm typecheck`, `pnpm test`, ambos os builds (`VITE_BASE_PATH=/bordo/` e normal) e os testes Playwright em `1440px` e `390px` (temas claro e escuro).
