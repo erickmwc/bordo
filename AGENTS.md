@@ -25,13 +25,17 @@ Os programas não usam IA e fazem o trabalho repetido. Você escolhe os lugares,
 |---|---|---|
 | 1. Regiões e cidades | você | `data/coleta/<CC>/regioes.json` |
 | 2. Pedido `lista` | programa | `descobertos.json`, `lista-resumida.txt`, `data/cercas/<CC>.json` |
-| 3. Escolha dos lugares, com comida, festas e trilhas | você | `candidatos.json`, com `paginas` |
+| 3. Escolha dos lugares, com festas e trilhas (guia básico: sem restaurantes nem cafés) | você | `candidatos.json`, com `paginas` |
 | 4. Pedido `posicoes` | programa | posições, `paginas-status.json`, `relatorio-programa.md` |
 | 5. Leitura e fatos | você | `fatos/<regionId>.json` |
 | 6. Pedido `conferir` | programa | o que foi reprovado, em `relatorio-programa.md` |
 | 7. Correções, textos e guia | você | `data/countries/<CC>/` |
 
-Em `candidatos.json`, copie de `descobertos.json` os lugares escolhidos com todos os campos e mantenha o `slug`. **Nunca leia o `descobertos.json` inteiro** (passa de 10 MB numa cidade grande): escolha por `lista-resumida.txt` e copie com um comando, porque cada lugar ocupa uma linha com `"slug":"..."`. A lista resumida mostra os 300 mais citados de cada região e tem muita praça e lugar sem interesse: a escolha é sua.
+Em `candidatos.json`, copie de `descobertos.json` os lugares escolhidos com todos os campos e mantenha o `slug`. **Nunca leia o `descobertos.json` inteiro** (passa de 10 MB numa cidade grande): escolha por `lista-resumida.txt` e copie com um comando, porque cada lugar ocupa uma linha com `"slug":"..."`. A lista resumida mostra os 800 lugares mais citados de cada região e, no fim, em separado, as cidades e vilas e o que está fora da cerca da região; tem muita praça e lugar sem interesse: a escolha é sua. Em país com várias regiões, leia uma por vez (`grep '| <regionId> |' lista-resumida.txt`). O que está fora da cerca pode ser passeio de um dia ou de uma cidade que faltou: para usar, acrescente a cidade em `regioes.json` e refaça as cercas. Restaurantes não aparecem na lista; para um guia completo, filtre o `descobertos.json` por `"tipo":"comida e bebida"`.
+
+**A capital é sempre uma região só dela** em `regioes.json`, com a capital em `cidades` e nada mais; cidades vizinhas e bate-voltas vão para outra região, com as suas `cidades`. Peça a lista da capital primeiro, com `"regiao"`. O que a busca dela achar em outra região já fica guardado ali (campo `achadoEm`), pronto para quando for a vez dela. Por isso escreva todas as regiões antes do primeiro pedido e nunca apague o `descobertos.json` entre uma região e outra. Guias prontos não mudam de região.
+
+**Guia básico não leva restaurante, café nem bar**, nem os históricos (decisão do dono, 01/01/2027; vale para guias novos, a Argentina fica com os dela). Mercado e feira ficam, porque são passeio, e os pratos típicos do país também. Só pesquise restaurantes quando o pedido disser "guia completo".
 
 ## Fotos
 
@@ -79,6 +83,19 @@ A ordem é sul, oeste, norte, leste. Tire os números de uma fonte aberta (Wikip
 - **No computador, com internet:** `pnpm install` (peça o sim do dono antes) e `pnpm coleta:pedido`. Assim o texto das páginas fica em `cache/coleta/<CC>/` e `trechos.json` poupa leitura.
 
 O ramo precisa ter saído de um que já tenha `.github/workflows/coleta.yml`. Nomes como `coleta/<cc>`, `codex/...` ou `claude/...` servem.
+
+## Guia básico: o caminho que gasta menos
+
+Decisão do dono em 01/01/2027. Ainda não medido: na primeira região, anote o gasto e os erros achados.
+
+1. **GitHub:** pedidos `lista` e `posicoes`, a parte pesada.
+2. **Computador do dono (principal):** na pasta do projeto, `git pull`, depois `pnpm coleta:baixar <CC> --regiao <id>` e `pnpm coleta:trechos <CC> --regiao <id>`. Os textos ficam em `cache/coleta/<CC>/`, que não vai para o GitHub.
+   **Nuvem (reserva, com o computador desligado):** rode os mesmos dois comandos no começo da conversa. O arquivo some quando ela acaba.
+3. **Uma conversa por região**, em lotes de 25 lugares. Leia só os trechos e escreva fatos e textos de uma vez. Abra a página inteira só se faltar a história ou o que se vê de um lugar importante.
+4. **Conferência:** `pnpm coleta:conferir <CC>`; depois releia, com o trecho ao lado, os 10 lugares mais importantes e os textos com dúvida (fonte só, data, número, "o maior", "o primeiro").
+5. Envie só `data/`. Nunca os textos das páginas.
+
+**Modelo, no Claude:** Sonnet, esforço médio, em todas as etapas. Opus só no guia completo ou quando o dono pedir. Haiku não: no piloto de Montenegro ele achou 13 de 21 dados, contra 20 do Sonnet (`data/coleta/ME/piloto/RESULTADO.md`). Ele só pode entrar depois de passar num teste novo, com os trechos prontos.
 
 ## Para gastar pouco
 

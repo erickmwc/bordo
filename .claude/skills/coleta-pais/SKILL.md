@@ -40,6 +40,10 @@ O dono contratou uma curadoria. Ele não conhece os lugares e não tem como resp
 | 3. Conferência | Opus, alto | `conferencia/<regionId>.json`, `decisoes.json`, `joias.json` |
 | 4. Guia | Sonnet, médio | `data/countries/<CC>/regions/<regionId>.json`, fotos e pacote compilado |
 
+**Guia básico:** use Sonnet, esforço médio, em tudo, e junte as etapas 2 e 4 numa leitura só, pelos trechos. O caminho está em `AGENTS.md`, "Guia básico: o caminho que gasta menos". A tabela acima é do guia completo.
+
+**Capital:** sempre numa região só dela, nos dois tipos de guia (regra em `AGENTS.md`).
+
 O passo a passo de cada etapa e o formato dos arquivos estão em `docs/prompts/montenegro/`. Leia o arquivo da etapa e troque `ME` pelo país do pedido. Exemplos preenchidos: `data/coleta/ME/`.
 
 | Etapa | Leia |
@@ -65,11 +69,12 @@ Sem IA e sem custo. Rode-os antes de pesquisar: poupam busca, mas quem escolhe �
 ## O que muda em relação a Montenegro
 
 - **Tamanho: sem limite.** É curadoria: entra todo lugar que vale o tempo do viajante, sejam 20 ou 300 na região. Não pare em número redondo e não use teto por região (`ateLugares` antigo não vale). Também não encha: se ninguém mudaria o caminho nem passaria uma hora do dia por causa do lugar, ele vai para os recusados, com o motivo.
-- **Quando parar a lista:** quando novas buscas só trouxerem nomes repetidos. Varra por tema: cidades e vilas; história; museus e cultura; lugares sagrados; natureza, trilhas e mirantes; praias; comida, cafés e mercados; festas e experiências; bairros e vilas para dormir; bate-voltas; pouco conhecidos. Use turismo oficial do país, das regiões e das cidades, Unesco, parques e guias em português, inglês e língua local.
+- **Quando parar a lista:** quando novas buscas só trouxerem nomes repetidos. Varra por tema: cidades e vilas; história; museus e cultura; lugares sagrados; natureza, trilhas e mirantes; praias; mercados e feiras (restaurantes e cafés só no guia completo); festas e experiências; bairros e vilas para dormir; bate-voltas; pouco conhecidos. Use turismo oficial do país, das regiões e das cidades, Unesco, parques e guias em português, inglês e língua local.
 - **`nivel` em cada candidato:** `essencial`, `recomendado`, `se sobrar tempo` ou `pouco conhecido`.
 - **Grupos, só para manter a qualidade:** trabalhe de 10 a 25 lugares por vez, salvando e enviando ao fim de cada grupo, e siga até terminar a região. Se precisar parar antes, marque `precisa` no painel e diga quantos faltam; o próximo pedido continua de onde parou.
 - **Teste de cobertura na etapa 1:** compare os nomes com 3 a 5 artigos conhecidos, em português e inglês. O que aparece em 2 ou mais entra, ou fica registrado o motivo. Artigo de blog mostra o que as pessoas procuram; não é fonte de fato.
-- **Variedade na etapa 1:** cidades, natureza, praias quando houver, comida, bairros ou vilas para dormir e lugares pouco conhecidos. Não só museu e igreja.
+- **Guia básico:** sem restaurante, café nem bar, nem os históricos (decisão do dono). Mercados, feiras e pratos típicos ficam. Restaurantes só quando o pedido disser "guia completo".
+- **Variedade na etapa 1:** cidades, natureza, praias quando houver, mercados, bairros ou vilas para dormir e lugares pouco conhecidos. Não só museu e igreja.
 - **Conteúdo vale mais que horário.** Para cada lugar, além dos seis campos da etapa 5, guarde em `editorial`: `historia` (quem fez, quando, o que mudou), `oQueSeVe` (2 ou 3 coisas concretas), `porQueImporta`, `paraQuem` e `combinaCom`, cada um com o endereço da página.
 - **Horário e preço:** uma tentativa na página oficial. Não achou, deixe vazio e siga. Não gaste busca extra com isso.
 - **Mínimo por lugar:** nome, posição, uma fonte oficial ou duas independentes, e `historia` ou `oQueSeVe`. Sem isso, o lugar não entra no guia.
@@ -147,10 +152,10 @@ Leia o documento antes e mande `ifVersion`. Sem essas ferramentas, siga o trabal
 
 ## Método econômico (em teste desde 31/12/2026; alvo de ~US$ 10 por país)
 
-Quando o dono pedir o guia econômico ou básico, vale esta seção sobre as anteriores.
+Quando o dono pedir o guia econômico ou básico, vale esta seção sobre as anteriores. Onde rodar os programas, capital separada e leitura só dos trechos: `AGENTS.md`, "Guia básico: o caminho que gasta menos".
 
 - **Tudo em Sonnet**, inclusive as etapas 1 e 3. Sem limite de lugares na lista: o que não for pesquisado fica em `faltaram`.
-- **Com rede aberta:** os programas (`coleta:descobrir`, `baixar`, `trechos`, `posicoes`, `conferir`) fazem a varredura; o Claude completa comida, festas e trilhas, escreve em lotes de 25 (um contexto novo por lote) e lê só o reprovado e acesso, reserva e melhor horário. Lugar pouco conhecido entra com texto curto.
+- **Com rede aberta:** os programas (`coleta:descobrir`, `baixar`, `trechos`, `posicoes`, `conferir`) fazem a varredura; o Claude completa festas e trilhas (sem restaurantes nem cafés), escreve em lotes de 25 (um contexto novo por lote) e lê só o reprovado e acesso, reserva e melhor horário. Lugar pouco conhecido entra com texto curto.
 - **No Claude Duet (rede bloqueia Wikipédia, Wikidata e Nominatim):** pesquisar por WebSearch/WebFetch, muitos pedidos em paralelo por vez. As posições saem da Overture, lida direto do S3 (sem custo de IA). Os trechos ficam sem conferência por programa: entregar em `bordo-duet-1` para o Painel conferir.
 - **Comece pelo folheto do turismo oficial do país:** um arquivo costuma citar quase todos os lugares e dá a segunda fonte.
 - **Guia básico:** principais lugares, obras (filmes, documentários, séries, livros, música) e pratos.

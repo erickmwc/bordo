@@ -5,7 +5,7 @@
  * Um registro é `{ origem, id, url, licenca, nomes, lat, lng, classe, sites, sinais }`, com
  * `wikidata` quando a base diz qual é o item e `perto` (a cidade da página) quando falta a posição.
  */
-import { PARECE_COMERCIO, classePeloNome, ehSoGeografia } from './classes.mjs';
+import { PARECE_COMERCIO, PARECE_SHOPPING, classePeloNome, ehSoGeografia } from './classes.mjs';
 import { distanciaM, latinizar } from './comum.mjs';
 import { TIPOS_COMUNS, nomeComum, palavrasDoNome, soTipo } from './nomes.mjs';
 import { confirmarPosicao, motivoDeArredondamento, semelhanca } from './posicoes.mjs';
@@ -15,6 +15,8 @@ const PARECIDO = 0.7;
 const CONFIANCA_MINIMA = 0.5;
 /** Citação sem posição: vale para um lugar de mesmo nome a esta distância da cidade da página */
 const RAIO_DA_PAGINA_M = 20_000;
+/** Estação tombada com menos Wikipédias que isto é só uma parada de trem antiga */
+const IDIOMAS_DA_ESTACAO = 10;
 
 /** O nome mais curto inteiro dentro do outro, com pelo menos duas palavras que não são só o tipo. */
 function contido(a, b) {
@@ -43,10 +45,11 @@ export function compararNomes(nomesA, nomesB, { grande = false, peso } = {}) {
 
 const SEM_TIPO_CERTO = new Set([null, 'outro', 'atração', 'lugar histórico']);
 
-/** Restaurante "Praia X" não é a praia; a vila "Monte X" não é o monte. */
+/** Restaurante "Praia X" não é a praia; a vila "Monte X" não é o monte; a estação não é a praça. */
 function tiposCombinam(a, b) {
   if (Boolean(a?.comida) !== Boolean(b?.comida)) return a?.tipo === null || b?.tipo === null;
   if (!a || !b || SEM_TIPO_CERTO.has(a.tipo) || SEM_TIPO_CERTO.has(b.tipo)) return true;
+  if ((a.tipo === 'estação') !== (b.tipo === 'estação')) return false;
   for (const so of ['village', 'church', 'museum']) {
     if ((a.categoria === so) !== (b.categoria === so)) return false;
   }
@@ -95,7 +98,7 @@ const maisForte = (registros) =>
 function decidirClasse(registros, comuns) {
   const deFora = maisForte(registros.filter((r) => familia(r) !== 'overture'));
   // Ficha do Wikivoyage só diz "ver" ou "fazer"
-  const vago = ['atração', 'passeio ou atividade'].includes(deFora?.tipo);
+  const vago = ['atração', 'passeio ou atividade', 'loja ou feira'].includes(deFora?.tipo);
   if (forca(deFora) > 2 && !vago) return deFora;
   const daOverture = maisForte(registros.filter((r) => familia(r) === 'overture'));
   if ((deFora ?? daOverture)?.comida) return deFora ?? daOverture;
@@ -257,6 +260,15 @@ function motivoParaDescartar({ registros, classe, comuns }, importancia) {
   if (!registros.some((r) => Number.isFinite(r.lat))) return 'sem posição em nenhuma base';
   const citado = importancia.idiomasNaWikipedia > 0 || importancia.guiasDoWikivoyage > 0;
   if (classe?.comida) return citado ? null : 'comércio comum';
+  if (classe?.tipo === 'estação' && importancia.idiomasNaWikipedia < IDIOMAS_DA_ESTACAO) {
+    return 'transporte';
+  }
+  // Citado só como lugar de compras
+  const fichas = registros.filter((r) => familia(r) === 'wikivoyage');
+  if (fichas.length > 0 && fichas.every((r) => r.classe?.compra)) {
+    const shopping = registros.some((r) => r.classe?.reservado === 'comércio comum');
+    if (shopping || comuns.some((nome) => PARECE_SHOPPING.test(nome))) return 'comércio comum';
+  }
   if (importancia.guiasDoWikivoyage > 0) return null;
   if (classe?.reservado) return classe.reservado;
   if (!citado && ehSoGeografia(classe)) return 'só um nome no mapa';
