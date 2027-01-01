@@ -1,6 +1,6 @@
 {
   "schemaVersion": "bordo-countries-index-v1",
-  "generatedAt": "2027-01-01T19:48:31.103Z",
+  "generatedAt": "2027-01-01T20:39:46.931Z",
   "countries": [
     {
       "code": "ES",
@@ -633,14 +633,14 @@
       "continent": "América do Sul",
       "schemaVersion": "bordo-country-master-v2",
       "hasFullGuide": false,
-      "placesCount": 240,
-      "regionsCount": 4,
+      "placesCount": 479,
+      "regionsCount": 10,
       "foodCount": 0,
       "mediaCount": 0,
-      "sizeBytes": 669830,
-      "sizeKb": 654,
-      "contentHash": "bdb0cf19c095885435b28523f9fd8b52fdba3c0b6fbff60b288b48f87ab39e51",
-      "generatedAt": "2027-01-01T16:14:37.663Z",
+      "sizeBytes": 1285253,
+      "sizeKb": 1255,
+      "contentHash": "e47c87c4a72f73e540c123b6ae38e3e1976af173313c6a648758d367a71a600b",
+      "generatedAt": "2027-01-01T20:39:46.791Z",
       "cover": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/2017_Bogot%C3%A1_Bas%C3%ADlica_del_Se%C3%B1or_Ca%C3%ADdo_de_Monserrate.jpg/960px-2017_Bogot%C3%A1_Bas%C3%ADlica_del_Se%C3%B1or_Ca%C3%ADdo_de_Monserrate.jpg",
         "author": "Felipe Restrepo Acosta",
@@ -649,9 +649,15 @@
       },
       "cities": [
         ["Bogotá", 4.602, -74.073, 88],
-        ["Cartagena", 10.423, -75.55, 71],
+        ["Cartagena", 10.423, -75.549, 76],
+        ["Medellín", 6.25, -75.569, 63],
         ["Villa de Leyva", 5.635, -73.523, 59],
-        ["San Andrés", 12.551, -81.706, 22]
+        ["Popayán", 2.013, -76.605, 45],
+        ["Bucaramanga", 7.378, -72.651, 41],
+        ["Cali", 3.451, -76.534, 36],
+        ["Pereira", 4.716, -75.464, 27],
+        ["San Andrés", 12.551, -81.706, 22],
+        ["Villavicencio", 2.183, -70.383, 22]
       ]
     },
     {

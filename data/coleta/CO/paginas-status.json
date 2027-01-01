@@ -2,11 +2,11 @@
   "pais": "CO",
   "atualizadoEm": "2027-01-01",
   "resumo": {
-    "abriu": 1242,
-    "vazia": 2,
-    "recusada": 17,
+    "abriu": 1230,
+    "vazia": 9,
+    "recusada": 14,
     "bloqueada": 0,
-    "falhou": 66
+    "falhou": 70
   },
   "paginas": [
     {
@@ -4312,8 +4312,9 @@
       "slug": "museo-naval-del-caribe",
       "url": "https://museonavaldelcaribe.org/",
       "tipo": "oficial",
-      "estado": "falhou",
-      "motivo": "o site demorou demais para responder",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5079,
       "data": "2027-01-01"
     },
     {
@@ -4665,7 +4666,7 @@
       "url": "http://www.santamarta-magdalena.gov.co/",
       "tipo": "oficial",
       "estado": "vazia",
-      "motivo": "a página não tem texto",
+      "motivo": "a página depende de JavaScript e o navegador não abriu",
       "data": "2027-01-01"
     },
     {
@@ -4753,9 +4754,8 @@
       "slug": "buritica-200",
       "url": "https://ciudad-perdida.co/ciudad-perdida-4-dias-y-3-noches",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "navegador",
-      "caracteres": 482,
+      "estado": "vazia",
+      "motivo": "a página depende de JavaScript e o navegador não abriu",
       "data": "2027-01-01"
     },
     {
@@ -5004,8 +5004,9 @@
       "slug": "barranquilla",
       "url": "https://baq.com.co/",
       "tipo": "oficial",
-      "estado": "recusada",
-      "motivo": "o site pede uma verificação contra robôs",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5470,
       "data": "2027-01-01"
     },
     {
@@ -5103,8 +5104,8 @@
       "slug": "catedral-metropolitana-maria-reina-de-barranquilla",
       "url": "http://www.cec.org.co/iglesia-colombiana/jurisdicciones/arquidiocesis/90-arquidiocesis-de-barranquilla",
       "tipo": "oficial",
-      "estado": "recusada",
-      "motivo": "o site pede uma verificação contra robôs",
+      "estado": "falhou",
+      "motivo": "o site respondeu com erro 404",
       "data": "2027-01-01"
     },
     {
@@ -5669,10 +5670,8 @@
       "slug": "centro-historico-de-santa-cruz-de-mompox",
       "url": "http://santacruzdemompos-bolivar.gov.co/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "navegador",
-      "caracteres": 4205,
-      "final": "https://santacruzdemompos-bolivar.gov.co/",
+      "estado": "vazia",
+      "motivo": "a página depende de JavaScript e o navegador não abriu",
       "data": "2027-01-01"
     },
     {
@@ -6223,8 +6222,8 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 74,
-      "final": "https://www.museodeantioquia.co",
+      "caracteres": 8074,
+      "final": "https://museodeantioquia.co/",
       "data": "2027-01-01"
     },
     {
@@ -6258,8 +6257,9 @@
       "slug": "museo-de-arte-moderno-de-medellin",
       "url": "https://www.elmamm.org",
       "tipo": "oficial",
-      "estado": "recusada",
-      "motivo": "o site pede uma verificação contra robôs",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 2763,
       "data": "2027-01-01"
     },
     {
@@ -6529,8 +6529,8 @@
       "slug": "plaza-botero",
       "url": "http://medellininfo.com/atractions/botero/index.html",
       "tipo": "oficial",
-      "estado": "recusada",
-      "motivo": "o site pede uma verificação contra robôs",
+      "estado": "vazia",
+      "motivo": "a página depende de JavaScript e o navegador não abriu",
       "data": "2027-01-01"
     },
     {
@@ -6580,23 +6580,6 @@
     },
     {
       "slug": "cerro-nutibara",
-      "url": "https://de.wikivoyage.org/wiki/Medell%C3%ADn",
-      "tipo": "outra",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 31743,
-      "data": "2027-01-01"
-    },
-    {
-      "slug": "museo-casa-de-la-memoria-indomita",
-      "url": "http://www.museocasadelamemoria.org",
-      "tipo": "oficial",
-      "estado": "falhou",
-      "motivo": "o endereço do site não foi encontrado",
-      "data": "2027-01-01"
-    },
-    {
-      "slug": "museo-casa-de-la-memoria-indomita",
       "url": "https://de.wikivoyage.org/wiki/Medell%C3%ADn",
       "tipo": "outra",
       "estado": "abriu",
@@ -6782,8 +6765,8 @@
       "url": "http://www.planetariomedellin.org/",
       "tipo": "oficial",
       "estado": "abriu",
-      "via": "navegador",
-      "caracteres": 5101,
+      "via": "pagina",
+      "caracteres": 393,
       "final": "https://www.planetariomedellin.org/",
       "data": "2027-01-01"
     },
@@ -6855,8 +6838,8 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 74,
-      "final": "https://www.museopedronelgomez.org/",
+      "caracteres": 5936,
+      "final": "https://museopedronelgomez.org/",
       "data": "2027-01-01"
     },
     {
@@ -7358,9 +7341,8 @@
       "slug": "hacienda-napoles",
       "url": "https://haciendanapoles.com/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "navegador",
-      "caracteres": 209,
+      "estado": "falhou",
+      "motivo": "robots.txt respondeu com erro 502",
       "data": "2027-01-01"
     },
     {
@@ -7538,8 +7520,8 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 74,
-      "final": "https://www.corporacionsipah.org/",
+      "caracteres": 3827,
+      "final": "https://corporacionsipah.org/",
       "data": "2027-01-01"
     },
     {
@@ -7567,24 +7549,6 @@
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 4268,
-      "data": "2027-01-01"
-    },
-    {
-      "slug": "museo-de-arte-religioso-francisco-cristobal-toro",
-      "url": "https://es.wikivoyage.org/wiki/Santa_Fe_de_Antioquia",
-      "tipo": "outra",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 4596,
-      "data": "2027-01-01"
-    },
-    {
-      "slug": "museo-juan-del-corral",
-      "url": "https://it.wikivoyage.org/wiki/Santa_Fe_de_Antioquia",
-      "tipo": "outra",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 9359,
       "data": "2027-01-01"
     },
     {
@@ -7706,15 +7670,6 @@
       "data": "2027-01-01"
     },
     {
-      "slug": "cueva-del-esplendor",
-      "url": "https://de.wikivoyage.org/wiki/Medell%C3%ADn",
-      "tipo": "outra",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 31743,
-      "data": "2027-01-01"
-    },
-    {
       "slug": "nevado-del-ruiz",
       "url": "http://www.caminatasdeportivas.com/",
       "tipo": "oficial",
@@ -7828,8 +7783,8 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 74,
-      "final": "https://www.valledelcocora.com.co/",
+      "caracteres": 4416,
+      "final": "https://www.valledelcocora.com.co/w/",
       "data": "2027-01-01"
     },
     {
@@ -7902,8 +7857,8 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 560,
-      "final": "https://www.banrepcultural.org/7f7c01e221604f25/?ssa=de1bcbfa-32ea-46b9-95de-50837733e80a&ssb=29348390123&ssc=https%3A%2F%2Fwww.banrepcultural.org%2Farmenia%2Fmuseo-del-oro-quimbaya&ssi=e520006c-c583-4397-a218-05e30968a644&ssk=support@shieldsquare.com&ssm=18239414837859643102933700019478&ssn=aa14e0192a39ef5c0ff8f186d4466c815e9fd775b4a4-33d5-41a6-9ff9a5&sso=de59a671-cec16437171534a0917a8398c2dcbe76952700df9589a1cd&ssp=37182833121798848109179885966262991&ssq=54129743441844612197834418402457702279801&ssr=My40Mi4xNTcuMTQ1&sst=Mozilla/5.0%20(compatible;%20ColetaGuia/1.0)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwY2JiODFlOGEtYmUzNy00NDgzLWI2MjQtMmNhMTI3MjE5OTNjMS0xNzk4ODM0NDE4NzE5MC0wMTQzMGQzZjhiYWViYWY0MDdlMTAiLCJjZG9tIjoiaHR0cHM6Ly93d3cuYmFucmVwY3VsdHVyYWwub3JnIiwicmQiOiJiYW5yZXBjdWx0dXJhbC5vcmciLCJfX3V6bWYiOiI3ZjkwMDBkNzc1YjRhNC0zM2Q1LTQxYTYtOTY3MS1jZWMxNjQzNzE3MTUxLTE3OTg4MzQ0MTg3MTkwLTAwNjMyMDRmZTRjYTg4NjI3NjQxMCJ9",
+      "caracteres": 538,
+      "final": "https://www.banrepcultural.org/7f7c01e221604f25/?ssa=44ecac08-13dc-4a32-b72d-eaebf9231393&ssb=08773388388&ssc=https%3A%2F%2Fwww.banrepcultural.org%2Farmenia&ssi=b66443d9-c583-4404-b7e8-4029783cdc3b&ssk=support@shieldsquare.com&ssm=57714675477284433100839354047091&ssn=f829c1d7a5e5448d7ea27d74995bf4e015ffc2073859-6ca3-4c73-9ee82e&sso=45486fe5-27d6e116d406bc58a0e918fa66d44a842c6a9bd1fec05172&ssp=75354514771798873216179887851041654&ssq=36160053545586888334035455690072426114155&ssr=MzQuMzEuMjQwLjI0Ng==&sst=Mozilla/5.0%20(compatible;%20ColetaGuia/1.0)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImJhbnJlcGN1bHR1cmFsLm9yZyIsIl9fdXptZiI6IjdmOTAwMGMyMDczODU5LTZjYTMtNGM3My05ZmU1LTI3ZDZlMTE2ZDQwNjEtMTc5ODgzNTQ1NTExNzAtMDA2YWY5NzM1ZjZlOGIwMDY3ODEwIiwiY2RvbSI6Imh0dHBzOi8vd3d3LmJhbnJlcGN1bHR1cmFsLm9yZyIsInV6bXgiOiI3ZmMwMDBkNjdiMGRiNy1jNTU5LTQ0M2EtYmU4My0zZjA4YzgxNDkyZDYxLTE3OTg4MzU0NTUxMTcwLTAxNGNlNjIxMDdkY2MwYzY4MDcxMCJ9",
       "data": "2027-01-01"
     },
     {
@@ -8227,7 +8182,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 74,
+      "caracteres": 2286,
       "data": "2027-01-01"
     },
     {
@@ -8246,34 +8201,6 @@
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 10750,
-      "data": "2027-01-01"
-    },
-    {
-      "slug": "parque-olaya-herrera",
-      "url": "http://www.argomediatech.com",
-      "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 74,
-      "final": "https://www.argomediatech.com",
-      "data": "2027-01-01"
-    },
-    {
-      "slug": "parque-olaya-herrera",
-      "url": "https://en.wikivoyage.org/wiki/Pereira",
-      "tipo": "outra",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 19685,
-      "data": "2027-01-01"
-    },
-    {
-      "slug": "parque-olaya-herrera",
-      "url": "https://es.wikivoyage.org/wiki/Pereira",
-      "tipo": "outra",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 10586,
       "data": "2027-01-01"
     },
     {
@@ -8305,23 +8232,6 @@
       "data": "2027-01-01"
     },
     {
-      "slug": "centro-cultural-lucy-tejada",
-      "url": "http://www.pereira.gov.co/Cultura/Paginas/Resena-Escenarios-y-Bienes-Culturales.aspx",
-      "tipo": "oficial",
-      "estado": "recusada",
-      "motivo": "o site recusou o pedido (erro 403)",
-      "data": "2027-01-01"
-    },
-    {
-      "slug": "centro-cultural-lucy-tejada",
-      "url": "https://en.wikivoyage.org/wiki/Pereira",
-      "tipo": "outra",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 19685,
-      "data": "2027-01-01"
-    },
-    {
       "slug": "ecoparque-los-yarumos",
       "url": "https://en.wikivoyage.org/wiki/Manizales",
       "tipo": "outra",
@@ -8340,28 +8250,11 @@
       "data": "2027-01-01"
     },
     {
-      "slug": "museo-de-arte-de-pereira",
-      "url": "https://museoartepereira.co/",
-      "tipo": "oficial",
-      "estado": "falhou",
-      "motivo": "o site demorou demais para responder",
-      "data": "2027-01-01"
-    },
-    {
-      "slug": "museo-de-arte-de-pereira",
-      "url": "https://es.wikivoyage.org/wiki/Pereira",
-      "tipo": "outra",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 10586,
-      "data": "2027-01-01"
-    },
-    {
       "slug": "parque-de-la-vida",
       "url": "http://fincasquindioya.com/parque-vida-armenia-paraiso-ciudad/",
       "tipo": "oficial",
-      "estado": "recusada",
-      "motivo": "o site pede uma verificação contra robôs",
+      "estado": "falhou",
+      "motivo": "o site respondeu com erro 404",
       "data": "2027-01-01"
     },
     {
@@ -8371,32 +8264,6 @@
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 8035,
-      "data": "2027-01-01"
-    },
-    {
-      "slug": "jardin-botanico-san-jorge",
-      "url": "http://www.jardinbotanicosanjorge.org/portal/",
-      "tipo": "oficial",
-      "estado": "falhou",
-      "motivo": "o endereço do site não foi encontrado",
-      "data": "2027-01-01"
-    },
-    {
-      "slug": "jardin-botanico-san-jorge",
-      "url": "https://en.wikivoyage.org/wiki/Ibagu%C3%A9",
-      "tipo": "outra",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 10511,
-      "data": "2027-01-01"
-    },
-    {
-      "slug": "parque-consota",
-      "url": "https://en.wikivoyage.org/wiki/Pereira",
-      "tipo": "outra",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 19685,
       "data": "2027-01-01"
     },
     {
@@ -8459,7 +8326,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 74,
+      "caracteres": 4223,
       "final": "https://diocesisdepereira.org.co/parroquia/nuestra-senora-de-la-pobreza/",
       "data": "2027-01-01"
     },
@@ -8482,33 +8349,6 @@
       "data": "2027-01-01"
     },
     {
-      "slug": "cementerio-libre",
-      "url": "https://es.wikivoyage.org/wiki/Departamento_del_Quind%C3%ADo",
-      "tipo": "outra",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 14398,
-      "data": "2027-01-01"
-    },
-    {
-      "slug": "parque-el-lago",
-      "url": "https://en.wikivoyage.org/wiki/Pereira",
-      "tipo": "outra",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 19685,
-      "data": "2027-01-01"
-    },
-    {
-      "slug": "parque-salento-quindio",
-      "url": "https://es.wikivoyage.org/wiki/Calarc%C3%A1",
-      "tipo": "outra",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 9187,
-      "data": "2027-01-01"
-    },
-    {
       "slug": "bolivar-desnudo",
       "url": "https://en.wikivoyage.org/wiki/Pereira",
       "tipo": "outra",
@@ -8527,32 +8367,11 @@
       "data": "2027-01-01"
     },
     {
-      "slug": "parroquia-de-san-francisco-de-asis",
-      "url": "http://www.arquidiocesisdemanizales.com",
-      "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 18639,
-      "final": "https://arquidiocesisdemanizales.com/",
-      "data": "2027-01-01"
-    },
-    {
-      "slug": "parroquia-de-san-francisco-de-asis",
-      "url": "https://es.wikivoyage.org/wiki/Departamento_del_Quind%C3%ADo",
-      "tipo": "outra",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 14398,
-      "data": "2027-01-01"
-    },
-    {
       "slug": "templo-historico-de-cucuta",
       "url": "http://villadelrosario-nortedesantander.gov.co/index.shtml#2",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "navegador",
-      "caracteres": 2092,
-      "final": "https://villadelrosario-nortedesantander.gov.co/index.shtml#2",
+      "estado": "vazia",
+      "motivo": "a página depende de JavaScript e o navegador não abriu",
       "data": "2027-01-01"
     },
     {
@@ -8622,8 +8441,8 @@
       "slug": "parroquia-san-jose-catedral",
       "url": "https://diocesisdecucuta.com/diocesis2/parroquia-san-jose-catedral/",
       "tipo": "oficial",
-      "estado": "recusada",
-      "motivo": "o site pede uma verificação contra robôs",
+      "estado": "falhou",
+      "motivo": "o site respondeu com erro 404",
       "data": "2027-01-01"
     },
     {
@@ -8676,7 +8495,7 @@
       "url": "https://outlook.office.com/book/ActividadesEducativasMuseoCasaNataldelGeneralSantander@museonacional.gov.co/",
       "tipo": "oficial",
       "estado": "vazia",
-      "motivo": "a página não tem texto",
+      "motivo": "a página depende de JavaScript e o navegador não abriu",
       "data": "2027-01-01"
     },
     {
@@ -8710,10 +8529,8 @@
       "slug": "parque-santander",
       "url": "http://wikimapia.org/1726337/es/Parque-Santander",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 2119,
-      "final": "https://wikimapia.org/1726337/es/Parque-Santander",
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2027-01-01"
     },
     {
@@ -8864,10 +8681,8 @@
       "slug": "biblioteca-publica-julio-perez-ferrero",
       "url": "http://www.bibliocucuta.org/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 74,
-      "final": "https://www.bibliocucuta.org/",
+      "estado": "vazia",
+      "motivo": "a página depende de JavaScript e o navegador não abriu",
       "data": "2027-01-01"
     },
     {
@@ -9129,15 +8944,6 @@
       "data": "2027-01-01"
     },
     {
-      "slug": "capilla-de-san-antonio-2",
-      "url": "https://en.wikivoyage.org/wiki/Barichara",
-      "tipo": "outra",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 4434,
-      "data": "2027-01-01"
-    },
-    {
       "slug": "cascadas-de-juan-curi",
       "url": "https://en.wikivoyage.org/wiki/San_Gil",
       "tipo": "outra",
@@ -9230,10 +9036,8 @@
       "slug": "jardin-botanico-eloy-valenzuela",
       "url": "http://www.cdmb.gov.co/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "navegador",
-      "caracteres": 5639,
-      "final": "https://www.cdmb.gov.co/",
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2027-01-01"
     },
     {
@@ -9430,8 +9234,8 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 74,
-      "final": "https://www.museolatertulia.com",
+      "caracteres": 143,
+      "final": "https://www.museolatertulia.com/cgi-sys/suspendedpage.cgi",
       "data": "2027-01-01"
     },
     {
@@ -9606,10 +9410,8 @@
       "slug": "el-gato-del-rio",
       "url": "http://www.cali.gov.co/publicaciones.php?id=1392",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 3315,
-      "final": "https://www.cali.gov.co/turista/publicaciones/1392/el-gato-del-ro/",
+      "estado": "recusada",
+      "motivo": "o site recusou o pedido (erro 403)",
       "data": "2027-01-01"
     },
     {
@@ -9832,10 +9634,8 @@
       "slug": "museo-arqueologico-la-merced",
       "url": "http://www.musa.com.co/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 74,
-      "final": "https://www.musa.com.co/",
+      "estado": "falhou",
+      "motivo": "robots.txt respondeu com erro 503",
       "data": "2027-01-01"
     },
     {
@@ -9908,8 +9708,8 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 74,
-      "final": "https://www.haciendacanasgordas.org",
+      "caracteres": 2786,
+      "final": "https://haciendacanasgordas.org/en/home/",
       "data": "2027-01-01"
     },
     {
@@ -10076,9 +9876,8 @@
       "slug": "centro-cultural-de-cali",
       "url": "https://www.cali.gov.co/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 11496,
+      "estado": "recusada",
+      "motivo": "o site recusou o pedido (erro 403)",
       "data": "2027-01-01"
     },
     {
@@ -10213,8 +10012,8 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 552,
-      "final": "https://www.banrepcultural.org/7f7c01e221604f25/?ssa=a8fd1132-dc80-4758-9b91-f6672e5bcd87&ssb=49944335509&ssc=https%3A%2F%2Fwww.banrepcultural.org%2Fcali%2Fmuseodelorocalima&ssi=c45fc53b-c583-4f84-9ec1-18750bf6aa39&ssk=support@shieldsquare.com&ssm=35843500845582436103560156370680&ssn=cc64ce273cb5c6077bc8ecc60af900e29eda2189527e-e978-4b84-a77538&sso=4d667ece-5540d25a7436fb4923a6b4d7036a6ccad0fcab7fdf20d261&ssp=73835347391798839524179888072760888&ssq=45326813442276598252434422843167844926427&ssr=My40Mi4xNTcuMTQ1&sst=Mozilla/5.0%20(compatible;%20ColetaGuia/1.0)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwZTI2OTU1MmYtYmU1NC00Nzc0LWFlMzgtZGEwODQxZmM0ZDViMS0xNzk4ODM0NDIyNzI4MC0wMTRmZmE0ZDNhNDViZmU5NWJiMTAiLCJjZG9tIjoiaHR0cHM6Ly93d3cuYmFucmVwY3VsdHVyYWwub3JnIiwicmQiOiJiYW5yZXBjdWx0dXJhbC5vcmciLCJfX3V6bWYiOiI3ZjkwMDAyMTg5NTI3ZS1lOTc4LTRiODQtYWVjZS01NTQwZDI1YTc0MzYxLTE3OTg4MzQ0MjI3MjgwLTAwNmEzZjUzNjVmMTdiMDk1OWUxMCJ9",
+      "caracteres": 553,
+      "final": "https://www.banrepcultural.org/7f7c01e221604f25/?ssa=5751d2a0-bd75-412d-a999-9a4f6127a897&ssb=03299369492&ssc=https%3A%2F%2Fwww.banrepcultural.org%2Fcali%2Fmuseodelorocalima&ssi=7209586b-c583-419d-95a4-b3e3a574961e&ssk=support@shieldsquare.com&ssm=75412380219383083103221294134193&ssn=58c757b5bbdf913544edd0ef6e77cd7e3796402da0e1-9377-49b3-bf6f75&sso=8ed99ea4-b9d390b6448bd79bdabfad9cd177ba24e9b97e09bb4e7d33&ssp=88283012381798887508179889820711128&ssq=19648743558963922237235589738545645329873&ssr=MzQuMzEuMjQwLjI0Ng==&sst=Mozilla/5.0%20(compatible;%20ColetaGuia/1.0)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImJhbnJlcGN1bHR1cmFsLm9yZyIsIl9fdXptZiI6IjdmOTAwMDQwMmRhMGUxLTkzNzctNDliMy1iZWE0LWI5ZDM5MGI2NDQ4YjEtMTc5ODgzNTU4OTEyNDAtMDA2MzYyMDMxOGM1ZDY0NzMxNTEwIiwiY2RvbSI6Imh0dHBzOi8vd3d3LmJhbnJlcGN1bHR1cmFsLm9yZyIsInV6bXgiOiI3ZmMwMDBlN2M0NWU0Yy04N2EzLTQxZDctOWUwYi1iZWZiZDM5ODY0MzAxLTE3OTg4MzU1ODkxMjQwLTAxNGFhN2M1ZmI1MmFmOTU1MzYxMCJ9",
       "data": "2027-01-01"
     },
     {
@@ -10402,10 +10201,8 @@
       "slug": "parque-arqueologico-de-san-agustin",
       "url": "http://www.icanh.gov.co",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 12348,
-      "final": "https://www.icanh.gov.co",
+      "estado": "recusada",
+      "motivo": "o site recusou o pedido (erro 403)",
       "data": "2027-01-01"
     },
     {
@@ -10441,8 +10238,8 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 74,
-      "final": "https://www.laslajas.org",
+      "caracteres": 2884,
+      "final": "https://laslajas.org/",
       "data": "2027-01-01"
     },
     {
@@ -10548,7 +10345,7 @@
       "url": "https://www.worldheritagesite.org/list/Tierradentro",
       "tipo": "oficial",
       "estado": "recusada",
-      "motivo": "o site pede uma verificação contra robôs",
+      "motivo": "o site recusou o pedido (erro 403)",
       "data": "2027-01-01"
     },
     {
@@ -10899,7 +10696,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 74,
+      "caracteres": 1979,
       "data": "2027-01-01"
     },
     {
@@ -10978,10 +10775,8 @@
       "slug": "puente-del-humilladero",
       "url": "http://www.viajesycosasasi.com/el-puente-del-humilladero-popayan-colombia/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "navegador",
-      "caracteres": 209,
-      "final": "https://www.viajesycosasasi.com/el-puente-del-humilladero-popayan-colombia/",
+      "estado": "falhou",
+      "motivo": "robots.txt respondeu com erro 502",
       "data": "2027-01-01"
     },
     {
@@ -11211,10 +11006,8 @@
       "slug": "museo-taminango",
       "url": "http://www.museotaminango.com/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 3002,
-      "final": "https://expireddomains.com/domain/museotaminango.com?utm_source=redi",
+      "estado": "recusada",
+      "motivo": "o site recusou o pedido (erro 403)",
       "data": "2027-01-01"
     },
     {
@@ -11427,7 +11220,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 4880,
+      "caracteres": 4868,
       "final": "https://www.colombia.com/turismo/sitios-turisticos/pasto/atractivos-turisticos/sdi325/53704/templo-de-san-felipe-neri",
       "data": "2027-01-01"
     },
@@ -11490,7 +11283,7 @@
       "url": "https://www.trips.place/tours/cano-cristales-2-noches-3-dias-con-vuelo-directo-desde-bogota/",
       "tipo": "oficial",
       "estado": "falhou",
-      "motivo": "falha de conexão: fetch failed 00BD0FB7B17F0000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:../deps/openssl/ope",
+      "motivo": "falha de conexão: fetch failed C03C85B2047F0000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:../deps/openssl/ope",
       "data": "2027-01-01"
     },
     {
@@ -11688,10 +11481,8 @@
       "slug": "parque-los-fundadores",
       "url": "http://www.turismovillavicencio.gov.co/site/villavicencio/parquesvillavo/item/8-parque-los-fundadores",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "navegador",
-      "caracteres": 1830,
-      "final": "https://www.turismovillavicencio.gov.co/site/villavicencio/parquesvillavo/item/8-parque-los-fundadores",
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2027-01-01"
     },
     {
@@ -11719,14 +11510,6 @@
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 8649,
-      "data": "2027-01-01"
-    },
-    {
-      "slug": "parque-nacional-natural-sierra-de-la-macarena",
-      "url": "http://www.parquesnacionales.gov.co/portal/es/ecoturismo/region-amazonia-y-orinoquia/parque-nacional-natural-sierra-de-la-macarena/",
-      "tipo": "oficial",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
       "data": "2027-01-01"
     },
     {
@@ -11856,15 +11639,6 @@
       "data": "2027-01-01"
     },
     {
-      "slug": "alto-el-nudo",
-      "url": "https://en.wikivoyage.org/wiki/Pereira",
-      "tipo": "outra",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 19685,
-      "data": "2027-01-01"
-    },
-    {
       "slug": "cerro-morro-gacho",
       "url": "https://en.wikivoyage.org/wiki/Valle_de_Cocora",
       "tipo": "outra",
@@ -11877,10 +11651,8 @@
       "slug": "villa-del-rosario",
       "url": "http://www.villadelrosario-nortedesantander.gov.co",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "navegador",
-      "caracteres": 4614,
-      "final": "https://www.villadelrosario-nortedesantander.gov.co",
+      "estado": "vazia",
+      "motivo": "a página depende de JavaScript e o navegador não abriu",
       "data": "2027-01-01"
     },
     {
@@ -11951,10 +11723,8 @@
       "slug": "puerto-narino",
       "url": "http://www.puertonarino-amazonas.gov.co/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "navegador",
-      "caracteres": 6695,
-      "final": "https://www.puertonarino-amazonas.gov.co/",
+      "estado": "vazia",
+      "motivo": "a página depende de JavaScript e o navegador não abriu",
       "data": "2027-01-01"
     },
     {
@@ -11982,6 +11752,179 @@
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 16463,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "sierra-nevada-de-santa-marta",
+      "url": "https://en.wikipedia.org/wiki/Sierra_Nevada_de_Santa_Marta",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 21813,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "sierra-nevada-de-santa-marta",
+      "url": "https://es.wikipedia.org/wiki/Sierra_Nevada_de_Santa_Marta",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 58908,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "sierra-nevada-de-santa-marta",
+      "url": "https://de.wikivoyage.org/wiki/Santa_Marta",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 17709,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "sierra-nevada-de-santa-marta",
+      "url": "https://de.wikivoyage.org/wiki/Regi%C3%B3n_Caribe",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 21143,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "palomino",
+      "url": "http://www.dibulla-laguajira.gov.co/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5439,
+      "final": "https://www.dibulla-laguajira.gov.co/Paginas/default.aspx",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "palomino",
+      "url": "https://en.wikipedia.org/wiki/Palomino%2C_Colombia",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 21315,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "palomino",
+      "url": "https://es.wikipedia.org/wiki/Palomino_(La_Guajira)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10720,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "palomino",
+      "url": "https://de.wikivoyage.org/wiki/Regi%C3%B3n_Caribe",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 21143,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "casa-del-telegrafista",
+      "url": "https://en.wikipedia.org/wiki/Casa_del_Telegrafista",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 2976,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "casa-del-telegrafista",
+      "url": "https://es.wikipedia.org/wiki/Casa_del_Telegrafista",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3140,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "casa-del-telegrafista",
+      "url": "https://en.wikivoyage.org/wiki/Aracataca",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5036,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "casa-del-telegrafista",
+      "url": "https://es.wikivoyage.org/wiki/Aracataca",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5814,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "biblioteca-bartolome-calvo",
+      "url": "https://es.wikipedia.org/wiki/Biblioteca_Bartolom%C3%A9_Calvo",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3984,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "biblioteca-bartolome-calvo",
+      "url": "https://en.wikipedia.org/wiki/Bartolom%C3%A9_Calvo_Library",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3945,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "biblioteca-bartolome-calvo",
+      "url": "https://en.wikivoyage.org/wiki/Cartagena_(Colombia)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 67083,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "biblioteca-bartolome-calvo",
+      "url": "https://de.wikivoyage.org/wiki/Cartagena_de_Indias",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 31216,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "museo-mapuka",
+      "url": "http://www.uninorte.edu.co/web/mapuka",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 108,
+      "final": "https://www.uninorte.edu.co/web/mapuka",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "museo-mapuka",
+      "url": "https://en.wikivoyage.org/wiki/Barranquilla",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 21232,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "museo-mapuka",
+      "url": "https://de.wikivoyage.org/wiki/Barranquilla",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 14709,
       "data": "2027-01-01"
     }
   ]
