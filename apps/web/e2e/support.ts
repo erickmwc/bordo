@@ -1,7 +1,7 @@
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import type { Page } from '@playwright/test';
+import { expect, type Page } from '@playwright/test';
 
 /** Fora do Git; o Playwright limpa a pasta a cada execução. */
 export const SCREENSHOT_DIR = 'test-results/telas';
@@ -22,6 +22,21 @@ export async function mockPlacePhotos(page: Page): Promise<void> {
   await page.context().route(/wikimedia\.org|\/fotos\/commons\//, (route) =>
     route.fulfill({ body: PIXEL, contentType: 'image/png' }),
   );
+}
+
+type GuideTab = 'cities' | 'places' | 'calendar' | 'food' | 'media' | 'history' | 'practical';
+
+/** Abre o guia de um país pela tela inicial do Descobrir, na parte pedida. */
+export async function openGuide(
+  page: Page,
+  tripId: string,
+  code: string,
+  tab: GuideTab = 'places',
+): Promise<void> {
+  await page.goto(`/trips/${tripId}/discover`);
+  await page.getByTestId(`discover-country-${code}`).click();
+  await page.getByTestId(`guide-tab-${tab}`).click();
+  await expect(page.getByTestId(`guide-tab-${tab}`)).toHaveAttribute('aria-selected', 'true');
 }
 
 const TEST_MAP = fileURLToPath(new URL('./fixtures/budapeste.pmtiles', import.meta.url));

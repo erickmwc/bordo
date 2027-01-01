@@ -1,5 +1,5 @@
 import { expect, test, type Page } from '@playwright/test';
-import { SCREENSHOT_DIR } from './support';
+import { openGuide, SCREENSHOT_DIR } from './support';
 
 async function openDemoTrip(page: Page): Promise<string> {
   await page.goto('/');
@@ -93,7 +93,9 @@ test.describe('Local certo no mapa e tempo do dia', () => {
     await page.goto(`/trips/${tripId}?date=2027-04-27`);
     await page.getByTestId('day-discover-city-link').click();
     await expect(page).toHaveURL(/city=Budapest$/);
-    await expect(page.getByTestId('discover-city-select')).toHaveValue('Budapeste');
+    await expect(page.getByTestId('city-page').getByRole('heading', { level: 2 })).toHaveText(
+      'Budapeste',
+    );
     await expect(page.getByTestId('discover-results-count')).toContainText('152');
     await page.screenshot({
       path: `${SCREENSHOT_DIR}/descobrir-cidade-${testInfo.project.name}.png`,
@@ -122,8 +124,8 @@ test.describe('Local certo no mapa e tempo do dia', () => {
         }),
     );
     await page.goto(`/trips/${tripId}/discover?city=Budapeste`);
-    await expect(page.getByTestId('discover-empty-needs-download')).toBeVisible();
-    await expect(page.getByTestId('discover-city-select')).toHaveValue('Budapeste');
+    await expect(page.getByTestId('discover-country-needs-download')).toContainText('Hungria');
+    await expect(page.getByTestId('discover-country-download-btn')).toBeVisible();
   });
 
   test('reserva com link do Maps e do Airbnb guarda a posição exata', async ({
@@ -207,10 +209,7 @@ test.describe('Local certo no mapa e tempo do dia', () => {
 
   test('guia da Sérvia mostra a ordem das obras e as joias com aviso', async ({ page }, testInfo) => {
     const tripId = await openDemoTrip(page);
-    await page.goto(`/trips/${tripId}/discover`);
-    await page.getByTestId('discover-country-select').selectOption('RS');
-    await page.getByTestId('discover-open-country-guide-btn').click();
-    await page.getByTestId('guide-tab-media').click();
+    await openGuide(page, tripId, 'RS', 'media');
     const panel = page.getByTestId('guide-media-panel');
     await expect(panel.locator('h4').first()).toContainText('1. The Death of Yugoslavia');
     await expect(page.getByTestId('media-tier-essential')).toBeVisible();
@@ -219,8 +218,8 @@ test.describe('Local certo no mapa e tempo do dia', () => {
     await expect(panel.locator('h4')).toHaveCount(5);
     await panel.getByText('Srbija u Velikom ratu').scrollIntoViewIfNeeded();
     await page.screenshot({ path: `${SCREENSHOT_DIR}/series-${testInfo.project.name}.png` });
-    await page.keyboard.press('Escape');
 
+    await page.getByTestId('guide-tab-places').click();
     await page.getByTestId('discover-search-input').fill('Trem Azul');
     await page.getByTestId('discover-details-belgrado-trem-azul-de-tito').click();
     await expect(page.getByTestId('discover-gem-why')).toBeVisible();
@@ -229,7 +228,6 @@ test.describe('Local certo no mapa e tempo do dia', () => {
     await page.keyboard.press('Escape');
 
     await page.getByTestId('theme-toggle').click();
-    await page.getByTestId('discover-open-country-guide-btn').click();
     await page.getByTestId('guide-tab-media').click();
     await expect(page.getByTestId('media-tier-essential')).toBeVisible();
     await page.screenshot({ path: `${SCREENSHOT_DIR}/obras-escuro-${testInfo.project.name}.png` });
@@ -237,13 +235,11 @@ test.describe('Local certo no mapa e tempo do dia', () => {
 
   test('Portugal abre no Descobrir e no guia', async ({ page }, testInfo) => {
     const tripId = await openDemoTrip(page);
-    await page.goto(`/trips/${tripId}/discover`);
-    await page.getByTestId('discover-country-select').selectOption('PT');
+    await openGuide(page, tripId, 'PT');
     await expect(page.getByTestId('discover-results-count')).toContainText('812');
     await page.waitForTimeout(300);
     await page.screenshot({ path: `${SCREENSHOT_DIR}/portugal-${testInfo.project.name}.png` });
-    await page.getByTestId('discover-open-country-guide-btn').click();
-    await expect(page.getByRole('dialog')).toContainText('Guia completo: Portugal');
+    await expect(page.getByTestId('country-page')).toContainText('Portugal');
     await page.getByTestId('guide-tab-media').click();
     await expect(page.getByTestId('guide-media-panel')).toContainText('Capitães de Abril');
     await expect(page.getByTestId('media-order-hint')).toHaveCount(0);
@@ -251,17 +247,15 @@ test.describe('Local certo no mapa e tempo do dia', () => {
 
   for (const [code, name, total, work] of [
     ['AT', 'Áustria', '904', 'O Terceiro Homem'],
-    ['ES', 'Espanha', '1761', 'Dom Quixote'],
+    ['ES', 'Espanha', '1.761', 'Dom Quixote'],
   ] as const) {
     test(`${name} abre no Descobrir e no guia`, async ({ page }, testInfo) => {
       const tripId = await openDemoTrip(page);
-      await page.goto(`/trips/${tripId}/discover`);
-      await page.getByTestId('discover-country-select').selectOption(code);
+      await openGuide(page, tripId, code);
       await expect(page.getByTestId('discover-results-count')).toContainText(total);
       await page.waitForTimeout(300);
       await page.screenshot({ path: `${SCREENSHOT_DIR}/${code}-${testInfo.project.name}.png` });
-      await page.getByTestId('discover-open-country-guide-btn').click();
-      await expect(page.getByRole('dialog')).toContainText(`Guia completo: ${name}`);
+      await expect(page.getByTestId('country-page')).toContainText(name);
       await page.getByTestId('guide-tab-media').click();
       await expect(page.getByTestId('guide-media-panel')).toContainText(work);
       await page.screenshot({ path: `${SCREENSHOT_DIR}/${code}-obras-${testInfo.project.name}.png` });
@@ -282,9 +276,10 @@ test.describe('Local certo no mapa e tempo do dia', () => {
         await route.continue();
       });
       await page.goto(`/trips/${tripId}/discover`);
-      await page.getByTestId('discover-country-select').selectOption('PT');
+      await page.getByTestId('discover-country-PT').click();
       await page.waitForTimeout(300);
       release();
+      await page.getByTestId('guide-tab-places').click();
       await expect(page.getByTestId('discover-results-count')).toContainText('812');
     });
 
@@ -293,8 +288,7 @@ test.describe('Local certo no mapa e tempo do dia', () => {
       await markGuideRemoved(page, 'PT');
       await forgetGuidesIndex(page);
       await page.route('**/countries-index.json', (route) => route.abort());
-      await page.goto(`/trips/${tripId}/discover`);
-      await page.getByTestId('discover-country-select').selectOption('PT');
+      await openGuide(page, tripId, 'PT');
       await expect(page.getByTestId('discover-results-count')).toContainText('812');
     });
 
@@ -306,7 +300,7 @@ test.describe('Local certo no mapa e tempo do dia', () => {
         online ? route.continue() : route.abort(),
       );
       await page.goto(`/trips/${tripId}/discover`);
-      await page.getByTestId('discover-country-select').selectOption('PT');
+      await page.getByTestId('discover-country-PT').click();
       await expect(page.getByTestId('toast')).toContainText('Portugal');
       const missing = page.getByTestId('discover-country-needs-download');
       await expect(missing).toContainText('Portugal');
@@ -322,6 +316,7 @@ test.describe('Local certo no mapa e tempo do dia', () => {
 
       online = true;
       await page.getByTestId('discover-country-download-btn').click();
+      await page.getByTestId('guide-tab-places').click();
       await expect(page.getByTestId('discover-results-count')).toContainText('812');
       await expect(missing).toHaveCount(0);
     });
@@ -336,16 +331,17 @@ test.describe('Local certo no mapa e tempo do dia', () => {
       const tripId = await openDemoTrip(page);
       await markGuideRemoved(page, 'PT');
       await page.goto(`/trips/${tripId}/discover`);
-      const select = page.getByTestId('discover-country-select');
       const count = page.getByTestId('discover-results-count');
-      await expect(select.locator('option[value="PT"]')).toContainText('(baixar)');
-      await select.selectOption('PT');
+      await expect(page.getByTestId('discover-country-PT')).toContainText('Precisa baixar');
+      await openGuide(page, tripId, 'PT');
       await expect(count).toContainText('812');
 
+      const arrived = page.waitForResponse('**/recommendations/HU.json');
       release();
-      await expect(select.locator('option[value="HU"]')).not.toContainText('(baixar)');
+      await arrived;
+      await page.waitForTimeout(500);
       await expect(count).toContainText('812');
-      await select.selectOption('HU');
+      await openGuide(page, tripId, 'HU');
       await expect(count).toContainText('702');
     });
   });
@@ -354,8 +350,7 @@ test.describe('Local certo no mapa e tempo do dia', () => {
     const shot = (name: string) =>
       page.screenshot({ path: `${SCREENSHOT_DIR}/alagoas-${name}-${testInfo.project.name}.png` });
     const demoId = await openDemoTrip(page);
-    await page.goto(`/trips/${demoId}/discover`);
-    await page.getByTestId('discover-country-select').selectOption('BR-AL');
+    await openGuide(page, demoId, 'BR-AL');
     await expect(page.getByTestId('discover-results-count')).toContainText('161');
 
     // A cidade vem do guia baixado, sem internet
@@ -376,10 +371,8 @@ test.describe('Local certo no mapa e tempo do dia', () => {
 
     await page.goto(`/trips/${tripId}/discover`);
     await expect(page.getByTestId('discover-offline-ready-pill')).toContainText('Alagoas');
-    await page.getByTestId('discover-country-select').selectOption('BR-AL');
-    await expect(page.getByTestId('discover-results-count')).toContainText('161');
-    await page.getByTestId('discover-open-country-guide-btn').click();
-    await expect(page.getByRole('dialog')).toContainText('Guia completo: Alagoas');
+    await page.getByTestId('discover-trip-country-BR-AL').click();
+    await expect(page.getByTestId('country-page')).toContainText('Alagoas');
     await page.getByTestId('guide-tab-practical').click();
     await expect(page.getByTestId('guide-tide')).toContainText('Porto de Maceió');
     await page.getByTestId('guide-tide').scrollIntoViewIfNeeded();
@@ -391,8 +384,8 @@ test.describe('Local certo no mapa e tempo do dia', () => {
     await expect(page.getByTestId('guide-media-panel').locator('h4').first()).toContainText(
       '1. Angola Janga',
     );
-    await page.keyboard.press('Escape');
 
+    await page.getByTestId('guide-tab-places').click();
     await page.getByTestId('discover-search-input').fill('Galés');
     const pool = 'maragogi-piscinas-naturais-das-gales';
     await expect(page.getByTestId(`discover-card-${pool}`)).toContainText('Depende da maré');

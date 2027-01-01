@@ -12,6 +12,7 @@ import {
   Sun,
   Ticket,
   Wallet,
+  type LucideIcon,
 } from 'lucide-react';
 import { useState, type ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
@@ -20,6 +21,14 @@ import { AppHeader } from '@/components/layout/AppShell';
 import { Badge } from '@/components/ui/badge';
 import { EditTripModal } from '@/features/trips/EditTripModal';
 import { cn } from '@/lib/utils';
+
+interface TripLink {
+  to: string;
+  label: string;
+  icon: LucideIcon;
+  exact?: boolean;
+  badge?: number;
+}
 
 export function TripShellLayout({
   tripId,
@@ -39,17 +48,38 @@ export function TripShellLayout({
   const [editOpen, setEditOpen] = useState(false);
   const base = `/trips/${tripId}`;
 
-  const desktopLinks = [
-    { to: `${base}/today`, label: t('nav.today'), icon: Sun },
-    { to: base, label: t('nav.itinerary'), icon: MapIcon, exact: true },
-    { to: `${base}/overview`, label: t('nav.overview'), icon: Activity, badge: alertCount },
-    { to: `${base}/discover`, label: t('nav.discover'), icon: Compass },
-    { to: `${base}/expenses`, label: t('nav.expenses'), icon: Wallet },
-    { to: `${base}/reservations`, label: t('nav.reservations'), icon: Ticket },
-    { to: `${base}/documents`, label: t('nav.documents'), icon: FileText },
-    { to: `${base}/checklists`, label: t('nav.checklists'), icon: CheckSquare },
-    { to: `${base}/offline-maps`, label: t('nav.offlineMaps'), icon: DownloadCloud },
+  const today = { to: `${base}/today`, label: t('nav.today'), icon: Sun };
+  const itinerary = { to: base, label: t('nav.itinerary'), icon: MapIcon, exact: true };
+  const overview = {
+    to: `${base}/overview`,
+    label: t('nav.overview'),
+    icon: Activity,
+    badge: alertCount,
+  };
+  const discover = { to: `${base}/discover`, label: t('nav.discover'), icon: Compass };
+  const expenses = { to: `${base}/expenses`, label: t('nav.expenses'), icon: Wallet };
+  const reservations = { to: `${base}/reservations`, label: t('nav.reservations'), icon: Ticket };
+  const documents = { to: `${base}/documents`, label: t('nav.documents'), icon: FileText };
+  const checklists = { to: `${base}/checklists`, label: t('nav.checklists'), icon: CheckSquare };
+  const offlineMaps = {
+    to: `${base}/offline-maps`,
+    label: t('nav.offlineMaps'),
+    icon: DownloadCloud,
+  };
+  const desktopLinks: TripLink[] = [
+    today,
+    itinerary,
+    overview,
+    discover,
+    expenses,
+    reservations,
+    documents,
+    checklists,
+    offlineMaps,
   ];
+  // Na barra do celular ficam as que se abrem todo dia; o resto, a um toque no "Mais"
+  const mobileLinks: TripLink[] = [today, itinerary, discover, expenses];
+  const moreLinks: TripLink[] = [overview, reservations, documents, checklists, offlineMaps];
 
   const isActive = (to: string, exact?: boolean) =>
     exact ? location.pathname === to : location.pathname.startsWith(to);
@@ -87,21 +117,20 @@ export function TripShellLayout({
         {/* Navegação de abas da viagem no Desktop */}
         <nav className="hidden lg:flex items-center gap-1" aria-label={t('nav.tripSections')}>
           {desktopLinks.map((item) => {
-            const Icon = item.icon;
             const active = isActive(item.to, item.exact);
             return (
               <Link
                 key={item.to}
                 to={item.to}
+                aria-current={active ? 'page' : undefined}
                 className={cn(
-                  'inline-flex min-h-9 items-center gap-1.5 rounded-lg px-2.5 text-xs font-medium transition-colors',
+                  'relative inline-flex min-h-11 items-center gap-1.5 px-2.5 text-sm transition-colors',
                   active
-                    ? 'bg-terracotta/15 text-terracotta font-semibold'
-                    : 'text-ink-muted hover:bg-surface-muted hover:text-ink',
+                    ? 'font-semibold text-ink after:absolute after:inset-x-2.5 after:-bottom-1.5 after:h-0.5 after:bg-terracotta'
+                    : 'font-medium text-ink-muted hover:text-ink',
                 )}
               >
-                <Icon className="h-3.5 w-3.5" />
-                <span>{item.label}</span>
+                {item.label}
                 {item.badge !== undefined && item.badge > 0 && (
                   <Badge variant="danger" className="px-1.5 py-0 text-[10px]">
                     {item.badge}
@@ -118,55 +147,30 @@ export function TripShellLayout({
         {children}
       </div>
 
-      {/* Barra inferior no celular: Hoje, Roteiro, Gastos, Documentos, Mais */}
+      {/* Barra inferior no celular: Hoje, Roteiro, Descobrir, Gastos, Mais */}
       <nav
         aria-label={t('nav.bottom')}
         className="lg:hidden fixed inset-x-0 bottom-0 z-40 flex h-16 items-center justify-around border-t border-line bg-surface/95 px-1 backdrop-blur-md pb-[env(safe-area-inset-bottom)]"
       >
-        <Link
-          to={`${base}/today`}
-          data-testid="mobile-nav-today"
-          className={cn(
-            'flex flex-col items-center justify-center gap-0.5 min-w-[60px] min-h-11 rounded-xl text-[11px] font-medium',
-            isActive(`${base}/today`) ? 'text-terracotta font-semibold' : 'text-ink-muted',
-          )}
-        >
-          <Sun className="h-5 w-5" />
-          <span>{t('nav.today')}</span>
-        </Link>
-
-        <Link
-          to={base}
-          className={cn(
-            'flex flex-col items-center justify-center gap-0.5 min-w-[60px] min-h-11 rounded-xl text-[11px] font-medium',
-            isActive(base, true) ? 'text-terracotta font-semibold' : 'text-ink-muted',
-          )}
-        >
-          <MapIcon className="h-5 w-5" />
-          <span>{t('nav.itinerary')}</span>
-        </Link>
-
-        <Link
-          to={`${base}/expenses`}
-          className={cn(
-            'flex flex-col items-center justify-center gap-0.5 min-w-[60px] min-h-11 rounded-xl text-[11px] font-medium',
-            isActive(`${base}/expenses`) ? 'text-terracotta font-semibold' : 'text-ink-muted',
-          )}
-        >
-          <Wallet className="h-5 w-5" />
-          <span>{t('nav.expenses')}</span>
-        </Link>
-
-        <Link
-          to={`${base}/documents`}
-          className={cn(
-            'flex flex-col items-center justify-center gap-0.5 min-w-[60px] min-h-11 rounded-xl text-[11px] font-medium',
-            isActive(`${base}/documents`) ? 'text-terracotta font-semibold' : 'text-ink-muted',
-          )}
-        >
-          <FileText className="h-5 w-5" />
-          <span>{t('nav.documents')}</span>
-        </Link>
+        {mobileLinks.map((item) => {
+          const Icon = item.icon;
+          const active = isActive(item.to, item.exact);
+          return (
+            <Link
+              key={item.to}
+              to={item.to}
+              aria-current={active ? 'page' : undefined}
+              data-testid={item === today ? 'mobile-nav-today' : undefined}
+              className={cn(
+                'flex flex-col items-center justify-center gap-0.5 min-w-[60px] min-h-11 rounded-xl text-[11px] font-medium',
+                active ? 'text-terracotta-ink font-semibold' : 'text-ink-muted',
+              )}
+            >
+              <Icon className="h-5 w-5" />
+              <span>{item.label}</span>
+            </Link>
+          );
+        })}
 
         <Popover.Root>
           <Popover.Trigger asChild>
@@ -189,13 +193,7 @@ export function TripShellLayout({
               sideOffset={10}
               className="z-50 w-56 rounded-2xl border border-line bg-surface p-2 shadow-[var(--shadow-paper-lg)] space-y-1"
             >
-              {[
-                { to: `${base}/discover`, label: t('nav.discover'), icon: Compass },
-                { to: `${base}/overview`, label: t('nav.overview'), icon: Activity, badge: alertCount },
-                { to: `${base}/reservations`, label: t('nav.reservations'), icon: Ticket },
-                { to: `${base}/checklists`, label: t('nav.checklists'), icon: CheckSquare },
-                { to: `${base}/offline-maps`, label: t('nav.offlineMaps'), icon: DownloadCloud },
-              ].map((item) => {
+              {moreLinks.map((item) => {
                 const Icon = item.icon;
                 return (
                   <Link

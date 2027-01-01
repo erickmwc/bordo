@@ -842,18 +842,14 @@
   },
   "discover": {
     "title": "Descobrir lugares",
-    "subtitle": "Guias offline por país (Wikidata + Wikipedia), com índice de fama transparente e sem IA.",
+    "subtitle": "Escolha um país para ver as cidades, o que fazer e quando ir.",
     "viewList": "Lista",
     "viewMap": "Mapa",
-    "allCountries": "Todos os países",
-    "allCities": "Todas as cidades",
-    "allRegions": "Todas as regiões",
-    "includeDayTrips": "Incluir bate-voltas e arredores",
-    "sortByScore": "Ordenar: Nota para você (0–100)",
-    "sortByFame": "Ordenar: Mais famosos",
-    "searchPlaceholder": "Buscar museu, castelo, parque, cidade…",
+    "includeDayTrips": "Incluir bate-voltas",
+    "sortByScore": "Combina com vocês",
+    "sortByFame": "Mais famosos",
+    "searchPlaceholder": "Buscar lugar",
     "gemWhy": "Por que é uma joia",
-    "resultsCount": "{{count}} lugar(es) encontrado(s)",
     "fame": {
       "world_famous": "Famoso no mundo",
       "city_highlight": "Destaque da cidade",
@@ -888,7 +884,8 @@
       "AR": "Argentina",
       "MK": "Macedônia do Norte",
       "BR": "Brasil",
-      "BR-AL": "Alagoas"
+      "BR-AL": "Alagoas",
+      "CO": "Colômbia"
     },
     "notes": {
       "tide": "Maré: {{note}}",
@@ -906,14 +903,12 @@
       "month": "Mês"
     },
     "score": {
-      "badge": "{{score}}/100",
       "breakdownTitle": "Como chegamos na nota {{score}}/100",
       "interests": "Interesses",
       "seasonality": "Época do ano",
       "fit": "Seu perfil",
       "style": "Estilo",
       "penalties": "Ajustes práticos",
-      "detailsBtn": "Detalhes e dicas",
       "openingLabel": "Funcionamento",
       "costLabel": "Custo estimado",
       "free": "Gratuito",
@@ -931,27 +926,34 @@
       "wheelchair": "Acessível",
       "needsCar": "Melhor de carro",
       "penaltiesHint": "pts (época, carro ou esforço físico)",
-      "needsPlanning": "Combine ou confira a data antes: o Autoplanejar não inclui este lugar sozinho."
+      "needsPlanning": "Combine ou confira a data antes: o Autoplanejar não inclui este lugar sozinho.",
+      "short": "Nota {{score}}",
+      "hint": "De 0 a 100: o quanto combina com vocês e com a época da viagem",
+      "accessLabel": "Acesso",
+      "addressLabel": "Endereço",
+      "whenTitle": "Quando ir",
+      "month": {
+        "best": "Melhor época",
+        "ok": "Dá para ir",
+        "avoid": "Melhor evitar"
+      }
     },
-    "showMore": "Mostrar mais ({{remaining}} restantes)",
+    "showMore": "Mostrar mais {{remaining}}",
     "guide": {
-      "openButton": "Guia completo de {{country}}",
-      "availableGuidesTitle": "Guias completos offline disponíveis",
-      "availableGuidesSubtitle": "Clima mês a mês, regiões, dinheiro, segurança, transportes e gastronomia típica de cada país.",
-      "bannerTitle": "Guia completo: {{country}}",
-      "bannerSubtitle": "Clima mês a mês, {{regionCount}} regiões, dinheiro, segurança, transportes e {{foodCount}} sabores e experiências locais.",
       "tabs": {
-        "calendar": "Mês a mês",
-        "regions": "Regiões",
-        "practical": "Prático e dinheiro",
+        "cities": "Cidades",
+        "places": "Lugares",
+        "calendar": "Quando ir",
         "food": "Comida e cultura",
+        "media": "Filmes, livros e música",
         "history": "História",
-        "media": "Filmes, séries, livros e música"
+        "practical": "Antes de viajar"
       },
       "crowd": {
         "low": "Movimento baixo",
         "medium": "Movimento médio",
-        "high": "Alta temporada"
+        "high": "Alta temporada",
+        "peak": "Pico da temporada"
       },
       "price": {
         "low": "Preços baixos",
@@ -961,17 +963,13 @@
       "highlights": "Pontos altos",
       "warnings": "Atenção",
       "events": "Feriados e eventos",
-      "daysQuick": "Rápido: {{days}}d",
-      "daysIdeal": "Ideal: {{days}}d",
-      "daysDeep": "Profundo: {{days}}d",
-      "filterRegionBtn": "Ver lugares desta região",
       "currencyTitle": "Moeda e pagamentos",
       "transportTitle": "Como se locomover entre cidades",
       "borderTitle": "Fronteira, visto e documentos",
       "tideTitle": "Como ler a maré",
       "whereToSee": "Onde ver",
       "safetyTitle": "Segurança e cuidados",
-      "connectivityTitle": "Chip / eSIM, tomadas e idioma",
+      "connectivityTitle": "Chip, eSIM e tomadas",
       "foodTypes": {
         "all": "Tudo",
         "dish": "Pratos típicos",
@@ -979,7 +977,9 @@
         "coffee": "Café",
         "drink": "Bebidas",
         "shopping": "Compras",
-        "experience": "Experiências"
+        "experience": "Experiências",
+        "snack": "Lanches",
+        "product": "Produtos locais"
       },
       "mediaSubtitle": "Obras selecionadas para entrar no clima, entender a história e reconhecer cenários antes de embarcar.",
       "relatedPlaces": "Lugares ligados:",
@@ -997,11 +997,7 @@
         "book": "Livros",
         "music": "Música"
       },
-      "overallScore": "Nota geral {{score}}/10",
-      "bases": "Bases",
       "transport": "Deslocamento",
-      "bestMonths": "Melhores meses",
-      "languages": "Idiomas",
       "plugs": "Tomadas",
       "euRoaming": "Roaming UE",
       "included": "Incluído",
@@ -1021,7 +1017,7 @@
         "11": "Novembro",
         "12": "Dezembro"
       },
-      "mediaOrderHint": "Os números são a ordem sugerida para antes da viagem. A nota (0 a 100) soma história, ligação com os lugares, importância da obra e facilidade de encontrar.",
+      "mediaOrderHint": "Os números são a ordem sugerida para antes da viagem.",
       "mediaTiers": {
         "essential": {
           "title": "Essencial",
@@ -1036,18 +1032,39 @@
           "hint": "Boas obras, com menos ligação com a viagem."
         }
       },
-      "mediaScore": "Relevância {{score}}/100",
       "episodes": "{{count}} episódios",
       "episodesWithMinutes": "{{count}} episódios de ~{{minutes}} min",
       "whereToFind": "Onde achar no Brasil:",
       "notFoundInBrazil": "não encontramos",
-      "checkedAt": "(consulta de {{date}})"
+      "checkedAt": "(consulta de {{date}})",
+      "tabsLabel": "Partes do guia: {{country}}",
+      "rating": {
+        "great": "Ótima época",
+        "good": "Boa época",
+        "poor": "Menos indicada"
+      },
+      "temperature": "{{min}}° a {{max}}°",
+      "bestIn": "Melhor em {{months}}",
+      "idealDays_one": "{{count}} dia é o ideal",
+      "idealDays_other": "{{count}} dias é o ideal",
+      "daysRange": "Com pressa, {{quick}} dia(s). Para ver com calma, {{deep}} dias.",
+      "aboutRegion": "Sobre a região",
+      "otherCities": "Outras cidades",
+      "showAllCities": "Ver as {{count}} cidades",
+      "seeRegionPlaces_one": "Ver o lugar da região",
+      "seeRegionPlaces_other": "Ver os {{count}} lugares da região",
+      "languageTitle": "Idioma",
+      "mediaTypeOne": {
+        "film": "Filme",
+        "series": "Série",
+        "documentary": "Documentário",
+        "book": "Livro",
+        "music": "Música"
+      }
     },
     "unescoBadge": "Patrimônio UNESCO",
-    "languagesCount": "{{count}} idiomas na Wikipedia",
     "actions": {
       "addToItinerary": "Adicionar ao roteiro",
-      "sendToIdeas": "Enviar ao banco de ideias",
       "viewGoogleMaps": "Ver no Google Maps",
       "addedToDay": "Adicionado ao dia {{date}}!",
       "addedToIdeas": "guardado no Banco de Ideias, sem dia definido.",
@@ -1056,7 +1073,9 @@
       "savedIdea": "Nas ideias",
       "saveIdeaHint": "Guarda no Banco de Ideias do roteiro, sem dia definido",
       "openIdeas": "Ver ideias",
-      "inItinerary": "No roteiro: {{date}}"
+      "inItinerary": "No roteiro: {{date}}",
+      "savedShort": "Guardado",
+      "saveShort": "Guardar"
     },
     "addModal": {
       "title": "Adicionar ao roteiro",
@@ -1066,15 +1085,16 @@
     "attribution": {
       "button": "Fontes e licenças",
       "title": "Créditos e atribuições dos dados abertos",
-      "footer": "Dados: Wikidata (CC0 1.0) · Resumos: Wikipedia (CC BY-SA 4.0) · Fotos: Wikimedia Commons (autor e licença em cada cartão).",
+      "footer": "Dados: Wikidata (CC0 1.0) · Resumos: Wikipedia (CC BY-SA 4.0) · Fotos: Wikimedia Commons (autor e licença nos detalhes de cada lugar).",
       "wikidata": "Wikidata — base estruturada de lugares, coordenadas e sitelinks sob licença CC0 1.0 (Domínio Público).",
       "wikipedia": "Wikipedia — resumos em português e inglês sob licença Creative Commons Atribuição-CompartilhaIgual 4.0 (CC BY-SA 4.0).",
-      "commons": "Wikimedia Commons — imagens com atribuição individual de autor e licença exibidas em cada cartão.",
-      "photoCredit": "Foto: {{author}} ({{license}})"
+      "commons": "Wikimedia Commons — imagens com atribuição individual de autor e licença nos detalhes de cada lugar.",
+      "photoCredit": "Foto: {{author}} ({{license}})",
+      "covers": "Fotos de capa dos guias",
+      "unknownAuthor": "autor não informado"
     },
-    "offlineReadyBadge": "Catálogo offline disponível",
     "offlinePacks": {
-      "button": "Guias offline",
+      "button": "Guias no aparelho",
       "title": "Guias offline por país",
       "subtitle": "Baixe só os países da sua viagem. Cada pacote passa por verificação de integridade e nunca apaga suas paradas.",
       "readyBanner": "Pronto para usar sem internet: {{countries}}",
@@ -1108,7 +1128,7 @@
       "emptyNeedsDownloadTitle": "Baixe os guias da sua viagem para explorar offline",
       "emptyNeedsDownloadDesc": "Protegemos seus dados móveis/roaming: toque abaixo para baixar {{countries}} ({{size}}) com verificação SHA-256 e usar 100% sem internet.",
       "placesCount_one": "{{count}} lugar",
-      "placesCount_other": "{{count}} lugares",
+      "placesCount_other": "{{count, number}} lugares",
       "regionsCount_one": "{{count}} região",
       "regionsCount_other": "{{count}} regiões",
       "mediaCount_one": "{{count}} obra cultural",
@@ -1120,10 +1140,68 @@
     },
     "sortLabel": "Ordenação",
     "clearFilters": "Limpar filtros",
-    "mapHint": {
-      "title": "Toque em um marcador no mapa",
-      "description": "Veja a nota personalizada, o resumo e adicione direto ao seu roteiro ou banco de ideias."
-    }
+    "unescoTag": "UNESCO",
+    "placesCount_one": "{{count}} lugar",
+    "placesCount_other": "{{count, number}} lugares",
+    "citiesCount_one": "{{count}} cidade",
+    "citiesCount_other": "{{count}} cidades",
+    "placesInCities": "{{places}} em {{cities}}",
+    "seeResults_one": "Ver {{count}} lugar",
+    "seeResults_other": "Ver {{count}} lugares",
+    "clearRegion": "Tirar o filtro de região",
+    "breadcrumb": "Onde você está",
+    "tripFallback": "Viagem",
+    "kinds": {
+      "all": "Tudo",
+      "sights": "Para ver",
+      "museums": "Museus",
+      "nature": "Natureza e mirantes",
+      "food": "Comer e beber",
+      "experiences": "Experiências"
+    },
+    "home": {
+      "searchPlaceholder": "Busque um país, cidade ou lugar",
+      "clearSearch": "Limpar a busca",
+      "inTrip": "Na sua viagem",
+      "allGuides": "Todos os guias",
+      "allContinents": "Todos",
+      "needsDownload": "Precisa baixar o guia",
+      "openGuide": "Abrir o guia",
+      "countries": "Países",
+      "cities": "Cidades",
+      "places": "Lugares",
+      "noResults": "Nada encontrado para “{{query}}” nos guias deste aparelho."
+    },
+    "city": {
+      "inTrip": "na sua viagem de {{dates}}",
+      "dates": "{{from}} a {{to}}",
+      "nearby": "Outras cidades da região",
+      "unknownTitle": "Ainda não temos guia de {{city}}",
+      "unknownText": "Seu roteiro nessa cidade funciona normalmente. Veja os guias que já existem.",
+      "seeAllGuides": "Ver todos os guias"
+    },
+    "map": {
+      "bannerTitle": "Explorar no mapa-múndi",
+      "bannerText": "Aproxime e veja as atividades aparecerem",
+      "back": "Lista",
+      "goTo": "Ir para…",
+      "hints": {
+        "countries": "Toque em um país ou aproxime o mapa",
+        "cities": "Aproxime mais para ver as atividades"
+      },
+      "levels": {
+        "countries": "Mostrando países",
+        "cities": "Mostrando cidades",
+        "places": "Mostrando atividades"
+      },
+      "missingGuide": "Para ver as atividades daqui, baixe o guia: {{country}}.",
+      "download": "Baixar ({{size}})",
+      "openPlace": "Ver detalhes",
+      "addPlace": "Pôr no roteiro",
+      "openCity": "Ver a cidade",
+      "openGuide": "Abrir o guia"
+    },
+    "filters": "Filtros"
   },
   "today": {
     "title": "Hoje",
