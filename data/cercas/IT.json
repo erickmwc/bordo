@@ -64,7 +64,8 @@
     "piemonte-e-vale-de-aosta|Vercelli": [45.3, 8.38, 45.35, 8.46],
     "sicilia|Ustica": [38.69, 13.15, 38.73, 13.2],
     "sicilia|Lampedusa e Linosa": [35.48, 12.5, 35.88, 12.89],
-    "sicilia|Pantelleria": [36.73, 11.91, 36.85, 12.06]
+    "sicilia|Pantelleria": [36.73, 11.91, 36.85, 12.06],
+    "liguria|Imperia": [43.86, 7.98, 43.92, 8.07]
   },
   "liberados": {
     "lago-bolsena": "Lago vulcânico entre Bolsena e Montefiascone, fora da cerca urbana de Bagnoregio (6,8 km).",
@@ -692,14 +693,6 @@
           "margemKm": 5,
           "divisao": "Campania"
         },
-        "Padula (Napoli)": {
-          "caixas": [
-            [40.2813, 15.606, 40.3983, 15.7211]
-          ],
-          "margemKm": 5,
-          "isolada": true,
-          "repetido": true
-        },
         "Pompei (Napoli)": {
           "caixas": [
             [40.7223, 14.4734, 40.77, 14.5204]
@@ -743,6 +736,14 @@
           ],
           "margemKm": 5,
           "divisao": "Campania"
+        },
+        "Padula (Napoli)": {
+          "caixas": [
+            [40.2813, 15.606, 40.3983, 15.7211]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "repetido": true
         }
       },
       "semCerca": []
@@ -909,14 +910,6 @@
           "isolada": true,
           "divisao": "Sicilia"
         },
-        "Lampedusa e Linosa (Palermo)": {
-          "caixas": [
-            [35.493, 12.3201, 35.8759, 12.8839]
-          ],
-          "margemKm": 5,
-          "isolada": true,
-          "divisao": "Sicilia"
-        },
         "Lipari (Palermo)": {
           "caixas": [
             [38.3667, 14.339, 38.8177, 15.2527]
@@ -981,14 +974,6 @@
           "margemKm": 5,
           "divisao": "Sicilia"
         },
-        "Pantelleria (Palermo)": {
-          "caixas": [
-            [36.7344, 11.9259, 36.8394, 12.0568]
-          ],
-          "margemKm": 5,
-          "isolada": true,
-          "divisao": "Sicilia"
-        },
         "Piazza Armerina (Palermo)": {
           "caixas": [
             [37.2908, 14.1835, 37.5186, 14.5221]
@@ -1028,6 +1013,22 @@
         "Trapani (Palermo)": {
           "caixas": [
             [37.8368, 12.4385, 38.0435, 12.8009]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Sicilia"
+        },
+        "Lampedusa e Linosa (Palermo)": {
+          "caixas": [
+            [35.493, 12.3201, 35.8759, 12.8839]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Sicilia"
+        },
+        "Pantelleria (Palermo)": {
+          "caixas": [
+            [36.7344, 11.9259, 36.8394, 12.0568]
           ],
           "margemKm": 5,
           "isolada": true,
@@ -1096,14 +1097,6 @@
             [39.9708, 17.9448, 40.1142, 18.0781]
           ],
           "margemKm": 5,
-          "divisao": "Puglia"
-        },
-        "Isole Tremiti (Bari)": {
-          "caixas": [
-            [42.1037, 15.475, 42.2265, 15.7517]
-          ],
-          "margemKm": 5,
-          "isolada": true,
           "divisao": "Puglia"
         },
         "Lecce (Bari)": {
@@ -1185,6 +1178,14 @@
           "margemKm": 5,
           "isolada": true,
           "divisao": "Puglia"
+        },
+        "Isole Tremiti (Bari)": {
+          "caixas": [
+            [42.1037, 15.475, 42.2265, 15.7517]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Puglia"
         }
       },
       "semCerca": []
@@ -1257,18 +1258,12 @@
           "margemKm": 5,
           "divisao": "Piemonte"
         },
-        "Novara (Torino)": {
-          "caixas": [
-            [45.2916, 8.3106, 45.8768, 8.8429]
-          ],
-          "margemKm": 5,
-          "divisao": "Piemonte"
-        },
         "Orta San Giulio (Torino)": {
           "caixas": [
             [45.7689, 8.3933, 45.8074, 8.4415]
           ],
           "margemKm": 5,
+          "isolada": true,
           "divisao": "Piemonte"
         },
         "Saluzzo (Torino)": {
@@ -1283,14 +1278,7 @@
             [45.8516, 8.4464, 45.9186, 8.5869]
           ],
           "margemKm": 5,
-          "divisao": "Piemonte"
-        },
-        "Susa (Torino)": {
-          "caixas": [
-            [45.1241, 7.0312, 45.1453, 7.1269]
-          ],
-          "margemKm": 5,
-          "repetido": true,
+          "isolada": true,
           "divisao": "Piemonte"
         },
         "Torino": {
@@ -1313,6 +1301,22 @@
             [45.9013, 8.4428, 45.9734, 8.6087]
           ],
           "margemKm": 5,
+          "isolada": true,
+          "divisao": "Piemonte"
+        },
+        "Novara (Torino)": {
+          "caixas": [
+            [45.2916, 8.3106, 45.8768, 8.8429]
+          ],
+          "margemKm": 5,
+          "divisao": "Piemonte"
+        },
+        "Susa (Torino)": {
+          "caixas": [
+            [45.1241, 7.0312, 45.1453, 7.1269]
+          ],
+          "margemKm": 5,
+          "repetido": true,
           "divisao": "Piemonte"
         },
         "Vercelli (Torino)": {
@@ -1445,7 +1449,7 @@
       "semCerca": []
     },
     "trentino-alto-adige-e-friuli": {
-      "vaoKm": 27.4,
+      "vaoKm": 15.4,
       "cidades": {
         "Aquileia (Bolzano)": {
           "caixas": [
@@ -1520,14 +1524,6 @@
           "margemKm": 5,
           "divisao": "Trentino-Alto Adige/Südtirol"
         },
-        "Pordenone (Bolzano)": {
-          "caixas": [
-            [45.9023, 12.6107, 46.0033, 12.7026]
-          ],
-          "margemKm": 5,
-          "isolada": true,
-          "divisao": "Friuli-Venezia Giulia"
-        },
         "Riva del Garda (Bolzano)": {
           "caixas": [
             [45.8318, 10.7646, 45.9418, 10.8753]
@@ -1551,21 +1547,6 @@
           "margemKm": 5,
           "repetido": true
         },
-        "Sappada (Bolzano)": {
-          "caixas": [
-            [46.5121, 12.6189, 46.6315, 12.7496]
-          ],
-          "margemKm": 5,
-          "divisao": "Friuli-Venezia Giulia"
-        },
-        "Spilimbergo (Bolzano)": {
-          "caixas": [
-            [46.0603, 12.8033, 46.1572, 12.9435]
-          ],
-          "margemKm": 5,
-          "isolada": true,
-          "divisao": "Friuli-Venezia Giulia"
-        },
         "Trento (Bolzano)": {
           "caixas": [
             [45.9757, 11.0215, 46.1522, 11.1939]
@@ -1585,6 +1566,29 @@
         "Udine (Bolzano)": {
           "caixas": [
             [46.0017, 13.1845, 46.1171, 13.2945]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Friuli-Venezia Giulia"
+        },
+        "Pordenone (Bolzano)": {
+          "caixas": [
+            [45.9023, 12.6107, 46.0033, 12.7026]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Friuli-Venezia Giulia"
+        },
+        "Sappada (Bolzano)": {
+          "caixas": [
+            [46.5121, 12.6189, 46.6315, 12.7496]
+          ],
+          "margemKm": 5,
+          "divisao": "Friuli-Venezia Giulia"
+        },
+        "Spilimbergo (Bolzano)": {
+          "caixas": [
+            [46.0603, 12.8033, 46.1572, 12.9435]
           ],
           "margemKm": 5,
           "isolada": true,
@@ -1895,29 +1899,14 @@
       "semCerca": []
     },
     "calabria-basilicata-abruzzo-molise": {
-      "vaoKm": 36.9,
+      "vaoKm": 38.7,
       "cidades": {
-        "Altomonte (Matera)": {
-          "caixas": [
-            [39.6523, 16.1003, 39.7198, 16.2632]
-          ],
-          "margemKm": 5,
-          "isolada": true,
-          "divisao": "Calabria"
-        },
         "Campobasso (Matera)": {
           "caixas": [
             [41.5288, 14.5945, 41.619, 14.727]
           ],
           "margemKm": 5,
           "divisao": "Molise"
-        },
-        "Castelmezzano (Matera)": {
-          "caixas": [
-            [40.4884, 15.9839, 40.5736, 16.058]
-          ],
-          "margemKm": 5,
-          "divisao": "Basilicata"
         },
         "Cosenza (Matera)": {
           "caixas": [
@@ -1955,7 +1944,8 @@
             [42.1767, 13.1772, 42.5315, 13.6541]
           ],
           "margemKm": 5,
-          "repetido": true
+          "repetido": true,
+          "divisao": "Abruzzo"
         },
         "Maratea (Matera)": {
           "caixas": [
@@ -1967,19 +1957,12 @@
         },
         "Matera": {
           "caixas": [
-            [40.5674, 16.4128, 40.7645, 16.7291]
+            [42.7515, 13.4007, 42.7515, 13.4007]
           ],
-          "margemKm": 5,
+          "margemKm": 10,
+          "soPonto": true,
           "repetido": true,
-          "divisao": "Basilicata"
-        },
-        "Melfi (Matera)": {
-          "caixas": [
-            [40.9487, 15.5429, 41.1006, 15.7714]
-          ],
-          "margemKm": 5,
-          "isolada": true,
-          "divisao": "Basilicata"
+          "divisao": "Marche"
         },
         "Pescara (Matera)": {
           "caixas": [
@@ -1988,30 +1971,13 @@
           "margemKm": 5,
           "repetido": true
         },
-        "Pietrapertosa (Matera)": {
-          "caixas": [
-            [40.4305, 16.0229, 40.5705, 16.1425]
-          ],
-          "margemKm": 5,
-          "divisao": "Basilicata"
-        },
         "Pizzo (Matera)": {
           "caixas": [
             [38.707, 16.1469, 38.8124, 16.2319]
           ],
           "margemKm": 5,
           "isolada": true,
-          "repetido": true,
-          "divisao": "Calabria"
-        },
-        "Potenza (Matera)": {
-          "caixas": [
-            [40.5785, 15.7063, 40.7405, 15.9017]
-          ],
-          "margemKm": 5,
-          "isolada": true,
-          "repetido": true,
-          "divisao": "Basilicata"
+          "repetido": true
         },
         "Reggio Calabria (Matera)": {
           "caixas": [
@@ -2064,14 +2030,6 @@
           "margemKm": 5,
           "isolada": true,
           "divisao": "Calabria"
-        },
-        "Venosa (Matera)": {
-          "caixas": [
-            [40.9138, 15.7358, 41.0921, 15.9766]
-          ],
-          "margemKm": 5,
-          "isolada": true,
-          "divisao": "Basilicata"
         }
       },
       "semCerca": []
