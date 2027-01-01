@@ -10,4 +10,3 @@
 - Posições das 8 regiões: algumas foram acertadas à mão (opção das bases abertas, Wikipedia ou showcaves.com) e lugares na natureza entraram em `liberados` de `data/cercas/AR.json`. O programa de posições ainda não recalculou a situação delas; rodar `posicoes` antes de publicar.
 - Nas 8 regiões só há texto com fonte: horário e preço só onde a outra IA já tinha achado. Restaurantes e cafés: 16 em Buenos Aires, 2 em Mendoza e Cuyo, 1 no Norte, nenhum nas outras 6.
 - 31/12/2026: publicado como está, com o sim do dono. Falta: fotos, capas das obras, restaurantes de 6 regiões e recalcular as posições.
-- 01/01/2027: os 19 restaurantes e cafés saíram do guia, a pedido do dono (guia básico não leva comida). A pesquisa deles continua em `candidatos.json` e `fatos/`; não os recoloque ao remontar. Ficam 312 lugares, 280 com foto.
