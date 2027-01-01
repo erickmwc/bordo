@@ -26,7 +26,8 @@ const POR_LUGAR = 6;
 const MAX_OPENVERSE = 150;
 const PARES_POR_FOLHA = 12;
 
-const pastaDo = (pais) => path.join(ROOT, 'data/coleta', pais, 'fotos');
+const FATIA = process.env.FATIA ? process.env.FATIA.split('/').map(Number) : null;
+const pastaDo = (pais) => path.join(ROOT, 'data/coleta', pais, 'fotos', ...(FATIA ? [`fatia-${FATIA[0]}`] : []));
 const lerSeExistir = (arquivo) => (fs.existsSync(arquivo) ? lerJson(arquivo) : null);
 const registroDo = (pais) =>
   lerSeExistir(path.join(ROOT, 'data/countries', pais, 'photos.json')) ?? { places: {}, media: {} };
@@ -316,7 +317,7 @@ async function rodar(pais, { todos = false, medirJunto = false } = {}) {
   const fichas = lerLugares(pais).filter((l) =>
     medirJunto ? registro.places[l.slug] !== undefined : todos || registro.places[l.slug] === undefined,
   );
-  const comPosicao = fichas.filter((l) => Number.isFinite(l.lat) && Number.isFinite(l.lng));
+  const comPosicao = fichas.filter((l, i) => Number.isFinite(l.lat) && Number.isFinite(l.lng) && (!FATIA || i % FATIA[1] === FATIA[0]));
   if (comPosicao.length === 0) return console.log(`${pais}: nenhum lugar para procurar`);
   const bruto = montarPedido({ pais, lugares: comPosicao, porLugar: POR_LUGAR, dias: 5, agora: new Date() });
   const pedido = readRequest(bruto, Date.now());
@@ -391,7 +392,10 @@ async function main(args) {
       try {
         if (revisao) await folhasDeRevisao(pais);
         else if (folhas) await refazerFolhas(pais);
-        else await rodar(pais, { medirJunto });
+        else {
+          await rodar(pais, { medirJunto });
+          if (FATIA) await folhasDeRevisao(pais);
+        }
       } catch (err) {
         falhas += 1;
         console.log(`${pais}: ${err.message}`);
