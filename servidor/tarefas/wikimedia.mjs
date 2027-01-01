@@ -65,6 +65,34 @@ export function createWikimedia({ fetchImpl = fetch, wait = sleep, intervalMs = 
     ask,
     /** Páginas de um `action=query`, juntando as continuações. */
     async pages(host, params) {
+      try {
+        return await this.pagesRaw(host, params);
+      } catch (err) {
+        if (!params.iiurlwidth || !/urlparamnormal/.test(err.message)) throw err;
+        // Um arquivo defeituoso derruba o lote inteiro: lista sem miniatura e isola o culpado
+        const { iiurlwidth: _, ...semMiniatura } = params;
+        const { pages, redirects } = await this.pagesRaw(host, semMiniatura);
+        const props = Object.fromEntries(
+          Object.entries(params).filter(([k]) => /^(prop|ii|colimit)/.test(k)),
+        );
+        const buscar = async (titles) => {
+          if (titles.length === 0) return [];
+          try {
+            return (await this.pagesRaw(host, { titles: titles.join('|'), ...props })).pages;
+          } catch (e) {
+            if (!/urlparamnormal/.test(e.message)) throw e;
+            if (titles.length === 1) return [];
+            const meio = Math.ceil(titles.length / 2);
+            return [...(await buscar(titles.slice(0, meio))), ...(await buscar(titles.slice(meio)))];
+          }
+        };
+        const achadas = [];
+        const titulos = pages.filter((x) => !x.missing).map((x) => x.title);
+        for (const lote of inBatches(titulos, 50)) achadas.push(...(await buscar(lote)));
+        return { pages: achadas, redirects };
+      }
+    },
+    async pagesRaw(host, params) {
       const pages = new Map();
       const redirects = [];
       let next = {};
