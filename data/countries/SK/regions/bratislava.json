@@ -1,0 +1,2329 @@
+{
+ "schemaVersion": "bordo-country-master-v2",
+ "part": "region_places",
+ "countryCode": "SK",
+ "regionId": "bratislava",
+ "checkedAt": "2027-01-01",
+ "places": [
+  {
+   "slug": "castelo-de-bratislava",
+   "slugColeta": "castelo-de-bratislava",
+   "regionId": "bratislava",
+   "name": "Castelo de Bratislava",
+   "localName": "Bratislavský hrad",
+   "city": "Bratislava",
+   "baseCity": "Bratislava",
+   "isOutsideBaseCity": false,
+   "distanceFromBaseKm": 0.6,
+   "category": "monument",
+   "isUnesco": false,
+   "lat": 48.14233,
+   "lng": 17.100057,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Castelo no alto da cidade, que guardou a Santa Coroa da Hungria entre 1552 e 1784. Tem quatro torres, um pátio com um poço de 80 m e exposição sobre a história da Eslováquia.",
+   "practicalTips": "",
+   "wikipediaTitle": "Bratislava Castle",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 1,
+    "panoramicsAndPhoto": 7,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 8,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 9,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "walking",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 60,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": [
+     "bratislava-katedrala-svateho-martina",
+     "bratislava-dom-u-dobreho-pastiera"
+    ]
+   },
+   "seasonality": {
+    "bestMonths": [
+     4,
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bratislava_Castle"
+   ],
+   "checkedAt": "2027-01-01",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "bratislava-katedrala-svateho-martina",
+   "slugColeta": "katedrala-svateho-martina",
+   "regionId": "bratislava",
+   "name": "Catedral de São Martinho",
+   "localName": "Katedrála svätého Martina",
+   "city": "Bratislava",
+   "baseCity": "Bratislava",
+   "isOutsideBaseCity": false,
+   "distanceFromBaseKm": 0.3,
+   "category": "church",
+   "isUnesco": false,
+   "lat": 48.1421,
+   "lng": 17.1049,
+   "posicaoSituacao": "confirmada",
+   "address": "Dóm sv. Martina Rudnayovo námestie No. 1",
+   "gem": null,
+   "summary": "Catedral gótica começada em 1311, onde os reis da Hungria passaram a ser coroados em 1563. No altar está São Martinho a cavalo, e a torre leva uma réplica da coroa.",
+   "practicalTips": "",
+   "wikipediaTitle": "St Martin's Cathedral, Bratislava",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 7,
+    "museums": 0,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 8,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 9,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": false,
+    "publicTransportAccess": "walking",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 30,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": [
+     "castelo-de-bratislava",
+     "bratislava-dom-u-dobreho-pastiera"
+    ]
+   },
+   "seasonality": {
+    "bestMonths": [
+     4,
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/St_Martin%27s_Cathedral,_Bratislava"
+   ],
+   "checkedAt": "2027-01-01",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "bratislava-michalska-brana",
+   "slugColeta": "michalska-brana",
+   "regionId": "bratislava",
+   "name": "Porta e Torre de São Miguel",
+   "localName": "Michalská brána",
+   "city": "Bratislava",
+   "baseCity": "Bratislava",
+   "isOutsideBaseCity": false,
+   "distanceFromBaseKm": 0.2,
+   "category": "monument",
+   "isUnesco": false,
+   "lat": 48.14513,
+   "lng": 17.10674,
+   "posicaoSituacao": "confirmada",
+   "address": "Michalská brána, Michalská 22, 811 01, Bratislava",
+   "gem": null,
+   "summary": "Porta da cidade erguida por volta de 1300, com a forma atual de 1758. A torre tem exposição de armas e uma varanda no sexto andar com vista para a Cidade Velha e o castelo.",
+   "practicalTips": "",
+   "wikipediaTitle": "Michael's Gate",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 1,
+    "panoramicsAndPhoto": 7,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 8,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 9,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "walking",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 60,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": [
+     "bratislava-muzeum-farmacie",
+     "bratislava-kostol-svateho-jana-z-mathy"
+    ]
+   },
+   "seasonality": {
+    "bestMonths": [
+     4,
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Michael%27s_Gate"
+   ],
+   "checkedAt": "2027-01-01",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "bratislava-stara-radnica",
+   "slugColeta": "stara-radnica",
+   "regionId": "bratislava",
+   "name": "Antiga Prefeitura e Museu da Cidade",
+   "localName": "Stará radnica",
+   "city": "Bratislava",
+   "baseCity": "Bratislava",
+   "isOutsideBaseCity": false,
+   "distanceFromBaseKm": 0.0,
+   "category": "attraction",
+   "isUnesco": false,
+   "lat": 48.143611,
+   "lng": 17.108889,
+   "posicaoSituacao": "confirmada",
+   "address": "Main square, Bratislava, Slovakia",
+   "gem": null,
+   "summary": "Prefeitura da cidade do século 15 ao fim do século 19, de telhado colorido, na praça principal. Abriga o Museu da Cidade, com subida à torre, e mostra uma bala de canhão presa na base.",
+   "practicalTips": "",
+   "wikipediaTitle": "Old Town Hall (Bratislava)",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 6,
+    "museums": 1,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 1,
+    "architectureAndTowns": 6,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 5,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": false,
+    "publicTransportAccess": "walking",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 45,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": [
+     "bratislava-hlavne-namestie",
+     "bratislava-primacialny-palac",
+     "bratislava-aponiho-palac"
+    ]
+   },
+   "seasonality": {
+    "bestMonths": [
+     4,
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Old_Town_Hall_(Bratislava)"
+   ],
+   "checkedAt": "2027-01-01",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "bratislava-primacialny-palac",
+   "slugColeta": "primacialny-palac",
+   "regionId": "bratislava",
+   "name": "Palácio Primacial",
+   "localName": "Primaciálny palác",
+   "city": "Bratislava",
+   "baseCity": "Bratislava",
+   "isOutsideBaseCity": false,
+   "distanceFromBaseKm": 0.1,
+   "category": "monument",
+   "isUnesco": false,
+   "lat": 48.143962,
+   "lng": 17.108674,
+   "posicaoSituacao": "confirmada",
+   "address": "Primaciálne námestie 1, 814 99, Bratislava",
+   "gem": null,
+   "summary": "Palácio que pertence à cidade desde a compra em 1903 e é aberto à visita. Uma placa lembra que Paracelso morou ali por pouco tempo.",
+   "practicalTips": "",
+   "wikipediaTitle": "Primate's Palace, Bratislava",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 1,
+    "panoramicsAndPhoto": 7,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 8,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "walking",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 60,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": [
+     "bratislava-stara-radnica",
+     "bratislava-hlavne-namestie"
+    ]
+   },
+   "seasonality": {
+    "bestMonths": [
+     4,
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Primate%27s_Palace,_Bratislava"
+   ],
+   "checkedAt": "2027-01-01",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "bratislava-hlavne-namestie",
+   "slugColeta": "hlavne-namestie",
+   "regionId": "bratislava",
+   "name": "Praça Principal (Hlavné námestie)",
+   "localName": "Hlavné námestie",
+   "city": "Bratislava",
+   "baseCity": "Bratislava",
+   "isOutsideBaseCity": false,
+   "distanceFromBaseKm": 0.0,
+   "category": "attraction",
+   "isUnesco": false,
+   "lat": 48.14349,
+   "lng": 17.10829,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Praça central, onde ficam a Antiga Prefeitura e a Fonte de Rolando. No fim do ano recebe a feira de Natal.",
+   "practicalTips": "",
+   "wikipediaTitle": "Hlavné námestie (Bratislava)",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 6,
+    "museums": 1,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 1,
+    "architectureAndTowns": 6,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 5,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": false,
+    "publicTransportAccess": "walking",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 45,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": [
+     "bratislava-stara-radnica",
+     "bratislava-primacialny-palac",
+     "bratislava-kostol-zvestovania-pana"
+    ]
+   },
+   "seasonality": {
+    "bestMonths": [
+     4,
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hlavn%C3%A9_n%C3%A1mestie_(Bratislava)"
+   ],
+   "checkedAt": "2027-01-01",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "bratislava-hviezdoslavovo-namestie",
+   "slugColeta": "hviezdoslavovo-namestie",
+   "regionId": "bratislava",
+   "name": "Praça Hviezdoslav",
+   "localName": "Hviezdoslavovo námestie",
+   "city": "Bratislava",
+   "baseCity": "Bratislava",
+   "isOutsideBaseCity": false,
+   "distanceFromBaseKm": 0.2,
+   "category": "attraction",
+   "isUnesco": false,
+   "lat": 48.1415,
+   "lng": 17.10763,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Praça arborizada e quase toda de pedestres, reformada no fim do século 20. Tem palco para eventos e duas fontes ao longo dela.",
+   "practicalTips": "",
+   "wikipediaTitle": "Hviezdoslavovo námestie (Bratislava)",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 6,
+    "museums": 1,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 1,
+    "architectureAndTowns": 6,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 5,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": false,
+    "publicTransportAccess": "walking",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 45,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": [
+     "bratislava-slovenske-narodne-divadlo",
+     "bratislava-slovak-national-philharmonic-orchestra"
+    ]
+   },
+   "seasonality": {
+    "bestMonths": [
+     4,
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hviezdoslavovo_n%C3%A1mestie_(Bratislava)"
+   ],
+   "checkedAt": "2027-01-01",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "bratislava-kostol-svatej-alzbety",
+   "slugColeta": "kostol-svatej-alzbety",
+   "regionId": "bratislava",
+   "name": "Igreja Azul (Santa Isabel)",
+   "localName": "Kostol svätej Alžbety",
+   "city": "Bratislava",
+   "baseCity": "Bratislava",
+   "isOutsideBaseCity": false,
+   "distanceFromBaseKm": 0.6,
+   "category": "church",
+   "isUnesco": false,
+   "lat": 48.143379,
+   "lng": 17.116782,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "A Igreja Azul, começada em 1909 e consagrada em 1913. Por dentro e por fora o azul domina, da majólica aos bancos de madeira.",
+   "practicalTips": "",
+   "wikipediaTitle": "Blue Church",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 7,
+    "museums": 0,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 8,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 9,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": false,
+    "publicTransportAccess": "walking",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 30,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": [
+     "bratislava-ondrejsky-cintorin"
+    ]
+   },
+   "seasonality": {
+    "bestMonths": [
+     4,
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Blue_Church"
+   ],
+   "checkedAt": "2027-01-01",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "bratislava-most-snp",
+   "slugColeta": "most-snp",
+   "regionId": "bratislava",
+   "name": "Ponte SNP e mirante UFO",
+   "localName": "Most SNP",
+   "city": "Bratislava",
+   "baseCity": "Bratislava",
+   "isOutsideBaseCity": false,
+   "distanceFromBaseKm": 0.6,
+   "category": "viewpoint",
+   "isUnesco": false,
+   "lat": 48.1384,
+   "lng": 17.104581,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Ponte sobre o Danúbio construída entre 1967 e 1972, com um disco no alto. O mirante e o restaurante têm vista panorâmica da cidade.",
+   "practicalTips": "O elevador custava € 11,90 em janeiro de 2024.",
+   "wikipediaTitle": "Most SNP",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 3,
+    "museums": 0,
+    "panoramicsAndPhoto": 9,
+    "natureAndOutdoors": 2,
+    "architectureAndTowns": 5,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 5,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 9,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "walking",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 60,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": "11.90",
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": [
+     "bratislava-sad-janka-krala",
+     "castelo-de-bratislava"
+    ]
+   },
+   "seasonality": {
+    "bestMonths": [
+     4,
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Most_SNP"
+   ],
+   "checkedAt": "2027-01-01",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "bratislava-slavin",
+   "slugColeta": "slavin",
+   "regionId": "bratislava",
+   "name": "Memorial Slavín",
+   "localName": "Slavín",
+   "city": "Bratislava",
+   "baseCity": "Bratislava",
+   "isOutsideBaseCity": false,
+   "distanceFromBaseKm": 1.3,
+   "category": "attraction",
+   "isUnesco": false,
+   "lat": 48.153896,
+   "lng": 17.09962,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Memorial de guerra projetado por Ján Svetlík, monumento nacional desde 1961. No alto, um soldado ergue a bandeira e esmaga a suástica.",
+   "practicalTips": "",
+   "wikipediaTitle": "Slavín",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 6,
+    "museums": 1,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 1,
+    "architectureAndTowns": 6,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 5,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": false,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 45,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": [
+     "bratislava-horsky-park"
+    ]
+   },
+   "seasonality": {
+    "bestMonths": [
+     4,
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Slav%C3%ADn"
+   ],
+   "checkedAt": "2027-01-01",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "bratislava-devin",
+   "slugColeta": "devin",
+   "regionId": "bratislava",
+   "name": "Castelo de Devín",
+   "localName": "Devín",
+   "city": "Bratislava",
+   "baseCity": "Bratislava",
+   "isOutsideBaseCity": false,
+   "distanceFromBaseKm": 10.2,
+   "category": "monument",
+   "isUnesco": false,
+   "lat": 48.173842,
+   "lng": 16.978122,
+   "posicaoSituacao": "confirmada",
+   "address": "Muránska 1050/10, 841 10 Bratislava, Slovakia",
+   "gem": null,
+   "summary": "Ruínas de um castelo explodido pelas tropas de Napoleão, símbolo do movimento nacional eslovaco. Da rocha se vê o encontro dos rios e a margem austríaca.",
+   "practicalTips": "No inverno a exposição do castelo alto fecha, e o lugar pode fechar com neve ou gelo.",
+   "wikipediaTitle": "Devín Castle",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 1,
+    "panoramicsAndPhoto": 7,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 8,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 9,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 60,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": [
+     "bratislava-sandberg",
+     "bratislava-devinska-kobyla"
+    ]
+   },
+   "seasonality": {
+    "bestMonths": [
+     4,
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://www.visitbratislava.com/sights-attractions/devin-castle/"
+   ],
+   "checkedAt": "2027-01-01",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "bratislava-slovenske-narodne-divadlo",
+   "slugColeta": "slovenske-narodne-divadlo",
+   "regionId": "bratislava",
+   "name": "Teatro Nacional Eslovaco (prédio histórico)",
+   "localName": "Slovenské národné divadlo",
+   "city": "Bratislava",
+   "baseCity": "Bratislava",
+   "isOutsideBaseCity": false,
+   "distanceFromBaseKm": 0.2,
+   "category": "attraction",
+   "isUnesco": false,
+   "lat": 48.142339,
+   "lng": 17.110087,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Teatro neorrenascentista aberto em 1886, na praça Hviezdoslav. Na frente fica a fonte de Ganimedes, de 1888.",
+   "practicalTips": "",
+   "wikipediaTitle": "Slovak National Theatre",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 6,
+    "museums": 1,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 1,
+    "architectureAndTowns": 6,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 5,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": false,
+    "publicTransportAccess": "walking",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 45,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": [
+     "bratislava-hviezdoslavovo-namestie",
+     "bratislava-slovak-national-philharmonic-orchestra"
+    ]
+   },
+   "seasonality": {
+    "bestMonths": [
+     4,
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Slovak_National_Theatre"
+   ],
+   "checkedAt": "2027-01-01",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "bratislava-slovak-national-philharmonic-orchestra",
+   "slugColeta": "slovak-national-philharmonic-orchestra",
+   "regionId": "bratislava",
+   "name": "Reduta, sede da Filarmônica Eslovaca",
+   "localName": "Slovenská filharmónia",
+   "city": "Bratislava",
+   "baseCity": "Bratislava",
+   "isOutsideBaseCity": false,
+   "distanceFromBaseKm": 0.3,
+   "category": "attraction",
+   "isUnesco": false,
+   "lat": 48.14107,
+   "lng": 17.10986,
+   "posicaoSituacao": "confirmada",
+   "address": "Námestie Eugena Suchoňa 1, 816 01 Bratislava",
+   "gem": null,
+   "summary": "A Reduta, sala de concertos de 1773, é a sede da Filarmônica Eslovaca, orquestra fundada em 1949.",
+   "practicalTips": "",
+   "wikipediaTitle": "Slovak Philharmonic",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 6,
+    "museums": 1,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 1,
+    "architectureAndTowns": 6,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 5,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": false,
+    "publicTransportAccess": "walking",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 45,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": [
+     "bratislava-hviezdoslavovo-namestie",
+     "bratislava-slovenske-narodne-divadlo"
+    ]
+   },
+   "seasonality": {
+    "bestMonths": [
+     4,
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "http://www.filharmonia.sk/",
+    "https://en.wikipedia.org/wiki/Slovak_Philharmonic"
+   ],
+   "checkedAt": "2027-01-01",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "bratislava-palacio-de-grassalkovich",
+   "slugColeta": "palacio-de-grassalkovich",
+   "regionId": "bratislava",
+   "name": "Palácio Grassalkovich e jardim",
+   "localName": "Grasalkovičov palác",
+   "city": "Bratislava",
+   "baseCity": "Bratislava",
+   "isOutsideBaseCity": false,
+   "distanceFromBaseKm": 0.6,
+   "category": "monument",
+   "isUnesco": false,
+   "lat": 48.14919,
+   "lng": 17.10778,
+   "posicaoSituacao": "confirmada",
+   "address": "Praça Hodžovo, perto do Palácio Episcopal de Verão",
+   "gem": null,
+   "summary": "Palácio barroco que é residência do presidente desde 1996. Os antigos jardins viraram parque público, com estátua do compositor Hummel.",
+   "practicalTips": "",
+   "wikipediaTitle": "Grassalkovich Palace",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 1,
+    "panoramicsAndPhoto": 7,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 8,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "walking",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 60,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": [
+     "bratislava-kostol-svateho-jana-z-mathy"
+    ]
+   },
+   "seasonality": {
+    "bestMonths": [
+     4,
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Grassalkovich_Palace"
+   ],
+   "checkedAt": "2027-01-01",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "bratislava-mirbachov-palac",
+   "slugColeta": "mirbachov-palac",
+   "regionId": "bratislava",
+   "name": "Palácio Mirbach (Galeria da Cidade)",
+   "localName": "Mirbachov palác",
+   "city": "Bratislava",
+   "baseCity": "Bratislava",
+   "isOutsideBaseCity": false,
+   "distanceFromBaseKm": 0.1,
+   "category": "monument",
+   "isUnesco": false,
+   "lat": 48.144707,
+   "lng": 17.107833,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Palácio comprado pelo barão Mirbach em 1917, com alas em volta de um pátio. No pátio há uma fonte com um tritão e uma ninfa.",
+   "practicalTips": "",
+   "wikipediaTitle": "Mirbach Palace",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 1,
+    "panoramicsAndPhoto": 7,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 8,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "walking",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 60,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": [
+     "bratislava-primacialny-palac",
+     "bratislava-kostol-zvestovania-pana"
+    ]
+   },
+   "seasonality": {
+    "bestMonths": [
+     4,
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mirbach_Palace"
+   ],
+   "checkedAt": "2027-01-01",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "bratislava-galeria-nacional-eslovaca",
+   "slugColeta": "galeria-nacional-eslovaca",
+   "regionId": "bratislava",
+   "name": "Galeria Nacional Eslovaca",
+   "localName": "Slovenská národná galéria",
+   "city": "Bratislava",
+   "baseCity": "Bratislava",
+   "isOutsideBaseCity": false,
+   "distanceFromBaseKm": 0.4,
+   "category": "museum",
+   "isUnesco": false,
+   "lat": 48.14008,
+   "lng": 17.10858,
+   "posicaoSituacao": "confirmada",
+   "address": "Rázusovo nábrežie 2, Bratislava",
+   "gem": null,
+   "summary": "Galeria nacional de arte, criada por lei em 1949, à beira do Danúbio. Ocupa o Palácio Esterházy, reformado para ela nos anos 1950.",
+   "practicalTips": "Confirme o horário: a página oficial indica que fecha às segundas.",
+   "wikipediaTitle": "Slovak National Gallery",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 7,
+    "museums": 8,
+    "panoramicsAndPhoto": 3,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 4,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": false,
+    "publicTransportAccess": "walking",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 90,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": [
+     "bratislava-slovenske-narodne-muzeum",
+     "bratislava-hviezdoslavovo-namestie"
+    ]
+   },
+   "seasonality": {
+    "bestMonths": [
+     4,
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "http://www.sng.sk/",
+    "https://en.wikipedia.org/wiki/Slovak_National_Gallery"
+   ],
+   "checkedAt": "2027-01-01",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "bratislava-slovenske-narodne-muzeum-muzeum-zidovskej-kultury",
+   "slugColeta": "slovenske-narodne-muzeum-muzeum-zidovskej-kultury",
+   "regionId": "bratislava",
+   "name": "Museu da Cultura Judaica",
+   "localName": "Slovenské národné múzeum – Múzeum židovskej kultúry",
+   "city": "Bratislava",
+   "baseCity": "Bratislava",
+   "isOutsideBaseCity": false,
+   "distanceFromBaseKm": 0.4,
+   "category": "museum",
+   "isUnesco": false,
+   "lat": 48.144081,
+   "lng": 17.103597,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Museu aberto em 1993, parte do Museu Nacional Eslovaco. A exposição trata do destino dos judeus na Eslováquia.",
+   "practicalTips": "",
+   "wikipediaTitle": "Museum of Jewish Culture",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 7,
+    "museums": 8,
+    "panoramicsAndPhoto": 3,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 4,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": false,
+    "publicTransportAccess": "walking",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 90,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": [
+     "bratislava-ortodoxna-synagoga-v-bratislave",
+     "bratislava-mauzoleum-chatama-sofera"
+    ]
+   },
+   "seasonality": {
+    "bestMonths": [
+     4,
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Museum_of_Jewish_Culture"
+   ],
+   "checkedAt": "2027-01-01",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "bratislava-ortodoxna-synagoga-v-bratislave",
+   "slugColeta": "ortodoxna-synagoga-v-bratislave",
+   "regionId": "bratislava",
+   "name": "Sinagoga da rua Heydukova",
+   "localName": "Ortodoxná synagóga v Bratislave",
+   "city": "Bratislava",
+   "baseCity": "Bratislava",
+   "isOutsideBaseCity": false,
+   "distanceFromBaseKm": 0.5,
+   "category": "church",
+   "isUnesco": false,
+   "lat": 48.1469,
+   "lng": 17.112321,
+   "posicaoSituacao": "confirmada",
+   "address": "11-13 Heydukova Street, Old Town, Bratislava",
+   "gem": null,
+   "summary": "Sinagoga cubista de Artur Szalatnai, pronta em 1924, com colunata de sete pilares. No andar de cima fica o Museu da Comunidade Judaica.",
+   "practicalTips": "",
+   "wikipediaTitle": "Heydukova Street Synagogue",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 7,
+    "museums": 0,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 8,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": false,
+    "publicTransportAccess": "walking",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 30,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": [
+     "bratislava-slovenske-narodne-muzeum-muzeum-zidovskej-kultury"
+    ]
+   },
+   "seasonality": {
+    "bestMonths": [
+     4,
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Heydukova_Street_Synagogue"
+   ],
+   "checkedAt": "2027-01-01",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "bratislava-mauzoleum-chatama-sofera",
+   "slugColeta": "mauzoleum-chatama-sofera",
+   "regionId": "bratislava",
+   "name": "Memorial Chatam Sófer",
+   "localName": "Mauzóleum Chatama Sófera",
+   "city": "Bratislava",
+   "baseCity": "Bratislava",
+   "isOutsideBaseCity": false,
+   "distanceFromBaseKm": 1.2,
+   "category": "attraction",
+   "isUnesco": false,
+   "lat": 48.14189,
+   "lng": 17.09188,
+   "posicaoSituacao": "confirmada",
+   "address": "Nábrežie armádneho generála Ludvíka Svobodu",
+   "gem": null,
+   "summary": "Memorial erguido em 2002 sobre o túmulo do rabino Chatam Sofer, lugar de peregrinação. A maioria das sepulturas do antigo cemitério foi transferida.",
+   "practicalTips": "A visita tem restrições: combine antes.",
+   "wikipediaTitle": "Chatam Sofer Memorial",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 6,
+    "museums": 1,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 1,
+    "architectureAndTowns": 6,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 5,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": false,
+    "publicTransportAccess": "walking",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 45,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": [
+     "bratislava-slovenske-narodne-muzeum-muzeum-zidovskej-kultury"
+    ]
+   },
+   "seasonality": {
+    "bestMonths": [
+     4,
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chatam_Sofer_Memorial"
+   ],
+   "checkedAt": "2027-01-01",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "bratislava-danubiana-meulensteen-art-museum",
+   "slugColeta": "danubiana-meulensteen-art-museum",
+   "regionId": "bratislava",
+   "name": "Museu de Arte Danubiana",
+   "localName": "Danubiana Meulensteen Art Museum",
+   "city": "Bratislava",
+   "baseCity": "Bratislava",
+   "isOutsideBaseCity": false,
+   "distanceFromBaseKm": 15.1,
+   "category": "museum",
+   "isUnesco": false,
+   "lat": 48.035178,
+   "lng": 17.231608,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Museu de arte moderna na ponta sul de Bratislava, longe do centro.",
+   "practicalTips": "Quase não há transporte público: conte com táxi ou carro.",
+   "wikipediaTitle": "Danubiana Meulensteen Art Museum",
+   "wikipediaLang": "sk",
+   "scores": {
+    "historyAndCulture": 7,
+    "museums": 8,
+    "panoramicsAndPhoto": 3,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 4,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": false,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 90,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": [
+     "bratislava-gerulata"
+    ]
+   },
+   "seasonality": {
+    "bestMonths": [
+     4,
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Bratislava"
+   ],
+   "checkedAt": "2027-01-01",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "bratislava-arbeiterdenkmal-man-at-work",
+   "slugColeta": "arbeiterdenkmal-man-at-work",
+   "regionId": "bratislava",
+   "name": "Čumil e as estátuas da Cidade Velha",
+   "localName": "Čumil",
+   "city": "Bratislava",
+   "baseCity": "Bratislava",
+   "isOutsideBaseCity": false,
+   "distanceFromBaseKm": 0.1,
+   "category": "attraction",
+   "isUnesco": false,
+   "lat": 48.14292,
+   "lng": 17.10886,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Estátuas de rua espalhadas pela Cidade Velha. A mais fotografada é o Čumil; perto dali, um homem em tamanho real segura o chapéu.",
+   "practicalTips": "",
+   "wikipediaTitle": null,
+   "wikipediaLang": null,
+   "scores": {
+    "historyAndCulture": 6,
+    "museums": 1,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 1,
+    "architectureAndTowns": 6,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 5,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": false,
+    "publicTransportAccess": "walking",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 45,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": [
+     "bratislava-hlavne-namestie",
+     "bratislava-michalska-brana"
+    ]
+   },
+   "seasonality": {
+    "bestMonths": [
+     4,
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://slovakia.travel/en/in-the-streets-of-bratislavas-old-town"
+   ],
+   "checkedAt": "2027-01-01",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "bratislava-kostol-zvestovania-pana",
+   "slugColeta": "kostol-zvestovania-pana",
+   "regionId": "bratislava",
+   "name": "Igreja Franciscana",
+   "localName": "Kostol Zvestovania Pána",
+   "city": "Bratislava",
+   "baseCity": "Bratislava",
+   "isOutsideBaseCity": false,
+   "distanceFromBaseKm": 0.2,
+   "category": "church",
+   "isUnesco": false,
+   "lat": 48.14489,
+   "lng": 17.10836,
+   "posicaoSituacao": "confirmada",
+   "address": "Františkánska Street No. 2, 811 01 Bratislava",
+   "gem": null,
+   "summary": "Igreja consagrada em 1297, onde Fernando I foi eleito rei da Hungria em 1526. Guarda a relíquia de São Reparato.",
+   "practicalTips": "",
+   "wikipediaTitle": "Franciscan Church, Bratislava",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 7,
+    "museums": 0,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 8,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": false,
+    "publicTransportAccess": "walking",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 30,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": [
+     "bratislava-hlavne-namestie",
+     "bratislava-mirbachov-palac"
+    ]
+   },
+   "seasonality": {
+    "bestMonths": [
+     4,
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Franciscan_Church,_Bratislava"
+   ],
+   "checkedAt": "2027-01-01",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "bratislava-nedbalka-gallery",
+   "slugColeta": "nedbalka-gallery",
+   "regionId": "bratislava",
+   "name": "Galeria Nedbalka",
+   "localName": "Nedbalka Gallery",
+   "city": "Bratislava",
+   "baseCity": "Bratislava",
+   "isOutsideBaseCity": false,
+   "distanceFromBaseKm": 0.2,
+   "category": "attraction",
+   "isUnesco": false,
+   "lat": 48.1441,
+   "lng": 17.1111,
+   "posicaoSituacao": "confirmada",
+   "address": "Nedbalova ulica 17, 811 01 Bratislava",
+   "gem": null,
+   "summary": "Galeria no centro dedicada a obras de autores eslovacos.",
+   "practicalTips": "Abre de terça a domingo, das 13h às 19h.",
+   "wikipediaTitle": null,
+   "wikipediaLang": null,
+   "scores": {
+    "historyAndCulture": 6,
+    "museums": 1,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 1,
+    "architectureAndTowns": 6,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 5,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": false,
+    "publicTransportAccess": "walking",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 45,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Terça a domingo, 13h às 19h; fechado às segundas",
+    "pairWellWithSlugs": [
+     "bratislava-primacialny-palac"
+    ]
+   },
+   "seasonality": {
+    "bestMonths": [
+     4,
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://www.nedbalka.sk"
+   ],
+   "checkedAt": "2027-01-01",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "bratislava-eurovea",
+   "slugColeta": "eurovea",
+   "regionId": "bratislava",
+   "name": "Eurovea e a orla do Danúbio",
+   "localName": "Eurovea",
+   "city": "Bratislava",
+   "baseCity": "Bratislava",
+   "isOutsideBaseCity": false,
+   "distanceFromBaseKm": 1.0,
+   "category": "experience",
+   "isUnesco": false,
+   "lat": 48.140676,
+   "lng": 17.120914,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Bairro novo à beira do Danúbio, com praça, áreas verdes e o histórico Armazém nº 7.",
+   "practicalTips": "",
+   "wikipediaTitle": "Eurovea City",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 4,
+    "museums": 0,
+    "panoramicsAndPhoto": 5,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 3,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 5,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": false,
+    "publicTransportAccess": "walking",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 90,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": [
+     "bratislava-slovenske-narodne-muzeum"
+    ]
+   },
+   "seasonality": {
+    "bestMonths": [
+     4,
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Eurovea_City"
+   ],
+   "checkedAt": "2027-01-01",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "bratislava-sad-janka-krala",
+   "slugColeta": "sad-janka-krala",
+   "regionId": "bratislava",
+   "name": "Parque Janko Kráľ",
+   "localName": "Sad Janka Kráľa",
+   "city": "Bratislava",
+   "baseCity": "Bratislava",
+   "isOutsideBaseCity": false,
+   "distanceFromBaseKm": 0.9,
+   "category": "park",
+   "isUnesco": false,
+   "lat": 48.1353,
+   "lng": 17.1092,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Parque público criado em 1774 a 1776, na margem em frente ao centro. Tem uma torre gótica e a estátua de Janko Kráľ.",
+   "practicalTips": "",
+   "wikipediaTitle": "Janko Kráľ Park",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 2,
+    "museums": 0,
+    "panoramicsAndPhoto": 5,
+    "natureAndOutdoors": 8,
+    "architectureAndTowns": 1,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 8,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "walking",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 90,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": [
+     "bratislava-most-snp"
+    ]
+   },
+   "seasonality": {
+    "bestMonths": [
+     4,
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Janko_Kr%C3%A1%C4%BE_Park"
+   ],
+   "checkedAt": "2027-01-01",
+   "verification": "com_fonte"
+  }
+ ]
+}
