@@ -2,11 +2,11 @@
   "pais": "IT",
   "atualizadoEm": "2026-12-31",
   "resumo": {
-    "abriu": 808,
+    "abriu": 811,
     "vazia": 0,
-    "recusada": 12,
+    "recusada": 9,
     "bloqueada": 0,
-    "falhou": 47
+    "falhou": 49
   },
   "paginas": [
     {
@@ -4459,7 +4459,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 7423,
+      "caracteres": 74,
       "data": "2026-12-31"
     },
     {
@@ -4672,7 +4672,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 6173,
+      "caracteres": 74,
       "data": "2026-12-31"
     },
     {
@@ -4742,8 +4742,9 @@
       "slug": "piazza-della-signoria",
       "url": "https://florencesite.fr/piazza_della_signoria.html",
       "tipo": "oficial",
-      "estado": "falhou",
-      "motivo": "o site demorou demais para responder",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 74,
       "data": "2026-12-31"
     },
     {
@@ -5178,7 +5179,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 3447,
+      "caracteres": 74,
       "final": "https://pinaytraveller.com/archives/7196",
       "data": "2026-12-31"
     },
@@ -5213,8 +5214,8 @@
       "slug": "corredor-vasari",
       "url": "https://web.archive.org/web/20070702014940/http://www.polomuseale.firenze.it/musei/vasariano/",
       "tipo": "oficial",
-      "estado": "recusada",
-      "motivo": "o site recusou o pedido (erro 429)",
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2026-12-31"
     },
     {
@@ -5287,7 +5288,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 2888,
+      "caracteres": 74,
       "final": "https://www.museionline.info/tipologie-museo/cappella-dei-magi",
       "data": "2026-12-31"
     },
@@ -5432,7 +5433,7 @@
       "url": "https://bigliettimusei.comune.fi.it/4_cappella-brancacci/#info",
       "tipo": "oficial",
       "estado": "falhou",
-      "motivo": "o site demorou demais para responder",
+      "motivo": "falha de conexão: fetch failed connect EHOSTUNREACH 159.213.236.60:443 EHOSTUNREACH",
       "data": "2026-12-31"
     },
     {
@@ -5644,8 +5645,10 @@
       "slug": "igreja-da-santa-trindade",
       "url": "http://www.monaci.org/monastero-santa-trinita",
       "tipo": "oficial",
-      "estado": "falhou",
-      "motivo": "falha de conexão: fetch failed other side closed UND_ERR_SOCKET",
+      "estado": "abriu",
+      "via": "navegador",
+      "caracteres": 200,
+      "final": "https://www.monaci.org/monastero-santa-trinita",
       "data": "2026-12-31"
     },
     {
@@ -5857,10 +5860,8 @@
       "slug": "catedral-de-fiesole",
       "url": "http://www.diocesifiesole.it/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 4508,
-      "final": "https://www.diocesifiesole.it/",
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2026-12-31"
     },
     {
@@ -5905,7 +5906,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 3378,
+      "caracteres": 74,
       "final": "https://www.museionline.info/comuni/villa-medici-fiesole",
       "data": "2026-12-31"
     },
@@ -5978,8 +5979,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 2867,
-      "final": "https://www.caffegilli.com/en",
+      "caracteres": 74,
       "data": "2026-12-31"
     },
     {
@@ -6301,10 +6301,8 @@
       "slug": "lucca",
       "url": "http://www.comune.lucca.it",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 6161,
-      "final": "https://www.comune.lucca.it",
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2026-12-31"
     },
     {
@@ -6338,8 +6336,10 @@
       "slug": "catedral-de-lucca",
       "url": "http://www.museocattedralelucca.it/cattedrale.htm",
       "tipo": "oficial",
-      "estado": "falhou",
-      "motivo": "falha de conexão: fetch failed other side closed UND_ERR_SOCKET",
+      "estado": "abriu",
+      "via": "navegador",
+      "caracteres": 213,
+      "final": "https://www.museocattedralelucca.it/cattedrale.htm",
       "data": "2026-12-31"
     },
     {
@@ -6373,10 +6373,8 @@
       "slug": "igreja-de-sao-miguel-no-forum",
       "url": "http://www.comune.lucca.it/turismo/chiesa_san_michele",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 2492,
-      "final": "https://www.comune.lucca.it/notizia/notte-bianca-di-lucca-sabato-30-agosto/chiesa_san_michele/",
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2026-12-31"
     },
     {
@@ -6998,6 +6996,15 @@
       "data": "2026-12-31"
     },
     {
+      "slug": "pienza",
+      "url": "https://it.wikipedia.org/wiki/Pienza",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 23075,
+      "data": "2026-12-31"
+    },
+    {
       "slug": "catedral-de-pienza",
       "url": "https://en.wikipedia.org/wiki/Pienza_Cathedral",
       "tipo": "outra",
@@ -7229,8 +7236,8 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 3107,
-      "final": "https://www.ricasoli.com/",
+      "caracteres": 74,
+      "final": "https://www.ricasoli.it/",
       "data": "2026-12-31"
     },
     {
@@ -7395,6 +7402,15 @@
       "data": "2026-12-31"
     },
     {
+      "slug": "cortona",
+      "url": "https://en.wikipedia.org/wiki/Cortona",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 22258,
+      "data": "2026-12-31"
+    },
+    {
       "slug": "catedral-de-cortona",
       "url": "http://www.cortonaweb.net/fr/histoire/07-eglises-cortona",
       "tipo": "oficial",
@@ -7474,7 +7490,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 2616,
+      "caracteres": 74,
       "final": "https://www.museionline.info/tipologie-museo/cattedrale-di-santa-maria-assunta-volterra",
       "data": "2026-12-31"
     },
@@ -7509,8 +7525,8 @@
       "slug": "teatro-romano-di-volterra",
       "url": "http://www.comune.volterra.pi.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/75",
       "tipo": "oficial",
-      "estado": "recusada",
-      "motivo": "o site recusou o pedido (erro 403)",
+      "estado": "falhou",
+      "motivo": "o site respondeu com erro 404",
       "data": "2026-12-31"
     },
     {
@@ -7544,8 +7560,10 @@
       "slug": "museu-etrusco-guarnacci",
       "url": "https://www.comune.volterra.pi.it/musei/museo-etrusco-guarnacci",
       "tipo": "oficial",
-      "estado": "recusada",
-      "motivo": "o site recusou o pedido (erro 403)",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7516,
+      "final": "https://www.comune.volterra.pi.it/vivere-il-comune/luoghi/museo-etrusco-guarnacci/",
       "data": "2026-12-31"
     },
     {
@@ -7699,7 +7717,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 10737,
+      "caracteres": 74,
       "data": "2026-12-31"
     },
     {
