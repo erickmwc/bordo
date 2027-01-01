@@ -466341,7 +466341,7 @@
       "grande": true,
       "lat": 45.737305,
       "lng": 7.320402,
-      "posicaoConfirmada": false,
+      "posicaoConfirmada": true,
       "importancia": {
         "nota": 25,
         "idiomasNaWikipedia": 0,
@@ -466677,15 +466677,10 @@
       "nivel": "essencial",
       "wikipediaTitle": "Aosta",
       "wikipediaLang": "en",
-      "posicaoSituacao": "reprovada",
+      "posicaoSituacao": "confirmada",
       "posicaoMotivos": [
-        "ponto arredondado: graus e minutos inteiros, sem os segundos"
-      ],
-      "posicaoSugerida": {
-        "origem": "openstreetmap",
-        "lat": 45.737305,
-        "lng": 7.320402
-      }
+        "openstreetmap e wikipedia:it concordam, a 15 m"
+      ]
     },
     {
       "slug": "arco-de-augusto",

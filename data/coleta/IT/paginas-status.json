@@ -2,11 +2,11 @@
   "pais": "IT",
   "atualizadoEm": "2027-01-01",
   "resumo": {
-    "abriu": 8711,
+    "abriu": 8705,
     "vazia": 19,
-    "recusada": 135,
+    "recusada": 139,
     "bloqueada": 0,
-    "falhou": 535
+    "falhou": 537
   },
   "paginas": [
     {
@@ -40199,7 +40199,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 8783,
+      "caracteres": 8689,
       "final": "https://www.pngp.it",
       "data": "2027-01-01"
     },
@@ -40306,8 +40306,9 @@
       "slug": "piazza-san-carlo",
       "url": "https://sancarlodal1973.com/",
       "tipo": "oficial",
-      "estado": "falhou",
-      "motivo": "falha de conexão: fetch failed other side closed UND_ERR_SOCKET",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 1369,
       "data": "2027-01-01"
     },
     {
@@ -40801,8 +40802,8 @@
       "slug": "castelo-de-ivrea",
       "url": "https://www.comune.ivrea.to.it/scopri-ivrea/cosa-vedere/item/il-castello-di-ivrea.html",
       "tipo": "oficial",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "estado": "recusada",
+      "motivo": "o site recusou o pedido (erro 403)",
       "data": "2027-01-01"
     },
     {
@@ -40945,10 +40946,8 @@
       "slug": "cappella-della-sacra-sindone",
       "url": "https://www.museireali.beniculturali.it/cappella-della-sacra-sindone/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 3271,
-      "final": "https://museireali.cultura.gov.it/cappella-della-sacra-sindone/",
+      "estado": "falhou",
+      "motivo": "o site respondeu com erro 502",
       "data": "2027-01-01"
     },
     {
@@ -41018,7 +41017,7 @@
       "url": "http://santandreavercelli.com",
       "tipo": "oficial",
       "estado": "falhou",
-      "motivo": "robots.txt respondeu com erro 500",
+      "motivo": "o site demorou demais para responder",
       "data": "2027-01-01"
     },
     {
@@ -41232,9 +41231,8 @@
       "slug": "museo-civico-pier-alessandro-garda",
       "url": "https://www.museogardaivrea.it/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 2647,
+      "estado": "recusada",
+      "motivo": "o site recusou o pedido (erro 403)",
       "data": "2027-01-01"
     },
     {
@@ -41377,10 +41375,8 @@
       "slug": "parco-del-valentino",
       "url": "http://www.comune.torino.it/verdepubblico/parco-del-valentino/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 7264,
-      "final": "https://www.comune.torino.it/argomenti/verde-ambiente/spazio-verde",
+      "estado": "falhou",
+      "motivo": "falha de conexão: fetch failed other side closed UND_ERR_SOCKET",
       "data": "2027-01-01"
     },
     {
@@ -41803,7 +41799,7 @@
       "url": "http://vercelliebraica.jimdo.com/",
       "tipo": "oficial",
       "estado": "falhou",
-      "motivo": "falha de conexão: fetch failed 006D58DDEB7F0000:error:0A000410:SSL routines:ssl3_read_bytes:ssl/tls alert handshake failure:../deps/openss",
+      "motivo": "falha de conexão: fetch failed 00ED32F9C97F0000:error:0A000410:SSL routines:ssl3_read_bytes:ssl/tls alert handshake failure:../deps/openss",
       "data": "2027-01-01"
     },
     {
@@ -42239,7 +42235,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 8535,
+      "caracteres": 8340,
       "final": "https://www.comune.alessandria.it",
       "data": "2027-01-01"
     },
@@ -42590,7 +42586,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 6798,
+      "caracteres": 6661,
       "final": "https://www.comune.ortasangiulio.no.it/",
       "data": "2027-01-01"
     },
@@ -42797,7 +42793,7 @@
       "url": "http://www.fortedivinadio.it",
       "tipo": "oficial",
       "estado": "falhou",
-      "motivo": "falha de conexão: fetch failed other side closed UND_ERR_SOCKET",
+      "motivo": "o site demorou demais para responder",
       "data": "2027-01-01"
     },
     {
@@ -42866,9 +42862,8 @@
       "slug": "castelo-de-fenis",
       "url": "https://valledaostaheritage.com/chateau-de-fenis/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 10258,
+      "estado": "falhou",
+      "motivo": "robots.txt respondeu com erro 502",
       "data": "2027-01-01"
     },
     {
@@ -43100,10 +43095,8 @@
       "slug": "castello-sarriod-de-la-tour",
       "url": "http://www.regione.vda.it/cultura/patrimonio/castelli/castello_sarriod/default_f.asp",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 11034,
-      "final": "https://valledaostaheritage.com/fr/chateau-sarriod-de-la-tour/",
+      "estado": "falhou",
+      "motivo": "robots.txt respondeu com erro 502",
       "data": "2027-01-01"
     },
     {
@@ -43137,10 +43130,8 @@
       "slug": "castello-di-aymavilles",
       "url": "https://www.regione.vda.it/cultura/patrimonio/castelli/castello_aymavilles/default_f.asp",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 8517,
-      "final": "https://valledaostaheritage.com/fr/chateau-de-fenis/",
+      "estado": "falhou",
+      "motivo": "robots.txt respondeu com erro 502",
       "data": "2027-01-01"
     },
     {
@@ -43211,10 +43202,8 @@
       "slug": "castelo-saboia",
       "url": "https://valledaostaheritage.com/it/castel-savoia/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 2810,
-      "final": "https://valledaostaheritage.com/locations/castel-savoia/",
+      "estado": "falhou",
+      "motivo": "robots.txt respondeu com erro 502",
       "data": "2027-01-01"
     },
     {
@@ -43286,7 +43275,7 @@
       "url": "https://www.borghimagazine.it/en/village/25/BI/ricetto-di-candelo",
       "tipo": "oficial",
       "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "motivo": "o site demorou demais para responder",
       "data": "2027-01-01"
     },
     {
@@ -43569,7 +43558,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 8286,
+      "caracteres": 8288,
       "final": "https://mrsntorino.it/en/",
       "data": "2027-01-01"
     },
@@ -43604,9 +43593,8 @@
       "slug": "teatro-romano-di-aosta",
       "url": "https://valledaostaheritage.com/fr/teatro-romano/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 17439,
+      "estado": "falhou",
+      "motivo": "robots.txt respondeu com erro 502",
       "data": "2027-01-01"
     },
     {
@@ -44065,7 +44053,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 7630,
+      "caracteres": 7559,
       "final": "https://lartisana.vda.it/",
       "data": "2027-01-01"
     },
@@ -44174,8 +44162,10 @@
       "slug": "sacro-monte-di-graglia",
       "url": "http://www.santuariodigraglia.it/",
       "tipo": "oficial",
-      "estado": "falhou",
-      "motivo": "falha de conexão: fetch failed other side closed UND_ERR_SOCKET",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3373,
+      "final": "https://santuariodigraglia.it/",
       "data": "2027-01-01"
     },
     {
@@ -44280,8 +44270,10 @@
       "slug": "marengo-museum",
       "url": "http://www.marengomuseum.it",
       "tipo": "oficial",
-      "estado": "falhou",
-      "motivo": "o site demorou demais para responder",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4067,
+      "final": "http://marengomuseum.it/",
       "data": "2027-01-01"
     },
     {
@@ -44380,8 +44372,9 @@
       "slug": "museo-della-frutta-di-torino",
       "url": "http://www.museodellafrutta.it",
       "tipo": "oficial",
-      "estado": "falhou",
-      "motivo": "o site demorou demais para responder",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3224,
       "data": "2027-01-01"
     },
     {
@@ -44554,10 +44547,8 @@
       "slug": "abbazia-di-sant-antonio-di-ranverso",
       "url": "https://www.mauriziano.it",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 4024,
-      "final": "https://www.mauriziano.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/1",
+      "estado": "recusada",
+      "motivo": "o site recusou o pedido (erro 403)",
       "data": "2027-01-01"
     },
     {
@@ -44819,10 +44810,8 @@
       "slug": "cappella-dei-mercanti-di-torino",
       "url": "https://cappelladeibanchieriemercanti.blogspot.it/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 4364,
-      "final": "https://cappelladeibanchieriemercanti.blogspot.com/",
+      "estado": "recusada",
+      "motivo": "o site recusou o pedido (erro 429)",
       "data": "2027-01-01"
     },
     {
@@ -45291,7 +45280,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 16354,
+      "caracteres": 19194,
       "final": "https://www.teatrostabiletorino.it",
       "data": "2027-01-01"
     },
@@ -45401,7 +45390,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 1614,
+      "caracteres": 1613,
       "final": "https://www.rosmini.it/Objects/Home1.asp",
       "data": "2027-01-01"
     },
@@ -45500,7 +45489,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 3727,
+      "caracteres": 3711,
       "data": "2027-01-01"
     },
     {
@@ -46011,7 +46000,7 @@
       "url": "http://www.parcogranboscosalbertrand.it/",
       "tipo": "oficial",
       "estado": "falhou",
-      "motivo": "falha de conexão: fetch failed other side closed UND_ERR_SOCKET",
+      "motivo": "o site demorou demais para responder",
       "data": "2027-01-01"
     },
     {
@@ -46072,7 +46061,7 @@
       "url": "http://grand-paradis.it/it/siti-di-interesse-naturalistico/giardino-botanico-alpino-paradisia",
       "tipo": "oficial",
       "estado": "falhou",
-      "motivo": "falha de conexão: fetch failed other side closed UND_ERR_SOCKET",
+      "motivo": "o site respondeu com erro 404",
       "data": "2027-01-01"
     },
     {
@@ -46352,8 +46341,10 @@
       "slug": "grandes-jorasses",
       "url": "http://www.grandesjorasses.com/",
       "tipo": "oficial",
-      "estado": "recusada",
-      "motivo": "o site recusou o pedido (erro 403)",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7338,
+      "final": "https://www.grandesjorasses.com/",
       "data": "2027-01-01"
     },
     {
@@ -46423,10 +46414,8 @@
       "slug": "colle-del-nivolet",
       "url": "http://www.cycling-challenge.com/colle-del-nivolet",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 29775,
-      "final": "https://www.cycling-challenge.com/colle-del-nivolet/",
+      "estado": "recusada",
+      "motivo": "o site recusou o pedido (erro 403)",
       "data": "2027-01-01"
     },
     {
@@ -46462,7 +46451,7 @@
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 7143,
+      "caracteres": 7087,
       "data": "2027-01-01"
     },
     {
