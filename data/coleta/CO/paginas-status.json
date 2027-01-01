@@ -2,9 +2,9 @@
   "pais": "CO",
   "atualizadoEm": "2027-01-01",
   "resumo": {
-    "abriu": 590,
-    "vazia": 3,
-    "recusada": 10,
+    "abriu": 591,
+    "vazia": 6,
+    "recusada": 6,
     "bloqueada": 0,
     "falhou": 31
   },
@@ -4163,8 +4163,10 @@
       "slug": "plaza-de-los-coches",
       "url": "http://ciudalandia.blogspot.com.es/2013/03/cartagena-de-indias-historia-entre.html",
       "tipo": "oficial",
-      "estado": "recusada",
-      "motivo": "o site recusou o pedido (erro 429)",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11029,
+      "final": "https://ciudalandia.blogspot.com/2013/03/cartagena-de-indias-historia-entre.html",
       "data": "2027-01-01"
     },
     {
@@ -4353,8 +4355,8 @@
       "slug": "teatro-heredia",
       "url": "https://murallas.com",
       "tipo": "oficial",
-      "estado": "falhou",
-      "motivo": "o site demorou demais para responder",
+      "estado": "vazia",
+      "motivo": "a página depende de JavaScript e o navegador não abriu",
       "data": "2027-01-01"
     },
     {
@@ -4651,7 +4653,7 @@
       "url": "http://www.santamarta-magdalena.gov.co/",
       "tipo": "oficial",
       "estado": "vazia",
-      "motivo": "a página não tem texto",
+      "motivo": "a página depende de JavaScript e o navegador não abriu",
       "data": "2027-01-01"
     },
     {
@@ -4739,9 +4741,8 @@
       "slug": "buritica-200",
       "url": "https://ciudad-perdida.co/ciudad-perdida-4-dias-y-3-noches",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "navegador",
-      "caracteres": 482,
+      "estado": "vazia",
+      "motivo": "a página depende de JavaScript e o navegador não abriu",
       "data": "2027-01-01"
     },
     {
@@ -4812,8 +4813,8 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 565,
-      "final": "https://www.banrepcultural.org/7f7c01e221604f25/?ssa=838ecfeb-cb43-46d4-b762-5c0bdd0710d2&ssb=35220376703&ssc=https%3A%2F%2Fwww.banrepcultural.org%2Fsanta-marta%2Fmuseo-del-oro-tairona&ssi=21485a69-c583-4078-9127-bb5a65981645&ssk=support@shieldsquare.com&ssm=22533974116466236108605582265718&ssn=6048ef005c076f4bc8d36440bee9d344fc7e6651b179-d1d2-47f3-a0e1e9&sso=8b246146-7669af186f8e54d1bb95ed42f9b668dfa950a36bdffa60c8&ssp=28138142011798827893179884008572492&ssq=93580691668208189639816682176384374579439&ssr=NTIuMTc2LjEyNS4xMjY=&sst=Mozilla/5.0%20(compatible;%20ColetaGuia/1.0)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA2NjUxYjE3OS1kMWQyLTQ3ZjMtYTE0Ni03NjY5YWYxODZmOGUxLTE3OTg4MTY2ODI4NDgwLTAwNjAwYTNmYTAxODkwMTJhNjcxMCIsImNkb20iOiJodHRwczovL3d3dy5iYW5yZXBjdWx0dXJhbC5vcmciLCJ1em14IjoiN2ZjMDAwN2JiOTBmMDktNmM1ZC00YTljLTgwNzYtMzI5ZDY5MjdkOTNlMS0xNzk4ODE2NjgyODQ4MC0wMTQ1ZjAwZTJmM2RmN2YyYjM3MTAiLCJyZCI6ImJhbnJlcGN1bHR1cmFsLm9yZyJ9",
+      "caracteres": 563,
+      "final": "https://www.banrepcultural.org/7f7c01e221604f25/?ssa=8ca029d0-1b86-4248-a544-3ce84ecbc929&ssb=89735314052&ssc=https%3A%2F%2Fwww.banrepcultural.org%2Fsanta-marta%2Fmuseo-del-oro-tairona&ssi=8e4c0c7f-c583-448e-9613-cf2278289e51&ssk=support@shieldsquare.com&ssm=75702643286433937107297233138098&ssn=78bb794307295e5b5cdd63609ae4ea6397963578245b-0a5f-4b02-bb3f92&sso=994c20c7-839e44dd485acb8a2e615970d063ddc9eec9556ead458229&ssp=67067443291798801666179889480569868&ssq=80522651727266841727317272060336788909526&ssr=MTM2LjExOS4xNC40&sst=Mozilla/5.0%20(compatible;%20ColetaGuia/1.0)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDAzNTc4MjQ1Yi0wYTVmLTRiMDItYjBjNy04MzllNDRkZDQ4NWExLTE3OTg4MTcyNzIxNDAwLTAwNmE3NDllZGY1N2Y0YWEyMmYxMCIsImNkb20iOiJodHRwczovL3d3dy5iYW5yZXBjdWx0dXJhbC5vcmciLCJ1em14IjoiN2ZjMDAwOWExNGRkZWUtNjVkMC00ZjQxLWFkMGItN2M2ZTdjMDU0MzkxMS0xNzk4ODE3MjcyMTQwMC0wMTQzMzU1YmZhODk1MGZmOWNiMTAiLCJyZCI6ImJhbnJlcGN1bHR1cmFsLm9yZyJ9",
       "data": "2027-01-01"
     },
     {
@@ -4990,8 +4991,9 @@
       "slug": "barranquilla",
       "url": "https://baq.com.co/",
       "tipo": "oficial",
-      "estado": "recusada",
-      "motivo": "o site pede uma verificação contra robôs",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5470,
       "data": "2027-01-01"
     },
     {
@@ -5089,8 +5091,8 @@
       "slug": "catedral-metropolitana-maria-reina-de-barranquilla",
       "url": "http://www.cec.org.co/iglesia-colombiana/jurisdicciones/arquidiocesis/90-arquidiocesis-de-barranquilla",
       "tipo": "oficial",
-      "estado": "recusada",
-      "motivo": "o site pede uma verificação contra robôs",
+      "estado": "falhou",
+      "motivo": "o site respondeu com erro 404",
       "data": "2027-01-01"
     },
     {
@@ -5268,8 +5270,8 @@
       "url": "http://www.zoobaq.org",
       "tipo": "oficial",
       "estado": "abriu",
-      "via": "navegador",
-      "caracteres": 392,
+      "via": "pagina",
+      "caracteres": 376,
       "final": "https://zoobaq.org/",
       "data": "2027-01-01"
     },
@@ -5618,8 +5620,10 @@
       "slug": "mezquita-de-omar-ibn-al-jattab",
       "url": "http://visitandolamezquita.blogspot.de/",
       "tipo": "oficial",
-      "estado": "recusada",
-      "motivo": "o site recusou o pedido (erro 429)",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 23104,
+      "final": "https://visitandolamezquita.blogspot.com/",
       "data": "2027-01-01"
     },
     {
@@ -5653,10 +5657,8 @@
       "slug": "centro-historico-de-santa-cruz-de-mompox",
       "url": "http://santacruzdemompos-bolivar.gov.co/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "navegador",
-      "caracteres": 4205,
-      "final": "https://santacruzdemompos-bolivar.gov.co/",
+      "estado": "vazia",
+      "motivo": "a página depende de JavaScript e o navegador não abriu",
       "data": "2027-01-01"
     },
     {
