@@ -1,0 +1,64 @@
+{
+  "pais": "SK",
+  "lugares": [
+    {
+      "slug": "stara-radnica",
+      "city": "Bratislava",
+      "negadas": [
+        {
+          "origem": "openstreetmap",
+          "nome": "Stará radnica",
+          "lat": 48.286655,
+          "lng": 17.270144,
+          "motivo": "fora da cerca da cidade \"Bratislava\": a 7,1 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Stará radnica",
+          "lat": 48.335194,
+          "lng": 17.310854,
+          "motivo": "fora da cerca da cidade \"Bratislava\": a 13 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "hlavne-namestie",
+      "city": "Bratislava",
+      "negadas": [
+        {
+          "origem": "openstreetmap",
+          "nome": "Hlavné námestie",
+          "lat": 48.163998,
+          "lng": 17.575206,
+          "motivo": "fora da cerca da cidade \"Bratislava\": a 25 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "kostol-zvestovania-pana",
+      "city": "Bratislava",
+      "negadas": [
+        {
+          "origem": "openstreetmap",
+          "nome": "Kostol Zvestovania Pána",
+          "lat": 48.466667,
+          "lng": 16.923992,
+          "motivo": "fora da cerca da cidade \"Bratislava\": a 27 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "sandberg",
+      "city": "Bratislava",
+      "negadas": [
+        {
+          "origem": "openstreetmap",
+          "nome": "Sandberg",
+          "lat": 48.203304,
+          "lng": 16.690179,
+          "motivo": "fora da cerca do país: a 19 km dela"
+        }
+      ]
+    }
+  ]
+}
