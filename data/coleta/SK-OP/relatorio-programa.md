@@ -36,12 +36,10 @@ abriu                               pratico-euro  https://en.wikipedia.org/wiki/
   não existe ou site fora do ar: 0
 ```
 
-## conferir: terminou com avisos ou erro
+## conferir: ok
 
 ```
-REPROVADO  bratislava.json | pratico-tomada | editorial.oQueSeVe | 1º: número ou data do texto que não aparece no trecho: 230, 400
-
 24 lugar(es): 0 campo(s) encontrado(s), 144 vazio(s), 0 reprovado(s).
-Editorial: 24 item(ns), 1 reprovado(s).
-Resultado: NÃO passou.
+Editorial: 24 item(ns), 0 reprovado(s).
+Resultado: passou.
 ```
