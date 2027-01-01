@@ -2,11 +2,11 @@
   "pais": "SK",
   "atualizadoEm": "2027-01-01",
   "resumo": {
-    "abriu": 159,
+    "abriu": 160,
     "vazia": 0,
     "recusada": 1,
     "bloqueada": 0,
-    "falhou": 6
+    "falhou": 7
   },
   "paginas": [
     {
@@ -313,9 +313,8 @@
       "slug": "kostol-svatej-alzbety",
       "url": "https://modrykostol.fara.sk/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 2166,
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2027-01-01"
     },
     {
@@ -881,6 +880,15 @@
     },
     {
       "slug": "nedbalka-gallery",
+      "url": "https://www.visitbratislava.com/sights-attractions/nedbalka-gallery/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3915,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "nedbalka-gallery",
       "url": "https://www.nedbalka.sk",
       "tipo": "oficial",
       "estado": "abriu",
@@ -1373,6 +1381,15 @@
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 57006,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "stara-trznica",
+      "url": "https://www.visitbratislava.com/sights-attractions/old-market-hall/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3786,
       "data": "2027-01-01"
     },
     {
