@@ -25,6 +25,7 @@
     "coleta:identidade": "node scripts/coleta/identidade.mjs",
     "coleta:baixar": "node scripts/coleta/baixar.mjs",
     "coleta:trechos": "node scripts/coleta/trechos.mjs",
+    "coleta:amostras": "node scripts/coleta/amostras.mjs",
     "coleta:conferir": "node scripts/coleta/conferir.mjs",
     "coleta:pedido": "node scripts/coleta/rodar-pedido.mjs",
     "coleta:wikidata": "node scripts/coleta/codigos-wikidata.mjs",

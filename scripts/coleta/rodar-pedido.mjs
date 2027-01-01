@@ -58,6 +58,7 @@ export function passosDaEtapa({ pais, etapa, regiao }, existe) {
       ['marcar-posicoes', pais],
       ['baixar', pais, ...soRegiao],
       ['trechos', pais, ...soRegiao],
+      ...(regiao ? [['amostras', pais, ...soRegiao]] : []),
     ];
   }
   if (!existe('fatos')) {
