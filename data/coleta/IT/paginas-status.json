@@ -2,11 +2,11 @@
   "pais": "IT",
   "atualizadoEm": "2027-01-01",
   "resumo": {
-    "abriu": 3557,
+    "abriu": 3563,
     "vazia": 4,
     "recusada": 76,
     "bloqueada": 0,
-    "falhou": 180
+    "falhou": 185
   },
   "paginas": [
     {
@@ -27291,7 +27291,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "navegador",
-      "caracteres": 3267,
+      "caracteres": 3318,
       "data": "2027-01-01"
     },
     {
@@ -27653,7 +27653,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 41233,
+      "caracteres": 41234,
       "final": "https://www.livenet.it/",
       "data": "2027-01-01"
     },
@@ -30854,7 +30854,7 @@
       "url": "https://pafleg.cultura.gov.it/it/4388/localit/66/anfiteatro-flavio",
       "tipo": "oficial",
       "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "motivo": "o site demorou demais para responder",
       "data": "2027-01-01"
     },
     {
@@ -30889,7 +30889,7 @@
       "url": "https://pafleg.cultura.gov.it/it/4388/localit/67/macellum-tempio-di-serapide",
       "tipo": "oficial",
       "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "motivo": "o site demorou demais para responder",
       "data": "2027-01-01"
     },
     {
@@ -31219,7 +31219,7 @@
       "url": "https://pafleg.cultura.gov.it/it/4388/localit/55/museo-archeologico-dei-campi-flegrei-e-castello",
       "tipo": "oficial",
       "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "motivo": "o site demorou demais para responder",
       "data": "2027-01-01"
     },
     {
@@ -31336,7 +31336,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 6073,
+      "caracteres": 6118,
       "final": "https://www.comune.caserta.it",
       "data": "2027-01-01"
     },
@@ -31515,9 +31515,8 @@
       "slug": "mitreo-di-santa-maria-capua-vetere",
       "url": "https://museicampania.cultura.gov.it/mitreo-di-santa-maria-capua-vetere-modalita-di-accesso-e-prenotazione/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 4757,
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2027-01-01"
     },
     {
@@ -31676,9 +31675,8 @@
       "slug": "pesto",
       "url": "https://parchipaestumvelia.cultura.gov.it/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 7936,
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2027-01-01"
     },
     {
@@ -31747,9 +31745,8 @@
       "slug": "eleia",
       "url": "https://parchipaestumvelia.cultura.gov.it/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 7936,
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2027-01-01"
     },
     {
@@ -31938,9 +31935,8 @@
       "slug": "museo-archeologico-della-media-valle-del-sele",
       "url": "https://museicampania.cultura.gov.it/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 4202,
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2027-01-01"
     },
     {
@@ -33000,8 +32996,9 @@
       "slug": "sentiero-degli-dei",
       "url": "https://ilsentierodeglidei.net/",
       "tipo": "oficial",
-      "estado": "falhou",
-      "motivo": "o site demorou demais para responder",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8377,
       "data": "2027-01-01"
     },
     {
@@ -33389,7 +33386,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 5023,
+      "caracteres": 5022,
       "final": "https://www.puntacampanella.org",
       "data": "2027-01-01"
     },
@@ -34324,12 +34321,30 @@
       "data": "2027-01-01"
     },
     {
+      "slug": "capri",
+      "url": "https://it.wikipedia.org/wiki/Capri",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3890,
+      "data": "2027-01-01"
+    },
+    {
       "slug": "anacapri",
       "url": "https://en.wikipedia.org/wiki/Anacapri",
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 11932,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "anacapri",
+      "url": "https://it.wikipedia.org/wiki/Anacapri",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 14258,
       "data": "2027-01-01"
     },
     {
@@ -34351,6 +34366,15 @@
       "data": "2027-01-01"
     },
     {
+      "slug": "procida",
+      "url": "https://it.wikipedia.org/wiki/Procida",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 49815,
+      "data": "2027-01-01"
+    },
+    {
       "slug": "ischia-ilha",
       "url": "https://en.wikipedia.org/wiki/Ischia",
       "tipo": "outra",
@@ -34369,12 +34393,29 @@
       "data": "2027-01-01"
     },
     {
+      "slug": "ischia-ilha",
+      "url": "https://it.wikipedia.org/wiki/Isola_d'Ischia",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 73995,
+      "data": "2027-01-01"
+    },
+    {
       "slug": "grotta-azzurra",
       "url": "https://en.wikipedia.org/wiki/Blue_Grotto_(Capri)",
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 13810,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "grotta-azzurra",
+      "url": "https://it.wikipedia.org/wiki/Grotta_Azzurra_(Capri)",
+      "tipo": "outra",
+      "estado": "falhou",
+      "motivo": "o site respondeu com erro 404",
       "data": "2027-01-01"
     },
     {
@@ -34387,12 +34428,30 @@
       "data": "2027-01-01"
     },
     {
+      "slug": "faraglioni",
+      "url": "https://it.wikipedia.org/wiki/Faraglioni_di_Capri",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 12150,
+      "data": "2027-01-01"
+    },
+    {
       "slug": "villa-jovis",
       "url": "https://en.wikipedia.org/wiki/Villa_Jovis",
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 9126,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "villa-jovis",
+      "url": "https://it.wikipedia.org/wiki/Villa_Jovis",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 14576,
       "data": "2027-01-01"
     },
     {
@@ -34405,6 +34464,15 @@
       "data": "2027-01-01"
     },
     {
+      "slug": "certosa-di-san-giacomo",
+      "url": "https://it.wikipedia.org/wiki/Certosa_di_San_Giacomo",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8911,
+      "data": "2027-01-01"
+    },
+    {
       "slug": "villa-san-michele",
       "url": "https://en.wikipedia.org/wiki/Villa_San_Michele",
       "tipo": "outra",
@@ -34414,12 +34482,30 @@
       "data": "2027-01-01"
     },
     {
+      "slug": "villa-san-michele",
+      "url": "https://it.wikipedia.org/wiki/Villa_San_Michele",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 2379,
+      "data": "2027-01-01"
+    },
+    {
       "slug": "certosa-di-padula",
       "url": "https://en.wikipedia.org/wiki/Padula_Charterhouse",
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 9473,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "certosa-di-padula",
+      "url": "https://it.wikipedia.org/wiki/Certosa_di_Padula",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 45978,
       "data": "2027-01-01"
     },
     {
@@ -34438,6 +34524,14 @@
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 7378,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "palinuro",
+      "url": "https://it.wikipedia.org/wiki/Palinuro_(Italia)",
+      "tipo": "outra",
+      "estado": "falhou",
+      "motivo": "o site respondeu com erro 404",
       "data": "2027-01-01"
     }
   ]

@@ -4878,10 +4878,24 @@
       "city": null,
       "negadas": [
         {
+          "origem": "openstreetmap",
+          "nome": "Grotta Azzurra",
+          "lat": 40.560936,
+          "lng": 14.205737,
+          "motivo": "fora da cerca do país: a 11 km dela"
+        },
+        {
           "origem": "wikipedia:en",
           "nome": "Blue Grotto (Capri)",
           "lat": 40.561,
           "lng": 14.205694,
+          "motivo": "fora da cerca do país: a 11 km dela"
+        },
+        {
+          "origem": "wikipedia:it",
+          "nome": "Grotta Azzurra",
+          "lat": 40.56102,
+          "lng": 14.205419,
           "motivo": "fora da cerca do país: a 11 km dela"
         },
         {
@@ -4911,13 +4925,6 @@
           "lat": 40.031347,
           "lng": 15.268883,
           "motivo": "fora da cerca da região \"campania\": a 41 km dela"
-        },
-        {
-          "origem": "openstreetmap",
-          "nome": "Grotta Azzurra",
-          "lat": 40.560936,
-          "lng": 14.205737,
-          "motivo": "fora da cerca do país: a 11 km dela"
         }
       ]
     },
@@ -4931,6 +4938,13 @@
           "lat": 40.545298,
           "lng": 14.250134,
           "motivo": "fora da cerca do país: a 8,0 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Faraglioni",
+          "lat": 40.540163,
+          "lng": 14.252858,
+          "motivo": "fora da cerca do país: a 8,1 km dela"
         },
         {
           "origem": "wikipedia:it",

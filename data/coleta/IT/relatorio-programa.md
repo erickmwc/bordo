@@ -24,6 +24,7 @@ IT: 0 lugar(es) no guia, 0 negado(s), 0 para conferir.
 ## identidade: ok
 
 ```
+  posição em dúvida: sem duas origens independentes de acordo
   8 opção(ões), 5 com o mesmo nome
   ATENÇÃO: opções de mesmo nome a até 3 km uma da outra
   ATENÇÃO: sites diferentes citados: casavacanzeilduomo.it, ilsentierodeglidei.net
@@ -163,7 +164,6 @@ benevento (Benevento)
   40 opção(ões), 14 com o mesmo nome
   ATENÇÃO: opções de mesmo nome a até 19 km uma da outra
   1 opção(ões) menos parecida(s) não foram gravadas
-  artigo preenchido: "Benevento" (en)
 
 arco-de-trajano (Arco di Traiano)
   posição CONFIRMADA: openstreetmap e overture:meta, a 2 m uma da outra
@@ -273,21 +273,23 @@ procida (Procida)
 
 ischia-ilha (Ischia)
   posição em dúvida: há mais de um lugar com este nome e duas origens
-  24 opção(ões), 9 com o mesmo nome
+  40 opção(ões), 11 com o mesmo nome
   ATENÇÃO: opções de mesmo nome a até 5 km uma da outra
-  site citado: ischia.info
+  ATENÇÃO: sites diferentes citados: it.wikipedia.org, ischia.info
+  2 opção(ões) menos parecida(s) não foram gravadas
 
-grotta-azzurra (Gruta Azul)
+grotta-azzurra (Grotta Azzurra)
+  posição em dúvida: sem duas origens independentes de acordo
+  10 opção(ões), 4 com o mesmo nome
+  ATENÇÃO: opções de mesmo nome a até 61 km uma da outra
+  ATENÇÃO: sites diferentes citados: estate4home.com, foodpertutti.it
+  7 de mesmo nome NEGADA(S), fora da cerca
+
+faraglioni (Faraglioni)
   posição em dúvida: sem duas origens independentes de acordo
   0 opção(ões), 0 com o mesmo nome
   nada achado; se o lugar tem outro nome, acrescente "outrosNomes": ["..."]
-  6 de mesmo nome NEGADA(S), fora da cerca
-
-faraglioni (Faraglioni de Capri)
-  posição em dúvida: sem duas origens independentes de acordo
-  0 opção(ões), 0 com o mesmo nome
-  nada achado; se o lugar tem outro nome, acrescente "outrosNomes": ["..."]
-  2 de mesmo nome NEGADA(S), fora da cerca
+  3 de mesmo nome NEGADA(S), fora da cerca
 
 villa-jovis (Villa Jovis)
   posição em dúvida: sem duas origens independentes de acordo
@@ -306,17 +308,15 @@ villa-san-michele (Villa San Michele)
   28 opção(ões), 1 com o mesmo nome
   3 de mesmo nome NEGADA(S), fora da cerca
 
-certosa-di-padula (Cartuxa de Padula)
+certosa-di-padula (Certosa di San Lorenzo)
   posição em dúvida: sem duas origens independentes de acordo
-  0 opção(ões), 0 com o mesmo nome
-  nada achado; se o lugar tem outro nome, acrescente "outrosNomes": ["..."]
+  5 opção(ões), 0 com o mesmo nome
 
 agropoli (Agropoli)
   posição CONFIRMADA: openstreetmap e overture:meta, a 486 m uma da outra
   13 opção(ões), 6 com o mesmo nome
   ATENÇÃO: opções de mesmo nome a até 1 km uma da outra
   site citado: visitcilento.com
-  posição preenchida: 40.346907, 14.996552
 
 palinuro (Palinuro)
   posição em dúvida: sem duas origens independentes de acordo
@@ -618,12 +618,12 @@ em dúvida   capri | sem posição: sem duas origens independentes de acordo
 em dúvida   anacapri | sem posição: nenhuma base aberta tem este nome
 em dúvida   procida | sem posição: sem duas origens independentes de acordo
 em dúvida   ischia-ilha | sem posição: há mais de um lugar com este nome e duas origens
-em dúvida   grotta-azzurra | sem posição: nenhuma base aberta tem este nome
+em dúvida   grotta-azzurra | sem posição: sem duas origens independentes de acordo
 em dúvida   faraglioni | sem posição: nenhuma base aberta tem este nome
 em dúvida   villa-jovis | sem posição: sem duas origens independentes de acordo
 em dúvida   certosa-di-san-giacomo | sem posição: sem duas origens independentes de acordo
 em dúvida   villa-san-michele | sem posição: sem duas origens independentes de acordo
-em dúvida   certosa-di-padula | sem posição: nenhuma base aberta tem este nome
+em dúvida   certosa-di-padula | sem posição: sem duas origens independentes de acordo
 confirmada  agropoli | openstreetmap e overture:meta concordam, a 486 m
 em dúvida   palinuro | sem posição: sem duas origens independentes de acordo
 
@@ -634,276 +634,265 @@ Confirmadas mais prováveis entre os escolhidos para o guia: 934 de 1032 (90,5%)
 ## baixar: ok
 
 ```
-abriu                               orto-dei-fuggiaschi  https://en.wikipedia.org/wiki/Garden_of_the_Fugitives
-não existe ou site fora do ar       monte-di-pieta  http://www.incampania.com/beniculturali.cfm?s=5&Menu_ID=211&Sub_ID=213&Info_ID=4298  (o site demorou demais para responder)
 abriu                               templo-de-jupiter  https://it.wikipedia.org/wiki/Tempio_di_Giove_(Pompei)
+abriu                               eleia  https://pt.wikipedia.org/wiki/Eleia
 abriu                               lupanar  https://en.wikipedia.org/wiki/Lupanar
-abriu                               teatro-de-pompeia  http://www.teatrostabilenapoli.it/pompeii-theatrum-mundi/biglietteria
-abriu                               macelo-de-pompeia  https://it.wikipedia.org/wiki/Macellum_(Pompei)
+abriu                               templo-de-jupiter  http://pompeiisites.org
 abriu                               villa-di-poppea  https://en.wikipedia.org/wiki/Villa_Poppaea
-abriu                               teatro-de-pompeia  https://pt.wikipedia.org/wiki/Teatro_de_Pompeia
+abriu                               isquia  https://pt.wikipedia.org/wiki/%C3%8Dsquia
+abriu                               macelo-de-pompeia  https://it.wikipedia.org/wiki/Macellum_(Pompei)
+abriu                               macelo-de-pompeia  http://pompeiisites.org/sito_archeologico/macellum/
+abriu                               basilica-de-nossa-senhora-do-rosario-de-pompeia  http://www.santuario.it/
 abriu                               basilica-de-nossa-senhora-do-rosario-de-pompeia  https://en.wikipedia.org/wiki/Shrine_of_the_Virgin_of_the_Rosary_of_Pompei
 abriu                               forum-de-pompeia  https://it.wikipedia.org/wiki/Foro_di_Pompei
-abriu                               forum-de-pompeia  https://pt.wikipedia.org/wiki/F%C3%B3rum_de_Pompeia
+abriu                               herculano  https://ercolano.cultura.gov.it/
+abriu                               casa-dos-vettii  https://pompeiisites.org/sito_archeologico/casa-dei-vettii/
 abriu                               herculano  https://en.wikipedia.org/wiki/Herculaneum
 abriu                               casa-dos-vettii  https://it.wikipedia.org/wiki/Casa_dei_Vettii
-abriu                               anfiteatro-de-pompeia  https://pt.wikipedia.org/wiki/Anfiteatro_de_Pompeia
+abriu                               terme-del-foro  http://pompeiisites.org/en/archaeological-site/forum-baths/
 abriu                               reggia-di-portici  https://en.wikipedia.org/wiki/Royal_Palace_of_Portici
 abriu                               terme-suburbane-di-pompei  https://it.wikipedia.org/wiki/Terme_Suburbane_(Pompei)
-abriu                               eleia  https://pt.wikipedia.org/wiki/Eleia
+abriu                               tempio-di-venere  http://pompeiisites.org/en/archaeological-site/comitium-and-municipal-buildings/
 abriu                               observatorio-do-vesuvio  https://en.wikipedia.org/wiki/Vesuvius_Observatory
 abriu                               terme-del-foro  https://it.wikipedia.org/wiki/Terme_del_Foro_(Pompei)
-abriu                               isquia  https://pt.wikipedia.org/wiki/%C3%8Dsquia
-abriu                               pompeia  http://www.pompeiisites.org
-abriu                               forum-de-pompeia  http://www.pompeiisites.org
-abriu                               terme-suburbane-di-pompei  http://www.pompeiisites.org
-abriu                               vesuvio  https://en.wikipedia.org/wiki/Mount_Vesuvius
+abriu                               villa-di-poppea  https://pompeiisites.org/oplontis/villa-di-poppea/
 abriu                               casa-do-fauno  https://it.wikipedia.org/wiki/Casa_del_Fauno
-abriu                               casa-do-poeta-tragico  https://pompeiisites.org/sito_archeologico/casa-del-poeta-tragico/
-abriu                               basilica-de-nossa-senhora-do-rosario-de-pompeia  http://www.santuario.it/
-abriu                               parco-nazionale-del-vesuvio  https://en.wikipedia.org/wiki/Vesuvius_National_Park
+abriu                               vesuvio  https://en.wikipedia.org/wiki/Mount_Vesuvius
 abriu                               terme-stabiane  https://it.wikipedia.org/wiki/Terme_Stabiane
-abriu                               herculano  https://ercolano.cultura.gov.it/
+abriu                               villa-arianna  http://pompeiisites.org/en/stabiae-en-2/villa-arianna/
+abriu                               parco-nazionale-del-vesuvio  https://en.wikipedia.org/wiki/Vesuvius_National_Park
+abriu                               scavi-archeologici-di-stabia  https://pompeiisites.org/stabiae/
 abriu                               anfiteatro-flaviano  https://en.wikipedia.org/wiki/Flavian_Amphitheater_(Pozzuoli)
 abriu                               anfiteatro-de-pompeia  https://it.wikipedia.org/wiki/Anfiteatro_romano_di_Pompei
-abriu                               templo-de-isis  http://pompeiisites.org/en/archaeological-site/temple-of-isis/
+abriu                               reggia-di-portici  https://www.museireggiadiportici.it/it/scopri/reggia-di-portici.html
+abriu                               villa-campolieto  http://www.villevesuviane.net
 abriu                               macelo-de-pozzuoli  https://en.wikipedia.org/wiki/Macellum_of_Pozzuoli
 abriu                               templo-de-apolo  https://it.wikipedia.org/wiki/Tempio_di_Apollo_(Pompei)
-abriu                               solfatara-di-pozzuoli  https://en.wikipedia.org/wiki/Solfatara_(volcano)
-abriu                               templo-de-jupiter  http://pompeiisites.org
+abriu                               villa-delle-ginestre  http://villevesuviane.net/le-ville/villa-delle-ginestre/
 abriu                               tempio-di-venere  https://it.wikipedia.org/wiki/Tempio_di_Venere_(Pompei)
-abriu                               rione-terra  https://en.wikipedia.org/wiki/Rione_Terra
+abriu                               solfatara-di-pozzuoli  https://en.wikipedia.org/wiki/Solfatara_(volcano)
 abriu                               palestra-grande  https://it.wikipedia.org/wiki/Palestra_Grande
-abriu                               macelo-de-pompeia  http://pompeiisites.org/sito_archeologico/macellum/
-abriu                               catedral-de-pozzuoli  https://en.wikipedia.org/wiki/Pozzuoli_Cathedral
+abriu                               rione-terra  https://en.wikipedia.org/wiki/Rione_Terra
+abriu                               observatorio-do-vesuvio  http://www.ov.ingv.it
 abriu                               lupanar  https://it.wikipedia.org/wiki/Lupanare
-abriu                               casa-dos-vettii  https://pompeiisites.org/sito_archeologico/casa-dei-vettii/
+abriu                               catedral-de-pozzuoli  https://en.wikipedia.org/wiki/Pozzuoli_Cathedral
+não existe ou site fora do ar       casa-del-tramezzo-di-legno  http://www.ercolano.beniculturali.it  (o site demorou demais para responder)
 abriu                               campi-flegrei  https://en.wikipedia.org/wiki/Phlegraean_Fields
 abriu                               villa-di-poppea  https://it.wikipedia.org/wiki/Villa_di_Poppea
-abriu                               terme-del-foro  http://pompeiisites.org/en/archaeological-site/forum-baths/
 abriu                               baias  https://en.wikipedia.org/wiki/Baiae
 abriu                               basilica-de-nossa-senhora-do-rosario-de-pompeia  https://it.wikipedia.org/wiki/Santuario_della_Beata_Vergine_del_Rosario_di_Pompei
-abriu                               piscina-mirabilis  https://en.wikipedia.org/wiki/Piscina_Mirabilis
 abriu                               herculano  https://it.wikipedia.org/wiki/Scavi_archeologici_di_Ercolano
-abriu                               tempio-di-venere  http://pompeiisites.org/en/archaeological-site/comitium-and-municipal-buildings/
-abriu                               cumas  https://en.wikipedia.org/wiki/Cumae
+abriu                               piscina-mirabilis  https://en.wikipedia.org/wiki/Piscina_Mirabilis
+abriu                               parco-nazionale-del-vesuvio  https://www.parconazionaledelvesuvio.it/
 abriu                               casa-dei-cervi  https://it.wikipedia.org/wiki/Casa_dei_Cervi
-abriu                               villa-di-poppea  https://pompeiisites.org/oplontis/villa-di-poppea/
+abriu                               cumas  https://en.wikipedia.org/wiki/Cumae
+não existe ou site fora do ar       solfatara-di-pozzuoli  https://parcodeicampiflegrei.it/27-conoscere-il-parco/siti-naturalistici-e-paesaggistici/aree-del-parco/53-solfatara.html  (o site respondeu com erro 404)
+abriu                               rione-terra  http://www.rioneterra.it/
 abriu                               capo-miseno  https://en.wikipedia.org/wiki/Cape_Miseno
 abriu                               casa-del-tramezzo-di-legno  https://it.wikipedia.org/wiki/Casa_del_Tramezzo_di_Legno
-abriu                               casina-vanvitelliana  https://en.wikipedia.org/wiki/Casina_Vanvitelliana
-abriu                               casa-sannitica  https://it.wikipedia.org/wiki/Casa_Sannitica
-abriu                               villa-arianna  http://pompeiisites.org/en/stabiae-en-2/villa-arianna/
-não existe ou site fora do ar       casa-del-tramezzo-di-legno  http://www.ercolano.beniculturali.it  (o site demorou demais para responder)
-abriu                               lago-fusaro  https://en.wikipedia.org/wiki/Fusaro_Lake
-abriu                               reggia-di-portici  https://www.museireggiadiportici.it/it/scopri/reggia-di-portici.html
-abriu                               casa-dello-scheletro  https://it.wikipedia.org/wiki/Casa_dello_Scheletro
-abriu                               scavi-archeologici-di-stabia  https://pompeiisites.org/stabiae/
-abriu                               villa-campolieto  http://www.villevesuviane.net
-abriu                               lago-d-averno  https://en.wikipedia.org/wiki/Lake_Avernus
-abriu                               casa-dell-atrio-a-mosaico  https://it.wikipedia.org/wiki/Casa_dell%27Atrio_a_Mosaico
-abriu                               villa-delle-ginestre  http://villevesuviane.net/le-ville/villa-delle-ginestre/
-abriu                               caserta  https://en.wikipedia.org/wiki/Caserta
-abriu                               casa-dell-atrio-a-mosaico  https://it.wikipedia.org/wiki/Casa_dell'Atrio_a_Mosaico
-abriu                               reggia-di-caserta  https://en.wikipedia.org/wiki/Royal_Palace_of_Caserta
-abriu                               reggia-di-portici  https://it.wikipedia.org/wiki/Reggia_di_Portici
-abriu                               observatorio-do-vesuvio  http://www.ov.ingv.it
-abriu                               parco-nazionale-del-vesuvio  https://www.parconazionaledelvesuvio.it/
-abriu                               acquedotto-carolino  https://en.wikipedia.org/wiki/Aqueduct_of_Vanvitelli
-abriu                               villa-campolieto  https://it.wikipedia.org/wiki/Villa_Campolieto
-não existe ou site fora do ar       anfiteatro-flaviano  https://pafleg.cultura.gov.it/it/4388/localit/66/anfiteatro-flavio  (o site respondeu com erro 404)
-não existe ou site fora do ar       solfatara-di-pozzuoli  https://parcodeicampiflegrei.it/27-conoscere-il-parco/siti-naturalistici-e-paesaggistici/aree-del-parco/53-solfatara.html  (o site respondeu com erro 404)
-não existe ou site fora do ar       macelo-de-pozzuoli  https://pafleg.cultura.gov.it/it/4388/localit/67/macellum-tempio-di-serapide  (o site respondeu com erro 404)
-abriu                               san-leucio  https://en.wikipedia.org/wiki/San_Leucio
-abriu                               villa-delle-ginestre  https://it.wikipedia.org/wiki/Villa_delle_Ginestre
-abriu                               rione-terra  http://www.rioneterra.it/
-não existe ou site fora do ar       castello-aragonese-2  https://pafleg.cultura.gov.it/it/4388/localit/55/museo-archeologico-dei-campi-flegrei-e-castello  (o site respondeu com erro 404)
-abriu                               anfiteatro-campano  https://en.wikipedia.org/wiki/Amphitheatre_of_ancient_Capua
-abriu                               observatorio-do-vesuvio  https://it.wikipedia.org/wiki/Osservatorio_Vesuviano
 abriu                               catedral-de-pozzuoli  http://www.cattedralepozzuoli.it/
+não existe ou site fora do ar       museo-archeologico-dei-campi-flegrei  http://www.pafleg.it/it/4388/localita/55/museo-archeologico-dei-campi-flegrei-nel  (o endereço do site não foi encontrado)
+abriu                               casina-vanvitelliana  https://en.wikipedia.org/wiki/Casina_Vanvitelliana
 não existe ou site fora do ar       piscina-mirabilis  https://www.historyofbacoli.it/monumenti1/piscina-mirabile  (robots.txt respondeu com erro 530)
+abriu                               casa-sannitica  https://it.wikipedia.org/wiki/Casa_Sannitica
 não existe ou site fora do ar       cumas  http://cir.campania.beniculturali.it/archeocuma/  (o endereço do site não foi encontrado)
 não existe ou site fora do ar       forte-la-carnale  http://cir.campania.beniculturali.it/salerno  (o endereço do site não foi encontrado)
-não existe ou site fora do ar       museo-archeologico-dei-campi-flegrei  http://www.pafleg.it/it/4388/localita/55/museo-archeologico-dei-campi-flegrei-nel  (o endereço do site não foi encontrado)
-abriu                               duomo-di-capua  https://en.wikipedia.org/wiki/Capua_Cathedral
-abriu                               vesuvio  https://it.wikipedia.org/wiki/Vesuvio
-abriu                               museo-provinciale-campano-di-capua  https://en.wikipedia.org/wiki/Museo_Campano
-abriu                               parco-nazionale-del-vesuvio  https://it.wikipedia.org/wiki/Parco_nazionale_del_Vesuvio
-abriu                               caserta  http://www.comune.caserta.it
+não existe ou site fora do ar       anfiteatro-flaviano  https://pafleg.cultura.gov.it/it/4388/localit/66/anfiteatro-flavio  (o site demorou demais para responder)
+não existe ou site fora do ar       macelo-de-pozzuoli  https://pafleg.cultura.gov.it/it/4388/localit/67/macellum-tempio-di-serapide  (o site demorou demais para responder)
+não existe ou site fora do ar       castello-aragonese-2  https://pafleg.cultura.gov.it/it/4388/localit/55/museo-archeologico-dei-campi-flegrei-e-castello  (o site demorou demais para responder)
+abriu                               casa-dello-scheletro  https://it.wikipedia.org/wiki/Casa_dello_Scheletro
+abriu                               lago-fusaro  https://en.wikipedia.org/wiki/Fusaro_Lake
 abriu                               reggia-di-caserta  http://reggiadicaserta.cultura.gov.it/
-recusada pelo site                  san-leucio  http://www.sanleucionline.it  (o site recusou o pedido (erro 403))
+abriu                               lago-d-averno  https://en.wikipedia.org/wiki/Lake_Avernus
 abriu                               belvedere-di-san-leucio  https://www.belvederedisanleucio.it/
+abriu                               casa-dell-atrio-a-mosaico  https://it.wikipedia.org/wiki/Casa_dell%27Atrio_a_Mosaico
+recusada pelo site                  san-leucio  http://www.sanleucionline.it  (o site recusou o pedido (erro 403))
+abriu                               casa-dell-atrio-a-mosaico  https://it.wikipedia.org/wiki/Casa_dell'Atrio_a_Mosaico
+abriu                               caserta  https://en.wikipedia.org/wiki/Caserta
+abriu                               caserta  http://www.comune.caserta.it
+abriu                               reggia-di-caserta  https://en.wikipedia.org/wiki/Royal_Palace_of_Caserta
+abriu                               reggia-di-portici  https://it.wikipedia.org/wiki/Reggia_di_Portici
+abriu                               museo-provinciale-campano-di-capua  https://www.museocampanocapua.it/
+abriu                               acquedotto-carolino  https://en.wikipedia.org/wiki/Aqueduct_of_Vanvitelli
+abriu                               villa-campolieto  https://it.wikipedia.org/wiki/Villa_Campolieto
+abriu                               san-leucio  https://en.wikipedia.org/wiki/San_Leucio
+abriu                               villa-delle-ginestre  https://it.wikipedia.org/wiki/Villa_delle_Ginestre
+abriu                               observatorio-do-vesuvio  https://it.wikipedia.org/wiki/Osservatorio_Vesuviano
+abriu                               anfiteatro-campano  https://en.wikipedia.org/wiki/Amphitheatre_of_ancient_Capua
+não existe ou site fora do ar       mitreo-di-santa-maria-capua-vetere  https://museicampania.cultura.gov.it/mitreo-di-santa-maria-capua-vetere-modalita-di-accesso-e-prenotazione/  (o site demorou demais para responder)
+não existe ou site fora do ar       museo-archeologico-della-media-valle-del-sele  https://museicampania.cultura.gov.it/  (o site demorou demais para responder)
+abriu                               vesuvio  https://it.wikipedia.org/wiki/Vesuvio
+abriu                               duomo-di-capua  https://en.wikipedia.org/wiki/Capua_Cathedral
+abriu                               parco-nazionale-del-vesuvio  https://it.wikipedia.org/wiki/Parco_nazionale_del_Vesuvio
+abriu                               museo-provinciale-campano-di-capua  https://en.wikipedia.org/wiki/Museo_Campano
 abriu                               pesto  https://en.wikipedia.org/wiki/Paestum
 abriu                               anfiteatro-flaviano  https://it.wikipedia.org/wiki/Anfiteatro_Flavio_(Pozzuoli)
-abriu                               mitreo-di-santa-maria-capua-vetere  https://museicampania.cultura.gov.it/mitreo-di-santa-maria-capua-vetere-modalita-di-accesso-e-prenotazione/
-abriu                               museo-archeologico-nazionale-di-paestum  https://en.wikipedia.org/wiki/National_Archaeological_Museum_of_Paestum
+vazia                               oasi-bosco-di-san-silvestro  http://www.laghiandaia.info/  (a página não tem texto)
+não existe ou site fora do ar       museo-archeologico-nazionale-di-paestum  http://www.museopaestum.beniculturali.it  (o endereço do site não foi encontrado)
 abriu                               macelo-de-pozzuoli  https://it.wikipedia.org/wiki/Macellum_di_Pozzuoli
-abriu                               museo-archeologico-della-media-valle-del-sele  https://museicampania.cultura.gov.it/
+abriu                               museo-archeologico-nazionale-di-paestum  https://en.wikipedia.org/wiki/National_Archaeological_Museum_of_Paestum
 abriu                               eleia  https://en.wikipedia.org/wiki/Velia
 abriu                               solfatara-di-pozzuoli  https://it.wikipedia.org/wiki/Solfatara_di_Pozzuoli
-abriu                               museo-provinciale-campano-di-capua  https://www.museocampanocapua.it/
+não existe ou site fora do ar       pesto  https://parchipaestumvelia.cultura.gov.it/  (o site demorou demais para responder)
+não existe ou site fora do ar       eleia  https://parchipaestumvelia.cultura.gov.it/  (o site demorou demais para responder)
+abriu                               templo-de-atena  http://www.paestumsites.it/
 abriu                               tempio-di-nettuno  https://en.wikipedia.org/wiki/Second_Temple_of_Hera_(Paestum)
 abriu                               rione-terra  https://it.wikipedia.org/wiki/Rione_Terra
-abriu                               catedral-de-pozzuoli  https://it.wikipedia.org/wiki/Cattedrale_di_Pozzuoli
-abriu                               templo-de-atena  https://en.wikipedia.org/wiki/Temple_of_Athena_(Paestum)
-abriu                               santa-maria-di-castellabate  https://en.wikipedia.org/wiki/Santa_Maria_di_Castellabate
-abriu                               campi-flegrei  https://it.wikipedia.org/wiki/Campi_Flegrei
-abriu                               pesto  https://parchipaestumvelia.cultura.gov.it/
-abriu                               eleia  https://parchipaestumvelia.cultura.gov.it/
-não existe ou site fora do ar       museo-archeologico-nazionale-di-paestum  http://www.museopaestum.beniculturali.it  (o endereço do site não foi encontrado)
-abriu                               baias  https://it.wikipedia.org/wiki/Baia_(Bacoli)
-abriu                               acciaroli  https://en.wikipedia.org/wiki/Acciaroli
-abriu                               museo-archeologico-dei-campi-flegrei  https://it.wikipedia.org/wiki/Museo_archeologico_dei_Campi_Flegrei
-abriu                               parque-nacional-do-cilento-e-do-vale-de-diano-com-os-sitios  https://en.wikipedia.org/wiki/Parco_Nazionale_del_Cilento,_Vallo_di_Diano_e_Alburni
-abriu                               templo-de-atena  http://www.paestumsites.it/
-vazia                               oasi-bosco-di-san-silvestro  http://www.laghiandaia.info/  (a página não tem texto)
-abriu                               calore-lucano  https://en.wikipedia.org/wiki/Calore_Lucano
-abriu                               piscina-mirabilis  https://it.wikipedia.org/wiki/Piscina_mirabilis
 abriu                               parque-nacional-do-cilento-e-do-vale-de-diano-com-os-sitios  https://www.cilentoediano.it
 abriu                               acciaroli  http://www.acciaroli.it/
-abriu                               salerno  https://en.wikipedia.org/wiki/Salerno
-abriu                               cumas  https://it.wikipedia.org/wiki/Cuma
-abriu                               catedral-de-salerno  https://en.wikipedia.org/wiki/Salerno_Cathedral
+abriu                               templo-de-atena  https://en.wikipedia.org/wiki/Temple_of_Athena_(Paestum)
+abriu                               catedral-de-pozzuoli  https://it.wikipedia.org/wiki/Cattedrale_di_Pozzuoli
+não existe ou site fora do ar       oasi-di-persano  http://www.wwf.it/client/render.aspx?content=0&root=2412  (o site respondeu com erro 404)
 abriu                               salerno  http://www.comune.salerno.it
 abriu                               acquedotto-medievale-di-salerno  http://www.comune.salerno.it
-abriu                               capo-miseno  https://it.wikipedia.org/wiki/Capo_Miseno
-não existe ou site fora do ar       oasi-di-persano  http://www.wwf.it/client/render.aspx?content=0&root=2412  (o site respondeu com erro 404)
-abriu                               castello-di-arechi  https://en.wikipedia.org/wiki/Arechi_Castle
-abriu                               castello-aragonese-2  https://it.wikipedia.org/wiki/Castello_Aragonese_(Baia)
-abriu                               catedral-de-salerno  http://www.cattedraledisalerno.it/
-abriu                               giardino-della-minerva  https://en.wikipedia.org/wiki/Minerva%27s_Garden_(Salerno)
-abriu                               casina-vanvitelliana  https://it.wikipedia.org/wiki/Casina_Vanvitelliana
+abriu                               campi-flegrei  https://it.wikipedia.org/wiki/Campi_Flegrei
+abriu                               santa-maria-di-castellabate  https://en.wikipedia.org/wiki/Santa_Maria_di_Castellabate
 não existe ou site fora do ar       riserva-naturale-cratere-degli-astroni  http://www.wwf.it/noi_facciamo/difendiamo_le_specie_animali_e_vegetali/difendiamo_gli_ambienti_naturali/oasi/campania/cratere_degli_astroni/  (o site respondeu com erro 404)
+abriu                               catedral-de-salerno  http://www.cattedraledisalerno.it/
 recusada pelo site                  castello-di-arechi  http://www.ilcastellodiarechi.it  (o robots.txt do site não permite abrir esta página)
-abriu                               costa-amalfitana  https://en.wikipedia.org/wiki/Amalfi_Coast
-abriu                               lago-fusaro  https://it.wikipedia.org/wiki/Lago_Fusaro
-abriu                               duomo-di-amalfi  https://en.wikipedia.org/wiki/Amalfi_Cathedral
-abriu                               lago-d-averno  https://it.wikipedia.org/wiki/Lago_d%27Averno
-abriu                               villa-rufolo  https://en.wikipedia.org/wiki/Villa_Rufolo
-abriu                               caserta  https://it.wikipedia.org/wiki/Caserta
+abriu                               acciaroli  https://en.wikipedia.org/wiki/Acciaroli
+abriu                               baias  https://it.wikipedia.org/wiki/Baia_(Bacoli)
+abriu                               parque-nacional-do-cilento-e-do-vale-de-diano-com-os-sitios  https://en.wikipedia.org/wiki/Parco_Nazionale_del_Cilento,_Vallo_di_Diano_e_Alburni
+abriu                               museo-archeologico-dei-campi-flegrei  https://it.wikipedia.org/wiki/Museo_archeologico_dei_Campi_Flegrei
+abriu                               calore-lucano  https://en.wikipedia.org/wiki/Calore_Lucano
+abriu                               piscina-mirabilis  https://it.wikipedia.org/wiki/Piscina_mirabilis
 abriu                               museo-diocesano-di-salerno  http://museodiocesanodisalerno.it/
-abriu                               villa-cimbrone  https://en.wikipedia.org/wiki/Villa_Cimbrone
-abriu                               reggia-di-caserta  https://it.wikipedia.org/wiki/Reggia_di_Caserta
-abriu                               acquedotto-carolino  https://it.wikipedia.org/wiki/Acquedotto_Carolino
-abriu                               museo-civico-e-della-ceramica  https://en.wikipedia.org/wiki/City_Museum_and_Ceramics_Gallery_(Ariano_Irpino)
+abriu                               salerno  https://en.wikipedia.org/wiki/Salerno
+abriu                               cumas  https://it.wikipedia.org/wiki/Cuma
 não existe ou site fora do ar       pinacoteca-provinciale  https://cultura.comune.salerno.it/it/luogo/Pinacoteca-Provinciale  (o site respondeu com erro 404)
 abriu                               giardino-della-minerva  http://www.giardinodellaminerva.it
-abriu                               gruta-esmeralda  https://en.wikipedia.org/wiki/Grotta_dello_Smeraldo
-abriu                               belvedere-di-san-leucio  https://it.wikipedia.org/wiki/Belvedere_di_San_Leucio
+abriu                               catedral-de-salerno  https://en.wikipedia.org/wiki/Salerno_Cathedral
+abriu                               capo-miseno  https://it.wikipedia.org/wiki/Capo_Miseno
 abriu                               museo-roberto-papi  http://www.fondazionescuolamedicasalernitana.org/
 não existe ou site fora do ar       lungomare-trieste  http://www.livesalerno.com/it/lungomare-di-salerno  (robots.txt respondeu com erro 503)
 recusada pelo site                  costa-amalfitana  http://www.amalficoastweb.com/index_italiano.html  (o robots.txt do site não permite abrir esta página)
-abriu                               peninsula-sorrentina  https://en.wikipedia.org/wiki/Sorrento_Peninsula
-abriu                               san-leucio  https://it.wikipedia.org/wiki/San_Leucio_(Caserta)
-abriu                               museu-correale  https://en.wikipedia.org/wiki/Museum_Correale
-abriu                               mitreo-di-santa-maria-capua-vetere  https://it.wikipedia.org/wiki/Mitreo_di_Santa_Maria_Capua_Vetere
+abriu                               castello-di-arechi  https://en.wikipedia.org/wiki/Arechi_Castle
+abriu                               castello-aragonese-2  https://it.wikipedia.org/wiki/Castello_Aragonese_(Baia)
 abriu                               amalfi  http://www.comune.amalfi.sa.it/
+abriu                               giardino-della-minerva  https://en.wikipedia.org/wiki/Minerva%27s_Garden_(Salerno)
+abriu                               casina-vanvitelliana  https://it.wikipedia.org/wiki/Casina_Vanvitelliana
+não existe ou site fora do ar       duomo-di-amalfi  http://www.parrocchiaamalfi.com/cattedrale/cattedrale/  (o site respondeu com erro 500)
+abriu                               costa-amalfitana  https://en.wikipedia.org/wiki/Amalfi_Coast
+abriu                               lago-fusaro  https://it.wikipedia.org/wiki/Lago_Fusaro
+abriu                               chiostro-del-paradiso  http://museodiocesanoamalfi.it/app/it/il-chiostro-del-paradiso/
+abriu                               duomo-di-amalfi  https://en.wikipedia.org/wiki/Amalfi_Cathedral
+abriu                               lago-d-averno  https://it.wikipedia.org/wiki/Lago_d%27Averno
+abriu                               museo-della-carta  http://www.museodellacarta.it
+abriu                               villa-rufolo  https://en.wikipedia.org/wiki/Villa_Rufolo
+abriu                               duomo-di-ravello  https://www.duomoravello.it/
+abriu                               caserta  https://it.wikipedia.org/wiki/Caserta
+abriu                               villa-rufolo  http://villarufolo.it/
+abriu                               reggia-di-caserta  https://it.wikipedia.org/wiki/Reggia_di_Caserta
+abriu                               villa-cimbrone  https://en.wikipedia.org/wiki/Villa_Cimbrone
+não existe ou site fora do ar       villa-cimbrone  http://www.villacimbrone.com/en  (o site respondeu com erro 404)
+abriu                               museo-civico-e-della-ceramica  https://en.wikipedia.org/wiki/City_Museum_and_Ceramics_Gallery_(Ariano_Irpino)
+abriu                               acquedotto-carolino  https://it.wikipedia.org/wiki/Acquedotto_Carolino
+abriu                               gruta-esmeralda  https://en.wikipedia.org/wiki/Grotta_dello_Smeraldo
+abriu                               belvedere-di-san-leucio  https://it.wikipedia.org/wiki/Belvedere_di_San_Leucio
+abriu                               san-leucio  https://it.wikipedia.org/wiki/San_Leucio_(Caserta)
+abriu                               peninsula-sorrentina  https://en.wikipedia.org/wiki/Sorrento_Peninsula
+abriu                               atrani-costiera-amalfitana  http://www.amalficoast.it/paesi/atrani-3.aspx
+abriu                               museu-correale  https://en.wikipedia.org/wiki/Museum_Correale
+não existe ou site fora do ar       museo-archeologico-provinciale-di-salerno  http://www.museibiblioteche.provincia.salerno.it/index.php?option=com_content&view=article&id=8&Itemid=113&lang=it  (o site demorou demais para responder)
+abriu                               mitreo-di-santa-maria-capua-vetere  https://it.wikipedia.org/wiki/Mitreo_di_Santa_Maria_Capua_Vetere
 abriu                               piazza-torquato-tasso  https://en.wikipedia.org/wiki/Piazza_Tasso,_Sorrento
 abriu                               anfiteatro-campano  https://it.wikipedia.org/wiki/Anfiteatro_campano
-não existe ou site fora do ar       duomo-di-amalfi  http://www.parrocchiaamalfi.com/cattedrale/cattedrale/  (o site respondeu com erro 500)
+abriu                               riserva-statale-valle-delle-ferriere  https://www.lavalledelleferriere.com/
 abriu                               piazza-torquato-tasso  https://en.wikipedia.org/wiki/Piazza_Tasso%2C_Sorrento
+abriu                               museo-civico-e-della-ceramica  https://museoceramicaariano.it/
+não existe ou site fora do ar       fiordo-di-furore  http://www.ilfiordodifurore.com/fiordo_di_furore.html  (o site respondeu com erro 404)
 abriu                               duomo-di-capua  https://it.wikipedia.org/wiki/Duomo_di_Capua
-abriu                               castellammare-di-stabia  https://en.wikipedia.org/wiki/Castellammare_di_Stabia
+não existe ou site fora do ar       capo-conca  http://www.torrecapodiconca.it/  (o endereço do site não foi encontrado)
+abriu                               sentiero-degli-dei  https://ilsentierodeglidei.net/
 abriu                               museo-provinciale-campano-di-capua  https://it.wikipedia.org/wiki/Museo_provinciale_campano_di_Capua
-abriu                               chiostro-del-paradiso  http://museodiocesanoamalfi.it/app/it/il-chiostro-del-paradiso/
-abriu                               scavi-archeologici-di-stabia  https://en.wikipedia.org/wiki/Excavation_of_Stabiae
+abriu                               castellammare-di-stabia  https://en.wikipedia.org/wiki/Castellammare_di_Stabia
+abriu                               spiaggia-grande  http://www.positanonline.it/
+abriu                               peninsula-sorrentina  http://www.penisolasorrentina.info/
+abriu                               spiaggia-di-fornillo  https://www.fornillobeach.com
 abriu                               oasi-bosco-di-san-silvestro  https://it.wikipedia.org/wiki/Oasi_Bosco_di_San_Silvestro
-abriu                               museo-della-carta  http://www.museodellacarta.it
+abriu                               scavi-archeologici-di-stabia  https://en.wikipedia.org/wiki/Excavation_of_Stabiae
+abriu                               villa-comunale-salve-d-esposito  http://www.comune.sorrento.na.it
+abriu                               museu-correale  https://www.museocorreale.it/
 abriu                               isquia  https://en.wikipedia.org/wiki/Ischia
 abriu                               ischia-ilha  https://en.wikipedia.org/wiki/Ischia
-abriu                               duomo-di-ravello  https://www.duomoravello.it/
 abriu                               pesto  https://it.wikipedia.org/wiki/Paestum
-abriu                               villa-rufolo  http://villarufolo.it/
+abriu                               castellammare-di-stabia  https://comune.castellammare-di-stabia.napoli.it/
 abriu                               castello-aragonese  https://en.wikipedia.org/wiki/Aragonese_Castle
 abriu                               museo-archeologico-nazionale-di-paestum  https://it.wikipedia.org/wiki/Museo_archeologico_nazionale_di_Paestum
-abriu                               monte-epomeo  https://en.wikipedia.org/wiki/Mount_Epomeo
-abriu                               tempio-di-nettuno  https://it.wikipedia.org/wiki/Tempio_di_Nettuno_(Paestum)
-não existe ou site fora do ar       villa-cimbrone  http://www.villacimbrone.com/en  (o site respondeu com erro 404)
-abriu                               giardini-ravino  https://en.wikipedia.org/wiki/Giardini_Ravino
-não existe ou site fora do ar       museo-archeologico-provinciale-di-salerno  http://www.museibiblioteche.provincia.salerno.it/index.php?option=com_content&view=article&id=8&Itemid=113&lang=it  (o site demorou demais para responder)
-abriu                               templo-de-atena  https://it.wikipedia.org/wiki/Tempio_di_Atena_(Paestum)
-abriu                               spiaggia-di-citara  https://en.wikipedia.org/wiki/Citara
-abriu                               santa-maria-di-castellabate  https://it.wikipedia.org/wiki/Santa_Maria_di_Castellabate
-abriu                               vivara  https://en.wikipedia.org/wiki/Vivara
-abriu                               acciaroli  https://it.wikipedia.org/wiki/Acciaroli
-abriu                               atrani-costiera-amalfitana  http://www.amalficoast.it/paesi/atrani-3.aspx
-abriu                               arco-de-trajano  https://en.wikipedia.org/wiki/Arch_of_Trajan_(Benevento)
-abriu                               museo-archeologico-della-media-valle-del-sele  https://it.wikipedia.org/wiki/Museo_archeologico_nazionale_di_Eboli_e_della_media_valle_del_Sele
-abriu                               museo-civico-e-della-ceramica  https://museoceramicaariano.it/
-abriu                               riserva-statale-valle-delle-ferriere  https://www.lavalledelleferriere.com/
-não existe ou site fora do ar       fiordo-di-furore  http://www.ilfiordodifurore.com/fiordo_di_furore.html  (o site respondeu com erro 404)
-abriu                               teatro-romano-di-benevento  https://en.wikipedia.org/wiki/Roman_Theatre,_Benevento
-não existe ou site fora do ar       capo-conca  http://www.torrecapodiconca.it/  (o endereço do site não foi encontrado)
-abriu                               parque-nacional-do-cilento-e-do-vale-de-diano-com-os-sitios  https://it.wikipedia.org/wiki/Parco_nazionale_del_Cilento,_Vallo_di_Diano_e_Alburni
-abriu                               calore-lucano  https://it.wikipedia.org/wiki/Calore_Lucano
-abriu                               duomo-di-benevento  https://en.wikipedia.org/wiki/Benevento_Cathedral
-abriu                               spiaggia-di-fornillo  https://www.fornillobeach.com
-abriu                               rocca-dei-rettori  https://en.wikipedia.org/wiki/Rocca_dei_Rettori
-abriu                               oasi-di-persano  https://it.wikipedia.org/wiki/Oasi_di_Persano
-abriu                               spiaggia-grande  http://www.positanonline.it/
-abriu                               santuario-di-san-gerardo-maiella  https://en.wikipedia.org/wiki/Sanctuary_of_San_Gerardo_Maiella
-abriu                               salerno  https://it.wikipedia.org/wiki/Salerno
-abriu                               taburno-camposauro  https://en.wikipedia.org/wiki/Taburno_Camposauro
-abriu                               peninsula-sorrentina  http://www.penisolasorrentina.info/
-abriu                               catedral-de-salerno  https://it.wikipedia.org/wiki/Cattedrale_di_Salerno
-abriu                               parco-regionale-monti-picentini  https://en.wikipedia.org/wiki/Monti_Picentini_Regional_Park
-abriu                               castello-di-arechi  https://it.wikipedia.org/wiki/Castello_di_Arechi
-abriu                               museu-correale  https://www.museocorreale.it/
-abriu                               acquedotto-romano-del-serino  https://en.wikipedia.org/wiki/Aqua_Augusta_(Naples)
-abriu                               giardino-della-minerva  https://it.wikipedia.org/wiki/Giardino_della_Minerva
-abriu                               villa-comunale-salve-d-esposito  http://www.comune.sorrento.na.it
-abriu                               capri  https://en.wikipedia.org/wiki/Capri
-abriu                               museo-diocesano-di-salerno  https://it.wikipedia.org/wiki/Museo_diocesano_di_Salerno
-abriu                               castellammare-di-stabia  https://comune.castellammare-di-stabia.napoli.it/
-abriu                               anacapri  https://en.wikipedia.org/wiki/Anacapri
-abriu                               pinacoteca-provinciale  https://it.wikipedia.org/wiki/Pinacoteca_provinciale_di_Salerno
-abriu                               museo-roberto-papi  https://it.wikipedia.org/wiki/Museo_Roberto_Papi
-abriu                               procida  https://en.wikipedia.org/wiki/Procida
-abriu                               area-naturale-marina-protetta-punta-campanella  http://www.puntacampanella.org
-abriu                               grotta-azzurra  https://en.wikipedia.org/wiki/Blue_Grotto_(Capri)
 abriu                               castello-aragonese  https://www.castelloaragoneseischia.com/
-abriu                               museo-archeologico-provinciale-di-salerno  https://it.wikipedia.org/wiki/Museo_archeologico_provinciale_di_Salerno
-abriu                               faraglioni  https://en.wikipedia.org/wiki/Faraglioni
-abriu                               lungomare-trieste  https://it.wikipedia.org/wiki/Lungomare_Trieste
+abriu                               area-naturale-marina-protetta-punta-campanella  http://www.puntacampanella.org
 abriu                               borgo-di-ischia-ponte  http://www.borgoischiaponte.it/
-abriu                               villa-jovis  https://en.wikipedia.org/wiki/Villa_Jovis
-abriu                               acquedotto-medievale-di-salerno  https://it.wikipedia.org/wiki/Acquedotto_medievale_di_Salerno
-abriu                               certosa-di-san-giacomo  https://en.wikipedia.org/wiki/Certosa_di_San_Giacomo
-abriu                               forte-la-carnale  https://it.wikipedia.org/wiki/Forte_La_Carnale
-abriu                               museo-archeologico-di-pithecusae  http://www.pithecusae.it/
-abriu                               villa-san-michele  https://en.wikipedia.org/wiki/Villa_San_Michele
-abriu                               costa-amalfitana  https://it.wikipedia.org/wiki/Costiera_amalfitana
-abriu                               certosa-di-padula  https://en.wikipedia.org/wiki/Padula_Charterhouse
-abriu                               duomo-di-amalfi  https://it.wikipedia.org/wiki/Duomo_di_Amalfi
-não existe ou site fora do ar       sentiero-degli-dei  https://ilsentierodeglidei.net/  (o site demorou demais para responder)
+abriu                               tempio-di-nettuno  https://it.wikipedia.org/wiki/Tempio_di_Nettuno_(Paestum)
+abriu                               monte-epomeo  https://en.wikipedia.org/wiki/Mount_Epomeo
+abriu                               giardini-ravino  https://en.wikipedia.org/wiki/Giardini_Ravino
+abriu                               templo-de-atena  https://it.wikipedia.org/wiki/Tempio_di_Atena_(Paestum)
 abriu                               giardini-ravino  https://www.ravino.it/
 recusada pelo site                  terme-di-cavascura  https://www.cavascura.it/terme  (o site pede uma verificação contra robôs)
-abriu                               agropoli  https://en.wikipedia.org/wiki/Agropoli
-abriu                               chiostro-del-paradiso  https://it.wikipedia.org/wiki/Chiostro_del_Paradiso
+abriu                               spiaggia-di-citara  https://en.wikipedia.org/wiki/Citara
+abriu                               santa-maria-di-castellabate  https://it.wikipedia.org/wiki/Santa_Maria_di_Castellabate
+abriu                               museo-archeologico-di-pithecusae  http://www.pithecusae.it/
 não existe ou site fora do ar       teatro-romano-di-benevento  http://www.archeosa.beniculturali.it/  (o endereço do site não foi encontrado)
 abriu                               vivara  http://www.isoladivivara.it/
-abriu                               palinuro  https://en.wikipedia.org/wiki/Palinuro
-abriu                               museo-della-carta  https://it.wikipedia.org/wiki/Museo_della_carta_(Amalfi)
 não existe ou site fora do ar       rocca-dei-rettori  http://www.beneventoturismo.it/rocca-dei-rettori  (falha de conexão: fetch failed other side closed UND_ERR_SOCKET)
-abriu                               duomo-di-ravello  https://it.wikipedia.org/wiki/Duomo_di_Ravello
+abriu                               acciaroli  https://it.wikipedia.org/wiki/Acciaroli
+abriu                               vivara  https://en.wikipedia.org/wiki/Vivara
 abriu                               duomo-di-benevento  http://www.diocesidibenevento.it/cattedrale/
-abriu                               villa-rufolo  https://it.wikipedia.org/wiki/Villa_Rufolo
+abriu                               arco-de-trajano  https://en.wikipedia.org/wiki/Arch_of_Trajan_(Benevento)
+abriu                               museo-archeologico-della-media-valle-del-sele  https://it.wikipedia.org/wiki/Museo_archeologico_nazionale_di_Eboli_e_della_media_valle_del_Sele
 abriu                               museo-d-arte-contemporanea-sannio  https://retemuseale.provincia.benevento.it/museo-arcos
-abriu                               villa-cimbrone  https://it.wikipedia.org/wiki/Villa_Cimbrone
-abriu                               museo-civico-e-della-ceramica  https://it.wikipedia.org/wiki/Museo_civico_e_della_ceramica_(Ariano_Irpino)
+abriu                               teatro-romano-di-benevento  https://en.wikipedia.org/wiki/Roman_Theatre,_Benevento
+abriu                               parque-nacional-do-cilento-e-do-vale-de-diano-com-os-sitios  https://it.wikipedia.org/wiki/Parco_nazionale_del_Cilento,_Vallo_di_Diano_e_Alburni
 abriu                               museo-irpino  https://www.museoirpino.it
+abriu                               calore-lucano  https://it.wikipedia.org/wiki/Calore_Lucano
+abriu                               duomo-di-benevento  https://en.wikipedia.org/wiki/Benevento_Cathedral
+abriu                               rocca-dei-rettori  https://en.wikipedia.org/wiki/Rocca_dei_Rettori
+abriu                               oasi-di-persano  https://it.wikipedia.org/wiki/Oasi_di_Persano
 abriu                               parco-regionale-del-taburno-camposauro  http://www.enteparcotaburno.it/
 abriu                               taburno-camposauro  http://www.enteparcotaburno.it/
-abriu                               riserva-statale-valle-delle-ferriere  https://it.wikipedia.org/wiki/Riserva_statale_Valle_delle_Ferriere
+abriu                               salerno  https://it.wikipedia.org/wiki/Salerno
+abriu                               santuario-di-san-gerardo-maiella  https://en.wikipedia.org/wiki/Sanctuary_of_San_Gerardo_Maiella
 abriu                               parco-regionale-monti-picentini  http://www.parcoregionalemontipicentini.it/
+abriu                               catedral-de-salerno  https://it.wikipedia.org/wiki/Cattedrale_di_Salerno
+abriu                               taburno-camposauro  https://en.wikipedia.org/wiki/Taburno_Camposauro
+abriu                               castello-di-arechi  https://it.wikipedia.org/wiki/Castello_di_Arechi
+abriu                               parco-regionale-monti-picentini  https://en.wikipedia.org/wiki/Monti_Picentini_Regional_Park
+abriu                               acquedotto-romano-del-serino  https://en.wikipedia.org/wiki/Aqua_Augusta_(Naples)
+abriu                               giardino-della-minerva  https://it.wikipedia.org/wiki/Giardino_della_Minerva
+abriu                               museo-diocesano-di-salerno  https://it.wikipedia.org/wiki/Museo_diocesano_di_Salerno
+abriu                               capri  https://en.wikipedia.org/wiki/Capri
+não existe ou site fora do ar       parco-regionale-del-partenio  http://www.parcopartenio.it/sito/  (falha de conexão: fetch failed read ECONNRESET ECONNRESET)
+abriu                               pinacoteca-provinciale  https://it.wikipedia.org/wiki/Pinacoteca_provinciale_di_Salerno
+abriu                               anacapri  https://en.wikipedia.org/wiki/Anacapri
+abriu                               museo-roberto-papi  https://it.wikipedia.org/wiki/Museo_Roberto_Papi
+abriu                               procida  https://en.wikipedia.org/wiki/Procida
+não existe ou site fora do ar       santuario-di-san-gerardo-maiella  http://www.sangerardo.eu  (o site demorou demais para responder)
+abriu                               museo-archeologico-provinciale-di-salerno  https://it.wikipedia.org/wiki/Museo_archeologico_provinciale_di_Salerno
+abriu                               grotta-azzurra  https://en.wikipedia.org/wiki/Blue_Grotto_(Capri)
+abriu                               acquedotto-romano-del-serino  http://www.verginisanita.it
+abriu                               faraglioni  https://en.wikipedia.org/wiki/Faraglioni
+abriu                               lungomare-trieste  https://it.wikipedia.org/wiki/Lungomare_Trieste
+abriu                               villa-jovis  https://en.wikipedia.org/wiki/Villa_Jovis
+abriu                               acquedotto-medievale-di-salerno  https://it.wikipedia.org/wiki/Acquedotto_medievale_di_Salerno
+abriu                               forte-la-carnale  https://it.wikipedia.org/wiki/Forte_La_Carnale
+abriu                               certosa-di-san-giacomo  https://en.wikipedia.org/wiki/Certosa_di_San_Giacomo
+abriu                               costa-amalfitana  https://it.wikipedia.org/wiki/Costiera_amalfitana
+abriu                               villa-san-michele  https://en.wikipedia.org/wiki/Villa_San_Michele
+abriu                               duomo-di-amalfi  https://it.wikipedia.org/wiki/Duomo_di_Amalfi
+abriu                               certosa-di-padula  https://en.wikipedia.org/wiki/Padula_Charterhouse
+abriu                               chiostro-del-paradiso  https://it.wikipedia.org/wiki/Chiostro_del_Paradiso
+abriu                               agropoli  https://en.wikipedia.org/wiki/Agropoli
+abriu                               museo-della-carta  https://it.wikipedia.org/wiki/Museo_della_carta_(Amalfi)
+abriu                               palinuro  https://en.wikipedia.org/wiki/Palinuro
+abriu                               duomo-di-ravello  https://it.wikipedia.org/wiki/Duomo_di_Ravello
+abriu                               villa-rufolo  https://it.wikipedia.org/wiki/Villa_Rufolo
+abriu                               villa-cimbrone  https://it.wikipedia.org/wiki/Villa_Cimbrone
+abriu                               museo-civico-e-della-ceramica  https://it.wikipedia.org/wiki/Museo_civico_e_della_ceramica_(Ariano_Irpino)
+abriu                               riserva-statale-valle-delle-ferriere  https://it.wikipedia.org/wiki/Riserva_statale_Valle_delle_Ferriere
 abriu                               gruta-esmeralda  https://it.wikipedia.org/wiki/Grotta_dello_Smeraldo
 abriu                               peninsula-sorrentina  https://it.wikipedia.org/wiki/Penisola_sorrentina
 abriu                               museu-correale  https://it.wikipedia.org/wiki/Museo_Correale_di_Terranova
-abriu                               acquedotto-romano-del-serino  http://www.verginisanita.it
 abriu                               castellammare-di-stabia  https://it.wikipedia.org/wiki/Castellammare_di_Stabia
-não existe ou site fora do ar       parco-regionale-del-partenio  http://www.parcopartenio.it/sito/  (falha de conexão: fetch failed read ECONNRESET ECONNRESET)
 abriu                               scavi-archeologici-di-stabia  https://it.wikipedia.org/wiki/Scavi_archeologici_di_Stabia
-não existe ou site fora do ar       santuario-di-san-gerardo-maiella  http://www.sangerardo.eu  (o site demorou demais para responder)
 abriu                               area-naturale-marina-protetta-punta-campanella  https://it.wikipedia.org/wiki/Punta_Campanella
 abriu                               area-naturale-baia-di-ieranto  https://it.wikipedia.org/wiki/Area_naturale_Baia_di_Ieranto
 abriu                               castello-aragonese  https://it.wikipedia.org/wiki/Castello_Aragonese_(Ischia)
@@ -927,23 +916,34 @@ abriu                               parco-regionale-monti-picentini  https://it.
 abriu                               parco-regionale-del-partenio  https://it.wikipedia.org/wiki/Parco_regionale_del_Partenio
 abriu                               riserva-naturale-cratere-degli-astroni  https://it.wikipedia.org/wiki/Riserva_naturale_Cratere_degli_Astroni
 abriu                               acquedotto-romano-del-serino  https://it.wikipedia.org/wiki/Acquedotto_romano_del_Serino
+abriu                               capri  https://it.wikipedia.org/wiki/Capri
+abriu                               anacapri  https://it.wikipedia.org/wiki/Anacapri
+abriu                               procida  https://it.wikipedia.org/wiki/Procida
+abriu                               ischia-ilha  https://it.wikipedia.org/wiki/Isola_d'Ischia
+não existe ou site fora do ar       grotta-azzurra  https://it.wikipedia.org/wiki/Grotta_Azzurra_(Capri)  (o site respondeu com erro 404)
+abriu                               faraglioni  https://it.wikipedia.org/wiki/Faraglioni_di_Capri
+abriu                               villa-jovis  https://it.wikipedia.org/wiki/Villa_Jovis
+abriu                               certosa-di-san-giacomo  https://it.wikipedia.org/wiki/Certosa_di_San_Giacomo
+abriu                               villa-san-michele  https://it.wikipedia.org/wiki/Villa_San_Michele
+abriu                               certosa-di-padula  https://it.wikipedia.org/wiki/Certosa_di_Padula
+não existe ou site fora do ar       palinuro  https://it.wikipedia.org/wiki/Palinuro_(Italia)  (o site respondeu com erro 404)
 
 237 lugar(es):
-  abriu: 786
+  abriu: 792
   vazia: 2
   recusada pelo site: 14
   bloqueada pela rede deste ambiente: 0
-  não existe ou site fora do ar: 44
+  não existe ou site fora do ar: 49
 ```
 
 ## trechos: ok
 
 ```
 237 lugar(es):
-  com trechos: 223
-    com história: 218
-    com o que se vê: 171
-  com página, mas sem parágrafo útil: 14
+  com trechos: 225
+    com história: 220
+    com o que se vê: 172
+  com página, mas sem parágrafo útil: 12
   sem página baixada: 0
 Gravado em cache/coleta/IT/trechos-campania.json
 ```
