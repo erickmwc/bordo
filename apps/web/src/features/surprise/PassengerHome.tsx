@@ -357,7 +357,7 @@ function TripCard({
         <ol className="divide-y divide-line">
           {reveal.days.map((day) => (
             <li key={day.date} className="flex items-center justify-between gap-4 py-3 text-sm">
-              <span className="w-24 shrink-0 font-medium text-ink">
+              <span className="shrink-0 whitespace-nowrap font-medium tabular-nums text-ink">
                 {formatWeekdayShort(day.date)}, {formatShortDate(day.date)}
               </span>
               <span className="min-w-0 flex-1 text-ink-muted">{day.hint || (!day.released && t('surprise.trip.daySealed'))}</span>

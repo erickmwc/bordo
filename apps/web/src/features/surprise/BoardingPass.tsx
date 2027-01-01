@@ -43,19 +43,19 @@ function RouteLine({ progress, waiting }: { progress: number; waiting: boolean }
 
   return (
     <svg viewBox="0 0 200 64" className="w-full min-w-0 flex-1 overflow-visible" aria-hidden="true">
-      <path ref={line} d={ROUTE} fill="none" stroke="var(--color-line-strong)" strokeWidth="1.6" strokeDasharray="1 6" strokeLinecap="round" />
+      <path ref={line} d={ROUTE} fill="none" stroke="var(--color-ink-muted)" strokeWidth="2.6" strokeDasharray="0.1 7" strokeLinecap="round" />
       <circle cx="12" cy="52" r="3" fill="var(--color-terracotta)" />
       <circle cx="188" cy="52" r="3" fill="var(--color-surface)" stroke="var(--color-terracotta)" strokeWidth="2" />
       {waiting ? (
         <g className="surprise-holding" style={{ transformOrigin: '100px 22px' }}>
-          <path d={PLANE_PATH} transform="translate(100,22)" fill="var(--color-ink)" />
+          <path d={PLANE_PATH} transform="translate(100,22) scale(1.4)" fill="var(--color-ink)" />
           <text x="100" y="52" textAnchor="middle" fontSize="9" letterSpacing="1.5" fill="var(--color-ink-muted)">
             {t('surprise.pass.holding')}
           </text>
         </g>
       ) : (
         <g ref={plane}>
-          <path d={PLANE_PATH} fill="var(--color-ink)" />
+          <path d={PLANE_PATH} transform="scale(1.4)" fill="var(--color-ink)" />
         </g>
       )}
     </svg>
@@ -141,7 +141,8 @@ export function BoardingPass({ view, mirror = false }: { view: PassengerView; mi
             />
           </div>
 
-          <dl className="mt-6 grid grid-cols-2 gap-x-4 gap-y-4">
+          {/* Sem a hora de sair, sobra embaixo o lugar do carimbo */}
+          <dl className={cn('mt-6 grid grid-cols-2 gap-x-4 gap-y-4', dates && !view.boarding && 'pb-14')}>
             <Detail label={t('surprise.pass.passenger')}>{view.passenger}</Detail>
             <Detail label={t('surprise.pass.seat')}>{t('surprise.pass.nextTo', { name: view.host })}</Detail>
             <Detail label={t('surprise.pass.departure')}>

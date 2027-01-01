@@ -121,7 +121,7 @@ function OpenDossier({ surprise }: { surprise: SurpriseState }) {
               key={key}
               value={key}
               data-testid={`dossier-tab-${key}`}
-              className="min-h-11 shrink-0 border-b-2 border-transparent px-3 text-sm font-medium text-ink-muted hover:text-ink data-[state=active]:border-terracotta data-[state=active]:font-semibold data-[state=active]:text-ink cursor-pointer"
+              className="min-h-11 shrink-0 border-b-2 border-transparent px-3 text-sm font-medium text-ink-muted hover:text-ink data-[state=active]:border-terracotta data-[state=active]:font-semibold data-[state=active]:text-ink focus-visible:-outline-offset-2 cursor-pointer"
             >
               {t(`surprise.dossier.tabs.${key}`)}
             </TabsPrimitive.Trigger>

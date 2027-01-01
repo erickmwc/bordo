@@ -262,7 +262,7 @@ function Hints({ dossier, reload }: Pick<DossierTabProps, 'dossier' | 'reload'>)
       <ul className="mt-2 space-y-2">
         {dossier.itinerary?.days.map((date) => (
           <li key={date} className="flex items-center gap-3">
-            <span className="w-24 shrink-0 text-sm tabular-nums text-ink-muted">
+            <span className="w-26 shrink-0 whitespace-nowrap text-sm tabular-nums text-ink-muted">
               {formatWeekdayShort(date)}, {formatShortDate(date)}
             </span>
             <Input

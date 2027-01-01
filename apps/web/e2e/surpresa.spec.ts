@@ -4,7 +4,7 @@ import { SCREENSHOT_DIR } from './support';
 /**
  * Viagem surpresa do convite ao passaporte, com dois aparelhos ao mesmo tempo: quem planeja no
  * computador e quem será surpreendido no celular. O relógio do serviço é de mentira e vale para
- * todos, então este é um roteiro só (roda uma vez, não uma por tamanho de tela).
+ * todos, então cada roteiro roda uma vez só, e não uma por tamanho de tela.
  */
 const SERVICE = 'http://127.0.0.1:8095/api/surpresas';
 const HOUR = 3_600_000;
@@ -20,8 +20,15 @@ const dayFromToday = (days: number) => {
   return new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Recife' }).format(date);
 };
 
-async function openDevice(browser: Browser, viewport: { width: number; height: number }) {
-  const context = await browser.newContext({ viewport, timezoneId: 'America/Recife', locale: 'pt-BR' });
+async function openDevice(
+  browser: Browser,
+  viewport: { width: number; height: number },
+  colorScheme: 'light' | 'dark' = 'light',
+) {
+  const context = await browser.newContext({
+    ...{ viewport, colorScheme, timezoneId: 'America/Recife', locale: 'pt-BR' },
+  });
+  await context.addInitScript((theme) => localStorage.setItem('bordo_theme_preference', theme), colorScheme);
   const page = await context.newPage();
   const received: string[] = [];
   page.on('response', (response) => {
@@ -34,11 +41,13 @@ async function openDevice(browser: Browser, viewport: { width: number; height: n
 const shot = (page: Page, name: string, fullPage = true) =>
   page.screenshot({ path: `${SCREENSHOT_DIR}/surpresa-${name}.png`, fullPage });
 
-test.beforeAll(() => moveClock({ reset: true }));
+test.beforeEach(({}, info) => {
+  test.skip(info.project.name !== 'desktop-1440', 'cada roteiro já usa os dois tamanhos');
+  return moveClock({ reset: true });
+});
 test.afterAll(() => moveClock({ reset: true }));
 
-test('uma viagem surpresa inteira, sem vazar o destino', async ({ browser }, info) => {
-  test.skip(info.project.name !== 'desktop-1440', 'usa os dois tamanhos no mesmo roteiro');
+test('uma viagem surpresa inteira, sem vazar o destino', async ({ browser }) => {
   test.setTimeout(240_000);
   const host = await openDevice(browser, { width: 1440, height: 900 });
   const guest = await openDevice(browser, { width: 390, height: 844 });
@@ -251,5 +260,120 @@ test('uma viagem surpresa inteira, sem vazar o destino', async ({ browser }, inf
     await page.reload();
     await page.keyboard.press('Escape');
     await expect(page.getByTestId('surprise-unlock')).toBeVisible();
+  });
+});
+
+test('um dia por vez, sem internet e no tema escuro', async ({ browser }) => {
+  const host = await openDevice(browser, { width: 390, height: 844 }, 'dark');
+  const guest = await openDevice(browser, { width: 390, height: 844 }, 'dark');
+  const { page } = host;
+  const call = async (method: string, route: string, body?: object, token?: string, dossier?: string) => {
+    const response = await fetch(`${SERVICE}${route}`, {
+      method,
+      body: body && JSON.stringify(body),
+      headers: { Authorization: `Bearer ${token}`, 'X-Bordo-Pasta': dossier ?? '' },
+    });
+    expect(response.ok, `${method} ${route}: ${response.status}`).toBe(true);
+    return (await response.json()) as Record<string, string>;
+  };
+
+  // O primeiro roteiro já passou pelos formulários: aqui a dupla nasce pelo serviço
+  const space = await call('POST', '/espacos', {
+    ...{ myName: 'Ana', partnerName: 'Beto', homeCity: 'Recife', homeCode: 'REC', pin: PIN, iAmHost: true },
+    ...{ tripsPerYear: 1, deadlineDay: 10, currency: 'BRL', timeZone: 'America/Recife' },
+    ...{ myMonthly: 0, partnerMonthly: 0 },
+  });
+  const mine = await call('POST', '/convites', {}, space.token);
+  for (const [device, invite] of [
+    [page, mine.invite],
+    [guest.page, space.invite],
+  ] as const) {
+    await device.goto(`/surpresa/convite#${invite}`);
+    await device.getByTestId('join-pin').fill(device === page ? PIN : PARTNER_PIN);
+    if (device !== page) await device.getByTestId('join-pin-again').fill(PARTNER_PIN);
+    await device.getByTestId('join-enter').click();
+    await expect(device.getByTestId('surprise-tab-inicio')).toBeVisible();
+  }
+
+  await test.step('planeja pelo celular, com um dia de cada vez', async () => {
+    await page.getByTestId('surprise-pin').fill(PIN);
+    await page.getByTestId('dossier-destination').fill('Porto');
+    await page.getByTestId('dossier-start').fill(dayFromToday(2));
+    await page.getByTestId('dossier-end').fill(dayFromToday(4));
+    await page.getByTestId('dossier-save').click();
+    await page.getByTestId('itinerary-daily').check();
+    await page.getByTestId('linked-create').click();
+    for (const [day, title] of ['Livraria Lello', 'Passeio de barco'].entries()) {
+      await page.getByTestId('add-item-btn').first().click();
+      await page.getByTestId('add-tab-free').click();
+      await page.getByTestId('add-item-day-select').selectOption(dayFromToday(2 + day));
+      await page.getByTestId('free-item-title-input').fill(title);
+      await page.getByTestId('free-item-submit').click();
+      await expect(page.getByTestId('free-item-submit')).toHaveCount(0);
+    }
+    await page.goBack();
+    const hints = page.getByPlaceholder('Leve roupa de banho');
+    await expect(hints).toHaveCount(3);
+    await hints.nth(1).fill('Leve casaco');
+    await hints.nth(1).blur();
+    await shot(page, '30-pasta-escuro');
+  });
+
+  await test.step('sem internet a viagem lacrada abre com o PIN e recusa outro', async () => {
+    const trip = await page.getByTestId('linked-open').getAttribute('href');
+    await page.getByTestId('dossier-lock').click();
+    await page.context().setOffline(true);
+    await page.goto('/');
+    await expect(page.getByText('Lacrada')).toBeVisible();
+    await shot(page, '31-inicio-escuro');
+    await page.goto(trip!);
+    await page.getByTestId('surprise-pin').fill('1111');
+    await expect(page.getByText(/PIN errado/)).toBeVisible();
+    await page.getByTestId('surprise-pin').fill(PIN);
+    await expect(page.getByText('Livraria Lello').first()).toBeVisible();
+    await page.context().setOffline(false);
+  });
+
+  await test.step('revelada, a viagem chega só com o que já foi liberado', async () => {
+    await page.goto('/surpresa');
+    await page.getByTestId('surprise-pin').fill(PIN);
+    await page.getByTestId('dossier-tab-reveal').click();
+    await shot(page, '32-revelar-escuro');
+    await page.getByTestId('reveal-now').click();
+    await page.getByTestId('confirm-accept-btn').click();
+    await expect(page.getByText('Destino revelado')).toBeVisible();
+
+    const phone = guest.page;
+    await phone.reload();
+    await phone.getByTestId('reveal-seal').click();
+    // Raspa com o dedo, de um lado ao outro
+    const box = (await phone.getByTestId('reveal-scratch').boundingBox())!;
+    await phone.mouse.move(box.x + 2, box.y + 10);
+    await phone.mouse.down();
+    for (let y = 10; y < box.height; y += 24) {
+      await phone.mouse.move(box.x + box.width - 2, box.y + y, { steps: 12 });
+      await phone.mouse.move(box.x + 2, box.y + y + 12, { steps: 12 });
+    }
+    await phone.mouse.up();
+    await expect(phone.getByTestId('reveal-destination')).toBeVisible();
+    await phone.getByTestId('reveal-done').click();
+    await expect(phone.getByTestId('surprise-trip')).toContainText('Lacrado');
+    await shot(phone, '33-dias-escuro');
+    expect(guest.received.filter((text) => /livraria|barco/i.test(text))).toEqual([]);
+  });
+
+  await test.step('à meia-noite o primeiro dia abre, e o aviso do segundo só perto dele', async () => {
+    const phone = guest.page;
+    await moveClock({ ms: 48 * HOUR });
+    await phone.reload();
+    await phone.getByTestId('surprise-open-trip').click();
+    await expect(phone.getByText('Livraria Lello').first()).toBeVisible();
+    expect(guest.received.filter((text) => /barco/i.test(text))).toEqual([]);
+
+    await phone.context().setOffline(true);
+    await phone.goto('/surpresa');
+    await expect(phone.getByTestId('surprise-stale')).toBeVisible();
+    await expect(phone.getByTestId('surprise-trip')).toBeVisible();
+    await phone.context().setOffline(false);
   });
 });

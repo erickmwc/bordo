@@ -99,7 +99,7 @@ export function SavingsTab({ meId, currency }: { meId: string; currency: string 
             <ul className="divide-y divide-line">
               {[...data.deposits].reverse().map((d) => (
                 <li key={d.id} className="flex items-center gap-3 py-2 text-sm">
-                  <span className="w-16 shrink-0 tabular-nums text-ink-muted">{formatShortDate(d.date)}</span>
+                  <span className="shrink-0 whitespace-nowrap tabular-nums text-ink-muted">{formatShortDate(d.date)}</span>
                   <span className="min-w-0 flex-1 truncate text-ink">{nameOf(d.memberId)}</span>
                   {d.onTime && (
                     <InkStamp ink="seagreen" tilt={tiltOf(d.id, 6)} className="hidden sm:inline-flex">
