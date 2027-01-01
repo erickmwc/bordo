@@ -683,6 +683,14 @@
           "margemKm": 5,
           "divisao": "Campania"
         },
+        "Padula (Napoli)": {
+          "caixas": [
+            [40.2813, 15.606, 40.3983, 15.7211]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "repetido": true
+        },
         "Pompei (Napoli)": {
           "caixas": [
             [40.7223, 14.4734, 40.77, 14.5204]
@@ -892,6 +900,14 @@
           "isolada": true,
           "divisao": "Sicilia"
         },
+        "Lampedusa e Linosa (Palermo)": {
+          "caixas": [
+            [35.493, 12.3201, 35.8759, 12.8839]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Sicilia"
+        },
         "Lipari (Palermo)": {
           "caixas": [
             [38.3667, 14.339, 38.8177, 15.2527]
@@ -956,6 +972,14 @@
           "margemKm": 5,
           "divisao": "Sicilia"
         },
+        "Pantelleria (Palermo)": {
+          "caixas": [
+            [36.7344, 11.9259, 36.8394, 12.0568]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Sicilia"
+        },
         "Piazza Armerina (Palermo)": {
           "caixas": [
             [37.2908, 14.1835, 37.5186, 14.5221]
@@ -995,6 +1019,14 @@
         "Trapani (Palermo)": {
           "caixas": [
             [37.8368, 12.4385, 38.0435, 12.8009]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Sicilia"
+        },
+        "Ustica (Palermo)": {
+          "caixas": [
+            [38.6907, 13.1514, 38.7208, 13.2008]
           ],
           "margemKm": 5,
           "isolada": true,
@@ -1055,6 +1087,14 @@
             [39.9708, 17.9448, 40.1142, 18.0781]
           ],
           "margemKm": 5,
+          "divisao": "Puglia"
+        },
+        "Isole Tremiti (Bari)": {
+          "caixas": [
+            [42.1037, 15.475, 42.2265, 15.7517]
+          ],
+          "margemKm": 5,
+          "isolada": true,
           "divisao": "Puglia"
         },
         "Lecce (Bari)": {
