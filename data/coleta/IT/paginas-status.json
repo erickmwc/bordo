@@ -2,11 +2,11 @@
   "pais": "IT",
   "atualizadoEm": "2027-01-01",
   "resumo": {
-    "abriu": 8708,
+    "abriu": 8706,
     "vazia": 19,
     "recusada": 139,
     "bloqueada": 0,
-    "falhou": 534
+    "falhou": 536
   },
   "paginas": [
     {
@@ -69544,7 +69544,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 7845,
+      "caracteres": 7812,
       "final": "https://www.pnab.it/it/",
       "data": "2027-01-01"
     },
@@ -70267,7 +70267,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 10803,
+      "caracteres": 10818,
       "final": "https://www.ahrntal.com/en/holidays-in-valle-aurina/holidays/museums-sights/waterfalls-riva-reinbach.html",
       "data": "2027-01-01"
     },
@@ -70302,10 +70302,8 @@
       "slug": "castello-del-buonconsiglio",
       "url": "https://buonconsiglio.it",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 2659,
-      "final": "https://www.buonconsiglio.it/",
+      "estado": "falhou",
+      "motivo": "robots.txt respondeu com erro 502",
       "data": "2027-01-01"
     },
     {
@@ -70959,7 +70957,7 @@
       "url": "http://www.buonconsiglio.it/index.php/it/castel-beseno",
       "tipo": "oficial",
       "estado": "falhou",
-      "motivo": "não é uma página de texto (image/webp)",
+      "motivo": "robots.txt respondeu com erro 502",
       "data": "2027-01-01"
     },
     {
@@ -70993,10 +70991,8 @@
       "slug": "castel-stenico",
       "url": "http://www.buonconsiglio.it/index.php/it/castello-di-stenico",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 4554,
-      "final": "https://www.buonconsiglio.it/castel-stenico/",
+      "estado": "falhou",
+      "motivo": "robots.txt respondeu com erro 502",
       "data": "2027-01-01"
     },
     {
@@ -72542,7 +72538,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 1250,
+      "caracteres": 1296,
       "final": "https://www.skylinewebcams.com/en.html",
       "data": "2027-01-01"
     },
@@ -73297,7 +73293,7 @@
       "url": "http://www.webdiocesi.chiesacattolica.it",
       "tipo": "oficial",
       "estado": "falhou",
-      "motivo": "robots.txt respondeu com erro 502",
+      "motivo": "o site demorou demais para responder",
       "data": "2027-01-01"
     },
     {
