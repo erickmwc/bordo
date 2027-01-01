@@ -11,7 +11,7 @@ importancia | tipo | nome | regiao | posicao | slug
 100 | museu | Villa Romana del Casale | sicilia | confirmada | villa-romana-del-casale
 100 | templo ou igreja | Catedral de Módena | emilia-romanha | confirmada | catedral-de-modena
 100 | templo ou igreja | Santuário de Nossa Senhora de São Luca | emilia-romanha | confirmada | santuario-de-nossa-senhora-de-sao-luca
-100 | serra ou montanha | Dolomitas | trentino-alto-adige-e-friuli | reprovada | dolomitas-trentino-alto-adige-e-friuli
+100 | serra ou montanha | Dolomitas | trentino-alto-adige-e-friuli | em_duvida | dolomitas-trentino-alto-adige-e-friuli
 100 | museu | Su Nuraxi de Barumini | sardenha | confirmada | su-nuraxi-de-barumini
 99 | outro | Residências da Casa de Saboia | piemonte-e-vale-de-aosta | confirmada | residencias-da-casa-de-saboia
 95 | sítio arqueológico | Fórum Romano | roma-e-lacio | confirmada | forum-romano
@@ -165,6 +165,7 @@ importancia | tipo | nome | regiao | posicao | slug
 92 | torre | Torre Civica | emilia-romanha | confirmada | torre-civica
 92 | museu | Lanterna de Gênova | liguria | confirmada | lanterna-de-genova
 92 | templo ou igreja | Santuário da Santa Casa de Loreto | umbria-e-marche | confirmada | santuario-da-santa-casa-de-loreto
+92 | parque nacional | parco nazionale della Sila | calabria-basilicata-abruzzo-molise | confirmada | parco-nazionale-della-sila
 91 | museu | Palazzo Colonna | roma-e-lacio | confirmada | palazzo-colonna
 91 | museu | Palazzo Farnese (Caprarola) | roma-e-lacio | confirmada | palazzo-farnese
 91 | templo ou igreja | Santo Stefano Rotondo | roma-e-lacio | confirmada | santo-stefano-rotondo
@@ -249,7 +250,7 @@ importancia | tipo | nome | regiao | posicao | slug
 89 | ponte | Ponte de Rialto | veneto | confirmada | ponte-de-rialto
 89 | museu | Villa Foscari | veneto | confirmada | villa-foscari
 89 | atração | Villa Cornaro | veneto | confirmada | villa-cornaro
-89 | serra ou montanha | Dolomitas | veneto | reprovada | dolomitas
+89 | serra ou montanha | Dolomitas | veneto | em_duvida | dolomitas
 89 | fortificação | Castel Vecchio | veneto | confirmada | castel-vecchio
 89 | lago | Lago de Garda | veneto | reprovada | lago-de-garda
 89 | cidade ou vila | Milão | lombardia | em_duvida | milao
@@ -335,6 +336,7 @@ importancia | tipo | nome | regiao | posicao | slug
 88 | palácio | Palazzo dei Priori | umbria-e-marche | confirmada | palazzo-dei-priori
 88 | templo ou igreja | Catedral de São Rufino | umbria-e-marche | confirmada | catedral-de-sao-rufino
 88 | templo ou igreja | Eremo delle Carceri | umbria-e-marche | confirmada | eremo-delle-carceri
+88 | parque nacional | parco nazionale del Pollino | calabria-basilicata-abruzzo-molise | confirmada | parco-nazionale-del-pollino
 87 | museu | Vila dos Quintili | roma-e-lacio | confirmada | vila-dos-quintili
 87 | museu | Galeria Spada | roma-e-lacio | confirmada | galeria-spada
 87 | templo ou igreja | Sant'Ivo alla Sapienza | roma-e-lacio | confirmada | sant-ivo-alla-sapienza
@@ -389,6 +391,7 @@ importancia | tipo | nome | regiao | posicao | slug
 87 | cidade ou vila | Sassari | sardenha | confirmada | sassari
 87 | cidade ou vila | Porto Cervo | sardenha | confirmada | porto-cervo
 87 | templo ou igreja | cattedrale di Sant'Emidio | umbria-e-marche | confirmada | cattedrale-di-sant-emidio
+87 | parque nacional | Parque Nacional dos Abruzos | calabria-basilicata-abruzzo-molise | em_duvida | parque-nacional-dos-abruzos
 86 | templo ou igreja | Grande Sinagoga de Roma | roma-e-lacio | confirmada | grande-sinagoga-de-roma
 86 | sítio arqueológico | Vulci | roma-e-lacio | em_duvida | vulci
 86 | museu | Cappela Brancacci | toscana | confirmada | cappela-brancacci
@@ -415,12 +418,12 @@ importancia | tipo | nome | regiao | posicao | slug
 86 | vale | Valtellina | lombardia | confirmada | valtellina
 86 | museu | Villa Floridiana | campania | confirmada | villa-floridiana
 86 | fortificação | Castello Aragonese | puglia | confirmada | castello-aragonese-puglia
-86 | cidade ou vila | Foggia | puglia | reprovada | foggia
+86 | cidade ou vila | Foggia | puglia | em_duvida | foggia
 86 | templo ou igreja | Santuario di Oropa | piemonte-e-vale-de-aosta | confirmada | santuario-di-oropa
 86 | museu | Museo d’Arte Orientale | piemonte-e-vale-de-aosta | confirmada | museo-d-arte-orientale
 86 | museu | Pinacoteca Giovanni e Marella Agnelli | piemonte-e-vale-de-aosta | confirmada | pinacoteca-giovanni-e-marella-agnelli
 86 | museu | Villa della Regina | piemonte-e-vale-de-aosta | confirmada | villa-della-regina
-86 | templo ou igreja | basilica di Sant'Andrea | piemonte-e-vale-de-aosta | reprovada | basilica-di-sant-andrea
+86 | templo ou igreja | basilica di Sant'Andrea | piemonte-e-vale-de-aosta | confirmada | basilica-di-sant-andrea
 86 | cidade ou vila | Biella | piemonte-e-vale-de-aosta | confirmada | biella
 86 | templo ou igreja | Cattedrale di San Gerlando | sicilia | confirmada | cattedrale-di-san-gerlando
 86 | templo ou igreja | cattedrale di San Giovanni Battista | sicilia | confirmada | cattedrale-di-san-giovanni-battista
@@ -444,6 +447,9 @@ importancia | tipo | nome | regiao | posicao | slug
 86 | parque nacional | Parco nazionale dell'arcipelago di La Maddalena | sardenha | confirmada | parco-nazionale-dell-arcipelago-di-la-maddalena
 86 | templo ou igreja | Basílica de Santa Maria dos Anjos | umbria-e-marche | confirmada | basilica-de-santa-maria-dos-anjos
 86 | museu | Templo de Clituno | umbria-e-marche | confirmada | templo-de-clituno
+86 | museu | Museu Nacional da Magna Grécia | calabria-basilicata-abruzzo-molise | confirmada | museu-nacional-da-magna-grecia
+86 | fortificação | Rocca Calascio | calabria-basilicata-abruzzo-molise | confirmada | rocca-calascio
+86 | sítio arqueológico | Alba Fucens | calabria-basilicata-abruzzo-molise | confirmada | alba-fucens
 85 | sítio arqueológico | Catacumba de Priscila | roma-e-lacio | confirmada | catacumba-de-priscila
 85 | ilha | Ilha Tiberina | roma-e-lacio | confirmada | ilha-tiberina
 85 | fonte | Fonte das Tartarugas | roma-e-lacio | confirmada | fonte-das-tartarugas
@@ -483,7 +489,7 @@ importancia | tipo | nome | regiao | posicao | slug
 85 | museu | sacro monte Calvario di Domodossola | piemonte-e-vale-de-aosta | confirmada | sacro-monte-calvario-di-domodossola
 85 | templo ou igreja | cappella della Sacra Sindone | piemonte-e-vale-de-aosta | confirmada | cappella-della-sacra-sindone
 85 | templo ou igreja | duomo di Alba | piemonte-e-vale-de-aosta | confirmada | duomo-di-alba
-85 | museu | Forte di Fenestrelle | piemonte-e-vale-de-aosta | reprovada | forte-di-fenestrelle
+85 | museu | Forte di Fenestrelle | piemonte-e-vale-de-aosta | confirmada | forte-di-fenestrelle
 85 | fonte | fontana Pretoria | sicilia | confirmada | fontana-pretoria
 85 | caverna | Orecchio di Dionisio | sicilia | confirmada | orecchio-di-dionisio
 85 | ponte | Ponte do Almirante | sicilia | confirmada | ponte-do-almirante
@@ -505,6 +511,9 @@ importancia | tipo | nome | regiao | posicao | slug
 85 | museu | Galeria Nacional da Úmbria | umbria-e-marche | confirmada | galeria-nacional-da-umbria
 85 | templo ou igreja | Igreja de São Damião | umbria-e-marche | confirmada | igreja-de-sao-damiao
 85 | serra ou montanha | Monte Conero | umbria-e-marche | confirmada | monte-conero
+85 | templo ou igreja | Duomo di Reggio Calabria | calabria-basilicata-abruzzo-molise | confirmada | duomo-di-reggio-calabria
+85 | serra ou montanha | Corno Grande | calabria-basilicata-abruzzo-molise | confirmada | corno-grande
+85 | templo ou igreja | Basílica de Santa Maria de Collemaggio | calabria-basilicata-abruzzo-molise | confirmada | basilica-de-santa-maria-de-collemaggio
 84 | bairro | Trastevere | roma-e-lacio | confirmada | trastevere
 84 | serra ou montanha | Janículo | roma-e-lacio | confirmada | janiculo
 84 | comida e bebida | Antico Caffè Greco | roma-e-lacio | confirmada | antico-caffe-greco
@@ -534,7 +543,7 @@ importancia | tipo | nome | regiao | posicao | slug
 84 | ilha | Ísquia | campania | confirmada | isquia
 84 | templo ou igreja | cattedrale di Brindisi | puglia | confirmada | cattedrale-di-brindisi
 84 | outro | Gargano | puglia | confirmada | gargano
-84 | templo ou igreja | duomo di Vercelli | piemonte-e-vale-de-aosta | reprovada | duomo-di-vercelli
+84 | templo ou igreja | duomo di Vercelli | piemonte-e-vale-de-aosta | confirmada | duomo-di-vercelli
 84 | parque nacional | parco nazionale della Val Grande | piemonte-e-vale-de-aosta | confirmada | parco-nazionale-della-val-grande
 84 | serra ou montanha | Mottarone | piemonte-e-vale-de-aosta | confirmada | mottarone
 84 | fortificação | castello di Donnafugata | sicilia | confirmada | castello-di-donnafugata
@@ -610,7 +619,7 @@ importancia | tipo | nome | regiao | posicao | slug
 83 | museu | Galleria civica d'arte moderna e contemporanea di Torino | piemonte-e-vale-de-aosta | confirmada | galleria-civica-d-arte-moderna-e-contemporanea-di-torino
 83 | templo ou igreja | chiesa della Gran Madre di Dio | piemonte-e-vale-de-aosta | confirmada | chiesa-della-gran-madre-di-dio
 83 | jardim | parco del Valentino | piemonte-e-vale-de-aosta | confirmada | parco-del-valentino
-83 | serra ou montanha | Tour du Mont Blanc | piemonte-e-vale-de-aosta | em_duvida | tour-du-mont-blanc
+83 | serra ou montanha | Tour du Mont Blanc | piemonte-e-vale-de-aosta | reprovada | tour-du-mont-blanc
 83 | templo ou igreja | basilica Cattedrale del Santissimo Salvatore | sicilia | confirmada | basilica-cattedrale-del-santissimo-salvatore
 83 | templo ou igreja | duomo di Messina | sicilia | confirmada | duomo-di-messina
 83 | templo ou igreja | duomo di San Giorgio | sicilia | confirmada | duomo-di-san-giorgio
@@ -645,6 +654,8 @@ importancia | tipo | nome | regiao | posicao | slug
 83 | templo ou igreja | Basilica cattedrale di San Ciriaco | umbria-e-marche | confirmada | basilica-cattedrale-di-san-ciriaco
 83 | monumento | Arco di Traiano | umbria-e-marche | confirmada | arco-di-traiano
 83 | museu | Galleria nazionale delle Marche | umbria-e-marche | confirmada | galleria-nazionale-delle-marche
+83 | templo ou igreja | cattedrale di San Cetteo | calabria-basilicata-abruzzo-molise | confirmada | cattedrale-di-san-cetteo
+83 | templo ou igreja | cattedrale di San Giustino | calabria-basilicata-abruzzo-molise | confirmada | cattedrale-di-san-giustino
 82 | museu | Centrale Montemartini | roma-e-lacio | confirmada | centrale-montemartini
 82 | templo ou igreja | Catedral de Viterbo | roma-e-lacio | confirmada | catedral-de-viterbo
 82 | templo ou igreja | sinagoga di Firenze | toscana | em_duvida | sinagoga-di-firenze
@@ -706,6 +717,9 @@ importancia | tipo | nome | regiao | posicao | slug
 82 | museu | complesso nuragico di Palmavera | sardenha | confirmada | complesso-nuragico-di-palmavera
 82 | museu | Museu Arqueológico Nacional da Úmbria | umbria-e-marche | confirmada | museu-arqueologico-nacional-da-umbria
 82 | museu | Casa Santi | umbria-e-marche | confirmada | casa-santi
+82 | fortificação | Castello Aragonese | calabria-basilicata-abruzzo-molise | confirmada | castello-aragonese-calabria-basilicata-abruzzo-molise
+82 | templo ou igreja | Concattedrale di Maria Santissima di Romania | calabria-basilicata-abruzzo-molise | confirmada | concattedrale-di-maria-santissima-di-romania
+82 | templo ou igreja | Duomo di Atri | calabria-basilicata-abruzzo-molise | confirmada | duomo-di-atri
 81 | parque | Parque dos Aquedutos | roma-e-lacio | confirmada | parque-dos-aquedutos
 81 | bairro | Testaccio | roma-e-lacio | confirmada | testaccio
 81 | museu | Museo di Roma in Trastevere | roma-e-lacio | confirmada | museo-di-roma-in-trastevere
@@ -773,6 +787,9 @@ importancia | tipo | nome | regiao | posicao | slug
 81 | museu | Museo archeologico nazionale delle Marche | umbria-e-marche | confirmada | museo-archeologico-nazionale-delle-marche
 81 | atração | Lazzaretto di Ancona | umbria-e-marche | confirmada | lazzaretto-di-ancona
 81 | templo ou igreja | Duomo di Urbino | umbria-e-marche | confirmada | duomo-di-urbino
+81 | templo ou igreja | cattedrale di Matera | calabria-basilicata-abruzzo-molise | confirmada | cattedrale-di-matera
+81 | templo ou igreja | cattedrale di Santa Maria Assunta | calabria-basilicata-abruzzo-molise | confirmada | cattedrale-di-santa-maria-assunta-calabria-basilicata-abruzzo-molise
+81 | templo ou igreja | basilica concattedrale di Santa Maria Assunta | calabria-basilicata-abruzzo-molise | confirmada | basilica-concattedrale-di-santa-maria-assunta
 80 | museu | Panteão | roma-e-lacio | confirmada | panteao
 80 | palácio | Palazzo Farnese | roma-e-lacio | confirmada | palazzo-farnese-2
 80 | museu | Jardim de Boboli | toscana | confirmada | jardim-de-boboli
@@ -834,7 +851,7 @@ importancia | tipo | nome | regiao | posicao | slug
 80 | museu | Basílica de Santo Apolinário Novo | emilia-romanha | confirmada | basilica-de-santo-apolinario-novo
 80 | templo ou igreja | basilica di San Savino | emilia-romanha | confirmada | basilica-di-san-savino
 80 | templo ou igreja | Duomo di Faenza | emilia-romanha | confirmada | duomo-di-faenza
-80 | museu | Campo de Fossoli | emilia-romanha | reprovada | campo-de-fossoli
+80 | museu | Campo de Fossoli | emilia-romanha | confirmada | campo-de-fossoli
 80 | museu | Fundação Magnani-Rocca | emilia-romanha | confirmada | fundacao-magnani-rocca
 80 | museu | Museo internazionale delle ceramiche in Faenza | emilia-romanha | confirmada | museo-internazionale-delle-ceramiche-in-faenza
 80 | museu | Museu nacional de Ravena | emilia-romanha | confirmada | museu-nacional-de-ravena
@@ -862,6 +879,9 @@ importancia | tipo | nome | regiao | posicao | slug
 80 | templo ou igreja | cattedrale di Santa Giusta | sardenha | confirmada | cattedrale-di-santa-giusta
 80 | fortificação | Arco de Augusto | umbria-e-marche | confirmada | arco-de-augusto-2
 80 | parque nacional | Parque Nacional do Monti Sibillini | umbria-e-marche | confirmada | parque-nacional-do-monti-sibillini
+80 | fortificação | Castello Tramontano | calabria-basilicata-abruzzo-molise | confirmada | castello-tramontano
+80 | parque nacional | parco nazionale dell'Aspromonte | calabria-basilicata-abruzzo-molise | em_duvida | parco-nazionale-dell-aspromonte
+80 | sítio arqueológico | Amiterno | calabria-basilicata-abruzzo-molise | confirmada | amiterno
 79 | museu | Castello Odescalchi | roma-e-lacio | confirmada | castello-odescalchi
 79 | palácio | Palácio Papal de Viterbo | roma-e-lacio | confirmada | palacio-papal-de-viterbo
 79 | parque nacional | parco nazionale del Circeo | roma-e-lacio | em_duvida | parco-nazionale-del-circeo
@@ -916,7 +936,7 @@ importancia | tipo | nome | regiao | posicao | slug
 79 | templo ou igreja | duomo di Saluzzo | piemonte-e-vale-de-aosta | confirmada | duomo-di-saluzzo
 79 | templo ou igreja | sacro monte di Belmonte | piemonte-e-vale-de-aosta | confirmada | sacro-monte-di-belmonte
 79 | templo ou igreja | santuario della Consolata | piemonte-e-vale-de-aosta | confirmada | santuario-della-consolata
-79 | sítio arqueológico | Arco di Augusto | piemonte-e-vale-de-aosta | reprovada | arco-di-augusto
+79 | sítio arqueológico | Arco di Augusto | piemonte-e-vale-de-aosta | confirmada | arco-di-augusto
 79 | vale | Vale Vény | piemonte-e-vale-de-aosta | confirmada | vale-veny
 79 | cânion | Gole dell'Alcantara | sicilia | confirmada | gole-dell-alcantara
 79 | museu | Museo Mandralisca | sicilia | confirmada | museo-mandralisca
@@ -958,6 +978,15 @@ importancia | tipo | nome | regiao | posicao | slug
 79 | templo ou igreja | santuario di Greccio | umbria-e-marche | confirmada | santuario-di-greccio
 79 | fortificação | Rocca Costanza | umbria-e-marche | confirmada | rocca-costanza
 79 | fortificação | Rocca Roveresca | umbria-e-marche | confirmada | rocca-roveresca
+79 | ilha | Scogli Coreca | calabria-basilicata-abruzzo-molise | confirmada | scogli-coreca
+79 | sítio arqueológico | grotte di Coreca | calabria-basilicata-abruzzo-molise | em_duvida | grotte-di-coreca
+79 | fortificação | Castello Ruffo | calabria-basilicata-abruzzo-molise | confirmada | castello-ruffo
+79 | fortificação | Castello di Carlo V | calabria-basilicata-abruzzo-molise | confirmada | castello-di-carlo-v
+79 | fortificação | Forte Spagnolo | calabria-basilicata-abruzzo-molise | confirmada | forte-spagnolo
+79 | museu | Museo nazionale d'Abruzzo | calabria-basilicata-abruzzo-molise | confirmada | museo-nazionale-d-abruzzo
+79 | museu | Museo archeologico nazionale d'Abruzzo | calabria-basilicata-abruzzo-molise | confirmada | museo-archeologico-nazionale-d-abruzzo
+79 | atração | eremo di Sant'Onofrio al Morrone | calabria-basilicata-abruzzo-molise | confirmada | eremo-di-sant-onofrio-al-morrone
+79 | sítio arqueológico | Nuova abbazia di San Vincenzo al Volturno | calabria-basilicata-abruzzo-molise | confirmada | nuova-abbazia-di-san-vincenzo-al-volturno
 78 | templo ou igreja | duomo di Terracina | roma-e-lacio | confirmada | duomo-di-terracina
 78 | museu | Casa di Carlo Goldoni | veneto | confirmada | casa-di-carlo-goldoni
 78 | templo ou igreja | Scuola Grande di San Marco | veneto | confirmada | scuola-grande-di-san-marco
@@ -989,8 +1018,8 @@ importancia | tipo | nome | regiao | posicao | slug
 78 | museu | Palazzina di caccia di Stupinigi | piemonte-e-vale-de-aosta | confirmada | palazzina-di-caccia-di-stupinigi
 78 | templo ou igreja | cattedrale di Ivrea | piemonte-e-vale-de-aosta | confirmada | cattedrale-di-ivrea
 78 | templo ou igreja | santuario di Vicoforte | piemonte-e-vale-de-aosta | confirmada | santuario-di-vicoforte
-78 | templo ou igreja | cattedrale di San Giusto | piemonte-e-vale-de-aosta | reprovada | cattedrale-di-san-giusto
-78 | templo ou igreja | sinagoga di Vercelli | piemonte-e-vale-de-aosta | reprovada | sinagoga-di-vercelli
+78 | templo ou igreja | cattedrale di San Giusto | piemonte-e-vale-de-aosta | confirmada | cattedrale-di-san-giusto
+78 | templo ou igreja | sinagoga di Vercelli | piemonte-e-vale-de-aosta | confirmada | sinagoga-di-vercelli
 78 | fortificação | Cittadella di Alessandria | piemonte-e-vale-de-aosta | confirmada | cittadella-di-alessandria
 78 | templo ou igreja | basilica-santuario di Maria Santissima Annunziata | sicilia | confirmada | basilica-santuario-di-maria-santissima-annunziata
 78 | templo ou igreja | Batistério Neoniano | emilia-romanha | confirmada | batisterio-neoniano
@@ -1023,6 +1052,10 @@ importancia | tipo | nome | regiao | posicao | slug
 78 | templo ou igreja | Catedral de Espoleto | umbria-e-marche | confirmada | catedral-de-espoleto
 78 | templo ou igreja | duomo di Terni | umbria-e-marche | confirmada | duomo-di-terni
 78 | sítio arqueológico | teatro romano di Ascoli Piceno | umbria-e-marche | confirmada | teatro-romano-di-ascoli-piceno
+78 | memorial | statua del Redentore | calabria-basilicata-abruzzo-molise | confirmada | statua-del-redentore
+78 | fortificação | Castello di San Niceto | calabria-basilicata-abruzzo-molise | confirmada | castello-di-san-niceto
+78 | cidade ou vila | Capo Vaticano | calabria-basilicata-abruzzo-molise | confirmada | capo-vaticano
+78 | templo ou igreja | cattedrale di San Panfilo | calabria-basilicata-abruzzo-molise | confirmada | cattedrale-di-san-panfilo
 77 | jardim | Giardini della Biennale | veneto | confirmada | giardini-della-biennale
 77 | templo ou igreja | chiesa di Santa Maria del Giglio | veneto | confirmada | chiesa-di-santa-maria-del-giglio
 77 | museu | Museo del merletto | veneto | confirmada | museo-del-merletto
@@ -1123,6 +1156,11 @@ importancia | tipo | nome | regiao | posicao | slug
 77 | templo ou igreja | chiesa di Santa Maria della Piazza | umbria-e-marche | confirmada | chiesa-di-santa-maria-della-piazza
 77 | museu | Musei civici di Pesaro | umbria-e-marche | confirmada | musei-civici-di-pesaro
 77 | museu | Casa Rossini | umbria-e-marche | confirmada | casa-rossini
+77 | museu | castello Murat | calabria-basilicata-abruzzo-molise | confirmada | castello-murat
+77 | museu | abbazia di San Clemente a Casauria | calabria-basilicata-abruzzo-molise | confirmada | abbazia-di-san-clemente-a-casauria
+77 | templo ou igreja | Duomo di Vasto | calabria-basilicata-abruzzo-molise | confirmada | duomo-di-vasto
+77 | templo ou igreja | cattedrale di Isernia | calabria-basilicata-abruzzo-molise | confirmada | cattedrale-di-isernia
+77 | fortificação | Castello Monforte | calabria-basilicata-abruzzo-molise | confirmada | castello-monforte
 76 | comida e bebida | Giolitti | roma-e-lacio | confirmada | giolitti
 76 | comida e bebida | Sala da tè Babington's | roma-e-lacio | confirmada | sala-da-te-babington-s
 76 | bairro | Rialto | veneto | confirmada | rialto
@@ -1170,6 +1208,8 @@ importancia | tipo | nome | regiao | posicao | slug
 76 | atração | Stagno di Cabras | sardenha | confirmada | stagno-di-cabras
 76 | templo ou igreja | basilica di Sant'Antioco Martire | sardenha | confirmada | basilica-di-sant-antioco-martire
 76 | fortificação | Rocca di Sassocorvaro | umbria-e-marche | confirmada | rocca-di-sassocorvaro
+76 | museu | grotta del Romito | calabria-basilicata-abruzzo-molise | confirmada | grotta-del-romito
+76 | área protegida | lago di Barrea | calabria-basilicata-abruzzo-molise | confirmada | lago-di-barrea
 75 | sítio arqueológico | Villa de Tibério | roma-e-lacio | em_duvida | villa-de-tiberio
 75 | praça | Piazza della Signoria | toscana | confirmada | piazza-della-signoria
 75 | fortificação | Monteriggioni | toscana | em_duvida | monteriggioni
@@ -1213,15 +1253,15 @@ importancia | tipo | nome | regiao | posicao | slug
 75 | cidade ou vila | La Thuile | piemonte-e-vale-de-aosta | confirmada | la-thuile
 75 | cidade ou vila | Verbania | piemonte-e-vale-de-aosta | confirmada | verbania
 75 | cidade ou vila | Alexandria | piemonte-e-vale-de-aosta | confirmada | alexandria
-75 | cidade ou vila | Novara | piemonte-e-vale-de-aosta | reprovada | novara
+75 | cidade ou vila | Novara | piemonte-e-vale-de-aosta | confirmada | novara
 75 | fortificação | Châtel-Argent | piemonte-e-vale-de-aosta | confirmada | chatel-argent
 75 | fortificação | Porta Pretoria | piemonte-e-vale-de-aosta | confirmada | porta-pretoria
 75 | museu | castello Sarriod de la Tour | piemonte-e-vale-de-aosta | confirmada | castello-sarriod-de-la-tour
 75 | museu | Castello di Rivoli | piemonte-e-vale-de-aosta | confirmada | castello-di-rivoli
 75 | museu | Museo di antropologia criminale Cesare Lombroso | piemonte-e-vale-de-aosta | confirmada | museo-di-antropologia-criminale-cesare-lombroso
 75 | museu | Museo storico dell'Arma di cavalleria | piemonte-e-vale-de-aosta | confirmada | museo-storico-dell-arma-di-cavalleria
-75 | museu | Museo Francesco Borgogna | piemonte-e-vale-de-aosta | reprovada | museo-francesco-borgogna
-75 | museu | Museo Leone | piemonte-e-vale-de-aosta | reprovada | museo-leone
+75 | museu | Museo Francesco Borgogna | piemonte-e-vale-de-aosta | confirmada | museo-francesco-borgogna
+75 | museu | Museo Leone | piemonte-e-vale-de-aosta | confirmada | museo-leone
 75 | templo ou igreja | collegiata di Sant'Orso | piemonte-e-vale-de-aosta | confirmada | collegiata-di-sant-orso
 75 | serra ou montanha | Passo del Monte Moro | piemonte-e-vale-de-aosta | confirmada | passo-del-monte-moro
 75 | museu | castello Maniace | sicilia | confirmada | castello-maniace
@@ -1264,7 +1304,7 @@ importancia | tipo | nome | regiao | posicao | slug
 75 | museu | Museo teatrale Carlo Schmidl | trentino-alto-adige-e-friuli | confirmada | museo-teatrale-carlo-schmidl
 75 | museu | basilica di Santa Maria Assunta in Cielo e Santi Ermagora e Fortunato | trentino-alto-adige-e-friuli | confirmada | basilica-di-santa-maria-assunta-in-cielo-e-santi-ermagora-e
 75 | cidade ou vila | Trieste | trentino-alto-adige-e-friuli | confirmada | trieste
-75 | cidade ou vila | Udine | trentino-alto-adige-e-friuli | reprovada | udine
+75 | cidade ou vila | Udine | trentino-alto-adige-e-friuli | confirmada | udine
 75 | cidade ou vila | Merano | trentino-alto-adige-e-friuli | confirmada | merano
 75 | cidade ou vila | Muggia | trentino-alto-adige-e-friuli | confirmada | muggia
 75 | sítio arqueológico | necropoli di Su Crucifissu Mannu | sardenha | confirmada | necropoli-di-su-crucifissu-mannu
@@ -1283,6 +1323,12 @@ importancia | tipo | nome | regiao | posicao | slug
 75 | museu | Villa Imperiale de Pesaro | umbria-e-marche | confirmada | villa-imperiale-de-pesaro
 75 | cidade ou vila | Loreto | umbria-e-marche | confirmada | loreto
 75 | cidade ou vila | Macerata | umbria-e-marche | confirmada | macerata
+75 | cidade ou vila | Catanzaro | calabria-basilicata-abruzzo-molise | confirmada | catanzaro
+75 | cidade ou vila | Crotone | calabria-basilicata-abruzzo-molise | confirmada | crotone
+75 | cidade ou vila | Craco | calabria-basilicata-abruzzo-molise | confirmada | craco
+75 | fonte | Fontana delle 99 cannelle | calabria-basilicata-abruzzo-molise | em_duvida | fontana-delle-99-cannelle
+75 | museu | Museo delle genti d'Abruzzo | calabria-basilicata-abruzzo-molise | confirmada | museo-delle-genti-d-abruzzo
+75 | lago | lago di Scanno | calabria-basilicata-abruzzo-molise | confirmada | lago-di-scanno
 74 | cidade ou vila | Bagno Vignoni | toscana | confirmada | bagno-vignoni
 74 | templo ou igreja | duomo di Montepulciano | toscana | confirmada | duomo-di-montepulciano
 74 | fortificação | Rocca di Castellina in Chianti | toscana | em_duvida | rocca-di-castellina-in-chianti
@@ -1322,7 +1368,7 @@ importancia | tipo | nome | regiao | posicao | slug
 74 | cidade ou vila | San Vito dei Normanni | puglia | confirmada | san-vito-dei-normanni
 74 | atração | pulo di Molfetta | puglia | confirmada | pulo-di-molfetta
 74 | área protegida | Riserva naturale Foresta Umbra | puglia | em_duvida | riserva-naturale-foresta-umbra
-74 | museu | Forte di Exilles | piemonte-e-vale-de-aosta | reprovada | forte-di-exilles
+74 | museu | Forte di Exilles | piemonte-e-vale-de-aosta | confirmada | forte-di-exilles
 74 | museu | Forte di Vinadio | piemonte-e-vale-de-aosta | confirmada | forte-di-vinadio
 74 | fortificação | Castello di Pollenzo | piemonte-e-vale-de-aosta | confirmada | castello-di-pollenzo
 74 | museu | Casa Cavassa | piemonte-e-vale-de-aosta | confirmada | casa-cavassa
@@ -1350,7 +1396,7 @@ importancia | tipo | nome | regiao | posicao | slug
 74 | museu | museo archeologico nazionale di Parma | emilia-romanha | confirmada | museo-archeologico-nazionale-di-parma
 74 | museu | Museo Bodoniano | emilia-romanha | confirmada | museo-bodoniano
 74 | museu | Museo della figurina | emilia-romanha | confirmada | museo-della-figurina
-74 | museu | Museo Morandi | emilia-romanha | reprovada | museo-morandi
+74 | museu | Museo Morandi | emilia-romanha | confirmada | museo-morandi
 74 | museu | Pinacoteca Nacional de Bolonha | emilia-romanha | confirmada | pinacoteca-nacional-de-bolonha
 74 | fortificação | Rocca sforzesca di Imola | emilia-romanha | confirmada | rocca-sforzesca-di-imola
 74 | área protegida | parco naturale regionale del Sasso Simone e Simoncello | emilia-romanha | em_duvida | parco-naturale-regionale-del-sasso-simone-e-simoncello
@@ -1393,6 +1439,11 @@ importancia | tipo | nome | regiao | posicao | slug
 74 | palácio | palazzo dei Capitani del Popolo | umbria-e-marche | confirmada | palazzo-dei-capitani-del-popolo
 74 | fortificação | forte Malatesta | umbria-e-marche | confirmada | forte-malatesta
 74 | teatro ou ópera | Teatro Giovanni Battista Pergolesi | umbria-e-marche | confirmada | teatro-giovanni-battista-pergolesi
+74 | museu | Museo archeologico nazionale di Crotone | calabria-basilicata-abruzzo-molise | confirmada | museo-archeologico-nazionale-di-crotone
+74 | sítio arqueológico | Templo de Juno Lacínia | calabria-basilicata-abruzzo-molise | confirmada | templo-de-juno-lacinia
+74 | museu | Torre di Capo Nao | calabria-basilicata-abruzzo-molise | confirmada | torre-di-capo-nao
+74 | templo ou igreja | abbazia di San Liberatore a Maiella | calabria-basilicata-abruzzo-molise | confirmada | abbazia-di-san-liberatore-a-maiella
+74 | fortificação | Castello Piccolomini | calabria-basilicata-abruzzo-molise | confirmada | castello-piccolomini
 73 | atração | Procuratie | veneto | confirmada | procuratie
 73 | museu | Palazzo Grassi | veneto | confirmada | palazzo-grassi
 73 | bairro | Gueto de Veneza | veneto | confirmada | gueto-de-veneza
@@ -1436,7 +1487,7 @@ importancia | tipo | nome | regiao | posicao | slug
 73 | atração | autodromo Riccardo Paletti | emilia-romanha | confirmada | autodromo-riccardo-paletti
 73 | fortificação | castello San Giorgio | liguria | confirmada | castello-san-giorgio
 73 | vale | Val Badia | trentino-alto-adige-e-friuli | confirmada | val-badia
-73 | vale | Valle dei Mocheni | trentino-alto-adige-e-friuli | reprovada | valle-dei-mocheni
+73 | vale | Valle dei Mocheni | trentino-alto-adige-e-friuli | em_duvida | valle-dei-mocheni
 73 | lago | lago di Caldonazzo | trentino-alto-adige-e-friuli | confirmada | lago-di-caldonazzo
 73 | área protegida | Riserva naturale delle Falesie di Duino | trentino-alto-adige-e-friuli | em_duvida | riserva-naturale-delle-falesie-di-duino
 73 | sítio arqueológico | Arco di Riccardo | trentino-alto-adige-e-friuli | confirmada | arco-di-riccardo
@@ -1447,6 +1498,8 @@ importancia | tipo | nome | regiao | posicao | slug
 73 | museu | Sotterranei di Orvieto | umbria-e-marche | confirmada | sotterranei-di-orvieto
 73 | templo ou igreja | Basílica de Santa Rita de Cássia | umbria-e-marche | confirmada | basilica-de-santa-rita-de-cassia
 73 | sítio arqueológico | anfiteatro romano di Ancona | umbria-e-marche | confirmada | anfiteatro-romano-di-ancona
+73 | sítio arqueológico | Sassi di Matera | calabria-basilicata-abruzzo-molise | confirmada | sassi-di-matera
+73 | parque nacional | Parque Nacional de Gran Sasso e Monti della Laga | calabria-basilicata-abruzzo-molise | em_duvida | parque-nacional-de-gran-sasso-e-monti-della-laga
 72 | cidade ou vila | Ostia Antica | roma-e-lacio | confirmada | ostia-antica
 72 | museu | Mosteiro de Subiaco | roma-e-lacio | em_duvida | mosteiro-de-subiaco
 72 | templo ou igreja | Abadia de San Galgano | toscana | em_duvida | abadia-de-san-galgano
@@ -1538,6 +1591,11 @@ importancia | tipo | nome | regiao | posicao | slug
 72 | planalto | piani di Castelluccio | umbria-e-marche | em_duvida | piani-di-castelluccio
 72 | sítio arqueológico | ponte Romano di Solestà | umbria-e-marche | confirmada | ponte-romano-di-solesta
 72 | museu | museo della carta e della filigrana | umbria-e-marche | confirmada | museo-della-carta-e-della-filigrana
+72 | templo ou igreja | chiesa degli Ottimati | calabria-basilicata-abruzzo-molise | confirmada | chiesa-degli-ottimati
+72 | teatro ou ópera | Teatro Francesco Cilea | calabria-basilicata-abruzzo-molise | confirmada | teatro-francesco-cilea
+72 | templo ou igreja | Certosa di Serra San Bruno | calabria-basilicata-abruzzo-molise | confirmada | certosa-di-serra-san-bruno
+72 | área protegida | parco naturale regionale Sirente-Velino | calabria-basilicata-abruzzo-molise | confirmada | parco-naturale-regionale-sirente-velino
+72 | museu | Museo casa natale Gabriele D'Annunzio | calabria-basilicata-abruzzo-molise | confirmada | museo-casa-natale-gabriele-d-annunzio
 71 | área protegida | Parco regionale dell'Appia antica | roma-e-lacio | confirmada | parco-regionale-dell-appia-antica
 71 | templo ou igreja | Duomo di Montalcino | toscana | confirmada | duomo-di-montalcino
 71 | museu | Museo civico di Palazzo Chiericati | veneto | confirmada | museo-civico-di-palazzo-chiericati
@@ -1605,7 +1663,7 @@ importancia | tipo | nome | regiao | posicao | slug
 71 | fortificação | castello Doria | liguria | confirmada | castello-doria
 71 | área protegida | parco naturale regionale dell'Aveto | liguria | em_duvida | parco-naturale-regionale-dell-aveto
 71 | sítio arqueológico | villa romana di Bussana | liguria | confirmada | villa-romana-di-bussana
-71 | serra ou montanha | Latemar | trentino-alto-adige-e-friuli | reprovada | latemar
+71 | serra ou montanha | Latemar | trentino-alto-adige-e-friuli | em_duvida | latemar
 71 | lago | lago di Anterselva | trentino-alto-adige-e-friuli | confirmada | lago-di-anterselva
 71 | museu | MAG Museo Alto Garda | trentino-alto-adige-e-friuli | confirmada | mag-museo-alto-garda
 71 | museu | Casa d'arte futurista Depero | trentino-alto-adige-e-friuli | confirmada | casa-d-arte-futurista-depero
@@ -1626,6 +1684,8 @@ importancia | tipo | nome | regiao | posicao | slug
 71 | templo ou igreja | chiesa di Santa Maria di Portonovo | umbria-e-marche | confirmada | chiesa-di-santa-maria-di-portonovo
 71 | museu | Museo Nazionale Rossini | umbria-e-marche | confirmada | museo-nazionale-rossini
 71 | museu | Pinacoteca civica di Ascoli Piceno | umbria-e-marche | confirmada | pinacoteca-civica-di-ascoli-piceno
+71 | museu | MUSMA | calabria-basilicata-abruzzo-molise | confirmada | musma
+71 | museu | Museo dei Brettii e degli Enotri | calabria-basilicata-abruzzo-molise | confirmada | museo-dei-brettii-e-degli-enotri
 70 | praça | Piazza Navona | roma-e-lacio | confirmada | piazza-navona
 70 | ilha | Burano | veneto | confirmada | burano
 70 | ilha | Torcello | veneto | confirmada | torcello
@@ -1655,7 +1715,7 @@ importancia | tipo | nome | regiao | posicao | slug
 70 | museu | Museo archeologico nazionale di Egnazia | puglia | confirmada | museo-archeologico-nazionale-di-egnazia
 70 | museu | Museo archeologico provinciale Sigismondo Castromediano | puglia | confirmada | museo-archeologico-provinciale-sigismondo-castromediano
 70 | museu | Museo ferroviario della Puglia | puglia | confirmada | museo-ferroviario-della-puglia
-70 | passeio ou atividade | Salento | puglia | reprovada | salento
+70 | passeio ou atividade | Salento | puglia | em_duvida | salento
 70 | serra ou montanha | Monte Branco | piemonte-e-vale-de-aosta | confirmada | monte-branco
 70 | serra ou montanha | Matterhorn | piemonte-e-vale-de-aosta | confirmada | matterhorn
 70 | museu | Museo Pietro Micca | piemonte-e-vale-de-aosta | confirmada | museo-pietro-micca
@@ -1702,6 +1762,7 @@ importancia | tipo | nome | regiao | posicao | slug
 70 | museu | Miniera di Serbariu | sardenha | confirmada | miniera-di-serbariu
 70 | templo ou igreja | Tempio di Sant'Angelo | umbria-e-marche | confirmada | tempio-di-sant-angelo
 70 | museu | Museo Omero | umbria-e-marche | confirmada | museo-omero
+70 | museu | Palazzo d'Avalos | calabria-basilicata-abruzzo-molise | confirmada | palazzo-d-avalos-calabria-basilicata-abruzzo-molise
 69 | museu | Palácio Contarini del Bovolo | veneto | confirmada | palacio-contarini-del-bovolo
 69 | jardim | Giardini reali di Venezia | veneto | confirmada | giardini-reali-di-venezia
 69 | memorial | Túmulo de Antenor | veneto | confirmada | tumulo-de-antenor
@@ -1788,6 +1849,15 @@ importancia | tipo | nome | regiao | posicao | slug
 69 | jardim | parco del Cardeto | umbria-e-marche | confirmada | parco-del-cardeto
 69 | museu | Pinacoteca civica Francesco Podesti | umbria-e-marche | confirmada | pinacoteca-civica-francesco-podesti
 69 | museu | Cisterne romane di Fermo | umbria-e-marche | confirmada | cisterne-romane-di-fermo
+69 | museu | Museo nazionale d'arte medievale e moderna della Basilicata | calabria-basilicata-abruzzo-molise | confirmada | museo-nazionale-d-arte-medievale-e-moderna-della-basilicata
+69 | museu | chiesetta di Piedigrotta | calabria-basilicata-abruzzo-molise | confirmada | chiesetta-di-piedigrotta
+69 | museu | MAB - Museo all'aperto Bilotti | calabria-basilicata-abruzzo-molise | confirmada | mab-museo-all-aperto-bilotti
+69 | área protegida | riserva naturale guidata Gole del Sagittario | calabria-basilicata-abruzzo-molise | confirmada | riserva-naturale-guidata-gole-del-sagittario
+69 | área protegida | area marina protetta Torre del Cerrano | calabria-basilicata-abruzzo-molise | confirmada | area-marina-protetta-torre-del-cerrano
+69 | fortificação | Castello Caldoresco | calabria-basilicata-abruzzo-molise | confirmada | castello-caldoresco
+69 | outro | Pontificia fonderia di campane Marinelli | calabria-basilicata-abruzzo-molise | confirmada | pontificia-fonderia-di-campane-marinelli
+69 | sítio arqueológico | anfiteatro romano di Larino | calabria-basilicata-abruzzo-molise | em_duvida | anfiteatro-romano-di-larino
+69 | museu | Museo della zampogna | calabria-basilicata-abruzzo-molise | confirmada | museo-della-zampogna
 68 | cidade ou vila | Lido di Jesolo | veneto | confirmada | lido-di-jesolo
 68 | museu | Torre dei Lamberti | veneto | confirmada | torre-dei-lamberti
 68 | sítio arqueológico | Arco dei Gavi | veneto | confirmada | arco-dei-gavi
@@ -1836,6 +1906,10 @@ importancia | tipo | nome | regiao | posicao | slug
 68 | museu | Museo del carbone | sardenha | confirmada | museo-del-carbone
 68 | área protegida | Bosque de São Francisco | umbria-e-marche | confirmada | bosque-de-sao-francisco
 68 | museu | Museo nazionale del Ducato di Spoleto | umbria-e-marche | confirmada | museo-nazionale-del-ducato-di-spoleto
+68 | sítio arqueológico | parco della Murgia materana | calabria-basilicata-abruzzo-molise | em_duvida | parco-della-murgia-materana
+68 | museu | parco archeologico dei Tauriani | calabria-basilicata-abruzzo-molise | confirmada | parco-archeologico-dei-tauriani
+68 | museu | basilica di San Bernardino | calabria-basilicata-abruzzo-molise | confirmada | basilica-di-san-bernardino
+68 | estátua | guerriero di Capestrano | calabria-basilicata-abruzzo-molise | reprovada | guerriero-di-capestrano
 67 | comida e bebida | Cencio la Parolaccia | roma-e-lacio | confirmada | cencio-la-parolaccia
 67 | ilha | San Francesco del Deserto | veneto | confirmada | san-francesco-del-deserto
 67 | templo ou igreja | duomo di Caorle | veneto | confirmada | duomo-di-caorle
@@ -1858,7 +1932,7 @@ importancia | tipo | nome | regiao | posicao | slug
 67 | templo ou igreja | abbazia di Santa Fede | piemonte-e-vale-de-aosta | confirmada | abbazia-di-santa-fede
 67 | zoológico | Zoom Torino | piemonte-e-vale-de-aosta | confirmada | zoom-torino
 67 | templo ou igreja | santuario nuovo di Tindari | sicilia | confirmada | santuario-nuovo-di-tindari
-67 | museu | Museo d'arte moderna di Bologna | emilia-romanha | reprovada | museo-d-arte-moderna-di-bologna
+67 | museu | Museo d'arte moderna di Bologna | emilia-romanha | confirmada | museo-d-arte-moderna-di-bologna
 67 | passeio ou atividade | Misano World Circuit Marco Simoncelli | emilia-romanha | confirmada | misano-world-circuit-marco-simoncelli
 67 | área protegida | parco regionale storico di Monte Sole | emilia-romanha | em_duvida | parco-regionale-storico-di-monte-sole
 67 | parque de diversões | Mirabilandia | emilia-romanha | confirmada | mirabilandia
@@ -1917,12 +1991,12 @@ importancia | tipo | nome | regiao | posicao | slug
 66 | museu | anfiteatro romano di Lecce | puglia | confirmada | anfiteatro-romano-di-lecce
 66 | parque | Giardini Peripato | puglia | confirmada | giardini-peripato
 66 | museu | Museo Lavazza | piemonte-e-vale-de-aosta | confirmada | museo-lavazza
-66 | museu | Museo del Tesoro del Duomo | piemonte-e-vale-de-aosta | reprovada | museo-del-tesoro-del-duomo
+66 | museu | Museo del Tesoro del Duomo | piemonte-e-vale-de-aosta | em_duvida | museo-del-tesoro-del-duomo
 66 | museu | Museo della frutta di Torino | piemonte-e-vale-de-aosta | confirmada | museo-della-frutta-di-torino
 66 | templo ou igreja | sinagoga di Cuneo | piemonte-e-vale-de-aosta | confirmada | sinagoga-di-cuneo
 66 | museu | Sinagoga e museo ebraico di Asti | piemonte-e-vale-de-aosta | confirmada | sinagoga-e-museo-ebraico-di-asti
 66 | templo ou igreja | chiesa cattedrale dei Santi Pietro e Marco in Alessandria | piemonte-e-vale-de-aosta | confirmada | chiesa-cattedrale-dei-santi-pietro-e-marco-in-alessandria
-66 | área protegida | Gran Bosco di Salbertrand | piemonte-e-vale-de-aosta | reprovada | gran-bosco-di-salbertrand
+66 | área protegida | Gran Bosco di Salbertrand | piemonte-e-vale-de-aosta | em_duvida | gran-bosco-di-salbertrand
 66 | natureza | Passo dei Salati | piemonte-e-vale-de-aosta | confirmada | passo-dei-salati
 66 | museu | Castello Incantato | sicilia | confirmada | castello-incantato
 66 | museu | Museu diocesano de Monreale | sicilia | confirmada | museu-diocesano-de-monreale
@@ -1962,6 +2036,12 @@ importancia | tipo | nome | regiao | posicao | slug
 66 | fortificação | Rocca di Narni | umbria-e-marche | confirmada | rocca-di-narni
 66 | palácio | Palazzo Trinci | umbria-e-marche | confirmada | palazzo-trinci
 66 | templo ou igreja | abbazia di Chiaravalle di Fiastra | umbria-e-marche | em_duvida | abbazia-di-chiaravalle-di-fiastra
+66 | caverna | grotta di Marina di Maratea | calabria-basilicata-abruzzo-molise | confirmada | grotta-di-marina-di-maratea
+66 | farol | Faro di Scilla | calabria-basilicata-abruzzo-molise | confirmada | faro-di-scilla
+66 | atração | stazione di Scilla | calabria-basilicata-abruzzo-molise | confirmada | stazione-di-scilla
+66 | museu | Galleria nazionale di Cosenza | calabria-basilicata-abruzzo-molise | confirmada | galleria-nazionale-di-cosenza
+66 | parque nacional | Parque Nacional de Majella | calabria-basilicata-abruzzo-molise | em_duvida | parque-nacional-de-majella
+66 | sítio arqueológico | Cisternone Romano | calabria-basilicata-abruzzo-molise | confirmada | cisternone-romano
 65 | comida e bebida | Caffè Gilli | toscana | confirmada | caffe-gilli
 65 | palácio | Ca' Vendramin Calergi | veneto | confirmada | ca-vendramin-calergi
 65 | templo ou igreja | santuario di San Leopoldo Mandic | veneto | confirmada | santuario-di-san-leopoldo-mandic
@@ -1989,7 +2069,7 @@ importancia | tipo | nome | regiao | posicao | slug
 65 | área protegida | Riserva naturale integrale Isola Lachea e faraglioni dei Ciclopi | sicilia | confirmada | riserva-naturale-integrale-isola-lachea-e-faraglioni-dei-cic
 65 | área protegida | Saline di Marsala | sicilia | confirmada | saline-di-marsala
 65 | cidade ou vila | Ilha de Linosa | sicilia | confirmada | ilha-de-linosa
-65 | ilha | Ilha de Lampione | sicilia | reprovada | ilha-de-lampione
+65 | ilha | Ilha de Lampione | sicilia | confirmada | ilha-de-lampione
 65 | museu | manifattura dei marinati | emilia-romanha | confirmada | manifattura-dei-marinati
 65 | área protegida | Riserva naturale Bosco della Mesola | emilia-romanha | em_duvida | riserva-naturale-bosco-della-mesola
 65 | museu | Villa del Principe | liguria | confirmada | villa-del-principe
@@ -2008,6 +2088,11 @@ importancia | tipo | nome | regiao | posicao | slug
 65 | museu | torre di San Giovanni di Sinis | sardenha | confirmada | torre-di-san-giovanni-di-sinis
 65 | museu | torre del Moro | umbria-e-marche | confirmada | torre-del-moro
 65 | área protegida | Gola della Rossa | umbria-e-marche | confirmada | gola-della-rossa
+65 | baía | porto di Maratea | calabria-basilicata-abruzzo-molise | confirmada | porto-di-maratea
+65 | ilha | Isola di Dino | calabria-basilicata-abruzzo-molise | confirmada | isola-di-dino
+65 | serra ou montanha | Monte Alpi | calabria-basilicata-abruzzo-molise | confirmada | monte-alpi
+65 | museu | Museo e Parco archeologico nazionale di Scolacium | calabria-basilicata-abruzzo-molise | confirmada | museo-e-parco-archeologico-nazionale-di-scolacium
+65 | museu | Sepino | calabria-basilicata-abruzzo-molise | reprovada | sepino
 64 | comida e bebida | Palazzo del Freddo Giovanni Fassi | roma-e-lacio | confirmada | palazzo-del-freddo-giovanni-fassi
 64 | serra ou montanha | Monte Faloria | veneto | confirmada | monte-faloria
 64 | lago | lago del Mis | veneto | em_duvida | lago-del-mis
@@ -2040,13 +2125,14 @@ importancia | tipo | nome | regiao | posicao | slug
 64 | cachoeira | cascate del Bucamante | emilia-romanha | confirmada | cascate-del-bucamante
 64 | fortificação | Fortezza del Varignano | liguria | confirmada | fortezza-del-varignano
 64 | serra ou montanha | Monte Baldo | trentino-alto-adige-e-friuli | confirmada | monte-baldo
-64 | área protegida | Parco naturale Adamello Brenta | trentino-alto-adige-e-friuli | reprovada | parco-naturale-adamello-brenta
+64 | área protegida | Parco naturale Adamello Brenta | trentino-alto-adige-e-friuli | confirmada | parco-naturale-adamello-brenta
 64 | templo ou igreja | battistero di Grado | trentino-alto-adige-e-friuli | confirmada | battistero-di-grado
 64 | museu | nuraghe La Prisgiona | sardenha | confirmada | nuraghe-la-prisgiona
 64 | museu | Cittadella dei musei | sardenha | confirmada | cittadella-dei-musei
 64 | praia | cala Sisine | sardenha | confirmada | cala-sisine
 64 | museu | Porto Flavia | sardenha | em_duvida | porto-flavia
 64 | museu | necropoli del Crocifisso del Tufo | umbria-e-marche | confirmada | necropoli-del-crocifisso-del-tufo
+64 | museu | Castello di Santa Severina | calabria-basilicata-abruzzo-molise | confirmada | castello-di-santa-severina
 63 | templo ou igreja | Igreja de São Sebastião | veneto | em_duvida | igreja-de-sao-sebastiao
 63 | passeio ou atividade | Squero di San Trovaso | veneto | confirmada | squero-di-san-trovaso
 63 | teatro ou ópera | Teatro Piccinni | puglia | confirmada | teatro-piccinni
@@ -2065,6 +2151,7 @@ importancia | tipo | nome | regiao | posicao | slug
 63 | cidade ou vila | San Pantaleo | sardenha | confirmada | san-pantaleo
 63 | cidade ou vila | Castelluccio | umbria-e-marche | confirmada | castelluccio
 63 | fortificação | Porta Gemina | umbria-e-marche | confirmada | porta-gemina
+63 | museu | Cattolica di Stilo | calabria-basilicata-abruzzo-molise | confirmada | cattolica-di-stilo
 62 | praça | piazza dell'Anfiteatro | toscana | em_duvida | piazza-dell-anfiteatro
 62 | museu | Museu da Academia Etrusca e da Cidade de Cortona | toscana | em_duvida | museu-da-academia-etrusca-e-da-cidade-de-cortona
 62 | museu | Museu Cívico de Bassano | veneto | confirmada | museu-civico-de-bassano
@@ -2072,7 +2159,7 @@ importancia | tipo | nome | regiao | posicao | slug
 62 | ilha | isola di Nisida | campania | confirmada | isola-di-nisida
 62 | monumento | Colonna di Sant'Oronzo | puglia | confirmada | colonna-di-sant-oronzo
 62 | cidade ou vila | isola dei Pescatori | piemonte-e-vale-de-aosta | confirmada | isola-dei-pescatori
-62 | templo ou igreja | abbazia di Novalesa | piemonte-e-vale-de-aosta | reprovada | abbazia-di-novalesa
+62 | templo ou igreja | abbazia di Novalesa | piemonte-e-vale-de-aosta | confirmada | abbazia-di-novalesa
 62 | museu | Villa Romana del Tellaro | sicilia | confirmada | villa-romana-del-tellaro
 62 | cidade ou vila | Porto Garibaldi | emilia-romanha | confirmada | porto-garibaldi
 62 | praça | piazza Savonarola | emilia-romanha | confirmada | piazza-savonarola
@@ -2087,6 +2174,7 @@ importancia | tipo | nome | regiao | posicao | slug
 62 | atração | Orgosolo’s Murals | sardenha | em_duvida | orgosolo-s-murals
 62 | museu | cappella di San Severo | umbria-e-marche | confirmada | cappella-di-san-severo
 62 | teatro ou ópera | Teatro Ventidio Basso | umbria-e-marche | confirmada | teatro-ventidio-basso
+62 | farol | faro di Capo Vaticano | calabria-basilicata-abruzzo-molise | confirmada | faro-di-capo-vaticano
 61 | museu | Musei civici di Treviso | veneto | confirmada | musei-civici-di-treviso
 61 | templo ou igreja | santuario della Madonna dell'Angelo | veneto | confirmada | santuario-della-madonna-dell-angelo
 61 | praça | piazza Galimberti | piemonte-e-vale-de-aosta | confirmada | piazza-galimberti
@@ -2104,6 +2192,12 @@ importancia | tipo | nome | regiao | posicao | slug
 61 | praia | stagno di Cala Brandinchi | sardenha | confirmada | stagno-di-cala-brandinchi
 61 | jardim | Giardini del Frontone | umbria-e-marche | confirmada | giardini-del-frontone
 61 | monumento | Teodelapio | umbria-e-marche | confirmada | teodelapio
+61 | museu | Cripta del Peccato Originale | calabria-basilicata-abruzzo-molise | confirmada | cripta-del-peccato-originale
+61 | sítio arqueológico | Locri Epizefiri | calabria-basilicata-abruzzo-molise | em_duvida | locri-epizefiri
+61 | templo ou igreja | duomo di Cosenza | calabria-basilicata-abruzzo-molise | confirmada | duomo-di-cosenza
+61 | museu | abbazia di San Giovanni in Venere | calabria-basilicata-abruzzo-molise | confirmada | abbazia-di-san-giovanni-in-venere
+61 | área protegida | Riserva naturale guidata Punta Aderci | calabria-basilicata-abruzzo-molise | confirmada | riserva-naturale-guidata-punta-aderci
+61 | museu | Museo dei Misteri | calabria-basilicata-abruzzo-molise | confirmada | museo-dei-misteri
 60 | comida e bebida | La Pergola | roma-e-lacio | em_duvida | la-pergola
 60 | comida e bebida | Gran Caffé Schenardi | roma-e-lacio | confirmada | gran-caffe-schenardi
 60 | comida e bebida | Pasticceria Nannini | toscana | confirmada | pasticceria-nannini
@@ -2166,7 +2260,7 @@ importancia | tipo | nome | regiao | posicao | slug
 60 | cidade ou vila | Giovinazzo | puglia | confirmada | giovinazzo
 60 | cidade ou vila | Gravina in Puglia | puglia | confirmada | gravina-in-puglia
 60 | cidade ou vila | Manduria | puglia | confirmada | manduria
-60 | cidade ou vila | Galatina | puglia | reprovada | galatina
+60 | cidade ou vila | Galatina | puglia | confirmada | galatina
 60 | cidade ou vila | Maglie | puglia | confirmada | maglie
 60 | cidade ou vila | Castro | puglia | em_duvida | castro
 60 | cidade ou vila | Santa Cesarea Terme | puglia | confirmada | santa-cesarea-terme
@@ -2181,8 +2275,8 @@ importancia | tipo | nome | regiao | posicao | slug
 60 | outro | Biblioteca della Sacra di San Michele | piemonte-e-vale-de-aosta | confirmada | biblioteca-della-sacra-di-san-michele
 60 | lago | lago del Miage | piemonte-e-vale-de-aosta | confirmada | lago-del-miage
 60 | cidade ou vila | Ivrea | piemonte-e-vale-de-aosta | confirmada | ivrea
-60 | cidade ou vila | Vercelli | piemonte-e-vale-de-aosta | reprovada | vercelli
-60 | cidade ou vila | Susa | piemonte-e-vale-de-aosta | reprovada | susa-piemonte
+60 | cidade ou vila | Vercelli | piemonte-e-vale-de-aosta | confirmada | vercelli
+60 | cidade ou vila | Susa | piemonte-e-vale-de-aosta | confirmada | susa-piemonte
 60 | museu | Ex Stabilimento Florio delle Tonnare di Favignana e Formica | sicilia | confirmada | ex-stabilimento-florio-delle-tonnare-di-favignana-e-formica
 60 | sítio arqueológico | Noto antica | sicilia | confirmada | noto-antica
 60 | cidade ou vila | Castellammare del Golfo | sicilia | confirmada | castellammare-del-golfo
@@ -2242,6 +2336,33 @@ importancia | tipo | nome | regiao | posicao | slug
 60 | cidade ou vila | Offida | umbria-e-marche | confirmada | offida
 60 | cidade ou vila | Senigallia | umbria-e-marche | confirmada | senigallia
 60 | cidade ou vila | Camerino | umbria-e-marche | confirmada | camerino
+60 | templo ou igreja | chiesa rupestre di San Pietro Barisano | calabria-basilicata-abruzzo-molise | confirmada | chiesa-rupestre-di-san-pietro-barisano
+60 | cânion | Gole di Celano | calabria-basilicata-abruzzo-molise | confirmada | gole-di-celano
+60 | cidade ou vila | Potenza | calabria-basilicata-abruzzo-molise | em_duvida | potenza
+60 | cidade ou vila | Reggio Calabria | calabria-basilicata-abruzzo-molise | em_duvida | reggio-calabria-cidade
+60 | cidade ou vila | Cosenza | calabria-basilicata-abruzzo-molise | confirmada | cosenza-cidade
+60 | cidade ou vila | Tropea | calabria-basilicata-abruzzo-molise | confirmada | tropea
+60 | cidade ou vila | Scilla | calabria-basilicata-abruzzo-molise | confirmada | scilla
+60 | cidade ou vila | Pizzo | calabria-basilicata-abruzzo-molise | confirmada | pizzo
+60 | cidade ou vila | Gerace | calabria-basilicata-abruzzo-molise | em_duvida | gerace-vila
+60 | cidade ou vila | Stilo | calabria-basilicata-abruzzo-molise | confirmada | stilo
+60 | cidade ou vila | Altomonte | calabria-basilicata-abruzzo-molise | em_duvida | altomonte
+60 | cidade ou vila | Morano Calabro | calabria-basilicata-abruzzo-molise | confirmada | morano-calabro
+60 | cidade ou vila | Castelmezzano | calabria-basilicata-abruzzo-molise | em_duvida | castelmezzano
+60 | cidade ou vila | Pietrapertosa | calabria-basilicata-abruzzo-molise | em_duvida | pietrapertosa
+60 | cidade ou vila | Venosa | calabria-basilicata-abruzzo-molise | em_duvida | venosa
+60 | cidade ou vila | Melfi | calabria-basilicata-abruzzo-molise | em_duvida | melfi
+60 | cidade ou vila | L'Aquila | calabria-basilicata-abruzzo-molise | confirmada | l-aquila-cidade
+60 | cidade ou vila | Pescara | calabria-basilicata-abruzzo-molise | confirmada | pescara
+60 | cidade ou vila | Chieti | calabria-basilicata-abruzzo-molise | confirmada | chieti
+60 | cidade ou vila | Teramo | calabria-basilicata-abruzzo-molise | confirmada | teramo
+60 | cidade ou vila | Sulmona | calabria-basilicata-abruzzo-molise | confirmada | sulmona
+60 | cidade ou vila | Scanno | calabria-basilicata-abruzzo-molise | confirmada | scanno
+60 | cidade ou vila | Santo Stefano di Sessanio | calabria-basilicata-abruzzo-molise | confirmada | santo-stefano-di-sessanio
+60 | cidade ou vila | Pescocostanzo | calabria-basilicata-abruzzo-molise | confirmada | pescocostanzo
+60 | cidade ou vila | Pacentro | calabria-basilicata-abruzzo-molise | confirmada | pacentro
+60 | cidade ou vila | Vasto | calabria-basilicata-abruzzo-molise | confirmada | vasto-cidade
+60 | cidade ou vila | Roccascalegna | calabria-basilicata-abruzzo-molise | confirmada | roccascalegna
 59 | cidade ou vila | Pienza | toscana | confirmada | pienza
 59 | museu | Museo Ebraico di Venezia | veneto | confirmada | museo-ebraico-di-venezia
 59 | ilha | San Servolo | veneto | confirmada | san-servolo
@@ -2367,6 +2488,7 @@ importancia | tipo | nome | regiao | posicao | slug
 49 | cidade ou vila | Favignana | sicilia | confirmada | favignana
 49 | cidade ou vila | Lipari | sicilia | confirmada | lipari
 49 | praia | spiaggia di Is Arutas | sardenha | confirmada | spiaggia-di-is-arutas
+49 | cidade ou vila | Campobasso | calabria-basilicata-abruzzo-molise | reprovada | campobasso
 48 | fortificação | castello di Grinzane Cavour | piemonte-e-vale-de-aosta | confirmada | castello-di-grinzane-cavour
 48 | monumento | Forza d'Agró | sicilia | em_duvida | forza-d-agro
 47 | cidade ou vila | Viareggio | toscana | em_duvida | viareggio
@@ -2408,7 +2530,7 @@ importancia | tipo | nome | regiao | posicao | slug
 45 | cidade ou vila | San Leo | umbria-e-marche | em_duvida | san-leo-umbria-e-marche
 44 | lugar histórico | Terra Murata | campania | em_duvida | terra-murata
 44 | cidade ou vila | Trani | puglia | confirmada | trani
-44 | cidade ou vila | San Giovanni Rotondo | puglia | reprovada | san-giovanni-rotondo
+44 | cidade ou vila | San Giovanni Rotondo | puglia | em_duvida | san-giovanni-rotondo
 44 | parque | Parco Dei Nebrodi | sicilia | em_duvida | parco-dei-nebrodi-4
 44 | mercado | Mercato Il Capo | sicilia | confirmada | mercato-il-capo
 44 | atração | Cretto Burri | sicilia | confirmada | cretto-burri
@@ -2422,6 +2544,7 @@ importancia | tipo | nome | regiao | posicao | slug
 41 | monumento | obelischi egizi di Benevento | campania | em_duvida | obelischi-egizi-di-benevento
 41 | cachoeira | Cascata del Catafurco | sicilia | em_duvida | cascata-del-catafurco
 41 | cidade ou vila | Montemarcello | liguria | confirmada | montemarcello
+41 | cidade ou vila | Matera | calabria-basilicata-abruzzo-molise | confirmada | matera
 40 | cidade ou vila | Lazise | veneto | confirmada | lazise
 40 | cidade ou vila | Menaggio | lombardia | confirmada | menaggio
 40 | cidade ou vila | Bellagio | lombardia | confirmada | bellagio
@@ -2465,8 +2588,10 @@ importancia | tipo | nome | regiao | posicao | slug
 40 | cidade ou vila | Foligno | umbria-e-marche | confirmada | foligno
 40 | cidade ou vila | Trevi | umbria-e-marche | confirmada | trevi
 40 | cidade ou vila | Jesi | umbria-e-marche | confirmada | jesi
+40 | cidade ou vila | Maratea | calabria-basilicata-abruzzo-molise | confirmada | maratea
 38 | museu | Sacra di San Michele | piemonte-e-vale-de-aosta | confirmada | sacra-di-san-michele
 38 | cidade ou vila | Nicolosi | sicilia | em_duvida | nicolosi
+37 | cidade ou vila | Isernia | calabria-basilicata-abruzzo-molise | reprovada | isernia
 36 | templo ou igreja | battistero di San Giovanni in Fonte | campania | confirmada | battistero-di-san-giovanni-in-fonte
 36 | ilha | scoglio Pan di Zucchero | sardenha | confirmada | scoglio-pan-di-zucchero
 36 | cidade ou vila | Rasiglia | umbria-e-marche | confirmada | rasiglia
@@ -2522,6 +2647,7 @@ importancia | tipo | nome | regiao | posicao | slug
 35 | cidade ou vila | Deruta | umbria-e-marche | confirmada | deruta
 35 | cidade ou vila | Fano | umbria-e-marche | confirmada | fano
 35 | cidade ou vila | Recanati | umbria-e-marche | confirmada | recanati
+35 | cidade ou vila | Termoli | calabria-basilicata-abruzzo-molise | confirmada | termoli
 34 | caverna | grotta Zinzulusa | puglia | confirmada | grotta-zinzulusa
 33 | área protegida | Area marina protetta Isola di Ustica | sicilia | reprovada | area-marina-protetta-isola-di-ustica
 30 | passeio ou atividade | Infiorata di Noto | sicilia | em_duvida | infiorata-di-noto
@@ -2530,12 +2656,12 @@ importancia | tipo | nome | regiao | posicao | slug
 26 | cidade ou vila | Rango | trentino-alto-adige-e-friuli | confirmada | rango
 25 | cidade ou vila | Pozzuoli | campania | confirmada | pozzuoli
 25 | cidade ou vila | Bari | puglia | confirmada | bari
-25 | cidade ou vila | Aosta | piemonte-e-vale-de-aosta | confirmada | aosta
+25 | cidade ou vila | Aosta | piemonte-e-vale-de-aosta | reprovada | aosta
 25 | cidade ou vila | Ragusa | sicilia | confirmada | ragusa
 25 | cidade ou vila | Trapani | sicilia | confirmada | trapani
 25 | mercado | Pescheria | sicilia | em_duvida | pescheria
 25 | atração | Funivia Erice | sicilia | em_duvida | funivia-erice
-25 | cidade ou vila | Sterzing | trentino-alto-adige-e-friuli | reprovada | sterzing
+25 | cidade ou vila | Sterzing | trentino-alto-adige-e-friuli | confirmada | sterzing
 25 | cidade ou vila | Olbia | sardenha | confirmada | olbia
 25 | cidade ou vila | Nuoro | sardenha | reprovada | nuoro
 25 | cidade ou vila | Perugia | umbria-e-marche | confirmada | perugia
@@ -2546,18 +2672,20 @@ importancia | tipo | nome | regiao | posicao | slug
 25 | cidade ou vila | Fermo | umbria-e-marche | confirmada | fermo
 20 | cidade ou vila | Enna | sicilia | confirmada | enna
 20 | cidade ou vila | Sciacca | sicilia | confirmada | sciacca
-20 | atração | Sauris | trentino-alto-adige-e-friuli | reprovada | sauris
+20 | atração | Sauris | trentino-alto-adige-e-friuli | em_duvida | sauris
+20 | cidade ou vila | Le Castella | calabria-basilicata-abruzzo-molise | confirmada | le-castella
 17 | sítio arqueológico | Taranto | puglia | em_duvida | taranto
 15 | área protegida | Area naturale marina protetta Tavolara - Punta Coda Cavallo | sardenha | em_duvida | area-naturale-marina-protetta-tavolara-punta-coda-cavallo
 14 | cidade ou vila | Savelletri | puglia | confirmada | savelletri
 10 | cidade ou vila | Saluzzo | piemonte-e-vale-de-aosta | em_duvida | saluzzo
-10 | cidade ou vila | Alba | piemonte-e-vale-de-aosta | confirmada | alba-2
+10 | cidade ou vila | Alba | piemonte-e-vale-de-aosta | reprovada | alba-2
 10 | cidade ou vila | Lerici | liguria | em_duvida | lerici
-10 | cidade ou vila | Rovereto | trentino-alto-adige-e-friuli | reprovada | rovereto
+10 | cidade ou vila | Rovereto | trentino-alto-adige-e-friuli | confirmada | rovereto
 10 | cidade ou vila | Pordenone | trentino-alto-adige-e-friuli | reprovada | pordenone
-10 | cidade ou vila | Venzone | trentino-alto-adige-e-friuli | reprovada | venzone
+10 | cidade ou vila | Venzone | trentino-alto-adige-e-friuli | confirmada | venzone
 10 | parque | Sirolo | umbria-e-marche | confirmada | sirolo
 10 | cidade ou vila | Gradara | umbria-e-marche | confirmada | gradara
+10 | cidade ou vila | Agnone | calabria-basilicata-abruzzo-molise | em_duvida | agnone
 9 | cidade ou vila | Vieste | puglia | confirmada | vieste
 9 | lugar histórico | Marzamemi | sicilia | em_duvida | marzamemi
 6 | cidade ou vila | Caldaro | trentino-alto-adige-e-friuli | confirmada | caldaro

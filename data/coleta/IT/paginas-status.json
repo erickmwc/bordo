@@ -2,11 +2,11 @@
   "pais": "IT",
   "atualizadoEm": "2027-01-01",
   "resumo": {
-    "abriu": 8713,
+    "abriu": 8711,
     "vazia": 19,
-    "recusada": 137,
+    "recusada": 135,
     "bloqueada": 0,
-    "falhou": 531
+    "falhou": 535
   },
   "paginas": [
     {
@@ -40199,7 +40199,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 8807,
+      "caracteres": 8783,
       "final": "https://www.pngp.it",
       "data": "2027-01-01"
     },
@@ -40306,9 +40306,8 @@
       "slug": "piazza-san-carlo",
       "url": "https://sancarlodal1973.com/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 1369,
+      "estado": "falhou",
+      "motivo": "falha de conexão: fetch failed other side closed UND_ERR_SOCKET",
       "data": "2027-01-01"
     },
     {
@@ -40802,8 +40801,8 @@
       "slug": "castelo-de-ivrea",
       "url": "https://www.comune.ivrea.to.it/scopri-ivrea/cosa-vedere/item/il-castello-di-ivrea.html",
       "tipo": "oficial",
-      "estado": "recusada",
-      "motivo": "o site recusou o pedido (erro 403)",
+      "estado": "falhou",
+      "motivo": "o site respondeu com erro 404",
       "data": "2027-01-01"
     },
     {
@@ -40984,7 +40983,7 @@
       "url": "http://www.langheroero.it/risorse/santuari-e-chiese/cattedrale-di-san-lorenzo",
       "tipo": "oficial",
       "estado": "falhou",
-      "motivo": "o site demorou demais para responder",
+      "motivo": "o endereço do site não foi encontrado",
       "data": "2027-01-01"
     },
     {
@@ -41233,8 +41232,9 @@
       "slug": "museo-civico-pier-alessandro-garda",
       "url": "https://www.museogardaivrea.it/",
       "tipo": "oficial",
-      "estado": "recusada",
-      "motivo": "o site recusou o pedido (erro 403)",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 2647,
       "data": "2027-01-01"
     },
     {
@@ -41803,7 +41803,7 @@
       "url": "http://vercelliebraica.jimdo.com/",
       "tipo": "oficial",
       "estado": "falhou",
-      "motivo": "falha de conexão: fetch failed 001D0E6AC47F0000:error:0A000410:SSL routines:ssl3_read_bytes:ssl/tls alert handshake failure:../deps/openss",
+      "motivo": "falha de conexão: fetch failed 006D58DDEB7F0000:error:0A000410:SSL routines:ssl3_read_bytes:ssl/tls alert handshake failure:../deps/openss",
       "data": "2027-01-01"
     },
     {
@@ -42797,7 +42797,7 @@
       "url": "http://www.fortedivinadio.it",
       "tipo": "oficial",
       "estado": "falhou",
-      "motivo": "o site demorou demais para responder",
+      "motivo": "falha de conexão: fetch failed other side closed UND_ERR_SOCKET",
       "data": "2027-01-01"
     },
     {
@@ -43174,8 +43174,10 @@
       "slug": "castello-di-rivoli",
       "url": "http://www.castellodirivoli.it",
       "tipo": "oficial",
-      "estado": "falhou",
-      "motivo": "o site demorou demais para responder",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 2664,
+      "final": "https://www.castellodirivoli.it",
       "data": "2027-01-01"
     },
     {
@@ -44063,7 +44065,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 7536,
+      "caracteres": 7630,
       "final": "https://lartisana.vda.it/",
       "data": "2027-01-01"
     },
@@ -44172,10 +44174,8 @@
       "slug": "sacro-monte-di-graglia",
       "url": "http://www.santuariodigraglia.it/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 3373,
-      "final": "https://santuariodigraglia.it/",
+      "estado": "falhou",
+      "motivo": "falha de conexão: fetch failed other side closed UND_ERR_SOCKET",
       "data": "2027-01-01"
     },
     {
@@ -44280,10 +44280,8 @@
       "slug": "marengo-museum",
       "url": "http://www.marengomuseum.it",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 4067,
-      "final": "http://marengomuseum.it/",
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2027-01-01"
     },
     {
@@ -44382,9 +44380,8 @@
       "slug": "museo-della-frutta-di-torino",
       "url": "http://www.museodellafrutta.it",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 3224,
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2027-01-01"
     },
     {
@@ -44557,8 +44554,10 @@
       "slug": "abbazia-di-sant-antonio-di-ranverso",
       "url": "https://www.mauriziano.it",
       "tipo": "oficial",
-      "estado": "recusada",
-      "motivo": "o site recusou o pedido (erro 403)",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4024,
+      "final": "https://www.mauriziano.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/1",
       "data": "2027-01-01"
     },
     {
@@ -45501,7 +45500,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 3705,
+      "caracteres": 3727,
       "data": "2027-01-01"
     },
     {
@@ -46012,7 +46011,7 @@
       "url": "http://www.parcogranboscosalbertrand.it/",
       "tipo": "oficial",
       "estado": "falhou",
-      "motivo": "o site demorou demais para responder",
+      "motivo": "falha de conexão: fetch failed other side closed UND_ERR_SOCKET",
       "data": "2027-01-01"
     },
     {
@@ -46073,7 +46072,7 @@
       "url": "http://grand-paradis.it/it/siti-di-interesse-naturalistico/giardino-botanico-alpino-paradisia",
       "tipo": "oficial",
       "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "motivo": "falha de conexão: fetch failed other side closed UND_ERR_SOCKET",
       "data": "2027-01-01"
     },
     {
@@ -46353,10 +46352,8 @@
       "slug": "grandes-jorasses",
       "url": "http://www.grandesjorasses.com/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 7338,
-      "final": "https://www.grandesjorasses.com/",
+      "estado": "recusada",
+      "motivo": "o site recusou o pedido (erro 403)",
       "data": "2027-01-01"
     },
     {
@@ -46465,7 +46462,7 @@
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 7087,
+      "caracteres": 7143,
       "data": "2027-01-01"
     },
     {

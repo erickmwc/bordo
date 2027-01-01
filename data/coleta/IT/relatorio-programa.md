@@ -9,14 +9,14 @@ veneto: 13 cidade(s) com cerca
 lombardia: 18 cidade(s) com cerca
 campania: 16 cidade(s) com cerca
 emilia-romanha: 14 cidade(s) com cerca
-sicilia: 21 cidade(s) com cerca
+sicilia: 24 cidade(s) com cerca
 puglia: 19 cidade(s) com cerca
-piemonte-e-vale-de-aosta: 15 cidade(s) com cerca
+piemonte-e-vale-de-aosta: 18 cidade(s) com cerca
 liguria: 16 cidade(s) com cerca
 trentino-alto-adige-e-friuli: 21 cidade(s) com cerca
 umbria-e-marche: 19 cidade(s) com cerca
 sardenha: 18 cidade(s) com cerca
-calabria-basilicata-abruzzo-molise: 17 cidade(s) com cerca
+calabria-basilicata-abruzzo-molise: 23 cidade(s) com cerca
 
 IT: 0 lugar(es) no guia, 0 negado(s), 0 para conferir.
 ```
@@ -24,6 +24,8 @@ IT: 0 lugar(es) no guia, 0 negado(s), 0 para conferir.
 ## identidade: ok
 
 ```
+  ATENÇÃO: sites diferentes citados: lapiazzadelcastello.it, casteldivinowinebar.it, it.wikipedia.org, autogrill.it
+
 piazza-galimberti (piazza Galimberti)
   posição CONFIRMADA: wikidata e wikivoyage:fr, a 7 m uma da outra
   10 opção(ões), 6 com o mesmo nome
@@ -81,15 +83,14 @@ mausoleo-della-bela-rosin (mausoleo della Bela Rosin)
 
 laghi-di-avigliana (Laghi di Avigliana)
   posição CONFIRMADA: overture:meta e wikidata, a 38 m uma da outra
-  8 opção(ões), 5 com o mesmo nome
+  10 opção(ões), 5 com o mesmo nome
   site citado: parks.it
 
 lago-di-viverone (lago di Viverone)
   posição CONFIRMADA: openstreetmap e overture:meta, a 90 m uma da outra
-  21 opção(ões), 13 com o mesmo nome
-  ATENÇÃO: opções de mesmo nome a até 52 km uma da outra
+  22 opção(ões), 14 com o mesmo nome
+  ATENÇÃO: opções de mesmo nome a até 67 km uma da outra
   site citado: it.wikipedia.org
-  1 de mesmo nome NEGADA(S), fora da cerca
 
 lago-di-ceresole (lago di Ceresole)
   posição CONFIRMADA: overture:meta e wikidata, a 62 m uma da outra
@@ -150,10 +151,10 @@ riserva-naturale-del-parco-burcina-felice-piacenza (riserva naturale del Parco B
   ATENÇÃO: sites diferentes citados: agrifoglio.info, parcoburcina.org
 
 gran-bosco-di-salbertrand (Gran Bosco di Salbertrand)
-  posição em dúvida: sem duas origens independentes de acordo
-  0 opção(ões), 0 com o mesmo nome
-  nada achado; se o lugar tem outro nome, acrescente "outrosNomes": ["..."]
-  2 de mesmo nome NEGADA(S), fora da cerca
+  posição em dúvida: overture:meta põe "Gran Bosco Di Salbertrand" longe, a 2,8 km
+  5 opção(ões), 2 com o mesmo nome
+  ATENÇÃO: opções de mesmo nome a até 4 km uma da outra
+  site citado: parcogranboscosalbertrand.it
   a posição que já estava preenchida foi mantida
 
 giardino-botanico-alpinia (Giardino botanico Alpinia)
@@ -179,14 +180,14 @@ giardino-botanico-di-oropa (giardino botanico di Oropa)
 
 villa-pallavicino (Villa Pallavicino)
   posição CONFIRMADA: openstreetmap e overture:meta, a 3 m uma da outra
-  9 opção(ões), 9 com o mesmo nome
+  10 opção(ões), 10 com o mesmo nome
   ATENÇÃO: opções de mesmo nome a até 73 km uma da outra
   site citado: parcozoopallavicino.it
   1 de mesmo nome NEGADA(S), fora da cerca
 
 zoom-torino (Zoom Torino)
   posição CONFIRMADA: openstreetmap e wikivoyage:en, a 54 m uma da outra
-  22 opção(ões), 7 com o mesmo nome
+  24 opção(ões), 7 com o mesmo nome
   ATENÇÃO: opções de mesmo nome a até 24 km uma da outra
   site citado: zoomtorino.it
 
@@ -216,7 +217,7 @@ grandes-jorasses (Grandes Jorasses)
   site citado: grandesjorasses.com
 
 tour-du-mont-blanc (Giro del Monte Bianco)
-  posição em dúvida: sem duas origens independentes de acordo
+  posição em dúvida: duas origens no mesmo ponto: uma copiou a outra
   40 opção(ões), 16 com o mesmo nome
   ATENÇÃO: opções de mesmo nome a até 36 km uma da outra
   10 opção(ões) menos parecida(s) não foram gravadas
@@ -230,7 +231,7 @@ colle-del-nivolet (Colle del Nivolet)
 
 passo-do-pequeno-sao-bernardo (Colle del Piccolo San Bernardo)
   posição CONFIRMADA: overture:meta e wikipedia:it, a 257 m uma da outra
-  28 opção(ões), 7 com o mesmo nome
+  29 opção(ões), 7 com o mesmo nome
   1 de mesmo nome NEGADA(S), fora da cerca
 
 vale-ferret (Val Ferret)
@@ -248,7 +249,7 @@ vale-veny (Val Veny)
 
 valsesia (Valsesia)
   posição em dúvida: sem duas origens independentes de acordo
-  34 opção(ões), 5 com o mesmo nome
+  35 opção(ões), 5 com o mesmo nome
   ATENÇÃO: opções de mesmo nome a até 23 km uma da outra
   site citado: en.wikipedia.org
   a posição que já estava preenchida foi mantida
@@ -303,7 +304,7 @@ ponte-acquedotto-di-grand-arvou (Ponte acquedotto di Grand-Arvou)
 
 ponte-vittorio-emanuele-i (Ponte Vittorio Emanuele I)
   posição CONFIRMADA: openstreetmap e wikidata, a 2 m uma da outra
-  11 opção(ões), 7 com o mesmo nome
+  12 opção(ões), 7 com o mesmo nome
   site citado: it.wikipedia.org
 
 ivrea (Ivrea)
@@ -312,151 +313,22 @@ ivrea (Ivrea)
   ATENÇÃO: opções de mesmo nome a até 4 km uma da outra
 
 vercelli (Vercelli)
-  posição em dúvida: sem duas origens independentes de acordo
-  10 opção(ões), 1 com o mesmo nome
-  6 de mesmo nome NEGADA(S), fora da cerca
-  a posição que já estava preenchida foi mantida
+  posição CONFIRMADA: openstreetmap e overture:meta, a 27 m uma da outra
+  22 opção(ões), 7 com o mesmo nome
+  ATENÇÃO: opções de mesmo nome a até 62 km uma da outra
+  site citado: oldwildwest.it
 
 susa-piemonte (Susa)
-  posição em dúvida: sem duas origens independentes de acordo
-  5 opção(ões), 0 com o mesmo nome
-  4 de mesmo nome NEGADA(S), fora da cerca
-  a posição que já estava preenchida foi mantida
+  posição CONFIRMADA: openstreetmap e wikipedia:it, a 563 m uma da outra
+  18 opção(ões), 4 com o mesmo nome
+  ATENÇÃO: opções de mesmo nome a até 4 km uma da outra
 
-192 de 217 posições confirmadas.
+204 de 217 posições confirmadas.
 ```
 
 ## marcar-posicoes: ok
 
 ```
-confirmada  area-archeologica-di-santa-cristina | wikidata e wikivoyage:de concordam, a 64 m
-confirmada  area-archeologica-di-nora | wikidata e wikivoyage:it concordam, a 36 m
-confirmada  tharros | overture:meta e wikidata concordam, a 112 m
-confirmada  monte-d-accoddi | overture:meta e wikidata concordam, a 7 m
-confirmada  monte-sirai | overture:meta e wikidata concordam, a 2 m
-confirmada  tiscali | wikidata e wikivoyage:de concordam, a 29 m
-confirmada  complesso-nuragico-di-palmavera | wikidata e wikivoyage:de concordam, a 11 m
-confirmada  necropoli-di-anghelu-ruju | wikipedia:it e wikivoyage:de concordam, a 11 m
-confirmada  tomba-dei-giganti-di-coddu-vecchiu | openstreetmap e wikipedia:en concordam, a 4 m
-em dúvida   gigantes-de-mont-e-prama | só a própria fonte da posição a apoia (overture:meta, wikimedia)
-confirmada  domus-de-janas-della-roccia-dell-elefante | overture:meta e wikipedia:en concordam, a 2 m
-confirmada  fonte-sacra-su-tempiesu | openstreetmap e wikidata concordam, a 51 m
-confirmada  necropoli-di-li-muri | overture:meta e wikidata concordam, a 3 m
-REPROVADA   villaggio-nuragico-di-serra-orrios | ponto arredondado: só 3 casa(s) decimal(is)
-confirmada  area-archeologica-di-nuraghe-mannu | wikidata e wikivoyage:de concordam, a 13 m
-confirmada  tempietto-di-malchittu | overture:meta e wikivoyage:de concordam, a 27 m
-confirmada  necropoli-di-su-crucifissu-mannu | wikidata e wikivoyage:de concordam, a 7 m
-confirmada  tumulo-dos-gigantes-s-ena-e-thomes | overture:meta e wikidata concordam, a 10 m
-confirmada  tomba-dei-giganti-di-is-concias | openstreetmap e wikivoyage:de concordam, a 5 m
-confirmada  santuario-nuragico-di-gremanu | overture:meta e wikidata concordam, a 7 m
-confirmada  pozzo-sacro-di-sa-testa | overture:meta e wikivoyage:de concordam, a 11 m
-confirmada  complesso-nuragico-di-albucciu | wikidata e wikivoyage:de concordam, a 4 m
-confirmada  nuraghe-la-prisgiona | openstreetmap e wikivoyage:de concordam, a 2 m
-confirmada  tomba-dei-giganti-di-li-lolghi | wikidata e wikivoyage:de concordam, a 9 m
-em dúvida   complesso-nuragico-di-romanzesu | overture:meta põe "Romanzesu" longe, a 5,9 km
-confirmada  cagliari | wikidata e wikivoyage:it concordam, a 157 m
-confirmada  museo-archeologico-nazionale-di-cagliari | overture:meta e wikidata concordam, a 14 m
-confirmada  anfiteatro-romano-di-cagliari | overture:meta e wikipedia:en concordam, a 14 m
-confirmada  basilica-di-san-saturnino | wikidata e wikivoyage:en concordam, a 7 m
-confirmada  cattedrale-di-santa-maria-assunta-e-di-santa-cecilia | wikidata e wikivoyage:en concordam, a 3 m
-confirmada  santuario-di-nostra-signora-di-bonaria | overture:foursquare e wikidata concordam, a 13 m
-confirmada  castelo-de-san-michele | overture:meta e wikidata concordam, a 8 m
-confirmada  torre-dell-elefante | openstreetmap e wikidata concordam, a 2 m
-confirmada  torre-di-san-pancrazio | openstreetmap e wikivoyage:it concordam, a 2 m
-confirmada  bastione-san-remy | wikidata e wikivoyage:en concordam, a 10 m
-confirmada  poetto | overture:meta e wikidata concordam, a 322 m
-em dúvida   parco-naturale-regionale-molentargius-saline | overture:meta põe "Parco Naturale Regionale Molentargius-Saline" longe, a 1,6 km
-confirmada  sella-del-diavolo | overture:meta e wikidata concordam, a 218 m
-confirmada  orto-botanico-di-cagliari | overture:meta e wikipedia:en concordam, a 87 m
-confirmada  galleria-comunale-d-arte | openstreetmap e wikidata concordam, a 2 m
-confirmada  museo-civico-d-arte-siamese-stefano-cardu | overture:meta e wikipedia:it concordam, a 23 m
-confirmada  cittadella-dei-musei | overture:meta e wikidata concordam, a 24 m
-confirmada  palazzo-regio | wikidata e wikivoyage:en concordam, a 31 m
-confirmada  necropoli-di-tuvixeddu | overture:meta e wikipedia:it concordam, a 11 m
-confirmada  teatro-lirico-di-cagliari | openstreetmap e overture:meta concordam, a 33 m
-confirmada  alghero | openstreetmap e wikipedia:en concordam, a 144 m
-confirmada  grotte-di-nettuno | openstreetmap e overture:meta concordam, a 11 m
-em dúvida   parco-naturale-regionale-di-porto-conte | overture:meta põe "Parco Regionale Di Porto Conte" longe, a 1,4 km
-confirmada  faro-di-capo-caccia | overture:meta e wikidata concordam, a 9 m
-confirmada  sassari | openstreetmap e wikipedia:en concordam, a 281 m
-confirmada  fontana-di-rosello | overture:meta e wikivoyage:en concordam, a 3 m
-confirmada  concattedrale-di-sant-antonio-abate | openstreetmap e wikivoyage:en concordam, a 2 m
-confirmada  cattedrale-di-san-nicola | openstreetmap e wikipedia:en concordam, a 6 m
-confirmada  museo-nazionale-archeologico-ed-etnografico-g-a-sanna | overture:meta e wikipedia:it concordam, a 11 m
-confirmada  pinacoteca-nazionale-di-sassari | overture:meta e wikidata concordam, a 13 m
-confirmada  piazza-d-italia | openstreetmap e wikidata concordam, a 13 m
-confirmada  basilica-di-saccargia | wikipedia:it e wikivoyage:it concordam, a 16 m
-confirmada  basilica-di-san-gavino-san-proto-e-san-gianuario | wikipedia:it e wikivoyage:de concordam, a 3 m
-confirmada  antiquarium-turritano | wikipedia:en e wikivoyage:en concordam, a 4 m
-em dúvida   stintino | openstreetmap põe "Stintino" longe, a 1,5 km
-confirmada  spiaggia-della-pelosa | overture:meta e wikivoyage:de concordam, a 8 m
-em dúvida   asinara | overture:meta põe "Isola Asinara" longe, a 5,5 km
-confirmada  castelsardo | wikipedia:it e wikivoyage:it concordam, a 8 m
-confirmada  castello-dei-doria | wikidata e wikivoyage:en concordam, a 9 m
-confirmada  bosa | openstreetmap e wikipedia:it concordam, a 228 m
-confirmada  torre-di-bosa | openstreetmap e overture:meta concordam, a 2 m
-confirmada  olbia | overture:brightquery e wikivoyage:en concordam, a 347 m
-confirmada  basilica-di-san-simplicio | openstreetmap e wikipedia:en concordam, a 2 m
-confirmada  museo-archeologico-di-olbia | overture:meta e wikidata concordam, a 2 m
-confirmada  arquipelago-de-maddalena | wikipedia:en e wikivoyage:it concordam, a 23 m
-confirmada  parco-nazionale-dell-arcipelago-di-la-maddalena | overture:meta e wikipedia:en concordam, a 8 m
-confirmada  ilha-caprera | openstreetmap e wikipedia:en concordam, a 6 m
-confirmada  compendio-garibaldino-di-caprera | overture:foursquare e wikidata concordam, a 3 m
-confirmada  porto-cervo | overture:meta e wikidata concordam, a 17 m
-confirmada  spiaggia-del-principe | overture:meta e wikidata concordam, a 13 m
-confirmada  santa-teresa-gallura | wikidata e wikivoyage:it concordam, a 63 m
-confirmada  capo-coda-cavallo | openstreetmap e overture:meta concordam, a 99 m
-em dúvida   area-naturale-marina-protetta-tavolara-punta-coda-cavallo | só a própria fonte da posição a apoia (wikimedia)
-confirmada  stagno-di-cala-brandinchi | overture:meta e wikidata concordam, a 141 m
-confirmada  san-teodoro | openstreetmap e wikivoyage:de concordam, a 87 m
-confirmada  tempio-pausania | openstreetmap e wikidata concordam, a 61 m
-confirmada  aggius | openstreetmap e wikidata concordam, a 67 m
-confirmada  san-pantaleo | openstreetmap e wikidata concordam, a 36 m
-REPROVADA   nuoro | ponto arredondado: graus e minutos inteiros, sem os segundos
-confirmada  museo-deleddiano | overture:foursquare e wikidata concordam, a 14 m
-confirmada  museo-d-arte-della-provincia-di-nuoro | overture:meta e wikivoyage:en concordam, a 3 m
-confirmada  museo-della-vita-e-delle-tradizioni-popolari-sarde | overture:foursquare e wikipedia:en concordam, a 9 m
-confirmada  museo-archeologico-nazionale-di-nuoro | overture:meta e wikidata concordam, a 6 m
-confirmada  museo-costantino-nivola | overture:meta e wikidata concordam, a 13 m
-confirmada  monte-ortobene | overture:meta e wikidata concordam, a 47 m
-confirmada  orgosolo | openstreetmap e wikidata concordam, a 73 m
-em dúvida   orgosolo-s-murals | overture:meta põe "Murales di Orgosolo" longe, a 419 m
-confirmada  mamoiada | openstreetmap e wikidata concordam, a 151 m
-confirmada  museo-delle-maschere-mediterranee | overture:meta e wikidata concordam, a 69 m
-em dúvida   parco-nazionale-del-golfo-di-orosei-e-del-gennargentu | só a própria fonte da posição a apoia (overture:meta, wikimedia)
-confirmada  massiccio-del-gennargentu | overture:meta e wikidata concordam, a 3 m
-confirmada  punta-la-marmora | openstreetmap e wikidata concordam, a 43 m
-confirmada  cala-goloritze | openstreetmap e wikidata concordam, a 13 m
-confirmada  cala-luna | overture:meta e wikidata concordam, a 65 m
-confirmada  cala-mariolu | openstreetmap e wikidata concordam, a 28 m
-confirmada  cala-sisine | openstreetmap e overture:meta concordam, a 22 m
-confirmada  grotta-del-bue-marino | overture:meta e wikidata concordam, a 111 m
-confirmada  cala-gonone | wikipedia:it e wikivoyage:en concordam, a 41 m
-confirmada  acquario-di-cala-gonone | wikidata e wikivoyage:en concordam, a 2 m
-confirmada  gola-di-gorropu | overture:meta e wikidata concordam, a 2 m
-confirmada  su-gologone | openstreetmap e wikidata concordam, a 50 m
-confirmada  grotta-di-ispinigoli | openstreetmap e wikipedia:it concordam, a 24 m
-confirmada  baunei | openstreetmap e wikidata concordam, a 120 m
-confirmada  santa-maria-navarrese | openstreetmap e wikipedia:it concordam, a 149 m
-confirmada  orosei | openstreetmap e wikivoyage:de concordam, a 75 m
-confirmada  supramonte | overture:meta e wikipedia:it concordam, a 339 m
-confirmada  oristano | openstreetmap e wikipedia:it concordam, a 15 m
-confirmada  antiquarium-arborense | overture:meta e wikivoyage:de concordam, a 22 m
-confirmada  torre-di-mariano-ii | openstreetmap e wikivoyage:de concordam, a 2 m
-confirmada  cattedrale-di-santa-giusta | openstreetmap e wikivoyage:de concordam, a 8 m
-confirmada  stagno-di-cabras | overture:meta e wikidata concordam, a 298 m
-confirmada  san-giovanni-di-sinis | openstreetmap e wikidata concordam, a 109 m
-confirmada  torre-di-san-giovanni-di-sinis | overture:meta e wikidata concordam, a 4 m
-confirmada  spiaggia-di-is-arutas | openstreetmap e wikidata concordam, a 25 m
-em dúvida   area-marina-protetta-penisola-del-sinis-isola-mal-di-ventre | wikipedia:it põe "Area marina protetta Penisola del Sinis - Isola Mal di Ventre" longe, a 12,7 km
-confirmada  spiaggia-di-piscinas | overture:meta e wikivoyage:de concordam, a 162 m
-em dúvida   dune-di-piscinas | wikipedia:it põe "Dune di Piscinas" longe, a 13,3 km
-REPROVADA   giara-di-gesturi | ponto arredondado: graus e minutos inteiros, sem os segundos
-confirmada  barumini | openstreetmap e wikidata concordam, a 87 m
-em dúvida   terme-di-fordongianus | sem fonte anotada: o único apoio, wikidata "Baths of Fordongianus" a 26 m, pode ser a própria fonte
-confirmada  villasimius | openstreetmap e wikipedia:it concordam, a 106 m
-confirmada  spiaggia-di-tuerredda | overture:meta e wikivoyage:it concordam, a 21 m
-confirmada  capo-spartivento | overture:meta e wikipedia:en concordam, a 14 m
 confirmada  iglesias | openstreetmap e overture:meta concordam, a 162 m
 confirmada  museo-del-carbone | overture:foursquare e wikidata concordam, a 8 m
 confirmada  miniera-di-serbariu | overture:foursquare e overture:meta concordam, a 23 m
@@ -626,290 +498,418 @@ confirmada  passignano-sul-trasimeno | openstreetmap e wikipedia:it concordam, a
 confirmada  offida | openstreetmap e wikipedia:it concordam, a 98 m
 confirmada  senigallia | openstreetmap e wikipedia:it concordam, a 213 m
 confirmada  camerino | openstreetmap e wikipedia:en concordam, a 315 m
+confirmada  matera | openstreetmap e wikivoyage:en concordam, a 95 m
+confirmada  maratea | openstreetmap e wikipedia:it concordam, a 551 m
+confirmada  catanzaro | openstreetmap e wikidata concordam, a 785 m
+confirmada  crotone | openstreetmap e wikipedia:pt concordam, a 919 m
+REPROVADA   campobasso | ponto arredondado: graus e minutos inteiros, sem os segundos
+REPROVADA   isernia | ponto arredondado: graus e minutos inteiros, sem os segundos
+confirmada  termoli | openstreetmap e wikidata concordam, a 180 m
+em dúvida   agnone | openstreetmap põe "Agnone" longe, a 61,9 km
+confirmada  craco | wikidata e wikivoyage:en concordam, a 275 m
+confirmada  le-castella | openstreetmap e wikidata concordam, a 55 m
+confirmada  sassi-di-matera | openstreetmap e wikidata concordam, a 189 m
+confirmada  cattedrale-di-matera | wikipedia:it e wikivoyage:de concordam, a 6 m
+confirmada  musma | overture:meta e wikipedia:it concordam, a 7 m
+em dúvida   parco-della-murgia-materana | só a própria fonte da posição a apoia (overture:meta, wikimedia)
+confirmada  cripta-del-peccato-originale | overture:meta e wikidata concordam, a 11 m
+confirmada  chiesa-rupestre-di-san-pietro-barisano | overture:meta e wikivoyage:de concordam, a 4 m
+confirmada  museo-nazionale-d-arte-medievale-e-moderna-della-basilicata | openstreetmap e wikipedia:en concordam, a 6 m
+confirmada  castello-tramontano | openstreetmap e wikidata concordam, a 3 m
+confirmada  parco-nazionale-del-pollino | overture:meta e wikipedia:en concordam, a 10 m
+confirmada  parco-nazionale-della-sila | overture:meta e wikidata concordam, a 13 m
+em dúvida   parco-nazionale-dell-aspromonte | só a própria fonte da posição a apoia (overture:meta, wikimedia)
+confirmada  statua-del-redentore | overture:meta e wikivoyage:it concordam, a 60 m
+confirmada  grotta-di-marina-di-maratea | overture:microsoft e wikidata concordam, a 190 m
+confirmada  porto-di-maratea | overture:brightquery e wikivoyage:it concordam, a 42 m
+confirmada  isola-di-dino | openstreetmap e wikidata concordam, a 8 m
+confirmada  monte-alpi | overture:meta e wikipedia:it concordam, a 16 m
+confirmada  museu-nacional-da-magna-grecia | overture:meta e wikivoyage:de concordam, a 6 m
+confirmada  duomo-di-reggio-calabria | overture:meta e wikidata concordam, a 16 m
+confirmada  chiesa-degli-ottimati | openstreetmap e overture:meta concordam, a 6 m
+confirmada  teatro-francesco-cilea | openstreetmap e wikivoyage:en concordam, a 16 m
+confirmada  castello-aragonese-calabria-basilicata-abruzzo-molise | openstreetmap e wikivoyage:de concordam, a 8 m
+confirmada  scogli-coreca | overture:meta e wikipedia:en concordam, a 35 m
+em dúvida   grotte-di-coreca | só a própria fonte da posição a apoia (overture:meta, wikimedia)
+confirmada  castello-di-san-niceto | overture:meta e wikidata concordam, a 33 m
+confirmada  faro-di-scilla | openstreetmap e wikipedia:en concordam, a 15 m
+confirmada  stazione-di-scilla | overture:meta e overture:microsoft concordam, a 126 m
+confirmada  castello-ruffo | overture:meta e wikidata concordam, a 31 m
+confirmada  castello-murat | openstreetmap e wikidata concordam, a 7 m
+confirmada  chiesetta-di-piedigrotta | overture:meta e wikidata concordam, a 20 m
+confirmada  capo-vaticano | overture:meta e wikidata concordam, a 280 m
+confirmada  faro-di-capo-vaticano | openstreetmap e wikidata concordam, a 6 m
+confirmada  cattedrale-di-santa-maria-assunta-calabria-basilicata-abruzzo-molise | overture:meta e wikivoyage:it concordam, a 3 m
+confirmada  certosa-di-serra-san-bruno | openstreetmap e wikidata concordam, a 10 m
+confirmada  cattolica-di-stilo | overture:meta e wikidata concordam, a 6 m
+em dúvida   locri-epizefiri | só a própria fonte da posição a apoia (wikimedia, wikivoyage)
+confirmada  museo-archeologico-nazionale-di-crotone | overture:meta e wikidata concordam, a 5 m
+confirmada  templo-de-juno-lacinia | overture:meta e wikidata concordam, a 100 m
+confirmada  torre-di-capo-nao | openstreetmap e wikivoyage:de concordam, a 2 m
+confirmada  castello-di-carlo-v | openstreetmap e wikivoyage:de concordam, a 4 m
+confirmada  castello-di-santa-severina | overture:foursquare e wikidata concordam, a 7 m
+confirmada  duomo-di-cosenza | openstreetmap e wikidata concordam, a 8 m
+confirmada  museo-dei-brettii-e-degli-enotri | overture:meta e wikidata concordam, a 11 m
+confirmada  galleria-nazionale-di-cosenza | openstreetmap e overture:meta concordam, a 42 m
+confirmada  mab-museo-all-aperto-bilotti | overture:foursquare e wikidata concordam, a 133 m
+confirmada  grotta-del-romito | openstreetmap e wikivoyage:de concordam, a 9 m
+confirmada  museo-e-parco-archeologico-nazionale-di-scolacium | wikidata e wikivoyage:de concordam, a 40 m
+confirmada  parco-archeologico-dei-tauriani | overture:meta e wikidata concordam, a 7 m
+confirmada  concattedrale-di-maria-santissima-di-romania | wikidata e wikivoyage:de concordam, a 6 m
+em dúvida   parque-nacional-de-gran-sasso-e-monti-della-laga | overture:meta põe "Gran Sasso e Monti della Laga National Park" longe, a 5,2 km
+em dúvida   parque-nacional-dos-abruzos | wikivoyage:en põe "Old beech trees of the park" longe, a 13,5 km
+em dúvida   parque-nacional-de-majella | overture:foursquare põe "Parco Nazionale Della Majella" longe, a 11,4 km
+confirmada  parco-naturale-regionale-sirente-velino | wikipedia:en e wikivoyage:it concordam, a 160 m
+confirmada  corno-grande | overture:meta e wikidata concordam, a 56 m
+confirmada  rocca-calascio | overture:meta e wikivoyage:en concordam, a 6 m
+confirmada  basilica-de-santa-maria-de-collemaggio | overture:meta e wikidata concordam, a 3 m
+confirmada  basilica-di-san-bernardino | overture:meta e wikidata concordam, a 5 m
+em dúvida   fontana-delle-99-cannelle | só a própria fonte da posição a apoia (overture:meta, wikimedia, wikivoyage)
+confirmada  forte-spagnolo | openstreetmap e wikivoyage:en concordam, a 8 m
+confirmada  museo-nazionale-d-abruzzo | overture:meta e wikipedia:en concordam, a 13 m
+confirmada  amiterno | overture:meta e wikipedia:en concordam, a 31 m
+confirmada  alba-fucens | wikipedia:en e wikivoyage:en concordam, a 82 m
+REPROVADA   guerriero-di-capestrano | ponto arredondado: graus e minutos inteiros, sem os segundos
+confirmada  museo-archeologico-nazionale-d-abruzzo | overture:meta e wikidata concordam, a 10 m
+confirmada  museo-delle-genti-d-abruzzo | overture:meta e wikidata concordam, a 9 m
+confirmada  museo-casa-natale-gabriele-d-annunzio | overture:foursquare e overture:meta concordam, a 11 m
+confirmada  cattedrale-di-san-cetteo | openstreetmap e wikidata concordam, a 6 m
+confirmada  cattedrale-di-san-giustino | openstreetmap e overture:meta concordam, a 12 m
+confirmada  basilica-concattedrale-di-santa-maria-assunta | openstreetmap e wikidata concordam, a 15 m
+confirmada  duomo-di-atri | overture:meta e wikipedia:en concordam, a 4 m
+confirmada  cattedrale-di-san-panfilo | openstreetmap e wikidata concordam, a 4 m
+confirmada  abbazia-di-san-clemente-a-casauria | overture:meta e wikivoyage:it concordam, a 4 m
+confirmada  abbazia-di-san-liberatore-a-maiella | openstreetmap e wikidata concordam, a 2 m
+confirmada  abbazia-di-san-giovanni-in-venere | wikipedia:en e wikivoyage:it concordam, a 5 m
+confirmada  eremo-di-sant-onofrio-al-morrone | overture:meta e wikipedia:en concordam, a 5 m
+confirmada  lago-di-scanno | openstreetmap e wikipedia:en concordam, a 104 m
+confirmada  gole-di-celano | overture:meta e wikivoyage:it concordam, a 91 m
+confirmada  riserva-naturale-guidata-gole-del-sagittario | overture:meta e wikidata concordam, a 117 m
+confirmada  lago-di-barrea | openstreetmap e wikidata concordam, a 56 m
+confirmada  area-marina-protetta-torre-del-cerrano | overture:meta e wikivoyage:it concordam, a 2 m
+confirmada  riserva-naturale-guidata-punta-aderci | overture:meta e wikidata concordam, a 11 m
+confirmada  duomo-di-vasto | overture:meta e wikidata concordam, a 8 m
+confirmada  palazzo-d-avalos-calabria-basilicata-abruzzo-molise | wikidata e wikivoyage:it concordam, a 6 m
+confirmada  castello-caldoresco | openstreetmap e wikidata concordam, a 8 m
+confirmada  castello-piccolomini | openstreetmap e wikipedia:en concordam, a 3 m
+confirmada  cisternone-romano | wikipedia:it e wikivoyage:de concordam, a 3 m
+confirmada  cattedrale-di-isernia | overture:meta e wikipedia:it concordam, a 25 m
+REPROVADA   sepino | ponto arredondado: graus e minutos inteiros, sem os segundos
+confirmada  museo-dei-misteri | overture:meta e wikidata concordam, a 14 m
+confirmada  pontificia-fonderia-di-campane-marinelli | overture:meta e wikipedia:en concordam, a 43 m
+confirmada  nuova-abbazia-di-san-vincenzo-al-volturno | wikipedia:it e wikivoyage:it concordam, a 4 m
+confirmada  castello-monforte | overture:meta e wikidata concordam, a 15 m
+em dúvida   anfiteatro-romano-di-larino | overture:meta põe "Anfiteatro Romano di Larino." longe, a 917 m
+confirmada  museo-della-zampogna | overture:meta e wikipedia:en concordam, a 13 m
+em dúvida   potenza | sem posição: sem duas origens independentes de acordo
+em dúvida   reggio-calabria-cidade | sem posição: há mais de um lugar com este nome e duas origens
+confirmada  cosenza-cidade | openstreetmap e overture:brightquery concordam, a 199 m
+confirmada  tropea | openstreetmap e wikipedia:en concordam, a 13 m
+confirmada  scilla | openstreetmap e wikipedia:pt concordam, a 216 m
+confirmada  pizzo | openstreetmap e wikipedia:it concordam, a 460 m
+em dúvida   gerace-vila | sem posição: há mais de um lugar com este nome e duas origens
+confirmada  stilo | openstreetmap e wikipedia:pt concordam, a 710 m
+em dúvida   altomonte | sem posição: sem duas origens independentes de acordo
+confirmada  morano-calabro | openstreetmap e wikipedia:it concordam, a 701 m
+em dúvida   castelmezzano | sem posição: nenhuma base aberta tem este nome
+em dúvida   pietrapertosa | sem posição: nenhuma base aberta tem este nome
+em dúvida   venosa | sem posição: nenhuma base aberta tem este nome
+em dúvida   melfi | sem posição: sem duas origens independentes de acordo
+confirmada  l-aquila-cidade | openstreetmap e wikipedia:en concordam, a 206 m
+confirmada  pescara | openstreetmap e wikipedia:it concordam, a 901 m
+confirmada  chieti | openstreetmap e wikipedia:en concordam, a 598 m
+confirmada  teramo | openstreetmap e overture:meta concordam, a 426 m
+confirmada  sulmona | openstreetmap e wikipedia:it concordam, a 95 m
+confirmada  scanno | openstreetmap e wikipedia:it concordam, a 138 m
+confirmada  santo-stefano-di-sessanio | openstreetmap e overture:meta concordam, a 28 m
+confirmada  pescocostanzo | openstreetmap e wikipedia:en concordam, a 118 m
+confirmada  pacentro | openstreetmap e wikipedia:it concordam, a 63 m
+confirmada  vasto-cidade | openstreetmap e wikipedia:en concordam, a 857 m
+confirmada  roccascalegna | openstreetmap e wikipedia:it concordam, a 47 m
 
-2567 lugar(es) em candidatos.json: 2321 confirmada(s), 2 provável(is), 188 em dúvida, 56 reprovada(s).
-Confirmadas mais prováveis entre os escolhidos para o guia: 2323 de 2567 (90,4%). Passa no mínimo de 70%.
+2695 lugar(es) em candidatos.json: 2448 confirmada(s), 2 provável(is), 215 em dúvida, 30 reprovada(s).
+Confirmadas mais prováveis entre os escolhidos para o guia: 2450 de 2695 (90,9%). Passa no mínimo de 70%.
 ```
 
 ## baixar: ok
 
 ```
+abriu                               castelo-de-masino  https://www.fondoambiente.it/luoghi/castello-e-parco-di-masino
+não existe ou site fora do ar       museo-di-antichita  http://museoarcheologico.piemonte.beniculturali.it  (o endereço do site não foi encontrado)
+abriu                               museo-alpino-duca-degli-abruzzi  http://www.guidecourmayeur.com/museo.php
+abriu                               museo-nazionale-della-montagna  http://www.museomontagna.org
+abriu                               sacro-monte-di-varallo  https://en.wikipedia.org/wiki/Sacro_Monte_di_Varallo
+abriu                               castelo-de-fenis  https://it.wikipedia.org/wiki/Castello_di_F%C3%A9nis
+abriu                               castello-di-ussel  https://it.wikipedia.org/wiki/Castello_di_Ussel
 abriu                               sacro-monte-di-andorno  https://en.wikipedia.org/wiki/Sacro_Monte_di_Andorno
+abriu                               biella  https://www.visit.biella.it/
 abriu                               sacro-monte-di-graglia  https://en.wikipedia.org/wiki/Sacro_Monte_di_Graglia
 abriu                               cittadella-di-alessandria  https://it.wikipedia.org/wiki/Cittadella_di_Alessandria
-abriu                               santuario-di-vicoforte  https://www.santuariodivicoforte.it/
-abriu                               santuario-della-madonna-del-sasso  https://www.distrettolaghi.it/it/luoghi/santuario-madonna-del-sasso
-não existe ou site fora do ar       sinagoga-di-vercelli  http://vercelliebraica.jimdo.com/  (falha de conexão: fetch failed 001D0E6AC47F0000:error:0A000410:SSL routines:ssl3_read_bytes:ssl/tls alert handshake failure:../deps/openss)
-abriu                               museo-alpino-duca-degli-abruzzi  http://www.guidecourmayeur.com/museo.php
-abriu                               chatel-argent  https://it.wikipedia.org/wiki/Ch%C3%A2tel-Argent
 abriu                               sacro-monte-di-orta  https://en.wikipedia.org/wiki/Sacro_Monte_di_Orta
-não existe ou site fora do ar       museo-di-antichita  http://museoarcheologico.piemonte.beniculturali.it  (o endereço do site não foi encontrado)
-abriu                               castelo-de-masino  https://www.fondoambiente.it/luoghi/castello-e-parco-di-masino
-abriu                               museo-nazionale-della-montagna  http://www.museomontagna.org
-abriu                               porta-pretoria  https://it.wikipedia.org/wiki/Porta_Pretoriana_(Aosta)
-abriu                               j-museum  https://en.wikipedia.org/wiki/J-Museum
-abriu                               castello-di-pollenzo  https://it.wikipedia.org/wiki/Castello_di_Pollenzo
-abriu                               museo-civico-d-arte-antica  https://en.wikipedia.org/wiki/Museo_Civico_d%27Arte_Antica
-abriu                               castello-di-grinzane-cavour  https://it.wikipedia.org/wiki/Castello_di_Grinzane_Cavour
-abriu                               fondazione-sandretto-re-rebaudengo  https://en.wikipedia.org/wiki/Fondazione_Sandretto_Re_Rebaudengo
-abriu                               biella  https://www.visit.biella.it/
-abriu                               castello-sarriod-de-la-tour  https://it.wikipedia.org/wiki/Castello_Sarriod_de_la_Tour
-abriu                               filatoio-rosso-di-caraglio  https://en.wikipedia.org/wiki/Silk_Mill_of_Caraglio
 abriu                               cuneo  http://www.comune.cuneo.it/
-abriu                               abbazia-di-novalesa  https://en.wikipedia.org/wiki/Novalesa_Abbey
-abriu                               castello-di-aymavilles  https://it.wikipedia.org/wiki/Castello_di_Aymavilles
+abriu                               chatel-argent  https://it.wikipedia.org/wiki/Ch%C3%A2tel-Argent
+abriu                               j-museum  https://en.wikipedia.org/wiki/J-Museum
+abriu                               porta-pretoria  https://it.wikipedia.org/wiki/Porta_Pretoriana_(Aosta)
 não existe ou site fora do ar       courmayeur  https://www.comune.courmayeur.ao.it/  (o site demorou demais para responder)
-abriu                               castello-di-rivoli  https://it.wikipedia.org/wiki/Castello_di_Rivoli
-abriu                               abbazia-di-sant-antonio-di-ranverso  https://en.wikipedia.org/wiki/Sant%27Antonio_di_Ranverso_Abbey
+abriu                               museo-civico-d-arte-antica  https://en.wikipedia.org/wiki/Museo_Civico_d%27Arte_Antica
+abriu                               castello-di-pollenzo  https://it.wikipedia.org/wiki/Castello_di_Pollenzo
 abriu                               la-thuile  https://www.comune.la-thuile.ao.it
 abriu                               verbania  https://www.comune.verbania.it/
-abriu                               collegiata-di-sant-orso  https://en.wikipedia.org/wiki/Collegiate_church_of_Saint_Ursus
-abriu                               castelo-saboia  https://it.wikipedia.org/wiki/Castel_Savoia
 abriu                               alexandria  http://www.comune.alessandria.it
+abriu                               castello-di-grinzane-cavour  https://it.wikipedia.org/wiki/Castello_di_Grinzane_Cavour
+abriu                               fondazione-sandretto-re-rebaudengo  https://en.wikipedia.org/wiki/Fondazione_Sandretto_Re_Rebaudengo
 abriu                               novara  http://www.comune.novara.it/
-abriu                               mondovi  https://www.comune.mondovi.cn.it/
-não existe ou site fora do ar       venaria-reale-2  https://www.lavenariareale.it/  (o endereço do site não foi encontrado)
 abriu                               breuil-cervinia  https://www.cervinia.it/
-abriu                               castello-di-saint-pierre  https://it.wikipedia.org/wiki/Castello_di_Saint-Pierre
-abriu                               certosa-di-pesio  https://en.wikipedia.org/wiki/Certosa_di_Pesio
+não existe ou site fora do ar       venaria-reale-2  https://www.lavenariareale.it/  (o endereço do site não foi encontrado)
+abriu                               mondovi  https://www.comune.mondovi.cn.it/
+abriu                               filatoio-rosso-di-caraglio  https://en.wikipedia.org/wiki/Silk_Mill_of_Caraglio
+abriu                               castello-sarriod-de-la-tour  https://it.wikipedia.org/wiki/Castello_Sarriod_de_la_Tour
 não existe ou site fora do ar       isola-madre  https://www.isoleborromee.it/en/isola-madre/  (falha de conexão: fetch failed certificate has expired CERT_HAS_EXPIRED)
 não existe ou site fora do ar       villa-pallavicino  https://www.isoleborromee.it/parco-pallavicino/  (falha de conexão: fetch failed certificate has expired CERT_HAS_EXPIRED)
 abriu                               isola-san-giulio  http://www.comune.ortasangiulio.no.it/
+abriu                               abbazia-di-novalesa  https://en.wikipedia.org/wiki/Novalesa_Abbey
+abriu                               castello-di-aymavilles  https://it.wikipedia.org/wiki/Castello_di_Aymavilles
+abriu                               forte-di-exilles  https://www.forteexilles.it
 abriu                               forte-di-fenestrelle  http://www.fortedifenestrelle.it
+abriu                               abbazia-di-sant-antonio-di-ranverso  https://en.wikipedia.org/wiki/Sant%27Antonio_di_Ranverso_Abbey
+abriu                               castello-di-rivoli  https://it.wikipedia.org/wiki/Castello_di_Rivoli
+abriu                               forte-di-bard  http://www.fortedibard.it
+abriu                               collegiata-di-sant-orso  https://en.wikipedia.org/wiki/Collegiate_church_of_Saint_Ursus
+abriu                               castelo-saboia  https://it.wikipedia.org/wiki/Castel_Savoia
+abriu                               certosa-di-pesio  https://en.wikipedia.org/wiki/Certosa_di_Pesio
+abriu                               castello-di-saint-pierre  https://it.wikipedia.org/wiki/Castello_di_Saint-Pierre
 abriu                               ricetto-di-candelo  https://it.wikipedia.org/wiki/Ricetto_di_Candelo
 abriu                               duomo-di-fossano  https://en.wikipedia.org/wiki/Cathedral_of_Fossano
 abriu                               cappella-dei-mercanti-di-torino  https://en.wikipedia.org/wiki/Cappella_dei_Mercanti,_Turin
 abriu                               sacra-di-san-michele  https://it.wikipedia.org/wiki/Sacra_di_San_Michele
-abriu                               forte-di-bard  http://www.fortedibard.it
-abriu                               forte-di-exilles  https://www.forteexilles.it
+não existe ou site fora do ar       forte-di-vinadio  http://www.fortedivinadio.it  (falha de conexão: fetch failed other side closed UND_ERR_SOCKET)
 abriu                               museo-di-antropologia-criminale-cesare-lombroso  https://it.wikipedia.org/wiki/Museo_di_antropologia_criminale_Cesare_Lombroso
 abriu                               chiesa-di-san-filippo-neri  https://en.wikipedia.org/wiki/San_Filippo_Neri,_Turin
+abriu                               castelo-de-fenis  https://valledaostaheritage.com/chateau-de-fenis/
 abriu                               museo-storico-dell-arma-di-cavalleria  https://it.wikipedia.org/wiki/Museo_storico_dell%27Arma_di_cavalleria
 abriu                               sinagoga-di-mondovi  https://en.wikipedia.org/wiki/Synagogue_of_Mondov%C3%AC
 abriu                               museo-storico-dell-arma-di-cavalleria  https://it.wikipedia.org/wiki/Museo_storico_dell'Arma_di_cavalleria
 abriu                               sinagoga-di-cuneo  https://en.wikipedia.org/wiki/Synagogue_of_Cuneo
-abriu                               casa-cavassa  https://it.wikipedia.org/wiki/Casa_Cavassa
-abriu                               santuario-della-madonna-del-sasso  https://en.wikipedia.org/wiki/Sanctuary_of_Madonna_del_Sasso
-abriu                               megamuseo  https://it.wikipedia.org/wiki/MegaMuseo
-abriu                               basilica-mauriziana  https://en.wikipedia.org/wiki/Basilica_of_Saints_Maurice_and_Lazarus
-abriu                               chiesa-cattedrale-dei-santi-pietro-e-marco-in-alessandria  https://en.wikipedia.org/wiki/Alessandria_Cathedral
-abriu                               museo-accorsi-ometto  https://it.wikipedia.org/wiki/Museo_Accorsi-Ometto
-abriu                               piazza-carlo-felice  https://en.wikipedia.org/wiki/Piazza_Carlo_Felice
-abriu                               museo-regionale-di-scienze-naturali  https://it.wikipedia.org/wiki/Museo_regionale_di_scienze_naturali_(Torino)
-abriu                               teatro-romano-di-aosta  https://it.wikipedia.org/wiki/Teatro_romano_di_Aosta
-abriu                               piazza-castello  https://en.wikipedia.org/wiki/Piazza_Castello
 vazia                               castelo-de-montalto-dora  http://www.castellomontaltodora.com/  (a página não tem texto)
-abriu                               castelo-de-fenis  https://valledaostaheritage.com/chateau-de-fenis/
-abriu                               teatro-carignano  https://en.wikipedia.org/wiki/Teatro_Carignano
-abriu                               museo-francesco-borgogna  https://it.wikipedia.org/wiki/Museo_Francesco_Borgogna
-abriu                               museo-leone  https://it.wikipedia.org/wiki/Museo_Leone
-abriu                               palazzo-chiablese  https://en.wikipedia.org/wiki/Palazzo_Chiablese
-não existe ou site fora do ar       forte-di-vinadio  http://www.fortedivinadio.it  (o site demorou demais para responder)
-abriu                               museo-dell-ombrello-e-del-parasole  https://it.wikipedia.org/wiki/Museo_dell%27ombrello_e_del_parasole
-abriu                               lingotto  https://en.wikipedia.org/wiki/Lingotto
 abriu                               castelo-saboia  https://valledaostaheritage.com/it/castel-savoia/
+abriu                               santuario-della-madonna-del-sasso  https://en.wikipedia.org/wiki/Sanctuary_of_Madonna_del_Sasso
+abriu                               casa-cavassa  https://it.wikipedia.org/wiki/Casa_Cavassa
 abriu                               castello-di-ussel  https://www.lovevda.it/fr/base-de-donnees/8/chateaux-et-tours/chatillon/chateau-d-ussel/809
 abriu                               teatro-romano-di-aosta  https://valledaostaheritage.com/fr/teatro-romano/
 recusada pelo site                  cittadella-di-alessandria  http://www.cultural.it/news/articolo.asp?id=559  (o site recusou o pedido (erro 403))
-abriu                               museo-dell-ombrello-e-del-parasole  https://it.wikipedia.org/wiki/Museo_dell'ombrello_e_del_parasole
-abriu                               lago-di-viverone  https://en.wikipedia.org/wiki/Lake_Viverone
+abriu                               basilica-mauriziana  https://en.wikipedia.org/wiki/Basilica_of_Saints_Maurice_and_Lazarus
+abriu                               megamuseo  https://it.wikipedia.org/wiki/MegaMuseo
 abriu                               chatel-argent  https://www.regione.vda.it/cultura/patrimonio/castelli/chatel-argent/default_f.aspx
-abriu                               laboratorio-museo-tecnologicamente  https://it.wikipedia.org/wiki/Laboratorio-Museo_Tecnologicamente
-abriu                               lago-di-ceresole  https://en.wikipedia.org/wiki/Lago_di_Ceresole
-abriu                               palazzo-mazzetti  https://it.wikipedia.org/wiki/Palazzo_Mazzetti
-abriu                               lago-serru  https://en.wikipedia.org/wiki/Serr%C3%B9_Lake
+abriu                               chiesa-cattedrale-dei-santi-pietro-e-marco-in-alessandria  https://en.wikipedia.org/wiki/Alessandria_Cathedral
+abriu                               museo-accorsi-ometto  https://it.wikipedia.org/wiki/Museo_Accorsi-Ometto
 abriu                               castello-sarriod-de-la-tour  http://www.regione.vda.it/cultura/patrimonio/castelli/castello_sarriod/default_f.asp
+abriu                               museo-regionale-di-scienze-naturali  https://it.wikipedia.org/wiki/Museo_regionale_di_scienze_naturali_(Torino)
+abriu                               piazza-carlo-felice  https://en.wikipedia.org/wiki/Piazza_Carlo_Felice
+abriu                               piazza-castello  https://en.wikipedia.org/wiki/Piazza_Castello
+abriu                               teatro-romano-di-aosta  https://it.wikipedia.org/wiki/Teatro_romano_di_Aosta
+abriu                               castello-di-aymavilles  https://www.regione.vda.it/cultura/patrimonio/castelli/castello_aymavilles/default_f.asp
+abriu                               porta-pretoria  http://www.lovevda.it/it/banca-dati/8/monumenti-romani/aosta/porta-praetoria/730
+abriu                               teatro-carignano  https://en.wikipedia.org/wiki/Teatro_Carignano
+abriu                               museo-francesco-borgogna  https://it.wikipedia.org/wiki/Museo_Francesco_Borgogna
+abriu                               castello-di-saint-pierre  http://www.regione.vda.it/cultura/patrimonio/castelli/castello_saintpierre/default_f.asp
+abriu                               palazzo-chiablese  https://en.wikipedia.org/wiki/Palazzo_Chiablese
+abriu                               museo-leone  https://it.wikipedia.org/wiki/Museo_Leone
+abriu                               castello-di-grinzane-cavour  https://www.castellogrinzane.com/
+abriu                               castello-di-rivoli  http://www.castellodirivoli.it
+abriu                               lingotto  https://en.wikipedia.org/wiki/Lingotto
+abriu                               museo-dell-ombrello-e-del-parasole  https://it.wikipedia.org/wiki/Museo_dell%27ombrello_e_del_parasole
+abriu                               museo-dell-ombrello-e-del-parasole  https://it.wikipedia.org/wiki/Museo_dell'ombrello_e_del_parasole
+abriu                               megamuseo  http://www.regione.vda.it/cultura/patrimonio/siti_archeologici/st_martin/default_i.aspx
+abriu                               lago-di-viverone  https://en.wikipedia.org/wiki/Lake_Viverone
+abriu                               lago-di-ceresole  https://en.wikipedia.org/wiki/Lago_di_Ceresole
+não existe ou site fora do ar       ricetto-di-candelo  https://www.borghimagazine.it/en/village/25/BI/ricetto-di-candelo  (o site respondeu com erro 404)
+abriu                               laboratorio-museo-tecnologicamente  https://it.wikipedia.org/wiki/Laboratorio-Museo_Tecnologicamente
+abriu                               museo-archeologico-regionale-della-valle-d-aosta  http://www.regione.vda.it/cultura/mostre_musei/musei/mar_aosta/default_i.asp
+abriu                               lago-serru  https://en.wikipedia.org/wiki/Serr%C3%B9_Lake
+abriu                               palazzo-mazzetti  https://it.wikipedia.org/wiki/Palazzo_Mazzetti
+abriu                               collegiata-di-sant-orso  http://www.regione.vda.it
 abriu                               parco-naturale-la-mandria  https://en.wikipedia.org/wiki/La_Mandria_Regional_Park
 abriu                               museo-del-paesaggio  https://it.wikipedia.org/wiki/Museo_del_paesaggio
-abriu                               museo-del-territorio-biellese  https://it.wikipedia.org/wiki/Museo_del_Territorio_biellese
+abriu                               museo-di-antropologia-criminale-cesare-lombroso  https://www.museolombroso.unito.it/
+abriu                               sacra-di-san-michele  https://www.sacradisanmichele.com
 abriu                               parco-nazionale-della-val-grande  https://en.wikipedia.org/wiki/Val_Grande_National_Park
-abriu                               castello-di-aymavilles  https://www.regione.vda.it/cultura/patrimonio/castelli/castello_aymavilles/default_f.asp
+abriu                               museo-del-territorio-biellese  https://it.wikipedia.org/wiki/Museo_del_Territorio_biellese
+abriu                               museo-storico-dell-arma-di-cavalleria  http://www.museocavalleria.it
+abriu                               biblioteca-della-sacra-di-san-michele  http://www.sacradisanmichele.com/
 abriu                               oasi-zegna  https://en.wikipedia.org/wiki/Oasi_Zegna
 abriu                               museo-della-sindone  https://it.wikipedia.org/wiki/Museo_della_Sindone
-abriu                               porta-pretoria  http://www.lovevda.it/it/banca-dati/8/monumenti-romani/aosta/porta-praetoria/730
-abriu                               castello-di-saint-pierre  http://www.regione.vda.it/cultura/patrimonio/castelli/castello_saintpierre/default_f.asp
 abriu                               riserva-naturale-della-bessa  https://en.wikipedia.org/wiki/Bessa_Natural_Reserve
 abriu                               museo-pietro-micca  https://it.wikipedia.org/wiki/Museo_Civico_Pietro_Micca_e_dell%27Assedio_di_Torino_del_1706
-abriu                               castello-di-grinzane-cavour  https://www.castellogrinzane.com/
-abriu                               museo-pietro-micca  https://it.wikipedia.org/wiki/Museo_Civico_Pietro_Micca_e_dell'Assedio_di_Torino_del_1706
 abriu                               parco-naturale-del-marguareis  https://en.wikipedia.org/wiki/Natural_Park_of_Marguareis
-não existe ou site fora do ar       castello-di-rivoli  http://www.castellodirivoli.it  (o site demorou demais para responder)
+abriu                               museo-pietro-micca  https://it.wikipedia.org/wiki/Museo_Civico_Pietro_Micca_e_dell'Assedio_di_Torino_del_1706
+abriu                               museo-accorsi-ometto  http://www.fondazioneaccorsi-ometto.it
 abriu                               riserva-naturale-del-parco-burcina-felice-piacenza  https://en.wikipedia.org/wiki/Parco_Burcina_Natural_Reserve
 abriu                               museo-ferroviario-piemontese  https://it.wikipedia.org/wiki/Museo_ferroviario_piemontese
-abriu                               megamuseo  http://www.regione.vda.it/cultura/patrimonio/siti_archeologici/st_martin/default_i.aspx
+abriu                               museo-regionale-di-scienze-naturali  https://mrsntorino.it/
 abriu                               giardino-botanico-alpinia  https://en.wikipedia.org/wiki/Giardino_Botanico_Alpinia
 abriu                               anfiteatro-romano-di-aosta  https://it.wikipedia.org/wiki/Anfiteatro_romano_di_Aosta
-não existe ou site fora do ar       ricetto-di-candelo  https://www.borghimagazine.it/en/village/25/BI/ricetto-di-candelo  (o site respondeu com erro 404)
+abriu                               museo-francesco-borgogna  http://www.museoborgogna.it
 abriu                               giardino-botanico-alpino-paradisia  https://en.wikipedia.org/wiki/Paradisia_Alpine_Botanical_Garden
 abriu                               museo-archeologico-regionale-della-valle-d-aosta  https://it.wikipedia.org/wiki/Museo_archeologico_regionale_della_Valle_d%27Aosta
-abriu                               museo-archeologico-regionale-della-valle-d-aosta  http://www.regione.vda.it/cultura/mostre_musei/musei/mar_aosta/default_i.asp
-abriu                               museo-archeologico-regionale-della-valle-d-aosta  https://it.wikipedia.org/wiki/Museo_archeologico_regionale_della_Valle_d'Aosta
-abriu                               giardini-botanici-di-villa-taranto  https://en.wikipedia.org/wiki/Giardini_Botanici_Villa_Taranto
-abriu                               collegiata-di-sant-orso  http://www.regione.vda.it
-abriu                               giardino-botanico-di-oropa  https://en.wikipedia.org/wiki/Giardino_Botanico_di_Oropa
-abriu                               museo-dell-artigianato-valdostano-di-tradizione  https://it.wikipedia.org/wiki/Museo_dell%27artigianato_valdostano_di_tradizione
-abriu                               museo-di-antropologia-criminale-cesare-lombroso  https://www.museolombroso.unito.it/
-abriu                               museo-dell-artigianato-valdostano-di-tradizione  https://it.wikipedia.org/wiki/Museo_dell'artigianato_valdostano_di_tradizione
-abriu                               villa-pallavicino  https://en.wikipedia.org/wiki/Villa_Pallavicino,_Stresa
-abriu                               museo-storico-dell-arma-di-cavalleria  http://www.museocavalleria.it
-abriu                               sacro-monte-di-varallo  https://it.wikipedia.org/wiki/Sacro_Monte_di_Varallo
-abriu                               zoom-torino  https://en.wikipedia.org/wiki/Zoom_Torino
-abriu                               mottarone  https://en.wikipedia.org/wiki/Mottarone
-abriu                               sacro-monte-di-andorno  https://it.wikipedia.org/wiki/Sacro_Monte_di_Andorno
-abriu                               gran-paradiso  https://en.wikipedia.org/wiki/Gran_Paradiso
-abriu                               sacro-monte-di-graglia  https://it.wikipedia.org/wiki/Sacro_Monte_di_Graglia
-abriu                               sacro-monte-di-orta  https://it.wikipedia.org/wiki/Sacro_Monte_di_Orta
-abriu                               macico-do-monte-rosa  https://en.wikipedia.org/wiki/Monte_Rosa
-abriu                               j-museum  https://it.wikipedia.org/wiki/J-Museum
-abriu                               grandes-jorasses  https://en.wikipedia.org/wiki/Grandes_Jorasses
-abriu                               sacra-di-san-michele  https://www.sacradisanmichele.com
-abriu                               tour-du-mont-blanc  https://en.wikipedia.org/wiki/Tour_du_Mont_Blanc
-abriu                               marengo-museum  https://it.wikipedia.org/wiki/Marengo_Museum
-abriu                               biblioteca-della-sacra-di-san-michele  http://www.sacradisanmichele.com/
-abriu                               museo-lavazza  https://it.wikipedia.org/wiki/Museo_Lavazza
-abriu                               colle-del-nivolet  https://en.wikipedia.org/wiki/Nivolet_Pass
-abriu                               passo-do-pequeno-sao-bernardo  https://en.wikipedia.org/wiki/Little_St_Bernard_Pass
-abriu                               museo-del-tesoro-del-duomo  https://it.wikipedia.org/wiki/Museo_del_Tesoro_del_Duomo_di_Vercelli
-abriu                               museo-della-frutta-di-torino  https://it.wikipedia.org/wiki/Museo_della_frutta_di_Torino
-abriu                               vale-veny  https://en.wikipedia.org/wiki/Val_Veny
-abriu                               museo-accorsi-ometto  http://www.fondazioneaccorsi-ometto.it
-abriu                               valsesia  https://en.wikipedia.org/wiki/Valsesia
-abriu                               museo-civico-d-arte-antica  https://it.wikipedia.org/wiki/Museo_civico_d%27arte_antica
-não existe ou site fora do ar       casa-cavassa  http://www.casacavassa.it  (o site demorou demais para responder)
-abriu                               val-divedro  https://en.wikipedia.org/wiki/Simplon_Valley
-abriu                               fondazione-sandretto-re-rebaudengo  https://it.wikipedia.org/wiki/Fondazione_Sandretto_Re_Rebaudengo
-abriu                               museo-francesco-borgogna  http://www.museoborgogna.it
-abriu                               museo-regionale-di-scienze-naturali  https://mrsntorino.it/
-abriu                               filatoio-rosso-di-caraglio  https://it.wikipedia.org/wiki/Filatoio_Rosso_di_Caraglio
-abriu                               val-di-cogne  https://en.wikipedia.org/wiki/Cogne_Valley
 abriu                               museo-leone  http://www.museoleone.it
-abriu                               laboratorio-museo-tecnologicamente  http://www.museotecnologicamente.it
-abriu                               passo-del-monte-moro  https://en.wikipedia.org/wiki/Monte_Moro_Pass
-abriu                               abbazia-di-novalesa  https://it.wikipedia.org/wiki/Abbazia_di_Novalesa
+abriu                               giardini-botanici-di-villa-taranto  https://en.wikipedia.org/wiki/Giardini_Botanici_Villa_Taranto
+abriu                               museo-archeologico-regionale-della-valle-d-aosta  https://it.wikipedia.org/wiki/Museo_archeologico_regionale_della_Valle_d'Aosta
 abriu                               museo-dell-ombrello-e-del-parasole  https://www.museodellombrello.org
+abriu                               giardino-botanico-di-oropa  https://en.wikipedia.org/wiki/Giardino_Botanico_di_Oropa
+abriu                               laboratorio-museo-tecnologicamente  http://www.museotecnologicamente.it
+abriu                               museo-dell-artigianato-valdostano-di-tradizione  https://it.wikipedia.org/wiki/Museo_dell%27artigianato_valdostano_di_tradizione
 recusada pelo site                  palazzo-mazzetti  https://www.palazzomazzetti.eu  (o site recusou o pedido (erro 403))
+abriu                               villa-pallavicino  https://en.wikipedia.org/wiki/Villa_Pallavicino,_Stresa
+abriu                               museo-dell-artigianato-valdostano-di-tradizione  https://it.wikipedia.org/wiki/Museo_dell'artigianato_valdostano_di_tradizione
+abriu                               museo-del-paesaggio  https://www.museodelpaesaggio.it/
 não existe ou site fora do ar       museo-del-territorio-biellese  http://www.museodelterritorio.biella.it/  (robots.txt respondeu com erro 503)
 abriu                               museo-della-sindone  http://www.sindone.it
+abriu                               zoom-torino  https://en.wikipedia.org/wiki/Zoom_Torino
+abriu                               sacro-monte-di-varallo  https://it.wikipedia.org/wiki/Sacro_Monte_di_Varallo
+não existe ou site fora do ar       museo-ferroviario-piemontese  http://www.museoferroviariopiemontese.com  (falha de conexão: fetch failed other side closed UND_ERR_SOCKET)
+abriu                               mottarone  https://en.wikipedia.org/wiki/Mottarone
+não existe ou site fora do ar       casa-cavassa  http://www.casacavassa.it  (o site demorou demais para responder)
+abriu                               sacro-monte-di-andorno  https://it.wikipedia.org/wiki/Sacro_Monte_di_Andorno
+abriu                               museo-dell-artigianato-valdostano-di-tradizione  http://www.lartisana.vda.it
+abriu                               gran-paradiso  https://en.wikipedia.org/wiki/Gran_Paradiso
+abriu                               sacro-monte-di-graglia  https://it.wikipedia.org/wiki/Sacro_Monte_di_Graglia
+abriu                               sacro-monte-di-andorno  http://santuariosangiovanni.it/
+abriu                               macico-do-monte-rosa  https://en.wikipedia.org/wiki/Monte_Rosa
+abriu                               sacro-monte-di-orta  https://it.wikipedia.org/wiki/Sacro_Monte_di_Orta
+não existe ou site fora do ar       sacro-monte-di-graglia  http://www.santuariodigraglia.it/  (falha de conexão: fetch failed other side closed UND_ERR_SOCKET)
+recusada pelo site                  sacro-monte-di-orta  http://www.sacromonteorta.it  (o robots.txt do site não permite abrir esta página)
+abriu                               grandes-jorasses  https://en.wikipedia.org/wiki/Grandes_Jorasses
+abriu                               j-museum  https://it.wikipedia.org/wiki/J-Museum
+abriu                               j-museum  https://www.juventus.com/it/biglietti/museum-tour/
+abriu                               tour-du-mont-blanc  https://en.wikipedia.org/wiki/Tour_du_Mont_Blanc
+abriu                               marengo-museum  https://it.wikipedia.org/wiki/Marengo_Museum
+abriu                               colle-del-nivolet  https://en.wikipedia.org/wiki/Nivolet_Pass
+abriu                               museo-lavazza  https://it.wikipedia.org/wiki/Museo_Lavazza
+abriu                               passo-do-pequeno-sao-bernardo  https://en.wikipedia.org/wiki/Little_St_Bernard_Pass
+abriu                               museo-del-tesoro-del-duomo  https://it.wikipedia.org/wiki/Museo_del_Tesoro_del_Duomo_di_Vercelli
+abriu                               sacro-monte-di-varallo  http://www.sacromontedivarallo.it
+abriu                               vale-veny  https://en.wikipedia.org/wiki/Val_Veny
+abriu                               museo-della-frutta-di-torino  https://it.wikipedia.org/wiki/Museo_della_frutta_di_Torino
+abriu                               valsesia  https://en.wikipedia.org/wiki/Valsesia
+abriu                               museo-civico-d-arte-antica  https://it.wikipedia.org/wiki/Museo_civico_d%27arte_antica
+abriu                               val-divedro  https://en.wikipedia.org/wiki/Simplon_Valley
+abriu                               fondazione-sandretto-re-rebaudengo  https://it.wikipedia.org/wiki/Fondazione_Sandretto_Re_Rebaudengo
+abriu                               museo-lavazza  https://www.lavazza.it/it/museo-lavazza.html
+abriu                               val-di-cogne  https://en.wikipedia.org/wiki/Cogne_Valley
+abriu                               filatoio-rosso-di-caraglio  https://it.wikipedia.org/wiki/Filatoio_Rosso_di_Caraglio
+abriu                               passo-del-monte-moro  https://en.wikipedia.org/wiki/Monte_Moro_Pass
+abriu                               abbazia-di-novalesa  https://it.wikipedia.org/wiki/Abbazia_di_Novalesa
 abriu                               passo-dei-salati  https://en.wikipedia.org/wiki/Passo_dei_Salati
 abriu                               abbazia-di-sant-antonio-di-ranverso  https://it.wikipedia.org/wiki/Abbazia_di_Sant%27Antonio_di_Ranverso
-não existe ou site fora do ar       museo-ferroviario-piemontese  http://www.museoferroviariopiemontese.com  (falha de conexão: fetch failed other side closed UND_ERR_SOCKET)
-abriu                               museo-del-paesaggio  https://www.museodelpaesaggio.it/
 abriu                               collegiata-di-sant-orso  https://it.wikipedia.org/wiki/Collegiata_di_Sant%27Orso
 abriu                               cascate-di-lillaz  https://en.wikipedia.org/wiki/Lillaz_Falls
 abriu                               ponte-acquedotto-di-grand-arvou  https://en.wikipedia.org/wiki/Bridge_of_Grand_Arvou
 abriu                               certosa-di-pesio  https://it.wikipedia.org/wiki/Certosa_di_Pesio
-abriu                               museo-dell-artigianato-valdostano-di-tradizione  http://www.lartisana.vda.it
+não existe ou site fora do ar       marengo-museum  http://www.marengomuseum.it  (o site demorou demais para responder)
 abriu                               ponte-vittorio-emanuele-i  https://en.wikipedia.org/wiki/Victor_Emmanuel_I_Bridge
 abriu                               abbazia-di-santa-fede  https://it.wikipedia.org/wiki/Abbazia_di_Santa_Fede
-abriu                               sacro-monte-di-andorno  http://santuariosangiovanni.it/
-abriu                               duomo-di-cuneo  https://it.wikipedia.org/wiki/Duomo_di_Cuneo
 abriu                               ivrea  https://en.wikipedia.org/wiki/Ivrea
-abriu                               sacro-monte-di-graglia  http://www.santuariodigraglia.it/
-abriu                               duomo-di-fossano  https://it.wikipedia.org/wiki/Duomo_di_Fossano
+abriu                               duomo-di-cuneo  https://it.wikipedia.org/wiki/Duomo_di_Cuneo
 abriu                               vercelli  https://en.wikipedia.org/wiki/Vercelli
-recusada pelo site                  sacro-monte-di-orta  http://www.sacromonteorta.it  (o robots.txt do site não permite abrir esta página)
+abriu                               duomo-di-fossano  https://it.wikipedia.org/wiki/Duomo_di_Fossano
 abriu                               basilica-di-san-vittore  https://it.wikipedia.org/wiki/Basilica_di_San_Vittore_(Verbania)
-abriu                               j-museum  https://www.juventus.com/it/biglietti/museum-tour/
-abriu                               basilica-di-san-sebastiano  https://it.wikipedia.org/wiki/Basilica_di_San_Sebastiano_(Biella)
-abriu                               sacro-monte-di-varallo  http://www.sacromontedivarallo.it
-abriu                               cappella-dei-mercanti-di-torino  https://it.wikipedia.org/wiki/Cappella_dei_Mercanti_di_Torino
-abriu                               museo-lavazza  https://www.lavazza.it/it/museo-lavazza.html
-abriu                               marengo-museum  http://www.marengomuseum.it
-abriu                               chiesa-di-san-filippo-neri  https://it.wikipedia.org/wiki/Chiesa_di_San_Filippo_Neri_(Torino)
-abriu                               sinagoga-di-mondovi  https://it.wikipedia.org/wiki/Sinagoga_di_Mondov%C3%AC
 abriu                               fondazione-sandretto-re-rebaudengo  http://www.fsrr.org
-abriu                               sinagoga-di-cuneo  https://it.wikipedia.org/wiki/Sinagoga_di_Cuneo
-abriu                               museo-del-tesoro-del-duomo  http://www.tesorodelduomovc.it
-abriu                               sinagoga-e-museo-ebraico-di-asti  https://it.wikipedia.org/wiki/Sinagoga_e_museo_ebraico_di_Asti
+abriu                               basilica-di-san-sebastiano  https://it.wikipedia.org/wiki/Basilica_di_San_Sebastiano_(Biella)
+abriu                               cappella-dei-mercanti-di-torino  https://it.wikipedia.org/wiki/Cappella_dei_Mercanti_di_Torino
 abriu                               filatoio-rosso-di-caraglio  http://www.filatoiocaraglio.it
-recusada pelo site                  abbazia-di-sant-antonio-di-ranverso  https://www.mauriziano.it  (o site recusou o pedido (erro 403))
-abriu                               collegiata-di-san-secondo  https://it.wikipedia.org/wiki/Collegiata_di_San_Secondo
+não existe ou site fora do ar       museo-della-frutta-di-torino  http://www.museodellafrutta.it  (o site demorou demais para responder)
+abriu                               chiesa-di-san-filippo-neri  https://it.wikipedia.org/wiki/Chiesa_di_San_Filippo_Neri_(Torino)
+abriu                               museo-del-tesoro-del-duomo  http://www.tesorodelduomovc.it
+abriu                               sinagoga-di-mondovi  https://it.wikipedia.org/wiki/Sinagoga_di_Mondov%C3%AC
+abriu                               abbazia-di-sant-antonio-di-ranverso  https://www.mauriziano.it
 abriu                               certosa-di-pesio  https://www.certosadipesio.org/
+abriu                               sinagoga-di-cuneo  https://it.wikipedia.org/wiki/Sinagoga_di_Cuneo
+abriu                               cappella-dei-mercanti-di-torino  https://cappelladeibanchieriemercanti.blogspot.it/
+abriu                               chiesa-di-san-filippo-neri  http://www.sanfilippotorino.it
+não existe ou site fora do ar       sinagoga-e-museo-ebraico-di-asti  http://www.astiebraica.it  (o endereço do site não foi encontrado)
+abriu                               sinagoga-e-museo-ebraico-di-asti  https://it.wikipedia.org/wiki/Sinagoga_e_museo_ebraico_di_Asti
+abriu                               basilica-di-san-vittore  http://www.basvit.it
+abriu                               collegiata-di-san-secondo  https://it.wikipedia.org/wiki/Collegiata_di_San_Secondo
+abriu                               basilica-mauriziana  http://arciconfraternitasantimaurizioelazzaro.it/
 abriu                               santuario-della-madonna-del-sasso  https://it.wikipedia.org/wiki/Santuario_della_Madonna_del_Sasso_(Madonna_del_Sasso)
 abriu                               basilica-mauriziana  https://it.wikipedia.org/wiki/Basilica_Mauriziana
-abriu                               chiesa-cattedrale-dei-santi-pietro-e-marco-in-alessandria  https://it.wikipedia.org/wiki/Duomo_di_Alessandria
-abriu                               basilica-di-san-vittore  http://www.basvit.it
-abriu                               cappella-dei-mercanti-di-torino  https://cappelladeibanchieriemercanti.blogspot.it/
-abriu                               chiesa-di-san-domenico-2  https://it.wikipedia.org/wiki/Chiesa_di_San_Domenico_(Casale_Monferrato)
-abriu                               piazza-carlo-felice  https://it.wikipedia.org/wiki/Piazza_Carlo_Felice
-abriu                               piazza-carlo-alberto  https://it.wikipedia.org/wiki/Piazza_Carlo_Alberto_(Torino)
 abriu                               abbazia-di-novalesa  http://www.abbazianovalesa.org
-não existe ou site fora do ar       sinagoga-e-museo-ebraico-di-asti  http://www.astiebraica.it  (o endereço do site não foi encontrado)
-abriu                               chiesa-di-san-filippo-neri  http://www.sanfilippotorino.it
-abriu                               piazza-castello  https://it.wikipedia.org/wiki/Piazza_Castello_(Torino)
-abriu                               basilica-mauriziana  http://arciconfraternitasantimaurizioelazzaro.it/
-abriu                               piazza-galimberti  https://it.wikipedia.org/wiki/Piazza_Galimberti
-abriu                               museo-della-frutta-di-torino  http://www.museodellafrutta.it
 abriu                               piazza-castello  https://pt.wikivoyage.org/wiki/Turim
 abriu                               porta-palazzo  https://pt.wikivoyage.org/wiki/Turim
-abriu                               teatro-carignano  https://it.wikipedia.org/wiki/Teatro_Carignano
-abriu                               teatro-vittorio-alfieri  https://it.wikipedia.org/wiki/Teatro_Vittorio_Alfieri_(Asti)
+abriu                               chiesa-cattedrale-dei-santi-pietro-e-marco-in-alessandria  https://it.wikipedia.org/wiki/Duomo_di_Alessandria
+abriu                               chiesa-di-san-domenico-2  https://it.wikipedia.org/wiki/Chiesa_di_San_Domenico_(Casale_Monferrato)
 abriu                               teatro-carignano  http://www.teatrostabiletorino.it
-abriu                               palazzo-alfieri  https://it.wikipedia.org/wiki/Palazzo_Alfieri_(Asti)
-abriu                               palazzo-bolongaro  https://it.wikipedia.org/wiki/Palazzo_Bolongaro
+abriu                               piazza-carlo-felice  https://it.wikipedia.org/wiki/Piazza_Carlo_Felice
 abriu                               teatro-vittorio-alfieri  https://www.teatroalfieriasti.it
-abriu                               palazzo-chiablese  https://it.wikipedia.org/wiki/Palazzo_Chiablese
 não existe ou site fora do ar       collegiata-di-san-secondo  http://www.webdiocesi.chiesacattolica.it/cci_new/s2magazine/index1.jsp?idPagina=1833  (robots.txt respondeu com erro 502)
 não existe ou site fora do ar       palazzo-chiablese  http://www.piemonte.beniculturali.it  (o endereço do site não foi encontrado)
-abriu                               lingotto  https://it.wikipedia.org/wiki/Lingotto_(comprensorio)
+abriu                               piazza-carlo-alberto  https://it.wikipedia.org/wiki/Piazza_Carlo_Alberto_(Torino)
+abriu                               piazza-castello  https://it.wikipedia.org/wiki/Piazza_Castello_(Torino)
+abriu                               piazza-galimberti  https://it.wikipedia.org/wiki/Piazza_Galimberti
 não existe ou site fora do ar       chiesa-cattedrale-dei-santi-pietro-e-marco-in-alessandria  http://www.diocesialessandria.it/DynamicPage.aspx?id=91  (o site respondeu com erro 404)
+abriu                               teatro-carignano  https://it.wikipedia.org/wiki/Teatro_Carignano
 abriu                               porta-palazzo  https://www.mercatocentrale.it/torino/
-abriu                               porta-palazzo  https://it.wikipedia.org/wiki/Porta_Palazzo
 abriu                               mausoleo-della-bela-rosin  https://bct.comune.torino.it/sedi-orari/mausoleo-della-bela-rosin
-abriu                               cavallerizza-reale  https://it.wikipedia.org/wiki/Cavallerizza_Reale
-vazia                               cavallerizza-reale  https://www.cavallerizza.to.it/  (a página não tem texto)
+abriu                               teatro-vittorio-alfieri  https://it.wikipedia.org/wiki/Teatro_Vittorio_Alfieri_(Asti)
 não existe ou site fora do ar       lago-di-viverone  http://www.regione.piemonte.it/habiweb/servlet/image.pdf?idSic=18  (o site respondeu com erro 404)
-abriu                               mausoleo-della-bela-rosin  https://it.wikipedia.org/wiki/Mausoleo_della_Bela_Rosin
+vazia                               cavallerizza-reale  https://www.cavallerizza.to.it/  (a página não tem texto)
+abriu                               palazzo-alfieri  https://it.wikipedia.org/wiki/Palazzo_Alfieri_(Asti)
 abriu                               lago-di-ceresole  http://www.comune.ceresolereale.to.it/
-abriu                               parco-naturale-la-mandria  https://www.parchireali.it/parco.mandria/
+abriu                               palazzo-bolongaro  https://it.wikipedia.org/wiki/Palazzo_Bolongaro
 recusada pelo site                  parco-nazionale-della-val-grande  https://www.parcovalgrande.it/  (o robots.txt do site não permite abrir esta página)
+abriu                               parco-naturale-la-mandria  https://www.parchireali.it/parco.mandria/
+abriu                               palazzo-chiablese  https://it.wikipedia.org/wiki/Palazzo_Chiablese
+abriu                               oasi-zegna  http://www.oasizegna.com/
+abriu                               lingotto  https://it.wikipedia.org/wiki/Lingotto_(comprensorio)
+abriu                               riserva-naturale-della-bessa  http://www.bessa.it/english.htm
+abriu                               porta-palazzo  https://it.wikipedia.org/wiki/Porta_Palazzo
+abriu                               cavallerizza-reale  https://it.wikipedia.org/wiki/Cavallerizza_Reale
+abriu                               mausoleo-della-bela-rosin  https://it.wikipedia.org/wiki/Mausoleo_della_Bela_Rosin
 abriu                               laghi-di-avigliana  https://it.wikipedia.org/wiki/Laghi_di_Avigliana
 abriu                               lago-di-viverone  https://it.wikipedia.org/wiki/Lago_di_Viverone
-abriu                               oasi-zegna  http://www.oasizegna.com/
 abriu                               lago-di-ceresole  https://it.wikipedia.org/wiki/Lago_di_Ceresole
-abriu                               riserva-naturale-della-bessa  http://www.bessa.it/english.htm
 abriu                               lago-serru  https://it.wikipedia.org/wiki/Lago_Serr%C3%B9
+abriu                               palazzo-bolongaro  https://www.rosmini.it/
 abriu                               lago-del-miage  https://it.wikipedia.org/wiki/Lago_del_Miage
+abriu                               riserva-naturale-del-parco-burcina-felice-piacenza  https://www.parcoburcina.org
 abriu                               parco-naturale-la-mandria  https://it.wikipedia.org/wiki/Parco_naturale_La_Mandria
 abriu                               parco-nazionale-della-val-grande  https://it.wikipedia.org/wiki/Parco_nazionale_della_Val_Grande
-abriu                               oasi-zegna  https://it.wikipedia.org/wiki/Oasi_Zegna
-abriu                               riserva-naturale-della-bessa  https://it.wikipedia.org/wiki/Riserva_naturale_speciale_della_Bessa
-abriu                               parco-naturale-del-marguareis  https://it.wikipedia.org/wiki/Parco_naturale_del_Marguareis
-abriu                               riserva-naturale-del-parco-burcina-felice-piacenza  https://it.wikipedia.org/wiki/Riserva_naturale_del_Parco_Burcina_Felice_Piacenza
-abriu                               palazzo-bolongaro  https://www.rosmini.it/
-abriu                               giardino-botanico-alpinia  https://it.wikipedia.org/wiki/Giardino_botanico_Alpinia
-abriu                               riserva-naturale-del-parco-burcina-felice-piacenza  https://www.parcoburcina.org
 não existe ou site fora do ar       pont-d-ael  http://www.beniculturali.it/mibac/opencms/MiBAC/sito-MiBAC/Luogo/MibacUnif/Luoghi-della-Cultura/visualizza_asset.html?id=171655&pagename=57  (o site demorou demais para responder)
 não existe ou site fora do ar       giardino-botanico-alpinia  http://www.giardinoalpinia.it/  (o endereço do site não foi encontrado)
-abriu                               giardino-botanico-alpino-paradisia  https://it.wikipedia.org/wiki/Giardino_botanico_alpino_Paradisia
-não existe ou site fora do ar       giardino-botanico-alpino-paradisia  http://grand-paradis.it/it/siti-di-interesse-naturalistico/giardino-botanico-alpino-paradisia  (o site respondeu com erro 404)
-abriu                               giardini-botanici-di-villa-taranto  https://it.wikipedia.org/wiki/Giardini_botanici_di_Villa_Taranto
-abriu                               parco-naturale-del-marguareis  http://www.vallepesio.it
-abriu                               giardino-botanico-di-oropa  https://it.wikipedia.org/wiki/Giardino_botanico_di_Oropa
-abriu                               giardino-botanico-di-oropa  http://www.gboropa.it/
+não existe ou site fora do ar       giardino-botanico-alpino-paradisia  http://grand-paradis.it/it/siti-di-interesse-naturalistico/giardino-botanico-alpino-paradisia  (falha de conexão: fetch failed other side closed UND_ERR_SOCKET)
+abriu                               oasi-zegna  https://it.wikipedia.org/wiki/Oasi_Zegna
 abriu                               giardini-botanici-di-villa-taranto  https://www.villataranto.it/
-abriu                               villa-pallavicino  https://it.wikipedia.org/wiki/Villa_Pallavicino_(Stresa)
-abriu                               zoom-torino  http://www.zoomtorino.it/
+abriu                               riserva-naturale-della-bessa  https://it.wikipedia.org/wiki/Riserva_naturale_speciale_della_Bessa
+abriu                               parco-naturale-del-marguareis  http://www.vallepesio.it
+abriu                               giardino-botanico-di-oropa  http://www.gboropa.it/
+abriu                               parco-naturale-del-marguareis  https://it.wikipedia.org/wiki/Parco_naturale_del_Marguareis
 abriu                               mottarone  http://www.mottarone.it/
-abriu                               zoom-torino  https://it.wikipedia.org/wiki/Zoom_Torino
-abriu                               gran-paradiso  http://www.grand-paradis.fr/
-abriu                               grandes-jorasses  http://www.grandesjorasses.com/
+abriu                               zoom-torino  http://www.zoomtorino.it/
+não existe ou site fora do ar       gran-bosco-di-salbertrand  http://www.parcogranboscosalbertrand.it/  (falha de conexão: fetch failed other side closed UND_ERR_SOCKET)
 abriu                               tour-du-mont-blanc  https://www.autourdumontblanc.com/
+abriu                               riserva-naturale-del-parco-burcina-felice-piacenza  https://it.wikipedia.org/wiki/Riserva_naturale_del_Parco_Burcina_Felice_Piacenza
+abriu                               gran-paradiso  http://www.grand-paradis.fr/
+recusada pelo site                  grandes-jorasses  http://www.grandesjorasses.com/  (o site recusou o pedido (erro 403))
+abriu                               giardino-botanico-alpinia  https://it.wikipedia.org/wiki/Giardino_botanico_Alpinia
+abriu                               colle-del-nivolet  http://www.cycling-challenge.com/colle-del-nivolet
+abriu                               giardino-botanico-alpino-paradisia  https://it.wikipedia.org/wiki/Giardino_botanico_alpino_Paradisia
+abriu                               vale-ferret  https://www.courmayeurmontblanc.it/en/mont_blanc/val-ferret
+abriu                               giardini-botanici-di-villa-taranto  https://it.wikipedia.org/wiki/Giardini_botanici_di_Villa_Taranto
+abriu                               val-di-rhemes  http://www.comune.rhemes-notre-dame.ao.it
+não existe ou site fora do ar       vale-veny  https://www.courmayeurmontblanc.it/en/discover-val-ferret-and-val-veny  (o site respondeu com erro 404)
+abriu                               val-divedro  http://www.valdivedro.it/
+abriu                               passo-del-monte-moro  http://www.montemoropass.it/
+abriu                               giardino-botanico-di-oropa  https://it.wikipedia.org/wiki/Giardino_botanico_di_Oropa
+abriu                               villa-pallavicino  https://it.wikipedia.org/wiki/Villa_Pallavicino_(Stresa)
+abriu                               miniere-di-cogne  https://www.minieredicogne.it/
+abriu                               zoom-torino  https://it.wikipedia.org/wiki/Zoom_Torino
 abriu                               mottarone  https://it.wikipedia.org/wiki/Mottarone
 abriu                               gran-paradiso  https://it.wikipedia.org/wiki/Gran_Paradiso
-abriu                               colle-del-nivolet  http://www.cycling-challenge.com/colle-del-nivolet
 abriu                               macico-do-monte-rosa  https://it.wikipedia.org/wiki/Monte_Rosa
-abriu                               vale-ferret  https://www.courmayeurmontblanc.it/en/mont_blanc/val-ferret
 abriu                               grandes-jorasses  https://it.wikipedia.org/wiki/Grandes_Jorasses
-não existe ou site fora do ar       vale-veny  https://www.courmayeurmontblanc.it/en/discover-val-ferret-and-val-veny  (o site respondeu com erro 404)
 abriu                               tour-du-mont-blanc  https://it.wikipedia.org/wiki/Giro_del_Monte_Bianco
-abriu                               val-di-rhemes  http://www.comune.rhemes-notre-dame.ao.it
-não existe ou site fora do ar       gran-bosco-di-salbertrand  http://www.parcogranboscosalbertrand.it/  (o site demorou demais para responder)
 abriu                               colle-del-nivolet  https://it.wikipedia.org/wiki/Colle_del_Nivolet
-abriu                               passo-del-monte-moro  http://www.montemoropass.it/
 abriu                               passo-do-pequeno-sao-bernardo  https://it.wikipedia.org/wiki/Colle_del_Piccolo_San_Bernardo
-abriu                               val-divedro  http://www.valdivedro.it/
-abriu                               miniere-di-cogne  https://www.minieredicogne.it/
 abriu                               vale-ferret  https://it.wikipedia.org/wiki/Val_Ferret_(Italia)
 abriu                               vale-veny  https://it.wikipedia.org/wiki/Val_Veny
 abriu                               valsesia  https://it.wikipedia.org/wiki/Valsesia
@@ -929,11 +929,11 @@ abriu                               vercelli  https://it.wikipedia.org/wiki/Verc
 abriu                               susa-piemonte  https://it.wikipedia.org/wiki/Susa_(Italia)
 
 217 lugar(es):
-  abriu: 762
+  abriu: 760
   vazia: 2
-  recusada pelo site: 10
+  recusada pelo site: 8
   bloqueada pela rede deste ambiente: 0
-  não existe ou site fora do ar: 39
+  não existe ou site fora do ar: 43
 ```
 
 ## trechos: ok

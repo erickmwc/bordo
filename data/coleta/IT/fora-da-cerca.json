@@ -6429,36 +6429,9 @@
       ]
     },
     {
-      "slug": "turim",
-      "city": null,
-      "negadas": [
-        {
-          "origem": "overture:brightquery",
-          "nome": "Provincia Di Torino",
-          "lat": 45.037933,
-          "lng": 6.828143,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 57 km dela"
-        }
-      ]
-    },
-    {
       "slug": "catedral-de-turim",
       "city": null,
       "negadas": [
-        {
-          "origem": "overture:meta",
-          "nome": "Chiesa di San Giovanni Battista (Salbertrand)",
-          "lat": 45.072247,
-          "lng": 6.88411,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 54 km dela"
-        },
-        {
-          "origem": "overture:meta",
-          "nome": "Chiesa di San Giovanni Battista (Salbertrand)",
-          "lat": 45.069828,
-          "lng": 6.891679,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 54 km dela"
-        },
         {
           "origem": "overture:meta",
           "nome": "Chiesa di San Giovanni Battista",
@@ -6483,15 +6456,22 @@
       ]
     },
     {
-      "slug": "lago-d-orta",
+      "slug": "reggia-di-venaria-reale",
       "city": null,
       "negadas": [
         {
           "origem": "overture:meta",
-          "nome": "Lago D'orta",
-          "lat": 45.449997,
-          "lng": 8.6167,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 38 km dela"
+          "nome": "Venaria Reale (Colorno)",
+          "lat": 44.934368,
+          "lng": 10.376731,
+          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 127 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Venaria Reale (Colorno)",
+          "lat": 44.934158,
+          "lng": 10.376329,
+          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 127 km dela"
         }
       ]
     },
@@ -6612,33 +6592,6 @@
       ]
     },
     {
-      "slug": "arco-de-augusto",
-      "city": null,
-      "negadas": [
-        {
-          "origem": "overture:meta",
-          "nome": "Arco di Augusto",
-          "lat": 45.136032,
-          "lng": 7.042934,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 42 km dela"
-        },
-        {
-          "origem": "openstreetmap",
-          "nome": "Arco di Augusto",
-          "lat": 45.136015,
-          "lng": 7.042912,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 42 km dela"
-        },
-        {
-          "origem": "wikipedia:en",
-          "nome": "Arch of Augustus (Susa)",
-          "lat": 45.136056,
-          "lng": 7.042944,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 42 km dela"
-        }
-      ]
-    },
-    {
       "slug": "igreja-de-sao-lourenco",
       "city": null,
       "negadas": [
@@ -6652,225 +6605,22 @@
       ]
     },
     {
-      "slug": "basilica-di-sant-andrea",
+      "slug": "duomo-di-biella",
       "city": null,
       "negadas": [
         {
           "origem": "overture:meta",
-          "nome": "Basilica di Sant'Andrea",
-          "lat": 45.328676,
-          "lng": 8.418863,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 38 km dela"
+          "nome": "Chiesa di Santo Stefano (Colorno)",
+          "lat": 44.931095,
+          "lng": 10.37466,
+          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 127 km dela"
         },
         {
           "origem": "overture:meta",
-          "nome": "Abbazia di Sant'Andrea",
-          "lat": 45.328777,
-          "lng": 8.41904,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 38 km dela"
-        },
-        {
-          "origem": "overture:meta",
-          "nome": "Abbazia di Sant'Andrea Vercelli",
-          "lat": 45.325333,
-          "lng": 8.42243,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 38 km dela"
-        },
-        {
-          "origem": "openstreetmap",
-          "nome": "Basilica di Sant'Andrea",
-          "lat": 45.328798,
-          "lng": 8.419193,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 38 km dela"
-        },
-        {
-          "origem": "wikipedia:en",
-          "nome": "Basilica di Sant'Andrea",
-          "lat": 45.32874,
-          "lng": 8.41923,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 38 km dela"
-        }
-      ]
-    },
-    {
-      "slug": "duomo-di-vercelli",
-      "city": null,
-      "negadas": [
-        {
-          "origem": "overture:meta",
-          "nome": "Vercelli Duomo",
-          "lat": 45.330128,
-          "lng": 8.421927,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 38 km dela"
-        },
-        {
-          "origem": "overture:meta",
-          "nome": "Cattedrale di Sant'Eusebio",
-          "lat": 45.330219,
-          "lng": 8.422027,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 38 km dela"
-        },
-        {
-          "origem": "openstreetmap",
-          "nome": "Duomo di Vercelli",
-          "lat": 45.33016,
-          "lng": 8.422636,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 38 km dela"
-        },
-        {
-          "origem": "wikipedia:en",
-          "nome": "Vercelli Cathedral",
-          "lat": 45.330189,
-          "lng": 8.422469,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 38 km dela"
-        },
-        {
-          "origem": "wikipedia:it",
-          "nome": "Duomo di Vercelli",
-          "lat": 45.330278,
-          "lng": 8.422778,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 38 km dela"
-        }
-      ]
-    },
-    {
-      "slug": "parco-del-valentino",
-      "city": null,
-      "negadas": [
-        {
-          "origem": "overture:meta",
-          "nome": "Parco del Valentino",
-          "lat": 45.448612,
-          "lng": 8.610718,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 38 km dela"
-        },
-        {
-          "origem": "openstreetmap",
-          "nome": "Parco del Valentino",
-          "lat": 45.448565,
-          "lng": 8.610722,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 38 km dela"
-        }
-      ]
-    },
-    {
-      "slug": "cattedrale-di-aosta",
-      "city": null,
-      "negadas": [
-        {
-          "origem": "overture:meta",
-          "nome": "Cattedrale di Santa Maria Assunta",
-          "lat": 45.449051,
-          "lng": 8.619221,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 38 km dela"
-        }
-      ]
-    },
-    {
-      "slug": "cattedrale-di-ivrea",
-      "city": null,
-      "negadas": [
-        {
-          "origem": "overture:meta",
-          "nome": "Cattedrale di Santa Maria Assunta",
-          "lat": 45.449051,
-          "lng": 8.619221,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 38 km dela"
-        },
-        {
-          "origem": "overture:meta",
-          "nome": "Chiesa di Santa Maria Assunta",
-          "lat": 45.357761,
-          "lng": 8.46625,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 42 km dela"
-        }
-      ]
-    },
-    {
-      "slug": "cattedrale-di-san-giusto",
-      "city": null,
-      "negadas": [
-        {
-          "origem": "overture:meta",
-          "nome": "Cattedrale di San Giusto",
-          "lat": 45.137177,
-          "lng": 7.044721,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 42 km dela"
-        },
-        {
-          "origem": "openstreetmap",
-          "nome": "Cattedrale di San Giusto",
-          "lat": 45.137098,
-          "lng": 7.045057,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 42 km dela"
-        },
-        {
-          "origem": "wikipedia:en",
-          "nome": "Susa Cathedral",
-          "lat": 45.137222,
-          "lng": 7.044722,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 42 km dela"
-        }
-      ]
-    },
-    {
-      "slug": "sinagoga-di-vercelli",
-      "city": null,
-      "negadas": [
-        {
-          "origem": "overture:meta",
-          "nome": "Sinagoga di Vercelli",
-          "lat": 45.325703,
-          "lng": 8.42586,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 38 km dela"
-        },
-        {
-          "origem": "openstreetmap",
-          "nome": "Sinagoga di Vercelli",
-          "lat": 45.325766,
-          "lng": 8.425826,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 38 km dela"
-        },
-        {
-          "origem": "wikipedia:en",
-          "nome": "Vercelli Synagogue",
-          "lat": 45.325747,
-          "lng": 8.425861,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 38 km dela"
-        },
-        {
-          "origem": "wikipedia:it",
-          "nome": "Sinagoga di Vercelli",
-          "lat": 45.32577,
-          "lng": 8.42586,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 38 km dela"
-        }
-      ]
-    },
-    {
-      "slug": "arco-di-augusto",
-      "city": null,
-      "negadas": [
-        {
-          "origem": "overture:meta",
-          "nome": "Arco di Augusto",
-          "lat": 45.136032,
-          "lng": 7.042934,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 42 km dela"
-        },
-        {
-          "origem": "openstreetmap",
-          "nome": "Arco di Augusto",
-          "lat": 45.136015,
-          "lng": 7.042912,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 42 km dela"
-        },
-        {
-          "origem": "wikipedia:en",
-          "nome": "Arch of Augustus (Susa)",
-          "lat": 45.136056,
-          "lng": 7.042944,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 42 km dela"
+          "nome": "Chiesa di Santo Stefano (Colorno)",
+          "lat": 44.931095,
+          "lng": 10.37466,
+          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 127 km dela"
         }
       ]
     },
@@ -6884,87 +6634,6 @@
           "lat": 45.57267,
           "lng": 6.885569,
           "motivo": "fora da cerca do país: a 5,5 km dela"
-        }
-      ]
-    },
-    {
-      "slug": "novara",
-      "city": null,
-      "negadas": [
-        {
-          "origem": "overture:meta",
-          "nome": "Novara",
-          "lat": 45.441362,
-          "lng": 8.605139,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 39 km dela"
-        },
-        {
-          "origem": "overture:meta",
-          "nome": "Novara",
-          "lat": 45.437994,
-          "lng": 8.622062,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 39 km dela"
-        },
-        {
-          "origem": "overture:brightquery",
-          "nome": "Novara",
-          "lat": 45.435833,
-          "lng": 8.634755,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 40 km dela"
-        },
-        {
-          "origem": "openstreetmap",
-          "nome": "Novara",
-          "lat": 45.446405,
-          "lng": 8.619655,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 38 km dela"
-        },
-        {
-          "origem": "wikipedia:en",
-          "nome": "Novara",
-          "lat": 45.45,
-          "lng": 8.62,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 38 km dela"
-        },
-        {
-          "origem": "wikipedia:it",
-          "nome": "Novara",
-          "lat": 45.45,
-          "lng": 8.62,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 38 km dela"
-        },
-        {
-          "origem": "wikipedia:pt",
-          "nome": "Novara",
-          "lat": 45.45,
-          "lng": 8.617,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 38 km dela"
-        }
-      ]
-    },
-    {
-      "slug": "barbaresco",
-      "city": null,
-      "negadas": [
-        {
-          "origem": "overture:meta",
-          "nome": "BarBaresco",
-          "lat": 45.324303,
-          "lng": 8.422859,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 38 km dela"
-        }
-      ]
-    },
-    {
-      "slug": "bard",
-      "city": null,
-      "negadas": [
-        {
-          "origem": "openstreetmap",
-          "nome": "Bard",
-          "lat": 45.188538,
-          "lng": 6.977231,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 42 km dela"
         }
       ]
     },
@@ -6986,201 +6655,52 @@
       "city": null,
       "negadas": [
         {
-          "origem": "wikidata",
-          "nome": "Alba",
-          "lat": 44.87488,
-          "lng": 10.4577,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 169 km dela"
-        },
-        {
           "origem": "openstreetmap",
           "nome": "Alba",
           "lat": 44.875061,
           "lng": 10.457708,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 169 km dela"
+          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 135 km dela"
+        },
+        {
+          "origem": "wikidata",
+          "nome": "Alba",
+          "lat": 44.87488,
+          "lng": 10.4577,
+          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 135 km dela"
         },
         {
           "origem": "openstreetmap",
           "nome": "Alba",
           "lat": 45.324713,
           "lng": 10.211259,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 139 km dela"
+          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 107 km dela"
         }
       ]
     },
     {
-      "slug": "forte-di-fenestrelle",
+      "slug": "venaria-reale-2",
       "city": null,
       "negadas": [
         {
           "origem": "overture:meta",
-          "nome": "Forte di Fenestrelle",
-          "lat": 45.033892,
-          "lng": 7.05483,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 41 km dela"
+          "nome": "Venaria Reale (Colorno)",
+          "lat": 44.934368,
+          "lng": 10.376731,
+          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 127 km dela"
         },
         {
           "origem": "overture:meta",
-          "nome": "Forte di Fenestrelle",
-          "lat": 45.029718,
-          "lng": 7.060123,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 41 km dela"
-        },
-        {
-          "origem": "wikipedia:en",
-          "nome": "Fenestrelle Fort",
-          "lat": 45.029722,
-          "lng": 7.060556,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 41 km dela"
-        },
-        {
-          "origem": "wikipedia:it",
-          "nome": "Forte di Fenestrelle",
-          "lat": 45.030053,
-          "lng": 7.059525,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 41 km dela"
-        }
-      ]
-    },
-    {
-      "slug": "forte-di-exilles",
-      "city": null,
-      "negadas": [
-        {
-          "origem": "overture:meta",
-          "nome": "Forte di Exilles",
-          "lat": 45.100918,
-          "lng": 6.937,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 50 km dela"
-        },
-        {
-          "origem": "overture:meta",
-          "nome": "Forte di Exilles",
-          "lat": 45.099525,
-          "lng": 6.936086,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 50 km dela"
-        },
-        {
-          "origem": "overture:foursquare",
-          "nome": "Forte di Exilles",
-          "lat": 45.097889,
-          "lng": 6.932189,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 51 km dela"
+          "nome": "Venaria Reale (Colorno)",
+          "lat": 44.934158,
+          "lng": 10.376329,
+          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 127 km dela"
         },
         {
           "origem": "openstreetmap",
-          "nome": "Forte di Exilles",
-          "lat": 45.099712,
-          "lng": 6.936501,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 50 km dela"
-        },
-        {
-          "origem": "wikipedia:en",
-          "nome": "Fort of Exilles",
-          "lat": 45.0983,
-          "lng": 6.9319,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 51 km dela"
-        },
-        {
-          "origem": "wikipedia:it",
-          "nome": "Forte di Exilles",
-          "lat": 45.099628,
-          "lng": 6.936415,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 50 km dela"
-        }
-      ]
-    },
-    {
-      "slug": "museo-francesco-borgogna",
-      "city": null,
-      "negadas": [
-        {
-          "origem": "overture:meta",
-          "nome": "Museo Francesco Borgogna",
-          "lat": 45.325584,
-          "lng": 8.426836,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 38 km dela"
-        },
-        {
-          "origem": "wikipedia:en",
-          "nome": "Museo Francesco Borgogna",
-          "lat": 45.3256,
-          "lng": 8.4269,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 38 km dela"
-        },
-        {
-          "origem": "wikipedia:it",
-          "nome": "Museo Francesco Borgogna",
-          "lat": 45.325581,
-          "lng": 8.427041,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 38 km dela"
-        }
-      ]
-    },
-    {
-      "slug": "museo-leone",
-      "city": null,
-      "negadas": [
-        {
-          "origem": "overture:meta",
-          "nome": "Museo Leone",
-          "lat": 45.326714,
-          "lng": 8.422295,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 38 km dela"
-        },
-        {
-          "origem": "wikipedia:it",
-          "nome": "Museo Leone",
-          "lat": 45.326576,
-          "lng": 8.422464,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 38 km dela"
-        }
-      ]
-    },
-    {
-      "slug": "museo-del-tesoro-del-duomo",
-      "city": null,
-      "negadas": [
-        {
-          "origem": "overture:meta",
-          "nome": "Museo del Tesoro del Duomo di Vercelli",
-          "lat": 45.329765,
-          "lng": 8.423002,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 38 km dela"
-        },
-        {
-          "origem": "wikipedia:it",
-          "nome": "Museo del Tesoro del Duomo di Vercelli",
-          "lat": 45.325544,
-          "lng": 8.427397,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 38 km dela"
-        }
-      ]
-    },
-    {
-      "slug": "abbazia-di-novalesa",
-      "city": null,
-      "negadas": [
-        {
-          "origem": "openstreetmap",
-          "nome": "Abbazia di Novalesa",
-          "lat": 45.179474,
-          "lng": 7.008707,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 42 km dela"
-        },
-        {
-          "origem": "wikipedia:en",
-          "nome": "Novalesa Abbey",
-          "lat": 45.17968,
-          "lng": 7.00845,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 42 km dela"
-        },
-        {
-          "origem": "wikipedia:it",
-          "nome": "Abbazia di Novalesa",
-          "lat": 45.17946,
-          "lng": 7.00872,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 42 km dela"
+          "nome": "Venaria Reale",
+          "lat": 44.934389,
+          "lng": 10.376541,
+          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 127 km dela"
         }
       ]
     },
@@ -7218,74 +6738,15 @@
       ]
     },
     {
-      "slug": "basilica-mauriziana",
-      "city": null,
-      "negadas": [
-        {
-          "origem": "overture:meta",
-          "nome": "Chiesa di Santa Croce",
-          "lat": 45.252573,
-          "lng": 8.735497,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 44 km dela"
-        }
-      ]
-    },
-    {
-      "slug": "piazza-carlo-alberto",
-      "city": null,
-      "negadas": [
-        {
-          "origem": "openstreetmap",
-          "nome": "Piazza Carlo Alberto",
-          "lat": 45.25231,
-          "lng": 8.735476,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 44 km dela"
-        }
-      ]
-    },
-    {
-      "slug": "lago-di-viverone",
-      "city": null,
-      "negadas": [
-        {
-          "origem": "overture:meta",
-          "nome": "Lago Di Viverone",
-          "lat": 45.325199,
-          "lng": 8.420054,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 38 km dela"
-        }
-      ]
-    },
-    {
-      "slug": "gran-bosco-di-salbertrand",
-      "city": null,
-      "negadas": [
-        {
-          "origem": "overture:meta",
-          "nome": "Gran Bosco Di Salbertrand",
-          "lat": 45.071655,
-          "lng": 6.891923,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 54 km dela"
-        },
-        {
-          "origem": "wikipedia:it",
-          "nome": "Parco naturale del Gran Bosco di Salbertrand",
-          "lat": 45.061111,
-          "lng": 6.940278,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 50 km dela"
-        }
-      ]
-    },
-    {
       "slug": "villa-pallavicino",
       "city": null,
       "negadas": [
         {
-          "origem": "openstreetmap",
+          "origem": "overture:brightquery",
           "nome": "Villa Pallavicino",
-          "lat": 45.290152,
-          "lng": 8.591523,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 39 km dela"
+          "lat": 44.846504,
+          "lng": 10.498981,
+          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 139 km dela"
         }
       ]
     },
@@ -7400,88 +6861,6 @@
           "lat": 45.943047,
           "lng": 7.090503,
           "motivo": "fora da cerca do país: a 5,2 km dela"
-        }
-      ]
-    },
-    {
-      "slug": "vercelli",
-      "city": null,
-      "negadas": [
-        {
-          "origem": "overture:meta",
-          "nome": "Vercelli",
-          "lat": 45.324978,
-          "lng": 8.423012,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 38 km dela"
-        },
-        {
-          "origem": "overture:alltheplaces",
-          "nome": "Vercelli",
-          "lat": 45.319469,
-          "lng": 8.392502,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 37 km dela"
-        },
-        {
-          "origem": "openstreetmap",
-          "nome": "Vercelli",
-          "lat": 45.325153,
-          "lng": 8.422766,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 38 km dela"
-        },
-        {
-          "origem": "wikipedia:en",
-          "nome": "Vercelli",
-          "lat": 45.325556,
-          "lng": 8.423056,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 38 km dela"
-        },
-        {
-          "origem": "wikipedia:it",
-          "nome": "Vercelli",
-          "lat": 45.32615,
-          "lng": 8.42341,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 38 km dela"
-        },
-        {
-          "origem": "wikipedia:pt",
-          "nome": "Vercelli",
-          "lat": 45.317,
-          "lng": 8.417,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 37 km dela"
-        }
-      ]
-    },
-    {
-      "slug": "susa-piemonte",
-      "city": null,
-      "negadas": [
-        {
-          "origem": "overture:brightquery",
-          "nome": "Susa",
-          "lat": 45.136507,
-          "lng": 7.047456,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 42 km dela"
-        },
-        {
-          "origem": "openstreetmap",
-          "nome": "Susa",
-          "lat": 45.138378,
-          "lng": 7.049338,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 41 km dela"
-        },
-        {
-          "origem": "openstreetmap",
-          "nome": "Susa",
-          "lat": 45.136013,
-          "lng": 7.092417,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 38 km dela"
-        },
-        {
-          "origem": "wikipedia:it",
-          "nome": "Susa (Italia)",
-          "lat": 45.133333,
-          "lng": 7.05,
-          "motivo": "fora da cerca da região \"piemonte-e-vale-de-aosta\": a 41 km dela"
         }
       ]
     }
