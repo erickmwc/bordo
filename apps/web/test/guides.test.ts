@@ -22,7 +22,7 @@ const load = (country: string) =>
     ),
   ) as CountryRecommendationCatalog;
 
-describe.each(['HU', 'CZ', 'BA', 'PL', 'RS', 'AT', 'ES', 'ME', 'CV', 'MT', 'BR-AL'])('Obras culturais de %s', (country) => {
+describe.each(['HU', 'CZ', 'BA', 'PL', 'RS', 'AT', 'ES', 'ME', 'CV', 'MT', 'AR', 'BR-AL'])('Obras culturais de %s', (country) => {
   const media = load(country).overview?.culturalMedia ?? [];
   const rated = media.flatMap((m) => (m.relevance ? [m.relevance] : []));
 
@@ -264,6 +264,21 @@ describe('Guia de Malta', () => {
     ]);
     for (const p of guide.places) expect(p.logistics!.openingPattern ?? '').not.toMatch(/[()]/);
     expect(timeZoneOf({ countryCode: 'MT', lng: 14.5 })).toBe('Europe/Malta');
+  });
+});
+
+describe('Guia da Argentina', () => {
+  const guide = load('AR');
+
+  it('tem lugares nas 9 regiões, sem repetir lugar, e os 12 meses', () => {
+    expect(new Set(guide.places.map((p) => p.regionId))).toEqual(
+      new Set(guide.overview!.regions.map((r) => r.id)),
+    );
+    expect(new Set(guide.places.map((p) => p.slug)).size).toBe(guide.places.length);
+    expect(guide.overview!.monthlyCalendar.map((m) => m.month)).toEqual([
+      1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12,
+    ]);
+    expect(timeZoneOf({ countryCode: 'AR', lng: -58.4 })).toBe('America/Argentina/Buenos_Aires');
   });
 });
 

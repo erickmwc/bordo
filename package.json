@@ -27,7 +27,9 @@
     "coleta:trechos": "node scripts/coleta/trechos.mjs",
     "coleta:conferir": "node scripts/coleta/conferir.mjs",
     "coleta:pedido": "node scripts/coleta/rodar-pedido.mjs",
+    "coleta:wikidata": "node scripts/coleta/codigos-wikidata.mjs",
     "coleta:fotos": "node scripts/coleta/fotos.mjs",
+    "coleta:situacao": "node scripts/coleta/situacao.mjs",
     "maps:build": "node scripts/build-offline-maps.mjs",
     "countries:index": "node scripts/build-countries-index.mjs"
   },

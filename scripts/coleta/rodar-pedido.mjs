@@ -14,12 +14,15 @@
 import { spawn } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
+import { cercaDoPais, lerCercas, regiaoDoPonto } from './cercas.mjs';
 import { ErroDeUso, ROOT, executar, lerJson } from './comum.mjs';
 
 export const ETAPAS = ['lista', 'posicoes', 'conferir'];
 const LINHAS_POR_PASSO = 300;
 /** Cidade grande tem milhares de lugares: a lista para a IA ler fica com os mais citados */
-const LUGARES_POR_REGIAO = 300;
+const LUGARES_POR_REGIAO = 800;
+const CIDADES_POR_REGIAO = 60;
+const FORA_DA_CERCA_POR_REGIAO = 150;
 
 export function validarPedido(pedido) {
   const { pais, etapa, regiao = '' } = pedido ?? {};
@@ -51,7 +54,7 @@ export function passosDaEtapa({ pais, etapa, regiao }, existe) {
     }
     return [
       ['cercar', pais],
-      ['identidade', pais],
+      ['identidade', pais, ...soRegiao],
       ['marcar-posicoes', pais],
       ['baixar', pais, ...soRegiao],
       ['trechos', pais, ...soRegiao],
@@ -66,32 +69,88 @@ export function passosDaEtapa({ pais, etapa, regiao }, existe) {
   ];
 }
 
-/** Uma linha por lugar, do mais importante para o menos: é o que a IA lê no lugar do JSON grande. */
-export function resumirLista(lugares, porRegiao = LUGARES_POR_REGIAO) {
+const linhaDoLugar = (l) =>
+  [
+    l.importancia?.nota ?? '',
+    l.tipo ?? l.category ?? '',
+    l.name,
+    l.regionId ?? '',
+    l.posicaoSituacao ?? '',
+    l.slug,
+  ]
+    .map((campo) => String(campo).replace(/[\r\n|]+/g, ' '))
+    .join(' | ');
+
+/**
+ * Juiz da lista resumida. O de `cercas.mjs` não nega nada em região com menos de três áreas, como a
+ * capital sozinha; aqui o que está longe dela também vai para a seção separada.
+ */
+export function juizDaLista(cercas, julgar) {
+  if (!cercas || !julgar) return null;
+  return (l) =>
+    cercas.regioes?.[l.regionId] &&
+    !cercas.liberados?.[l.slug] &&
+    !regiaoDoPonto(cercas, l, l.regionId)
+      ? { situacao: 'fora' }
+      : julgar(l);
+}
+
+/** Os `limite` primeiros de cada região, e quantos sobraram. */
+function cortarPorRegiao(lugares, limite) {
   const contados = new Map();
-  let fora = 0;
-  const linhas = [...lugares]
-    .sort((a, b) => (b.importancia?.nota ?? 0) - (a.importancia?.nota ?? 0))
-    .filter((l) => {
-      const n = (contados.get(l.regionId) ?? 0) + 1;
-      contados.set(l.regionId, n);
-      if (n > porRegiao) fora += 1;
-      return n <= porRegiao;
-    })
-    .map((l) =>
-      [
-        l.importancia?.nota ?? '',
-        l.tipo ?? l.category ?? '',
-        l.name,
-        l.regionId ?? '',
-        l.posicaoSituacao ?? '',
-        l.slug,
-      ]
-        .join(' | ')
-        .replace(/[\r\n]+/g, ' '),
-    );
-  const resto = fora > 0 ? [`(mais ${fora} lugares menos citados em descobertos.json)`] : [];
-  return ['importancia | tipo | nome | regiao | posicao | slug', ...linhas, ...resto, ''].join('\n');
+  const ficam = lugares.filter((l) => {
+    const n = (contados.get(l.regionId) ?? 0) + 1;
+    contados.set(l.regionId, n);
+    return n <= limite;
+  });
+  return { ficam, sobram: lugares.length - ficam.length };
+}
+
+/**
+ * Uma linha por lugar, do mais importante para o menos: é o que a IA lê no lugar do JSON grande.
+ *
+ * Com `descoberta`, a lista ainda não foi escolhida: saem os restaurantes, e vão para o fim, em
+ * separado, as cidades e vilas e o que está fora da cerca (`julgar`, de `cercas.mjs`). Este não some
+ * porque pode ser um bom passeio de um dia ou de uma cidade que faltou em `regioes.json`. Os já
+ * escolhidos aparecem todos juntos. O que não coube é contado no fim e continua em `descobertos.json`.
+ */
+export function resumirLista(
+  lugares,
+  { porRegiao = LUGARES_POR_REGIAO, descoberta = false, julgar = null } = {},
+) {
+  const ordenados = [...lugares].sort(
+    (a, b) => (b.importancia?.nota ?? 0) - (a.importancia?.nota ?? 0),
+  );
+  let comida = 0;
+  const foraDaCerca = [];
+  const cidades = [];
+  const visitas = ordenados.filter((l) => {
+    if (!descoberta) return true;
+    if (l.tipo === 'comida e bebida') comida += 1;
+    else if (julgar?.(l).situacao === 'fora') foraDaCerca.push(l);
+    else if (l.tipo === 'cidade ou vila') cidades.push(l);
+    else return true;
+    return false;
+  });
+  const principais = cortarPorRegiao(visitas, porRegiao);
+  const vilas = cortarPorRegiao(cidades, CIDADES_POR_REGIAO);
+  const longe = cortarPorRegiao(foraDaCerca, FORA_DA_CERCA_POR_REGIAO);
+  const secao = (titulo, { ficam }) =>
+    ficam.length > 0 ? ['', titulo, ...ficam.map(linhaDoLugar)] : [];
+  const avisos = [
+    [principais.sobram + vilas.sobram + longe.sobram, 'lugares menos citados'],
+    [comida, 'restaurantes, cafés e bares'],
+  ]
+    .filter(([n]) => n > 0)
+    .map(([n, motivo]) => `(mais ${n} em descobertos.json: ${motivo})`);
+  return [
+    'importancia | tipo | nome | regiao | posicao | slug',
+    ...principais.ficam.map(linhaDoLugar),
+    ...secao('CIDADES E VILAS', vilas),
+    ...secao('FORA DA CERCA: passeio de um dia ou cidade que falta em regioes.json', longe),
+    ...avisos,
+    '',
+  ].join('\n');
 }
 
 /** Roda um programa mostrando cada linha na hora: sem isso, um passo demorado parece travado. */
@@ -156,12 +215,19 @@ async function main() {
     pedido.etapa === 'lista'
       ? ['descobertos.json', 'candidatos.json']
       : ['candidatos.json', 'descobertos.json'];
-  const lugares = nomes
+  const achado = nomes
     .filter(existe)
-    .map((nome) => lerJson(path.join(pasta, nome)).lugares ?? [])
-    .find((lista) => lista.length > 0);
-  if (lugares) {
-    fs.writeFileSync(path.join(pasta, 'lista-resumida.txt'), resumirLista(lugares));
+    .map((nome) => ({ nome, lugares: lerJson(path.join(pasta, nome)).lugares ?? [] }))
+    .find(({ lugares }) => lugares.length > 0);
+  if (achado) {
+    const descoberta = achado.nome === 'descobertos.json';
+    const julgar = descoberta
+      ? juizDaLista(lerCercas(pedido.pais), cercaDoPais(pedido.pais))
+      : null;
+    fs.writeFileSync(
+      path.join(pasta, 'lista-resumida.txt'),
+      resumirLista(achado.lugares, { descoberta, julgar }),
+    );
   }
   return certos > 0 ? 0 : 1;
 }

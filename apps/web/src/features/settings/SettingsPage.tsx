@@ -29,7 +29,7 @@ import { removeOfflinePack } from '@/map/offlinePacks';
 import { syncEngine } from '@/sync/engine';
 import { BackupCard } from './BackupCard';
 
-const CURRENCY_OPTIONS = ['BRL', 'EUR', 'USD', 'GBP', 'CHF', 'HUF', 'PLN', 'CZK', 'RSD', 'BAM', 'CVE'];
+const CURRENCY_OPTIONS = ['BRL', 'EUR', 'USD', 'GBP', 'CHF', 'HUF', 'PLN', 'CZK', 'RSD', 'BAM', 'CVE', 'ARS', 'MKD'];
 
 export function SettingsPage() {
   const { t } = useTranslation();

@@ -2,7 +2,8 @@
  * O que cada tipo de lugar vira no guia. `categoria` é a do app. As marcas:
  * - `grande`: praia, serra, vila. Duas fontes podem marcar pontos diferentes dela;
  * - `fraco`: só entra na lista se outra base também citar o lugar;
- * - `comida`: idem, e só se mistura com outra casa de comida.
+ * - `comida`: idem, e só se mistura com outra casa de comida;
+ * - `compra`: loja que um guia de viagem cita. Livraria antiga e feira valem a visita, shopping não.
  */
 const lugar = (categoria, tipo, marcas = {}) => ({ categoria, tipo, ...marcas });
 const GRANDE = { grande: true };
@@ -114,6 +115,7 @@ export const RAIZES = [
   ...DESCARTADAS_DA_WIKIDATA.map(([id]) => id),
   ...RAIZES_DE_LUGAR,
 ];
+const ESTACAO = 'Q55488';
 const PATRIMONIO_MUNDIAL = 'Q9259';
 
 /** `{ classe }`, `{ descarte }` com o motivo, ou os dois vazios quando o tipo não diz nada. */
@@ -124,6 +126,10 @@ export function classificarItem({ raizes = [], tipos = [], fim, patrimonio = [] 
     return { classe, descarte: 'fechado ou extinto' };
   }
   if (classe) return { classe, descarte: null };
+  // Estação tombada pode ser atração (Gare do Oriente); as outras são só transporte
+  if (raizes.includes(ESTACAO) && patrimonio.length > 0) {
+    return { classe: lugar('monument', 'estação', FRACO), descarte: null };
+  }
   const descarte = DESCARTADAS_DA_WIKIDATA.find(([id]) => raizes.includes(id))?.[1] ?? null;
   if (RECUPERAVEIS.has(descarte)) {
     return { classe: lugar(null, null, { fraco: true, reservado: descarte }), descarte: null };
@@ -181,7 +187,7 @@ export function classificarRegistro({ ramos = [], situacao }) {
     : { classe: null, descarte: 'comércio comum' };
 }
 
-export function classificarFicha({ tipo, fechado }) {
+export function classificarFicha({ tipo, fechado, lat = null }) {
   if (fechado) return { classe: null, descarte: 'fechado ou extinto' };
   switch (tipo) {
     case 'ver':
@@ -192,6 +198,14 @@ export function classificarFicha({ tipo, fechado }) {
       return { classe: lugar('restaurant', 'comida e bebida', { comida: true }), descarte: null };
     case 'cidade':
       return { classe: lugar('village', 'cidade ou vila', GRANDE), descarte: null };
+    case 'comprar':
+      // Sem posição é quase sempre a lista de lojas do aeroporto
+      return lat === null
+        ? { classe: null, descarte: 'comércio comum' }
+        : {
+            classe: lugar('experience', 'loja ou feira', { compra: true, fraco: true }),
+            descarte: null,
+          };
     case 'dormir':
       return { classe: null, descarte: 'hospedagem' };
     default:
@@ -242,6 +256,10 @@ const SO_GEOGRAFIA = new Set(
   ).split(';'),
 );
 export const ehSoGeografia = (classe) => !classe?.tipo || SO_GEOGRAFIA.has(classe.tipo);
+
+/** Centro de compras e loja de rede: um guia cita, mas não é passeio */
+export const PARECE_SHOPPING =
+  /\b(?:centro comercial|centro commerciale|centre commercial|shopping|mall|outlet|supermercado|supermarket|hipermercado|corte ingles)\b/;
 
 /** Negócio que a Overture marcou como atração */
 export const PARECE_COMERCIO =
