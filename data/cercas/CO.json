@@ -14,8 +14,9 @@
   "liberados": {},
   "nomeNoMapa": {},
   "regioes": {
-    "bogota-e-boyaca": {
-      "vaoKm": 27.1,
+    "bogota": {
+      "vaoKm": 5,
+      "inteira": [3.7301, -74.451, 4.837, -73.9859],
       "cidades": {
         "Bogotá": {
           "caixas": [
@@ -24,8 +25,14 @@
           "margemKm": 10,
           "soPonto": true,
           "divisao": "Bogotá, Distrito Capital"
-        },
-        "El Cocuy (Bogotá)": {
+        }
+      },
+      "semCerca": []
+    },
+    "boyaca-e-cundinamarca": {
+      "vaoKm": 13.2,
+      "cidades": {
+        "El Cocuy (Villa de Leyva)": {
           "caixas": [
             [6.2704, -72.5178, 6.44, -72.3149]
           ],
@@ -33,14 +40,14 @@
           "isolada": true,
           "divisao": "Boyacá"
         },
-        "Guatavita (Bogotá)": {
+        "Guatavita (Villa de Leyva)": {
           "caixas": [
             [4.8235, -73.9083, 4.9893, -73.6851]
           ],
           "margemKm": 5,
           "divisao": "Cundinamarca"
         },
-        "Monguí (Bogotá)": {
+        "Monguí (Villa de Leyva)": {
           "caixas": [
             [5.6432, -72.8785, 5.7519, -72.7893]
           ],
@@ -49,15 +56,14 @@
           "repetido": true,
           "divisao": "Boyacá"
         },
-        "Ráquira (Bogotá)": {
+        "Ráquira (Villa de Leyva)": {
           "caixas": [
             [5.4048, -73.7435, 5.5899, -73.5361]
           ],
           "margemKm": 5,
-          "isolada": true,
           "divisao": "Boyacá"
         },
-        "Sogamoso (Bogotá)": {
+        "Sogamoso (Villa de Leyva)": {
           "caixas": [
             [5.5836, -72.9711, 5.7678, -72.7708]
           ],
@@ -65,24 +71,22 @@
           "isolada": true,
           "divisao": "Boyacá"
         },
-        "Tunja (Bogotá)": {
+        "Tunja (Villa de Leyva)": {
           "caixas": [
             [5.4464, -73.4473, 5.5841, -73.3039]
           ],
           "margemKm": 5,
-          "isolada": true,
           "repetido": true,
           "divisao": "Boyacá"
         },
-        "Villa de Leyva (Bogotá)": {
+        "Villa de Leyva": {
           "caixas": [
             [5.5977, -73.5912, 5.7269, -73.4234]
           ],
           "margemKm": 5,
-          "isolada": true,
           "divisao": "Boyacá"
         },
-        "Zipaquirá (Bogotá)": {
+        "Zipaquirá (Villa de Leyva)": {
           "caixas": [
             [4.9632, -74.0953, 5.1587, -73.9124]
           ],
