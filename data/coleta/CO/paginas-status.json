@@ -2,11 +2,11 @@
   "pais": "CO",
   "atualizadoEm": "2027-01-01",
   "resumo": {
-    "abriu": 591,
+    "abriu": 631,
     "vazia": 6,
-    "recusada": 6,
+    "recusada": 7,
     "bloqueada": 0,
-    "falhou": 31
+    "falhou": 33
   },
   "paginas": [
     {
@@ -5722,6 +5722,393 @@
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 13313,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "ilha-de-san-andres",
+      "url": "http://www.sanandres.gov.co/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 15177,
+      "final": "https://www.sanandres.gov.co/",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "ilha-de-san-andres",
+      "url": "https://en.wikipedia.org/wiki/San_Andr%C3%A9s_(island)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 45131,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "ilha-de-san-andres",
+      "url": "https://es.wikipedia.org/wiki/Isla_de_San_Andr%C3%A9s_(Colombia)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 35567,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "ilha-de-providencia",
+      "url": "https://www.providencia-sanandres.gov.co/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "navegador",
+      "caracteres": 4435,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "ilha-de-providencia",
+      "url": "https://en.wikipedia.org/wiki/Providencia_Island,_Colombia",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 20263,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "ilha-de-providencia",
+      "url": "https://es.wikipedia.org/wiki/Isla_de_Providencia",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 16591,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "ilha-de-santa-catarina",
+      "url": "https://en.wikipedia.org/wiki/Santa_Catalina_Island_(Colombia)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3705,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "ilha-de-santa-catarina",
+      "url": "https://es.wikipedia.org/wiki/Isla_Santa_Catalina_(Colombia)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5766,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "parque-nacional-natural-old-providence-mcbean-lagoon",
+      "url": "http://www.parquesnacionales.gov.co/PNN/portel/libreria/php/decide.php?patron=01.020215",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "o site respondeu com erro 404",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "parque-nacional-natural-old-providence-mcbean-lagoon",
+      "url": "https://en.wikipedia.org/wiki/Old_Providence_McBean_Lagoon_National_Natural_Park",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7720,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "parque-nacional-natural-old-providence-mcbean-lagoon",
+      "url": "https://es.wikipedia.org/wiki/Parque_nacional_natural_Old_Providence_McBean_Lagoon",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5051,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "parque-nacional-natural-old-providence-mcbean-lagoon",
+      "url": "https://en.wikivoyage.org/wiki/Providencia",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9449,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "cayo-cangrejo",
+      "url": "https://en.wikipedia.org/wiki/Crab_Cay",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3222,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "cayo-cangrejo",
+      "url": "https://es.wikipedia.org/wiki/Cayo_Cangrejo",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5189,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "ilhota-sucre",
+      "url": "https://en.wikipedia.org/wiki/Islote_Sucre",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4445,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "ilhota-sucre",
+      "url": "https://es.wikipedia.org/wiki/Islote_Sucre",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4865,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "ilhota-acuario",
+      "url": "https://es.wikipedia.org/wiki/Cayo_Acuario",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3868,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "ilhota-acuario",
+      "url": "https://pt.wikipedia.org/wiki/Cayo_Acuario",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3279,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "ilhota-cordoba",
+      "url": "https://es.wikipedia.org/wiki/Islote_C%C3%B3rdoba",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3553,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "ilhota-cordoba",
+      "url": "https://pt.wikipedia.org/wiki/Ilhota_C%C3%B3rdoba",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 2925,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "cayo-rocoso",
+      "url": "http://sanandresislas.es.tl/Rocky-cay.htm",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 1096,
+      "final": "https://sanandresislas.es.tl/Rocky-cay.htm",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "cayo-rocoso",
+      "url": "https://es.wikipedia.org/wiki/Cayo_Rocoso",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3806,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "cayo-rocoso",
+      "url": "https://pt.wikipedia.org/wiki/Cayo_Rocoso",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3452,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "cayo-rocoso",
+      "url": "https://en.wikivoyage.org/wiki/San_Andr%C3%A9s",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10076,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "cayo-bolivar",
+      "url": "https://de.wikivoyage.org/wiki/San_Andr%C3%A9s_y_Providencia",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10096,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "hoyo-soplador",
+      "url": "http://4sq.com/cRMt1k",
+      "tipo": "oficial",
+      "estado": "recusada",
+      "motivo": "o site pede login",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "hoyo-soplador",
+      "url": "https://es.wikivoyage.org/wiki/Isla_de_San_Andr%C3%A9s",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4610,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "la-piscinita",
+      "url": "http://www.sanandresislas.com.co/la-piscinita-san-andres",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7674,
+      "final": "https://www.sanandresislas.com.co/la-piscinita-san-andres/",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "la-piscinita",
+      "url": "https://en.wikivoyage.org/wiki/San_Andr%C3%A9s",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10076,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "casa-museo-islena",
+      "url": "https://de.wikivoyage.org/wiki/San_Andr%C3%A9s",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 31058,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "casa-museo-islena",
+      "url": "https://es.wikivoyage.org/wiki/Isla_de_San_Andr%C3%A9s",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4610,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "morgan-s-cave",
+      "url": "https://viajasanandres.com/sitios-turisticos/cueva-de-morgan/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3651,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "morgan-s-cave",
+      "url": "https://de.wikivoyage.org/wiki/San_Andr%C3%A9s",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 31058,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "first-baptist-church",
+      "url": "https://en.wikipedia.org/wiki/First_Baptist_Church_(San_Andr%C3%A9s)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3621,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "big-pond",
+      "url": "https://es.wikipedia.org/wiki/Big_Pond",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3139,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "jardin-botanico-de-san-andres",
+      "url": "http://www.virtual.unal.edu.co/innovaciones/jardin_botanico",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "falha de conexão: fetch failed unable to verify the first certificate UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "playa-de-spratt-bight",
+      "url": "https://de.wikivoyage.org/wiki/San_Andr%C3%A9s",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 31058,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "playas-de-san-luis",
+      "url": "https://de.wikivoyage.org/wiki/San_Andr%C3%A9s",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 31058,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "cocoplum-bay",
+      "url": "https://de.wikivoyage.org/wiki/San_Andr%C3%A9s",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 31058,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "playa-charquitos",
+      "url": "https://de.wikivoyage.org/wiki/San_Andr%C3%A9s",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 31058,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "playa-manzanillo-2",
+      "url": "https://de.wikivoyage.org/wiki/Providencia",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 12874,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "fresh-water-bay",
+      "url": "https://de.wikivoyage.org/wiki/Providencia",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 12874,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "punta-sur-isla-de-san-andres",
+      "url": "https://es.wikipedia.org/wiki/Punta_Sur_(San_Andr%C3%A9s_y_Providencia)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6935,
       "data": "2027-01-01"
     }
   ]
