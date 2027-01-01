@@ -866,7 +866,7 @@
         "wheelchairFriendly": false
       },
       "logistics": {
-        "durationMinutes": 90,
+        "durationMinutes": 45,
         "tripBlock": "short",
         "bestTimeOfDay": [
           "morning",
@@ -1348,8 +1348,8 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
+        "museums": 3,
+        "panoramicsAndPhoto": 6,
         "natureAndOutdoors": 2,
         "architectureAndTowns": 4,
         "foodAndCoffee": 1,
@@ -1389,7 +1389,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -1401,7 +1401,7 @@
           "morning",
           "afternoon"
         ],
-        "crowdingLevel": "high",
+        "crowdingLevel": "medium",
         "estimatedCost": null,
         "currency": "EUR",
         "advanceBooking": "none",
@@ -1483,7 +1483,7 @@
         "wheelchairFriendly": false
       },
       "logistics": {
-        "durationMinutes": 90,
+        "durationMinutes": 45,
         "tripBlock": "short",
         "bestTimeOfDay": [
           "morning",
@@ -1571,7 +1571,7 @@
         "wheelchairFriendly": false
       },
       "logistics": {
-        "durationMinutes": 90,
+        "durationMinutes": 45,
         "tripBlock": "short",
         "bestTimeOfDay": [
           "morning",
@@ -2119,6 +2119,95 @@
       },
       "sources": [
         "https://en.wikipedia.org/wiki/Porticoes_of_Bologna"
+      ],
+      "checkedAt": "2027-01-01",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "ferrara",
+      "name": "Ferrara",
+      "localName": "Ferrara",
+      "regionId": "emilia-romanha",
+      "city": "Ferrara",
+      "baseCity": "Bologna",
+      "isOutsideBaseCity": true,
+      "category": "village",
+      "isUnesco": false,
+      "lat": 44.837276,
+      "lng": 11.618646,
+      "address": "",
+      "wikipediaTitle": "Ferrara",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Ferrara Emília-Romanha Italy",
+      "gem": null,
+      "summary": "A Pinacoteca Nacional tem obras da escola de Ferrara, como Cosimo Tura e Francesco Cossa. Há registros de festas e jogos desde 1259.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 5,
+        "museums": 0,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 2,
+        "architectureAndTowns": 8,
+        "foodAndCoffee": 1,
+        "adventureAndSports": 2,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 1,
+        "iconicMustSee": 10,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 6,
+        "budgetTier": "medium",
+        "physicalEffort": 3,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 45,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "",
+        "pairWellWithSlugs": []
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ferrara",
+        "https://it.wikipedia.org/wiki/Ferrara"
       ],
       "checkedAt": "2027-01-01",
       "verification": "com_fonte"
@@ -5020,7 +5109,7 @@
         "wheelchairFriendly": false
       },
       "logistics": {
-        "durationMinutes": 90,
+        "durationMinutes": 45,
         "tripBlock": "short",
         "bestTimeOfDay": [
           "morning",
@@ -5942,10 +6031,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -5983,7 +6072,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -5998,7 +6087,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -6119,10 +6208,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -6160,7 +6249,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -6175,7 +6264,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -6296,10 +6385,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -6337,7 +6426,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -6352,7 +6441,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -6472,10 +6561,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -6513,7 +6602,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -6528,7 +6617,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -6981,6 +7070,94 @@
       "verification": "com_fonte"
     },
     {
+      "slug": "campo-de-fossoli",
+      "name": "Campo de Fossoli",
+      "localName": "Campo di Fossoli",
+      "regionId": "emilia-romanha",
+      "city": "Modena",
+      "baseCity": "Bologna",
+      "isOutsideBaseCity": true,
+      "category": "museum",
+      "isUnesco": false,
+      "lat": 44.827934,
+      "lng": 10.901361,
+      "address": "",
+      "wikipediaTitle": "Fossoli camp",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Campo di Fossoli Emília-Romanha Italy",
+      "gem": null,
+      "summary": "Foi um campo de concentração da Segunda Guerra Mundial, em Fossoli, Carpi. Depois da rendição, o campo foi ampliado com muitos barracões.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 9,
+        "museums": 9,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 2,
+        "architectureAndTowns": 4,
+        "foodAndCoffee": 1,
+        "adventureAndSports": 2,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 1,
+        "iconicMustSee": 7,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 6,
+        "budgetTier": "medium",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 90,
+        "tripBlock": "short",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "",
+        "pairWellWithSlugs": []
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fossoli_camp"
+      ],
+      "checkedAt": "2027-01-01",
+      "verification": "com_fonte"
+    },
+    {
       "slug": "fundacao-magnani-rocca",
       "name": "Fundação Magnani-Rocca",
       "localName": "Fondazione Magnani-Rocca",
@@ -7355,10 +7532,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -7396,7 +7573,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -7411,7 +7588,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -7619,10 +7796,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -7660,7 +7837,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -7675,7 +7852,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -8060,10 +8237,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -8101,7 +8278,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -8116,7 +8293,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -8148,10 +8325,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -8189,7 +8366,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -8204,7 +8381,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -8500,10 +8677,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -8541,7 +8718,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -8556,7 +8733,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -9004,6 +9181,94 @@
       },
       "sources": [
         "https://en.wikipedia.org/wiki/Museo_della_figurina"
+      ],
+      "checkedAt": "2027-01-01",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "museo-morandi",
+      "name": "Museo Morandi",
+      "localName": "Museo Morandi",
+      "regionId": "emilia-romanha",
+      "city": "Bologna",
+      "baseCity": "Bologna",
+      "isOutsideBaseCity": false,
+      "category": "museum",
+      "isUnesco": false,
+      "lat": 44.493971,
+      "lng": 11.342289,
+      "address": "",
+      "wikipediaTitle": "Museo Morandi",
+      "wikipediaLang": "it",
+      "commonsSearchQuery": "Museo Morandi Emília-Romanha Italy",
+      "gem": null,
+      "summary": "A associação de amigos do museu comprou águas-fortes em 1996.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 9,
+        "museums": 9,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 2,
+        "architectureAndTowns": 4,
+        "foodAndCoffee": 1,
+        "adventureAndSports": 2,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 1,
+        "iconicMustSee": 7,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 6,
+        "budgetTier": "medium",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 90,
+        "tripBlock": "short",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "",
+        "pairWellWithSlugs": []
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Museo_Morandi"
       ],
       "checkedAt": "2027-01-01",
       "verification": "com_fonte"
@@ -10880,10 +11145,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -10921,7 +11186,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -10936,7 +11201,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -11119,6 +11384,94 @@
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Pinacoteca_comunale_di_Cesena"
+      ],
+      "checkedAt": "2027-01-01",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "museo-d-arte-moderna-di-bologna",
+      "name": "Museo d'arte moderna di Bologna",
+      "localName": "Museo d'arte moderna di Bologna",
+      "regionId": "emilia-romanha",
+      "city": "Bologna",
+      "baseCity": "Bologna",
+      "isOutsideBaseCity": false,
+      "category": "museum",
+      "isUnesco": false,
+      "lat": 44.5025,
+      "lng": 11.3369,
+      "address": "",
+      "wikipediaTitle": "Museo d'Arte Moderna di Bologna",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Museo d'arte moderna di Bologna Emília-Romanha Italy",
+      "gem": null,
+      "summary": "O MAMbo é o museu de arte moderna e contemporânea de Bolonha.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 9,
+        "museums": 9,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 2,
+        "architectureAndTowns": 4,
+        "foodAndCoffee": 1,
+        "adventureAndSports": 2,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 1,
+        "iconicMustSee": 7,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 6,
+        "budgetTier": "medium",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 90,
+        "tripBlock": "short",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "",
+        "pairWellWithSlugs": []
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Museo_d%27arte_moderna_di_Bologna"
       ],
       "checkedAt": "2027-01-01",
       "verification": "com_fonte"
