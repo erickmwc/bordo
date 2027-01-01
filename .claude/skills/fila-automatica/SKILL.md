@@ -13,10 +13,11 @@ O dono escolhe os países e a ordem no painel **Mapa dos guias**. Cada rodada é
 
 ## 1. Começar
 
-1. O texto do pedido diz o que fazer: `proxima`, `publicar` (com o país) ou `atualizar`. Sem texto, é a rodada do horário: `proxima`.
+1. Leia `pedido/atual`, que o painel grava quando o dono toca num botão. Se `atendido` for `false` e `em` tiver menos de 20 minutos, faça o `pedido` dele (`proxima`, `publicar` com `cc`, ou `atualizar`) e grave já `atendido: true`. Senão, é a rodada do horário: `proxima`. O mesmo pedido costuma chegar de novo como mensagem no fim da rodada: responda só "Já feito".
 2. Leia `trabalho/atual`. Se `estado` for `trabalhando` e `atualizadoEm` tiver menos de 4 horas, outra rodada está em curso: encerre sem mexer em nada.
 3. Grave `trabalho/atual`: `{estado: "trabalhando", cc, nome, regiao, texto, url, desde, atualizadoEm}`. `texto` é uma frase para o dono ("Escolhendo os lugares de Veneza."); `url` é o endereço desta conversa; datas em ISO. Atualize `texto` e `atualizadoEm` a cada passo terminado.
-4. `atualizar`: vá direto para a seção 5.
+4. `atualizar`: vá direto para a seção 5, sem escrever no diário.
+5. Nos outros pedidos, confirme que consegue salvar: `git push --dry-run origin HEAD:refs/heads/claude/fila-teste`. Se for recusado, encerre pela seção 5 com `precisa`: falta pôr o repositório `erickmwc/bordo` na tarefa agendada "Bordo: fila automática". Depois, `pnpm install --frozen-lockfile`.
 
 ## 2. Saber o que fazer
 
@@ -92,6 +93,6 @@ Mesma falha duas rodadas seguidas no mesmo ponto: pare, registre `precisa` com o
 2. No ramo da fila, junte a `main` mais nova. Conflito em arquivo compilado: fique com o da `main` e rode de novo `pnpm country:build <CC> --offline`.
 3. Atualize o parágrafo do país no `CLAUDE.md`, curto.
 4. Rode `pnpm lint`, `pnpm typecheck` e `pnpm test`. Falhou, não publica.
-5. Envie para a `main` sem forçar: `git push origin HEAD:main`. Nunca envie nada para `publicado`.
+5. Envie para a `main` sem forçar: `git push origin HEAD:main`. Nunca envie nada para `publicado`. Se o envio for recusado por permissão, registre `precisa` com o motivo; não tente outro caminho.
 6. Espere o GitHub como na seção 3. Se algum teste falhar lá, o app continua na versão anterior: corrija uma vez; se não der, desfaça com `git revert` e registre `erro`.
 7. Encerre pela seção 5.

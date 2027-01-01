@@ -67,6 +67,7 @@ footer{padding-block:36px 90px}
 <div class="w ctl" id="vis"></div>
 <main class="w">
 <p class="cx er" id="av" role="status" hidden></p>
+<div class="cx av" id="aj" style="margin-top:24px" hidden><h3>Falta um ajuste, uma vez só</h3><p>Sem ele, a fila lê o projeto mas não consegue salvar. Abra a <a id="ajl" rel="noopener">tarefa "Bordo: fila automática"</a>, toque em editar e:</p><ol style="margin:8px 0 14px;padding-left:1.3em"><li>em <strong>Repositório</strong>, escolha <strong>erickmwc/bordo</strong>;</li><li>em <strong>Modelo</strong>, escolha <strong>Sonnet</strong>, esforço médio, que é o que menos gasta no guia básico;</li><li>salve.</li></ol><button id="ajo">Já ajustei</button></div>
 <section><h2>Fila automática</h2><p class="mut">Escolha os países e a ordem. O Claude faz uma região por vez, sozinho, sem o seu computador ligado.</p>
 <div class="duo"><div><div id="sim"></div><div class="cx"><div id="fi"></div><form class="add" id="fa"><input type="search" id="fp" list="pl" placeholder="Acrescentar país ou estado" aria-label="País ou estado" autocomplete="off"><datalist id="pl"></datalist><select id="fn" aria-label="Nível"><option value="basico">Guia básico</option><option value="completo">Guia completo</option></select><button>Pôr na fila</button></form></div></div>
 <div><div class="cx"><div class="lin"><div><strong id="lt">Fila desligada</strong><br><small id="ln"></small></div><button class="sw" id="lig" role="switch" aria-checked="false" aria-labelledby="lt"></button></div>
@@ -143,7 +144,7 @@ $('fi').innerHTML=F.length?`<p><strong>${tot?pl(tot,'região para fazer','regiõ
 const S=guias().filter(g=>prontas(g).length&&!g.ocupado);
 $('sim').innerHTML=S.length&&!C.publicarSozinho?S.map(g=>`<div class="cx av" style="margin-bottom:16px"><h3>${h(g.nome)}: pronto para publicar</h3><p style="margin:6px 0 12px">${h(prontas(g).map(r=>`${r.nome} (${pl(r.lugares,'lugar','lugares')})`).join(', '))}</p><button class="p" data-pub="${h(g.cc)}">Publicar no app</button></div>`).join(''):''}
 const trab=()=>T?.estado==='trabalhando'&&Date.now()-new Date(T.atualizadoEm||T.desde)<4*36e5;
-function ajustes(){const on=C.ligada,t=trab();$('lig').setAttribute('aria-checked',on);$('pub').setAttribute('aria-checked',!!C.publicarSozinho);$('lt').textContent=on?'Fila ligada':'Fila desligada';
+function ajustes(){$('aj').hidden=!lido||!!C.ajustada||!C.tarefa;if(C.tarefa)$('ajl').href='https://claude.ai/code/routines/'+encodeURIComponent(C.tarefa);const on=C.ligada,t=trab();$('lig').setAttribute('aria-checked',on);$('pub').setAttribute('aria-checked',!!C.publicarSozinho);$('lt').textContent=on?'Fila ligada':'Fila desligada';
 const hs=HORAS[C.ritmo].map(x=>x+'h'+MIN),l=hs.length>1?hs.slice(0,-1).join(', ')+' e '+hs.at(-1):hs[0];
 $('ln').textContent=on?(tarefa?.next_run_at?'Próxima rodada: '+quando(tarefa.next_run_at)+'.':'Roda nos horários abaixo.'):'Nada roda sozinho enquanto estiver assim.';
 $('rh').textContent=`Às ${l}, horário de Recife.`;$('ph').textContent=C.publicarSozinho?'Cada região entra no app assim que passar nos testes.':'Você toca em "Publicar" quando quiser. A fila não espera por isso.';
@@ -172,11 +173,13 @@ async function salvaConf(p){if(!db||!lido)return false;const a=C;C={...C,...p};a
 const SEM=/^(needs_reauth|server_not_connected|server_not_found|not_in_manifest|consent_required|not_granted|capability_disabled|capability_removed|approval_required|blocked_by_policy|selection_required|self_only)$/;
 async function chama(f,a){if(!mcp)throw{code:'not_granted'};return mcp.callTool(SRV,f,a)}
 const porque=e=>SEM.test(e?.code||'')?'Esta tela ainda não tem permissão para falar com o Claude Code. Abra o painel no navegador, em claude.ai, e permita quando ele pedir.':'O Claude Code não respondeu. Veja no diário se começou antes de tentar de novo.';
-async function dispara(linhas,ok){if(!C.tarefa)return aviso('A tarefa automática ainda não foi criada.');dito('Enviando…');try{await chama('fire_trigger',{trigger_id:C.tarefa,text:['Pedido do Mapa dos guias, tocado pelo dono.',...linhas].join('\n')});aviso('');dito(ok)}catch(e){$('to').hidden=true;aviso(porque(e))}}
+$('ajo').onclick=()=>salvaConf({ajustada:true});
+// o pedido vai também no banco: na conversa, ele só chega depois das instruções fixas da tarefa
+async function dispara(pedido,cc,ok){const linhas=['pedido: '+pedido,...(cc?['país: '+cc]:[])];if(!C.tarefa)return aviso('A tarefa automática ainda não foi criada.');dito('Enviando…');try{await db.doc('pedido/atual').set({pedido,cc:cc||'',em:new Date().toISOString(),atendido:false})}catch{return aviso('Não consegui guardar o pedido, então ele não foi enviado. Tente de novo.')}try{await chama('fire_trigger',{trigger_id:C.tarefa,text:['Pedido do Mapa dos guias, tocado pelo dono.',...linhas].join('\n')});aviso('');dito(ok)}catch(e){$('to').hidden=true;if(SEM.test(e?.code||''))db.doc('pedido/atual').set({pedido,cc:cc||'',em:new Date().toISOString(),atendido:true}).catch(()=>{});aviso(porque(e))}}
 async function horario(p){const a=C,n={...C,...p};if(!await salvaConf(p))return;try{await chama('update_trigger',{trigger_id:n.tarefa,enabled:n.ligada,cron_expression:`CRON_TZ=America/Recife ${MIN} ${HORAS[n.ritmo].join(',')} * * *`});aviso('');dito(n.ligada?'Fila ligada.':'Fila desligada.');ler()}catch(e){await salvaConf({ligada:a.ligada,ritmo:a.ritmo});aviso(porque(e))}}
 async function ler(){try{const r=await chama('list_triggers',{limit:100}),p=r.payload??r.result??r,L=(typeof p==='string'?JSON.parse(p):p).data||[];tarefa=L.find(t=>t.id===C.tarefa)||null;if(tarefa&&!!tarefa.enabled!==C.ligada)salvaConf({ligada:!!tarefa.enabled});ajustes()}catch{}}
 $('lig').onclick=()=>horario({ligada:!C.ligada});$('pub').onclick=()=>salvaConf({publicarSozinho:!C.publicarSozinho});
-$('ja').onclick=()=>dispara(['pedido: proxima'],'Pedido enviado. O andamento aparece no diário.');$('at').onclick=()=>dispara(['pedido: atualizar'],'Pedido enviado. O mapa muda em alguns minutos.');
+$('ja').onclick=()=>dispara('proxima','','Pedido enviado. O andamento aparece no diário.');$('at').onclick=()=>dispara('atualizar','','Pedido enviado. O mapa muda em alguns minutos.');
 $('fa').onsubmit=e=>{e.preventDefault();const t=nz($('fp').value),c=todos.find(x=>nz(nome(x))===t);if(!c)return aviso('Não achei esse país. Escolha um nome da lista.');aviso('');poe(c,$('fn').value);$('fp').value=''};
 const poe=(c,n)=>{const i=naFila(c);if(i>-1&&F[i].nivel===n)return dito(nome(c)+' já está na fila.');salvaFila(i>-1?F.map(x=>x.cc===c?{cc:c,nivel:n}:x):[...F,{cc:c,nivel:n}],nome(c)+' entrou na fila.')};
 const todos=Object.keys(M.lugares).filter(valido);$('pl').innerHTML=todos.map(nome).sort((a,b)=>a.localeCompare(b)).map(n=>`<option value="${h(n)}">`).join('');
@@ -186,7 +189,7 @@ else if(a.mv){const[i,d]=a.mv.split('|').map(Number),n=F.slice();[n[i],n[i+d]]=[
 else if(a.tira)salvaFila(F.filter((_,i)=>i!==+a.tira),nome(F[+a.tira].cc)+' saiu da fila.');else if(a.tirac){$('d').close();salvaFila(F.filter(x=>x.cc!==a.tirac),nome(a.tirac)+' saiu da fila.')}
 else if(a.poe){const[c,n]=a.poe.split('|');$('d').close();poe(c,n)}
 else if(a.pub){const g=G[a.pub],r=prontas(g);$('d').innerHTML=`<h2 id="dn">Publicar ${h(g.nome)} no app?</h2><p style="margin-top:12px">${h(r.map(x=>x.nome).join(', '))}. O Claude junta ao projeto, roda os testes e publica.</p><div class="bts"><button class="p" data-pubs="${h(a.pub)}">Publicar agora</button><button data-fecha>Cancelar</button></div>`;if(!$('d').open)$('d').showModal()}
-else if(a.pubs){$('d').close();dispara(['pedido: publicar','país: '+a.pubs],'Pedido de publicação enviado.')}
+else if(a.pubs){$('d').close();dispara('publicar',a.pubs,'Pedido de publicação enviado.')}
 else if(a.abre)abre(a.abre);else{const t=b.closest('[data-g]');if(t)abre(t.dataset.g)}});
 $('d').addEventListener('click',e=>{if(e.target===$('d'))$('d').close()});
 const v0=M.vistas[lembra('vista')]?lembra('vista'):innerWidth<700&&M.vistas.Europa?'Europa':'Mundo';vb=M.vistas[v0].slice();vista(v0);tudo();
