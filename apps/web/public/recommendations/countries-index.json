@@ -1,6 +1,6 @@
 {
   "schemaVersion": "bordo-countries-index-v1",
-  "generatedAt": "2027-01-01T20:39:46.931Z",
+  "generatedAt": "2027-01-01T20:41:06.883Z",
   "countries": [
     {
       "code": "ES",
@@ -408,6 +408,39 @@
       ]
     },
     {
+      "code": "CO",
+      "name": "Colômbia",
+      "continent": "América do Sul",
+      "schemaVersion": "bordo-country-master-v2",
+      "hasFullGuide": true,
+      "placesCount": 479,
+      "regionsCount": 10,
+      "foodCount": 28,
+      "mediaCount": 19,
+      "sizeBytes": 1333427,
+      "sizeKb": 1302,
+      "contentHash": "85b5dd9a377ce2cf0680c5d4532297cfdd2ebd5f9472d67696ef39cefeaa2b66",
+      "generatedAt": "2027-01-01T20:41:06.749Z",
+      "cover": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/2017_Bogot%C3%A1_Bas%C3%ADlica_del_Se%C3%B1or_Ca%C3%ADdo_de_Monserrate.jpg/960px-2017_Bogot%C3%A1_Bas%C3%ADlica_del_Se%C3%B1or_Ca%C3%ADdo_de_Monserrate.jpg",
+        "author": "Felipe Restrepo Acosta",
+        "license": "CC BY-SA 4.0",
+        "place": "Morro de Monserrate"
+      },
+      "cities": [
+        ["Bogotá", 4.602, -74.073, 88],
+        ["Cartagena", 10.423, -75.549, 76],
+        ["Medellín", 6.25, -75.569, 63],
+        ["Villa de Leyva", 5.635, -73.523, 59],
+        ["Popayán", 2.013, -76.605, 45],
+        ["Bucaramanga", 7.378, -72.651, 41],
+        ["Cali", 3.451, -76.534, 36],
+        ["Pereira", 4.716, -75.464, 27],
+        ["San Andrés", 12.551, -81.706, 22],
+        ["Villavicencio", 2.183, -70.383, 22]
+      ]
+    },
+    {
       "code": "AR",
       "name": "Argentina",
       "continent": "América do Sul",
@@ -625,39 +658,6 @@
         ["Budva", 42.278, 18.839, 9],
         ["Cetinje", 42.388, 18.924, 9],
         ["Žabljak", 43.155, 19.12, 7]
-      ]
-    },
-    {
-      "code": "CO",
-      "name": "Colômbia",
-      "continent": "América do Sul",
-      "schemaVersion": "bordo-country-master-v2",
-      "hasFullGuide": false,
-      "placesCount": 479,
-      "regionsCount": 10,
-      "foodCount": 0,
-      "mediaCount": 0,
-      "sizeBytes": 1285253,
-      "sizeKb": 1255,
-      "contentHash": "e47c87c4a72f73e540c123b6ae38e3e1976af173313c6a648758d367a71a600b",
-      "generatedAt": "2027-01-01T20:39:46.791Z",
-      "cover": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/2017_Bogot%C3%A1_Bas%C3%ADlica_del_Se%C3%B1or_Ca%C3%ADdo_de_Monserrate.jpg/960px-2017_Bogot%C3%A1_Bas%C3%ADlica_del_Se%C3%B1or_Ca%C3%ADdo_de_Monserrate.jpg",
-        "author": "Felipe Restrepo Acosta",
-        "license": "CC BY-SA 4.0",
-        "place": "Morro de Monserrate"
-      },
-      "cities": [
-        ["Bogotá", 4.602, -74.073, 88],
-        ["Cartagena", 10.423, -75.549, 76],
-        ["Medellín", 6.25, -75.569, 63],
-        ["Villa de Leyva", 5.635, -73.523, 59],
-        ["Popayán", 2.013, -76.605, 45],
-        ["Bucaramanga", 7.378, -72.651, 41],
-        ["Cali", 3.451, -76.534, 36],
-        ["Pereira", 4.716, -75.464, 27],
-        ["San Andrés", 12.551, -81.706, 22],
-        ["Villavicencio", 2.183, -70.383, 22]
       ]
     },
     {
