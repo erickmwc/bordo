@@ -456,9 +456,11 @@ export function CountryGuideModal({
                         {priceStr && <Badge variant="seagreen">{priceStr}</Badge>}
                       </div>
                       <p className="text-xs leading-relaxed text-ink-muted">{item.description}</p>
-                      <p className="text-[11px] text-ink">
-                        <strong>{t('discover.guide.whereToTry')}:</strong> {item.whereToTry}
-                      </p>
+                      {item.whereToTry && (
+                        <p className="text-[11px] text-ink">
+                          <strong>{t('discover.guide.whereToTry')}:</strong> {item.whereToTry}
+                        </p>
+                      )}
                     </div>
                   );
                 })}

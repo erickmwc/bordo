@@ -239,7 +239,7 @@ test.describe('Local certo no mapa e tempo do dia', () => {
     const tripId = await openDemoTrip(page);
     await page.goto(`/trips/${tripId}/discover`);
     await page.getByTestId('discover-country-select').selectOption('PT');
-    await expect(page.getByTestId('discover-results-count')).toContainText('669');
+    await expect(page.getByTestId('discover-results-count')).toContainText('812');
     await page.waitForTimeout(300);
     await page.screenshot({ path: `${SCREENSHOT_DIR}/portugal-${testInfo.project.name}.png` });
     await page.getByTestId('discover-open-country-guide-btn').click();
@@ -285,7 +285,7 @@ test.describe('Local certo no mapa e tempo do dia', () => {
       await page.getByTestId('discover-country-select').selectOption('PT');
       await page.waitForTimeout(300);
       release();
-      await expect(page.getByTestId('discover-results-count')).toContainText('669');
+      await expect(page.getByTestId('discover-results-count')).toContainText('812');
     });
 
     test('país escolhido abre mesmo se a lista de guias não chegar', async ({ page }) => {
@@ -295,7 +295,7 @@ test.describe('Local certo no mapa e tempo do dia', () => {
       await page.route('**/countries-index.json', (route) => route.abort());
       await page.goto(`/trips/${tripId}/discover`);
       await page.getByTestId('discover-country-select').selectOption('PT');
-      await expect(page.getByTestId('discover-results-count')).toContainText('669');
+      await expect(page.getByTestId('discover-results-count')).toContainText('812');
     });
 
     test('download que falha avisa e deixa tentar de novo', async ({ page }, testInfo) => {
@@ -322,7 +322,7 @@ test.describe('Local certo no mapa e tempo do dia', () => {
 
       online = true;
       await page.getByTestId('discover-country-download-btn').click();
-      await expect(page.getByTestId('discover-results-count')).toContainText('669');
+      await expect(page.getByTestId('discover-results-count')).toContainText('812');
       await expect(missing).toHaveCount(0);
     });
 
@@ -340,11 +340,11 @@ test.describe('Local certo no mapa e tempo do dia', () => {
       const count = page.getByTestId('discover-results-count');
       await expect(select.locator('option[value="PT"]')).toContainText('(baixar)');
       await select.selectOption('PT');
-      await expect(count).toContainText('669');
+      await expect(count).toContainText('812');
 
       release();
       await expect(select.locator('option[value="HU"]')).not.toContainText('(baixar)');
-      await expect(count).toContainText('669');
+      await expect(count).toContainText('812');
       await select.selectOption('HU');
       await expect(count).toContainText('702');
     });
