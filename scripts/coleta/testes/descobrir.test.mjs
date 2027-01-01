@@ -281,3 +281,53 @@ test('comando: explica o que falta sem ir à internet', () => {
   assert.match(rodar('ZZ', '--comparar').stderr, /Não há guia publicado/);
   assert.match(rodar('CV', '--area', '1,2,3').stderr, /"area" inválida/);
 });
+
+test('compras: feira e livraria citadas por um guia ficam; shopping e loja sem posição saem', () => {
+  const loja = classificarFicha({ tipo: 'comprar', lat: 38.71 }).classe;
+  assert.equal(classificarFicha({ tipo: 'comprar' }).descarte, 'comércio comum');
+  const shopping = classificarItem({ raizes: ['Q11315'], tipos: ['Q11315'] }).classe;
+  const { lugares, descartados } = montar(
+    registro('wikivoyage:en', 'Livraria Bertrand', 16.5975, -22.9071, loja),
+    registro('wikivoyage:en', 'Centro Comercial do Mar', 16.6975, -22.9071, loja),
+    registro('wikidata', 'Colombo', 16.7975, -22.9071, shopping, { wikidata: 'Q1' }),
+    registro('wikivoyage:en', 'Colombo', 16.7975, -22.9071, loja, { wikidata: 'Q1' }),
+  );
+  assert.deepEqual(
+    lugares.map((l) => l.name),
+    ['Livraria Bertrand'],
+  );
+  assert.deepEqual(
+    descartados.map((d) => d.motivo),
+    ['comércio comum', 'comércio comum'],
+  );
+});
+
+test('estação: só a tombada e conhecida fica, e não se mistura com a praça de mesmo nome', () => {
+  const daEstacao = (patrimonio) =>
+    classificarItem({ raizes: ['Q55488'], tipos: ['Q55488'], patrimonio });
+  assert.equal(daEstacao([]).descarte, 'transporte');
+  const { classe } = daEstacao(['Q1']);
+  const praca = classificarItem({ raizes: ['Q174782'], tipos: ['Q174782'] }).classe;
+  const { lugares, descartados } = montar(
+    registro('wikidata', 'Rossio', 16.5975, -22.9071, praca, {
+      wikidata: 'Q1',
+      sinais: { idiomas: 20 },
+    }),
+    registro('wikidata', 'Rossio', 16.5979, -22.9075, classe, {
+      wikidata: 'Q2',
+      sinais: { idiomas: 17 },
+    }),
+    registro('wikidata', 'Parada Velha', 16.6975, -22.9071, classe, {
+      wikidata: 'Q3',
+      sinais: { idiomas: 2 },
+    }),
+  );
+  assert.deepEqual(
+    lugares.map((l) => l.tipo),
+    ['praça', 'estação'],
+  );
+  assert.deepEqual(
+    descartados.map((d) => d.motivo),
+    ['transporte'],
+  );
+});

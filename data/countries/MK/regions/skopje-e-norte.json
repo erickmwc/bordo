@@ -1,0 +1,2255 @@
+{
+ "schemaVersion": "bordo-country-master-v2",
+ "part": "region_places",
+ "countryCode": "MK",
+ "checkedAt": "2026-12-31",
+ "regionId": "skopje-e-norte",
+ "places": [
+  {
+   "slug": "skopje-bazar-antigo",
+   "name": "Bazar Antigo de Skopje",
+   "localName": "Стара чаршија",
+   "regionId": "skopje-e-norte",
+   "city": "Skopje",
+   "baseCity": "Skopje",
+   "isOutsideBaseCity": false,
+   "category": "attraction",
+   "isUnesco": false,
+   "lat": 42.00061,
+   "lng": 21.436827,
+   "address": "",
+   "wikipediaTitle": null,
+   "wikipediaLang": null,
+   "commonsSearchQuery": "Стара чаршија",
+   "gem": null,
+   "summary": "O bazar virou rapidamente o principal centro de comércio. O mercado coberto foi erguido por Gazi Ishak Bey.",
+   "practicalTips": "Para quem gosta de andar sem pressa, comer e ver artesanato.",
+   "scores": {
+    "historyAndCulture": 6,
+    "museums": 0,
+    "panoramicsAndPhoto": 5,
+    "natureAndOutdoors": 2,
+    "architectureAndTowns": 6,
+    "foodAndCoffee": 3,
+    "adventureAndSports": 1,
+    "relaxAndSlow": 4,
+    "nightlifeAndVibe": 2,
+    "iconicMustSee": 9,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 8,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "walk",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 60,
+    "tripBlock": "medium",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "medium",
+    "estimatedCost": null,
+    "currency": "MKD",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": [
+     "skopje-fortaleza-kale",
+     "skopje-ponte-de-pedra",
+     "skopje-mesquita-mustafa-pasha"
+    ]
+   },
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Skopje",
+    "https://tourismmacedonia.gov.mk/wp-content/uploads/2018/09/Undiscovered-tourism-treasure.pdf",
+    "https://en.wikipedia.org/wiki/Old_Bazaar,_Skopje"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "skopje-fortaleza-kale",
+   "name": "Fortaleza de Skopje (Kale)",
+   "localName": "Скопско кале",
+   "regionId": "skopje-e-norte",
+   "city": "Skopje",
+   "baseCity": "Skopje",
+   "isOutsideBaseCity": true,
+   "category": "viewpoint",
+   "isUnesco": false,
+   "lat": 42.0,
+   "lng": 21.4344,
+   "address": "",
+   "wikipediaTitle": "Skopje Fortress",
+   "wikipediaLang": "en",
+   "commonsSearchQuery": "Скопско кале",
+   "gem": null,
+   "summary": "Foi danificada pelo terremoto de 1963 e reconstruída só recentemente.",
+   "practicalTips": "Para todos; há subida a pé.",
+   "scores": {
+    "historyAndCulture": 3,
+    "museums": 0,
+    "panoramicsAndPhoto": 10,
+    "natureAndOutdoors": 6,
+    "architectureAndTowns": 2,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 4,
+    "relaxAndSlow": 5,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 9,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "high",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 4,
+    "seniors": 2,
+    "budgetTier": "medium",
+    "physicalEffort": 4,
+    "needsCar": true,
+    "publicTransportAccess": "none",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 60,
+    "tripBlock": "medium",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "medium",
+    "estimatedCost": null,
+    "currency": "MKD",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": [
+     "skopje-bazar-antigo",
+     "skopje-ponte-de-pedra",
+     "skopje-mesquita-mustafa-pasha"
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Skopje_Fortress",
+    "https://en.wikivoyage.org/wiki/Skopje",
+    "https://tourismmacedonia.gov.mk/wp-content/uploads/2018/09/Undiscovered-tourism-treasure.pdf"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "skopje-ponte-de-pedra",
+   "name": "Ponte de Pedra",
+   "localName": "Камен мост",
+   "regionId": "skopje-e-norte",
+   "city": "Skopje",
+   "baseCity": "Skopje",
+   "isOutsideBaseCity": false,
+   "category": "monument",
+   "isUnesco": false,
+   "lat": 41.996992,
+   "lng": 21.433071,
+   "address": "",
+   "wikipediaTitle": "Stone Bridge (Skopje)",
+   "wikipediaLang": "en",
+   "commonsSearchQuery": "Камен мост",
+   "gem": null,
+   "summary": "Já foi descrita como uma das pontes de pedra mais imponentes da Iugoslávia. Liga o bazar antigo ao bairro Centar.",
+   "practicalTips": "Para todos.",
+   "scores": {
+    "historyAndCulture": 7,
+    "museums": 0,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 2,
+    "architectureAndTowns": 6,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 1,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 9,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 8,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "walk",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 45,
+    "tripBlock": "short",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "medium",
+    "estimatedCost": null,
+    "currency": "MKD",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": [
+     "skopje-bazar-antigo",
+     "skopje-fortaleza-kale",
+     "skopje-mesquita-mustafa-pasha"
+    ]
+   },
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Skopje",
+    "https://en.wikipedia.org/wiki/Stone_Bridge_(Skopje)",
+    "https://tourismmacedonia.gov.mk/wp-content/uploads/2018/09/Undiscovered-tourism-treasure.pdf",
+    "https://en.wikipedia.org/wiki/Skopje"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "skopje-praca-macedonia",
+   "name": "Praça Macedônia",
+   "localName": "Плоштад Македонија",
+   "regionId": "skopje-e-norte",
+   "city": "Skopje",
+   "baseCity": "Skopje",
+   "isOutsideBaseCity": false,
+   "category": "attraction",
+   "isUnesco": false,
+   "lat": 41.9972,
+   "lng": 21.433105,
+   "address": "",
+   "wikipediaTitle": null,
+   "wikipediaLang": null,
+   "commonsSearchQuery": "Плоштад Македонија",
+   "gem": null,
+   "summary": "É a maior praça do país.",
+   "practicalTips": "Para todos.",
+   "scores": {
+    "historyAndCulture": 6,
+    "museums": 0,
+    "panoramicsAndPhoto": 5,
+    "natureAndOutdoors": 2,
+    "architectureAndTowns": 6,
+    "foodAndCoffee": 3,
+    "adventureAndSports": 1,
+    "relaxAndSlow": 4,
+    "nightlifeAndVibe": 2,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 8,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "walk",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 60,
+    "tripBlock": "medium",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "MKD",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": [
+     "skopje-bazar-antigo",
+     "skopje-fortaleza-kale",
+     "skopje-ponte-de-pedra"
+    ]
+   },
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Skopje",
+    "https://tourismmacedonia.gov.mk/wp-content/uploads/2018/09/Undiscovered-tourism-treasure.pdf",
+    "https://en.wikipedia.org/wiki/Macedonia_Square,_Skopje"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "skopje-mesquita-mustafa-pasha",
+   "name": "Mesquita Mustafa Pasha",
+   "localName": "Мустафа-пашина џамија",
+   "regionId": "skopje-e-norte",
+   "city": "Skopje",
+   "baseCity": "Skopje",
+   "isOutsideBaseCity": false,
+   "category": "church",
+   "isUnesco": false,
+   "lat": 42.00194,
+   "lng": 21.435417,
+   "address": "",
+   "wikipediaTitle": "Mustafa Pasha Mosque",
+   "wikipediaLang": "en",
+   "commonsSearchQuery": "Мустафа-пашина џамија",
+   "gem": null,
+   "summary": "Segue em boa parte como era originalmente, sem acréscimos ao longo dos anos.",
+   "practicalTips": "Para quem gosta de arquitetura.",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 1,
+    "panoramicsAndPhoto": 4,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 7,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 4,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 9,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 8,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "walk",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 40,
+    "tripBlock": "short",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "medium",
+    "estimatedCost": null,
+    "currency": "MKD",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": [
+     "skopje-bazar-antigo",
+     "skopje-fortaleza-kale",
+     "skopje-ponte-de-pedra"
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mustafa_Pasha_Mosque",
+    "https://tourismmacedonia.gov.mk/wp-content/uploads/2018/09/Undiscovered-tourism-treasure.pdf"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "skopje-igreja-sao-salvador",
+   "name": "Igreja de São Salvador (Sveti Spas)",
+   "localName": "Црква Свети Спас",
+   "regionId": "skopje-e-norte",
+   "city": "Skopje",
+   "baseCity": "Skopje",
+   "isOutsideBaseCity": false,
+   "category": "church",
+   "isUnesco": false,
+   "lat": 42.000526,
+   "lng": 21.435829,
+   "address": "",
+   "wikipediaTitle": null,
+   "wikipediaLang": null,
+   "commonsSearchQuery": "Црква Свети Спас",
+   "gem": null,
+   "summary": "A iconóstase ficou pronta em 1824.",
+   "practicalTips": "Para quem gosta de arte sacra.",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 1,
+    "panoramicsAndPhoto": 4,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 7,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 4,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 8,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "walk",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 40,
+    "tripBlock": "short",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "MKD",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": [
+     "skopje-bazar-antigo",
+     "skopje-fortaleza-kale",
+     "skopje-ponte-de-pedra"
+    ]
+   },
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Skopje",
+    "https://tourismmacedonia.gov.mk/wp-content/uploads/2018/09/Undiscovered-tourism-treasure.pdf",
+    "https://en.wikipedia.org/wiki/Church_of_the_Ascension_of_Jesus,_Skopje"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "skopje-banho-daut-pasha",
+   "name": "Banho Daut Pasha (Galeria Nacional)",
+   "localName": "Даут-пашин амам",
+   "regionId": "skopje-e-norte",
+   "city": "Skopje",
+   "baseCity": "Skopje",
+   "isOutsideBaseCity": false,
+   "category": "museum",
+   "isUnesco": false,
+   "lat": 41.998753,
+   "lng": 21.435377,
+   "address": "",
+   "wikipediaTitle": null,
+   "wikipediaLang": null,
+   "commonsSearchQuery": "Даут-пашин амам",
+   "gem": null,
+   "summary": "O prédio tem quinze salas sob treze cúpulas.",
+   "practicalTips": "Para quem gosta de arte e arquitetura.",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 9,
+    "panoramicsAndPhoto": 1,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 3,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 2,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 8,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": false,
+    "publicTransportAccess": "walk",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 75,
+    "tripBlock": "medium",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "MKD",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": [
+     "skopje-bazar-antigo",
+     "skopje-fortaleza-kale",
+     "skopje-ponte-de-pedra"
+    ]
+   },
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Skopje",
+    "https://tourismmacedonia.gov.mk/wp-content/uploads/2018/09/Undiscovered-tourism-treasure.pdf",
+    "https://en.wikipedia.org/wiki/Old_Bazaar,_Skopje"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "skopje-casa-madre-teresa",
+   "name": "Casa Memorial Madre Teresa",
+   "localName": "Спомен куќа на Мајка Тереза",
+   "regionId": "skopje-e-norte",
+   "city": "Skopje",
+   "baseCity": "Skopje",
+   "isOutsideBaseCity": false,
+   "category": "museum",
+   "isUnesco": false,
+   "lat": 41.993946,
+   "lng": 21.430485,
+   "address": "",
+   "wikipediaTitle": null,
+   "wikipediaLang": null,
+   "commonsSearchQuery": "Спомен куќа на Мајка Тереза",
+   "gem": null,
+   "summary": "Fica no lugar da antiga catedral do Sagrado Coração.",
+   "practicalTips": "Para todos; visita curta.",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 9,
+    "panoramicsAndPhoto": 1,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 3,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 2,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 8,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": false,
+    "publicTransportAccess": "walk",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 75,
+    "tripBlock": "medium",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "MKD",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": [
+     "skopje-bazar-antigo",
+     "skopje-fortaleza-kale",
+     "skopje-ponte-de-pedra"
+    ]
+   },
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Skopje",
+    "https://tourismmacedonia.gov.mk/wp-content/uploads/2018/09/Undiscovered-tourism-treasure.pdf",
+    "https://www.inyourpocket.com/skopje/skopjes-top-10-museums_75492f"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "skopje-museu-da-cidade",
+   "name": "Museu da Cidade (antiga estação)",
+   "localName": "Музеј на Град Скопје",
+   "regionId": "skopje-e-norte",
+   "city": "Skopje",
+   "baseCity": "Skopje",
+   "isOutsideBaseCity": false,
+   "category": "museum",
+   "isUnesco": false,
+   "lat": 41.991108,
+   "lng": 21.42906,
+   "address": "",
+   "wikipediaTitle": null,
+   "wikipediaLang": null,
+   "commonsSearchQuery": "Музеј на Град Скопје",
+   "gem": null,
+   "summary": "Funciona nas ruínas da antiga estação ferroviária.",
+   "practicalTips": "Para quem se interessa pela história recente.",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 9,
+    "panoramicsAndPhoto": 1,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 3,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 2,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 8,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": false,
+    "publicTransportAccess": "walk",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 75,
+    "tripBlock": "medium",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "MKD",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": [
+     "skopje-bazar-antigo",
+     "skopje-fortaleza-kale",
+     "skopje-ponte-de-pedra"
+    ]
+   },
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Skopje",
+    "https://tourismmacedonia.gov.mk/wp-content/uploads/2018/09/Undiscovered-tourism-treasure.pdf",
+    "https://en.wikipedia.org/wiki/Skopje"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "skopje-cruz-do-milenio",
+   "name": "Cruz do Milênio e Monte Vodno",
+   "localName": "Милениумски крст",
+   "regionId": "skopje-e-norte",
+   "city": "Skopje",
+   "baseCity": "Skopje",
+   "isOutsideBaseCity": true,
+   "category": "viewpoint",
+   "isUnesco": false,
+   "lat": 41.965096,
+   "lng": 21.394382,
+   "address": "",
+   "wikipediaTitle": null,
+   "wikipediaLang": null,
+   "commonsSearchQuery": "Милениумски крст",
+   "gem": null,
+   "summary": "O Vodno, ponto mais alto da cidade, tem 1066 m.",
+   "practicalTips": "Para quem quer vista; o teleférico evita a subida.",
+   "scores": {
+    "historyAndCulture": 3,
+    "museums": 0,
+    "panoramicsAndPhoto": 10,
+    "natureAndOutdoors": 6,
+    "architectureAndTowns": 2,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 4,
+    "relaxAndSlow": 5,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "high",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 4,
+    "seniors": 2,
+    "budgetTier": "medium",
+    "physicalEffort": 4,
+    "needsCar": true,
+    "publicTransportAccess": "none",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 60,
+    "tripBlock": "medium",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "MKD",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": [
+     "skopje-bazar-antigo",
+     "skopje-fortaleza-kale",
+     "skopje-ponte-de-pedra"
+    ]
+   },
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Skopje",
+    "https://tourismmacedonia.gov.mk/wp-content/uploads/2018/09/Undiscovered-tourism-treasure.pdf",
+    "https://en.wikipedia.org/wiki/Skopje"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "skopje-canion-matka",
+   "name": "Cânion Matka",
+   "localName": "Матка",
+   "regionId": "skopje-e-norte",
+   "city": "Skopje",
+   "baseCity": "Skopje",
+   "isOutsideBaseCity": true,
+   "category": "park",
+   "isUnesco": false,
+   "lat": 41.951702,
+   "lng": 21.299057,
+   "address": "",
+   "wikipediaTitle": null,
+   "wikipediaLang": null,
+   "commonsSearchQuery": "Матка",
+   "gem": null,
+   "summary": "O rio atravessa o cânion antes de chegar ao Vardar.",
+   "practicalTips": "Para quem gosta de natureza; à caverna só de barco.",
+   "scores": {
+    "historyAndCulture": 1,
+    "museums": 0,
+    "panoramicsAndPhoto": 8,
+    "natureAndOutdoors": 10,
+    "architectureAndTowns": 0,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 6,
+    "relaxAndSlow": 8,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 9,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "high",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 5,
+    "budgetTier": "medium",
+    "physicalEffort": 3,
+    "needsCar": true,
+    "publicTransportAccess": "none",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 180,
+    "tripBlock": "long",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "medium",
+    "estimatedCost": null,
+    "currency": "MKD",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": [
+     "skopje-bazar-antigo",
+     "skopje-fortaleza-kale",
+     "skopje-ponte-de-pedra"
+    ]
+   },
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Skopje",
+    "https://en.wikipedia.org/wiki/Matka_Canyon",
+    "https://tourismmacedonia.gov.mk/wp-content/uploads/2018/09/Undiscovered-tourism-treasure.pdf",
+    "https://en.wikipedia.org/wiki/Skopje"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "skopje-igreja-nerezi",
+   "name": "Igreja de São Pantaleão de Nerezi",
+   "localName": "Св. Пантелејмон, Горно Нерези",
+   "regionId": "skopje-e-norte",
+   "city": "Skopje",
+   "baseCity": "Skopje",
+   "isOutsideBaseCity": false,
+   "category": "church",
+   "isUnesco": false,
+   "lat": 41.976383,
+   "lng": 21.374451,
+   "address": "",
+   "wikipediaTitle": null,
+   "wikipediaLang": null,
+   "commonsSearchQuery": "Св. Пантелејмон, Горно Нерези",
+   "gem": null,
+   "summary": "Construída em 1164 e dedicada a São Pantaleão.",
+   "practicalTips": "Para quem gosta de arte medieval.",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 1,
+    "panoramicsAndPhoto": 4,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 7,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 4,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 8,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "walk",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 40,
+    "tripBlock": "short",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "MKD",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": [
+     "skopje-bazar-antigo",
+     "skopje-fortaleza-kale",
+     "skopje-ponte-de-pedra"
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Church_of_Saint_Panteleimon,_Gorno_Nerezi",
+    "https://tourismmacedonia.gov.mk/wp-content/uploads/2018/09/Undiscovered-tourism-treasure.pdf"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "kokino",
+   "name": "Observatório megalítico de Kokino",
+   "localName": "Кокино",
+   "regionId": "skopje-e-norte",
+   "city": "Kumanovo",
+   "baseCity": "Kumanovo",
+   "isOutsideBaseCity": true,
+   "category": "attraction",
+   "isUnesco": false,
+   "lat": 42.263,
+   "lng": 21.954,
+   "address": "",
+   "wikipediaTitle": "Kokino",
+   "wikipediaLang": "en",
+   "commonsSearchQuery": "Кокино",
+   "gem": null,
+   "summary": "Complexo astronômico megalítico da Idade do Bronze no alto do monte Tatićev Kamen.",
+   "practicalTips": "Para quem gosta de arqueologia e não se importa com terreno irregular.",
+   "scores": {
+    "historyAndCulture": 6,
+    "museums": 0,
+    "panoramicsAndPhoto": 5,
+    "natureAndOutdoors": 2,
+    "architectureAndTowns": 6,
+    "foodAndCoffee": 3,
+    "adventureAndSports": 1,
+    "relaxAndSlow": 4,
+    "nightlifeAndVibe": 2,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 8,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": true,
+    "publicTransportAccess": "none",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 60,
+    "tripBlock": "medium",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "MKD",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": [
+     "igreja-sao-jorge-nagoricane",
+     "mosteiro-de-matejce"
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_North_Macedonia",
+    "https://tourismmacedonia.gov.mk/wp-content/uploads/2018/09/Undiscovered-tourism-treasure.pdf",
+    "https://en.wikipedia.org/wiki/Kokino"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "skopje-museu-arqueologico",
+   "name": "Museu Arqueológico",
+   "localName": "Археолошки музеј",
+   "regionId": "skopje-e-norte",
+   "city": "Skopje",
+   "baseCity": "Skopje",
+   "isOutsideBaseCity": false,
+   "category": "museum",
+   "isUnesco": false,
+   "lat": 41.996761,
+   "lng": 21.434317,
+   "address": "",
+   "wikipediaTitle": null,
+   "wikipediaLang": null,
+   "commonsSearchQuery": "Археолошки музеј",
+   "gem": null,
+   "summary": "É apontado como a instituição do tipo mais antiga do país, com quase um século.",
+   "practicalTips": "Para quem gosta de arqueologia.",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 9,
+    "panoramicsAndPhoto": 1,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 3,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 2,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 8,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": false,
+    "publicTransportAccess": "walk",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 75,
+    "tripBlock": "medium",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "MKD",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "terça a domingo, 10h-18h",
+    "pairWellWithSlugs": [
+     "skopje-bazar-antigo",
+     "skopje-fortaleza-kale",
+     "skopje-ponte-de-pedra"
+    ]
+   },
+   "sources": [
+    "https://www.inyourpocket.com/skopje/skopjes-top-10-museums_75492f",
+    "http://www.amm.org.mk/",
+    "https://tourismmacedonia.gov.mk/wp-content/uploads/2018/09/Undiscovered-tourism-treasure.pdf"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "skopje-museu-da-luta",
+   "name": "Museu da Luta Macedônia",
+   "localName": "Музеј на македонската борба",
+   "regionId": "skopje-e-norte",
+   "city": "Skopje",
+   "baseCity": "Skopje",
+   "isOutsideBaseCity": false,
+   "category": "museum",
+   "isUnesco": false,
+   "lat": 41.998035,
+   "lng": 21.433886,
+   "address": "",
+   "wikipediaTitle": null,
+   "wikipediaLang": null,
+   "commonsSearchQuery": "Музеј на македонската борба",
+   "gem": null,
+   "summary": "Os visitantes são acompanhados por jovens historiadores locais.",
+   "practicalTips": "Para quem gosta de história.",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 9,
+    "panoramicsAndPhoto": 1,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 3,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 2,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 8,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": false,
+    "publicTransportAccess": "walk",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 75,
+    "tripBlock": "medium",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "MKD",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": [
+     "skopje-bazar-antigo",
+     "skopje-fortaleza-kale",
+     "skopje-ponte-de-pedra"
+    ]
+   },
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Skopje",
+    "https://www.inyourpocket.com/skopje/skopjes-top-10-museums_75492f",
+    "http://www.mmb.org.mk/"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "skopje-memorial-holocausto",
+   "name": "Centro Memorial do Holocausto",
+   "localName": "Меморијален центар на Холокаустот",
+   "regionId": "skopje-e-norte",
+   "city": "Skopje",
+   "baseCity": "Skopje",
+   "isOutsideBaseCity": false,
+   "category": "memorial",
+   "isUnesco": false,
+   "lat": 41.998508,
+   "lng": 21.433365,
+   "address": "",
+   "wikipediaTitle": null,
+   "wikipediaLang": null,
+   "commonsSearchQuery": "Меморијален центар на Холокаустот",
+   "gem": null,
+   "summary": "Aberto em março de 2011. Homenageia os 7.144 judeus macedônios, 98% da população judaica da época.",
+   "practicalTips": "Para todos; tema pesado.",
+   "scores": {
+    "historyAndCulture": 9,
+    "museums": 7,
+    "panoramicsAndPhoto": 0,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 3,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 1,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 8,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": false,
+    "publicTransportAccess": "walk",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 60,
+    "tripBlock": "medium",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "MKD",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": [
+     "skopje-bazar-antigo",
+     "skopje-fortaleza-kale",
+     "skopje-ponte-de-pedra"
+    ]
+   },
+   "sources": [
+    "https://www.inyourpocket.com/skopje/holocaust-memorial-center_150529v",
+    "https://extension.wikiwand.com/en/Holocaust_Memorial_Center_for_the_Jews_of_Macedonia"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "skopje-aqueduto",
+   "name": "Aqueduto de Skopje",
+   "localName": "Скопски аквадукт",
+   "regionId": "skopje-e-norte",
+   "city": "Skopje",
+   "baseCity": "Skopje",
+   "isOutsideBaseCity": false,
+   "category": "monument",
+   "isUnesco": false,
+   "lat": 42.0229,
+   "lng": 21.418215,
+   "address": "",
+   "wikipediaTitle": null,
+   "wikipediaLang": null,
+   "commonsSearchQuery": "Скопски аквадукт",
+   "gem": null,
+   "summary": "A data de construção é desconhecida.",
+   "practicalTips": "Para quem tem carro ou táxi.",
+   "scores": {
+    "historyAndCulture": 7,
+    "museums": 0,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 2,
+    "architectureAndTowns": 6,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 1,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 8,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "walk",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 45,
+    "tripBlock": "short",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "MKD",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": [
+     "skopje-bazar-antigo",
+     "skopje-fortaleza-kale",
+     "skopje-ponte-de-pedra"
+    ]
+   },
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Skopje",
+    "https://tourismmacedonia.gov.mk/wp-content/uploads/2018/09/Undiscovered-tourism-treasure.pdf",
+    "https://en.wikipedia.org/wiki/Skopje"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "skopje-kurshumli-han",
+   "name": "Kurshumli Han",
+   "localName": "Куршумли ан",
+   "regionId": "skopje-e-norte",
+   "city": "Skopje",
+   "baseCity": "Skopje",
+   "isOutsideBaseCity": false,
+   "category": "monument",
+   "isUnesco": false,
+   "lat": 42.003059,
+   "lng": 21.437086,
+   "address": "",
+   "wikipediaTitle": null,
+   "wikipediaLang": null,
+   "commonsSearchQuery": "Куршумли ан",
+   "gem": null,
+   "summary": "Tem várias pequenas cúpulas em forma de pirâmide.",
+   "practicalTips": "Visita curta no bazar.",
+   "scores": {
+    "historyAndCulture": 7,
+    "museums": 0,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 2,
+    "architectureAndTowns": 6,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 1,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 8,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "walk",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 45,
+    "tripBlock": "short",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "MKD",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": [
+     "skopje-bazar-antigo",
+     "skopje-fortaleza-kale",
+     "skopje-ponte-de-pedra"
+    ]
+   },
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Skopje",
+    "https://tourismmacedonia.gov.mk/wp-content/uploads/2018/09/Undiscovered-tourism-treasure.pdf",
+    "https://en.wikipedia.org/wiki/Old_Bazaar,_Skopje"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "skopje-torre-do-relogio",
+   "name": "Torre do Relógio de Skopje",
+   "localName": "Саат кула",
+   "regionId": "skopje-e-norte",
+   "city": "Skopje",
+   "baseCity": "Skopje",
+   "isOutsideBaseCity": false,
+   "category": "monument",
+   "isUnesco": false,
+   "lat": 42.00164,
+   "lng": 21.44095,
+   "address": "",
+   "wikipediaTitle": null,
+   "wikipediaLang": null,
+   "commonsSearchQuery": "Саат кула",
+   "gem": null,
+   "summary": "Era de madeira; o topo foi refeito em tijolo em 1902.",
+   "practicalTips": "Visita curta.",
+   "scores": {
+    "historyAndCulture": 7,
+    "museums": 0,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 2,
+    "architectureAndTowns": 6,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 1,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 8,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "walk",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 45,
+    "tripBlock": "short",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "MKD",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": [
+     "skopje-bazar-antigo",
+     "skopje-fortaleza-kale",
+     "skopje-ponte-de-pedra"
+    ]
+   },
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Skopje",
+    "https://tourismmacedonia.gov.mk/wp-content/uploads/2018/09/Undiscovered-tourism-treasure.pdf",
+    "https://en.wikipedia.org/wiki/Old_Bazaar,_Skopje"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "skopje-mesquita-sultao-murat",
+   "name": "Mesquita do Sultão Murat",
+   "localName": "Султан Мурат џамија",
+   "regionId": "skopje-e-norte",
+   "city": "Skopje",
+   "baseCity": "Skopje",
+   "isOutsideBaseCity": false,
+   "category": "church",
+   "isUnesco": false,
+   "lat": 42.001553,
+   "lng": 21.441395,
+   "address": "",
+   "wikipediaTitle": null,
+   "wikipediaLang": null,
+   "commonsSearchQuery": "Султан Мурат џамија",
+   "gem": null,
+   "summary": "Fica logo ao sul da torre do relógio.",
+   "practicalTips": "Para quem gosta de arquitetura.",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 1,
+    "panoramicsAndPhoto": 4,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 7,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 4,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 8,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "walk",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 40,
+    "tripBlock": "short",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "MKD",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": [
+     "skopje-bazar-antigo",
+     "skopje-fortaleza-kale",
+     "skopje-ponte-de-pedra"
+    ]
+   },
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Skopje",
+    "https://tourismmacedonia.gov.mk/wp-content/uploads/2018/09/Undiscovered-tourism-treasure.pdf",
+    "https://en.wikipedia.org/wiki/Old_Bazaar,_Skopje"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "igreja-sao-jorge-nagoricane",
+   "name": "Igreja de São Jorge em Staro Nagoričane",
+   "localName": "Св. Ѓорѓи, Старо Нагоричане",
+   "regionId": "skopje-e-norte",
+   "city": "Kumanovo",
+   "baseCity": "Kumanovo",
+   "isOutsideBaseCity": true,
+   "category": "church",
+   "isUnesco": false,
+   "lat": 42.19833,
+   "lng": 21.82861,
+   "address": "",
+   "wikipediaTitle": "Church of St. George, Staro Nagori%C4%8Dane",
+   "wikipediaLang": "en",
+   "commonsSearchQuery": "Св. Ѓорѓи, Старо Нагоричане",
+   "gem": null,
+   "summary": "Os afrescos são considerados a obra-prima dos pintores.",
+   "practicalTips": "Junto com Kokino.",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 1,
+    "panoramicsAndPhoto": 4,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 7,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 4,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 8,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": true,
+    "publicTransportAccess": "none",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 40,
+    "tripBlock": "short",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "MKD",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": [
+     "kokino",
+     "mosteiro-de-matejce"
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Church_of_St._George,_Staro_Nagori%C4%8Dane",
+    "https://tourismmacedonia.gov.mk/wp-content/uploads/2018/09/Undiscovered-tourism-treasure.pdf"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "mosteiro-de-matejce",
+   "name": "Mosteiro de Matejče",
+   "localName": "Матејче",
+   "regionId": "skopje-e-norte",
+   "city": "Kumanovo",
+   "baseCity": "Kumanovo",
+   "isOutsideBaseCity": true,
+   "category": "church",
+   "isUnesco": false,
+   "lat": 42.125553,
+   "lng": 21.597778,
+   "address": "",
+   "wikipediaTitle": null,
+   "wikipediaLang": null,
+   "commonsSearchQuery": "Матејче",
+   "gem": null,
+   "summary": "A vila é conhecida pelo mosteiro ortodoxo da Santíssima Mãe de Deus.",
+   "practicalTips": "Para quem gosta de lugares fora do caminho.",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 1,
+    "panoramicsAndPhoto": 4,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 7,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 4,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 3,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 8,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": true,
+    "publicTransportAccess": "none",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 40,
+    "tripBlock": "short",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "MKD",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": [
+     "kokino",
+     "igreja-sao-jorge-nagoricane"
+    ]
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Matej%C4%8De",
+    "https://tourismmacedonia.gov.mk/wp-content/uploads/2018/09/Undiscovered-tourism-treasure.pdf"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "restaurante-skopski-merak",
+   "name": "Skopski Merak",
+   "localName": "Скопски мерак",
+   "regionId": "skopje-e-norte",
+   "city": "Skopje",
+   "baseCity": "Skopje",
+   "isOutsideBaseCity": false,
+   "category": "restaurant",
+   "isUnesco": false,
+   "lat": 42.001068,
+   "lng": 21.419966,
+   "address": "",
+   "wikipediaTitle": null,
+   "wikipediaLang": null,
+   "commonsSearchQuery": "Скопски мерак",
+   "gem": null,
+   "summary": "O cardápio tem muita carne grelhada.",
+   "practicalTips": "Jantar.",
+   "scores": {
+    "historyAndCulture": 1,
+    "museums": 0,
+    "panoramicsAndPhoto": 1,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 1,
+    "foodAndCoffee": 10,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 6,
+    "nightlifeAndVibe": 4,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 8,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": false,
+    "publicTransportAccess": "walk",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 75,
+    "tripBlock": "medium",
+    "bestTimeOfDay": [
+     "evening"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "MKD",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": [
+     "skopje-bazar-antigo",
+     "skopje-fortaleza-kale",
+     "skopje-ponte-de-pedra"
+    ]
+   },
+   "sources": [
+    "https://www.inyourpocket.com/north-macedonia/skopje/venues/skopski-merak",
+    "http://www.skopskimerak.mk/"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "restaurante-pivnica-an",
+   "name": "Pivnica An (Kapan Han)",
+   "localName": "Пивница Ан",
+   "regionId": "skopje-e-norte",
+   "city": "Skopje",
+   "baseCity": "Skopje",
+   "isOutsideBaseCity": false,
+   "category": "restaurant",
+   "isUnesco": false,
+   "lat": 42.000141,
+   "lng": 21.436798,
+   "address": "",
+   "wikipediaTitle": null,
+   "wikipediaLang": null,
+   "commonsSearchQuery": "Пивница Ан",
+   "gem": null,
+   "summary": "O Kapan Han hoje abriga dois restaurantes, a Pivnica An e o Sofra.",
+   "practicalTips": "Almoço no bazar.",
+   "scores": {
+    "historyAndCulture": 1,
+    "museums": 0,
+    "panoramicsAndPhoto": 1,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 1,
+    "foodAndCoffee": 10,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 6,
+    "nightlifeAndVibe": 4,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     9,
+     10
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     8,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 8,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": false,
+    "publicTransportAccess": "walk",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 75,
+    "tripBlock": "medium",
+    "bestTimeOfDay": [
+     "evening"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "MKD",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "",
+    "pairWellWithSlugs": [
+     "skopje-bazar-antigo",
+     "skopje-fortaleza-kale",
+     "skopje-ponte-de-pedra"
+    ]
+   },
+   "sources": [
+    "https://inyourpocket.com/skopje/Kapan-Han_29113v",
+    "https://en.wikivoyage.org/wiki/Skopje"
+   ],
+   "checkedAt": "2026-12-31",
+   "verification": "com_fonte"
+  }
+ ]
+}

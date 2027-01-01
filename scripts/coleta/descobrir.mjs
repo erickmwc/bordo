@@ -27,7 +27,7 @@ import {
   retanguloDoPais,
   tamanhoEmGraus,
 } from './area.mjs';
-import { lerCercas } from './cercas.mjs';
+import { lerCercas, regiaoDoPonto } from './cercas.mjs';
 import {
   RAIZES,
   classificarFicha,
@@ -326,9 +326,32 @@ async function mapaDasAreas(areas, cache) {
   return [...registros.values()];
 }
 
-/** Junta a lista de uma região à que já existe, sem repetir lugar nem `slug`. */
+/**
+ * A busca de uma região pega o que há em volta dela. O que cai em outra região vai para ela, com
+ * `achadoEm`: assim o que apareceu na busca da capital serve para as outras. O que não cai em nenhuma
+ * fica onde foi achado.
+ */
+export function repartirPorRegiao(lugares, regiao, cercas) {
+  for (const l of lugares) {
+    l.regionId = (cercas && regiaoDoPonto(cercas, l, regiao)) ?? regiao;
+    if (l.regionId !== regiao) l.achadoEm = regiao;
+  }
+  return lugares;
+}
+
+/**
+ * Junta a busca de uma região à lista que já existe, sem repetir lugar nem `slug`. Sai só o que a
+ * busca anterior da mesma região tinha achado; o que outra busca achou nela continua.
+ */
 export function juntarListas(anteriores, novos, regiao) {
-  const outros = anteriores.filter((l) => l.regionId !== regiao);
+  const achadoPor = (l) => l.achadoEm ?? l.regionId;
+  const novosPorSlug = new Map(novos.map((l) => [l.slug, l]));
+  const outros = anteriores.filter((l) => {
+    if (achadoPor(l) === regiao) return false;
+    // A busca da própria região vale mais que a de passagem, feita a partir de outra
+    const novo = novosPorSlug.get(l.slug);
+    return !(l.achadoEm && novo && !novo.achadoEm && distanciaM(l, novo) <= 300);
+  });
   const porSlug = new Map(outros.map((l) => [l.slug, l]));
   const juntos = [...outros];
   for (const lugar of novos) {
@@ -473,7 +496,7 @@ async function main(argv) {
   const lista = montarLista(registros, { pais, idiomas: bases.idiomas, peso, minimo });
   const fora = [...descartados, ...lista.descartados];
   porRegiao(lista.lugares, pasta);
-  if (regiao) for (const l of lista.lugares) l.regionId = regiao;
+  if (regiao) repartirPorRegiao(lista.lugares, regiao, lerCercas(pais));
   else regiaoMaisPerto(lista.lugares, pais);
   // O OpenStreetMap só ajuda a conferir a posição: não põe lugar na lista
   try {
