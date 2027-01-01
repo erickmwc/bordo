@@ -11,3 +11,13 @@
 - Sem prova: regras de entrada para brasileiros (a página do Itamaraty não abriu no GitHub), inglês, chip, segurança, transporte, clima mês a mês, preços e onde provar.
 - Direção, autoria e ano das obras e notas de relevância não passam pelo programa. Voltagem 230 V: o programa não lê "230/400".
 - Não conferidos por fonte: lado da direção (direita), dias sugeridos e melhores meses.
+
+## Ampliação da escolha de Bratislava (01/01/2027)
+
+- De 46 para 245 lugares. Os 46 primeiros não mudaram. `coleta:escolha` passou (0 sem decisão); `cercar` não tirou nenhum.
+- 31 vieram do turismo oficial (visitbratislava.com, as 14 páginas da lista) e não estão em `descobertos.json`: sem ponto no mapa até o programa ou uma próxima etapa achar.
+- Não foi conferido um por um se cada lugar novo está aberto (ex.: `mala-scena-slovenskeho-narodneho-divadla`, `bratislavsky-nakupne-stredisko`). Conferir na leitura.
+- `botanicka-zahrada` (um dos 46) está com o ponto em dúvida. `botanicka-zahrada-2` aponta 48.1481, 17.072 (Karlova Ves): conferir se é o certo.
+- Artigos usados só para lembrar nomes: nomadepicureans.com, gobratislava.com, tourismattractions.net.
+- `ondrejsky-cintorin` segue em `candidatos.json`; a linha dele em `faltaram.json` é só o registro de que falta prova.
+- Marianka e Stupava ficam fora da cidade e não estão na lista de cidades de nenhuma região.

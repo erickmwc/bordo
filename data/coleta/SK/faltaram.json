@@ -2,70 +2,40 @@
  "pais": "SK",
  "faltaram": [
   {
-   "slug": "universitas-istropolitana",
-   "name": "Universitas Istropolitana",
-   "regionId": "bratislava",
-   "motivo": "prédio histórico que hoje é escola de artes; quase nada para visitar"
-  },
-  {
-   "slug": "nove-snd",
-   "name": "Prédio novo do Teatro Nacional",
-   "regionId": "bratislava",
-   "motivo": "entra junto com Eurovea"
-  },
-  {
-   "slug": "maximilianova-fontana",
-   "name": "Fonte de Maximiliano (de Rolando)",
-   "regionId": "bratislava",
-   "motivo": "entra junto com a Praça Principal"
-  },
-  {
-   "slug": "primacialne-namestie",
-   "name": "Praça Primacial",
-   "regionId": "bratislava",
-   "motivo": "entra junto com o Palácio Primacial"
-  },
-  {
    "slug": "muzeum-mesta-bratislavy",
    "name": "Museu da Cidade",
    "regionId": "bratislava",
-   "motivo": "entra junto com a Antiga Prefeitura"
+   "motivo": "repetido de stara-radnica (o museu fica dentro da Antiga Prefeitura)"
   },
   {
    "slug": "galeria-municipal-de-bratislava",
    "name": "Galeria da Cidade",
    "regionId": "bratislava",
-   "motivo": "já está nos palácios Mirbach e Pálffy"
+   "motivo": "repetido de mirbachov-palac (a galeria municipal é a dos palácios Mirbach e Pálffy)"
   },
   {
    "slug": "zidovske-komunitne-muzeum",
    "name": "Museu da comunidade judaica",
    "regionId": "bratislava",
-   "motivo": "entra junto com a sinagoga Heydukova"
+   "motivo": "repetido de ortodoxna-synagoga-v-bratislave (o museu fica dentro da sinagoga)"
   },
   {
    "slug": "televizna-veza-na-kamziku",
    "name": "Torre de TV do Kamzík",
    "regionId": "bratislava",
-   "motivo": "entra junto com Kamzík"
-  },
-  {
-   "slug": "devinska-brana",
-   "name": "Garganta de Devín e Portão da Liberdade",
-   "regionId": "bratislava",
-   "motivo": "entram junto com o Castelo de Devín"
+   "motivo": "repetido de kamzik (a entrada já é o Kamzík com a torre)"
   },
   {
    "slug": "bratislava-old-town-2",
-   "name": "Cidade Velha e ruas (Michalská, Panská, Laurinská, Kapitulská)",
+   "name": "Cidade Velha (o bairro inteiro)",
    "regionId": "bratislava",
-   "motivo": "já coberta pelas praças, portas e igrejas; entra nos textos"
+   "motivo": "repetido de hlavne-namestie (é o centro inteiro; praças, ruas e prédios entram um a um)"
   },
   {
    "slug": "letny-arcibiskupsky-palac",
    "name": "Palácio Arquiepiscopal de Verão",
    "regionId": "bratislava",
-   "motivo": "sede do governo, não é passeio"
+   "motivo": "escritório: sede do governo, sem visita"
   },
   {
    "slug": "neologicka-synagoga-v-bratislave",
@@ -74,76 +44,22 @@
    "motivo": "não existe mais"
   },
   {
-   "slug": "ziciho-palac",
-   "name": "Palácio Zichy",
-   "regionId": "bratislava",
-   "motivo": "pouco a visitar"
-  },
-  {
-   "slug": "kostol-najsvatejsieho-spasitela",
-   "name": "Igreja dos Jesuítas",
-   "regionId": "bratislava",
-   "motivo": "pouco citada; há igrejas melhores perto"
-  },
-  {
-   "slug": "kostol-a-klastor-klarisiek",
-   "name": "Igreja e convento das Clarissas",
-   "regionId": "bratislava",
-   "motivo": "pouco citada"
-  },
-  {
-   "slug": "muzeum-farmacie",
-   "name": "Museu de Farmácia",
-   "regionId": "bratislava",
-   "motivo": "pouco citado"
-  },
-  {
-   "slug": "gallery-multium",
-   "name": "Galeria Multium",
-   "regionId": "bratislava",
-   "motivo": "citada em um só artigo"
-  },
-  {
-   "slug": "medicka-zahrada",
-   "name": "Jardim Médico (Medická záhrada)",
-   "regionId": "bratislava",
-   "motivo": "citado em um só artigo"
-  },
-  {
    "slug": "namestie-slovenskeho-narodneho-povstania",
    "name": "Praça do Levante Nacional",
    "regionId": "bratislava",
-   "motivo": "praça de passagem"
-  },
-  {
-   "slug": "namestie-slobody",
-   "name": "Praça da Liberdade",
-   "regionId": "bratislava",
-   "motivo": "praça de passagem"
-  },
-  {
-   "slug": "zoologicka-zahrada-bratislava",
-   "name": "Zoológico",
-   "regionId": "bratislava",
-   "motivo": "as páginas de turismo e os artigos lidos não citam"
-  },
-  {
-   "slug": "kuchajda",
-   "name": "Lagos Kuchajda e Veľký Draždiak",
-   "regionId": "bratislava",
-   "motivo": "lagos de bairro, para morador"
+   "motivo": "praça de trânsito (cruzamento de bondes); o memorial, o Mercado Velho e a igreja entram cada um"
   },
   {
    "slug": "bratislava-petrzalka",
    "name": "Bairro de Petržalka",
    "regionId": "bratislava",
-   "motivo": "bairro residencial; o bunker B-S 4 já entrou"
+   "motivo": "repetido de sad-janka-krala (é o bairro inteiro; o que há para ver nele entra um a um)"
   },
   {
    "slug": "colecao-de-vinhos",
    "name": "Coleção Nacional de Vinhos",
    "regionId": "bratislava",
-   "motivo": "citada em um só artigo e sem confirmar o local"
+   "motivo": "degustação de vinho (funciona como bar), no porão do Palácio Apponyi, que já está na lista"
   },
   {
    "slug": "katedrala-svateho-jana-krstitela",
@@ -186,6 +102,372 @@
    "name": "Cemitério de Santo André",
    "regionId": "bratislava",
    "motivo": "sem página confiável que desse para abrir; ficou sem prova"
+  },
+  {
+   "slug": "hodzovo-namestie",
+   "name": "Hodžovo námestie",
+   "regionId": "bratislava",
+   "motivo": "praça de trânsito diante do Palácio Grassalkovich, que já está na lista"
+  },
+  {
+   "slug": "trnavske-myto",
+   "name": "Trnavské mýto",
+   "regionId": "bratislava",
+   "motivo": "praça de trânsito (cruzamento)"
+  },
+  {
+   "slug": "racianske-myto",
+   "name": "Račianske mýto",
+   "regionId": "bratislava",
+   "motivo": "praça de trânsito (cruzamento)"
+  },
+  {
+   "slug": "kamenne-namestie",
+   "name": "Kamenné námestie",
+   "regionId": "bratislava",
+   "motivo": "praça de trânsito (bondes e passagem); o que há para ver nela entra separado"
+  },
+  {
+   "slug": "safarikovo-namestie",
+   "name": "Šafárikovo námestie",
+   "regionId": "bratislava",
+   "motivo": "praça de trânsito (bondes e passagem); o que há para ver nela entra separado"
+  },
+  {
+   "slug": "kollarovo-namestie",
+   "name": "Kollárovo námestie",
+   "regionId": "bratislava",
+   "motivo": "praça de trânsito (bondes e passagem); o que há para ver nela entra separado"
+  },
+  {
+   "slug": "zeleznicna-zastavka-bratislava-vinohrady",
+   "name": "Železničná zastávka Bratislava-Vinohrady",
+   "regionId": "bratislava",
+   "motivo": "parada de trem, ponto de trânsito"
+  },
+  {
+   "slug": "zeleznicna-zastavka-bratislava-vrakuna",
+   "name": "Železničná zastávka Bratislava-Vrakuňa",
+   "regionId": "bratislava",
+   "motivo": "parada de trem, ponto de trânsito"
+  },
+  {
+   "slug": "tunel-sitina",
+   "name": "Tunel Sitina",
+   "regionId": "bratislava",
+   "motivo": "túnel de rodovia: não abre para visita nem há o que ver de fora"
+  },
+  {
+   "slug": "prezidentsky-palac",
+   "name": "Prezidentský palác",
+   "regionId": "bratislava",
+   "motivo": "repetido de palacio-de-grassalkovich"
+  },
+  {
+   "slug": "bratislava-devin",
+   "name": "Bratislava - Devín",
+   "regionId": "bratislava",
+   "motivo": "repetido de devin"
+  },
+  {
+   "slug": "hrad-devin",
+   "name": "Hrad Devín",
+   "regionId": "bratislava",
+   "motivo": "repetido de devin"
+  },
+  {
+   "slug": "danubiana-meulensteen-art-museum-2",
+   "name": "Danubiana Meulensteen Art Museum",
+   "regionId": "bratislava",
+   "motivo": "repetido de danubiana-meulensteen-art-museum"
+  },
+  {
+   "slug": "galerie-nedbalka",
+   "name": "Galerie Nedbalka",
+   "regionId": "bratislava",
+   "motivo": "repetido de nedbalka-gallery"
+  },
+  {
+   "slug": "national-museum",
+   "name": "National Museum",
+   "regionId": "bratislava",
+   "motivo": "repetido de slovenske-narodne-muzeum"
+  },
+  {
+   "slug": "natural-science-museum",
+   "name": "Natural Science Museum",
+   "regionId": "bratislava",
+   "motivo": "repetido de slovenske-narodne-muzeum"
+  },
+  {
+   "slug": "museum-of-city-history",
+   "name": "Museum of City History",
+   "regionId": "bratislava",
+   "motivo": "repetido de stara-radnica (o museu fica dentro da Antiga Prefeitura)"
+  },
+  {
+   "slug": "fernsehturm",
+   "name": "Fernsehturm",
+   "regionId": "bratislava",
+   "motivo": "repetido de kamzik (a entrada já é o Kamzík com a torre)"
+  },
+  {
+   "slug": "bratislava-old-town",
+   "name": "Bratislava - Old Town",
+   "regionId": "bratislava",
+   "motivo": "repetido de hlavne-namestie (é o centro inteiro; praças, ruas e prédios entram um a um)"
+  },
+  {
+   "slug": "bratislava-centrum",
+   "name": "Bratislava  Centrum",
+   "regionId": "bratislava",
+   "motivo": "repetido de hlavne-namestie (é o centro inteiro; praças, ruas e prédios entram um a um)"
+  },
+  {
+   "slug": "ancient-gerulata",
+   "name": "Ancient Gerulata",
+   "regionId": "bratislava",
+   "motivo": "repetido de gerulata"
+  },
+  {
+   "slug": "maly-dunaj",
+   "name": "Malý Dunaj",
+   "regionId": "bratislava",
+   "motivo": "repetido de maly-dunaj-2"
+  },
+  {
+   "slug": "maly-dunaj-2-2",
+   "name": "Malý Dunaj",
+   "regionId": "bratislava",
+   "motivo": "repetido de maly-dunaj-2"
+  },
+  {
+   "slug": "male-karpaty-3",
+   "name": "Malé Karpaty",
+   "regionId": "bratislava",
+   "motivo": "repetido de bratislavsky-lesny-park (o trecho da serra dentro da cidade)"
+  },
+  {
+   "slug": "stara-vinarska",
+   "name": "Stará Vinárska",
+   "regionId": "bratislava",
+   "motivo": "repetido de slavin (é só o nome de uma rua do caminho até lá)"
+  },
+  {
+   "slug": "zlate-piesky-bratislava",
+   "name": "Zlate Piesky Bratislava",
+   "regionId": "bratislava",
+   "motivo": "repetido de zlate-piesky"
+  },
+  {
+   "slug": "jezuitsky-kostol",
+   "name": "Jezuitský kostol",
+   "regionId": "bratislava",
+   "motivo": "repetido de kostol-najsvatejsieho-spasitela"
+  },
+  {
+   "slug": "kalvaria-2-2",
+   "name": "Kalvária",
+   "regionId": "bratislava",
+   "motivo": "repetido de kalvaria"
+  },
+  {
+   "slug": "nova-budova-slovenskeho-narodneho-divadla",
+   "name": "Nová budova Slovenského národného divadla",
+   "regionId": "bratislava",
+   "motivo": "repetido de nove-snd"
+  },
+  {
+   "slug": "botanicka-zahrada-2",
+   "name": "Botanická záhrada",
+   "regionId": "bratislava",
+   "motivo": "repetido de botanicka-zahrada"
+  },
+  {
+   "slug": "garten-hinter-dem-palais-grassalkovich",
+   "name": "Garten hinter dem Palais Grassalkovich",
+   "regionId": "bratislava",
+   "motivo": "repetido de prezidentska-zahrada"
+  },
+  {
+   "slug": "farsky-kostol-sv-margity",
+   "name": "farský kostol sv. Margity",
+   "regionId": "bratislava",
+   "motivo": "repetido de kostol-svatej-margity"
+  },
+  {
+   "slug": "muzeum-petrzalskeho-opevnenia",
+   "name": "Múzeum petržalského opevnenia",
+   "regionId": "bratislava",
+   "motivo": "repetido de b-s-4-lany"
+  },
+  {
+   "slug": "kofi-sk",
+   "name": "Kofi.sk",
+   "regionId": "bratislava",
+   "motivo": "é um café; o guia não tem cafés"
+  },
+  {
+   "slug": "georgia",
+   "name": "Georgia",
+   "regionId": "bratislava",
+   "motivo": "embaixada (escritório)"
+  },
+  {
+   "slug": "visit-bratislava",
+   "name": "Visit Bratislava",
+   "regionId": "bratislava",
+   "motivo": "escritório de informações turísticas"
+  },
+  {
+   "slug": "universidade-eslovaca-de-tecnologia-de-bratislava",
+   "name": "Slovenská technická univerzita v Bratislave",
+   "regionId": "bratislava",
+   "motivo": "sede de universidade: escritórios e salas de aula, sem visita"
+  },
+  {
+   "slug": "konzervatorium",
+   "name": "Konzervatórium",
+   "regionId": "bratislava",
+   "motivo": "escola de música em funcionamento: salas de uso interno, sem visita"
+  },
+  {
+   "slug": "dom-odborov-istropolis",
+   "name": "Dom odborov Istropolis",
+   "regionId": "bratislava",
+   "motivo": "não existe mais (demolido)"
+  },
+  {
+   "slug": "rota-do-ambar",
+   "name": "Jantárová cesta",
+   "regionId": "bratislava",
+   "motivo": "não existe como lugar: é uma rota comercial antiga, sem ponto próprio para ver"
+  },
+  {
+   "slug": "rajka",
+   "name": "Rajka",
+   "regionId": "bratislava",
+   "motivo": "fora da cidade de Bratislava: vila na Hungria"
+  },
+  {
+   "slug": "deutsch-jahrndorf",
+   "name": "Deutsch Jahrndorf",
+   "regionId": "bratislava",
+   "motivo": "fora da cidade de Bratislava: fica na Áustria"
+  },
+  {
+   "slug": "pfarrkirche-marchegg",
+   "name": "Pfarrkirche Marchegg",
+   "regionId": "bratislava",
+   "motivo": "fora da cidade de Bratislava: fica na Áustria"
+  },
+  {
+   "slug": "schloss-marchegg",
+   "name": "Schloss Marchegg",
+   "regionId": "bratislava",
+   "motivo": "fora da cidade de Bratislava: fica na Áustria"
+  },
+  {
+   "slug": "schloss-kittsee",
+   "name": "Schloss Kittsee",
+   "regionId": "bratislava",
+   "motivo": "fora da cidade de Bratislava: fica na Áustria"
+  },
+  {
+   "slug": "synagoga",
+   "name": "synagóga",
+   "regionId": "bratislava",
+   "motivo": "fora da cidade de Bratislava: fica em Stupava"
+  },
+  {
+   "slug": "kostol-sv-stefana-uhorskeho",
+   "name": "Kostol sv. Štefana Uhorského",
+   "regionId": "bratislava",
+   "motivo": "fora da cidade de Bratislava: fica em Stupava"
+  },
+  {
+   "slug": "kalvinsky-kostol",
+   "name": "kalvínsky kostol",
+   "regionId": "bratislava",
+   "motivo": "fora da cidade de Bratislava: fica em Šamorín, a sudeste"
+  },
+  {
+   "slug": "kostol-nanebovzatia-panny-marie-4",
+   "name": "Kostol Nanebovzatia Panny Márie",
+   "regionId": "bratislava",
+   "motivo": "fora da cidade de Bratislava: fica em Šamorín, a sudeste"
+  },
+  {
+   "slug": "kostol-nanebovzatia-panny-marie-6-2",
+   "name": "Kostol Nanebovzatia Panny Márie",
+   "regionId": "bratislava",
+   "motivo": "fora da cidade de Bratislava: fica em Šamorín, a sudeste"
+  },
+  {
+   "slug": "evanjelicky-kostol-2",
+   "name": "evanjelický kostol",
+   "regionId": "bratislava",
+   "motivo": "fora da cidade de Bratislava: fica em Šamorín, a sudeste"
+  },
+  {
+   "slug": "evanjelicky-kostol-3-2",
+   "name": "evanjelický kostol",
+   "regionId": "bratislava",
+   "motivo": "fora da cidade de Bratislava: fica em Šamorín, a sudeste"
+  },
+  {
+   "slug": "eberhard",
+   "name": "Eberhard",
+   "regionId": "bratislava",
+   "motivo": "fora da cidade de Bratislava: vila vizinha"
+  },
+  {
+   "slug": "vtaci-ostrov",
+   "name": "Vtáčí ostrov",
+   "regionId": "bratislava",
+   "motivo": "fora da cidade de Bratislava: ilha na represa de Gabčíkovo"
+  },
+  {
+   "slug": "triangulo-das-bermudas",
+   "name": "Triângulo das Bermudas (rua Beblavého)",
+   "regionId": "bratislava",
+   "motivo": "zona de bares; as ruelas entram em Podhradie"
+  },
+  {
+   "slug": "koliba",
+   "name": "Koliba",
+   "regionId": "bratislava",
+   "motivo": "repetido de bratislavsky-lesny-park (é a parte do parque florestal)"
+  },
+  {
+   "slug": "museu-da-viticultura",
+   "name": "Museu da Viticultura",
+   "regionId": "bratislava",
+   "motivo": "repetido de aponiho-palac"
+  },
+  {
+   "slug": "feira-de-sabado-no-mercado-velho",
+   "name": "Feira de sábado do Mercado Velho",
+   "regionId": "bratislava",
+   "motivo": "repetido de stara-trznica"
+  },
+  {
+   "slug": "galeria-municipal-gmb",
+   "name": "Galeria Municipal (GMB)",
+   "regionId": "bratislava",
+   "motivo": "repetido de mirbachov-palac"
+  },
+  {
+   "slug": "pista-de-skate-janko-kral",
+   "name": "Pista de skate do Sad Janka Kráľa",
+   "regionId": "bratislava",
+   "motivo": "repetido de sad-janka-krala"
+  },
+  {
+   "slug": "centro-de-informacoes-turisticas",
+   "name": "Centro de Informações Turísticas",
+   "regionId": "bratislava",
+   "motivo": "escritório"
   }
  ]
 }
