@@ -6,6 +6,8 @@ import { VitePWA } from 'vite-plugin-pwa';
 import { APP_CONFIG } from '@bordo/core';
 
 const basePath = process.env.VITE_BASE_PATH || '/';
+/** Serviço das viagens surpresa (`node servidor/surpresas/index.mjs`), como no servidor de verdade */
+const surpriseProxy = { '/api/surpresas': { target: 'http://127.0.0.1:8095' } };
 
 export default defineConfig({
   base: basePath,
@@ -58,6 +60,7 @@ export default defineConfig({
           /^\/pb/,
           /^\/tiles/,
           /^\/(fotos|guias|mapas|offline-maps)\//,
+          /^\/api\//,
           /^\/status\.json$/,
         ],
         runtimeCaching: [
@@ -115,6 +118,7 @@ export default defineConfig({
     host: '0.0.0.0',
     allowedHosts: true,
     proxy: {
+      ...surpriseProxy,
       '/pb': {
         target: 'http://127.0.0.1:8090',
         changeOrigin: true,
@@ -132,6 +136,7 @@ export default defineConfig({
     host: '0.0.0.0',
     allowedHosts: true,
     proxy: {
+      ...surpriseProxy,
       '/pb': {
         target: 'http://127.0.0.1:8090',
         changeOrigin: true,
