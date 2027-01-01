@@ -1,6 +1,6 @@
 {
   "schemaVersion": "bordo-countries-index-v1",
-  "generatedAt": "2027-01-01T18:51:59.763Z",
+  "generatedAt": "2027-01-01T21:14:18.336Z",
   "countries": [
     {
       "code": "ES",
@@ -203,6 +203,51 @@
         ["Vila Nova de Foz Côa", 41.08, -7.112, 2],
         ["Santa Cruz da Graciosa", 39.024, -27.972, 1],
         ["Vila do Corvo", 39.711, -31.117, 1]
+      ]
+    },
+    {
+      "code": "SI",
+      "name": "Eslovênia",
+      "continent": "Europa",
+      "schemaVersion": "bordo-country-master-v2",
+      "hasFullGuide": true,
+      "placesCount": 783,
+      "regionsCount": 7,
+      "foodCount": 31,
+      "mediaCount": 19,
+      "sizeBytes": 2148749,
+      "sizeKb": 2098,
+      "contentHash": "a4586b948d882ea8f412577fabd1938ced77ec510db25406f17649365a5813e8",
+      "generatedAt": "2027-01-01T21:14:18.113Z",
+      "cover": null,
+      "cities": [
+        ["Liubliana", 46.052, 14.506, 114],
+        ["Maribor", 46.559, 15.648, 44],
+        ["Radovljica", 46.341, 14.175, 39],
+        ["Bled", 46.368, 14.105, 33],
+        ["Idrija", 46.001, 14.024, 33],
+        ["Nova Gorica", 45.956, 13.638, 31],
+        ["Bohinj", 46.286, 13.889, 30],
+        ["Kamnik", 46.226, 14.612, 30],
+        ["Kobarid", 46.247, 13.581, 30],
+        ["Celje", 46.229, 15.264, 29],
+        ["Kranjska Gora", 46.484, 13.785, 28],
+        ["Piran", 45.529, 13.568, 28],
+        ["Divača", 45.675, 13.971, 27],
+        ["Moravske Toplice", 46.679, 16.223, 26],
+        ["Bovec", 46.338, 13.554, 25],
+        ["Novo Mesto", 45.803, 15.167, 25],
+        ["Brežice", 45.904, 15.593, 24],
+        ["Koper", 45.548, 13.73, 24],
+        ["Postojna", 45.782, 14.205, 24],
+        ["Slovenj Gradec", 46.509, 15.079, 24],
+        ["Ptuj", 46.42, 15.87, 23],
+        ["Škofja Loka", 46.167, 14.306, 19],
+        ["Solčava", 46.42, 14.669, 17],
+        ["Črnomelj", 45.574, 15.193, 16],
+        ["Kočevje", 45.64, 14.866, 14],
+        ["Kranj", 46.24, 14.356, 13],
+        ["Podčetrtek", 46.158, 15.607, 13]
       ]
     },
     {

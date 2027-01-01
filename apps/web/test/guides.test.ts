@@ -22,7 +22,7 @@ const load = (country: string) =>
     ),
   ) as CountryRecommendationCatalog;
 
-describe.each(['HU', 'CZ', 'BA', 'PL', 'RS', 'AT', 'ES', 'ME', 'CV', 'MT', 'AR', 'BR-AL'])('Obras culturais de %s', (country) => {
+describe.each(['HU', 'CZ', 'BA', 'PL', 'RS', 'AT', 'ES', 'ME', 'CV', 'MT', 'AR', 'SI', 'BR-AL'])('Obras culturais de %s', (country) => {
   const media = load(country).overview?.culturalMedia ?? [];
   const rated = media.flatMap((m) => (m.relevance ? [m.relevance] : []));
 
@@ -264,6 +264,41 @@ describe('Guia de Malta', () => {
     ]);
     for (const p of guide.places) expect(p.logistics!.openingPattern ?? '').not.toMatch(/[()]/);
     expect(timeZoneOf({ countryCode: 'MT', lng: 14.5 })).toBe('Europe/Malta');
+  });
+});
+
+describe('Guia da Eslovênia', () => {
+  const guide = load('SI');
+  const opening = (slug: string) =>
+    guide.places.find((p) => p.slug === slug)!.logistics!.openingPattern;
+
+  it('tem lugares nas 7 regiões, sem repetir lugar nem foto, e só pares que existem', () => {
+    expect(guide.overview!.regions).toHaveLength(7);
+    expect(new Set(guide.places.map((p) => p.regionId))).toEqual(
+      new Set(guide.overview!.regions.map((r) => r.id)),
+    );
+    const slugs = new Set(guide.places.map((p) => p.slug));
+    expect(slugs.size).toBe(guide.places.length);
+    const pairs = guide.places.flatMap((p) => p.logistics!.pairWellWithSlugs);
+    expect(pairs.filter((slug) => !slugs.has(slug))).toEqual([]);
+    const photos = guide.places.flatMap((p) => (p.photoUrl ? [p.photoUrl] : []));
+    expect(new Set(photos).size).toBe(photos.length);
+  });
+
+  it('tem os 12 meses em cada lugar e nenhum parêntese em horário', () => {
+    for (const p of guide.places) {
+      const { bestMonths, okMonths, avoidMonths } = p.seasonality!;
+      expect([...bestMonths, ...okMonths, ...avoidMonths].sort((a, b) => a - b), p.slug).toEqual([
+        1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12,
+      ]);
+      expect(p.logistics!.openingPattern).not.toMatch(/[()]/);
+    }
+  });
+
+  it('lê os horários e usa o relógio de Liubliana', () => {
+    expect(checkOpeningForDate(opening('liubliana-castelo'), '2027-05-05').status).toBe('open');
+    expect(checkOpeningForDate(opening('ptuj-kurentovanje'), '2027-07-07').status).toBe('closed');
+    expect(timeZoneOf({ countryCode: 'SI', lng: 14.5 })).toBe('Europe/Ljubljana');
   });
 });
 
