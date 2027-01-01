@@ -391085,6 +391085,73 @@
           "id": "d826e7ab-4838-4f98-9bb6-7c3cd1c0ca1c",
           "nomeIgual": false,
           "distanciasM": [41740, 15608, 33333, 30427, 10543, 10039, 15644, 69563, 50673, 9743, 259, 41392, 27196, 5324, 148, 28410, 18214, 5595, 14091, 30306, 590, 2465, 0]
+        },
+        {
+          "origem": "wikidata",
+          "nome": "Capri",
+          "lat": 40.55,
+          "lng": 14.233333,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Q173292"
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Capri",
+          "lat": 40.55,
+          "lng": 14.233333,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Capri"
+        },
+        {
+          "origem": "wikipedia:it",
+          "nome": "Isola di Capri",
+          "lat": 40.550889,
+          "lng": 14.2426,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Isola di Capri"
+        },
+        {
+          "origem": "wikivoyage:en",
+          "nome": "Capri",
+          "lat": 40.55,
+          "lng": 14.233333,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Campania"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "The Isle of Capri",
+          "lat": 40.550114,
+          "lng": 14.240561,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "pais": "IT",
+          "id": "be271f79-e8d9-4dbf-a097-5060b163ff99"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Ilha De Capri",
+          "lat": 40.540359,
+          "lng": 14.238456,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "pais": "IT",
+          "id": "f1f239f0-df5f-449e-92a9-9ec64a34ddf3"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Capri",
+          "lat": 40.548864,
+          "lng": 14.231068,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "island",
+          "id": "relation/2675353",
+          "caixa": [40.53588, 14.19576, 40.56185, 14.26638]
         }
       ],
       "nivel": "recomendado",
@@ -391105,6 +391172,18 @@
         {
           "url": "https://it.wikipedia.org/wiki/Capri",
           "tipo": "outra"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Isola_di_Capri",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Campania",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Metropolitan_Naples",
+          "tipo": "outra"
         }
       ],
       "regionId": "campania",
@@ -391124,7 +391203,27 @@
         "Anacapri"
       ],
       "fontes": [],
-      "opcoesDePosicao": [],
+      "opcoesDePosicao": [
+        {
+          "origem": "wikidata",
+          "nome": "Anacapri",
+          "lat": 40.5517,
+          "lng": 14.21225,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Q30022204"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Anacapri",
+          "lat": 40.555712,
+          "lng": 14.21361,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "village",
+          "id": "relation/40598"
+        }
+      ],
       "nivel": "recomendado",
       "slug": "anacapri",
       "name": "Anacapri",
@@ -391138,6 +391237,10 @@
         },
         {
           "url": "https://it.wikipedia.org/wiki/Anacapri",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Capri",
           "tipo": "outra"
         }
       ],
@@ -391228,6 +391331,46 @@
           "id": "82bfe633-64ec-4de2-be06-d5d5efd0aa9a",
           "nomeIgual": false,
           "distanciasM": [9807, 80330, 81155, 37928, 0]
+        },
+        {
+          "origem": "wikidata",
+          "nome": "Procida",
+          "lat": 40.75833,
+          "lng": 14.01667,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Q49644022"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "La Procidana",
+          "lat": 40.76631,
+          "lng": 14.015657,
+          "semelhanca": 0.8,
+          "nomeIgual": false,
+          "pais": "IT",
+          "id": "999517ed-eb87-4354-893e-c84903cf5e42"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Procida",
+          "lat": 40.761646,
+          "lng": 14.029613,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "pais": "IT",
+          "id": "dc20fbd5-bf29-4e83-b3f2-3990c4a042ec"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Прочида",
+          "lat": 40.754984,
+          "lng": 14.018655,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "island",
+          "id": "relation/10723501",
+          "caixa": [40.73914, 13.99961, 40.77083, 14.0377]
         }
       ],
       "nivel": "recomendado",
@@ -391247,6 +391390,10 @@
         },
         {
           "url": "https://it.wikipedia.org/wiki/Procida",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://de.wikivoyage.org/wiki/Kampanien",
           "tipo": "outra"
         }
       ],
@@ -392039,6 +392186,81 @@
           "id": "38d8870a-58f8-4de6-86a2-5d957f0052c3",
           "nomeIgual": false,
           "distanciasM": [44211, 35513, 38520, 26634, 38417, 25631, 25848, 40105, 26583, 0]
+        },
+        {
+          "origem": "wikidata",
+          "nome": "Grotta Azzurra",
+          "lat": 40.56102,
+          "lng": 14.205419,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Q605185"
+        },
+        {
+          "origem": "wikidata",
+          "nome": "Grotta Azzurra",
+          "lat": 40.5612,
+          "lng": 14.204,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Q107275153"
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Blue Grotto",
+          "lat": 40.561,
+          "lng": 14.205694,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Blue Grotto (Capri)"
+        },
+        {
+          "origem": "wikipedia:it",
+          "nome": "Grotta Azzurra",
+          "lat": 40.56102,
+          "lng": 14.205419,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Grotta Azzurra"
+        },
+        {
+          "origem": "wikivoyage:it",
+          "nome": "Grotta Azzurra",
+          "lat": 40.560556,
+          "lng": 14.204722,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Isola di Capri"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Grotta Azzurra",
+          "lat": 40.560936,
+          "lng": 14.205737,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "cave_entrance",
+          "id": "node/399395084"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Grotta Azzurra",
+          "lat": 40.031347,
+          "lng": 15.268883,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "cave_entrance",
+          "id": "node/4280079478"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Grotta Azzurra",
+          "lat": 39.998009,
+          "lng": 15.393364,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "cave_entrance",
+          "id": "node/4583039439"
         }
       ],
       "nivel": "recomendado",
@@ -392054,6 +392276,18 @@
         },
         {
           "url": "https://it.wikipedia.org/wiki/Grotta_Azzurra_(Capri)",
+          "tipo": "outra"
+        },
+        {
+          "url": "http://www.polomusealecampania.beniculturali.it/index.php/la-grotta",
+          "tipo": "oficial"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Grotta_Azzurra",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://it.wikivoyage.org/wiki/Isola_di_Capri",
           "tipo": "outra"
         }
       ],
@@ -392075,7 +392309,64 @@
         "Faraglioni de Capri"
       ],
       "fontes": [],
-      "opcoesDePosicao": [],
+      "opcoesDePosicao": [
+        {
+          "origem": "wikidata",
+          "nome": "Faraglioni di Capri",
+          "lat": 40.541944,
+          "lng": 14.253056,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Q103901155"
+        },
+        {
+          "origem": "wikidata",
+          "nome": "Faraglioni",
+          "lat": 40.5432,
+          "lng": 14.2509,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Q107290842"
+        },
+        {
+          "origem": "wikipedia:it",
+          "nome": "Faraglioni di Capri",
+          "lat": 40.540556,
+          "lng": 14.252778,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Faraglioni di Capri"
+        },
+        {
+          "origem": "wikivoyage:it",
+          "nome": "Faraglioni",
+          "lat": 40.540556,
+          "lng": 14.252778,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Isola di Capri"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Capri Faraglioni",
+          "lat": 40.545298,
+          "lng": 14.250134,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "pais": "IT",
+          "id": "9487b41e-2b07-4e4d-bdd4-5a83c2798393"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Faraglioni",
+          "lat": 40.540163,
+          "lng": 14.252858,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "pais": "IT",
+          "id": "17e4a3ba-7a91-49df-8bf2-9955b5f7b929"
+        }
+      ],
       "nivel": "recomendado",
       "slug": "faraglioni",
       "name": "Faraglioni de Capri",
@@ -392089,6 +392380,18 @@
         },
         {
           "url": "https://it.wikipedia.org/wiki/Faraglioni_di_Capri",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://bathingwaters.eu/campania/napoli/capri/it015063014002",
+          "tipo": "oficial"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Faraglioni_di_Capri",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://it.wikivoyage.org/wiki/Isola_di_Capri",
           "tipo": "outra"
         }
       ],
@@ -392125,6 +392428,71 @@
           "id": "a953b05d-5f46-428c-b23a-7c6d5bbf1222",
           "nomeIgual": true,
           "distanciasM": [0]
+        },
+        {
+          "origem": "wikidata",
+          "nome": "Villa Jovis",
+          "lat": 40.55823,
+          "lng": 14.262628,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Q2165460"
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Villa Jovis",
+          "lat": 40.558333,
+          "lng": 14.262222,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Villa Jovis"
+        },
+        {
+          "origem": "wikipedia:it",
+          "nome": "Villa Jovis",
+          "lat": 40.55823,
+          "lng": 14.262628,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Villa Jovis"
+        },
+        {
+          "origem": "wikipedia:pt",
+          "nome": "Vila de Júpiter",
+          "lat": 40.5583,
+          "lng": 14.26222,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Vila de Júpiter"
+        },
+        {
+          "origem": "wikivoyage:it",
+          "nome": "Villa Jovis",
+          "lat": 40.558333,
+          "lng": 14.262222,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Isola di Capri"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Villa Jovis",
+          "lat": 40.558331,
+          "lng": 14.262221,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "pais": "IT",
+          "id": "104db6ff-c4ec-44fc-8ca0-4be22a175e87"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Villa Jovis",
+          "lat": 40.558119,
+          "lng": 14.262322,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": null,
+          "id": "way/118497544"
         }
       ],
       "nivel": "recomendado",
@@ -392140,6 +392508,14 @@
         },
         {
           "url": "https://it.wikipedia.org/wiki/Villa_Jovis",
+          "tipo": "outra"
+        },
+        {
+          "url": "http://www.polomusealecampania.beniculturali.it",
+          "tipo": "oficial"
+        },
+        {
+          "url": "https://it.wikivoyage.org/wiki/Isola_di_Capri",
           "tipo": "outra"
         }
       ],
@@ -392212,6 +392588,52 @@
           "id": "Q859732",
           "nomeIgual": false,
           "distanciasM": [32142, 13, 35, 0]
+        },
+        {
+          "origem": "wikidata",
+          "nome": "Certosa di San Giacomo",
+          "lat": 40.547794,
+          "lng": 14.245207,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Q370428"
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Certosa di San Giacomo",
+          "lat": 40.5475,
+          "lng": 14.245278,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Certosa di San Giacomo"
+        },
+        {
+          "origem": "wikipedia:it",
+          "nome": "Certosa di San Giacomo",
+          "lat": 40.547794,
+          "lng": 14.245207,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Certosa di San Giacomo"
+        },
+        {
+          "origem": "wikivoyage:de",
+          "nome": "Certosa di San Giacomo",
+          "lat": 40.5478,
+          "lng": 14.2452,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Capri"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Certosa di San Giacomo",
+          "lat": 40.547434,
+          "lng": 14.245215,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "pais": "IT",
+          "id": "a1783782-d4c6-4344-9ee9-f45f4eb8cee8"
         }
       ],
       "nivel": "recomendado",
@@ -392227,6 +392649,14 @@
         },
         {
           "url": "https://it.wikipedia.org/wiki/Certosa_di_San_Giacomo",
+          "tipo": "outra"
+        },
+        {
+          "url": "http://www.polomusealecampania.beniculturali.it/",
+          "tipo": "oficial"
+        },
+        {
+          "url": "https://de.wikivoyage.org/wiki/Capri",
           "tipo": "outra"
         }
       ],
@@ -392256,8 +392686,7 @@
           "semelhanca": 1,
           "nomeIgual": true,
           "categoria": "residential",
-          "id": "way/396020544",
-          "distanciasM": [0, 733, 17, 18226, 2943, 6302, 58521, 58961, 53359, 9370, 11019, 12922, 6784, 10901, 49993, 48124, 32430, 1933, 22548, 11845, 57599, 19546, 55299, 55927, 19251, 15910, 33466, 57587]
+          "id": "way/396020544"
         },
         {
           "origem": "overture:brightquery",
@@ -392661,6 +393090,62 @@
           "id": "7a21d0a9-5879-4de4-ad03-380679454b84",
           "nomeIgual": false,
           "distanciasM": [57587, 56936, 57600, 74529, 60515, 63281, 48777, 48907, 72908, 63103, 58294, 52942, 64259, 49583, 91750, 83320, 29334, 55665, 35634, 57968, 78154, 49627, 75175, 75360, 48782, 46077, 27927, 0]
+        },
+        {
+          "origem": "wikidata",
+          "nome": "Villa San Michele",
+          "lat": 40.557222,
+          "lng": 14.225,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Q1041718"
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Villa San Michele",
+          "lat": 40.557222,
+          "lng": 14.225,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Villa San Michele"
+        },
+        {
+          "origem": "wikipedia:it",
+          "nome": "Villa San Michele",
+          "lat": 40.557222,
+          "lng": 14.225,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Villa San Michele (Anacapri)"
+        },
+        {
+          "origem": "wikivoyage:it",
+          "nome": "Villa San Michele",
+          "lat": 40.557222,
+          "lng": 14.225,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Isola di Capri"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Villa San Michele",
+          "lat": 40.557278,
+          "lng": 14.225093,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "pais": "IT",
+          "id": "864436d9-8bb1-431d-af2e-404f6b845d86"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Villa San Michele",
+          "lat": 40.557268,
+          "lng": 14.225023,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "entertainment",
+          "id": "way/751445120"
         }
       ],
       "nivel": "recomendado",
@@ -392676,6 +393161,18 @@
         },
         {
           "url": "https://it.wikipedia.org/wiki/Villa_San_Michele",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://www.villasanmichele.eu/",
+          "tipo": "oficial"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Villa_San_Michele_(Anacapri)",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://it.wikivoyage.org/wiki/Isola_di_Capri",
           "tipo": "outra"
         }
       ],
@@ -392765,6 +393262,43 @@
           "id": "0529fb0d-aaeb-4105-910f-1caf7583cd4f",
           "nomeIgual": false,
           "distanciasM": [21978, 32134, 32150, 32142, 0]
+        },
+        {
+          "origem": "wikidata",
+          "nome": "Certosa di Padula",
+          "lat": 40.337222,
+          "lng": 15.651944,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Q1051820"
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Certosa di Padula",
+          "lat": 40.337222,
+          "lng": 15.651944,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Certosa di Padula"
+        },
+        {
+          "origem": "wikipedia:it",
+          "nome": "Certosa di Padula",
+          "lat": 40.337222,
+          "lng": 15.651944,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Certosa di Padula"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "パドゥーラ修道院",
+          "lat": 40.337219,
+          "lng": 15.651943,
+          "semelhanca": 0,
+          "nomeIgual": false,
+          "pais": "IT",
+          "id": "e186d67a-e36c-4fc0-8e59-77c90e7fa134"
         }
       ],
       "nivel": "recomendado",
@@ -392780,6 +393314,14 @@
         },
         {
           "url": "https://it.wikipedia.org/wiki/Certosa_di_Padula",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://www.beniculturali.it/luogo/certosa-di-san-lorenzo",
+          "tipo": "oficial"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Certosa_di_Padula",
           "tipo": "outra"
         }
       ],
@@ -393026,6 +393568,53 @@
           "id": "2b8ca6a6-ce14-4793-9f68-5d122039fbcc",
           "nomeIgual": true,
           "distanciasM": [0]
+        },
+        {
+          "origem": "wikidata",
+          "nome": "Palinuro",
+          "lat": 40.033333,
+          "lng": 15.283333,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Q769262"
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Palinuro",
+          "lat": 40.033333,
+          "lng": 15.283333,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Palinuro"
+        },
+        {
+          "origem": "wikipedia:it",
+          "nome": "Palinuro",
+          "lat": 40.033333,
+          "lng": 15.283333,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Palinuro (Centola)"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Palinuro",
+          "lat": 40.034599,
+          "lng": 15.287263,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "village",
+          "id": "node/1210265796"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Palinuro",
+          "lat": 40.042063,
+          "lng": 15.289777,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "artwork",
+          "id": "node/10148332982"
         }
       ],
       "nivel": "recomendado",
@@ -393042,6 +393631,10 @@
         {
           "url": "https://it.wikipedia.org/wiki/Palinuro_(Italia)",
           "tipo": "outra"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Palinuro_(Centola)",
+          "tipo": "outra"
         }
       ],
       "regionId": "campania",
@@ -393050,6 +393643,2002 @@
       "posicaoMotivos": [
         "sem posição: sem duas origens independentes de acordo"
       ]
+    },
+    {
+      "slug": "scala-fenicia",
+      "name": "scala fenicia",
+      "localName": "scala fenicia",
+      "outrosNomes": [
+        "Phoenician Steps",
+        "Strada fenicia",
+        "Scala Fenicia"
+      ],
+      "regionId": "campania",
+      "category": "attraction",
+      "tipo": "outro",
+      "lat": 40.556448,
+      "lng": 14.228175,
+      "posicaoConfirmada": false,
+      "wikipediaTitle": "Phoenician Steps",
+      "wikipediaLang": "en",
+      "importancia": {
+        "nota": 85,
+        "idiomasNaWikipedia": 10,
+        "guiasDoWikivoyage": 3,
+        "basesIndependentes": 3,
+        "patrimonioMundial": false,
+        "patrimonio": true,
+        "siteProprio": true,
+        "confiancaOverture": 0.77
+      },
+      "fontes": [
+        {
+          "origem": "wikidata",
+          "id": "Q822656",
+          "url": "https://www.wikidata.org/wiki/Q822656",
+          "licenca": "CC0-1.0"
+        },
+        {
+          "origem": "wikipedia:en",
+          "id": "Phoenician Steps",
+          "url": "https://en.wikipedia.org/wiki/Phoenician_Steps",
+          "licenca": "CC-BY-SA-4.0"
+        },
+        {
+          "origem": "wikipedia:it",
+          "id": "Scala Fenicia",
+          "url": "https://it.wikipedia.org/wiki/Scala_Fenicia",
+          "licenca": "CC-BY-SA-4.0"
+        },
+        {
+          "origem": "overture:foursquare",
+          "id": "357dfde8-cc12-43ad-acc9-a88442874458",
+          "url": null,
+          "licenca": "Apache-2.0"
+        },
+        {
+          "origem": "overture:meta",
+          "id": "031cf93b-42bc-482f-ba16-2dfc920a82ee",
+          "url": null,
+          "licenca": "CDLA-Permissive-2.0"
+        },
+        {
+          "origem": "overture:meta",
+          "id": "a633598f-668f-4bc4-a3fd-b5b2a91de3dd",
+          "url": null,
+          "licenca": "CDLA-Permissive-2.0"
+        },
+        {
+          "origem": "wikivoyage:en",
+          "id": "Capri",
+          "url": "https://en.wikivoyage.org/wiki/Capri",
+          "licenca": "CC-BY-SA-4.0"
+        },
+        {
+          "origem": "wikivoyage:en",
+          "id": "Capri",
+          "url": "https://en.wikivoyage.org/wiki/Capri",
+          "licenca": "CC-BY-SA-4.0"
+        },
+        {
+          "origem": "wikivoyage:en",
+          "id": "Capri",
+          "url": "https://en.wikivoyage.org/wiki/Capri",
+          "licenca": "CC-BY-SA-4.0"
+        },
+        {
+          "origem": "wikivoyage:es",
+          "id": "Capri",
+          "url": "https://es.wikivoyage.org/wiki/Capri",
+          "licenca": "CC-BY-SA-4.0"
+        },
+        {
+          "origem": "wikivoyage:it",
+          "id": "Isola di Capri",
+          "url": "https://it.wikivoyage.org/wiki/Isola_di_Capri",
+          "licenca": "CC-BY-SA-4.0"
+        }
+      ],
+      "paginas": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Phoenician_Steps",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Scala_Fenicia",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Capri",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://es.wikivoyage.org/wiki/Capri",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "wikidata",
+          "nome": "Phoenician Steps",
+          "lat": 40.556389,
+          "lng": 14.228056,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Q822656"
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Phoenician Steps",
+          "lat": 40.556389,
+          "lng": 14.228056,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Phoenician Steps"
+        },
+        {
+          "origem": "wikipedia:it",
+          "nome": "Scala Fenicia",
+          "lat": 40.556389,
+          "lng": 14.228056,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Scala Fenicia"
+        },
+        {
+          "origem": "overture:foursquare",
+          "nome": "Phoenician Steps",
+          "lat": 40.55722,
+          "lng": 14.220338,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "pais": "IT",
+          "id": "357dfde8-cc12-43ad-acc9-a88442874458"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Phoenician Steps",
+          "lat": 40.556448,
+          "lng": 14.228175,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "pais": "IT",
+          "id": "031cf93b-42bc-482f-ba16-2dfc920a82ee"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Scala Fenicia",
+          "lat": 40.555906,
+          "lng": 14.2334,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "pais": "IT",
+          "id": "a633598f-668f-4bc4-a3fd-b5b2a91de3dd"
+        }
+      ],
+      "nivel": "recomendado"
+    },
+    {
+      "slug": "via-krupp",
+      "name": "Via Krupp",
+      "localName": "via Krupp",
+      "outrosNomes": [],
+      "regionId": "campania",
+      "category": "attraction",
+      "tipo": "atração",
+      "lat": 40.5469,
+      "lng": 14.2426,
+      "posicaoConfirmada": false,
+      "wikipediaTitle": "Via Krupp",
+      "wikipediaLang": "en",
+      "importancia": {
+        "nota": 80,
+        "idiomasNaWikipedia": 11,
+        "guiasDoWikivoyage": 4,
+        "basesIndependentes": 3,
+        "patrimonioMundial": false,
+        "patrimonio": false,
+        "siteProprio": true,
+        "confiancaOverture": 0.72
+      },
+      "fontes": [
+        {
+          "origem": "wikidata",
+          "id": "Q1539795",
+          "url": "https://www.wikidata.org/wiki/Q1539795",
+          "licenca": "CC0-1.0"
+        },
+        {
+          "origem": "wikidata",
+          "id": "Q107274902",
+          "url": "https://www.wikidata.org/wiki/Q107274902",
+          "licenca": "CC0-1.0"
+        },
+        {
+          "origem": "wikipedia:en",
+          "id": "Via Krupp",
+          "url": "https://en.wikipedia.org/wiki/Via_Krupp",
+          "licenca": "CC-BY-SA-4.0"
+        },
+        {
+          "origem": "wikipedia:it",
+          "id": "Via Krupp",
+          "url": "https://it.wikipedia.org/wiki/Via_Krupp",
+          "licenca": "CC-BY-SA-4.0"
+        },
+        {
+          "origem": "wikivoyage:it",
+          "id": "Isola di Capri",
+          "url": "https://it.wikivoyage.org/wiki/Isola_di_Capri",
+          "licenca": "CC-BY-SA-4.0"
+        },
+        {
+          "origem": "overture:meta",
+          "id": "a776570d-9aba-4391-b125-ce075decce58",
+          "url": null,
+          "licenca": "CDLA-Permissive-2.0"
+        },
+        {
+          "origem": "wikivoyage:de",
+          "id": "Capri",
+          "url": "https://de.wikivoyage.org/wiki/Capri",
+          "licenca": "CC-BY-SA-4.0"
+        },
+        {
+          "origem": "wikivoyage:en",
+          "id": "Capri",
+          "url": "https://en.wikivoyage.org/wiki/Capri",
+          "licenca": "CC-BY-SA-4.0"
+        },
+        {
+          "origem": "wikivoyage:de",
+          "id": "Capri",
+          "url": "https://de.wikivoyage.org/wiki/Capri",
+          "licenca": "CC-BY-SA-4.0"
+        },
+        {
+          "origem": "wikivoyage:es",
+          "id": "Capri",
+          "url": "https://es.wikivoyage.org/wiki/Capri",
+          "licenca": "CC-BY-SA-4.0"
+        },
+        {
+          "origem": "wikivoyage:it",
+          "id": "Isola di Capri",
+          "url": "https://it.wikivoyage.org/wiki/Isola_di_Capri",
+          "licenca": "CC-BY-SA-4.0"
+        }
+      ],
+      "paginas": [
+        {
+          "url": "https://bathingwaters.eu/VIA%20KRUPP",
+          "tipo": "oficial"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Via_Krupp",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Via_Krupp",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://it.wikivoyage.org/wiki/Isola_di_Capri",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "wikidata",
+          "nome": "Via Krupp",
+          "lat": 40.546942,
+          "lng": 14.242533,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Q1539795"
+        },
+        {
+          "origem": "wikidata",
+          "nome": "Via Krupp",
+          "lat": 40.5461,
+          "lng": 14.2431,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Q107274902"
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Via Krupp",
+          "lat": 40.546944,
+          "lng": 14.2425,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Via Krupp"
+        },
+        {
+          "origem": "wikipedia:it",
+          "nome": "Via Krupp",
+          "lat": 40.546942,
+          "lng": 14.242533,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Via Krupp"
+        },
+        {
+          "origem": "wikivoyage:it",
+          "nome": "Via Krupp",
+          "lat": 40.5469,
+          "lng": 14.2426,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Isola di Capri"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Via Krupp",
+          "lat": 40.546305,
+          "lng": 14.24085,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "pais": "IT",
+          "id": "a776570d-9aba-4391-b125-ce075decce58"
+        }
+      ],
+      "nivel": "recomendado"
+    },
+    {
+      "slug": "villa-lysis",
+      "name": "Villa Lysis",
+      "localName": "Villa Lysis",
+      "outrosNomes": [],
+      "regionId": "campania",
+      "category": "attraction",
+      "tipo": "atração",
+      "lat": 40.559212,
+      "lng": 14.259839,
+      "posicaoConfirmada": false,
+      "wikipediaTitle": "Villa Lysis",
+      "wikipediaLang": "en",
+      "importancia": {
+        "nota": 80,
+        "idiomasNaWikipedia": 9,
+        "guiasDoWikivoyage": 2,
+        "basesIndependentes": 3,
+        "patrimonioMundial": false,
+        "patrimonio": false,
+        "siteProprio": true,
+        "confiancaOverture": 0.97
+      },
+      "fontes": [
+        {
+          "origem": "wikidata",
+          "id": "Q934070",
+          "url": "https://www.wikidata.org/wiki/Q934070",
+          "licenca": "CC0-1.0"
+        },
+        {
+          "origem": "wikipedia:en",
+          "id": "Villa Lysis",
+          "url": "https://en.wikipedia.org/wiki/Villa_Lysis",
+          "licenca": "CC-BY-SA-4.0"
+        },
+        {
+          "origem": "wikipedia:it",
+          "id": "Villa Lysis",
+          "url": "https://it.wikipedia.org/wiki/Villa_Lysis",
+          "licenca": "CC-BY-SA-4.0"
+        },
+        {
+          "origem": "overture:meta",
+          "id": "8d0f6231-e23d-4753-9312-ef38c5fbccec",
+          "url": null,
+          "licenca": "CDLA-Permissive-2.0"
+        },
+        {
+          "origem": "wikivoyage:de",
+          "id": "Capri",
+          "url": "https://de.wikivoyage.org/wiki/Capri",
+          "licenca": "CC-BY-SA-4.0"
+        },
+        {
+          "origem": "wikivoyage:de",
+          "id": "Capri",
+          "url": "https://de.wikivoyage.org/wiki/Capri",
+          "licenca": "CC-BY-SA-4.0"
+        },
+        {
+          "origem": "wikivoyage:es",
+          "id": "Capri",
+          "url": "https://es.wikivoyage.org/wiki/Capri",
+          "licenca": "CC-BY-SA-4.0"
+        }
+      ],
+      "paginas": [
+        {
+          "url": "http://www.capriculturaeturismo.it/",
+          "tipo": "oficial"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Villa_Lysis",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Villa_Lysis",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://de.wikivoyage.org/wiki/Capri",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "wikidata",
+          "nome": "Villa Lysis",
+          "lat": 40.559167,
+          "lng": 14.259722,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Q934070"
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Villa Lysis",
+          "lat": 40.559167,
+          "lng": 14.259722,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Villa Lysis"
+        },
+        {
+          "origem": "wikipedia:it",
+          "nome": "Villa Lysis",
+          "lat": 40.55917,
+          "lng": 14.26023,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Villa Lysis"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Villa Lysis",
+          "lat": 40.559212,
+          "lng": 14.259839,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "pais": "IT",
+          "id": "8d0f6231-e23d-4753-9312-ef38c5fbccec"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Villa Lysis",
+          "lat": 40.559248,
+          "lng": 14.259764,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "park",
+          "id": "way/554928821"
+        }
+      ],
+      "nivel": "recomendado"
+    },
+    {
+      "slug": "casa-malaparte",
+      "name": "Casa Malaparte",
+      "localName": "Villa Malaparte",
+      "outrosNomes": [],
+      "regionId": "campania",
+      "category": "attraction",
+      "tipo": "atração",
+      "lat": 40.546982,
+      "lng": 14.259145,
+      "posicaoConfirmada": false,
+      "wikipediaTitle": "Casa Malaparte",
+      "wikipediaLang": "en",
+      "importancia": {
+        "nota": 79,
+        "idiomasNaWikipedia": 16,
+        "guiasDoWikivoyage": 1,
+        "basesIndependentes": 3,
+        "patrimonioMundial": false,
+        "patrimonio": false,
+        "siteProprio": true,
+        "confiancaOverture": 0.96
+      },
+      "fontes": [
+        {
+          "origem": "wikidata",
+          "id": "Q2165447",
+          "url": "https://www.wikidata.org/wiki/Q2165447",
+          "licenca": "CC0-1.0"
+        },
+        {
+          "origem": "wikipedia:en",
+          "id": "Casa Malaparte",
+          "url": "https://en.wikipedia.org/wiki/Casa_Malaparte",
+          "licenca": "CC-BY-SA-4.0"
+        },
+        {
+          "origem": "wikipedia:it",
+          "id": "Villa Malaparte",
+          "url": "https://it.wikipedia.org/wiki/Villa_Malaparte",
+          "licenca": "CC-BY-SA-4.0"
+        },
+        {
+          "origem": "overture:meta",
+          "id": "b93ff59b-149c-4084-bd56-62171b4cdf03",
+          "url": null,
+          "licenca": "CDLA-Permissive-2.0"
+        },
+        {
+          "origem": "wikivoyage:de",
+          "id": "Capri",
+          "url": "https://de.wikivoyage.org/wiki/Capri",
+          "licenca": "CC-BY-SA-4.0"
+        }
+      ],
+      "paginas": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Casa_Malaparte",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Villa_Malaparte",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://de.wikivoyage.org/wiki/Capri",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "wikidata",
+          "nome": "Casa Malaparte",
+          "lat": 40.546944,
+          "lng": 14.259167,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Q2165447"
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Casa Malaparte",
+          "lat": 40.546944,
+          "lng": 14.259167,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Casa Malaparte"
+        },
+        {
+          "origem": "wikipedia:it",
+          "nome": "Villa Malaparte",
+          "lat": 40.546986,
+          "lng": 14.258977,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Villa Malaparte"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Casa Malaparte",
+          "lat": 40.546982,
+          "lng": 14.259145,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "pais": "IT",
+          "id": "b93ff59b-149c-4084-bd56-62171b4cdf03"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Casa Malaparte",
+          "lat": 40.546968,
+          "lng": 14.259079,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": null,
+          "id": "way/752097981"
+        }
+      ],
+      "nivel": "recomendado"
+    },
+    {
+      "slug": "giardini-di-augusto",
+      "name": "Giardini di Augusto",
+      "localName": "Giardini di Augusto",
+      "outrosNomes": [
+        "Gardens of Augustus",
+        "Gardens of Augustus - Capri"
+      ],
+      "regionId": "campania",
+      "category": "park",
+      "tipo": "jardim",
+      "lat": 40.5475,
+      "lng": 14.243333,
+      "posicaoConfirmada": false,
+      "wikipediaTitle": "Gardens of Augustus",
+      "wikipediaLang": "en",
+      "importancia": {
+        "nota": 78,
+        "idiomasNaWikipedia": 7,
+        "guiasDoWikivoyage": 2,
+        "basesIndependentes": 3,
+        "patrimonioMundial": false,
+        "patrimonio": false,
+        "siteProprio": true,
+        "confiancaOverture": 0.99
+      },
+      "fontes": [
+        {
+          "origem": "wikidata",
+          "id": "Q600863",
+          "url": "https://www.wikidata.org/wiki/Q600863",
+          "licenca": "CC0-1.0"
+        },
+        {
+          "origem": "wikipedia:en",
+          "id": "Gardens of Augustus",
+          "url": "https://en.wikipedia.org/wiki/Gardens_of_Augustus",
+          "licenca": "CC-BY-SA-4.0"
+        },
+        {
+          "origem": "wikipedia:it",
+          "id": "Giardini di Augusto",
+          "url": "https://it.wikipedia.org/wiki/Giardini_di_Augusto",
+          "licenca": "CC-BY-SA-4.0"
+        },
+        {
+          "origem": "wikivoyage:it",
+          "id": "Isola di Capri",
+          "url": "https://it.wikivoyage.org/wiki/Isola_di_Capri",
+          "licenca": "CC-BY-SA-4.0"
+        },
+        {
+          "origem": "overture:meta",
+          "id": "ba858a29-beff-40b6-8524-57c8f1d3ea80",
+          "url": null,
+          "licenca": "CDLA-Permissive-2.0"
+        },
+        {
+          "origem": "overture:meta",
+          "id": "bc02337c-c2d0-4896-998b-73dc60f4fb55",
+          "url": null,
+          "licenca": "CDLA-Permissive-2.0"
+        },
+        {
+          "origem": "wikivoyage:de",
+          "id": "Capri",
+          "url": "https://de.wikivoyage.org/wiki/Capri",
+          "licenca": "CC-BY-SA-4.0"
+        },
+        {
+          "origem": "wikivoyage:de",
+          "id": "Capri",
+          "url": "https://de.wikivoyage.org/wiki/Capri",
+          "licenca": "CC-BY-SA-4.0"
+        },
+        {
+          "origem": "wikivoyage:it",
+          "id": "Isola di Capri",
+          "url": "https://it.wikivoyage.org/wiki/Isola_di_Capri",
+          "licenca": "CC-BY-SA-4.0"
+        }
+      ],
+      "paginas": [
+        {
+          "url": "http://www.capri.it/it/s/giardini-di-augusto-e-via-krupp",
+          "tipo": "oficial"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Gardens_of_Augustus",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Giardini_di_Augusto",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://it.wikivoyage.org/wiki/Isola_di_Capri",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "wikidata",
+          "nome": "Gardens of Augustus",
+          "lat": 40.5475,
+          "lng": 14.243333,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Q600863"
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Gardens of Augustus",
+          "lat": 40.5475,
+          "lng": 14.243333,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Gardens of Augustus"
+        },
+        {
+          "origem": "wikipedia:it",
+          "nome": "Giardini di Augusto",
+          "lat": 40.5475,
+          "lng": 14.243333,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Giardini di Augusto"
+        },
+        {
+          "origem": "wikivoyage:it",
+          "nome": "Giardini di Augusto",
+          "lat": 40.547503,
+          "lng": 14.243389,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Isola di Capri"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Giardini di Augusto",
+          "lat": 40.548153,
+          "lng": 14.244181,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "pais": "IT",
+          "id": "ba858a29-beff-40b6-8524-57c8f1d3ea80"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Gardens of Augustus - Capri, Italy",
+          "lat": 40.548586,
+          "lng": 14.244386,
+          "semelhanca": 0.59,
+          "nomeIgual": false,
+          "pais": "IT",
+          "id": "bc02337c-c2d0-4896-998b-73dc60f4fb55"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Giardini di Augusto",
+          "lat": 40.54701,
+          "lng": 14.243201,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "park",
+          "id": "way/161090383"
+        }
+      ],
+      "nivel": "recomendado"
+    },
+    {
+      "slug": "monte-solaro",
+      "name": "Monte Solaro",
+      "localName": "Monte Solaro",
+      "outrosNomes": [],
+      "regionId": "campania",
+      "category": "park",
+      "tipo": "serra ou montanha",
+      "grande": true,
+      "lat": 40.544444,
+      "lng": 14.223889,
+      "posicaoConfirmada": false,
+      "wikipediaTitle": "Monte Solaro",
+      "wikipediaLang": "en",
+      "importancia": {
+        "nota": 77,
+        "idiomasNaWikipedia": 12,
+        "guiasDoWikivoyage": 1,
+        "basesIndependentes": 3,
+        "patrimonioMundial": false,
+        "patrimonio": false,
+        "siteProprio": true,
+        "confiancaOverture": 0.9
+      },
+      "fontes": [
+        {
+          "origem": "wikidata",
+          "id": "Q3322117",
+          "url": "https://www.wikidata.org/wiki/Q3322117",
+          "licenca": "CC0-1.0"
+        },
+        {
+          "origem": "wikipedia:en",
+          "id": "Monte Solaro",
+          "url": "https://en.wikipedia.org/wiki/Monte_Solaro",
+          "licenca": "CC-BY-SA-4.0"
+        },
+        {
+          "origem": "wikipedia:it",
+          "id": "Monte Solaro",
+          "url": "https://it.wikipedia.org/wiki/Monte_Solaro",
+          "licenca": "CC-BY-SA-4.0"
+        },
+        {
+          "origem": "overture:meta",
+          "id": "7d49abd8-51a3-49e6-a0c8-eb0466639f06",
+          "url": null,
+          "licenca": "CDLA-Permissive-2.0"
+        },
+        {
+          "origem": "wikivoyage:de",
+          "id": "Capri",
+          "url": "https://de.wikivoyage.org/wiki/Capri",
+          "licenca": "CC-BY-SA-4.0"
+        }
+      ],
+      "paginas": [
+        {
+          "url": "http://www.capriseggiovia.it",
+          "tipo": "oficial"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Monte_Solaro",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Monte_Solaro",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://de.wikivoyage.org/wiki/Capri",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "wikidata",
+          "nome": "Monte Solaro",
+          "lat": 40.544444,
+          "lng": 14.223889,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Q3322117"
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Monte Solaro",
+          "lat": 40.544444,
+          "lng": 14.223889,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Monte Solaro"
+        },
+        {
+          "origem": "wikipedia:it",
+          "nome": "Monte Solaro",
+          "lat": 40.544444,
+          "lng": 14.223889,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Monte Solaro"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Monte Solaro",
+          "lat": 40.54509,
+          "lng": 14.223319,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "pais": "IT",
+          "id": "7d49abd8-51a3-49e6-a0c8-eb0466639f06"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Monte Solaro",
+          "lat": 40.544916,
+          "lng": 14.223378,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "viewpoint",
+          "id": "node/2470008104"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Monte Solaro",
+          "lat": 40.545128,
+          "lng": 14.223737,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "peak",
+          "id": "node/1474276095"
+        }
+      ],
+      "nivel": "recomendado"
+    },
+    {
+      "slug": "grotta-di-matermania",
+      "name": "grotta di Matermania",
+      "localName": "grotta di Matermania",
+      "outrosNomes": [
+        "Grotta di Matromania",
+        "Grotta di Matermania",
+        "grotta di Matromania",
+        "Grotta Matermania"
+      ],
+      "regionId": "campania",
+      "category": "park",
+      "tipo": "caverna",
+      "lat": 40.549458,
+      "lng": 14.255844,
+      "posicaoConfirmada": false,
+      "wikipediaTitle": "Grotta di Matromania",
+      "wikipediaLang": "en",
+      "importancia": {
+        "nota": 70,
+        "idiomasNaWikipedia": 5,
+        "guiasDoWikivoyage": 1,
+        "basesIndependentes": 3,
+        "patrimonioMundial": false,
+        "patrimonio": false,
+        "siteProprio": true,
+        "confiancaOverture": 0.95
+      },
+      "fontes": [
+        {
+          "origem": "wikidata",
+          "id": "Q3777074",
+          "url": "https://www.wikidata.org/wiki/Q3777074",
+          "licenca": "CC0-1.0"
+        },
+        {
+          "origem": "wikipedia:en",
+          "id": "Grotta di Matromania",
+          "url": "https://en.wikipedia.org/wiki/Grotta_di_Matromania",
+          "licenca": "CC-BY-SA-4.0"
+        },
+        {
+          "origem": "wikipedia:it",
+          "id": "Grotta di Matermania",
+          "url": "https://it.wikipedia.org/wiki/Grotta_di_Matermania",
+          "licenca": "CC-BY-SA-4.0"
+        },
+        {
+          "origem": "overture:meta",
+          "id": "e0773635-40d3-43d5-ba9e-a615649d2419",
+          "url": null,
+          "licenca": "CDLA-Permissive-2.0"
+        },
+        {
+          "origem": "wikivoyage:de",
+          "id": "Capri",
+          "url": "https://de.wikivoyage.org/wiki/Capri",
+          "licenca": "CC-BY-SA-4.0"
+        }
+      ],
+      "paginas": [
+        {
+          "url": "http://www.capri.net/en/e/pizzolungo-2",
+          "tipo": "oficial"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Grotta_di_Matromania",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Grotta_di_Matermania",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://de.wikivoyage.org/wiki/Capri",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "wikidata",
+          "nome": "Grotta di Matromania",
+          "lat": 40.549458,
+          "lng": 14.255844,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Q3777074"
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Grotta di Matromania",
+          "lat": 40.549167,
+          "lng": 14.251944,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Grotta di Matromania"
+        },
+        {
+          "origem": "wikipedia:it",
+          "nome": "Grotta di Matermania",
+          "lat": 40.549026,
+          "lng": 14.251928,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Grotta di Matermania"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Grotta di Matermania",
+          "lat": 40.549397,
+          "lng": 14.255798,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "pais": "IT",
+          "id": "e0773635-40d3-43d5-ba9e-a615649d2419"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Grotta di Matermania",
+          "lat": 40.549463,
+          "lng": 14.255827,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "cave_entrance",
+          "id": "node/1332692281"
+        }
+      ],
+      "nivel": "recomendado"
+    },
+    {
+      "slug": "arco-naturale",
+      "name": "Arco Naturale",
+      "localName": "Arco Naturale",
+      "outrosNomes": [
+        "Arco naturale di Capri"
+      ],
+      "regionId": "campania",
+      "category": "attraction",
+      "tipo": "atração",
+      "lat": 40.550449,
+      "lng": 14.257051,
+      "posicaoConfirmada": false,
+      "wikipediaTitle": "Arco Naturale",
+      "wikipediaLang": "en",
+      "importancia": {
+        "nota": 67,
+        "idiomasNaWikipedia": 7,
+        "guiasDoWikivoyage": 1,
+        "basesIndependentes": 3,
+        "patrimonioMundial": false,
+        "patrimonio": false,
+        "siteProprio": false,
+        "confiancaOverture": 0.77
+      },
+      "fontes": [
+        {
+          "origem": "wikidata",
+          "id": "Q2860643",
+          "url": "https://www.wikidata.org/wiki/Q2860643",
+          "licenca": "CC0-1.0"
+        },
+        {
+          "origem": "wikipedia:en",
+          "id": "Arco Naturale",
+          "url": "https://en.wikipedia.org/wiki/Arco_Naturale",
+          "licenca": "CC-BY-SA-4.0"
+        },
+        {
+          "origem": "wikipedia:it",
+          "id": "Arco Naturale (Capri)",
+          "url": "https://it.wikipedia.org/wiki/Arco_Naturale_(Capri)",
+          "licenca": "CC-BY-SA-4.0"
+        },
+        {
+          "origem": "overture:meta",
+          "id": "64d2bb87-7937-40d4-9a48-1c47b8480cc2",
+          "url": null,
+          "licenca": "CDLA-Permissive-2.0"
+        },
+        {
+          "origem": "wikivoyage:de",
+          "id": "Capri",
+          "url": "https://de.wikivoyage.org/wiki/Capri",
+          "licenca": "CC-BY-SA-4.0"
+        }
+      ],
+      "paginas": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Arco_Naturale",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Arco_Naturale_(Capri)",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://de.wikivoyage.org/wiki/Capri",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "wikidata",
+          "nome": "Arco Naturale",
+          "lat": 40.549444,
+          "lng": 14.255833,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Q2860643"
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Arco Naturale",
+          "lat": 40.549444,
+          "lng": 14.255833,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Arco Naturale"
+        },
+        {
+          "origem": "wikipedia:it",
+          "nome": "Arco Naturale",
+          "lat": 40.549444,
+          "lng": 14.255833,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Arco Naturale (Capri)"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Arco Naturale",
+          "lat": 40.550449,
+          "lng": 14.257051,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "pais": "IT",
+          "id": "64d2bb87-7937-40d4-9a48-1c47b8480cc2"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Arco naturale",
+          "lat": 41.438856,
+          "lng": 14.37466,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "cave_entrance",
+          "id": "node/7257918611"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Arco naturale",
+          "lat": 40.300138,
+          "lng": 15.488439,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "rock",
+          "id": "node/1199118773"
+        }
+      ],
+      "nivel": "recomendado"
+    },
+    {
+      "slug": "piazza-umberto-i",
+      "name": "piazza Umberto I",
+      "localName": "piazza Umberto I",
+      "outrosNomes": [
+        "Piazza Umberto I",
+        "Piazza Umberto Primo",
+        "Piazzetta"
+      ],
+      "regionId": "campania",
+      "category": "attraction",
+      "tipo": "praça",
+      "lat": 40.550789,
+      "lng": 14.242756,
+      "posicaoConfirmada": false,
+      "wikipediaTitle": "Piazza Umberto I",
+      "wikipediaLang": "en",
+      "importancia": {
+        "nota": 67,
+        "idiomasNaWikipedia": 6,
+        "guiasDoWikivoyage": 1,
+        "basesIndependentes": 3,
+        "patrimonioMundial": false,
+        "patrimonio": false,
+        "siteProprio": false,
+        "confiancaOverture": 0.95
+      },
+      "fontes": [
+        {
+          "origem": "wikidata",
+          "id": "Q3902350",
+          "url": "https://www.wikidata.org/wiki/Q3902350",
+          "licenca": "CC0-1.0"
+        },
+        {
+          "origem": "wikipedia:en",
+          "id": "Piazza Umberto I",
+          "url": "https://en.wikipedia.org/wiki/Piazza_Umberto_I",
+          "licenca": "CC-BY-SA-4.0"
+        },
+        {
+          "origem": "wikipedia:it",
+          "id": "Piazza Umberto I",
+          "url": "https://it.wikipedia.org/wiki/Piazza_Umberto_I",
+          "licenca": "CC-BY-SA-4.0"
+        },
+        {
+          "origem": "wikivoyage:it",
+          "id": "Isola di Capri",
+          "url": "https://it.wikivoyage.org/wiki/Isola_di_Capri",
+          "licenca": "CC-BY-SA-4.0"
+        },
+        {
+          "origem": "overture:meta",
+          "id": "7e2d92d6-a407-4405-a771-5c403baac7ac",
+          "url": null,
+          "licenca": "CDLA-Permissive-2.0"
+        }
+      ],
+      "paginas": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Piazza_Umberto_I",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Piazza_Umberto_I",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://it.wikivoyage.org/wiki/Isola_di_Capri",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "wikidata",
+          "nome": "piazza Umberto I",
+          "lat": 40.550833,
+          "lng": 14.2425,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Q3902350"
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Piazza Umberto I",
+          "lat": 40.550833,
+          "lng": 14.2425,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Piazza Umberto I"
+        },
+        {
+          "origem": "wikipedia:it",
+          "nome": "Piazza Umberto I",
+          "lat": 40.550624,
+          "lng": 14.242862,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Piazza Umberto I"
+        },
+        {
+          "origem": "wikivoyage:it",
+          "nome": "Piazza Umberto I",
+          "lat": 40.5506,
+          "lng": 14.2429,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Isola di Capri"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Piazza Umberto I",
+          "lat": 40.550789,
+          "lng": 14.242756,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "pais": "IT",
+          "id": "7e2d92d6-a407-4405-a771-5c403baac7ac"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Piazza Umberto I",
+          "lat": 40.550739,
+          "lng": 14.242795,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "pedestrian",
+          "id": "way/556321708"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Piazza Umberto I",
+          "lat": 40.662346,
+          "lng": 14.426474,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "pedestrian",
+          "id": "way/156191364"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Piazza Umberto I",
+          "lat": 40.635986,
+          "lng": 14.608944,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "pedestrian",
+          "id": "relation/14214042"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Piazza Umberto I",
+          "lat": 40.774748,
+          "lng": 14.58859,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "pedestrian",
+          "id": "way/397729803"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Piazza Umberto I",
+          "lat": 40.905848,
+          "lng": 14.193569,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "microhood",
+          "id": "way/1008687868"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Piazza Umberto Ⅰ",
+          "lat": 40.935871,
+          "lng": 14.248809,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "microhood",
+          "id": "way/772196040"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Piazza Umberto I",
+          "lat": 40.941412,
+          "lng": 14.272174,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "microhood",
+          "id": "way/781309409"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Piazza Umberto I",
+          "lat": 40.957569,
+          "lng": 14.252593,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "microhood",
+          "id": "way/208906126"
+        }
+      ],
+      "nivel": "recomendado"
+    },
+    {
+      "slug": "palazzo-d-avalos",
+      "name": "Palazzo d'Avalos",
+      "localName": "Palazzo d'Avalos",
+      "outrosNomes": [
+        "ex carcere",
+        "ex carcere borbonico",
+        "Palazzo della Cultura",
+        "y",
+        "Museo Civico",
+        "Ex Carcere Di Procida"
+      ],
+      "regionId": "campania",
+      "category": "monument",
+      "tipo": "palácio",
+      "lat": 40.76213383262987,
+      "lng": 14.035524353066778,
+      "posicaoConfirmada": false,
+      "wikipediaTitle": "Palazzo d'Avalos (Procida)",
+      "wikipediaLang": "it",
+      "importancia": {
+        "nota": 66,
+        "idiomasNaWikipedia": 1,
+        "guiasDoWikivoyage": 1,
+        "basesIndependentes": 3,
+        "patrimonioMundial": false,
+        "patrimonio": true,
+        "siteProprio": true,
+        "confiancaOverture": 1
+      },
+      "fontes": [
+        {
+          "origem": "wikidata",
+          "id": "Q113445291",
+          "url": "https://www.wikidata.org/wiki/Q113445291",
+          "licenca": "CC0-1.0"
+        },
+        {
+          "origem": "wikidata",
+          "id": "Q113589820",
+          "url": "https://www.wikidata.org/wiki/Q113589820",
+          "licenca": "CC0-1.0"
+        },
+        {
+          "origem": "wikipedia:it",
+          "id": "Palazzo d'Avalos (Procida)",
+          "url": "https://it.wikipedia.org/wiki/Palazzo_d'Avalos_(Procida)",
+          "licenca": "CC-BY-SA-4.0"
+        },
+        {
+          "origem": "wikivoyage:de",
+          "id": "Metropolitanstadt Neapel",
+          "url": "https://de.wikivoyage.org/wiki/Metropolitanstadt_Neapel",
+          "licenca": "CC-BY-SA-4.0"
+        },
+        {
+          "origem": "wikivoyage:de",
+          "id": "Metropolitanstadt Neapel",
+          "url": "https://de.wikivoyage.org/wiki/Metropolitanstadt_Neapel",
+          "licenca": "CC-BY-SA-4.0"
+        },
+        {
+          "origem": "overture:meta",
+          "id": "1d01c7f5-6b0b-4865-8883-32346d790b3c",
+          "url": null,
+          "licenca": "CDLA-Permissive-2.0"
+        },
+        {
+          "origem": "overture:meta",
+          "id": "c87342ff-b465-4c52-875a-8dcd55159996",
+          "url": null,
+          "licenca": "CDLA-Permissive-2.0"
+        },
+        {
+          "origem": "overture:meta",
+          "id": "df96a06d-6cbd-4ab9-aff0-690651b10fb8",
+          "url": null,
+          "licenca": "CDLA-Permissive-2.0"
+        },
+        {
+          "origem": "wikivoyage:de",
+          "id": "Metropolitanstadt Neapel",
+          "url": "https://de.wikivoyage.org/wiki/Metropolitanstadt_Neapel",
+          "licenca": "CC-BY-SA-4.0"
+        }
+      ],
+      "paginas": [
+        {
+          "url": "https://www.comune.procida.na.it/index.php?action=index&p=621",
+          "tipo": "oficial"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Palazzo_d%27Avalos_(Procida)",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Palazzo_d'Avalos_(Procida)",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://de.wikivoyage.org/wiki/Metropolitanstadt_Neapel",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "wikidata",
+          "nome": "Palazzo d'Avalos",
+          "lat": 40.762187,
+          "lng": 14.035385,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Q113445291"
+        },
+        {
+          "origem": "wikidata",
+          "nome": "ex carcere",
+          "lat": 40.76165,
+          "lng": 14.03352,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Q113589820"
+        },
+        {
+          "origem": "wikipedia:it",
+          "nome": "Palazzo d'Avalos",
+          "lat": 40.7674,
+          "lng": 14.0253,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Palazzo d'Avalos (Procida)"
+        },
+        {
+          "origem": "wikivoyage:de",
+          "nome": "Palazzo d'Avalos",
+          "lat": 40.76213383262987,
+          "lng": 14.035524353066778,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Metropolitanstadt Neapel"
+        },
+        {
+          "origem": "wikivoyage:de",
+          "nome": "Museo Civico",
+          "lat": 40.76134354457162,
+          "lng": 14.034877940737282,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Metropolitanstadt Neapel"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Palazzo d'Avalos",
+          "lat": 40.76214,
+          "lng": 14.035493,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "pais": "IT",
+          "id": "1d01c7f5-6b0b-4865-8883-32346d790b3c"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Ex Carcere Di Procida",
+          "lat": 40.76157,
+          "lng": 14.034424,
+          "semelhanca": 0.68,
+          "nomeIgual": false,
+          "pais": "IT",
+          "id": "c87342ff-b465-4c52-875a-8dcd55159996"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Ex Carcere Di Procida",
+          "lat": 40.766167,
+          "lng": 14.031153,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "pais": "IT",
+          "id": "df96a06d-6cbd-4ab9-aff0-690651b10fb8"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Palazzo d'Avalos",
+          "lat": 40.762077,
+          "lng": 14.035545,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": null,
+          "id": "way/302047675"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Palazzo d'Avalos",
+          "lat": 40.83704,
+          "lng": 14.237758,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "residential",
+          "id": "relation/6450927"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Palazzo D'Avalos",
+          "lat": 41.065126,
+          "lng": 14.639214,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": null,
+          "id": "relation/5246274"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Palazzo D'Avalos",
+          "lat": 41.366226,
+          "lng": 15.598603,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "farmyard",
+          "id": "way/318360196"
+        }
+      ],
+      "nivel": "recomendado"
+    },
+    {
+      "slug": "abbazia-di-san-michele-arcangelo",
+      "name": "Abbazia di San Michele Arcangelo",
+      "localName": "Abbazia di San Michele Arcangelo",
+      "outrosNomes": [
+        "Abbazia San Michele Arcangelo - Procida"
+      ],
+      "regionId": "campania",
+      "category": "attraction",
+      "tipo": "atração",
+      "lat": 40.7609,
+      "lng": 14.0347,
+      "posicaoConfirmada": false,
+      "importancia": {
+        "nota": 50,
+        "idiomasNaWikipedia": 0,
+        "guiasDoWikivoyage": 2,
+        "basesIndependentes": 2,
+        "patrimonioMundial": false,
+        "patrimonio": false,
+        "siteProprio": true,
+        "confiancaOverture": 0.99
+      },
+      "fontes": [
+        {
+          "origem": "wikivoyage:en",
+          "id": "Procida",
+          "url": "https://en.wikivoyage.org/wiki/Procida",
+          "licenca": "CC-BY-SA-4.0"
+        },
+        {
+          "origem": "wikivoyage:it",
+          "id": "Procida",
+          "url": "https://it.wikivoyage.org/wiki/Procida",
+          "licenca": "CC-BY-SA-4.0"
+        },
+        {
+          "origem": "overture:meta",
+          "id": "c1bc21ae-c0e0-4d0e-a5b1-5bcb23411b83",
+          "url": null,
+          "licenca": "CDLA-Permissive-2.0"
+        },
+        {
+          "origem": "overture:foursquare",
+          "id": "e5e5e3f1-6158-4da0-8f0f-5ddaa7b34059",
+          "url": null,
+          "licenca": "Apache-2.0"
+        },
+        {
+          "origem": "wikivoyage:en",
+          "id": "Procida",
+          "url": "https://en.wikivoyage.org/wiki/Procida",
+          "licenca": "CC-BY-SA-4.0"
+        },
+        {
+          "origem": "wikivoyage:it",
+          "id": "Procida",
+          "url": "https://it.wikivoyage.org/wiki/Procida",
+          "licenca": "CC-BY-SA-4.0"
+        }
+      ],
+      "paginas": [
+        {
+          "url": "https://www.abbaziasanmicheleprocida.it/",
+          "tipo": "oficial"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Procida",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://it.wikivoyage.org/wiki/Procida",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "wikivoyage:en",
+          "nome": "Abbazia di San Michele Arcangelo",
+          "lat": 40.7609,
+          "lng": 14.0347,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Procida"
+        },
+        {
+          "origem": "wikivoyage:it",
+          "nome": "Abbazia di San Michele Arcangelo",
+          "lat": 40.7609,
+          "lng": 14.0347,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Procida"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Abbazia di San Michele Arcangelo",
+          "lat": 40.761084,
+          "lng": 14.034698,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "pais": "IT",
+          "id": "c1bc21ae-c0e0-4d0e-a5b1-5bcb23411b83"
+        },
+        {
+          "origem": "overture:foursquare",
+          "nome": "Abbazia San Michele Arcangelo - Procida",
+          "lat": 40.761597,
+          "lng": 14.03193,
+          "semelhanca": 0.74,
+          "nomeIgual": false,
+          "pais": "IT",
+          "id": "e5e5e3f1-6158-4da0-8f0f-5ddaa7b34059"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Abbazia di San Michele Arcangelo",
+          "lat": 40.760895,
+          "lng": 14.034699,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "church",
+          "id": "way/302050409"
+        }
+      ],
+      "nivel": "recomendado"
+    },
+    {
+      "slug": "marina-di-corricella-marina-corricella",
+      "name": "Marina di Corricella - Marina Corricella",
+      "localName": "Marina di Corricella - Marina Corricella",
+      "outrosNomes": [
+        "Marina di Corricella"
+      ],
+      "regionId": "campania",
+      "category": "attraction",
+      "tipo": "atração",
+      "lat": 40.76178,
+      "lng": 14.03046,
+      "posicaoConfirmada": false,
+      "importancia": {
+        "nota": 50,
+        "idiomasNaWikipedia": 0,
+        "guiasDoWikivoyage": 2,
+        "basesIndependentes": 2,
+        "patrimonioMundial": false,
+        "patrimonio": false,
+        "siteProprio": true,
+        "confiancaOverture": 0.91
+      },
+      "fontes": [
+        {
+          "origem": "wikivoyage:en",
+          "id": "Procida",
+          "url": "https://en.wikivoyage.org/wiki/Procida",
+          "licenca": "CC-BY-SA-4.0"
+        },
+        {
+          "origem": "wikivoyage:it",
+          "id": "Procida",
+          "url": "https://it.wikivoyage.org/wiki/Procida",
+          "licenca": "CC-BY-SA-4.0"
+        },
+        {
+          "origem": "overture:meta",
+          "id": "74911266-b98e-499c-bf25-b4f09c53f08b",
+          "url": null,
+          "licenca": "CDLA-Permissive-2.0"
+        }
+      ],
+      "paginas": [
+        {
+          "url": "http://www.tuttoprocida.it/",
+          "tipo": "oficial"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Procida",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://it.wikivoyage.org/wiki/Procida",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "wikivoyage:en",
+          "nome": "Marina di Corricella",
+          "lat": 40.76178,
+          "lng": 14.03046,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Procida"
+        },
+        {
+          "origem": "wikivoyage:it",
+          "nome": "Marina di Corricella",
+          "lat": 40.76178,
+          "lng": 14.03046,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Procida"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Marina di Corricella - Marina Corricella (Isola di Procida)",
+          "lat": 40.761576,
+          "lng": 14.02987,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "pais": "IT",
+          "id": "74911266-b98e-499c-bf25-b4f09c53f08b"
+        }
+      ],
+      "nivel": "recomendado"
+    },
+    {
+      "slug": "terra-murata",
+      "name": "Terra Murata",
+      "localName": "Terra Murata",
+      "outrosNomes": [],
+      "regionId": "campania",
+      "category": "attraction",
+      "tipo": "lugar histórico",
+      "lat": 40.758999,
+      "lng": 14.018023,
+      "posicaoConfirmada": false,
+      "importancia": {
+        "nota": 44,
+        "idiomasNaWikipedia": 0,
+        "guiasDoWikivoyage": 2,
+        "basesIndependentes": 2,
+        "patrimonioMundial": false,
+        "patrimonio": false,
+        "siteProprio": false,
+        "confiancaOverture": 0.77
+      },
+      "fontes": [
+        {
+          "origem": "overture:foursquare",
+          "id": "226e3ba9-3cd0-4995-8171-1c479ac09197",
+          "url": null,
+          "licenca": "Apache-2.0"
+        },
+        {
+          "origem": "wikivoyage:en",
+          "id": "Procida",
+          "url": "https://en.wikivoyage.org/wiki/Procida",
+          "licenca": "CC-BY-SA-4.0"
+        },
+        {
+          "origem": "wikivoyage:it",
+          "id": "Procida",
+          "url": "https://it.wikivoyage.org/wiki/Procida",
+          "licenca": "CC-BY-SA-4.0"
+        }
+      ],
+      "paginas": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Procida",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://it.wikivoyage.org/wiki/Procida",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "overture:foursquare",
+          "nome": "Terra Murata",
+          "lat": 40.758999,
+          "lng": 14.018023,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "pais": "IT",
+          "id": "226e3ba9-3cd0-4995-8171-1c479ac09197"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Terra Murata",
+          "lat": 40.760845,
+          "lng": 14.033861,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "macrohood",
+          "id": "node/536508517"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Terra Murata",
+          "lat": 41.062105,
+          "lng": 14.454817,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "microhood",
+          "id": "node/6210445617"
+        }
+      ],
+      "mesmoNomeQue": [
+        "terra-murata-2"
+      ],
+      "nivel": "recomendado"
+    },
+    {
+      "slug": "battistero-di-san-giovanni-in-fonte",
+      "name": "battistero di San Giovanni in Fonte",
+      "localName": "battistero di San Giovanni in Fonte",
+      "outrosNomes": [
+        "Battistero di San Giovanni in Fonte",
+        "battistero di Marcelliano",
+        "battistero di S. Giovanni in Fonte",
+        "battistero di S. Giovanni in Fonti",
+        "battistero di San Giovanni in Fonti",
+        "Battistero Paleocristiano di San Giovanni in Fonte"
+      ],
+      "regionId": "campania",
+      "category": "church",
+      "tipo": "templo ou igreja",
+      "lat": 40.353714,
+      "lng": 15.634835,
+      "posicaoConfirmada": false,
+      "wikipediaTitle": "Battistero di San Giovanni in Fonte (Padula)",
+      "wikipediaLang": "it",
+      "importancia": {
+        "nota": 36,
+        "idiomasNaWikipedia": 1,
+        "guiasDoWikivoyage": 0,
+        "basesIndependentes": 2,
+        "patrimonioMundial": false,
+        "patrimonio": true,
+        "siteProprio": true,
+        "confiancaOverture": 0.99
+      },
+      "fontes": [
+        {
+          "origem": "wikidata",
+          "id": "Q55166420",
+          "url": "https://www.wikidata.org/wiki/Q55166420",
+          "licenca": "CC0-1.0"
+        },
+        {
+          "origem": "wikipedia:it",
+          "id": "Battistero di San Giovanni in Fonte (Padula)",
+          "url": "https://it.wikipedia.org/wiki/Battistero_di_San_Giovanni_in_Fonte_(Padula)",
+          "licenca": "CC-BY-SA-4.0"
+        },
+        {
+          "origem": "overture:meta",
+          "id": "64788300-b485-4de0-b206-fec1f271e685",
+          "url": null,
+          "licenca": "CDLA-Permissive-2.0"
+        }
+      ],
+      "paginas": [
+        {
+          "url": "http://www.padulaturismo.it/index.php/arteacultura/archeologia/item/36-battistero-di-san-giovanni-in-fonte",
+          "tipo": "oficial"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Battistero_di_San_Giovanni_in_Fonte_(Padula)",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "wikidata",
+          "nome": "battistero di San Giovanni in Fonte",
+          "lat": 40.353777,
+          "lng": 15.635379,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Q55166420"
+        },
+        {
+          "origem": "wikipedia:it",
+          "nome": "Battistero di San Giovanni in Fonte",
+          "lat": 40.353889,
+          "lng": 15.635556,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Battistero di San Giovanni in Fonte (Padula)"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Battistero Paleocristiano di San Giovanni in Fonte",
+          "lat": 40.353714,
+          "lng": 15.634835,
+          "semelhanca": 0.71,
+          "nomeIgual": false,
+          "pais": "IT",
+          "id": "64788300-b485-4de0-b206-fec1f271e685"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Battistero di San Giovanni in Fonte",
+          "lat": 40.353775,
+          "lng": 15.635358,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "religious",
+          "id": "way/177926004"
+        }
+      ],
+      "nivel": "recomendado"
     }
   ],
   "creditoDoOpenStreetMap": "© colaboradores do OpenStreetMap, ODbL 1.0 (https://www.openstreetmap.org/copyright)"
