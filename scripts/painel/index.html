@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Mapa dos guias do Bordo</title>
+<meta name="claude:search" content="Mapa-múndi que mostra a situação de cada guia de viagem do Bordo: completo, básico, em andamento ou sem guia. Tocar num país abre as regiões, o passo de cada uma e o que falta. Tem a fila automática, em que se escolhe a ordem dos países, o ritmo por dia e se publica sozinho, e o diário do que foi feito. Parecido com um painel de acompanhamento de produção.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&amp;family=Inter:wght@400;600&amp;display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f6f1e7,#0f2a33);--sf:light-dark(#fffdf8,#16363f);--ink:light-dark(#1c2a30,#f3ede2);--mut:light-dark(#4b5d64,#b5c7cc);--ln:light-dark(#d8cdb8,#376470);
+--mar:light-dark(#cfdfdd,#0a1f27);--terra:light-dark(#f6f1e7,#2a4a54);--div:light-dark(#b3c2bd,#0a1f27);
+--com:light-dark(#0a8a6a,#22a37f);--bas:light-dark(#d9981a,#c08d18);--and:light-dark(#b84a22,#d0502e);
+--btn:light-dark(#b84a22,#e6744c);--bf:light-dark(#fffdf8,#10242b);--lk:light-dark(#1d766b,#5fd0c1);--rd:light-dark(#a8321f,#ff9d8c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(28px,4vw,42px)}h2{font-size:clamp(23px,3vw,30px)}h3{font-size:20px}p{margin:0}
+.w{max-width:1240px;margin:0 auto;padding-inline:max(16px,4vw)}
+button,select,input{font:inherit;font-size:16px;color:inherit}
+button{min-height:44px;padding:0 16px;border:1px solid var(--ln);border-radius:6px;background:var(--sf);font-weight:600;font-size:15px;cursor:pointer}
+button.p{background:var(--btn);border-color:var(--btn);color:var(--bf)}button:disabled{opacity:.5;cursor:default}button.l{border:0;background:none;color:var(--lk);padding:0 8px}
+select,input[type=search]{min-height:44px;padding:0 12px;border:1px solid var(--ln);border-radius:6px;background:var(--sf)}
+:focus-visible{outline:3px solid var(--lk);outline-offset:2px}a{color:var(--lk);font-weight:600}
+.mut{color:var(--mut)}small{font-size:14px;color:var(--mut)}
+header .w{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:end;justify-content:space-between;padding-block:20px 16px}
+#est{display:flex;gap:10px;align-items:center;font-weight:600}#est i{width:12px;height:12px;border-radius:50%;background:var(--ln);flex:none}#est.on i{background:var(--com)}#est.tr i{background:var(--and)}
+.mapa{background:var(--mar);position:relative}
+#m{display:block;width:100%;height:clamp(300px,54vw,620px);touch-action:pan-y;cursor:grab}
+#m path{fill:var(--terra);stroke:var(--div);stroke-width:.7;vector-effect:non-scaling-stroke;cursor:pointer}
+#m .completo{fill:var(--com)}#m .basico{fill:var(--bas)}#m .andamento{fill:var(--and)}#m circle{stroke:var(--sf);stroke-width:1.5;vector-effect:non-scaling-stroke;cursor:pointer}
+#m path.h{fill:url(#hx);pointer-events:none;stroke:none}#m .fila{stroke:var(--ink);stroke-width:1.3}#m .apaga{opacity:.16}
+#m path:hover,#m circle:hover{filter:brightness(1.1)}#m :focus{outline:none}#m :focus-visible{stroke:var(--ink);stroke-width:3}
+#m text{font-weight:600;fill:#10242b;text-anchor:middle;pointer-events:none;paint-order:stroke;stroke:#fffdf8;stroke-opacity:.75;stroke-linejoin:round}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;padding-block:12px}.ctl button{min-height:44px;padding:0 13px}[aria-pressed=true]{background:var(--ink)!important;color:var(--bg)!important;border-color:var(--ink)!important}
+.zz{position:absolute;right:max(16px,4vw);top:14px;display:grid;gap:6px}.zz button{width:44px;padding:0;font-size:20px}
+.leg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--ln);border-block:1px solid var(--ln)}
+.leg button{border:0;border-radius:0;background:var(--sf);text-align:left;padding:12px max(12px,1.6vw);display:grid;grid-template-columns:auto 1fr;gap:0 12px;align-items:center}
+.leg b{font:600 clamp(26px,3.4vw,38px)/1 Fraunces,Georgia,serif;grid-row:span 2}.leg span{display:flex;gap:8px;align-items:center}.leg small{font-weight:400;grid-column:2}
+.leg [aria-pressed=true] small{color:inherit}.k{width:14px;height:14px;border-radius:3px;flex:none;border:1px solid var(--div)}
+.k.completo{background:var(--com)}.k.basico{background:var(--bas)}.k.andamento{background:var(--and)}.k.parcial{background:repeating-linear-gradient(135deg,var(--mut) 0 3px,var(--terra) 3px 6px)}
+#tip{position:fixed;z-index:9;pointer-events:none;background:var(--ink);color:var(--bg);padding:8px 12px;border-radius:6px;font-size:14px;max-width:260px}#tip b{display:block;font-size:15px}
+section{padding-block:36px 8px}
+.duo{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px;align-items:start;margin-top:16px}
+.cx{background:var(--sf);border-radius:10px;padding:18px}.cx+.cx{margin-top:16px}
+.lin{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;padding-block:12px;border-top:1px solid var(--ln)}.lin:first-child{border:0;padding-top:0}.lin:last-child{padding-bottom:0}.lin>div:first-child{flex:1 1 200px}
+.sw{min-height:44px;width:76px;padding:0;border-radius:22px;position:relative;background:var(--ln);border:0;flex:none}.sw::after{content:"";position:absolute;top:5px;left:5px;width:34px;height:34px;border-radius:50%;background:var(--sf);transition:left .15s}.sw[aria-checked=true]{background:var(--com)}.sw[aria-checked=true]::after{left:37px}
+.seg{display:flex;border:1px solid var(--ln);border-radius:6px;overflow:hidden}.seg button{border:0;border-radius:0}
+.it{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 14px;padding-block:14px;border-top:1px solid var(--ln)}.it .ac{display:flex;gap:6px;align-items:start}.it .ac button{width:44px;padding:0}.it>.br,.it>p{grid-column:1/-1}
+.br{display:flex;gap:2px;height:10px}.br i{flex:1;border-radius:2px;background:var(--ln)}.br .com{background:var(--com)}.br .bas{background:var(--bas)}.br .and{background:var(--and)}
+.add{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.add input{flex:1 1 180px}
+.av{border:2px solid var(--btn)}.er{color:var(--rd);font-weight:600}
+.cx h3{margin-bottom:10px}.di{padding-block:12px;border-top:1px solid var(--ln)}.di p{margin-top:2px}
+table{width:100%;border-collapse:collapse;margin-top:16px;background:var(--sf);border-radius:10px;overflow:hidden}th{text-align:left;font-size:14px;color:var(--mut);font-weight:600}th,td{padding:10px 14px;border-bottom:1px solid var(--ln);vertical-align:top}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}tbody tr{cursor:pointer}tbody tr:hover{background:var(--bg)}
+td button{border:0;background:none;padding:0;min-height:28px;text-align:left;font-size:16px}td .br{margin-top:6px;max-width:220px}.q{display:flex;gap:8px;align-items:center;white-space:nowrap}
+dialog{width:min(620px,calc(100vw - 20px));max-height:calc(100dvh - 20px);border:1px solid var(--ln);border-radius:12px;background:var(--sf);color:var(--ink);padding:22px}dialog::backdrop{background:#0b1b21a6}
+.nu{display:flex;flex-wrap:wrap;gap:6px 26px;margin:14px 0}.nu b{font:600 26px/1.1 Fraunces,Georgia,serif;display:block}
+dialog ul{margin:6px 0 14px;padding-left:1.2em}dialog h4{margin:16px 0 4px;font-size:16px}
+.rg{display:grid;grid-template-columns:minmax(0,1fr) 110px;gap:2px 16px;align-items:center;padding-block:9px;border-top:1px solid var(--ln)}.rg .br{height:8px}.rg small{grid-column:1/-1}
+.bts{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+#to{position:fixed;inset:auto 12px 12px;margin:auto;width:fit-content;max-width:calc(100vw - 24px);background:var(--ink);color:var(--bg);border-radius:8px;padding:8px 10px 8px 16px;display:flex;gap:10px;align-items:center;z-index:8}#to button{background:none;border:0;color:inherit;text-decoration:underline}
+footer{padding-block:36px 90px}
+@media(max-width:860px){.duo{grid-template-columns:minmax(0,1fr)}.leg{grid-template-columns:repeat(2,minmax(0,1fr))}#m{height:clamp(260px,78vw,520px)}}
+@media(max-width:640px){thead{display:none}tbody tr{display:flex;flex-wrap:wrap;gap:2px 18px;padding:12px 14px;border-bottom:1px solid var(--ln)}td{border:0;padding:0}td.c,td.f{flex:1 0 100%}td.n{text-align:left;font-size:14px}td.n::after{content:" " attr(data-l)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<header><div class="w"><div><h1>Mapa dos guias</h1><p class="mut" id="sub">Carregando…</p></div><p id="est" role="status"><i></i><span>…</span></p></div></header>
+<div class="mapa"><svg id="m" role="group" aria-label="Mapa-múndi dos guias"><defs><pattern id="hx" patternUnits="userSpaceOnUse" width="7" height="7"><rect width="3" height="7" fill="var(--terra)" opacity=".8"/></pattern></defs><g id="ps"></g><g id="hs"></g><g id="cs"></g><g id="ts"></g></svg><div class="zz"><button id="mais" aria-label="Aproximar">+</button><button id="menos" aria-label="Afastar">−</button></div></div>
+<div class="leg" id="leg"></div>
+<div class="w ctl" id="vis"></div>
+<main class="w">
+<p class="cx er" id="av" role="status" hidden></p>
+<section><h2>Fila automática</h2><p class="mut">Escolha os países e a ordem. O Claude faz uma região por vez, sozinho, sem o seu computador ligado.</p>
+<div class="duo"><div><div id="sim"></div><div class="cx"><div id="fi"></div><form class="add" id="fa"><input type="search" id="fp" list="pl" placeholder="Acrescentar país ou estado" aria-label="País ou estado" autocomplete="off"><datalist id="pl"></datalist><select id="fn" aria-label="Nível"><option value="basico">Guia básico</option><option value="completo">Guia completo</option></select><button>Pôr na fila</button></form></div></div>
+<div><div class="cx"><div class="lin"><div><strong id="lt">Fila desligada</strong><br><small id="ln"></small></div><button class="sw" id="lig" role="switch" aria-checked="false" aria-labelledby="lt"></button></div>
+<div class="lin"><div><strong id="rt">Regiões por dia</strong><br><small id="rh"></small></div><div class="seg" id="rit" role="group" aria-labelledby="rt"><button data-r="1">1</button><button data-r="3">3</button><button data-r="6">6</button></div></div>
+<div class="lin"><div><strong id="pt">Publicar sozinho no app</strong><br><small id="ph"></small></div><button class="sw" id="pub" role="switch" aria-checked="false" aria-labelledby="pt"></button></div>
+<div class="lin"><button id="ja">Fazer a próxima agora</button><button class="l" id="at">Atualizar o mapa</button></div></div>
+<div class="cx"><h3>Diário</h3><div id="di"></div></div></div></div></section>
+<section><h2 id="gt">Todos os guias</h2><table><thead><tr><th>Guia</th><th>Nível</th><th class="n">Lugares</th><th class="n">Com foto</th><th>O que falta</th></tr></thead><tbody id="tb"></tbody></table></section>
+<footer class="mut">Cada região usa o limite do seu plano do Claude. Contornos do mapa: Natural Earth.</footer>
+</main>
+<dialog id="d" aria-labelledby="dn"></dialog><div id="tip" hidden></div><div id="to" role="status" hidden><span></span><button>Desfazer</button></div>
+<script src="mapa.js"></script>
+<script>{
+const PASSOS=['não começou','lista pronta','lugares escolhidos','textos prontos','guia montado','com fotos, falta publicar','no app'];
+const EST={completo:'Completo',basico:'Básico',andamento:'Em andamento'};
+const UF={AC:'Acre',AL:'Alagoas',AP:'Amapá',AM:'Amazonas',BA:'Bahia',CE:'Ceará',DF:'Distrito Federal',ES:'Espírito Santo',GO:'Goiás',MA:'Maranhão',MT:'Mato Grosso',MS:'Mato Grosso do Sul',MG:'Minas Gerais',PA:'Pará',PB:'Paraíba',PR:'Paraná',PE:'Pernambuco',PI:'Piauí',RJ:'Rio de Janeiro',RN:'Rio Grande do Norte',RS:'Rio Grande do Sul',RO:'Rondônia',RR:'Roraima',SC:'Santa Catarina',SP:'São Paulo',SE:'Sergipe',TO:'Tocantins'};
+// minuto 17: fora da hora cheia, quando muita tarefa começa junto
+const HORAS={1:[2],3:[2,15,21],6:[0,4,8,14,17,20]},MIN=17,SRV='Claude Code Remote';
+const $=i=>document.getElementById(i),h=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),nf=new Intl.NumberFormat('pt-BR'),pl=(n,a,b)=>nf.format(n)+' '+(n===1?a:b);
+const dn=new Intl.DisplayNames(['pt-BR'],{type:'region'}),nome=c=>{if(G[c])return G[c].nome;if(c.startsWith('BR-'))return UF[c.slice(3)]||c;try{return dn.of(c)}catch{return c}};
+const nz=t=>t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
+const M=window.MAPA||{vistas:{Mundo:[0,0,2000,1000]},lugares:{}},valido=c=>/^([A-Z]{2}|BR-[A-Z]{2})$/.test(c);
+let G={},F=[],C={ligada:false,ritmo:3,publicarSozinho:false},T=null,D=[],filtro='',db=null,mcp=null,tarefa=null,lido=false;
+const lembra=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch{}};
+const guias=()=>Object.values(G).sort((a,b)=>b.lugares-a.lugares||a.nome.localeCompare(b.nome));
+const noApp=g=>g.regioes.filter(r=>r.passo===6).length,naFila=c=>F.findIndex(x=>x.cc===c);
+const aviso=t=>{$('av').hidden=!t;$('av').textContent=t||''};
+
+/* mapa */
+const m=$('m');let vb=M.vistas.Mundo.slice(),anim=0;
+const bate=g=>!filtro||(filtro==='parcial'?g?.parcial:g?.estado===filtro);
+const cls=c=>{const g=G[c];return[g?.estado,naFila(c)>-1&&'fila',filtro&&!bate(g)&&'apaga'].filter(Boolean).join(' ')};
+const rot=c=>{const g=G[c];return nome(c)+(g?', '+EST[g.estado].toLowerCase()+', '+noApp(g)+' de '+pl(g.regioes.length,'região','regiões')+' no app':', sem guia')};
+function desenha(){const L=Object.entries(M.lugares);
+$('ps').innerHTML=L.map(([c,[d]])=>`<path d="${d}" data-c="${c}" class="${cls(c)}" ${G[c]?`tabindex="0" role="button" aria-label="${h(rot(c))}"`:''}/>`).join('');
+$('hs').innerHTML=L.filter(([c])=>G[c]?.parcial&&bate(G[c])).map(([,[d]])=>`<path class="h" d="${d}"/>`).join('');
+escala()}
+function escala(){m.setAttribute('viewBox',vb.join(' '));const r=m.getBoundingClientRect(),u=Math.max(vb[2]/r.width,vb[3]/r.height)||1;
+$('hx').setAttribute('patternTransform',`scale(${u}) rotate(45)`);
+// ilha ou país pequeno demais para tocar ganha uma bolinha
+$('cs').innerHTML=Object.entries(M.lugares).filter(([c,p])=>(G[c]||naFila(c)>-1)&&p[3]/u/u<90).map(([c,p])=>`<circle data-c="${c}" class="${cls(c)}" cx="${p[1]}" cy="${p[2]}" r="${7*u}"/>`).join('');
+$('ts').innerHTML=Object.entries(M.lugares).filter(([c,p])=>G[c]&&bate(G[c])&&Math.sqrt(p[3])/u>nome(c).length*5.4).map(([c,p])=>`<text x="${p[1]}" y="${p[2]+4*u}" font-size="${12.5*u}" stroke-width="${3*u}">${h(nome(c))}</text>`).join('')}
+function vai(a){cancelAnimationFrame(anim);if(matchMedia('(prefers-reduced-motion:reduce)').matches){vb=a.slice();return escala()}const de=vb.slice(),t0=performance.now(),f=t=>{const k=Math.min(1,(t-t0)/320),e=1-(1-k)**3;vb=de.map((v,i)=>v+(a[i]-v)*e);k<1?m.setAttribute('viewBox',vb.join(' ')):escala();if(k<1)anim=requestAnimationFrame(f)};anim=requestAnimationFrame(f)}
+const zoom=k=>{const w=Math.min(1700,Math.max(40,vb[2]*k)),q=w/vb[2];vai([vb[0]+vb[2]*(1-q)/2,vb[1]+vb[3]*(1-q)/2,w,vb[3]*q]);vista('')};
+function vista(v){document.querySelectorAll('[data-v]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===v));if(v)lembra('vista',v)}
+$('vis').innerHTML=Object.keys(M.vistas).map(v=>`<button data-v="${v}">${v}</button>`).join('');
+$('mais').onclick=()=>zoom(.6);$('menos').onclick=()=>zoom(1.6);
+let pega=null,arrastou=false;
+m.onpointerdown=e=>{pega=[e.clientX,e.clientY,...vb];arrastou=false};
+addEventListener('pointermove',e=>{if(pega){const r=m.getBoundingClientRect(),u=Math.max(vb[2]/r.width,vb[3]/r.height),x=e.clientX-pega[0],y=e.clientY-pega[1];if(Math.hypot(x,y)>6)arrastou=true;if(arrastou){vb[0]=pega[2]-x*u;vb[1]=pega[3]-y*u;m.setAttribute('viewBox',vb.join(' '))}}
+const c=!pega&&e.pointerType==='mouse'&&e.target.closest?.('#m [data-c]')?.dataset.c;$('tip').hidden=!c;if(c){const g=G[c];$('tip').innerHTML=`<b>${h(nome(c))}</b>${g?`${EST[g.estado]}. ${noApp(g)} de ${pl(g.regioes.length,'região','regiões')} no app${g.lugares?', '+pl(g.lugares,'lugar','lugares'):''}`:'Sem guia'}`;$('tip').style.left=Math.min(e.clientX+14,innerWidth-270)+'px';$('tip').style.top=e.clientY+16+'px'}});
+addEventListener('pointerup',()=>pega=null);addEventListener('pointercancel',()=>pega=null);
+m.onclick=e=>{const c=e.target.dataset?.c;if(c&&!arrastou&&valido(c))abre(c)};m.onkeydown=e=>{if((e.key==='Enter'||e.key===' ')&&e.target.dataset?.c){e.preventDefault();abre(e.target.dataset.c)}};
+const ro=new ResizeObserver(()=>escala());ro.observe(m);
+
+/* partes da tela */
+const cor=r=>r.passo===6?(r.completa?'com':'bas'):r.passo?'and':'';
+const barra=g=>`<div class="br" role="img" aria-label="${noApp(g)} de ${pl(g.regioes.length,'região','regiões')} no app">${[...g.regioes].sort((a,b)=>b.passo-a.passo||!!b.completa-!!a.completa).map(r=>`<i class="${cor(r)}"></i>`).join('')}</div>`;
+function legenda(){const L=guias(),n=f=>L.filter(f).length,q=[['completo','Completo','guias no app',n(g=>g.estado==='completo')],['basico','Básico','falta completar',n(g=>g.estado==='basico')],['andamento','Em andamento','ainda fora do app',n(g=>g.estado==='andamento')],['parcial','Listrado','faltam regiões',n(g=>g.parcial)]];
+$('leg').innerHTML=q.map(([k,t,s,v])=>`<button data-f="${k}" aria-pressed="${filtro===k}"><b>${v}</b><span><i class="k ${k}"></i>${t}</span><small>${s}</small></button>`).join('');
+const t=L.reduce((a,g)=>a+g.lugares,0),at=L.map(g=>g.atualizadoEm).sort().pop();$('sub').textContent=L.length?`${nf.format(t)} lugares no app. Situação de ${quando(at)}.`:lido?'Nenhum guia ainda. Toque em "Atualizar o mapa".':'Carregando…'}
+const quando=s=>{const d=new Date(s);return isNaN(d)?'':d.toLocaleString('pt-BR',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})};
+function tabela(){const L=guias().filter(bate);$('gt').textContent=filtro?{completo:'Guias completos',basico:'Guias básicos',andamento:'Em andamento',parcial:'Faltam regiões'}[filtro]:'Todos os guias';
+$('tb').innerHTML=L.map(g=>`<tr data-g="${h(g.cc)}"><td class="c"><button>${h(g.nome)}</button>${barra(g)}<small>${noApp(g)} de ${pl(g.regioes.length,'região','regiões')}</small></td><td><span class="q"><i class="k ${h(g.estado)}"></i>${EST[g.estado]}</span></td><td class="n" data-l="lugares">${nf.format(g.lugares)}</td><td class="n" data-l="com foto">${g.lugares?Math.round(100*g.fotos/g.lugares)+'%':'–'}</td><td class="f"><small>${h(falta(g).slice(0,4).join(', ')||'Nada')}</small></td></tr>`).join('')}
+const falta=g=>g.pendencias.length||g.lugares?g.pendencias:resumoPassos(g);
+function resumoPassos(g){return[5,4,3,2,1].map(p=>{const n=g.regioes.filter(r=>r.passo===p).length;return n&&pl(n,'região','regiões')+': '+PASSOS[p]}).concat((n=>n&&pl(n,'região não começou','regiões não começaram'))(g.regioes.filter(r=>!r.passo).length)).filter(Boolean)}
+const abertas=g=>g?g.regioes.filter(r=>r.passo<5):[],prontas=g=>g?g.regioes.filter(r=>r.passo===5):[];
+const completar=x=>x.nivel==='completo'&&G[x.cc]&&G[x.cc].nivel!=='completo'?G[x.cc].regioes.filter(r=>r.passo===6&&!r.completa):[];
+const resta=x=>G[x.cc]?.regioes.length?abertas(G[x.cc]).length+completar(x).length:null;
+function proximo(x){const g=G[x.cc];if(!g?.regioes.length)return'Próximo: dividir o país em regiões';if(g.ocupado)return'Outra conversa está mexendo neste país. A fila espera e passa para o seguinte.';
+const r=abertas(g).sort((a,b)=>b.passo-a.passo)[0];if(r)return`Próxima região: ${r.nome} (${PASSOS[r.passo]})`;const c=completar(x)[0];if(c)return'Próximo: completar '+c.nome;return prontas(g).length?'Tudo montado. Falta publicar.':'Pronto. Pode tirar da fila.'}
+function fila(){const tot=F.reduce((a,x)=>a+(resta(x)??0),0),sem=F.filter(x=>resta(x)===null).length;
+$('fi').innerHTML=F.length?`<p><strong>${tot?pl(tot,'região para fazer','regiões para fazer'):sem?'Falta dividir em regiões':'Nenhuma região pendente'}</strong>${tot?`<br><small>No ritmo de ${C.ritmo} por dia, cerca de ${pl(Math.ceil(tot/C.ritmo),'dia','dias')}${sem?', fora os países ainda sem regiões':''}.</small>`:''}</p><div style="height:12px"></div>`+F.map((x,i)=>{const g=G[x.cc],n=h(nome(x.cc));return`<div class="it"><div><button class="l" style="padding:0;min-height:28px;color:inherit;font:600 20px/1.2 Fraunces,Georgia,serif" data-abre="${h(x.cc)}">${n}</button><br><small>Guia ${x.nivel==='completo'?'completo':'básico'}</small></div><div class="ac"><button data-mv="${i}|-1" ${i?'':'disabled'} aria-label="Subir ${n}">↑</button><button data-mv="${i}|1" ${i<F.length-1?'':'disabled'} aria-label="Descer ${n}">↓</button><button data-tira="${i}" aria-label="Tirar ${n} da fila">×</button></div>${g?barra(g):''}<p><small>${h(proximo(x))}</small></p></div>`}).join(''):`<h3>${lido?'A fila está vazia':'Carregando…'}</h3>${lido?'<p class="mut">Toque num país do mapa ou escreva o nome abaixo.</p>':''}`;
+const S=guias().filter(g=>prontas(g).length&&!g.ocupado);
+$('sim').innerHTML=S.length&&!C.publicarSozinho?S.map(g=>`<div class="cx av" style="margin-bottom:16px"><h3>${h(g.nome)}: pronto para publicar</h3><p style="margin:6px 0 12px">${h(prontas(g).map(r=>`${r.nome} (${pl(r.lugares,'lugar','lugares')})`).join(', '))}</p><button class="p" data-pub="${h(g.cc)}">Publicar no app</button></div>`).join(''):''}
+const trab=()=>T?.estado==='trabalhando'&&Date.now()-new Date(T.atualizadoEm||T.desde)<4*36e5;
+function ajustes(){const on=C.ligada,t=trab();$('lig').setAttribute('aria-checked',on);$('pub').setAttribute('aria-checked',!!C.publicarSozinho);$('lt').textContent=on?'Fila ligada':'Fila desligada';
+const hs=HORAS[C.ritmo].map(x=>x+'h'+MIN),l=hs.length>1?hs.slice(0,-1).join(', ')+' e '+hs.at(-1):hs[0];
+$('ln').textContent=on?(tarefa?.next_run_at?'Próxima rodada: '+quando(tarefa.next_run_at)+'.':'Roda nos horários abaixo.'):'Nada roda sozinho enquanto estiver assim.';
+$('rh').textContent=`Às ${l}, horário de Recife.`;$('ph').textContent=C.publicarSozinho?'Cada região entra no app assim que passar nos testes.':'Você toca em "Publicar" quando quiser. A fila não espera por isso.';
+document.querySelectorAll('[data-r]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.r===C.ritmo));
+$('est').className=t?'tr':on?'on':'';$('est').lastChild.textContent=t?`Trabalhando agora: ${T.nome||nome(T.cc||'')}${T.regiao?', '+T.regiao:''}`:on?'Fila ligada':'Fila desligada';$('ja').disabled=!!t||!F.length||!C.tarefa;$('at').disabled=!!t||!C.tarefa}
+const link=u=>/^https:\/\/claude\.ai\//.test(u||'')?` <a href="${h(u)}" rel="noopener">Abrir a conversa</a>`:'';
+function diario(){const t=trab();$('di').innerHTML=(t?`<div class="di" style="border:0"><strong>Agora</strong><p>${h(T.texto||'Trabalhando.')}${link(T.url)}</p></div>`:'')+(D.length?D.slice(0,8).map(x=>`<div class="di"><small>${h(quando(x.quando))}</small><p>${x.resultado==='precisa'||x.resultado==='erro'?`<span class="er">${x.resultado==='erro'?'Não deu certo':'Precisa de você'}.</span> `:''}${h(x.texto)}${link(x.url)}</p></div>`).join(''):t?'':'<p class="mut" style="margin-top:8px">O que a fila fizer aparece aqui.</p>')}
+function tudo(){legenda();desenha();tabela();fila();ajustes();diario()}
+
+/* ficha do país */
+function abre(c){const g=G[c],i=naFila(c),B=[];
+if(i>-1)B.push(`<button data-tirac="${h(c)}">Tirar da fila</button>`);
+else if(!g)B.push(`<button class="p" data-poe="${h(c)}|basico">Fazer o guia básico</button><button data-poe="${h(c)}|completo">Fazer o completo</button>`);
+else if(abertas(g).length)B.push(`<button class="p" data-poe="${h(c)}|${g.nivel}">${g.lugares?'Fazer as regiões que faltam':'Continuar o guia'}</button>`);
+if(g&&i<0&&g.nivel!=='completo'&&g.lugares)B.push(`<button ${abertas(g).length?'':'class="p"'} data-poe="${h(c)}|completo">Completar o guia</button>`);
+if(g&&prontas(g).length&&!g.ocupado)B.unshift(`<button class="p" data-pub="${h(c)}">Publicar no app</button>`);
+const fl=g?falta(g):[];
+$('d').innerHTML=`<h2 id="dn">${h(nome(c))}</h2><p class="q" style="margin-top:8px">${g?`<i class="k ${h(g.estado)}"></i>${g.estado==='andamento'?'Em andamento, ainda fora do app':'Guia '+EST[g.estado].toLowerCase()+(g.parcial?', faltam regiões':'')}`:'Sem guia'}${i>-1?', '+(i+1)+'º da fila':''}</p>${g?`${g.lugares?`<div class="nu"><div><b>${nf.format(g.lugares)}</b><small>lugares</small></div><div><b>${nf.format(g.fotos)}</b><small>com foto</small></div><div><b>${g.pratos}</b><small>pratos</small></div><div><b>${g.obras}</b><small>filmes, livros e música</small></div><div><b>${g.joias}</b><small>joias</small></div></div>`:''}${g.ocupado?`<p class="cx" style="background:var(--bg);margin:12px 0">Outra conversa mexeu neste país há pouco (ramo ${h(g.ocupado)}). A fila espera ela terminar.</p>`:''}${fl.length?`<h4>${g.estado==='basico'?'O que falta para ficar completo':'O que falta'}</h4><ul>${fl.map(x=>`<li>${h(x)}</li>`).join('')}</ul>`:''}<h4>Regiões</h4>${g.regioes.map(r=>`<div class="rg"><strong>${h(r.nome)}</strong><div class="br" aria-hidden="true">${[1,2,3,4,5,6].map(n=>`<i class="${n<=r.passo?cor(r):''}"></i>`).join('')}</div><small>${h(PASSOS[r.passo][0].toUpperCase()+PASSOS[r.passo].slice(1))}${r.lugares?`. ${pl(r.lugares,'lugar','lugares')}, ${nf.format(r.fotos)} com foto`:r.escolhidos?`. ${pl(r.escolhidos,'lugar','lugares')}`:''}</small></div>`).join('')||'<p class="mut">Ainda não foi dividido em regiões.</p>'}`:'<p style="margin-top:14px">Ao entrar na fila, o Claude divide em regiões, escolhe os lugares, escreve, confere e põe as fotos.</p>'}<div class="bts">${B.join('')}<button data-fecha>Fechar</button></div>`;
+if(!$('d').open)$('d').showModal();$('d').scrollTop=0}
+
+/* gravar e acionar */
+let desfaz=null,tt;const dito=(t,f)=>{$('to').firstChild.textContent=t;$('to').lastChild.hidden=!f;desfaz=f;$('to').hidden=false;clearTimeout(tt);tt=setTimeout(()=>$('to').hidden=true,6000)};
+$('to').lastChild.onclick=()=>{$('to').hidden=true;desfaz?.()};
+async function salvaFila(n,t){if(!db||!lido)return aviso('Os dados ainda não chegaram. Tente de novo em instantes.');const a=F;F=n;fila();ajustes();desenha();try{await db.doc('fila/principal').set({itens:n});aviso('');if(t)dito(t,()=>salvaFila(a))}catch{F=a;fila();desenha();aviso('Não consegui salvar a fila. Tente de novo.')}}
+async function salvaConf(p){if(!db||!lido)return false;const a=C;C={...C,...p};ajustes();fila();try{await db.doc('config/geral').set(C);return true}catch{C=a;ajustes();fila();aviso('Não consegui salvar. Tente de novo.');return false}}
+const SEM=/^(needs_reauth|server_not_connected|server_not_found|not_in_manifest|consent_required|not_granted|capability_disabled|capability_removed|approval_required|blocked_by_policy|selection_required|self_only)$/;
+async function chama(f,a){if(!mcp)throw{code:'not_granted'};return mcp.callTool(SRV,f,a)}
+const porque=e=>SEM.test(e?.code||'')?'Esta tela ainda não tem permissão para falar com o Claude Code. Abra o painel no navegador, em claude.ai, e permita quando ele pedir.':'O Claude Code não respondeu. Veja no diário se começou antes de tentar de novo.';
+async function dispara(linhas,ok){if(!C.tarefa)return aviso('A tarefa automática ainda não foi criada.');dito('Enviando…');try{await chama('fire_trigger',{trigger_id:C.tarefa,text:['Pedido do Mapa dos guias, tocado pelo dono.',...linhas].join('\n')});aviso('');dito(ok)}catch(e){$('to').hidden=true;aviso(porque(e))}}
+async function horario(p){const a=C,n={...C,...p};if(!await salvaConf(p))return;try{await chama('update_trigger',{trigger_id:n.tarefa,enabled:n.ligada,cron_expression:`CRON_TZ=America/Recife ${MIN} ${HORAS[n.ritmo].join(',')} * * *`});aviso('');dito(n.ligada?'Fila ligada.':'Fila desligada.');ler()}catch(e){await salvaConf({ligada:a.ligada,ritmo:a.ritmo});aviso(porque(e))}}
+async function ler(){try{const r=await chama('list_triggers',{limit:100}),p=r.payload??r.result??r,L=(typeof p==='string'?JSON.parse(p):p).data||[];tarefa=L.find(t=>t.id===C.tarefa)||null;if(tarefa&&!!tarefa.enabled!==C.ligada)salvaConf({ligada:!!tarefa.enabled});ajustes()}catch{}}
+$('lig').onclick=()=>horario({ligada:!C.ligada});$('pub').onclick=()=>salvaConf({publicarSozinho:!C.publicarSozinho});
+$('ja').onclick=()=>dispara(['pedido: proxima'],'Pedido enviado. O andamento aparece no diário.');$('at').onclick=()=>dispara(['pedido: atualizar'],'Pedido enviado. O mapa muda em alguns minutos.');
+$('fa').onsubmit=e=>{e.preventDefault();const t=nz($('fp').value),c=todos.find(x=>nz(nome(x))===t);if(!c)return aviso('Não achei esse país. Escolha um nome da lista.');aviso('');poe(c,$('fn').value);$('fp').value=''};
+const poe=(c,n)=>{const i=naFila(c);if(i>-1&&F[i].nivel===n)return dito(nome(c)+' já está na fila.');salvaFila(i>-1?F.map(x=>x.cc===c?{cc:c,nivel:n}:x):[...F,{cc:c,nivel:n}],nome(c)+' entrou na fila.')};
+const todos=Object.keys(M.lugares).filter(valido);$('pl').innerHTML=todos.map(nome).sort((a,b)=>a.localeCompare(b)).map(n=>`<option value="${h(n)}">`).join('');
+document.addEventListener('click',e=>{const b=e.target.closest('button,tr[data-g]');if(!b)return;const a=b.dataset;
+if('fecha'in a)$('d').close();else if(a.v){vista(a.v);vai(M.vistas[a.v])}else if(a.f){filtro=filtro===a.f?'':a.f;legenda();desenha();tabela()}else if(a.r)horario({ritmo:+a.r});
+else if(a.mv){const[i,d]=a.mv.split('|').map(Number),n=F.slice();[n[i],n[i+d]]=[n[i+d],n[i]];salvaFila(n)}
+else if(a.tira)salvaFila(F.filter((_,i)=>i!==+a.tira),nome(F[+a.tira].cc)+' saiu da fila.');else if(a.tirac){$('d').close();salvaFila(F.filter(x=>x.cc!==a.tirac),nome(a.tirac)+' saiu da fila.')}
+else if(a.poe){const[c,n]=a.poe.split('|');$('d').close();poe(c,n)}
+else if(a.pub){const g=G[a.pub],r=prontas(g);$('d').innerHTML=`<h2 id="dn">Publicar ${h(g.nome)} no app?</h2><p style="margin-top:12px">${h(r.map(x=>x.nome).join(', '))}. O Claude junta ao projeto, roda os testes e publica.</p><div class="bts"><button class="p" data-pubs="${h(a.pub)}">Publicar agora</button><button data-fecha>Cancelar</button></div>`;if(!$('d').open)$('d').showModal()}
+else if(a.pubs){$('d').close();dispara(['pedido: publicar','país: '+a.pubs],'Pedido de publicação enviado.')}
+else if(a.abre)abre(a.abre);else{const t=b.closest('[data-g]');if(t)abre(t.dataset.g)}});
+$('d').addEventListener('click',e=>{if(e.target===$('d'))$('d').close()});
+const v0=M.vistas[lembra('vista')]?lembra('vista'):innerWidth<700&&M.vistas.Europa?'Europa':'Mundo';vb=M.vistas[v0].slice();vista(v0);tudo();
+(async()=>{db=await window.claude?.use('db')??null;if(!db){$('sub').textContent='Entre na sua conta do Claude para ver os dados.';return}
+const t=setTimeout(()=>aviso('Os dados estão demorando. Verifique a conexão.'),10000),er=()=>{clearTimeout(t);aviso('Não consegui ler os dados. Recarregue a página.')},ch=new Set(),ok=k=>{ch.add(k);if(ch.size===3&&!lido){lido=true;clearTimeout(t);if($('av').textContent.startsWith('Os dados'))aviso('')}};
+db.collection('guias').onSnapshot(s=>{G=Object.fromEntries(s.docs.filter(d=>Array.isArray(d.data().regioes)).map(d=>[d.id,{...d.data(),cc:d.id}]));ok('g');tudo()},er);
+db.doc('fila/principal').onSnapshot(s=>{F=(s.exists&&s.data().itens||[]).filter(x=>valido(x.cc));ok('f');fila();ajustes();desenha()},er);
+db.doc('config/geral').onSnapshot(s=>{const a=C.tarefa;if(s.exists)C={...C,...s.data()};if(!HORAS[C.ritmo])C.ritmo=3;ok('c');fila();ajustes();if(C.tarefa&&!a&&mcp)ler()},er);
+db.doc('trabalho/atual').onSnapshot(s=>{T=s.exists?s.data():null;ajustes();diario()},()=>{});
+db.collection('diario').onSnapshot(s=>{D=s.docs.map(d=>d.data()).sort((a,b)=>String(b.quando).localeCompare(a.quando));diario()},()=>{})})();
+(async()=>{mcp=await window.claude?.use('mcp')??null;if(mcp&&C.tarefa)ler()})();
+}</script></body></html>

@@ -37,6 +37,10 @@ Em `candidatos.json`, copie de `descobertos.json` os lugares escolhidos com todo
 
 **Guia básico não leva restaurante, café nem bar**, nem os históricos (decisão do dono, 01/01/2027; vale para guias novos, a Argentina fica com os dela). Mercado e feira ficam, porque são passeio, e os pratos típicos do país também. Só pesquise restaurantes quando o pedido disser "guia completo".
 
+## Fila automática
+
+O Claude faz regiões sozinho, pela fila do painel do dono, nos ramos `claude/fila-<CC>`. Antes de começar um país, rode `pnpm coleta:situacao`: se ele já tiver um desses ramos, parta dele, para não refazer o que está pronto. Enquanto você envia trabalho num ramo, a fila não mexe nesse país.
+
 ## Fotos
 
 Para escolher as fotos de um guia, use sempre o programa sem IA: `docs/FOTOS_SEM_IA.md`. Não procure foto uma a uma.

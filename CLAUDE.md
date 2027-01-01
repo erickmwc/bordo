@@ -19,7 +19,7 @@ Coleta de países com outras IAs (Codex, Antigravity) e programas rodando no Git
 - `docs/ROADMAP_ESCALA.md` — **roadmap principal ativo** (Etapas 5–8 + Diferenciais Priorizados P3–P5).
 - `docs/ROADMAP.md` — histórico das Fases 0 a 4 (todas concluídas).
 - `docs/ARCHITECTURE.md` — arquitetura do monorepo (`packages/core`, `apps/web`, `services/tiles`, `pocketbase`, `apps/email-worker`).
-- `.claude/skills/` — skills `coleta-pais` (lista, coleta, conferência e guia de uma região) e `artigo-viagem` (blog); os pedidos do Painel de coleta usam as duas.
+- `.claude/skills/` — skills `fila-automatica` (uma rodada da fila do Mapa dos guias), `coleta-pais` (lista, coleta, conferência e guia de uma região) e `artigo-viagem` (blog); os pedidos do Painel de coleta usam as duas.
 - `docs/PROMPT_COLETA_PAIS.md` — padrão `bordo-country-master-v2` para adicionar novos países (incluindo filmes, **séries**, documentários, livros e música em `culturalMedia`).
 - `docs/ANDROID.md` — geração e instalação do APK Android direto (Capacitor 8 em `apps/web/android/`).
 
@@ -50,6 +50,7 @@ Coleta de países com outras IAs (Codex, Antigravity) e programas rodando no Git
 - **Autoplanejar:** completa o tempo livre até o ritmo escolhido (`fillCandidates` em `planner.ts`), com ideias guardadas e lugares do guia; um só desfazer. Cada dia fica num bairro só (`DEFAULT_MAX_WALK_KM`), com almoço quando o guia tem restaurante por perto; tempo livre é melhor que atravessar a cidade. `Refazer do zero` solta as paradas sem horário.
 - **Previsão do tempo:** `apps/web/src/weather/` consulta o Open-Meteo (grátis, sem chave, 16 dias), guarda a última resposta no aparelho e mostra a média do mês do guia para datas distantes.
 - **Livro de Bordo (concluído, 4 etapas):** `packages/core/src/book/` decide o que entra (só o vivido) e desenha o HTML; `apps/web/src/features/book/` reduz as fotos e monta o arquivo. O livro não tem script nem busca nada de fora (CSP `default-src 'none'`), todo texto digitado passa por `escapeHtml`, e reservas, documentos e gastos nunca são lidos. Escolhas em `sync_meta` (`trip_book:`). O mapa da rota (`book/map.ts`) é um SVG com contornos do `world-atlas`, animado só com CSS: o estado normal é a rota inteira, e a animação vem por cima. No papel (`@media print` em `styles.ts`), as fotos saem em linhas que nunca se dividem entre folhas (`photoRows.ts`), cada uma a 300 dpi do tamanho impresso; o PDF é feito pela tela de impressão do navegador ou, no APK, pela ponte `BookPrinterPlugin.java`. O mapa de ruas de cada capítulo é uma imagem feita com o MapLibre fora da tela (`streetMap.ts`), do mapa baixado ou da internet, com números e trilha desenhados por cima (`cityMap.ts`); a trilha do GPS fica desligada até a pessoa pedir.
+- **Mapa dos guias e fila automática:** painel do dono em `https://claude.ai/artifact/WPjY7sNj9Jnn3idik6vzjy` (fonte em `scripts/painel/`), com o mapa do que está completo, básico ou em andamento. A situação sai sempre de `pnpm coleta:situacao`, que lê a `main` e os ramos; nunca é anotada à mão. O nível de cada guia (`completo` ou `basico`) fica em `data/guias.json`. A tarefa agendada "Bordo: fila automática" faz uma região por rodada pela skill `fila-automatica`, no ramo `claude/fila-<CC>`, e pula o país em que outro ramo mexeu há menos de 3 horas.
 - **Diferenciais concluídos:** **Dia Gêmeo de Chuva** (P3) no Roteiro e Modo Hoje, 100% offline, com faixa fixa persistente `Plano B de chuva ativo · Voltar ao original`.
 
 ## Comandos essenciais
@@ -73,6 +74,7 @@ pnpm coleta:baixar <CC> [--regiao <id>] [--lote piloto]   # guia novo: texto das
 pnpm coleta:trechos <CC> [--regiao <id>]                  # guia novo: parágrafos úteis das páginas baixadas, até 1.500 letras por lugar (cache/, fora do git)
 pnpm coleta:conferir <CC> [--arquivo <caminho>]           # guia novo: reprova dado e item de `editorial` sem prova na página baixada
 pnpm coleta:fotos <CC> --pedir | --receber | --gravar     # guia novo: fotos candidatas pelo mini servidor
+pnpm coleta:situacao [--fila "IT,CO"]                     # situação de todos os guias, por região, e o próximo trabalho da fila
 pnpm coleta:wikidata <CC>                                 # guia pronto: código da Wikidata de cada lugar (`data/countries/<CC>/wikidata.json`); depois, `country:build --offline`
 ```
 
