@@ -2,11 +2,11 @@
   "pais": "AR",
   "atualizadoEm": "2027-01-01",
   "resumo": {
-    "abriu": 640,
+    "abriu": 654,
     "vazia": 2,
-    "recusada": 10,
+    "recusada": 11,
     "bloqueada": 0,
-    "falhou": 33
+    "falhou": 18
   },
   "paginas": [
     {
@@ -195,7 +195,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 5857,
+      "caracteres": 5861,
       "data": "2027-01-01"
     },
     {
@@ -294,7 +294,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 4064,
+      "caracteres": 4060,
       "data": "2027-01-01"
     },
     {
@@ -321,7 +321,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 3074,
+      "caracteres": 3070,
       "data": "2027-01-01"
     },
     {
@@ -357,7 +357,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 6507,
+      "caracteres": 6503,
       "data": "2027-01-01"
     },
     {
@@ -398,8 +398,9 @@
       "slug": "tigre-museo-de-arte-tigre",
       "url": "https://es.wikipedia.org/wiki/Museo_de_Arte_Tigre",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site demorou demais para responder",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7110,
       "data": "2027-01-01"
     },
     {
@@ -522,8 +523,9 @@
       "slug": "museu-historico-nacional-da-argentina",
       "url": "https://en.wikipedia.org/wiki/National_Historical_Museum_(Argentina)",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site demorou demais para responder",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11550,
       "data": "2027-01-01"
     },
     {
@@ -665,8 +667,9 @@
       "slug": "museo-de-arte-hispanoamericano-isaac-fernandez-blanco",
       "url": "https://en.wikipedia.org/wiki/Museo_de_Arte_Hispanoamericano_Isaac_Fern%C3%A1ndez_Blanco",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site demorou demais para responder",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9859,
       "data": "2027-01-01"
     },
     {
@@ -890,9 +893,8 @@
       "slug": "convento-de-santo-domingo",
       "url": "https://en.wikipedia.org/wiki/Santo_Domingo_Convent",
       "tipo": "outra",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 15917,
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2027-01-01"
     },
     {
@@ -1142,8 +1144,9 @@
       "slug": "jardim-botanico-de-buenos-aires",
       "url": "https://en.wikipedia.org/wiki/Buenos_Aires_Botanical_Garden",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site demorou demais para responder",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 13149,
       "data": "2027-01-01"
     },
     {
@@ -1186,8 +1189,9 @@
       "slug": "barrio-chino",
       "url": "https://en.wikipedia.org/wiki/Barrio_Chino_(Buenos_Aires)",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site demorou demais para responder",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7223,
       "data": "2027-01-01"
     },
     {
@@ -1591,9 +1595,8 @@
       "slug": "san-juan-ischigualasto",
       "url": "https://whc.unesco.org/en/list/966/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 19484,
+      "estado": "recusada",
+      "motivo": "o site pede uma verificação contra robôs",
       "data": "2027-01-01"
     },
     {
@@ -1889,7 +1892,7 @@
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 33781,
+      "caracteres": 33801,
       "data": "2027-01-01"
     },
     {
@@ -2509,7 +2512,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 7356,
+      "caracteres": 7355,
       "data": "2027-01-01"
     },
     {
@@ -2608,7 +2611,7 @@
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 12000,
+      "caracteres": 12001,
       "data": "2027-01-01"
     },
     {
@@ -2662,7 +2665,7 @@
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 4015,
+      "caracteres": 3860,
       "data": "2027-01-01"
     },
     {
@@ -2671,7 +2674,7 @@
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 2167,
+      "caracteres": 2216,
       "data": "2027-01-01"
     },
     {
@@ -2848,8 +2851,9 @@
       "slug": "sambodromo-de-gualeguaychu",
       "url": "https://es.wikipedia.org/wiki/Cors%C3%B3dromo_de_Gualeguaych%C3%BA",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 503",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5384,
       "data": "2027-01-01"
     },
     {
@@ -2982,8 +2986,9 @@
       "slug": "iglesia-del-sagrado-corazon-de-jesus",
       "url": "https://es.wikipedia.org/wiki/Iglesia_del_Sagrado_Coraz%C3%B3n_(C%C3%B3rdoba)",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site demorou demais para responder",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6752,
       "data": "2027-01-01"
     },
     {
@@ -3360,8 +3365,9 @@
       "slug": "centro-civico-bariloche",
       "url": "https://es.wikipedia.org/wiki/Centro_C%C3%ADvico_Bariloche",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site demorou demais para responder",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 14653,
       "data": "2027-01-01"
     },
     {
@@ -3736,8 +3742,9 @@
       "slug": "mnba-neuquen",
       "url": "https://es.wikipedia.org/wiki/MNBA_Neuqu%C3%A9n",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site demorou demais para responder",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4387,
       "data": "2027-01-01"
     },
     {
@@ -3827,7 +3834,7 @@
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 7571,
+      "caracteres": 7659,
       "data": "2027-01-01"
     },
     {
@@ -4262,8 +4269,9 @@
       "slug": "farol-les-eclaireurs",
       "url": "https://es.wikipedia.org/wiki/Faro_Les_%C3%89claireurs",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site demorou demais para responder",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5150,
       "data": "2027-01-01"
     },
     {
@@ -4620,8 +4628,9 @@
       "slug": "parque-provincial-ernesto-tornquist",
       "url": "https://es.wikipedia.org/wiki/Parque_provincial_Ernesto_Tornquist",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site demorou demais para responder",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 52106,
       "data": "2027-01-01"
     },
     {
@@ -5074,8 +5083,9 @@
       "slug": "buenos-aires-palacio-de-justicia-de-la-nacion",
       "url": "https://en.wikipedia.org/wiki/Palace_of_Justice_of_the_Argentine_Nation",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 503",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8597,
       "data": "2027-01-01"
     },
     {
@@ -5464,8 +5474,9 @@
       "slug": "buenos-aires-teatro-ciego",
       "url": "https://es.wikivoyage.org/wiki/Palermo_(Buenos_Aires)",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site demorou demais para responder",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11950,
       "data": "2027-01-01"
     },
     {
@@ -5544,8 +5555,9 @@
       "slug": "buenos-aires-teatro-coliseo-podesta",
       "url": "https://www.coliseopodesta.laplata.gob.ar/",
       "tipo": "oficial",
-      "estado": "falhou",
-      "motivo": "o site demorou demais para responder",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 1944,
       "data": "2027-01-01"
     },
     {
@@ -5777,7 +5789,7 @@
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 4875,
+      "caracteres": 4905,
       "final": "https://www.infocampo.com.ar/museo-las-lilas-de-areco-tiene-nuevo-director-general/",
       "data": "2027-01-01"
     },
@@ -5971,8 +5983,9 @@
       "slug": "buenos-aires-museo",
       "url": "https://es.wikivoyage.org/wiki/Palermo_(Buenos_Aires)",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site demorou demais para responder",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11950,
       "data": "2027-01-01"
     },
     {
@@ -6007,8 +6020,9 @@
       "slug": "buenos-aires-centro-cultural-de-la-ciencia",
       "url": "https://es.wikivoyage.org/wiki/Palermo_(Buenos_Aires)",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site demorou demais para responder",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11950,
       "data": "2027-01-01"
     },
     {
