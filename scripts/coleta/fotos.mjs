@@ -32,7 +32,7 @@ const CATEGORIAS_DE_AREA = ['park', 'village', 'scenic_drive', 'experience'];
 const lerSeExistir = (arquivo) => (fs.existsSync(arquivo) ? lerJson(arquivo) : null);
 
 /** Fichas do guia; antes de elas existirem, os candidatos da coleta. */
-function lerLugares(pais) {
+export function lerLugares(pais) {
   const pasta = path.join(ROOT, 'data/countries', pais);
   const regioes = path.join(pasta, 'regions');
   const arquivos = [

@@ -33,6 +33,10 @@ Os programas não usam IA e fazem o trabalho repetido. Você escolhe os lugares,
 
 Em `candidatos.json`, copie de `descobertos.json` os lugares escolhidos com todos os campos e mantenha o `slug`. **Nunca leia o `descobertos.json` inteiro** (passa de 10 MB numa cidade grande): escolha por `lista-resumida.txt` e copie com um comando, porque cada lugar ocupa uma linha com `"slug":"..."`. A lista resumida mostra os 300 mais citados de cada região e tem muita praça e lugar sem interesse: a escolha é sua.
 
+## Fotos
+
+Para escolher as fotos de um guia, use sempre o programa sem IA: `docs/FOTOS_SEM_IA.md`. Não procure foto uma a uma.
+
 ## Como chamar o programa
 
 Grave `data/coleta/pedido.json`:

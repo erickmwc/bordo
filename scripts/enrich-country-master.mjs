@@ -215,6 +215,7 @@ const WIKI_LANGS_BY_COUNTRY = {
   MK: ['en', 'mk', 'pt'],
   CV: ['en', 'pt'],
   MT: ['en', 'mt', 'pt'],
+  AR: ['es', 'en', 'pt'],
   BR: ['pt', 'en'],
 };
 
@@ -231,6 +232,7 @@ const COUNTRY_NAME_EN = {
   MK: 'North Macedonia',
   CV: 'Cape Verde',
   MT: 'Malta',
+  AR: 'Argentina',
   BR: 'Brazil',
 };
 
@@ -548,6 +550,11 @@ async function main() {
     ? JSON.parse(fs.readFileSync(curatedPath, 'utf8'))
     : { places: {}, media: {} };
 
+  // Códigos da Wikidata, de `pnpm coleta:wikidata`. O que foi escrito à mão vale mais
+  const codesPath = path.join(countryDir, 'wikidata.json');
+  const codesDoc = fs.existsSync(codesPath) ? JSON.parse(fs.readFileSync(codesPath, 'utf8')) : {};
+  const codigos = { ...codesDoc.codigos, ...codesDoc.fixos };
+
   curated.places ??= {};
   curated.media ??= {};
   let foundCount = 0;
@@ -625,8 +632,10 @@ async function main() {
 
     return {
       // Campos compatíveis com o catálogo v1 (Descobrir + Autoplanejador + Dexie)
+      // Apesar do nome, é o slug: as viagens salvas reconhecem o lugar por ele. O código é `wikidata`
       wikidataId: p.slug,
       slug: p.slug,
+      ...(codigos[p.slug] ? { wikidata: codigos[p.slug] } : {}),
       name: p.name,
       localName: p.localName ?? null,
       city: p.city,

@@ -1,0 +1,101 @@
+name: Publicar só no site reserva
+
+# Leva um ramo ao GitHub Pages sem tocar no mini servidor: não avança a ramificação "publicado".
+# A próxima publicação na main devolve o site reserva ao conteúdo da main.
+on:
+  workflow_dispatch:
+    inputs:
+      ramo:
+        description: Ramo a mostrar no site reserva
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Conferir código e testes
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.ramo }}
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: 'pnpm'
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm typecheck
+      - run: pnpm lint
+      - run: pnpm test
+
+  e2e:
+    name: Usar o app no navegador (computador e celular)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.ramo }}
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: 'pnpm'
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm --filter @bordo/core build
+      - run: pnpm --filter @bordo/web build
+      - run: pnpm --filter @bordo/web exec playwright install --with-deps chromium
+      - run: pnpm test:e2e
+
+  deploy:
+    name: Publicar no GitHub Pages
+    needs: [check, e2e]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.ramo }}
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: 'pnpm'
+      - run: pnpm install --frozen-lockfile
+      - name: Compilar para o endereço do GitHub Pages
+        env:
+          VITE_BASE_PATH: /bordo/
+        run: |
+          pnpm --filter @bordo/core build
+          pnpm --filter @bordo/web build
+      - name: Buscar os mapas offline
+        uses: actions/cache/restore@v4
+        with:
+          path: offline-maps
+          key: offline-maps-atual
+          restore-keys: offline-maps-
+      - name: Juntar os mapas ao site
+        run: |
+          if [ -f offline-maps/index.json ]; then
+            cp -r offline-maps apps/web/dist/offline-maps
+          else
+            echo "::warning::Site publicado sem mapas offline prontos"
+          fi
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: apps/web/dist
+      - id: deployment
+        uses: actions/deploy-pages@v4

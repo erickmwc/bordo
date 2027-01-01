@@ -60,3 +60,8 @@ test('corta a lista por região e diz quantos ficaram de fora', () => {
   const texto = resumirLista([lugar('a', 1), lugar('b', 2), lugar('c', 3)], 2);
   assert.match(texto, /c\n.*b\n\(mais 1 lugares/s);
 });
+
+test('posições de uma região procuram só os lugares dela', () => {
+  const passos = passosDaEtapa({ pais: 'IT', etapa: 'posicoes', regiao: 'toscana' }, () => true);
+  assert.deepEqual(passos[1], ['identidade', 'IT', '--regiao', 'toscana']);
+});
