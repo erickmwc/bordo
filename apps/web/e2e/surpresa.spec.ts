@@ -41,8 +41,8 @@ async function openDevice(
 const shot = (page: Page, name: string, fullPage = true) =>
   page.screenshot({ path: `${SCREENSHOT_DIR}/surpresa-${name}.png`, fullPage });
 
-test.beforeEach(({}, info) => {
-  test.skip(info.project.name !== 'desktop-1440', 'cada roteiro já usa os dois tamanhos');
+test.beforeEach(() => {
+  test.skip(test.info().project.name !== 'desktop-1440', 'cada roteiro já usa os dois tamanhos');
   return moveClock({ reset: true });
 });
 test.afterAll(() => moveClock({ reset: true }));
