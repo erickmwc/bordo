@@ -387,7 +387,7 @@
       "tipo": "templo ou igreja",
       "lat": 48.1421,
       "lng": 17.1049,
-      "posicaoConfirmada": false,
+      "posicaoConfirmada": true,
       "wikipediaTitle": "St Martin's Cathedral, Bratislava",
       "wikipediaLang": "en",
       "importancia": {
@@ -581,19 +581,14 @@
           "distanciasM": [27, 37, 22, 0, 0, 22, 22, 20, 10, 0]
         }
       ],
-      "posicaoSituacao": "reprovada",
+      "posicaoSituacao": "confirmada",
       "posicaoMotivos": [
-        "mesmo ponto de: dias-da-coroacao-de-bratislava"
+        "openstreetmap e wikivoyage:de concordam, a 7 m"
       ],
       "baseCity": "Bratislava",
       "city": "Bratislava",
       "nivel": "essencial",
-      "porQueEntra": "Igreja onde os reis da Hungria eram coroados.",
-      "posicaoSugerida": {
-        "origem": "openstreetmap",
-        "lat": 48.141975,
-        "lng": 17.105051
-      }
+      "porQueEntra": "Igreja onde os reis da Hungria eram coroados."
     },
     {
       "slug": "michalska-brana",
@@ -1464,7 +1459,7 @@
       "tipo": "praça",
       "lat": 48.14349,
       "lng": 17.10829,
-      "posicaoConfirmada": false,
+      "posicaoConfirmada": true,
       "wikipediaTitle": "Hlavné námestie (Bratislava)",
       "wikipediaLang": "en",
       "importancia": {
@@ -1614,19 +1609,14 @@
           "distanciasM": [6549, 6533, 6533, 6533, 6557, 6554, 6533, 0]
         }
       ],
-      "posicaoSituacao": "reprovada",
+      "posicaoSituacao": "confirmada",
       "posicaoMotivos": [
-        "mesmo ponto de: feira-de-natal-de-bratislava"
+        "wikipedia:sk e wikivoyage:de concordam, a 4 m"
       ],
       "baseCity": "Bratislava",
       "city": "Bratislava",
       "nivel": "essencial",
-      "porQueEntra": "Praça central, com a fonte de Maximiliano.",
-      "posicaoSugerida": {
-        "origem": "openstreetmap",
-        "lat": 48.143463,
-        "lng": 17.108241
-      }
+      "porQueEntra": "Praça central, com a fonte de Maximiliano."
     },
     {
       "slug": "hviezdoslavovo-namestie",
@@ -11028,9 +11018,6 @@
       "nivel": "recomendado",
       "category": "experience",
       "porQueEntra": "Do fim de novembro ao começo de janeiro, as praças do centro viram feira de Natal.",
-      "lat": 48.14349,
-      "lng": 17.10829,
-      "posicaoFonte": "https://www.wikidata.org/wiki/Q949192",
       "paginas": [
         {
           "url": "https://www.visitbratislava.com/events/main-christmas-market/",
@@ -11043,9 +11030,9 @@
       ],
       "opcoesDePosicao": [],
       "posicaoConfirmada": false,
-      "posicaoSituacao": "reprovada",
+      "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
-        "mesmo ponto de: hlavne-namestie"
+        "sem posição: nenhuma base aberta tem este nome"
       ]
     },
     {
@@ -11059,9 +11046,6 @@
       "nivel": "se sobrar tempo",
       "category": "experience",
       "porQueEntra": "No verão, a cidade encena as antigas coroações pelas ruas do centro.",
-      "lat": 48.1421,
-      "lng": 17.1049,
-      "posicaoFonte": "https://www.wikidata.org/wiki/Q239560",
       "paginas": [
         {
           "url": "https://www.visitbratislava.com/events/bratislava-coronation-days/",
@@ -11070,9 +11054,9 @@
       ],
       "opcoesDePosicao": [],
       "posicaoConfirmada": false,
-      "posicaoSituacao": "reprovada",
+      "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
-        "mesmo ponto de: katedrala-svateho-martina"
+        "sem posição: nenhuma base aberta tem este nome"
       ]
     }
   ],
