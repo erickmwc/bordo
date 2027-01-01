@@ -1,15 +1,15 @@
 import { expect, test, type Page } from '@playwright/test';
-import { mockPlacePhotos, SCREENSHOT_DIR } from './support';
+import { markGuideRemoved, mockPlacePhotos, SCREENSHOT_DIR } from './support';
 
-async function openDiscover(page: Page): Promise<string> {
+async function openDiscover(page: Page, removedGuide?: string): Promise<void> {
   await mockPlacePhotos(page);
   await page.goto('/');
   await page.getByTestId('home-load-demo-btn').click();
   await expect(page).toHaveURL(/\/trips\//);
   const tripId = page.url().match(/\/trips\/([^/?]+)/)![1]!;
+  if (removedGuide) await markGuideRemoved(page, removedGuide);
   await page.goto(`/trips/${tripId}/discover`);
   await expect(page.getByTestId('discover-trip-countries')).toBeVisible();
-  return tripId;
 }
 
 test.describe('Descobrir: busca e mapa-múndi', () => {
@@ -67,11 +67,12 @@ test.describe('Descobrir: busca e mapa-múndi', () => {
   });
 
   test('de perto, um país sem guia no aparelho oferece o download', async ({ page }) => {
-    await openDiscover(page);
+    await openDiscover(page, 'MT');
     await page.getByTestId('discover-open-world-map').click();
     const map = page.getByTestId('discover-map-container');
     await expect(map).toHaveAttribute('data-level', 'countries');
     await page.getByTestId('world-map-goto').selectOption('MT');
+    await expect(page.getByTestId('map-guide-preview')).toContainText('Malta');
     await expect(map).not.toHaveAttribute('data-level', 'countries');
     await expect(async () => {
       if ((await map.getAttribute('data-level')) !== 'places')

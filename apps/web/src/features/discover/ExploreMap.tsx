@@ -45,6 +45,8 @@ export interface MapView {
   zoom: number;
   lat: number;
   lng: number;
+  /** Movido com a mão, e não por um botão do app que levou até ali */
+  byUser: boolean;
 }
 
 export type MapTarget =
@@ -216,13 +218,13 @@ export function ExploreMap({
     if (bounds) moveTo({ kind: 'bounds', bounds }, 500);
   }, [loaded, isWorld, places, moveTo]);
 
-  const reportView = useCallback(() => {
+  const reportView = useCallback((byUser: boolean) => {
     const map = mapRef.current;
     if (!map) return;
     const zoom = map.getZoom();
     const { lat, lng } = map.getCenter();
     setLevel(isWorld ? levelAt(zoom) : 'places');
-    onViewChange?.({ level: levelAt(zoom), zoom, lat, lng });
+    onViewChange?.({ level: levelAt(zoom), zoom, lat, lng, byUser });
   }, [isWorld, onViewChange]);
 
   const handleClick = (event: MapLayerMouseEvent) => {
@@ -287,7 +289,7 @@ export function ExploreMap({
         ]}
         onLoad={() => {
           setLoaded(true);
-          reportView();
+          reportView(false);
         }}
         onData={(event) => {
           const { target: map } = event;
@@ -299,7 +301,7 @@ export function ExploreMap({
             map.setLayoutProperty(GROUND_LAYER, 'visibility', 'visible');
           }
         }}
-        onMoveEnd={reportView}
+        onMoveEnd={(event) => reportView(Boolean(event.originalEvent))}
         onClick={handleClick}
         onMouseEnter={() => setCursor('pointer')}
         onMouseLeave={() => setCursor('')}

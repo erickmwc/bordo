@@ -39,6 +39,30 @@ export async function openGuide(
   await expect(page.getByTestId(`guide-tab-${tab}`)).toHaveAttribute('aria-selected', 'true');
 }
 
+/** Guia que a pessoa removeu: o app só volta a baixar quando ela pede. */
+export async function markGuideRemoved(page: Page, code: string): Promise<void> {
+  await page.evaluate(
+    (guide) =>
+      new Promise<void>((resolve, reject) => {
+        const open = indexedDB.open('bordo_local_db');
+        open.onerror = () => reject(open.error);
+        open.onsuccess = () => {
+          const tx = open.result.transaction('sync_meta', 'readwrite');
+          tx.objectStore('sync_meta').put({
+            key: 'discover_removed_country_packs_v1',
+            value: JSON.stringify([guide]),
+          });
+          tx.onerror = () => reject(tx.error);
+          tx.oncomplete = () => {
+            open.result.close();
+            resolve();
+          };
+        };
+      }),
+    code,
+  );
+}
+
 const TEST_MAP = fileURLToPath(new URL('./fixtures/budapeste.pmtiles', import.meta.url));
 
 /** Simula os mapas publicados com o site: um índice só com Budapeste, com um arquivo de verdade. */

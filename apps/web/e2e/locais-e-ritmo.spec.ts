@@ -1,35 +1,11 @@
 import { expect, test, type Page } from '@playwright/test';
-import { openGuide, SCREENSHOT_DIR } from './support';
+import { markGuideRemoved, openGuide, SCREENSHOT_DIR } from './support';
 
 async function openDemoTrip(page: Page): Promise<string> {
   await page.goto('/');
   await page.getByTestId('home-load-demo-btn').click();
   await expect(page).toHaveURL(/\/trips\//);
   return page.url().match(/\/trips\/([^/?]+)/)![1]!;
-}
-
-/** Guia que a pessoa removeu: o app só volta a baixar quando ela pede. */
-async function markGuideRemoved(page: Page, code: string): Promise<void> {
-  await page.evaluate(
-    (guide) =>
-      new Promise<void>((resolve, reject) => {
-        const open = indexedDB.open('bordo_local_db');
-        open.onerror = () => reject(open.error);
-        open.onsuccess = () => {
-          const tx = open.result.transaction('sync_meta', 'readwrite');
-          tx.objectStore('sync_meta').put({
-            key: 'discover_removed_country_packs_v1',
-            value: JSON.stringify([guide]),
-          });
-          tx.onerror = () => reject(tx.error);
-          tx.oncomplete = () => {
-            open.result.close();
-            resolve();
-          };
-        };
-      }),
-    code,
-  );
 }
 
 /** Aparelho que nunca recebeu a lista de guias. */

@@ -103,6 +103,14 @@ export function WorldMapPage({
     setSelection({ kind: 'city', city });
   }, []);
 
+  const handleView = useCallback((next: MapView) => {
+    setView(next);
+    // Quem aproxima com a mão quer ver as atividades: o cartão do país sai da frente
+    if (next.byUser && next.level === 'places') {
+      setSelection((current) => (current?.kind === 'guide' ? null : current));
+    }
+  }, []);
+
   // De perto, sem o guia no aparelho, o mapa ficaria vazio sem explicação
   const missingHere = useMemo(() => {
     if (!view || view.level !== 'places') return null;
@@ -116,11 +124,8 @@ export function WorldMapPage({
   }, [view, guides, catalogByCode, entries]);
 
   const level = view?.level ?? 'countries';
-  // De perto o assunto são as atividades: o cartão do país sai da frente
   const selectedEntry =
-    selection?.kind === 'guide' && level !== 'places'
-      ? entries.find((e) => e.code === selection.code)
-      : undefined;
+    selection?.kind === 'guide' ? entries.find((e) => e.code === selection.code) : undefined;
 
   return (
     <div className="relative min-h-0 flex-1 pb-16 lg:pb-0" data-testid="world-map">
@@ -132,7 +137,7 @@ export function WorldMapPage({
           onSelectPlace={(place) => setSelection(place ? { kind: 'place', place } : null)}
           onSelectCity={goToCity}
           onSelectGuide={goToGuide}
-          onViewChange={setView}
+          onViewChange={handleView}
           target={target}
         />
 
@@ -169,7 +174,7 @@ export function WorldMapPage({
           </div>
 
           {level === 'places' ? (
-            <div className="no-scrollbar pointer-events-auto flex gap-2 overflow-x-auto pb-1">
+            <div className="no-scrollbar pointer-events-auto -mx-3 -mr-15 flex gap-2 overflow-x-auto px-3 pb-1 sm:mx-0">
               {PLACE_KINDS.map((option) => (
                 <button
                   key={option}
