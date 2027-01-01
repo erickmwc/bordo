@@ -683,6 +683,14 @@
           "margemKm": 5,
           "divisao": "Campania"
         },
+        "Padula (Napoli)": {
+          "caixas": [
+            [40.2813, 15.606, 40.3983, 15.7211]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "repetido": true
+        },
         "Pompei (Napoli)": {
           "caixas": [
             [40.7223, 14.4734, 40.77, 14.5204]
@@ -1057,6 +1065,14 @@
           "margemKm": 5,
           "divisao": "Puglia"
         },
+        "Isole Tremiti (Bari)": {
+          "caixas": [
+            [42.1037, 15.475, 42.2265, 15.7517]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Puglia"
+        },
         "Lecce (Bari)": {
           "caixas": [
             [40.3124, 18.0399, 40.5064, 18.3074]
@@ -1208,12 +1224,18 @@
           "margemKm": 5,
           "divisao": "Piemonte"
         },
+        "Novara (Torino)": {
+          "caixas": [
+            [45.2916, 8.3106, 45.8768, 8.8429]
+          ],
+          "margemKm": 5,
+          "divisao": "Piemonte"
+        },
         "Orta San Giulio (Torino)": {
           "caixas": [
             [45.7689, 8.3933, 45.8074, 8.4415]
           ],
           "margemKm": 5,
-          "isolada": true,
           "divisao": "Piemonte"
         },
         "Saluzzo (Torino)": {
@@ -1228,7 +1250,14 @@
             [45.8516, 8.4464, 45.9186, 8.5869]
           ],
           "margemKm": 5,
-          "isolada": true,
+          "divisao": "Piemonte"
+        },
+        "Susa (Torino)": {
+          "caixas": [
+            [45.1241, 7.0312, 45.1453, 7.1269]
+          ],
+          "margemKm": 5,
+          "repetido": true,
           "divisao": "Piemonte"
         },
         "Torino": {
@@ -1251,7 +1280,13 @@
             [45.9013, 8.4428, 45.9734, 8.6087]
           ],
           "margemKm": 5,
-          "isolada": true,
+          "divisao": "Piemonte"
+        },
+        "Vercelli (Torino)": {
+          "caixas": [
+            [45.2777, 8.3162, 45.3723, 8.5137]
+          ],
+          "margemKm": 5,
           "divisao": "Piemonte"
         }
       },
