@@ -680,6 +680,14 @@
           "margemKm": 5,
           "divisao": "Campania"
         },
+        "Padula (Napoli)": {
+          "caixas": [
+            [40.2813, 15.606, 40.3983, 15.7211]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "repetido": true
+        },
         "Pompei (Napoli)": {
           "caixas": [
             [40.7223, 14.4734, 40.77, 14.5204]
@@ -1052,6 +1060,14 @@
             [39.9708, 17.9448, 40.1142, 18.0781]
           ],
           "margemKm": 5,
+          "divisao": "Puglia"
+        },
+        "Isole Tremiti (Bari)": {
+          "caixas": [
+            [42.1037, 15.475, 42.2265, 15.7517]
+          ],
+          "margemKm": 5,
+          "isolada": true,
           "divisao": "Puglia"
         },
         "Lecce (Bari)": {
