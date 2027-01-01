@@ -361,10 +361,50 @@ export function criarCerca(dados, contorno = []) {
   };
 }
 
-/** O ponto achado numa base serve para este lugar? Fora da cerca, é de um homônimo. */
+/**
+ * Em que região o ponto cai, pelas caixas das cidades: a mais próxima, se ele não passar da margem dela.
+ * `null` quando não cai em nenhuma. Empate fica com `atual`. Não usa a divisão inteira (estado), que
+ * engoliria a capital.
+ */
+export function regiaoDoPonto(dados, { lat, lng }, atual = null) {
+  if (!Number.isFinite(lat) || !Number.isFinite(lng)) return null;
+  let melhor = null;
+  for (const [regionId, { cidades = {}, vaoKm = 0 }] of Object.entries(dados?.regioes ?? {})) {
+    const caixas = [
+      ...Object.values(cidades)
+        .filter((c) => !c.isolada)
+        .flatMap((c) => c.caixas),
+      ...Object.entries(dados.ajustes ?? {})
+        .filter(([chave]) => chave.startsWith(`${regionId}|`))
+        .map(([, caixa]) => caixa),
+    ];
+    const km = Math.min(Infinity, ...caixas.map((c) => distanciaDaCaixaKm({ lat, lng }, c)));
+    if (km > Math.max(MARGEM_DA_REGIAO_KM, vaoKm)) continue;
+    if (!melhor || km < melhor.km || (km === melhor.km && regionId === atual)) {
+      melhor = { regionId, km };
+    }
+  }
+  return melhor?.regionId ?? null;
+}
+
+/** Até onde um ponto ainda fala do lugar liberado, e não de um homônimo */
+const PERTO_DO_LIBERADO_M = 5000;
+
+/**
+ * O ponto achado numa base serve para este lugar? Fora da cerca, é de um homônimo. O lugar liberado
+ * fica fora dela de propósito: para ele valem também os pontos perto da posição conferida.
+ */
 export function opcaoNaCerca(julgar, lugar, opcao) {
   if (!julgar || !Number.isFinite(opcao.lat)) return true;
-  return julgar({ ...lugar, slug: null, lat: opcao.lat, lng: opcao.lng }).situacao !== 'fora';
+  const foraSemLiberar = ({ lat, lng }) =>
+    julgar({ ...lugar, slug: null, lat, lng }).situacao === 'fora';
+  if (!foraSemLiberar(opcao)) return true;
+  return (
+    Number.isFinite(lugar.lat) &&
+    distanciaM(lugar, opcao) <= PERTO_DO_LIBERADO_M &&
+    foraSemLiberar(lugar) &&
+    julgar(lugar).situacao !== 'fora'
+  );
 }
 
 export const arquivoDasCercas = (pais) => path.join(ROOT, 'data/cercas', `${pais}.json`);
