@@ -34,9 +34,27 @@ Os programas não usam IA e fazem o trabalho repetido. Você escolhe os lugares,
 
 Em `candidatos.json`, copie de `descobertos.json` os lugares escolhidos com todos os campos e mantenha o `slug`. **Nunca leia o `descobertos.json` inteiro** (passa de 10 MB numa cidade grande): escolha por `lista-resumida.txt` e copie com um comando, porque cada lugar ocupa uma linha com `"slug":"..."`. A lista resumida mostra os 800 lugares mais citados de cada região e, no fim, em separado, as cidades e vilas e o que está fora da cerca da região; tem muita praça e lugar sem interesse: a escolha é sua. Em país com várias regiões, leia uma por vez (`grep '| <regionId> |' lista-resumida.txt`). O que está fora da cerca pode ser passeio de um dia ou de uma cidade que faltou: para usar, acrescente a cidade em `regioes.json` e refaça as cercas. Restaurantes não aparecem na lista; para um guia completo, filtre o `descobertos.json` por `"tipo":"comida e bebida"`.
 
-**A capital é sempre uma região só dela** em `regioes.json`, com a capital em `cidades` e nada mais; cidades vizinhas e bate-voltas vão para outra região, com as suas `cidades`. Peça a lista da capital primeiro, com `"regiao"`. O que a busca dela achar em outra região já fica guardado ali (campo `achadoEm`), pronto para quando for a vez dela. Por isso escreva todas as regiões antes do primeiro pedido e nunca apague o `descobertos.json` entre uma região e outra. Guias prontos não mudam de região.
+As regiões seguem a seção "Padrão das regiões e da busca". Peça primeiro a lista da capital, com `"regiao"`. O que a busca dela achar em outra região já fica guardado ali (campo `achadoEm`), pronto para quando for a vez dela. Por isso escreva todas as regiões antes do primeiro pedido e nunca apague o `descobertos.json` entre uma região e outra.
 
 **Guia básico não leva restaurante, café nem bar**, nem os históricos (decisão do dono, 01/01/2027; vale para guias novos, a Argentina fica com os dela). Mercado e feira ficam, porque são passeio, e os pratos típicos do país também. Só pesquise restaurantes quando o pedido disser "guia completo".
+
+## Padrão das regiões e da busca
+
+Decisão do dono em 01/01/2027. Vale para guia básico e completo.
+
+**Como dividir o país (`regioes.json`):**
+
+- **Capital e cada cidade grande: uma região só dela**, com essa cidade sozinha em `cidades`. Cidade grande tem uns 500 mil habitantes ou mais, ou rende sozinha 3 dias ou mais de visita, mesmo sendo menor (Florença, Veneza).
+- **Onde não há cidade grande, junte.** Cidades pequenas, vilas, praias e parques vizinhos formam uma região só, que caiba numa mesma viagem. Não crie região para meia dúzia de lugares. Ilha afastada pode ficar separada.
+- Cidades vizinhas e bate-voltas da cidade grande vão para a região em volta, não para a dela.
+- Região com lugares já escolhidos ou no app não muda de divisão nem de `regionId`. As que ainda não têm lugares escolhidos podem ser redivididas por esta regra.
+
+**Como buscar e filtrar:**
+
+1. **Busca larga, sem limite** de consultas nem de lugares. Número redondo não é meta.
+2. **Primeira passada:** separe da lista tudo o que um viajante poderia querer ver, com festas, trilhas e vilas que o programa não acha.
+3. **Segunda passada, o filtro:** tire repetido, fechado, prédio comum, comércio e o que ninguém sairia do caminho para ver. Lugar secundário que vale a visita fica, com texto curto.
+4. Rode a conferência da próxima seção até dar 0 por resolver.
 
 ## Nenhum lugar conhecido some calado
 

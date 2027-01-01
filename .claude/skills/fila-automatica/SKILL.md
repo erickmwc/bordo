@@ -21,7 +21,7 @@ O dono escolhe os países e a ordem no painel **Mapa dos guias**. Cada rodada é
 
 ## 2. Saber o que fazer
 
-Leia `config/geral` (`publicarSozinho`) e `fila/principal` (`itens`, na ordem). Rode, trocando a lista e pondo `--publicar` só se `publicarSozinho` for `true`:
+Leia `config/geral` (`publicarSozinho`) e `fila/principal` (`itens`, na ordem). **Deixe de fora os itens com `outraIA: true`:** o dono entregou esse país a outra IA. Rode, trocando a lista e pondo `--publicar` só se `publicarSozinho` for `true`:
 
 ```bash
 pnpm coleta:situacao --fila "IT:basico,SI:basico"
@@ -29,7 +29,7 @@ pnpm coleta:situacao --fila "IT:basico,SI:basico"
 
 | `acao` | O que fazer |
 |---|---|
-| `dividir` | Escrever `regioes.json` com todas as regiões (capital sozinha) e seguir com a primeira, a da capital |
+| `dividir` | Escrever `regioes.json` com todas as regiões, pelo "Padrão das regiões e da busca" do `AGENTS.md`, e seguir com a primeira, a da capital |
 | `regiao` | Levar a região do `passo` em que está até o 5 (seção 3) |
 | `completar` | Completar uma região de um guia básico (seção 4) |
 | `publicar` | Publicar as `regioes` indicadas (seção 6) |
