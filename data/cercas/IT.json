@@ -64,7 +64,8 @@
     "piemonte-e-vale-de-aosta|Vercelli": [45.3, 8.38, 45.35, 8.46],
     "sicilia|Ustica": [38.69, 13.15, 38.73, 13.2],
     "sicilia|Lampedusa e Linosa": [35.48, 12.5, 35.88, 12.89],
-    "sicilia|Pantelleria": [36.73, 11.91, 36.85, 12.06]
+    "sicilia|Pantelleria": [36.73, 11.91, 36.85, 12.06],
+    "liguria|Imperia": [43.86, 7.98, 43.92, 8.07]
   },
   "liberados": {
     "lago-bolsena": "Lago vulcânico entre Bolsena e Montefiascone, fora da cerca urbana de Bagnoregio (6,8 km).",
@@ -1443,6 +1444,13 @@
           ],
           "margemKm": 5,
           "divisao": "Liguria"
+        },
+        "Imperia (Genova)": {
+          "caixas": [
+            [43.7757, 7.4952, 44.141, 8.1354]
+          ],
+          "margemKm": 5,
+          "divisao": "Liguria"
         }
       },
       "semCerca": []
@@ -2029,6 +2037,53 @@
           "margemKm": 5,
           "isolada": true,
           "divisao": "Calabria"
+        },
+        "Altomonte (Matera)": {
+          "caixas": [
+            [39.6523, 16.1003, 39.7198, 16.2632]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Calabria"
+        },
+        "Castelmezzano (Matera)": {
+          "caixas": [
+            [40.4884, 15.9839, 40.5736, 16.058]
+          ],
+          "margemKm": 5,
+          "divisao": "Basilicata"
+        },
+        "Melfi (Matera)": {
+          "caixas": [
+            [40.9487, 15.5429, 41.1006, 15.7714]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Basilicata"
+        },
+        "Pietrapertosa (Matera)": {
+          "caixas": [
+            [40.4305, 16.0229, 40.5705, 16.1425]
+          ],
+          "margemKm": 5,
+          "divisao": "Basilicata"
+        },
+        "Potenza (Matera)": {
+          "caixas": [
+            [40.5785, 15.7063, 40.7405, 15.9017]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "repetido": true,
+          "divisao": "Basilicata"
+        },
+        "Venosa (Matera)": {
+          "caixas": [
+            [40.9138, 15.7358, 41.0921, 15.9766]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Basilicata"
         }
       },
       "semCerca": []
