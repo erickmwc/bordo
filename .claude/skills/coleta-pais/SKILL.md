@@ -149,3 +149,14 @@ Quando o pedido trouxer `painel` e `pedido`, use as ferramentas do servidor de a
 Na etapa 4, atualize também `nomes/<CC>` (`regioes.<regionId>`: lista de `slug|nome|cidade`, dos mais importantes para os menos): é o que evita lugar repetido nos pedidos ao Duet.
 
 Leia o documento antes e mande `ifVersion`. Sem essas ferramentas, siga o trabalho e diga no chat que o painel não foi atualizado.
+
+## Método econômico (em teste desde 31/12/2026; alvo de ~US$ 10 por país)
+
+Quando o dono pedir o guia econômico ou básico, vale esta seção sobre as anteriores.
+
+- **Tudo em Sonnet**, inclusive as etapas 1 e 3. Sem limite de lugares na lista: o que não for pesquisado fica em `faltaram`.
+- **Com rede aberta:** os programas (`coleta:descobrir`, `baixar`, `trechos`, `posicoes`, `conferir`) fazem a varredura; o Claude completa comida, festas e trilhas, escreve em lotes de 25 (um contexto novo por lote) e lê só o reprovado e acesso, reserva e melhor horário. Lugar pouco conhecido entra com texto curto.
+- **No Claude Duet (rede bloqueia Wikipédia, Wikidata e Nominatim):** pesquisar por WebSearch/WebFetch, muitos pedidos em paralelo por vez. As posições saem da Overture, lida direto do S3 (sem custo de IA). Os trechos ficam sem conferência por programa: entregar em `bordo-duet-1` para o Painel conferir.
+- **Comece pelo folheto do turismo oficial do país:** um arquivo costuma citar quase todos os lugares e dá a segunda fonte.
+- **Guia básico:** principais lugares, obras (filmes, documentários, séries, livros, música) e pratos.
+- **Gasto:** não reler arquivo grande; se for passar de US$ 10, avisar antes.

@@ -12,7 +12,7 @@ import { haversineKm } from '@bordo/core';
 import { db } from '@/db/database';
 
 /** Lista de fallback caso o índice ainda não tenha sido carregado (novos países vêm dinamicamente de countries-index.json) */
-export const SUPPORTED_RECOMMENDATION_COUNTRIES = ['BA', 'RS', 'HU', 'PL', 'CZ', 'PT', 'AT', 'ES', 'ME', 'CV', 'MT', 'AR', 'BR-AL'] as const;
+export const SUPPORTED_RECOMMENDATION_COUNTRIES = ['BA', 'RS', 'HU', 'PL', 'CZ', 'PT', 'AT', 'ES', 'ME', 'CV', 'MT', 'AR', 'MK', 'BR-AL'] as const;
 export type SupportedRecommendationCountry = string;
 
 export type DiscoverCategory =
@@ -104,7 +104,7 @@ export interface CountryFoodCultureItem {
   description: string;
   avgPriceBam?: string;
   avgPriceLocal?: string | null;
-  whereToTry: string;
+  whereToTry?: string;
 }
 
 export interface CountryCulturalMediaItem {
