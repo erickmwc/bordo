@@ -250,7 +250,6 @@
     "autoSuggest": true,
     "openingPattern": "Confirmar antes de ir",
     "pairWellWithSlugs": [
-     "bratislava-muzeum-farmacie",
      "bratislava-kostol-svateho-jana-z-mathy"
     ]
    },
@@ -950,7 +949,7 @@
    "lat": 48.173842,
    "lng": 16.978122,
    "posicaoSituacao": "confirmada",
-   "address": "Muránska 1050/10, 841 10 Bratislava, Slovakia",
+   "address": "",
    "gem": null,
    "summary": "Ruínas de um castelo explodido pelas tropas de Napoleão, símbolo do movimento nacional eslovaco. Da rocha se vê o encontro dos rios e a margem austríaca.",
    "practicalTips": "No inverno a exposição do castelo alto fecha, e o lugar pode fechar com neve ou gelo.",
@@ -1136,7 +1135,7 @@
    "lat": 48.14107,
    "lng": 17.10986,
    "posicaoSituacao": "confirmada",
-   "address": "Námestie Eugena Suchoňa 1, 816 01 Bratislava",
+   "address": "Námestie Eugena Suchoňa 1",
    "gem": null,
    "summary": "A Reduta, sala de concertos de 1773, é a sede da Filarmônica Eslovaca, orquestra fundada em 1949.",
    "practicalTips": "",
@@ -1324,7 +1323,7 @@
    "posicaoSituacao": "confirmada",
    "address": "",
    "gem": null,
-   "summary": "Palácio comprado pelo barão Mirbach em 1917, com alas em volta de um pátio. No pátio há uma fonte com um tritão e uma ninfa.",
+   "summary": "Palácio comprado pelo barão Mirbach em 1917, com alas em volta de um pátio interno.",
    "practicalTips": "",
    "wikipediaTitle": "Mirbach Palace",
    "wikipediaLang": "en",
@@ -1415,7 +1414,7 @@
    "lat": 48.14008,
    "lng": 17.10858,
    "posicaoSituacao": "confirmada",
-   "address": "Rázusovo nábrežie 2, Bratislava",
+   "address": "Rázusovo nábrežie 2",
    "gem": null,
    "summary": "Galeria nacional de arte, criada por lei em 1949, à beira do Danúbio. Ocupa o Palácio Esterházy, reformado para ela nos anos 1950.",
    "practicalTips": "Confirme o horário: a página oficial indica que fecha às segundas.",
@@ -2066,7 +2065,7 @@
    "posicaoSituacao": "confirmada",
    "address": "Nedbalova ulica 17, 811 01 Bratislava",
    "gem": null,
-   "summary": "Galeria no centro dedicada a obras de autores eslovacos.",
+   "summary": "Galeria num prédio protegido, numa das ruas mais antigas da cidade, com obras em ordem de data ao longo da subida.",
    "practicalTips": "Abre de terça a domingo, das 13h às 19h.",
    "wikipediaTitle": null,
    "wikipediaLang": null,
@@ -2136,7 +2135,8 @@
    },
    "tide": null,
    "sources": [
-    "https://www.nedbalka.sk"
+    "https://www.nedbalka.sk",
+    "https://www.visitbratislava.com/sights-attractions/nedbalka-gallery/"
    ],
    "checkedAt": "2027-01-01",
    "verification": "com_fonte"
@@ -2250,7 +2250,7 @@
    "posicaoSituacao": "confirmada",
    "address": "",
    "gem": null,
-   "summary": "Parque público criado em 1774 a 1776, na margem em frente ao centro. Tem uma torre gótica e a estátua de Janko Kráľ.",
+   "summary": "Parque público que começou a ser criado em 1774, na margem em frente ao centro. Tem uma torre gótica e a estátua de Janko Kráľ.",
    "practicalTips": "",
    "wikipediaTitle": "Janko Kráľ Park",
    "wikipediaLang": "en",
@@ -2711,7 +2711,7 @@
    "lat": 48.143472,
    "lng": 17.109167,
    "posicaoSituacao": "confirmada",
-   "address": "Radničná 577/1",
+   "address": "",
    "gem": null,
    "summary": "Palácio reformado entre 2003 e 2007, com salas de época decoradas em rococó e clássico. No subsolo fica o Museu da Viticultura.",
    "practicalTips": "",
@@ -2898,7 +2898,7 @@
    "posicaoSituacao": "confirmada",
    "address": "",
    "gem": null,
-   "summary": "Palácio em estilo clássico na rua Panská, usado pela Galeria da Cidade, com exposições permanentes e temporárias.",
+   "summary": "Palácio erguido onde antes ficava a sede do condado de Pozsony.",
    "practicalTips": "",
    "wikipediaTitle": "Johann Pálffy Palace",
    "wikipediaLang": "en",
@@ -3538,9 +3538,9 @@
    "lat": 48.144821,
    "lng": 17.111475,
    "posicaoSituacao": "confirmada",
-   "address": "Námestie SNP 25, 811 01 Bratislava",
+   "address": "Námestie SNP 25",
    "gem": null,
-   "summary": "Mercado antigo que hoje reúne feiras, serviços e eventos culturais. A feira é aos sábados.",
+   "summary": "O primeiro mercado coberto da cidade, projetado por Gyula Laubner. Hoje reúne gente em torno da comida, com feira aos sábados.",
    "practicalTips": "A feira é aos sábados, das 9h às 15h.",
    "wikipediaTitle": "Stará tržnica (Bratislava)",
    "wikipediaLang": "sk",
@@ -3610,7 +3610,8 @@
    },
    "tide": null,
    "sources": [
-    "http://www.staratrznica.sk/"
+    "http://www.staratrznica.sk/",
+    "https://www.visitbratislava.com/sights-attractions/old-market-hall/"
    ],
    "checkedAt": "2027-01-01",
    "verification": "com_fonte"
@@ -3996,8 +3997,8 @@
    "posicaoSituacao": "em_duvida",
    "address": "",
    "gem": null,
-   "summary": "Feira de Natal que ocupa a Praça Principal e a Praça Hviezdoslav no fim do ano.",
-   "practicalTips": "A edição de 2026 foi de 26 de novembro a 3 de janeiro de 2027.",
+   "summary": "Feira de Natal na Praça Principal, com árvore, comida e presentes, que se estende à Praça Primacial.",
+   "practicalTips": "Confirme as datas do ano antes de ir.",
    "wikipediaTitle": null,
    "wikipediaLang": null,
    "scores": {
@@ -4039,7 +4040,7 @@
     "openingPattern": "Confirmar antes de ir",
     "pairWellWithSlugs": [
      "bratislava-hlavne-namestie",
-     "bratislava-hviezdoslavovo-namestie"
+     "bratislava-primacialny-palac"
     ]
    },
    "seasonality": {
@@ -4068,7 +4069,7 @@
    },
    "tide": null,
    "sources": [
-    "https://www.visitbratislava.com/events/main-christmas-market/"
+    "https://www.visitbratislava.com/christmas-markets/"
    ],
    "checkedAt": "2027-01-01",
    "verification": "com_fonte"

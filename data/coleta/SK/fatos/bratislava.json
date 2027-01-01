@@ -153,7 +153,7 @@
     "historia": [
      {
       "texto": "Erguida por volta de 1300, ganhou a forma atual em reformas barrocas de 1758.",
-      "trecho": "Built about the year 1300, its present shape is the result of baroque reconstructions in 1758.",
+      "trecho": "Built about the year 1300, its present shape is the result of baroque reconstructions in 1758",
       "url": "https://en.wikipedia.org/wiki/Michael%27s_Gate",
       "consultadoEm": "2027-01-01"
      }
@@ -174,7 +174,6 @@
     ],
     "paraQuem": "Para quem quer ver a Cidade Velha do alto.",
     "combinaCom": [
-     "muzeum-farmacie",
      "kostol-svateho-jana-z-mathy"
     ]
    },
@@ -584,11 +583,7 @@
      "estado": "nao_encontrado"
     },
     "endereco": {
-     "estado": "encontrado",
-     "valor": "Muránska 1050/10, 841 10 Bratislava, Slovakia",
-     "trecho": "Muránska 1050/10, 841 10 Bratislava, Slovakia",
-     "url": "https://www.visitbratislava.com/sights-attractions/devin-castle/",
-     "consultadoEm": "2027-01-01"
+     "estado": "nao_encontrado"
     },
     "reserva": {
      "estado": "nao_encontrado"
@@ -611,7 +606,7 @@
      },
      {
       "texto": "As ruínas depois viraram símbolo do movimento nacional eslovaco.",
-      "trecho": "The ruins later became a symbol for the Slovak national movement.",
+      "trecho": "The ruins later became a symbol for the Slovak national movement",
       "url": "https://www.visitbratislava.com/sights-attractions/devin-castle/",
       "consultadoEm": "2027-01-01"
      }
@@ -637,7 +632,8 @@
     ]
    },
    "observacoes": [
-    "Segundo o turismo oficial, o horário muda com a estação, a exposição do castelo alto fecha no inverno e o lugar pode fechar com neve ou gelo. Ingresso pago, sem valor na página."
+    "Segundo o turismo oficial, o horário muda com a estação, a exposição do castelo alto fecha no inverno e o lugar pode fechar com neve ou gelo. Ingresso pago, sem valor na página.",
+    "Endereço na página oficial: Muránska 1050/10, 841 10 Bratislava (o programa não lê o número com barra)."
    ]
   },
   {
@@ -666,13 +662,13 @@
     "historia": [
      {
       "texto": "O prédio neorrenascentista foi erguido em 1885 e 1886.",
-      "trecho": "The Neo-Renaissance structure was built in 1885–1886 during the time of Austria-Hungary.",
+      "trecho": "The Neo-Renaissance structure was built in 1885–1886 during the time of Austria-Hungary",
       "url": "https://en.wikipedia.org/wiki/Slovak_National_Theatre",
       "consultadoEm": "2027-01-01"
      },
      {
       "texto": "Abriu como Teatro Municipal em 22 de setembro de 1886, com a ópera Bánk bán.",
-      "trecho": "It was opened as the \"City Theatre\" on 22 September 1886, with the opera Bánk bán by Ferenc Erkel.",
+      "trecho": "It was opened as the \"City Theatre\" on 22 September 1886, with the opera Bánk bán by Ferenc Erkel",
       "url": "https://en.wikipedia.org/wiki/Slovak_National_Theatre",
       "consultadoEm": "2027-01-01"
      }
@@ -707,8 +703,8 @@
     },
     "endereco": {
      "estado": "encontrado",
-     "valor": "Námestie Eugena Suchoňa 1, 816 01 Bratislava",
-     "trecho": "Námestie Eugena Suchoňa 1, 816 01 Bratislava",
+     "valor": "Námestie Eugena Suchoňa 1",
+     "trecho": "Námestie Eugena Suchoňa 1",
      "url": "http://www.filharmonia.sk/",
      "consultadoEm": "2027-01-01"
     },
@@ -829,12 +825,6 @@
       "trecho": "The palace wings surround the inner courtyard.",
       "url": "https://en.wikipedia.org/wiki/Mirbach_Palace",
       "consultadoEm": "2027-01-01"
-     },
-     {
-      "texto": "No pátio há uma fonte com cópia de uma escultura de Viktor Tilgner, um tritão e uma ninfa.",
-      "trecho": "The courtyard's main feature is a fountain with a copy of Viktor Tilgner's sculpture of a triton and a nymph.",
-      "url": "https://en.wikipedia.org/wiki/Mirbach_Palace",
-      "consultadoEm": "2027-01-01"
      }
     ],
     "paraQuem": "Para quem gosta de palácios e arte.",
@@ -859,8 +849,8 @@
     },
     "endereco": {
      "estado": "encontrado",
-     "valor": "Rázusovo nábrežie 2, Bratislava",
-     "trecho": "Rázusovo nábrežie 2, Bratislava",
+     "valor": "Rázusovo nábrežie 2",
+     "trecho": "Rázusovo nábrežie 2",
      "url": "http://www.sng.sk/",
      "consultadoEm": "2027-01-01"
     },
@@ -881,7 +871,7 @@
      },
      {
       "texto": "O Palácio Esterházy foi reformado para a galeria nos anos 1950.",
-      "trecho": "The Esterházy Palace was reconstructed for the purposes of the gallery in the 1950s.",
+      "trecho": "The Esterházy Palace was reconstructed for the purposes of the gallery in the 1950s",
       "url": "https://en.wikipedia.org/wiki/Slovak_National_Gallery",
       "consultadoEm": "2027-01-01"
      }
@@ -922,7 +912,7 @@
     "historia": [
      {
       "texto": "Aberto em 1993, faz parte do Museu Nacional Eslovaco.",
-      "trecho": "Opened in 1993, it is a component of the Slovak National Museum, and its director is Pavol Mešťan.",
+      "trecho": "Opened in 1993, it is a component of the Slovak National Museum, and its director is Pavol Mešťan",
       "url": "https://en.wikipedia.org/wiki/Museum_of_Jewish_Culture",
       "consultadoEm": "2027-01-01"
      }
@@ -987,7 +977,7 @@
      },
      {
       "texto": "No andar de cima funciona o Museu da Comunidade Judaica.",
-      "trecho": "The building also houses the Bratislava Jewish Community Museum, installed upstairs.",
+      "trecho": "The building also houses the Bratislava Jewish Community Museum, installed upstairs",
       "url": "https://en.wikipedia.org/wiki/Heydukova_Street_Synagogue",
       "consultadoEm": "2027-01-01"
      }
@@ -1014,7 +1004,7 @@
     "endereco": {
      "estado": "encontrado",
      "valor": "Nábrežie armádneho generála Ludvíka Svobodu",
-     "trecho": "Location: Nábrežie armádneho generála Ludvíka Svobodu Street",
+     "trecho": "Nábrežie armádneho generála Ludvíka Svobodu",
      "url": "https://en.wikipedia.org/wiki/Chatam_Sofer_Memorial",
      "consultadoEm": "2027-01-01"
     },
@@ -1228,9 +1218,15 @@
    "editorial": {
     "oQueSeVe": [
      {
-      "texto": "A galeria mostra obras de autores eslovacos.",
-      "trecho": "Galéria Nedbalka sprístupňuje diela slovenských autorov, ktorí vytvorili časť nášho kultúrneho dedičstva.",
-      "url": "https://www.nedbalka.sk",
+      "texto": "As obras estão em ordem de data: subir o prédio é atravessar o século.",
+      "trecho": "The works hang chronologically, so a walk upwards is a walk through the century.",
+      "url": "https://www.visitbratislava.com/sights-attractions/nedbalka-gallery/",
+      "consultadoEm": "2027-01-01"
+     },
+     {
+      "texto": "O prédio é um monumento protegido, numa das ruas mais antigas da cidade.",
+      "trecho": "The building is a protected monument on one of the oldest streets in the city.",
+      "url": "https://www.visitbratislava.com/sights-attractions/nedbalka-gallery/",
       "consultadoEm": "2027-01-01"
      }
     ],
@@ -1318,14 +1314,14 @@
    "editorial": {
     "historia": [
      {
-      "texto": "O parque foi criado em 1774 a 1776 para o público.",
-      "trecho": "The park was established in 1774–76 with the intention of creating a park for the public.",
+      "texto": "O parque começou a ser criado em 1774.",
+      "trecho": "The park was established in 1774–76",
       "url": "https://en.wikipedia.org/wiki/Janko_Kr%C3%A1%C4%BE_Park",
       "consultadoEm": "2027-01-01"
      },
      {
-      "texto": "Ganhou a forma atual em 1839 e foi reformado nos anos 1970.",
-      "trecho": "The park attained its present-day shape in 1839, and was revamped in the 1970s.",
+      "texto": "Ganhou a forma atual em 1839.",
+      "trecho": "The park attained its present-day shape in 1839",
       "url": "https://en.wikipedia.org/wiki/Janko_Kr%C3%A1%C4%BE_Park",
       "consultadoEm": "2027-01-01"
      }
@@ -1391,7 +1387,7 @@
     "oQueSeVe": [
      {
       "texto": "Os achados dos arqueólogos estão expostos no salão do museu.",
-      "trecho": "Archaeologists have unearthed its remnants and their discoveries are on exhibition in the hall of the museum.",
+      "trecho": "Archaeologists have unearthed its remnants and their discoveries are on exhibition in the hall of the museum",
       "url": "https://en.wikipedia.org/wiki/Gerulata",
       "consultadoEm": "2027-01-01"
      },
@@ -1573,11 +1569,7 @@
      "estado": "nao_encontrado"
     },
     "endereco": {
-     "estado": "encontrado",
-     "valor": "Radničná 577/1",
-     "trecho": "Its address is Radničná 577/1.",
-     "url": "https://en.wikipedia.org/wiki/Apponyi_Palace",
-     "consultadoEm": "2027-01-01"
+     "estado": "nao_encontrado"
     },
     "reserva": {
      "estado": "nao_encontrado"
@@ -1620,7 +1612,9 @@
      "stara-radnica"
     ]
    },
-   "observacoes": []
+   "observacoes": [
+    "Endereço na Wikipédia: Radničná 577/1 (o programa não lê o número com barra)."
+   ]
   },
   {
    "slug": "dom-u-dobreho-pastiera",
@@ -1666,7 +1660,7 @@
     "oQueSeVe": [
      {
       "texto": "Hoje a casa é o Museu dos Relógios.",
-      "trecho": "Today, the house is home to the Museum of Clocks.",
+      "trecho": "Today, the house is home to the Museum of Clocks",
       "url": "https://en.wikipedia.org/wiki/House_of_the_Good_Shepherd",
       "consultadoEm": "2027-01-01"
      }
@@ -1710,15 +1704,7 @@
       "consultadoEm": "2027-01-01"
      }
     ],
-    "oQueSeVe": [
-     {
-      "texto": "Há três exposições permanentes da Galeria da Cidade, além de mostras temporárias.",
-      "trecho": "Visitors can see three permanent exhibitions of the Bratislava City Gallery, along with temporary shows.",
-      "url": "https://en.wikipedia.org/wiki/Johann_P%C3%A1lffy_Palace",
-      "consultadoEm": "2027-01-01"
-     }
-    ],
-    "paraQuem": "Para quem gosta de arte.",
+    "paraQuem": "Visita curta, no caminho pelo centro.",
     "combinaCom": [
      "mirbachov-palac",
      "hviezdoslavovo-namestie"
@@ -1977,7 +1963,7 @@
     "oQueSeVe": [
      {
       "texto": "Ao ar livre há um pequeno jardim japonês e um roseiral com mais de 120 espécies.",
-      "trecho": "Outdoor expositions feature among others a small japanese garden and a rosarium with over 120 species of roses.",
+      "trecho": "Outdoor expositions feature among others a small japanese garden and a rosarium with over 120 species of roses",
       "url": "https://en.wikipedia.org/wiki/Botanical_Garden_of_the_Comenius_University",
       "consultadoEm": "2027-01-01"
      }
@@ -2013,7 +1999,7 @@
    "editorial": {
     "historia": [
      {
-      "texto": "O lago surgiu nos anos 1950, de uma cava de cascalho que se encheu de água do subsolo.",
+      "texto": "O lago surgiu nos anos 50, de uma cava de cascalho que se encheu de água do subsolo.",
       "trecho": "The lake was created back in the 50s, as a surface gravel mining pit, filled with groundwater.",
       "url": "https://en.wikipedia.org/wiki/Zlat%C3%A9_Piesky",
       "consultadoEm": "2027-01-01"
@@ -2059,7 +2045,7 @@
     },
     "endereco": {
      "estado": "encontrado",
-     "valor": "Námestie SNP 25, 811 01 Bratislava",
+     "valor": "Námestie SNP 25",
      "trecho": "Námestie SNP 25",
      "url": "http://www.staratrznica.sk/",
      "consultadoEm": "2027-01-01"
@@ -2072,11 +2058,19 @@
     }
    },
    "editorial": {
+    "historia": [
+     {
+      "texto": "Foi o primeiro mercado coberto da cidade, projetado pelo engenheiro municipal Gyula Laubner.",
+      "trecho": "The Old Market Hall was the city’s first covered marketplace, designed by municipal engineer Gyula Laubner.",
+      "url": "https://www.visitbratislava.com/sights-attractions/old-market-hall/",
+      "consultadoEm": "2027-01-01"
+     }
+    ],
     "oQueSeVe": [
      {
-      "texto": "Centro municipal com feiras, serviços e eventos culturais.",
-      "trecho": "Mestské centrum poskytujúce trhy, služby a kultúrne podujatia.",
-      "url": "http://www.staratrznica.sk/",
+      "texto": "Depois de décadas com outros usos, voltou a reunir gente em torno da comida.",
+      "trecho": "After decades of other uses it is back to what it was built for: bringing people together over food.",
+      "url": "https://www.visitbratislava.com/sights-attractions/old-market-hall/",
       "consultadoEm": "2027-01-01"
      }
     ],
@@ -2304,16 +2298,22 @@
    "editorial": {
     "oQueSeVe": [
      {
-      "texto": "A feira ocupa a Praça Principal e a Praça Hviezdoslav.",
-      "trecho": "The Bratislava Christmas Markets will once again bring festive cheer to Main Square and Hviezdoslav Square.",
-      "url": "https://www.visitbratislava.com/events/main-christmas-market/",
+      "texto": "A Praça Principal tem a árvore de Natal, barracas de comida e de presentes.",
+      "trecho": "Main Square is home to the Christmas tree, food stalls and gift stands.",
+      "url": "https://www.visitbratislava.com/christmas-markets/",
+      "consultadoEm": "2027-01-01"
+     },
+     {
+      "texto": "Perto dali, a Praça Primacial recebe a chamada Floresta de Natal.",
+      "trecho": "A short walk away, Primatial Square hosts the popular Christmas Forest",
+      "url": "https://www.visitbratislava.com/christmas-markets/",
       "consultadoEm": "2027-01-01"
      }
     ],
     "paraQuem": "Para quem viaja no fim do ano.",
     "combinaCom": [
      "hlavne-namestie",
-     "hviezdoslavovo-namestie"
+     "primacialny-palac"
     ]
    },
    "observacoes": []
