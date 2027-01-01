@@ -4227,6 +4227,53 @@
           "motivo": "fora da cerca da cidade \"Firenze\": a 18 km dela"
         }
       ]
+    },
+    {
+      "slug": "lagoa-de-veneza",
+      "city": null,
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Laguna di Venezia",
+          "lat": 45.339279,
+          "lng": 12.280656,
+          "motivo": "fora da cerca do país: a 3,3 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "pellestrina",
+      "city": null,
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Pellestrina",
+          "lat": 45.270271,
+          "lng": 12.301635,
+          "motivo": "fora da cerca do país: a 4,4 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Pellestrina",
+          "lat": 45.272327,
+          "lng": 12.300836,
+          "motivo": "fora da cerca do país: a 4,6 km dela"
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Pellestrina",
+          "lat": 45.273333,
+          "lng": 12.301111,
+          "motivo": "fora da cerca do país: a 4,8 km dela"
+        },
+        {
+          "origem": "wikipedia:it",
+          "nome": "Pellestrina",
+          "lat": 45.2825,
+          "lng": 12.304444,
+          "motivo": "fora da cerca do país: a 5,8 km dela"
+        }
+      ]
     }
   ]
 }
