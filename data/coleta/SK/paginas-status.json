@@ -2,11 +2,11 @@
   "pais": "SK",
   "atualizadoEm": "2027-01-01",
   "resumo": {
-    "abriu": 484,
+    "abriu": 481,
     "vazia": 0,
-    "recusada": 7,
+    "recusada": 8,
     "bloqueada": 0,
-    "falhou": 14
+    "falhou": 15
   },
   "paginas": [
     {
@@ -313,9 +313,8 @@
       "slug": "kostol-svatej-alzbety",
       "url": "https://modrykostol.fara.sk/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 2166,
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2027-01-01"
     },
     {
@@ -2631,6 +2630,14 @@
       "data": "2027-01-01"
     },
     {
+      "slug": "cyklomost-slobody",
+      "url": "https://spectator.sme.sk/c/20043211/new-bridge-links-slovakia-and-austria.html",
+      "tipo": "outra",
+      "estado": "recusada",
+      "motivo": "o site pede uma verificação contra robôs",
+      "data": "2027-01-01"
+    },
+    {
       "slug": "galeria-spp",
       "url": "https://www.spp.sk/o-spp/podporujeme/galeria-spp/",
       "tipo": "oficial",
@@ -4038,15 +4045,6 @@
       "data": "2027-01-01"
     },
     {
-      "slug": "oldtimer-gallery",
-      "url": "https://oldtimergallery.sk/",
-      "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 1245,
-      "data": "2027-01-01"
-    },
-    {
       "slug": "tenisove-muzeum",
       "url": "http://tenisovemuzeum.sk/",
       "tipo": "oficial",
@@ -4388,15 +4386,6 @@
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 3514,
-      "data": "2027-01-01"
-    },
-    {
-      "slug": "casinhas-na-arvore",
-      "url": "https://www.visitbratislava.com/sights-attractions/treehouses-in-the-bratislava-forest-park-kacin-and-dlhe-luky/",
-      "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 3894,
       "data": "2027-01-01"
     },
     {
