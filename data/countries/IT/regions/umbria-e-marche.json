@@ -2317,10 +2317,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -2358,7 +2358,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -2373,7 +2373,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -2758,10 +2758,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -2799,7 +2799,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -2814,7 +2814,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -3110,95 +3110,7 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 2,
-        "relaxAndSlow": 3,
-        "nightlifeAndVibe": 1,
-        "iconicMustSee": 7,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          4,
-          5,
-          6,
-          9,
-          10
-        ],
-        "okMonths": [
-          1,
-          2,
-          3,
-          7,
-          8,
-          11,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 7,
-        "couple": 8,
-        "familyKids": 6,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 90,
-        "tripBlock": "short",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "high",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://en.wikipedia.org/wiki/Crocifisso_del_Tufo"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "torre-del-moro",
-      "name": "torre del Moro",
-      "localName": "torre del Moro",
-      "regionId": "umbria-e-marche",
-      "city": "Orvieto",
-      "baseCity": "Perugia",
-      "isOutsideBaseCity": true,
-      "category": "monument",
-      "isUnesco": false,
-      "lat": 42.718514,
-      "lng": 12.110667,
-      "address": "",
-      "wikipediaTitle": "",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "torre del Moro Úmbria e Marcas Italy",
-      "gem": null,
-      "summary": "Antes se chamou Torre do Papa.",
-      "practicalTips": "",
-      "scores": {
-        "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
         "architectureAndTowns": 4,
@@ -3239,7 +3151,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -3252,6 +3164,94 @@
           "afternoon"
         ],
         "crowdingLevel": "high",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "recommended",
+        "autoSuggest": true,
+        "openingPattern": "",
+        "pairWellWithSlugs": []
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Crocifisso_del_Tufo"
+      ],
+      "checkedAt": "2027-01-01",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "torre-del-moro",
+      "name": "torre del Moro",
+      "localName": "torre del Moro",
+      "regionId": "umbria-e-marche",
+      "city": "Orvieto",
+      "baseCity": "Perugia",
+      "isOutsideBaseCity": true,
+      "category": "monument",
+      "isUnesco": false,
+      "lat": 42.718514,
+      "lng": 12.110667,
+      "address": "",
+      "wikipediaTitle": "",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "torre del Moro Úmbria e Marcas Italy",
+      "gem": null,
+      "summary": "Antes se chamou Torre do Papa.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 9,
+        "museums": 3,
+        "panoramicsAndPhoto": 6,
+        "natureAndOutdoors": 2,
+        "architectureAndTowns": 4,
+        "foodAndCoffee": 1,
+        "adventureAndSports": 2,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 1,
+        "iconicMustSee": 7,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 6,
+        "budgetTier": "medium",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 90,
+        "tripBlock": "short",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
         "estimatedCost": null,
         "currency": "EUR",
         "advanceBooking": "none",
@@ -3638,10 +3638,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -3679,7 +3679,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -3694,7 +3694,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -4166,10 +4166,10 @@
       "practicalTips": "",
       "scores": {
         "historyAndCulture": 9,
-        "museums": 0,
+        "museums": 3,
         "panoramicsAndPhoto": 8,
         "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
+        "architectureAndTowns": 4,
         "foodAndCoffee": 1,
         "adventureAndSports": 2,
         "relaxAndSlow": 3,
@@ -4207,7 +4207,7 @@
         "familyKids": 6,
         "seniors": 6,
         "budgetTier": "medium",
-        "physicalEffort": 3,
+        "physicalEffort": 2,
         "needsCar": false,
         "publicTransportAccess": "walking",
         "wheelchairFriendly": false
@@ -4222,7 +4222,7 @@
         "crowdingLevel": "high",
         "estimatedCost": null,
         "currency": "EUR",
-        "advanceBooking": "none",
+        "advanceBooking": "recommended",
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
@@ -9430,6 +9430,94 @@
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Gradara"
+      ],
+      "checkedAt": "2027-01-01",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "pesaro",
+      "name": "Pesaro",
+      "localName": "Pesaro",
+      "regionId": "umbria-e-marche",
+      "city": "Pesaro",
+      "baseCity": "Perugia",
+      "isOutsideBaseCity": true,
+      "category": "village",
+      "isUnesco": false,
+      "lat": 43.909809,
+      "lng": 12.913122,
+      "address": "",
+      "wikipediaTitle": "Pesaro",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Pesaro Úmbria e Marcas Italy",
+      "gem": null,
+      "summary": "A província tem praias de areia e pedra e colinas até os montes.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 5,
+        "museums": 0,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 2,
+        "architectureAndTowns": 8,
+        "foodAndCoffee": 1,
+        "adventureAndSports": 2,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 1,
+        "iconicMustSee": 7,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 6,
+        "budgetTier": "medium",
+        "physicalEffort": 3,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 45,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "",
+        "pairWellWithSlugs": []
+      },
+      "sources": [
+        "https://en.wikivoyage.org/wiki/Pesaro_and_Urbino_(province)"
       ],
       "checkedAt": "2027-01-01",
       "verification": "com_fonte"
