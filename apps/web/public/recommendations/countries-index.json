@@ -1,6 +1,6 @@
 {
   "schemaVersion": "bordo-countries-index-v1",
-  "generatedAt": "2027-01-01T18:17:55.290Z",
+  "generatedAt": "2027-01-01T18:51:59.763Z",
   "countries": [
     {
       "code": "ES",
@@ -408,6 +408,38 @@
       ]
     },
     {
+      "code": "AR",
+      "name": "Argentina",
+      "continent": "América do Sul",
+      "schemaVersion": "bordo-country-master-v2",
+      "hasFullGuide": true,
+      "placesCount": 375,
+      "regionsCount": 9,
+      "foodCount": 15,
+      "mediaCount": 14,
+      "sizeBytes": 1040833,
+      "sizeKb": 1016,
+      "contentHash": "2a4c2d8703d21504ebb4452123940122ffdb121ce188ea5c45e5770a977b25d6",
+      "generatedAt": "2027-01-01T18:23:26.163Z",
+      "cover": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Rainbows_at_Iguazu_Falls_frrom_Argentina.jpg/960px-Rainbows_at_Iguazu_Falls_frrom_Argentina.jpg",
+        "author": "Pierre André Leclercq",
+        "license": "CC BY-SA 4.0",
+        "place": "Parque Nacional Iguazú"
+      },
+      "cities": [
+        ["Buenos Aires", -34.604, -58.384, 148],
+        ["Córdoba", -31.418, -64.185, 32],
+        ["Salta", -24.789, -65.41, 32],
+        ["Mendoza", -32.889, -68.871, 31],
+        ["Puerto Iguazú", -25.626, -54.549, 31],
+        ["San Carlos de Bariloche", -41.133, -71.376, 30],
+        ["El Calafate", -50.335, -72.268, 29],
+        ["Mar del Plata", -38.008, -57.543, 24],
+        ["Puerto Madryn", -42.762, -64.997, 18]
+      ]
+    },
+    {
       "code": "RS",
       "name": "Sérvia",
       "continent": "Europa",
@@ -456,38 +488,6 @@
         ["Bor", 44.093, 22.013, 2],
         ["Zaječar", 43.903, 22.279, 2],
         ["Kruševac", 43.584, 21.321, 1]
-      ]
-    },
-    {
-      "code": "AR",
-      "name": "Argentina",
-      "continent": "América do Sul",
-      "schemaVersion": "bordo-country-master-v2",
-      "hasFullGuide": true,
-      "placesCount": 331,
-      "regionsCount": 9,
-      "foodCount": 15,
-      "mediaCount": 14,
-      "sizeBytes": 922662,
-      "sizeKb": 901,
-      "contentHash": "e76d3f3b333bf247660669e8d9e14ce68cfdf0793e2d39486332d2a7ad24f9a4",
-      "generatedAt": "2027-01-01T11:56:03.129Z",
-      "cover": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Rainbows_at_Iguazu_Falls_frrom_Argentina.jpg/960px-Rainbows_at_Iguazu_Falls_frrom_Argentina.jpg",
-        "author": "Pierre André Leclercq",
-        "license": "CC BY-SA 4.0",
-        "place": "Parque Nacional Iguazú"
-      },
-      "cities": [
-        ["Buenos Aires", -34.604, -58.383, 104],
-        ["Córdoba", -31.418, -64.185, 32],
-        ["Salta", -24.789, -65.41, 32],
-        ["Mendoza", -32.889, -68.871, 31],
-        ["Puerto Iguazú", -25.626, -54.549, 31],
-        ["San Carlos de Bariloche", -41.133, -71.376, 30],
-        ["El Calafate", -50.335, -72.268, 29],
-        ["Mar del Plata", -38.008, -57.543, 24],
-        ["Puerto Madryn", -42.762, -64.997, 18]
       ]
     },
     {
