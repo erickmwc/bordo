@@ -161,5 +161,19 @@
       "name": "Pantano de Vargas",
       "motivo": "página sem texto útil ou fora do ar na coleta automática; incluir com fonte aberta no guia completo"
     }
+  ],
+  "lugares": [
+    {
+      "slug": "jardin-botanico-de-san-andres",
+      "name": "Jardín Botánico de San Andrés",
+      "regionId": "san-andres-e-providencia",
+      "motivo": "A única página disponível (virtual.unal.edu.co) falhou por erro de certificado SSL ao baixar."
+    },
+    {
+      "slug": "hoyo-soplador",
+      "name": "Hoyo Soplador",
+      "regionId": "san-andres-e-providencia",
+      "motivo": "A página do Foursquare pediu login e a página do Wikiviajes não descreve o Hoyo Soplador (o fenômeno já é descrito na entrada de Punta Sur)."
+    }
   ]
 }

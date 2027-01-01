@@ -2,8 +2,8 @@
   "pais": "CO",
   "atualizadoEm": "2027-01-01",
   "resumo": {
-    "abriu": 631,
-    "vazia": 6,
+    "abriu": 630,
+    "vazia": 7,
     "recusada": 7,
     "bloqueada": 0,
     "falhou": 33
@@ -5756,9 +5756,8 @@
       "slug": "ilha-de-providencia",
       "url": "https://www.providencia-sanandres.gov.co/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "navegador",
-      "caracteres": 4435,
+      "estado": "vazia",
+      "motivo": "a página depende de JavaScript e o navegador não abriu",
       "data": "2027-01-01"
     },
     {

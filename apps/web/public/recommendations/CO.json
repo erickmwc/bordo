@@ -2,7 +2,7 @@
   "schemaVersion": "bordo-country-master-v2",
   "countryCode": "CO",
   "countryName": "Colômbia",
-  "generatedAt": "2027-01-01T15:35:11.896Z",
+  "generatedAt": "2027-01-01T16:14:37.663Z",
   "attributions": {
     "wikidata": "Wikidata (CC0 1.0)",
     "wikipedia": "Wikipedia (CC BY-SA 4.0)",
@@ -106,6 +106,31 @@
           12
         ],
         "vibeSummary": "Cartagena murada, litoral caribenho, Santa Marta e povoados históricos.",
+        "transportFromCapital": ""
+      },
+      {
+        "id": "san-andres-e-providencia",
+        "name": "San Andrés e Providencia",
+        "baseCities": [
+          "San Andrés"
+        ],
+        "center": {
+          "lat": 12.5376,
+          "lng": -81.7114
+        },
+        "recommendedDays": {
+          "quick": 3,
+          "ideal": 4,
+          "deep": 5
+        },
+        "bestMonths": [
+          1,
+          2,
+          7,
+          8,
+          12
+        ],
+        "vibeSummary": "Arquipélago caribenho de praias e recifes de corais.",
         "transportFromCapital": ""
       }
     ],
@@ -2216,6 +2241,196 @@
       }
     },
     {
+      "wikidataId": "cayo-cangrejo",
+      "slug": "cayo-cangrejo",
+      "wikidata": "Q5759129",
+      "name": "Cayo Cangrejo",
+      "localName": "Cayo Cangrejo",
+      "city": "Providencia",
+      "baseCity": "San Andrés",
+      "countryCode": "CO",
+      "regionId": "san-andres-e-providencia",
+      "regionName": "San Andrés e Providencia",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 0,
+      "estimatedTravelMinutesFromBase": 0,
+      "category": "park",
+      "lat": 13.3765,
+      "lng": -81.34633,
+      "address": "",
+      "sitelinks": 0,
+      "isUnesco": false,
+      "fameScore": 72,
+      "fameTier": "world_famous",
+      "summary": "Ilhota de 2 hectares coberta por palmeiras e coqueiros, cercada por águas cristalinas e manchas de coral, habitat de caranguejos negros e lagartos azuis.",
+      "summaryLang": "pt",
+      "practicalTips": "Passeio obrigatório em Providencia para subir ao mirante e fazer snorkel em águas rasas e transparentes.",
+      "wikipediaUrl": null,
+      "photoUrl": null,
+      "photoAuthor": null,
+      "photoLicense": null,
+      "scores": {
+        "historyAndCulture": 5,
+        "museums": 0,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 9,
+        "architectureAndTowns": 4,
+        "foodAndCoffee": 3,
+        "adventureAndSports": 7,
+        "relaxAndSlow": 8,
+        "nightlifeAndVibe": 2,
+        "iconicMustSee": 9,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "okMonths": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 9,
+        "familyKids": 8,
+        "seniors": 7,
+        "budgetTier": "medium",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "walk",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 120,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": null,
+        "currency": "COP",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "",
+        "pairWellWithSlugs": [
+          "parque-nacional-natural-old-providence-mcbean-lagoon",
+          "ilha-de-providencia"
+        ]
+      }
+    },
+    {
+      "wikidataId": "cayo-rocoso",
+      "slug": "cayo-rocoso",
+      "wikidata": "Q5759265",
+      "name": "Cayo Rocoso",
+      "localName": "Cayo Rocoso",
+      "city": "San Andrés",
+      "baseCity": "San Andrés",
+      "countryCode": "CO",
+      "regionId": "san-andres-e-providencia",
+      "regionName": "San Andrés e Providencia",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0,
+      "estimatedTravelMinutesFromBase": 0,
+      "category": "park",
+      "lat": 12.5425,
+      "lng": -81.701944,
+      "address": "",
+      "sitelinks": 0,
+      "isUnesco": false,
+      "fameScore": 72,
+      "fameTier": "world_famous",
+      "summary": "Conhecida em inglês como Rocky Cay, é uma ilhota a leste de San Andrés formada por rocha em vez de areia, diferenciando-se das demais ilhotas do arquipélago.",
+      "summaryLang": "pt",
+      "practicalTips": "Para combinar com a praia de Cocoplum Bay, de onde se avista a ilhota.",
+      "wikipediaUrl": null,
+      "photoUrl": null,
+      "photoAuthor": null,
+      "photoLicense": null,
+      "scores": {
+        "historyAndCulture": 5,
+        "museums": 0,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 9,
+        "architectureAndTowns": 4,
+        "foodAndCoffee": 3,
+        "adventureAndSports": 7,
+        "relaxAndSlow": 8,
+        "nightlifeAndVibe": 2,
+        "iconicMustSee": 9,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "okMonths": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 9,
+        "familyKids": 8,
+        "seniors": 7,
+        "budgetTier": "medium",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 120,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": null,
+        "currency": "COP",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "",
+        "pairWellWithSlugs": [
+          "cocoplum-bay",
+          "playas-de-san-luis"
+        ]
+      }
+    },
+    {
       "wikidataId": "buritica-200",
       "slug": "buritica-200",
       "wikidata": "Q1094367",
@@ -2502,6 +2717,389 @@
       "mapsArea": "Atlántico"
     },
     {
+      "wikidataId": "ilha-de-providencia",
+      "slug": "ilha-de-providencia",
+      "wikidata": "Q1138756",
+      "name": "Ilha de Providência",
+      "localName": "Isla de Providencia",
+      "city": "Providencia",
+      "baseCity": "San Andrés",
+      "countryCode": "CO",
+      "regionId": "san-andres-e-providencia",
+      "regionName": "San Andrés e Providencia",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 0,
+      "estimatedTravelMinutesFromBase": 0,
+      "category": "village",
+      "lat": 13.348889,
+      "lng": -81.374722,
+      "address": "",
+      "sitelinks": 0,
+      "isUnesco": false,
+      "fameScore": 72,
+      "fameTier": "world_famous",
+      "summary": "O primeiro assentamento na ilha foi estabelecido em 1629 pela Providence Island Company, formada por investidores britânicos. No nordeste da ilha fica o Parque Nacional Natural Old Providence McBean Lagoon, de 995 hectares, com recifes de coral, ilhotas, manguezais, lagoas e floresta seca tropical.",
+      "summaryLang": "pt",
+      "practicalTips": "Para quem busca um Caribe mais preservado e sossegado do que San Andrés, com ótima barreira de corais.",
+      "wikipediaUrl": null,
+      "photoUrl": null,
+      "photoAuthor": null,
+      "photoLicense": null,
+      "scores": {
+        "historyAndCulture": 5,
+        "museums": 0,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 6,
+        "architectureAndTowns": 7,
+        "foodAndCoffee": 3,
+        "adventureAndSports": 2,
+        "relaxAndSlow": 8,
+        "nightlifeAndVibe": 2,
+        "iconicMustSee": 9,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "okMonths": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 9,
+        "familyKids": 8,
+        "seniors": 7,
+        "budgetTier": "medium",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "walk",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 240,
+        "tripBlock": "full_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": null,
+        "currency": "COP",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "",
+        "pairWellWithSlugs": [
+          "parque-nacional-natural-old-providence-mcbean-lagoon",
+          "ilha-de-santa-catarina",
+          "cayo-cangrejo"
+        ]
+      }
+    },
+    {
+      "wikidataId": "ilha-de-san-andres",
+      "slug": "ilha-de-san-andres",
+      "wikidata": "Q131051",
+      "name": "Ilha de San Andrés",
+      "localName": "San Andrés",
+      "city": "San Andrés",
+      "baseCity": "San Andrés",
+      "countryCode": "CO",
+      "regionId": "san-andres-e-providencia",
+      "regionName": "San Andrés e Providencia",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0,
+      "estimatedTravelMinutesFromBase": 0,
+      "category": "village",
+      "lat": 12.583233,
+      "lng": -81.699986,
+      "address": "",
+      "sitelinks": 0,
+      "isUnesco": false,
+      "fameScore": 72,
+      "fameTier": "world_famous",
+      "summary": "Apareceu pela primeira vez nos mapas espanhóis em 1527; neerlandeses chegaram ao arquipélago no fim do século XVI e colonos ingleses desembarcaram em 1628. Na costa leste da ilha fica San Luis, povoado à beira de uma faixa de 3 km de praia de areia branca com casas tradicionais de madeira.",
+      "summaryLang": "pt",
+      "practicalTips": "Base principal do arquipélago para curtir praias de águas azul-turquesa, mergulho e passeios de barco pelas ilhotas.",
+      "wikipediaUrl": null,
+      "photoUrl": null,
+      "photoAuthor": null,
+      "photoLicense": null,
+      "scores": {
+        "historyAndCulture": 5,
+        "museums": 0,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 6,
+        "architectureAndTowns": 7,
+        "foodAndCoffee": 3,
+        "adventureAndSports": 2,
+        "relaxAndSlow": 8,
+        "nightlifeAndVibe": 6,
+        "iconicMustSee": 9,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "okMonths": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 9,
+        "familyKids": 8,
+        "seniors": 7,
+        "budgetTier": "medium",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 240,
+        "tripBlock": "full_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": null,
+        "currency": "COP",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "",
+        "pairWellWithSlugs": [
+          "playa-de-spratt-bight",
+          "ilhota-sucre",
+          "playas-de-san-luis"
+        ]
+      }
+    },
+    {
+      "wikidataId": "ilhota-acuario",
+      "slug": "ilhota-acuario",
+      "wikidata": "Q5759087",
+      "name": "Ilhota Acuario",
+      "localName": "Cayo Acuario",
+      "city": "San Andrés",
+      "baseCity": "San Andrés",
+      "countryCode": "CO",
+      "regionId": "san-andres-e-providencia",
+      "regionName": "San Andrés e Providencia",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0,
+      "estimatedTravelMinutesFromBase": 0,
+      "category": "park",
+      "lat": 12.556111,
+      "lng": -81.690556,
+      "address": "",
+      "sitelinks": 0,
+      "isUnesco": false,
+      "fameScore": 72,
+      "fameTier": "world_famous",
+      "summary": "Também chamada Rose Cay ou Cayo Acuario, é uma pequena ilhota situada a leste da ilha de San Andrés.",
+      "summaryLang": "pt",
+      "practicalTips": "Muito procurada em passeios de barco saindo de San Andrés para nadar em águas rasas.",
+      "wikipediaUrl": null,
+      "photoUrl": null,
+      "photoAuthor": null,
+      "photoLicense": null,
+      "scores": {
+        "historyAndCulture": 5,
+        "museums": 0,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 9,
+        "architectureAndTowns": 4,
+        "foodAndCoffee": 3,
+        "adventureAndSports": 7,
+        "relaxAndSlow": 8,
+        "nightlifeAndVibe": 2,
+        "iconicMustSee": 9,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "okMonths": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 9,
+        "familyKids": 8,
+        "seniors": 7,
+        "budgetTier": "medium",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 120,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": null,
+        "currency": "COP",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "",
+        "pairWellWithSlugs": [
+          "ilhota-cordoba",
+          "ilhota-sucre"
+        ]
+      }
+    },
+    {
+      "wikidataId": "ilhota-sucre",
+      "slug": "ilhota-sucre",
+      "wikidata": "Q5922534",
+      "name": "Ilhota Sucre",
+      "localName": "Islote Sucre",
+      "city": "San Andrés",
+      "baseCity": "San Andrés",
+      "countryCode": "CO",
+      "regionId": "san-andres-e-providencia",
+      "regionName": "San Andrés e Providencia",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0,
+      "estimatedTravelMinutesFromBase": 0,
+      "category": "park",
+      "lat": 12.6,
+      "lng": -81.689722,
+      "address": "",
+      "sitelinks": 0,
+      "isUnesco": false,
+      "fameScore": 72,
+      "fameTier": "world_famous",
+      "summary": "Conhecida como Johnny Cay, é uma ilhota de coqueiros e praias de areia branca frente a San Andrés, com brisas constantes e temperatura média em torno de 27 °C o ano todo.",
+      "summaryLang": "pt",
+      "practicalTips": "Um dos passeios de barco mais clássicos de San Andrés para passar metade do dia na praia. Lanchas que partem da ilha vizinha de San Andrés",
+      "wikipediaUrl": null,
+      "photoUrl": null,
+      "photoAuthor": null,
+      "photoLicense": null,
+      "scores": {
+        "historyAndCulture": 5,
+        "museums": 0,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 9,
+        "architectureAndTowns": 4,
+        "foodAndCoffee": 3,
+        "adventureAndSports": 7,
+        "relaxAndSlow": 8,
+        "nightlifeAndVibe": 2,
+        "iconicMustSee": 9,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "okMonths": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 9,
+        "familyKids": 8,
+        "seniors": 7,
+        "budgetTier": "medium",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 120,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": null,
+        "currency": "COP",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "",
+        "pairWellWithSlugs": [
+          "ilhota-acuario",
+          "ilhota-cordoba",
+          "playa-de-spratt-bight"
+        ]
+      }
+    },
+    {
       "wikidataId": "islas-del-rosario",
       "slug": "islas-del-rosario",
       "name": "Islas Del Rosario",
@@ -2595,6 +3193,101 @@
         ]
       },
       "mapsArea": "Bolívar"
+    },
+    {
+      "wikidataId": "la-piscinita",
+      "slug": "la-piscinita",
+      "name": "La Piscinita",
+      "localName": "La Piscinita",
+      "city": "San Andrés",
+      "baseCity": "San Andrés",
+      "countryCode": "CO",
+      "regionId": "san-andres-e-providencia",
+      "regionName": "San Andrés e Providencia",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0,
+      "estimatedTravelMinutesFromBase": 0,
+      "category": "park",
+      "lat": 12.52008,
+      "lng": -81.72858,
+      "address": "",
+      "sitelinks": 0,
+      "isUnesco": false,
+      "fameScore": 72,
+      "fameTier": "world_famous",
+      "summary": "Piscina marinha natural formada na costa rochosa de San Andrés; não tem faixa de areia, mas é um dos balneários mais procurados da ilha para nadar e observar peixes.",
+      "summaryLang": "pt",
+      "practicalTips": "Parada excelente na volta à ilha de San Andrés para fazer snorkel com águas calmas.",
+      "wikipediaUrl": null,
+      "photoUrl": null,
+      "photoAuthor": null,
+      "photoLicense": null,
+      "scores": {
+        "historyAndCulture": 5,
+        "museums": 0,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 9,
+        "architectureAndTowns": 4,
+        "foodAndCoffee": 3,
+        "adventureAndSports": 7,
+        "relaxAndSlow": 8,
+        "nightlifeAndVibe": 2,
+        "iconicMustSee": 9,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "okMonths": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 9,
+        "familyKids": 8,
+        "seniors": 7,
+        "budgetTier": "medium",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 120,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": null,
+        "currency": "COP",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "",
+        "pairWellWithSlugs": [
+          "morgan-s-cave",
+          "punta-sur-isla-de-san-andres",
+          "playa-charquitos"
+        ]
+      }
     },
     {
       "wikidataId": "lago-de-tota",
@@ -3360,6 +4053,100 @@
       }
     },
     {
+      "wikidataId": "parque-nacional-natural-old-providence-mcbean-lagoon",
+      "slug": "parque-nacional-natural-old-providence-mcbean-lagoon",
+      "name": "Parque nacional natural Old Providence McBean Lagoon",
+      "localName": "Parque nacional natural Old Providence McBean Lagoon",
+      "city": "Providencia",
+      "baseCity": "San Andrés",
+      "countryCode": "CO",
+      "regionId": "san-andres-e-providencia",
+      "regionName": "San Andrés e Providencia",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 0,
+      "estimatedTravelMinutesFromBase": 0,
+      "category": "park",
+      "lat": 13.368889,
+      "lng": -81.340833,
+      "address": "",
+      "sitelinks": 0,
+      "isUnesco": false,
+      "fameScore": 72,
+      "fameTier": "world_famous",
+      "summary": "Declarado parque nacional em 1995, é a única área protegida de nível nacional no Caribe oceânico colombiano e protege o recife de coral mais extenso do país, com 32 km de comprimento. Cobre 9,95 km² (sendo 9,05 km² de área marítima), reunindo manguezais, lagoas e recifes de coral.",
+      "summaryLang": "pt",
+      "practicalTips": "O grande destaque de natureza em Providencia para caiaque, snorkel e mirantes sobre o mar de sete cores.",
+      "wikipediaUrl": null,
+      "photoUrl": null,
+      "photoAuthor": null,
+      "photoLicense": null,
+      "scores": {
+        "historyAndCulture": 5,
+        "museums": 0,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 9,
+        "architectureAndTowns": 4,
+        "foodAndCoffee": 3,
+        "adventureAndSports": 7,
+        "relaxAndSlow": 8,
+        "nightlifeAndVibe": 2,
+        "iconicMustSee": 9,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "okMonths": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 9,
+        "familyKids": 8,
+        "seniors": 7,
+        "budgetTier": "medium",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "walk",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 120,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": null,
+        "currency": "COP",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "",
+        "pairWellWithSlugs": [
+          "cayo-cangrejo",
+          "ilha-de-providencia"
+        ]
+      }
+    },
+    {
       "wikidataId": "parque-nacional-natural-tayrona",
       "slug": "parque-nacional-natural-tayrona",
       "name": "Parque Nacional Natural Tayrona",
@@ -3548,6 +4335,100 @@
         ]
       },
       "mapsArea": "Bolívar"
+    },
+    {
+      "wikidataId": "playa-de-spratt-bight",
+      "slug": "playa-de-spratt-bight",
+      "name": "Playa de Spratt Bight",
+      "localName": "Playa de Spratt Bight",
+      "city": "San Andrés",
+      "baseCity": "San Andrés",
+      "countryCode": "CO",
+      "regionId": "san-andres-e-providencia",
+      "regionName": "San Andrés e Providencia",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0,
+      "estimatedTravelMinutesFromBase": 0,
+      "category": "park",
+      "lat": 12.5838,
+      "lng": -81.6912,
+      "address": "",
+      "sitelinks": 0,
+      "isUnesco": false,
+      "fameScore": 72,
+      "fameTier": "world_famous",
+      "summary": "Praia mais popular e movimentada de San Andrés, ao longo da costa norte e perto do centro urbano, com areia branca fina e água azul-turquesa cristalina.",
+      "summaryLang": "pt",
+      "practicalTips": "Mais prática para quem se hospeda no centro de San Andrés e quer praia com estrutura a poucos passos.",
+      "wikipediaUrl": null,
+      "photoUrl": null,
+      "photoAuthor": null,
+      "photoLicense": null,
+      "scores": {
+        "historyAndCulture": 5,
+        "museums": 0,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 9,
+        "architectureAndTowns": 4,
+        "foodAndCoffee": 3,
+        "adventureAndSports": 7,
+        "relaxAndSlow": 8,
+        "nightlifeAndVibe": 6,
+        "iconicMustSee": 9,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "okMonths": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 9,
+        "familyKids": 8,
+        "seniors": 7,
+        "budgetTier": "medium",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 120,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": null,
+        "currency": "COP",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "",
+        "pairWellWithSlugs": [
+          "ilha-de-san-andres",
+          "ilhota-sucre"
+        ]
+      }
     },
     {
       "wikidataId": "puente-de-boyaca-2",
@@ -3835,6 +4716,101 @@
           "dunas-de-taroa",
           "cabo-de-la-vela-2",
           "desierto-de-la-guajira"
+        ]
+      }
+    },
+    {
+      "wikidataId": "punta-sur-isla-de-san-andres",
+      "slug": "punta-sur-isla-de-san-andres",
+      "wikidata": "Q18747692",
+      "name": "Punta Sur, isla de San Andrés",
+      "localName": "Punta Sur, isla de San Andrés",
+      "city": "San Andrés",
+      "baseCity": "San Andrés",
+      "countryCode": "CO",
+      "regionId": "san-andres-e-providencia",
+      "regionName": "San Andrés e Providencia",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0,
+      "estimatedTravelMinutesFromBase": 0,
+      "category": "park",
+      "lat": 12.480278,
+      "lng": -81.73,
+      "address": "",
+      "sitelinks": 0,
+      "isUnesco": false,
+      "fameScore": 72,
+      "fameTier": "world_famous",
+      "summary": "Extremo sul de San Andrés, com a paisagem mais agreste da ilha e floresta seca densa onde diversas aves fazem ninho; abriga o Hoyo Soplador, túnel natural nos recifes de coral que expele água e vento com a força das ondas. Ali fica o Hoyo Soplador, formação de recifes de coral com túnel subterrâneo que lança jatos de água e vento quando o mar está agitado.",
+      "summaryLang": "pt",
+      "practicalTips": "Parada obrigatória na volta à ilha de San Andrés para ver o Hoyo Soplador e a costa sul.",
+      "wikipediaUrl": null,
+      "photoUrl": null,
+      "photoAuthor": null,
+      "photoLicense": null,
+      "scores": {
+        "historyAndCulture": 5,
+        "museums": 0,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 9,
+        "architectureAndTowns": 4,
+        "foodAndCoffee": 3,
+        "adventureAndSports": 7,
+        "relaxAndSlow": 8,
+        "nightlifeAndVibe": 2,
+        "iconicMustSee": 9,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "okMonths": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 9,
+        "familyKids": 8,
+        "seniors": 7,
+        "budgetTier": "medium",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 120,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": null,
+        "currency": "COP",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "",
+        "pairWellWithSlugs": [
+          "playa-charquitos",
+          "la-piscinita"
         ]
       }
     },
@@ -9386,7 +10362,8 @@
           "cartagena-das-indias",
           "barranquilla"
         ]
-      }
+      },
+      "mapsArea": "Bolívar"
     },
     {
       "wikidataId": "zoologico-de-barranquilla",
@@ -9767,6 +10744,1138 @@
           "iglesia-de-nuestra-senora-de-lourdes",
           "zona-rosa",
           "parque-de-la-93"
+        ]
+      }
+    },
+    {
+      "wikidataId": "big-pond",
+      "slug": "big-pond",
+      "wikidata": "Q5728427",
+      "name": "Big Pond",
+      "localName": "Big Pond",
+      "city": "San Andrés",
+      "baseCity": "San Andrés",
+      "countryCode": "CO",
+      "regionId": "san-andres-e-providencia",
+      "regionName": "San Andrés e Providencia",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0,
+      "estimatedTravelMinutesFromBase": 0,
+      "category": "park",
+      "lat": 12.548611,
+      "lng": -81.719722,
+      "address": "",
+      "sitelinks": 0,
+      "isUnesco": false,
+      "fameScore": 48,
+      "fameTier": "city_highlight",
+      "summary": "Pequena lagoa de água semissalgada no setor de La Loma, em San Andrés, com 400 metros de comprimento por 150 metros de largura e mais de 30 metros de profundidade.",
+      "summaryLang": "pt",
+      "practicalTips": "Parada rápida de natureza no interior de San Andrés, combinada com La Loma.",
+      "wikipediaUrl": null,
+      "photoUrl": null,
+      "photoAuthor": null,
+      "photoLicense": null,
+      "scores": {
+        "historyAndCulture": 5,
+        "museums": 0,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 9,
+        "architectureAndTowns": 4,
+        "foodAndCoffee": 3,
+        "adventureAndSports": 7,
+        "relaxAndSlow": 8,
+        "nightlifeAndVibe": 2,
+        "iconicMustSee": 6,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "okMonths": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 9,
+        "familyKids": 8,
+        "seniors": 7,
+        "budgetTier": "medium",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 120,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "COP",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "",
+        "pairWellWithSlugs": [
+          "first-baptist-church",
+          "casa-museo-islena"
+        ]
+      }
+    },
+    {
+      "wikidataId": "casa-museo-islena",
+      "slug": "casa-museo-islena",
+      "name": "Casa Museo Isleña",
+      "localName": "Casa Museo Isleña",
+      "city": "San Andrés",
+      "baseCity": "San Andrés",
+      "countryCode": "CO",
+      "regionId": "san-andres-e-providencia",
+      "regionName": "San Andrés e Providencia",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0,
+      "estimatedTravelMinutesFromBase": 0,
+      "category": "museum",
+      "lat": 12.56025,
+      "lng": -81.729099,
+      "address": "",
+      "sitelinks": 0,
+      "isUnesco": false,
+      "fameScore": 48,
+      "fameTier": "city_highlight",
+      "summary": "Pequeno museu criado pelos nativos de San Andrés para apresentar aos visitantes a cultura e os costumes locais.",
+      "summaryLang": "pt",
+      "practicalTips": "Boa parada cultural no roteiro de volta à ilha para entender a herança raizal.",
+      "wikipediaUrl": null,
+      "photoUrl": null,
+      "photoAuthor": null,
+      "photoLicense": null,
+      "scores": {
+        "historyAndCulture": 8,
+        "museums": 8,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 6,
+        "architectureAndTowns": 4,
+        "foodAndCoffee": 3,
+        "adventureAndSports": 2,
+        "relaxAndSlow": 8,
+        "nightlifeAndVibe": 2,
+        "iconicMustSee": 6,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "okMonths": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {}
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 9,
+        "familyKids": 8,
+        "seniors": 7,
+        "budgetTier": "medium",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 60,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "COP",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "",
+        "pairWellWithSlugs": [
+          "first-baptist-church",
+          "big-pond"
+        ]
+      }
+    },
+    {
+      "wikidataId": "cayo-bolivar",
+      "slug": "cayo-bolivar",
+      "name": "Cayo Bolivar",
+      "localName": "Cayo Bolivar",
+      "city": "San Andrés",
+      "baseCity": "San Andrés",
+      "countryCode": "CO",
+      "regionId": "san-andres-e-providencia",
+      "regionName": "San Andrés e Providencia",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0,
+      "estimatedTravelMinutesFromBase": 0,
+      "category": "park",
+      "lat": 12.581174,
+      "lng": -81.693233,
+      "address": "",
+      "sitelinks": 0,
+      "isUnesco": false,
+      "fameScore": 48,
+      "fameTier": "city_highlight",
+      "summary": "Parte do atol dos Cayos del Este Sudeste (Courtown Cays), 22 km a sudeste de San Andrés, que mede 14 km de comprimento por 4 km de largura e possui um farol em Cayo Bolívar.",
+      "summaryLang": "pt",
+      "practicalTips": "Para quem procura um atol afastado e mar ainda mais transparente longe da ilha principal.",
+      "wikipediaUrl": null,
+      "photoUrl": null,
+      "photoAuthor": null,
+      "photoLicense": null,
+      "scores": {
+        "historyAndCulture": 5,
+        "museums": 0,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 9,
+        "architectureAndTowns": 4,
+        "foodAndCoffee": 3,
+        "adventureAndSports": 7,
+        "relaxAndSlow": 8,
+        "nightlifeAndVibe": 2,
+        "iconicMustSee": 6,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "okMonths": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 9,
+        "familyKids": 8,
+        "seniors": 7,
+        "budgetTier": "medium",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 120,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "COP",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "",
+        "pairWellWithSlugs": [
+          "ilha-de-san-andres"
+        ]
+      }
+    },
+    {
+      "wikidataId": "cocoplum-bay",
+      "slug": "cocoplum-bay",
+      "name": "Cocoplum Bay",
+      "localName": "Cocoplum Bay",
+      "city": "San Andrés",
+      "baseCity": "San Andrés",
+      "countryCode": "CO",
+      "regionId": "san-andres-e-providencia",
+      "regionName": "San Andrés e Providencia",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0,
+      "estimatedTravelMinutesFromBase": 0,
+      "category": "park",
+      "lat": 12.5428,
+      "lng": -81.7056,
+      "address": "",
+      "sitelinks": 0,
+      "isUnesco": false,
+      "fameScore": 48,
+      "fameTier": "city_highlight",
+      "summary": "Praia vizinha a San Luis conhecida pela areia branca, águas rasas e calmas e vista para Rocky Cay.",
+      "summaryLang": "pt",
+      "practicalTips": "Excelente escolha para famílias e para quem busca mar raso e sossegado em San Andrés.",
+      "wikipediaUrl": null,
+      "photoUrl": null,
+      "photoAuthor": null,
+      "photoLicense": null,
+      "scores": {
+        "historyAndCulture": 5,
+        "museums": 0,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 9,
+        "architectureAndTowns": 4,
+        "foodAndCoffee": 3,
+        "adventureAndSports": 7,
+        "relaxAndSlow": 8,
+        "nightlifeAndVibe": 2,
+        "iconicMustSee": 6,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "okMonths": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 9,
+        "familyKids": 8,
+        "seniors": 7,
+        "budgetTier": "medium",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 120,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "COP",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "",
+        "pairWellWithSlugs": [
+          "cayo-rocoso",
+          "playas-de-san-luis"
+        ]
+      }
+    },
+    {
+      "wikidataId": "first-baptist-church",
+      "slug": "first-baptist-church",
+      "wikidata": "Q141304468",
+      "name": "First Baptist Church",
+      "localName": "First Baptist Church",
+      "city": "San Andrés",
+      "baseCity": "San Andrés",
+      "countryCode": "CO",
+      "regionId": "san-andres-e-providencia",
+      "regionName": "San Andrés e Providencia",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0,
+      "estimatedTravelMinutesFromBase": 0,
+      "category": "church",
+      "lat": 12.561792,
+      "lng": -81.716885,
+      "address": "",
+      "sitelinks": 0,
+      "isUnesco": false,
+      "fameScore": 48,
+      "fameTier": "city_highlight",
+      "summary": "Construída em 1847 com madeira de pinho trazida do Alabama (Estados Unidos), é a igreja mais antiga de San Andrés e um símbolo cultural do povo raizal.",
+      "summaryLang": "pt",
+      "practicalTips": "Visita histórica importante no alto de La Loma para conhecer a identidade raizal da ilha.",
+      "wikipediaUrl": null,
+      "photoUrl": null,
+      "photoAuthor": null,
+      "photoLicense": null,
+      "scores": {
+        "historyAndCulture": 8,
+        "museums": 0,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 6,
+        "architectureAndTowns": 7,
+        "foodAndCoffee": 3,
+        "adventureAndSports": 2,
+        "relaxAndSlow": 8,
+        "nightlifeAndVibe": 2,
+        "iconicMustSee": 6,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "okMonths": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {}
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 9,
+        "familyKids": 8,
+        "seniors": 7,
+        "budgetTier": "medium",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 60,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "COP",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "",
+        "pairWellWithSlugs": [
+          "big-pond",
+          "casa-museo-islena"
+        ]
+      }
+    },
+    {
+      "wikidataId": "fresh-water-bay",
+      "slug": "fresh-water-bay",
+      "name": "Fresh Water Bay",
+      "localName": "Fresh Water Bay",
+      "city": "Providencia",
+      "baseCity": "San Andrés",
+      "countryCode": "CO",
+      "regionId": "san-andres-e-providencia",
+      "regionName": "San Andrés e Providencia",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 0,
+      "estimatedTravelMinutesFromBase": 0,
+      "category": "park",
+      "lat": 13.345313,
+      "lng": -81.393646,
+      "address": "",
+      "sitelinks": 0,
+      "isUnesco": false,
+      "fameScore": 48,
+      "fameTier": "city_highlight",
+      "summary": "Também conhecida como Bahía Agua Dulce, é a principal zona turística de Providencia, concentrando pequenos hotéis e infraestrutura à beira-mar.",
+      "summaryLang": "pt",
+      "practicalTips": "Boa base para se hospedar em Providencia com fácil acesso a passeios de barco e mergulho.",
+      "wikipediaUrl": null,
+      "photoUrl": null,
+      "photoAuthor": null,
+      "photoLicense": null,
+      "scores": {
+        "historyAndCulture": 5,
+        "museums": 0,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 9,
+        "architectureAndTowns": 4,
+        "foodAndCoffee": 3,
+        "adventureAndSports": 7,
+        "relaxAndSlow": 8,
+        "nightlifeAndVibe": 2,
+        "iconicMustSee": 6,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "okMonths": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 9,
+        "familyKids": 8,
+        "seniors": 7,
+        "budgetTier": "medium",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "walk",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 120,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "COP",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "",
+        "pairWellWithSlugs": [
+          "ilha-de-providencia",
+          "playa-manzanillo-2",
+          "ilha-de-santa-catarina"
+        ]
+      }
+    },
+    {
+      "wikidataId": "ilha-de-santa-catarina",
+      "slug": "ilha-de-santa-catarina",
+      "wikidata": "Q1061145",
+      "name": "Ilha de Santa Catarina",
+      "localName": "Isla Santa Catalina",
+      "city": "Providencia",
+      "baseCity": "San Andrés",
+      "countryCode": "CO",
+      "regionId": "san-andres-e-providencia",
+      "regionName": "San Andrés e Providencia",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 0,
+      "estimatedTravelMinutesFromBase": 0,
+      "category": "village",
+      "lat": 13.387778,
+      "lng": -81.374444,
+      "address": "",
+      "sitelinks": 0,
+      "isUnesco": false,
+      "fameScore": 48,
+      "fameTier": "city_highlight",
+      "summary": "Pequena ilha caribenha no departamento de San Andrés e Providencia, ilha mais setentrional politicamente ligada à América do Sul, com as baías Old John e Eliza.",
+      "summaryLang": "pt",
+      "practicalTips": "Caminhada imperdível a partir de Providencia para ver mirantes costeiros e praias desertas. Ligada à Ilha de Providencia por uma passarela de pedestres de 100 metros",
+      "wikipediaUrl": null,
+      "photoUrl": null,
+      "photoAuthor": null,
+      "photoLicense": null,
+      "scores": {
+        "historyAndCulture": 5,
+        "museums": 0,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 6,
+        "architectureAndTowns": 7,
+        "foodAndCoffee": 3,
+        "adventureAndSports": 2,
+        "relaxAndSlow": 8,
+        "nightlifeAndVibe": 2,
+        "iconicMustSee": 6,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "okMonths": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 9,
+        "familyKids": 8,
+        "seniors": 7,
+        "budgetTier": "medium",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "walk",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 240,
+        "tripBlock": "full_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "COP",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "",
+        "pairWellWithSlugs": [
+          "ilha-de-providencia",
+          "fresh-water-bay"
+        ]
+      }
+    },
+    {
+      "wikidataId": "ilhota-cordoba",
+      "slug": "ilhota-cordoba",
+      "wikidata": "Q2841392",
+      "name": "Ilhota Córdoba",
+      "localName": "Islote Córdoba",
+      "city": "San Andrés",
+      "baseCity": "San Andrés",
+      "countryCode": "CO",
+      "regionId": "san-andres-e-providencia",
+      "regionName": "San Andrés e Providencia",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0,
+      "estimatedTravelMinutesFromBase": 0,
+      "category": "park",
+      "lat": 12.551111,
+      "lng": -81.689722,
+      "address": "",
+      "sitelinks": 0,
+      "isUnesco": false,
+      "fameScore": 48,
+      "fameTier": "city_highlight",
+      "summary": "Também conhecida como Haynes Cay, fica muito próxima à Ilhota Acuario, na costa oriental de San Andrés.",
+      "summaryLang": "pt",
+      "practicalTips": "Normalmente visitada no mesmo passeio de barco que leva ao Cayo Acuario.",
+      "wikipediaUrl": null,
+      "photoUrl": null,
+      "photoAuthor": null,
+      "photoLicense": null,
+      "scores": {
+        "historyAndCulture": 5,
+        "museums": 0,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 9,
+        "architectureAndTowns": 4,
+        "foodAndCoffee": 3,
+        "adventureAndSports": 7,
+        "relaxAndSlow": 8,
+        "nightlifeAndVibe": 2,
+        "iconicMustSee": 6,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "okMonths": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 9,
+        "familyKids": 8,
+        "seniors": 7,
+        "budgetTier": "medium",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 120,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "COP",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "",
+        "pairWellWithSlugs": [
+          "ilhota-acuario",
+          "ilhota-sucre"
+        ]
+      }
+    },
+    {
+      "wikidataId": "morgan-s-cave",
+      "slug": "morgan-s-cave",
+      "name": "Morgan's Cave",
+      "localName": "Morgan's Cave",
+      "city": "San Andrés",
+      "baseCity": "San Andrés",
+      "countryCode": "CO",
+      "regionId": "san-andres-e-providencia",
+      "regionName": "San Andrés e Providencia",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0,
+      "estimatedTravelMinutesFromBase": 0,
+      "category": "attraction",
+      "lat": 12.5425,
+      "lng": -81.7293,
+      "address": "",
+      "sitelinks": 0,
+      "isUnesco": false,
+      "fameScore": 48,
+      "fameTier": "city_highlight",
+      "summary": "Caverna ligada às lendas do pirata Henry Morgan, transformada em pequeno museu temático com percurso de cerca de 30 minutos.",
+      "summaryLang": "pt",
+      "practicalTips": "Parada rápida e curiosa na estrada oeste de San Andrés, especialmente para famílias com crianças.",
+      "wikipediaUrl": null,
+      "photoUrl": null,
+      "photoAuthor": null,
+      "photoLicense": null,
+      "scores": {
+        "historyAndCulture": 5,
+        "museums": 0,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 6,
+        "architectureAndTowns": 4,
+        "foodAndCoffee": 3,
+        "adventureAndSports": 2,
+        "relaxAndSlow": 8,
+        "nightlifeAndVibe": 2,
+        "iconicMustSee": 6,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "okMonths": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 9,
+        "familyKids": 8,
+        "seniors": 7,
+        "budgetTier": "medium",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 60,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "COP",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "",
+        "pairWellWithSlugs": [
+          "la-piscinita",
+          "casa-museo-islena"
+        ]
+      }
+    },
+    {
+      "wikidataId": "playa-charquitos",
+      "slug": "playa-charquitos",
+      "name": "Playa Charquitos",
+      "localName": "Playa Charquitos",
+      "city": "San Andrés",
+      "baseCity": "San Andrés",
+      "countryCode": "CO",
+      "regionId": "san-andres-e-providencia",
+      "regionName": "San Andrés e Providencia",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0,
+      "estimatedTravelMinutesFromBase": 0,
+      "category": "park",
+      "lat": 12.4897,
+      "lng": -81.7229,
+      "address": "",
+      "sitelinks": 0,
+      "isUnesco": false,
+      "fameScore": 48,
+      "fameTier": "city_highlight",
+      "summary": "Praia no sul de San Andrés onde se formam pequenas piscinas naturais de água rasa e calma, ideal para famílias com crianças pequenas.",
+      "summaryLang": "pt",
+      "practicalTips": "Muito recomendada para famílias com crianças ou quem prefere mar sem ondas.",
+      "wikipediaUrl": null,
+      "photoUrl": null,
+      "photoAuthor": null,
+      "photoLicense": null,
+      "scores": {
+        "historyAndCulture": 5,
+        "museums": 0,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 9,
+        "architectureAndTowns": 4,
+        "foodAndCoffee": 3,
+        "adventureAndSports": 7,
+        "relaxAndSlow": 8,
+        "nightlifeAndVibe": 2,
+        "iconicMustSee": 6,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "okMonths": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 9,
+        "familyKids": 8,
+        "seniors": 7,
+        "budgetTier": "medium",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 120,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "COP",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "",
+        "pairWellWithSlugs": [
+          "punta-sur-isla-de-san-andres",
+          "la-piscinita"
+        ]
+      }
+    },
+    {
+      "wikidataId": "playa-manzanillo-2",
+      "slug": "playa-manzanillo-2",
+      "name": "Playa Manzanillo",
+      "localName": "Playa Manzanillo",
+      "city": "Providencia",
+      "baseCity": "San Andrés",
+      "countryCode": "CO",
+      "regionId": "san-andres-e-providencia",
+      "regionName": "San Andrés e Providencia",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 0,
+      "estimatedTravelMinutesFromBase": 0,
+      "category": "park",
+      "lat": 13.323775,
+      "lng": -81.382057,
+      "address": "",
+      "sitelinks": 0,
+      "isUnesco": false,
+      "fameScore": 48,
+      "fameTier": "city_highlight",
+      "summary": "Praia de 300 m na costa sudeste de Providencia, praticamente intocada e com clima rústico.",
+      "summaryLang": "pt",
+      "practicalTips": "Para quem quer uma das praias mais selvagens e relaxantes de Providencia. Acesso por caminhada longa ou de carrinho de golfe na costa sudeste de Providencia",
+      "wikipediaUrl": null,
+      "photoUrl": null,
+      "photoAuthor": null,
+      "photoLicense": null,
+      "scores": {
+        "historyAndCulture": 5,
+        "museums": 0,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 9,
+        "architectureAndTowns": 4,
+        "foodAndCoffee": 3,
+        "adventureAndSports": 7,
+        "relaxAndSlow": 8,
+        "nightlifeAndVibe": 2,
+        "iconicMustSee": 6,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "okMonths": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 9,
+        "familyKids": 8,
+        "seniors": 7,
+        "budgetTier": "medium",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "walk",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 120,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "COP",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "",
+        "pairWellWithSlugs": [
+          "ilha-de-providencia",
+          "fresh-water-bay"
+        ]
+      }
+    },
+    {
+      "wikidataId": "playas-de-san-luis",
+      "slug": "playas-de-san-luis",
+      "name": "Playas De San Luis",
+      "localName": "Playas De San Luis",
+      "city": "San Andrés",
+      "baseCity": "San Andrés",
+      "countryCode": "CO",
+      "regionId": "san-andres-e-providencia",
+      "regionName": "San Andrés e Providencia",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0,
+      "estimatedTravelMinutesFromBase": 0,
+      "category": "park",
+      "lat": 12.541208,
+      "lng": -81.707535,
+      "address": "",
+      "sitelinks": 0,
+      "isUnesco": false,
+      "fameScore": 48,
+      "fameTier": "city_highlight",
+      "summary": "Mais calma e menos turística do que Spratt Bight, cercada por palmeiras e arquitetura caribenha tradicional.",
+      "summaryLang": "pt",
+      "practicalTips": "Para quem prefere praias tranquilas e clima local fora do agito do centro.",
+      "wikipediaUrl": null,
+      "photoUrl": null,
+      "photoAuthor": null,
+      "photoLicense": null,
+      "scores": {
+        "historyAndCulture": 5,
+        "museums": 0,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 9,
+        "architectureAndTowns": 4,
+        "foodAndCoffee": 3,
+        "adventureAndSports": 7,
+        "relaxAndSlow": 8,
+        "nightlifeAndVibe": 2,
+        "iconicMustSee": 6,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "okMonths": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "travelerFit": {
+        "solo": 8,
+        "couple": 9,
+        "familyKids": 8,
+        "seniors": 7,
+        "budgetTier": "medium",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 120,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "COP",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "",
+        "pairWellWithSlugs": [
+          "cocoplum-bay",
+          "cayo-rocoso"
         ]
       }
     },
