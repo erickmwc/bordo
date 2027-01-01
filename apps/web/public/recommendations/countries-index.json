@@ -1,6 +1,6 @@
 {
   "schemaVersion": "bordo-countries-index-v1",
-  "generatedAt": "2027-01-01T14:09:07.411Z",
+  "generatedAt": "2027-01-01T18:23:26.509Z",
   "countries": [
     {
       "code": "ES",
@@ -108,6 +108,21 @@
       "generatedAt": "2026-12-31T23:02:45.270Z"
     },
     {
+      "code": "AR",
+      "name": "Argentina",
+      "continent": "América do Sul",
+      "schemaVersion": "bordo-country-master-v2",
+      "hasFullGuide": true,
+      "placesCount": 375,
+      "regionsCount": 9,
+      "foodCount": 15,
+      "mediaCount": 14,
+      "sizeBytes": 1040833,
+      "sizeKb": 1016,
+      "contentHash": "2a4c2d8703d21504ebb4452123940122ffdb121ce188ea5c45e5770a977b25d6",
+      "generatedAt": "2027-01-01T18:23:26.163Z"
+    },
+    {
       "code": "RS",
       "name": "Sérvia",
       "continent": "Europa",
@@ -121,21 +136,6 @@
       "sizeKb": 1165,
       "contentHash": "174987f001a9795fd7ef97cf751f4e95030cf012b116ff9fa641b27b7c495433",
       "generatedAt": "2026-12-31T23:02:39.838Z"
-    },
-    {
-      "code": "AR",
-      "name": "Argentina",
-      "continent": "América do Sul",
-      "schemaVersion": "bordo-country-master-v2",
-      "hasFullGuide": true,
-      "placesCount": 331,
-      "regionsCount": 9,
-      "foodCount": 15,
-      "mediaCount": 14,
-      "sizeBytes": 922662,
-      "sizeKb": 901,
-      "contentHash": "e76d3f3b333bf247660669e8d9e14ce68cfdf0793e2d39486332d2a7ad24f9a4",
-      "generatedAt": "2027-01-01T11:56:03.129Z"
     },
     {
       "code": "CV",
