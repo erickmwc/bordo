@@ -3,13 +3,48 @@
   "versao": "2026-12-16.0",
   "credito": "© colaboradores do OpenStreetMap, ODbL 1.0 (https://www.openstreetmap.org/copyright)",
   "ajustes": {
-    "san-andres-e-providencia|Providencia": [13.31, -81.41, 13.4, -81.34],
-    "amazonia-e-llanos|La Macarena": [2.15, -73.82, 2.3, -73.75],
-    "amazonia-e-llanos|Puerto Nariño": [-3.79, -70.39, -3.75, -70.35],
-    "caribe|Valledupar": [10.42, -73.3, 10.5, -73.22],
-    "caribe|Cabo de la Vela": [12.15, -72.2, 12.47, -71.65],
-    "eixo-cafeeiro|Honda": [5.04, -74.88, 5.32, -74.71],
-    "cali-e-pacifico|Nuquí": [5.49, -77.52, 6.01, -77.14]
+    "san-andres-e-providencia|Providencia": [
+      13.31,
+      -81.41,
+      13.4,
+      -81.34
+    ],
+    "amazonia-e-llanos|La Macarena": [
+      2.15,
+      -73.82,
+      2.3,
+      -73.75
+    ],
+    "amazonia-e-llanos|Puerto Nariño": [
+      -3.79,
+      -70.39,
+      -3.75,
+      -70.35
+    ],
+    "caribe|Valledupar": [
+      10.42,
+      -73.3,
+      10.5,
+      -73.22
+    ],
+    "caribe|Cabo de la Vela": [
+      12.15,
+      -72.2,
+      12.47,
+      -71.65
+    ],
+    "eixo-cafeeiro|Honda": [
+      5.04,
+      -74.88,
+      5.32,
+      -74.71
+    ],
+    "cali-e-pacifico|Nuquí": [
+      5.49,
+      -77.52,
+      6.01,
+      -77.14
+    ]
   },
   "liberados": {
     "parque-nacional-natural-el-cocuy": "parque nacional de montanha nos Andes de Boyacá, longe da área urbana de El Cocuy",
@@ -24,17 +59,65 @@
     "villa-de-mongui": "povoado patrimônio de Monguí, Boyacá",
     "pantano-de-vargas-2": "monumento histórico da Batalha do Pantano de Vargas em Paipa, Boyacá",
     "lago-sochagota": "lago turístico de Paipa, Boyacá, no corredor Tunja–Sogamoso",
-    "laguna-de-suesca": "lagoa andina em Cundinamarca, no corredor entre Bogotá, Zipaquirá e Villa de Leyva"
+    "laguna-de-suesca": "lagoa andina em Cundinamarca, no corredor entre Bogotá, Zipaquirá e Villa de Leyva",
+    "centro-historico-de-santa-cruz-de-mompox": "Patrimônio Mundial UNESCO no Caribe colombiano (Mompós)",
+    "buritica-200": "sítio arqueológico Ciudad Perdida na Sierra Nevada de Santa Marta",
+    "santa-marta-2": "cidade-base do Caribe colombiano",
+    "barranquilla": "cidade-base do Caribe colombiano",
+    "riohacha": "cidade-base de La Guajira no Caribe colombiano",
+    "quinta-de-san-pedro-alejandrino": "marco histórico de Santa Marta",
+    "casa-de-la-aduana": "Museu do Ouro Tairona em Santa Marta",
+    "catedral-basilica-de-santa-marta": "catedral histórica de Santa Marta",
+    "parque-de-los-novios-2": "praça central do centro histórico de Santa Marta",
+    "taganga": "vila de pescadores vizinha a Santa Marta",
+    "minca": "vila na Sierra Nevada de Santa Marta, bate-volta de Santa Marta",
+    "acuario-y-museo-del-mar-del-rodadero": "aquário e museu marinho em El Rodadero, Santa Marta",
+    "cienaga-grande-de-santa-marta": "maior complexo lagunar da Colômbia, entre Santa Marta e Barranquilla",
+    "parque-nacional-natural-tayrona": "principal parque nacional do Caribe colombiano, perto de Santa Marta",
+    "cabo-san-juan-del-guia": "praia mais famosa do Parque Tayrona",
+    "gran-malecon": "orla turística de Barranquilla no rio Magdalena",
+    "museo-del-carnaval": "museu do Carnaval de Barranquilla",
+    "catedral-metropolitana-maria-reina-de-barranquilla": "catedral de Barranquilla",
+    "ventana-al-mundo": "monumento contemporâneo de Barranquilla",
+    "barrio-abajo": "bairro tradicional do Carnaval em Barranquilla",
+    "teatro-amira-de-la-rosa": "teatro cultural de Barranquilla",
+    "bocas-de-ceniza": "encontro do rio Magdalena com o mar do Caribe em Barranquilla",
+    "castillo-de-san-antonio-de-salgar": "fortificação histórica perto de Barranquilla (Puerto Colombia)",
+    "muelle-de-puerto-colombia": "píer histórico perto de Barranquilla",
+    "zoologico-de-barranquilla": "zoológico de Barranquilla",
+    "parque-cultural-del-caribe": "complexo cultural de Barranquilla",
+    "museo-del-atlantico": "museu departamental em Barranquilla",
+    "iglesia-de-san-nicolas-de-tolentino": "igreja histórica de Barranquilla",
+    "desierto-de-la-guajira": "deserto costeiro de La Guajira",
+    "salina-de-manaure": "salinas costeiras em Manaure, La Guajira",
+    "santuario-de-fauna-y-flora-los-flamencos": "santuário de flamingos perto de Riohacha, La Guajira",
+    "parque-nacional-natural-macuira": "oásis de serra no deserto de La Guajira",
+    "mezquita-de-omar-ibn-al-jattab": "mesquita em Maicao, La Guajira",
+    "islas-del-rosario": "arquipélago de corais ao largo de Cartagena",
+    "jardin-botanico-de-cartagena-guillermo-pineres": "jardim botânico em Turbaco, nos arredores de Cartagena",
+    "el-totumo": "vulcão de lama turístico entre Cartagena e Barranquilla",
+    "palenque-de-sao-basilio": "povoado quilombola histórico perto de Cartagena",
+    "rincon-del-mar": "praia tranquila perto de Tolú/San Onofre no Caribe colombiano"
   },
   "nomeNoMapa": {},
   "regioes": {
     "bogota": {
       "vaoKm": 5,
-      "inteira": [3.7301, -74.451, 4.837, -73.9859],
+      "inteira": [
+        3.7301,
+        -74.451,
+        4.837,
+        -73.9859
+      ],
       "cidades": {
         "Bogotá": {
           "caixas": [
-            [4.6534, -74.0836, 4.6534, -74.0836]
+            [
+              4.6534,
+              -74.0836,
+              4.6534,
+              -74.0836
+            ]
           ],
           "margemKm": 10,
           "soPonto": true,
@@ -48,8 +131,18 @@
       "cidades": {
         "Aquitania (Villa de Leyva)": {
           "caixas": [
-            [5.196, -73.0467, 5.6451, -72.6524],
-            [5.7582, -75.0751, 5.9758, -74.8444]
+            [
+              5.196,
+              -73.0467,
+              5.6451,
+              -72.6524
+            ],
+            [
+              5.7582,
+              -75.0751,
+              5.9758,
+              -74.8444
+            ]
           ],
           "margemKm": 5,
           "isolada": true,
@@ -57,28 +150,48 @@
         },
         "Chía (Villa de Leyva)": {
           "caixas": [
-            [4.8208, -74.0947, 4.9179, -73.9815]
+            [
+              4.8208,
+              -74.0947,
+              4.9179,
+              -73.9815
+            ]
           ],
           "margemKm": 5,
           "divisao": "Cundinamarca"
         },
         "Chocontá (Villa de Leyva)": {
           "caixas": [
-            [4.9835, -73.7781, 5.2431, -73.5367]
+            [
+              4.9835,
+              -73.7781,
+              5.2431,
+              -73.5367
+            ]
           ],
           "margemKm": 5,
           "divisao": "Cundinamarca"
         },
         "Cogua (Villa de Leyva)": {
           "caixas": [
-            [5.0363, -74.046, 5.1804, -73.9063]
+            [
+              5.0363,
+              -74.046,
+              5.1804,
+              -73.9063
+            ]
           ],
           "margemKm": 5,
           "divisao": "Cundinamarca"
         },
         "El Cocuy (Villa de Leyva)": {
           "caixas": [
-            [6.2704, -72.5178, 6.44, -72.3149]
+            [
+              6.2704,
+              -72.5178,
+              6.44,
+              -72.3149
+            ]
           ],
           "margemKm": 5,
           "isolada": true,
@@ -86,28 +199,48 @@
         },
         "Fúquene (Villa de Leyva)": {
           "caixas": [
-            [5.3389, -73.8252, 5.4792, -73.7172]
+            [
+              5.3389,
+              -73.8252,
+              5.4792,
+              -73.7172
+            ]
           ],
           "margemKm": 5,
           "divisao": "Cundinamarca"
         },
         "Guasca (Villa de Leyva)": {
           "caixas": [
-            [4.6809, -73.9627, 4.923, -73.7366]
+            [
+              4.6809,
+              -73.9627,
+              4.923,
+              -73.7366
+            ]
           ],
           "margemKm": 5,
           "divisao": "Cundinamarca"
         },
         "Guatavita (Villa de Leyva)": {
           "caixas": [
-            [4.8235, -73.9083, 4.9893, -73.6851]
+            [
+              4.8235,
+              -73.9083,
+              4.9893,
+              -73.6851
+            ]
           ],
           "margemKm": 5,
           "divisao": "Cundinamarca"
         },
         "La Calera (Villa de Leyva)": {
           "caixas": [
-            [4.59, -74.0314, 4.8232, -73.7909]
+            [
+              4.59,
+              -74.0314,
+              4.8232,
+              -73.7909
+            ]
           ],
           "margemKm": 5,
           "repetido": true,
@@ -115,7 +248,12 @@
         },
         "Monguí (Villa de Leyva)": {
           "caixas": [
-            [5.6432, -72.8785, 5.7519, -72.7893]
+            [
+              5.6432,
+              -72.8785,
+              5.7519,
+              -72.7893
+            ]
           ],
           "margemKm": 5,
           "isolada": true,
@@ -124,14 +262,24 @@
         },
         "Nemocón (Villa de Leyva)": {
           "caixas": [
-            [5.0277, -73.9356, 5.1611, -73.8288]
+            [
+              5.0277,
+              -73.9356,
+              5.1611,
+              -73.8288
+            ]
           ],
           "margemKm": 5,
           "divisao": "Cundinamarca"
         },
         "Paipa (Villa de Leyva)": {
           "caixas": [
-            [5.6589, -73.2247, 6.0032, -73.0508]
+            [
+              5.6589,
+              -73.2247,
+              6.0032,
+              -73.0508
+            ]
           ],
           "margemKm": 5,
           "repetido": true,
@@ -139,21 +287,36 @@
         },
         "Ráquira (Villa de Leyva)": {
           "caixas": [
-            [5.4048, -73.7435, 5.5899, -73.5361]
+            [
+              5.4048,
+              -73.7435,
+              5.5899,
+              -73.5361
+            ]
           ],
           "margemKm": 5,
           "divisao": "Boyacá"
         },
         "Sáchica (Villa de Leyva)": {
           "caixas": [
-            [5.5219, -73.582, 5.6324, -73.4984]
+            [
+              5.5219,
+              -73.582,
+              5.6324,
+              -73.4984
+            ]
           ],
           "margemKm": 5,
           "divisao": "Boyacá"
         },
         "Socotá (Villa de Leyva)": {
           "caixas": [
-            [5.7645, -72.6574, 6.1192, -72.4155]
+            [
+              5.7645,
+              -72.6574,
+              6.1192,
+              -72.4155
+            ]
           ],
           "margemKm": 5,
           "isolada": true,
@@ -161,7 +324,12 @@
         },
         "Sogamoso (Villa de Leyva)": {
           "caixas": [
-            [5.5836, -72.9711, 5.7678, -72.7708]
+            [
+              5.5836,
+              -72.9711,
+              5.7678,
+              -72.7708
+            ]
           ],
           "margemKm": 5,
           "isolada": true,
@@ -169,21 +337,36 @@
         },
         "Suesca (Villa de Leyva)": {
           "caixas": [
-            [5.0353, -73.8709, 5.2328, -73.6844]
+            [
+              5.0353,
+              -73.8709,
+              5.2328,
+              -73.6844
+            ]
           ],
           "margemKm": 5,
           "divisao": "Cundinamarca"
         },
         "Tocancipá (Villa de Leyva)": {
           "caixas": [
-            [4.9137, -73.9911, 5.028, -73.8742]
+            [
+              4.9137,
+              -73.9911,
+              5.028,
+              -73.8742
+            ]
           ],
           "margemKm": 5,
           "divisao": "Cundinamarca"
         },
         "Tota (Villa de Leyva)": {
           "caixas": [
-            [5.3595, -73.0719, 5.5929, -72.9207]
+            [
+              5.3595,
+              -73.0719,
+              5.5929,
+              -72.9207
+            ]
           ],
           "margemKm": 5,
           "isolada": true,
@@ -191,7 +374,12 @@
         },
         "Tunja (Villa de Leyva)": {
           "caixas": [
-            [5.4464, -73.4473, 5.5841, -73.3039]
+            [
+              5.4464,
+              -73.4473,
+              5.5841,
+              -73.3039
+            ]
           ],
           "margemKm": 5,
           "repetido": true,
@@ -199,14 +387,24 @@
         },
         "Villa de Leyva": {
           "caixas": [
-            [5.5977, -73.5912, 5.7269, -73.4234]
+            [
+              5.5977,
+              -73.5912,
+              5.7269,
+              -73.4234
+            ]
           ],
           "margemKm": 5,
           "divisao": "Boyacá"
         },
         "Zipaquirá (Villa de Leyva)": {
           "caixas": [
-            [4.9632, -74.0953, 5.1587, -73.9124]
+            [
+              4.9632,
+              -74.0953,
+              5.1587,
+              -73.9124
+            ]
           ],
           "margemKm": 5,
           "divisao": "Cundinamarca"
@@ -219,7 +417,12 @@
       "cidades": {
         "Acandí (Cartagena)": {
           "caixas": [
-            [8.2697, -77.4563, 8.6777, -77.0749]
+            [
+              8.2697,
+              -77.4563,
+              8.6777,
+              -77.0749
+            ]
           ],
           "margemKm": 5,
           "isolada": true,
@@ -227,7 +430,12 @@
         },
         "Barranquilla (Cartagena)": {
           "caixas": [
-            [10.9139, -74.9191, 11.1054, -74.7558]
+            [
+              10.9139,
+              -74.9191,
+              11.1054,
+              -74.7558
+            ]
           ],
           "margemKm": 5,
           "isolada": true,
@@ -236,7 +444,12 @@
         },
         "Cartagena": {
           "caixas": [
-            [10.4266, -75.5442, 10.4266, -75.5442]
+            [
+              10.4266,
+              -75.5442,
+              10.4266,
+              -75.5442
+            ]
           ],
           "margemKm": 10,
           "soPonto": true,
@@ -245,7 +458,12 @@
         },
         "Mompós (Cartagena)": {
           "caixas": [
-            [9.0174, -74.731, 9.2743, -74.3507]
+            [
+              9.0174,
+              -74.731,
+              9.2743,
+              -74.3507
+            ]
           ],
           "margemKm": 5,
           "isolada": true,
@@ -253,7 +471,12 @@
         },
         "Riohacha (Cartagena)": {
           "caixas": [
-            [11.5065, -72.9438, 11.5602, -72.882]
+            [
+              11.5065,
+              -72.9438,
+              11.5602,
+              -72.882
+            ]
           ],
           "margemKm": 5,
           "isolada": true,
@@ -261,7 +484,12 @@
         },
         "Santa Marta (Cartagena)": {
           "caixas": [
-            [11.0783, -74.2418, 11.2593, -74.14]
+            [
+              11.0783,
+              -74.2418,
+              11.2593,
+              -74.14
+            ]
           ],
           "margemKm": 5,
           "isolada": true,
@@ -269,7 +497,12 @@
         },
         "Santiago de Tolú (Cartagena)": {
           "caixas": [
-            [9.393, -75.6178, 9.6684, -75.4391]
+            [
+              9.393,
+              -75.6178,
+              9.6684,
+              -75.4391
+            ]
           ],
           "margemKm": 5,
           "isolada": true,
@@ -277,7 +510,12 @@
         },
         "Uribia (Cartagena)": {
           "caixas": [
-            [11.7149, -72.2658, 11.7149, -72.2658]
+            [
+              11.7149,
+              -72.2658,
+              11.7149,
+              -72.2658
+            ]
           ],
           "margemKm": 10,
           "soPonto": true,
@@ -292,7 +530,12 @@
       "cidades": {
         "San Andrés": {
           "caixas": [
-            [12.4803, -81.7356, 12.5949, -81.6871]
+            [
+              12.4803,
+              -81.7356,
+              12.5949,
+              -81.6871
+            ]
           ],
           "margemKm": 5,
           "repetido": true,
@@ -306,24 +549,54 @@
       "cidades": {
         "Guatapé (Medellín)": {
           "caixas": [
-            [6.1695, -75.1966, 6.336, -75.1164]
+            [
+              6.1695,
+              -75.1966,
+              6.336,
+              -75.1164
+            ]
           ],
           "margemKm": 5,
           "divisao": "Antioquia"
         },
         "Jardín (Medellín)": {
           "caixas": [
-            [5.4799, -75.9061, 5.6553, -75.7299],
-            [6.401, -74.943, 6.4443, -74.9067],
-            [5.9155, -75.0735, 5.9442, -75.0519],
-            [6.1136, -75.1483, 6.1351, -75.135]
+            [
+              5.4799,
+              -75.9061,
+              5.6553,
+              -75.7299
+            ],
+            [
+              6.401,
+              -74.943,
+              6.4443,
+              -74.9067
+            ],
+            [
+              5.9155,
+              -75.0735,
+              5.9442,
+              -75.0519
+            ],
+            [
+              6.1136,
+              -75.1483,
+              6.1351,
+              -75.135
+            ]
           ],
           "margemKm": 5,
           "repetido": true
         },
         "Jericó (Medellín)": {
           "caixas": [
-            [5.6536, -75.8375, 5.8742, -75.6655]
+            [
+              5.6536,
+              -75.8375,
+              5.8742,
+              -75.6655
+            ]
           ],
           "margemKm": 5,
           "isolada": true,
@@ -332,7 +605,12 @@
         },
         "Medellín": {
           "caixas": [
-            [6.1638, -75.7193, 6.3738, -75.4723]
+            [
+              6.1638,
+              -75.7193,
+              6.3738,
+              -75.4723
+            ]
           ],
           "margemKm": 5,
           "repetido": true,
@@ -340,8 +618,18 @@
         },
         "Puerto Triunfo (Medellín)": {
           "caixas": [
-            [5.8592, -74.8468, 6.0575, -74.5627],
-            [5.8557, -74.6776, 5.8965, -74.6235]
+            [
+              5.8592,
+              -74.8468,
+              6.0575,
+              -74.5627
+            ],
+            [
+              5.8557,
+              -74.6776,
+              5.8965,
+              -74.6235
+            ]
           ],
           "margemKm": 5,
           "isolada": true,
@@ -350,7 +638,12 @@
         },
         "Santa Fe de Antioquia (Medellín)": {
           "caixas": [
-            [6.3963, -76.0389, 6.683, -75.797]
+            [
+              6.3963,
+              -76.0389,
+              6.683,
+              -75.797
+            ]
           ],
           "margemKm": 5,
           "divisao": "Antioquia"
@@ -363,15 +656,30 @@
       "cidades": {
         "Armenia (Pereira)": {
           "caixas": [
-            [4.3947, -75.7969, 4.5885, -75.6324],
-            [4.9624, -75.7631, 4.9863, -75.7362]
+            [
+              4.3947,
+              -75.7969,
+              4.5885,
+              -75.6324
+            ],
+            [
+              4.9624,
+              -75.7631,
+              4.9863,
+              -75.7362
+            ]
           ],
           "margemKm": 5,
           "repetido": true
         },
         "Filandia (Pereira)": {
           "caixas": [
-            [4.6063, -75.7472, 4.7214, -75.5645]
+            [
+              4.6063,
+              -75.7472,
+              4.7214,
+              -75.5645
+            ]
           ],
           "margemKm": 5,
           "repetido": true,
@@ -379,14 +687,24 @@
         },
         "Ibagué (Pereira)": {
           "caixas": [
-            [4.2565, -75.5221, 4.7007, -74.9657]
+            [
+              4.2565,
+              -75.5221,
+              4.7007,
+              -74.9657
+            ]
           ],
           "margemKm": 5,
           "divisao": "Tolima"
         },
         "Manizales (Pereira)": {
           "caixas": [
-            [4.9822, -75.6781, 5.1663, -75.3279]
+            [
+              4.9822,
+              -75.6781,
+              5.1663,
+              -75.3279
+            ]
           ],
           "margemKm": 5,
           "repetido": true,
@@ -394,7 +712,12 @@
         },
         "Pereira": {
           "caixas": [
-            [4.6632, -75.9359, 4.9061, -75.3755]
+            [
+              4.6632,
+              -75.9359,
+              4.9061,
+              -75.3755
+            ]
           ],
           "margemKm": 5,
           "repetido": true,
@@ -402,14 +725,24 @@
         },
         "Salento (Pereira)": {
           "caixas": [
-            [4.4721, -75.6425, 4.7159, -75.3832]
+            [
+              4.4721,
+              -75.6425,
+              4.7159,
+              -75.3832
+            ]
           ],
           "margemKm": 5,
           "divisao": "Quindío"
         },
         "Santa Rosa de Cabal (Pereira)": {
           "caixas": [
-            [4.698, -75.7178, 4.975, -75.3755]
+            [
+              4.698,
+              -75.7178,
+              4.975,
+              -75.3755
+            ]
           ],
           "margemKm": 5,
           "divisao": "Risaralda"
@@ -419,11 +752,21 @@
     },
     "santander": {
       "vaoKm": 5,
-      "inteira": [5.7067, -74.5267, 8.1434, -72.4765],
+      "inteira": [
+        5.7067,
+        -74.5267,
+        8.1434,
+        -72.4765
+      ],
       "cidades": {
         "Barichara (Bucaramanga)": {
           "caixas": [
-            [6.5587, -73.2666, 6.7338, -73.1522]
+            [
+              6.5587,
+              -73.2666,
+              6.7338,
+              -73.1522
+            ]
           ],
           "margemKm": 5,
           "isolada": true,
@@ -431,14 +774,24 @@
         },
         "Bucaramanga": {
           "caixas": [
-            [7.0675, -73.1722, 7.2666, -73.0466]
+            [
+              7.0675,
+              -73.1722,
+              7.2666,
+              -73.0466
+            ]
           ],
           "margemKm": 5,
           "divisao": "Santander"
         },
         "Cúcuta (Bucaramanga)": {
           "caixas": [
-            [7.8535, -72.557, 7.9564, -72.4567]
+            [
+              7.8535,
+              -72.557,
+              7.9564,
+              -72.4567
+            ]
           ],
           "margemKm": 5,
           "isolada": true,
@@ -446,7 +799,12 @@
         },
         "Pamplona (Bucaramanga)": {
           "caixas": [
-            [7.2629, -72.8177, 7.4719, -72.5344]
+            [
+              7.2629,
+              -72.8177,
+              7.4719,
+              -72.5344
+            ]
           ],
           "margemKm": 5,
           "repetido": true,
@@ -454,14 +812,24 @@
         },
         "San Gil (Bucaramanga)": {
           "caixas": [
-            [6.4797, -73.2122, 6.6507, -73.0287]
+            [
+              6.4797,
+              -73.2122,
+              6.6507,
+              -73.0287
+            ]
           ],
           "margemKm": 5,
           "repetido": true
         },
         "Socorro (Bucaramanga)": {
           "caixas": [
-            [6.4065, -73.3178, 6.5261, -73.1754]
+            [
+              6.4065,
+              -73.3178,
+              6.5261,
+              -73.1754
+            ]
           ],
           "margemKm": 5,
           "repetido": true
@@ -474,7 +842,12 @@
       "cidades": {
         "Bahía Solano (Cali)": {
           "caixas": [
-            [6.2246, -77.4034, 6.2246, -77.4034]
+            [
+              6.2246,
+              -77.4034,
+              6.2246,
+              -77.4034
+            ]
           ],
           "margemKm": 10,
           "soPonto": true,
@@ -483,7 +856,12 @@
         },
         "Buenaventura (Cali)": {
           "caixas": [
-            [3.8882, -77.0738, 3.8882, -77.0738]
+            [
+              3.8882,
+              -77.0738,
+              3.8882,
+              -77.0738
+            ]
           ],
           "margemKm": 10,
           "soPonto": true,
@@ -493,7 +871,12 @@
         },
         "Buga (Cali)": {
           "caixas": [
-            [3.7135, -76.3831, 3.9985, -75.8498]
+            [
+              3.7135,
+              -76.3831,
+              3.9985,
+              -75.8498
+            ]
           ],
           "margemKm": 5,
           "isolada": true,
@@ -502,7 +885,12 @@
         },
         "Cali": {
           "caixas": [
-            [3.2734, -76.7071, 3.5479, -76.4588]
+            [
+              3.2734,
+              -76.7071,
+              3.5479,
+              -76.4588
+            ]
           ],
           "margemKm": 5,
           "divisao": "Valle del Cauca"
@@ -515,14 +903,24 @@
       "cidades": {
         "Inzá (Popayán)": {
           "caixas": [
-            [2.3191, -76.3285, 2.6786, -75.956]
+            [
+              2.3191,
+              -76.3285,
+              2.6786,
+              -75.956
+            ]
           ],
           "margemKm": 5,
           "divisao": "Cauca"
         },
         "Ipiales (Popayán)": {
           "caixas": [
-            [0.8237, -77.6349, 0.8237, -77.6348]
+            [
+              0.8237,
+              -77.6349,
+              0.8237,
+              -77.6348
+            ]
           ],
           "margemKm": 10,
           "soPonto": true,
@@ -531,7 +929,12 @@
         },
         "Neiva (Popayán)": {
           "caixas": [
-            [2.886, -75.3093, 2.9866, -75.2364]
+            [
+              2.886,
+              -75.3093,
+              2.9866,
+              -75.2364
+            ]
           ],
           "margemKm": 5,
           "isolada": true,
@@ -540,7 +943,12 @@
         },
         "Pasto (Popayán)": {
           "caixas": [
-            [0.8215, -77.384, 1.3536, -77.0266]
+            [
+              0.8215,
+              -77.384,
+              1.3536,
+              -77.0266
+            ]
           ],
           "margemKm": 5,
           "isolada": true,
@@ -548,7 +956,12 @@
         },
         "Popayán": {
           "caixas": [
-            [2.3114, -76.7733, 2.5735, -76.3853]
+            [
+              2.3114,
+              -76.7733,
+              2.5735,
+              -76.3853
+            ]
           ],
           "margemKm": 5,
           "repetido": true,
@@ -556,14 +969,24 @@
         },
         "San Agustín (Popayán)": {
           "caixas": [
-            [1.6618, -76.6247, 2.1918, -76.1946]
+            [
+              1.6618,
+              -76.6247,
+              2.1918,
+              -76.1946
+            ]
           ],
           "margemKm": 5,
           "repetido": true
         },
         "Silvia (Popayán)": {
           "caixas": [
-            [2.5173, -76.5163, 2.7897, -76.1742]
+            [
+              2.5173,
+              -76.5163,
+              2.7897,
+              -76.1742
+            ]
           ],
           "margemKm": 5,
           "repetido": true,
@@ -571,7 +994,12 @@
         },
         "Villavieja (Popayán)": {
           "caixas": [
-            [3.1317, -75.2756, 3.4358, -75.0079]
+            [
+              3.1317,
+              -75.2756,
+              3.4358,
+              -75.0079
+            ]
           ],
           "margemKm": 5,
           "isolada": true,
@@ -585,7 +1013,12 @@
       "cidades": {
         "Leticia (Villavicencio)": {
           "caixas": [
-            [-4.2268, -69.9482, -4.1898, -69.9279]
+            [
+              -4.2268,
+              -69.9482,
+              -4.1898,
+              -69.9279
+            ]
           ],
           "margemKm": 5,
           "isolada": true,
@@ -593,7 +1026,12 @@
         },
         "San José del Guaviare (Villavicencio)": {
           "caixas": [
-            [2.5716, -72.6427, 2.5716, -72.6426]
+            [
+              2.5716,
+              -72.6427,
+              2.5716,
+              -72.6426
+            ]
           ],
           "margemKm": 10,
           "soPonto": true,
@@ -602,7 +1040,12 @@
         },
         "Villavicencio": {
           "caixas": [
-            [3.935, -73.7682, 4.2885, -73.175]
+            [
+              3.935,
+              -73.7682,
+              4.2885,
+              -73.175
+            ]
           ],
           "margemKm": 5,
           "repetido": true,
