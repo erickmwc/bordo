@@ -81,6 +81,162 @@
       },
       "semCerca": []
     },
+    "caribe": {
+      "vaoKm": 11.7,
+      "cidades": {
+        "Acandí (Cartagena)": {
+          "caixas": [
+            [8.2697, -77.4563, 8.6777, -77.0749]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Chocó"
+        },
+        "Barranquilla (Cartagena)": {
+          "caixas": [
+            [10.9139, -74.9191, 11.1054, -74.7558]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "repetido": true,
+          "divisao": "Atlántico"
+        },
+        "Cartagena": {
+          "caixas": [
+            [10.4266, -75.5442, 10.4266, -75.5442]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "repetido": true,
+          "divisao": "Bolívar"
+        },
+        "Ciénaga (Cartagena)": {
+          "caixas": [
+            [10.6077, -74.2849, 11.1056, -73.7651],
+            [7.3312, -75.7134, 7.42, -75.653],
+            [6.8896, -75.74, 6.9239, -75.699],
+            [6.9241, -76.2411, 6.959, -76.2123],
+            [6.6851, -75.9489, 6.7146, -75.9313]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "repetido": true
+        },
+        "Mahates (Cartagena)": {
+          "caixas": [
+            [10.0353, -75.2832, 10.3006, -75.0616]
+          ],
+          "margemKm": 5,
+          "divisao": "Bolívar"
+        },
+        "Maicao (Cartagena)": {
+          "caixas": [
+            [11.3773, -72.2388, 11.3773, -72.2388]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "isolada": true,
+          "divisao": "La Guajira"
+        },
+        "Manaure (Cartagena)": {
+          "caixas": [
+            [11.7771, -72.4469, 11.7771, -72.4469]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "isolada": true,
+          "divisao": "La Guajira"
+        },
+        "Mompós (Cartagena)": {
+          "caixas": [
+            [9.0174, -74.731, 9.2743, -74.3507]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Bolívar"
+        },
+        "Puerto Colombia (Cartagena)": {
+          "caixas": [
+            [10.9453, -74.9839, 11.0483, -74.8269]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "repetido": true
+        },
+        "Riohacha (Cartagena)": {
+          "caixas": [
+            [11.5065, -72.9438, 11.5602, -72.882]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "La Guajira"
+        },
+        "San Onofre (Cartagena)": {
+          "caixas": [
+            [9.623, -75.7042, 10.1455, -75.3356]
+          ],
+          "margemKm": 5,
+          "divisao": "Sucre"
+        },
+        "Santa Catalina (Cartagena)": {
+          "caixas": [
+            [10.5041, -75.3465, 10.8015, -75.2199]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Bolívar"
+        },
+        "Santa Marta (Cartagena)": {
+          "caixas": [
+            [11.0783, -74.2418, 11.2593, -74.14]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "repetido": true
+        },
+        "Santiago de Tolú (Cartagena)": {
+          "caixas": [
+            [9.393, -75.6178, 9.6684, -75.4391]
+          ],
+          "margemKm": 5,
+          "divisao": "Sucre"
+        },
+        "Turbaco (Cartagena)": {
+          "caixas": [
+            [10.2717, -75.4761, 10.4254, -75.2805]
+          ],
+          "margemKm": 5,
+          "divisao": "Bolívar"
+        },
+        "Unguía (Cartagena)": {
+          "caixas": [
+            [7.8474, -77.3013, 8.3495, -76.9383]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Chocó"
+        },
+        "Uribia (Cartagena)": {
+          "caixas": [
+            [11.7149, -72.2658, 11.7149, -72.2658]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "isolada": true,
+          "divisao": "La Guajira"
+        },
+        "Valledupar (Cartagena)": {
+          "caixas": [
+            [10.4221, -73.2969, 10.5021, -73.2211],
+            [4.1816, -77.1643, 4.1823, -77.1617]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "repetido": true
+        }
+      },
+      "semCerca": []
+    },
     "boyaca-e-cundinamarca": {
       "vaoKm": 7.2,
       "cidades": {
@@ -248,79 +404,6 @@
           ],
           "margemKm": 5,
           "divisao": "Cundinamarca"
-        }
-      },
-      "semCerca": []
-    },
-    "caribe": {
-      "vaoKm": 5,
-      "cidades": {
-        "Acandí (Cartagena)": {
-          "caixas": [
-            [8.2697, -77.4563, 8.6777, -77.0749]
-          ],
-          "margemKm": 5,
-          "isolada": true,
-          "divisao": "Chocó"
-        },
-        "Barranquilla (Cartagena)": {
-          "caixas": [
-            [10.9139, -74.9191, 11.1054, -74.7558]
-          ],
-          "margemKm": 5,
-          "isolada": true,
-          "repetido": true,
-          "divisao": "Atlántico"
-        },
-        "Cartagena": {
-          "caixas": [
-            [10.4266, -75.5442, 10.4266, -75.5442]
-          ],
-          "margemKm": 10,
-          "soPonto": true,
-          "repetido": true,
-          "divisao": "Bolívar"
-        },
-        "Mompós (Cartagena)": {
-          "caixas": [
-            [9.0174, -74.731, 9.2743, -74.3507]
-          ],
-          "margemKm": 5,
-          "isolada": true,
-          "divisao": "Bolívar"
-        },
-        "Riohacha (Cartagena)": {
-          "caixas": [
-            [11.5065, -72.9438, 11.5602, -72.882]
-          ],
-          "margemKm": 5,
-          "isolada": true,
-          "divisao": "La Guajira"
-        },
-        "Santa Marta (Cartagena)": {
-          "caixas": [
-            [11.0783, -74.2418, 11.2593, -74.14]
-          ],
-          "margemKm": 5,
-          "isolada": true,
-          "repetido": true
-        },
-        "Santiago de Tolú (Cartagena)": {
-          "caixas": [
-            [9.393, -75.6178, 9.6684, -75.4391]
-          ],
-          "margemKm": 5,
-          "isolada": true,
-          "divisao": "Sucre"
-        },
-        "Uribia (Cartagena)": {
-          "caixas": [
-            [11.7149, -72.2658, 11.7149, -72.2658]
-          ],
-          "margemKm": 10,
-          "soPonto": true,
-          "isolada": true,
-          "divisao": "La Guajira"
         }
       },
       "semCerca": []
