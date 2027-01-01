@@ -21,6 +21,7 @@ import { ROOT, gravarJson, lerJson } from './comum.mjs';
 import { REGRAS, escolher, nomeDoArquivo } from './escolher-fotos.mjs';
 import { aplicarEscolhas, lerLugares, montarPedido } from './fotos.mjs';
 import { folha, saturacoes } from './navegador.mjs';
+import { segundaBusca } from './fotos-segunda.mjs';
 
 const POR_LUGAR = 6;
 const MAX_OPENVERSE = 150;
@@ -384,12 +385,14 @@ function aplicar(pais) {
 
 async function main(args) {
   if (args.includes('--pedido')) {
-    const { paises, medir: medirJunto = false, folhas = false, revisao = false } = lerJson(path.join(ROOT, 'data/coleta/pedido-fotos.json'));
+    const { paises, medir: medirJunto = false, folhas = false, revisao = false, segunda = false } = lerJson(path.join(ROOT, 'data/coleta/pedido-fotos.json'));
     let falhas = 0;
     for (const pais of paises) {
       if (!/^[A-Z]{2}(-[A-Z]{2})?$/.test(pais)) throw new Error('País inválido no pedido');
       try {
-        if (revisao) await folhasDeRevisao(pais);
+        if (segunda)
+          await segundaBusca(pais, { registro: registroDo(pais), baixar: baixarMiniatura, miniatura });
+        else if (revisao) await folhasDeRevisao(pais);
         else if (folhas) await refazerFolhas(pais);
         else await rodar(pais, { medirJunto });
       } catch (err) {
