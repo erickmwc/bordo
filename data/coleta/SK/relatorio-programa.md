@@ -1,318 +1,4 @@
-# Relatório do programa: SK, etapa posicoes
-
-## cercar: ok
-
-```
-bratislava: 1 cidade(s) com cerca
-oeste-trnava-nitra-trencin: 13 cidade(s) com cerca
-centro-cidades-mineiras: 9 cidade(s) com cerca
-norte-zilina-orava-liptov: 10 cidade(s) com cerca
-tatras-e-spis: 12 cidade(s) com cerca
-leste-kosice-presov: 10 cidade(s) com cerca
-
-SK: 0 lugar(es) no guia, 0 negado(s), 0 para conferir.
-```
-
-## identidade: ok
-
-```
-1 área(s) para consultar
-overture: consultando a área 1 de 1...
-Overture 2026-12-16.0: 32333 registros na área, 22055 com site.
-openstreetmap: consultando a área 1 de 1...
-OpenStreetMap: 14225 registros com nome na área.
-
-castelo-de-bratislava (Bratislavský hrad)
-  posição CONFIRMADA: overture:meta e wikivoyage:es, a 13 m uma da outra
-  21 opção(ões), 13 com o mesmo nome
-
-katedrala-svateho-martina (Katedrála svätého Martina)
-  posição CONFIRMADA: openstreetmap e wikivoyage:de, a 7 m uma da outra
-  10 opção(ões), 10 com o mesmo nome
-  site citado: dom.fara.sk
-
-michalska-brana (Michalská brána)
-  posição CONFIRMADA: openstreetmap e overture:meta, a 2 m uma da outra
-  16 opção(ões), 14 com o mesmo nome
-  ATENÇÃO: sites diferentes citados: welcometobratislava.eu, cs.wikipedia.org
-
-stara-radnica (Stará radnica)
-  posição CONFIRMADA: wikipedia:sk e wikivoyage:it, a 6 m uma da outra
-  17 opção(ões), 9 com o mesmo nome
-  site citado: ru.wikipedia.org
-  2 de mesmo nome NEGADA(S), fora da cerca
-
-primacialny-palac (Primaciálny palác)
-  posição CONFIRMADA: openstreetmap e wikipedia:sk, a 22 m uma da outra
-  10 opção(ões), 10 com o mesmo nome
-  site citado: bratislava.sk
-
-hlavne-namestie (Hlavné námestie)
-  posição CONFIRMADA: wikipedia:sk e wikivoyage:de, a 4 m uma da outra
-  8 opção(ões), 7 com o mesmo nome
-  1 de mesmo nome NEGADA(S), fora da cerca
-
-hviezdoslavovo-namestie (Hviezdoslavovo námestie)
-  posição CONFIRMADA: wikipedia:sk e wikivoyage:de, a 10 m uma da outra
-  8 opção(ões), 7 com o mesmo nome
-  site citado: en.wikipedia.org
-
-kostol-svatej-alzbety (Kostol svätej Alžbety)
-  posição CONFIRMADA: openstreetmap e overture:meta, a 4 m uma da outra
-  13 opção(ões), 13 com o mesmo nome
-  ATENÇÃO: sites diferentes citados: modrykostol.fara.sk, fr.wikipedia.org
-
-most-snp (Most SNP)
-  posição CONFIRMADA: openstreetmap e wikivoyage:en, a 7 m uma da outra
-  24 opção(ões), 18 com o mesmo nome
-  site citado: en.wikipedia.org
-
-slavin (Slavín)
-  posição CONFIRMADA: openstreetmap e overture:meta, a 3 m uma da outra
-  17 opção(ões), 13 com o mesmo nome
-  site citado: sk.wikipedia.org
-
-devin (Devín)
-  posição CONFIRMADA: wikidata e wikivoyage:es, a 7 m uma da outra
-  34 opção(ões), 25 com o mesmo nome
-  ATENÇÃO: opções de mesmo nome a até 11 km uma da outra
-  ATENÇÃO: sites diferentes citados: muzeum.bratislava.sk, devin.sk, muzeum.sk
-
-slovenske-narodne-divadlo (Slovenské národné divadlo)
-  posição CONFIRMADA: wikipedia:sk e wikivoyage:de, a 10 m uma da outra
-  19 opção(ões), 14 com o mesmo nome
-  ATENÇÃO: opções de mesmo nome a até 1 km uma da outra
-  site citado: snd.sk
-
-slovak-national-philharmonic-orchestra (Slovenská filharmónia)
-  posição CONFIRMADA: wikipedia:en e wikivoyage:de, a 31 m uma da outra
-  8 opção(ões), 7 com o mesmo nome
-  site citado: filharmonia.sk
-
-palacio-de-grassalkovich (Grasalkovičov palác)
-  posição CONFIRMADA: wikipedia:sk e wikivoyage:de, a 5 m uma da outra
-  10 opção(ões), 9 com o mesmo nome
-  site citado: en.wikipedia.org
-
-mirbachov-palac (Mirbachov palác)
-  posição CONFIRMADA: overture:meta e wikipedia:sk, a 4 m uma da outra
-  10 opção(ões), 10 com o mesmo nome
-  site citado: gmb.sk
-
-galeria-nacional-eslovaca (Slovenská národná galéria)
-  posição CONFIRMADA: wikipedia:sk e wikivoyage:en, a 5 m uma da outra
-  13 opção(ões), 9 com o mesmo nome
-  site citado: sng.sk
-
-slovenske-narodne-muzeum-muzeum-zidovskej-kultury (Slovenské národné múzeum – Múzeum židovskej kultúry)
-  posição CONFIRMADA: overture:meta e wikipedia:en, a 7 m uma da outra
-  10 opção(ões), 8 com o mesmo nome
-  site citado: snm.sk
-
-ortodoxna-synagoga-v-bratislave (Ortodoxná synagóga v Bratislave)
-  posição CONFIRMADA: overture:meta e wikidata, a 2 m uma da outra
-  6 opção(ões), 6 com o mesmo nome
-  site citado: synagogue.sk
-
-mauzoleum-chatama-sofera (Mauzóleum Chatama Sófera)
-  posição CONFIRMADA: openstreetmap e wikidata, a 5 m uma da outra
-  8 opção(ões), 7 com o mesmo nome
-
-danubiana-meulensteen-art-museum (Danubiana Meulensteen Art Museum)
-  posição CONFIRMADA: overture:meta e wikivoyage:it, a 13 m uma da outra
-  12 opção(ões), 9 com o mesmo nome
-  ATENÇÃO: opções de mesmo nome a até 9 km uma da outra
-  site citado: danubiana.sk
-
-arbeiterdenkmal-man-at-work (Čumil)
-  posição CONFIRMADA: openstreetmap e wikivoyage:de, a 8 m uma da outra
-  4 opção(ões), 3 com o mesmo nome
-
-kostol-zvestovania-pana (Kostol Zvestovania Pána)
-  posição CONFIRMADA: wikidata e wikivoyage:en, a 3 m uma da outra
-  11 opção(ões), 10 com o mesmo nome
-  site citado: frantiskani.sk
-  1 de mesmo nome NEGADA(S), fora da cerca
-
-nedbalka-gallery (Nedbalka Gallery)
-  posição CONFIRMADA: openstreetmap e overture:meta, a 12 m uma da outra
-  3 opção(ões), 3 com o mesmo nome
-  site citado: nedbalka.sk
-
-eurovea (Eurovea)
-  posição CONFIRMADA: openstreetmap e wikivoyage:en, a 12 m uma da outra
-  19 opção(ões), 16 com o mesmo nome
-  site citado: eurovea.com
-
-sad-janka-krala (Sad Janka Kráľa)
-  posição CONFIRMADA: overture:meta e wikipedia:sk, a 40 m uma da outra
-  11 opção(ões), 9 com o mesmo nome
-  site citado: sk.wikipedia.org
-
-gerulata (Gerulata)
-  posição CONFIRMADA: wikidata e wikivoyage:en, a 52 m uma da outra
-  9 opção(ões), 8 com o mesmo nome
-
-devinska-kobyla (Devínska Kobyla)
-  posição CONFIRMADA: openstreetmap e wikipedia:sk, a 22 m uma da outra
-  15 opção(ões), 14 com o mesmo nome
-  site citado: en.wikipedia.org
-
-sandberg (Sandberg)
-  posição CONFIRMADA: overture:meta e wikidata, a 19 m uma da outra
-  7 opção(ões), 5 com o mesmo nome
-  site citado: sk.wikipedia.org
-  1 de mesmo nome NEGADA(S), fora da cerca
-
-slovenske-narodne-muzeum (Slovenské národné múzeum)
-  posição CONFIRMADA: wikipedia:sk e wikivoyage:de, a 5 m uma da outra
-  21 opção(ões), 9 com o mesmo nome
-  site citado: youtube.com
-
-aponiho-palac (Aponiho palác)
-  posição CONFIRMADA: openstreetmap e wikipedia:en, a 3 m uma da outra
-  10 opção(ões), 7 com o mesmo nome
-
-dom-u-dobreho-pastiera (Dom U dobrého pastiera)
-  posição CONFIRMADA: openstreetmap e wikipedia:sk, a 3 m uma da outra
-  9 opção(ões), 9 com o mesmo nome
-  site citado: sk.wikipedia.org
-
-palfiho-palac (Pálfiho palác)
-  posição CONFIRMADA: wikipedia:en e wikivoyage:it, a 7 m uma da outra
-  17 opção(ões), 17 com o mesmo nome
-
-kostol-svateho-jana-z-mathy (Kostol svätého Jána z Mathy)
-  posição CONFIRMADA: openstreetmap e overture:meta, a 8 m uma da outra
-  15 opção(ões), 14 com o mesmo nome
-  site citado: cs.wikipedia.org
-
-muzeum-dopravy-v-bratislave (Múzeum dopravy v Bratislave)
-  posição CONFIRMADA: overture:meta e wikidata, a 101 m uma da outra
-  8 opção(ões), 8 com o mesmo nome
-  site citado: stm-ke.sk
-
-kamzik (Kamzík)
-  posição CONFIRMADA: openstreetmap e wikipedia:en, a 9 m uma da outra
-  12 opção(ões), 10 com o mesmo nome
-
-zelezna-studienka (Železná studienka)
-  posição CONFIRMADA: overture:meta e wikipedia:en, a 21 m uma da outra
-  13 opção(ões), 8 com o mesmo nome
-  ATENÇÃO: opções de mesmo nome a até 8 km uma da outra
-  ATENÇÃO: sites diferentes citados: sk.wikipedia.org, zeleznastudnicka.com
-
-botanicka-zahrada (Botanická záhrada)
-  posição em dúvida: duas origens no mesmo ponto: uma copiou a outra
-  13 opção(ões), 10 com o mesmo nome
-  ATENÇÃO: opções de mesmo nome a até 3 km uma da outra
-  ATENÇÃO: sites diferentes citados: skrz.sk, uniba.sk
-  a posição que já estava preenchida foi mantida
-
-zlate-piesky (Zlaté piesky)
-  posição CONFIRMADA: openstreetmap e overture:meta, a 41 m uma da outra
-  28 opção(ões), 13 com o mesmo nome
-  ATENÇÃO: opções de mesmo nome a até 3 km uma da outra
-  ATENÇÃO: sites diferentes citados: network.as24.com, starz.sk
-
-stara-trznica (Stará tržnica)
-  posição CONFIRMADA: overture:meta e wikidata, a 10 m uma da outra
-  7 opção(ões), 5 com o mesmo nome
-  site citado: staratrznica.sk
-
-trhovisko-mileticova (Trhovisko Miletičova)
-  posição CONFIRMADA: openstreetmap e wikidata, a 52 m uma da outra
-  9 opção(ões), 6 com o mesmo nome
-  ATENÇÃO: sites diferentes citados: trhoviskaruzinov.sk, mileticka.sk
-
-ondrejsky-cintorin (Ondrejský cintorín)
-  posição CONFIRMADA: overture:meta e wikipedia:sk, a 8 m uma da outra
-  6 opção(ões), 6 com o mesmo nome
-  site citado: sk.wikipedia.org
-
-budova-slovenskeho-rozhlasu (Budova Slovenského rozhlasu)
-  posição CONFIRMADA: wikipedia:sk e wikivoyage:de, a 12 m uma da outra
-  13 opção(ões), 9 com o mesmo nome
-  site citado: en.wikipedia.org
-
-horsky-park (Horský park)
-  posição CONFIRMADA: openstreetmap e wikidata, a 12 m uma da outra
-  13 opção(ões), 7 com o mesmo nome
-  site citado: sk.wikipedia.org
-
-b-s-4-lany (B-S 4 „Lány“)
-  posição CONFIRMADA: overture:meta e wikipedia:sk, a 5 m uma da outra
-  7 opção(ões), 4 com o mesmo nome
-  site citado: bunkre.info
-
-feira-de-natal-de-bratislava (Bratislavské vianočné trhy)
-  posição em dúvida: sem duas origens independentes de acordo
-  0 opção(ões), 0 com o mesmo nome
-  nada achado; se o lugar tem outro nome, acrescente "outrosNomes": ["..."]
-  a posição que já estava preenchida foi mantida
-
-dias-da-coroacao-de-bratislava (Korunovačné slávnosti)
-  posição em dúvida: sem duas origens independentes de acordo
-  0 opção(ões), 0 com o mesmo nome
-  nada achado; se o lugar tem outro nome, acrescente "outrosNomes": ["..."]
-  a posição que já estava preenchida foi mantida
-
-43 de 46 posições confirmadas.
-```
-
-## marcar-posicoes: ok
-
-```
-confirmada  castelo-de-bratislava | overture:meta e wikivoyage:es concordam, a 13 m
-REPROVADA   katedrala-svateho-martina | mesmo ponto de: dias-da-coroacao-de-bratislava
-confirmada  michalska-brana | openstreetmap e overture:meta concordam, a 2 m
-confirmada  stara-radnica | wikipedia:sk e wikivoyage:it concordam, a 6 m
-confirmada  primacialny-palac | openstreetmap e wikipedia:sk concordam, a 22 m
-REPROVADA   hlavne-namestie | mesmo ponto de: feira-de-natal-de-bratislava
-confirmada  hviezdoslavovo-namestie | wikipedia:sk e wikivoyage:de concordam, a 10 m
-confirmada  kostol-svatej-alzbety | openstreetmap e overture:meta concordam, a 4 m
-confirmada  most-snp | openstreetmap e wikivoyage:en concordam, a 7 m
-confirmada  slavin | openstreetmap e overture:meta concordam, a 3 m
-confirmada  devin | wikidata e wikivoyage:es concordam, a 7 m
-confirmada  slovenske-narodne-divadlo | wikipedia:sk e wikivoyage:de concordam, a 10 m
-confirmada  slovak-national-philharmonic-orchestra | wikipedia:en e wikivoyage:de concordam, a 31 m
-confirmada  palacio-de-grassalkovich | wikipedia:sk e wikivoyage:de concordam, a 5 m
-confirmada  mirbachov-palac | overture:meta e wikipedia:sk concordam, a 4 m
-confirmada  galeria-nacional-eslovaca | wikipedia:sk e wikivoyage:en concordam, a 5 m
-confirmada  slovenske-narodne-muzeum-muzeum-zidovskej-kultury | overture:meta e wikipedia:en concordam, a 7 m
-confirmada  ortodoxna-synagoga-v-bratislave | overture:meta e wikidata concordam, a 2 m
-confirmada  mauzoleum-chatama-sofera | openstreetmap e wikidata concordam, a 5 m
-confirmada  danubiana-meulensteen-art-museum | overture:meta e wikivoyage:it concordam, a 13 m
-confirmada  arbeiterdenkmal-man-at-work | openstreetmap e wikivoyage:de concordam, a 8 m
-confirmada  kostol-zvestovania-pana | wikidata e wikivoyage:en concordam, a 3 m
-confirmada  nedbalka-gallery | openstreetmap e overture:meta concordam, a 12 m
-confirmada  eurovea | openstreetmap e wikivoyage:en concordam, a 12 m
-confirmada  sad-janka-krala | overture:meta e wikipedia:sk concordam, a 40 m
-confirmada  gerulata | wikidata e wikivoyage:en concordam, a 52 m
-confirmada  devinska-kobyla | openstreetmap e wikipedia:sk concordam, a 22 m
-confirmada  sandberg | overture:meta e wikidata concordam, a 19 m
-confirmada  slovenske-narodne-muzeum | wikipedia:sk e wikivoyage:de concordam, a 5 m
-confirmada  aponiho-palac | openstreetmap e wikipedia:en concordam, a 3 m
-confirmada  dom-u-dobreho-pastiera | openstreetmap e wikipedia:sk concordam, a 3 m
-confirmada  palfiho-palac | wikipedia:en e wikivoyage:it concordam, a 7 m
-confirmada  kostol-svateho-jana-z-mathy | openstreetmap e overture:meta concordam, a 8 m
-confirmada  muzeum-dopravy-v-bratislave | overture:meta e wikidata concordam, a 101 m
-confirmada  kamzik | openstreetmap e wikipedia:en concordam, a 9 m
-confirmada  zelezna-studienka | overture:meta e wikipedia:en concordam, a 21 m
-em dúvida   botanicka-zahrada | openstreetmap põe "Botanická záhrada" longe, a 2,5 km
-confirmada  zlate-piesky | openstreetmap e overture:meta concordam, a 41 m
-confirmada  stara-trznica | overture:meta e wikidata concordam, a 10 m
-confirmada  trhovisko-mileticova | openstreetmap e wikidata concordam, a 52 m
-confirmada  ondrejsky-cintorin | overture:meta e wikipedia:sk concordam, a 8 m
-confirmada  budova-slovenskeho-rozhlasu | wikipedia:sk e wikivoyage:de concordam, a 12 m
-confirmada  horsky-park | openstreetmap e wikidata concordam, a 12 m
-confirmada  b-s-4-lany | overture:meta e wikipedia:sk concordam, a 5 m
-REPROVADA   feira-de-natal-de-bratislava | mesmo ponto de: hlavne-namestie
-REPROVADA   dias-da-coroacao-de-bratislava | mesmo ponto de: katedrala-svateho-martina
-
-46 lugar(es) em candidatos.json: 41 confirmada(s), 0 provável(is), 1 em dúvida, 4 reprovada(s).
-Confirmadas mais prováveis entre os escolhidos para o guia: 41 de 46 (89,1%). Passa no mínimo de 70%.
-```
+# Relatório do programa: SK, etapa conferir
 
 ## baixar: ok
 
@@ -348,6 +34,10 @@ abriu                               katedrala-svateho-martina  https://sk.wikipe
 abriu                               katedrala-svateho-martina  https://en.wikipedia.org/wiki/St_Martin%27s_Cathedral,_Bratislava
 abriu                               michalska-brana  https://sk.wikipedia.org/wiki/Michalsk%C3%A1_br%C3%A1na
 abriu                               katedrala-svateho-martina  https://dom.fara.sk
+abriu                               michalska-brana  https://en.wikipedia.org/wiki/Michael%27s_Gate
+não existe ou site fora do ar       michalska-brana  https://muzeumbratislava.sk/en/michaels-tower  (o site respondeu com erro 410)
+abriu                               stara-radnica  https://sk.wikipedia.org/wiki/Star%C3%A1_radnica_(Bratislava)
+abriu                               stara-radnica  https://en.wikipedia.org/wiki/Old_Town_Hall_(Bratislava)
 abriu                               castelo-de-bratislava  https://www.visitbratislava.com/top-10-in-bratislava/
 abriu                               katedrala-svateho-martina  https://www.visitbratislava.com/top-10-in-bratislava/
 abriu                               stara-radnica  https://www.visitbratislava.com/top-10-in-bratislava/
@@ -357,18 +47,14 @@ abriu                               most-snp  https://www.visitbratislava.com/to
 abriu                               slavin  https://www.visitbratislava.com/top-10-in-bratislava/
 abriu                               palacio-de-grassalkovich  https://www.visitbratislava.com/top-10-in-bratislava/
 abriu                               eurovea  https://www.visitbratislava.com/top-10-in-bratislava/
-abriu                               michalska-brana  https://en.wikipedia.org/wiki/Michael%27s_Gate
-não existe ou site fora do ar       michalska-brana  https://muzeumbratislava.sk/en/michaels-tower  (o site respondeu com erro 410)
-abriu                               stara-radnica  https://sk.wikipedia.org/wiki/Star%C3%A1_radnica_(Bratislava)
 abriu                               devin  https://www.visitbratislava.com/sights-attractions/devin-castle/
-abriu                               stara-radnica  https://en.wikipedia.org/wiki/Old_Town_Hall_(Bratislava)
 não existe ou site fora do ar       stara-radnica  https://muzeumbratislava.sk/en/old-town-hall  (o site respondeu com erro 410)
 abriu                               primacialny-palac  https://sk.wikipedia.org/wiki/Primaci%C3%A1lny_pal%C3%A1c
 abriu                               primacialny-palac  https://en.wikipedia.org/wiki/Primate%27s_Palace,_Bratislava
 não existe ou site fora do ar       devin  https://muzeumbratislava.sk/hrad-devin  (o site respondeu com erro 410)
 abriu                               hlavne-namestie  https://sk.wikipedia.org/wiki/Hlavn%C3%A9_n%C3%A1mestie_(Bratislava)
-abriu                               aponiho-palac  https://www.visitbratislava.com/what-to-experience-in-bratislava/
 abriu                               hlavne-namestie  https://en.wikipedia.org/wiki/Hlavn%C3%A9_n%C3%A1mestie_(Bratislava)
+abriu                               aponiho-palac  https://www.visitbratislava.com/what-to-experience-in-bratislava/
 não existe ou site fora do ar       gerulata  https://muzeumbratislava.sk/muzeum-anticka-gerulata  (o site respondeu com erro 410)
 abriu                               primacialny-palac  https://de.wikivoyage.org/wiki/Bratislava
 abriu                               hlavne-namestie  https://de.wikivoyage.org/wiki/Bratislava
@@ -385,6 +71,8 @@ abriu                               zlate-piesky  https://de.wikivoyage.org/wiki
 abriu                               budova-slovenskeho-rozhlasu  https://de.wikivoyage.org/wiki/Bratislava
 abriu                               hviezdoslavovo-namestie  https://sk.wikipedia.org/wiki/Hviezdoslavovo_n%C3%A1mestie_(Bratislava)
 abriu                               hviezdoslavovo-namestie  https://en.wikipedia.org/wiki/Hviezdoslavovo_n%C3%A1mestie_(Bratislava)
+abriu                               kamzik  https://www.visitbratislava.com/sights-attractions/bratislava-forest-park/
+abriu                               zelezna-studienka  https://www.visitbratislava.com/sights-attractions/bratislava-forest-park/
 abriu                               devinska-kobyla  https://de.wikivoyage.org/wiki/Dev%C3%ADn
 abriu                               hlavne-namestie  https://it.wikivoyage.org/wiki/Bratislava
 abriu                               hviezdoslavovo-namestie  https://it.wikivoyage.org/wiki/Bratislava
@@ -393,79 +81,80 @@ abriu                               devinska-kobyla  https://it.wikivoyage.org/w
 abriu                               dom-u-dobreho-pastiera  https://it.wikivoyage.org/wiki/Bratislava
 abriu                               palfiho-palac  https://it.wikivoyage.org/wiki/Bratislava
 abriu                               kostol-svatej-alzbety  https://sk.wikipedia.org/wiki/Kostol_sv%C3%A4tej_Al%C5%BEbety_(Modr%C3%BD_kostol%C3%ADk)
-abriu                               feira-de-natal-de-bratislava  https://www.visitbratislava.com/events/main-christmas-market/
 abriu                               kostol-svatej-alzbety  https://en.wikipedia.org/wiki/Blue_Church
+abriu                               kostol-svatej-alzbety  https://modrykostol.fara.sk/
+abriu                               horsky-park  https://www.visitbratislava.com/sights-attractions/horsky-park/
 abriu                               most-snp  https://sk.wikipedia.org/wiki/Most_SNP
-abriu                               feira-de-natal-de-bratislava  https://www.visitbratislava.com/christmas-markets/
 abriu                               most-snp  https://en.wikipedia.org/wiki/Most_SNP
+abriu                               most-snp  http://www.u-f-o.sk/de/index.html
 abriu                               slavin  https://sk.wikipedia.org/wiki/Slav%C3%ADn_(Bratislava)
 abriu                               slavin  https://en.wikipedia.org/wiki/Slav%C3%ADn
+abriu                               feira-de-natal-de-bratislava  https://www.visitbratislava.com/events/main-christmas-market/
 abriu                               devin  https://sk.wikipedia.org/wiki/Dev%C3%ADn_(hrad)
-abriu                               dias-da-coroacao-de-bratislava  https://www.visitbratislava.com/events/bratislava-coronation-days/
-abriu                               devin  https://en.wikipedia.org/wiki/Dev%C3%ADn_Castle
-abriu                               slovenske-narodne-divadlo  https://sk.wikipedia.org/wiki/Slovensk%C3%A9_n%C3%A1rodn%C3%A9_divadlo
-abriu                               slovenske-narodne-divadlo  https://en.wikipedia.org/wiki/Slovak_National_Theatre
-abriu                               most-snp  http://www.u-f-o.sk/de/index.html
-abriu                               slovak-national-philharmonic-orchestra  https://sk.wikipedia.org/wiki/Slovensk%C3%A1_filharm%C3%B3nia
-não existe ou site fora do ar       kostol-svatej-alzbety  https://modrykostol.fara.sk/  (o site demorou demais para responder)
-abriu                               slovak-national-philharmonic-orchestra  https://en.wikipedia.org/wiki/Slovak_Philharmonic
-abriu                               slovenske-narodne-divadlo  http://www.snd.sk
-abriu                               palacio-de-grassalkovich  https://sk.wikipedia.org/wiki/Grasalkovi%C4%8Dov_pal%C3%A1c
 abriu                               slavin  http://bratislava-slovakia.eu/places/sightseeing/slavin
+abriu                               devin  https://en.wikipedia.org/wiki/Dev%C3%ADn_Castle
+abriu                               feira-de-natal-de-bratislava  https://www.visitbratislava.com/christmas-markets/
+abriu                               palacio-de-grassalkovich  http://bratislava-slovakia.eu/places/sightseeing/presidential-grassalkovich-palace-garden
+abriu                               slovenske-narodne-divadlo  https://sk.wikipedia.org/wiki/Slovensk%C3%A9_n%C3%A1rodn%C3%A9_divadlo
+abriu                               slovenske-narodne-divadlo  http://www.snd.sk
+abriu                               slovenske-narodne-divadlo  https://en.wikipedia.org/wiki/Slovak_National_Theatre
 abriu                               slovak-national-philharmonic-orchestra  http://www.filharmonia.sk/
 recusada pelo site                  mirbachov-palac  https://www.gmb.sk/en  (o site recusou o pedido (erro 403))
+abriu                               slovak-national-philharmonic-orchestra  https://sk.wikipedia.org/wiki/Slovensk%C3%A1_filharm%C3%B3nia
+abriu                               slovak-national-philharmonic-orchestra  https://en.wikipedia.org/wiki/Slovak_Philharmonic
+abriu                               dias-da-coroacao-de-bratislava  https://www.visitbratislava.com/events/bratislava-coronation-days/
+abriu                               palacio-de-grassalkovich  https://sk.wikipedia.org/wiki/Grasalkovi%C4%8Dov_pal%C3%A1c
+abriu                               galeria-nacional-eslovaca  http://www.sng.sk/
 abriu                               palacio-de-grassalkovich  https://en.wikipedia.org/wiki/Grassalkovich_Palace
 abriu                               mirbachov-palac  https://sk.wikipedia.org/wiki/Mirbachov_pal%C3%A1c
-abriu                               palacio-de-grassalkovich  http://bratislava-slovakia.eu/places/sightseeing/presidential-grassalkovich-palace-garden
-abriu                               mirbachov-palac  https://en.wikipedia.org/wiki/Mirbach_Palace
-abriu                               galeria-nacional-eslovaca  http://www.sng.sk/
-abriu                               galeria-nacional-eslovaca  https://sk.wikipedia.org/wiki/Slovensk%C3%A1_n%C3%A1rodn%C3%A1_gal%C3%A9ria
-abriu                               galeria-nacional-eslovaca  https://en.wikipedia.org/wiki/Slovak_National_Gallery
 abriu                               slovenske-narodne-muzeum-muzeum-zidovskej-kultury  https://www.snm.sk/?about-the-museum-11
-abriu                               slovenske-narodne-muzeum-muzeum-zidovskej-kultury  https://sk.wikipedia.org/wiki/Slovensk%C3%A9_n%C3%A1rodn%C3%A9_m%C3%BAzeum_%E2%80%93_M%C3%BAzeum_%C5%BEidovskej_kult%C3%BAry
-abriu                               slovenske-narodne-muzeum-muzeum-zidovskej-kultury  https://en.wikipedia.org/wiki/Museum_of_Jewish_Culture
+abriu                               mirbachov-palac  https://en.wikipedia.org/wiki/Mirbach_Palace
+abriu                               galeria-nacional-eslovaca  https://sk.wikipedia.org/wiki/Slovensk%C3%A1_n%C3%A1rodn%C3%A1_gal%C3%A9ria
 abriu                               ortodoxna-synagoga-v-bratislave  http://www.synagogue.sk/
 abriu                               slovenske-narodne-muzeum  https://www.snm.sk/
-abriu                               ortodoxna-synagoga-v-bratislave  https://sk.wikipedia.org/wiki/Ortodoxn%C3%A1_synag%C3%B3ga_v_Bratislave
+abriu                               galeria-nacional-eslovaca  https://en.wikipedia.org/wiki/Slovak_National_Gallery
 abriu                               danubiana-meulensteen-art-museum  http://www.danubiana.sk
-abriu                               ortodoxna-synagoga-v-bratislave  https://en.wikipedia.org/wiki/Heydukova_Street_Synagogue
+abriu                               slovenske-narodne-muzeum-muzeum-zidovskej-kultury  https://en.wikipedia.org/wiki/Museum_of_Jewish_Culture
 abriu                               arbeiterdenkmal-man-at-work  https://slovakia.travel/en/in-the-streets-of-bratislavas-old-town
-abriu                               mauzoleum-chatama-sofera  https://sk.wikipedia.org/wiki/Mauz%C3%B3leum_Chatama_Sofera
-abriu                               mauzoleum-chatama-sofera  https://en.wikipedia.org/wiki/Chatam_Sofer_Memorial
+abriu                               slovenske-narodne-muzeum-muzeum-zidovskej-kultury  https://sk.wikipedia.org/wiki/Slovensk%C3%A9_n%C3%A1rodn%C3%A9_m%C3%BAzeum_%E2%80%93_M%C3%BAzeum_%C5%BEidovskej_kult%C3%BAry
 abriu                               mauzoleum-chatama-sofera  http://www.chatamsofer.sk
+abriu                               ortodoxna-synagoga-v-bratislave  https://sk.wikipedia.org/wiki/Ortodoxn%C3%A1_synag%C3%B3ga_v_Bratislave
+abriu                               ortodoxna-synagoga-v-bratislave  https://en.wikipedia.org/wiki/Heydukova_Street_Synagogue
 abriu                               kostol-zvestovania-pana  http://www.frantiskani.sk
+abriu                               nedbalka-gallery  https://www.nedbalka.sk
+abriu                               mauzoleum-chatama-sofera  https://sk.wikipedia.org/wiki/Mauz%C3%B3leum_Chatama_Sofera
+abriu                               kostol-svateho-jana-z-mathy  https://podhradie.fara.sk/
+abriu                               mauzoleum-chatama-sofera  https://en.wikipedia.org/wiki/Chatam_Sofer_Memorial
 abriu                               danubiana-meulensteen-art-museum  https://sk.wikipedia.org/wiki/Danubiana_Meulensteen_Art_Museum
 abriu                               kostol-zvestovania-pana  https://en.wikipedia.org/wiki/Franciscan_Church,_Bratislava
-abriu                               nedbalka-gallery  https://www.nedbalka.sk
-abriu                               kostol-zvestovania-pana  https://sk.wikipedia.org/wiki/Kostol_Zvestovania_P%C3%A1na_(Bratislava)
-abriu                               kostol-svateho-jana-z-mathy  https://podhradie.fara.sk/
-abriu                               eurovea  https://en.wikipedia.org/wiki/Eurovea_City
 abriu                               eurovea  http://www.eurovea.com/
+abriu                               kostol-zvestovania-pana  https://sk.wikipedia.org/wiki/Kostol_Zvestovania_P%C3%A1na_(Bratislava)
+abriu                               eurovea  https://en.wikipedia.org/wiki/Eurovea_City
 abriu                               eurovea  https://sk.wikipedia.org/wiki/Eurovea
 abriu                               sad-janka-krala  https://en.wikipedia.org/wiki/Janko_Kr%C3%A1%C4%BE_Park
+abriu                               muzeum-dopravy-v-bratislave  http://www.muzeumdopravy.com/
 abriu                               sad-janka-krala  https://sk.wikipedia.org/wiki/Sad_Janka_Kr%C3%A1%C4%BEa
 abriu                               gerulata  https://en.wikipedia.org/wiki/Gerulata
 abriu                               gerulata  https://sk.wikipedia.org/wiki/Gerulata
 abriu                               devinska-kobyla  https://en.wikipedia.org/wiki/Dev%C3%ADnska_Kobyla
-abriu                               muzeum-dopravy-v-bratislave  http://www.muzeumdopravy.com/
+abriu                               stara-trznica  http://www.staratrznica.sk/
 abriu                               devinska-kobyla  https://sk.wikipedia.org/wiki/Dev%C3%ADnska_Kobyla_(vrch)
+abriu                               trhovisko-mileticova  https://www.trhoviskaruzinov.sk/
 abriu                               sandberg  https://en.wikipedia.org/wiki/Sandberg_(sandstone_hill)
 abriu                               sandberg  https://sk.wikipedia.org/wiki/Sandberg
 abriu                               slovenske-narodne-muzeum  https://en.wikipedia.org/wiki/Slovak_National_Museum
-abriu                               stara-trznica  http://www.staratrznica.sk/
+abriu                               b-s-4-lany  https://mpo.sk/services/muzeum-b-s-4/
 abriu                               slovenske-narodne-muzeum  https://sk.wikipedia.org/wiki/Slovensk%C3%A9_n%C3%A1rodn%C3%A9_m%C3%BAzeum
-abriu                               trhovisko-mileticova  https://www.trhoviskaruzinov.sk/
 abriu                               aponiho-palac  https://en.wikipedia.org/wiki/Apponyi_Palace
 abriu                               aponiho-palac  https://sk.wikipedia.org/wiki/Aponiho_pal%C3%A1c
 abriu                               dom-u-dobreho-pastiera  https://en.wikipedia.org/wiki/House_of_the_Good_Shepherd
-abriu                               b-s-4-lany  https://mpo.sk/services/muzeum-b-s-4/
 abriu                               dom-u-dobreho-pastiera  https://sk.wikipedia.org/wiki/Dom_U_dobr%C3%A9ho_pastiera
 abriu                               palfiho-palac  https://en.wikipedia.org/wiki/Johann_P%C3%A1lffy_Palace
 abriu                               palfiho-palac  https://sk.wikipedia.org/wiki/P%C3%A1lffyho_pal%C3%A1c_(Pansk%C3%A1)
 abriu                               kostol-svateho-jana-z-mathy  https://en.wikipedia.org/wiki/Old_Cathedral_of_Saint_John_of_Matha_and_Saint_Felix_of_Valois
+não existe ou site fora do ar       zlate-piesky  http://www.starz.sk  (o site demorou demais para responder)
 abriu                               kostol-svateho-jana-z-mathy  https://sk.wikipedia.org/wiki/Kostol_sv%C3%A4t%C3%A9ho_J%C3%A1na_z_Mathy_(Bratislava)
 abriu                               muzeum-dopravy-v-bratislave  https://en.wikipedia.org/wiki/Bratislava_Transport_Museum
-não existe ou site fora do ar       zlate-piesky  http://www.starz.sk  (o site demorou demais para responder)
 abriu                               muzeum-dopravy-v-bratislave  https://sk.wikipedia.org/wiki/M%C3%BAzeum_dopravy_v_Bratislave
 abriu                               botanicka-zahrada  https://en.wikipedia.org/wiki/Botanical_Garden_of_the_Comenius_University
 abriu                               kamzik  https://sk.wikipedia.org/wiki/Kamz%C3%ADk_(vrch)
@@ -482,21 +171,44 @@ abriu                               horsky-park  https://sk.wikipedia.org/wiki/H
 abriu                               b-s-4-lany  https://sk.wikipedia.org/wiki/B-S_4_L%C3%A1ny
 
 46 lugar(es):
-  abriu: 155
+  abriu: 159
   vazia: 0
   recusada pelo site: 1
   bloqueada pela rede deste ambiente: 0
-  não existe ou site fora do ar: 7
+  não existe ou site fora do ar: 6
 ```
 
-## trechos: ok
+## conferir: terminou com avisos ou erro
 
 ```
-46 lugar(es):
-  com trechos: 44
-    com história: 43
-    com o que se vê: 27
-  com página, mas sem parágrafo útil: 2
-  sem página baixada: 0
-Gravado em cache/coleta/SK/trechos-bratislava.json
+REPROVADO  bratislava.json | michalska-brana | editorial.historia | 1º: o trecho não existe na página baixada: "Built about the year 1300, its present shape is the result of baroque reconstruc" [bate 78 de 79 letras; depois vem: ,whenthestatueofst.michaelandthedragonwa; página com 7053 letras]
+REPROVADO  bratislava.json | michalska-brana | editorial.combinaCom | slug desconhecido: muzeum-farmacie
+REPROVADO  bratislava.json | devin | endereco | número do valor que não aparece no trecho: 1050
+REPROVADO  bratislava.json | devin | editorial.historia | 2º: o trecho não existe na página baixada: "The ruins later became a symbol for the Slovak national movement." [bate 54 de 55 letras; depois vem: andarenowoneofthecountry’smostimportanta; página com 3340 letras]
+REPROVADO  bratislava.json | slovenske-narodne-divadlo | editorial.historia | 1º: o trecho não existe na página baixada: "The Neo-Renaissance structure was built in 1885–1886 during the time of Austria-" [bate 76 de 77 letras; depois vem: ,basedonadesignbytheviennesearchitectsfe; página com 7142 letras]
+REPROVADO  bratislava.json | slovenske-narodne-divadlo | editorial.historia | 2º: o trecho não existe na página baixada: "It was opened as the "City Theatre" on 22 September 1886, with the opera Bánk bá" [bate 79 de 80 letras; depois vem: ,whichisoneofthemostimportanthungarianop; página com 7142 letras]
+REPROVADO  bratislava.json | slovak-national-philharmonic-orchestra | endereco | o trecho não existe na página baixada: "Námestie Eugena Suchoňa 1, 816 01 Bratislava" [bate 22 de 38 letras; depois vem: 81601bratislavatel.:00421/2/20475233vstu; página com 4603 letras]
+REPROVADO  bratislava.json | mirbachov-palac | editorial.oQueSeVe | 2º: o trecho não existe na página baixada: "The courtyard's main feature is a fountain with a copy of Viktor Tilgner's sculp" [bate 6 de 90 letras; depois vem: ?; página com 9936 letras]
+REPROVADO  bratislava.json | galeria-nacional-eslovaca | endereco | o trecho não existe na página baixada: "Rázusovo nábrežie 2, Bratislava" [bate 17 de 28 letras; depois vem: bratislavakontaktneudajevsetkypracoviska; página com 2585 letras]
+REPROVADO  bratislava.json | galeria-nacional-eslovaca | editorial.historia | 2º: o trecho não existe na página baixada: "The Esterházy Palace was reconstructed for the purposes of the gallery in the 19" [bate 70 de 71 letras; depois vem: andamodernextensionwasaddedinthe1970s.[1; página com 3755 letras]
+REPROVADO  bratislava.json | slovenske-narodne-muzeum-muzeum-zidovskej-kultury | editorial.historia | 1º: o trecho não existe na página baixada: "Opened in 1993, it is a component of the Slovak National Museum, and its directo" [bate 80 de 81 letras; depois vem: [sk].[1][2][3]history[edit]themuseumofje; página com 5129 letras]
+REPROVADO  bratislava.json | ortodoxna-synagoga-v-bratislave | editorial.oQueSeVe | 2º: o trecho não existe na página baixada: "The building also houses the Bratislava Jewish Community Museum, installed upsta" [bate 73 de 74 letras; depois vem: ,withapermanentexhibition“thejewsofbrati; página com 5442 letras]
+REPROVADO  bratislava.json | mauzoleum-chatama-sofera | endereco | o trecho não existe na página baixada: "Location: Nábrežie armádneho generála Ludvíka Svobodu Street" [bate 8 de 54 letras; depois vem: ?; página com 8696 letras]
+REPROVADO  bratislava.json | nedbalka-gallery | editorial.oQueSeVe | 1º: o trecho não existe na página baixada: "Galéria Nedbalka sprístupňuje diela slovenských autorov, ktorí vytvorili časť ná" [bate 15 de 94 letras; depois vem: domovstalaexpoziciaaktualnavystavanavsti; página com 2037 letras]
+REPROVADO  bratislava.json | sad-janka-krala | editorial.historia | 1º: o trecho não existe na página baixada: "The park was established in 1774–76 with the intention of creating a park for th" [bate 30 de 74 letras; depois vem: [6]withtheintentionofcreatingaparkforthe; página com 4112 letras]
+REPROVADO  bratislava.json | sad-janka-krala | editorial.historia | 1º: número ou data do texto que não aparece no trecho: 1776
+REPROVADO  bratislava.json | sad-janka-krala | editorial.historia | 2º: o trecho não existe na página baixada: "The park attained its present-day shape in 1839, and was revamped in the 1970s." [bate 41 de 66 letras; depois vem: [7]andwasrevampedinthe1970s.[8]thepetrza; página com 4112 letras]
+REPROVADO  bratislava.json | gerulata | editorial.oQueSeVe | 1º: o trecho não existe na página baixada: "Archaeologists have unearthed its remnants and their discoveries are on exhibiti" [bate 92 de 93 letras; depois vem: ,whichisopeninsummerandcanbefoundbehindt; página com 4806 letras]
+REPROVADO  bratislava.json | aponiho-palac | endereco | número do valor que não aparece no trecho: 577, 1
+REPROVADO  bratislava.json | dom-u-dobreho-pastiera | editorial.oQueSeVe | 1º: o trecho não existe na página baixada: "Today, the house is home to the Museum of Clocks." [bate 39 de 40 letras; depois vem: ,whichexhibitsantiqueclocksmadefrom17tht; página com 4129 letras]
+REPROVADO  bratislava.json | palfiho-palac | editorial.oQueSeVe | 1º: o trecho não existe na página baixada: "Visitors can see three permanent exhibitions of the Bratislava City Gallery, alo" [bate 2 de 90 letras; depois vem: ?; página com 4146 letras]
+REPROVADO  bratislava.json | botanicka-zahrada | editorial.oQueSeVe | 1º: o trecho não existe na página baixada: "Outdoor expositions feature among others a small japanese garden and a rosarium " [bate 93 de 94 letras; depois vem: ,oneofthemostpopularpartsofthegarden.det; página com 7322 letras]
+REPROVADO  bratislava.json | zlate-piesky | editorial.historia | 1º: número ou data do texto que não aparece no trecho: 1950
+REPROVADO  bratislava.json | stara-trznica | endereco | número do valor que não aparece no trecho: 811, 01
+REPROVADO  bratislava.json | stara-trznica | editorial.oQueSeVe | 1º: o trecho não existe na página baixada: "Mestské centrum poskytujúce trhy, služby a kultúrne podujatia." [bate 14 de 55 letras; depois vem: 20.april2026pozritesasnami,akosazoschatr; página com 1366 letras]
+REPROVADO  bratislava.json | feira-de-natal-de-bratislava | editorial.oQueSeVe | 1º: o trecho não existe na página baixada: "The Bratislava Christmas Markets will once again bring festive cheer to Main Squ" [bate 3 de 92 letras; depois vem: ?; página com 2859 letras]
+
+45 lugar(es): 28 campo(s) encontrado(s), 242 vazio(s), 6 reprovado(s).
+Editorial: 165 item(ns), 17 reprovado(s).
+Resultado: NÃO passou.
 ```

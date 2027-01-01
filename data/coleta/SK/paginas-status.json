@@ -2,11 +2,11 @@
   "pais": "SK",
   "atualizadoEm": "2027-01-01",
   "resumo": {
-    "abriu": 155,
+    "abriu": 159,
     "vazia": 0,
     "recusada": 1,
     "bloqueada": 0,
-    "falhou": 7
+    "falhou": 6
   },
   "paginas": [
     {
@@ -313,8 +313,9 @@
       "slug": "kostol-svatej-alzbety",
       "url": "https://modrykostol.fara.sk/",
       "tipo": "oficial",
-      "estado": "falhou",
-      "motivo": "o site demorou demais para responder",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 2166,
       "data": "2027-01-01"
     },
     {
@@ -1278,11 +1279,29 @@
     },
     {
       "slug": "kamzik",
+      "url": "https://www.visitbratislava.com/sights-attractions/bratislava-forest-park/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3999,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "kamzik",
       "url": "https://sk.wikipedia.org/wiki/Kamz%C3%ADk_(vrch)",
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 9648,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "zelezna-studienka",
+      "url": "https://www.visitbratislava.com/sights-attractions/bratislava-forest-park/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3999,
       "data": "2027-01-01"
     },
     {
@@ -1436,6 +1455,15 @@
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 57006,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "horsky-park",
+      "url": "https://www.visitbratislava.com/sights-attractions/horsky-park/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3548,
       "data": "2027-01-01"
     },
     {
