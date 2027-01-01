@@ -39,3 +39,11 @@
 - Lido pelos trechos do programa. Várias fontes são só a Wikipédia em eslovaco. Notas, esforço, duração e melhores meses são o padrão da categoria.
 - `outrosNomes` em eslovaco acrescentados em lugares sem ponto, das páginas `/sk/` do visitbratislava.com. Nos outros, o `localName` já é o nome da página.
 - `coleta:conferir` passou (202 lugares, 0 reprovados).
+
+## Posições revisadas (01/01/2027)
+
+- Reprovados: 7 → 0. Cinco eram de bairros da ponta de Bratislava (Čunovo, Devín, tríplice fronteira), postos em `liberados` na cerca. Aspremont e o monumento a Petőfi tinham o mesmo ponto: o palácio passou a usar o do OpenStreetMap.
+- `devinske-jazero`: ponto trocado pelo do OpenStreetMap (a Wikipédia concorda); o antigo ficava a 3 km.
+- Lugares em dúvida ou sem ponto: usado o ponto do link de mapa da página do lugar no visitbratislava.com (`posicaoFonte`). Vários ficaram só com essa fonte.
+- Mudaram mais de 500 m, conferir no mapa: `museum-of-trade` (7,4 km), `bratislavsky-lesny-park` (1,9 km), `bade-erlebnispark-divoka-voda` (1,3 km), `zoologicka-zahrada-bratislava` (535 m).
+- Posições: 188 de 243 confirmadas ou prováveis (77,3%). Guia com 200 lugares. `jardim-magico-rudavsky` ganhou ponto, mas não tem texto que sirva de resumo.

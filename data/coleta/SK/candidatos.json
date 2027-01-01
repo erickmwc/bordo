@@ -11916,8 +11916,8 @@
       "category": "park",
       "tipo": "parque",
       "grande": true,
-      "lat": 48.205278,
-      "lng": 17.093056,
+      "lat": 48.1900744,
+      "lng": 17.0818556,
       "posicaoConfirmada": false,
       "wikipediaTitle": "Bratislavský lesný park",
       "wikipediaLang": "en",
@@ -12049,12 +12049,13 @@
       ],
       "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
-        "só a própria fonte da posição a apoia (overture:meta, wikimedia)"
+        "overture:meta põe \"Bratislavský lesný park\" longe, a 1,9 km"
       ],
       "baseCity": "Bratislava",
       "city": "Bratislava",
       "nivel": "se sobrar tempo",
-      "porQueEntra": "A floresta nas colinas da cidade, com trilhas."
+      "porQueEntra": "A floresta nas colinas da cidade, com trilhas.",
+      "posicaoFonte": "https://www.visitbratislava.com/sights-attractions/bratislava-forest-park/"
     },
     {
       "slug": "laurinska-brana",
@@ -14412,9 +14413,9 @@
       "regionId": "bratislava",
       "category": "museum",
       "tipo": "museu",
-      "lat": 48.144249,
-      "lng": 17.107772,
-      "posicaoConfirmada": false,
+      "lat": 48.1289979,
+      "lng": 17.2047202,
+      "posicaoConfirmada": true,
       "importancia": {
         "nota": 43,
         "idiomasNaWikipedia": 0,
@@ -14485,14 +14486,15 @@
           "distanciasM": [7387, 0]
         }
       ],
-      "posicaoSituacao": "em_duvida",
+      "posicaoSituacao": "confirmada",
       "posicaoMotivos": [
-        "só a própria fonte da posição a apoia (overture:meta)"
+        "overture:meta e visitbratislava.com concordam, a 10 m"
       ],
       "baseCity": "Bratislava",
       "city": "Bratislava",
       "nivel": "pouco conhecido",
-      "porQueEntra": "Museu pequeno sobre a história do comércio."
+      "porQueEntra": "Museu pequeno sobre a história do comércio.",
+      "posicaoFonte": "https://www.visitbratislava.com/sights-attractions/museum-of-trade/"
     },
     {
       "slug": "kostol-svateho-stefana",
@@ -15704,9 +15706,9 @@
       "regionId": "bratislava",
       "category": "church",
       "tipo": "templo ou igreja",
-      "lat": 48.145516,
-      "lng": 17.113169,
-      "posicaoConfirmada": false,
+      "lat": 48.1455898,
+      "lng": 17.1132962,
+      "posicaoConfirmada": true,
       "wikipediaTitle": "Kostol svätého Ladislava (Bratislava)",
       "wikipediaLang": "sk",
       "importancia": {
@@ -15811,14 +15813,15 @@
           "distanciasM": [98, 97, 97, 97, 0]
         }
       ],
-      "posicaoSituacao": "em_duvida",
+      "posicaoSituacao": "confirmada",
       "posicaoMotivos": [
-        "só a própria fonte da posição a apoia (overture:meta, wikimedia)"
+        "overture:meta e visitbratislava.com concordam, a 12 m"
       ],
       "baseCity": "Bratislava",
       "city": "Bratislava",
       "nivel": "pouco conhecido",
-      "porQueEntra": "Igreja do centro ampliado."
+      "porQueEntra": "Igreja do centro ampliado.",
+      "posicaoFonte": "https://www.visitbratislava.com/sights-attractions/church-of-st-ladislaus/"
     },
     {
       "slug": "bratislavske-babkove-divadlo",
@@ -17546,9 +17549,9 @@
       "regionId": "bratislava",
       "category": "monument",
       "tipo": "palácio",
-      "lat": 48.1504,
-      "lng": 17.1178,
-      "posicaoConfirmada": false,
+      "lat": 48.150393,
+      "lng": 17.118094,
+      "posicaoConfirmada": true,
       "wikipediaTitle": "Aspremont Summer Palace",
       "wikipediaLang": "en",
       "importancia": {
@@ -17654,19 +17657,15 @@
           "distanciasM": [38, 16, 14, 14, 0, 0]
         }
       ],
-      "posicaoSituacao": "reprovada",
+      "posicaoSituacao": "confirmada",
       "posicaoMotivos": [
-        "mesmo ponto de: pomnik-sandora-petofiho"
+        "openstreetmap e wikidata concordam, a 22 m"
       ],
-      "posicaoSugerida": {
-        "origem": "openstreetmap",
-        "lat": 48.150393,
-        "lng": 17.118094
-      },
       "baseCity": "Bratislava",
       "city": "Bratislava",
       "nivel": "pouco conhecido",
-      "porQueEntra": "Palácio visto de fora."
+      "porQueEntra": "Palácio visto de fora.",
+      "posicaoFonte": "openstreetmap"
     },
     {
       "slug": "kutscherfeldov-palac",
@@ -18381,19 +18380,14 @@
           "distanciasM": [18423, 0]
         }
       ],
-      "posicaoSituacao": "reprovada",
+      "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
-        "fora da cerca da cidade \"Bratislava\": a 5,6 km dela"
+        "sem fonte anotada: o único apoio, overture:meta \"Čunovské jazerá\" a 901 m, pode ser a própria fonte"
       ],
       "baseCity": "Bratislava",
       "city": "Bratislava",
       "nivel": "pouco conhecido",
-      "porQueEntra": "Lagos no extremo sul da cidade.",
-      "posicaoSugerida": {
-        "origem": "overture:meta",
-        "lat": 48.038486,
-        "lng": 17.174087
-      }
+      "porQueEntra": "Lagos no extremo sul da cidade."
     },
     {
       "slug": "most-apollo",
@@ -21743,9 +21737,9 @@
       "category": "park",
       "tipo": "lago",
       "grande": true,
-      "lat": 48.275,
-      "lng": 16.9508,
-      "posicaoConfirmada": false,
+      "lat": 48.250492,
+      "lng": 16.96104,
+      "posicaoConfirmada": true,
       "wikipediaTitle": "Devínske",
       "wikipediaLang": "en",
       "importancia": {
@@ -21958,19 +21952,15 @@
       "mesmoNomeQue": [
         "devinske-jazero-2"
       ],
-      "posicaoSituacao": "reprovada",
+      "posicaoSituacao": "confirmada",
       "posicaoMotivos": [
-        "fora da cerca da cidade \"Bratislava\": a 6,9 km dela"
+        "openstreetmap e overture:meta concordam, a 90 m"
       ],
       "baseCity": "Bratislava",
       "city": "Bratislava",
       "nivel": "pouco conhecido",
       "porQueEntra": "Lago perto do rio Morava.",
-      "posicaoSugerida": {
-        "origem": "openstreetmap",
-        "lat": 48.250492,
-        "lng": 16.96104
-      }
+      "posicaoFonte": "openstreetmap"
     },
     {
       "slug": "erdodyho-palac",
@@ -22290,19 +22280,14 @@
       "mesmoNomeQue": [
         "kostol-svateho-michala-archanjela-2"
       ],
-      "posicaoSituacao": "reprovada",
+      "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
-        "fora da cerca da cidade \"Bratislava\": a 5,7 km dela"
+        "overture:meta põe \"Kostol sv. Michala\" longe, a 16,7 km"
       ],
       "baseCity": "Bratislava",
       "city": "Bratislava",
       "nivel": "pouco conhecido",
-      "porQueEntra": "Igreja da vila de Čunovo.",
-      "posicaoSugerida": {
-        "origem": "overture:meta",
-        "lat": 48.150997,
-        "lng": 17.061799
-      }
+      "porQueEntra": "Igreja da vila de Čunovo."
     },
     {
       "slug": "kostol-svatych-petra-a-pavla",
@@ -26538,8 +26523,8 @@
       "regionId": "bratislava",
       "category": "attraction",
       "tipo": "atração",
-      "lat": 48.031436,
-      "lng": 17.229953,
+      "lat": 48.0247497,
+      "lng": 17.2154658,
       "posicaoConfirmada": false,
       "importancia": {
         "nota": 20,
@@ -26570,14 +26555,15 @@
         }
       ],
       "opcoesDePosicao": [],
-      "posicaoSituacao": "reprovada",
+      "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
-        "fora da cerca da cidade \"Bratislava\": a 5,8 km dela"
+        "nenhuma origem tem este nome por perto"
       ],
       "baseCity": "Bratislava",
       "city": "Bratislava",
       "nivel": "se sobrar tempo",
-      "porQueEntra": "Rafting e canoagem em corredeiras."
+      "porQueEntra": "Rafting e canoagem em corredeiras.",
+      "posicaoFonte": "https://www.visitbratislava.com/sights-attractions/divoka-voda-cunovo-water-sports-centre/"
     },
     {
       "slug": "ehemaliges-schuhgeschaft-der-firma-bata",
@@ -28378,9 +28364,9 @@
       "regionId": "bratislava",
       "category": "museum",
       "tipo": "museu",
-      "lat": 48.144852,
-      "lng": 17.100686,
-      "posicaoConfirmada": false,
+      "lat": 48.1446659,
+      "lng": 17.1005603,
+      "posicaoConfirmada": true,
       "importancia": {
         "nota": 10,
         "idiomasNaWikipedia": 0,
@@ -28443,14 +28429,15 @@
           "distanciasM": [1158, 0]
         }
       ],
-      "posicaoSituacao": "em_duvida",
+      "posicaoSituacao": "confirmada",
       "posicaoMotivos": [
-        "só a própria fonte da posição a apoia (overture:meta)"
+        "overture:meta e visitbratislava.com concordam, a 23 m"
       ],
       "baseCity": "Bratislava",
       "city": "Bratislava",
       "nivel": "pouco conhecido",
-      "porQueEntra": "Sala de espelhos e ilusões."
+      "porQueEntra": "Sala de espelhos e ilusões.",
+      "posicaoFonte": "https://www.visitbratislava.com/sights-attractions/multium-space-and-mirror-gallery/"
     },
     {
       "slug": "medicka-zahrada",
@@ -28855,8 +28842,8 @@
       "regionId": "bratislava",
       "category": "attraction",
       "tipo": "zoológico",
-      "lat": 48.162222,
-      "lng": 17.074444,
+      "lat": 48.1641859,
+      "lng": 17.0678683,
       "posicaoConfirmada": false,
       "wikipediaTitle": "Bratislava Zoo",
       "wikipediaLang": "en",
@@ -29116,12 +29103,13 @@
       ],
       "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
-        "só a própria fonte da posição a apoia (overture:meta, wikimedia)"
+        "wikidata põe \"Bratislava Zoo\" longe, a 534 m"
       ],
       "baseCity": "Bratislava",
       "city": "Bratislava",
       "nivel": "se sobrar tempo",
-      "porQueEntra": "Zoológico nas colinas da cidade."
+      "porQueEntra": "Zoológico nas colinas da cidade.",
+      "posicaoFonte": "https://www.visitbratislava.com/sights-attractions/zoo-bratislava/"
     },
     {
       "slug": "kuchajda",
@@ -30528,9 +30516,9 @@
           "distanciasM": [0, 0, 0]
         }
       ],
-      "posicaoSituacao": "reprovada",
+      "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
-        "mesmo ponto de: aspremontov-letny-palac"
+        "só a própria fonte da posição a apoia (wikimedia)"
       ],
       "baseCity": "Bratislava",
       "city": "Bratislava",
@@ -31640,8 +31628,8 @@
       "regionId": "bratislava",
       "category": "museum",
       "tipo": "museu",
-      "lat": 48.212075,
-      "lng": 16.97397,
+      "lat": 48.2120644,
+      "lng": 16.9739735,
       "posicaoConfirmada": false,
       "importancia": {
         "nota": 11,
@@ -31685,12 +31673,13 @@
       ],
       "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
-        "só a própria fonte da posição a apoia (wikimedia)"
+        "só a própria fonte da posição a apoia (visitbratislava.com, wikimedia)"
       ],
       "baseCity": "Bratislava",
       "city": "Bratislava",
       "nivel": "pouco conhecido",
-      "porQueEntra": "Museu em Devínska Nová Ves."
+      "porQueEntra": "Museu em Devínska Nová Ves.",
+      "posicaoFonte": "https://www.visitbratislava.com/sights-attractions/museum-of-croatian-culture-in-slovakia/"
     },
     {
       "slug": "muzeum-jana-cikkera",
@@ -31785,9 +31774,9 @@
       "regionId": "bratislava",
       "category": "museum",
       "tipo": "museu",
-      "lat": 48.144302,
-      "lng": 17.110556,
-      "posicaoConfirmada": false,
+      "lat": 48.1443276,
+      "lng": 17.1103924,
+      "posicaoConfirmada": true,
       "importancia": {
         "nota": 9,
         "idiomasNaWikipedia": 0,
@@ -31850,14 +31839,15 @@
           "distanciasM": [17, 0]
         }
       ],
-      "posicaoSituacao": "em_duvida",
+      "posicaoSituacao": "confirmada",
       "posicaoMotivos": [
-        "só a própria fonte da posição a apoia (overture:foursquare)"
+        "overture:foursquare e visitbratislava.com concordam, a 12 m"
       ],
       "baseCity": "Bratislava",
       "city": "Bratislava",
       "nivel": "pouco conhecido",
-      "porQueEntra": "Casa onde nasceu o compositor."
+      "porQueEntra": "Casa onde nasceu o compositor.",
+      "posicaoFonte": "https://www.visitbratislava.com/sights-attractions/memorial-house-of-j-n-hummel/"
     },
     {
       "slug": "bunkre",
@@ -32280,9 +32270,9 @@
       "regionId": "bratislava",
       "category": "park",
       "tipo": "jardim",
-      "lat": 48.143201,
-      "lng": 17.100686,
-      "posicaoConfirmada": false,
+      "lat": 48.1425867,
+      "lng": 17.1004695,
+      "posicaoConfirmada": true,
       "wikipediaTitle": "Baroková záhrada na Bratislavskom hrade",
       "wikipediaLang": "sk",
       "importancia": {
@@ -32411,14 +32401,15 @@
           "distanciasM": [148, 148, 148, 32, 32, 32, 4407, 0]
         }
       ],
-      "posicaoSituacao": "em_duvida",
+      "posicaoSituacao": "confirmada",
       "posicaoMotivos": [
-        "só a própria fonte da posição a apoia (wikimedia)"
+        "wikidata e visitbratislava.com concordam, a 70 m"
       ],
       "baseCity": "Bratislava",
       "city": "Bratislava",
       "nivel": "se sobrar tempo",
-      "porQueEntra": "Jardim atrás do castelo."
+      "porQueEntra": "Jardim atrás do castelo.",
+      "posicaoFonte": "https://www.visitbratislava.com/sights-attractions/baroque-garden-bratislava-castle/"
     },
     {
       "slug": "kochova-zahrada",
@@ -33803,9 +33794,9 @@
       "category": "park",
       "tipo": "praia",
       "grande": true,
-      "lat": 48.136581,
-      "lng": 17.116332,
-      "posicaoConfirmada": false,
+      "lat": 48.136433,
+      "lng": 17.1162292,
+      "posicaoConfirmada": true,
       "importancia": {
         "nota": 10,
         "idiomasNaWikipedia": 0,
@@ -33866,14 +33857,15 @@
           "distanciasM": [96, 0]
         }
       ],
-      "posicaoSituacao": "em_duvida",
+      "posicaoSituacao": "confirmada",
       "posicaoMotivos": [
-        "só a própria fonte da posição a apoia (overture:meta)"
+        "overture:meta e visitbratislava.com concordam, a 18 m"
       ],
       "baseCity": "Bratislava",
       "city": "Bratislava",
       "nivel": "se sobrar tempo",
-      "porQueEntra": "Praia de verão na margem do Danúbio."
+      "porQueEntra": "Praia de verão na margem do Danúbio.",
+      "posicaoFonte": "https://www.visitbratislava.com/sights-attractions/tyrsak-urban-beach/"
     },
     {
       "slug": "bunker-b-s-8",
@@ -33963,9 +33955,9 @@
       "regionId": "bratislava",
       "category": "museum",
       "tipo": "museu",
-      "lat": 48.116703,
-      "lng": 17.081144,
-      "posicaoConfirmada": false,
+      "lat": 48.1166639,
+      "lng": 17.0811734,
+      "posicaoConfirmada": true,
       "wikipediaTitle": "B-S 6 Vrba",
       "wikipediaLang": "sk",
       "importancia": {
@@ -34008,14 +34000,15 @@
           "distanciasM": [0]
         }
       ],
-      "posicaoSituacao": "em_duvida",
+      "posicaoSituacao": "confirmada",
       "posicaoMotivos": [
-        "só a própria fonte da posição a apoia (wikimedia)"
+        "wikidata e visitbratislava.com concordam, a 5 m"
       ],
       "baseCity": "Bratislava",
       "city": "Bratislava",
       "nivel": "pouco conhecido",
-      "porQueEntra": "Casamata visitável."
+      "porQueEntra": "Casamata visitável.",
+      "posicaoFonte": "https://www.visitbratislava.com/sights-attractions/bunker-b-s-6-vrba/"
     },
     {
       "slug": "estadio-tehelne-pole",
@@ -34523,8 +34516,8 @@
       "regionId": "bratislava",
       "category": "attraction",
       "tipo": "lugar histórico",
-      "lat": 48.006596,
-      "lng": 17.160471,
+      "lat": 48.0066643,
+      "lng": 17.1607728,
       "posicaoConfirmada": false,
       "importancia": {
         "nota": 4,
@@ -34557,14 +34550,15 @@
         }
       ],
       "opcoesDePosicao": [],
-      "posicaoSituacao": "reprovada",
+      "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
-        "fora da cerca da cidade \"Bratislava\": a 8,5 km dela"
+        "nenhuma origem tem este nome por perto"
       ],
       "baseCity": "Bratislava",
       "city": "Bratislava",
       "nivel": "pouco conhecido",
-      "porQueEntra": "Ponto onde Eslováquia, Áustria e Hungria se encontram."
+      "porQueEntra": "Ponto onde Eslováquia, Áustria e Hungria se encontram.",
+      "posicaoFonte": "https://www.visitbratislava.com/sights-attractions/trojmedzie-three-border-point-near-bratislava/"
     },
     {
       "slug": "kapitulska-ulica",
@@ -34595,11 +34589,14 @@
           "distanciasM": [0]
         }
       ],
-      "posicaoConfirmada": false,
-      "posicaoSituacao": "em_duvida",
+      "posicaoConfirmada": true,
+      "posicaoSituacao": "confirmada",
       "posicaoMotivos": [
-        "sem posição: sem duas origens independentes de acordo"
-      ]
+        "wikipedia:sk e visitbratislava.com concordam, a 125 m"
+      ],
+      "lat": 48.143858,
+      "lng": 17.1046491,
+      "posicaoFonte": "https://www.visitbratislava.com/sights-attractions/kapitulska-street/"
     },
     {
       "slug": "muralhas-medievais-de-bratislava",
@@ -34625,8 +34622,11 @@
       "posicaoConfirmada": false,
       "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
-        "sem posição: nenhuma base aberta tem este nome"
-      ]
+        "nenhuma origem tem este nome por perto"
+      ],
+      "lat": 48.1455186,
+      "lng": 17.1038853,
+      "posicaoFonte": "https://www.visitbratislava.com/sights-attractions/bratislava-city-walls-medieval-fortifications/"
     },
     {
       "slug": "teleferico-zelezna-studienka-kamzik",
@@ -34700,8 +34700,11 @@
       "posicaoConfirmada": false,
       "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
-        "sem posição: sem duas origens independentes de acordo"
-      ]
+        "nenhuma origem tem este nome por perto"
+      ],
+      "lat": 48.1856043,
+      "lng": 17.0969923,
+      "posicaoFonte": "https://www.visitbratislava.com/sights-attractions/chairlift-zelezna-studienka-kamzik/"
     },
     {
       "slug": "casa-mais-estreita",
@@ -34726,8 +34729,11 @@
       "posicaoConfirmada": false,
       "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
-        "sem posição: nenhuma base aberta tem este nome"
-      ]
+        "nenhuma origem tem este nome por perto"
+      ],
+      "lat": 48.1451239,
+      "lng": 17.1066093,
+      "posicaoFonte": "https://www.visitbratislava.com/sights-attractions/the-narrowest-house-in-bratislava/"
     },
     {
       "slug": "marco-do-quilometro-zero",
@@ -34761,11 +34767,14 @@
           "distanciasM": [0]
         }
       ],
-      "posicaoConfirmada": false,
-      "posicaoSituacao": "em_duvida",
+      "posicaoConfirmada": true,
+      "posicaoSituacao": "confirmada",
       "posicaoMotivos": [
-        "sem posição: sem duas origens independentes de acordo"
-      ]
+        "openstreetmap e visitbratislava.com concordam, a 38 m"
+      ],
+      "lat": 48.1454645,
+      "lng": 17.1067999,
+      "posicaoFonte": "https://www.visitbratislava.com/sights-attractions/the-kilometre-stone-at-the-michaels-gate/"
     },
     {
       "slug": "memorial-novembro-1989",
@@ -34805,8 +34814,11 @@
       "posicaoConfirmada": false,
       "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
-        "sem posição: sem duas origens independentes de acordo"
-      ]
+        "nenhuma origem tem este nome por perto"
+      ],
+      "lat": 48.1526476,
+      "lng": 17.1101386,
+      "posicaoFonte": "https://www.visitbratislava.com/sights-attractions/november-1989-memorial-steps-that-changed-history/"
     },
     {
       "slug": "memorial-do-holocausto",
@@ -34829,8 +34841,11 @@
       "posicaoConfirmada": false,
       "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
-        "sem posição: nenhuma base aberta tem este nome"
-      ]
+        "nenhuma origem tem este nome por perto"
+      ],
+      "lat": 48.1404872,
+      "lng": 17.1050761,
+      "posicaoFonte": "https://www.visitbratislava.com/sights-attractions/holocaust-memorial-rybne-namestie/"
     },
     {
       "slug": "passagem-matej-kren",
@@ -34853,8 +34868,11 @@
       "posicaoConfirmada": false,
       "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
-        "sem posição: nenhuma base aberta tem este nome"
-      ]
+        "nenhuma origem tem este nome por perto"
+      ],
+      "lat": 48.1421306,
+      "lng": 17.1070892,
+      "posicaoFonte": "https://www.visitbratislava.com/sights-attractions/matej-kren-passage/"
     },
     {
       "slug": "bairro-vydrica",
@@ -35003,8 +35021,11 @@
       "posicaoConfirmada": false,
       "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
-        "sem posição: sem duas origens independentes de acordo"
-      ]
+        "openstreetmap põe \"Vydrica\" longe, a 312 m"
+      ],
+      "lat": 48.1402695,
+      "lng": 17.0982361,
+      "posicaoFonte": "https://www.visitbratislava.com/sights-attractions/vydrica/"
     },
     {
       "slug": "papilonia-borboletario",
@@ -35043,11 +35064,14 @@
           "distanciasM": [0]
         }
       ],
-      "posicaoConfirmada": false,
-      "posicaoSituacao": "em_duvida",
+      "posicaoConfirmada": true,
+      "posicaoSituacao": "confirmada",
       "posicaoMotivos": [
-        "sem posição: sem duas origens independentes de acordo"
-      ]
+        "overture:meta e visitbratislava.com concordam, a 5 m"
+      ],
+      "lat": 48.1432192,
+      "lng": 17.1067172,
+      "posicaoFonte": "https://www.visitbratislava.com/sights-attractions/papilonia-bratislava-butterfly-house/"
     },
     {
       "slug": "aurelium-centro-de-ciencia",
@@ -35073,8 +35097,11 @@
       "posicaoConfirmada": false,
       "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
-        "sem posição: nenhuma base aberta tem este nome"
-      ]
+        "nenhuma origem tem este nome por perto"
+      ],
+      "lat": 48.1815517,
+      "lng": 17.1650012,
+      "posicaoFonte": "https://www.visitbratislava.com/sights-attractions/aurelium-science-adventure-center/"
     },
     {
       "slug": "jardim-magico-rudavsky",
@@ -35099,8 +35126,11 @@
       "posicaoConfirmada": false,
       "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
-        "sem posição: nenhuma base aberta tem este nome"
-      ]
+        "nenhuma origem tem este nome por perto"
+      ],
+      "lat": 48.1351431,
+      "lng": 17.2171983,
+      "posicaoFonte": "https://www.visitbratislava.com/sights-attractions/rudavskys-magic-garden/"
     },
     {
       "slug": "museu-cultura-hungara",
@@ -35146,8 +35176,11 @@
       "posicaoConfirmada": false,
       "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
-        "sem posição: sem duas origens independentes de acordo"
-      ]
+        "nenhuma origem tem este nome por perto"
+      ],
+      "lat": 48.1406226,
+      "lng": 17.0969528,
+      "posicaoFonte": "https://www.visitbratislava.com/sights-attractions/museum-of-hungarian-culture-in-slovakia/"
     },
     {
       "slug": "museu-cultura-alema-dos-carpatos",
@@ -35172,8 +35205,11 @@
       "posicaoConfirmada": false,
       "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
-        "sem posição: nenhuma base aberta tem este nome"
-      ]
+        "nenhuma origem tem este nome por perto"
+      ],
+      "lat": 48.1405809,
+      "lng": 17.0973866,
+      "posicaoFonte": "https://www.visitbratislava.com/sights-attractions/museum-of-carpathian-german-culture/"
     },
     {
       "slug": "galeria-umelka",
@@ -35196,8 +35232,11 @@
       "posicaoConfirmada": false,
       "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
-        "sem posição: nenhuma base aberta tem este nome"
-      ]
+        "nenhuma origem tem este nome por perto"
+      ],
+      "lat": 48.1409767,
+      "lng": 17.1173416,
+      "posicaoFonte": "https://www.visitbratislava.com/sights-attractions/umelka-gallery/"
     },
     {
       "slug": "galeria-station",
@@ -35326,8 +35365,11 @@
       "posicaoConfirmada": false,
       "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
-        "sem posição: sem duas origens independentes de acordo"
-      ]
+        "nenhuma origem tem este nome por perto"
+      ],
+      "lat": 48.1416598,
+      "lng": 17.1116153,
+      "posicaoFonte": "https://www.visitbratislava.com/sights-attractions/fog-gallery/"
     },
     {
       "slug": "galeria-dot",
@@ -35457,11 +35499,14 @@
           "distanciasM": [0]
         }
       ],
-      "posicaoConfirmada": false,
-      "posicaoSituacao": "em_duvida",
+      "posicaoConfirmada": true,
+      "posicaoSituacao": "confirmada",
       "posicaoMotivos": [
-        "sem posição: sem duas origens independentes de acordo"
-      ]
+        "overture:meta e visitbratislava.com concordam, a 10 m"
+      ],
+      "lat": 48.1452585,
+      "lng": 17.1204159,
+      "posicaoFonte": "https://www.visitbratislava.com/sights-attractions/gallery-19/"
     },
     {
       "slug": "galeria-gandy",
@@ -35498,11 +35543,14 @@
           "distanciasM": [0]
         }
       ],
-      "posicaoConfirmada": false,
-      "posicaoSituacao": "em_duvida",
+      "posicaoConfirmada": true,
+      "posicaoSituacao": "confirmada",
       "posicaoMotivos": [
-        "sem posição: sem duas origens independentes de acordo"
-      ]
+        "overture:meta e visitbratislava.com concordam, a 18 m"
+      ],
+      "lat": 48.1427023,
+      "lng": 17.1167937,
+      "posicaoFonte": "https://www.visitbratislava.com/sights-attractions/gandy-gallery/"
     },
     {
       "slug": "galeria-cin-cin",
@@ -35541,11 +35589,14 @@
           "distanciasM": [0]
         }
       ],
-      "posicaoConfirmada": false,
-      "posicaoSituacao": "em_duvida",
+      "posicaoConfirmada": true,
+      "posicaoSituacao": "confirmada",
       "posicaoMotivos": [
-        "sem posição: sem duas origens independentes de acordo"
-      ]
+        "overture:meta e visitbratislava.com concordam, a 16 m"
+      ],
+      "lat": 48.1464107,
+      "lng": 17.1015235,
+      "posicaoFonte": "https://www.visitbratislava.com/sights-attractions/cin-cin-gallery/"
     },
     {
       "slug": "galeria-atelier-xiii",
@@ -35582,11 +35633,14 @@
           "distanciasM": [0]
         }
       ],
-      "posicaoConfirmada": false,
-      "posicaoSituacao": "em_duvida",
+      "posicaoConfirmada": true,
+      "posicaoSituacao": "confirmada",
       "posicaoMotivos": [
-        "sem posição: sem duas origens independentes de acordo"
-      ]
+        "overture:meta e visitbratislava.com concordam, a 14 m"
+      ],
+      "lat": 48.1425049,
+      "lng": 17.1079794,
+      "posicaoFonte": "https://www.visitbratislava.com/sights-attractions/gallery-atelier-xiii/"
     },
     {
       "slug": "galeria-atelier-em",
@@ -35685,11 +35739,14 @@
           "distanciasM": [5056, 2407, 6027, 11148, 0]
         }
       ],
-      "posicaoConfirmada": false,
-      "posicaoSituacao": "em_duvida",
+      "posicaoConfirmada": true,
+      "posicaoSituacao": "confirmada",
       "posicaoMotivos": [
-        "sem posição: sem duas origens independentes de acordo"
-      ]
+        "overture:meta e visitbratislava.com concordam, a 8 m"
+      ],
+      "lat": 48.1615618,
+      "lng": 17.0935055,
+      "posicaoFonte": "https://www.visitbratislava.com/sights-attractions/atelier-em/"
     },
     {
       "slug": "galeria-roman-fecik",
@@ -35728,11 +35785,14 @@
           "distanciasM": [0]
         }
       ],
-      "posicaoConfirmada": false,
-      "posicaoSituacao": "em_duvida",
+      "posicaoConfirmada": true,
+      "posicaoSituacao": "confirmada",
       "posicaoMotivos": [
-        "sem posição: sem duas origens independentes de acordo"
-      ]
+        "overture:meta e visitbratislava.com concordam, a 25 m"
+      ],
+      "lat": 48.1450485,
+      "lng": 17.1075244,
+      "posicaoFonte": "https://www.visitbratislava.com/sights-attractions/roman-fecik-gallery/"
     },
     {
       "slug": "casa-da-fotografia",
@@ -35827,8 +35887,11 @@
       "posicaoConfirmada": false,
       "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
-        "sem posição: sem duas origens independentes de acordo"
-      ]
+        "nenhuma origem tem este nome por perto"
+      ],
+      "lat": 48.1482811,
+      "lng": 17.1126015,
+      "posicaoFonte": "https://www.visitbratislava.com/sights-attractions/uluv-gallery/"
     },
     {
       "slug": "a4-espaco-cultural",
@@ -35853,8 +35916,11 @@
       "posicaoConfirmada": false,
       "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
-        "sem posição: nenhuma base aberta tem este nome"
-      ]
+        "nenhuma origem tem este nome por perto"
+      ],
+      "lat": 48.1568296,
+      "lng": 17.1135868,
+      "posicaoFonte": "https://www.visitbratislava.com/sights-attractions/a4-space-for-contemporary-culture/"
     },
     {
       "slug": "teatro-gunagu",
@@ -35885,11 +35951,14 @@
           "distanciasM": [0]
         }
       ],
-      "posicaoConfirmada": false,
-      "posicaoSituacao": "em_duvida",
+      "posicaoConfirmada": true,
+      "posicaoSituacao": "confirmada",
       "posicaoMotivos": [
-        "sem posição: sem duas origens independentes de acordo"
-      ]
+        "wikipedia:sk e visitbratislava.com concordam, a 15 m"
+      ],
+      "lat": 48.143991,
+      "lng": 17.1079262,
+      "posicaoFonte": "https://www.visitbratislava.com/sights-attractions/theatre-gunagu/"
     },
     {
       "slug": "cinema-film-europe",
@@ -35942,11 +36011,14 @@
           "distanciasM": [929, 0]
         }
       ],
-      "posicaoConfirmada": false,
-      "posicaoSituacao": "em_duvida",
+      "posicaoConfirmada": true,
+      "posicaoSituacao": "confirmada",
       "posicaoMotivos": [
-        "sem posição: sem duas origens independentes de acordo"
-      ]
+        "overture:meta e visitbratislava.com concordam, a 39 m"
+      ],
+      "lat": 48.1522796,
+      "lng": 17.1064038,
+      "posicaoFonte": "https://www.visitbratislava.com/sights-attractions/kino-film-europe/"
     },
     {
       "slug": "teatro-astorka",
@@ -36003,11 +36075,14 @@
           "distanciasM": [208, 11, 0]
         }
       ],
-      "posicaoConfirmada": false,
-      "posicaoSituacao": "em_duvida",
+      "posicaoConfirmada": true,
+      "posicaoSituacao": "confirmada",
       "posicaoMotivos": [
-        "sem posição: sem duas origens independentes de acordo"
-      ]
+        "wikipedia:sk e visitbratislava.com concordam, a 21 m"
+      ],
+      "lat": 48.1452573,
+      "lng": 17.1094579,
+      "posicaoFonte": "https://www.visitbratislava.com/sights-attractions/astorka-korzo-90-theatre/"
     }
   ],
   "creditoDoOpenStreetMap": "© colaboradores do OpenStreetMap, ODbL 1.0 (https://www.openstreetmap.org/copyright)"
