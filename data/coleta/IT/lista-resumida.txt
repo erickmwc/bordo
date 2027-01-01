@@ -1295,7 +1295,7 @@ importancia | tipo | nome | regiao | posicao | slug
 75 | cidade ou vila | Savona | liguria | confirmada | savona
 75 | teatro ou ópera | Casinò di Sanremo | liguria | confirmada | casino-di-sanremo
 75 | cidade ou vila | Ventimiglia | liguria | confirmada | ventimiglia
-75 | cidade ou vila | Impéria | liguria | reprovada | imperia
+75 | cidade ou vila | Impéria | liguria | confirmada | imperia
 75 | serra ou montanha | Piz Boè | trentino-alto-adige-e-friuli | confirmada | piz-boe
 75 | área protegida | Parco naturale Tre Cime | trentino-alto-adige-e-friuli | confirmada | parco-naturale-tre-cime
 75 | lago | Lago di Lavarone | trentino-alto-adige-e-friuli | confirmada | lago-di-lavarone
@@ -1697,11 +1697,11 @@ importancia | tipo | nome | regiao | posicao | slug
 70 | museu | Museo dei fossili di Bolca | veneto | confirmada | museo-dei-fossili-di-bolca
 70 | museu | Fondazione Prada | lombardia | confirmada | fondazione-prada
 70 | museu | Observatório Astronômico de Brera | lombardia | confirmada | observatorio-astronomico-de-brera
-70 | área protegida | parco agricolo Sud Milano | lombardia | reprovada | parco-agricolo-sud-milano
+70 | área protegida | parco agricolo Sud Milano | lombardia | em_duvida | parco-agricolo-sud-milano
 70 | atração | Universidade de Pavia | lombardia | em_duvida | universidade-de-pavia
 70 | sítio arqueológico | Foro romano di Brescia | lombardia | confirmada | foro-romano-di-brescia
 70 | praça | piazza della Loggia | lombardia | confirmada | piazza-della-loggia
-70 | lago | Lago de Lugano | lombardia | reprovada | lago-de-lugano
+70 | lago | Lago de Lugano | lombardia | em_duvida | lago-de-lugano
 70 | lago | Lago Maior | lombardia | em_duvida | lago-maior
 70 | museu | castello scaligero di Sirmione | lombardia | confirmada | castello-scaligero-di-sirmione
 70 | área protegida | parco regionale dell'Adamello | lombardia | provavel | parco-regionale-dell-adamello
@@ -1826,7 +1826,7 @@ importancia | tipo | nome | regiao | posicao | slug
 69 | praça | Piazza dei Martiri | emilia-romanha | confirmada | piazza-dei-martiri
 69 | praça | piazza Trento e Trieste | emilia-romanha | confirmada | piazza-trento-e-trieste
 69 | cidade ou vila | Corniglia | liguria | confirmada | corniglia
-69 | fortificação | castello di Santo Stefano d'Aveto | liguria | confirmada | castello-di-santo-stefano-d-aveto
+69 | fortificação | castello di Santo Stefano d'Aveto | liguria | reprovada | castello-di-santo-stefano-d-aveto
 69 | templo ou igreja | battistero di Albenga | liguria | confirmada | battistero-di-albenga
 69 | museu | Museo civico archeologico "Girolamo Rossi" | liguria | confirmada | museo-civico-archeologico-girolamo-rossi
 69 | vale | Val d'Ega | trentino-alto-adige-e-friuli | confirmada | val-d-ega
@@ -1870,7 +1870,7 @@ importancia | tipo | nome | regiao | posicao | slug
 68 | museu | monastero di Torba | lombardia | confirmada | monastero-di-torba
 68 | lago | Lago de Mezzola | lombardia | confirmada | lago-de-mezzola
 68 | natureza | Passo di San Marco | lombardia | confirmada | passo-di-san-marco
-68 | vale | Val Taleggio | lombardia | reprovada | val-taleggio
+68 | vale | Val Taleggio | lombardia | em_duvida | val-taleggio
 68 | museu | Museo d'arte contemporanea Donnaregina | campania | confirmada | museo-d-arte-contemporanea-donnaregina
 68 | bairro | Rione Sanità | campania | confirmada | rione-sanita
 68 | ilha | isolotto di Megaride | campania | confirmada | isolotto-di-megaride
@@ -2019,7 +2019,7 @@ importancia | tipo | nome | regiao | posicao | slug
 66 | ponta ou cabo | Punta Chiappa | liguria | confirmada | punta-chiappa
 66 | museu | Museo archeologico nazionale di Chiavari | liguria | em_duvida | museo-archeologico-nazionale-di-chiavari
 66 | lago | lago delle Lame | liguria | confirmada | lago-delle-lame
-66 | vale | Val d'Aveto | liguria | confirmada | val-d-aveto
+66 | vale | Val d'Aveto | liguria | reprovada | val-d-aveto
 66 | museu | Museo All About Apple | liguria | confirmada | museo-all-about-apple
 66 | lago | lago di Fiè | trentino-alto-adige-e-friuli | confirmada | lago-di-fie
 66 | lago | lago d'Antorno | trentino-alto-adige-e-friuli | confirmada | lago-d-antorno
@@ -2048,7 +2048,7 @@ importancia | tipo | nome | regiao | posicao | slug
 65 | museu | Villa Foscarini Rossi | veneto | confirmada | villa-foscarini-rossi
 65 | monumento | isola della Pescheria | veneto | confirmada | isola-della-pescheria
 65 | museu | sacrario militare di Asiago | veneto | confirmada | sacrario-militare-di-asiago
-65 | cidade ou vila | Monte Isola | lombardia | reprovada | monte-isola
+65 | cidade ou vila | Monte Isola | lombardia | confirmada | monte-isola
 65 | edifício histórico | Casa di Rigoletto | lombardia | confirmada | casa-di-rigoletto
 65 | área protegida | Riserva naturale Bosco Fontana | lombardia | confirmada | riserva-naturale-bosco-fontana
 65 | área protegida | Parco archeologico nazionale dei Massi di Cemmo | lombardia | confirmada | parco-archeologico-nazionale-dei-massi-di-cemmo
@@ -2339,12 +2339,12 @@ importancia | tipo | nome | regiao | posicao | slug
 60 | templo ou igreja | chiesa rupestre di San Pietro Barisano | calabria-basilicata-abruzzo-molise | confirmada | chiesa-rupestre-di-san-pietro-barisano
 60 | cânion | Gole di Celano | calabria-basilicata-abruzzo-molise | confirmada | gole-di-celano
 60 | cidade ou vila | Potenza | calabria-basilicata-abruzzo-molise | em_duvida | potenza
-60 | cidade ou vila | Reggio Calabria | calabria-basilicata-abruzzo-molise | em_duvida | reggio-calabria-cidade
+60 | cidade ou vila | Reggio Calabria | calabria-basilicata-abruzzo-molise | confirmada | reggio-calabria-cidade
 60 | cidade ou vila | Cosenza | calabria-basilicata-abruzzo-molise | confirmada | cosenza-cidade
 60 | cidade ou vila | Tropea | calabria-basilicata-abruzzo-molise | confirmada | tropea
 60 | cidade ou vila | Scilla | calabria-basilicata-abruzzo-molise | confirmada | scilla
 60 | cidade ou vila | Pizzo | calabria-basilicata-abruzzo-molise | confirmada | pizzo
-60 | cidade ou vila | Gerace | calabria-basilicata-abruzzo-molise | em_duvida | gerace-vila
+60 | cidade ou vila | Gerace | calabria-basilicata-abruzzo-molise | confirmada | gerace-vila
 60 | cidade ou vila | Stilo | calabria-basilicata-abruzzo-molise | confirmada | stilo
 60 | cidade ou vila | Altomonte | calabria-basilicata-abruzzo-molise | em_duvida | altomonte
 60 | cidade ou vila | Morano Calabro | calabria-basilicata-abruzzo-molise | confirmada | morano-calabro
@@ -2509,7 +2509,7 @@ importancia | tipo | nome | regiao | posicao | slug
 45 | comida e bebida | Tazza d'Oro | roma-e-lacio | em_duvida | tazza-d-oro
 45 | fortificação | Brolio | toscana | em_duvida | brolio
 45 | cidade ou vila | Soave | veneto | confirmada | soave
-45 | cidade ou vila | Chiavenna | lombardia | reprovada | chiavenna
+45 | cidade ou vila | Chiavenna | lombardia | confirmada | chiavenna
 45 | área protegida | Capo Miseno | campania | confirmada | capo-miseno
 45 | lugar histórico | Forio d'Ischia | campania | em_duvida | forio-d-ischia
 45 | caverna | Grotta della Poesia | puglia | confirmada | grotta-della-poesia
@@ -2668,7 +2668,7 @@ importancia | tipo | nome | regiao | posicao | slug
 25 | cidade ou vila | Assisi | umbria-e-marche | confirmada | assisi
 25 | cidade ou vila | Orvieto | umbria-e-marche | confirmada | orvieto
 25 | cidade ou vila | Città di Castello | umbria-e-marche | confirmada | citta-di-castello
-25 | cidade ou vila | Pesaro | umbria-e-marche | reprovada | pesaro
+25 | cidade ou vila | Pesaro | umbria-e-marche | confirmada | pesaro
 25 | cidade ou vila | Fermo | umbria-e-marche | confirmada | fermo
 20 | cidade ou vila | Enna | sicilia | confirmada | enna
 20 | cidade ou vila | Sciacca | sicilia | confirmada | sciacca

@@ -12,7 +12,7 @@ emilia-romanha: 14 cidade(s) com cerca
 sicilia: 24 cidade(s) com cerca
 puglia: 19 cidade(s) com cerca
 piemonte-e-vale-de-aosta: 18 cidade(s) com cerca
-liguria: 16 cidade(s) com cerca
+liguria: 17 cidade(s) com cerca
 trentino-alto-adige-e-friuli: 21 cidade(s) com cerca
 umbria-e-marche: 19 cidade(s) com cerca
 sardenha: 18 cidade(s) com cerca
@@ -24,9 +24,11 @@ IT: 0 lugar(es) no guia, 0 negado(s), 0 para conferir.
 ## identidade: ok
 
 ```
+  posição CONFIRMADA: overture:meta e wikidata, a 22 m uma da outra
+  40 opção(ões), 10 com o mesmo nome
   ATENÇÃO: opções de mesmo nome a até 88 km uma da outra
   ATENÇÃO: sites diferentes citados: santuariomontegazzo.it, santuariosavona.eu
-  4 opção(ões) menos parecida(s) não foram gravadas
+  3 opção(ões) menos parecida(s) não foram gravadas
 
 noli-2 (Noli)
   posição CONFIRMADA: openstreetmap e wikipedia:it, a 30 m uma da outra
@@ -34,7 +36,7 @@ noli-2 (Noli)
 
 castello-di-monte-ursino (castello di Monte Ursino)
   posição CONFIRMADA: overture:meta e wikidata, a 6 m uma da outra
-  6 opção(ões), 4 com o mesmo nome
+  5 opção(ões), 4 com o mesmo nome
 
 finale-ligure (Finale Ligure)
   posição CONFIRMADA: openstreetmap e wikipedia:it, a 9 m uma da outra
@@ -45,7 +47,7 @@ finale-ligure (Finale Ligure)
 
 finalborgo (Finalborgo)
   posição CONFIRMADA: openstreetmap e wikidata, a 129 m uma da outra
-  31 opção(ões), 3 com o mesmo nome
+  34 opção(ões), 3 com o mesmo nome
 
 castel-gavone (Castel Gavone)
   posição CONFIRMADA: openstreetmap e wikidata, a 7 m uma da outra
@@ -63,7 +65,7 @@ grotte-di-borgio-verezzi (Grotte di Borgio Verezzi)
 
 grotte-di-toirano (grotte di Toirano)
   posição CONFIRMADA: openstreetmap e wikidata, a 3 m uma da outra
-  9 opção(ões), 8 com o mesmo nome
+  10 opção(ões), 8 com o mesmo nome
   ATENÇÃO: opções de mesmo nome a até 3 km uma da outra
   site citado: toiranogrotte.it
 
@@ -169,7 +171,7 @@ biblioteca-civica-internazionale-di-bordighera (Biblioteca Civica Internazionale
   posição CONFIRMADA: overture:meta e wikidata, a 42 m uma da outra
   40 opção(ões), 4 com o mesmo nome
   site citado: comune.bordighera.im.it
-  20 opção(ões) menos parecida(s) não foram gravadas
+  17 opção(ões) menos parecida(s) não foram gravadas
 
 villa-romana-di-bussana (villa romana di Bussana)
   posição CONFIRMADA: openstreetmap e wikidata, a 19 m uma da outra
@@ -201,12 +203,12 @@ castello-di-triora (castello di Triora)
 
 museo-etnografico-e-della-stregoneria-di-triora (Museo etnografico e della stregoneria di Triora)
   posição CONFIRMADA: overture:meta e wikidata, a 187 m uma da outra
-  6 opção(ões), 3 com o mesmo nome
+  8 opção(ões), 3 com o mesmo nome
   ATENÇÃO: sites diferentes citados: museoditriora.it, museotriora.it
 
 balzi-rossi (Balzi Rossi)
   posição CONFIRMADA: overture:meta e wikidata, a 90 m uma da outra
-  13 opção(ões), 8 com o mesmo nome
+  14 opção(ões), 8 com o mesmo nome
   ATENÇÃO: opções de mesmo nome a até 70 km uma da outra
   site citado: balzirossi.com
 
@@ -242,10 +244,9 @@ porta-canarda (Porta Canarda)
   5 opção(ões), 5 com o mesmo nome
 
 imperia (Imperia)
-  posição em dúvida: sem duas origens independentes de acordo
-  7 opção(ões), 0 com o mesmo nome
-  6 de mesmo nome NEGADA(S), fora da cerca
-  a posição que já estava preenchida foi mantida
+  posição CONFIRMADA: openstreetmap e wikipedia:it, a 87 m uma da outra
+  20 opção(ões), 6 com o mesmo nome
+  ATENÇÃO: opções de mesmo nome a até 2 km uma da outra
 
 museo-all-about-apple (Museo All About Apple)
   posição CONFIRMADA: overture:meta e wikipedia:it, a 14 m uma da outra
@@ -315,15 +316,14 @@ apricale (Apricale)
 
 triora (Triora)
   posição CONFIRMADA: openstreetmap e wikipedia:it, a 13 m uma da outra
-  6 opção(ões), 2 com o mesmo nome
-  2 de mesmo nome NEGADA(S), fora da cerca
+  8 opção(ões), 4 com o mesmo nome
 
 chiavari (Chiavari)
   posição CONFIRMADA: openstreetmap e wikipedia:it, a 141 m uma da outra
   21 opção(ões), 10 com o mesmo nome
   ATENÇÃO: opções de mesmo nome a até 2 km uma da outra
 
-168 de 184 posições confirmadas.
+167 de 184 posições confirmadas.
 ```
 
 ## marcar-posicoes: ok
@@ -460,7 +460,7 @@ confirmada  casa-santi | overture:meta e wikidata concordam, a 17 m
 confirmada  rocca-di-sassocorvaro | overture:meta e wikipedia:en concordam, a 9 m
 confirmada  gradara | openstreetmap e wikidata concordam, a 132 m
 em dúvida   san-leo-umbria-e-marche | overture:meta põe "San Leo" longe, a 19,4 km
-REPROVADA   pesaro | ponto arredondado: graus e minutos inteiros, sem os segundos
+confirmada  pesaro | openstreetmap e wikipedia:it concordam, a 41 m
 confirmada  musei-civici-di-pesaro | overture:meta e wikivoyage:de concordam, a 17 m
 confirmada  casa-rossini | overture:meta e wikidata concordam, a 2 m
 confirmada  museo-nazionale-rossini | overture:meta e wikivoyage:it concordam, a 14 m
@@ -602,12 +602,12 @@ confirmada  castello-monforte | overture:meta e wikidata concordam, a 15 m
 em dúvida   anfiteatro-romano-di-larino | overture:meta põe "Anfiteatro Romano di Larino." longe, a 917 m
 confirmada  museo-della-zampogna | overture:meta e wikipedia:en concordam, a 13 m
 em dúvida   potenza | sem posição: sem duas origens independentes de acordo
-em dúvida   reggio-calabria-cidade | sem posição: há mais de um lugar com este nome e duas origens
+confirmada  reggio-calabria-cidade | openstreetmap e overture:meta concordam, a 553 m
 confirmada  cosenza-cidade | openstreetmap e overture:brightquery concordam, a 199 m
 confirmada  tropea | openstreetmap e wikipedia:en concordam, a 13 m
 confirmada  scilla | openstreetmap e wikipedia:pt concordam, a 216 m
 confirmada  pizzo | openstreetmap e wikipedia:it concordam, a 460 m
-em dúvida   gerace-vila | sem posição: há mais de um lugar com este nome e duas origens
+confirmada  gerace-vila | openstreetmap e overture:meta concordam, a 201 m
 confirmada  stilo | openstreetmap e wikipedia:pt concordam, a 710 m
 em dúvida   altomonte | sem posição: sem duas origens independentes de acordo
 confirmada  morano-calabro | openstreetmap e wikipedia:it concordam, a 701 m
@@ -627,44 +627,42 @@ confirmada  pacentro | openstreetmap e wikipedia:it concordam, a 63 m
 confirmada  vasto-cidade | openstreetmap e wikipedia:en concordam, a 857 m
 confirmada  roccascalegna | openstreetmap e wikipedia:it concordam, a 47 m
 
-2695 lugar(es) em candidatos.json: 2455 confirmada(s), 2 provável(is), 216 em dúvida, 22 reprovada(s).
-Confirmadas mais prováveis entre os escolhidos para o guia: 2457 de 2695 (91,1%). Passa no mínimo de 70%.
+2695 lugar(es) em candidatos.json: 2459 confirmada(s), 2 provável(is), 217 em dúvida, 17 reprovada(s).
+Confirmadas mais prováveis entre os escolhidos para o guia: 2461 de 2695 (91,3%). Passa no mínimo de 70%.
 ```
 
 ## baixar: ok
 
 ```
-abriu                               righi  https://it.wikipedia.org/wiki/Righi_(Genova)
-abriu                               villa-romana-del-varignano  https://en.wikipedia.org/wiki/Varignano_Roman_Villa
 abriu                               finale-ligure  https://it.wikivoyage.org/wiki/Finale_Ligure
 abriu                               finalborgo  https://it.wikivoyage.org/wiki/Finale_Ligure
 abriu                               varigotti  https://it.wikivoyage.org/wiki/Finale_Ligure
+abriu                               villa-romana-del-varignano  https://en.wikipedia.org/wiki/Varignano_Roman_Villa
+abriu                               righi  https://it.wikipedia.org/wiki/Righi_(Genova)
+abriu                               grotte-di-borgio-verezzi  https://it.wikivoyage.org/wiki/Borgio_Verezzi
 abriu                               montemarcello  https://en.wikipedia.org/wiki/Montemarcello
 abriu                               mercato-orientale  https://it.wikipedia.org/wiki/Mercato_Orientale
-abriu                               grotte-di-borgio-verezzi  https://it.wikivoyage.org/wiki/Borgio_Verezzi
-abriu                               via-xx-settembre  https://it.wikipedia.org/wiki/Via_XX_Settembre_(Genova)
-abriu                               luna  https://en.wikipedia.org/wiki/Luna_(Etruria)
 abriu                               battistero-di-albenga  https://it.wikivoyage.org/wiki/Albenga
 abriu                               anfiteatro-romano-di-albenga  https://it.wikivoyage.org/wiki/Albenga
 abriu                               civico-museo-ingauno  https://it.wikivoyage.org/wiki/Albenga
 abriu                               museo-navale-romano  https://it.wikivoyage.org/wiki/Albenga
+abriu                               via-xx-settembre  https://it.wikipedia.org/wiki/Via_XX_Settembre_(Genova)
+abriu                               luna  https://en.wikipedia.org/wiki/Luna_(Etruria)
+abriu                               anfiteatro-romano-di-albenga  https://it.wikivoyage.org/wiki/Itinerario_archeologico_della_via_Iulia_Augusta_ad_Albenga
 abriu                               fortezza-firmafede  https://en.wikipedia.org/wiki/Fortezza_Firmafede
 abriu                               forte-di-santa-tecla  https://it.wikipedia.org/wiki/Forte_Santa_Tecla_(Sanremo)
-abriu                               anfiteatro-romano-di-albenga  https://it.wikivoyage.org/wiki/Itinerario_archeologico_della_via_Iulia_Augusta_ad_Albenga
-abriu                               abbazia-di-san-fruttuoso  https://en.wikipedia.org/wiki/San_Fruttuoso_Abbey
-abriu                               villa-durazzo-pallavicini  https://it.wikipedia.org/wiki/Villa_Durazzo-Pallavicini
 abriu                               muretto-di-alassio  https://it.wikivoyage.org/wiki/Alassio
 abriu                               budello-di-alassio  https://it.wikivoyage.org/wiki/Alassio
-abriu                               cinque-terre  https://it.wikipedia.org/wiki/Cinque_Terre
-abriu                               faro-di-portofino  https://en.wikipedia.org/wiki/Portofino_Lighthouse
+abriu                               abbazia-di-san-fruttuoso  https://en.wikipedia.org/wiki/San_Fruttuoso_Abbey
+abriu                               villa-durazzo-pallavicini  https://it.wikipedia.org/wiki/Villa_Durazzo-Pallavicini
 abriu                               biblioteca-civica-internazionale-di-bordighera  https://it.wikivoyage.org/wiki/Bordighera
 abriu                               istituto-internazionale-di-studi-liguri  https://it.wikivoyage.org/wiki/Bordighera
-abriu                               parco-nazionale-delle-cinque-terre  https://it.wikipedia.org/wiki/Parco_nazionale_delle_Cinque_Terre
-abriu                               castello-brown  https://en.wikipedia.org/wiki/Castello_Brown
+abriu                               faro-di-portofino  https://en.wikipedia.org/wiki/Portofino_Lighthouse
+abriu                               cinque-terre  https://it.wikipedia.org/wiki/Cinque_Terre
 abriu                               castello-di-triora  https://it.wikivoyage.org/wiki/Triora
 abriu                               museo-etnografico-e-della-stregoneria-di-triora  https://it.wikivoyage.org/wiki/Triora
-abriu                               castello-di-santa-margherita-ligure  https://en.wikipedia.org/wiki/Castello_di_Santa_Margherita_Ligure
-abriu                               vernazza  https://it.wikipedia.org/wiki/Vernazza
+abriu                               castello-brown  https://en.wikipedia.org/wiki/Castello_Brown
+abriu                               parco-nazionale-delle-cinque-terre  https://it.wikipedia.org/wiki/Parco_nazionale_delle_Cinque_Terre
 abriu                               balzi-rossi  https://it.wikivoyage.org/wiki/Ventimiglia
 abriu                               museo-preistorico-dei-balzi-rossi-e-zona-archeologica  https://it.wikivoyage.org/wiki/Ventimiglia
 abriu                               albintimilium  https://it.wikivoyage.org/wiki/Ventimiglia
@@ -672,229 +670,231 @@ abriu                               jardim-botanico-hanbury  https://it.wikivoya
 abriu                               porta-canarda  https://it.wikivoyage.org/wiki/Ventimiglia
 abriu                               basilica-da-santissima-annunziata-del-vastato  https://www.basilicaannunziatadelvastato.it/
 abriu                               igreja-de-jesus-de-genova  https://pt.wikipedia.org/wiki/Igreja_de_Jesus_de_G%C3%A9nova
+abriu                               castello-di-santa-margherita-ligure  https://en.wikipedia.org/wiki/Castello_di_Santa_Margherita_Ligure
+não existe ou site fora do ar       commenda-di-san-giovanni-di-pre  http://www.beniculturali.it/mibac/opencms/MiBAC/sito-MiBAC/Luogo/MibacUnif/Luoghi-della-Cultura/visualizza_asset.html?id=153465&pagename=57  (o site demorou demais para responder)
+abriu                               vernazza  https://it.wikipedia.org/wiki/Vernazza
+não existe ou site fora do ar       igreja-de-san-matteo  https://www.parrocchiasanmatteo.org/  (falha de conexão: fetch failed other side closed UND_ERR_SOCKET)
+abriu                               basilica-di-san-siro  https://pt.wikipedia.org/wiki/Basilica_di_San_Siro
+recusada pelo site                  basilica-di-santa-maria-delle-vigne  http://www.basilicadellevigne.it  (o site recusou o pedido (erro 403))
+abriu                               igreja-de-santa-maria-assunta-di-carignano  https://www.basilicadicarignano.it
 abriu                               abadia-de-la-cervara  https://en.wikipedia.org/wiki/Cervara_Abbey
 abriu                               riomaggiore  https://it.wikipedia.org/wiki/Riomaggiore
-abriu                               basilica-di-san-siro  https://pt.wikipedia.org/wiki/Basilica_di_San_Siro
-abriu                               santuario-di-nostra-signora-di-montallegro  https://en.wikipedia.org/wiki/Sanctuary_of_Our_Lady_of_Montallegro
-não existe ou site fora do ar       igreja-de-san-matteo  https://www.parrocchiasanmatteo.org/  (falha de conexão: fetch failed other side closed UND_ERR_SOCKET)
-abriu                               manarola  https://it.wikipedia.org/wiki/Manarola
-não existe ou site fora do ar       commenda-di-san-giovanni-di-pre  http://www.beniculturali.it/mibac/opencms/MiBAC/sito-MiBAC/Luogo/MibacUnif/Luoghi-della-Cultura/visualizza_asset.html?id=153465&pagename=57  (o site demorou demais para responder)
-abriu                               igreja-de-santa-maria-assunta-di-carignano  https://www.basilicadicarignano.it
-recusada pelo site                  basilica-di-santa-maria-delle-vigne  http://www.basilicadellevigne.it  (o site recusou o pedido (erro 403))
 não existe ou site fora do ar       chiesa-di-san-donato  https://www.sandonato.org/  (falha de conexão: fetch failed other side closed UND_ERR_SOCKET)
-abriu                               corniglia  https://it.wikipedia.org/wiki/Corniglia
-abriu                               castelo-de-paraggi  https://en.wikipedia.org/wiki/Paraggi_Castle
 abriu                               basilica-di-santo-stefano-liguria  https://basilicasantostefano.wixsite.com/parrocchia/
-abriu                               cattedrale-di-nostra-signora-assunta  https://en.wikipedia.org/wiki/Savona_Cathedral
+abriu                               santuario-di-nostra-signora-di-montallegro  https://en.wikipedia.org/wiki/Sanctuary_of_Our_Lady_of_Montallegro
+abriu                               manarola  https://it.wikipedia.org/wiki/Manarola
+abriu                               castelo-de-paraggi  https://en.wikipedia.org/wiki/Paraggi_Castle
+abriu                               corniglia  https://it.wikipedia.org/wiki/Corniglia
 abriu                               chiesa-di-san-pietro-in-banchi  http://www.centrobanchi.it
+abriu                               cattedrale-di-nostra-signora-assunta  https://en.wikipedia.org/wiki/Savona_Cathedral
 abriu                               monterosso-al-mare  https://it.wikipedia.org/wiki/Monterosso_al_Mare
-abriu                               sentiero-azzurro  https://it.wikipedia.org/wiki/Sentiero_azzurro
 abriu                               parco-naturale-regionale-dell-aveto  https://en.wikipedia.org/wiki/Aveto_Natural_Regional_Park
-abriu                               via-dell-amore  https://it.wikipedia.org/wiki/Via_dell%27Amore_(Cinque_Terre)
-abriu                               lago-delle-lame  https://en.wikipedia.org/wiki/Lago_delle_Lame
-abriu                               palazzo-san-giorgio-2  http://www.visitgenoa.it/en/palazzo-san-giorgio
+abriu                               sentiero-azzurro  https://it.wikipedia.org/wiki/Sentiero_azzurro
 abriu                               igreja-de-santa-maria-do-castelo  http://www.santamariadicastello.it
-não existe ou site fora do ar       villa-del-principe  https://www.doriapamphilj.it/genova/  (falha de conexão: fetch failed Hostname/IP does not match certificate's altnames: Host: www.doriapamphilj.it. is not in the cert's altname)
-abriu                               val-d-aveto  https://en.wikipedia.org/wiki/Val_d%27Aveto
-abriu                               santuario-di-nostra-signora-di-soviore  https://it.wikipedia.org/wiki/Santuario_di_Nostra_Signora_di_Soviore
+abriu                               palazzo-san-giorgio-2  http://www.visitgenoa.it/en/palazzo-san-giorgio
+abriu                               lago-delle-lame  https://en.wikipedia.org/wiki/Lago_delle_Lame
+abriu                               villa-del-principe  https://www.doriapamphilj.it/genova/
+abriu                               via-dell-amore  https://it.wikipedia.org/wiki/Via_dell%27Amore_(Cinque_Terre)
 não existe ou site fora do ar       museo-del-risorgimento-e-casa-di-giuseppe-mazzini  http://www.mazziniano.museidigenova.it  (falha de conexão: fetch failed Hostname/IP does not match certificate's altnames: Host: www.mazziniano.museidigenova.it. is not in the cer)
 não existe ou site fora do ar       castello-mackenzie  http://www.castellomackenzie.it  (o endereço do site não foi encontrado)
 abriu                               parchi-di-nervi  http://www.parchidinervi.it/
-abriu                               castello-di-riomaggiore  https://it.wikipedia.org/wiki/Castello_di_Riomaggiore
-abriu                               parco-naturale-regionale-dell-antola  https://en.wikipedia.org/wiki/Antola_Natural_Regional_Park
+abriu                               val-d-aveto  https://en.wikipedia.org/wiki/Val_d%27Aveto
+abriu                               santuario-di-nostra-signora-di-soviore  https://it.wikipedia.org/wiki/Santuario_di_Nostra_Signora_di_Soviore
 abriu                               museo-della-ceramica-di-savona  http://www.museodellaceramica.savona.it
 não existe ou site fora do ar       museo-diocesano-2  http://www.diocesi.genova.it/museodiocesano  (o site respondeu com erro 404)
+abriu                               parco-naturale-regionale-dell-antola  https://en.wikipedia.org/wiki/Antola_Natural_Regional_Park
+abriu                               museo-della-storia-del-genoa  http://www.fondazionegenoa.com
+abriu                               castello-di-riomaggiore  https://it.wikipedia.org/wiki/Castello_di_Riomaggiore
+abriu                               osservatorio-astronomico-del-righi  http://www.osservatoriorighi.it/
 abriu                               lago-del-brugneto  https://en.wikipedia.org/wiki/Lago_del_Brugneto
 abriu                               punta-manara  https://it.wikipedia.org/wiki/Punta_Manara
+abriu                               righi  https://es.wikivoyage.org/wiki/G%C3%A9nova
 abriu                               savona  https://en.wikipedia.org/wiki/Savona
-abriu                               museo-della-storia-del-genoa  http://www.fondazionegenoa.com
 abriu                               isola-del-tino  https://it.wikipedia.org/wiki/Isola_del_Tino
+abriu                               pinacoteca-civica-di-savona  https://es.wikivoyage.org/wiki/Savona
 abriu                               fortezza-del-priamar  https://en.wikipedia.org/wiki/Priamar_Fortress
 abriu                               tinetto  https://it.wikipedia.org/wiki/Tinetto
-abriu                               osservatorio-astronomico-del-righi  http://www.osservatoriorighi.it/
-abriu                               righi  https://es.wikivoyage.org/wiki/G%C3%A9nova
+abriu                               mercato-orientale  https://moggenova.it/
 abriu                               santuario-di-nostra-signora-della-misericordia  https://en.wikipedia.org/wiki/Sanctuary_of_Nostra_Signora_della_Misericordia
 abriu                               palmaria  https://it.wikipedia.org/wiki/Palmaria
-abriu                               pinacoteca-civica-di-savona  https://es.wikivoyage.org/wiki/Savona
 abriu                               arene-candide  https://en.wikipedia.org/wiki/Arene_Candide
 abriu                               castello-doria  https://it.wikipedia.org/wiki/Castello_Doria_(Portovenere)
-abriu                               mercato-orientale  https://moggenova.it/
 abriu                               grotte-di-borgio-verezzi  https://en.wikipedia.org/wiki/Borgio_Verezzi_Caves
 abriu                               parco-naturale-regionale-di-porto-venere  https://it.wikipedia.org/wiki/Parco_naturale_regionale_di_Porto_Venere
-abriu                               lerici  https://it.wikipedia.org/wiki/Lerici
 abriu                               grotte-di-toirano  https://en.wikipedia.org/wiki/Toirano_Caves
+abriu                               lerici  https://it.wikipedia.org/wiki/Lerici
 abriu                               forte-di-santa-tecla  http://www.fortesantatecla.it/
-recusada pelo site                  villa-durazzo-pallavicini  http://www.villadurazzopallavicini.it/  (o site recusou o pedido (erro 403))
-recusada pelo site                  parco-storico-di-villa-durazzo-pallavicini  http://www.villadurazzopallavicini.it/  (o site recusou o pedido (erro 403))
 abriu                               albenga  https://en.wikipedia.org/wiki/Albenga
 abriu                               castello-di-lerici  https://it.wikipedia.org/wiki/Castello_di_Lerici
+abriu                               villa-durazzo-pallavicini  http://www.villadurazzopallavicini.it/
+abriu                               parco-storico-di-villa-durazzo-pallavicini  http://www.villadurazzopallavicini.it/
 recusada pelo site                  cinque-terre  http://www.parconazionale5terre.it  (o robots.txt do site não permite abrir esta página)
 recusada pelo site                  parco-nazionale-delle-cinque-terre  https://www.parconazionale5terre.it/  (o robots.txt do site não permite abrir esta página)
 recusada pelo site                  via-dell-amore  https://www.parconazionale5terre.it/Eiti_dettaglio.php?id_iti=3575  (o robots.txt do site não permite abrir esta página)
 não existe ou site fora do ar       sentiero-azzurro  https://monterosso.ca/trail/cinqueterretrail.html  (o endereço do site não foi encontrado)
 não existe ou site fora do ar       santuario-di-nostra-signora-di-soviore  http://www.santuariodisoviore.it  (o endereço do site não foi encontrado)
-abriu                               tellaro  https://it.wikipedia.org/wiki/Tellaro_(Lerici)
 abriu                               battistero-di-albenga  https://en.wikipedia.org/wiki/Albenga_Baptistery
+abriu                               tellaro  https://it.wikipedia.org/wiki/Tellaro_(Lerici)
+não existe ou site fora do ar       via-del-campo-29-rosso  http://www.viadelcampo29rosso.com  (o site demorou demais para responder)
 abriu                               isola-gallinara  https://en.wikipedia.org/wiki/Gallinara
 abriu                               castello-di-san-terenzo  https://it.wikipedia.org/wiki/Castello_di_San_Terenzo
 abriu                               isola-di-bergeggi  https://en.wikipedia.org/wiki/Bergeggi_(island)
 abriu                               villa-magni  https://it.wikipedia.org/wiki/Villa_Magni
-não existe ou site fora do ar       via-del-campo-29-rosso  http://www.viadelcampo29rosso.com  (o site demorou demais para responder)
 abriu                               porto-venere  http://www.portodiportovenere.it/
 abriu                               varigotti  https://en.wikipedia.org/wiki/Varigotti
 abriu                               museo-civico-amedeo-lia  https://it.wikipedia.org/wiki/Museo_civico_Amedeo_Lia
+abriu                               castello-doria  http://www.prolocoportovenere.it/
 abriu                               parco-naturale-regionale-di-porto-venere  http://www.parconaturaleportovenere.it
+não existe ou site fora do ar       castello-di-san-terenzo  https://www.musei.liguria.beniculturali.it/musei?mid=5054&nome=castello-di-san-terenzo  (o endereço do site não foi encontrado)
 abriu                               parco-naturale-regionale-del-beigua  https://en.wikipedia.org/wiki/Parco_naturale_regionale_del_Beigua
 abriu                               castello-san-giorgio  https://it.wikipedia.org/wiki/Castello_San_Giorgio
-abriu                               castello-doria  http://www.prolocoportovenere.it/
-abriu                               museo-tecnico-navale  https://it.wikipedia.org/wiki/Museo_tecnico_navale
-abriu                               casino-di-sanremo  https://en.wikipedia.org/wiki/Sanremo_Casino
-não existe ou site fora do ar       castello-di-lerici  https://lericicoast.it/strutture/castello-di-lerici/  (não é uma página de texto (image/jpeg))
-não existe ou site fora do ar       castello-di-san-terenzo  https://www.musei.liguria.beniculturali.it/musei?mid=5054&nome=castello-di-san-terenzo  (o endereço do site não foi encontrado)
-abriu                               villa-nobel  https://en.wikipedia.org/wiki/Villa_Nobel
 não existe ou site fora do ar       villa-romana-del-varignano  http://www.musei.liguria.beniculturali.it  (o endereço do site não foi encontrado)
 não existe ou site fora do ar       museo-archeologico-nazionale-di-chiavari  http://www.musei.liguria.beniculturali.it  (o endereço do site não foi encontrado)
 não existe ou site fora do ar       museo-preistorico-dei-balzi-rossi-e-zona-archeologica  http://www.musei.liguria.beniculturali.it  (o endereço do site não foi encontrado)
+não existe ou site fora do ar       castello-di-lerici  https://lericicoast.it/strutture/castello-di-lerici/  (não é uma página de texto (image/jpeg))
+abriu                               casino-di-sanremo  https://en.wikipedia.org/wiki/Sanremo_Casino
+abriu                               museo-tecnico-navale  https://it.wikipedia.org/wiki/Museo_tecnico_navale
+abriu                               villa-nobel  https://en.wikipedia.org/wiki/Villa_Nobel
 abriu                               fortezza-del-varignano  https://it.wikipedia.org/wiki/Fortezza_del_Varignano
-abriu                               villa-romana-del-varignano  https://it.wikipedia.org/wiki/Villa_romana_del_Varignano
 abriu                               biblioteca-civica-internazionale-di-bordighera  https://en.wikipedia.org/wiki/International_Civic_Library
+abriu                               villa-romana-del-varignano  https://it.wikipedia.org/wiki/Villa_romana_del_Varignano
 abriu                               museo-civico-amedeo-lia  http://museolia.museilaspezia.it
-abriu                               montemarcello  https://it.wikipedia.org/wiki/Montemarcello
 abriu                               bussana-vecchia  https://en.wikipedia.org/wiki/Bussana_Vecchia
+abriu                               montemarcello  https://it.wikipedia.org/wiki/Montemarcello
 abriu                               balzi-rossi  https://en.wikipedia.org/wiki/Balzi_Rossi
 abriu                               parco-naturale-regionale-di-montemarcello-magra-vara  https://it.wikipedia.org/wiki/Parco_naturale_regionale_di_Montemarcello-Magra-Vara
 abriu                               ventimiglia  https://en.wikipedia.org/wiki/Ventimiglia
 abriu                               museo-civico-archeologico-ubaldo-formentini  https://it.wikipedia.org/wiki/Museo_civico_archeologico_Ubaldo_Formentini
 abriu                               jardim-botanico-hanbury  https://en.wikipedia.org/wiki/Giardini_Botanici_Hanbury
 abriu                               luna  https://it.wikipedia.org/wiki/Luna_(colonia_romana)
-abriu                               imperia  https://en.wikipedia.org/wiki/Imperia
 abriu                               fortezza-firmafede  https://it.wikipedia.org/wiki/Fortezza_Firmafede
-abriu                               museo-nazionale-dei-trasporti  https://it.wikipedia.org/wiki/Museo_nazionale_trasporti
+abriu                               imperia  https://en.wikipedia.org/wiki/Imperia
 abriu                               istituto-internazionale-di-studi-liguri  https://en.wikipedia.org/wiki/Istituto_Internazionale_di_Studi_Liguri
+abriu                               museo-nazionale-dei-trasporti  https://it.wikipedia.org/wiki/Museo_nazionale_trasporti
 abriu                               portofino-vila  https://en.wikipedia.org/wiki/Portofino
 abriu                               museo-civico-etnografico-giovanni-podenzana  https://it.wikipedia.org/wiki/Museo_civico_etnografico_Giovanni_Podenzana
 abriu                               camogli  https://en.wikipedia.org/wiki/Camogli
 abriu                               monastero-di-santa-croce-del-corvo  https://it.wikipedia.org/wiki/Monastero_di_Santa_Croce_del_Corvo
-abriu                               parco-naturale-regionale-di-portofino  https://it.wikipedia.org/wiki/Parco_naturale_regionale_di_Portofino
-abriu                               rapallo  https://en.wikipedia.org/wiki/Rapallo
 não existe ou site fora do ar       castello-san-giorgio  http://museodelcastello.spezianet.it  (o site demorou demais para responder)
+abriu                               parco-naturale-regionale-di-montemarcello-magra-vara  http://www.parcomagra.it/
+abriu                               rapallo  https://en.wikipedia.org/wiki/Rapallo
+abriu                               parco-naturale-regionale-di-portofino  https://it.wikipedia.org/wiki/Parco_naturale_regionale_di_Portofino
+não existe ou site fora do ar       museo-civico-archeologico-ubaldo-formentini  http://www.castagna.it/musei/sangiorgio/Home.htm  (o endereço do site não foi encontrado)
+abriu                               fortezza-firmafede  http://www.fortezzafirmafede.it
 abriu                               sanremo  https://en.wikipedia.org/wiki/Sanremo
 abriu                               area-naturale-marina-protetta-portofino  https://it.wikipedia.org/wiki/Area_naturale_marina_protetta_Portofino
-abriu                               parco-naturale-regionale-di-montemarcello-magra-vara  http://www.parcomagra.it/
-não existe ou site fora do ar       museo-civico-archeologico-ubaldo-formentini  http://www.castagna.it/musei/sangiorgio/Home.htm  (o endereço do site não foi encontrado)
+não existe ou site fora do ar       museo-tecnico-navale  http://www.marina.difesa.it/cosa-facciamo/per-la-cultura/musei/museotecnav/pagine/default.aspx  (o site demorou demais para responder)
 abriu                               la-spezia  https://en.wikipedia.org/wiki/La_Spezia
 abriu                               abbazia-di-san-fruttuoso  https://it.wikipedia.org/wiki/Abbazia_di_San_Fruttuoso
-abriu                               fortezza-firmafede  http://www.fortezzafirmafede.it
-não existe ou site fora do ar       museo-tecnico-navale  http://www.marina.difesa.it/cosa-facciamo/per-la-cultura/musei/museotecnav/pagine/default.aspx  (o site demorou demais para responder)
-abriu                               faro-di-portofino  https://it.wikipedia.org/wiki/Faro_di_Portofino
+vazia                               museo-nazionale-dei-trasporti  http://www.museonazionaletrasporti.it  (a página não tem texto)
 abriu                               alassio  https://en.wikipedia.org/wiki/Alassio
+abriu                               faro-di-portofino  https://it.wikipedia.org/wiki/Faro_di_Portofino
+abriu                               museo-civico-etnografico-giovanni-podenzana  http://etnografico.museilaspezia.it/
 abriu                               cervo  https://en.wikipedia.org/wiki/Cervo,_Liguria
 abriu                               castello-brown  https://it.wikipedia.org/wiki/Castello_Brown
-abriu                               museo-civico-etnografico-giovanni-podenzana  http://etnografico.museilaspezia.it/
-vazia                               museo-nazionale-dei-trasporti  http://www.museonazionaletrasporti.it  (a página não tem texto)
-abriu                               santa-margherita-ligure  https://it.wikipedia.org/wiki/Santa_Margherita_Ligure
 abriu                               bordighera  https://en.wikipedia.org/wiki/Bordighera
+abriu                               santa-margherita-ligure  https://it.wikipedia.org/wiki/Santa_Margherita_Ligure
 abriu                               monastero-di-santa-croce-del-corvo  http://www.monasterosantacroce.it/monastero/visita/
 não existe ou site fora do ar       area-naturale-marina-protetta-portofino  http://www.riservaportofino.it  (falha de conexão: fetch failed other side closed UND_ERR_SOCKET)
 abriu                               dolceacqua  https://en.wikipedia.org/wiki/Dolceacqua
 abriu                               castello-di-santa-margherita-ligure  https://it.wikipedia.org/wiki/Castello_di_Santa_Margherita_Ligure
 abriu                               abbazia-di-san-fruttuoso  https://fondoambiente.it/luoghi/abbazia-di-san-fruttuoso?utm_source=gmb&utm_medium=referral&utm_campaign=sanfruttuoso
-abriu                               abadia-de-la-cervara  https://it.wikipedia.org/wiki/Abbazia_della_Cervara
 abriu                               triora  https://en.wikipedia.org/wiki/Triora
+abriu                               abadia-de-la-cervara  https://it.wikipedia.org/wiki/Abbazia_della_Cervara
+não existe ou site fora do ar       parco-naturale-regionale-di-portofino  http://www.parcoportofino.it  (falha de conexão: fetch failed read ECONNRESET ECONNRESET)
 abriu                               chiavari  https://en.wikipedia.org/wiki/Chiavari
 abriu                               santuario-di-nostra-signora-di-montallegro  https://it.wikipedia.org/wiki/Santuario_di_Nostra_Signora_di_Montallegro
-abriu                               castello-di-rapallo  https://it.wikipedia.org/wiki/Castello_di_Rapallo
-não existe ou site fora do ar       parco-naturale-regionale-di-portofino  http://www.parcoportofino.it  (falha de conexão: fetch failed read ECONNRESET ECONNRESET)
-abriu                               castello-brown  http://www.castellobrown.com/castello.php
-abriu                               castelo-de-paraggi  https://it.wikipedia.org/wiki/Castello_di_Paraggi
-recusada pelo site                  santa-margherita-ligure  http://www.tigulliana.org/  (o site recusou o pedido (erro 403))
 abriu                               abadia-de-la-cervara  http://www.cervara.it/
+abriu                               castello-di-rapallo  https://it.wikipedia.org/wiki/Castello_di_Rapallo
+abriu                               castello-brown  http://www.castellobrown.com/castello.php
 abriu                               santuario-di-nostra-signora-di-montallegro  https://fr.wikivoyage.org/wiki/Rapallo
+abriu                               castelo-de-paraggi  https://it.wikipedia.org/wiki/Castello_di_Paraggi
+abriu                               santa-margherita-ligure  http://www.tigulliana.org/
+abriu                               parco-naturale-regionale-dell-antola  https://fr.wikivoyage.org/wiki/Ligurie
+abriu                               santuario-di-nostra-signora-di-montallegro  https://www.santuarionsmontallegro.com/
 abriu                               monte-di-portofino  https://it.wikipedia.org/wiki/Monte_di_Portofino
 abriu                               castello-di-rapallo  https://www.comune.rapallo.ge.it/pagina501_lantico-castello-sul-mare.html
-abriu                               parco-naturale-regionale-dell-antola  https://fr.wikivoyage.org/wiki/Ligurie
-abriu                               museo-del-merletto-liguria  https://it.wikipedia.org/wiki/Museo_del_merletto_(Rapallo)
 abriu                               villa-nobel  https://fr.wikivoyage.org/wiki/San_Remo
 abriu                               villa-ormond  https://fr.wikivoyage.org/wiki/San_Remo
-abriu                               santuario-di-nostra-signora-di-montallegro  https://www.santuarionsmontallegro.com/
-abriu                               sestri-levante  https://it.wikipedia.org/wiki/Sestri_Levante
 recusada pelo site                  castelo-de-paraggi  https://catalogo.beniculturali.it/detail/ArchitecturalOrLandscapeHeritage/0700109714  (o site recusou o pedido (erro 401))
+abriu                               museo-del-merletto-liguria  https://it.wikipedia.org/wiki/Museo_del_merletto_(Rapallo)
+abriu                               sestri-levante  https://it.wikipedia.org/wiki/Sestri_Levante
 abriu                               museo-del-merletto-liguria  http://www.comune.rapallo.ge.it/pagina516_il-museo-del-merletto.html
 abriu                               museo-archeologico-nazionale-di-chiavari  https://it.wikipedia.org/wiki/Museo_archeologico_nazionale_di_Chiavari
 abriu                               cattedrale-di-nostra-signora-assunta  https://it.wikipedia.org/wiki/Cattedrale_di_Nostra_Signora_Assunta_(Savona)
-abriu                               punta-chiappa  https://www.golfoparadiso.it/linee-turistiche/
-recusada pelo site                  parco-naturale-regionale-dell-aveto  http://www.parks.it/parco.aveto  (o robots.txt do site não permite abrir esta página)
 abriu                               levanto  https://it.wikipedia.org/wiki/Levanto
-abriu                               castello-di-santo-stefano-d-aveto  https://www.visitsantostefanodaveto.it/territorio/castello/
+abriu                               sestri-levante  http://www.mofainformatica.com/
+recusada pelo site                  parco-naturale-regionale-dell-aveto  http://www.parks.it/parco.aveto  (o robots.txt do site não permite abrir esta página)
 abriu                               bonassola  https://it.wikipedia.org/wiki/Bonassola
+abriu                               castello-di-santo-stefano-d-aveto  https://www.visitsantostefanodaveto.it/territorio/castello/
 recusada pelo site                  parco-naturale-regionale-dell-antola  http://www.parcoantola.it  (o robots.txt do site não permite abrir esta página)
 abriu                               framura  https://it.wikipedia.org/wiki/Framura
 abriu                               parco-naturale-regionale-dell-aveto  https://it.wikipedia.org/wiki/Parco_naturale_regionale_dell%27Aveto
 abriu                               savona  https://www.comune.savona.it/
-abriu                               sestri-levante  http://www.mofainformatica.com/
 abriu                               lago-delle-lame  https://it.wikipedia.org/wiki/Lago_delle_Lame
 não existe ou site fora do ar       cattedrale-di-nostra-signora-assunta  http://www.savona.chiesacattolica.it/pls/savona/v3_s2ew_consultazione.mostra_pagina?id_pagina=23485 {{dead link|December 2020}}  (robots.txt respondeu com erro 502)
 abriu                               val-d-aveto  https://it.wikipedia.org/wiki/Val_d%27Aveto
 abriu                               fortezza-del-priamar  http://www.comune.savona.it
 abriu                               castello-di-santo-stefano-d-aveto  https://it.wikipedia.org/wiki/Castello_di_Santo_Stefano_d%27Aveto
 abriu                               pinacoteca-civica-di-savona  http://musa.savona.it/pinacoteca/il-museo/
-abriu                               cappella-sistina  https://www.chiesasavona.it/cattedrale/
 abriu                               castello-di-santo-stefano-d-aveto  https://it.wikipedia.org/wiki/Castello_di_Santo_Stefano_d'Aveto
-vazia                               museo-archeologico-del-finale  http://www.museoarcheofinale.it  (a página não tem texto)
-abriu                               grotte-di-borgio-verezzi  http://www.grottediborgio.it/
 abriu                               parco-naturale-regionale-dell-antola  https://it.wikipedia.org/wiki/Parco_naturale_regionale_dell%27Antola
+vazia                               museo-archeologico-del-finale  http://www.museoarcheofinale.it  (a página não tem texto)
 abriu                               lago-del-brugneto  https://it.wikipedia.org/wiki/Lago_del_Brugneto
-abriu                               santuario-di-nostra-signora-della-misericordia  https://www.santuariosavona.eu/
 abriu                               savona  https://it.wikipedia.org/wiki/Savona
-abriu                               civico-museo-ingauno  https://www.scoprialbenga.it/museo-civico-ingauno.htm
+abriu                               santuario-di-nostra-signora-della-misericordia  https://www.santuariosavona.eu/
 abriu                               fortezza-del-priamar  https://it.wikipedia.org/wiki/Fortezza_del_Priamar
-abriu                               albenga  https://www.comune.albenga.sv.it/
+abriu                               grotte-di-borgio-verezzi  http://www.grottediborgio.it/
+não existe ou site fora do ar       punta-chiappa  https://www.golfoparadiso.it/linee-turistiche/  (o site demorou demais para responder)
 abriu                               cappella-sistina  https://it.wikipedia.org/wiki/Cappella_Sistina_(Savona)
-não existe ou site fora do ar       grotte-di-toirano  http://www.toiranogrotte.it  (falha de conexão: fetch failed read ECONNRESET ECONNRESET)
-recusada pelo site                  parco-naturale-regionale-del-beigua  http://www.parcobeigua.it  (o robots.txt do site não permite abrir esta página)
-abriu                               museo-navale-romano  http://www.iisl.it/musei/navale/naval.htm
 abriu                               torre-leon-pancaldo  https://it.wikipedia.org/wiki/Torre_Leon_Pancaldo
-abriu                               istituto-internazionale-di-studi-liguri  http://www.iisl.it
-abriu                               budello-di-alassio  https://www.visitalassio.com/en/living-in-alassio/beauty-seekers/budello-di-alassio
+abriu                               cappella-sistina  https://www.chiesasavona.it/cattedrale/
 abriu                               santuario-di-nostra-signora-della-misericordia  https://it.wikipedia.org/wiki/Santuario_di_Nostra_Signora_della_Misericordia_(Savona)
+abriu                               civico-museo-ingauno  https://www.scoprialbenga.it/museo-civico-ingauno.htm
+abriu                               noli-2  https://it.wikipedia.org/wiki/Noli
+não existe ou site fora do ar       grotte-di-toirano  http://www.toiranogrotte.it  (falha de conexão: fetch failed read ECONNRESET ECONNRESET)
+abriu                               museo-navale-romano  http://www.iisl.it/musei/navale/naval.htm
+recusada pelo site                  parco-naturale-regionale-del-beigua  http://www.parcobeigua.it  (o robots.txt do site não permite abrir esta página)
+abriu                               castello-di-monte-ursino  https://it.wikipedia.org/wiki/Castello_di_Monte_Ursino
+abriu                               albenga  https://www.comune.albenga.sv.it/
+abriu                               istituto-internazionale-di-studi-liguri  http://www.iisl.it
+abriu                               finale-ligure  https://it.wikipedia.org/wiki/Finale_Ligure
+abriu                               budello-di-alassio  https://www.visitalassio.com/en/living-in-alassio/beauty-seekers/budello-di-alassio
 recusada pelo site                  casino-di-sanremo  http://www.casinosanremo.it/  (o site recusou o pedido (erro 403))
 não existe ou site fora do ar       museo-civico-di-sanremo  https://www.comunedisanremo.it/pagina54_museo-civico.html  (o site respondeu com erro 404)
-abriu                               muretto-di-alassio  http://www.marioberrino.com/
-abriu                               noli-2  https://it.wikipedia.org/wiki/Noli
-abriu                               villa-nobel  https://villanobel.it/la-villa/
-abriu                               castello-di-monte-ursino  https://it.wikipedia.org/wiki/Castello_di_Monte_Ursino
-abriu                               villa-ormond  http://www.villaormondevents.com/
-abriu                               finale-ligure  https://it.wikipedia.org/wiki/Finale_Ligure
-não existe ou site fora do ar       pinacoteca-rambaldi  http://pinacotecarambaldi.it/  (o endereço do site não foi encontrado)
-não existe ou site fora do ar       villa-romana-di-bussana  http://www.archeoge.beniculturali.it  (o endereço do site não foi encontrado)
-abriu                               biblioteca-civica-internazionale-di-bordighera  https://www.bordighera.it/cultura/biblioteca_civica_internazionale
 abriu                               finalborgo  https://it.wikipedia.org/wiki/Finalborgo
-não existe ou site fora do ar       convento-di-san-domenico-a-taggia  http://www.conventosandomenicotaggia.it/  (o endereço do site não foi encontrado)
+abriu                               muretto-di-alassio  http://www.marioberrino.com/
 abriu                               castel-gavone  https://it.wikipedia.org/wiki/Castel_Gavone
+abriu                               villa-nobel  https://villanobel.it/la-villa/
 abriu                               arene-candide  https://it.wikipedia.org/wiki/Caverna_delle_Arene_Candide
-não existe ou site fora do ar       forte-san-giovanni  https://museiliguria.cultura.gov.it/  (o site demorou demais para responder)
+não existe ou site fora do ar       pinacoteca-rambaldi  http://pinacotecarambaldi.it/  (o endereço do site não foi encontrado)
 abriu                               grotte-di-borgio-verezzi  https://it.wikipedia.org/wiki/Grotte_di_Borgio_Verezzi
 abriu                               grotte-di-toirano  https://it.wikipedia.org/wiki/Grotte_di_Toirano
+abriu                               biblioteca-civica-internazionale-di-bordighera  https://www.bordighera.it/cultura/biblioteca_civica_internazionale
+abriu                               villa-ormond  http://www.villaormondevents.com/
+não existe ou site fora do ar       villa-romana-di-bussana  http://www.archeoge.beniculturali.it  (o endereço do site não foi encontrado)
+não existe ou site fora do ar       convento-di-san-domenico-a-taggia  http://www.conventosandomenicotaggia.it/  (o endereço do site não foi encontrado)
+abriu                               albenga  https://it.wikipedia.org/wiki/Albenga
+não existe ou site fora do ar       forte-san-giovanni  https://museiliguria.cultura.gov.it/  (o site demorou demais para responder)
+abriu                               battistero-di-albenga  https://it.wikipedia.org/wiki/Battistero_di_Albenga
 abriu                               museo-etnografico-e-della-stregoneria-di-triora  http://www.museotriora.it
 não existe ou site fora do ar       albintimilium  https://www.nervia.beniculturali.it/  (o endereço do site não foi encontrado)
-abriu                               albenga  https://it.wikipedia.org/wiki/Albenga
 abriu                               museo-civico-archeologico-girolamo-rossi  https://www.marventimiglia.it
-abriu                               ventimiglia  https://www.comune.ventimiglia.im.it/
-abriu                               battistero-di-albenga  https://it.wikipedia.org/wiki/Battistero_di_Albenga
-abriu                               jardim-botanico-hanbury  http://www.giardinihanbury.com
 abriu                               anfiteatro-romano-di-albenga  https://it.wikipedia.org/wiki/Anfiteatro_romano_di_Albenga
-abriu                               museo-all-about-apple  http://www.allaboutapple.com
+abriu                               jardim-botanico-hanbury  http://www.giardinihanbury.com
 abriu                               civico-museo-ingauno  https://it.wikipedia.org/wiki/Civico_museo_ingauno
-abriu                               imperia  http://www.comune.imperia.it/
+abriu                               ventimiglia  https://www.comune.ventimiglia.im.it/
 abriu                               museo-navale-romano  https://it.wikipedia.org/wiki/Museo_navale_romano
 abriu                               isola-gallinara  https://it.wikipedia.org/wiki/Isola_Gallinara
+abriu                               imperia  http://www.comune.imperia.it/
 abriu                               isola-di-bergeggi  https://it.wikipedia.org/wiki/Isola_di_Bergeggi
-abriu                               bussana-vecchia  http://www.bussanavecchia.com/
 abriu                               varigotti  https://it.wikipedia.org/wiki/Varigotti
 abriu                               parco-naturale-regionale-del-beigua  https://it.wikipedia.org/wiki/Parco_naturale_regionale_del_Beigua
 abriu                               varazze  https://it.wikipedia.org/wiki/Varazze
 abriu                               casino-di-sanremo  https://it.wikipedia.org/wiki/Casin%C3%B2_di_Sanremo
 abriu                               villa-nobel  https://it.wikipedia.org/wiki/Villa_Nobel
+abriu                               bussana-vecchia  http://www.bussanavecchia.com/
+abriu                               museo-all-about-apple  http://www.allaboutapple.com
 abriu                               forte-san-giovanni  https://it.wikipedia.org/wiki/Forte_San_Giovanni_(Finale_Ligure)
 abriu                               pinacoteca-rambaldi  https://it.wikipedia.org/wiki/Pinacoteca_Rambaldi
 abriu                               biblioteca-civica-internazionale-di-bordighera  https://it.wikipedia.org/wiki/Biblioteca_Civica_Internazionale
@@ -928,9 +928,9 @@ abriu                               triora  https://it.wikipedia.org/wiki/Triora
 abriu                               chiavari  https://it.wikipedia.org/wiki/Chiavari
 
 184 lugar(es):
-  abriu: 569
+  abriu: 572
   vazia: 2
-  recusada pelo site: 12
+  recusada pelo site: 9
   bloqueada pela rede deste ambiente: 0
   não existe ou site fora do ar: 32
   sem nenhuma página na lista: albenga-ponte-romano
@@ -951,6 +951,6 @@ Gravado em cache/coleta/IT/trechos-liguria.json
 ## amostras: ok
 
 ```
-177 lugar(es) com frases, 7 sem.
+176 lugar(es) com frases, 8 sem.
 Gravado em data/coleta/IT/leitura/liguria.json
 ```

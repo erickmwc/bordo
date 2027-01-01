@@ -6970,6 +6970,19 @@
       ]
     },
     {
+      "slug": "igreja-de-santa-maria-assunta-di-carignano",
+      "city": null,
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Chiesa di Santa Maria Assunta (Santo Stefano d'Aveto)",
+          "lat": 44.532127,
+          "lng": 9.434506,
+          "motivo": "fora da cerca da região \"liguria\": a 10 km dela"
+        }
+      ]
+    },
+    {
       "slug": "chiesa-di-san-donato",
       "city": null,
       "negadas": [
@@ -6978,14 +6991,14 @@
           "nome": "Chiesa di San Donato",
           "lat": 44.299185,
           "lng": 8.071136,
-          "motivo": "fora da cerca da região \"liguria\": a 19 km dela"
+          "motivo": "fora da cerca da região \"liguria\": a 18 km dela"
         },
         {
           "origem": "openstreetmap",
           "nome": "Chiesa di San Donato",
           "lat": 44.294231,
           "lng": 7.511657,
-          "motivo": "fora da cerca da região \"liguria\": a 47 km dela"
+          "motivo": "fora da cerca da região \"liguria\": a 17 km dela"
         }
       ]
     },
@@ -7003,6 +7016,19 @@
       ]
     },
     {
+      "slug": "castello-doria",
+      "city": null,
+      "negadas": [
+        {
+          "origem": "wikipedia:en",
+          "nome": "Doria Castle (Mornese)",
+          "lat": 44.638547,
+          "lng": 8.755856,
+          "motivo": "fora da cerca da região \"liguria\": a 13 km dela"
+        }
+      ]
+    },
+    {
       "slug": "luna",
       "city": null,
       "negadas": [
@@ -7011,7 +7037,7 @@
           "nome": "La Luna",
           "lat": 44.398113,
           "lng": 7.57262,
-          "motivo": "fora da cerca da região \"liguria\": a 53 km dela"
+          "motivo": "fora da cerca da região \"liguria\": a 29 km dela"
         }
       ]
     },
@@ -7019,6 +7045,13 @@
       "slug": "val-d-aveto",
       "city": null,
       "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Val d'Aveto",
+          "lat": 44.53339,
+          "lng": 9.38307,
+          "motivo": "fora da cerca da região \"liguria\": a 12 km dela"
+        },
         {
           "origem": "overture:meta",
           "nome": "Val D'Aveto",
@@ -7032,87 +7065,95 @@
           "lat": 44.611332,
           "lng": 9.404239,
           "motivo": "fora da cerca da região \"liguria\": a 19 km dela"
-        }
-      ]
-    },
-    {
-      "slug": "pinacoteca-civica-di-savona",
-      "city": null,
-      "negadas": [
+        },
         {
-          "origem": "overture:foursquare",
-          "nome": "Pinacoteca Civica",
-          "lat": 43.883602,
-          "lng": 8.026094,
-          "motivo": "fora da cerca da região \"liguria\": a 14 km dela"
+          "origem": "wikipedia:en",
+          "nome": "Val d'Aveto",
+          "lat": 44.5333,
+          "lng": 9.3833,
+          "motivo": "fora da cerca da região \"liguria\": a 12 km dela"
+        },
+        {
+          "origem": "wikipedia:it",
+          "nome": "Val d'Aveto",
+          "lat": 44.533333,
+          "lng": 9.383333,
+          "motivo": "fora da cerca da região \"liguria\": a 12 km dela"
+        },
+        {
+          "origem": "wikidata",
+          "nome": "Aveto Valley",
+          "lat": 44.533333,
+          "lng": 9.383333,
+          "motivo": "fora da cerca da região \"liguria\": a 12 km dela"
         }
       ]
     },
     {
-      "slug": "imperia",
+      "slug": "castello-di-santo-stefano-d-aveto",
       "city": null,
       "negadas": [
         {
           "origem": "overture:meta",
-          "nome": "Imperia",
-          "lat": 43.889977,
-          "lng": 8.039119,
-          "motivo": "fora da cerca da região \"liguria\": a 15 km dela"
+          "nome": "Castello Malaspina Doria",
+          "lat": 44.547859,
+          "lng": 9.451202,
+          "motivo": "fora da cerca da região \"liguria\": a 12 km dela"
         },
         {
-          "origem": "openstreetmap",
-          "nome": "Imperia",
-          "lat": 43.886223,
-          "lng": 8.02862,
-          "motivo": "fora da cerca da região \"liguria\": a 15 km dela"
-        },
-        {
-          "origem": "openstreetmap",
-          "nome": "Imperia",
-          "lat": 43.897429,
-          "lng": 8.031977,
-          "motivo": "fora da cerca da região \"liguria\": a 15 km dela"
-        },
-        {
-          "origem": "wikipedia:en",
-          "nome": "Imperia",
-          "lat": 43.883333,
-          "lng": 8.033333,
-          "motivo": "fora da cerca da região \"liguria\": a 15 km dela"
+          "origem": "overture:meta",
+          "nome": "Castillo de Santo Stefano d'Aveto",
+          "lat": 44.547802,
+          "lng": 9.45187,
+          "motivo": "fora da cerca da região \"liguria\": a 12 km dela"
         },
         {
           "origem": "wikipedia:it",
-          "nome": "Imperia",
-          "lat": 43.886467,
-          "lng": 8.029653,
-          "motivo": "fora da cerca da região \"liguria\": a 15 km dela"
+          "nome": "Castello di Santo Stefano d'Aveto",
+          "lat": 44.547804,
+          "lng": 9.451658,
+          "motivo": "fora da cerca da região \"liguria\": a 12 km dela"
         },
         {
-          "origem": "wikipedia:pt",
-          "nome": "Impéria",
-          "lat": 43.88333,
-          "lng": 8.03333,
-          "motivo": "fora da cerca da região \"liguria\": a 15 km dela"
+          "origem": "wikipedia:it",
+          "nome": "Castello Malaspina Fieschi Doria",
+          "lat": 44.613299,
+          "lng": 9.182137,
+          "motivo": "fora da cerca da região \"liguria\": a 12 km dela"
+        },
+        {
+          "origem": "wikidata",
+          "nome": "Castle of Santo Stefano d'Aveto",
+          "lat": 44.547804,
+          "lng": 9.451658,
+          "motivo": "fora da cerca da região \"liguria\": a 12 km dela"
+        },
+        {
+          "origem": "wikivoyage:en",
+          "nome": "Castello Malaspina Fieschi Doria",
+          "lat": 44.547804,
+          "lng": 9.451658,
+          "motivo": "fora da cerca da região \"liguria\": a 12 km dela"
+        },
+        {
+          "origem": "wikivoyage:it",
+          "nome": "Castello Malaspina-Doria",
+          "lat": 44.547804,
+          "lng": 9.451658,
+          "motivo": "fora da cerca da região \"liguria\": a 12 km dela"
         }
       ]
     },
     {
-      "slug": "triora",
+      "slug": "parco-naturale-regionale-dell-antola",
       "city": null,
       "negadas": [
         {
-          "origem": "wikipedia:en",
-          "nome": "Triora",
-          "lat": 44,
-          "lng": 7.766667,
-          "motivo": "fora da cerca da região \"liguria\": a 14 km dela"
-        },
-        {
-          "origem": "wikipedia:pt",
-          "nome": "Triora",
-          "lat": 44,
-          "lng": 7.767,
-          "motivo": "fora da cerca da região \"liguria\": a 14 km dela"
+          "origem": "openstreetmap",
+          "nome": "Parco naturale regionale dell'Antola",
+          "lat": 44.625454,
+          "lng": 8.964752,
+          "motivo": "fora da cerca da região \"liguria\": a 12 km dela"
         }
       ]
     }

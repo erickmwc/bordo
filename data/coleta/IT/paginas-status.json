@@ -2,9 +2,9 @@
   "pais": "IT",
   "atualizadoEm": "2027-01-01",
   "resumo": {
-    "abriu": 9105,
+    "abriu": 9108,
     "vazia": 20,
-    "recusada": 151,
+    "recusada": 148,
     "bloqueada": 0,
     "falhou": 564
   },
@@ -64077,8 +64077,9 @@
       "slug": "villa-del-principe",
       "url": "https://www.doriapamphilj.it/genova/",
       "tipo": "oficial",
-      "estado": "falhou",
-      "motivo": "falha de conexão: fetch failed Hostname/IP does not match certificate's altnames: Host: www.doriapamphilj.it. is not in the cert's altname",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 1973,
       "data": "2027-01-01"
     },
     {
@@ -64861,8 +64862,10 @@
       "slug": "villa-durazzo-pallavicini",
       "url": "http://www.villadurazzopallavicini.it/",
       "tipo": "oficial",
-      "estado": "recusada",
-      "motivo": "o site recusou o pedido (erro 403)",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3965,
+      "final": "https://www.villadurazzopallavicini.it/",
       "data": "2027-01-01"
     },
     {
@@ -64896,8 +64899,10 @@
       "slug": "parco-storico-di-villa-durazzo-pallavicini",
       "url": "http://www.villadurazzopallavicini.it/",
       "tipo": "oficial",
-      "estado": "recusada",
-      "motivo": "o site recusou o pedido (erro 403)",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3965,
+      "final": "https://www.villadurazzopallavicini.it/",
       "data": "2027-01-01"
     },
     {
@@ -66158,8 +66163,10 @@
       "slug": "santa-margherita-ligure",
       "url": "http://www.tigulliana.org/",
       "tipo": "oficial",
-      "estado": "recusada",
-      "motivo": "o site recusou o pedido (erro 403)",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 1386,
+      "final": "https://www.tigulliana.org/",
       "data": "2027-01-01"
     },
     {
@@ -66313,7 +66320,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 7606,
+      "caracteres": 7369,
       "data": "2027-01-01"
     },
     {
@@ -66400,10 +66407,8 @@
       "slug": "punta-chiappa",
       "url": "https://www.golfoparadiso.it/linee-turistiche/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 2056,
-      "final": "https://www.golfoparadiso.it/linee-e-tours/",
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2027-01-01"
     },
     {
@@ -66430,7 +66435,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 7372,
+      "caracteres": 7197,
       "final": "https://www.comune.rapallo.ge.it/pagina516_il-museo-del-merletto.html",
       "data": "2027-01-01"
     },
