@@ -104,7 +104,7 @@ export interface CountryFoodCultureItem {
   description: string;
   avgPriceBam?: string;
   avgPriceLocal?: string | null;
-  whereToTry: string;
+  whereToTry?: string;
 }
 
 export interface CountryCulturalMediaItem {

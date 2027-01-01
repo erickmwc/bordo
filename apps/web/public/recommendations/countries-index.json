@@ -1,6 +1,6 @@
 {
   "schemaVersion": "bordo-countries-index-v1",
-  "generatedAt": "2027-01-01T00:51:59.631Z",
+  "generatedAt": "2027-01-01T11:12:24.221Z",
   "countries": [
     {
       "code": "ES",
@@ -33,6 +33,21 @@
       "generatedAt": "2026-12-31T23:02:44.575Z"
     },
     {
+      "code": "PT",
+      "name": "Portugal",
+      "continent": "Europa",
+      "schemaVersion": "bordo-country-master-v2",
+      "hasFullGuide": true,
+      "placesCount": 812,
+      "regionsCount": 7,
+      "foodCount": 37,
+      "mediaCount": 37,
+      "sizeBytes": 2394171,
+      "sizeKb": 2338,
+      "contentHash": "728926cc73c5e9253e932acee79b4b66b67b80481a0ff3c77984e99eb8d906af",
+      "generatedAt": "2027-01-01T11:12:24.059Z"
+    },
+    {
       "code": "HU",
       "name": "Hungria",
       "continent": "Europa",
@@ -46,21 +61,6 @@
       "sizeKb": 2268,
       "contentHash": "39eac014b203448c7b7eb81df52e25c034140041d2f95aacaa3dd2528f4c3cf1",
       "generatedAt": "2026-12-31T23:02:45.885Z"
-    },
-    {
-      "code": "PT",
-      "name": "Portugal",
-      "continent": "Europa",
-      "schemaVersion": "bordo-country-master-v2",
-      "hasFullGuide": true,
-      "placesCount": 669,
-      "regionsCount": 7,
-      "foodCount": 28,
-      "mediaCount": 24,
-      "sizeBytes": 2020243,
-      "sizeKb": 1973,
-      "contentHash": "14c7c6065e6429ca5e95ab46a1168b03c99369b55bd026c99564601e5d33b917",
-      "generatedAt": "2026-12-31T23:02:46.489Z"
     },
     {
       "code": "CZ",
