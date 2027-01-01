@@ -2,11 +2,11 @@
   "pais": "CO",
   "atualizadoEm": "2027-01-01",
   "resumo": {
-    "abriu": 291,
+    "abriu": 411,
     "vazia": 1,
-    "recusada": 2,
+    "recusada": 6,
     "bloqueada": 0,
-    "falhou": 17
+    "falhou": 25
   },
   "paginas": [
     {
@@ -488,24 +488,6 @@
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 53151,
-      "data": "2027-01-01"
-    },
-    {
-      "slug": "distrito-grafiti",
-      "url": "https://en.wikipedia.org/wiki/Distrito_Grafiti_(TransMilenio)",
-      "tipo": "outra",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 4359,
-      "data": "2027-01-01"
-    },
-    {
-      "slug": "distrito-grafiti",
-      "url": "https://es.wikipedia.org/wiki/Distrito_Grafiti_(estaci%C3%B3n)",
-      "tipo": "outra",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 7100,
       "data": "2027-01-01"
     },
     {
@@ -2788,16 +2770,89 @@
       "data": "2027-01-01"
     },
     {
-      "slug": "marche-paloquemao",
-      "url": "https://fr.wikivoyage.org/wiki/Bogot%C3%A1",
-      "tipo": "outra",
+      "slug": "catedral-de-sal",
+      "url": "https://www.catedraldesal.gov.co/",
+      "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 14347,
+      "caracteres": 6311,
       "data": "2027-01-01"
     },
     {
-      "slug": "mercado-de-san-alejo",
+      "slug": "catedral-de-sal",
+      "url": "https://en.wikipedia.org/wiki/Salt_Cathedral_of_Zipaquir%C3%A1",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 19897,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "catedral-de-sal",
+      "url": "https://es.wikipedia.org/wiki/Catedral_de_Sal",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 24657,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "catedral-de-sal",
+      "url": "https://en.wikivoyage.org/wiki/Zipaquir%C3%A1",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6354,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "catedral-de-la-santisima-trinidad-y-san-antonio-de-padua-de",
+      "url": "https://en.wikipedia.org/wiki/Zipaquir%C3%A1_Cathedral",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5912,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "catedral-de-la-santisima-trinidad-y-san-antonio-de-padua-de",
+      "url": "https://es.wikipedia.org/wiki/Catedral_de_la_Sant%C3%ADsima_Trinidad_y_San_Antonio_de_Padua_(Zipaquir%C3%A1)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6114,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "casa-museo-quevedo-zornoza",
+      "url": "http://wwwfacebook.com/casamuseoquevedozornozazipaquira",
+      "tipo": "oficial",
+      "estado": "recusada",
+      "motivo": "o robots.txt do site não permite abrir esta página",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "museo-arqueologico-de-zipaquira",
+      "url": "http://Museoarqueologi.co/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 2471,
+      "final": "https://Museoarqueologi.co/",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "salzbergwerk-von-nemocon",
+      "url": "https://www.minadesal.com/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 1804,
+      "final": "https://minadesal.com/",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "salzbergwerk-von-nemocon",
       "url": "https://de.wikivoyage.org/wiki/Bogot%C3%A1",
       "tipo": "outra",
       "estado": "abriu",
@@ -2806,7 +2861,35 @@
       "data": "2027-01-01"
     },
     {
-      "slug": "mercato-delle-pulci-di-usaquen",
+      "slug": "laguna-de-guatavita",
+      "url": "http://www.colparques.net/LGUATAVITA",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11982,
+      "final": "https://www.colparques.net/LGUATAVITA",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "laguna-de-guatavita",
+      "url": "https://en.wikipedia.org/wiki/Lake_Guatavita",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 14469,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "laguna-de-guatavita",
+      "url": "https://es.wikipedia.org/wiki/Laguna_de_Guatavita",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8409,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "laguna-de-guatavita",
       "url": "https://it.wikivoyage.org/wiki/Bogot%C3%A1",
       "tipo": "outra",
       "estado": "abriu",
@@ -2815,12 +2898,1112 @@
       "data": "2027-01-01"
     },
     {
-      "slug": "mercato-delle-pulci-di-usaquen",
+      "slug": "embalse-de-tomine",
+      "url": "https://en.wikipedia.org/wiki/Tomin%C3%A9_Reservoir",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5028,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "embalse-de-tomine",
+      "url": "https://es.wikipedia.org/wiki/Embalse_de_Tomin%C3%A9",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7810,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "lagunas-de-siecha",
+      "url": "https://en.wikipedia.org/wiki/Siecha_Lakes",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10680,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "lagunas-de-siecha",
+      "url": "https://es.wikipedia.org/wiki/Lagunas_de_Siecha",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6509,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "parque-nacional-natural-chingaza-4",
+      "url": "https://www.colparques.net/CHINGAZA",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 23838,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "parque-nacional-natural-chingaza-4",
+      "url": "https://en.wikipedia.org/wiki/Chingaza_National_Natural_Park",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 12763,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "parque-nacional-natural-chingaza-4",
+      "url": "https://es.wikipedia.org/wiki/Parque_nacional_natural_Chingaza",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6354,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "parque-jaime-duque",
+      "url": "https://parquejaimeduque.com/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 13526,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "parque-jaime-duque",
+      "url": "https://en.wikipedia.org/wiki/Jaime_Duque_Park",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8003,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "parque-jaime-duque",
+      "url": "https://es.wikipedia.org/wiki/Parque_Jaime_Duque",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10212,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "parque-jaime-duque",
       "url": "https://de.wikivoyage.org/wiki/Bogot%C3%A1",
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 53151,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "embalse-del-neusa",
+      "url": "https://es.wikipedia.org/wiki/Embalse_del_Neusa",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8555,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "represa-del-sisga",
+      "url": "https://es.wikipedia.org/wiki/Represa_del_Sisga",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9899,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "laguna-de-suesca",
+      "url": "https://en.wikipedia.org/wiki/Lake_Suesca",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11885,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "laguna-de-suesca",
+      "url": "https://es.wikipedia.org/wiki/Laguna_de_Suesca",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8013,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "laguna-de-fuquene",
+      "url": "https://en.wikipedia.org/wiki/Lake_F%C3%BAquene",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10514,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "laguna-de-fuquene",
+      "url": "https://es.wikipedia.org/wiki/Laguna_de_F%C3%BAquene",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7837,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "puente-del-comun",
+      "url": "https://es.wikipedia.org/wiki/Puente_del_Com%C3%BAn",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6638,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "castelo-marroquin",
+      "url": "https://en.wikipedia.org/wiki/Castillo_Marroqu%C3%ADn",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4232,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "castelo-marroquin",
+      "url": "https://es.wikipedia.org/wiki/Castillo_Marroqu%C3%ADn",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5032,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "el-abra",
+      "url": "https://en.wikipedia.org/wiki/El_Abra",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 27027,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "el-abra",
+      "url": "https://es.wikipedia.org/wiki/El_Abra",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9097,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "moon-temple",
+      "url": "https://en.wikipedia.org/wiki/Moon_Temple_(Ch%C3%ADa)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8687,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "museo-aeroespacial-colombiano",
+      "url": "https://www.museofac.mil.co/",
+      "tipo": "oficial",
+      "estado": "recusada",
+      "motivo": "o site recusou o pedido (erro 403)",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "museo-aeroespacial-colombiano",
+      "url": "https://en.wikipedia.org/wiki/Colombian_Aerospace_Museum",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4324,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "farallones-de-sutatausa",
+      "url": "http://caminatasdeportivas.com/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 893,
+      "final": "https://caminatasdeportivas.com/",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "villa-de-leyva-2",
+      "url": "https://en.wikivoyage.org/wiki/Boyac%C3%A1_(department)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5665,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "villa-de-leyva-2",
+      "url": "https://de.wikivoyage.org/wiki/Bogot%C3%A1",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 53151,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "villa-de-leyva-2",
+      "url": "https://en.wikivoyage.org/wiki/Villa_de_Leyva",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 17438,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "casa-terracota",
+      "url": "https://casaterracota.com/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3530,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "casa-terracota",
+      "url": "https://en.wikivoyage.org/wiki/Villa_de_Leyva",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 17438,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "museo-paleontologico-de-villa-de-leyva",
+      "url": "https://ciencias.bogota.unal.edu.co/museos_y_centros/museo_paleontologico_de_villa_de_leyva/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11060,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "museo-paleontologico-de-villa-de-leyva",
+      "url": "https://es.wikipedia.org/wiki/Museo_Paleontol%C3%B3gico_de_Villa_de_Leyva",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 14383,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "museo-el-fosil",
+      "url": "http://www.museoelfosil.com/",
+      "tipo": "oficial",
+      "estado": "recusada",
+      "motivo": "o site recusou o pedido (erro 403)",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "parque-arqueologico-de-monquira",
+      "url": "https://en.wikipedia.org/wiki/El_Infiernito",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11964,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "parque-arqueologico-de-monquira",
+      "url": "https://es.wikipedia.org/wiki/Parque_Arqueol%C3%B3gico_de_Monquir%C3%A1",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6259,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "casa-museo-capitan-antonio-ricaurte",
+      "url": "https://www.fac.mil.co/",
+      "tipo": "oficial",
+      "estado": "recusada",
+      "motivo": "o site recusou o pedido (erro 403)",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "casa-museo-capitan-antonio-ricaurte",
+      "url": "https://en.wikipedia.org/wiki/Captain_Antonio_Ricaurte_House_Museum",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4848,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "casa-museo-capitan-antonio-ricaurte",
+      "url": "https://es.wikipedia.org/wiki/Casa_Museo_Capit%C3%A1n_Antonio_Ricaurte",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4863,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "museo-del-carmen",
+      "url": "https://ocdcolombia.org/obras-provinciales/museo-del-carmen/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3094,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "museo-luis-alberto-acuna",
+      "url": "http://casamuseoacuna8.wix.com/casamuseoacuna",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "o site respondeu com erro 404",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "casa-del-primer-congreso",
+      "url": "https://en.wikivoyage.org/wiki/Villa_de_Leyva",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 17438,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "monasterio-de-santo-eccehomo",
+      "url": "http://Www.monasterioeccehomo.com/",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "o endereço do site não foi encontrado",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "santuario-de-fauna-e-flora-de-iguaque",
+      "url": "https://es.wikipedia.org/wiki/Santuario_de_fauna_y_flora_Iguaque",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6746,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "santuario-de-fauna-e-flora-de-iguaque",
+      "url": "https://pt.wikipedia.org/wiki/Santu%C3%A1rio_de_Fauna_e_Flora_de_Iguaque",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3682,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "santuario-de-fauna-e-flora-de-iguaque",
+      "url": "https://en.wikivoyage.org/wiki/Villa_de_Leyva",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 17438,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "lago-iguaque",
+      "url": "http://www.parquesnacionales.gov.co/PNN/portel/libreria/php/decide.php?patron=01.020207",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "o site respondeu com erro 404",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "lago-iguaque",
+      "url": "https://en.wikipedia.org/wiki/Lake_Iguaque",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 12624,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "lago-iguaque",
+      "url": "https://es.wikipedia.org/wiki/Laguna_de_Iguaque",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3810,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "lago-iguaque",
+      "url": "https://en.wikivoyage.org/wiki/Boyac%C3%A1_(department)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5665,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "gondava",
+      "url": "http://www.granvalle.com/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3908,
+      "final": "https://www.granvalle.com/",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "gondava",
+      "url": "https://es.wikipedia.org/wiki/Gondava",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11912,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "la-periquera",
+      "url": "https://en.wikivoyage.org/wiki/Villa_de_Leyva",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 17438,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "raquira",
+      "url": "https://en.wikivoyage.org/wiki/Villa_de_Leyva",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 17438,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "desierto-de-la-candelaria",
+      "url": "https://es.wikipedia.org/wiki/Desierto_de_la_Candelaria",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8097,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "desierto-de-la-candelaria",
+      "url": "https://en.wikivoyage.org/wiki/Villa_de_Leyva",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 17438,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "monasterio-la-candelaria",
+      "url": "https://en.wikivoyage.org/wiki/R%C3%A1quira",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 2814,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "yacimiento-rupestre-de-sachica",
+      "url": "https://es.wikipedia.org/wiki/Yacimiento_rupestre_de_S%C3%A1chica",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5543,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "tunja",
+      "url": "https://www.tunja-boyaca.gov.co",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "navegador",
+      "caracteres": 8983,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "tunja",
+      "url": "https://en.wikipedia.org/wiki/Tunja",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 33904,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "tunja",
+      "url": "https://es.wikipedia.org/wiki/Tunja",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 65108,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "tunja",
+      "url": "https://en.wikivoyage.org/wiki/Boyac%C3%A1_(department)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5665,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "puente-de-boyaca-2",
+      "url": "http://www.colombia.com",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 15243,
+      "final": "https://www.colombia.com",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "puente-de-boyaca-2",
+      "url": "https://en.wikipedia.org/wiki/Puente_de_Boyac%C3%A1",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6206,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "puente-de-boyaca-2",
+      "url": "https://es.wikipedia.org/wiki/Puente_de_Boyac%C3%A1",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7779,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "puente-de-boyaca-2",
+      "url": "https://en.wikivoyage.org/wiki/Tunja",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11433,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "catedral-basilica-metropolitana-santiago-de-tunja",
+      "url": "http://www.arquidiocesisdetunja.org/",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "o site respondeu com erro 500",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "catedral-basilica-metropolitana-santiago-de-tunja",
+      "url": "https://en.wikipedia.org/wiki/Cathedral_Basilica_of_St._James_the_Apostle,_Tunja",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4763,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "catedral-basilica-metropolitana-santiago-de-tunja",
+      "url": "https://es.wikipedia.org/wiki/Catedral_bas%C3%ADlica_metropolitana_Santiago_Ap%C3%B3stol_(Tunja)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 30053,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "catedral-basilica-metropolitana-santiago-de-tunja",
+      "url": "https://en.wikivoyage.org/wiki/Tunja",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11433,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "plaza-de-bolivar-2-2",
+      "url": "https://es.wikipedia.org/wiki/Plaza_de_Bol%C3%ADvar_(Tunja)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3510,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "plaza-de-bolivar-2-2",
+      "url": "https://en.wikivoyage.org/wiki/Tunja",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11433,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "casa-del-fundador-gonzalo-suarez-rendon",
+      "url": "https://en.wikipedia.org/wiki/Casa_del_Fundador_Gonzalo_Su%C3%A1rez_Rend%C3%B3n",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11168,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "casa-del-fundador-gonzalo-suarez-rendon",
+      "url": "https://es.wikipedia.org/wiki/Casa_del_Fundador_Gonzalo_Su%C3%A1rez_Rend%C3%B3n",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6046,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "casa-del-fundador-gonzalo-suarez-rendon",
+      "url": "https://es.wikivoyage.org/wiki/Tunja",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11724,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "iglesia-de-santo-domingo",
+      "url": "http://www.arquidiocesisdetunja.org",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 158,
+      "final": "https://arquidiocesisdetunja.org/",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "iglesia-de-santo-domingo",
+      "url": "https://es.wikipedia.org/wiki/Iglesia_de_Santo_Domingo_(Tunja)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6223,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "iglesia-de-santo-domingo",
+      "url": "https://en.wikivoyage.org/wiki/Tunja",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11433,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "capilla-museo-santa-clara-la-real",
+      "url": "http://www.santaclaralareal.com",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "o endereço do site não foi encontrado",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "capilla-museo-santa-clara-la-real",
+      "url": "https://en.wikivoyage.org/wiki/Tunja",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11433,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "iglesia-de-san-francisco-2",
+      "url": "https://es.wikipedia.org/wiki/Iglesia_de_San_Francisco_(Tunja)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7497,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "iglesia-de-san-francisco-2",
+      "url": "https://en.wikivoyage.org/wiki/Tunja",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11433,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "iglesia-de-san-ignacio",
+      "url": "https://en.wikivoyage.org/wiki/Tunja",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11433,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "iglesia-de-las-nieves-2",
+      "url": "https://es.wikipedia.org/wiki/Iglesia_de_las_Nieves_(Tunja)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4109,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "iglesia-de-las-nieves-2",
+      "url": "https://en.wikivoyage.org/wiki/Tunja",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11433,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "iglesia-de-santa-barbara-2",
+      "url": "https://en.wikivoyage.org/wiki/Tunja",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11433,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "casa-de-juan-agustin-nino-y-alvarez",
+      "url": "https://en.wikipedia.org/wiki/House_of_Juan_Agust%C3%ADn_Ni%C3%B1o_y_%C3%81lvarez",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7065,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "casa-de-juan-agustin-nino-y-alvarez",
+      "url": "https://es.wikipedia.org/wiki/Casa_de_Juan_Agust%C3%ADn_Ni%C3%B1o_y_%C3%81lvarez",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5569,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "casa-de-juan-agustin-nino-y-alvarez",
+      "url": "https://es.wikivoyage.org/wiki/Tunja",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11724,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "casa-museo-juan-de-castellanos",
+      "url": "https://es.wikipedia.org/wiki/Casa_Museo_Juan_de_Castellanos",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4176,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "paredon-de-los-martires",
+      "url": "https://es.wikipedia.org/wiki/Pared%C3%B3n_de_los_M%C3%A1rtires",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5866,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "paredon-de-los-martires",
+      "url": "https://es.wikivoyage.org/wiki/Tunja",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11724,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "parque-pinzon",
+      "url": "https://es.wikipedia.org/wiki/Parque_Pinz%C3%B3n",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3572,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "parque-pinzon",
+      "url": "https://en.wikivoyage.org/wiki/Tunja",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11433,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "cojines-del-zaque",
+      "url": "https://en.wikipedia.org/wiki/Cojines_del_Zaque",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9335,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "cojines-del-zaque",
+      "url": "https://es.wikipedia.org/wiki/Cojines_del_Zaque",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4919,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "pozo-de-hunzahua",
+      "url": "https://en.wikipedia.org/wiki/Hunzah%C3%BAa_Well",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9434,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "pozo-de-hunzahua",
+      "url": "https://es.wikipedia.org/wiki/Pozo_de_Hunzah%C3%BAa",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7759,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "goranchacha-temple",
+      "url": "https://en.wikipedia.org/wiki/Goranchacha_Temple",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9354,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "lago-sochagota",
+      "url": "https://es.wikipedia.org/wiki/Lago_Sochagota",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5103,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "museo-arqueologico-de-sogamoso",
+      "url": "http://alcaldiadesogamoso.8k.com/museo.htm",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "o endereço do site não foi encontrado",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "museo-arqueologico-de-sogamoso",
+      "url": "https://en.wikipedia.org/wiki/Archaeology_Museum,_Sogamoso",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8031,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "museo-arqueologico-de-sogamoso",
+      "url": "https://es.wikipedia.org/wiki/Museo_Arqueol%C3%B3gico_de_Sogamoso",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6341,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "museo-arqueologico-de-sogamoso",
+      "url": "https://en.wikivoyage.org/wiki/Sogamoso",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8173,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "templo-del-sol",
+      "url": "https://en.wikipedia.org/wiki/Sun_Temple_(Sogamoso)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10730,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "templo-del-sol",
+      "url": "https://es.wikipedia.org/wiki/Templo_del_Sol_(Sogamoso)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4869,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "lago-de-tota",
+      "url": "https://en.wikipedia.org/wiki/Lake_Tota",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 14995,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "lago-de-tota",
+      "url": "https://es.wikipedia.org/wiki/Lago_de_Tota",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 17973,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "playa-blanca-3",
+      "url": "https://es.wikipedia.org/wiki/Playa_Blanca_(Boyac%C3%A1)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4318,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "paramo-de-oceta",
+      "url": "https://en.wikipedia.org/wiki/Ocet%C3%A1_P%C3%A1ramo",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 25645,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "paramo-de-oceta",
+      "url": "https://es.wikipedia.org/wiki/P%C3%A1ramo_de_Ocet%C3%A1",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4240,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "paramo-de-oceta",
+      "url": "https://en.wikivoyage.org/wiki/Boyac%C3%A1_(department)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5665,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "villa-de-mongui",
+      "url": "https://en.wikivoyage.org/wiki/Mongu%C3%AD",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4810,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "parque-nacional-natural-el-cocuy",
+      "url": "http://www.parquesnacionales.gov.co/PNN/portel/libreria/php/decide.php?patron=01.020201",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "o site respondeu com erro 404",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "parque-nacional-natural-el-cocuy",
+      "url": "https://en.wikipedia.org/wiki/Sierra_Nevada_del_Cocuy",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 28855,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "parque-nacional-natural-el-cocuy",
+      "url": "https://es.wikipedia.org/wiki/Parque_nacional_natural_El_Cocuy",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 39914,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "parque-nacional-natural-el-cocuy",
+      "url": "https://en.wikivoyage.org/wiki/Boyac%C3%A1_(department)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5665,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "ritacuba-blanco",
+      "url": "https://en.wikipedia.org/wiki/Ritacuba_Blanco",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5109,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "ritacuba-blanco",
+      "url": "https://es.wikipedia.org/wiki/Ritacuba_Blanco",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 28283,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "ritacuba-blanco",
+      "url": "https://en.wikivoyage.org/wiki/Cocuy_National_Park",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10351,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "parque-nacional-natural-pisba",
+      "url": "http://www.parquesnacionales.gov.co/PNN/portel/libreria/php/decide.php?patron=01.0121",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "o site respondeu com erro 404",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "parque-nacional-natural-pisba",
+      "url": "https://es.wikipedia.org/wiki/Parque_nacional_natural_Pisba",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5222,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "parque-nacional-natural-pisba",
+      "url": "https://en.wikipedia.org/wiki/Pisba_National_Natural_Park",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7958,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "parque-nacional-natural-pisba",
+      "url": "https://en.wikivoyage.org/wiki/Boyac%C3%A1_(department)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5665,
       "data": "2027-01-01"
     }
   ]
