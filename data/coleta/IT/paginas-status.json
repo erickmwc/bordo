@@ -2,11 +2,11 @@
   "pais": "IT",
   "atualizadoEm": "2027-01-01",
   "resumo": {
-    "abriu": 3563,
+    "abriu": 3619,
     "vazia": 4,
-    "recusada": 76,
+    "recusada": 77,
     "bloqueada": 0,
-    "falhou": 185
+    "falhou": 196
   },
   "paginas": [
     {
@@ -26932,9 +26932,8 @@
       "slug": "reggia-di-capodimonte",
       "url": "https://capodimonte.cultura.gov.it/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 7758,
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2027-01-01"
     },
     {
@@ -27653,7 +27652,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 41234,
+      "caracteres": 41243,
       "final": "https://www.livenet.it/",
       "data": "2027-01-01"
     },
@@ -28213,9 +28212,8 @@
       "slug": "bosco-di-capodimonte",
       "url": "https://capodimonte.cultura.gov.it/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 7758,
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2027-01-01"
     },
     {
@@ -31334,10 +31332,8 @@
       "slug": "caserta",
       "url": "http://www.comune.caserta.it",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 6118,
-      "final": "https://www.comune.caserta.it",
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2027-01-01"
     },
     {
@@ -32996,9 +32992,8 @@
       "slug": "sentiero-degli-dei",
       "url": "https://ilsentierodeglidei.net/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 8377,
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2027-01-01"
     },
     {
@@ -33386,7 +33381,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 5022,
+      "caracteres": 5021,
       "final": "https://www.puntacampanella.org",
       "data": "2027-01-01"
     },
@@ -33830,7 +33825,7 @@
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 13095,
+      "caracteres": 13094,
       "data": "2027-01-01"
     },
     {
@@ -34330,6 +34325,33 @@
       "data": "2027-01-01"
     },
     {
+      "slug": "capri",
+      "url": "https://it.wikipedia.org/wiki/Isola_di_Capri",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 13923,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "capri",
+      "url": "https://en.wikivoyage.org/wiki/Campania",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 16723,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "capri",
+      "url": "https://en.wikivoyage.org/wiki/Metropolitan_Naples",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 12530,
+      "data": "2027-01-01"
+    },
+    {
       "slug": "anacapri",
       "url": "https://en.wikipedia.org/wiki/Anacapri",
       "tipo": "outra",
@@ -34345,6 +34367,15 @@
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 14258,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "anacapri",
+      "url": "https://en.wikivoyage.org/wiki/Capri",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 26904,
       "data": "2027-01-01"
     },
     {
@@ -34372,6 +34403,15 @@
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 49815,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "procida",
+      "url": "https://de.wikivoyage.org/wiki/Kampanien",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 15245,
       "data": "2027-01-01"
     },
     {
@@ -34419,6 +34459,32 @@
       "data": "2027-01-01"
     },
     {
+      "slug": "grotta-azzurra",
+      "url": "http://www.polomusealecampania.beniculturali.it/index.php/la-grotta",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "o endereço do site não foi encontrado",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "grotta-azzurra",
+      "url": "https://it.wikipedia.org/wiki/Grotta_Azzurra",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 17418,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "grotta-azzurra",
+      "url": "https://it.wikivoyage.org/wiki/Isola_di_Capri",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10204,
+      "data": "2027-01-01"
+    },
+    {
       "slug": "faraglioni",
       "url": "https://en.wikipedia.org/wiki/Faraglioni",
       "tipo": "outra",
@@ -34434,6 +34500,34 @@
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 12150,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "faraglioni",
+      "url": "https://bathingwaters.eu/campania/napoli/capri/it015063014002",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 1356,
+      "final": "https://www.bathingwaters.eu/",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "faraglioni",
+      "url": "https://en.wikipedia.org/wiki/Faraglioni_di_Capri",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6753,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "faraglioni",
+      "url": "https://it.wikivoyage.org/wiki/Isola_di_Capri",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10204,
       "data": "2027-01-01"
     },
     {
@@ -34455,6 +34549,23 @@
       "data": "2027-01-01"
     },
     {
+      "slug": "villa-jovis",
+      "url": "http://www.polomusealecampania.beniculturali.it",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "o endereço do site não foi encontrado",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "villa-jovis",
+      "url": "https://it.wikivoyage.org/wiki/Isola_di_Capri",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10204,
+      "data": "2027-01-01"
+    },
+    {
       "slug": "certosa-di-san-giacomo",
       "url": "https://en.wikipedia.org/wiki/Certosa_di_San_Giacomo",
       "tipo": "outra",
@@ -34470,6 +34581,23 @@
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 8911,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "certosa-di-san-giacomo",
+      "url": "http://www.polomusealecampania.beniculturali.it/",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "o endereço do site não foi encontrado",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "certosa-di-san-giacomo",
+      "url": "https://de.wikivoyage.org/wiki/Capri",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 18412,
       "data": "2027-01-01"
     },
     {
@@ -34491,6 +34619,33 @@
       "data": "2027-01-01"
     },
     {
+      "slug": "villa-san-michele",
+      "url": "https://www.villasanmichele.eu/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8255,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "villa-san-michele",
+      "url": "https://it.wikipedia.org/wiki/Villa_San_Michele_(Anacapri)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11646,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "villa-san-michele",
+      "url": "https://it.wikivoyage.org/wiki/Isola_di_Capri",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10204,
+      "data": "2027-01-01"
+    },
+    {
       "slug": "certosa-di-padula",
       "url": "https://en.wikipedia.org/wiki/Padula_Charterhouse",
       "tipo": "outra",
@@ -34506,6 +34661,23 @@
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 45978,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "certosa-di-padula",
+      "url": "https://www.beniculturali.it/luogo/certosa-di-san-lorenzo",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "certosa-di-padula",
+      "url": "https://en.wikipedia.org/wiki/Certosa_di_Padula",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9434,
       "data": "2027-01-01"
     },
     {
@@ -34532,6 +34704,437 @@
       "tipo": "outra",
       "estado": "falhou",
       "motivo": "o site respondeu com erro 404",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "palinuro",
+      "url": "https://it.wikipedia.org/wiki/Palinuro_(Centola)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 14079,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "scala-fenicia",
+      "url": "https://en.wikipedia.org/wiki/Phoenician_Steps",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4660,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "scala-fenicia",
+      "url": "https://it.wikipedia.org/wiki/Scala_Fenicia",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7061,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "scala-fenicia",
+      "url": "https://en.wikivoyage.org/wiki/Capri",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 26904,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "scala-fenicia",
+      "url": "https://es.wikivoyage.org/wiki/Capri",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 26501,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "via-krupp",
+      "url": "https://bathingwaters.eu/VIA%20KRUPP",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 1293,
+      "final": "https://www.bathingwaters.eu/VIA%20KRUPP",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "via-krupp",
+      "url": "https://en.wikipedia.org/wiki/Via_Krupp",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5103,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "via-krupp",
+      "url": "https://it.wikipedia.org/wiki/Via_Krupp",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 28234,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "via-krupp",
+      "url": "https://it.wikivoyage.org/wiki/Isola_di_Capri",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10204,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "villa-lysis",
+      "url": "http://www.capriculturaeturismo.it/",
+      "tipo": "oficial",
+      "estado": "recusada",
+      "motivo": "o site recusou o pedido (erro 403)",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "villa-lysis",
+      "url": "https://en.wikipedia.org/wiki/Villa_Lysis",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10642,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "villa-lysis",
+      "url": "https://it.wikipedia.org/wiki/Villa_Lysis",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11104,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "villa-lysis",
+      "url": "https://de.wikivoyage.org/wiki/Capri",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 18412,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "casa-malaparte",
+      "url": "https://en.wikipedia.org/wiki/Casa_Malaparte",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9256,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "casa-malaparte",
+      "url": "https://it.wikipedia.org/wiki/Villa_Malaparte",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9637,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "casa-malaparte",
+      "url": "https://de.wikivoyage.org/wiki/Capri",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 18412,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "giardini-di-augusto",
+      "url": "http://www.capri.it/it/s/giardini-di-augusto-e-via-krupp",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9135,
+      "final": "https://www.capri.it/it/e/giardini-di-augusto-e-via-krupp",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "giardini-di-augusto",
+      "url": "https://en.wikipedia.org/wiki/Gardens_of_Augustus",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5970,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "giardini-di-augusto",
+      "url": "https://it.wikipedia.org/wiki/Giardini_di_Augusto",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4973,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "giardini-di-augusto",
+      "url": "https://it.wikivoyage.org/wiki/Isola_di_Capri",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10204,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "monte-solaro",
+      "url": "http://www.capriseggiovia.it",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 2856,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "monte-solaro",
+      "url": "https://en.wikipedia.org/wiki/Monte_Solaro",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6991,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "monte-solaro",
+      "url": "https://it.wikipedia.org/wiki/Monte_Solaro",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7148,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "monte-solaro",
+      "url": "https://de.wikivoyage.org/wiki/Capri",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 18412,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "grotta-di-matermania",
+      "url": "http://www.capri.net/en/e/pizzolungo-2",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10750,
+      "final": "https://www.capri.com/en/e/pizzolungo-2",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "grotta-di-matermania",
+      "url": "https://en.wikipedia.org/wiki/Grotta_di_Matromania",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4418,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "grotta-di-matermania",
+      "url": "https://it.wikipedia.org/wiki/Grotta_di_Matermania",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 18961,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "grotta-di-matermania",
+      "url": "https://de.wikivoyage.org/wiki/Capri",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 18412,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "arco-naturale",
+      "url": "https://en.wikipedia.org/wiki/Arco_Naturale",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4620,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "arco-naturale",
+      "url": "https://it.wikipedia.org/wiki/Arco_Naturale_(Capri)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7008,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "arco-naturale",
+      "url": "https://de.wikivoyage.org/wiki/Capri",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 18412,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "piazza-umberto-i",
+      "url": "https://en.wikipedia.org/wiki/Piazza_Umberto_I",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7156,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "piazza-umberto-i",
+      "url": "https://it.wikipedia.org/wiki/Piazza_Umberto_I",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 12617,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "piazza-umberto-i",
+      "url": "https://it.wikivoyage.org/wiki/Isola_di_Capri",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10204,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "palazzo-d-avalos",
+      "url": "https://www.comune.procida.na.it/index.php?action=index&p=621",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "o site respondeu com erro 404",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "palazzo-d-avalos",
+      "url": "https://it.wikipedia.org/wiki/Palazzo_d%27Avalos_(Procida)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10721,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "palazzo-d-avalos",
+      "url": "https://it.wikipedia.org/wiki/Palazzo_d'Avalos_(Procida)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10721,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "palazzo-d-avalos",
+      "url": "https://de.wikivoyage.org/wiki/Metropolitanstadt_Neapel",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10842,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "abbazia-di-san-michele-arcangelo",
+      "url": "https://www.abbaziasanmicheleprocida.it/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 720,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "abbazia-di-san-michele-arcangelo",
+      "url": "https://en.wikivoyage.org/wiki/Procida",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6108,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "abbazia-di-san-michele-arcangelo",
+      "url": "https://it.wikivoyage.org/wiki/Procida",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 14283,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "marina-di-corricella-marina-corricella",
+      "url": "http://www.tuttoprocida.it/",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "o endereço do site não foi encontrado",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "marina-di-corricella-marina-corricella",
+      "url": "https://en.wikivoyage.org/wiki/Procida",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6108,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "marina-di-corricella-marina-corricella",
+      "url": "https://it.wikivoyage.org/wiki/Procida",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 14283,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "terra-murata",
+      "url": "https://en.wikivoyage.org/wiki/Procida",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6108,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "terra-murata",
+      "url": "https://it.wikivoyage.org/wiki/Procida",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 14283,
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "battistero-di-san-giovanni-in-fonte",
+      "url": "http://www.padulaturismo.it/index.php/arteacultura/archeologia/item/36-battistero-di-san-giovanni-in-fonte",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "falha de conexão: fetch failed Hostname/IP does not match certificate's altnames: Host: www.padulaturismo.it. is not in the cert's altname",
+      "data": "2027-01-01"
+    },
+    {
+      "slug": "battistero-di-san-giovanni-in-fonte",
+      "url": "https://it.wikipedia.org/wiki/Battistero_di_San_Giovanni_in_Fonte_(Padula)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9922,
       "data": "2027-01-01"
     }
   ]
