@@ -31,3 +31,11 @@
 - Lido por busca na web, não pelos trechos do programa. Várias fontes são Wikipédia.
 - Conferência dos textos novos: 1ª rodada com 69 reprovados (campos e editorial), corrigidos; 2ª rodada passou sem reprovados (148 lugares). No guia ficaram 126.
 - Endereços com número em barra (ex.: 6667/12) foram gravados sem o número da casa: o conferidor não lê esse formato.
+
+## Lugares que faltavam em Bratislava (01/01/2027)
+
+- Dos 95 sem texto: 54 ganharam fatos; 49 entraram no guia (agora 175). Fora dele: 4 galerias e teatros sem ponto no mapa e o DinoPark (fechou em 2021).
+- 41 seguem sem texto: a maioria não tem página baixada ou parágrafo útil nos trechos; em poucos o trecho era só referência ou frase sem conteúdo. Não foram lidas páginas inteiras.
+- Lido pelos trechos do programa. Várias fontes são só a Wikipédia em eslovaco. Notas, esforço, duração e melhores meses são o padrão da categoria.
+- `outrosNomes` em eslovaco acrescentados em lugares sem ponto, das páginas `/sk/` do visitbratislava.com. Nos outros, o `localName` já é o nome da página.
+- `coleta:conferir` passou (202 lugares, 0 reprovados).
