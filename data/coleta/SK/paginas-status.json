@@ -313,8 +313,9 @@
       "slug": "kostol-svatej-alzbety",
       "url": "https://modrykostol.fara.sk/",
       "tipo": "oficial",
-      "estado": "falhou",
-      "motivo": "o site demorou demais para responder",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 2166,
       "data": "2027-01-01"
     },
     {
@@ -847,8 +848,8 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 4220,
-      "final": "https://frantiskani.sk/",
+      "caracteres": 74,
+      "final": "https://www.frantiskani.sk",
       "data": "2027-01-01"
     },
     {
@@ -2209,10 +2210,8 @@
       "slug": "bratislavske-babkove-divadlo",
       "url": "http://www.babkovedivadlo.sk/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 6864,
-      "final": "https://www.babkovedivadlo.sk/",
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2027-01-01"
     },
     {
@@ -2947,7 +2946,7 @@
       "url": "http://www.rpvps.sk/z-nasej-mileticky",
       "tipo": "oficial",
       "estado": "falhou",
-      "motivo": "o site demorou demais para responder",
+      "motivo": "falha de conexão: fetch failed other side closed UND_ERR_SOCKET",
       "data": "2027-01-01"
     },
     {
@@ -3290,8 +3289,8 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 13033,
-      "final": "https://acadistr.sk/",
+      "caracteres": 74,
+      "final": "https://www.acadistr.sk/",
       "data": "2027-01-01"
     },
     {
@@ -3922,7 +3921,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 3699,
+      "caracteres": 3674,
       "final": "https://trhoviskozilinska.wordpress.com/",
       "data": "2027-01-01"
     },
@@ -4448,7 +4447,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 3235,
+      "caracteres": 3289,
       "final": "https://www.visitbratislava.com/sights-attractions/",
       "data": "2027-01-01"
     },
