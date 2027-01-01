@@ -738534,7 +738534,7 @@
       "grande": true,
       "lat": 44.53339,
       "lng": 9.38307,
-      "posicaoConfirmada": false,
+      "posicaoConfirmada": true,
       "wikipediaTitle": "Val d'Aveto",
       "wikipediaLang": "en",
       "importancia": {
@@ -738609,14 +738609,123 @@
           "tipo": "outra"
         }
       ],
-      "opcoesDePosicao": [],
+      "opcoesDePosicao": [
+        {
+          "origem": "overture:meta",
+          "nome": "Val d'Aveto",
+          "lat": 44.53339,
+          "lng": 9.38307,
+          "semelhanca": 1,
+          "sites": [],
+          "localidade": "Rezzoaglio",
+          "pais": "IT",
+          "categoria": "geographic_entities",
+          "id": "e5a558d8-084f-44fd-b3dd-ce235b481f3e",
+          "nomeIgual": true,
+          "distanciasM": [0, 22, 21, 22, 829, 7150, 5621, 993]
+        },
+        {
+          "origem": "wikidata",
+          "nome": "Aveto Valley",
+          "lat": 44.533333,
+          "lng": 9.383333,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Q1637439",
+          "distanciasM": [22, 0, 5, 0, 818, 7132, 5602, 972]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Val d'Aveto",
+          "lat": 44.5333,
+          "lng": 9.3833,
+          "semelhanca": 1,
+          "id": "Q1637439",
+          "nomeIgual": true,
+          "distanciasM": [21, 5, 0, 5, 815, 7136, 5606, 972]
+        },
+        {
+          "origem": "wikipedia:it",
+          "nome": "Val d'Aveto",
+          "lat": 44.533333,
+          "lng": 9.383333,
+          "semelhanca": 1,
+          "id": "Q1637439",
+          "nomeIgual": true,
+          "distanciasM": [22, 0, 5, 0, 818, 7132, 5602, 972]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Bar Val D'Aveto",
+          "lat": 44.52615,
+          "lng": 9.385567,
+          "semelhanca": 0.83,
+          "sites": [
+            "http://www.valdaveto.net"
+          ],
+          "localidade": "Rezzoaglio",
+          "pais": "IT",
+          "categoria": "bar",
+          "id": "a5598eee-8346-4b42-a553-ea3fc91d9dd7",
+          "nomeIgual": false,
+          "distanciasM": [829, 818, 815, 818, 0, 7253, 5669, 612]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Impianti Val d'Aveto",
+          "lat": 44.552858,
+          "lng": 9.46906,
+          "semelhanca": 0.77,
+          "sites": [
+            "http://www.montebue.com/"
+          ],
+          "localidade": "Santo Stefano d'Aveto",
+          "pais": "IT",
+          "categoria": "resort",
+          "id": "52c1c2ad-d347-422c-8d8f-1b27e75d27a1",
+          "nomeIgual": false,
+          "distanciasM": [7150, 7132, 7136, 7132, 7253, 0, 1617, 6644]
+        },
+        {
+          "origem": "overture:brightquery",
+          "nome": "The Golden Val D'aveto",
+          "lat": 44.544651,
+          "lng": 9.452214,
+          "semelhanca": 0.7,
+          "sites": [
+            "http://igoldendellaveto.it/"
+          ],
+          "localidade": "SANTO STEFANO D'AVETO",
+          "pais": "IT",
+          "categoria": "animal_or_pet_service",
+          "id": "08bda303-e329-438f-b449-3b3fca38ab27",
+          "nomeIgual": false,
+          "distanciasM": [5621, 5602, 5606, 5602, 5669, 1617, 0, 5058]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Caseificio Val D'Aveto",
+          "lat": 44.527866,
+          "lng": 9.392908,
+          "semelhanca": 0.69,
+          "sites": [
+            "http://www.caseificiovaldaveto.com/"
+          ],
+          "localidade": "Rezzoaglio",
+          "pais": "IT",
+          "categoria": "farm",
+          "id": "657605c4-b60d-42e1-9e65-c0027bf3c951",
+          "nomeIgual": false,
+          "distanciasM": [993, 972, 972, 972, 612, 6644, 5058, 0]
+        }
+      ],
       "mesmoNomeQue": [
         "val-d-aveto-2"
       ],
       "nivel": "recomendado",
-      "posicaoSituacao": "reprovada",
+      "posicaoSituacao": "confirmada",
       "posicaoMotivos": [
-        "fora da cerca da região \"liguria\": a 12 km dela"
+        "overture:meta e wikipedia:en concordam, a 21 m"
       ]
     },
     {
@@ -738637,7 +738746,7 @@
       "tipo": "fortificação",
       "lat": 44.547802,
       "lng": 9.45187,
-      "posicaoConfirmada": false,
+      "posicaoConfirmada": true,
       "wikipediaTitle": "Castello di Santo Stefano d'Aveto",
       "wikipediaLang": "it",
       "importancia": {
@@ -738733,7 +738842,177 @@
           "categoria": "castle",
           "id": "041693c4-fd0c-42b9-add1-9b9fe7db615b",
           "nomeIgual": true,
-          "distanciasM": [0, 21195, 21205, 4427, 6483, 181929, 179957]
+          "distanciasM": [0, 45736, 45696, 45707, 45707, 66335, 45707, 45707, 45546, 45682, 45743, 45635, 45725, 45725, 21195, 96418, 21205, 45629, 45555, 4427, 6483, 181929, 179957]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Castello Malaspina Doria",
+          "lat": 44.547859,
+          "lng": 9.451202,
+          "semelhanca": 1,
+          "sites": [
+            "http://www.icastelli.it/castle-1235684422-castello_malaspina_fieschi_doria_di_santo_stefano_daveto-it.php"
+          ],
+          "localidade": "Santo Stefano d'Aveto",
+          "pais": "IT",
+          "categoria": "historic_site",
+          "id": "0a7adc01-0aef-4bcd-8d39-d6268aabf4aa",
+          "nomeIgual": true,
+          "distanciasM": [45736, 0, 53, 37, 37, 22518, 37, 37, 621, 79, 19, 101, 16, 16, 63009, 55975, 63033, 108, 229, 46667, 49125, 164894, 162305]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Castillo de Santo Stefano d'Aveto",
+          "lat": 44.547802,
+          "lng": 9.45187,
+          "semelhanca": 1,
+          "sites": [],
+          "localidade": "Santo Stefano d'Aveto",
+          "pais": "IT",
+          "categoria": "historic_site",
+          "id": "fd0adbcd-cbbc-4819-8b61-d0a6e790a711",
+          "nomeIgual": true,
+          "distanciasM": [45696, 53, 0, 17, 17, 22570, 17, 17, 576, 94, 71, 66, 55, 55, 62978, 56028, 63002, 84, 225, 46623, 49081, 164938, 162350]
+        },
+        {
+          "origem": "wikidata",
+          "nome": "Castle of Santo Stefano d'Aveto",
+          "lat": 44.547804,
+          "lng": 9.451658,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Q3662882",
+          "distanciasM": [45707, 37, 17, 0, 0, 22554, 0, 0, 591, 84, 54, 73, 39, 39, 62986, 56012, 63011, 87, 223, 46636, 49094, 164923, 162335]
+        },
+        {
+          "origem": "wikipedia:it",
+          "nome": "Castello di Santo Stefano d'Aveto",
+          "lat": 44.547804,
+          "lng": 9.451658,
+          "semelhanca": 1,
+          "id": "Q3662882",
+          "nomeIgual": true,
+          "distanciasM": [45707, 37, 17, 0, 0, 22554, 0, 0, 591, 84, 54, 73, 39, 39, 62986, 56012, 63011, 87, 223, 46636, 49094, 164923, 162335]
+        },
+        {
+          "origem": "wikipedia:it",
+          "nome": "Castello Malaspina Fieschi Doria",
+          "lat": 44.613299,
+          "lng": 9.182137,
+          "semelhanca": 1,
+          "id": "Q113376356",
+          "nomeIgual": true,
+          "distanciasM": [66335, 22518, 22570, 22554, 22554, 0, 22554, 22554, 22977, 22537, 22504, 22611, 22522, 22522, 81125, 33852, 81154, 22605, 22610, 67899, 70477, 150234, 147420]
+        },
+        {
+          "origem": "wikivoyage:en",
+          "nome": "Castello Malaspina Fieschi Doria",
+          "lat": 44.547804,
+          "lng": 9.451658,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Santo Stefano d'Aveto",
+          "distanciasM": [45707, 37, 17, 0, 0, 22554, 0, 0, 591, 84, 54, 73, 39, 39, 62986, 56012, 63011, 87, 223, 46636, 49094, 164923, 162335]
+        },
+        {
+          "origem": "wikivoyage:it",
+          "nome": "Castello Malaspina-Doria",
+          "lat": 44.547804,
+          "lng": 9.451658,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Santo Stefano d'Aveto",
+          "distanciasM": [45707, 37, 17, 0, 0, 22554, 0, 0, 591, 84, 54, 73, 39, 39, 62986, 56012, 63011, 87, 223, 46636, 49094, 164923, 162335]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Santo Stefano D' Aveto",
+          "lat": 44.550123,
+          "lng": 9.458364,
+          "semelhanca": 0.8,
+          "sites": [],
+          "localidade": "Santo Stefano d'Aveto",
+          "pais": "IT",
+          "categoria": "lodging",
+          "id": "e9282a1c-daa8-485e-b62f-cf318ba0f9e8",
+          "nomeIgual": false,
+          "distanciasM": [45546, 621, 576, 591, 591, 22977, 591, 591, 0, 663, 640, 588, 629, 629, 62958, 56488, 62982, 611, 730, 46423, 48868, 165514, 162925]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Santo Stefano D' Aveto",
+          "lat": 44.547153,
+          "lng": 9.451116,
+          "semelhanca": 0.8,
+          "sites": [],
+          "localidade": "Santo Stefano d'Aveto",
+          "pais": "IT",
+          "categoria": "lodging",
+          "id": "62f90643-7e8f-45e9-be87-f56e34b9187a",
+          "nomeIgual": false,
+          "distanciasM": [45682, 79, 94, 84, 84, 22537, 84, 84, 663, 0, 73, 82, 63, 63, 62944, 55983, 62968, 69, 152, 46619, 49078, 164852, 162264]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Comune di Santo Stefano d'Aveto",
+          "lat": 44.547798,
+          "lng": 9.45098,
+          "semelhanca": 0.67,
+          "sites": [],
+          "localidade": "Santo Stefano d'Aveto",
+          "pais": "IT",
+          "categoria": "community_and_government",
+          "id": "d40ba220-5a18-42e5-b19d-e83d511c43dd",
+          "nomeIgual": false,
+          "distanciasM": [45743, 19, 71, 54, 54, 22504, 54, 54, 640, 73, 0, 111, 19, 19, 63012, 55959, 63036, 114, 225, 46675, 49134, 164875, 162286]
+        },
+        {
+          "origem": "overture:alltheplaces",
+          "nome": "CRAI SANTO STEFANO D'AVETO",
+          "lat": 44.547245,
+          "lng": 9.452139,
+          "semelhanca": 0.64,
+          "sites": [
+            "https://crai.it/negozi-e-volantini/1671-crai-santo-stefano-daveto"
+          ],
+          "localidade": "Santo Stefano d'Aveto",
+          "pais": "IT",
+          "categoria": "food_and_beverage_store",
+          "id": "50a3e831-de21-464e-9d44-eeaec241cc26",
+          "nomeIgual": false,
+          "distanciasM": [45635, 101, 66, 73, 73, 22611, 73, 73, 588, 82, 111, 0, 92, 92, 62913, 56061, 62938, 25, 170, 46566, 49024, 164928, 162341]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Visit Santo Stefano d'Aveto",
+          "lat": 44.547718,
+          "lng": 9.451186,
+          "semelhanca": 0.62,
+          "sites": [
+            "https://www.visitsantostefanodaveto.it/"
+          ],
+          "localidade": "Santo Stefano d'Aveto",
+          "pais": "IT",
+          "categoria": "historic_site",
+          "id": "cb3bf663-f306-4944-b58e-11c084b75dd3",
+          "nomeIgual": false,
+          "distanciasM": [45725, 16, 55, 39, 39, 22522, 39, 39, 629, 63, 19, 92, 0, 0, 62996, 55977, 63020, 96, 214, 46657, 49116, 164886, 162297]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "IAT - Santo Stefano d'Aveto",
+          "lat": 44.547718,
+          "lng": 9.451186,
+          "semelhanca": 0.62,
+          "sites": [
+            "https://www.visitsantostefanodaveto.it/"
+          ],
+          "localidade": "Santo Stefano d'Aveto",
+          "pais": "IT",
+          "categoria": "travel_service",
+          "id": "f706450c-5d00-4be5-a6ee-4575b399f9df",
+          "nomeIgual": false,
+          "distanciasM": [45725, 16, 55, 39, 39, 22522, 39, 39, 629, 63, 19, 92, 0, 0, 62996, 55977, 63020, 96, 214, 46657, 49116, 164886, 162297]
         },
         {
           "origem": "overture:meta",
@@ -738749,7 +739028,17 @@
           "categoria": "historic_site",
           "id": "df07bd35-9bd4-43b5-9d35-201f0dd6ad84",
           "nomeIgual": false,
-          "distanciasM": [21195, 0, 33, 23900, 23655, 178074, 176438]
+          "distanciasM": [21195, 63009, 62978, 62986, 62986, 81125, 62986, 62986, 62958, 62944, 63012, 62913, 62996, 62996, 0, 107673, 33, 62901, 62801, 23900, 23655, 178074, 176438]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Doria Castle (Mornese)",
+          "lat": 44.638547,
+          "lng": 8.755856,
+          "semelhanca": 0.61,
+          "id": "Q65966488",
+          "nomeIgual": false,
+          "distanciasM": [96418, 55975, 56028, 56012, 56012, 33852, 56012, 56012, 56488, 55983, 55959, 56061, 55977, 55977, 107673, 0, 107704, 56052, 56035, 98709, 101381, 125616, 122519]
         },
         {
           "origem": "wikipedia:it",
@@ -738759,7 +739048,37 @@
           "semelhanca": 0.61,
           "id": "Q3662815",
           "nomeIgual": false,
-          "distanciasM": [21205, 33, 0, 23905, 23657, 178104, 176468]
+          "distanciasM": [21205, 63033, 63002, 63011, 63011, 81154, 63011, 63011, 62982, 62968, 63036, 62938, 63020, 63020, 33, 107704, 0, 62926, 62825, 23905, 23657, 178104, 176468]
+        },
+        {
+          "origem": "overture:alltheplaces",
+          "nome": "Ufficio Postale Santo Stefano D'aveto",
+          "lat": 44.547054,
+          "lng": 9.45197,
+          "semelhanca": 0.59,
+          "sites": [],
+          "localidade": "Santo Stefano D'aveto",
+          "pais": "IT",
+          "categoria": "shipping_or_delivery_service",
+          "id": "3e88d686-d7da-4ee0-af59-25407b499d1d",
+          "nomeIgual": false,
+          "distanciasM": [45629, 108, 84, 87, 87, 22605, 87, 87, 611, 69, 114, 25, 96, 96, 62901, 56052, 62926, 0, 146, 46561, 49020, 164907, 162319]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Scuola Sci Santo Stefano d'Aveto",
+          "lat": 44.545803,
+          "lng": 9.45142,
+          "semelhanca": 0.56,
+          "sites": [
+            "http://scuolascimtbsantostefanodaveto.com/"
+          ],
+          "localidade": "Santo Stefano d'Aveto",
+          "pais": "IT",
+          "categoria": "resort",
+          "id": "1e753549-5e76-42e5-b7a6-250e5b799f8a",
+          "nomeIgual": false,
+          "distanciasM": [45555, 229, 225, 223, 223, 22610, 223, 223, 730, 152, 225, 170, 214, 214, 62801, 56035, 62825, 146, 0, 46499, 48961, 164804, 162218]
         },
         {
           "origem": "overture:brightquery",
@@ -738775,7 +739094,7 @@
           "categoria": "bed_and_breakfast",
           "id": "bc3e73b4-2acf-4980-85da-4e70d51f0289",
           "nomeIgual": false,
-          "distanciasM": [4427, 23900, 23905, 0, 2693, 186113, 184119]
+          "distanciasM": [4427, 46667, 46623, 46636, 46636, 67899, 46636, 46636, 46423, 46619, 46675, 46566, 46657, 46657, 23900, 98709, 23905, 46561, 46499, 0, 2693, 186113, 184119]
         },
         {
           "origem": "overture:meta",
@@ -738791,7 +739110,7 @@
           "categoria": "bed_and_breakfast",
           "id": "98a3be24-9e21-43b0-b657-afad869253bd",
           "nomeIgual": false,
-          "distanciasM": [6483, 23655, 23657, 2693, 0, 188411, 186438]
+          "distanciasM": [6483, 49125, 49081, 49094, 49094, 70477, 49094, 49094, 48868, 49078, 49134, 49024, 49116, 49116, 23655, 101381, 23657, 49020, 48961, 2693, 0, 188411, 186438]
         },
         {
           "origem": "overture:foursquare",
@@ -738807,7 +739126,7 @@
           "categoria": "historic_site",
           "id": "5ffadf8d-b56b-40b3-beec-f6988719bf39",
           "nomeIgual": false,
-          "distanciasM": [181929, 178074, 178104, 186113, 188411, 0, 3402]
+          "distanciasM": [181929, 164894, 164938, 164923, 164923, 150234, 164923, 164923, 165514, 164852, 164875, 164928, 164886, 164886, 178074, 125616, 178104, 164907, 164804, 186113, 188411, 0, 3402]
         },
         {
           "origem": "overture:meta",
@@ -738821,19 +739140,14 @@
           "categoria": "castle",
           "id": "71a26b3d-a9b6-4c26-b86d-708932b7d9be",
           "nomeIgual": false,
-          "distanciasM": [179957, 176438, 176468, 184119, 186438, 3402, 0]
+          "distanciasM": [179957, 162305, 162350, 162335, 162335, 147420, 162335, 162335, 162925, 162264, 162286, 162341, 162297, 162297, 176438, 122519, 176468, 162319, 162218, 184119, 186438, 3402, 0]
         }
       ],
       "nivel": "recomendado",
-      "posicaoSituacao": "reprovada",
+      "posicaoSituacao": "confirmada",
       "posicaoMotivos": [
-        "fora da cerca da região \"liguria\": a 12 km dela"
-      ],
-      "posicaoSugerida": {
-        "origem": "overture:meta",
-        "lat": 44.241791,
-        "lng": 9.835751
-      }
+        "overture:meta e wikidata concordam, a 17 m"
+      ]
     },
     {
       "slug": "parco-naturale-regionale-dell-antola",
