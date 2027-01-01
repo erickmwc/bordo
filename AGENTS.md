@@ -25,13 +25,15 @@ Os programas não usam IA e fazem o trabalho repetido. Você escolhe os lugares,
 |---|---|---|
 | 1. Regiões e cidades | você | `data/coleta/<CC>/regioes.json` |
 | 2. Pedido `lista` | programa | `descobertos.json`, `lista-resumida.txt`, `data/cercas/<CC>.json` |
-| 3. Escolha dos lugares, com comida, festas e trilhas | você | `candidatos.json`, com `paginas` |
+| 3. Escolha dos lugares, com festas e trilhas (guia básico: sem restaurantes nem cafés) | você | `candidatos.json`, com `paginas` |
 | 4. Pedido `posicoes` | programa | posições, `paginas-status.json`, `relatorio-programa.md` |
 | 5. Leitura e fatos | você | `fatos/<regionId>.json` |
 | 6. Pedido `conferir` | programa | o que foi reprovado, em `relatorio-programa.md` |
 | 7. Correções, textos e guia | você | `data/countries/<CC>/` |
 
-Em `candidatos.json`, copie de `descobertos.json` os lugares escolhidos com todos os campos e mantenha o `slug`. **Nunca leia o `descobertos.json` inteiro** (passa de 10 MB numa cidade grande): escolha por `lista-resumida.txt` e copie com um comando, porque cada lugar ocupa uma linha com `"slug":"..."`. A lista resumida mostra os 300 mais citados de cada região e tem muita praça e lugar sem interesse: a escolha é sua.
+Em `candidatos.json`, copie de `descobertos.json` os lugares escolhidos com todos os campos e mantenha o `slug`. **Nunca leia o `descobertos.json` inteiro** (passa de 10 MB numa cidade grande): escolha por `lista-resumida.txt` e copie com um comando, porque cada lugar ocupa uma linha com `"slug":"..."`. A lista resumida mostra os 800 lugares mais citados de cada região e, no fim, em separado, as cidades e vilas e o que está fora da cerca da região; tem muita praça e lugar sem interesse: a escolha é sua. Em país com várias regiões, leia uma por vez (`grep '| <regionId> |' lista-resumida.txt`). O que está fora da cerca pode ser passeio de um dia ou de uma cidade que faltou: para usar, acrescente a cidade em `regioes.json` e refaça as cercas. Restaurantes não aparecem na lista; para um guia completo, filtre o `descobertos.json` por `"tipo":"comida e bebida"`.
+
+**Guia básico não leva restaurante, café nem bar**, nem os históricos (decisão do dono, 01/01/2027). Mercado e feira ficam, porque são passeio, e os pratos típicos do país também. Só pesquise restaurantes quando o pedido disser "guia completo".
 
 ## Fotos
 
