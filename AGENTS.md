@@ -35,7 +35,7 @@ Em `candidatos.json`, copie de `descobertos.json` os lugares escolhidos com todo
 
 **A capital é sempre uma região só dela** em `regioes.json`, com a capital em `cidades` e nada mais; cidades vizinhas e bate-voltas vão para outra região, com as suas `cidades`. Peça a lista da capital primeiro, com `"regiao"`. O que a busca dela achar em outra região já fica guardado ali (campo `achadoEm`), pronto para quando for a vez dela. Por isso escreva todas as regiões antes do primeiro pedido e nunca apague o `descobertos.json` entre uma região e outra. Guias prontos não mudam de região.
 
-**Guia básico não leva restaurante, café nem bar**, nem os históricos (decisão do dono, 01/01/2027). Mercado e feira ficam, porque são passeio, e os pratos típicos do país também. Só pesquise restaurantes quando o pedido disser "guia completo".
+**Guia básico não leva restaurante, café nem bar**, nem os históricos (decisão do dono, 01/01/2027; vale para guias novos, a Argentina fica com os dela). Mercado e feira ficam, porque são passeio, e os pratos típicos do país também. Só pesquise restaurantes quando o pedido disser "guia completo".
 
 ## Fotos
 
