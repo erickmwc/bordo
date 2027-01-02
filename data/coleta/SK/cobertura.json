@@ -3,9 +3,12 @@
   "regioes": {
     "oeste-trnava-nitra-trencin": {
       "conferidoEm": "2027-01-02",
-      "escolhidos": 46,
+      "escolhidos": 47,
       "comMotivo": 34,
-      "porResolver": [],
+      "porResolver": [
+        "levice",
+        "namestie-snp-2-2"
+      ],
       "citados": [
         {
           "slug": "trenciansky-hrad",
@@ -705,6 +708,38 @@
             },
             {
               "url": "https://de.wikivoyage.org/wiki/Kleine_Karpaten"
+            }
+          ]
+        },
+        {
+          "slug": "levice",
+          "name": "Levice",
+          "outrosNomes": [
+            "Bratka"
+          ],
+          "tipo": "cidade ou vila",
+          "category": "village",
+          "grande": true,
+          "lat": 48.213611,
+          "lng": 18.606944,
+          "wikipediaTitle": "Levice",
+          "importancia": {
+            "nota": 75,
+            "guiasDoWikivoyage": 4,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://www.levice.sk/"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Levice"
+            },
+            {
+              "url": "https://pt.wikipedia.org/wiki/Levice_(Eslov%C3%A1quia)"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Tekov"
             }
           ]
         },
@@ -1458,6 +1493,36 @@
           ]
         },
         {
+          "slug": "levicky-hrad",
+          "name": "Levický hrad",
+          "outrosNomes": [
+            "Levice Castle",
+            "Tekovské múzeum a Levický Hrad",
+            "Levice castle"
+          ],
+          "tipo": "fortificação",
+          "category": "monument",
+          "lat": 48.221878,
+          "lng": 18.60141,
+          "wikipediaTitle": "Levice Castle",
+          "importancia": {
+            "nota": 68,
+            "guiasDoWikivoyage": 1,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://sk.wikipedia.org/wiki/Levick%C3%BD_hrad"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Levice_Castle"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Levice"
+            }
+          ]
+        },
+        {
           "slug": "malokarpatske-muzeum-v-pezinku",
           "name": "Malokarpatské múzeum v Pezinku",
           "outrosNomes": [
@@ -1485,6 +1550,40 @@
             },
             {
               "url": "https://en.wikivoyage.org/wiki/Pezinok"
+            }
+          ]
+        },
+        {
+          "slug": "tekovske-muzeum-v-leviciach",
+          "name": "Tekovské múzeum v Leviciach",
+          "outrosNomes": [
+            "Tekov Museum of Levice",
+            "Tekovské múzeum",
+            "Tekov Museum",
+            "Tekov Museum in Levice"
+          ],
+          "tipo": "museu",
+          "category": "museum",
+          "lat": 48.221249,
+          "lng": 18.601015,
+          "wikipediaTitle": "Tekov Museum",
+          "importancia": {
+            "nota": 68,
+            "guiasDoWikivoyage": 1,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://www.muzeumlevice.sk/"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Tekovsk%C3%A9_m%C3%BAzeum"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Tekov_Museum"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Levice"
             }
           ]
         },
@@ -1963,6 +2062,37 @@
           ]
         },
         {
+          "slug": "hrusov-3",
+          "name": "Hrušov",
+          "outrosNomes": [
+            "Hrušov Castle",
+            "Hrušovský hrad",
+            "Hrušov castle ruins",
+            "Château de Hrušov"
+          ],
+          "tipo": "fortificação",
+          "category": "monument",
+          "lat": 48.478611,
+          "lng": 18.426111,
+          "wikipediaTitle": "Hrušov Castle",
+          "importancia": {
+            "nota": 63,
+            "guiasDoWikivoyage": 1,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://sk.wikipedia.org/wiki/Hru%C5%A1ov_(hrad)"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Hru%C5%A1ov_Castle"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Partiz%C3%A1nske"
+            }
+          ]
+        },
+        {
           "slug": "kostol-najsvatejsej-trojice-3",
           "name": "Kostol Najsvätejšej Trojice",
           "outrosNomes": [
@@ -1973,6 +2103,32 @@
           "category": "church",
           "lat": 48.719181,
           "lng": 18.257684,
+          "wikipediaTitle": "Kostol Najsvätejšej Trojice (Bánovce nad Bebravou)",
+          "importancia": {
+            "nota": 63,
+            "guiasDoWikivoyage": 1,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://sk.wikipedia.org/wiki/Kostol_Najsv%C3%A4tej%C5%A1ej_Trojice_(B%C3%A1novce_nad_Bebravou)"
+            },
+            {
+              "url": "https://fr.wikivoyage.org/wiki/Horn%C3%A1_Nitra"
+            }
+          ]
+        },
+        {
+          "slug": "kostol-najsvatejsej-trojice-9",
+          "name": "Kostol Najsvätejšej Trojice",
+          "outrosNomes": [
+            "Holy Trinity Church",
+            "farský Kostol Najsvätejšej Trojice"
+          ],
+          "tipo": "templo ou igreja",
+          "category": "church",
+          "lat": 48.719183,
+          "lng": 18.257683,
           "wikipediaTitle": "Kostol Najsvätejšej Trojice (Bánovce nad Bebravou)",
           "importancia": {
             "nota": 63,
@@ -2133,6 +2289,36 @@
         },
         {
           "slug": "namestie-snp",
+          "name": "Námestie SNP",
+          "outrosNomes": [
+            "SNP Square",
+            "Námestie Slovenského národného povstania",
+            "Place du soulèvement national slovaque"
+          ],
+          "tipo": "praça",
+          "category": "attraction",
+          "lat": 48.625662,
+          "lng": 18.372754,
+          "wikipediaTitle": "Námestie SNP (Partizánske)",
+          "importancia": {
+            "nota": 61,
+            "guiasDoWikivoyage": 2,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://sk.wikipedia.org/wiki/N%C3%A1mestie_SNP_(Partiz%C3%A1nske)"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Partiz%C3%A1nske"
+            },
+            {
+              "url": "https://fr.wikivoyage.org/wiki/Partiz%C3%A1nske"
+            }
+          ]
+        },
+        {
+          "slug": "namestie-snp-2-2",
           "name": "Námestie SNP",
           "outrosNomes": [
             "SNP Square",
@@ -2784,6 +2970,36 @@
             },
             {
               "url": "https://en.wikivoyage.org/wiki/Kom%C3%A1rno"
+            }
+          ]
+        },
+        {
+          "slug": "tekovska-hvezdaren-v-leviciach",
+          "name": "Tekovská hvezdáreň v Leviciach",
+          "outrosNomes": [
+            "Tekovská Hvezdáreň",
+            "Tekov Observatory",
+            "Tekovská hvezdáreň"
+          ],
+          "tipo": "atração",
+          "category": "attraction",
+          "lat": 48.205655,
+          "lng": 18.592367,
+          "wikipediaTitle": "Tekovská hvezdáreň v Leviciach",
+          "importancia": {
+            "nota": 50,
+            "guiasDoWikivoyage": 1,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "http://www.hvezdarenlevice.sk/"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Tekovsk%C3%A1_hvezd%C3%A1re%C5%88_v_Leviciach"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Levice"
             }
           ]
         },

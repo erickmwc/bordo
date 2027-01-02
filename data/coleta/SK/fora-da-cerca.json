@@ -551,6 +551,215 @@
           "motivo": "fora da cerca da cidade \"Bratislava\": a 8,5 km dela"
         }
       ]
+    },
+    {
+      "slug": "synagoga-v-trencine",
+      "city": null,
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Synagoga",
+          "lat": 48.903896,
+          "lng": 17.315,
+          "motivo": "fora da cerca do país: a 6,4 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "skalka-pri-trencine",
+      "city": null,
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Skalka (okres Hodonín)",
+          "lat": 49.038609,
+          "lng": 17.204444,
+          "motivo": "fora da cerca do país: a 19 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Skalka (okres Hodonín)",
+          "lat": 49.035789,
+          "lng": 17.207231,
+          "motivo": "fora da cerca do país: a 19 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "piaristicky-kostol",
+      "city": null,
+      "negadas": [
+        {
+          "origem": "openstreetmap",
+          "nome": "Piaristický kostol",
+          "lat": 48.772491,
+          "lng": 18.621222,
+          "motivo": "fora da cerca da região \"oeste-trnava-nitra-trencin\": a 34 km dela"
+        },
+        {
+          "origem": "wikipedia:sk",
+          "nome": "Kostol Najsvätejšej Trojice (Prievidza)",
+          "lat": 48.772677,
+          "lng": 18.621193,
+          "motivo": "fora da cerca da região \"oeste-trnava-nitra-trencin\": a 34 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "vhu-vojenske-historicke-muzeum-piestany",
+      "city": null,
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Vojenske muzeum",
+          "lat": 47.969425,
+          "lng": 18.646844,
+          "motivo": "fora da cerca da região \"oeste-trnava-nitra-trencin\": a 46 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "protiturecka-pevnost",
+      "city": null,
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Kelemantia",
+          "lat": 47.744827,
+          "lng": 18.19875,
+          "motivo": "fora da cerca da região \"oeste-trnava-nitra-trencin\": a 55 km dela"
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Fortress of Komárno",
+          "lat": 47.76,
+          "lng": 18.14,
+          "motivo": "fora da cerca da região \"oeste-trnava-nitra-trencin\": a 53 km dela"
+        },
+        {
+          "origem": "wikidata",
+          "nome": "Fortress of Komárno",
+          "lat": 47.755101,
+          "lng": 18.135359,
+          "motivo": "fora da cerca da região \"oeste-trnava-nitra-trencin\": a 54 km dela"
+        },
+        {
+          "origem": "wikidata",
+          "nome": "Old Fortress in Komárno",
+          "lat": 47.75247,
+          "lng": 18.13827,
+          "motivo": "fora da cerca da região \"oeste-trnava-nitra-trencin\": a 54 km dela"
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Fortress of Komárno",
+          "lat": 47.76,
+          "lng": 18.14,
+          "motivo": "fora da cerca da região \"oeste-trnava-nitra-trencin\": a 53 km dela"
+        },
+        {
+          "origem": "wikipedia:sk",
+          "nome": "Protiturecká pevnosť",
+          "lat": 47.755101,
+          "lng": 18.135359,
+          "motivo": "fora da cerca da região \"oeste-trnava-nitra-trencin\": a 54 km dela"
+        },
+        {
+          "origem": "wikivoyage:en",
+          "nome": "Castra Celemantia",
+          "lat": 47.745,
+          "lng": 18.199,
+          "motivo": "fora da cerca da região \"oeste-trnava-nitra-trencin\": a 55 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "nadvorie-europy",
+      "city": null,
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Nádvorie Európy",
+          "lat": 47.757973,
+          "lng": 18.129359,
+          "motivo": "fora da cerca da região \"oeste-trnava-nitra-trencin\": a 53 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Nádvorie Európy",
+          "lat": 47.758173,
+          "lng": 18.129231,
+          "motivo": "fora da cerca da região \"oeste-trnava-nitra-trencin\": a 53 km dela"
+        },
+        {
+          "origem": "wikidata",
+          "nome": "Europe Place in Komárno",
+          "lat": 47.75823,
+          "lng": 18.12923,
+          "motivo": "fora da cerca da região \"oeste-trnava-nitra-trencin\": a 53 km dela"
+        },
+        {
+          "origem": "wikivoyage:fr",
+          "nome": "Nádvorie európy",
+          "lat": 47.7578,
+          "lng": 18.1292,
+          "motivo": "fora da cerca da região \"oeste-trnava-nitra-trencin\": a 53 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "podunajske-muzeum-v-komarne-duna-menti-muzeum-komarom",
+      "city": null,
+      "negadas": [
+        {
+          "origem": "wikipedia:en",
+          "nome": "Museum of Danube Komarno",
+          "lat": 47.7575,
+          "lng": 18.126944,
+          "motivo": "fora da cerca da região \"oeste-trnava-nitra-trencin\": a 53 km dela"
+        },
+        {
+          "origem": "wikipedia:sk",
+          "nome": "Podunajské múzeum v Komárne",
+          "lat": 47.757773,
+          "lng": 18.127221,
+          "motivo": "fora da cerca da região \"oeste-trnava-nitra-trencin\": a 53 km dela"
+        },
+        {
+          "origem": "wikidata",
+          "nome": "Museum of Danube Komarno",
+          "lat": 47.7575,
+          "lng": 18.1269,
+          "motivo": "fora da cerca da região \"oeste-trnava-nitra-trencin\": a 53 km dela"
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Museum of Danube Komarno",
+          "lat": 47.7575,
+          "lng": 18.126944,
+          "motivo": "fora da cerca da região \"oeste-trnava-nitra-trencin\": a 53 km dela"
+        },
+        {
+          "origem": "wikipedia:sk",
+          "nome": "Podunajské múzeum v Komárne",
+          "lat": 47.757773,
+          "lng": 18.127221,
+          "motivo": "fora da cerca da região \"oeste-trnava-nitra-trencin\": a 53 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "kostol-sv-margity-antiochijskej",
+      "city": null,
+      "negadas": [
+        {
+          "origem": "openstreetmap",
+          "nome": "Kostol sv. Margity Antiochijskej",
+          "lat": 47.89167,
+          "lng": 17.575706,
+          "motivo": "fora da cerca da região \"oeste-trnava-nitra-trencin\": a 35 km dela"
+        }
+      ]
     }
   ]
 }
