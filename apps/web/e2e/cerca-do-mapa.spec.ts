@@ -2,7 +2,7 @@ import { expect, test } from '@playwright/test';
 import { openGuide, SCREENSHOT_DIR } from './support';
 
 test.describe('Link do Google Maps e cerca da cidade', () => {
-  test('Rabat e Victoria levam o país; lugar fora da cerca fica sem link', async ({
+  test('lugares de Rabat e Victoria levam a cidade e o país; lugar fora da cerca fica sem link', async ({
     page,
   }, testInfo) => {
     await page.goto('/');
@@ -21,10 +21,10 @@ test.describe('Link do Google Maps e cerca da cidade', () => {
       return new URL(href!).searchParams.get('query');
     };
 
-    await abrir('MT', 'Rabat', 'rabat');
-    expect(await consulta('rabat')).toBe('Rabat, Malta');
-    await abrir('MT', 'Victoria', 'victoria-gozo');
-    expect(await consulta('victoria-gozo')).toBe('Victoria, Gozo, Malta');
+    await abrir('MT', 'Catacumbas', 'catacumbas-de-sao-paulo');
+    expect(await consulta('catacumbas-de-sao-paulo')).toMatch(/, Rabat, Malta$/);
+    await abrir('MT', 'Cittadella', 'cittadella');
+    expect(await consulta('cittadella')).toMatch(/Victoria, Gozo, Malta$/);
     await page.screenshot({ path: `${SCREENSHOT_DIR}/cerca-malta-${testInfo.project.name}.png` });
 
     await abrir('BA', 'Potkuk', 'trebinje-potkuk');
