@@ -5,10 +5,8 @@
 ```
 sofia: 1 cidade(s) com cerca
 rila-pirin-e-oeste: 17 cidade(s) com cerca
-plovdiv: 1 cidade(s) com cerca
-tracia-e-rodopes: 8 cidade(s) com cerca; sem cerca: Pamporovo
-veliko-tarnovo-e-balcas-centrais: 10 cidade(s) com cerca
-noroeste-e-danubio: 8 cidade(s) com cerca
+plovdiv-tracia-e-rodopes: 9 cidade(s) com cerca; sem cerca: Pamporovo
+veliko-tarnovo-e-norte: 18 cidade(s) com cerca
 mar-negro: 12 cidade(s) com cerca; sem cerca: Golden Sands, Sunny Beach
 
 BG: 54 lugar(es) no guia, 0 negado(s), 0 para conferir.
@@ -17,102 +15,128 @@ BG: 54 lugar(es) no guia, 0 negado(s), 0 para conferir.
 ## descobrir: ok
 
 ```
-1 área(s) para consultar
+2 área(s) para consultar
 
---- área 1 de 1: 41.74,24.31,42.55,25.17
+--- área 1 de 2: 41.17,23.96,42.86,26.00
 overture-lugares: consultando...
-overture-lugares: 20267 registro(s) na área (4 s)
+overture-lugares: 43902 registro(s) na área (5 s)
 wikipedia-en: consultando...
-wikipedia-en: 174 registro(s) na área (1 s)
+wikipedia-en: 1182 registro(s) na área (5 s)
 wikipedia-bg: consultando...
 wikipedia-bg: 0 registro(s) na área (1 s)
 wikipedia-pt: consultando...
-wikipedia-pt: 8 registro(s) na área (1 s)
+wikipedia-pt: 21 registro(s) na área (1 s)
 wikivoyage-en: consultando...
-wikivoyage-en: 7 registro(s) na área (1 s)
+wikivoyage-en: 21 registro(s) na área (1 s)
 wikivoyage-pt: consultando...
-wikivoyage-pt: 0 registro(s) na área (1 s)
+wikivoyage-pt: 1 registro(s) na área (1 s)
 wikivoyage-de: consultando...
-wikivoyage-de: 3 registro(s) na área (1 s)
+wikivoyage-de: 27 registro(s) na área (1 s)
 wikivoyage-fr: consultando...
-wikivoyage-fr: 1 registro(s) na área (1 s)
+wikivoyage-fr: 4 registro(s) na área (1 s)
 wikivoyage-es: consultando...
-wikivoyage-es: 0 registro(s) na área (1 s)
+wikivoyage-es: 2 registro(s) na área (1 s)
 wikivoyage-it: consultando...
-wikivoyage-it: 1 registro(s) na área (1 s)
+wikivoyage-it: 6 registro(s) na área (1 s)
 wikidata: consultando...
-wikidata: 1804 registro(s) na área (17 s)
+wikidata: 6232 registro(s) na área (37 s)
 
-Juntando 6766 registro(s) em lugares...
-openstreetmap: consultando a área 1 de 1...
-openstreetmap: 4457 registro(s) com nome na área
+--- área 2 de 2: 41.83,24.93,42.91,26.26
+overture-lugares: consultando...
+overture-lugares: 14779 registro(s) na área (2 s)
+wikipedia-en: consultando...
+wikipedia-en: 434 registro(s) na área (3 s)
+wikipedia-bg: consultando...
+wikipedia-bg: 0 registro(s) na área (1 s)
+wikipedia-pt: consultando...
+wikipedia-pt: 9 registro(s) na área (1 s)
+wikivoyage-en: consultando...
+wikivoyage-en: 11 registro(s) na área (1 s)
+wikivoyage-pt: consultando...
+wikivoyage-pt: 1 registro(s) na área (1 s)
+wikivoyage-de: consultando...
+wikivoyage-de: 10 registro(s) na área (1 s)
+wikivoyage-fr: consultando...
+wikivoyage-fr: 2 registro(s) na área (1 s)
+wikivoyage-es: consultando...
+wikivoyage-es: 2 registro(s) na área (1 s)
+wikivoyage-it: consultando...
+wikivoyage-it: 4 registro(s) na área (1 s)
+wikidata: consultando...
+wikidata: 2472 registro(s) na área (15 s)
 
-6214 lugar(es) na lista:
-  cidade ou vila: 1433
-  lugar histórico: 922
-  templo ou igreja: 706
-  parque: 510
-  outro: 393
-  museu: 295
-  bairro: 192
-  área protegida: 182
-  monumento: 172
-  comida e bebida: 135
-  atração: 122
-  sítio arqueológico: 108
-  serra ou montanha: 98
-  teatro ou ópera: 98
-  memorial: 78
-  trilha: 75
-  mercado: 69
-  praia: 58
-  lago: 46
-  cachoeira ou fonte termal: 46
-  praça: 45
-  fortificação: 44
-  parque de diversões: 40
-  represa: 36
-  caverna: 34
-  natureza: 34
-  jardim: 33
-  ponte: 28
-  animais: 28
-  cachoeira: 27
-  vale: 24
-  fortificação ou palácio: 21
-  torre: 15
-  passeio ou atividade: 13
-  cemitério: 8
-  palácio: 6
-  loja ou feira: 6
-  cânion: 5
-  estátua: 5
-  galeria: 5
-  fonte: 5
-  zoológico: 4
-  mosteiro: 3
-  parque nacional: 2
-  centro cultural: 1
+Juntando 20438 registro(s) em lugares...
+openstreetmap: consultando a área 1 de 2...
+openstreetmap: consultando a área 2 de 2...
+openstreetmap: 19256 registro(s) com nome na área
+
+9838 lugar(es) na lista:
+  cidade ou vila: 3049
+  lugar histórico: 1561
+  templo ou igreja: 843
+  parque: 722
+  outro: 496
+  museu: 489
+  área protegida: 285
+  monumento: 254
+  bairro: 196
+  atração: 187
+  sítio arqueológico: 172
+  comida e bebida: 164
+  serra ou montanha: 133
+  teatro ou ópera: 126
+  memorial: 107
+  trilha: 107
+  mercado: 84
+  fortificação: 68
+  praia: 68
+  ponte: 66
+  caverna: 60
+  cachoeira ou fonte termal: 59
+  represa: 58
+  praça: 51
+  natureza: 48
+  lago: 47
+  parque de diversões: 43
+  jardim: 40
+  animais: 37
+  cachoeira: 34
+  vale: 32
+  fortificação ou palácio: 32
+  passeio ou atividade: 21
+  torre: 21
+  loja ou feira: 10
+  cemitério: 9
+  cânion: 8
+  palácio: 7
+  estátua: 7
+  fonte: 7
+  mosteiro: 7
+  galeria: 6
+  zoológico: 5
+  centro cultural: 4
+  parque nacional: 3
   ilha: 1
   ruínas: 1
   mirante: 1
   planalto: 1
+  edifício histórico: 1
 
 Registros descartados:
-  comércio comum: 17908
-  só um nome no mapa: 1039
-  só numa base, sem sinal de ser atração: 393
-  escola, hospital ou repartição: 368
-  hospedagem: 100
-  sem nome: 99
-  transporte: 82
-  empresa ou órgão: 66
-  sem posição em nenhuma base: 49
-  registro pouco confiável: 44
-  divisão administrativa: 43
-  não é um lugar: 37
-  fora do país: 34
-  fechado ou extinto: 26
-  esporte: 9
-  nome que não diz qual lugar é: 3
+  comércio comum: 39238
+  só um nome no mapa: 2656
+  só numa base, sem sinal de ser atração: 1191
+  escola, hospital ou repartição: 1006
+  fora do país: 562
+  hospedagem: 370
+  sem nome: 261
+  transporte: 251
+  sem posição em nenhuma base: 212
+  divisão administrativa: 187
+  empresa ou órgão: 149
+  não é um lugar: 120
+  registro pouco confiável: 97
+  fechado ou extinto: 63
+  esporte: 21
+  nome que não diz qual lugar é: 6
 ```

@@ -153,54 +153,46 @@
       },
       "semCerca": []
     },
-    "plovdiv": {
-      "vaoKm": 5,
-      "inteira": [41.683, 24.3569, 42.7937, 25.3481],
+    "plovdiv-tracia-e-rodopes": {
+      "vaoKm": 35,
       "cidades": {
-        "Plovdiv": {
-          "caixas": [
-            [42.09, 24.6577, 42.1982, 24.824]
-          ],
-          "margemKm": 5,
-          "divisao": "Пловдив"
-        }
-      },
-      "semCerca": []
-    },
-    "tracia-e-rodopes": {
-      "vaoKm": 23.3,
-      "cidades": {
-        "Asenovgrad (Smolyan)": {
+        "Asenovgrad (Plovdiv)": {
           "caixas": [
             [41.788, 24.6594, 42.0938, 25.1476]
           ],
           "margemKm": 5,
           "divisao": "Пловдив"
         },
-        "Devin (Smolyan)": {
+        "Devin (Plovdiv)": {
           "caixas": [
             [41.5218, 24.3133, 41.9383, 24.5689]
           ],
           "margemKm": 5,
           "divisao": "Смолян"
         },
-        "Hisarya (Smolyan)": {
+        "Hisarya (Plovdiv)": {
           "caixas": [
             [42.5133, 24.6948, 42.5133, 24.6948]
           ],
           "margemKm": 10,
           "soPonto": true,
-          "isolada": true,
           "divisao": "Пловдив"
         },
-        "Kardzhali (Smolyan)": {
+        "Kardzhali (Plovdiv)": {
           "caixas": [
             [41.554, 25.1201, 41.7943, 25.6464]
           ],
           "margemKm": 5,
           "divisao": "Кърджали"
         },
-        "Smolyan": {
+        "Plovdiv": {
+          "caixas": [
+            [42.09, 24.6577, 42.1982, 24.824]
+          ],
+          "margemKm": 5,
+          "divisao": "Пловдив"
+        },
+        "Smolyan (Plovdiv)": {
           "caixas": [
             [41.5754, 24.7127, 41.5754, 24.7127]
           ],
@@ -208,7 +200,7 @@
           "soPonto": true,
           "divisao": "Смолян"
         },
-        "Stara Zagora (Smolyan)": {
+        "Stara Zagora (Plovdiv)": {
           "caixas": [
             [42.1798, 25.2787, 42.5613, 25.9144]
           ],
@@ -216,7 +208,7 @@
           "isolada": true,
           "divisao": "Стара Загора"
         },
-        "Trigrad (Smolyan)": {
+        "Trigrad (Plovdiv)": {
           "caixas": [
             [41.5991, 24.3778, 41.5991, 24.3778]
           ],
@@ -224,7 +216,7 @@
           "soPonto": true,
           "divisao": "Смолян"
         },
-        "Yagodina (Smolyan)": {
+        "Yagodina (Plovdiv)": {
           "caixas": [
             [41.6358, 24.3523, 41.6358, 24.3523]
           ],
@@ -237,7 +229,7 @@
         "Pamporovo"
       ]
     },
-    "veliko-tarnovo-e-balcas-centrais": {
+    "veliko-tarnovo-e-norte": {
       "vaoKm": 5,
       "cidades": {
         "Arbanasi (Veliko Tarnovo)": {
@@ -246,6 +238,14 @@
           ],
           "margemKm": 5,
           "divisao": "Велико Търново"
+        },
+        "Belogradchik (Veliko Tarnovo)": {
+          "caixas": [
+            [43.4616, 22.4395, 43.7502, 22.7787]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Видин"
         },
         "Elena (Veliko Tarnovo)": {
           "caixas": [
@@ -262,6 +262,15 @@
           "margemKm": 5,
           "repetido": true,
           "divisao": "Габрово"
+        },
+        "Ivanovo (Veliko Tarnovo)": {
+          "caixas": [
+            [43.5166, 25.7564, 43.7784, 26.189],
+            [43.0695, 26.6969, 43.1322, 26.7895]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "repetido": true
         },
         "Kazanlak (Veliko Tarnovo)": {
           "caixas": [
@@ -286,12 +295,44 @@
           "isolada": true,
           "divisao": "Ловеч"
         },
+        "Pleven (Veliko Tarnovo)": {
+          "caixas": [
+            [43.203, 24.3892, 43.5696, 24.9562]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Плевен"
+        },
+        "Ruse (Veliko Tarnovo)": {
+          "caixas": [
+            [43.6943, 25.862, 43.9839, 26.3588]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Русе"
+        },
         "Shipka (Veliko Tarnovo)": {
           "caixas": [
             [42.6839, 25.2967, 42.7572, 25.4109]
           ],
           "margemKm": 5,
           "divisao": "Стара Загора"
+        },
+        "Silistra (Veliko Tarnovo)": {
+          "caixas": [
+            [43.8941, 27.0029, 44.1486, 27.4341]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Силистра"
+        },
+        "Sveshtari (Veliko Tarnovo)": {
+          "caixas": [
+            [43.7223, 26.7341, 43.7765, 26.8109]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Разград"
         },
         "Troyan (Veliko Tarnovo)": {
           "caixas": [
@@ -313,59 +354,8 @@
           ],
           "margemKm": 5,
           "divisao": "Велико Търново"
-        }
-      },
-      "semCerca": []
-    },
-    "noroeste-e-danubio": {
-      "vaoKm": 33.2,
-      "cidades": {
-        "Belogradchik (Ruse)": {
-          "caixas": [
-            [43.4616, 22.4395, 43.7502, 22.7787]
-          ],
-          "margemKm": 5,
-          "isolada": true,
-          "divisao": "Видин"
         },
-        "Ivanovo (Ruse)": {
-          "caixas": [
-            [43.5166, 25.7564, 43.7784, 26.189]
-          ],
-          "margemKm": 5,
-          "repetido": true,
-          "divisao": "Русе"
-        },
-        "Pleven (Ruse)": {
-          "caixas": [
-            [43.203, 24.3892, 43.5696, 24.9562]
-          ],
-          "margemKm": 5,
-          "isolada": true,
-          "divisao": "Плевен"
-        },
-        "Ruse": {
-          "caixas": [
-            [43.6943, 25.862, 43.9839, 26.3588]
-          ],
-          "margemKm": 5,
-          "divisao": "Русе"
-        },
-        "Silistra (Ruse)": {
-          "caixas": [
-            [43.8941, 27.0029, 44.1486, 27.4341]
-          ],
-          "margemKm": 5,
-          "divisao": "Силистра"
-        },
-        "Sveshtari (Ruse)": {
-          "caixas": [
-            [43.7223, 26.7341, 43.7765, 26.8109]
-          ],
-          "margemKm": 5,
-          "divisao": "Разград"
-        },
-        "Vidin (Ruse)": {
+        "Vidin (Veliko Tarnovo)": {
           "caixas": [
             [43.7935, 22.5971, 44.1008, 23.0485]
           ],
@@ -373,7 +363,7 @@
           "isolada": true,
           "divisao": "Видин"
         },
-        "Vratsa (Ruse)": {
+        "Vratsa (Veliko Tarnovo)": {
           "caixas": [
             [43.1099, 23.3892, 43.4908, 23.8911]
           ],
