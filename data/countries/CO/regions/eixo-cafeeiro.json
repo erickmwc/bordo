@@ -10,9 +10,9 @@
       "name": "Nevado del Ruiz",
       "localName": "Nevado del Ruiz",
       "regionId": "eixo-cafeeiro",
-      "city": "Pereira",
+      "city": "Villamaría",
       "baseCity": "Pereira",
-      "isOutsideBaseCity": false,
+      "isOutsideBaseCity": true,
       "category": "park",
       "isUnesco": false,
       "lat": 4.8925,
@@ -34,7 +34,7 @@
         "adventureAndSports": 6,
         "relaxAndSlow": 7,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 9,
+        "iconicMustSee": 7,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -94,16 +94,17 @@
         "https://en.wikipedia.org/wiki/Nevado_del_Ruiz"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 42
     },
     {
       "slug": "parque-nacional-natural-los-nevados",
       "name": "Parque nacional natural Los Nevados",
       "localName": "Parque nacional natural Los Nevados",
       "regionId": "eixo-cafeeiro",
-      "city": "Pereira",
+      "city": "Murillo",
       "baseCity": "Pereira",
-      "isOutsideBaseCity": false,
+      "isOutsideBaseCity": true,
       "category": "park",
       "isUnesco": false,
       "lat": 4.8,
@@ -125,7 +126,7 @@
         "adventureAndSports": 6,
         "relaxAndSlow": 7,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 9,
+        "iconicMustSee": 8,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -186,15 +187,16 @@
         "https://es.wikipedia.org/wiki/Parque_nacional_natural_Los_Nevados"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 36
     },
     {
       "slug": "nevado-del-tolima",
       "name": "Nevado del Tolima",
       "localName": "Nevado del Tolima",
       "regionId": "eixo-cafeeiro",
-      "city": "Pereira",
-      "baseCity": "Pereira",
+      "city": "Ibagué",
+      "baseCity": "Ibagué",
       "isOutsideBaseCity": false,
       "category": "park",
       "isUnesco": false,
@@ -217,7 +219,7 @@
         "adventureAndSports": 6,
         "relaxAndSlow": 7,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 9,
+        "iconicMustSee": 7,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -277,16 +279,17 @@
         "https://es.wikipedia.org/wiki/Nevado_del_Tolima"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "valle-de-cocora",
       "name": "Valle de Cocora",
       "localName": "Valle de Cocora",
       "regionId": "eixo-cafeeiro",
-      "city": "Pereira",
-      "baseCity": "Pereira",
-      "isOutsideBaseCity": false,
+      "city": "Salento",
+      "baseCity": "Ibagué",
+      "isOutsideBaseCity": true,
       "category": "park",
       "isUnesco": true,
       "lat": 4.63691,
@@ -308,7 +311,7 @@
         "adventureAndSports": 6,
         "relaxAndSlow": 7,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 9,
+        "iconicMustSee": 10,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -368,7 +371,8 @@
         "http://www.valledelcocora.com.co/"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 25
     },
     {
       "slug": "viaducto-cesar-gaviria-trujillo",
@@ -399,7 +403,7 @@
         "adventureAndSports": 1,
         "relaxAndSlow": 4,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 9,
+        "iconicMustSee": 4,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -459,16 +463,17 @@
         "https://en.wikipedia.org/wiki/C%C3%A9sar_Gaviria_Trujillo_Viaduct"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "museu-do-ouro-de-quimbaya",
       "name": "Museu do Ouro de Quimbaya",
       "localName": "Museo del Oro Quimbaya",
       "regionId": "eixo-cafeeiro",
-      "city": "Pereira",
+      "city": "Armenia",
       "baseCity": "Pereira",
-      "isOutsideBaseCity": false,
+      "isOutsideBaseCity": true,
       "category": "museum",
       "isUnesco": false,
       "lat": 4.571274,
@@ -490,7 +495,7 @@
         "adventureAndSports": 1,
         "relaxAndSlow": 4,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 9,
+        "iconicMustSee": 7,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -541,25 +546,23 @@
         "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
-        "pairWellWithSlugs": [
-          "parque-de-los-fundadores",
-          "parque-de-la-vida"
-        ]
+        "pairWellWithSlugs": []
       },
       "sources": [
         "https://en.wikipedia.org/wiki/Quimbaya_Museum"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 28
     },
     {
       "slug": "nevado-de-santa-isabel",
       "name": "Nevado de Santa Isabel",
       "localName": "Nevado de Santa Isabel",
       "regionId": "eixo-cafeeiro",
-      "city": "Pereira",
+      "city": "Murillo",
       "baseCity": "Pereira",
-      "isOutsideBaseCity": false,
+      "isOutsideBaseCity": true,
       "category": "park",
       "isUnesco": false,
       "lat": 4.816665,
@@ -581,7 +584,7 @@
         "adventureAndSports": 6,
         "relaxAndSlow": 7,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 9,
+        "iconicMustSee": 6,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -641,16 +644,17 @@
         "https://es.wikipedia.org/wiki/Nevado_de_Santa_Isabel"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 36
     },
     {
       "slug": "panaca",
       "name": "PANACA",
       "localName": "PANACA",
       "regionId": "eixo-cafeeiro",
-      "city": "Pereira",
+      "city": "Quimbaya",
       "baseCity": "Pereira",
-      "isOutsideBaseCity": false,
+      "isOutsideBaseCity": true,
       "category": "park",
       "isUnesco": false,
       "lat": 4.607697,
@@ -672,7 +676,7 @@
         "adventureAndSports": 6,
         "relaxAndSlow": 7,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 9,
+        "iconicMustSee": 6,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -732,7 +736,8 @@
         "https://en.wikipedia.org/wiki/PANACA"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 27
     },
     {
       "slug": "laguna-del-otun",
@@ -823,16 +828,17 @@
         "https://es.wikipedia.org/wiki/Laguna_del_Ot%C3%BAn"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "parque-nacional-del-cafe",
       "name": "Parque Nacional del Café",
       "localName": "Parque Nacional del Café",
       "regionId": "eixo-cafeeiro",
-      "city": "Pereira",
+      "city": "Montenegro",
       "baseCity": "Pereira",
-      "isOutsideBaseCity": false,
+      "isOutsideBaseCity": true,
       "category": "museum",
       "isUnesco": false,
       "lat": 4.54,
@@ -854,7 +860,7 @@
         "adventureAndSports": 1,
         "relaxAndSlow": 4,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 7,
+        "iconicMustSee": 8,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -914,16 +920,17 @@
         "https://es.wikipedia.org/wiki/Parque_del_Caf%C3%A9"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 32
     },
     {
       "slug": "parque-nacional-natural-tatama",
       "name": "Parque nacional natural Tatamá",
       "localName": "Parque nacional natural Tatamá",
       "regionId": "eixo-cafeeiro",
-      "city": "Pereira",
+      "city": "San José del Palmar",
       "baseCity": "Pereira",
-      "isOutsideBaseCity": false,
+      "isOutsideBaseCity": true,
       "category": "park",
       "isUnesco": false,
       "lat": 5.1,
@@ -945,7 +952,7 @@
         "adventureAndSports": 6,
         "relaxAndSlow": 7,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 7,
+        "iconicMustSee": 6,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -1004,7 +1011,8 @@
         "https://en.wikipedia.org/wiki/Tatam%C3%A1_National_Natural_Park"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 60
     },
     {
       "slug": "bioparque-ukumari",
@@ -1035,7 +1043,7 @@
         "adventureAndSports": 6,
         "relaxAndSlow": 7,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 7,
+        "iconicMustSee": 6,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -1094,16 +1102,17 @@
         "https://ukumari.org/"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "nevado-del-quindio",
       "name": "Nevado del Quindío",
       "localName": "Nevado del Quindío",
       "regionId": "eixo-cafeeiro",
-      "city": "Pereira",
-      "baseCity": "Pereira",
-      "isOutsideBaseCity": false,
+      "city": "Santa Isabel",
+      "baseCity": "Ibagué",
+      "isOutsideBaseCity": true,
       "category": "park",
       "isUnesco": false,
       "lat": 4.715556,
@@ -1125,7 +1134,7 @@
         "adventureAndSports": 6,
         "relaxAndSlow": 7,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 7,
+        "iconicMustSee": 5,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -1185,197 +1194,16 @@
         "https://es.wikipedia.org/wiki/Paramillo_del_Quind%C3%ADo"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "nevado-el-cisne",
-      "name": "Nevado el Cisne",
-      "localName": "Nevado el Cisne",
-      "regionId": "eixo-cafeeiro",
-      "city": "Pereira",
-      "baseCity": "Pereira",
-      "isOutsideBaseCity": false,
-      "category": "park",
-      "isUnesco": false,
-      "lat": 4.843056,
-      "lng": -75.352222,
-      "address": "",
-      "wikipediaTitle": "Nevado El Cisne",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "Nevado el Cisne",
-      "gem": null,
-      "summary": "Foi registrado como montanha nevada até a década de 1960, quando seus glaciares desapareceram.",
-      "practicalTips": "Paisagem vulcânica visitada em roteiros pelos Andes centrais.",
-      "scores": {
-        "historyAndCulture": 6,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 9,
-        "architectureAndTowns": 5,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 6,
-        "relaxAndSlow": 7,
-        "nightlifeAndVibe": 2,
-        "iconicMustSee": 7,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          7,
-          8,
-          12
-        ],
-        "okMonths": [
-          3,
-          4,
-          5,
-          6,
-          9,
-          10,
-          11
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 7,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 150,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "medium",
-        "estimatedCost": null,
-        "currency": "COP",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": [
-          "nevado-del-ruiz",
-          "parque-nacional-natural-los-nevados"
-        ]
-      },
-      "sources": [
-        "https://es.wikipedia.org/wiki/Paramillo_el_Cisne"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "parque-de-los-fundadores",
-      "name": "Parque de Los Fundadores",
-      "localName": "Parque de Los Fundadores",
-      "regionId": "eixo-cafeeiro",
-      "city": "Pereira",
-      "baseCity": "Pereira",
-      "isOutsideBaseCity": false,
-      "category": "park",
-      "isUnesco": false,
-      "lat": 4.545819,
-      "lng": -75.662121,
-      "address": "",
-      "wikipediaTitle": "Parque de Los Fundadores",
-      "wikipediaLang": "es",
-      "commonsSearchQuery": "Parque de Los Fundadores",
-      "gem": null,
-      "summary": "Inaugurado entre 1963 e 1964 na comemoração do aniversário de fundação de Armenia, em homenagem aos fundadores da cidade.",
-      "practicalTips": "Praça tradicional de Armenia para caminhar com calma.",
-      "scores": {
-        "historyAndCulture": 6,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 9,
-        "architectureAndTowns": 5,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 6,
-        "relaxAndSlow": 7,
-        "nightlifeAndVibe": 2,
-        "iconicMustSee": 7,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          7,
-          8,
-          12
-        ],
-        "okMonths": [
-          3,
-          4,
-          5,
-          6,
-          9,
-          10,
-          11
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 7,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 150,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "medium",
-        "estimatedCost": null,
-        "currency": "COP",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": [
-          "parque-de-la-vida",
-          "museu-do-ouro-de-quimbaya"
-        ]
-      },
-      "sources": [
-        "https://es.wikipedia.org/wiki/Parque_de_Los_Fundadores"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 27
     },
     {
       "slug": "conservatorio-del-tolima",
       "name": "Conservatorio del Tolima",
       "localName": "Conservatorio del Tolima",
       "regionId": "eixo-cafeeiro",
-      "city": "Pereira",
-      "baseCity": "Pereira",
+      "city": "Ibagué",
+      "baseCity": "Ibagué",
       "isOutsideBaseCity": false,
       "category": "attraction",
       "isUnesco": false,
@@ -1398,7 +1226,7 @@
         "adventureAndSports": 1,
         "relaxAndSlow": 4,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 7,
+        "iconicMustSee": 4,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -1450,23 +1278,23 @@
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": [
-          "museo-de-arte-del-tolima",
-          "plaza-bolivar"
+          "museo-de-arte-del-tolima"
         ]
       },
       "sources": [
         "https://en.wikipedia.org/wiki/Conservatory_of_Tolima"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "museo-de-arte-del-tolima",
       "name": "Museo de Arte del Tolima",
       "localName": "Museo de Arte del Tolima",
       "regionId": "eixo-cafeeiro",
-      "city": "Pereira",
-      "baseCity": "Pereira",
+      "city": "Ibagué",
+      "baseCity": "Ibagué",
       "isOutsideBaseCity": false,
       "category": "museum",
       "isUnesco": false,
@@ -1541,24 +1369,24 @@
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": [
-          "conservatorio-del-tolima",
-          "plaza-bolivar"
+          "conservatorio-del-tolima"
         ]
       },
       "sources": [
         "https://museodeartedeltolima.com.co/"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "catedral-basilica-nuestra-senora-del-rosario-de-manizales",
       "name": "Catedral Basílica Nuestra Señora del Rosario de Manizales",
       "localName": "Catedral Basílica Nuestra Señora del Rosario de Manizales",
       "regionId": "eixo-cafeeiro",
-      "city": "Pereira",
+      "city": "Manizales",
       "baseCity": "Pereira",
-      "isOutsideBaseCity": false,
+      "isOutsideBaseCity": true,
       "category": "church",
       "isUnesco": false,
       "lat": 5.067632,
@@ -1640,16 +1468,17 @@
         "https://en.wikipedia.org/wiki/Cathedral_Basilica_of_Our_Lady_of_the_Rosary,_Manizales"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 34
     },
     {
       "slug": "ecoparque-los-yarumos",
       "name": "Ecoparque Los Yarumos",
       "localName": "Ecoparque Los Yarumos",
       "regionId": "eixo-cafeeiro",
-      "city": "Pereira",
+      "city": "Manizales",
       "baseCity": "Pereira",
-      "isOutsideBaseCity": false,
+      "isOutsideBaseCity": true,
       "category": "park",
       "isUnesco": false,
       "lat": 5.063795,
@@ -1730,107 +1559,17 @@
         "https://en.wikivoyage.org/wiki/Manizales"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "parque-de-la-vida",
-      "name": "Parque de la Vida",
-      "localName": "Parque de la Vida",
-      "regionId": "eixo-cafeeiro",
-      "city": "Pereira",
-      "baseCity": "Pereira",
-      "isOutsideBaseCity": false,
-      "category": "park",
-      "isUnesco": false,
-      "lat": 4.548343,
-      "lng": -75.660747,
-      "address": "",
-      "wikipediaTitle": null,
-      "wikipediaLang": null,
-      "commonsSearchQuery": "Parque de la Vida",
-      "gem": null,
-      "summary": "Parque arborizado no norte de Armenia com lago e pequena queda d'água.",
-      "practicalTips": "Bom lugar para caminhada tranquila ao ar livre em Armenia.",
-      "scores": {
-        "historyAndCulture": 6,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 9,
-        "architectureAndTowns": 5,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 6,
-        "relaxAndSlow": 7,
-        "nightlifeAndVibe": 2,
-        "iconicMustSee": 5,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          7,
-          8,
-          12
-        ],
-        "okMonths": [
-          3,
-          4,
-          5,
-          6,
-          9,
-          10,
-          11
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 7,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 150,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "medium",
-        "estimatedCost": null,
-        "currency": "COP",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": [
-          "parque-de-los-fundadores",
-          "museu-do-ouro-de-quimbaya"
-        ]
-      },
-      "sources": [
-        "https://en.wikivoyage.org/wiki/Armenia_(Colombia)"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 36
     },
     {
       "slug": "cerro-bravo",
       "name": "Cerro Bravo",
       "localName": "Cerro Bravo",
       "regionId": "eixo-cafeeiro",
-      "city": "Pereira",
+      "city": "Herveo",
       "baseCity": "Pereira",
-      "isOutsideBaseCity": false,
+      "isOutsideBaseCity": true,
       "category": "park",
       "isUnesco": false,
       "lat": 5.089167,
@@ -1912,15 +1651,16 @@
         "https://es.wikipedia.org/wiki/Cerro_Bravo"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 54
     },
     {
       "slug": "cerro-machin",
       "name": "Cerro Machín",
       "localName": "Cerro Machín",
       "regionId": "eixo-cafeeiro",
-      "city": "Pereira",
-      "baseCity": "Pereira",
+      "city": "Ibagué",
+      "baseCity": "Ibagué",
       "isOutsideBaseCity": false,
       "category": "park",
       "isUnesco": false,
@@ -2003,106 +1743,16 @@
         "https://es.wikipedia.org/wiki/Cerro_Mach%C3%ADn"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "plaza-bolivar",
-      "name": "Plaza Bolívar",
-      "localName": "Plaza Bolívar",
-      "regionId": "eixo-cafeeiro",
-      "city": "Pereira",
-      "baseCity": "Pereira",
-      "isOutsideBaseCity": false,
-      "category": "attraction",
-      "isUnesco": false,
-      "lat": 4.44464,
-      "lng": -75.243,
-      "address": "",
-      "wikipediaTitle": null,
-      "wikipediaLang": null,
-      "commonsSearchQuery": "Plaza Bolívar",
-      "gem": null,
-      "summary": "Praça central de Ibagué próxima a edifícios históricos e mirantes do centro.",
-      "practicalTips": "Ponto de partida natural para explorar o centro de Ibagué.",
-      "scores": {
-        "historyAndCulture": 6,
-        "museums": 0,
-        "panoramicsAndPhoto": 5,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 5,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 1,
-        "relaxAndSlow": 4,
-        "nightlifeAndVibe": 2,
-        "iconicMustSee": 5,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          7,
-          8,
-          12
-        ],
-        "okMonths": [
-          3,
-          4,
-          5,
-          6,
-          9,
-          10,
-          11
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 7,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 2,
-        "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 60,
-        "tripBlock": "medium",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "medium",
-        "estimatedCost": null,
-        "currency": "COP",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": [
-          "conservatorio-del-tolima",
-          "museo-de-arte-del-tolima"
-        ]
-      },
-      "sources": [
-        "https://en.wikivoyage.org/wiki/Ibagu%C3%A9"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "canon-del-combeima",
       "name": "Cañon del Combeima",
       "localName": "Cañon del Combeima",
       "regionId": "eixo-cafeeiro",
-      "city": "Pereira",
-      "baseCity": "Pereira",
+      "city": "Ibagué",
+      "baseCity": "Ibagué",
       "isOutsideBaseCity": false,
       "category": "attraction",
       "isUnesco": false,
@@ -2185,7 +1835,8 @@
         "https://es.wikivoyage.org/wiki/Ibagu%C3%A9"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "catedral-de-nuestra-senora-de-la-pobreza-de-pereira",
@@ -2276,7 +1927,8 @@
         "https://es.wikipedia.org/wiki/Catedral_de_Nuestra_Se%C3%B1ora_de_la_Pobreza_(Pereira)"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "bolivar-desnudo",
@@ -2366,16 +2018,17 @@
         "https://es.wikivoyage.org/wiki/Pereira"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "cerro-morro-gacho",
       "name": "Cerro Morro Gacho",
       "localName": "Cerro Morro Gacho",
       "regionId": "eixo-cafeeiro",
-      "city": "Pereira",
-      "baseCity": "Pereira",
-      "isOutsideBaseCity": false,
+      "city": "Salento",
+      "baseCity": "Ibagué",
+      "isOutsideBaseCity": true,
       "category": "park",
       "isUnesco": false,
       "lat": 4.619444,
@@ -2456,7 +2109,8 @@
         "https://en.wikivoyage.org/wiki/Valle_de_Cocora"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 22
     }
   ]
 }

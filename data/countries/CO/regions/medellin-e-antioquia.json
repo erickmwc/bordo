@@ -6,104 +6,12 @@
   "regionId": "medellin-e-antioquia",
   "places": [
     {
-      "slug": "medellin",
-      "name": "Medellín",
-      "localName": "Medellín",
-      "regionId": "medellin-e-antioquia",
-      "city": "Medellín",
-      "baseCity": "Medellín",
-      "isOutsideBaseCity": false,
-      "category": "village",
-      "isUnesco": false,
-      "lat": 6.2502,
-      "lng": -75.567584,
-      "address": "",
-      "wikipediaTitle": "Medellín",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "Medellín",
-      "gem": null,
-      "summary": "Desde o fim do século XIX, clubes e espaços culturais como o Club Unión (1894), o Circo España (1909) e o Teatro Bolívar marcaram a vida intelectual e industrial de Medellín.",
-      "practicalTips": "Base principal de Antioquia, ótima para combinar arte, urbanismo, natureza e bate-voltas pela serra.",
-      "scores": {
-        "historyAndCulture": 6,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
-        "foodAndCoffee": 5,
-        "adventureAndSports": 1,
-        "relaxAndSlow": 7,
-        "nightlifeAndVibe": 2,
-        "iconicMustSee": 9,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          7,
-          8,
-          12
-        ],
-        "okMonths": [
-          3,
-          4,
-          5,
-          6,
-          9,
-          10,
-          11
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 7,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 2,
-        "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 180,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "high",
-        "estimatedCost": null,
-        "currency": "COP",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": [
-          "plaza-botero",
-          "museo-de-antioquia",
-          "comuna-n-o-13-san-javier"
-        ]
-      },
-      "sources": [
-        "https://en.wikipedia.org/wiki/Medell%C3%ADn"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
       "slug": "guatape",
       "name": "Guatapé",
       "localName": "Guatapé",
       "regionId": "medellin-e-antioquia",
-      "city": "Medellín",
-      "baseCity": "Medellín",
+      "city": "Guatapé",
+      "baseCity": "Guatapé",
       "isOutsideBaseCity": false,
       "category": "village",
       "isUnesco": false,
@@ -126,7 +34,7 @@
         "adventureAndSports": 1,
         "relaxAndSlow": 7,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 9,
+        "iconicMustSee": 8,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -186,98 +94,14 @@
         "https://es.wikipedia.org/wiki/Guatap%C3%A9"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "santa-elena",
-      "name": "Santa Elena",
-      "localName": "Santa Elena",
-      "regionId": "medellin-e-antioquia",
-      "city": "Medellín",
-      "baseCity": "Medellín",
-      "isOutsideBaseCity": false,
-      "category": "village",
-      "isUnesco": false,
-      "lat": 6.210517,
-      "lng": -75.498039,
-      "address": "",
-      "wikipediaTitle": "Santa Elena (Medellín)",
-      "wikipediaLang": "es",
-      "commonsSearchQuery": "Santa Elena",
-      "gem": null,
-      "summary": "Região ligada aos antigos indígenas tahamí, que exploravam e comerciavam sal no Oriente Antioqueño ao redor da bacia de Piedra Blanca.",
-      "practicalTips": "Para quem busca ar puro da montanha, flores e trilhas perto de Medellín.",
-      "scores": {
-        "historyAndCulture": 6,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
-        "foodAndCoffee": 5,
-        "adventureAndSports": 1,
-        "relaxAndSlow": 7,
-        "nightlifeAndVibe": 2,
-        "iconicMustSee": 5,
-        "hiddenGem": 0
+      "verification": "com_fonte",
+      "area": {
+        "tipo": "povoado",
+        "rua": "Casas com relevos coloridos nas fachadas",
+        "historia": "Zócalos do início do século XX",
+        "fama": "36 idiomas na Wikipédia"
       },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          7,
-          8,
-          12
-        ],
-        "okMonths": [
-          3,
-          4,
-          5,
-          6,
-          9,
-          10,
-          11
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 7,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 2,
-        "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 180,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "medium",
-        "estimatedCost": null,
-        "currency": "COP",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": [
-          "parque-ecoturistico-arvi",
-          "parque-ecologico-piedras-blancas"
-        ]
-      },
-      "sources": [
-        "https://es.wikipedia.org/wiki/Santa_Elena_(Medell%C3%ADn)"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "catedral-metropolitana-de-medellin",
@@ -308,7 +132,7 @@
         "adventureAndSports": 1,
         "relaxAndSlow": 4,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 9,
+        "iconicMustSee": 6,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -368,7 +192,8 @@
         "https://es.wikipedia.org/wiki/Catedral_metropolitana_de_Medell%C3%ADn"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "museo-de-antioquia",
@@ -399,7 +224,7 @@
         "adventureAndSports": 1,
         "relaxAndSlow": 4,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 9,
+        "iconicMustSee": 8,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -459,7 +284,8 @@
         "https://es.wikipedia.org/wiki/Museo_de_Antioquia"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "museo-de-arte-moderno-de-medellin",
@@ -490,7 +316,7 @@
         "adventureAndSports": 1,
         "relaxAndSlow": 4,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 9,
+        "iconicMustSee": 6,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -550,7 +376,8 @@
         "https://es.wikipedia.org/wiki/Museo_de_Arte_Moderno_de_Medell%C3%ADn"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "teatro-pablo-tobon-uribe",
@@ -581,7 +408,7 @@
         "adventureAndSports": 1,
         "relaxAndSlow": 4,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 9,
+        "iconicMustSee": 4,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -641,7 +468,8 @@
         "https://es.wikipedia.org/wiki/Teatro_Pablo_Tob%C3%B3n_Uribe"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "palacio-de-la-cultura-rafael-uribe-uribe",
@@ -672,7 +500,7 @@
         "adventureAndSports": 1,
         "relaxAndSlow": 4,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 9,
+        "iconicMustSee": 6,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -732,7 +560,8 @@
         "https://en.wikipedia.org/wiki/Rafael_Uribe_Uribe_Palace_of_Culture"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "cerro-el-volador",
@@ -763,7 +592,7 @@
         "adventureAndSports": 6,
         "relaxAndSlow": 7,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 9,
+        "iconicMustSee": 4,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -823,7 +652,8 @@
         "https://es.wikipedia.org/wiki/Cerro_El_Volador"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "museo-etnografico-miguel-angel-builes",
@@ -854,7 +684,7 @@
         "adventureAndSports": 1,
         "relaxAndSlow": 4,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 9,
+        "iconicMustSee": 4,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -914,7 +744,8 @@
         "https://es.wikipedia.org/wiki/Museo_Etnogr%C3%A1fico_Miguel_%C3%81ngel_Builes"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "parque-de-los-deseos",
@@ -938,14 +769,14 @@
       "scores": {
         "historyAndCulture": 6,
         "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 9,
+        "panoramicsAndPhoto": 4,
+        "natureAndOutdoors": 4,
         "architectureAndTowns": 5,
         "foodAndCoffee": 1,
         "adventureAndSports": 6,
         "relaxAndSlow": 7,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 9,
+        "iconicMustSee": 4,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -1006,7 +837,8 @@
         "https://es.wikipedia.org/wiki/Parque_de_los_Deseos"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "parque-explora",
@@ -1037,7 +869,7 @@
         "adventureAndSports": 1,
         "relaxAndSlow": 4,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 9,
+        "iconicMustSee": 7,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -1098,7 +930,8 @@
         "https://es.wikipedia.org/wiki/Parque_Explora"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "basilica-menor-de-nuestra-senora-de-la-candelaria",
@@ -1129,7 +962,7 @@
         "adventureAndSports": 1,
         "relaxAndSlow": 4,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 9,
+        "iconicMustSee": 5,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -1181,15 +1014,15 @@
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": [
-          "plaza-botero",
-          "plazuela-nutibara"
+          "plaza-botero"
         ]
       },
       "sources": [
         "https://en.wikipedia.org/wiki/Basilica_of_Our_Lady_of_Candelaria"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "plaza-botero",
@@ -1213,8 +1046,8 @@
       "scores": {
         "historyAndCulture": 6,
         "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 9,
+        "panoramicsAndPhoto": 4,
+        "natureAndOutdoors": 4,
         "architectureAndTowns": 5,
         "foodAndCoffee": 1,
         "adventureAndSports": 6,
@@ -1280,7 +1113,8 @@
         "https://es.wikipedia.org/wiki/Plaza_Botero"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "cerro-nutibara",
@@ -1311,7 +1145,7 @@
         "adventureAndSports": 1,
         "relaxAndSlow": 4,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 7,
+        "iconicMustSee": 6,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -1371,7 +1205,8 @@
         "https://es.wikipedia.org/wiki/Cerro_Nutibara"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "plaza-de-cisneros",
@@ -1395,14 +1230,14 @@
       "scores": {
         "historyAndCulture": 6,
         "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 9,
+        "panoramicsAndPhoto": 4,
+        "natureAndOutdoors": 4,
         "architectureAndTowns": 5,
         "foodAndCoffee": 1,
         "adventureAndSports": 6,
         "relaxAndSlow": 7,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 7,
+        "iconicMustSee": 4,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -1462,7 +1297,8 @@
         "https://es.wikipedia.org/wiki/Plaza_de_Cisneros"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "museo-cementerio-san-pedro",
@@ -1553,7 +1389,8 @@
         "https://en.wikipedia.org/wiki/San_Pedro_Cemetery_Museum"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "teatro-metropolitano-de-medellin",
@@ -1584,7 +1421,7 @@
         "adventureAndSports": 1,
         "relaxAndSlow": 4,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 7,
+        "iconicMustSee": 4,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -1644,7 +1481,8 @@
         "https://es.wikipedia.org/wiki/Teatro_Metropolitano_de_Medell%C3%ADn"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "jardin-botanico-de-medellin",
@@ -1736,7 +1574,8 @@
         "https://en.wikipedia.org/wiki/Botanical_Garden_of_Medell%C3%ADn"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "museo-el-castillo",
@@ -1767,7 +1606,7 @@
         "adventureAndSports": 1,
         "relaxAndSlow": 4,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 7,
+        "iconicMustSee": 6,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -1827,7 +1666,8 @@
         "https://en.wikipedia.org/wiki/El_Castillo_Museum"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "planetario-de-medellin",
@@ -1918,7 +1758,8 @@
         "https://es.wikipedia.org/wiki/Planetario_de_Medell%C3%ADn"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "casa-gardeliana",
@@ -1949,7 +1790,7 @@
         "adventureAndSports": 1,
         "relaxAndSlow": 4,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 7,
+        "iconicMustSee": 5,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -2001,15 +1842,15 @@
         "autoSuggest": true,
         "openingPattern": "Segunda a sexta, 09:00–17:00",
         "pairWellWithSlugs": [
-          "museo-cementerio-san-pedro",
-          "medellin"
+          "museo-cementerio-san-pedro"
         ]
       },
       "sources": [
         "https://de.wikivoyage.org/wiki/Medell%C3%ADn"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "museo-pedro-nel-gomez",
@@ -2040,7 +1881,7 @@
         "adventureAndSports": 1,
         "relaxAndSlow": 4,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 7,
+        "iconicMustSee": 5,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -2100,98 +1941,8 @@
         "http://www.museopedronelgomez.org/"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "comuna-n-o-13-san-javier",
-      "name": "Comuna n.º 13 San Javier",
-      "localName": "Comuna n.º 13 San Javier",
-      "regionId": "medellin-e-antioquia",
-      "city": "Medellín",
-      "baseCity": "Medellín",
-      "isOutsideBaseCity": false,
-      "category": "village",
-      "isUnesco": false,
-      "lat": 6.249638,
-      "lng": -75.622807,
-      "address": "",
-      "wikipediaTitle": null,
-      "wikipediaLang": null,
-      "commonsSearchQuery": "Comuna n.º 13 San Javier",
-      "gem": null,
-      "summary": "Bairro nas encostas a oeste de Medellín onde ruas íngremes se conectam por escadarias e murais comunitários, símbolo da transformação urbana da cidade.",
-      "practicalTips": "Passeio guiado clássico em Medellín para ver arte urbana, história local e vistas do vale.",
-      "scores": {
-        "historyAndCulture": 6,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
-        "foodAndCoffee": 5,
-        "adventureAndSports": 1,
-        "relaxAndSlow": 7,
-        "nightlifeAndVibe": 2,
-        "iconicMustSee": 5,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          7,
-          8,
-          12
-        ],
-        "okMonths": [
-          3,
-          4,
-          5,
-          6,
-          9,
-          10,
-          11
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 7,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 2,
-        "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 180,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "medium",
-        "estimatedCost": null,
-        "currency": "COP",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": [
-          "escaleras-electricas-de-la-comuna-13",
-          "medellin"
-        ]
-      },
-      "sources": [
-        "https://en.wikivoyage.org/wiki/Medell%C3%ADn"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "escaleras-electricas-de-la-comuna-13",
@@ -2222,7 +1973,7 @@
         "adventureAndSports": 1,
         "relaxAndSlow": 4,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 5,
+        "iconicMustSee": 8,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -2273,15 +2024,14 @@
         "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
-        "pairWellWithSlugs": [
-          "comuna-n-o-13-san-javier"
-        ]
+        "pairWellWithSlugs": []
       },
       "sources": [
         "https://de.wikivoyage.org/wiki/Medell%C3%ADn"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "parque-biblioteca-espana",
@@ -2364,24 +2114,24 @@
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": [
-          "parque-ecoturistico-arvi",
-          "medellin"
+          "parque-ecoturistico-arvi"
         ]
       },
       "sources": [
         "https://en.wikipedia.org/wiki/Biblioteca_de_Espa%C3%B1a_(Medell%C3%ADn)"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "casa-museo-otraparte",
       "name": "Casa Museo Otraparte",
       "localName": "Casa Museo Otraparte",
       "regionId": "medellin-e-antioquia",
-      "city": "Medellín",
+      "city": "Envigado",
       "baseCity": "Medellín",
-      "isOutsideBaseCity": false,
+      "isOutsideBaseCity": true,
       "category": "museum",
       "isUnesco": false,
       "lat": 6.179354,
@@ -2455,15 +2205,15 @@
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": [
-          "museo-el-castillo",
-          "medellin"
+          "museo-el-castillo"
         ]
       },
       "sources": [
         "https://www.otraparte.org/"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 8
     },
     {
       "slug": "museo-etnografico-madre-laura",
@@ -2553,98 +2303,8 @@
         "https://de.wikivoyage.org/wiki/Medell%C3%ADn"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "plazuela-nutibara",
-      "name": "Plazuela Nutibara",
-      "localName": "Plazuela Nutibara",
-      "regionId": "medellin-e-antioquia",
-      "city": "Medellín",
-      "baseCity": "Medellín",
-      "isOutsideBaseCity": false,
-      "category": "attraction",
-      "isUnesco": false,
-      "lat": 6.252372,
-      "lng": -75.567474,
-      "address": "",
-      "wikipediaTitle": null,
-      "wikipediaLang": null,
-      "commonsSearchQuery": "Plazuela Nutibara",
-      "gem": null,
-      "summary": "Pequena praça tradicional junto ao histórico Hotel Nutibara, a poucos passos do Museo de Antioquia e do metrô Parque Berrío.",
-      "practicalTips": "Ponto de passagem natural no roteiro a pé pelo centro de Medellín.",
-      "scores": {
-        "historyAndCulture": 6,
-        "museums": 0,
-        "panoramicsAndPhoto": 5,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 5,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 1,
-        "relaxAndSlow": 4,
-        "nightlifeAndVibe": 2,
-        "iconicMustSee": 5,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          7,
-          8,
-          12
-        ],
-        "okMonths": [
-          3,
-          4,
-          5,
-          6,
-          9,
-          10,
-          11
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 7,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 2,
-        "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 60,
-        "tripBlock": "medium",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "medium",
-        "estimatedCost": null,
-        "currency": "COP",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": [
-          "plaza-botero",
-          "museo-de-antioquia"
-        ]
-      },
-      "sources": [
-        "https://es.wikivoyage.org/wiki/Medell%C3%ADn"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "pueblito-paisa-2",
@@ -2735,7 +2395,8 @@
         "https://en.wikivoyage.org/wiki/Medell%C3%ADn"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "iglesia-del-sagrado-corazon-de-jesus",
@@ -2818,15 +2479,15 @@
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": [
-          "plaza-de-cisneros",
-          "medellin"
+          "plaza-de-cisneros"
         ]
       },
       "sources": [
         "https://es.wikipedia.org/wiki/Iglesia_del_Sagrado_Coraz%C3%B3n_de_Jes%C3%BAs_(Medell%C3%ADn)"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "iglesia-de-la-veracruz-2",
@@ -2917,7 +2578,8 @@
         "https://en.wikipedia.org/wiki/Veracruz_Church"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "teatro-lido",
@@ -3008,7 +2670,8 @@
         "https://es.wikipedia.org/wiki/Teatro_Lido"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "museo-del-agua-epm",
@@ -3099,7 +2762,8 @@
         "https://es.wikipedia.org/wiki/Museo_del_Agua_(Medell%C3%ADn)"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "parque-de-bolivar",
@@ -3190,7 +2854,8 @@
         "https://es.wikipedia.org/wiki/Parque_de_Bol%C3%ADvar_(Medell%C3%ADn)"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "parque-de-los-pies-descalzos",
@@ -3282,7 +2947,8 @@
         "https://en.wikipedia.org/wiki/Barefoot_Park"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "parque-ecoturistico-arvi",
@@ -3313,7 +2979,7 @@
         "adventureAndSports": 6,
         "relaxAndSlow": 7,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 5,
+        "iconicMustSee": 7,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -3365,7 +3031,6 @@
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": [
-          "santa-elena",
           "parque-ecologico-piedras-blancas"
         ]
       },
@@ -3373,7 +3038,8 @@
         "https://es.wikipedia.org/wiki/Parque_ecotur%C3%ADstico_Arv%C3%AD"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "parques-del-rio",
@@ -3464,7 +3130,8 @@
         "https://es.wikipedia.org/wiki/Parques_del_R%C3%ADo_Medell%C3%ADn"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "museo-universitario-universidad-de-antioquia",
@@ -3555,7 +3222,8 @@
         "https://es.wikipedia.org/wiki/Museo_Universitario_Universidad_de_Antioquia"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "monumento-a-la-raza",
@@ -3646,7 +3314,8 @@
         "https://es.wikipedia.org/wiki/Monumento_a_la_Raza_(Medell%C3%ADn)"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "museo-entomologico-francisco-luis-gallego",
@@ -3729,15 +3398,15 @@
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": [
-          "cerro-el-volador",
-          "medellin"
+          "cerro-el-volador"
         ]
       },
       "sources": [
         "https://es.wikipedia.org/wiki/Museo_Entomol%C3%B3gico_Francisco_Luis_Gallego"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "plaza-de-san-antonio",
@@ -3820,15 +3489,15 @@
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": [
-          "plaza-botero",
-          "medellin"
+          "plaza-botero"
         ]
       },
       "sources": [
         "https://es.wikipedia.org/wiki/Plaza_de_San_Antonio_(Medell%C3%ADn)"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "teatro-al-aire-libre-carlos-vieco",
@@ -3919,7 +3588,8 @@
         "https://es.wikipedia.org/wiki/Teatro_al_aire_libre_Carlos_Vieco"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "cerro-de-las-tres-cruces-2",
@@ -4010,7 +3680,8 @@
         "https://es.wikipedia.org/wiki/Cerro_de_las_Tres_Cruces_(Medell%C3%ADn)"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "cerro-el-picacho",
@@ -4093,15 +3764,15 @@
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": [
-          "cerro-el-volador",
-          "medellin"
+          "cerro-el-volador"
         ]
       },
       "sources": [
         "https://es.wikipedia.org/wiki/Cerro_El_Picacho_(Medell%C3%ADn)"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "parque-ecologico-piedras-blancas",
@@ -4184,7 +3855,6 @@
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": [
-          "santa-elena",
           "parque-ecoturistico-arvi"
         ]
       },
@@ -4192,7 +3862,8 @@
         "https://es.wikipedia.org/wiki/Parque_ecol%C3%B3gico_Piedras_Blancas"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "plaza-minorista-jose-maria-villa",
@@ -4275,24 +3946,24 @@
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": [
-          "plaza-botero",
-          "medellin"
+          "plaza-botero"
         ]
       },
       "sources": [
         "https://de.wikivoyage.org/wiki/Medell%C3%ADn"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "puente-de-occidente",
       "name": "Puente de Occidente",
       "localName": "Puente de Occidente",
       "regionId": "medellin-e-antioquia",
-      "city": "Medellín",
+      "city": "Santa Fe de Antioquia",
       "baseCity": "Medellín",
-      "isOutsideBaseCity": false,
+      "isOutsideBaseCity": true,
       "category": "monument",
       "isUnesco": false,
       "lat": 6.578002,
@@ -4314,7 +3985,7 @@
         "adventureAndSports": 1,
         "relaxAndSlow": 4,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 9,
+        "iconicMustSee": 7,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -4373,16 +4044,17 @@
         "https://en.wikipedia.org/wiki/Puente_de_Occidente"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 44
     },
     {
       "slug": "hacienda-napoles",
       "name": "Hacienda Nápoles",
       "localName": "Hacienda Nápoles",
       "regionId": "medellin-e-antioquia",
-      "city": "Medellín",
-      "baseCity": "Medellín",
-      "isOutsideBaseCity": false,
+      "city": "Puerto Triunfo",
+      "baseCity": "Guatapé",
+      "isOutsideBaseCity": true,
       "category": "park",
       "isUnesco": false,
       "lat": 5.925542,
@@ -4404,7 +4076,7 @@
         "adventureAndSports": 6,
         "relaxAndSlow": 7,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 9,
+        "iconicMustSee": 6,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -4455,24 +4127,23 @@
         "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
-        "pairWellWithSlugs": [
-          "medellin"
-        ]
+        "pairWellWithSlugs": []
       },
       "sources": [
         "https://en.wikipedia.org/wiki/Hacienda_N%C3%A1poles"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 61
     },
     {
       "slug": "parque-nacional-natural-las-orquideas",
       "name": "Parque nacional natural Las Orquídeas",
       "localName": "Parque nacional natural Las Orquídeas",
       "regionId": "medellin-e-antioquia",
-      "city": "Medellín",
+      "city": "Urrao",
       "baseCity": "Medellín",
-      "isOutsideBaseCity": false,
+      "isOutsideBaseCity": true,
       "category": "park",
       "isUnesco": false,
       "lat": 6.459623,
@@ -4494,7 +4165,7 @@
         "adventureAndSports": 6,
         "relaxAndSlow": 7,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 9,
+        "iconicMustSee": 5,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -4545,23 +4216,22 @@
         "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
-        "pairWellWithSlugs": [
-          "medellin"
-        ]
+        "pairWellWithSlugs": []
       },
       "sources": [
         "https://es.wikipedia.org/wiki/Parque_nacional_natural_Las_Orqu%C3%ADdeas"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 64
     },
     {
       "slug": "piedra-del-penol",
       "name": "Piedra del Peñol",
       "localName": "Piedra del Peñol",
       "regionId": "medellin-e-antioquia",
-      "city": "Medellín",
-      "baseCity": "Medellín",
+      "city": "Guatapé",
+      "baseCity": "Guatapé",
       "isOutsideBaseCity": false,
       "category": "monument",
       "isUnesco": false,
@@ -4644,16 +4314,17 @@
         "https://en.wikipedia.org/wiki/El_Pe%C3%B1%C3%B3n_de_Guatap%C3%A9"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "catedral-basilica-de-la-inmaculada-concepcion-de-santa-fe-de",
       "name": "Catedral Basílica de la Inmaculada Concepción de Santa Fe de Antioquia",
       "localName": "Catedral Basílica de la Inmaculada Concepción de Santa Fe de Antioquia",
       "regionId": "medellin-e-antioquia",
-      "city": "Medellín",
+      "city": "Santa Fe de Antioquia",
       "baseCity": "Medellín",
-      "isOutsideBaseCity": false,
+      "isOutsideBaseCity": true,
       "category": "church",
       "isUnesco": false,
       "lat": 6.556891,
@@ -4675,7 +4346,7 @@
         "adventureAndSports": 1,
         "relaxAndSlow": 4,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 9,
+        "iconicMustSee": 5,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -4734,16 +4405,17 @@
         "https://en.wikivoyage.org/wiki/Santa_Fe_de_Antioquia"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 44
     },
     {
       "slug": "basilica-de-la-inmaculada-concepcion",
       "name": "Basílica de la Inmaculada Concepción",
       "localName": "Basílica de la Inmaculada Concepción",
       "regionId": "medellin-e-antioquia",
-      "city": "Medellín",
+      "city": "Jardín",
       "baseCity": "Medellín",
-      "isOutsideBaseCity": false,
+      "isOutsideBaseCity": true,
       "category": "church",
       "isUnesco": false,
       "lat": 5.598865,
@@ -4765,7 +4437,7 @@
         "adventureAndSports": 1,
         "relaxAndSlow": 4,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 7,
+        "iconicMustSee": 4,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -4824,15 +4496,16 @@
         "https://en.wikipedia.org/wiki/Basilica_of_the_Immaculate_Conception_(Jard%C3%ADn)"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 78
     },
     {
       "slug": "embalse-penol-guatape",
       "name": "Embalse Peñol-Guatapé",
       "localName": "Embalse Peñol-Guatapé",
       "regionId": "medellin-e-antioquia",
-      "city": "Medellín",
-      "baseCity": "Medellín",
+      "city": "Guatapé",
+      "baseCity": "Guatapé",
       "isOutsideBaseCity": false,
       "category": "park",
       "isUnesco": false,
@@ -4855,7 +4528,7 @@
         "adventureAndSports": 6,
         "relaxAndSlow": 7,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 7,
+        "iconicMustSee": 5,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -4915,16 +4588,17 @@
         "https://es.wikipedia.org/wiki/Embalse_Pe%C3%B1ol-Guatap%C3%A9"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "parque-de-los-petroglifos-de-itagui",
       "name": "Parque de los Petroglifos de Itagüí",
       "localName": "Parque de los Petroglifos de Itagüí",
       "regionId": "medellin-e-antioquia",
-      "city": "Medellín",
+      "city": "Itagüí",
       "baseCity": "Medellín",
-      "isOutsideBaseCity": false,
+      "isOutsideBaseCity": true,
       "category": "park",
       "isUnesco": false,
       "lat": 6.176334062218906,
@@ -4946,7 +4620,7 @@
         "adventureAndSports": 6,
         "relaxAndSlow": 7,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 7,
+        "iconicMustSee": 4,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -4997,24 +4671,23 @@
         "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
-        "pairWellWithSlugs": [
-          "medellin"
-        ]
+        "pairWellWithSlugs": []
       },
       "sources": [
         "https://es.wikipedia.org/wiki/Parque_de_los_Petroglifos_de_Itag%C3%BC%C3%AD"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 10
     },
     {
       "slug": "catedral-nuestra-senora-de-las-mercedes",
       "name": "Catedral Nuestra Señora de Las Mercedes",
       "localName": "Catedral Nuestra Señora de Las Mercedes",
       "regionId": "medellin-e-antioquia",
-      "city": "Medellín",
+      "city": "Jericó",
       "baseCity": "Medellín",
-      "isOutsideBaseCity": false,
+      "isOutsideBaseCity": true,
       "category": "church",
       "isUnesco": false,
       "lat": 5.791053,
@@ -5096,16 +4769,17 @@
         "https://en.wikivoyage.org/wiki/Jerico"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 57
     },
     {
       "slug": "salto-del-tequendamita",
       "name": "Salto del Tequendamita",
       "localName": "Salto del Tequendamita",
       "regionId": "medellin-e-antioquia",
-      "city": "Medellín",
+      "city": "El Retiro",
       "baseCity": "Medellín",
-      "isOutsideBaseCity": false,
+      "isOutsideBaseCity": true,
       "category": "park",
       "isUnesco": false,
       "lat": 6.082222,
@@ -5187,16 +4861,17 @@
         "https://en.wikipedia.org/wiki/Tequendamita_Falls"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 22
     },
     {
       "slug": "basilica-menor-del-senor-de-los-milagros",
       "name": "Basílica Menor del Señor de los Milagros",
       "localName": "Basílica Menor del Señor de los Milagros",
       "regionId": "medellin-e-antioquia",
-      "city": "Medellín",
+      "city": "San Pedro de los Milagros",
       "baseCity": "Medellín",
-      "isOutsideBaseCity": false,
+      "isOutsideBaseCity": true,
       "category": "church",
       "isUnesco": false,
       "lat": 6.461984,
@@ -5269,24 +4944,23 @@
         "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
-        "pairWellWithSlugs": [
-          "medellin"
-        ]
+        "pairWellWithSlugs": []
       },
       "sources": [
         "https://es.wikipedia.org/wiki/Bas%C3%ADlica_menor_del_Se%C3%B1or_de_los_Milagros_(San_Pedro_de_los_Milagros)"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 23
     },
     {
       "slug": "concatedral-de-san-nicolas-el-magno-de-rionegro",
       "name": "Concatedral de San Nicolás el Magno de Rionegro",
       "localName": "Concatedral de San Nicolás el Magno de Rionegro",
       "regionId": "medellin-e-antioquia",
-      "city": "Medellín",
-      "baseCity": "Medellín",
-      "isOutsideBaseCity": false,
+      "city": "Rionegro",
+      "baseCity": "Guatapé",
+      "isOutsideBaseCity": true,
       "category": "church",
       "isUnesco": false,
       "lat": 6.153575,
@@ -5368,16 +5042,17 @@
         "https://en.wikipedia.org/wiki/Concatedral_de_San_Nicol%C3%A1s_el_Magno"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 23
     },
     {
       "slug": "capilla-de-nuestra-senora-de-chiquinquira",
       "name": "Capilla de Nuestra Señora de Chiquinquirá",
       "localName": "Capilla de Nuestra Señora de Chiquinquirá",
       "regionId": "medellin-e-antioquia",
-      "city": "Medellín",
+      "city": "La Ceja",
       "baseCity": "Medellín",
-      "isOutsideBaseCity": false,
+      "isOutsideBaseCity": true,
       "category": "church",
       "isUnesco": false,
       "lat": 6.030569,
@@ -5459,16 +5134,17 @@
         "https://es.wikipedia.org/wiki/Capilla_de_Nuestra_Se%C3%B1ora_de_Chiquinquir%C3%A1_(La_Ceja)"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 29
     },
     {
       "slug": "cerro-tusa",
       "name": "Cerro Tusa",
       "localName": "Cerro Tusa",
       "regionId": "medellin-e-antioquia",
-      "city": "Medellín",
+      "city": "Venecia",
       "baseCity": "Medellín",
-      "isOutsideBaseCity": false,
+      "isOutsideBaseCity": true,
       "category": "park",
       "isUnesco": false,
       "lat": 5.9643,
@@ -5550,16 +5226,17 @@
         "https://es.wikipedia.org/wiki/Cerro_Tusa"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 39
     },
     {
       "slug": "casa-de-la-convencion",
       "name": "Casa de la Convención",
       "localName": "Casa de la Convención",
       "regionId": "medellin-e-antioquia",
-      "city": "Medellín",
-      "baseCity": "Medellín",
-      "isOutsideBaseCity": false,
+      "city": "Rionegro",
+      "baseCity": "Guatapé",
+      "isOutsideBaseCity": true,
       "category": "museum",
       "isUnesco": false,
       "lat": 6.154283,
@@ -5641,16 +5318,17 @@
         "https://es.wikipedia.org/wiki/Casa_de_la_Convenci%C3%B3n"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 23
     },
     {
       "slug": "paramo-de-sonson",
       "name": "Páramo de Sonsón",
       "localName": "Páramo de Sonsón",
       "regionId": "medellin-e-antioquia",
-      "city": "Medellín",
-      "baseCity": "Medellín",
-      "isOutsideBaseCity": false,
+      "city": "Sonsón",
+      "baseCity": "Guatapé",
+      "isOutsideBaseCity": true,
       "category": "park",
       "isUnesco": false,
       "lat": 5.71667,
@@ -5724,15 +5402,15 @@
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": [
-          "cerro-tusa",
-          "medellin"
+          "cerro-tusa"
         ]
       },
       "sources": [
         "https://es.wikipedia.org/wiki/P%C3%A1ramo_de_Sons%C3%B3n"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 58
     }
   ]
 }

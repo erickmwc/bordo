@@ -2,42 +2,6 @@
   "pais": "CV",
   "lugares": [
     {
-      "slug": "sal-rei-vila",
-      "campos": {
-        "funcionando": {
-          "estado": "nao_encontrado"
-        },
-        "horario": {
-          "estado": "nao_encontrado"
-        },
-        "precoAdulto": {
-          "estado": "nao_encontrado"
-        },
-        "endereco": {
-          "estado": "nao_encontrado"
-        },
-        "reserva": {
-          "estado": "nao_encontrado"
-        },
-        "acesso": {
-          "estado": "nao_encontrado"
-        }
-      },
-      "editorial": {
-        "oQueSeVe": {
-          "texto": "A Praça de Santa Isabel, com calçamento de pedra e igreja azul e branca.",
-          "trecho": "Praça de Santa Isabel, with its cobbled pavement and iconic blue-and-white church, is the heart of social life.",
-          "url": "https://www.barcelo.com/guia-turismo/en/cape-verde/boa-vista-cape-verde/things-to-do/sal-rei-village/"
-        },
-        "paraQuem": "Para todos.",
-        "combinaCom": [
-          "sal-rei-museu-dos-naufragos",
-          "sal-rei-ilheu-e-forte-duque-de-braganca"
-        ]
-      },
-      "observacoes": []
-    },
-    {
       "slug": "sal-rei-museu-dos-naufragos",
       "campos": {
         "funcionando": {
@@ -75,7 +39,6 @@
         },
         "paraQuem": "Para todos.",
         "combinaCom": [
-          "sal-rei-vila",
           "boa-vista-naufragio-cabo-santa-maria"
         ]
       },
@@ -118,9 +81,7 @@
           "url": "https://www.governo.cv/boa-vista-depois-do-forte-duque-de-braganca-a-ilha-ganha-museu-de-arqueologia/"
         },
         "paraQuem": "Para quem gosta de história e de barco.",
-        "combinaCom": [
-          "sal-rei-vila"
-        ]
+        "combinaCom": []
       },
       "observacoes": []
     },
@@ -233,7 +194,6 @@
         },
         "paraQuem": "Para todos; confira o mar no dia.",
         "combinaCom": [
-          "boa-vista-povoacao-velha",
           "boa-vista-varandinha"
         ]
       },
@@ -277,8 +237,7 @@
         },
         "paraQuem": "Para todos.",
         "combinaCom": [
-          "boa-vista-rabil",
-          "sal-rei-vila"
+          "boa-vista-rabil"
         ]
       },
       "observacoes": []
@@ -318,58 +277,12 @@
         },
         "paraQuem": "Para quem gosta de paisagem.",
         "combinaCom": [
-          "boa-vista-povoacao-velha",
           "boa-vista-praia-de-santa-monica"
         ]
       },
       "observacoes": [
         "acesso não passou na conferência: Os últimos 5 km, desde Povoação Velha, pedem veículo 4x4 (https://www.barcelo.com/guia-turismo/en/cape-verde/boa-vista-cape-verde/things-to-do/caves-of-varandinha/)"
       ]
-    },
-    {
-      "slug": "boa-vista-povoacao-velha",
-      "campos": {
-        "funcionando": {
-          "estado": "nao_encontrado"
-        },
-        "horario": {
-          "estado": "nao_encontrado"
-        },
-        "precoAdulto": {
-          "estado": "nao_encontrado"
-        },
-        "endereco": {
-          "estado": "nao_encontrado"
-        },
-        "reserva": {
-          "estado": "nao_encontrado"
-        },
-        "acesso": {
-          "estado": "nao_encontrado"
-        }
-      },
-      "editorial": {
-        "historia": {
-          "texto": "Foi a capital da ilha até 1810.",
-          "trecho": "Until 1810, it was the island capital.",
-          "url": "https://en.wikipedia.org/wiki/Povoação_Velha"
-        },
-        "oQueSeVe": {
-          "texto": "A igreja de Nossa Senhora da Conceição, de 1828.",
-          "trecho": "the church of Nossa Senhora da Conceição built in 1828",
-          "url": "https://en.wikipedia.org/wiki/Povoação_Velha"
-        },
-        "porQueImporta": {
-          "texto": "Foi a capital da ilha até 1810.",
-          "trecho": "Once the capital of the island until 1810",
-          "url": "https://www.boavistaofficial.com/explore/povoacao-velha/"
-        },
-        "paraQuem": "Para quem gosta de vilas quietas.",
-        "combinaCom": [
-          "boa-vista-praia-de-santa-monica"
-        ]
-      },
-      "observacoes": []
     },
     {
       "slug": "boa-vista-rabil",
@@ -560,48 +473,11 @@
           "url": "https://www.governo.cv/wp-content/uploads/2024/08/governo-em-acao-na-boa-vista.pdf"
         },
         "paraQuem": "Para quem gosta de natureza.",
-        "combinaCom": [
-          "boa-vista-norte-joao-galego-fundo-das-figueiras"
-        ]
+        "combinaCom": []
       },
       "observacoes": [
         "As visitas são noturnas e com guia; não se pode tocar nas tartarugas nem usar luz branca."
       ]
-    },
-    {
-      "slug": "boa-vista-norte-joao-galego-fundo-das-figueiras",
-      "campos": {
-        "funcionando": {
-          "estado": "nao_encontrado"
-        },
-        "horario": {
-          "estado": "nao_encontrado"
-        },
-        "precoAdulto": {
-          "estado": "nao_encontrado"
-        },
-        "endereco": {
-          "estado": "nao_encontrado"
-        },
-        "reserva": {
-          "estado": "nao_encontrado"
-        },
-        "acesso": {
-          "estado": "nao_encontrado"
-        }
-      },
-      "editorial": {
-        "oQueSeVe": {
-          "texto": "João Galego, Fundo das Figueiras e Cabeça dos Tarafes são povoações rurais que formam o norte da ilha.",
-          "trecho": "a small rural village that, together with Fundo Das Figueiras and Cabeça Dos Tarafes, forms the northern region of the island",
-          "url": "https://www.boavistaofficial.com/explore/joao-galego/"
-        },
-        "paraQuem": "Para quem quer conhecer gente e comida local.",
-        "combinaCom": [
-          "boa-vista-reserva-da-tartaruga-morro-negro"
-        ]
-      },
-      "observacoes": []
     },
     {
       "slug": "boa-vista-monte-santo-antonio",
@@ -632,9 +508,7 @@
           "url": "http://areasprotegidasboavista.blogspot.com/p/espacos-protegidos-da-boa-vista.html"
         },
         "paraQuem": "Para caminhantes, cedo de manhã.",
-        "combinaCom": [
-          "boa-vista-povoacao-velha"
-        ]
+        "combinaCom": []
       },
       "observacoes": []
     },
@@ -672,9 +546,7 @@
           "url": "https://www.barcelo.com/pinandtravel/en/boa-vista-beaches/"
         },
         "paraQuem": "Para todos, inclusive quem não quer depender de carro.",
-        "combinaCom": [
-          "sal-rei-vila"
-        ]
+        "combinaCom": []
       },
       "observacoes": [
         "A posição é a do Hotel Estoril, perto da praia; não achei a da faixa de areia em fonte que abrisse."
@@ -714,9 +586,7 @@
           "url": "https://www.bartsboekje.com/en/boa-vista-kaapverdie-2/"
         },
         "paraQuem": "Para almoço leve.",
-        "combinaCom": [
-          "sal-rei-vila"
-        ]
+        "combinaCom": []
       },
       "observacoes": [
         "Não confirmei horário nem preço."
@@ -799,7 +669,6 @@
         },
         "paraQuem": "Para quem gosta de história e já está na vila.",
         "combinaCom": [
-          "sal-rei-vila",
           "sal-rei-museu-dos-naufragos"
         ]
       },

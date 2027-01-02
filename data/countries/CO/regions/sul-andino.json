@@ -10,13 +10,13 @@
       "name": "Parque Arqueológico de San Agustín",
       "localName": "Parque Arqueológico de San Agustín",
       "regionId": "sul-andino",
-      "city": "Popayán",
+      "city": "San Agustín",
       "baseCity": "Popayán",
-      "isOutsideBaseCity": false,
+      "isOutsideBaseCity": true,
       "category": "museum",
       "isUnesco": true,
-      "lat": 1.91667,
-      "lng": -76.2333,
+      "lat": 1.887211,
+      "lng": -76.295422,
       "address": "",
       "wikipediaTitle": "San Agustín Archaeological Park",
       "wikipediaLang": "en",
@@ -86,25 +86,24 @@
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": [
-          "alto-de-los-idolos",
-          "salto-de-bordones",
-          "museo-luis-duque-gomez"
+          "salto-de-bordones"
         ]
       },
       "sources": [
         "https://es.wikipedia.org/wiki/Parque_arqueol%C3%B3gico_de_San_Agust%C3%ADn"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 71
     },
     {
       "slug": "santuario-de-las-lajas",
       "name": "Santuário de Las Lajas",
       "localName": "Santuario de Las Lajas",
       "regionId": "sul-andino",
-      "city": "Popayán",
-      "baseCity": "Popayán",
-      "isOutsideBaseCity": false,
+      "city": "Ipiales",
+      "baseCity": "Pasto",
+      "isOutsideBaseCity": true,
       "category": "church",
       "isUnesco": false,
       "lat": 0.805333,
@@ -178,7 +177,6 @@
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": [
-          "san-juan-de-pasto",
           "lagoa-da-cocha"
         ]
       },
@@ -186,15 +184,16 @@
         "https://en.wikipedia.org/wiki/Sanctuary_of_Las_Lajas"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 57
     },
     {
       "slug": "galeras",
       "name": "Galeras",
       "localName": "Volcán Galeras",
       "regionId": "sul-andino",
-      "city": "Popayán",
-      "baseCity": "Popayán",
+      "city": "Pasto",
+      "baseCity": "Pasto",
       "isOutsideBaseCity": false,
       "category": "park",
       "isUnesco": false,
@@ -205,8 +204,8 @@
       "wikipediaLang": "en",
       "commonsSearchQuery": "Volcán Galeras",
       "gem": null,
-      "summary": "Galeras: atrativo em Sul Andino descrito na fonte consultada.",
-      "practicalTips": "Indicado para quem visita Sul Andino e quer explorar além dos pontos principais.",
+      "summary": "Vulcão ativo ao lado de Pasto, com erupções registradas desde 1580. Em 1993, uma erupção matou nove pessoas, entre elas seis cientistas que estavam na cratera.",
+      "practicalTips": "Veja de longe, da cidade. Não suba sem conferir o nível de alerta do Serviço Geológico.",
       "scores": {
         "historyAndCulture": 6,
         "museums": 0,
@@ -217,7 +216,7 @@
         "adventureAndSports": 6,
         "relaxAndSlow": 7,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 9,
+        "iconicMustSee": 6,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -266,7 +265,7 @@
         "estimatedCost": null,
         "currency": "COP",
         "advanceBooking": "none",
-        "autoSuggest": true,
+        "autoSuggest": false,
         "openingPattern": "",
         "pairWellWithSlugs": []
       },
@@ -274,16 +273,17 @@
         "https://en.wikipedia.org/wiki/Galeras"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "nevado-del-huila",
       "name": "Nevado del Huila",
       "localName": "Nevado del Huila",
       "regionId": "sul-andino",
-      "city": "Popayán",
-      "baseCity": "Popayán",
-      "isOutsideBaseCity": false,
+      "city": "Páez",
+      "baseCity": "Neiva",
+      "isOutsideBaseCity": true,
       "category": "park",
       "isUnesco": false,
       "lat": 2.93,
@@ -293,8 +293,8 @@
       "wikipediaLang": "en",
       "commonsSearchQuery": "Nevado del Huila",
       "gem": null,
-      "summary": "Nevado del Huila: atrativo em Sul Andino descrito na fonte consultada.",
-      "practicalTips": "Indicado para quem visita Sul Andino e quer explorar além dos pontos principais.",
+      "summary": "Vulcão nevado que ficou mais de 500 anos adormecido e voltou à atividade em 2007 e 2008.",
+      "practicalTips": "Para ver de longe. Confira o nível de alerta antes de se aproximar.",
       "scores": {
         "historyAndCulture": 6,
         "museums": 0,
@@ -305,7 +305,7 @@
         "adventureAndSports": 6,
         "relaxAndSlow": 7,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 9,
+        "iconicMustSee": 6,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -354,7 +354,7 @@
         "estimatedCost": null,
         "currency": "COP",
         "advanceBooking": "none",
-        "autoSuggest": true,
+        "autoSuggest": false,
         "openingPattern": "",
         "pairWellWithSlugs": []
       },
@@ -362,16 +362,17 @@
         "https://en.wikipedia.org/wiki/Nevado_del_Huila"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 82
     },
     {
       "slug": "parque-arqueologico-nacional-de-tierradentro",
       "name": "Parque Arqueológico Nacional de Tierradentro",
       "localName": "Parque Arqueológico Nacional de Tierradentro",
       "regionId": "sul-andino",
-      "city": "Popayán",
+      "city": "Inzá",
       "baseCity": "Popayán",
-      "isOutsideBaseCity": false,
+      "isOutsideBaseCity": true,
       "category": "museum",
       "isUnesco": true,
       "lat": 2.583,
@@ -452,15 +453,16 @@
         "https://es.wikipedia.org/wiki/Parque_Arqueol%C3%B3gico_Nacional_de_Tierradentro"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 65
     },
     {
       "slug": "lagoa-da-cocha",
       "name": "Lagoa da Cocha",
       "localName": "Laguna de la Cocha",
       "regionId": "sul-andino",
-      "city": "Popayán",
-      "baseCity": "Popayán",
+      "city": "Pasto",
+      "baseCity": "Pasto",
       "isOutsideBaseCity": false,
       "category": "park",
       "isUnesco": false,
@@ -483,7 +485,7 @@
         "adventureAndSports": 6,
         "relaxAndSlow": 7,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 9,
+        "iconicMustSee": 7,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -535,24 +537,24 @@
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": [
-          "santuario-de-flora-isla-de-la-corota",
-          "san-juan-de-pasto"
+          "santuario-de-flora-isla-de-la-corota"
         ]
       },
       "sources": [
         "https://es.wikipedia.org/wiki/Laguna_de_la_Cocha"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "volcan-purace",
       "name": "Volcán Puracé",
       "localName": "Volcán Puracé",
       "regionId": "sul-andino",
-      "city": "Popayán",
+      "city": "Puracé",
       "baseCity": "Popayán",
-      "isOutsideBaseCity": false,
+      "isOutsideBaseCity": true,
       "category": "park",
       "isUnesco": false,
       "lat": 2.313889,
@@ -562,8 +564,8 @@
       "wikipediaLang": "en",
       "commonsSearchQuery": "Volcán Puracé",
       "gem": null,
-      "summary": "Volcán Puracé: atrativo em Sul Andino descrito na fonte consultada.",
-      "practicalTips": "Indicado para quem visita Sul Andino e quer explorar além dos pontos principais.",
+      "summary": "Um dos vulcões mais ativos da Colômbia, com grandes explosões desde 1849. Voltou a entrar em erupção em janeiro de 2025.",
+      "practicalTips": "Não suba sem conferir o nível de alerta e se a trilha está aberta.",
       "scores": {
         "historyAndCulture": 6,
         "museums": 0,
@@ -574,7 +576,7 @@
         "adventureAndSports": 6,
         "relaxAndSlow": 7,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 9,
+        "iconicMustSee": 6,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -623,7 +625,7 @@
         "estimatedCost": null,
         "currency": "COP",
         "advanceBooking": "none",
-        "autoSuggest": true,
+        "autoSuggest": false,
         "openingPattern": "",
         "pairWellWithSlugs": []
       },
@@ -631,16 +633,17 @@
         "https://en.wikipedia.org/wiki/Purac%C3%A9"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 27
     },
     {
       "slug": "parque-nacional-natural-munchique",
       "name": "Parque nacional natural Munchique",
       "localName": "Parque nacional natural Munchique",
       "regionId": "sul-andino",
-      "city": "Popayán",
+      "city": "El Tambo",
       "baseCity": "Popayán",
-      "isOutsideBaseCity": false,
+      "isOutsideBaseCity": true,
       "category": "park",
       "isUnesco": false,
       "lat": 2.7,
@@ -650,8 +653,8 @@
       "wikipediaLang": "en",
       "commonsSearchQuery": "Parque nacional natural Munchique",
       "gem": null,
-      "summary": "Parque nacional natural Munchique: atrativo em Sul Andino descrito na fonte consultada.",
-      "practicalTips": "Indicado para quem visita Sul Andino e quer explorar além dos pontos principais.",
+      "summary": "Mata de montanha que abriga um beija-flor raro, identificado em 1967, e muitos quetzais. Foi por eles que a área virou santuário em 1972.",
+      "practicalTips": "Para quem gosta de observar aves. Confirme o acesso antes de ir.",
       "scores": {
         "historyAndCulture": 6,
         "museums": 0,
@@ -662,7 +665,7 @@
         "adventureAndSports": 6,
         "relaxAndSlow": 7,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 9,
+        "iconicMustSee": 5,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -719,16 +722,17 @@
         "https://www.parquesnacionales.gov.co/portal/es/parques-nacionales/parque-nacional-natural-munchique/"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 60
     },
     {
       "slug": "parque-nacional-natural-cueva-de-los-guacharos",
       "name": "Parque nacional natural Cueva de los Guácharos",
       "localName": "Parque nacional natural Cueva de los Guácharos",
       "regionId": "sul-andino",
-      "city": "Popayán",
+      "city": "San José del Fragua",
       "baseCity": "Popayán",
-      "isOutsideBaseCity": false,
+      "isOutsideBaseCity": true,
       "category": "park",
       "isUnesco": false,
       "lat": 1.55,
@@ -750,7 +754,7 @@
         "adventureAndSports": 6,
         "relaxAndSlow": 7,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 9,
+        "iconicMustSee": 6,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -810,103 +814,16 @@
         "https://es.wikipedia.org/wiki/Parque_nacional_natural_Cueva_de_los_Gu%C3%A1charos"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "macizo-colombiano",
-      "name": "Macizo Colombiano",
-      "localName": "Macizo Colombiano",
-      "regionId": "sul-andino",
-      "city": "Popayán",
-      "baseCity": "Popayán",
-      "isOutsideBaseCity": false,
-      "category": "park",
-      "isUnesco": false,
-      "lat": 1.75,
-      "lng": -76.5,
-      "address": "",
-      "wikipediaTitle": "Colombian Massif",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "Macizo Colombiano",
-      "gem": null,
-      "summary": "Macizo Colombiano: atrativo em Sul Andino descrito na fonte consultada.",
-      "practicalTips": "Indicado para quem visita Sul Andino e quer explorar além dos pontos principais.",
-      "scores": {
-        "historyAndCulture": 6,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 9,
-        "architectureAndTowns": 5,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 6,
-        "relaxAndSlow": 7,
-        "nightlifeAndVibe": 2,
-        "iconicMustSee": 9,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          7,
-          8,
-          12
-        ],
-        "okMonths": [
-          3,
-          4,
-          5,
-          6,
-          9,
-          10,
-          11
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 7,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 150,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "high",
-        "estimatedCost": null,
-        "currency": "COP",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://en.wikipedia.org/wiki/Colombian_Massif"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 112
     },
     {
       "slug": "santuario-de-flora-isla-de-la-corota",
       "name": "Santuario de Flora Isla de La Corota",
       "localName": "Santuario de flora Isla de La Corota",
       "regionId": "sul-andino",
-      "city": "Popayán",
-      "baseCity": "Popayán",
+      "city": "Pasto",
+      "baseCity": "Pasto",
       "isOutsideBaseCity": false,
       "category": "park",
       "isUnesco": false,
@@ -929,7 +846,7 @@
         "adventureAndSports": 6,
         "relaxAndSlow": 7,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 9,
+        "iconicMustSee": 7,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -988,7 +905,8 @@
         "https://en.wikipedia.org/wiki/La_Corota_Island_Flora_Sanctuary"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "catedral-basilica-de-nuestra-senora-de-la-asuncion-de-popaya",
@@ -1007,8 +925,8 @@
       "wikipediaLang": "en",
       "commonsSearchQuery": "Catedral Basílica de Nuestra Señora de la Asunción de Popayán",
       "gem": null,
-      "summary": "Catedral Basílica de Nuestra Señora de la Asunción de Popayán: atrativo em Sul Andino descrito na fonte consultada.",
-      "practicalTips": "Indicado para quem visita Sul Andino e quer explorar além dos pontos principais.",
+      "summary": "Catedral de Popayán, que perdeu boa parte de sua riqueza artística nas guerras da independência, pelas mãos de Antonio Nariño. O órgão, vindo de Paris, estreou em 1909.",
+      "practicalTips": "Fica no centro branco de Popayán, perto das outras igrejas.",
       "scores": {
         "historyAndCulture": 8,
         "museums": 0,
@@ -1019,7 +937,7 @@
         "adventureAndSports": 1,
         "relaxAndSlow": 4,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 9,
+        "iconicMustSee": 7,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -1076,7 +994,8 @@
         "https://en.wikipedia.org/wiki/Cathedral_Basilica_of_Our_Lady_of_the_Assumption,_Popay%C3%A1n"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "morro-do-tulcan",
@@ -1095,8 +1014,8 @@
       "wikipediaLang": "en",
       "commonsSearchQuery": "Morro del Tulcán",
       "gem": null,
-      "summary": "Morro do Tulcán: atrativo em Sul Andino descrito na fonte consultada.",
-      "practicalTips": "Indicado para quem visita Sul Andino e quer explorar além dos pontos principais.",
+      "summary": "Pirâmide indígena coberta de terra, anterior à chegada dos espanhóis, no centro de Popayán. Entre 1937 e 2020, teve no topo a estátua do conquistador Belalcázar.",
+      "practicalTips": "Boa vista da cidade. Vá de dia.",
       "scores": {
         "historyAndCulture": 6,
         "museums": 0,
@@ -1107,7 +1026,7 @@
         "adventureAndSports": 1,
         "relaxAndSlow": 4,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 9,
+        "iconicMustSee": 5,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -1164,16 +1083,17 @@
         "https://en.wikipedia.org/wiki/Morro_del_Tulc%C3%A1n"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "parque-nacional-natural-purace",
       "name": "Parque nacional natural Puracé",
       "localName": "Parque nacional natural Puracé",
       "regionId": "sul-andino",
-      "city": "Popayán",
+      "city": "Puracé",
       "baseCity": "Popayán",
-      "isOutsideBaseCity": false,
+      "isOutsideBaseCity": true,
       "category": "park",
       "isUnesco": false,
       "lat": 2.246111,
@@ -1195,7 +1115,7 @@
         "adventureAndSports": 6,
         "relaxAndSlow": 7,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 9,
+        "iconicMustSee": 6,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -1247,191 +1167,15 @@
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": [
-          "volcan-purace",
-          "volcan-pan-de-azucar"
+          "volcan-purace"
         ]
       },
       "sources": [
         "https://en.wikipedia.org/wiki/Purac%C3%A9_National_Natural_Park"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "museo-juan-lorenzo-lucero",
-      "name": "Museo Juan Lorenzo Lucero",
-      "localName": "Museo Juan Lorenzo Lucero",
-      "regionId": "sul-andino",
-      "city": "Popayán",
-      "baseCity": "Popayán",
-      "isOutsideBaseCity": false,
-      "category": "museum",
-      "isUnesco": false,
-      "lat": 1.21819,
-      "lng": -77.2804,
-      "address": "",
-      "wikipediaTitle": null,
-      "wikipediaLang": null,
-      "commonsSearchQuery": "Museo Juan Lorenzo Lucero",
-      "gem": null,
-      "summary": "Museo Juan Lorenzo Lucero: atrativo em Sul Andino descrito na fonte consultada.",
-      "practicalTips": "Indicado para quem visita Sul Andino e quer explorar além dos pontos principais.",
-      "scores": {
-        "historyAndCulture": 8,
-        "museums": 8,
-        "panoramicsAndPhoto": 5,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 5,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 1,
-        "relaxAndSlow": 4,
-        "nightlifeAndVibe": 2,
-        "iconicMustSee": 9,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          7,
-          8,
-          12
-        ],
-        "okMonths": [
-          3,
-          4,
-          5,
-          6,
-          9,
-          10,
-          11
-        ],
-        "avoidMonths": [],
-        "indoor": true,
-        "weatherSensitivity": "low",
-        "goodOnRainyDay": true,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 7,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 2,
-        "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 90,
-        "tripBlock": "medium",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "high",
-        "estimatedCost": null,
-        "currency": "COP",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://museojuanlorenzo.com/"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "museo-rosero",
-      "name": "Museo Rosero",
-      "localName": "Museo Rosero",
-      "regionId": "sul-andino",
-      "city": "Popayán",
-      "baseCity": "Popayán",
-      "isOutsideBaseCity": false,
-      "category": "museum",
-      "isUnesco": false,
-      "lat": 1.209934,
-      "lng": -77.271328,
-      "address": "",
-      "wikipediaTitle": null,
-      "wikipediaLang": null,
-      "commonsSearchQuery": "Museo Rosero",
-      "gem": null,
-      "summary": "Museo Rosero: atrativo em Sul Andino descrito na fonte consultada.",
-      "practicalTips": "Indicado para quem visita Sul Andino e quer explorar além dos pontos principais.",
-      "scores": {
-        "historyAndCulture": 8,
-        "museums": 8,
-        "panoramicsAndPhoto": 5,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 5,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 1,
-        "relaxAndSlow": 4,
-        "nightlifeAndVibe": 2,
-        "iconicMustSee": 9,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          7,
-          8,
-          12
-        ],
-        "okMonths": [
-          3,
-          4,
-          5,
-          6,
-          9,
-          10,
-          11
-        ],
-        "avoidMonths": [],
-        "indoor": true,
-        "weatherSensitivity": "low",
-        "goodOnRainyDay": true,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 7,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 2,
-        "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 90,
-        "tripBlock": "medium",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "high",
-        "estimatedCost": null,
-        "currency": "COP",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://de.wikivoyage.org/wiki/Pasto"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 30
     },
     {
       "slug": "parque-caldas",
@@ -1455,14 +1199,14 @@
       "scores": {
         "historyAndCulture": 6,
         "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 9,
+        "panoramicsAndPhoto": 4,
+        "natureAndOutdoors": 4,
         "architectureAndTowns": 5,
         "foodAndCoffee": 1,
         "adventureAndSports": 6,
         "relaxAndSlow": 7,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 9,
+        "iconicMustSee": 4,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -1522,7 +1266,8 @@
         "https://es.wikipedia.org/wiki/Parque_Caldas"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "puente-del-humilladero",
@@ -1541,8 +1286,8 @@
       "wikipediaLang": "es",
       "commonsSearchQuery": "Puente del Humilladero",
       "gem": null,
-      "summary": "Puente del Humilladero: atrativo em Sul Andino descrito na fonte consultada.",
-      "practicalTips": "Indicado para quem visita Sul Andino e quer explorar além dos pontos principais.",
+      "summary": "Ponte de tijolos que é um dos símbolos de Popayán. Diz a lenda que ela era só dos nobres, e a ponte pequena ao lado, dos pobres; não é verdade.",
+      "practicalTips": "A poucos passos do Parque Caldas.",
       "scores": {
         "historyAndCulture": 8,
         "museums": 0,
@@ -1553,7 +1298,7 @@
         "adventureAndSports": 1,
         "relaxAndSlow": 4,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 9,
+        "iconicMustSee": 6,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -1610,192 +1355,17 @@
         "https://es.wikipedia.org/wiki/Puente_del_Humilladero"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "catedral-de-neiva",
-      "name": "Catedral de Neiva",
-      "localName": "Catedral de Neiva",
-      "regionId": "sul-andino",
-      "city": "Popayán",
-      "baseCity": "Popayán",
-      "isOutsideBaseCity": false,
-      "category": "church",
-      "isUnesco": false,
-      "lat": 2.92541,
-      "lng": -75.28906,
-      "address": "",
-      "wikipediaTitle": "Immaculate Conception Cathedral, Neiva",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "Catedral de Neiva",
-      "gem": null,
-      "summary": "Catedral de Neiva: atrativo em Sul Andino descrito na fonte consultada.",
-      "practicalTips": "Indicado para quem visita Sul Andino e quer explorar além dos pontos principais.",
-      "scores": {
-        "historyAndCulture": 8,
-        "museums": 0,
-        "panoramicsAndPhoto": 5,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 1,
-        "relaxAndSlow": 4,
-        "nightlifeAndVibe": 2,
-        "iconicMustSee": 7,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          7,
-          8,
-          12
-        ],
-        "okMonths": [
-          3,
-          4,
-          5,
-          6,
-          9,
-          10,
-          11
-        ],
-        "avoidMonths": [],
-        "indoor": true,
-        "weatherSensitivity": "low",
-        "goodOnRainyDay": true,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 7,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 2,
-        "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 60,
-        "tripBlock": "medium",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "medium",
-        "estimatedCost": null,
-        "currency": "COP",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://es.wikipedia.org/wiki/Catedral_de_la_Inmaculada_Concepci%C3%B3n_(Neiva)"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "nevado-del-cumbal",
-      "name": "Nevado del cumbal",
-      "localName": "Nevado del cumbal",
-      "regionId": "sul-andino",
-      "city": "Popayán",
-      "baseCity": "Popayán",
-      "isOutsideBaseCity": false,
-      "category": "park",
-      "isUnesco": false,
-      "lat": 0.955833,
-      "lng": -77.883333,
-      "address": "",
-      "wikipediaTitle": "Cumbal Volcano",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "Nevado del cumbal",
-      "gem": null,
-      "summary": "nevado del cumbal: atrativo em Sul Andino descrito na fonte consultada.",
-      "practicalTips": "Indicado para quem visita Sul Andino e quer explorar além dos pontos principais.",
-      "scores": {
-        "historyAndCulture": 6,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 9,
-        "architectureAndTowns": 5,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 6,
-        "relaxAndSlow": 7,
-        "nightlifeAndVibe": 2,
-        "iconicMustSee": 7,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          7,
-          8,
-          12
-        ],
-        "okMonths": [
-          3,
-          4,
-          5,
-          6,
-          9,
-          10,
-          11
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 7,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 150,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "medium",
-        "estimatedCost": null,
-        "currency": "COP",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://es.wikipedia.org/wiki/Volc%C3%A1n_Cumbal"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "laguna-de-cumbal",
       "name": "Laguna de Cumbal",
       "localName": "Laguna de Cumbal",
       "regionId": "sul-andino",
-      "city": "Popayán",
-      "baseCity": "Popayán",
-      "isOutsideBaseCity": false,
+      "city": "Cumbal",
+      "baseCity": "Pasto",
+      "isOutsideBaseCity": true,
       "category": "park",
       "isUnesco": false,
       "lat": 0.951667,
@@ -1805,8 +1375,8 @@
       "wikipediaLang": "es",
       "commonsSearchQuery": "Laguna de Cumbal",
       "gem": null,
-      "summary": "Laguna de Cumbal: atrativo em Sul Andino descrito na fonte consultada.",
-      "practicalTips": "Indicado para quem visita Sul Andino e quer explorar além dos pontos principais.",
+      "summary": "Lagoa de águas cinzentas e geladas, quase sem ondas, cercada de colinas e da vegetação típica das alturas andinas.",
+      "practicalTips": "Leve agasalho: faz muito frio.",
       "scores": {
         "historyAndCulture": 6,
         "museums": 0,
@@ -1817,7 +1387,7 @@
         "adventureAndSports": 6,
         "relaxAndSlow": 7,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 7,
+        "iconicMustSee": 5,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -1874,183 +1444,8 @@
         "https://es.wikipedia.org/wiki/Laguna_de_Cumbal"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "parque-nacional-natural-tinigua",
-      "name": "Parque nacional natural Tinigua",
-      "localName": "Parque nacional natural Tinigua",
-      "regionId": "sul-andino",
-      "city": "Popayán",
-      "baseCity": "Popayán",
-      "isOutsideBaseCity": false,
-      "category": "park",
-      "isUnesco": false,
-      "lat": 2.51959,
-      "lng": -74.1444,
-      "address": "",
-      "wikipediaTitle": "Parque nacional natural Tinigua",
-      "wikipediaLang": "es",
-      "commonsSearchQuery": "Parque nacional natural Tinigua",
-      "gem": null,
-      "summary": "Parque nacional natural Tinigua: atrativo em Sul Andino descrito na fonte consultada.",
-      "practicalTips": "Indicado para quem visita Sul Andino e quer explorar além dos pontos principais.",
-      "scores": {
-        "historyAndCulture": 6,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 9,
-        "architectureAndTowns": 5,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 6,
-        "relaxAndSlow": 7,
-        "nightlifeAndVibe": 2,
-        "iconicMustSee": 7,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          7,
-          8,
-          12
-        ],
-        "okMonths": [
-          3,
-          4,
-          5,
-          6,
-          9,
-          10,
-          11
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 7,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 150,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "medium",
-        "estimatedCost": null,
-        "currency": "COP",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://es.wikipedia.org/wiki/Parque_nacional_natural_Tinigua"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "represa-de-betania",
-      "name": "Represa de Betania",
-      "localName": "Represa de Betania",
-      "regionId": "sul-andino",
-      "city": "Popayán",
-      "baseCity": "Popayán",
-      "isOutsideBaseCity": false,
-      "category": "park",
-      "isUnesco": false,
-      "lat": 2.685,
-      "lng": -75.44,
-      "address": "",
-      "wikipediaTitle": "Embalse de Betania",
-      "wikipediaLang": "es",
-      "commonsSearchQuery": "Represa de Betania",
-      "gem": null,
-      "summary": "Represa de Betania: atrativo em Sul Andino descrito na fonte consultada.",
-      "practicalTips": "Indicado para quem visita Sul Andino e quer explorar além dos pontos principais.",
-      "scores": {
-        "historyAndCulture": 6,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 9,
-        "architectureAndTowns": 5,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 6,
-        "relaxAndSlow": 7,
-        "nightlifeAndVibe": 2,
-        "iconicMustSee": 7,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          7,
-          8,
-          12
-        ],
-        "okMonths": [
-          3,
-          4,
-          5,
-          6,
-          9,
-          10,
-          11
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 7,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 150,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "medium",
-        "estimatedCost": null,
-        "currency": "COP",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://es.wikipedia.org/wiki/Embalse_de_Betania"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 67
     },
     {
       "slug": "iglesia-de-san-jose",
@@ -2069,8 +1464,8 @@
       "wikipediaLang": "es",
       "commonsSearchQuery": "Iglesia de San José",
       "gem": null,
-      "summary": "Iglesia de San José: atrativo em Sul Andino descrito na fonte consultada.",
-      "practicalTips": "Indicado para quem visita Sul Andino e quer explorar além dos pontos principais.",
+      "summary": "Igreja que foi dos jesuítas, no centro histórico de Popayán, e por isso também é chamada de La Compañía. Pertenceu à ordem até 1767.",
+      "practicalTips": "Inclua na caminhada pelas igrejas do centro.",
       "scores": {
         "historyAndCulture": 8,
         "museums": 0,
@@ -2138,368 +1533,17 @@
         "https://es.wikipedia.org/wiki/Iglesia_de_San_Jos%C3%A9_(Popay%C3%A1n)"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "laguna-telpis",
-      "name": "Laguna Telpis",
-      "localName": "Laguna Telpis",
-      "regionId": "sul-andino",
-      "city": "Popayán",
-      "baseCity": "Popayán",
-      "isOutsideBaseCity": false,
-      "category": "park",
-      "isUnesco": false,
-      "lat": 1.181667,
-      "lng": -77.388611,
-      "address": "",
-      "wikipediaTitle": null,
-      "wikipediaLang": null,
-      "commonsSearchQuery": "Laguna Telpis",
-      "gem": null,
-      "summary": "Laguna Telpis: atrativo em Sul Andino descrito na fonte consultada.",
-      "practicalTips": "Indicado para quem visita Sul Andino e quer explorar além dos pontos principais.",
-      "scores": {
-        "historyAndCulture": 6,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 9,
-        "architectureAndTowns": 5,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 6,
-        "relaxAndSlow": 7,
-        "nightlifeAndVibe": 2,
-        "iconicMustSee": 7,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          7,
-          8,
-          12
-        ],
-        "okMonths": [
-          3,
-          4,
-          5,
-          6,
-          9,
-          10,
-          11
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 7,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 150,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "medium",
-        "estimatedCost": null,
-        "currency": "COP",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://de.wikivoyage.org/wiki/Pasto"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "museo-alfonso-zambrano-payan",
-      "name": "Museo Alfonso Zambrano Payán",
-      "localName": "Museo Alfonso Zambrano Payán",
-      "regionId": "sul-andino",
-      "city": "Popayán",
-      "baseCity": "Popayán",
-      "isOutsideBaseCity": false,
-      "category": "museum",
-      "isUnesco": false,
-      "lat": 1.21982,
-      "lng": -77.27899,
-      "address": "",
-      "wikipediaTitle": null,
-      "wikipediaLang": null,
-      "commonsSearchQuery": "Museo Alfonso Zambrano Payán",
-      "gem": null,
-      "summary": "Museo Alfonso Zambrano Payán: atrativo em Sul Andino descrito na fonte consultada.",
-      "practicalTips": "Indicado para quem visita Sul Andino e quer explorar além dos pontos principais.",
-      "scores": {
-        "historyAndCulture": 8,
-        "museums": 8,
-        "panoramicsAndPhoto": 5,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 5,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 1,
-        "relaxAndSlow": 4,
-        "nightlifeAndVibe": 2,
-        "iconicMustSee": 7,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          7,
-          8,
-          12
-        ],
-        "okMonths": [
-          3,
-          4,
-          5,
-          6,
-          9,
-          10,
-          11
-        ],
-        "avoidMonths": [],
-        "indoor": true,
-        "weatherSensitivity": "low",
-        "goodOnRainyDay": true,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 7,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 2,
-        "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 90,
-        "tripBlock": "medium",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "medium",
-        "estimatedCost": null,
-        "currency": "COP",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://en.wikivoyage.org/wiki/Pasto"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "volcan-pan-de-azucar",
-      "name": "Volcán Pan de Azúcar",
-      "localName": "Volcán Pan de Azúcar",
-      "regionId": "sul-andino",
-      "city": "Popayán",
-      "baseCity": "Popayán",
-      "isOutsideBaseCity": false,
-      "category": "park",
-      "isUnesco": false,
-      "lat": 2.8742,
-      "lng": -75.715,
-      "address": "",
-      "wikipediaTitle": "Volcán Pan de Azúcar",
-      "wikipediaLang": "es",
-      "commonsSearchQuery": "Volcán Pan de Azúcar",
-      "gem": null,
-      "summary": "Volcán Pan de Azúcar: atrativo em Sul Andino descrito na fonte consultada.",
-      "practicalTips": "Indicado para quem visita Sul Andino e quer explorar além dos pontos principais.",
-      "scores": {
-        "historyAndCulture": 6,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 9,
-        "architectureAndTowns": 5,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 6,
-        "relaxAndSlow": 7,
-        "nightlifeAndVibe": 2,
-        "iconicMustSee": 7,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          7,
-          8,
-          12
-        ],
-        "okMonths": [
-          3,
-          4,
-          5,
-          6,
-          9,
-          10,
-          11
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 7,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 150,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "medium",
-        "estimatedCost": null,
-        "currency": "COP",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://es.wikipedia.org/wiki/Volc%C3%A1n_Pan_de_Az%C3%BAcar"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "museo-luis-duque-gomez",
-      "name": "Museo Luis Duque Gómez",
-      "localName": "Museo Luis Duque Gómez",
-      "regionId": "sul-andino",
-      "city": "Popayán",
-      "baseCity": "Popayán",
-      "isOutsideBaseCity": false,
-      "category": "museum",
-      "isUnesco": false,
-      "lat": 1.887211,
-      "lng": -76.295422,
-      "address": "",
-      "wikipediaTitle": null,
-      "wikipediaLang": null,
-      "commonsSearchQuery": "Museo Luis Duque Gómez",
-      "gem": null,
-      "summary": "Museo Luis Duque Gómez: atrativo em Sul Andino descrito na fonte consultada.",
-      "practicalTips": "Indicado para quem visita Sul Andino e quer explorar além dos pontos principais.",
-      "scores": {
-        "historyAndCulture": 8,
-        "museums": 8,
-        "panoramicsAndPhoto": 5,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 5,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 1,
-        "relaxAndSlow": 4,
-        "nightlifeAndVibe": 2,
-        "iconicMustSee": 7,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          7,
-          8,
-          12
-        ],
-        "okMonths": [
-          3,
-          4,
-          5,
-          6,
-          9,
-          10,
-          11
-        ],
-        "avoidMonths": [],
-        "indoor": true,
-        "weatherSensitivity": "low",
-        "goodOnRainyDay": true,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 7,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 2,
-        "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 90,
-        "tripBlock": "medium",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "medium",
-        "estimatedCost": null,
-        "currency": "COP",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://en.wikivoyage.org/wiki/San_Agustin"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "salto-de-bordones",
       "name": "Salto de Bordones",
       "localName": "Salto de Bordones",
       "regionId": "sul-andino",
-      "city": "Popayán",
+      "city": "Isnos",
       "baseCity": "Popayán",
-      "isOutsideBaseCity": false,
+      "isOutsideBaseCity": true,
       "category": "park",
       "isUnesco": false,
       "lat": 2.013333,
@@ -2521,7 +1565,7 @@
         "adventureAndSports": 6,
         "relaxAndSlow": 7,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 7,
+        "iconicMustSee": 5,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -2573,23 +1617,23 @@
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": [
-          "parque-arqueologico-de-san-agustin",
-          "alto-de-los-idolos"
+          "parque-arqueologico-de-san-agustin"
         ]
       },
       "sources": [
         "https://es.wikipedia.org/wiki/Salto_de_Bordones"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 68
     },
     {
       "slug": "museo-taminango",
       "name": "Museo Taminango",
       "localName": "Museo Taminango",
       "regionId": "sul-andino",
-      "city": "Popayán",
-      "baseCity": "Popayán",
+      "city": "Pasto",
+      "baseCity": "Pasto",
       "isOutsideBaseCity": false,
       "category": "museum",
       "isUnesco": false,
@@ -2600,8 +1644,8 @@
       "wikipediaLang": null,
       "commonsSearchQuery": "Museo Taminango",
       "gem": null,
-      "summary": "Museo Taminango: atrativo em Sul Andino descrito na fonte consultada.",
-      "practicalTips": "Indicado para quem visita Sul Andino e quer explorar além dos pontos principais.",
+      "summary": "Casa rural restaurada, provavelmente de 1623, que mostra a vida na época colonial, a tecelagem e o barniz de Pasto, técnica local de decorar madeira.",
+      "practicalTips": "Abria de segunda a sábado, das 8h às 18h: confirme antes.",
       "scores": {
         "historyAndCulture": 8,
         "museums": 8,
@@ -2669,183 +1713,8 @@
         "https://de.wikivoyage.org/wiki/Pasto"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "ermita-de-jesus-nazareno",
-      "name": "Ermita de Jesús Nazareno",
-      "localName": "Ermita de Jesús Nazareno",
-      "regionId": "sul-andino",
-      "city": "Popayán",
-      "baseCity": "Popayán",
-      "isOutsideBaseCity": false,
-      "category": "attraction",
-      "isUnesco": false,
-      "lat": 2.44322,
-      "lng": -76.6085,
-      "address": "",
-      "wikipediaTitle": "Ermita de Jesús Nazareno (Popayán)",
-      "wikipediaLang": "es",
-      "commonsSearchQuery": "Ermita de Jesús Nazareno",
-      "gem": null,
-      "summary": "Ermita de Jesús Nazareno: atrativo em Sul Andino descrito na fonte consultada.",
-      "practicalTips": "Indicado para quem visita Sul Andino e quer explorar além dos pontos principais.",
-      "scores": {
-        "historyAndCulture": 6,
-        "museums": 0,
-        "panoramicsAndPhoto": 5,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 5,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 1,
-        "relaxAndSlow": 4,
-        "nightlifeAndVibe": 2,
-        "iconicMustSee": 5,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          7,
-          8,
-          12
-        ],
-        "okMonths": [
-          3,
-          4,
-          5,
-          6,
-          9,
-          10,
-          11
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 7,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 2,
-        "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 60,
-        "tripBlock": "medium",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "medium",
-        "estimatedCost": null,
-        "currency": "COP",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://es.wikipedia.org/wiki/Ermita_de_Jes%C3%BAs_Nazareno_(Popay%C3%A1n)"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "casa-de-hacienda-coconuco",
-      "name": "Casa de Hacienda Coconuco",
-      "localName": "Casa de Hacienda Coconuco",
-      "regionId": "sul-andino",
-      "city": "Popayán",
-      "baseCity": "Popayán",
-      "isOutsideBaseCity": false,
-      "category": "attraction",
-      "isUnesco": false,
-      "lat": 2.356939,
-      "lng": -76.4958,
-      "address": "",
-      "wikipediaTitle": null,
-      "wikipediaLang": null,
-      "commonsSearchQuery": "Casa de Hacienda Coconuco",
-      "gem": null,
-      "summary": "Casa de Hacienda Coconuco: atrativo em Sul Andino descrito na fonte consultada.",
-      "practicalTips": "Indicado para quem visita Sul Andino e quer explorar além dos pontos principais.",
-      "scores": {
-        "historyAndCulture": 6,
-        "museums": 0,
-        "panoramicsAndPhoto": 5,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 5,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 1,
-        "relaxAndSlow": 4,
-        "nightlifeAndVibe": 2,
-        "iconicMustSee": 5,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          7,
-          8,
-          12
-        ],
-        "okMonths": [
-          3,
-          4,
-          5,
-          6,
-          9,
-          10,
-          11
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 7,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 2,
-        "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 60,
-        "tripBlock": "medium",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "medium",
-        "estimatedCost": null,
-        "currency": "COP",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://de.wikivoyage.org/wiki/Popay%C3%A1n"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "iglesia-la-ermita-2",
@@ -2864,8 +1733,8 @@
       "wikipediaLang": null,
       "commonsSearchQuery": "Iglesia La Ermita",
       "gem": null,
-      "summary": "Iglesia La Ermita: atrativo em Sul Andino descrito na fonte consultada.",
-      "practicalTips": "Indicado para quem visita Sul Andino e quer explorar além dos pontos principais.",
+      "summary": "A igreja mais antiga de Popayán, de 1546. O terremoto de 1983 revelou pinturas coloniais que estavam escondidas nas paredes.",
+      "practicalTips": "Inclua na caminhada pelas igrejas do centro.",
       "scores": {
         "historyAndCulture": 8,
         "museums": 0,
@@ -2933,15 +1802,16 @@
         "https://en.wikivoyage.org/wiki/Popay%C3%A1n"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "museo-arqueologico-regional-del-huila",
       "name": "Museo Arqueológico Regional del Huila",
       "localName": "Museo Arqueológico Regional del Huila",
       "regionId": "sul-andino",
-      "city": "Popayán",
-      "baseCity": "Popayán",
+      "city": "Neiva",
+      "baseCity": "Neiva",
       "isOutsideBaseCity": false,
       "category": "museum",
       "isUnesco": false,
@@ -3015,23 +1885,22 @@
         "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
-        "pairWellWithSlugs": [
-          "catedral-de-neiva"
-        ]
+        "pairWellWithSlugs": []
       },
       "sources": [
         "https://es.wikipedia.org/wiki/Museo_Arqueol%C3%B3gico_Regional_de_Neiva"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "museo-del-oro-narino",
       "name": "Museo del Oro Nariño",
       "localName": "Museo del Oro Nariño",
       "regionId": "sul-andino",
-      "city": "Popayán",
-      "baseCity": "Popayán",
+      "city": "Pasto",
+      "baseCity": "Pasto",
       "isOutsideBaseCity": false,
       "category": "museum",
       "isUnesco": false,
@@ -3106,7 +1975,6 @@
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": [
-          "san-juan-de-pasto",
           "museo-taminango"
         ]
       },
@@ -3114,7 +1982,8 @@
         "https://es.wikipedia.org/wiki/Museo_del_Oro_Nari%C3%B1o"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "national-museum-guillermo-valencia",
@@ -3133,8 +2002,8 @@
       "wikipediaLang": null,
       "commonsSearchQuery": "National Museum Guillermo Valencia",
       "gem": null,
-      "summary": "National Museum Guillermo Valencia: atrativo em Sul Andino descrito na fonte consultada.",
-      "practicalTips": "Indicado para quem visita Sul Andino e quer explorar além dos pontos principais.",
+      "summary": "Casa-museu do poeta Guillermo Valencia, nascido em Popayán. Seu filho, Guillermo León Valencia, foi presidente da Colômbia a partir de 1962.",
+      "practicalTips": "Abria de terça a domingo, das 8h às 17h: confirme antes.",
       "scores": {
         "historyAndCulture": 8,
         "museums": 8,
@@ -3202,455 +2071,16 @@
         "https://it.wikivoyage.org/wiki/Popay%C3%A1n"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "plaza-de-narino",
-      "name": "Plaza de Nariño",
-      "localName": "Plaza de Nariño",
-      "regionId": "sul-andino",
-      "city": "Popayán",
-      "baseCity": "Popayán",
-      "isOutsideBaseCity": false,
-      "category": "attraction",
-      "isUnesco": false,
-      "lat": 1.21461,
-      "lng": -77.27825,
-      "address": "",
-      "wikipediaTitle": "Plaza de Nariño (Pasto)",
-      "wikipediaLang": "es",
-      "commonsSearchQuery": "Plaza de Nariño",
-      "gem": null,
-      "summary": "Plaza de Nariño: atrativo em Sul Andino descrito na fonte consultada.",
-      "practicalTips": "Indicado para quem visita Sul Andino e quer explorar além dos pontos principais.",
-      "scores": {
-        "historyAndCulture": 6,
-        "museums": 0,
-        "panoramicsAndPhoto": 5,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 5,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 1,
-        "relaxAndSlow": 4,
-        "nightlifeAndVibe": 2,
-        "iconicMustSee": 5,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          7,
-          8,
-          12
-        ],
-        "okMonths": [
-          3,
-          4,
-          5,
-          6,
-          9,
-          10,
-          11
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 7,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 2,
-        "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 60,
-        "tripBlock": "medium",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "medium",
-        "estimatedCost": null,
-        "currency": "COP",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://es.wikipedia.org/wiki/Plaza_de_Nari%C3%B1o_(Pasto)"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "alto-de-los-idolos",
-      "name": "Alto de los Ídolos",
-      "localName": "Alto de los Ídolos",
-      "regionId": "sul-andino",
-      "city": "Popayán",
-      "baseCity": "Popayán",
-      "isOutsideBaseCity": false,
-      "category": "attraction",
-      "isUnesco": false,
-      "lat": 1.916977,
-      "lng": -76.243191,
-      "address": "",
-      "wikipediaTitle": null,
-      "wikipediaLang": null,
-      "commonsSearchQuery": "Alto de los Ídolos",
-      "gem": null,
-      "summary": "Alto de los Ídolos: atrativo em Sul Andino descrito na fonte consultada.",
-      "practicalTips": "Indicado para quem visita Sul Andino e quer explorar além dos pontos principais.",
-      "scores": {
-        "historyAndCulture": 6,
-        "museums": 0,
-        "panoramicsAndPhoto": 5,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 5,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 1,
-        "relaxAndSlow": 4,
-        "nightlifeAndVibe": 2,
-        "iconicMustSee": 5,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          7,
-          8,
-          12
-        ],
-        "okMonths": [
-          3,
-          4,
-          5,
-          6,
-          9,
-          10,
-          11
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 7,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 2,
-        "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 60,
-        "tripBlock": "medium",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "medium",
-        "estimatedCost": null,
-        "currency": "COP",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://en.wikivoyage.org/wiki/San_Agustin"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "iglesia-santo-domingo",
-      "name": "Iglesia Santo Domingo",
-      "localName": "Iglesia Santo Domingo",
-      "regionId": "sul-andino",
-      "city": "Popayán",
-      "baseCity": "Popayán",
-      "isOutsideBaseCity": false,
-      "category": "church",
-      "isUnesco": false,
-      "lat": 2.44166,
-      "lng": -76.60448,
-      "address": "",
-      "wikipediaTitle": null,
-      "wikipediaLang": null,
-      "commonsSearchQuery": "Iglesia Santo Domingo",
-      "gem": null,
-      "summary": "Iglesia Santo Domingo: atrativo em Sul Andino descrito na fonte consultada.",
-      "practicalTips": "Indicado para quem visita Sul Andino e quer explorar além dos pontos principais.",
-      "scores": {
-        "historyAndCulture": 8,
-        "museums": 0,
-        "panoramicsAndPhoto": 5,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 1,
-        "relaxAndSlow": 4,
-        "nightlifeAndVibe": 2,
-        "iconicMustSee": 5,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          7,
-          8,
-          12
-        ],
-        "okMonths": [
-          3,
-          4,
-          5,
-          6,
-          9,
-          10,
-          11
-        ],
-        "avoidMonths": [],
-        "indoor": true,
-        "weatherSensitivity": "low",
-        "goodOnRainyDay": true,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 7,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 2,
-        "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 60,
-        "tripBlock": "medium",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "medium",
-        "estimatedCost": null,
-        "currency": "COP",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://it.wikivoyage.org/wiki/Popay%C3%A1n"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "parroquia-san-jose-de-isnos",
-      "name": "Parroquia San José de Isnos",
-      "localName": "Parroquia San José de Isnos",
-      "regionId": "sul-andino",
-      "city": "Popayán",
-      "baseCity": "Popayán",
-      "isOutsideBaseCity": false,
-      "category": "church",
-      "isUnesco": false,
-      "lat": 1.930056,
-      "lng": -76.215424,
-      "address": "",
-      "wikipediaTitle": null,
-      "wikipediaLang": null,
-      "commonsSearchQuery": "Parroquia San José de Isnos",
-      "gem": null,
-      "summary": "Parroquia San José de Isnos: atrativo em Sul Andino descrito na fonte consultada.",
-      "practicalTips": "Indicado para quem visita Sul Andino e quer explorar além dos pontos principais.",
-      "scores": {
-        "historyAndCulture": 8,
-        "museums": 0,
-        "panoramicsAndPhoto": 5,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 1,
-        "relaxAndSlow": 4,
-        "nightlifeAndVibe": 2,
-        "iconicMustSee": 5,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          7,
-          8,
-          12
-        ],
-        "okMonths": [
-          3,
-          4,
-          5,
-          6,
-          9,
-          10,
-          11
-        ],
-        "avoidMonths": [],
-        "indoor": true,
-        "weatherSensitivity": "low",
-        "goodOnRainyDay": true,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 7,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 2,
-        "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 60,
-        "tripBlock": "medium",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "medium",
-        "estimatedCost": null,
-        "currency": "COP",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://en.wikivoyage.org/wiki/San_Agustin"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "jardin-botanico-de-neiva-bertha-hernandez-de-ospina-park",
-      "name": "Jardín Botánico de Neiva 'Bertha Hernández de Ospina' Park",
-      "localName": "Jardín Botánico de Neiva 'Bertha Hernández de Ospina' Park",
-      "regionId": "sul-andino",
-      "city": "Popayán",
-      "baseCity": "Popayán",
-      "isOutsideBaseCity": false,
-      "category": "park",
-      "isUnesco": false,
-      "lat": 2.89748,
-      "lng": -75.27114,
-      "address": "",
-      "wikipediaTitle": null,
-      "wikipediaLang": null,
-      "commonsSearchQuery": "Jardín Botánico de Neiva 'Bertha Hernández de Ospina' Park",
-      "gem": null,
-      "summary": "Jardín Botánico de Neiva 'Bertha Hernández de Ospina' Park: atrativo em Sul Andino descrito na fonte consultada.",
-      "practicalTips": "Indicado para quem visita Sul Andino e quer explorar além dos pontos principais.",
-      "scores": {
-        "historyAndCulture": 6,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 9,
-        "architectureAndTowns": 5,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 6,
-        "relaxAndSlow": 7,
-        "nightlifeAndVibe": 2,
-        "iconicMustSee": 5,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          7,
-          8,
-          12
-        ],
-        "okMonths": [
-          3,
-          4,
-          5,
-          6,
-          9,
-          10,
-          11
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 7,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 150,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "medium",
-        "estimatedCost": null,
-        "currency": "COP",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://en.wikivoyage.org/wiki/Neiva"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "templo-de-san-felipe",
       "name": "Templo de San Felipe",
       "localName": "Templo de San Felipe",
       "regionId": "sul-andino",
-      "city": "Popayán",
-      "baseCity": "Popayán",
+      "city": "Pasto",
+      "baseCity": "Pasto",
       "isOutsideBaseCity": false,
       "category": "attraction",
       "isUnesco": false,
@@ -3661,8 +2091,8 @@
       "wikipediaLang": null,
       "commonsSearchQuery": "Templo de San Felipe",
       "gem": null,
-      "summary": "Templo de San Felipe: atrativo em Sul Andino descrito na fonte consultada.",
-      "practicalTips": "Indicado para quem visita Sul Andino e quer explorar além dos pontos principais.",
+      "summary": "Igreja de Pasto começada em 1869, com projeto do arquiteto equatoriano Mariano Aulestia. A obra levou décadas.",
+      "practicalTips": "Inclua numa volta pelo centro de Pasto.",
       "scores": {
         "historyAndCulture": 6,
         "museums": 0,
@@ -3730,271 +2160,8 @@
         "http://www.colombia.com/turismo/sitios-turisticos/pasto/atractivos-turisticos/sdi325/53704/templo-de-san-felipe-neri"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "sotara",
-      "name": "Sotará",
-      "localName": "Volcán Sotará",
-      "regionId": "sul-andino",
-      "city": "Popayán",
-      "baseCity": "Popayán",
-      "isOutsideBaseCity": false,
-      "category": "park",
-      "isUnesco": false,
-      "lat": 2.108,
-      "lng": -76.592,
-      "address": "",
-      "wikipediaTitle": "Sotará (volcano)",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "Volcán Sotará",
-      "gem": null,
-      "summary": "Sotará: atrativo em Sul Andino descrito na fonte consultada.",
-      "practicalTips": "Indicado para quem visita Sul Andino e quer explorar além dos pontos principais.",
-      "scores": {
-        "historyAndCulture": 6,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 9,
-        "architectureAndTowns": 5,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 6,
-        "relaxAndSlow": 7,
-        "nightlifeAndVibe": 2,
-        "iconicMustSee": 5,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          7,
-          8,
-          12
-        ],
-        "okMonths": [
-          3,
-          4,
-          5,
-          6,
-          9,
-          10,
-          11
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 7,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 150,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "medium",
-        "estimatedCost": null,
-        "currency": "COP",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://es.wikipedia.org/wiki/Volc%C3%A1n_Sotar%C3%A1"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "templo-de-san-juan-bautista",
-      "name": "Templo de San Juan Bautista",
-      "localName": "Templo de San Juan Bautista",
-      "regionId": "sul-andino",
-      "city": "Popayán",
-      "baseCity": "Popayán",
-      "isOutsideBaseCity": false,
-      "category": "church",
-      "isUnesco": false,
-      "lat": 1.214912,
-      "lng": -77.27898,
-      "address": "",
-      "wikipediaTitle": "Templo de San Juan Bautista (Pasto)",
-      "wikipediaLang": "es",
-      "commonsSearchQuery": "Templo de San Juan Bautista",
-      "gem": null,
-      "summary": "Templo de San Juan Bautista: atrativo em Sul Andino descrito na fonte consultada.",
-      "practicalTips": "Indicado para quem visita Sul Andino e quer explorar além dos pontos principais.",
-      "scores": {
-        "historyAndCulture": 8,
-        "museums": 0,
-        "panoramicsAndPhoto": 5,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 1,
-        "relaxAndSlow": 4,
-        "nightlifeAndVibe": 2,
-        "iconicMustSee": 7,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          7,
-          8,
-          12
-        ],
-        "okMonths": [
-          3,
-          4,
-          5,
-          6,
-          9,
-          10,
-          11
-        ],
-        "avoidMonths": [],
-        "indoor": true,
-        "weatherSensitivity": "low",
-        "goodOnRainyDay": true,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 7,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 2,
-        "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 60,
-        "tripBlock": "medium",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "medium",
-        "estimatedCost": null,
-        "currency": "COP",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://es.wikipedia.org/wiki/Templo_de_San_Juan_Bautista_(Pasto)"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "san-juan-de-pasto",
-      "name": "San Juan de Pasto",
-      "localName": "San Juan de Pasto",
-      "regionId": "sul-andino",
-      "city": "Popayán",
-      "baseCity": "Popayán",
-      "isOutsideBaseCity": false,
-      "category": "village",
-      "isUnesco": false,
-      "lat": 1.21127,
-      "lng": -77.284805,
-      "address": "",
-      "wikipediaTitle": null,
-      "wikipediaLang": null,
-      "commonsSearchQuery": "San Juan de Pasto",
-      "gem": null,
-      "summary": "San Juan de Pasto: atrativo em Sul Andino descrito na fonte consultada.",
-      "practicalTips": "Indicado para quem visita Sul Andino e quer explorar além dos pontos principais.",
-      "scores": {
-        "historyAndCulture": 6,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
-        "foodAndCoffee": 5,
-        "adventureAndSports": 1,
-        "relaxAndSlow": 7,
-        "nightlifeAndVibe": 2,
-        "iconicMustSee": 7,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          7,
-          8,
-          12
-        ],
-        "okMonths": [
-          3,
-          4,
-          5,
-          6,
-          9,
-          10,
-          11
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 7,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 2,
-        "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 180,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "medium",
-        "estimatedCost": null,
-        "currency": "COP",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://en.wikivoyage.org/wiki/Pasto"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     }
   ]
 }

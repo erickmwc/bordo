@@ -370,45 +370,6 @@
       "observacoes": []
     },
     {
-      "slug": "represa-del-sisga",
-      "campos": {
-        "funcionando": {
-          "estado": "nao_encontrado"
-        },
-        "horario": {
-          "estado": "nao_encontrado"
-        },
-        "precoAdulto": {
-          "estado": "nao_encontrado"
-        },
-        "endereco": {
-          "estado": "nao_encontrado"
-        },
-        "reserva": {
-          "estado": "nao_encontrado"
-        },
-        "acesso": {
-          "estado": "nao_encontrado"
-        }
-      },
-      "editorial": {
-        "historia": [
-          {
-            "texto": "Construída entre 1948 e 1951 para regular as cheias do rio Sisga na savana de Bogotá e ajudar no abastecimento de água da capital.",
-            "trecho": "La construcción comenzó en 1948 y fue completada en 1951 por la empresa estadounidense Raymond Concrete Pile and Wiston Bros Inc. por petición de la Caja de Crédito Agrario, Industrial y Minero para regular los caudales del río Sisga y así evitar inundaciones en la ciudad de Bogotá.[2]",
-            "url": "https://es.wikipedia.org/wiki/Represa_del_Sisga",
-            "consultadoEm": "2027-01-01"
-          }
-        ],
-        "paraQuem": "Parada cênica na estrada entre Bogotá, Guatavita e Boyacá.",
-        "combinaCom": [
-          "laguna-de-suesca",
-          "embalse-de-tomine"
-        ]
-      },
-      "observacoes": []
-    },
-    {
       "slug": "laguna-de-suesca",
       "campos": {
         "funcionando": {
@@ -441,7 +402,6 @@
         ],
         "paraQuem": "Para quem gosta de paisagens andinas e geologia no caminho de Bogotá para Boyacá.",
         "combinaCom": [
-          "represa-del-sisga",
           "salzbergwerk-von-nemocon"
         ]
       },
@@ -1348,46 +1308,6 @@
       "observacoes": []
     },
     {
-      "slug": "tunja",
-      "campos": {
-        "funcionando": {
-          "estado": "nao_encontrado"
-        },
-        "horario": {
-          "estado": "nao_encontrado"
-        },
-        "precoAdulto": {
-          "estado": "nao_encontrado"
-        },
-        "endereco": {
-          "estado": "nao_encontrado"
-        },
-        "reserva": {
-          "estado": "nao_encontrado"
-        },
-        "acesso": {
-          "estado": "nao_encontrado"
-        }
-      },
-      "editorial": {
-        "historia": [
-          {
-            "texto": "Fundada pelos espanhóis em 6 de agosto de 1539 por Gonzalo Suárez Rendón sobre o antigo território muisca de Hunza, consolidou seu traçado urbano em 1550 com ordens franciscanas, dominicanas, agostinianas e jesuítas.",
-            "trecho": "Fundada la ciudad por el capitán Gonzalo Suárez Rendón, el 6 de agosto de 1539, se establece la plaza mayor, el solar para la iglesia y los edificios públicos en el marco de la plaza; en 1550 se consolidó el trazado de la ciudad. Para ese mismo año llegan a la ciudad los franciscanos, un año después los dominicos, en 1585 los agustinos y para 1611 los jesuitas",
-            "url": "https://es.wikipedia.org/wiki/Tunja",
-            "consultadoEm": "2027-01-01"
-          }
-        ],
-        "paraQuem": "Capital de Boyacá, excelente parada de meio dia ou um dia para ver igrejas e casarões coloniais.",
-        "combinaCom": [
-          "plaza-de-bolivar-2-2",
-          "casa-del-fundador-gonzalo-suarez-rendon",
-          "puente-de-boyaca-2"
-        ]
-      },
-      "observacoes": []
-    },
-    {
       "slug": "puente-de-boyaca-2",
       "campos": {
         "funcionando": {
@@ -1424,7 +1344,6 @@
         ],
         "paraQuem": "Parada histórica obrigatória na estrada entre Bogotá, Tunja e Villa de Leyva.",
         "combinaCom": [
-          "tunja",
           "villa-de-leyva-2"
         ]
       },
@@ -1902,7 +1821,6 @@
         ],
         "paraQuem": "Para interessados na história da independência colombiana em Tunja.",
         "combinaCom": [
-          "tunja",
           "puente-de-boyaca-2"
         ]
       },
@@ -1941,8 +1859,7 @@
         ],
         "paraQuem": "Praça tranquila ao lado da Iglesia de las Nieves em Tunja.",
         "combinaCom": [
-          "iglesia-de-las-nieves-2",
-          "tunja"
+          "iglesia-de-las-nieves-2"
         ]
       },
       "observacoes": []
@@ -1980,8 +1897,7 @@
         ],
         "paraQuem": "Para quem quer conhecer um sítio sagrado muisca dentro de Tunja.",
         "combinaCom": [
-          "pozo-de-hunzahua",
-          "tunja"
+          "pozo-de-hunzahua"
         ]
       },
       "observacoes": []

@@ -20,18 +20,12 @@ jobs:
     if: github.repository == 'erickmwc/bordo'
     runs-on: ubuntu-latest
     timeout-minutes: 150
-    strategy:
-      fail-fast: false
-      matrix:
-        fatia: ['0/6', '1/6', '2/6', '3/6', '4/6', '5/6']
-    env:
-      FATIA: ${{ matrix.fatia }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: node scripts/coleta/fotos-ampla.mjs SI
+      - run: node scripts/coleta/fotos-programa.mjs --pedido
       - name: Guardar o resultado no mesmo ramo
         if: always()
         env:
@@ -44,4 +38,4 @@ jobs:
           git diff --cached --quiet && exit 0
           git commit -m 'fotos: resultado do programa [skip ci]'
           git pull --rebase origin "$RAMO"
-          git push origin "HEAD:$RAMO" || { sleep 15; git pull --rebase origin "$RAMO"; git push origin "HEAD:$RAMO"; }
+          git push origin "HEAD:$RAMO"

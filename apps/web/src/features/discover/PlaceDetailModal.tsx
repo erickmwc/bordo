@@ -233,24 +233,24 @@ export function PlaceDetailModal({
                   {scoreResult.reasons.length > 0 && <p>{scoreResult.reasons.join(' · ')}</p>}
                   <ul className="grid gap-x-10 gap-y-3 sm:grid-cols-2">
                     <ScoreBar
+                      label={t('discover.score.importance')}
+                      value={scoreResult.breakdown.importance}
+                      max={40}
+                    />
+                    <ScoreBar
                       label={t('discover.score.interests')}
                       value={scoreResult.breakdown.interests}
-                      max={50}
+                      max={30}
                     />
                     <ScoreBar
                       label={t('discover.score.seasonality')}
                       value={scoreResult.breakdown.seasonality}
-                      max={25}
+                      max={18}
                     />
                     <ScoreBar
                       label={t('discover.score.fit')}
                       value={scoreResult.breakdown.fit}
-                      max={15}
-                    />
-                    <ScoreBar
-                      label={t('discover.score.style')}
-                      value={scoreResult.breakdown.style}
-                      max={10}
+                      max={12}
                     />
                   </ul>
                   {scoreResult.breakdown.penalties > 0 && (

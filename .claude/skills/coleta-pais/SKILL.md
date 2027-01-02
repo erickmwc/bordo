@@ -42,6 +42,10 @@ O dono contratou uma curadoria. Ele não conhece os lugares e não tem como resp
 
 **Guia básico:** use Sonnet, esforço médio, em tudo, e junte as etapas 2 e 4 numa leitura só, pelos trechos. O caminho está em `AGENTS.md`, "Guia básico: o caminho que gasta menos". A tabela acima é do guia completo.
 
+**O que entra:** no guia básico, só lugar específico, com o que se vê e a história. Cidade inteira e ilha sem atração própria ficam de fora; bairro e povoado só entram se passarem nos parâmetros (ficha `area`). Regra em `AGENTS.md`, "O que entra no guia básico".
+
+**Notas:** `iconicMustSee` é dado lugar a lugar, pela escala de `AGENTS.md`, "Notas de cada lugar".
+
 **Divisão em regiões:** capital, cidade de 1 milhão ou mais e cidade muito popular, cada uma sozinha; o resto, junto. Regra em `AGENTS.md`, "Padrão das regiões e da busca".
 
 O passo a passo de cada etapa e o formato dos arquivos estão em `docs/prompts/montenegro/`. Leia o arquivo da etapa e troque `ME` pelo país do pedido. Exemplos preenchidos: `data/coleta/ME/`.
@@ -64,6 +68,7 @@ Sem IA e sem custo. Rode-os antes de pesquisar: poupam busca, mas quem escolhe �
 - **Etapas 1 e 2:** depois de `pnpm coleta:identidade <CC>`, rode `pnpm coleta:posicoes <CC>`. `confirmada` tem duas origens independentes de mesmo nome; `provavel` tem o apoio de uma origem diferente da fonte; `em_duvida` precisa de uma segunda fonte; `reprovada` precisa de correção (veja `posicaoMotivos` e `posicaoSugerida`). Sempre anote `posicaoFonte`: sem ela, um apoio sozinho não vale. O OpenStreetMap já entra na conta (`--so-osm` atualiza só ele) e nunca confirma posição copiada dele. No fim sai a porcentagem de confirmadas mais prováveis entre os escolhidos; o mínimo é 70%. Festa no mesmo ponto da cidade é reprovada também: dê a ela o local exato ou registre o motivo.
 - **Etapa 2:** depois de `pnpm coleta:baixar <CC>`, rode `pnpm coleta:trechos <CC>` e leia `cache/coleta/<CC>/trechos.json` antes de abrir as páginas inteiras. São frases de outros sites: servem de prova e de leitura, nunca de texto do guia, e não entram no repositório.
 - **Etapas 2 e 3:** `pnpm coleta:conferir <CC>` confere os campos e cada item de `editorial`. Ele só vê se o trecho existe e se os números batem; se o trecho sustenta o texto, quem diz é você.
+- **Etapa 4, cidades:** rode `pnpm coleta:cidades <CC>`, corrija `city` e depois `pnpm coleta:cidades <CC> --bases` (regras em `AGENTS.md`, "Cidade de cada lugar"). O `country:build` recusa cidade ou posição errada no guia básico.
 - **Etapa 4:** antes do `country:build`, rode `pnpm coleta:wikidata <CC>`. Ele grava o código da Wikidata de cada lugar em `data/countries/<CC>/wikidata.json`. Olhe `duvidas`: se o item for mesmo o lugar, escreva o código em `fixos`; na dúvida, deixe sem.
 
 ## O que muda em relação a Montenegro
@@ -74,7 +79,7 @@ Sem IA e sem custo. Rode-os antes de pesquisar: poupam busca, mas quem escolhe �
 - **Grupos, só para manter a qualidade:** trabalhe de 10 a 25 lugares por vez, salvando e enviando ao fim de cada grupo, e siga até terminar a região. Se precisar parar antes, marque `precisa` no painel e diga quantos faltam; o próximo pedido continua de onde parou.
 - **Teste de cobertura na etapa 1:** compare os nomes com 3 a 5 artigos conhecidos, em português e inglês. O que aparece em 2 ou mais entra, ou fica registrado o motivo. Artigo de blog mostra o que as pessoas procuram; não é fonte de fato.
 - **Guia básico:** sem restaurante, café nem bar, nem os históricos (decisão do dono). Mercados, feiras e pratos típicos ficam. Restaurantes só quando o pedido disser "guia completo".
-- **Variedade na etapa 1:** cidades, natureza, praias quando houver, mercados, bairros ou vilas para dormir e lugares pouco conhecidos. Não só museu e igreja.
+- **Variedade na etapa 1:** cidades, natureza, praias quando houver, mercados, bairros ou vilas para dormir (só no guia completo) e lugares pouco conhecidos. Não só museu e igreja.
 - **Conteúdo vale mais que horário.** Para cada lugar, além dos seis campos da etapa 5, guarde em `editorial`: `historia` (quem fez, quando, o que mudou), `oQueSeVe` (2 ou 3 coisas concretas), `porQueImporta`, `paraQuem` e `combinaCom`, cada um com o endereço da página.
 - **Horário e preço:** uma tentativa na página oficial. Não achou, deixe vazio e siga. Não gaste busca extra com isso.
 - **Mínimo por lugar:** nome, posição, uma fonte oficial ou duas independentes, e `historia` ou `oQueSeVe`. Sem isso, o lugar não entra no guia.

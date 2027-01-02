@@ -407,7 +407,7 @@
       "city": "Perast",
       "baseCity": "Kotor",
       "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 9.0,
+      "distanceFromBaseKm": 9,
       "category": "village",
       "isUnesco": true,
       "lat": 42.486944,
@@ -495,7 +495,12 @@
         "https://en.wikipedia.org/wiki/Natural_and_Culturo-Historical_Region_of_Kotor"
       ],
       "checkedAt": "2026-12-28",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "area": {
+        "tipo": "povoado",
+        "rua": "Palácios de pedra dos capitães",
+        "fama": "Patrimônio Mundial"
+      }
     },
     {
       "slug": "perast-museu",
@@ -779,9 +784,7 @@
         "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "Março a novembro, terça a sábado, 9h às 17h; dezembro a fevereiro, fechado",
-        "pairWellWithSlugs": [
-          "tivat-gornja-lastva"
-        ]
+        "pairWellWithSlugs": []
       },
       "sources": [
         "https://www.portomontenegro.com/attractions-events/naval-heritage-museum-attraction/"
@@ -797,7 +800,7 @@
       "city": "Herceg Novi",
       "baseCity": "Kotor",
       "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 18.0,
+      "distanceFromBaseKm": 18,
       "category": "church",
       "isUnesco": false,
       "lat": 42.4524,
@@ -1080,7 +1083,12 @@
         "https://tivat.travel/en/the-village-gornja-lastva/"
       ],
       "checkedAt": "2026-12-28",
-      "verification": "conferido"
+      "verification": "conferido",
+      "area": {
+        "tipo": "povoado",
+        "rua": "Aldeia de pedra com igreja e lagar de azeite",
+        "fama": "10 idiomas na Wikipédia"
+      }
     },
     {
       "slug": "kotor-restaurante-taraca",
