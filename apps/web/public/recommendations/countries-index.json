@@ -1,6 +1,6 @@
 {
   "schemaVersion": "bordo-countries-index-v1",
-  "generatedAt": "2027-01-02T09:52:29.839Z",
+  "generatedAt": "2027-01-02T09:58:05.215Z",
   "countries": [
     {
       "code": "IT",
@@ -729,6 +729,56 @@
         ["Bor", 44.093, 22.013, 2],
         ["Zaječar", 43.903, 22.279, 2],
         ["Kruševac", 43.584, 21.321, 1]
+      ]
+    },
+    {
+      "code": "BG",
+      "name": "Bulgária",
+      "continent": "Mundo",
+      "schemaVersion": "bordo-country-master-v2",
+      "hasFullGuide": true,
+      "placesCount": 210,
+      "regionsCount": 5,
+      "foodCount": 0,
+      "mediaCount": 5,
+      "sizeBytes": 594702,
+      "sizeKb": 581,
+      "contentHash": "16fd65c33e3469a35439e5deba9ef12237dc148951f2a010256f8d33c201f915",
+      "generatedAt": "2027-01-02T09:58:04.735Z",
+      "cover": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Rila_Monastery%2C_August_2013.jpg/960px-Rila_Monastery%2C_August_2013.jpg",
+        "author": "Raggatt2000",
+        "license": "CC BY-SA 3.0",
+        "place": "Mosteiro de Rila"
+      },
+      "cities": [
+        ["Sofia", 42.695, 23.327, 54],
+        ["Plovdiv", 42.148, 24.751, 23],
+        ["Varna", 43.208, 27.918, 21],
+        ["Ruse", 43.848, 25.96, 15],
+        ["Burgas", 42.496, 27.475, 11],
+        ["Kazanlak", 42.7, 25.351, 8],
+        ["Smolyan", 41.575, 24.66, 8],
+        ["Bansko", 41.782, 23.487, 7],
+        ["Kyustendil", 42.282, 22.689, 7],
+        ["Veliko Tarnovo", 43.117, 25.612, 7],
+        ["Kardzhali", 41.647, 25.248, 6],
+        ["Nesebar", 42.659, 27.736, 6],
+        ["Lovech", 43.233, 24.886, 4],
+        ["Sozopol", 42.389, 27.767, 4],
+        ["Belogradchik", 43.624, 22.677, 3],
+        ["Koprivshtitsa", 42.638, 24.356, 3],
+        ["Melnik", 41.523, 23.398, 3],
+        ["Samokov", 42.339, 23.558, 3],
+        ["Sandanski", 41.567, 23.28, 3],
+        ["Vidin", 43.99, 22.881, 3],
+        ["Blagoevgrad", 42.021, 23.104, 2],
+        ["Borovets", 42.258, 23.596, 2],
+        ["Rila", 42.133, 23.34, 2],
+        ["Stara Zagora", 41.981, 25.738, 2],
+        ["Pleven", 43.399, 24.606, 1],
+        ["Sapareva Banya", 42.203, 23.315, 1],
+        ["Vratsa", 43.175, 24.074, 1]
       ]
     },
     {

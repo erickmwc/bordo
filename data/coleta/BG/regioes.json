@@ -1,0 +1,98 @@
+{
+  "pais": "BG",
+  "nome": "Bulgária",
+  "propostoEm": "2027-01-02",
+  "regioes": [
+    {
+      "regionId": "sofia",
+      "nome": "Sófia",
+      "ordem": 0,
+      "cidadeBase": "Sofia",
+      "cidades": ["Sofia"],
+      "porque": "capital e cidade grande (mais de 1,2 milhão de habitantes)"
+    },
+    {
+      "regionId": "rila-pirin-e-oeste",
+      "nome": "Rila, Pirin e oeste",
+      "ordem": 1,
+      "cidadeBase": "Bansko",
+      "cidades": [
+        "Rila",
+        "Sapareva Banya",
+        "Borovets",
+        "Samokov",
+        "Bansko",
+        "Melnik",
+        "Sandanski",
+        "Blagoevgrad",
+        "Kyustendil"
+      ]
+    },
+    {
+      "regionId": "plovdiv-tracia-e-rodopes",
+      "nome": "Plovdiv, Trácia e Ródopes",
+      "ordem": 2,
+      "cidadeBase": "Plovdiv",
+      "cidades": [
+        "Plovdiv",
+        "Asenovgrad",
+        "Hisarya",
+        "Stara Zagora",
+        "Smolyan",
+        "Pamporovo",
+        "Devin",
+        "Trigrad",
+        "Yagodina",
+        "Kardzhali"
+      ]
+    },
+    {
+      "regionId": "veliko-tarnovo-e-norte",
+      "nome": "Veliko Tarnovo, Bálcãs e Danúbio",
+      "ordem": 3,
+      "cidadeBase": "Veliko Tarnovo",
+      "cidades": [
+        "Veliko Tarnovo",
+        "Arbanasi",
+        "Tryavna",
+        "Gabrovo",
+        "Shipka",
+        "Kazanlak",
+        "Lovech",
+        "Troyan",
+        "Elena",
+        "Koprivshtitsa",
+        "Belogradchik",
+        "Vidin",
+        "Vratsa",
+        "Pleven",
+        "Ruse",
+        "Ivanovo",
+        "Sveshtari",
+        "Silistra"
+      ]
+    },
+    {
+      "regionId": "mar-negro",
+      "nome": "Mar Negro e nordeste",
+      "ordem": 4,
+      "cidadeBase": "Varna",
+      "cidades": [
+        "Varna",
+        "Golden Sands",
+        "Balchik",
+        "Kavarna",
+        "Shumen",
+        "Madara",
+        "Veliki Preslav",
+        "Burgas",
+        "Nesebar",
+        "Sozopol",
+        "Pomorie",
+        "Sunny Beach",
+        "Sinemorets",
+        "Malko Tarnovo"
+      ]
+    }
+  ]
+}
