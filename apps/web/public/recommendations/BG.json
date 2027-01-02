@@ -2,7 +2,7 @@
   "schemaVersion": "bordo-country-master-v2",
   "countryCode": "BG",
   "countryName": "Bulgária",
-  "generatedAt": "2027-01-02T09:58:04.735Z",
+  "generatedAt": "2027-01-02T11:55:30.408Z",
   "attributions": {
     "wikidata": "Wikidata (CC0 1.0)",
     "wikipedia": "Wikipedia (CC BY-SA 4.0)",
@@ -32,80 +32,7 @@
       "safetyNotes": "não pesquisado",
       "intercityTransport": "Rede de ônibus e trens ligando Sófia às demais regiões do país."
     },
-    "monthlyCalendar": [
-      {
-        "month": 1,
-        "weatherSummary": "Inverno frio em Sófia, com neve frequente nas encostas do Monte Vitosha.",
-        "crowds": "low",
-        "highlights": "Museus e esqui no Vitosha."
-      },
-      {
-        "month": 2,
-        "weatherSummary": "Inverno ainda frio, com dias secos e neve nas montanhas.",
-        "crowds": "low",
-        "highlights": "Esqui e atrações internas."
-      },
-      {
-        "month": 3,
-        "weatherSummary": "Transição para a primavera, com temperaturas amenas durante o dia.",
-        "crowds": "low",
-        "highlights": "Passeios urbanos e parques começando a florir."
-      },
-      {
-        "month": 4,
-        "weatherSummary": "Primavera agradável com chuvas ocasionais.",
-        "crowds": "medium",
-        "highlights": "Ótimo equilíbrio para caminhar pelo centro histórico."
-      },
-      {
-        "month": 5,
-        "weatherSummary": "Final da primavera com dias longos e clima confortável.",
-        "crowds": "medium",
-        "highlights": "Parques, trilhas leves e igrejas históricas."
-      },
-      {
-        "month": 6,
-        "weatherSummary": "Início do verão, quente e ensolarado.",
-        "crowds": "medium",
-        "highlights": "Boa época para subir o Monte Vitosha."
-      },
-      {
-        "month": 7,
-        "weatherSummary": "Verão quente na capital, mais fresco nas montanhas.",
-        "crowds": "high",
-        "highlights": "Trilhas em Vitosha e parques ao fim da tarde."
-      },
-      {
-        "month": 8,
-        "weatherSummary": "Mês mais quente e seco em Sófia.",
-        "crowds": "high",
-        "highlights": "Natureza em altitude e passeios no início da manhã."
-      },
-      {
-        "month": 9,
-        "weatherSummary": "Início do outono ameno e ensolarado.",
-        "crowds": "medium",
-        "highlights": "Melhor época para combinar cidade e montanha."
-      },
-      {
-        "month": 10,
-        "weatherSummary": "Outono fresco com folhagens coloridas nos parques.",
-        "crowds": "medium",
-        "highlights": "Caminhadas urbanas, parques e museus."
-      },
-      {
-        "month": 11,
-        "weatherSummary": "Outono frio e mais úmido, com dias curtos.",
-        "crowds": "low",
-        "highlights": "Museus, galerias e igrejas."
-      },
-      {
-        "month": 12,
-        "weatherSummary": "Inverno frio com possibilidade de neve em Sófia.",
-        "crowds": "low",
-        "highlights": "Centros culturais e museus aquecidos."
-      }
-    ],
+    "monthlyCalendar": [],
     "regions": [
       {
         "id": "sofia",
@@ -241,6 +168,85 @@
         ],
         "vibeSummary": "Cidades antigas na costa do Mar Negro, sítios históricos do nordeste e litoral.",
         "transportFromCapital": "Ônibus, trem ou voo de Sófia para Varna ou Burgas."
+      }
+    ],
+    "localFoodAndCulture": [
+      {
+        "name": "Shopska salata",
+        "type": "dish",
+        "description": "Salada clássica de tomate, pepino, pimentão e cebola coberta com queijo branco sirene ralado.",
+        "avgPriceLocal": null,
+        "whereToTry": "Em todo o país"
+      },
+      {
+        "name": "Banitsa",
+        "type": "dish",
+        "description": "Torta salgada de massa folhada recheada com queijo sirene e ovos, tradicional no café da manhã.",
+        "avgPriceLocal": null,
+        "whereToTry": "Padarias em Sófia, Plovdiv e Veliko Tarnovo"
+      },
+      {
+        "name": "Tarator",
+        "type": "dish",
+        "description": "Sopa fria de iogurte búlgaro, pepino, alho, endro e nozes, popular no verão.",
+        "avgPriceLocal": null,
+        "whereToTry": "Em todo o país"
+      },
+      {
+        "name": "Kavarma",
+        "type": "dish",
+        "description": "Ensopado lento de carne (geralmente porco ou frango) com legumes e especiarias, servido em panela de barro.",
+        "avgPriceLocal": null,
+        "whereToTry": "Plovdiv e Ródopes"
+      },
+      {
+        "name": "Shkembe chorba",
+        "type": "dish",
+        "description": "Sopa tradicional de dobradinha servida com alho, vinagre e pimenta vermelha.",
+        "avgPriceLocal": null,
+        "whereToTry": "Em todo o país"
+      },
+      {
+        "name": "Kebapche e Kyufte",
+        "type": "dish",
+        "description": "Carnes moídas temperadas e grelhadas na brasa, servidas como prato principal ou lanche.",
+        "avgPriceLocal": null,
+        "whereToTry": "Em todo o país"
+      },
+      {
+        "name": "Patatnik",
+        "type": "dish",
+        "description": "Torta rústica dos Ródopes feita com batata ralada, queijo sirene, ovos e hortelã.",
+        "avgPriceLocal": null,
+        "whereToTry": "Smolyan e região dos Ródopes"
+      },
+      {
+        "name": "Lyutenitsa",
+        "type": "dish",
+        "description": "Pasta de pimentão vermelho e tomate assados, servida no pão ou como acompanhamento.",
+        "avgPriceLocal": null,
+        "whereToTry": "Mercados e supermercados"
+      },
+      {
+        "name": "Ayran",
+        "type": "drink",
+        "description": "Bebida salgada e refrescante de iogurte búlgaro diluído em água.",
+        "avgPriceLocal": null,
+        "whereToTry": "Em todo o país"
+      },
+      {
+        "name": "Rakia",
+        "type": "drink",
+        "description": "Destilado tradicional de frutas (ameixa, uva ou damasco), servido antes das refeições.",
+        "avgPriceLocal": null,
+        "whereToTry": "Em todo o país"
+      },
+      {
+        "name": "Óleo e cosméticos de rosa",
+        "type": "shopping",
+        "description": "Produtos tradicionais feitos com rosa damascena do Vale das Rosas.",
+        "avgPriceLocal": null,
+        "whereToTry": "Kazanlak e mercados históricos"
       }
     ],
     "culturalMedia": [

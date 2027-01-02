@@ -479,6 +479,30 @@ export async function listDownloadedCountryPacks(): Promise<Map<string, Download
 }
 
 /**
+ * Guia incompleto não pode derrubar a tela: lista que falta vira vazia e mês sem os números sai.
+ * Vale também para os guias que já estão no aparelho.
+ */
+export function withCompleteOverview(
+  catalog: CountryRecommendationCatalog,
+): CountryRecommendationCatalog {
+  const { overview } = catalog;
+  if (!overview) return catalog;
+  return {
+    ...catalog,
+    overview: {
+      ...overview,
+      regions: overview.regions ?? [],
+      localFoodAndCulture: overview.localFoodAndCulture ?? [],
+      monthlyCalendar: (overview.monthlyCalendar ?? []).filter(
+        (m) =>
+          m.avgTempC &&
+          [m.highlights, m.warnings, m.events].every((list) => Array.isArray(list)),
+      ),
+    },
+  };
+}
+
+/**
  * Lê um pacote de país APENAS do armazenamento local (memória -> Dexie), sem rede.
  */
 export async function getLocalCountryPack(
@@ -493,8 +517,9 @@ export async function getLocalCountryPack(
     try {
       const parsed = JSON.parse(stored.value) as CountryRecommendationCatalog;
       if (parsed && Array.isArray(parsed.places)) {
-        memoryCache.set(cc, parsed);
-        return parsed;
+        const catalog = withCompleteOverview(parsed);
+        memoryCache.set(cc, catalog);
+        return catalog;
       }
     } catch {
       // Cache corrompido
@@ -556,10 +581,11 @@ export async function downloadCountryPack(
   }
 
   const rawText = new TextDecoder('utf-8').decode(buffer);
-  const data = JSON.parse(rawText) as CountryRecommendationCatalog;
-  if (!data || !Array.isArray(data.places)) {
+  const parsed = JSON.parse(rawText) as CountryRecommendationCatalog;
+  if (!parsed || !Array.isArray(parsed.places)) {
     throw new Error(`Arquivo do guia ${cc} inválido.`);
   }
+  const data = withCompleteOverview(parsed);
 
   const meta: DownloadedPackMeta = {
     code: cc,

@@ -15,6 +15,7 @@ import {
   detectTripCountryCodes,
   guideCodeOf,
   guideCodesForPoint,
+  withCompleteOverview,
   type CountriesIndexDocument,
   type CountryRecommendationCatalog,
 } from '@/features/discover/catalog';
@@ -415,5 +416,25 @@ describe('Ordem da Argentina sem gosto marcado', () => {
     expect(order.slice(0, 8)).toContain('glaciar-perito-moreno');
     expect(order.slice(0, 8)).toContain('garganta-do-diabo');
     expect(order.indexOf('buenos-aires-edificio-kavanagh')).toBeGreaterThan(100);
+  });
+});
+
+describe('Guia incompleto', () => {
+  it('abre sem as listas que faltam e sem os meses em outro formato', () => {
+    const guide = load('HU');
+    const [january] = guide.overview!.monthlyCalendar;
+    const broken = {
+      ...guide,
+      overview: {
+        ...guide.overview,
+        localFoodAndCulture: undefined,
+        monthlyCalendar: [january, { month: 2, weatherSummary: 'Frio', highlights: 'Museus' }],
+      },
+    } as unknown as CountryRecommendationCatalog;
+
+    const { overview } = withCompleteOverview(broken);
+    expect(overview!.localFoodAndCulture).toEqual([]);
+    expect(overview!.monthlyCalendar).toEqual([january]);
+    expect(overview!.regions).toEqual(guide.overview!.regions);
   });
 });
