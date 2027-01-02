@@ -2,11 +2,11 @@
   "pais": "PL",
   "atualizadoEm": "2027-01-02",
   "resumo": {
-    "abriu": 635,
+    "abriu": 614,
     "vazia": 0,
     "recusada": 8,
     "bloqueada": 0,
-    "falhou": 38
+    "falhou": 59
   },
   "paginas": [
     {
@@ -124,10 +124,8 @@
       "slug": "cracovia-santo-andre",
       "url": "http://www.klaryski.pl/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 14204,
-      "final": "https://www.klaryski.pl/",
+      "estado": "recusada",
+      "motivo": "o site recusou o pedido (erro 429)",
       "data": "2027-01-02"
     },
     {
@@ -526,10 +524,8 @@
       "slug": "cracovia-museu-galicja",
       "url": "http://www.galiciajewishmuseum.org/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 15161,
-      "final": "https://galiciajewishmuseum.org/",
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2027-01-02"
     },
     {
@@ -589,9 +585,8 @@
       "slug": "cracovia-museu-etnografico",
       "url": "https://etnomuzeum.eu/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 5777,
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2027-01-02"
     },
     {
@@ -1075,7 +1070,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 7174,
+      "caracteres": 7168,
       "final": "https://teatrwkrakowie.pl/",
       "data": "2027-01-02"
     },
@@ -1347,10 +1342,8 @@
       "slug": "cracovia-santuario-joao-paulo",
       "url": "http://www.sanktuariumjp2.pl/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 13643,
-      "final": "https://sjanpawel2.pl/",
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2027-01-02"
     },
     {
@@ -1384,10 +1377,8 @@
       "slug": "cracovia-arca-do-senhor",
       "url": "http://www.arkapana.pl/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 2540,
-      "final": "https://www.arkapana.pl/",
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2027-01-02"
     },
     {
@@ -1531,9 +1522,8 @@
       "slug": "cracovia-museu-fotografia",
       "url": "https://mufo.krakow.pl/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 6363,
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2027-01-02"
     },
     {
@@ -1693,7 +1683,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 13403,
+      "caracteres": 13379,
       "data": "2027-01-02"
     },
     {
@@ -1720,7 +1710,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 13403,
+      "caracteres": 13379,
       "data": "2027-01-02"
     },
     {
@@ -1746,7 +1736,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 13403,
+      "caracteres": 13379,
       "data": "2027-01-02"
     },
     {
@@ -1880,9 +1870,8 @@
       "slug": "ojcow-gruta-lokietek",
       "url": "https://opn.gov.pl/jaskinia-lokietka",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 8214,
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2027-01-02"
     },
     {
@@ -2024,10 +2013,8 @@
       "slug": "olkusz-rabsztyn-castelo",
       "url": "http://www.zamekrabsztyn.pl/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 9311,
-      "final": "https://zamekrabsztyn.pl/",
+      "estado": "falhou",
+      "motivo": "falha de conexão: fetch failed connect EHOSTUNREACH 94.152.8.21:80 EHOSTUNREACH",
       "data": "2027-01-02"
     },
     {
@@ -2063,7 +2050,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 3055,
+      "caracteres": 74,
       "final": "https://ajcfus.org/",
       "data": "2027-01-02"
     },
@@ -2250,10 +2237,8 @@
       "slug": "roznow-lago",
       "url": "http://www.jeziororoznowskie.pl/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 3684,
-      "final": "https://jeziororoznowskie.pl/",
+      "estado": "falhou",
+      "motivo": "falha de conexão: fetch failed connect EHOSTUNREACH 94.152.147.99:80 EHOSTUNREACH",
       "data": "2027-01-02"
     },
     {
@@ -2322,10 +2307,8 @@
       "slug": "ciezkowice-cidade-de-pedra",
       "url": "http://tubijesercepogorza.pl/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 5549,
-      "final": "https://tubijesercepogorza.pl/",
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2027-01-02"
     },
     {
@@ -2341,9 +2324,8 @@
       "slug": "melsztyn-castelo",
       "url": "http://www.zakliczyn.com/wioski/melsztyn.php",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 7243,
+      "estado": "falhou",
+      "motivo": "falha de conexão: fetch failed connect EHOSTUNREACH 94.152.13.121:80 EHOSTUNREACH",
       "data": "2027-01-02"
     },
     {
@@ -2536,10 +2518,8 @@
       "slug": "binarowa-igreja-madeira",
       "url": "http://www.binarowa.wiara.org.pl",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 7640,
-      "final": "https://www.binarowa.wiara.org.pl",
+      "estado": "falhou",
+      "motivo": "falha de conexão: fetch failed connect EHOSTUNREACH 94.152.217.110:80 EHOSTUNREACH",
       "data": "2027-01-02"
     },
     {
@@ -2780,7 +2760,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 531,
+      "caracteres": 74,
       "final": "https://www.fabrykaendorfiny.pl/",
       "data": "2027-01-02"
     },
@@ -2877,10 +2857,8 @@
       "slug": "ludzmierz-santuario",
       "url": "http://www.mbludzm.pl/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 7074,
-      "final": "https://mbludzm.pl/",
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2027-01-02"
     },
     {
@@ -2916,7 +2894,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 1524,
+      "caracteres": 74,
       "final": "https://turbacz.com.pl/",
       "data": "2027-01-02"
     },
@@ -2933,8 +2911,9 @@
       "slug": "gorce-turbacz",
       "url": "https://pl.wikipedia.org/wiki/Turbacz",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "falha de conexão: fetch failed other side closed UND_ERR_SOCKET",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 14654,
       "data": "2027-01-02"
     },
     {
@@ -3050,7 +3029,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 15812,
+      "caracteres": 74,
       "final": "https://orawka-kosciol.pl/",
       "data": "2027-01-02"
     },
@@ -3720,8 +3699,8 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 8158,
-      "final": "https://zamekolsztyn.pl/",
+      "caracteres": 74,
+      "final": "https://www.zamekolsztyn.pl/",
       "data": "2027-01-02"
     },
     {
@@ -3837,9 +3816,8 @@
       "slug": "bedzin-castelo",
       "url": "https://www.muzeumzaglebia.pl/muzeum-zamkowe",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 2666,
+      "estado": "falhou",
+      "motivo": "falha de conexão: fetch failed connect EHOSTUNREACH 94.152.13.107:443 EHOSTUNREACH",
       "data": "2027-01-02"
     },
     {
@@ -3873,9 +3851,8 @@
       "slug": "siewierz-castelo",
       "url": "https://mgcksit.siewierz.pl/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 13490,
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2027-01-02"
     },
     {
@@ -4219,7 +4196,7 @@
       "url": "https://www.sztolnialuiza.pl/index.php/pl/",
       "tipo": "oficial",
       "estado": "falhou",
-      "motivo": "falha de conexão: fetch failed 009DD1500B7F0000:error:0A000458:SSL routines:ssl3_read_bytes:tlsv1 unrecognized name:../deps/openssl/openss",
+      "motivo": "falha de conexão: fetch failed 005DF190A57F0000:error:0A000458:SSL routines:ssl3_read_bytes:tlsv1 unrecognized name:../deps/openssl/openss",
       "data": "2027-01-02"
     },
     {
@@ -4516,10 +4493,8 @@
       "slug": "bielsko-biala-castelo",
       "url": "http://muzeum.bielsko.pl/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "navegador",
-      "caracteres": 4775,
-      "final": "https://muzeum.bielsko.pl/",
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2027-01-02"
     },
     {
@@ -4672,8 +4647,8 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 3985,
-      "final": "https://korbielow.net/korbielow-pilsko/",
+      "caracteres": 74,
+      "final": "https://korbielow.net/korbielow_pilsko/",
       "data": "2027-01-02"
     },
     {
@@ -4898,7 +4873,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 5076,
+      "caracteres": 5072,
       "data": "2027-01-02"
     },
     {
@@ -5058,9 +5033,8 @@
       "slug": "krzemionki-minas-silex",
       "url": "https://muzeumostrowiec.pl/en/for-visitors-krzemionki/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 6931,
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2027-01-02"
     },
     {
@@ -5309,7 +5283,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 13403,
+      "caracteres": 13379,
       "data": "2027-01-02"
     },
     {
@@ -5389,8 +5363,8 @@
       "slug": "cracovia-palacio-da-arte",
       "url": "http://palac-sztuki.krakow.pl/en/muzea/palac-sztuki/",
       "tipo": "oficial",
-      "estado": "recusada",
-      "motivo": "o robots.txt do site não permite abrir esta página",
+      "estado": "falhou",
+      "motivo": "falha de conexão: fetch failed connect EHOSTUNREACH 94.152.13.43:80 EHOSTUNREACH",
       "data": "2027-01-02"
     },
     {
@@ -5568,8 +5542,8 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 4989,
-      "final": "https://www.parkjordana.org/www/index.html",
+      "caracteres": 74,
+      "final": "https://www.parkjordana.org",
       "data": "2027-01-02"
     },
     {
@@ -5603,10 +5577,8 @@
       "slug": "gliwice-castelo-piasta",
       "url": "http://muzeum.gliwice.pl/pl/zwiedzaj/zamek-piastowski",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 11551,
-      "final": "https://muzeum.gliwice.pl/pl/zwiedzaj/zamek-piastowski",
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2027-01-02"
     },
     {
@@ -5640,10 +5612,8 @@
       "slug": "gliwice-villa-caro",
       "url": "http://muzeum.gliwice.pl/pl/zwiedzaj/willa-caro",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 9846,
-      "final": "https://muzeum.gliwice.pl/pl/zwiedzaj/willa-caro",
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2027-01-02"
     },
     {
@@ -5677,10 +5647,8 @@
       "slug": "bytom-usina-szombierki",
       "url": "http://www.ecszombierki.pl/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 2197,
-      "final": "http://ecszombierki.pl/",
+      "estado": "falhou",
+      "motivo": "falha de conexão: fetch failed connect EHOSTUNREACH 94.152.147.131:80 EHOSTUNREACH",
       "data": "2027-01-02"
     },
     {
@@ -5932,9 +5900,8 @@
       "slug": "bedzin-palacio-mieroszewski",
       "url": "https://www.muzeumzaglebia.pl/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 5241,
+      "estado": "falhou",
+      "motivo": "falha de conexão: fetch failed connect EHOSTUNREACH 94.152.13.107:443 EHOSTUNREACH",
       "data": "2027-01-02"
     },
     {
@@ -6016,7 +5983,7 @@
       "url": "https://trojkattrzechcesarzy.pl",
       "tipo": "oficial",
       "estado": "falhou",
-      "motivo": "falha de conexão: fetch failed Hostname/IP does not match certificate's altnames: Host: trojkattrzechcesarzy.pl. is not in the cert's altn",
+      "motivo": "falha de conexão: fetch failed connect EHOSTUNREACH 94.152.147.130:443 EHOSTUNREACH",
       "data": "2027-01-02"
     },
     {
@@ -6052,7 +6019,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 5439,
+      "caracteres": 74,
       "final": "https://www.kielcekatedra.pl",
       "data": "2027-01-02"
     },
@@ -6087,10 +6054,8 @@
       "slug": "czestochowa-catedral",
       "url": "http://www.archikatedra.pl/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 2320,
-      "final": "https://archikatedra.pl/",
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2027-01-02"
     },
     {
