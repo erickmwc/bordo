@@ -82,9 +82,22 @@ conferir 'programa do app fica guardado' 'public, max-age=31536000, immutable' "
 conferir 'programa que falta não vira página' 404 "$(codigo "$URL/assets/velho.js")"
 conferir 'guia pelo endereço do app' "$esperado" "$(curl -s "$URL/recommendations/HU.json" | sha256sum | cut -d' ' -f1)"
 
+echo "— Viagens surpresa"
+api="$URL/api/surpresas"
+for _ in $(seq 30); do [ "$(codigo "$api/situacao")" = 200 ] && break; sleep 1; done
+casal='{"homeCity":"Recife","homeCode":"REC","tripsPerYear":1,"deadlineDay":10,"currency":"BRL","timeZone":"America/Recife","myName":"Ana","partnerName":"Beto","myMonthly":0,"partnerMonthly":0,"pin":"1234","iAmHost":true}'
+chave="$(curl -s -X POST -d "$casal" "$api/espacos" | sed 's/.*"token":"\([^"]*\)".*/\1/')"
+surpresa() { curl -s -H "Authorization: Bearer $chave" "$api/estado" | grep -o '"passenger":"Beto"'; }
+conferir 'casal criado pelo mesmo endereço do site' '"passenger":"Beto"' "$(surpresa)"
+conferir 'sem a chave, nada aparece' 401 "$(codigo "$api/estado")"
+conferir 'resposta nunca fica guardada' no-store "$(cabecalho cache-control "$api/situacao")"
+conferir 'pedido grande demais é recusado' 413 "$(head -c 6000000 /dev/zero | codigo -X POST --data-binary @- "$api/espacos")"
+conferir 'o serviço não enxerga os segredos do servidor' '' \
+  "$("$BORDO" compose exec -T surpresas ls /dados/segredos 2>/dev/null || true)"
+
 echo "— O que não pode aparecer"
 for caminho in /segredos/senha-backup.txt /../segredos/senha-backup.txt /guias/..%2f..%2fsegredos/senha-backup.txt \
-  /estado/backup.json /candidatas /candidatas/ /candidatas/ME-1/ /fotos/ /guias/ /mapas/ /offline-maps/; do
+  /estado/backup.json /privado/surpresas/surpresas.db /api /candidatas /candidatas/ /candidatas/ME-1/ /fotos/ /guias/ /mapas/ /offline-maps/; do
   conferir "GET $caminho" 404 "$(codigo --path-as-is "$URL$caminho")"
 done
 conferir 'gravar é recusado' 405 "$(codigo -X PUT -d x "$URL/guias/HU.json")"
@@ -94,6 +107,9 @@ echo "— Cópia de segurança"
 printf '[onedrive]\ntype = local\n' | docker run --rm -i --user 1000:1000 -v "$BORDO_DADOS/segredos:/s" \
   --entrypoint sh bordo-tarefas -c 'cat > /s/rclone.conf'
 touch "$BORDO_DADOS/publico/fotos/.parcial"
+"$BORDO" compose restart surpresas >/dev/null 2>&1
+for _ in $(seq 30); do [ "$(codigo "$api/situacao")" = 200 ] && break; sleep 1; done
+conferir 'o casal continua lá depois de religar' '"passenger":"Beto"' "$(surpresa)"
 "$BORDO" copiar
 "$BORDO" copiar
 conferir 'nada legível no destino' '' \
@@ -126,6 +142,8 @@ conferir 'fotos voltaram idênticas' "$antes" "$(resumo)"
 for _ in $(seq 60); do [ "$(codigo "$foto_url")" = 200 ] && break; sleep 1; done
 conferir 'e já são entregues de novo' foto "$(curl -s "$foto_url")"
 conferir 'o site voltou junto' tela "$(curl -s "$URL/")"
+for _ in $(seq 30); do [ "$(codigo "$api/situacao")" = 200 ] && break; sleep 1; done
+conferir 'e a viagem surpresa também' '"passenger":"Beto"' "$(surpresa)"
 "$BORDO" copiar
 
 echo "— Túnel em outro container"

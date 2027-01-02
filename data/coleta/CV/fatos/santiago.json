@@ -1143,51 +1143,6 @@
       ]
     },
     {
-      "slug": "ribeira-da-barca-vila",
-      "campos": {
-        "funcionando": {
-          "estado": "nao_encontrado"
-        },
-        "horario": {
-          "estado": "nao_encontrado"
-        },
-        "precoAdulto": {
-          "estado": "nao_encontrado"
-        },
-        "endereco": {
-          "estado": "nao_encontrado"
-        },
-        "reserva": {
-          "estado": "nao_encontrado"
-        },
-        "acesso": {
-          "estado": "nao_encontrado"
-        }
-      },
-      "editorial": {
-        "historia": {
-          "texto": "Já aparece num mapa de 1747, com o nome Rivera das Baras.",
-          "trecho": "The settlement was mentioned as \"Rivera das Baras\" in the 1747 map by Jacques-Nicolas Bellin.",
-          "url": "https://en.wikipedia.org/wiki/Ribeira_da_Barca"
-        },
-        "oQueSeVe": {
-          "texto": "Barcos coloridos na baía ou puxados para a areia.",
-          "trecho": "Les bateaux colorés, amarrés dans la baie ou tirés sur la grève",
-          "url": "https://www.routard.com/fr/guide/afrique/cap-vert/ile-de-santiago/ribeira-da-barca"
-        },
-        "porQueImporta": {
-          "texto": "Dá para ver os pescadores preparando as redes ou descarregando o peixe.",
-          "trecho": "le quotidien des pêcheurs préparant leurs filets ou déchargeant le fruit de leur travail",
-          "url": "https://www.routard.com/fr/guide/afrique/cap-vert/ile-de-santiago/ribeira-da-barca"
-        },
-        "paraQuem": "Para quem quer fugir do circuito e negociar um passeio de barco.",
-        "combinaCom": [
-          "assomada-mercado"
-        ]
-      },
-      "observacoes": []
-    },
-    {
       "slug": "sao-miguel-espinho-branco-rabelados",
       "campos": {
         "funcionando": {
@@ -1231,48 +1186,12 @@
         },
         "paraQuem": "Para quem viaja com respeito e curiosidade.",
         "combinaCom": [
-          "sao-miguel-calheta",
           "tarrafal-praia-e-baia"
         ]
       },
       "observacoes": [
         "Preço em moeda local ou em texto: Visita gratuita; o costume é comprar uma peça de arte (https://www.barcelo.com/guia-turismo/en/cape-verde/praia-cabo-verde/things-to-do/rabelados/)"
       ]
-    },
-    {
-      "slug": "sao-miguel-calheta",
-      "campos": {
-        "funcionando": {
-          "estado": "nao_encontrado"
-        },
-        "horario": {
-          "estado": "nao_encontrado"
-        },
-        "precoAdulto": {
-          "estado": "nao_encontrado"
-        },
-        "endereco": {
-          "estado": "nao_encontrado"
-        },
-        "reserva": {
-          "estado": "nao_encontrado"
-        },
-        "acesso": {
-          "estado": "nao_encontrado"
-        }
-      },
-      "editorial": {
-        "oQueSeVe": {
-          "texto": "A Praia de Batalha, praia urbana de areia branca frequentada pelos moradores.",
-          "trecho": "La Praia de Batalha est une plage urbaine de sable blanc, fréquentée par les habitants.",
-          "url": "https://www.routard.com/fr/guide/afrique/cap-vert/ile-de-santiago/calheta-de-sao-miguel"
-        },
-        "paraQuem": "Para quem volta do Tarrafal pela costa.",
-        "combinaCom": [
-          "sao-miguel-espinho-branco-rabelados"
-        ]
-      },
-      "observacoes": []
     },
     {
       "slug": "pedra-badejo-lagoas",
@@ -1303,9 +1222,7 @@
           "url": "https://www.keybiodiversityareas.org/site/factsheet/6141"
         },
         "paraQuem": "Para quem gosta de observar aves.",
-        "combinaCom": [
-          "sao-miguel-calheta"
-        ]
+        "combinaCom": []
       },
       "observacoes": []
     },
@@ -1349,8 +1266,7 @@
         },
         "paraQuem": "Para quem gosta de plantas e passeio leve.",
         "combinaCom": [
-          "sao-lourenco-dos-orgaos-pico-da-antonia",
-          "sao-domingos-rui-vaz"
+          "sao-lourenco-dos-orgaos-pico-da-antonia"
         ]
       },
       "observacoes": []
@@ -1389,47 +1305,6 @@
           "url": "https://www.keybiodiversityareas.org/site/factsheet/6140"
         },
         "paraQuem": "Para quem caminha bem; os demais veem a serra desde Rui Vaz.",
-        "combinaCom": [
-          "sao-domingos-rui-vaz",
-          "sao-lourenco-dos-orgaos-jardim-botanico"
-        ]
-      },
-      "observacoes": []
-    },
-    {
-      "slug": "sao-domingos-rui-vaz",
-      "campos": {
-        "funcionando": {
-          "estado": "nao_encontrado"
-        },
-        "horario": {
-          "estado": "nao_encontrado"
-        },
-        "precoAdulto": {
-          "estado": "nao_encontrado"
-        },
-        "endereco": {
-          "estado": "nao_encontrado"
-        },
-        "reserva": {
-          "estado": "nao_encontrado"
-        },
-        "acesso": {
-          "estado": "nao_encontrado"
-        }
-      },
-      "editorial": {
-        "porQueImporta": {
-          "texto": "Dá para ver de perto a agricultura local, com cana, mangueiras e cafezais.",
-          "trecho": "observer de plus près l’agriculture locale (cannes à sucre, manguiers, caféiers)",
-          "url": "https://www.routard.com/fr/guide/afrique/cap-vert/ile-de-santiago/rui-vaz"
-        },
-        "oQueSeVe": {
-          "texto": "As serras de Rui Vaz e do Pico da Antónia formam um dos ecossistemas de montanha mais importantes do país.",
-          "trecho": "As serras de Rui Vaz e\nSerra do Pico de Antónia, integradas num parque nacional,\ncompreendem um dos mais importantes ecossistemas\nmontanhosos",
-          "url": "https://www.pdc.org/wp-content/uploads/2024/07/SAO-DOMINGOS-PT.pdf"
-        },
-        "paraQuem": "Para todos, inclusive quem não caminha muito.",
         "combinaCom": [
           "sao-lourenco-dos-orgaos-jardim-botanico"
         ]
@@ -1474,9 +1349,7 @@
           "url": "https://www.barcelo.com/guia-turismo/en/cape-verde/praia-cabo-verde/things-to-do/aguas-belas/"
         },
         "paraQuem": "Para quem gosta de mar e aceita passeio de barco pequeno.",
-        "combinaCom": [
-          "ribeira-da-barca-vila"
-        ]
+        "combinaCom": []
       },
       "observacoes": [
         "Um guia fala em cerca de 30 minutos de barco e outro em uma hora e meia de passeio; combine com o barqueiro."

@@ -106,7 +106,7 @@ recuperar() {
   printf '%s\n' "$senha" >"$DADOS/segredos/senha-backup.txt"
   [ -f "$DADOS/segredos/rclone.conf" ] || ligar_onedrive
   # Ninguém mais grava enquanto os arquivos voltam
-  compose stop publicador backup
+  compose stop publicador backup surpresas
   compose run --rm --entrypoint node backup /repo/servidor/tarefas/recuperar.mjs
   compose up -d
 }

@@ -44,6 +44,17 @@ export function AppHeader({ compact = false }: { compact?: boolean }) {
           >
             {t('nav.trips')}
           </Link>
+          <Link
+            to="/surpresa"
+            className={cn(
+              'inline-flex min-h-9 items-center rounded-lg px-3 text-sm font-medium transition-colors',
+              location.pathname.startsWith('/surpresa')
+                ? 'bg-surface-muted text-ink'
+                : 'text-ink-muted hover:bg-surface-muted/60 hover:text-ink',
+            )}
+          >
+            {t('nav.surprise')}
+          </Link>
         </nav>
       </div>
 

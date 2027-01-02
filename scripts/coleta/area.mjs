@@ -113,6 +113,35 @@ export function distanciaDoContornoM({ lat, lng }, aneis) {
 /** O contorno é simplificado: praia, ilhota e porto podem cair um pouco para fora dele. */
 export const FOLGA_DO_CONTORNO_M = 3000;
 
+/** Quanto, em graus (perto de 2 km), o ponto pode passar da caixa que cerca uma ilha. */
+const MARGEM_DA_ILHA = 0.02;
+
+/**
+ * Ilha pequena (Capri, Tremiti) não está no contorno. A caixa de cidade (`[sul, oeste, norte,
+ * leste]`) cujo meio cai longe dele cerca uma ilha destas.
+ */
+export function caixasDeIlha(caixas, contorno) {
+  return caixas.filter(([sul, oeste, norte, leste]) => {
+    const meio = { lat: (sul + norte) / 2, lng: (oeste + leste) / 2 };
+    return (distanciaDoContornoM(meio, contorno) ?? 0) > FOLGA_DO_CONTORNO_M;
+  });
+}
+
+/** Como `distanciaDoContornoM`, mas o que está numa ilha cercada (`caixasDeIlha`) é do país. */
+export function longeDoContornoM(ponto, contorno, ilhas = []) {
+  const longe = distanciaDoContornoM(ponto, contorno);
+  if (longe === null || longe <= FOLGA_DO_CONTORNO_M) return longe;
+  const { lat, lng } = ponto;
+  const naIlha = ilhas.some(
+    ([sul, oeste, norte, leste]) =>
+      lat >= sul - MARGEM_DA_ILHA &&
+      lat <= norte + MARGEM_DA_ILHA &&
+      lng >= oeste - MARGEM_DA_ILHA &&
+      lng <= leste + MARGEM_DA_ILHA,
+  );
+  return naIlha ? 0 : longe;
+}
+
 /** `area` em candidatos.json vale mais; sem ela, o retângulo do país. */
 export function areaDoGuia(pais, informada, { qualquerTamanho = false } = {}) {
   const exemplo = '"area": { "south": 41.8, "west": 18.4, "north": 43.6, "east": 20.4 }';

@@ -1,0 +1,3074 @@
+{
+ "schemaVersion": "bordo-country-master-v2",
+ "part": "region_places",
+ "countryCode": "SK",
+ "regionId": "norte-zilina-orava-liptov",
+ "checkedAt": "2027-01-02",
+ "places": [
+  {
+   "slug": "oravsky-podzamok-castelo-de-orava",
+   "slugColeta": "castelo-de-orava",
+   "regionId": "norte-zilina-orava-liptov",
+   "name": "Castelo de Orava",
+   "localName": "Oravský hrad",
+   "city": "Oravský Podzámok",
+   "baseCity": "Žilina",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 45.2,
+   "category": "monument",
+   "isUnesco": false,
+   "lat": 49.2618,
+   "lng": 19.3588,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Um dos castelos mais famosos da Eslováquia, no alto sobre o rio Orava.",
+   "practicalTips": "",
+   "wikipediaTitle": "Orava Castle",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 1,
+    "panoramicsAndPhoto": 7,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 8,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 10,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 5,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 60,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Orava_Castle"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "zilina-budatinsky-zamok",
+   "slugColeta": "budatinsky-zamok",
+   "regionId": "norte-zilina-orava-liptov",
+   "name": "Budatínsky zámok",
+   "localName": "Budatínsky zámok",
+   "city": "Žilina",
+   "baseCity": "Žilina",
+   "isOutsideBaseCity": false,
+   "distanceFromBaseKm": 1.5,
+   "category": "monument",
+   "isUnesco": false,
+   "lat": 49.23625,
+   "lng": 18.7347,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Castelo de Budatín, em Žilina, com exposições do museu da região.",
+   "practicalTips": "",
+   "wikipediaTitle": "Budatín Castle",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 1,
+    "panoramicsAndPhoto": 7,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 8,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 6,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 5,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 60,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Budat%C3%ADn_Castle"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "lietavska-svinna-babkov-castelo-de-lietava",
+   "slugColeta": "castelo-de-lietava",
+   "regionId": "norte-zilina-orava-liptov",
+   "name": "Castelo de Lietava",
+   "localName": "Lietava",
+   "city": "Lietavská Svinná-Babkov",
+   "baseCity": "Žilina",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 8.1,
+   "category": "monument",
+   "isUnesco": false,
+   "lat": 49.160004,
+   "lng": 18.685,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Grande ruína de castelo perto de Žilina.",
+   "practicalTips": "",
+   "wikipediaTitle": "Lietava Castle",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 1,
+    "panoramicsAndPhoto": 7,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 8,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 6,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 5,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 60,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lietava_Castle"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "likavka-likava",
+   "slugColeta": "likava",
+   "regionId": "norte-zilina-orava-liptov",
+   "name": "Likava",
+   "localName": "Likava",
+   "city": "Likavka",
+   "baseCity": "Žilina",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 43.6,
+   "category": "monument",
+   "isUnesco": false,
+   "lat": 49.1053,
+   "lng": 19.3119,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Ruína de castelo em Likavka, perto de Ružomberok.",
+   "practicalTips": "",
+   "wikipediaTitle": "Likava Castle",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 1,
+    "panoramicsAndPhoto": 7,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 8,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 5,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 60,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Likava_Castle"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "castelo-de-blatnica",
+   "slugColeta": "castelo-de-blatnica",
+   "regionId": "norte-zilina-orava-liptov",
+   "name": "Castelo de Blatnica",
+   "localName": "Blatnica",
+   "city": "Blatnica",
+   "baseCity": "Žilina",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 34.2,
+   "category": "monument",
+   "isUnesco": false,
+   "lat": 48.94722,
+   "lng": 18.947499,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Ruína na mata, acessível a pé por trilha marcada.",
+   "practicalTips": "",
+   "wikipediaTitle": "Blatnica Castle",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 1,
+    "panoramicsAndPhoto": 7,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 8,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 7
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 5,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 60,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Blatnica_Castle"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "castelo-de-strecno",
+   "slugColeta": "castelo-de-strecno",
+   "regionId": "norte-zilina-orava-liptov",
+   "name": "Castelo de Strečno",
+   "localName": "Strečno",
+   "city": "Strečno",
+   "baseCity": "Žilina",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 10.4,
+   "category": "monument",
+   "isUnesco": false,
+   "lat": 49.1746,
+   "lng": 18.8625,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Castelo de Strečno, num morro, com museu da região.",
+   "practicalTips": "",
+   "wikipediaTitle": "Strečno Castle",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 1,
+    "panoramicsAndPhoto": 7,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 8,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 5,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 60,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Stre%C4%8Dno_Castle"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "sklabinsky-podzamok-sklabina",
+   "slugColeta": "sklabina",
+   "regionId": "norte-zilina-orava-liptov",
+   "name": "Sklabiňa",
+   "localName": "Sklabiňa",
+   "city": "Sklabinský Podzámok",
+   "baseCity": "Žilina",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 27.7,
+   "category": "monument",
+   "isUnesco": false,
+   "lat": 49.0547,
+   "lng": 19.0192,
+   "posicaoSituacao": "em_duvida",
+   "address": "",
+   "gem": null,
+   "summary": "Ruína medieval perto do povoado de Sklabiňa.",
+   "practicalTips": "",
+   "wikipediaTitle": "Sklabiňa Castle",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 1,
+    "panoramicsAndPhoto": 7,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 8,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 4,
+    "hiddenGem": 7
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 5,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 60,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sklabi%C5%88a_Castle"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "hricovske-podhradie-hricov",
+   "slugColeta": "hricov",
+   "regionId": "norte-zilina-orava-liptov",
+   "name": "Hričov",
+   "localName": "Hričov",
+   "city": "Hričovské Podhradie",
+   "baseCity": "Žilina",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 8.8,
+   "category": "monument",
+   "isUnesco": false,
+   "lat": 49.211475,
+   "lng": 18.619996,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Ruína de castelo em conservação por voluntários.",
+   "practicalTips": "",
+   "wikipediaTitle": "Hričov (hrad)",
+   "wikipediaLang": "sk",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 1,
+    "panoramicsAndPhoto": 7,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 8,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 3,
+    "hiddenGem": 7
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 5,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 60,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://www.hradhricov.sk/"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "martin-muzeum-slovenskej-dediny",
+   "slugColeta": "muzeum-slovenskej-dediny",
+   "regionId": "norte-zilina-orava-liptov",
+   "name": "Múzeum slovenskej dediny",
+   "localName": "Múzeum slovenskej dediny",
+   "city": "Martin",
+   "baseCity": "Žilina",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 24.7,
+   "category": "museum",
+   "isUnesco": false,
+   "lat": 49.0383,
+   "lng": 18.9283,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Grande museu a céu aberto das casas e do campo eslovacos, em Martin.",
+   "practicalTips": "",
+   "wikipediaTitle": "Museum of the Slovak Village",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 7,
+    "museums": 8,
+    "panoramicsAndPhoto": 3,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 4,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 90,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Museum_of_the_Slovak_Village"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "ruzomberok-liptovske-muzeum",
+   "slugColeta": "liptovske-muzeum",
+   "regionId": "norte-zilina-orava-liptov",
+   "name": "Liptovské múzeum",
+   "localName": "Liptovské múzeum",
+   "city": "Ružomberok",
+   "baseCity": "Žilina",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 43.6,
+   "category": "museum",
+   "isUnesco": false,
+   "lat": 49.08121,
+   "lng": 19.29791,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Museu do Liptov, com vários locais de exposição.",
+   "practicalTips": "",
+   "wikipediaTitle": "Liptovské múzeum",
+   "wikipediaLang": "sk",
+   "scores": {
+    "historyAndCulture": 7,
+    "museums": 8,
+    "panoramicsAndPhoto": 3,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 4,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 4,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 90,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "http://www.liptovskemuzeum.sk"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "liptovsky-mikulas-slovenske-muzeum-ochrany-prirody-a-jaskyniarstva",
+   "slugColeta": "slovenske-muzeum-ochrany-prirody-a-jaskyniarstva",
+   "regionId": "norte-zilina-orava-liptov",
+   "name": "Slovenské múzeum ochrany prírody a jaskyniarstva",
+   "localName": "Slovenské múzeum ochrany prírody a jaskyniarstva",
+   "city": "Liptovský Mikuláš",
+   "baseCity": "Žilina",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 65.7,
+   "category": "museum",
+   "isUnesco": false,
+   "lat": 49.082387,
+   "lng": 19.616939,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Museu das cavernas e da natureza protegida, em Liptovský Mikuláš.",
+   "practicalTips": "",
+   "wikipediaTitle": null,
+   "wikipediaLang": null,
+   "scores": {
+    "historyAndCulture": 7,
+    "museums": 8,
+    "panoramicsAndPhoto": 3,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 4,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 90,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://www.smopaj.sk/en"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "demanovska-jaskyna-slobody",
+   "slugColeta": "demanovska-jaskyna-slobody",
+   "regionId": "norte-zilina-orava-liptov",
+   "name": "Demänovská jaskyňa Slobody",
+   "localName": "Demänovská jaskyňa Slobody",
+   "city": "Demänovská Dolina",
+   "baseCity": "Žilina",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 66.4,
+   "category": "park",
+   "isUnesco": false,
+   "lat": 48.998254,
+   "lng": 19.585168,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "A caverna mais visitada da Eslováquia, nos Baixos Tatras.",
+   "practicalTips": "",
+   "wikipediaTitle": "Demänovská Cave of Liberty",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 2,
+    "museums": 0,
+    "panoramicsAndPhoto": 5,
+    "natureAndOutdoors": 8,
+    "architectureAndTowns": 1,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 8,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 9,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 5,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 90,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dem%C3%A4novsk%C3%A1_Cave_of_Liberty"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "demanovska-ladova-jaskyna",
+   "slugColeta": "demanovska-ladova-jaskyna",
+   "regionId": "norte-zilina-orava-liptov",
+   "name": "Demänovská ľadová jaskyňa",
+   "localName": "Demänovská ľadová jaskyňa",
+   "city": "Demänovská Dolina",
+   "baseCity": "Žilina",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 65.6,
+   "category": "park",
+   "isUnesco": false,
+   "lat": 49.01611,
+   "lng": 19.58306,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Caverna de gelo no vale de Demänová.",
+   "practicalTips": "",
+   "wikipediaTitle": "Demänovská Ice Cave",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 2,
+    "museums": 0,
+    "panoramicsAndPhoto": 5,
+    "natureAndOutdoors": 8,
+    "architectureAndTowns": 1,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 8,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 6,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 5,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 90,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dem%C3%A4novsk%C3%A1_Ice_Cave"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "liptovsky-mikulas-liptovska-mara",
+   "slugColeta": "liptovska-mara",
+   "regionId": "norte-zilina-orava-liptov",
+   "name": "Liptovská Mara",
+   "localName": "Liptovská Mara",
+   "city": "Liptovský Mikuláš",
+   "baseCity": "Žilina",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 56.2,
+   "category": "experience",
+   "isUnesco": false,
+   "lat": 49.0986,
+   "lng": 19.4887,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Grande represa do Liptov, área de lazer na água.",
+   "practicalTips": "",
+   "wikipediaTitle": "Liptovská Mara",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 4,
+    "museums": 0,
+    "panoramicsAndPhoto": 5,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 3,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 5,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 6,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 90,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Liptovsk%C3%A1_Mara"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "terchova-janosikove-diery",
+   "slugColeta": "janosikove-diery",
+   "regionId": "norte-zilina-orava-liptov",
+   "name": "Jánošíkove diery",
+   "localName": "Jánošíkove diery",
+   "city": "Terchová",
+   "baseCity": "Žilina",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 24.4,
+   "category": "park",
+   "isUnesco": false,
+   "lat": 49.25023,
+   "lng": 19.0733,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Desfiladeiro pitoresco em Terchová.",
+   "practicalTips": "",
+   "wikipediaTitle": "Jánošíkove diery",
+   "wikipediaLang": "sk",
+   "scores": {
+    "historyAndCulture": 2,
+    "museums": 0,
+    "panoramicsAndPhoto": 5,
+    "natureAndOutdoors": 8,
+    "architectureAndTowns": 1,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 8,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 5,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 90,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Little_Fatra"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "liptovska-sielnica-havranok",
+   "slugColeta": "havranok",
+   "regionId": "norte-zilina-orava-liptov",
+   "name": "Havránok",
+   "localName": "Havránok",
+   "city": "Liptovská Sielnica",
+   "baseCity": "Žilina",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 55.6,
+   "category": "attraction",
+   "isUnesco": false,
+   "lat": 49.105,
+   "lng": 19.4823,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Museu a céu aberto num povoado celta reconstruído.",
+   "practicalTips": "",
+   "wikipediaTitle": "Havránok",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 6,
+    "museums": 1,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 1,
+    "architectureAndTowns": 6,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 5,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 45,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Havr%C3%A1nok"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "liptovsky-mikulas-aquapark-tatralandia",
+   "slugColeta": "aquapark-tatralandia",
+   "regionId": "norte-zilina-orava-liptov",
+   "name": "Aquapark Tatralandia",
+   "localName": "Aquapark Tatralandia",
+   "city": "Liptovský Mikuláš",
+   "baseCity": "Žilina",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 61.9,
+   "category": "attraction",
+   "isUnesco": false,
+   "lat": 49.105638,
+   "lng": 19.570908,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Grande parque aquático em Liptovský Mikuláš, aberto o ano todo.",
+   "practicalTips": "",
+   "wikipediaTitle": "Aquapark Tatralandia",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 6,
+    "museums": 1,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 1,
+    "architectureAndTowns": 6,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 5,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 45,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Aquapark_Tatralandia"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "liptovsky-mikulas-zoo-kontakt",
+   "slugColeta": "zoo-kontakt",
+   "regionId": "norte-zilina-orava-liptov",
+   "name": "Zoo Kontakt",
+   "localName": "Zoo Kontakt",
+   "city": "Liptovský Mikuláš",
+   "baseCity": "Žilina",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 62,
+   "category": "attraction",
+   "isUnesco": false,
+   "lat": 49.1039,
+   "lng": 19.5721,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Parque familiar com animais e brinquedos.",
+   "practicalTips": "",
+   "wikipediaTitle": null,
+   "wikipediaLang": null,
+   "scores": {
+    "historyAndCulture": 6,
+    "museums": 1,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 1,
+    "architectureAndTowns": 6,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 5,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 4,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 45,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://zookontakt.sk/"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "demanovska-dolina-chopok",
+   "slugColeta": "chopok",
+   "regionId": "norte-zilina-orava-liptov",
+   "name": "Chopok",
+   "localName": "Chopok",
+   "city": "Demänovská Dolina",
+   "baseCity": "Žilina",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 69.5,
+   "category": "park",
+   "isUnesco": false,
+   "lat": 48.94301,
+   "lng": 19.59313,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Pico dos Baixos Tatras com vista dos Altos Tatras.",
+   "practicalTips": "",
+   "wikipediaTitle": "Chopok",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 2,
+    "museums": 0,
+    "panoramicsAndPhoto": 5,
+    "natureAndOutdoors": 8,
+    "architectureAndTowns": 1,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 8,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 8,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 5,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 90,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chopok"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "terchova-vratna-dolina",
+   "slugColeta": "vratna-dolina",
+   "regionId": "norte-zilina-orava-liptov",
+   "name": "Vrátna dolina",
+   "localName": "Vrátna dolina",
+   "city": "Terchová",
+   "baseCity": "Žilina",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 21.4,
+   "category": "park",
+   "isUnesco": false,
+   "lat": 49.227222,
+   "lng": 19.033333,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Vale da Malá Fatra com teleférico, esqui e trilhas.",
+   "practicalTips": "",
+   "wikipediaTitle": "Vrátna dolina",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 2,
+    "museums": 0,
+    "panoramicsAndPhoto": 5,
+    "natureAndOutdoors": 8,
+    "architectureAndTowns": 1,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 8,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 8,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 5,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 90,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vr%C3%A1tna_dolina"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "terchova-velky-rozsutec",
+   "slugColeta": "velky-rozsutec",
+   "regionId": "norte-zilina-orava-liptov",
+   "name": "Veľký Rozsutec",
+   "localName": "Veľký Rozsutec",
+   "city": "Terchová",
+   "baseCity": "Žilina",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 26.1,
+   "category": "park",
+   "isUnesco": false,
+   "lat": 49.2316,
+   "lng": 19.0985,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Pico rochoso da Malá Fatra, subida conhecida saindo de Štefanová.",
+   "practicalTips": "",
+   "wikipediaTitle": "Veľký Rozsutec",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 2,
+    "museums": 0,
+    "panoramicsAndPhoto": 5,
+    "natureAndOutdoors": 8,
+    "architectureAndTowns": 1,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 8,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 6,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 5,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 90,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ve%C4%BEk%C3%BD_Rozsutec"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "vysny-kubin-velky-choc",
+   "slugColeta": "velky-choc",
+   "regionId": "norte-zilina-orava-liptov",
+   "name": "Veľký Choč",
+   "localName": "Veľký Choč",
+   "city": "Vyšný Kubín",
+   "baseCity": "Žilina",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 44.6,
+   "category": "park",
+   "isUnesco": false,
+   "lat": 49.15097,
+   "lng": 19.34341,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Pico de caminhada com vista para todos os lados.",
+   "practicalTips": "",
+   "wikipediaTitle": "Veľký Choč",
+   "wikipediaLang": "sk",
+   "scores": {
+    "historyAndCulture": 2,
+    "museums": 0,
+    "panoramicsAndPhoto": 5,
+    "natureAndOutdoors": 8,
+    "architectureAndTowns": 1,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 8,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 5,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 90,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Cho%C4%8D_Mountains"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "blatnica-gaderska-dolina",
+   "slugColeta": "gaderska-dolina",
+   "regionId": "norte-zilina-orava-liptov",
+   "name": "Gaderská dolina",
+   "localName": "Gaderská dolina",
+   "city": "Blatnica",
+   "baseCity": "Žilina",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 36.6,
+   "category": "park",
+   "isUnesco": false,
+   "lat": 48.94361,
+   "lng": 19.00611,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Vale de caminhada entre os picos da Grande Fatra.",
+   "practicalTips": "",
+   "wikipediaTitle": "Gader Valley",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 2,
+    "museums": 0,
+    "panoramicsAndPhoto": 5,
+    "natureAndOutdoors": 8,
+    "architectureAndTowns": 1,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 8,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 5,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 90,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gader_Valley"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "kvacany-kvacianska-dolina",
+   "slugColeta": "kvacianska-dolina",
+   "regionId": "norte-zilina-orava-liptov",
+   "name": "Kvačianska dolina",
+   "localName": "Kvačianska dolina",
+   "city": "Kvačany",
+   "baseCity": "Žilina",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 58.4,
+   "category": "park",
+   "isUnesco": false,
+   "lat": 49.1947,
+   "lng": 19.5417,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Vale com antigos moinhos de água, bom para crianças.",
+   "practicalTips": "",
+   "wikipediaTitle": "Kvačianska dolina",
+   "wikipediaLang": "sk",
+   "scores": {
+    "historyAndCulture": 2,
+    "museums": 0,
+    "panoramicsAndPhoto": 5,
+    "natureAndOutdoors": 8,
+    "architectureAndTowns": 1,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 8,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 5,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 90,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Cho%C4%8D_Mountains"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "sutovo-sutovsky-vodopad",
+   "slugColeta": "sutovsky-vodopad",
+   "regionId": "norte-zilina-orava-liptov",
+   "name": "Šútovský vodopád",
+   "localName": "Šútovský vodopád",
+   "city": "Šútovo",
+   "baseCity": "Žilina",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 26.3,
+   "category": "experience",
+   "isUnesco": false,
+   "lat": 49.158501,
+   "lng": 19.086872,
+   "posicaoSituacao": "em_duvida",
+   "address": "",
+   "gem": null,
+   "summary": "A quarta cachoeira mais alta da Eslováquia.",
+   "practicalTips": "",
+   "wikipediaTitle": null,
+   "wikipediaLang": null,
+   "scores": {
+    "historyAndCulture": 4,
+    "museums": 0,
+    "panoramicsAndPhoto": 5,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 3,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 5,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 90,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Little_Fatra"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "izipovce-prosiecka-dolina-2",
+   "slugColeta": "prosiecka-dolina-2",
+   "regionId": "norte-zilina-orava-liptov",
+   "name": "Prosiecka Dolina",
+   "localName": "Prosiecka Dolina",
+   "city": "Ižipovce",
+   "baseCity": "Žilina",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 55.1,
+   "category": "park",
+   "isUnesco": false,
+   "lat": 49.145535,
+   "lng": 19.488065,
+   "posicaoSituacao": "em_duvida",
+   "address": "",
+   "gem": null,
+   "summary": "Um dos vales mais bonitos da Eslováquia.",
+   "practicalTips": "",
+   "wikipediaTitle": null,
+   "wikipediaLang": null,
+   "scores": {
+    "historyAndCulture": 2,
+    "museums": 0,
+    "panoramicsAndPhoto": 5,
+    "natureAndOutdoors": 8,
+    "architectureAndTowns": 1,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 8,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 5,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 90,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Cho%C4%8D_Mountains"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "sulovske-skaly-2",
+   "slugColeta": "sulovske-skaly-2",
+   "regionId": "norte-zilina-orava-liptov",
+   "name": "Súľovské skaly",
+   "localName": "Súľovské skaly",
+   "city": "Súľov-Hradná",
+   "baseCity": "Žilina",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 13.1,
+   "category": "park",
+   "isUnesco": false,
+   "lat": 49.161922,
+   "lng": 18.586053,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Rochas em forma de torres e agulhas perto de Žilina.",
+   "practicalTips": "",
+   "wikipediaTitle": "Súľov Rocks",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 2,
+    "museums": 0,
+    "panoramicsAndPhoto": 5,
+    "natureAndOutdoors": 8,
+    "architectureAndTowns": 1,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 8,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 5,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 90,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/S%C3%BA%C4%BEov_Rocks"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "zilina-katedrala-najsvatejsej-trojice",
+   "slugColeta": "katedrala-najsvatejsej-trojice",
+   "regionId": "norte-zilina-orava-liptov",
+   "name": "Katedrála Najsvätejšej Trojice",
+   "localName": "Katedrála Najsvätejšej Trojice",
+   "city": "Žilina",
+   "baseCity": "Žilina",
+   "isOutsideBaseCity": false,
+   "distanceFromBaseKm": 0.2,
+   "category": "church",
+   "isUnesco": false,
+   "lat": 49.2242,
+   "lng": 18.7408,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Catedral de Žilina, marca a silhueta da cidade.",
+   "practicalTips": "",
+   "wikipediaTitle": "Holy Trinity Cathedral, Žilina",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 7,
+    "museums": 0,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 8,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": false,
+    "publicTransportAccess": "walking",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 30,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Holy_Trinity_Cathedral,_%C5%BDilina"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "zilina-neologicka-synagoga-v-ziline",
+   "slugColeta": "neologicka-synagoga-v-ziline",
+   "regionId": "norte-zilina-orava-liptov",
+   "name": "Neologická synagóga v Žiline",
+   "localName": "Neologická synagóga v Žiline",
+   "city": "Žilina",
+   "baseCity": "Žilina",
+   "isOutsideBaseCity": false,
+   "distanceFromBaseKm": 0.2,
+   "category": "church",
+   "isUnesco": false,
+   "lat": 49.224722,
+   "lng": 18.737222,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Antiga sinagoga de Žilina, restaurada como espaço cultural.",
+   "practicalTips": "",
+   "wikipediaTitle": "New Synagogue (Žilina)",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 7,
+    "museums": 0,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 8,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 6,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": false,
+    "publicTransportAccess": "walking",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 30,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/New_Synagogue_(%C5%BDilina)"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "zilina-kostol-svateho-stefana-krala-2",
+   "slugColeta": "kostol-svateho-stefana-krala-2",
+   "regionId": "norte-zilina-orava-liptov",
+   "name": "Kostol svätého Štefana Kráľa",
+   "localName": "Kostol svätého Štefana Kráľa",
+   "city": "Žilina",
+   "baseCity": "Žilina",
+   "isOutsideBaseCity": false,
+   "distanceFromBaseKm": 1.2,
+   "category": "church",
+   "isUnesco": false,
+   "lat": 49.216047,
+   "lng": 18.727011,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "A construção histórica mais antiga de Žilina.",
+   "practicalTips": "",
+   "wikipediaTitle": "Church of Saint Stephen the King",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 7,
+    "museums": 0,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 8,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 4,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": false,
+    "publicTransportAccess": "walking",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 30,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Church_of_Saint_Stephen_the_King"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "narodny-cintorin-v-martine",
+   "slugColeta": "narodny-cintorin-v-martine",
+   "regionId": "norte-zilina-orava-liptov",
+   "name": "Národný cintorín v Martine",
+   "localName": "Národný cintorín v Martine",
+   "city": "Martin",
+   "baseCity": "Žilina",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 22.6,
+   "category": "memorial",
+   "isUnesco": false,
+   "lat": 49.0606,
+   "lng": 18.9258,
+   "posicaoSituacao": "em_duvida",
+   "address": "",
+   "gem": null,
+   "summary": "Cemitério nacional, onde descansam nomes da história eslovaca.",
+   "practicalTips": "",
+   "wikipediaTitle": "National Cemetery in Martin",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 6,
+    "museums": 0,
+    "panoramicsAndPhoto": 4,
+    "natureAndOutdoors": 3,
+    "architectureAndTowns": 3,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 6,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 4,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 45,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/National_Cemetery_in_Martin"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "lestiny-evanjelicky-a-v-kostol-4",
+   "slugColeta": "evanjelicky-a-v-kostol-4",
+   "regionId": "norte-zilina-orava-liptov",
+   "name": "Evanjelický a. v. kostol",
+   "localName": "Evanjelický a. v. kostol",
+   "city": "Leštiny",
+   "baseCity": "Žilina",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 44.5,
+   "category": "church",
+   "isUnesco": false,
+   "lat": 49.188667,
+   "lng": 19.349483,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Igreja articular de madeira de Leštiny.",
+   "practicalTips": "",
+   "wikipediaTitle": "Wooden articular church of Leštiny",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 7,
+    "museums": 0,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 8,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 30,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Wooden_articular_church_of_Le%C5%A1tiny"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "tvrdosin-kostol-vsetkych-svatych-3",
+   "slugColeta": "kostol-vsetkych-svatych-3",
+   "regionId": "norte-zilina-orava-liptov",
+   "name": "Kostol Všetkých svätých",
+   "localName": "Kostol Všetkých svätých",
+   "city": "Tvrdošín",
+   "baseCity": "Žilina",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 60.8,
+   "category": "church",
+   "isUnesco": false,
+   "lat": 49.336667,
+   "lng": 19.559167,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Igreja de madeira de Todos os Santos, em Tvrdošín.",
+   "practicalTips": "",
+   "wikipediaTitle": "Church of All Saints of Tvrdošín",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 7,
+    "museums": 0,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 8,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 30,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Church_of_All_Saints_of_Tvrdo%C5%A1%C3%ADn"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "ruzomberok-vlkolinec",
+   "slugColeta": "vlkolinec",
+   "regionId": "norte-zilina-orava-liptov",
+   "name": "Vlkolínec",
+   "localName": "Vlkolínec",
+   "city": "Ružomberok",
+   "baseCity": "Žilina",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 44.2,
+   "category": "village",
+   "isUnesco": false,
+   "lat": 49.0393,
+   "lng": 19.2783,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Povoado de casas de troncos, Patrimônio Mundial.",
+   "practicalTips": "",
+   "wikipediaTitle": "Vlkolínec",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 6,
+    "museums": 1,
+    "panoramicsAndPhoto": 7,
+    "natureAndOutdoors": 3,
+    "architectureAndTowns": 8,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 7,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 8,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 90,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vlkol%C3%ADnec"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte",
+   "area": {
+    "tipo": "povoado",
+    "rua": "Mais de 45 casas de troncos, um campanário de madeira e uma capela barroca",
+    "fama": "Patrimônio Mundial da UNESCO desde 1993"
+   }
+  }
+ ]
+}

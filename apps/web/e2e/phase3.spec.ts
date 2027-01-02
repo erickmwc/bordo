@@ -8,7 +8,6 @@ test.describe('Fase 3 — Gastos, Câmbio Honesto e Aba Descobrir Offline', () =
     context,
   }, testInfo) => {
     const projectName = testInfo.project.name;
-    const isDesktop = projectName === 'desktop-1440';
 
     // 1. Abrir app e carregar viagem de demonstração (também pré-aquece os 5 catálogos offline)
     await page.goto('/');
@@ -129,24 +128,23 @@ test.describe('Fase 3 — Gastos, Câmbio Honesto e Aba Descobrir Offline', () =
     // adicionar um lugar ao roteiro e confirmar que aparece no dia e no mapa!
     await context.setOffline(true);
 
-    if (isDesktop) {
-      await page.getByRole('link', { name: 'Descobrir' }).first().click();
-    } else {
-      await page.getByTestId('mobile-nav-more').click();
-      await page.getByRole('link', { name: 'Descobrir' }).first().click();
-    }
+    await page.locator('a[href$="/discover"]:visible').first().click();
 
     await expect(page).toHaveURL(/\/discover/);
     await expect(page.getByRole('heading', { name: /Descobrir lugares/i })).toBeVisible();
     await expect(page.getByTestId('discover-attribution-footer')).toContainText(/Wikidata \(CC0/i);
     await expect(page.getByTestId('discover-attribution-footer')).toContainText(/Wikipedia \(CC BY-SA/i);
 
-    // Filtrar por Praga para validar o filtro tcheco
-    await page.getByTestId('discover-city-select').selectOption('Praga');
+    // Praga pela busca, que também acha cidade sem internet
+    await page.getByTestId('discover-home-search').fill('praga');
+    await page.getByTestId('discover-home-results').getByTestId('discover-city-Praga').click();
     await expect(page.getByTestId('discover-cards-grid').locator('[data-testid^="discover-card-"]').first()).toBeVisible();
 
-    // Filtrar por Budapeste
-    await page.getByTestId('discover-city-select').selectOption('Budapeste');
+    // Budapeste pelo país
+    await page.getByTestId('discover-crumb-home').click();
+    await page.getByTestId('discover-trip-country-HU').click();
+    await page.getByTestId('discover-city-Budapeste').click();
+    await expect(page.getByTestId('city-page')).toContainText('Budapeste');
     const firstBudapestCard = page
       .getByTestId('discover-cards-grid')
       .locator('[data-testid^="discover-card-"]')

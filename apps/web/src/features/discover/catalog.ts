@@ -12,7 +12,7 @@ import { haversineKm } from '@bordo/core';
 import { db } from '@/db/database';
 
 /** Lista de fallback caso o índice ainda não tenha sido carregado (novos países vêm dinamicamente de countries-index.json) */
-export const SUPPORTED_RECOMMENDATION_COUNTRIES = ['BA', 'RS', 'HU', 'PL', 'CZ', 'PT', 'AT', 'ES', 'ME', 'CV', 'MT', 'AR', 'MK', 'BR-AL'] as const;
+export const SUPPORTED_RECOMMENDATION_COUNTRIES = ['BA', 'RS', 'HU', 'PL', 'CZ', 'PT', 'AT', 'ES', 'ME', 'CV', 'MT', 'AR', 'MK', 'CO', 'SI', 'BG', 'BR-AL'] as const;
 export type SupportedRecommendationCountry = string;
 
 export type DiscoverCategory =
@@ -57,6 +57,17 @@ export interface CountryIndexEntry {
   sizeKb: number;
   contentHash: string;
   generatedAt: string;
+  /** Ausentes em índice gravado no aparelho por uma versão antiga do app */
+  cover?: CountryIndexCover | null;
+  /** Cidades-base do guia: nome, latitude, longitude e quantos lugares */
+  cities?: Array<[name: string, lat: number, lng: number, places: number]>;
+}
+
+export interface CountryIndexCover {
+  url: string;
+  author: string | null;
+  license: string | null;
+  place: string;
 }
 
 export interface CountriesIndexDocument {
@@ -79,7 +90,7 @@ export interface CountryMonthlyInfo {
   month: number;
   season: 'spring' | 'summer' | 'autumn' | 'winter';
   avgTempC: { min: number; max: number };
-  crowdLevel: 'low' | 'medium' | 'high';
+  crowdLevel: 'low' | 'medium' | 'high' | 'peak';
   priceLevel: 'low' | 'medium' | 'high';
   overallScore: number;
   highlights: string[];
@@ -100,7 +111,7 @@ export interface CountryRegionInfo {
 
 export interface CountryFoodCultureItem {
   name: string;
-  type: 'dish' | 'dessert' | 'coffee' | 'drink' | 'shopping' | 'experience';
+  type: 'dish' | 'snack' | 'dessert' | 'coffee' | 'drink' | 'product' | 'shopping' | 'experience';
   description: string;
   avgPriceBam?: string;
   avgPriceLocal?: string | null;
@@ -468,6 +479,30 @@ export async function listDownloadedCountryPacks(): Promise<Map<string, Download
 }
 
 /**
+ * Guia incompleto não pode derrubar a tela: lista que falta vira vazia e mês sem os números sai.
+ * Vale também para os guias que já estão no aparelho.
+ */
+export function withCompleteOverview(
+  catalog: CountryRecommendationCatalog,
+): CountryRecommendationCatalog {
+  const { overview } = catalog;
+  if (!overview) return catalog;
+  return {
+    ...catalog,
+    overview: {
+      ...overview,
+      regions: overview.regions ?? [],
+      localFoodAndCulture: overview.localFoodAndCulture ?? [],
+      monthlyCalendar: (overview.monthlyCalendar ?? []).filter(
+        (m) =>
+          m.avgTempC &&
+          [m.highlights, m.warnings, m.events].every((list) => Array.isArray(list)),
+      ),
+    },
+  };
+}
+
+/**
  * Lê um pacote de país APENAS do armazenamento local (memória -> Dexie), sem rede.
  */
 export async function getLocalCountryPack(
@@ -482,8 +517,9 @@ export async function getLocalCountryPack(
     try {
       const parsed = JSON.parse(stored.value) as CountryRecommendationCatalog;
       if (parsed && Array.isArray(parsed.places)) {
-        memoryCache.set(cc, parsed);
-        return parsed;
+        const catalog = withCompleteOverview(parsed);
+        memoryCache.set(cc, catalog);
+        return catalog;
       }
     } catch {
       // Cache corrompido
@@ -545,10 +581,11 @@ export async function downloadCountryPack(
   }
 
   const rawText = new TextDecoder('utf-8').decode(buffer);
-  const data = JSON.parse(rawText) as CountryRecommendationCatalog;
-  if (!data || !Array.isArray(data.places)) {
+  const parsed = JSON.parse(rawText) as CountryRecommendationCatalog;
+  if (!parsed || !Array.isArray(parsed.places)) {
     throw new Error(`Arquivo do guia ${cc} inválido.`);
   }
+  const data = withCompleteOverview(parsed);
 
   const meta: DownloadedPackMeta = {
     code: cc,

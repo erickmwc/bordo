@@ -29,6 +29,8 @@ export const COUNTRY_DEFAULT_CURRENCY: Record<string, string> = {
   PT: 'EUR',
   ES: 'EUR',
   AT: 'EUR',
+  SI: 'EUR',
+  BG: 'EUR',
   US: 'USD',
   GB: 'GBP',
   CH: 'CHF',

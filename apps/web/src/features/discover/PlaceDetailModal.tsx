@@ -1,36 +1,19 @@
-import {
-  Accessibility,
-  AlertTriangle,
-  Award,
-  CalendarPlus,
-  Car,
-  Clock,
-  Coins,
-  ExternalLink,
-  Lightbulb,
-  MapPin,
-  Sparkles,
-  Ticket,
-  Gem,
-  Waves,
-} from 'lucide-react';
+import * as DialogPrimitive from '@radix-ui/react-dialog';
+import { AlertTriangle, Bookmark, ChevronDown, ExternalLink, Plus, X } from 'lucide-react';
+import type { ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
 import { buildGoogleMapsPlaceUrl, getMonthShortLabelPt, type PlaceScoreResult } from '@bordo/core';
-import { photoSrc } from '@/config/services';
-import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
-import { Dialog, DialogContent } from '@/components/ui/dialog';
-import type { RecommendationPlace } from './catalog';
+import { Dialog } from '@/components/ui/dialog';
+import { cn } from '@/lib/utils';
+import { formatCountryNamePt, type RecommendationPlace } from './catalog';
 import { formatCostLabel } from './catalogCandidates';
+import { CoverImage } from './CoverImage';
+import { formatDuration } from './placeFormat';
 
-function formatMinutesLabel(minutes: number): string {
-  const h = Math.floor(minutes / 60);
-  const m = minutes % 60;
-  if (h === 0) return `${m} min`;
-  if (m === 0) return `${h}h`;
-  return `${h}h${String(m).padStart(2, '0')}`;
-}
+const MONTHS = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12];
 
+/** Página de um lugar: tela cheia no celular, janela no computador. */
 export function PlaceDetailModal({
   open,
   onOpenChange,
@@ -55,254 +38,268 @@ export function PlaceDetailModal({
 
   if (!place || !scoreResult) return null;
 
+  const { logistics, seasonality, travelerFit, tide } = place;
   const gmapsUrl = buildGoogleMapsPlaceUrl(place);
-  const costLabel = place.logistics ? formatCostLabel(place.logistics, t) : null;
+  const tag = place.isUnesco
+    ? t('discover.unescoBadge')
+    : place.gem?.why
+      ? t('discover.fame.hidden_gem')
+      : null;
+  const access = [
+    travelerFit?.needsCar && t('discover.score.needsCar'),
+    travelerFit?.wheelchairFriendly && t('discover.score.wheelchair'),
+  ].filter(Boolean);
 
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
-      <DialogContent
-        title={place.name}
-        description={`${place.city} · ${t(`discover.countries.${place.countryCode}`)} · ${t(`discover.categories.${place.category}`)}`}
-        className="max-w-2xl max-h-[88vh] overflow-y-auto"
-      >
-        <div className="space-y-4" data-testid="discover-place-detail-modal">
-          {/* Foto */}
-          {place.photoUrl && (
-            <div className="relative overflow-hidden rounded-xl border border-line bg-surface-muted h-52 sm:h-60">
-              <img
-                src={photoSrc(place.photoUrl)}
-                alt={place.name}
-                className="h-full w-full object-cover"
-              />
-              <div className="absolute right-3 top-3">
-                <Badge
-                  variant={
-                    scoreResult.tier === 'perfect'
-                      ? 'seagreen'
-                      : scoreResult.tier === 'caution'
-                        ? 'danger'
-                        : 'terracotta'
-                  }
-                  className="text-xs font-bold px-2.5 py-1 shadow-sm"
-                >
-                  <Sparkles className="h-3.5 w-3.5" />
-                  {t('discover.score.badge', { score: scoreResult.total })}
-                </Badge>
-              </div>
-              {place.isUnesco && (
-                <div className="absolute left-3 top-3">
-                  <Badge variant="amber" className="bg-surface/95">
-                    <Award className="h-3 w-3" />
-                    {t('discover.unescoBadge')}
-                  </Badge>
-                </div>
-              )}
-            </div>
-          )}
-
-          {/* Resumo + endereço */}
-          {place.summary && (
-            <p className="text-sm leading-relaxed text-ink">{place.summary}</p>
-          )}
-          {place.gem?.why && (
-            <div
-              className="rounded-2xl border border-amber/40 bg-amber-soft/60 px-3.5 py-3 text-sm text-ink"
-              data-testid="discover-gem-why"
-            >
-              <p className="flex items-center gap-1.5 font-semibold">
-                <Gem className="h-4 w-4 text-amber" />
-                {t('discover.gemWhy')}
-              </p>
-              <p className="mt-1 leading-relaxed">{place.gem.why}</p>
-            </div>
-          )}
-          {place.address && (
-            <p className="text-xs text-ink-muted flex items-center gap-1.5">
-              <MapPin className="h-3.5 w-3.5 text-terracotta shrink-0" />
-              {place.address}
-              {place.isOutsideBaseCity && place.baseCity && place.distanceFromBaseKm ? (
-                <span className="text-ink font-medium">
-                  · {t('discover.score.outsideCity', { km: place.distanceFromBaseKm, base: place.baseCity })}
+      <DialogPrimitive.Portal>
+        <DialogPrimitive.Overlay className="fixed inset-0 z-50 bg-black/55" />
+        <DialogPrimitive.Content
+          aria-describedby={undefined}
+          data-testid="discover-place-detail-modal"
+          className="fixed inset-0 z-50 flex flex-col overflow-hidden bg-surface text-ink shadow-[var(--shadow-paper-lg)] sm:inset-auto sm:left-1/2 sm:top-1/2 sm:max-h-[90vh] sm:w-[calc(100vw-3rem)] sm:max-w-3xl sm:-translate-x-1/2 sm:-translate-y-1/2 sm:rounded-3xl"
+        >
+          <div className="thin-scrollbar min-h-0 flex-1 overflow-y-auto">
+            <div className="relative h-72 sm:h-96">
+              <CoverImage url={place.photoUrl} name={place.name} alt={place.name} eager />
+              {tag && (
+                <span className="absolute bottom-4 left-5 rounded-md bg-surface/95 px-2.5 py-1 text-sm font-semibold sm:left-8">
+                  {tag}
                 </span>
-              ) : null}
-            </p>
-          )}
-
-          {/* Detalhamento da nota 0-100 */}
-          <div className="rounded-2xl border border-line bg-paper/70 p-3.5 space-y-2.5">
-            <div className="flex items-center justify-between gap-2">
-              <p className="text-xs font-semibold text-ink">
-                {t('discover.score.breakdownTitle', { score: scoreResult.total })}
-              </p>
-              <div className="flex flex-wrap gap-1">
-                {scoreResult.reasons.map((r) => (
-                  <Badge key={r} variant="seagreen">
-                    {r}
-                  </Badge>
-                ))}
-                {scoreResult.warnings.map((w) => (
-                  <Badge key={w} variant="danger">
-                    <AlertTriangle className="h-3 w-3" />
-                    {w}
-                  </Badge>
-                ))}
-              </div>
-            </div>
-
-            <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs">
-              <ScoreBar
-                label={t('discover.score.interests')}
-                value={scoreResult.breakdown.interests}
-                max={50}
-              />
-              <ScoreBar
-                label={t('discover.score.seasonality')}
-                value={scoreResult.breakdown.seasonality}
-                max={25}
-              />
-              <ScoreBar
-                label={t('discover.score.fit')}
-                value={scoreResult.breakdown.fit}
-                max={15}
-              />
-              <ScoreBar
-                label={t('discover.score.style')}
-                value={scoreResult.breakdown.style}
-                max={10}
-              />
-            </div>
-            {scoreResult.breakdown.penalties > 0 && (
-              <p className="text-[11px] text-terracotta">
-                {t('discover.score.penalties')}: −{scoreResult.breakdown.penalties}{' '}
-                {t('discover.score.penaltiesHint')}
-              </p>
-            )}
-          </div>
-
-          {/* Nota da estação + calendário dos 12 meses */}
-          {place.seasonality && (
-            <div className="rounded-2xl border border-line bg-paper/70 p-3.5 space-y-2">
-              {scoreResult.seasonNote && (
-                <p className="text-xs text-ink">
-                  <strong>{t('discover.score.seasonNoteTitle')}:</strong> {scoreResult.seasonNote}
-                </p>
               )}
-              <div className="grid grid-cols-6 sm:grid-cols-12 gap-1">
-                {[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].map((m) => {
-                  const isBest = place.seasonality!.bestMonths.includes(m);
-                  const isAvoid = place.seasonality!.avoidMonths.includes(m);
-                  const cls = isBest
-                    ? 'bg-seagreen/20 text-seagreen border-seagreen/40 font-semibold'
-                    : isAvoid
-                      ? 'bg-danger/15 text-danger border-danger/30 line-through'
-                      : 'bg-surface-muted text-ink-muted border-line';
-                  return (
-                    <span
-                      key={m}
-                      className={`rounded-md border py-1 text-center text-[10px] uppercase ${cls}`}
-                    >
-                      {getMonthShortLabelPt(m)}
-                    </span>
-                  );
-                })}
-              </div>
             </div>
-          )}
 
-          {/* Logística prática */}
-          {place.logistics && (
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs">
-              <div className="rounded-xl border border-line bg-surface-muted/40 p-3 space-y-1">
-                <p className="font-semibold text-ink flex items-center gap-1.5">
-                  <Clock className="h-3.5 w-3.5 text-terracotta" />
-                  {t('discover.score.durationLabel')}: {formatMinutesLabel(place.logistics.durationMinutes)}
+            <div className="space-y-8 p-5 sm:p-8">
+              <div>
+                <DialogPrimitive.Title className="font-serif text-3xl font-semibold leading-tight sm:text-4xl">
+                  {place.name}
+                </DialogPrimitive.Title>
+                <p className="mt-2 text-[15px] text-ink-muted">
+                  {[
+                    t(`discover.categories.${place.category}`),
+                    place.city,
+                    formatCountryNamePt(place.countryCode),
+                  ].join(' · ')}
                 </p>
-                <p className="text-ink-muted">
-                  <strong>{t('discover.score.openingLabel')}:</strong> {place.logistics.openingPattern}
-                </p>
-              </div>
-              <div className="rounded-xl border border-line bg-surface-muted/40 p-3 space-y-1">
-                <p className="font-semibold text-ink flex items-center gap-1.5">
-                  <Coins className="h-3.5 w-3.5 text-terracotta" />
-                  {t('discover.score.costLabel')}: {costLabel}
-                </p>
-                <p className="text-ink-muted flex items-center gap-1.5">
-                  <Ticket className="h-3.5 w-3.5 text-ink-muted shrink-0" />
-                  {t(`discover.score.booking.${place.logistics.advanceBooking}`)}
-                </p>
-                {place.logistics.autoSuggest === false && (
-                  <p className="text-ink" data-testid="place-needs-planning">
-                    {t('discover.score.needsPlanning')}
+                {scoreResult.warnings.map((warning) => (
+                  <p
+                    key={warning}
+                    className="mt-2 flex items-center gap-1.5 text-[15px] font-medium text-danger"
+                  >
+                    <AlertTriangle className="h-4 w-4 shrink-0" />
+                    {warning}
+                  </p>
+                ))}
+                {place.summary && (
+                  <p className="mt-4 text-base leading-relaxed sm:text-lg sm:leading-relaxed">
+                    {place.summary}
                   </p>
                 )}
-                <div className="flex flex-wrap gap-1.5 pt-0.5">
-                  {place.travelerFit?.needsCar && (
-                    <Badge variant="amber">
-                      <Car className="h-3 w-3" />
-                      {t('discover.score.needsCar')}
-                    </Badge>
+              </div>
+
+              {place.gem?.why && (
+                <Note title={t('discover.gemWhy')} testId="discover-gem-why">
+                  {place.gem.why}
+                </Note>
+              )}
+              {tide && (
+                <Note
+                  title={
+                    tide.maxHeightM === null
+                      ? t('discover.tide.badge')
+                      : t('discover.tide.maxHeight', {
+                          height: tide.maxHeightM.toLocaleString('pt-BR'),
+                        })
+                  }
+                  testId="place-tide"
+                >
+                  {tide.note}
+                </Note>
+              )}
+              {place.practicalTips && (
+                <Note title={t('discover.score.tipsTitle')}>{place.practicalTips}</Note>
+              )}
+
+              <dl className="divide-y divide-line border-y border-line text-[15px]">
+                {logistics && (
+                  <>
+                    <Fact label={t('discover.score.durationLabel')}>
+                      {formatDuration(logistics.durationMinutes)}
+                    </Fact>
+                    <Fact label={t('discover.score.costLabel')}>
+                      {formatCostLabel(logistics, t)}
+                    </Fact>
+                    {logistics.openingPattern && (
+                      <Fact label={t('discover.score.openingLabel')}>
+                        {logistics.openingPattern}
+                      </Fact>
+                    )}
+                    <Fact label={t('discover.score.bookingLabel')}>
+                      {t(`discover.score.booking.${logistics.advanceBooking}`)}
+                      {logistics.autoSuggest === false && (
+                        <span
+                          className="mt-1 block text-ink-muted"
+                          data-testid="place-needs-planning"
+                        >
+                          {t('discover.score.needsPlanning')}
+                        </span>
+                      )}
+                    </Fact>
+                  </>
+                )}
+                {access.length > 0 && (
+                  <Fact label={t('discover.score.accessLabel')}>{access.join(' · ')}</Fact>
+                )}
+                {(place.address || place.distanceFromBaseKm) && (
+                  <Fact label={t('discover.score.addressLabel')}>
+                    {place.address}
+                    {place.isOutsideBaseCity && place.baseCity && place.distanceFromBaseKm ? (
+                      <span className="block text-ink-muted">
+                        {t('discover.score.outsideCity', {
+                          km: place.distanceFromBaseKm.toLocaleString('pt-BR'),
+                          base: place.baseCity,
+                        })}
+                      </span>
+                    ) : null}
+                  </Fact>
+                )}
+              </dl>
+
+              {seasonality && (
+                <section>
+                  <h3 className="font-serif text-xl font-semibold">
+                    {t('discover.score.whenTitle')}
+                  </h3>
+                  {scoreResult.seasonNote && (
+                    <p className="mt-1.5 text-[15px] leading-relaxed">
+                      <span className="text-ink-muted">{t('discover.score.seasonNoteTitle')}:</span>{' '}
+                      {scoreResult.seasonNote}
+                    </p>
                   )}
-                  {place.travelerFit?.wheelchairFriendly && (
-                    <Badge variant="seagreen">
-                      <Accessibility className="h-3 w-3" />
-                      {t('discover.score.wheelchair')}
-                    </Badge>
+                  <ol className="mt-4 grid grid-cols-6 gap-x-1.5 gap-y-3 sm:grid-cols-12">
+                    {MONTHS.map((month) => {
+                      const rating = seasonality.bestMonths.includes(month)
+                        ? 'best'
+                        : seasonality.avoidMonths.includes(month)
+                          ? 'avoid'
+                          : 'ok';
+                      return (
+                        <li
+                          key={month}
+                          className={cn(
+                            'text-center text-sm',
+                            rating === 'ok' ? 'text-ink-muted' : 'font-semibold',
+                          )}
+                        >
+                          <span
+                            className={cn(
+                              'mb-1.5 block h-1.5 rounded-full',
+                              rating === 'best'
+                                ? 'bg-seagreen'
+                                : rating === 'avoid'
+                                  ? 'bg-danger'
+                                  : 'bg-line-strong',
+                            )}
+                          />
+                          {getMonthShortLabelPt(month)}
+                          <span className="sr-only">
+                            {': '}
+                            {t(`discover.score.month.${rating}`)}
+                          </span>
+                        </li>
+                      );
+                    })}
+                  </ol>
+                  <ul
+                    aria-hidden="true"
+                    className="mt-3 flex flex-wrap gap-x-5 gap-y-1 text-sm text-ink-muted"
+                  >
+                    {seasonality.bestMonths.length > 0 && (
+                      <Legend color="bg-seagreen">{t('discover.score.month.best')}</Legend>
+                    )}
+                    {seasonality.avoidMonths.length > 0 && (
+                      <Legend color="bg-danger">{t('discover.score.month.avoid')}</Legend>
+                    )}
+                  </ul>
+                </section>
+              )}
+
+              <details className="group border-t border-line pt-2">
+                <summary className="flex min-h-12 cursor-pointer list-none items-center justify-between gap-3 text-[15px] font-semibold [&::-webkit-details-marker]:hidden">
+                  {t('discover.score.breakdownTitle', { score: scoreResult.total })}
+                  <ChevronDown className="h-5 w-5 shrink-0 text-ink-muted transition-transform group-open:rotate-180" />
+                </summary>
+                <div className="space-y-3 pb-2 pt-1 text-sm text-ink-muted">
+                  {scoreResult.reasons.length > 0 && <p>{scoreResult.reasons.join(' · ')}</p>}
+                  <ul className="grid gap-x-10 gap-y-3 sm:grid-cols-2">
+                    <ScoreBar
+                      label={t('discover.score.importance')}
+                      value={scoreResult.breakdown.importance}
+                      max={40}
+                    />
+                    <ScoreBar
+                      label={t('discover.score.interests')}
+                      value={scoreResult.breakdown.interests}
+                      max={30}
+                    />
+                    <ScoreBar
+                      label={t('discover.score.seasonality')}
+                      value={scoreResult.breakdown.seasonality}
+                      max={18}
+                    />
+                    <ScoreBar
+                      label={t('discover.score.fit')}
+                      value={scoreResult.breakdown.fit}
+                      max={12}
+                    />
+                  </ul>
+                  {scoreResult.breakdown.penalties > 0 && (
+                    <p>
+                      {t('discover.score.penalties')}: −{scoreResult.breakdown.penalties}{' '}
+                      {t('discover.score.penaltiesHint')}
+                    </p>
                   )}
                 </div>
-              </div>
+              </details>
+
+              {place.photoAuthor && place.photoLicense && (
+                <p className="text-xs text-ink-muted">
+                  {t('discover.attribution.photoCredit', {
+                    author: place.photoAuthor,
+                    license: place.photoLicense,
+                  })}
+                </p>
+              )}
+              {!gmapsUrl && (
+                <p className="text-sm text-ink-muted">{t('common.mapsUnderReview')}</p>
+              )}
             </div>
-          )}
+          </div>
 
-          {place.tide && (
-            <div
-              className="rounded-2xl border border-amber/40 bg-amber-soft/60 p-3.5 space-y-1 text-xs"
-              data-testid="place-tide"
-            >
-              <p className="flex items-center gap-1.5 font-semibold text-ink">
-                <Waves className="h-3.5 w-3.5 text-amber" />
-                {place.tide.maxHeightM === null
-                  ? t('discover.tide.badge')
-                  : t('discover.tide.maxHeight', {
-                      height: place.tide.maxHeightM.toLocaleString('pt-BR'),
-                    })}
-              </p>
-              <p className="leading-relaxed text-ink">{place.tide.note}</p>
-            </div>
-          )}
+          <DialogPrimitive.Close
+            aria-label={t('common.close')}
+            className="absolute right-3 top-3 inline-flex h-11 w-11 cursor-pointer items-center justify-center rounded-full bg-surface text-ink shadow-[var(--shadow-paper-md)] hover:bg-surface-muted"
+          >
+            <X className="h-5 w-5" />
+          </DialogPrimitive.Close>
 
-          {/* Dicas práticas */}
-          {place.practicalTips && (
-            <div className="rounded-2xl border border-terracotta/25 bg-terracotta/5 p-3.5 space-y-1">
-              <p className="text-xs font-semibold text-ink">{t('discover.score.tipsTitle')}</p>
-              <p className="text-xs leading-relaxed text-ink-muted">{place.practicalTips}</p>
-            </div>
-          )}
-
-          {place.photoAuthor && place.photoLicense && (
-            <p className="text-[11px] text-ink-muted">
-              {t('discover.attribution.photoCredit', {
-                author: place.photoAuthor,
-                license: place.photoLicense,
-              })}
-            </p>
-          )}
-
-          {/* Ações */}
-          <div className="flex flex-wrap items-center justify-end gap-2 pt-2 border-t border-line">
-            {gmapsUrl ? (
-              <Button asChild size="sm" variant="ghost">
-                <a href={gmapsUrl} target="_blank" rel="noopener noreferrer">
-                  <ExternalLink className="h-3.5 w-3.5" />
-                  Google Maps
-                </a>
-              </Button>
-            ) : (
-              <p className="mr-auto text-xs text-ink-muted">{t('common.mapsUnderReview')}</p>
-            )}
+          <div className="flex items-center gap-2 border-t border-line bg-surface p-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] sm:px-8 sm:py-4">
             <Button
               type="button"
-              size="sm"
-              variant="secondary"
+              className="min-w-0 flex-1 sm:flex-none sm:px-6"
+              disabled={saving}
+              onClick={() => {
+                onOpenChange(false);
+                onAddToItinerary(place);
+              }}
+            >
+              <Plus className="h-4 w-4" />
+              <span className="sm:hidden">{t('discover.map.addPlace')}</span>
+              <span className="hidden sm:inline">{t('discover.actions.addToItinerary')}</span>
+            </Button>
+            <Button
+              type="button"
+              variant="outline"
               disabled={saving || alreadySaved}
               title={t('discover.actions.saveIdeaHint')}
               onClick={() => {
@@ -310,44 +307,79 @@ export function PlaceDetailModal({
                 onOpenChange(false);
               }}
             >
-              <Lightbulb className="h-3.5 w-3.5" />
-              {t(alreadySaved ? 'discover.actions.savedIdea' : 'discover.actions.saveIdea')}
+              <Bookmark className={cn('h-4 w-4', alreadySaved && 'fill-current')} />
+              {t(alreadySaved ? 'discover.actions.savedShort' : 'discover.actions.saveShort')}
             </Button>
-            <Button
-              type="button"
-              size="sm"
-              disabled={saving}
-              onClick={() => {
-                onOpenChange(false);
-                onAddToItinerary(place);
-              }}
-            >
-              <CalendarPlus className="h-3.5 w-3.5" />
-              {t('discover.actions.addToItinerary')}
-            </Button>
+            {gmapsUrl && (
+              <Button asChild variant="outline" className="sm:ml-auto">
+                <a
+                  href={gmapsUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={t('discover.actions.viewGoogleMaps')}
+                  data-testid={`discover-gmaps-${place.wikidataId}`}
+                >
+                  <ExternalLink className="h-4 w-4" />
+                  <span className="sm:hidden">{t('discover.viewMap')}</span>
+                  <span className="hidden sm:inline">{t('discover.actions.viewGoogleMaps')}</span>
+                </a>
+              </Button>
+            )}
           </div>
-        </div>
-      </DialogContent>
+        </DialogPrimitive.Content>
+      </DialogPrimitive.Portal>
     </Dialog>
+  );
+}
+
+function Note({
+  title,
+  testId,
+  children,
+}: {
+  title: string;
+  testId?: string;
+  children: ReactNode;
+}) {
+  return (
+    <section data-testid={testId}>
+      <h3 className="font-serif text-xl font-semibold">{title}</h3>
+      <p className="mt-1.5 text-[15px] leading-relaxed">{children}</p>
+    </section>
+  );
+}
+
+function Fact({ label, children }: { label: string; children: ReactNode }) {
+  return (
+    <div className="grid gap-x-6 py-3 sm:grid-cols-[11rem_1fr]">
+      <dt className="text-ink-muted">{label}</dt>
+      <dd>{children}</dd>
+    </div>
+  );
+}
+
+function Legend({ color, children }: { color: string; children: ReactNode }) {
+  return (
+    <li className="inline-flex items-center gap-2">
+      <span className={cn('h-1.5 w-5 rounded-full', color)} />
+      {children}
+    </li>
   );
 }
 
 function ScoreBar({ label, value, max }: { label: string; value: number; max: number }) {
   const pct = Math.max(0, Math.min(100, Math.round((value / max) * 100)));
   return (
-    <div className="space-y-1">
-      <div className="flex items-center justify-between text-[11px]">
-        <span className="text-ink-muted">{label}</span>
-        <span className="font-semibold text-ink">
+    <li>
+      <div className="flex items-center justify-between">
+        <span>{label}</span>
+        <span className="font-semibold tabular-nums text-ink">
           {value}/{max}
         </span>
       </div>
-      <div className="h-1.5 w-full overflow-hidden rounded-full bg-surface-muted">
-        <div
-          className="h-full rounded-full bg-terracotta transition-all"
-          style={{ width: `${pct}%` }}
-        />
+      <div className="mt-1 h-1.5 w-full overflow-hidden rounded-full bg-surface-muted">
+        <div className="h-full rounded-full bg-seagreen" style={{ width: `${pct}%` }} />
       </div>
-    </div>
+    </li>
   );
 }

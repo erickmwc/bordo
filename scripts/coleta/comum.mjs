@@ -53,7 +53,12 @@ export function lerJson(arquivo) {
   }
 }
 
-/** Grava por inteiro ou nada. Listas de números ficam numa linha só, para o arquivo ser legível. */
+export const juntarNumeros = (texto) =>
+  texto.replace(
+    /\[\s+(-?[\d.]+(?:,\s+-?[\d.]+)*)\s+\]/g,
+    (_, numeros) => `[${numeros.replace(/\s+/g, ' ')}]`,
+  );
+
 /** Como `gravarJson`, com um lugar por linha: arquivo menor, e um `grep` pelo slug traz o lugar todo. */
 export function gravarLista(arquivo, { lugares, ...resto }) {
   const linhas = lugares.map((l) => `    ${JSON.stringify(l)}`).join(',\n');
@@ -63,11 +68,9 @@ export function gravarLista(arquivo, { lugares, ...resto }) {
   fs.renameSync(`${arquivo}.novo`, arquivo);
 }
 
+/** Grava por inteiro ou nada. Listas de números ficam numa linha só, para o arquivo ser legível. */
 export function gravarJson(arquivo, dados) {
-  const texto = JSON.stringify(dados, null, 2).replace(
-    /\[\s+(-?[\d.]+(?:,\s+-?[\d.]+)*)\s+\]/g,
-    (_, numeros) => `[${numeros.replace(/\s+/g, ' ')}]`,
-  );
+  const texto = juntarNumeros(JSON.stringify(dados, null, 2));
   fs.mkdirSync(path.dirname(arquivo), { recursive: true });
   fs.writeFileSync(`${arquivo}.novo`, `${texto}\n`, 'utf8');
   fs.renameSync(`${arquivo}.novo`, arquivo);
