@@ -48571,9 +48571,9 @@
         }
       ],
       "opcoesDePosicao": [],
-      "posicaoSituacao": "reprovada",
+      "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
-        "fora da cerca da região \"oeste-trnava-nitra-trencin\": a 54 km dela"
+        "nenhuma origem tem este nome por perto"
       ]
     },
     {
@@ -48668,9 +48668,9 @@
         }
       ],
       "opcoesDePosicao": [],
-      "posicaoSituacao": "reprovada",
+      "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
-        "fora da cerca da região \"oeste-trnava-nitra-trencin\": a 53 km dela"
+        "nenhuma origem tem este nome por perto"
       ]
     },
     {
@@ -48748,9 +48748,9 @@
         }
       ],
       "opcoesDePosicao": [],
-      "posicaoSituacao": "reprovada",
+      "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
-        "fora da cerca da região \"oeste-trnava-nitra-trencin\": a 53 km dela"
+        "nenhuma origem tem este nome por perto"
       ]
     },
     {
@@ -50175,7 +50175,7 @@
       "tipo": "castelo",
       "lat": 48.77988,
       "lng": 18.57774,
-      "posicaoConfirmada": false,
+      "posicaoConfirmada": true,
       "wikipediaTitle": "Bojnice Castle",
       "wikipediaLang": "en",
       "importancia": {
@@ -50337,6 +50337,10 @@
           "pais": "SK",
           "id": "78bdc5aa-baed-430f-a562-e70fd293e13e"
         }
+      ],
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "wikipedia:sk e wikivoyage:en concordam, a 5 m"
       ]
     },
     {
@@ -50355,7 +50359,7 @@
       "tipo": "zoológico",
       "lat": 48.781471,
       "lng": 18.578043,
-      "posicaoConfirmada": false,
+      "posicaoConfirmada": true,
       "wikipediaTitle": "Bojnice Zoo",
       "wikipediaLang": "en",
       "importancia": {
@@ -50465,6 +50469,10 @@
           "pais": "SK",
           "id": "16f3d87f-c3be-4a7b-bb13-ddf6b781b7d6"
         }
+      ],
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "wikidata e overture:foursquare concordam, a 130 m"
       ]
     },
     {
@@ -50481,7 +50489,7 @@
       "tipo": "caverna",
       "lat": 48.778333,
       "lng": 18.584167,
-      "posicaoConfirmada": false,
+      "posicaoConfirmada": true,
       "wikipediaTitle": "Prepoštská jaskyňa",
       "wikipediaLang": "sk",
       "importancia": {
@@ -50594,6 +50602,10 @@
           "categoria": "natural_monument",
           "id": "way/81004419"
         }
+      ],
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "wikivoyage:en e openstreetmap concordam, a 3 m"
       ]
     },
     {
@@ -50611,7 +50623,7 @@
       "tipo": "palácio",
       "lat": 48.572884,
       "lng": 19.127458,
-      "posicaoConfirmada": false,
+      "posicaoConfirmada": true,
       "wikipediaTitle": "Zvolen Castle",
       "wikipediaLang": "en",
       "importancia": {
@@ -50751,6 +50763,10 @@
           "pais": "SK",
           "id": "61a5b71d-f42d-4abc-bd52-27353b5eb908"
         }
+      ],
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "wikidata e overture:meta concordam, a 8 m"
       ]
     },
     {
@@ -50768,7 +50784,7 @@
       "tipo": "fortificação",
       "lat": 48.556927,
       "lng": 19.10974,
-      "posicaoConfirmada": false,
+      "posicaoConfirmada": true,
       "wikipediaTitle": "Pustý hrad",
       "wikipediaLang": "en",
       "importancia": {
@@ -50924,6 +50940,10 @@
       "mesmoNomeQue": [
         "pusty-hrad-2",
         "pusty-hrad-3"
+      ],
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "wikipedia:en e overture:meta concordam, a 4 m"
       ]
     },
     {
@@ -50943,7 +50963,7 @@
       "tipo": "templo ou igreja",
       "lat": 48.735603,
       "lng": 19.146384,
-      "posicaoConfirmada": false,
+      "posicaoConfirmada": true,
       "wikipediaTitle": "St Francis Xavier Cathedral (Banská Bystrica, Slovakia)",
       "wikipediaLang": "en",
       "importancia": {
@@ -51114,6 +51134,10 @@
           "categoria": "cathedral",
           "id": "way/53440680"
         }
+      ],
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "wikidata e overture:meta concordam, a 5 m"
       ]
     },
     {
@@ -51132,7 +51156,7 @@
       "tipo": "museu",
       "lat": 48.73523,
       "lng": 19.14975,
-      "posicaoConfirmada": false,
+      "posicaoConfirmada": true,
       "wikipediaTitle": "Múzeum Slovenského národného povstania",
       "wikipediaLang": "sk",
       "importancia": {
@@ -51285,6 +51309,10 @@
           "pais": "SK",
           "id": "a6d80a38-19d5-491e-96c4-1799df5d5081"
         }
+      ],
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "wikidata e wikivoyage:fr concordam, a 7 m"
       ]
     },
     {
@@ -51303,7 +51331,7 @@
       "tipo": "museu",
       "lat": 48.73512,
       "lng": 19.14555,
-      "posicaoConfirmada": false,
+      "posicaoConfirmada": true,
       "wikipediaTitle": "Stredoslovenské múzeum",
       "wikipediaLang": "sk",
       "importancia": {
@@ -51419,6 +51447,10 @@
           "pais": "SK",
           "id": "22837d52-e8cc-46fc-8deb-0300d1f8b352"
         }
+      ],
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "wikipedia:sk e wikivoyage:en concordam, a 3 m"
       ]
     },
     {
@@ -51497,6 +51529,10 @@
           "categoria": null,
           "id": "way/58511025"
         }
+      ],
+      "posicaoSituacao": "em_duvida",
+      "posicaoMotivos": [
+        "openstreetmap põe \"Barbakan\" longe, a 17,3 km"
       ]
     },
     {
@@ -51512,7 +51548,7 @@
       "tipo": "templo ou igreja",
       "lat": 48.73764,
       "lng": 19.14676,
-      "posicaoConfirmada": false,
+      "posicaoConfirmada": true,
       "wikipediaTitle": "Kostol svätého Kríža (Banská Bystrica)",
       "wikipediaLang": "sk",
       "importancia": {
@@ -51623,6 +51659,10 @@
           "categoria": "church",
           "id": "way/159846215"
         }
+      ],
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "wikivoyage:fr e openstreetmap concordam, a 2 m"
       ]
     },
     {
@@ -51638,7 +51678,7 @@
       "tipo": "torre",
       "lat": 48.735855,
       "lng": 19.146227,
-      "posicaoConfirmada": false,
+      "posicaoConfirmada": true,
       "importancia": {
         "nota": 60,
         "idiomasNaWikipedia": 0,
@@ -51714,6 +51754,10 @@
           "pais": "SK",
           "id": "d32090e8-5903-4e6a-8a8a-0dd888f78266"
         }
+      ],
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "wikidata e overture:meta concordam, a 7 m"
       ]
     },
     {
@@ -51729,7 +51773,7 @@
       "tipo": "atração",
       "lat": 48.725281,
       "lng": 19.14111,
-      "posicaoConfirmada": false,
+      "posicaoConfirmada": true,
       "wikipediaTitle": "Urpín",
       "wikipediaLang": "en",
       "importancia": {
@@ -51879,6 +51923,10 @@
           "categoria": "peak",
           "id": "node/410549197"
         }
+      ],
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "wikipedia:sk e overture:meta concordam, a 5 m"
       ]
     },
     {
@@ -51894,7 +51942,7 @@
       "tipo": "fortificação",
       "lat": 48.736633,
       "lng": 19.146376,
-      "posicaoConfirmada": false,
+      "posicaoConfirmada": true,
       "wikipediaTitle": "Banská Bystrica Castle",
       "wikipediaLang": "en",
       "importancia": {
@@ -51966,6 +52014,10 @@
           "pais": "SK",
           "id": "4d23152e-c0e0-4852-b130-ad6165fac51d"
         }
+      ],
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "wikidata e overture:meta concordam, a 69 m"
       ]
     },
     {
@@ -51986,7 +52038,7 @@
       "tipo": "fortificação",
       "lat": 48.455642,
       "lng": 18.896058,
-      "posicaoConfirmada": false,
+      "posicaoConfirmada": true,
       "wikipediaTitle": "Nový zámok",
       "wikipediaLang": "en",
       "importancia": {
@@ -52139,6 +52191,10 @@
       ],
       "mesmoNomeQue": [
         "novy-zamok-2"
+      ],
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "wikipedia:sk e wikivoyage:fr concordam, a 2 m"
       ]
     },
     {
@@ -52157,7 +52213,7 @@
       "tipo": "atração",
       "lat": 48.45969,
       "lng": 18.89092,
-      "posicaoConfirmada": false,
+      "posicaoConfirmada": true,
       "wikipediaTitle": "Mestský hrad v Banskej Štiavnici",
       "wikipediaLang": "sk",
       "importancia": {
@@ -52279,6 +52335,10 @@
           "pais": "SK",
           "id": "a2348717-b6d9-4302-b463-2fed5c245a19"
         }
+      ],
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "wikidata e wikivoyage:en concordam, a 23 m"
       ]
     },
     {
@@ -52295,7 +52355,7 @@
       "tipo": "atração",
       "lat": 48.461681,
       "lng": 18.913234,
-      "posicaoConfirmada": false,
+      "posicaoConfirmada": true,
       "wikipediaTitle": "Kalvária Banská Štiavnica",
       "wikipediaLang": "en",
       "importancia": {
@@ -52543,6 +52603,10 @@
       ],
       "mesmoNomeQue": [
         "kalvaria-4"
+      ],
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "overture:meta e openstreetmap concordam, a 54 m"
       ]
     },
     {
@@ -52558,7 +52622,7 @@
       "tipo": "edifício histórico",
       "lat": 48.45779,
       "lng": 18.89228,
-      "posicaoConfirmada": false,
+      "posicaoConfirmada": true,
       "wikipediaTitle": "Klopačka (Banská Štiavnica)",
       "wikipediaLang": "sk",
       "importancia": {
@@ -52679,6 +52743,10 @@
           "categoria": "entertainment",
           "id": "way/1529629837"
         }
+      ],
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "wikidata e wikivoyage:en concordam, a 5 m"
       ]
     },
     {
@@ -52697,7 +52765,7 @@
       "tipo": "templo ou igreja",
       "lat": 48.45902,
       "lng": 18.89285,
-      "posicaoConfirmada": false,
+      "posicaoConfirmada": true,
       "wikipediaTitle": "St. Catherine's Church, Banská Štiavnica, Slovakia",
       "wikipediaLang": "en",
       "importancia": {
@@ -52829,6 +52897,10 @@
           "categoria": "church",
           "id": "way/73716213"
         }
+      ],
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "wikivoyage:en e openstreetmap concordam, a 4 m"
       ]
     },
     {
@@ -52846,7 +52918,7 @@
       "tipo": "templo ou igreja",
       "lat": 48.45848,
       "lng": 18.89682,
-      "posicaoConfirmada": false,
+      "posicaoConfirmada": true,
       "wikipediaTitle": "Kostol Nanebovzatia Panny Márie (Banská Štiavnica)",
       "wikipediaLang": "sk",
       "importancia": {
@@ -53019,6 +53091,10 @@
           "categoria": "church",
           "id": "way/63385674"
         }
+      ],
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "wikipedia:sk e wikivoyage:en concordam, a 3 m"
       ]
     },
     {
@@ -53033,7 +53109,7 @@
       "tipo": "museu",
       "lat": 48.45136,
       "lng": 18.88721,
-      "posicaoConfirmada": false,
+      "posicaoConfirmada": true,
       "importancia": {
         "nota": 50,
         "idiomasNaWikipedia": 0,
@@ -53113,13 +53189,12 @@
           "nomeIgual": true,
           "categoria": "fence",
           "id": "way/115830825",
-          "caixa": [
-            48.44993,
-            18.88694,
-            48.4517,
-            18.89037
-          ]
+          "caixa": [48.44993, 18.88694, 48.4517, 18.89037]
         }
+      ],
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "overture:meta e openstreetmap concordam, a 65 m"
       ]
     },
     {
@@ -53137,7 +53212,7 @@
       "grande": true,
       "lat": 48.46018,
       "lng": 18.89839,
-      "posicaoConfirmada": false,
+      "posicaoConfirmada": true,
       "wikipediaTitle": "Banskoštiavnická botanická záhrada",
       "wikipediaLang": "sk",
       "importancia": {
@@ -53261,13 +53336,12 @@
           "nomeIgual": true,
           "categoria": "species_management_area",
           "id": "relation/10649885",
-          "caixa": [
-            48.45906,
-            18.89657,
-            48.46117,
-            18.90273
-          ]
+          "caixa": [48.45906, 18.89657, 48.46117, 18.90273]
         }
+      ],
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "wikidata e openstreetmap concordam, a 62 m"
       ]
     },
     {
@@ -53282,7 +53356,7 @@
       "tipo": "fortificação",
       "lat": 48.45953,
       "lng": 18.89762,
-      "posicaoConfirmada": false,
+      "posicaoConfirmada": true,
       "wikipediaTitle": "Banícka a lesnícka akadémia (súbor budov)",
       "wikipediaLang": "sk",
       "importancia": {
@@ -53353,6 +53427,10 @@
           "nomeIgual": true,
           "id": "Banská Štiavnica"
         }
+      ],
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "wikidata e wikivoyage:en concordam, a 12 m"
       ]
     },
     {
@@ -53404,6 +53482,10 @@
           "nomeIgual": true,
           "id": "Banská Štiavnica"
         }
+      ],
+      "posicaoSituacao": "em_duvida",
+      "posicaoMotivos": [
+        "só a própria fonte da posição a apoia (wikivoyage)"
       ]
     },
     {
@@ -53457,6 +53539,10 @@
           "nomeIgual": true,
           "id": "Banská Štiavnica"
         }
+      ],
+      "posicaoSituacao": "em_duvida",
+      "posicaoMotivos": [
+        "só a própria fonte da posição a apoia (wikivoyage)"
       ]
     },
     {
@@ -53524,6 +53610,10 @@
           "nomeIgual": true,
           "id": "Synagóga v Banskej Štiavnici"
         }
+      ],
+      "posicaoSituacao": "em_duvida",
+      "posicaoMotivos": [
+        "só a própria fonte da posição a apoia (wikimedia)"
       ]
     },
     {
@@ -53539,7 +53629,7 @@
       "tipo": "passeio ou atividade",
       "lat": 48.4076,
       "lng": 18.8548,
-      "posicaoConfirmada": false,
+      "posicaoConfirmada": true,
       "wikipediaTitle": "Počúvadlianske jazero",
       "wikipediaLang": "sk",
       "importancia": {
@@ -53645,6 +53735,10 @@
       ],
       "mesmoNomeQue": [
         "pocuvadlianske-jazero-2"
+      ],
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "wikivoyage:en e overture:meta concordam, a 28 m"
       ]
     },
     {
@@ -53717,6 +53811,10 @@
           "pais": "SK",
           "id": "bd65f4db-48a3-429f-bb62-301ae9b6b4a4"
         }
+      ],
+      "posicaoSituacao": "em_duvida",
+      "posicaoMotivos": [
+        "só a própria fonte da posição a apoia (wikimedia)"
       ]
     },
     {
@@ -53733,7 +53831,7 @@
       "grande": true,
       "lat": 48.401543,
       "lng": 18.886882,
-      "posicaoConfirmada": false,
+      "posicaoConfirmada": true,
       "wikipediaTitle": "Sitno (vrch)",
       "wikipediaLang": "sk",
       "importancia": {
@@ -53936,12 +54034,7 @@
           "nomeIgual": true,
           "categoria": "wilderness_area",
           "id": "relation/14369548",
-          "caixa": [
-            48.39647,
-            18.8678,
-            48.4077,
-            18.88808
-          ]
+          "caixa": [48.39647, 18.8678, 48.4077, 18.88808]
         },
         {
           "origem": "openstreetmap",
@@ -53963,6 +54056,10 @@
           "categoria": "peak",
           "id": "node/26864658"
         }
+      ],
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "wikidata e overture:meta concordam, a 6 m"
       ]
     },
     {
@@ -53982,7 +54079,7 @@
       "tipo": "castelo",
       "lat": 48.421395,
       "lng": 18.943183,
-      "posicaoConfirmada": false,
+      "posicaoConfirmada": true,
       "wikipediaTitle": "Svätý Anton manor house",
       "wikipediaLang": "en",
       "importancia": {
@@ -54123,6 +54220,10 @@
           "categoria": null,
           "id": "relation/974504"
         }
+      ],
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "wikipedia:en e openstreetmap concordam, a 2 m"
       ]
     },
     {
@@ -54141,7 +54242,7 @@
       "tipo": "atração",
       "lat": 48.7053,
       "lng": 18.91636,
-      "posicaoConfirmada": false,
+      "posicaoConfirmada": true,
       "wikipediaTitle": "Kremnica Mint",
       "wikipediaLang": "en",
       "importancia": {
@@ -54242,6 +54343,10 @@
           "pais": "SK",
           "id": "e1e4138c-a088-4a5d-a1d0-d946b1d9a380"
         }
+      ],
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "wikidata e wikivoyage:en concordam, a 25 m"
       ]
     },
     {
@@ -54261,7 +54366,7 @@
       "tipo": "fortificação",
       "lat": 48.70624,
       "lng": 18.9176,
-      "posicaoConfirmada": false,
+      "posicaoConfirmada": true,
       "wikipediaTitle": "Mestský hrad v Kremnici",
       "wikipediaLang": "sk",
       "importancia": {
@@ -54362,6 +54467,10 @@
           "categoria": "entertainment",
           "id": "relation/14661357"
         }
+      ],
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "wikidata e wikivoyage:en concordam, a 18 m"
       ]
     },
     {
@@ -54380,7 +54489,7 @@
       "tipo": "templo ou igreja",
       "lat": 48.74355,
       "lng": 18.914175,
-      "posicaoConfirmada": false,
+      "posicaoConfirmada": true,
       "wikipediaTitle": "Kostol svätého Jána Krstiteľa (Kremnické Bane)",
       "wikipediaLang": "sk",
       "importancia": {
@@ -54462,6 +54571,10 @@
           "categoria": "church",
           "id": "way/149010514"
         }
+      ],
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "wikidata e openstreetmap concordam, a 2 m"
       ]
     },
     {
@@ -54562,6 +54675,10 @@
           "pais": "SK",
           "id": "b3646746-aa68-47bf-9be4-b2b164d39a76"
         }
+      ],
+      "posicaoSituacao": "em_duvida",
+      "posicaoMotivos": [
+        "sem fonte anotada: o único apoio, wikidata \"Šášov Castle\" a 13 m, pode ser a própria fonte"
       ]
     },
     {
@@ -54586,7 +54703,7 @@
       "tipo": "fortificação",
       "lat": 48.315278,
       "lng": 19.089444,
-      "posicaoConfirmada": false,
+      "posicaoConfirmada": true,
       "wikipediaTitle": "Bzovík Castle",
       "wikipediaLang": "en",
       "importancia": {
@@ -54722,6 +54839,10 @@
           "categoria": "railway_halt",
           "id": "node/5911365538"
         }
+      ],
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "wikivoyage:en e overture:foursquare concordam, a 16 m"
       ]
     },
     {
@@ -54740,7 +54861,7 @@
       "tipo": "fortificação",
       "lat": 48.754211,
       "lng": 18.391339,
-      "posicaoConfirmada": false,
+      "posicaoConfirmada": true,
       "wikipediaTitle": "Uhrovec (hrad)",
       "wikipediaLang": "sk",
       "importancia": {
@@ -54853,6 +54974,10 @@
       ],
       "mesmoNomeQue": [
         "uhrovec-2"
+      ],
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "wikidata e openstreetmap concordam, a 3 m"
       ]
     },
     {
@@ -54869,7 +54994,7 @@
       "tipo": "fortificação",
       "lat": 48.772514,
       "lng": 19.280947,
-      "posicaoConfirmada": false,
+      "posicaoConfirmada": true,
       "wikipediaTitle": "Ľupča Castle",
       "wikipediaLang": "en",
       "importancia": {
@@ -54970,6 +55095,10 @@
           "categoria": null,
           "id": "way/62177836"
         }
+      ],
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "wikipedia:sk e overture:meta concordam, a 9 m"
       ]
     },
     {
@@ -55035,6 +55164,10 @@
           "pais": "SK",
           "id": "41832be6-f1c3-4d6e-b8e3-e475461b187e"
         }
+      ],
+      "posicaoSituacao": "em_duvida",
+      "posicaoMotivos": [
+        "sem fonte anotada: o único apoio, wikidata \"Hrad Revište, veža obytná\" a 49 m, pode ser a própria fonte"
       ]
     },
     {
@@ -55051,7 +55184,7 @@
       "tipo": "fortificação",
       "lat": 48.34927,
       "lng": 19.079175,
-      "posicaoConfirmada": false,
+      "posicaoConfirmada": true,
       "wikipediaTitle": "Vartovka",
       "wikipediaLang": "sk",
       "importancia": {
@@ -55120,6 +55253,10 @@
           "pais": "SK",
           "id": "6f635536-03c0-442b-8b42-060068f6706d"
         }
+      ],
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "wikidata e overture:meta concordam, a 4 m"
       ]
     },
     {
@@ -55135,7 +55272,7 @@
       "tipo": "templo ou igreja",
       "lat": 48.64896,
       "lng": 19.154907,
-      "posicaoConfirmada": false,
+      "posicaoConfirmada": true,
       "wikipediaTitle": "Wooden articular church of Hronsek",
       "wikipediaLang": "en",
       "importancia": {
@@ -55272,6 +55409,10 @@
           "categoria": "church",
           "id": "way/165009713"
         }
+      ],
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "wikidata e overture:meta concordam, a 2 m"
       ]
     },
     {
@@ -55350,13 +55491,12 @@
           "nomeIgual": false,
           "categoria": "valley",
           "id": "way/1229471891",
-          "caixa": [
-            49.14492,
-            19.40475,
-            49.14964,
-            19.41255
-          ]
+          "caixa": [49.14492, 19.40475, 49.14964, 19.41255]
         }
+      ],
+      "posicaoSituacao": "em_duvida",
+      "posicaoMotivos": [
+        "só a própria fonte da posição a apoia (wikivoyage)"
       ]
     },
     {
@@ -55369,7 +55509,7 @@
       "tipo": "passeio ou atividade",
       "lat": 48.878611,
       "lng": 19.223056,
-      "posicaoConfirmada": false,
+      "posicaoConfirmada": true,
       "wikipediaTitle": "Donovaly (sedlo)",
       "wikipediaLang": "sk",
       "importancia": {
@@ -55473,6 +55613,10 @@
           "categoria": "village",
           "id": "node/26036236"
         }
+      ],
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "wikipedia:sk e openstreetmap concordam, a 100 m"
       ]
     },
     {
@@ -55490,7 +55634,7 @@
       "tipo": "caverna",
       "lat": 48.813889,
       "lng": 19.040278,
-      "posicaoConfirmada": false,
+      "posicaoConfirmada": true,
       "wikipediaTitle": "Harmanecká Cave",
       "wikipediaLang": "en",
       "importancia": {
@@ -55674,13 +55818,12 @@
           "nomeIgual": true,
           "categoria": "natural_monument",
           "id": "way/1080246344",
-          "caixa": [
-            48.80502,
-            19.02932,
-            48.82085,
-            19.04367
-          ]
+          "caixa": [48.80502, 19.02932, 48.82085, 19.04367]
         }
+      ],
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "wikidata e wikivoyage:en concordam, a 6 m"
       ]
     },
     {
@@ -55697,7 +55840,7 @@
       "tipo": "cachoeira",
       "lat": 48.6222696,
       "lng": 19.479559,
-      "posicaoConfirmada": false,
+      "posicaoConfirmada": true,
       "wikipediaTitle": "Vodopád Bystrého potoka",
       "wikipediaLang": "sk",
       "importancia": {
@@ -55800,6 +55943,10 @@
           "pais": "SK",
           "id": "d6c88bd1-0e08-4c68-b8f6-47375f438462"
         }
+      ],
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "wikivoyage:en e overture:meta concordam, a 8 m"
       ]
     },
     {
@@ -55816,7 +55963,7 @@
       "grande": true,
       "lat": 48.90607,
       "lng": 18.96319,
-      "posicaoConfirmada": false,
+      "posicaoConfirmada": true,
       "wikipediaTitle": "Blatnica Valley",
       "wikipediaLang": "en",
       "importancia": {
@@ -55935,13 +56082,12 @@
           "nomeIgual": true,
           "categoria": "valley",
           "id": "way/597052394",
-          "caixa": [
-            48.89914,
-            18.93369,
-            48.93176,
-            18.97305
-          ]
+          "caixa": [48.89914, 18.93369, 48.93176, 18.97305]
         }
+      ],
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "wikipedia:en e overture:meta concordam, a 3 m"
       ]
     },
     {
@@ -55958,7 +56104,7 @@
       "grande": true,
       "lat": 48.734722,
       "lng": 19.041667,
-      "posicaoConfirmada": false,
+      "posicaoConfirmada": true,
       "wikipediaTitle": "Králická tiesňava",
       "wikipediaLang": "sk",
       "importancia": {
@@ -56039,12 +56185,7 @@
           "nomeIgual": true,
           "categoria": "valley",
           "id": "way/967518551",
-          "caixa": [
-            48.73235,
-            19.03776,
-            48.73766,
-            19.0438
-          ]
+          "caixa": [48.73235, 19.03776, 48.73766, 19.0438]
         },
         {
           "origem": "openstreetmap",
@@ -56055,13 +56196,12 @@
           "nomeIgual": true,
           "categoria": "natural_monument",
           "id": "way/81004065",
-          "caixa": [
-            48.73038,
-            19.0377,
-            48.73834,
-            19.04726
-          ]
+          "caixa": [48.73038, 19.0377, 48.73834, 19.04726]
         }
+      ],
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "wikidata e openstreetmap concordam, a 72 m"
       ]
     },
     {
@@ -56078,7 +56218,7 @@
       "tipo": "templo ou igreja",
       "lat": 48.834011,
       "lng": 19.112779,
-      "posicaoConfirmada": false,
+      "posicaoConfirmada": true,
       "wikipediaTitle": "Bazilika Navštívenia Panny Márie (Staré Hory)",
       "wikipediaLang": "sk",
       "importancia": {
@@ -56160,6 +56300,10 @@
           "categoria": "church",
           "id": "way/73654428"
         }
+      ],
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "overture:meta e openstreetmap concordam, a 5 m"
       ]
     },
     {
@@ -56175,7 +56319,7 @@
       "tipo": "templo ou igreja",
       "lat": 49.043991,
       "lng": 18.635192,
-      "posicaoConfirmada": false,
+      "posicaoConfirmada": true,
       "wikipediaTitle": "Bazilika Narodenia Panny Márie (Rajecká Lesná)",
       "wikipediaLang": "sk",
       "importancia": {
@@ -56247,6 +56391,10 @@
           "pais": "SK",
           "id": "7349984c-0bb5-4441-b865-8cb737b53612"
         }
+      ],
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "wikidata e overture:meta concordam, a 13 m"
       ]
     },
     {
@@ -56264,7 +56412,7 @@
       "tipo": "atração",
       "lat": 48.9099,
       "lng": 18.8889,
-      "posicaoConfirmada": false,
+      "posicaoConfirmada": true,
       "wikipediaTitle": "Manor House in Mošovce",
       "wikipediaLang": "en",
       "importancia": {
@@ -56374,6 +56522,10 @@
           "pais": "SK",
           "id": "f8bf5adf-2b5c-43c7-a66d-8468a5acbcbf"
         }
+      ],
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "wikidata e wikivoyage:en concordam, a 16 m"
       ]
     },
     {
@@ -56390,7 +56542,7 @@
       "tipo": "museu",
       "lat": 48.74456,
       "lng": 18.336644,
-      "posicaoConfirmada": false,
+      "posicaoConfirmada": true,
       "wikipediaTitle": "Rodný dom Ľudovíta Štúra a Alexandra Dubčeka",
       "wikipediaLang": "sk",
       "importancia": {
@@ -56458,6 +56610,10 @@
           "pais": "SK",
           "id": "3195a272-c3a9-41e0-9517-7b8b3aa0f725"
         }
+      ],
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "wikidata e overture:meta concordam, a 9 m"
       ]
     },
     {
@@ -56501,6 +56657,10 @@
           "pais": "SK",
           "id": "ab04477a-dd7c-4688-ae98-f8063fd02d90"
         }
+      ],
+      "posicaoSituacao": "em_duvida",
+      "posicaoMotivos": [
+        "só a própria fonte da posição a apoia (overture:meta)"
       ]
     },
     {
@@ -56544,6 +56704,10 @@
           "pais": "SK",
           "id": "4b8c413c-94a5-4cb7-9a8e-cfcb0a2bbd5e"
         }
+      ],
+      "posicaoSituacao": "em_duvida",
+      "posicaoMotivos": [
+        "só a própria fonte da posição a apoia (overture:meta)"
       ]
     }
   ],
