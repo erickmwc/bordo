@@ -1,0 +1,189 @@
+{
+  "pais": "RO",
+  "nome": "Romênia",
+  "propostoEm": "2027-01-02",
+  "regioes": [
+    {
+      "regionId": "bucareste",
+      "nome": "Bucareste",
+      "ordem": 0,
+      "cidadeBase": "București",
+      "cidades": [
+        "București"
+      ],
+      "porque": "capital e cidade grande (mais de 1,7 milhão de habitantes no município)"
+    },
+    {
+      "regionId": "brasov",
+      "nome": "Brașov",
+      "ordem": 1,
+      "cidadeBase": "Brașov",
+      "cidades": [
+        "Brașov"
+      ],
+      "porque": "muito popular: um dos principais destinos históricos e de montanha da Romênia, rende 3 dias sozinha"
+    },
+    {
+      "regionId": "sibiu",
+      "nome": "Sibiu",
+      "ordem": 2,
+      "cidadeBase": "Sibiu",
+      "cidades": [
+        "Sibiu"
+      ],
+      "porque": "muito popular: um dos centros medievais saxões mais bem preservados da Romênia e antiga Capital Europeia da Cultura; na dúvida, separada"
+    },
+    {
+      "regionId": "cluj-napoca",
+      "nome": "Cluj-Napoca",
+      "ordem": 3,
+      "cidadeBase": "Cluj-Napoca",
+      "cidades": [
+        "Cluj-Napoca"
+      ],
+      "porque": "segunda maior cidade da Romênia e principal polo cultural e universitário da Transilvânia; na dúvida, separada"
+    },
+    {
+      "regionId": "valaquia-e-carpatos",
+      "nome": "Valáquia, Prahova e Oltênia",
+      "ordem": 4,
+      "cidadeBase": "Sinaia",
+      "cidades": [
+        "Mogoșoaia",
+        "Snagov",
+        "Comana",
+        "Târgoviște",
+        "Ploiești",
+        "Sinaia",
+        "Bușteni",
+        "Azuga",
+        "Predeal",
+        "Slănic",
+        "Buzău",
+        "Curtea de Argeș",
+        "Pitești",
+        "Craiova",
+        "Horezu",
+        "Târgu Jiu",
+        "Drobeta-Turnu Severin",
+        "Băile Herculane",
+        "Orșova",
+        "Brăila",
+        "Giurgiu",
+        "Râmnicu Vâlcea",
+        "Călimănești"
+      ]
+    },
+    {
+      "regionId": "transilvania-central-e-sul",
+      "nome": "Transilvânia Central e Sul",
+      "ordem": 5,
+      "cidadeBase": "Sighișoara",
+      "cidades": [
+        "Bran",
+        "Râșnov",
+        "Făgăraș",
+        "Sighișoara",
+        "Viscri",
+        "Biertan",
+        "Mediaș",
+        "Saschiz",
+        "Alba Iulia",
+        "Sebeș",
+        "Hunedoara",
+        "Deva",
+        "Târgu Mureș",
+        "Sovata",
+        "Praid",
+        "Miercurea Ciuc",
+        "Băile Tușnad",
+        "Prejmer",
+        "Hărman",
+        "Rupea",
+        "Cârța",
+        "Turda"
+      ]
+    },
+    {
+      "regionId": "maramures-e-norte",
+      "nome": "Maramureș e Norte",
+      "ordem": 6,
+      "cidadeBase": "Sighetu Marmației",
+      "cidades": [
+        "Baia Mare",
+        "Sighetu Marmației",
+        "Săpânța",
+        "Bârsana",
+        "Ieud",
+        "Vișeu de Sus",
+        "Borșa",
+        "Botiza",
+        "Satu Mare",
+        "Bistrița",
+        "Colibița"
+      ]
+    },
+    {
+      "regionId": "banato-e-crisana",
+      "nome": "Banato e Crișana",
+      "ordem": 7,
+      "cidadeBase": "Timișoara",
+      "cidades": [
+        "Timișoara",
+        "Oradea",
+        "Arad",
+        "Reșița",
+        "Băile Felix",
+        "Ciucea",
+        "Vadu Crișului"
+      ]
+    },
+    {
+      "regionId": "bucovina-e-moldavia",
+      "nome": "Bucovina e Moldávia",
+      "ordem": 8,
+      "cidadeBase": "Suceava",
+      "cidades": [
+        "Suceava",
+        "Gura Humorului",
+        "Voroneț",
+        "Moldovița",
+        "Sucevița",
+        "Putna",
+        "Arbore",
+        "Rădăuți",
+        "Câmpulung Moldovenesc",
+        "Ciocănești",
+        "Iași",
+        "Piatra Neamț",
+        "Târgu Neamț",
+        "Agapia",
+        "Văratec",
+        "Bicaz",
+        "Bacău",
+        "Galați",
+        "Botoșani"
+      ]
+    },
+    {
+      "regionId": "dobruja-e-delta-do-danubio",
+      "nome": "Dobruja, Mar Negro e Delta do Danúbio",
+      "ordem": 9,
+      "cidadeBase": "Constanța",
+      "cidades": [
+        "Constanța",
+        "Mamaia",
+        "Mangalia",
+        "Adamclisi",
+        "Tulcea",
+        "Sulina",
+        "Crișan",
+        "Jurilovca",
+        "Enisala",
+        "Murighiol",
+        "Vama Veche",
+        "Măcin"
+      ]
+    }
+  ]
+}
