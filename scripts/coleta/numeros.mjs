@@ -308,8 +308,8 @@ const temPalavra = (texto, palavra) =>
 function temSeculo(trecho, seculo) {
   const texto = preparar(trecho);
   const NOME =
-    '(?:century|centuries|seculos?|secc?\\.?|siglos?|siecles?|secol[oi]|jahrhunderts?|vek|vijeka?)';
-  const forma = `(?:${seculo}(?:st|nd|rd|th|er|e|eme|o|\\.)?|${romano(seculo)}(?:e|eme|er|\\.)?|${ORDINAIS[seculo - 1].join('|')})`;
+    '(?:century|centuries|seculos?|secc?\\.?|siglos?|siecles?|secol[oi]|jahrhunderts?|vek|vijeka?|wiek(?:u|i|ow|ach)?)';
+  const forma = `(?:${seculo}(?:st|nd|rd|th|er|e|eme|o|\\.)?|${romano(seculo)}(?:e|eme|er|\\.)?|${(ORDINAIS[seculo - 1] ?? ['twenty-first']).join('|')})`;
   // Entre o número e a palavra pode haver outro século: "17th and 18th centuries"
   const outros =
     '(?:\\s?(?:,|-|and|e|et|y|und|a|to|to the|and the)\\s?(?:early |late |mid-?)?[\\divx]+(?:st|nd|rd|th|e|eme|\\.)?)?';
