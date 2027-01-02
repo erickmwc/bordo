@@ -2,11 +2,11 @@
   "pais": "BG",
   "atualizadoEm": "2027-01-02",
   "resumo": {
-    "abriu": 425,
-    "vazia": 1,
-    "recusada": 4,
+    "abriu": 579,
+    "vazia": 2,
+    "recusada": 5,
     "bloqueada": 0,
-    "falhou": 11
+    "falhou": 15
   },
   "paginas": [
     {
@@ -3973,29 +3973,1468 @@
       "data": "2027-01-02"
     },
     {
-      "slug": "etnografski-arealen-kompleks",
-      "url": "https://eac-zlatograd.com/",
+      "slug": "tsarevets",
+      "url": "https://www.tsarevets.eu/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4015,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "tsarevets",
+      "url": "https://bg.wikipedia.org/wiki/%D0%A6%D0%B0%D1%80%D0%B5%D0%B2%D0%B5%D1%86",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 25116,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "tsarevets",
+      "url": "https://en.wikipedia.org/wiki/Tsarevets_(fortress)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8632,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "tsarevets",
+      "url": "https://en.wikivoyage.org/wiki/Veliko_Tarnovo",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 21712,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "igrejas-rupestres-de-ivanovo",
+      "url": "https://www.museumruse.com/portfolio-items/ivanovo/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3050,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "igrejas-rupestres-de-ivanovo",
+      "url": "https://bg.wikipedia.org/wiki/%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D1%81%D0%BA%D0%B8_%D1%81%D0%BA%D0%B0%D0%BB%D0%BD%D0%B8_%D1%86%D1%8A%D1%80%D0%BA%D0%B2%D0%B8",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 13681,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "igrejas-rupestres-de-ivanovo",
+      "url": "https://en.wikipedia.org/wiki/Rock-hewn_Churches_of_Ivanovo",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6768,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "igrejas-rupestres-de-ivanovo",
+      "url": "https://en.wikivoyage.org/wiki/Ruse",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 23643,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "tumulo-tracio-de-kazanlak",
+      "url": "http://www.muzei-kazanlak.org/index.php?option=com_content&view=article&id=63&Itemid=87&lang=en",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4552,
+      "final": "https://www.muzei-kazanlak.org/index.php?option=com_content&view=article&id=63&Itemid=87&lang=en",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "tumulo-tracio-de-kazanlak",
+      "url": "https://bg.wikipedia.org/wiki/%D0%9A%D0%B0%D0%B7%D0%B0%D0%BD%D0%BB%D1%8A%D1%88%D0%BA%D0%B0_%D0%B3%D1%80%D0%BE%D0%B1%D0%BD%D0%B8%D1%86%D0%B0",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 14696,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "tumulo-tracio-de-kazanlak",
+      "url": "https://en.wikipedia.org/wiki/Thracian_Tomb_of_Kazanlak",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8186,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "tumulo-tracio-de-kazanlak",
+      "url": "https://en.wikivoyage.org/wiki/Kazanlak",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6602,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "tumulo-tracio-de-svechtari",
+      "url": "http://getika.com/index.php?ez=en&pageid=home",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 2635,
+      "final": "https://getika.com/index.php?ez=en&pageid=home",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "tumulo-tracio-de-svechtari",
+      "url": "https://bg.wikipedia.org/wiki/%D0%A1%D0%B2%D0%B5%D1%89%D0%B0%D1%80%D1%81%D0%BA%D0%B0_%D0%B3%D1%80%D0%BE%D0%B1%D0%BD%D0%B8%D1%86%D0%B0",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9443,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "tumulo-tracio-de-svechtari",
+      "url": "https://en.wikipedia.org/wiki/Thracian_Tomb_of_Sveshtari",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10328,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "tumulo-tracio-de-svechtari",
+      "url": "https://de.wikivoyage.org/wiki/Rasgrad_(Oblast)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5875,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "reserva-natural-de-srebarna",
+      "url": "https://srebarnalake.com",
+      "tipo": "oficial",
+      "estado": "vazia",
+      "motivo": "a página não tem texto",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "reserva-natural-de-srebarna",
+      "url": "https://bg.wikipedia.org/wiki/%D0%A1%D1%80%D0%B5%D0%B1%D1%8A%D1%80%D0%BD%D0%B0_(%D1%80%D0%B5%D0%B7%D0%B5%D1%80%D0%B2%D0%B0%D1%82)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11313,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "reserva-natural-de-srebarna",
+      "url": "https://en.wikipedia.org/wiki/Srebarna_Nature_Reserve",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8947,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "reserva-natural-de-srebarna",
+      "url": "https://de.wikivoyage.org/wiki/Bulgarien",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 43227,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "fortaleza-de-belogradchik",
+      "url": "https://belogradchishki-skali.com",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 1438,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "fortaleza-de-belogradchik",
+      "url": "https://bg.wikipedia.org/wiki/%D0%91%D0%B5%D0%BB%D0%BE%D0%B3%D1%80%D0%B0%D0%B4%D1%87%D0%B8%D1%88%D0%BA%D0%B0_%D0%BA%D1%80%D0%B5%D0%BF%D0%BE%D1%81%D1%82",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6068,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "fortaleza-de-belogradchik",
+      "url": "https://en.wikipedia.org/wiki/Belogradchik_Fortress",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6564,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "fortaleza-de-belogradchik",
+      "url": "https://en.wikivoyage.org/wiki/Belogradchik",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8965,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "belogradciski-skali",
+      "url": "https://belogradchishki-skali.com/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 1438,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "belogradciski-skali",
+      "url": "https://bg.wikipedia.org/wiki/%D0%91%D0%B5%D0%BB%D0%BE%D0%B3%D1%80%D0%B0%D0%B4%D1%87%D0%B8%D1%88%D0%BA%D0%B8_%D1%81%D0%BA%D0%B0%D0%BB%D0%B8",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8339,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "belogradciski-skali",
+      "url": "https://en.wikipedia.org/wiki/Belogradchik_Rocks",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 13363,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "belogradciski-skali",
+      "url": "https://en.wikivoyage.org/wiki/Belogradchik",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8965,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "magura",
+      "url": "https://visitbelogradchik.com/destination-item/%d0%bf%d0%b5%d1%89%d0%b5%d1%80%d0%b0-%d0%bc%d0%b0%d0%b3%d1%83%d1%80%d0%b0/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4064,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "magura",
+      "url": "https://bg.wikipedia.org/wiki/%D0%9C%D0%B0%D0%B3%D1%83%D1%80%D0%B0",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9050,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "magura",
+      "url": "https://en.wikipedia.org/wiki/Magura_Cave",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 18105,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "magura",
+      "url": "https://en.wikivoyage.org/wiki/Belogradchik",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8965,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "baba-vida",
+      "url": "http://www.vidin-online.com/kreposti/krepostta-baba-vida",
       "tipo": "oficial",
       "estado": "falhou",
-      "motivo": "o site demorou demais para responder",
+      "motivo": "o endereço do site não foi encontrado",
       "data": "2027-01-02"
     },
     {
-      "slug": "etnografski-arealen-kompleks",
-      "url": "https://de.wikivoyage.org/wiki/Rhodopen",
+      "slug": "baba-vida",
+      "url": "https://bg.wikipedia.org/wiki/%D0%91%D0%B0%D0%B1%D0%B0_%D0%92%D0%B8%D0%B4%D0%B0",
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 52054,
+      "caracteres": 15052,
       "data": "2027-01-02"
     },
     {
-      "slug": "etnografski-arealen-kompleks",
-      "url": "https://de.wikivoyage.org/wiki/Smoljan_(Oblast)",
+      "slug": "baba-vida",
+      "url": "https://en.wikipedia.org/wiki/Baba_Vida",
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 12995,
+      "caracteres": 6270,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "baba-vida",
+      "url": "https://it.wikivoyage.org/wiki/Vidin",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 21961,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "devetaska-pe-era",
+      "url": "https://tourism.lovech.bg/bg/turisticheski-obekti/devetashka-peshtera",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5110,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "devetaska-pe-era",
+      "url": "https://bg.wikipedia.org/wiki/%D0%94%D0%B5%D0%B2%D0%B5%D1%82%D0%B0%D1%88%D0%BA%D0%B0_%D0%BF%D0%B5%D1%89%D0%B5%D1%80%D0%B0",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 12438,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "devetaska-pe-era",
+      "url": "https://en.wikipedia.org/wiki/Devetashka_Cave",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 15234,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "devetaska-pe-era",
+      "url": "https://it.wikivoyage.org/wiki/Bulgaria_centro-settentrionale",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8090,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "prohodna",
+      "url": "http://www.journeynotebook.com/trip/29/sofiya-geopark-panega-iskur-chast",
+      "tipo": "oficial",
+      "estado": "recusada",
+      "motivo": "o site pede uma verificação contra robôs",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "prohodna",
+      "url": "https://bg.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D1%85%D0%BE%D0%B4%D0%BD%D0%B0",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8992,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "prohodna",
+      "url": "https://en.wikipedia.org/wiki/Prohodna",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6325,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "prohodna",
+      "url": "https://it.wikivoyage.org/wiki/Bulgaria_centro-settentrionale",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8090,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "krusunski-vodopad",
+      "url": "https://bg.wikipedia.org/wiki/%D0%9A%D1%80%D1%83%D1%88%D1%83%D0%BD%D1%81%D0%BA%D0%B0_%D0%B1%D0%B8%D0%B3%D0%BE%D1%80%D0%BD%D0%B0_%D0%BA%D0%B0%D1%81%D0%BA%D0%B0%D0%B4%D0%B0",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5651,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "krusunski-vodopad",
+      "url": "https://en.wikipedia.org/wiki/Krushuna_Falls",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3077,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "krusunski-vodopad",
+      "url": "https://en.wikivoyage.org/wiki/Lovech",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9602,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "et-r",
+      "url": "https://etar.bg/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 2712,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "et-r",
+      "url": "https://bg.wikipedia.org/wiki/%D0%95%D1%82%D1%8A%D1%80_(%D0%BC%D1%83%D0%B7%D0%B5%D0%B9)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7102,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "et-r",
+      "url": "https://en.wikipedia.org/wiki/Etar_Architectural-Ethnographic_Complex",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5428,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "et-r",
+      "url": "https://en.wikivoyage.org/wiki/Gabrovo",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 17199,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "buzludza-2",
+      "url": "https://buzludzha-monument.com",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "falha de conexão: fetch failed Hostname/IP does not match certificate's altnames: Host: buzludzha-monument.com. is not in the cert's altna",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "buzludza-2",
+      "url": "https://bg.wikipedia.org/wiki/%D0%9F%D0%B0%D0%BC%D0%B5%D1%82%D0%BD%D0%B8%D0%BA_%D0%BD%D0%B0_%D0%91%D1%83%D0%B7%D0%BB%D1%83%D0%B4%D0%B6%D0%B0",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 14257,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "buzludza-2",
+      "url": "https://en.wikipedia.org/wiki/Buzludzha_Monument",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11555,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "buzludza-2",
+      "url": "https://it.wikivoyage.org/wiki/Tracia_settentrionale",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 15260,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "pametnik-na-svobodata-2",
+      "url": "https://www.shipkamuseum.org/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6571,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "pametnik-na-svobodata-2",
+      "url": "https://bg.wikipedia.org/wiki/%D0%9F%D0%B0%D0%BC%D0%B5%D1%82%D0%BD%D0%B8%D0%BA_%D0%BD%D0%B0_%D1%81%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D0%B0%D1%82%D0%B0_(%D0%A8%D0%B8%D0%BF%D0%BA%D0%B0)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 12170,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "pametnik-na-svobodata-2",
+      "url": "https://en.wikipedia.org/wiki/Shipka_Monument",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5044,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "pametnik-na-svobodata-2",
+      "url": "https://en.wikivoyage.org/wiki/Nature_Park_Bulgarka",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 26675,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "sipcenski-prohod",
+      "url": "https://bg.wikipedia.org/wiki/%D0%A8%D0%B8%D0%BF%D1%87%D0%B5%D0%BD%D1%81%D0%BA%D0%B8_%D0%BF%D1%80%D0%BE%D1%85%D0%BE%D0%B4",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11851,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "sipcenski-prohod",
+      "url": "https://en.wikipedia.org/wiki/Shipka_Pass",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5796,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "sipcenski-prohod",
+      "url": "https://de.wikivoyage.org/wiki/Veliko_Tarnovo",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 12514,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "sipcenski-prohod",
+      "url": "https://en.wikivoyage.org/wiki/Bulgaria",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 118438,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "hram-rozdestvo-hristovo",
+      "url": "https://pravoslavieto.com/manastiri/shipchenski/shipchenski.htm",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10506,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "hram-rozdestvo-hristovo",
+      "url": "https://bg.wikipedia.org/wiki/%D0%A0%D0%BE%D0%B6%D0%B4%D0%B5%D1%81%D1%82%D0%B2%D0%BE_%D0%A5%D1%80%D0%B8%D1%81%D1%82%D0%BE%D0%B2%D0%BE_(%D0%A8%D0%B8%D0%BF%D1%87%D0%B5%D0%BD%D1%81%D0%BA%D0%B8_%D0%BC%D0%B0%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D1%80)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7299,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "hram-rozdestvo-hristovo",
+      "url": "https://en.wikipedia.org/wiki/Shipka_Memorial_Church",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4321,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "hram-rozdestvo-hristovo",
+      "url": "https://de.wikivoyage.org/wiki/Kasanlak",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10856,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "plevenska-epope",
+      "url": "https://panorama-pleven.com/museum/panorama/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6899,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "plevenska-epope",
+      "url": "https://en.wikipedia.org/wiki/Pleven_Panorama",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8449,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "plevenska-epope",
+      "url": "https://bg.wikipedia.org/wiki/%D0%9F%D0%B0%D0%BD%D0%BE%D1%80%D0%B0%D0%BC%D0%B0_%E2%80%9E%D0%9F%D0%BB%D0%B5%D0%B2%D0%B5%D0%BD%D1%81%D0%BA%D0%B0_%D0%B5%D0%BF%D0%BE%D0%BF%D0%B5%D1%8F_1877_%D0%B3.%E2%80%9C",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5365,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "plevenska-epope",
+      "url": "https://en.wikivoyage.org/wiki/Pleven",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 13901,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "rajsko-pr-skalo",
+      "url": "http://www.raiskotopraskalo.com",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "robots.txt respondeu com erro 500",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "rajsko-pr-skalo",
+      "url": "https://bg.wikipedia.org/wiki/%D0%A0%D0%B0%D0%B9%D1%81%D0%BA%D0%BE_%D0%BF%D1%80%D1%8A%D1%81%D0%BA%D0%B0%D0%BB%D0%BE",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4815,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "rajsko-pr-skalo",
+      "url": "https://en.wikipedia.org/wiki/Raysko_Praskalo",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5611,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "rajsko-pr-skalo",
+      "url": "https://de.wikivoyage.org/wiki/Balkangebirge",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7473,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "tro-nski-manastir",
+      "url": "https://www.troyanmonastery.com/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 963,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "tro-nski-manastir",
+      "url": "https://bg.wikipedia.org/wiki/%D0%A2%D1%80%D0%BE%D1%8F%D0%BD%D1%81%D0%BA%D0%B8_%D0%BC%D0%B0%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D1%80",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 12286,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "tro-nski-manastir",
+      "url": "https://en.wikipedia.org/wiki/Troyan_Monastery",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5353,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "tro-nski-manastir",
+      "url": "https://de.wikivoyage.org/wiki/Kasanlak",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10856,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "dr-novski-manastir-sveti-arhangel-mihail",
+      "url": "https://www.pravoslavieto.com/manastiri/dryanovski/index.htm",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7750,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "dr-novski-manastir-sveti-arhangel-mihail",
+      "url": "https://en.wikipedia.org/wiki/Dryanovo_Monastery",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4325,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "dr-novski-manastir-sveti-arhangel-mihail",
+      "url": "https://bg.wikipedia.org/wiki/%D0%94%D1%80%D1%8F%D0%BD%D0%BE%D0%B2%D1%81%D0%BA%D0%B8_%D0%BC%D0%B0%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D1%80",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8793,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "dr-novski-manastir-sveti-arhangel-mihail",
+      "url": "https://en.wikivoyage.org/wiki/Gabrovo",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 17199,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "sokolski-manastir",
+      "url": "https://www.bulgariamonasteries.com/sokolski_manastir.html",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 44754,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "sokolski-manastir",
+      "url": "https://bg.wikipedia.org/wiki/%D0%A1%D0%BE%D0%BA%D0%BE%D0%BB%D1%81%D0%BA%D0%B8_%D0%BC%D0%B0%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D1%80",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10650,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "sokolski-manastir",
+      "url": "https://en.wikipedia.org/wiki/Sokolski_Monastery",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4792,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "sokolski-manastir",
+      "url": "https://en.wikivoyage.org/wiki/Gabrovo",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 17199,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "preobrazenski-manastir",
+      "url": "https://bg.wikipedia.org/wiki/%D0%9F%D1%80%D0%B5%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D1%81%D0%BA%D0%B8_%D0%BC%D0%B0%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D1%80",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10752,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "preobrazenski-manastir",
+      "url": "https://en.wikipedia.org/wiki/Transfiguration_Monastery,_Bulgaria",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5981,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "preobrazenski-manastir",
+      "url": "https://de.wikivoyage.org/wiki/Veliko_Tarnovo",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 12514,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "basarbovski-manastir",
+      "url": "https://www.rusenska-mitropolia.bg/manastir-sveti-dimitriy-basarbovski/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6785,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "basarbovski-manastir",
+      "url": "https://bg.wikipedia.org/wiki/%D0%91%D0%B0%D1%81%D0%B0%D1%80%D0%B1%D0%BE%D0%B2%D1%81%D0%BA%D0%B8_%D0%BC%D0%B0%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D1%80",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6734,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "basarbovski-manastir",
+      "url": "https://en.wikipedia.org/wiki/Basarbovo_Monastery",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4721,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "basarbovski-manastir",
+      "url": "https://en.wikivoyage.org/wiki/Ruse",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 23643,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "nicopolis-ad-istrum",
+      "url": "https://www.museumvt.com/каталог/археологически-резерват--никополис-ад-иструм-",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8979,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "nicopolis-ad-istrum",
+      "url": "https://bg.wikipedia.org/wiki/%D0%9D%D0%B8%D0%BA%D0%BE%D0%BF%D0%BE%D0%BB%D0%B8%D1%81_%D0%B0%D0%B4_%D0%98%D1%81%D1%82%D1%80%D1%83%D0%BC",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 16849,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "nicopolis-ad-istrum",
+      "url": "https://en.wikipedia.org/wiki/Nicopolis_ad_Istrum",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 16450,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "nicopolis-ad-istrum",
+      "url": "https://en.wikivoyage.org/wiki/Arbanasi",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11351,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "gol-ma-kosmatka",
+      "url": "https://bg.wikipedia.org/wiki/%D0%93%D0%BE%D0%BB%D1%8F%D0%BC%D0%B0_%D0%9A%D0%BE%D1%81%D0%BC%D0%B0%D1%82%D0%BA%D0%B0",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 16239,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "gol-ma-kosmatka",
+      "url": "https://en.wikipedia.org/wiki/Tomb_of_Seuthes_III",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6597,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "gol-ma-kosmatka",
+      "url": "https://de.wikivoyage.org/wiki/Kasanlak",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10856,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "ostrusa",
+      "url": "https://bg.wikipedia.org/wiki/%D0%9E%D1%81%D1%82%D1%80%D1%83%D1%88%D0%B0",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11967,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "ostrusa",
+      "url": "https://en.wikipedia.org/wiki/Ostrusha_mound",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4200,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "ostrusa",
+      "url": "https://de.wikivoyage.org/wiki/Kasanlak",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10856,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "casa-do-humor-e-da-satira",
+      "url": "http://www.humorhouse.bg",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 1073,
+      "final": "https://humorhouse.bg/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "casa-do-humor-e-da-satira",
+      "url": "https://bg.wikipedia.org/wiki/%D0%94%D0%BE%D0%BC_%D0%BD%D0%B0_%D1%85%D1%83%D0%BC%D0%BE%D1%80%D0%B0_%D0%B8_%D1%81%D0%B0%D1%82%D0%B8%D1%80%D0%B0%D1%82%D0%B0",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8467,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "casa-do-humor-e-da-satira",
+      "url": "https://en.wikipedia.org/wiki/House_of_Humour_and_Satire",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6575,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "casa-do-humor-e-da-satira",
+      "url": "https://en.wikivoyage.org/wiki/Gabrovo",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 17199,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "regionalen-istoriceski-muzej-ruse",
+      "url": "https://www.museumruse.com/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8556,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "regionalen-istoriceski-muzej-ruse",
+      "url": "https://bg.wikipedia.org/wiki/%D0%A0%D0%B5%D0%B3%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D0%B5%D0%BD_%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_(%D0%A0%D1%83%D1%81%D0%B5)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5740,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "regionalen-istoriceski-muzej-ruse",
+      "url": "https://en.wikipedia.org/wiki/Rousse_Regional_Historical_Museum",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4689,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "regionalen-istoriceski-muzej-ruse",
+      "url": "https://en.wikivoyage.org/wiki/Ruse",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 23643,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "nacionalen-muzej-na-transporta",
+      "url": "http://fan.bdz.bg/en/museum-of-transport/muzei-na-transporta-gr-ruse.html",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 2170,
+      "final": "https://www.bdz.bg/en/c/national-transport-museum",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "nacionalen-muzej-na-transporta",
+      "url": "https://bg.wikipedia.org/wiki/%D0%9D%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D0%B5%D0%BD_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%D0%BD%D0%B0_%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BF%D0%BE%D1%80%D1%82%D0%B0",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4452,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "nacionalen-muzej-na-transporta",
+      "url": "https://en.wikipedia.org/wiki/National_Transport_Museum,_Bulgaria",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6637,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "nacionalen-muzej-na-transporta",
+      "url": "https://en.wikivoyage.org/wiki/Ruse",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 23643,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "dohodno-zdanie",
+      "url": "https://bg.wikipedia.org/wiki/%D0%94%D0%BE%D1%85%D0%BE%D0%B4%D0%BD%D0%BE_%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4907,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "dohodno-zdanie",
+      "url": "https://en.wikipedia.org/wiki/Dohodno_Zdanie",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5678,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "dohodno-zdanie",
+      "url": "https://it.wikivoyage.org/wiki/Ruse",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 21369,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "panteon-na-v-zrozdencite",
+      "url": "https://www.museumruse.com/portfolio-items/panteon",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4233,
+      "final": "https://www.museumruse.com/portfolio-items/panteon/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "panteon-na-v-zrozdencite",
+      "url": "https://bg.wikipedia.org/wiki/%D0%9F%D0%B0%D0%BD%D1%82%D0%B5%D0%BE%D0%BD_%D0%BD%D0%B0_%D0%B2%D1%8A%D0%B7%D1%80%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D1%86%D0%B8%D1%82%D0%B5",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4576,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "panteon-na-v-zrozdencite",
+      "url": "https://en.wikipedia.org/wiki/Pantheon_of_National_Revival_Heroes",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3979,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "panteon-na-v-zrozdencite",
+      "url": "https://en.wikivoyage.org/wiki/Ruse",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 23643,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cervenska-krepost",
+      "url": "https://bg.wikipedia.org/wiki/%D0%A7%D0%B5%D1%80%D0%B2%D0%B5%D0%BD_(%D0%BA%D1%80%D0%B5%D0%BF%D0%BE%D1%81%D1%82)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7721,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cervenska-krepost",
+      "url": "https://en.wikipedia.org/wiki/Cherven_(fortress)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6440,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cervenska-krepost",
+      "url": "https://en.wikivoyage.org/wiki/Ruse",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 23643,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "orlova-cuka",
+      "url": "http://www.orlovachuka.eu/",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "o endereço do site não foi encontrado",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "orlova-cuka",
+      "url": "https://bg.wikipedia.org/wiki/%D0%9E%D1%80%D0%BB%D0%BE%D0%B2%D0%B0_%D1%87%D1%83%D0%BA%D0%B0",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10250,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "orlova-cuka",
+      "url": "https://en.wikipedia.org/wiki/Orlova_Chuka",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7494,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "orlova-cuka",
+      "url": "https://it.wikivoyage.org/wiki/Ruse",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 21369,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "demir-baba-teke",
+      "url": "https://www.museumisperih.com/objects/%D0%B4%D0%B5%D0%BC%D0%B8%D1%80-%D0%B1%D0%B0%D0%B1%D0%B0-%D1%82%D0%B5%D0%BA%D0%B5",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 2652,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "demir-baba-teke",
+      "url": "https://bg.wikipedia.org/wiki/%D0%94%D0%B5%D0%BC%D0%B8%D1%80_%D0%91%D0%B0%D0%B1%D0%B0_%D1%82%D0%B5%D0%BA%D0%B5",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11243,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "demir-baba-teke",
+      "url": "https://en.wikipedia.org/wiki/Demir_Baba_Teke",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6847,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "demir-baba-teke",
+      "url": "https://en.wikivoyage.org/wiki/Isperih",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6933,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "medzidi-tabi",
+      "url": "https://bg.wikipedia.org/wiki/%D0%9C%D0%B5%D0%B4%D0%B6%D0%B8%D0%B4%D0%B8_%D1%82%D0%B0%D0%B1%D0%B8%D1%8F",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4429,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "medzidi-tabi",
+      "url": "https://en.wikipedia.org/wiki/Medjidi_Tabia_fortress",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4969,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "medzidi-tabi",
+      "url": "https://en.wikivoyage.org/wiki/Silistra",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10109,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "medzidi-tabi",
+      "url": "https://de.wikivoyage.org/wiki/Silistra",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7584,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "rimska-grobnica-2",
+      "url": "https://en.wikipedia.org/wiki/Roman_Tomb_(Silistra)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7849,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "rimska-grobnica-2",
+      "url": "https://en.wikivoyage.org/wiki/Silistra",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10109,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "rimska-grobnica-2",
+      "url": "https://de.wikivoyage.org/wiki/Silistra",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7584,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "osman-pazvantoglu-dzami",
+      "url": "https://bg.wikipedia.org/wiki/%D0%94%D0%B6%D0%B0%D0%BC%D0%B8%D1%8F_%D0%BD%D0%B0_%D0%9E%D1%81%D0%BC%D0%B0%D0%BD_%D0%9F%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D1%82%D0%BE%D0%B3%D0%BB%D1%83",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6938,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "osman-pazvantoglu-dzami",
+      "url": "https://de.wikivoyage.org/wiki/Vidin",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5917,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "osman-pazvantoglu-dzami",
+      "url": "https://it.wikivoyage.org/wiki/Vidin",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 21961,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "kr-stata-kazarma",
+      "url": "https://bg.wikipedia.org/wiki/%D0%9A%D1%80%D1%8A%D1%81%D1%82%D0%B0%D1%82%D0%B0_%D0%BA%D0%B0%D0%B7%D0%B0%D1%80%D0%BC%D0%B0",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6317,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "kr-stata-kazarma",
+      "url": "https://en.wikipedia.org/wiki/Krastata_Kazarma",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3405,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "kr-stata-kazarma",
+      "url": "https://en.wikivoyage.org/wiki/Vidin",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 25292,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "k-a-muzej-todor-kableskov",
+      "url": "https://bg.wikipedia.org/wiki/%D0%9A%D1%8A%D1%89%D0%B0_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%E2%80%9E%D0%A2%D0%BE%D0%B4%D0%BE%D1%80_%D0%9A%D0%B0%D0%B1%D0%BB%D0%B5%D1%88%D0%BA%D0%BE%D0%B2%E2%80%9C",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5020,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "k-a-muzej-todor-kableskov",
+      "url": "https://it.wikivoyage.org/wiki/Kopriv%C5%A1tica",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 33531,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "k-a-muzej-georgi-benkovski",
+      "url": "https://bg.wikipedia.org/wiki/%D0%9A%D1%8A%D1%89%D0%B0_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%E2%80%9E%D0%93%D0%B5%D0%BE%D1%80%D0%B3%D0%B8_%D0%91%D0%B5%D0%BD%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%E2%80%9C",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5678,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "k-a-muzej-georgi-benkovski",
+      "url": "https://it.wikivoyage.org/wiki/Kopriv%C5%A1tica",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 33531,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "k-a-muzej-dimco-debel-nov",
+      "url": "https://direkciamuzei.com/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7288,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "k-a-muzej-dimco-debel-nov",
+      "url": "https://bg.wikipedia.org/wiki/%D0%9A%D1%8A%D1%89%D0%B0_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%E2%80%9E%D0%94%D0%B8%D0%BC%D1%87%D0%BE_%D0%94%D0%B5%D0%B1%D0%B5%D0%BB%D1%8F%D0%BD%D0%BE%D0%B2%E2%80%9C",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7586,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "k-a-muzej-dimco-debel-nov",
+      "url": "https://it.wikivoyage.org/wiki/Kopriv%C5%A1tica",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 33531,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "s-eva-dupka",
+      "url": "https://bg.wikipedia.org/wiki/%D0%A1%D1%8A%D0%B5%D0%B2%D0%B0_%D0%B4%D1%83%D0%BF%D0%BA%D0%B0",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8826,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "s-eva-dupka",
+      "url": "https://en.wikipedia.org/wiki/Saeva_dupka",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3356,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "belenski-most",
+      "url": "https://bg.wikipedia.org/wiki/%D0%91%D0%B5%D0%BB%D0%B5%D0%BD%D1%81%D0%BA%D0%B8_%D0%BC%D0%BE%D1%81%D1%82",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6678,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "belenski-most",
+      "url": "https://en.wikipedia.org/wiki/Belenski_most",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5051,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "belenski-most",
+      "url": "https://en.wikivoyage.org/wiki/Byala_(Ruse_Province)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 13213,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "k-a-muzej-gradski-bit-na-ruse",
+      "url": "http://www.museumruse.com/expositions/kaliopa_bg.htm",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "o site respondeu com erro 404",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "k-a-muzej-gradski-bit-na-ruse",
+      "url": "https://bg.wikipedia.org/wiki/%D0%9C%D1%83%D0%B7%D0%B5%D0%B9_%E2%80%9E%D0%93%D1%80%D0%B0%D0%B4%D1%81%D0%BA%D0%B8_%D0%B1%D0%B8%D1%82_%D0%BD%D0%B0_%D0%A0%D1%83%D1%81%D0%B5%E2%80%9C",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4077,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "k-a-muzej-gradski-bit-na-ruse",
+      "url": "https://en.wikipedia.org/wiki/Kaliopa_House",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3923,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "k-a-muzej-gradski-bit-na-ruse",
+      "url": "https://en.wikivoyage.org/wiki/Ruse",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 23643,
       "data": "2027-01-02"
     }
   ]
