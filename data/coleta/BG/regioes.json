@@ -29,19 +29,12 @@
       ]
     },
     {
-      "regionId": "plovdiv",
-      "nome": "Plovdiv",
+      "regionId": "plovdiv-tracia-e-rodopes",
+      "nome": "Plovdiv, Trácia e Ródopes",
       "ordem": 2,
       "cidadeBase": "Plovdiv",
-      "cidades": ["Plovdiv"],
-      "porque": "popular (segunda maior cidade do país, patrimônio romano e Cidade Velha)"
-    },
-    {
-      "regionId": "tracia-e-rodopes",
-      "nome": "Trácia e Ródopes",
-      "ordem": 3,
-      "cidadeBase": "Smolyan",
       "cidades": [
+        "Plovdiv",
         "Asenovgrad",
         "Hisarya",
         "Stara Zagora",
@@ -54,9 +47,9 @@
       ]
     },
     {
-      "regionId": "veliko-tarnovo-e-balcas-centrais",
-      "nome": "Veliko Tarnovo e Bálcãs Centrais",
-      "ordem": 4,
+      "regionId": "veliko-tarnovo-e-norte",
+      "nome": "Veliko Tarnovo, Bálcãs e Danúbio",
+      "ordem": 3,
       "cidadeBase": "Veliko Tarnovo",
       "cidades": [
         "Veliko Tarnovo",
@@ -68,15 +61,7 @@
         "Lovech",
         "Troyan",
         "Elena",
-        "Koprivshtitsa"
-      ]
-    },
-    {
-      "regionId": "noroeste-e-danubio",
-      "nome": "Noroeste e Danúbio",
-      "ordem": 5,
-      "cidadeBase": "Ruse",
-      "cidades": [
+        "Koprivshtitsa",
         "Belogradchik",
         "Vidin",
         "Vratsa",
@@ -90,7 +75,7 @@
     {
       "regionId": "mar-negro",
       "nome": "Mar Negro e nordeste",
-      "ordem": 6,
+      "ordem": 4,
       "cidadeBase": "Varna",
       "cidades": [
         "Varna",

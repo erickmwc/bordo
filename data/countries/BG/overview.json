@@ -152,76 +152,52 @@
         9
       ],
       "vibeSummary": "Mosteiro de Rila, lagos glaciais, montanhas de Pirin e vilas históricas como Melnik.",
-      "transportFromCapital": "Ônibus a partir de Sófia (em coleta futura)."
+      "transportFromCapital": "Ônibus a partir de Sófia (em torno de 2h a 3h para Rila ou Bansko)."
     },
     {
-      "id": "plovdiv",
-      "name": "Plovdiv",
+      "id": "plovdiv-tracia-e-rodopes",
+      "name": "Plovdiv, Trácia e Ródopes",
       "baseCities": [
-        "Plovdiv"
-      ],
-      "center": {
-        "lat": 42.1354,
-        "lng": 24.7453
-      },
-      "recommendedDays": {
-        "quick": 1,
-        "ideal": 2,
-        "deep": 3
-      },
-      "bestMonths": [
-        4,
-        5,
-        6,
-        9,
-        10
-      ],
-      "vibeSummary": "Segunda maior cidade da Bulgária, conhecida pelo teatro romano e pela Cidade Velha.",
-      "transportFromCapital": "Ônibus e trem diretos de Sófia (em coleta futura)."
-    },
-    {
-      "id": "tracia-e-rodopes",
-      "name": "Trácia e Ródopes",
-      "baseCities": [
+        "Plovdiv",
         "Smolyan",
-        "Asenovgrad",
         "Stara Zagora"
       ],
       "center": {
-        "lat": 41.65,
-        "lng": 24.7
+        "lat": 41.9,
+        "lng": 24.75
       },
       "recommendedDays": {
         "quick": 2,
-        "ideal": 3,
-        "deep": 4
+        "ideal": 4,
+        "deep": 6
       },
       "bestMonths": [
+        4,
         5,
         6,
-        7,
-        8,
-        9
+        9,
+        10
       ],
-      "vibeSummary": "Montanhas dos Ródopes, gargantas, cavernas, mosteiros e sítios antigos.",
-      "transportFromCapital": "Ônibus via Plovdiv (em coleta futura)."
+      "vibeSummary": "Teatro romano e Cidade Velha de Plovdiv, mosteiros, gargantas e cavernas dos Ródopes.",
+      "transportFromCapital": "Ônibus e trens frequentes de Sófia para Plovdiv."
     },
     {
-      "id": "veliko-tarnovo-e-balcas-centrais",
-      "name": "Veliko Tarnovo e Bálcãs Centrais",
+      "id": "veliko-tarnovo-e-norte",
+      "name": "Veliko Tarnovo, Bálcãs e Danúbio",
       "baseCities": [
         "Veliko Tarnovo",
-        "Gabrovo",
+        "Ruse",
+        "Belogradchik",
         "Kazanlak"
       ],
       "center": {
-        "lat": 42.9,
-        "lng": 25.45
+        "lat": 43.25,
+        "lng": 25
       },
       "recommendedDays": {
-        "quick": 2,
-        "ideal": 3,
-        "deep": 5
+        "quick": 3,
+        "ideal": 5,
+        "deep": 7
       },
       "bestMonths": [
         4,
@@ -230,35 +206,8 @@
         9,
         10
       ],
-      "vibeSummary": "Antiga capital medieval, vilas do Renascimento Búlgaro, passo de Shipka e Vale das Rosas.",
-      "transportFromCapital": "Ônibus e trem de Sófia (em coleta futura)."
-    },
-    {
-      "id": "noroeste-e-danubio",
-      "name": "Noroeste e Danúbio",
-      "baseCities": [
-        "Ruse",
-        "Belogradchik",
-        "Vidin"
-      ],
-      "center": {
-        "lat": 43.7,
-        "lng": 24.5
-      },
-      "recommendedDays": {
-        "quick": 2,
-        "ideal": 3,
-        "deep": 4
-      },
-      "bestMonths": [
-        4,
-        5,
-        6,
-        9,
-        10
-      ],
-      "vibeSummary": "Rochas de Belogradchik, fortalezas e patrimônio ao longo do Danúbio.",
-      "transportFromCapital": "Ônibus e trem de Sófia (em coleta futura)."
+      "vibeSummary": "Antiga capital medieval, vilas do Renascimento Búlgaro, Vale das Rosas, Rochas de Belogradchik e patrimônio do Danúbio.",
+      "transportFromCapital": "Ônibus e trem diretos de Sófia para Veliko Tarnovo, Pleven, Vidin e Ruse."
     },
     {
       "id": "mar-negro",
@@ -285,8 +234,8 @@
         8,
         9
       ],
-      "vibeSummary": "Cidades antigas na costa do Mar Negro, sítios históricos do nordeste e praias.",
-      "transportFromCapital": "Ônibus, trem ou voo de Sófia (em coleta futura)."
+      "vibeSummary": "Cidades antigas na costa do Mar Negro, sítios históricos do nordeste e litoral.",
+      "transportFromCapital": "Ônibus, trem ou voo de Sófia para Varna ou Burgas."
     }
   ],
   "historyTimeline": [],
