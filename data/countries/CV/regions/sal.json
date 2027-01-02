@@ -197,7 +197,8 @@
     "https://www.routard.com/fr/guide/afrique/cap-vert/ile-de-sal/santa-maria"
    ],
    "checkedAt": "2026-12-28",
-   "verification": "com_fonte"
+   "verification": "com_fonte",
+   "porqueEntra": "Pontão onde chegam os barcos de pesca"
   },
   {
    "slug": "santa-maria-ponta-do-sino",
@@ -590,7 +591,7 @@
    "city": "Pedra de Lume",
    "baseCity": "Espargos",
    "isOutsideBaseCity": true,
-   "distanceFromBaseKm": 5.0,
+   "distanceFromBaseKm": 5,
    "category": "park",
    "isUnesco": false,
    "lat": 16.7726,
@@ -784,7 +785,7 @@
    "city": "Buracona",
    "baseCity": "Espargos",
    "isOutsideBaseCity": true,
-   "distanceFromBaseKm": 7.0,
+   "distanceFromBaseKm": 7,
    "category": "park",
    "isUnesco": false,
    "lat": 16.79889,
@@ -873,102 +874,6 @@
    "verification": "com_fonte"
   },
   {
-   "slug": "sal-espargos",
-   "name": "Espargos",
-   "localName": "Espargos",
-   "regionId": "sal",
-   "city": "Espargos",
-   "baseCity": "Espargos",
-   "isOutsideBaseCity": false,
-   "category": "village",
-   "isUnesco": false,
-   "lat": 16.756,
-   "lng": -22.946,
-   "address": null,
-   "wikipediaTitle": "Espargos",
-   "wikipediaLang": "en",
-   "commonsSearchQuery": "Espargos",
-   "gem": null,
-   "summary": "A capital da ilha, de fachadas coloridas e muros com arte de rua, com um mirante sobre a cidade e os arredores.",
-   "practicalTips": "Boa para ver a vida local, a caminho das salinas.",
-   "scores": {
-    "historyAndCulture": 5,
-    "museums": 1,
-    "panoramicsAndPhoto": 6,
-    "natureAndOutdoors": 3,
-    "architectureAndTowns": 7,
-    "foodAndCoffee": 4,
-    "adventureAndSports": 1,
-    "relaxAndSlow": 7,
-    "nightlifeAndVibe": 3,
-    "iconicMustSee": 4,
-    "hiddenGem": 0
-   },
-   "seasonality": {
-    "bestMonths": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     11,
-     12
-    ],
-    "okMonths": [
-     7,
-     8,
-     9,
-     10
-    ],
-    "avoidMonths": [],
-    "indoor": false,
-    "weatherSensitivity": "medium",
-    "goodOnRainyDay": false,
-    "seasonalNotes": {
-     "summer": "calor; chuva mais provável a partir de agosto",
-     "autumn": "setembro e outubro ainda podem ter chuva",
-     "winter": "época seca, com vento",
-     "spring": "época seca"
-    }
-   },
-   "tide": null,
-   "travelerFit": {
-    "solo": 8,
-    "couple": 8,
-    "familyKids": 8,
-    "seniors": 8,
-    "budgetTier": "free",
-    "physicalEffort": 2,
-    "needsCar": false,
-    "publicTransportAccess": "bus",
-    "wheelchairFriendly": false
-   },
-   "logistics": {
-    "durationMinutes": 60,
-    "tripBlock": "quick",
-    "bestTimeOfDay": [
-     "morning",
-     "afternoon"
-    ],
-    "crowdingLevel": "low",
-    "estimatedCost": null,
-    "currency": "CVE",
-    "advanceBooking": "none",
-    "autoSuggest": true,
-    "openingPattern": "Confirmar antes de ir",
-    "pairWellWithSlugs": [
-     "pedra-de-lume-salinas"
-    ]
-   },
-   "sources": [
-    "https://viajecomnorma.com.br/o-que-fazer-na-ilha-do-sal-cabo-verde/",
-    "https://www.routard.com/fr/guide/afrique/cap-vert/ile-de-sal/espargos"
-   ],
-   "checkedAt": "2026-12-28",
-   "verification": "com_fonte"
-  },
-  {
    "slug": "sal-serra-negra",
    "name": "Serra Negra",
    "localName": "Serra Negra",
@@ -976,7 +881,7 @@
    "city": "Serra Negra",
    "baseCity": "Santa Maria",
    "isOutsideBaseCity": true,
-   "distanceFromBaseKm": 7.0,
+   "distanceFromBaseKm": 7,
    "category": "viewpoint",
    "isUnesco": false,
    "lat": 16.65861,
@@ -1255,102 +1160,6 @@
    "verification": "com_fonte"
   },
   {
-   "slug": "sal-palmeira",
-   "name": "Palmeira",
-   "localName": "Palmeira",
-   "regionId": "sal",
-   "city": "Palmeira",
-   "baseCity": "Santa Maria",
-   "isOutsideBaseCity": true,
-   "distanceFromBaseKm": 19.6,
-   "category": "village",
-   "isUnesco": false,
-   "lat": 16.758,
-   "lng": -22.982,
-   "address": null,
-   "wikipediaTitle": "Palmeira, Cape Verde",
-   "wikipediaLang": "en",
-   "commonsSearchQuery": "Palmeira",
-   "gem": null,
-   "summary": "Vila de pescadores junto ao porto principal, de casas baixas e coloridas, com barcos de pesca e navios de carga.",
-   "practicalTips": "Parada curta no caminho da Buracona, boa para peixe.",
-   "scores": {
-    "historyAndCulture": 5,
-    "museums": 1,
-    "panoramicsAndPhoto": 6,
-    "natureAndOutdoors": 3,
-    "architectureAndTowns": 7,
-    "foodAndCoffee": 5,
-    "adventureAndSports": 1,
-    "relaxAndSlow": 7,
-    "nightlifeAndVibe": 3,
-    "iconicMustSee": 4,
-    "hiddenGem": 0
-   },
-   "seasonality": {
-    "bestMonths": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     11,
-     12
-    ],
-    "okMonths": [
-     7,
-     8,
-     9,
-     10
-    ],
-    "avoidMonths": [],
-    "indoor": false,
-    "weatherSensitivity": "medium",
-    "goodOnRainyDay": false,
-    "seasonalNotes": {
-     "summer": "calor; chuva mais provável a partir de agosto",
-     "autumn": "setembro e outubro ainda podem ter chuva",
-     "winter": "época seca, com vento",
-     "spring": "época seca"
-    }
-   },
-   "tide": null,
-   "travelerFit": {
-    "solo": 8,
-    "couple": 8,
-    "familyKids": 8,
-    "seniors": 8,
-    "budgetTier": "free",
-    "physicalEffort": 2,
-    "needsCar": false,
-    "publicTransportAccess": "bus",
-    "wheelchairFriendly": false
-   },
-   "logistics": {
-    "durationMinutes": 60,
-    "tripBlock": "quick",
-    "bestTimeOfDay": [
-     "morning",
-     "afternoon"
-    ],
-    "crowdingLevel": "low",
-    "estimatedCost": null,
-    "currency": "CVE",
-    "advanceBooking": "none",
-    "autoSuggest": true,
-    "openingPattern": "Confirmar antes de ir",
-    "pairWellWithSlugs": [
-     "sal-buracona-olho-azul"
-    ]
-   },
-   "sources": [
-    "https://www.routard.com/fr/guide/afrique/cap-vert/ile-de-sal/palmeira"
-   ],
-   "checkedAt": "2026-12-28",
-   "verification": "com_fonte"
-  },
-  {
    "slug": "santa-maria-museu-do-sal",
    "name": "Museu do Sal",
    "localName": "Museu do Sal",
@@ -1453,7 +1262,7 @@
    "city": "Santa Maria",
    "baseCity": "Santa Maria",
    "isOutsideBaseCity": true,
-   "distanceFromBaseKm": 3.0,
+   "distanceFromBaseKm": 3,
    "category": "park",
    "isUnesco": false,
    "lat": 16.6219568,

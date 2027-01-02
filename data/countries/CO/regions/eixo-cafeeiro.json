@@ -541,10 +541,7 @@
         "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
-        "pairWellWithSlugs": [
-          "parque-de-los-fundadores",
-          "parque-de-la-vida"
-        ]
+        "pairWellWithSlugs": []
       },
       "sources": [
         "https://en.wikipedia.org/wiki/Quimbaya_Museum"
@@ -1188,188 +1185,6 @@
       "verification": "com_fonte"
     },
     {
-      "slug": "nevado-el-cisne",
-      "name": "Nevado el Cisne",
-      "localName": "Nevado el Cisne",
-      "regionId": "eixo-cafeeiro",
-      "city": "Pereira",
-      "baseCity": "Pereira",
-      "isOutsideBaseCity": false,
-      "category": "park",
-      "isUnesco": false,
-      "lat": 4.843056,
-      "lng": -75.352222,
-      "address": "",
-      "wikipediaTitle": "Nevado El Cisne",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "Nevado el Cisne",
-      "gem": null,
-      "summary": "Foi registrado como montanha nevada até a década de 1960, quando seus glaciares desapareceram.",
-      "practicalTips": "Paisagem vulcânica visitada em roteiros pelos Andes centrais.",
-      "scores": {
-        "historyAndCulture": 6,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 9,
-        "architectureAndTowns": 5,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 6,
-        "relaxAndSlow": 7,
-        "nightlifeAndVibe": 2,
-        "iconicMustSee": 7,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          7,
-          8,
-          12
-        ],
-        "okMonths": [
-          3,
-          4,
-          5,
-          6,
-          9,
-          10,
-          11
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 7,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 150,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "medium",
-        "estimatedCost": null,
-        "currency": "COP",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": [
-          "nevado-del-ruiz",
-          "parque-nacional-natural-los-nevados"
-        ]
-      },
-      "sources": [
-        "https://es.wikipedia.org/wiki/Paramillo_el_Cisne"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "parque-de-los-fundadores",
-      "name": "Parque de Los Fundadores",
-      "localName": "Parque de Los Fundadores",
-      "regionId": "eixo-cafeeiro",
-      "city": "Pereira",
-      "baseCity": "Pereira",
-      "isOutsideBaseCity": false,
-      "category": "park",
-      "isUnesco": false,
-      "lat": 4.545819,
-      "lng": -75.662121,
-      "address": "",
-      "wikipediaTitle": "Parque de Los Fundadores",
-      "wikipediaLang": "es",
-      "commonsSearchQuery": "Parque de Los Fundadores",
-      "gem": null,
-      "summary": "Inaugurado entre 1963 e 1964 na comemoração do aniversário de fundação de Armenia, em homenagem aos fundadores da cidade.",
-      "practicalTips": "Praça tradicional de Armenia para caminhar com calma.",
-      "scores": {
-        "historyAndCulture": 6,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 9,
-        "architectureAndTowns": 5,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 6,
-        "relaxAndSlow": 7,
-        "nightlifeAndVibe": 2,
-        "iconicMustSee": 7,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          7,
-          8,
-          12
-        ],
-        "okMonths": [
-          3,
-          4,
-          5,
-          6,
-          9,
-          10,
-          11
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 7,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 150,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "medium",
-        "estimatedCost": null,
-        "currency": "COP",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": [
-          "parque-de-la-vida",
-          "museu-do-ouro-de-quimbaya"
-        ]
-      },
-      "sources": [
-        "https://es.wikipedia.org/wiki/Parque_de_Los_Fundadores"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
       "slug": "conservatorio-del-tolima",
       "name": "Conservatorio del Tolima",
       "localName": "Conservatorio del Tolima",
@@ -1450,8 +1265,7 @@
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": [
-          "museo-de-arte-del-tolima",
-          "plaza-bolivar"
+          "museo-de-arte-del-tolima"
         ]
       },
       "sources": [
@@ -1541,8 +1355,7 @@
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": [
-          "conservatorio-del-tolima",
-          "plaza-bolivar"
+          "conservatorio-del-tolima"
         ]
       },
       "sources": [
@@ -1733,97 +1546,6 @@
       "verification": "com_fonte"
     },
     {
-      "slug": "parque-de-la-vida",
-      "name": "Parque de la Vida",
-      "localName": "Parque de la Vida",
-      "regionId": "eixo-cafeeiro",
-      "city": "Pereira",
-      "baseCity": "Pereira",
-      "isOutsideBaseCity": false,
-      "category": "park",
-      "isUnesco": false,
-      "lat": 4.548343,
-      "lng": -75.660747,
-      "address": "",
-      "wikipediaTitle": null,
-      "wikipediaLang": null,
-      "commonsSearchQuery": "Parque de la Vida",
-      "gem": null,
-      "summary": "Parque arborizado no norte de Armenia com lago e pequena queda d'água.",
-      "practicalTips": "Bom lugar para caminhada tranquila ao ar livre em Armenia.",
-      "scores": {
-        "historyAndCulture": 6,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 9,
-        "architectureAndTowns": 5,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 6,
-        "relaxAndSlow": 7,
-        "nightlifeAndVibe": 2,
-        "iconicMustSee": 5,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          7,
-          8,
-          12
-        ],
-        "okMonths": [
-          3,
-          4,
-          5,
-          6,
-          9,
-          10,
-          11
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 7,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 150,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "medium",
-        "estimatedCost": null,
-        "currency": "COP",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": [
-          "parque-de-los-fundadores",
-          "museu-do-ouro-de-quimbaya"
-        ]
-      },
-      "sources": [
-        "https://en.wikivoyage.org/wiki/Armenia_(Colombia)"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
       "slug": "cerro-bravo",
       "name": "Cerro Bravo",
       "localName": "Cerro Bravo",
@@ -2001,97 +1723,6 @@
       },
       "sources": [
         "https://es.wikipedia.org/wiki/Cerro_Mach%C3%ADn"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "plaza-bolivar",
-      "name": "Plaza Bolívar",
-      "localName": "Plaza Bolívar",
-      "regionId": "eixo-cafeeiro",
-      "city": "Pereira",
-      "baseCity": "Pereira",
-      "isOutsideBaseCity": false,
-      "category": "attraction",
-      "isUnesco": false,
-      "lat": 4.44464,
-      "lng": -75.243,
-      "address": "",
-      "wikipediaTitle": null,
-      "wikipediaLang": null,
-      "commonsSearchQuery": "Plaza Bolívar",
-      "gem": null,
-      "summary": "Praça central de Ibagué próxima a edifícios históricos e mirantes do centro.",
-      "practicalTips": "Ponto de partida natural para explorar o centro de Ibagué.",
-      "scores": {
-        "historyAndCulture": 6,
-        "museums": 0,
-        "panoramicsAndPhoto": 5,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 5,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 1,
-        "relaxAndSlow": 4,
-        "nightlifeAndVibe": 2,
-        "iconicMustSee": 5,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          7,
-          8,
-          12
-        ],
-        "okMonths": [
-          3,
-          4,
-          5,
-          6,
-          9,
-          10,
-          11
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 7,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 2,
-        "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 60,
-        "tripBlock": "medium",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "medium",
-        "estimatedCost": null,
-        "currency": "COP",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": [
-          "conservatorio-del-tolima",
-          "museo-de-arte-del-tolima"
-        ]
-      },
-      "sources": [
-        "https://en.wikivoyage.org/wiki/Ibagu%C3%A9"
       ],
       "checkedAt": "2027-01-01",
       "verification": "com_fonte"

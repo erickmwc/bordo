@@ -102,7 +102,8 @@
     "https://en.wikipedia.org/wiki/Mindelo"
    ],
    "checkedAt": "2026-12-28",
-   "verification": "com_fonte"
+   "verification": "com_fonte",
+   "porqueEntra": "Casario do porto e música"
   },
   {
    "slug": "mindelo-cnad",
@@ -286,7 +287,6 @@
     "autoSuggest": true,
     "openingPattern": "Confirmar antes de ir",
     "pairWellWithSlugs": [
-     "mindelo-rua-de-lisboa",
      "mindelo-mercado-de-peixe"
     ]
    },
@@ -488,103 +488,6 @@
    "verification": "conferido"
   },
   {
-   "slug": "mindelo-rua-de-lisboa",
-   "name": "Rua de Lisboa",
-   "localName": "Rua Libertadores de África",
-   "regionId": "sao-vicente",
-   "city": "Mindelo",
-   "baseCity": "Mindelo",
-   "isOutsideBaseCity": false,
-   "category": "attraction",
-   "isUnesco": false,
-   "lat": 16.8867,
-   "lng": -24.9882,
-   "address": null,
-   "wikipediaTitle": "Rua Libertadores de África",
-   "wikipediaLang": "en",
-   "commonsSearchQuery": "Rua Libertadores de África",
-   "gem": null,
-   "summary": "Uma das ruas principais do centro, com cafés e lojas. O nome oficial hoje é Rua Libertadores de África.",
-   "practicalTips": "Passeie por ela a caminho do mercado e do Palácio do Povo.",
-   "scores": {
-    "historyAndCulture": 8,
-    "museums": 1,
-    "panoramicsAndPhoto": 5,
-    "natureAndOutdoors": 1,
-    "architectureAndTowns": 7,
-    "foodAndCoffee": 5,
-    "adventureAndSports": 0,
-    "relaxAndSlow": 2,
-    "nightlifeAndVibe": 5,
-    "iconicMustSee": 5,
-    "hiddenGem": 0
-   },
-   "seasonality": {
-    "bestMonths": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     11,
-     12
-    ],
-    "okMonths": [
-     7,
-     8,
-     9,
-     10
-    ],
-    "avoidMonths": [],
-    "indoor": false,
-    "weatherSensitivity": "medium",
-    "goodOnRainyDay": false,
-    "seasonalNotes": {
-     "summer": "calor; chuva mais provável a partir de agosto",
-     "autumn": "setembro e outubro ainda podem ter chuva",
-     "winter": "época seca, com vento",
-     "spring": "época seca"
-    }
-   },
-   "tide": null,
-   "travelerFit": {
-    "solo": 8,
-    "couple": 8,
-    "familyKids": 8,
-    "seniors": 8,
-    "budgetTier": "free",
-    "physicalEffort": 2,
-    "needsCar": false,
-    "publicTransportAccess": "walking",
-    "wheelchairFriendly": false
-   },
-   "logistics": {
-    "durationMinutes": 30,
-    "tripBlock": "quick",
-    "bestTimeOfDay": [
-     "morning",
-     "afternoon"
-    ],
-    "crowdingLevel": "low",
-    "estimatedCost": null,
-    "currency": "CVE",
-    "advanceBooking": "none",
-    "autoSuggest": true,
-    "openingPattern": "Confirmar antes de ir",
-    "pairWellWithSlugs": [
-     "mindelo-mercado-municipal",
-     "mindelo-palacio-do-povo"
-    ]
-   },
-   "sources": [
-    "https://en.wikipedia.org/wiki/Rua_Libertadores_de_África",
-    "https://www.routard.com/fr/guide/afrique/cap-vert/ile-de-sao-vicente/mindelo"
-   ],
-   "checkedAt": "2026-12-28",
-   "verification": "com_fonte"
-  },
-  {
    "slug": "mindelo-palacio-do-povo",
    "name": "Palácio do Povo",
    "localName": "Palácio do Povo",
@@ -669,9 +572,7 @@
     "advanceBooking": "none",
     "autoSuggest": true,
     "openingPattern": "Confirmar antes de ir",
-    "pairWellWithSlugs": [
-     "mindelo-rua-de-lisboa"
-    ]
+    "pairWellWithSlugs": []
    },
    "sources": [
     "https://en.wikipedia.org/wiki/Palácio_do_Povo"
@@ -1168,7 +1069,7 @@
    "city": "Monte Verde",
    "baseCity": "Mindelo",
    "isOutsideBaseCity": true,
-   "distanceFromBaseKm": 6.0,
+   "distanceFromBaseKm": 6,
    "category": "viewpoint",
    "isUnesco": false,
    "lat": 16.86861,
@@ -1247,111 +1148,12 @@
     "autoSuggest": true,
     "openingPattern": "Confirmar antes de ir",
     "pairWellWithSlugs": [
-     "sao-vicente-salamansa",
      "sao-vicente-baia-das-gatas"
     ]
    },
    "sources": [
     "https://www.routard.com/fr/guide/afrique/cap-vert/ile-de-sao-vicente/monte-verde",
     "https://en.wikipedia.org/wiki/Monte_Verde_(Cape_Verde)"
-   ],
-   "checkedAt": "2026-12-28",
-   "verification": "com_fonte"
-  },
-  {
-   "slug": "sao-vicente-salamansa",
-   "name": "Salamansa",
-   "localName": "Salamansa",
-   "regionId": "sao-vicente",
-   "city": "Salamansa",
-   "baseCity": "Mindelo",
-   "isOutsideBaseCity": true,
-   "distanceFromBaseKm": 5.0,
-   "category": "village",
-   "isUnesco": false,
-   "lat": 16.902,
-   "lng": -24.944,
-   "address": null,
-   "wikipediaTitle": "Salamansa",
-   "wikipediaLang": "en",
-   "commonsSearchQuery": "Salamansa",
-   "gem": null,
-   "summary": "Vila de pescadores com uma longa praia de areia e mar mais forte que o do Mindelo.",
-   "practicalTips": "Entre na água com cuidado. Junte com a Baía das Gatas.",
-   "scores": {
-    "historyAndCulture": 5,
-    "museums": 1,
-    "panoramicsAndPhoto": 6,
-    "natureAndOutdoors": 3,
-    "architectureAndTowns": 7,
-    "foodAndCoffee": 4,
-    "adventureAndSports": 1,
-    "relaxAndSlow": 7,
-    "nightlifeAndVibe": 3,
-    "iconicMustSee": 4,
-    "hiddenGem": 0
-   },
-   "seasonality": {
-    "bestMonths": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     11,
-     12
-    ],
-    "okMonths": [
-     7,
-     8,
-     9,
-     10
-    ],
-    "avoidMonths": [],
-    "indoor": false,
-    "weatherSensitivity": "medium",
-    "goodOnRainyDay": false,
-    "seasonalNotes": {
-     "summer": "calor; chuva mais provável a partir de agosto",
-     "autumn": "setembro e outubro ainda podem ter chuva",
-     "winter": "época seca, com vento",
-     "spring": "época seca"
-    }
-   },
-   "tide": null,
-   "travelerFit": {
-    "solo": 8,
-    "couple": 8,
-    "familyKids": 8,
-    "seniors": 8,
-    "budgetTier": "free",
-    "physicalEffort": 2,
-    "needsCar": false,
-    "publicTransportAccess": "bus",
-    "wheelchairFriendly": false
-   },
-   "logistics": {
-    "durationMinutes": 90,
-    "tripBlock": "half_day",
-    "bestTimeOfDay": [
-     "morning",
-     "afternoon"
-    ],
-    "crowdingLevel": "low",
-    "estimatedCost": null,
-    "currency": "CVE",
-    "advanceBooking": "none",
-    "autoSuggest": true,
-    "openingPattern": "Confirmar antes de ir",
-    "pairWellWithSlugs": [
-     "sao-vicente-baia-das-gatas",
-     "sao-vicente-monte-verde"
-    ]
-   },
-   "sources": [
-    "https://en.wikipedia.org/wiki/Salamansa",
-    "https://www.bartsboekje.com/en/mooiste-stranden-sao-vicente-kaapverdie/"
    ],
    "checkedAt": "2026-12-28",
    "verification": "com_fonte"
@@ -1442,110 +1244,10 @@
     "advanceBooking": "none",
     "autoSuggest": true,
     "openingPattern": "Confirmar antes de ir",
-    "pairWellWithSlugs": [
-     "sao-vicente-salamansa",
-     "sao-vicente-calhau"
-    ]
+    "pairWellWithSlugs": []
    },
    "sources": [
     "https://www.routard.com/fr/guide/afrique/cap-vert/ile-de-sao-vicente/baia-das-gatas"
-   ],
-   "checkedAt": "2026-12-28",
-   "verification": "com_fonte"
-  },
-  {
-   "slug": "sao-vicente-calhau",
-   "name": "Calhau",
-   "localName": "Calhau",
-   "regionId": "sao-vicente",
-   "city": "Calhau",
-   "baseCity": "Mindelo",
-   "isOutsideBaseCity": true,
-   "distanceFromBaseKm": 13.5,
-   "category": "village",
-   "isUnesco": false,
-   "lat": 16.85284,
-   "lng": -24.86558,
-   "address": null,
-   "wikipediaTitle": null,
-   "wikipediaLang": null,
-   "commonsSearchQuery": "Calhau",
-   "gem": null,
-   "summary": "Povoado costeiro do outro lado da ilha, ao pé de cones vulcânicos, de frente para o mar.",
-   "practicalTips": "São cerca de 30 minutos de aluguer desde o Mindelo. Bom para um domingo calmo; combine a volta.",
-   "scores": {
-    "historyAndCulture": 5,
-    "museums": 1,
-    "panoramicsAndPhoto": 6,
-    "natureAndOutdoors": 6,
-    "architectureAndTowns": 7,
-    "foodAndCoffee": 4,
-    "adventureAndSports": 1,
-    "relaxAndSlow": 8,
-    "nightlifeAndVibe": 3,
-    "iconicMustSee": 6,
-    "hiddenGem": 0
-   },
-   "seasonality": {
-    "bestMonths": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     11,
-     12
-    ],
-    "okMonths": [
-     7,
-     8,
-     9,
-     10
-    ],
-    "avoidMonths": [],
-    "indoor": false,
-    "weatherSensitivity": "medium",
-    "goodOnRainyDay": false,
-    "seasonalNotes": {
-     "summer": "calor; chuva mais provável a partir de agosto",
-     "autumn": "setembro e outubro ainda podem ter chuva",
-     "winter": "época seca, com vento",
-     "spring": "época seca"
-    }
-   },
-   "tide": null,
-   "travelerFit": {
-    "solo": 8,
-    "couple": 8,
-    "familyKids": 8,
-    "seniors": 8,
-    "budgetTier": "free",
-    "physicalEffort": 2,
-    "needsCar": false,
-    "publicTransportAccess": "bus",
-    "wheelchairFriendly": false
-   },
-   "logistics": {
-    "durationMinutes": 180,
-    "tripBlock": "half_day",
-    "bestTimeOfDay": [
-     "morning",
-     "afternoon"
-    ],
-    "crowdingLevel": "low",
-    "estimatedCost": null,
-    "currency": "CVE",
-    "advanceBooking": "none",
-    "autoSuggest": true,
-    "openingPattern": "Confirmar antes de ir",
-    "pairWellWithSlugs": [
-     "sao-vicente-baia-das-gatas"
-    ]
-   },
-   "sources": [
-    "https://www.indietraveller.co/sao-vicente-things-to-do/",
-    "https://www.routard.com/fr/guide/afrique/cap-vert/ile-de-sao-vicente/calhau"
    ],
    "checkedAt": "2026-12-28",
    "verification": "com_fonte"
@@ -1927,9 +1629,7 @@
     "advanceBooking": "none",
     "autoSuggest": true,
     "openingPattern": "Confirmar antes de ir",
-    "pairWellWithSlugs": [
-     "mindelo-rua-de-lisboa"
-    ]
+    "pairWellWithSlugs": []
    },
    "sources": [
     "https://expressodasilhas.cv/cultura/2026/07/01/centro-cultural-do-mindelo-reabre-oficialmente-as-suas-portas/103431",
@@ -2023,8 +1723,7 @@
     "autoSuggest": false,
     "openingPattern": "Fevereiro, confirmar a programação antes de ir; março a janeiro, fechado",
     "pairWellWithSlugs": [
-     "mindelo-centro-historico",
-     "mindelo-rua-de-lisboa"
+     "mindelo-centro-historico"
     ]
    },
    "sources": [
@@ -2216,9 +1915,7 @@
     "advanceBooking": "none",
     "autoSuggest": true,
     "openingPattern": "Confirmar antes de ir",
-    "pairWellWithSlugs": [
-     "sao-vicente-calhau"
-    ]
+    "pairWellWithSlugs": []
    },
    "sources": [
     "https://en.wikipedia.org/wiki/Praia_Grande,_Cape_Verde",
@@ -2313,9 +2010,7 @@
     "advanceBooking": "none",
     "autoSuggest": true,
     "openingPattern": "Confirmar antes de ir",
-    "pairWellWithSlugs": [
-     "mindelo-rua-de-lisboa"
-    ]
+    "pairWellWithSlugs": []
    },
    "sources": [
     "https://www.arrivalguides.com/en/Travelguide/Capeverde/dining/casa-cafe-mindelo-sao-vicente-116719"

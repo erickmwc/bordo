@@ -6,94 +6,6 @@
  "regionId": "patagonia-lagos",
  "places": [
   {
-   "slug": "bariloche",
-   "name": "San Carlos de Bariloche",
-   "localName": "San Carlos de Bariloche",
-   "regionId": "patagonia-lagos",
-   "city": "San Carlos de Bariloche",
-   "baseCity": "San Carlos de Bariloche",
-   "isOutsideBaseCity": false,
-   "category": "village",
-   "isUnesco": false,
-   "lat": -41.149302,
-   "lng": -71.302708,
-   "address": "",
-   "wikipediaTitle": "Bariloche",
-   "wikipediaLang": "en",
-   "commonsSearchQuery": "San Carlos de Bariloche San Carlos de Bariloche",
-   "gem": null,
-   "summary": "Lagos, bosques e montanhas em volta.",
-   "practicalTips": "",
-   "scores": {
-    "historyAndCulture": 4,
-    "museums": 0,
-    "panoramicsAndPhoto": 6,
-    "natureAndOutdoors": 2,
-    "architectureAndTowns": 8,
-    "foodAndCoffee": 0,
-    "adventureAndSports": 1,
-    "relaxAndSlow": 7,
-    "nightlifeAndVibe": 0,
-    "iconicMustSee": 9,
-    "hiddenGem": 0
-   },
-   "seasonality": {
-    "bestMonths": [
-     1,
-     2,
-     3,
-     4,
-     7,
-     8,
-     11,
-     12
-    ],
-    "okMonths": [
-     5,
-     6,
-     9,
-     10
-    ],
-    "avoidMonths": [],
-    "indoor": false,
-    "weatherSensitivity": "medium",
-    "goodOnRainyDay": false,
-    "seasonalNotes": {}
-   },
-   "tide": null,
-   "travelerFit": {
-    "solo": 7,
-    "couple": 8,
-    "familyKids": 6,
-    "seniors": 6,
-    "budgetTier": "low",
-    "physicalEffort": 2,
-    "needsCar": false,
-    "publicTransportAccess": "bus",
-    "wheelchairFriendly": false
-   },
-   "logistics": {
-    "durationMinutes": 120,
-    "tripBlock": "half_day",
-    "bestTimeOfDay": [
-     "morning",
-     "afternoon"
-    ],
-    "crowdingLevel": "high",
-    "estimatedCost": null,
-    "currency": "ARS",
-    "advanceBooking": "none",
-    "autoSuggest": true,
-    "openingPattern": "",
-    "pairWellWithSlugs": []
-   },
-   "sources": [
-    "https://es.wikipedia.org/wiki/San_Carlos_de_Bariloche"
-   ],
-   "checkedAt": "2026-12-31",
-   "verification": "com_fonte"
-  },
-  {
    "slug": "centro-civico-bariloche",
    "name": "Centro Cívico de Bariloche",
    "localName": "Centro Cívico Bariloche",
@@ -1059,7 +971,8 @@
     "https://www.interpatagonia.com/coloniasuiza/"
    ],
    "checkedAt": "2026-12-31",
-   "verification": "com_fonte"
+   "verification": "com_fonte",
+   "porqueEntra": "Colônia suíça com feira e curanto"
   },
   {
    "slug": "isla-victoria",
@@ -1147,7 +1060,8 @@
     "https://es.wikipedia.org/wiki/Isla_Victoria_(Argentina)"
    ],
    "checkedAt": "2026-12-31",
-   "verification": "com_fonte"
+   "verification": "com_fonte",
+   "porqueEntra": "Passeio de barco no Nahuel Huapi, com cervos soltos"
   },
   {
    "slug": "parque-nacional-los-arrayanes",
@@ -1321,94 +1235,6 @@
    },
    "sources": [
     "https://es.wikipedia.org/wiki/Cerro_Bayo"
-   ],
-   "checkedAt": "2026-12-31",
-   "verification": "com_fonte"
-  },
-  {
-   "slug": "puerto-manzano",
-   "name": "Puerto Manzano",
-   "localName": "Puerto Manzano",
-   "regionId": "patagonia-lagos",
-   "city": "Villa La Angostura",
-   "baseCity": "San Carlos de Bariloche",
-   "isOutsideBaseCity": true,
-   "category": "attraction",
-   "isUnesco": false,
-   "lat": -40.803056,
-   "lng": -71.596111,
-   "address": "",
-   "wikipediaTitle": "Puerto Manzano",
-   "wikipediaLang": "es",
-   "commonsSearchQuery": "Puerto Manzano Villa La Angostura",
-   "gem": null,
-   "summary": "Bairro de Villa La Angostura, em Neuquén. Fica sobre um braço de terra no lago Nahuel Huapi.",
-   "practicalTips": "",
-   "scores": {
-    "historyAndCulture": 8,
-    "museums": 0,
-    "panoramicsAndPhoto": 6,
-    "natureAndOutdoors": 2,
-    "architectureAndTowns": 4,
-    "foodAndCoffee": 0,
-    "adventureAndSports": 1,
-    "relaxAndSlow": 3,
-    "nightlifeAndVibe": 0,
-    "iconicMustSee": 3,
-    "hiddenGem": 0
-   },
-   "seasonality": {
-    "bestMonths": [
-     1,
-     2,
-     3,
-     4,
-     7,
-     8,
-     11,
-     12
-    ],
-    "okMonths": [
-     5,
-     6,
-     9,
-     10
-    ],
-    "avoidMonths": [],
-    "indoor": false,
-    "weatherSensitivity": "medium",
-    "goodOnRainyDay": false,
-    "seasonalNotes": {}
-   },
-   "tide": null,
-   "travelerFit": {
-    "solo": 7,
-    "couple": 8,
-    "familyKids": 6,
-    "seniors": 6,
-    "budgetTier": "low",
-    "physicalEffort": 2,
-    "needsCar": false,
-    "publicTransportAccess": "bus",
-    "wheelchairFriendly": false
-   },
-   "logistics": {
-    "durationMinutes": 60,
-    "tripBlock": "quick",
-    "bestTimeOfDay": [
-     "morning",
-     "afternoon"
-    ],
-    "crowdingLevel": "medium",
-    "estimatedCost": null,
-    "currency": "ARS",
-    "advanceBooking": "none",
-    "autoSuggest": true,
-    "openingPattern": "",
-    "pairWellWithSlugs": []
-   },
-   "sources": [
-    "https://es.wikipedia.org/wiki/Puerto_Manzano"
    ],
    "checkedAt": "2026-12-31",
    "verification": "com_fonte"
@@ -2465,94 +2291,6 @@
    },
    "sources": [
     "https://es.wikipedia.org/wiki/Cascada_del_Nant_y_Fall"
-   ],
-   "checkedAt": "2026-12-31",
-   "verification": "com_fonte"
-  },
-  {
-   "slug": "villa-traful",
-   "name": "Villa Traful",
-   "localName": "Villa Traful",
-   "regionId": "patagonia-lagos",
-   "city": "Villa Traful",
-   "baseCity": "San Carlos de Bariloche",
-   "isOutsideBaseCity": true,
-   "category": "village",
-   "isUnesco": false,
-   "lat": -40.654167,
-   "lng": -71.4,
-   "address": "",
-   "wikipediaTitle": "Villa Traful",
-   "wikipediaLang": "en",
-   "commonsSearchQuery": "Villa Traful Villa Traful",
-   "gem": null,
-   "summary": "Fica dentro do Parque Nacional Nahuel Huapi. Lago, rio e vila num vale glacial.",
-   "practicalTips": "",
-   "scores": {
-    "historyAndCulture": 4,
-    "museums": 0,
-    "panoramicsAndPhoto": 6,
-    "natureAndOutdoors": 2,
-    "architectureAndTowns": 8,
-    "foodAndCoffee": 0,
-    "adventureAndSports": 1,
-    "relaxAndSlow": 7,
-    "nightlifeAndVibe": 0,
-    "iconicMustSee": 3,
-    "hiddenGem": 0
-   },
-   "seasonality": {
-    "bestMonths": [
-     1,
-     2,
-     3,
-     4,
-     7,
-     8,
-     11,
-     12
-    ],
-    "okMonths": [
-     5,
-     6,
-     9,
-     10
-    ],
-    "avoidMonths": [],
-    "indoor": false,
-    "weatherSensitivity": "medium",
-    "goodOnRainyDay": false,
-    "seasonalNotes": {}
-   },
-   "tide": null,
-   "travelerFit": {
-    "solo": 7,
-    "couple": 8,
-    "familyKids": 6,
-    "seniors": 6,
-    "budgetTier": "low",
-    "physicalEffort": 2,
-    "needsCar": false,
-    "publicTransportAccess": "bus",
-    "wheelchairFriendly": false
-   },
-   "logistics": {
-    "durationMinutes": 120,
-    "tripBlock": "half_day",
-    "bestTimeOfDay": [
-     "morning",
-     "afternoon"
-    ],
-    "crowdingLevel": "medium",
-    "estimatedCost": null,
-    "currency": "ARS",
-    "advanceBooking": "none",
-    "autoSuggest": true,
-    "openingPattern": "",
-    "pairWellWithSlugs": []
-   },
-   "sources": [
-    "https://es.wikipedia.org/wiki/Villa_Traful"
    ],
    "checkedAt": "2026-12-31",
    "verification": "com_fonte"

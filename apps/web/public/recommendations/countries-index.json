@@ -1,6 +1,6 @@
 {
   "schemaVersion": "bordo-countries-index-v1",
-  "generatedAt": "2027-01-02T01:01:02.281Z",
+  "generatedAt": "2027-01-02T01:37:27.815Z",
   "countries": [
     {
       "code": "ES",
@@ -463,31 +463,31 @@
       "continent": "América do Sul",
       "schemaVersion": "bordo-country-master-v2",
       "hasFullGuide": true,
-      "placesCount": 479,
+      "placesCount": 361,
       "regionsCount": 10,
       "foodCount": 28,
       "mediaCount": 19,
-      "sizeBytes": 1401612,
-      "sizeKb": 1369,
-      "contentHash": "493ce8f74111285d0881aa6e79106dab4a462fe596fd4886d9191be36a2d3ffb",
-      "generatedAt": "2027-01-02T01:01:01.774Z",
+      "sizeBytes": 1078449,
+      "sizeKb": 1053,
+      "contentHash": "067fcc5be0073df364ecaf30b3ae98a50f6801860e5b4788b563041c33f5bee1",
+      "generatedAt": "2027-01-02T01:37:24.714Z",
       "cover": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Barrio_Marbella%2C_Cartagena_de_indias_Colombia-2008_02.jpg/960px-Barrio_Marbella%2C_Cartagena_de_indias_Colombia-2008_02.jpg",
-        "author": "Nickeyra",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Farmer_Market_Mompox.jpg/960px-Farmer_Market_Mompox.jpg",
+        "author": "Alfredodh",
         "license": "CC BY-SA 4.0",
-        "place": "Cartagena das Índias"
+        "place": "Centro Histórico de Santa Cruz de Mompox"
       },
       "cities": [
-        ["Bogotá", 4.602, -74.073, 88],
-        ["Cartagena", 10.423, -75.549, 76],
-        ["Medellín", 6.25, -75.569, 63],
-        ["Villa de Leyva", 5.635, -73.523, 59],
-        ["Popayán", 2.013, -76.605, 45],
-        ["Bucaramanga", 7.378, -72.651, 41],
-        ["Cali", 3.451, -76.534, 36],
-        ["Pereira", 4.716, -75.464, 27],
-        ["San Andrés", 12.551, -81.706, 22],
-        ["Villavicencio", 2.183, -70.383, 22]
+        ["Bogotá", 4.602, -74.074, 76],
+        ["Cartagena", 10.423, -75.55, 61],
+        ["Medellín", 6.249, -75.57, 59],
+        ["Villa de Leyva", 5.635, -73.523, 57],
+        ["Cali", 3.45, -76.536, 24],
+        ["Popayán", 2.314, -76.605, 24],
+        ["Pereira", 4.776, -75.464, 23],
+        ["Bucaramanga", 7.243, -73.01, 18],
+        ["San Andrés", 12.56, -81.708, 12],
+        ["Villavicencio", 2.264, -73.609, 7]
       ]
     },
     {
@@ -496,14 +496,14 @@
       "continent": "América do Sul",
       "schemaVersion": "bordo-country-master-v2",
       "hasFullGuide": true,
-      "placesCount": 375,
+      "placesCount": 348,
       "regionsCount": 9,
       "foodCount": 15,
       "mediaCount": 14,
-      "sizeBytes": 1040833,
-      "sizeKb": 1016,
-      "contentHash": "2a4c2d8703d21504ebb4452123940122ffdb121ce188ea5c45e5770a977b25d6",
-      "generatedAt": "2027-01-01T18:23:26.163Z",
+      "sizeBytes": 970899,
+      "sizeKb": 948,
+      "contentHash": "9c9987b59b7a83d81eb3f19c9fe29e9b1c4ce93ea64e8e7f7ad8da34cd149733",
+      "generatedAt": "2027-01-02T01:37:25.435Z",
       "cover": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Rainbows_at_Iguazu_Falls_frrom_Argentina.jpg/960px-Rainbows_at_Iguazu_Falls_frrom_Argentina.jpg",
         "author": "Pierre André Leclercq",
@@ -511,14 +511,14 @@
         "place": "Parque Nacional Iguazú"
       },
       "cities": [
-        ["Buenos Aires", -34.604, -58.384, 148],
-        ["Córdoba", -31.418, -64.185, 32],
-        ["Salta", -24.789, -65.41, 32],
-        ["Mendoza", -32.889, -68.871, 31],
+        ["Buenos Aires", -34.604, -58.384, 138],
         ["Puerto Iguazú", -25.626, -54.549, 31],
-        ["San Carlos de Bariloche", -41.133, -71.376, 30],
-        ["El Calafate", -50.335, -72.268, 29],
-        ["Mar del Plata", -38.008, -57.543, 24],
+        ["Salta", -24.789, -65.41, 31],
+        ["Mendoza", -32.889, -68.871, 30],
+        ["El Calafate", -50.331, -72.268, 28],
+        ["Córdoba", -31.418, -64.185, 27],
+        ["San Carlos de Bariloche", -41.133, -71.45, 27],
+        ["Mar del Plata", -38.008, -57.543, 18],
         ["Puerto Madryn", -42.762, -64.997, 18]
       ]
     },
@@ -574,50 +574,6 @@
       ]
     },
     {
-      "code": "CV",
-      "name": "Cabo Verde",
-      "continent": "África",
-      "schemaVersion": "bordo-country-master-v2",
-      "hasFullGuide": true,
-      "placesCount": 169,
-      "regionsCount": 9,
-      "foodCount": 12,
-      "mediaCount": 8,
-      "sizeBytes": 523942,
-      "sizeKb": 512,
-      "contentHash": "a87c17b08e7c8b1f6d2a0f4c3e502be51c15777f88c1fafb21faa46c27420605",
-      "generatedAt": "2026-12-31T23:04:13.353Z",
-      "cover": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Cape_Verde_Pico_do_Fogo_wide.jpg/960px-Cape_Verde_Pico_do_Fogo_wide.jpg",
-        "author": "Cayambe",
-        "license": "CC BY-SA 3.0",
-        "place": "Pico do Fogo"
-      },
-      "cities": [
-        ["Praia", 14.917, -23.509, 32],
-        ["Mindelo", 16.887, -24.988, 25],
-        ["Sal Rei", 16.175, -22.917, 19],
-        ["Santa Maria", 16.598, -22.907, 15],
-        ["Nova Sintra", 14.871, -24.696, 9],
-        ["Porto Inglês", 15.138, -23.211, 9],
-        ["Ribeira Brava", 16.615, -24.299, 8],
-        ["São Filipe", 14.894, -24.5, 7],
-        ["Tarrafal de São Nicolau", 16.566, -24.357, 6],
-        ["Espargos", 16.756, -22.946, 5],
-        ["Pombas", 17.149, -25.015, 5],
-        ["Porto Novo", 17.019, -25.064, 5],
-        ["Ribeira Grande", 17.139, -25.067, 5],
-        ["Assomada", 15.112, -23.668, 4],
-        ["Ponta do Sol", 17.202, -25.093, 4],
-        ["Chã das Caldeiras", 14.971, -24.367, 3],
-        ["Tarrafal", 15.281, -23.744, 3],
-        ["Mosteiros", 15.034, -24.325, 2],
-        ["Calheta de São Miguel", 15.186, -23.593, 1],
-        ["Paúl", 17.125, -25.048, 1],
-        ["Pedra Badejo", 15.133, -23.533, 1]
-      ]
-    },
-    {
       "code": "BR-AL",
       "countryCode": "BR",
       "bounds": {
@@ -658,29 +614,46 @@
       ]
     },
     {
-      "code": "MT",
-      "name": "Malta",
-      "continent": "Europa",
+      "code": "CV",
+      "name": "Cabo Verde",
+      "continent": "África",
       "schemaVersion": "bordo-country-master-v2",
       "hasFullGuide": true,
-      "placesCount": 45,
-      "regionsCount": 4,
-      "foodCount": 6,
-      "mediaCount": 0,
-      "sizeBytes": 128560,
-      "sizeKb": 126,
-      "contentHash": "2ed25a2edaff704eba32b89711f951934bbb649b199ccc7ff01d556c8adabd2a",
-      "generatedAt": "2026-12-31T23:02:42.816Z",
+      "placesCount": 143,
+      "regionsCount": 9,
+      "foodCount": 12,
+      "mediaCount": 8,
+      "sizeBytes": 446466,
+      "sizeKb": 436,
+      "contentHash": "3cc138041657f8358dfb7e0ecc62618ebcbc71283b042ff50d01c34acd4ef234",
+      "generatedAt": "2027-01-02T01:37:25.982Z",
       "cover": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/St_Sebastian_Curtain_%28cropped%29.jpg/960px-St_Sebastian_Curtain_%28cropped%29.jpg",
-        "author": "Mandyy88",
-        "license": "CC BY-SA 4.0",
-        "place": "Valeta"
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Cape_Verde_Pico_do_Fogo_wide.jpg/960px-Cape_Verde_Pico_do_Fogo_wide.jpg",
+        "author": "Cayambe",
+        "license": "CC BY-SA 3.0",
+        "place": "Pico do Fogo"
       },
       "cities": [
-        ["Valletta", 35.892, 14.513, 23],
-        ["Mdina", 35.886, 14.398, 13],
-        ["Victoria", 36.047, 14.242, 9]
+        ["Praia", 14.917, -23.509, 31],
+        ["Mindelo", 16.887, -24.988, 22],
+        ["Sal Rei", 16.175, -22.916, 16],
+        ["Santa Maria", 16.598, -22.907, 14],
+        ["Ribeira Brava", 16.615, -24.299, 7],
+        ["São Filipe", 14.894, -24.5, 7],
+        ["Nova Sintra", 14.871, -24.696, 6],
+        ["Porto Inglês", 15.138, -23.212, 6],
+        ["Ribeira Grande", 17.139, -25.067, 5],
+        ["Espargos", 16.785, -22.901, 4],
+        ["Pombas", 17.143, -25.024, 4],
+        ["Tarrafal de São Nicolau", 16.642, -24.386, 4],
+        ["Assomada", 15.112, -23.668, 3],
+        ["Chã das Caldeiras", 14.971, -24.367, 3],
+        ["Porto Novo", 17.019, -25.064, 3],
+        ["Tarrafal", 15.281, -23.744, 3],
+        ["Ponta do Sol", 17.188, -25.104, 2],
+        ["Mosteiros", 15.002, -24.345, 1],
+        ["Paúl", 17.125, -25.048, 1],
+        ["Pedra Badejo", 15.133, -23.533, 1]
       ]
     },
     {
@@ -689,14 +662,14 @@
       "continent": "Europa",
       "schemaVersion": "bordo-country-master-v2",
       "hasFullGuide": true,
-      "placesCount": 42,
+      "placesCount": 41,
       "regionsCount": 4,
       "foodCount": 12,
       "mediaCount": 10,
-      "sizeBytes": 184661,
-      "sizeKb": 180,
-      "contentHash": "6695ec1f213ca5907c4a1f00d0a5231369464a062ae56b49c7aef8acb2fa3146",
-      "generatedAt": "2026-12-31T23:02:41.027Z",
+      "sizeBytes": 181576,
+      "sizeKb": 177,
+      "contentHash": "329026cd50db7c99f3fb80e6b183f10b20522d7c7fe3a9fc9854a1bb6eedd791",
+      "generatedAt": "2027-01-02T01:37:27.166Z",
       "cover": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Mura_di_cattaro%2C_05.JPG/960px-Mura_di_cattaro%2C_05.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "author": "Sailko",
@@ -704,10 +677,36 @@
         "place": "Muralhas e Fortaleza de São João"
       },
       "cities": [
-        ["Kotor", 42.425, 18.771, 17],
+        ["Kotor", 42.425, 18.771, 16],
         ["Budva", 42.278, 18.839, 9],
         ["Cetinje", 42.388, 18.924, 9],
         ["Žabljak", 43.155, 19.12, 7]
+      ]
+    },
+    {
+      "code": "MT",
+      "name": "Malta",
+      "continent": "Europa",
+      "schemaVersion": "bordo-country-master-v2",
+      "hasFullGuide": true,
+      "placesCount": 40,
+      "regionsCount": 4,
+      "foodCount": 6,
+      "mediaCount": 0,
+      "sizeBytes": 115824,
+      "sizeKb": 113,
+      "contentHash": "57288e6535b9c5a7bfeab922a09a939d81d6cd511390df061b8ea6dc93f75c1a",
+      "generatedAt": "2027-01-02T01:37:26.562Z",
+      "cover": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/St_Sebastian_Curtain_%28cropped%29.jpg/960px-St_Sebastian_Curtain_%28cropped%29.jpg",
+        "author": "Mandyy88",
+        "license": "CC BY-SA 4.0",
+        "place": "Valeta"
+      },
+      "cities": [
+        ["Valletta", 35.892, 14.513, 21],
+        ["Mdina", 35.91, 14.398, 12],
+        ["Victoria", 36.054, 14.242, 7]
       ]
     },
     {
@@ -722,8 +721,8 @@
       "mediaCount": 8,
       "sizeBytes": 228025,
       "sizeKb": 223,
-      "contentHash": "9a8ee62ee5e22f44824e085e49dbe174e4a6877234de387262b7ee91eda4f9e6",
-      "generatedAt": "2027-01-01T11:12:12.794Z",
+      "contentHash": "d80ac72203c50a627cfdefd7182851a7204469011d3999b84b63159c44d0aba6",
+      "generatedAt": "2027-01-02T01:37:27.654Z",
       "cover": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/03760-Ohrid_%2816064511578%29.jpg/960px-03760-Ohrid_%2816064511578%29.jpg",
         "author": "xiquinhosilva",

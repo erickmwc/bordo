@@ -20,6 +20,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { buildCountriesIndex } from './build-countries-index.mjs';
 import { camposDoMapa } from './coleta/cercas.mjs';
+import { conferirGenericos } from './coleta/genericos.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -537,6 +538,16 @@ async function main() {
 
   if (duplicateSlugs > 0) {
     console.log(`[${guideCode}] Aviso: ${duplicateSlugs} slug(s) duplicado(s) ignorado(s) na fusão dos lotes.`);
+  }
+
+  const { niveis } = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/guias.json'), 'utf8'));
+  const genericos = conferirGenericos(rawPlaces, { basico: niveis[guideCode] !== 'completo' });
+  if (genericos.length > 0) {
+    for (const g of genericos) console.error(`  ${g.slug} | ${g.name} | ${g.motivo}`);
+    throw new Error(
+      `${genericos.length} lugar(es) sem nada específico. Escreva o que se vê ali, com fonte, ` +
+        'ou tire com "pnpm coleta:tirar" (AGENTS.md, "O que entra no guia básico")',
+    );
   }
 
   const forceRefetch = process.argv.includes('--force');

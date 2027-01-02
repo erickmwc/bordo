@@ -4,46 +4,6 @@
   "geradoEm": "2027-01-01",
   "lugares": [
     {
-      "slug": "medellin",
-      "campos": {
-        "funcionando": {
-          "estado": "nao_encontrado"
-        },
-        "horario": {
-          "estado": "nao_encontrado"
-        },
-        "precoAdulto": {
-          "estado": "nao_encontrado"
-        },
-        "endereco": {
-          "estado": "nao_encontrado"
-        },
-        "reserva": {
-          "estado": "nao_encontrado"
-        },
-        "acesso": {
-          "estado": "nao_encontrado"
-        }
-      },
-      "editorial": {
-        "historia": [
-          {
-            "texto": "Desde o fim do século XIX, clubes e espaços culturais como o Club Unión (1894), o Circo España (1909) e o Teatro Bolívar marcaram a vida intelectual e industrial de Medellín.",
-            "trecho": "Medellín clubs, many of them dating to the end of the 19th century, became a center for intellectual and industrialist movements, like Club Union (founded in 1894) and Club Campestre (founded in 1924). In 1909, the Circo España was created",
-            "url": "https://en.wikipedia.org/wiki/Medell%C3%ADn",
-            "consultadoEm": "2027-01-01"
-          }
-        ],
-        "paraQuem": "Base principal de Antioquia, ótima para combinar arte, urbanismo, natureza e bate-voltas pela serra.",
-        "combinaCom": [
-          "plaza-botero",
-          "museo-de-antioquia",
-          "comuna-n-o-13-san-javier"
-        ]
-      },
-      "observacoes": []
-    },
-    {
       "slug": "guatape",
       "campos": {
         "funcionando": {
@@ -78,45 +38,6 @@
         "combinaCom": [
           "piedra-del-penol",
           "embalse-penol-guatape"
-        ]
-      },
-      "observacoes": []
-    },
-    {
-      "slug": "santa-elena",
-      "campos": {
-        "funcionando": {
-          "estado": "nao_encontrado"
-        },
-        "horario": {
-          "estado": "nao_encontrado"
-        },
-        "precoAdulto": {
-          "estado": "nao_encontrado"
-        },
-        "endereco": {
-          "estado": "nao_encontrado"
-        },
-        "reserva": {
-          "estado": "nao_encontrado"
-        },
-        "acesso": {
-          "estado": "nao_encontrado"
-        }
-      },
-      "editorial": {
-        "historia": [
-          {
-            "texto": "Região ligada aos antigos indígenas tahamí, que exploravam e comerciavam sal no Oriente Antioqueño ao redor da bacia de Piedra Blanca.",
-            "trecho": "El desarrollo de esta región se remonta al asentamiento de núcleos indígenas pertenecientes a la tribu tahamí quienes eran explotadores y comerciantes de la sal en la región que conocemos como Oriente Antioqueño.",
-            "url": "https://es.wikipedia.org/wiki/Santa_Elena_(Medell%C3%ADn)",
-            "consultadoEm": "2027-01-01"
-          }
-        ],
-        "paraQuem": "Para quem busca ar puro da montanha, flores e trilhas perto de Medellín.",
-        "combinaCom": [
-          "parque-ecoturistico-arvi",
-          "parque-ecologico-piedras-blancas"
         ]
       },
       "observacoes": []
@@ -507,8 +428,7 @@
         ],
         "paraQuem": "Parada histórica no Parque Berrío, coração do centro de Medellín.",
         "combinaCom": [
-          "plaza-botero",
-          "plazuela-nutibara"
+          "plaza-botero"
         ]
       },
       "observacoes": []
@@ -871,8 +791,7 @@
         ],
         "paraQuem": "Curiosidade cultural muito querida pelos fãs de tango e música latino-americana.",
         "combinaCom": [
-          "museo-cementerio-san-pedro",
-          "medellin"
+          "museo-cementerio-san-pedro"
         ]
       },
       "observacoes": []
@@ -917,45 +836,6 @@
       "observacoes": []
     },
     {
-      "slug": "comuna-n-o-13-san-javier",
-      "campos": {
-        "funcionando": {
-          "estado": "nao_encontrado"
-        },
-        "horario": {
-          "estado": "nao_encontrado"
-        },
-        "precoAdulto": {
-          "estado": "nao_encontrado"
-        },
-        "endereco": {
-          "estado": "nao_encontrado"
-        },
-        "reserva": {
-          "estado": "nao_encontrado"
-        },
-        "acesso": {
-          "estado": "nao_encontrado"
-        }
-      },
-      "editorial": {
-        "oQueSeVe": [
-          {
-            "texto": "Bairro nas encostas a oeste de Medellín onde ruas íngremes se conectam por escadarias e murais comunitários, símbolo da transformação urbana da cidade.",
-            "trecho": "Commmune 13 (Comuna 13), also known as San Javier, is an area of \"informal housing\" (brick houses constructed by their owners) on the west side of the city. Several of its sections sit on steep slopes, with notional \"streets\" (calle or carrera) actually being stairs.",
-            "url": "https://en.wikivoyage.org/wiki/Medell%C3%ADn",
-            "consultadoEm": "2027-01-01"
-          }
-        ],
-        "paraQuem": "Passeio guiado clássico em Medellín para ver arte urbana, história local e vistas do vale.",
-        "combinaCom": [
-          "escaleras-electricas-de-la-comuna-13",
-          "medellin"
-        ]
-      },
-      "observacoes": []
-    },
-    {
       "slug": "escaleras-electricas-de-la-comuna-13",
       "campos": {
         "funcionando": {
@@ -987,9 +867,7 @@
           }
         ],
         "paraQuem": "O coração do passeio pela região de San Javier.",
-        "combinaCom": [
-          "comuna-n-o-13-san-javier"
-        ]
+        "combinaCom": []
       },
       "observacoes": []
     },
@@ -1026,8 +904,7 @@
         ],
         "paraQuem": "Marco arquitetônico do urbanismo social no alto de Santo Domingo Savio.",
         "combinaCom": [
-          "parque-ecoturistico-arvi",
-          "medellin"
+          "parque-ecoturistico-arvi"
         ]
       },
       "observacoes": []
@@ -1065,8 +942,7 @@
         ],
         "paraQuem": "Para quem gosta de literatura, filosofia e casas culturais tranquilas.",
         "combinaCom": [
-          "museo-el-castillo",
-          "medellin"
+          "museo-el-castillo"
         ]
       },
       "observacoes": []
@@ -1105,45 +981,6 @@
         "paraQuem": "Parada cultural diferente na zona oeste de Medellín.",
         "combinaCom": [
           "museo-etnografico-miguel-angel-builes"
-        ]
-      },
-      "observacoes": []
-    },
-    {
-      "slug": "plazuela-nutibara",
-      "campos": {
-        "funcionando": {
-          "estado": "nao_encontrado"
-        },
-        "horario": {
-          "estado": "nao_encontrado"
-        },
-        "precoAdulto": {
-          "estado": "nao_encontrado"
-        },
-        "endereco": {
-          "estado": "nao_encontrado"
-        },
-        "reserva": {
-          "estado": "nao_encontrado"
-        },
-        "acesso": {
-          "estado": "nao_encontrado"
-        }
-      },
-      "editorial": {
-        "oQueSeVe": [
-          {
-            "texto": "Pequena praça tradicional junto ao histórico Hotel Nutibara, a poucos passos do Museo de Antioquia e do metrô Parque Berrío.",
-            "trecho": "Nutibara, Calle 52A # 50 - 46 Plazuela Nutibara (Estación Metro Parque Berrio).",
-            "url": "https://es.wikivoyage.org/wiki/Medell%C3%ADn",
-            "consultadoEm": "2027-01-01"
-          }
-        ],
-        "paraQuem": "Ponto de passagem natural no roteiro a pé pelo centro de Medellín.",
-        "combinaCom": [
-          "plaza-botero",
-          "museo-de-antioquia"
         ]
       },
       "observacoes": []
@@ -1220,8 +1057,7 @@
         ],
         "paraQuem": "Igreja neogótica marcante para quem aprecia arquitetura sacra.",
         "combinaCom": [
-          "plaza-de-cisneros",
-          "medellin"
+          "plaza-de-cisneros"
         ]
       },
       "observacoes": []
@@ -1455,7 +1291,6 @@
         ],
         "paraQuem": "Passeio clássico de teleférico (Metrocable) saindo de Medellín para trilhas na serra.",
         "combinaCom": [
-          "santa-elena",
           "parque-ecologico-piedras-blancas"
         ]
       },
@@ -1611,8 +1446,7 @@
         ],
         "paraQuem": "Curiosidade científica para quem visita a região da Universidad Nacional.",
         "combinaCom": [
-          "cerro-el-volador",
-          "medellin"
+          "cerro-el-volador"
         ]
       },
       "observacoes": []
@@ -1650,8 +1484,7 @@
         ],
         "paraQuem": "Local histórico de convivência e esculturas no centro da cidade.",
         "combinaCom": [
-          "plaza-botero",
-          "medellin"
+          "plaza-botero"
         ]
       },
       "observacoes": []
@@ -1767,8 +1600,7 @@
         ],
         "paraQuem": "Mirante alto no noroeste de Medellín com vistas amplas do Vale de Aburrá.",
         "combinaCom": [
-          "cerro-el-volador",
-          "medellin"
+          "cerro-el-volador"
         ]
       },
       "observacoes": []
@@ -1806,7 +1638,6 @@
         ],
         "paraQuem": "Passeio tranquilo de lago e floresta nas montanhas de Santa Elena.",
         "combinaCom": [
-          "santa-elena",
           "parque-ecoturistico-arvi"
         ]
       },
@@ -1845,8 +1676,7 @@
         ],
         "paraQuem": "Para quem gosta de feiras e mercados típicos durante a viagem.",
         "combinaCom": [
-          "plaza-botero",
-          "medellin"
+          "plaza-botero"
         ]
       },
       "observacoes": []
@@ -1921,9 +1751,7 @@
           }
         ],
         "paraQuem": "Passeio de dia inteiro para famílias e quem percorre a estrada entre Medellín e Bogotá.",
-        "combinaCom": [
-          "medellin"
-        ]
+        "combinaCom": []
       },
       "observacoes": []
     },
@@ -1959,9 +1787,7 @@
           }
         ],
         "paraQuem": "Para viajantes de ecoturismo e observadores de aves e flora rara.",
-        "combinaCom": [
-          "medellin"
-        ]
+        "combinaCom": []
       },
       "observacoes": []
     },
@@ -2151,9 +1977,7 @@
           }
         ],
         "paraQuem": "Para quem se interessa por vestígios arqueológicos e natureza no sul do Vale de Aburrá.",
-        "combinaCom": [
-          "medellin"
-        ]
+        "combinaCom": []
       },
       "observacoes": []
     },
@@ -2271,9 +2095,7 @@
           }
         ],
         "paraQuem": "Importante centro de peregrinação e arte sacra ao norte de Medellín.",
-        "combinaCom": [
-          "medellin"
-        ]
+        "combinaCom": []
       },
       "observacoes": []
     },
@@ -2466,8 +2288,7 @@
         ],
         "paraQuem": "Para quem gosta de alta montanha, paisagens de páramo e biodiversidade andina.",
         "combinaCom": [
-          "cerro-tusa",
-          "medellin"
+          "cerro-tusa"
         ]
       },
       "observacoes": []

@@ -2,7 +2,7 @@
   "schemaVersion": "bordo-country-master-v2",
   "countryCode": "CV",
   "countryName": "Cabo Verde",
-  "generatedAt": "2026-12-31T23:04:13.353Z",
+  "generatedAt": "2027-01-02T01:37:25.982Z",
   "attributions": {
     "wikidata": "Wikidata (CC0 1.0)",
     "wikipedia": "Wikipedia (CC BY-SA 4.0)",
@@ -1893,7 +1893,6 @@
         "autoSuggest": true,
         "openingPattern": "Confirmar antes de ir",
         "pairWellWithSlugs": [
-          "boa-vista-povoacao-velha",
           "boa-vista-varandinha"
         ]
       }
@@ -2293,106 +2292,6 @@
       }
     },
     {
-      "wikidataId": "porto-ingles-centro",
-      "slug": "porto-ingles-centro",
-      "wikidata": "Q489776",
-      "name": "Porto Inglês (Vila do Maio)",
-      "localName": "Porto Inglês",
-      "city": "Porto Inglês",
-      "baseCity": "Porto Inglês",
-      "countryCode": "CV",
-      "regionId": "maio",
-      "regionName": "Maio",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
-      "estimatedTravelMinutesFromBase": 0,
-      "category": "village",
-      "lat": 15.138,
-      "lng": -23.211,
-      "address": null,
-      "sitelinks": 21,
-      "isUnesco": false,
-      "fameScore": 76,
-      "fameTier": "city_highlight",
-      "summary": "A principal cidade do Maio, de ruas tranquilas e casas coloridas de arquitetura colonial, com igreja, forte, salinas e praia por perto.",
-      "summaryLang": "pt",
-      "practicalTips": "É a base da ilha e se faz a pé.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Porto_Ingl%C3%AAs",
-      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Porto_Ingl%C3%AAs.JPG/960px-Porto_Ingl%C3%AAs.JPG",
-      "photoAuthor": "Nanda santoro",
-      "photoLicense": "CC BY-SA 4.0",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 1,
-        "panoramicsAndPhoto": 6,
-        "natureAndOutdoors": 3,
-        "architectureAndTowns": 7,
-        "foodAndCoffee": 4,
-        "adventureAndSports": 1,
-        "relaxAndSlow": 7,
-        "nightlifeAndVibe": 3,
-        "iconicMustSee": 7,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          11,
-          12
-        ],
-        "okMonths": [
-          7,
-          8,
-          9,
-          10
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {
-          "summer": "calor; chuva mais provável a partir de agosto",
-          "autumn": "setembro e outubro ainda podem ter chuva",
-          "winter": "época seca, com vento",
-          "spring": "época seca"
-        }
-      },
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 8,
-        "seniors": 8,
-        "budgetTier": "free",
-        "physicalEffort": 2,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 90,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "low",
-        "estimatedCost": null,
-        "currency": "CVE",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "Confirmar antes de ir",
-        "pairWellWithSlugs": [
-          "porto-ingles-forte-de-sao-jose",
-          "porto-ingles-salinas"
-        ]
-      }
-    },
-    {
       "wikidataId": "sao-vicente-monte-verde",
       "slug": "sao-vicente-monte-verde",
       "wikidata": "Q526591",
@@ -2487,107 +2386,7 @@
         "autoSuggest": true,
         "openingPattern": "Confirmar antes de ir",
         "pairWellWithSlugs": [
-          "sao-vicente-salamansa",
           "sao-vicente-baia-das-gatas"
-        ]
-      }
-    },
-    {
-      "wikidataId": "brava-faja-de-agua",
-      "slug": "brava-faja-de-agua",
-      "wikidata": "Q484837",
-      "name": "Fajã d'Água",
-      "localName": "Fajã d'Água",
-      "city": "Fajã d'Água",
-      "baseCity": "Nova Sintra",
-      "countryCode": "CV",
-      "regionId": "brava",
-      "regionName": "Brava",
-      "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 3.9,
-      "estimatedTravelMinutesFromBase": 0,
-      "category": "village",
-      "lat": 14.873,
-      "lng": -24.732,
-      "address": null,
-      "sitelinks": 9,
-      "isUnesco": false,
-      "fameScore": 73,
-      "fameTier": "world_famous",
-      "summary": "Baía verde entre montanhas, com coqueiros na orla.",
-      "summaryLang": "pt",
-      "practicalTips": "Desça de Nova Sintra em transporte combinado, por estrada de curvas. Entre no mar só se estiver calmo.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Faj%C3%A3_de_%C3%81gua",
-      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Faj%C3%A3_d%27%C3%A1gua%2C_Ilha_Brava_-_Cabo_Verde.jpg/960px-Faj%C3%A3_d%27%C3%A1gua%2C_Ilha_Brava_-_Cabo_Verde.jpg",
-      "photoAuthor": "TxetxeCV",
-      "photoLicense": "CC BY-SA 4.0",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 1,
-        "panoramicsAndPhoto": 9,
-        "natureAndOutdoors": 8,
-        "architectureAndTowns": 7,
-        "foodAndCoffee": 4,
-        "adventureAndSports": 1,
-        "relaxAndSlow": 9,
-        "nightlifeAndVibe": 3,
-        "iconicMustSee": 8,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          11,
-          12
-        ],
-        "okMonths": [
-          7,
-          8,
-          9,
-          10
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {
-          "summer": "calor; chuva mais provável a partir de agosto",
-          "autumn": "setembro e outubro ainda podem ter chuva",
-          "winter": "época seca, com vento",
-          "spring": "época seca"
-        }
-      },
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 8,
-        "seniors": 8,
-        "budgetTier": "free",
-        "physicalEffort": 2,
-        "needsCar": false,
-        "publicTransportAccess": "limited",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 150,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "low",
-        "estimatedCost": null,
-        "currency": "CVE",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "Confirmar antes de ir",
-        "pairWellWithSlugs": [
-          "brava-nossa-senhora-do-monte"
         ]
       }
     },
@@ -2986,8 +2785,7 @@
         "autoSuggest": true,
         "openingPattern": "Confirmar antes de ir",
         "pairWellWithSlugs": [
-          "paul-cratera-da-cova",
-          "paul-pombas"
+          "paul-cratera-da-cova"
         ]
       }
     },
@@ -3086,7 +2884,6 @@
         "autoSuggest": true,
         "openingPattern": "Confirmar antes de ir",
         "pairWellWithSlugs": [
-          "ponta-do-sol-vila",
           "ribeira-grande-trilha-cruzinha-ponta-do-sol"
         ]
       }
@@ -3286,7 +3083,6 @@
         "autoSuggest": false,
         "openingPattern": "Confirmar antes de ir",
         "pairWellWithSlugs": [
-          "sao-domingos-rui-vaz",
           "sao-lourenco-dos-orgaos-jardim-botanico"
         ]
       }
@@ -4085,205 +3881,6 @@
       }
     },
     {
-      "wikidataId": "sal-rei-vila",
-      "slug": "sal-rei-vila",
-      "wikidata": "Q501656",
-      "name": "Sal Rei",
-      "localName": "Sal Rei",
-      "city": "Sal Rei",
-      "baseCity": "Sal Rei",
-      "countryCode": "CV",
-      "regionId": "boa-vista",
-      "regionName": "Boa Vista",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
-      "estimatedTravelMinutesFromBase": 0,
-      "category": "village",
-      "lat": 16.177,
-      "lng": -22.918,
-      "address": null,
-      "sitelinks": 26,
-      "isUnesco": false,
-      "fameScore": 68,
-      "fameTier": "city_highlight",
-      "summary": "A principal vila da ilha e base natural da viagem, com a Praça de Santa Isabel, calçada de pedra e igreja azul e branca.",
-      "summaryLang": "pt",
-      "practicalTips": "Durma aqui para fazer museus e praia a pé.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sal_Rei",
-      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Sal_Rei_kosciol.jpg/960px-Sal_Rei_kosciol.jpg",
-      "photoAuthor": "Kojote",
-      "photoLicense": "CC BY-SA 3.0",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 1,
-        "panoramicsAndPhoto": 6,
-        "natureAndOutdoors": 3,
-        "architectureAndTowns": 7,
-        "foodAndCoffee": 6,
-        "adventureAndSports": 1,
-        "relaxAndSlow": 7,
-        "nightlifeAndVibe": 6,
-        "iconicMustSee": 6,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          11,
-          12
-        ],
-        "okMonths": [
-          7,
-          8,
-          9,
-          10
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {
-          "summer": "calor; chuva mais provável a partir de agosto",
-          "autumn": "setembro e outubro ainda podem ter chuva",
-          "winter": "época seca, com vento",
-          "spring": "época seca"
-        }
-      },
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 8,
-        "seniors": 9,
-        "budgetTier": "free",
-        "physicalEffort": 1,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 90,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "low",
-        "estimatedCost": null,
-        "currency": "CVE",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "Confirmar antes de ir",
-        "pairWellWithSlugs": [
-          "sal-rei-museu-dos-naufragos",
-          "sal-rei-ilheu-e-forte-duque-de-braganca"
-        ]
-      }
-    },
-    {
-      "wikidataId": "mosteiros-vila-e-cafe",
-      "slug": "mosteiros-vila-e-cafe",
-      "wikidata": "Q494854",
-      "name": "Mosteiros e o café do Fogo",
-      "localName": "Mosteiros",
-      "city": "Mosteiros",
-      "baseCity": "Mosteiros",
-      "countryCode": "CV",
-      "regionId": "fogo",
-      "regionName": "Fogo",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
-      "estimatedTravelMinutesFromBase": 0,
-      "category": "village",
-      "lat": 15.034,
-      "lng": -24.325,
-      "address": null,
-      "sitelinks": 19,
-      "isUnesco": false,
-      "fameScore": 67,
-      "fameTier": "city_highlight",
-      "summary": "Do outro lado do vulcão, é o centro da produção de café da ilha, introduzido no século XVIII, entre encostas verdes.",
-      "summaryLang": "pt",
-      "practicalTips": "Vá de carro e prove o café. Há um festival do café que em 2026 foi em março.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mosteiros,_Cape_Verde",
-      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Fogo_Ansicht_2.jpg/960px-Fogo_Ansicht_2.jpg",
-      "photoAuthor": "Flexman",
-      "photoLicense": "CC BY-SA 4.0",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 1,
-        "panoramicsAndPhoto": 6,
-        "natureAndOutdoors": 6,
-        "architectureAndTowns": 7,
-        "foodAndCoffee": 8,
-        "adventureAndSports": 1,
-        "relaxAndSlow": 7,
-        "nightlifeAndVibe": 3,
-        "iconicMustSee": 6,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          11,
-          12
-        ],
-        "okMonths": [
-          7,
-          8,
-          9,
-          10
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {
-          "summer": "calor; chuva mais provável a partir de agosto",
-          "autumn": "setembro e outubro ainda podem ter chuva",
-          "winter": "época seca, com vento",
-          "spring": "época seca"
-        }
-      },
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 8,
-        "seniors": 8,
-        "budgetTier": "free",
-        "physicalEffort": 2,
-        "needsCar": false,
-        "publicTransportAccess": "limited",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 150,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "low",
-        "estimatedCost": null,
-        "currency": "CVE",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "Confirmar antes de ir",
-        "pairWellWithSlugs": [
-          "cha-das-caldeiras"
-        ]
-      }
-    },
-    {
       "wikidataId": "paul-cratera-da-cova",
       "slug": "paul-cratera-da-cova",
       "wikidata": "Q30602579",
@@ -4476,10 +4073,7 @@
         "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "Confirmar antes de ir",
-        "pairWellWithSlugs": [
-          "sao-vicente-salamansa",
-          "sao-vicente-calhau"
-        ]
+        "pairWellWithSlugs": []
       }
     },
     {
@@ -4779,105 +4373,6 @@
       }
     },
     {
-      "wikidataId": "sao-nicolau-tarrafal",
-      "slug": "sao-nicolau-tarrafal",
-      "wikidata": "Q1895853",
-      "name": "Tarrafal de São Nicolau",
-      "localName": "Tarrafal de São Nicolau",
-      "city": "Tarrafal de São Nicolau",
-      "baseCity": "Tarrafal de São Nicolau",
-      "countryCode": "CV",
-      "regionId": "sao-nicolau",
-      "regionName": "São Nicolau",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
-      "estimatedTravelMinutesFromBase": 0,
-      "category": "village",
-      "lat": 16.566,
-      "lng": -24.357,
-      "address": null,
-      "sitelinks": 17,
-      "isUnesco": false,
-      "fameScore": 65,
-      "fameTier": "city_highlight",
-      "summary": "Principal vila de praia da ilha, de pesca e conservas de atum. É a base para conhecer o oeste.",
-      "summaryLang": "pt",
-      "practicalTips": "Fique aqui se quer mar e pesca.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tarrafal_de_S%C3%A3o_Nicolau,_Cape_Verde",
-      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Ruderboot_in_S%C3%A3o_Nicolau_IMG_4153a.jpg/960px-Ruderboot_in_S%C3%A3o_Nicolau_IMG_4153a.jpg",
-      "photoAuthor": "Christof46",
-      "photoLicense": "CC BY-SA 4.0",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 1,
-        "panoramicsAndPhoto": 6,
-        "natureAndOutdoors": 5,
-        "architectureAndTowns": 7,
-        "foodAndCoffee": 6,
-        "adventureAndSports": 1,
-        "relaxAndSlow": 8,
-        "nightlifeAndVibe": 3,
-        "iconicMustSee": 6,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          11,
-          12
-        ],
-        "okMonths": [
-          7,
-          8,
-          9,
-          10
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {
-          "summer": "calor; chuva mais provável a partir de agosto",
-          "autumn": "setembro e outubro ainda podem ter chuva",
-          "winter": "época seca, com vento",
-          "spring": "época seca"
-        }
-      },
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 8,
-        "seniors": 8,
-        "budgetTier": "free",
-        "physicalEffort": 2,
-        "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 120,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "low",
-        "estimatedCost": null,
-        "currency": "CVE",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "Confirmar antes de ir",
-        "pairWellWithSlugs": [
-          "sao-nicolau-carbeirinho"
-        ]
-      }
-    },
-    {
       "wikidataId": "sao-nicolau-carbeirinho",
       "slug": "sao-nicolau-carbeirinho",
       "name": "Carbeirinho",
@@ -4971,7 +4466,6 @@
         "autoSuggest": true,
         "openingPattern": "Confirmar antes de ir",
         "pairWellWithSlugs": [
-          "sao-nicolau-praia-branca",
           "sao-nicolau-ribeira-da-prata"
         ]
       }
@@ -5069,8 +4563,7 @@
         "autoSuggest": false,
         "openingPattern": "Fevereiro, confirmar a programação antes de ir; março a janeiro, fechado",
         "pairWellWithSlugs": [
-          "mindelo-centro-historico",
-          "mindelo-rua-de-lisboa"
+          "mindelo-centro-historico"
         ]
       }
     },
@@ -5273,106 +4766,6 @@
       }
     },
     {
-      "wikidataId": "ponta-do-sol-vila",
-      "slug": "ponta-do-sol-vila",
-      "wikidata": "Q768314",
-      "name": "Ponta do Sol",
-      "localName": "Ponta do Sol",
-      "city": "Ponta do Sol",
-      "baseCity": "Ponta do Sol",
-      "countryCode": "CV",
-      "regionId": "santo-antao",
-      "regionName": "Santo Antão",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
-      "estimatedTravelMinutesFromBase": 0,
-      "category": "village",
-      "lat": 17.202,
-      "lng": -25.093,
-      "address": null,
-      "sitelinks": 16,
-      "isUnesco": false,
-      "fameScore": 64,
-      "fameTier": "city_highlight",
-      "summary": "Vila à beira-mar, com a igreja de Nossa Senhora do Livramento, de 1894. Cresceu a partir de uma pequena povoação de pescadores.",
-      "summaryLang": "pt",
-      "practicalTips": "Boa para dormir e jantar perto do mar. Vá de manhã ver a volta dos barcos e a venda do peixe.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ponta_do_Sol,_Cape_Verde",
-      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Ponta_do_Sol%2C_Santo_Antao%2C_Cabo_Verde_2017-04_--1.jpg/960px-Ponta_do_Sol%2C_Santo_Antao%2C_Cabo_Verde_2017-04_--1.jpg",
-      "photoAuthor": "Zinneke",
-      "photoLicense": "CC BY-SA 3.0",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 1,
-        "panoramicsAndPhoto": 6,
-        "natureAndOutdoors": 3,
-        "architectureAndTowns": 7,
-        "foodAndCoffee": 6,
-        "adventureAndSports": 1,
-        "relaxAndSlow": 7,
-        "nightlifeAndVibe": 3,
-        "iconicMustSee": 6,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          11,
-          12
-        ],
-        "okMonths": [
-          7,
-          8,
-          9,
-          10
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {
-          "summer": "calor; chuva mais provável a partir de agosto",
-          "autumn": "setembro e outubro ainda podem ter chuva",
-          "winter": "época seca, com vento",
-          "spring": "época seca"
-        }
-      },
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 8,
-        "seniors": 8,
-        "budgetTier": "free",
-        "physicalEffort": 2,
-        "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 120,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "low",
-        "estimatedCost": null,
-        "currency": "CVE",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "Confirmar antes de ir",
-        "pairWellWithSlugs": [
-          "ribeira-grande-fontainhas",
-          "ribeira-grande-trilha-cruzinha-ponta-do-sol"
-        ]
-      }
-    },
-    {
       "wikidataId": "ribeira-grande-trilha-cruzinha-ponta-do-sol",
       "slug": "ribeira-grande-trilha-cruzinha-ponta-do-sol",
       "name": "Trilha costeira Cruzinha – Ponta do Sol",
@@ -5465,8 +4858,7 @@
         "autoSuggest": false,
         "openingPattern": "Confirmar antes de ir",
         "pairWellWithSlugs": [
-          "ribeira-grande-fontainhas",
-          "ribeira-grande-cruzinha-e-cha-de-igreja"
+          "ribeira-grande-fontainhas"
         ]
       }
     },
@@ -5663,9 +5055,7 @@
         "advanceBooking": "none",
         "autoSuggest": false,
         "openingPattern": "Confirmar antes de ir",
-        "pairWellWithSlugs": [
-          "porto-ingles-centro"
-        ]
+        "pairWellWithSlugs": []
       }
     },
     {
@@ -5767,105 +5157,6 @@
       }
     },
     {
-      "wikidataId": "boa-vista-povoacao-velha",
-      "slug": "boa-vista-povoacao-velha",
-      "wikidata": "Q501658",
-      "name": "Povoação Velha",
-      "localName": "Povoação Velha",
-      "city": "Povoação Velha",
-      "baseCity": "Sal Rei",
-      "countryCode": "CV",
-      "regionId": "boa-vista",
-      "regionName": "Boa Vista",
-      "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 15.5,
-      "estimatedTravelMinutesFromBase": 0,
-      "category": "village",
-      "lat": 16.038,
-      "lng": -22.917,
-      "address": null,
-      "sitelinks": 12,
-      "isUnesco": false,
-      "fameScore": 60,
-      "fameTier": "city_highlight",
-      "summary": "Vila quieta que foi a capital da ilha até 1810, com a igreja de Nossa Senhora da Conceição, de 1828.",
-      "summaryLang": "pt",
-      "practicalTips": "Fica no caminho das praias do sul: aproveite a mesma saída.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Povoa%C3%A7%C3%A3o_Velha",
-      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Povoa%C3%A7%C3%A3o_Velha%2C_Boa_Vista.jpg/960px-Povoa%C3%A7%C3%A3o_Velha%2C_Boa_Vista.jpg",
-      "photoAuthor": "Ingo Wölbern",
-      "photoLicense": "Public domain",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 1,
-        "panoramicsAndPhoto": 6,
-        "natureAndOutdoors": 3,
-        "architectureAndTowns": 7,
-        "foodAndCoffee": 4,
-        "adventureAndSports": 1,
-        "relaxAndSlow": 7,
-        "nightlifeAndVibe": 3,
-        "iconicMustSee": 6,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          11,
-          12
-        ],
-        "okMonths": [
-          7,
-          8,
-          9,
-          10
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {
-          "summer": "calor; chuva mais provável a partir de agosto",
-          "autumn": "setembro e outubro ainda podem ter chuva",
-          "winter": "época seca, com vento",
-          "spring": "época seca"
-        }
-      },
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 8,
-        "seniors": 8,
-        "budgetTier": "free",
-        "physicalEffort": 2,
-        "needsCar": false,
-        "publicTransportAccess": "limited",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 45,
-        "tripBlock": "quick",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "low",
-        "estimatedCost": null,
-        "currency": "CVE",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "Confirmar antes de ir",
-        "pairWellWithSlugs": [
-          "boa-vista-praia-de-santa-monica"
-        ]
-      }
-    },
-    {
       "wikidataId": "porto-ingles-salinas",
       "slug": "porto-ingles-salinas",
       "wikidata": "Q55632387",
@@ -5960,8 +5251,7 @@
         "autoSuggest": true,
         "openingPattern": "Confirmar antes de ir",
         "pairWellWithSlugs": [
-          "porto-ingles-praia-bitche-rotcha",
-          "porto-ingles-centro"
+          "porto-ingles-praia-bitche-rotcha"
         ]
       }
     },
@@ -6065,104 +5355,6 @@
       }
     },
     {
-      "wikidataId": "boa-vista-norte-joao-galego-fundo-das-figueiras",
-      "slug": "boa-vista-norte-joao-galego-fundo-das-figueiras",
-      "name": "João Galego, Fundo das Figueiras e Cabeça dos Tarafes",
-      "localName": "Povoações do Norte",
-      "city": "Fundo das Figueiras",
-      "baseCity": "Sal Rei",
-      "countryCode": "CV",
-      "regionId": "boa-vista",
-      "regionName": "Boa Vista",
-      "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 18.7,
-      "estimatedTravelMinutesFromBase": 0,
-      "category": "village",
-      "lat": 16.151,
-      "lng": -22.744,
-      "address": null,
-      "sitelinks": 9,
-      "isUnesco": false,
-      "fameScore": 57,
-      "fameTier": "city_highlight",
-      "summary": "João Galego, Fundo das Figueiras e Cabeça dos Tarafes são três povoações rurais coloridas, com murais, que formam o norte da ilha.",
-      "summaryLang": "pt",
-      "practicalTips": "Vá de carro e pare para comer e conversar. Peça antes de fotografar pessoas.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jo%C3%A3o_Galego",
-      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Igreja_em_Jo%C3%A3o_Galego.jpg/960px-Igreja_em_Jo%C3%A3o_Galego.jpg",
-      "photoAuthor": "Adriao",
-      "photoLicense": "Public domain",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 1,
-        "panoramicsAndPhoto": 6,
-        "natureAndOutdoors": 3,
-        "architectureAndTowns": 7,
-        "foodAndCoffee": 4,
-        "adventureAndSports": 1,
-        "relaxAndSlow": 7,
-        "nightlifeAndVibe": 3,
-        "iconicMustSee": 6,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          11,
-          12
-        ],
-        "okMonths": [
-          7,
-          8,
-          9,
-          10
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {
-          "summer": "calor; chuva mais provável a partir de agosto",
-          "autumn": "setembro e outubro ainda podem ter chuva",
-          "winter": "época seca, com vento",
-          "spring": "época seca"
-        }
-      },
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 8,
-        "seniors": 8,
-        "budgetTier": "free",
-        "physicalEffort": 2,
-        "needsCar": true,
-        "publicTransportAccess": "limited",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 150,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "low",
-        "estimatedCost": null,
-        "currency": "CVE",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "Confirmar antes de ir",
-        "pairWellWithSlugs": [
-          "boa-vista-reserva-da-tartaruga-morro-negro"
-        ]
-      }
-    },
-    {
       "wikidataId": "santa-maria-kite-beach",
       "slug": "santa-maria-kite-beach",
       "name": "Kite Beach e Costa da Fragata",
@@ -6257,105 +5449,6 @@
         "openingPattern": "Confirmar antes de ir",
         "pairWellWithSlugs": [
           "sal-serra-negra"
-        ]
-      }
-    },
-    {
-      "wikidataId": "porto-novo-tarrafal-de-monte-trigo",
-      "slug": "porto-novo-tarrafal-de-monte-trigo",
-      "wikidata": "Q2031134",
-      "name": "Tarrafal de Monte Trigo",
-      "localName": "Tarrafal de Monte Trigo",
-      "city": "Tarrafal de Monte Trigo",
-      "baseCity": "Porto Novo",
-      "countryCode": "CV",
-      "regionId": "santo-antao",
-      "regionName": "Santo Antão",
-      "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 27,
-      "estimatedTravelMinutesFromBase": 0,
-      "category": "village",
-      "lat": 16.959,
-      "lng": -25.31,
-      "address": null,
-      "sitelinks": 9,
-      "isUnesco": false,
-      "fameScore": 57,
-      "fameTier": "city_highlight",
-      "summary": "Vila isolada e verde, graças a uma nascente, com praia de areia preta e paredões que protegem do vento.",
-      "summaryLang": "pt",
-      "practicalTips": "Fica longe de tudo: combine o carro e o tempo de viagem com o motorista e durma lá.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tarrafal_de_Monte_Trigo",
-      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Beach_at_Tarrafal_de_Monte_Trigo.jpg/960px-Beach_at_Tarrafal_de_Monte_Trigo.jpg",
-      "photoAuthor": "Mar Tranquilidade",
-      "photoLicense": "CC BY-SA 4.0",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 1,
-        "panoramicsAndPhoto": 6,
-        "natureAndOutdoors": 8,
-        "architectureAndTowns": 7,
-        "foodAndCoffee": 4,
-        "adventureAndSports": 1,
-        "relaxAndSlow": 10,
-        "nightlifeAndVibe": 3,
-        "iconicMustSee": 6,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          11,
-          12
-        ],
-        "okMonths": [
-          7,
-          8,
-          9,
-          10
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {
-          "summer": "calor; chuva mais provável a partir de agosto",
-          "autumn": "setembro e outubro ainda podem ter chuva",
-          "winter": "época seca, com vento",
-          "spring": "época seca"
-        }
-      },
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 8,
-        "seniors": 8,
-        "budgetTier": "free",
-        "physicalEffort": 2,
-        "needsCar": true,
-        "publicTransportAccess": "limited",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 300,
-        "tripBlock": "full_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "low",
-        "estimatedCost": null,
-        "currency": "CVE",
-        "advanceBooking": "none",
-        "autoSuggest": false,
-        "openingPattern": "Confirmar antes de ir",
-        "pairWellWithSlugs": [
-          "porto-novo-monte-trigo"
         ]
       }
     },
@@ -6551,7 +5644,6 @@
         "autoSuggest": true,
         "openingPattern": "Segunda a quinta e sábado, 9h às 12h30; sexta, 9h às 12h30 e 18h30 às 23h; fechado aos domingos",
         "pairWellWithSlugs": [
-          "sal-rei-vila",
           "boa-vista-naufragio-cabo-santa-maria"
         ]
       }
@@ -6852,104 +5944,6 @@
       }
     },
     {
-      "wikidataId": "sao-domingos-rui-vaz",
-      "slug": "sao-domingos-rui-vaz",
-      "name": "Rui Vaz",
-      "localName": "Rui Vaz",
-      "city": "Rui Vaz",
-      "baseCity": "Praia",
-      "countryCode": "CV",
-      "regionId": "santiago",
-      "regionName": "Santiago",
-      "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 16.3,
-      "estimatedTravelMinutesFromBase": 0,
-      "category": "viewpoint",
-      "lat": 15.03482,
-      "lng": -23.60095,
-      "address": null,
-      "sitelinks": 7,
-      "isUnesco": false,
-      "fameScore": 55,
-      "fameTier": "city_highlight",
-      "summary": "Ar de serra e vista larga sem trilha, numa área de montanha com cana, mangueiras e cafezais.",
-      "summaryLang": "pt",
-      "practicalTips": "Vá de carro ou táxi, de manhã, antes das nuvens. Leve agasalho.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rui_Vaz",
-      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Rui_Vaz_%28Hameau%29.jpg/960px-Rui_Vaz_%28Hameau%29.jpg",
-      "photoAuthor": "Ji-Elle",
-      "photoLicense": "CC BY-SA 3.0",
-      "scores": {
-        "historyAndCulture": 2,
-        "museums": 0,
-        "panoramicsAndPhoto": 9,
-        "natureAndOutdoors": 7,
-        "architectureAndTowns": 1,
-        "foodAndCoffee": 0,
-        "adventureAndSports": 2,
-        "relaxAndSlow": 6,
-        "nightlifeAndVibe": 0,
-        "iconicMustSee": 6,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          11,
-          12
-        ],
-        "okMonths": [
-          7,
-          8,
-          9,
-          10
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "high",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {
-          "summer": "calor; chuva mais provável a partir de agosto",
-          "autumn": "setembro e outubro ainda podem ter chuva",
-          "winter": "época seca, com vento",
-          "spring": "época seca"
-        }
-      },
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 8,
-        "seniors": 8,
-        "budgetTier": "free",
-        "physicalEffort": 2,
-        "needsCar": true,
-        "publicTransportAccess": "limited",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 60,
-        "tripBlock": "quick",
-        "bestTimeOfDay": [
-          "morning",
-          "sunset"
-        ],
-        "crowdingLevel": "low",
-        "estimatedCost": null,
-        "currency": "CVE",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "Confirmar antes de ir",
-        "pairWellWithSlugs": [
-          "sao-lourenco-dos-orgaos-jardim-botanico"
-        ]
-      }
-    },
-    {
       "wikidataId": "sao-lourenco-dos-orgaos-jardim-botanico",
       "slug": "sao-lourenco-dos-orgaos-jardim-botanico",
       "wikidata": "Q6159633",
@@ -7044,8 +6038,7 @@
         "autoSuggest": true,
         "openingPattern": "Confirmar antes de ir",
         "pairWellWithSlugs": [
-          "sao-lourenco-dos-orgaos-pico-da-antonia",
-          "sao-domingos-rui-vaz"
+          "sao-lourenco-dos-orgaos-pico-da-antonia"
         ]
       }
     },
@@ -7242,8 +6235,7 @@
         "autoSuggest": true,
         "openingPattern": "Confirmar antes de ir",
         "pairWellWithSlugs": [
-          "boa-vista-rabil",
-          "sal-rei-vila"
+          "boa-vista-rabil"
         ]
       }
     },
@@ -7441,7 +6433,6 @@
         "autoSuggest": false,
         "openingPattern": "Confirmar antes de ir",
         "pairWellWithSlugs": [
-          "boa-vista-povoacao-velha",
           "boa-vista-praia-de-santa-monica"
         ]
       }
@@ -7546,105 +6537,6 @@
       }
     },
     {
-      "wikidataId": "sal-espargos",
-      "slug": "sal-espargos",
-      "wikidata": "Q498968",
-      "name": "Espargos",
-      "localName": "Espargos",
-      "city": "Espargos",
-      "baseCity": "Espargos",
-      "countryCode": "CV",
-      "regionId": "sal",
-      "regionName": "Sal",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
-      "estimatedTravelMinutesFromBase": 0,
-      "category": "village",
-      "lat": 16.756,
-      "lng": -22.946,
-      "address": null,
-      "sitelinks": 33,
-      "isUnesco": false,
-      "fameScore": 52,
-      "fameTier": "city_highlight",
-      "summary": "A capital da ilha, de fachadas coloridas e muros com arte de rua, com um mirante sobre a cidade e os arredores.",
-      "summaryLang": "pt",
-      "practicalTips": "Boa para ver a vida local, a caminho das salinas.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Espargos",
-      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Espargos-_Sal.JPG/960px-Espargos-_Sal.JPG",
-      "photoAuthor": "Ladislav Luppa",
-      "photoLicense": "CC BY-SA 3.0",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 1,
-        "panoramicsAndPhoto": 6,
-        "natureAndOutdoors": 3,
-        "architectureAndTowns": 7,
-        "foodAndCoffee": 4,
-        "adventureAndSports": 1,
-        "relaxAndSlow": 7,
-        "nightlifeAndVibe": 3,
-        "iconicMustSee": 4,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          11,
-          12
-        ],
-        "okMonths": [
-          7,
-          8,
-          9,
-          10
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {
-          "summer": "calor; chuva mais provável a partir de agosto",
-          "autumn": "setembro e outubro ainda podem ter chuva",
-          "winter": "época seca, com vento",
-          "spring": "época seca"
-        }
-      },
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 8,
-        "seniors": 8,
-        "budgetTier": "free",
-        "physicalEffort": 2,
-        "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 60,
-        "tripBlock": "quick",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "low",
-        "estimatedCost": null,
-        "currency": "CVE",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "Confirmar antes de ir",
-        "pairWellWithSlugs": [
-          "pedra-de-lume-salinas"
-        ]
-      }
-    },
-    {
       "wikidataId": "fogo-monte-velha",
       "slug": "fogo-monte-velha",
       "wikidata": "Q3322578",
@@ -7740,8 +6632,7 @@
         "autoSuggest": false,
         "openingPattern": "Confirmar antes de ir",
         "pairWellWithSlugs": [
-          "cha-das-caldeiras",
-          "mosteiros-vila-e-cafe"
+          "cha-das-caldeiras"
         ]
       }
     },
@@ -8035,9 +6926,7 @@
         "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "Confirmar antes de ir",
-        "pairWellWithSlugs": [
-          "maio-calheta"
-        ]
+        "pairWellWithSlugs": []
       }
     },
     {
@@ -8332,7 +7221,6 @@
         "autoSuggest": false,
         "openingPattern": "Confirmar antes de ir",
         "pairWellWithSlugs": [
-          "sao-miguel-calheta",
           "tarrafal-praia-e-baia"
         ]
       }
@@ -8432,7 +7320,6 @@
         "autoSuggest": true,
         "openingPattern": "Confirmar antes de ir",
         "pairWellWithSlugs": [
-          "brava-furna",
           "nova-sintra-centro-historico"
         ]
       }
@@ -8931,206 +7818,6 @@
       }
     },
     {
-      "wikidataId": "sao-vicente-calhau",
-      "slug": "sao-vicente-calhau",
-      "wikidata": "Q2933920",
-      "name": "Calhau",
-      "localName": "Calhau",
-      "city": "Calhau",
-      "baseCity": "Mindelo",
-      "countryCode": "CV",
-      "regionId": "sao-vicente",
-      "regionName": "São Vicente",
-      "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 13.5,
-      "estimatedTravelMinutesFromBase": 0,
-      "category": "village",
-      "lat": 16.85284,
-      "lng": -24.86558,
-      "address": null,
-      "sitelinks": 0,
-      "isUnesco": false,
-      "fameScore": 48,
-      "fameTier": "city_highlight",
-      "summary": "Povoado costeiro do outro lado da ilha, ao pé de cones vulcânicos, de frente para o mar.",
-      "summaryLang": "pt",
-      "practicalTips": "São cerca de 30 minutos de aluguer desde o Mindelo. Bom para um domingo calmo; combine a volta.",
-      "wikipediaUrl": null,
-      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Cabo_Verde_-_panoramio_%289%29.jpg/960px-Cabo_Verde_-_panoramio_%289%29.jpg",
-      "photoAuthor": "Ainars Brūvelis",
-      "photoLicense": "CC BY-SA 3.0",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 1,
-        "panoramicsAndPhoto": 6,
-        "natureAndOutdoors": 6,
-        "architectureAndTowns": 7,
-        "foodAndCoffee": 4,
-        "adventureAndSports": 1,
-        "relaxAndSlow": 8,
-        "nightlifeAndVibe": 3,
-        "iconicMustSee": 6,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          11,
-          12
-        ],
-        "okMonths": [
-          7,
-          8,
-          9,
-          10
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {
-          "summer": "calor; chuva mais provável a partir de agosto",
-          "autumn": "setembro e outubro ainda podem ter chuva",
-          "winter": "época seca, com vento",
-          "spring": "época seca"
-        }
-      },
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 8,
-        "seniors": 8,
-        "budgetTier": "free",
-        "physicalEffort": 2,
-        "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 180,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "low",
-        "estimatedCost": null,
-        "currency": "CVE",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "Confirmar antes de ir",
-        "pairWellWithSlugs": [
-          "sao-vicente-baia-das-gatas"
-        ]
-      }
-    },
-    {
-      "wikidataId": "maio-calheta",
-      "slug": "maio-calheta",
-      "wikidata": "Q5019745",
-      "name": "Calheta e o centro de artesanato",
-      "localName": "Calheta",
-      "city": "Calheta",
-      "baseCity": "Porto Inglês",
-      "countryCode": "CV",
-      "regionId": "maio",
-      "regionName": "Maio",
-      "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 10.1,
-      "estimatedTravelMinutesFromBase": 0,
-      "category": "village",
-      "lat": 15.23,
-      "lng": -23.212,
-      "address": null,
-      "sitelinks": 0,
-      "isUnesco": false,
-      "fameScore": 48,
-      "fameTier": "city_highlight",
-      "summary": "Porto de pesca movimentado, com um centro de artesanato de tecelagem.",
-      "summaryLang": "pt",
-      "practicalTips": "Pergunte pelo centro de artesanato e se há alguém trabalhando no dia.",
-      "wikipediaUrl": null,
-      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/In_the_shade_%2849775926276%29.jpg/960px-In_the_shade_%2849775926276%29.jpg",
-      "photoAuthor": "Rob Oo from NL",
-      "photoLicense": "CC BY 2.0",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 1,
-        "panoramicsAndPhoto": 6,
-        "natureAndOutdoors": 3,
-        "architectureAndTowns": 7,
-        "foodAndCoffee": 4,
-        "adventureAndSports": 1,
-        "relaxAndSlow": 7,
-        "nightlifeAndVibe": 3,
-        "iconicMustSee": 6,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          11,
-          12
-        ],
-        "okMonths": [
-          7,
-          8,
-          9,
-          10
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {
-          "summer": "calor; chuva mais provável a partir de agosto",
-          "autumn": "setembro e outubro ainda podem ter chuva",
-          "winter": "época seca, com vento",
-          "spring": "época seca"
-        }
-      },
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 8,
-        "seniors": 8,
-        "budgetTier": "free",
-        "physicalEffort": 2,
-        "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 60,
-        "tripBlock": "quick",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "low",
-        "estimatedCost": null,
-        "currency": "CVE",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "Confirmar antes de ir",
-        "pairWellWithSlugs": [
-          "maio-praia-do-morro",
-          "maio-dunas-do-morrinho"
-        ]
-      },
-      "mapsArea": "Maio"
-    },
-    {
       "wikidataId": "ribeira-da-barca-grutas-de-aguas-belas",
       "slug": "ribeira-da-barca-grutas-de-aguas-belas",
       "name": "Grutas de Águas Belas",
@@ -9222,108 +7909,7 @@
         "advanceBooking": "recommended",
         "autoSuggest": false,
         "openingPattern": "Confirmar antes de ir",
-        "pairWellWithSlugs": [
-          "ribeira-da-barca-vila"
-        ]
-      }
-    },
-    {
-      "wikidataId": "maio-praia-do-morro",
-      "slug": "maio-praia-do-morro",
-      "wikidata": "Q15256355",
-      "name": "Morro: praia e centro de cerâmica",
-      "localName": "Morro",
-      "city": "Morro",
-      "baseCity": "Porto Inglês",
-      "countryCode": "CV",
-      "regionId": "maio",
-      "regionName": "Maio",
-      "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 4.7,
-      "estimatedTravelMinutesFromBase": 0,
-      "category": "village",
-      "lat": 15.18,
-      "lng": -23.222,
-      "address": null,
-      "sitelinks": 0,
-      "isUnesco": false,
-      "fameScore": 48,
-      "fameTier": "city_highlight",
-      "summary": "Vila com praia extensa e artesanato de barro, com potes e utensílios de cozinha. Baleias passam por ali em abril e maio.",
-      "summaryLang": "pt",
-      "practicalTips": "A praia fica cerca de 1 quilômetro a oeste da vila.",
-      "wikipediaUrl": null,
-      "photoUrl": null,
-      "photoAuthor": null,
-      "photoLicense": null,
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 1,
-        "panoramicsAndPhoto": 6,
-        "natureAndOutdoors": 6,
-        "architectureAndTowns": 7,
-        "foodAndCoffee": 4,
-        "adventureAndSports": 1,
-        "relaxAndSlow": 8,
-        "nightlifeAndVibe": 3,
-        "iconicMustSee": 6,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          11,
-          12
-        ],
-        "okMonths": [
-          7,
-          8,
-          9,
-          10
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {
-          "summer": "calor; chuva mais provável a partir de agosto",
-          "autumn": "setembro e outubro ainda podem ter chuva",
-          "winter": "época seca, com vento",
-          "spring": "época seca"
-        }
-      },
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 8,
-        "seniors": 8,
-        "budgetTier": "free",
-        "physicalEffort": 2,
-        "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 150,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "low",
-        "estimatedCost": null,
-        "currency": "CVE",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "Confirmar antes de ir",
-        "pairWellWithSlugs": [
-          "maio-calheta"
-        ]
+        "pairWellWithSlugs": []
       }
     },
     {
@@ -9617,7 +8203,6 @@
         "autoSuggest": true,
         "openingPattern": "Confirmar antes de ir",
         "pairWellWithSlugs": [
-          "porto-ingles-centro",
           "porto-ingles-salinas"
         ]
       }
@@ -9811,9 +8396,7 @@
         "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "Confirmar antes de ir",
-        "pairWellWithSlugs": [
-          "sal-rei-vila"
-        ]
+        "pairWellWithSlugs": []
       }
     },
     {
@@ -10206,206 +8789,7 @@
         "autoSuggest": true,
         "openingPattern": "Confirmar antes de ir",
         "pairWellWithSlugs": [
-          "brava-faja-de-agua",
           "brava-monte-fontainhas"
-        ]
-      }
-    },
-    {
-      "wikidataId": "paul-pombas",
-      "slug": "paul-pombas",
-      "wikidata": "Q768920",
-      "name": "Pombas",
-      "localName": "Pombas",
-      "city": "Pombas",
-      "baseCity": "Pombas",
-      "countryCode": "CV",
-      "regionId": "santo-antao",
-      "regionName": "Santo Antão",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
-      "estimatedTravelMinutesFromBase": 0,
-      "category": "village",
-      "lat": 17.149,
-      "lng": -25.015,
-      "address": null,
-      "sitelinks": 14,
-      "isUnesco": false,
-      "fameScore": 46,
-      "fameTier": "city_highlight",
-      "summary": "Vila na costa, na boca do vale do Paúl, onde termina a descida de cerca de 12 quilômetros desde a Cova.",
-      "summaryLang": "pt",
-      "practicalTips": "Base simples para quem quer ficar perto do vale.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pombas,_Cape_Verde",
-      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/View_north_Cidade_das_Pombas_Santo_Ant%C3%A3o%2C_Cabo_Verde.jpg/960px-View_north_Cidade_das_Pombas_Santo_Ant%C3%A3o%2C_Cabo_Verde.jpg",
-      "photoAuthor": "Herbert wie",
-      "photoLicense": "CC BY-SA 4.0",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 1,
-        "panoramicsAndPhoto": 6,
-        "natureAndOutdoors": 3,
-        "architectureAndTowns": 7,
-        "foodAndCoffee": 4,
-        "adventureAndSports": 1,
-        "relaxAndSlow": 7,
-        "nightlifeAndVibe": 3,
-        "iconicMustSee": 4,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          11,
-          12
-        ],
-        "okMonths": [
-          7,
-          8,
-          9,
-          10
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {
-          "summer": "calor; chuva mais provável a partir de agosto",
-          "autumn": "setembro e outubro ainda podem ter chuva",
-          "winter": "época seca, com vento",
-          "spring": "época seca"
-        }
-      },
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 8,
-        "seniors": 8,
-        "budgetTier": "free",
-        "physicalEffort": 2,
-        "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 60,
-        "tripBlock": "quick",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "low",
-        "estimatedCost": null,
-        "currency": "CVE",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "Confirmar antes de ir",
-        "pairWellWithSlugs": [
-          "paul-vale-do-paul"
-        ]
-      }
-    },
-    {
-      "wikidataId": "sao-miguel-calheta",
-      "slug": "sao-miguel-calheta",
-      "wikidata": "Q2539817",
-      "name": "Calheta de São Miguel",
-      "localName": "Calheta de São Miguel",
-      "city": "Calheta de São Miguel",
-      "baseCity": "Calheta de São Miguel",
-      "countryCode": "CV",
-      "regionId": "santiago",
-      "regionName": "Santiago",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
-      "estimatedTravelMinutesFromBase": 0,
-      "category": "village",
-      "lat": 15.186,
-      "lng": -23.593,
-      "address": null,
-      "sitelinks": 13,
-      "isUnesco": false,
-      "fameScore": 45,
-      "fameTier": "city_highlight",
-      "summary": "Vila na estrada da costa leste, com a Praia de Batalha, praia urbana de areia branca frequentada por moradores.",
-      "summaryLang": "pt",
-      "practicalTips": "Boa parada na volta do Tarrafal pela costa.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Calheta_de_S%C3%A3o_Miguel",
-      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Calheta_de_S%C3%A3o_Miguel_Stgo_Cabo_Verde.jpg/960px-Calheta_de_S%C3%A3o_Miguel_Stgo_Cabo_Verde.jpg",
-      "photoAuthor": "Christian Pirkl",
-      "photoLicense": "CC BY-SA 4.0",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 1,
-        "panoramicsAndPhoto": 6,
-        "natureAndOutdoors": 3,
-        "architectureAndTowns": 7,
-        "foodAndCoffee": 4,
-        "adventureAndSports": 1,
-        "relaxAndSlow": 7,
-        "nightlifeAndVibe": 3,
-        "iconicMustSee": 4,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          11,
-          12
-        ],
-        "okMonths": [
-          7,
-          8,
-          9,
-          10
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {
-          "summer": "calor; chuva mais provável a partir de agosto",
-          "autumn": "setembro e outubro ainda podem ter chuva",
-          "winter": "época seca, com vento",
-          "spring": "época seca"
-        }
-      },
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 8,
-        "seniors": 8,
-        "budgetTier": "free",
-        "physicalEffort": 2,
-        "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 60,
-        "tripBlock": "quick",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "low",
-        "estimatedCost": null,
-        "currency": "CVE",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "Confirmar antes de ir",
-        "pairWellWithSlugs": [
-          "sao-miguel-espinho-branco-rabelados"
         ]
       }
     },
@@ -10503,9 +8887,7 @@
         "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "Confirmar antes de ir",
-        "pairWellWithSlugs": [
-          "porto-ingles-centro"
-        ]
+        "pairWellWithSlugs": []
       }
     },
     {
@@ -10601,9 +8983,7 @@
         "advanceBooking": "required",
         "autoSuggest": false,
         "openingPattern": "Junho a outubro, só com guia, confirmar antes de ir; novembro a maio, fechado",
-        "pairWellWithSlugs": [
-          "boa-vista-norte-joao-galego-fundo-das-figueiras"
-        ]
+        "pairWellWithSlugs": []
       }
     },
     {
@@ -10798,108 +9178,7 @@
         "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "Confirmar antes de ir",
-        "pairWellWithSlugs": [
-          "mindelo-rua-de-lisboa"
-        ]
-      }
-    },
-    {
-      "wikidataId": "sal-palmeira",
-      "slug": "sal-palmeira",
-      "wikidata": "Q1679554",
-      "name": "Palmeira",
-      "localName": "Palmeira",
-      "city": "Palmeira",
-      "baseCity": "Santa Maria",
-      "countryCode": "CV",
-      "regionId": "sal",
-      "regionName": "Sal",
-      "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 19.6,
-      "estimatedTravelMinutesFromBase": 0,
-      "category": "village",
-      "lat": 16.758,
-      "lng": -22.982,
-      "address": null,
-      "sitelinks": 12,
-      "isUnesco": false,
-      "fameScore": 44,
-      "fameTier": "city_highlight",
-      "summary": "Vila de pescadores junto ao porto principal, de casas baixas e coloridas, com barcos de pesca e navios de carga.",
-      "summaryLang": "pt",
-      "practicalTips": "Parada curta no caminho da Buracona, boa para peixe.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palmeira,_Cape_Verde",
-      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Cape_Verde_Sal_Palmeira.jpg/960px-Cape_Verde_Sal_Palmeira.jpg",
-      "photoAuthor": "Cayambe",
-      "photoLicense": "CC BY-SA 3.0",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 1,
-        "panoramicsAndPhoto": 6,
-        "natureAndOutdoors": 3,
-        "architectureAndTowns": 7,
-        "foodAndCoffee": 5,
-        "adventureAndSports": 1,
-        "relaxAndSlow": 7,
-        "nightlifeAndVibe": 3,
-        "iconicMustSee": 4,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          11,
-          12
-        ],
-        "okMonths": [
-          7,
-          8,
-          9,
-          10
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {
-          "summer": "calor; chuva mais provável a partir de agosto",
-          "autumn": "setembro e outubro ainda podem ter chuva",
-          "winter": "época seca, com vento",
-          "spring": "época seca"
-        }
-      },
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 8,
-        "seniors": 8,
-        "budgetTier": "free",
-        "physicalEffort": 2,
-        "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 60,
-        "tripBlock": "quick",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "low",
-        "estimatedCost": null,
-        "currency": "CVE",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "Confirmar antes de ir",
-        "pairWellWithSlugs": [
-          "sal-buracona-olho-azul"
-        ]
+        "pairWellWithSlugs": []
       }
     },
     {
@@ -11300,105 +9579,6 @@
       }
     },
     {
-      "wikidataId": "brava-furna",
-      "slug": "brava-furna",
-      "wikidata": "Q485053",
-      "name": "Furna",
-      "localName": "Furna",
-      "city": "Furna",
-      "baseCity": "Nova Sintra",
-      "countryCode": "CV",
-      "regionId": "brava",
-      "regionName": "Brava",
-      "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 2.5,
-      "estimatedTravelMinutesFromBase": 0,
-      "category": "village",
-      "lat": 14.887,
-      "lng": -24.68,
-      "address": null,
-      "sitelinks": 11,
-      "isUnesco": false,
-      "fameScore": 43,
-      "fameTier": "city_highlight",
-      "summary": "O porto da ilha, numa baía protegida por falésias altas, com barcos coloridos e pesca tradicional. É por ali que se chega.",
-      "summaryLang": "pt",
-      "practicalTips": "Veja na chegada ou na partida. Confirme o barco para o Fogo com antecedência e tenha folga no roteiro.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Furna_(Brava)",
-      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Furna_Cape_Verde.jpg/960px-Furna_Cape_Verde.jpg",
-      "photoAuthor": "Ingo Wölbern",
-      "photoLicense": "Public domain",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 1,
-        "panoramicsAndPhoto": 6,
-        "natureAndOutdoors": 3,
-        "architectureAndTowns": 7,
-        "foodAndCoffee": 4,
-        "adventureAndSports": 1,
-        "relaxAndSlow": 7,
-        "nightlifeAndVibe": 3,
-        "iconicMustSee": 4,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          11,
-          12
-        ],
-        "okMonths": [
-          7,
-          8,
-          9,
-          10
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {
-          "summer": "calor; chuva mais provável a partir de agosto",
-          "autumn": "setembro e outubro ainda podem ter chuva",
-          "winter": "época seca, com vento",
-          "spring": "época seca"
-        }
-      },
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 8,
-        "seniors": 8,
-        "budgetTier": "free",
-        "physicalEffort": 2,
-        "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 45,
-        "tripBlock": "quick",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "low",
-        "estimatedCost": null,
-        "currency": "CVE",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "Confirmar antes de ir",
-        "pairWellWithSlugs": [
-          "brava-vinagre"
-        ]
-      }
-    },
-    {
       "wikidataId": "porto-novo-tope-de-coroa",
       "slug": "porto-novo-tope-de-coroa",
       "wikidata": "Q2671287",
@@ -11492,9 +9672,7 @@
         "advanceBooking": "none",
         "autoSuggest": false,
         "openingPattern": "Confirmar antes de ir",
-        "pairWellWithSlugs": [
-          "porto-novo-tarrafal-de-monte-trigo"
-        ]
+        "pairWellWithSlugs": []
       }
     },
     {
@@ -11593,106 +9771,6 @@
         "openingPattern": "Confirmar antes de ir",
         "pairWellWithSlugs": [
           "mindelo-cnad"
-        ]
-      }
-    },
-    {
-      "wikidataId": "mindelo-rua-de-lisboa",
-      "slug": "mindelo-rua-de-lisboa",
-      "wikidata": "Q7375623",
-      "name": "Rua de Lisboa",
-      "localName": "Rua Libertadores de África",
-      "city": "Mindelo",
-      "baseCity": "Mindelo",
-      "countryCode": "CV",
-      "regionId": "sao-vicente",
-      "regionName": "São Vicente",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
-      "estimatedTravelMinutesFromBase": 0,
-      "category": "attraction",
-      "lat": 16.8867,
-      "lng": -24.9882,
-      "address": null,
-      "sitelinks": 1,
-      "isUnesco": false,
-      "fameScore": 41,
-      "fameTier": "city_highlight",
-      "summary": "Uma das ruas principais do centro, com cafés e lojas. O nome oficial hoje é Rua Libertadores de África.",
-      "summaryLang": "pt",
-      "practicalTips": "Passeie por ela a caminho do mercado e do Palácio do Povo.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rua_Libertadores_de_%C3%81frica",
-      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Rua_Lisboa_%28S_Vicente%2C_Cabo_Verde%29.JPG/960px-Rua_Lisboa_%28S_Vicente%2C_Cabo_Verde%29.JPG",
-      "photoAuthor": "Manuel de Sousa",
-      "photoLicense": "CC BY-SA 3.0",
-      "scores": {
-        "historyAndCulture": 8,
-        "museums": 1,
-        "panoramicsAndPhoto": 5,
-        "natureAndOutdoors": 1,
-        "architectureAndTowns": 7,
-        "foodAndCoffee": 5,
-        "adventureAndSports": 0,
-        "relaxAndSlow": 2,
-        "nightlifeAndVibe": 5,
-        "iconicMustSee": 5,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          11,
-          12
-        ],
-        "okMonths": [
-          7,
-          8,
-          9,
-          10
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {
-          "summer": "calor; chuva mais provável a partir de agosto",
-          "autumn": "setembro e outubro ainda podem ter chuva",
-          "winter": "época seca, com vento",
-          "spring": "época seca"
-        }
-      },
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 8,
-        "seniors": 8,
-        "budgetTier": "free",
-        "physicalEffort": 2,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 30,
-        "tripBlock": "quick",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "low",
-        "estimatedCost": null,
-        "currency": "CVE",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "Confirmar antes de ir",
-        "pairWellWithSlugs": [
-          "mindelo-mercado-municipal",
-          "mindelo-palacio-do-povo"
         ]
       }
     },
@@ -11888,7 +9966,6 @@
         "autoSuggest": true,
         "openingPattern": "Terça a sexta, 9h às 13h e 14h às 17h; sábado, 9h às 13h; fechado aos domingos, segundas e feriados",
         "pairWellWithSlugs": [
-          "sao-nicolau-praia-branca",
           "sao-nicolau-carbeirinho"
         ]
       }
@@ -11986,9 +10063,7 @@
         "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "Confirmar antes de ir",
-        "pairWellWithSlugs": [
-          "mindelo-rua-de-lisboa"
-        ]
+        "pairWellWithSlugs": []
       }
     },
     {
@@ -12573,7 +10648,6 @@
         "autoSuggest": true,
         "openingPattern": "Confirmar antes de ir",
         "pairWellWithSlugs": [
-          "mindelo-rua-de-lisboa",
           "mindelo-mercado-de-peixe"
         ]
       }
@@ -13164,108 +11238,7 @@
         "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "Confirmar antes de ir",
-        "pairWellWithSlugs": [
-          "paul-pombas"
-        ]
-      }
-    },
-    {
-      "wikidataId": "porto-novo-monte-trigo",
-      "slug": "porto-novo-monte-trigo",
-      "wikidata": "Q6904927",
-      "name": "Monte Trigo",
-      "localName": "Monte Trigo",
-      "city": "Monte Trigo",
-      "baseCity": "Porto Novo",
-      "countryCode": "CV",
-      "regionId": "santo-antao",
-      "regionName": "Santo Antão",
-      "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 28.4,
-      "estimatedTravelMinutesFromBase": 0,
-      "category": "village",
-      "lat": 17.021,
-      "lng": -25.331,
-      "address": null,
-      "sitelinks": 7,
-      "isUnesco": false,
-      "fameScore": 39,
-      "fameTier": "city_highlight",
-      "summary": "Vila pequena sobre o Atlântico, aonde não chega estrada.",
-      "summaryLang": "pt",
-      "practicalTips": "Só a pé ou de barco de pesca. Combine a volta antes de sair.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monte_Trigo",
-      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Santo_Ant%C3%A3o_294A9781_Monte_Trigo.jpg/960px-Santo_Ant%C3%A3o_294A9781_Monte_Trigo.jpg",
-      "photoAuthor": "Christian Pirkl",
-      "photoLicense": "CC BY-SA 4.0",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 1,
-        "panoramicsAndPhoto": 6,
-        "natureAndOutdoors": 7,
-        "architectureAndTowns": 7,
-        "foodAndCoffee": 4,
-        "adventureAndSports": 6,
-        "relaxAndSlow": 8,
-        "nightlifeAndVibe": 3,
-        "iconicMustSee": 4,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          11,
-          12
-        ],
-        "okMonths": [
-          7,
-          8,
-          9,
-          10
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {
-          "summer": "calor; chuva mais provável a partir de agosto",
-          "autumn": "setembro e outubro ainda podem ter chuva",
-          "winter": "época seca, com vento",
-          "spring": "época seca"
-        }
-      },
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 4,
-        "seniors": 3,
-        "budgetTier": "free",
-        "physicalEffort": 6,
-        "needsCar": false,
-        "publicTransportAccess": "none",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 360,
-        "tripBlock": "full_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "low",
-        "estimatedCost": null,
-        "currency": "CVE",
-        "advanceBooking": "none",
-        "autoSuggest": false,
-        "openingPattern": "Confirmar antes de ir",
-        "pairWellWithSlugs": [
-          "porto-novo-tarrafal-de-monte-trigo"
-        ]
+        "pairWellWithSlugs": []
       }
     },
     {
@@ -13462,208 +11435,7 @@
         "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "Confirmar antes de ir",
-        "pairWellWithSlugs": [
-          "sao-vicente-calhau"
-        ]
-      }
-    },
-    {
-      "wikidataId": "ribeira-da-barca-vila",
-      "slug": "ribeira-da-barca-vila",
-      "wikidata": "Q7322293",
-      "name": "Ribeira da Barca",
-      "localName": "Ribeira da Barca",
-      "city": "Ribeira da Barca",
-      "baseCity": "Assomada",
-      "countryCode": "CV",
-      "regionId": "santiago",
-      "regionName": "Santiago",
-      "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 10.8,
-      "estimatedTravelMinutesFromBase": 0,
-      "category": "village",
-      "lat": 15.138,
-      "lng": -23.759,
-      "address": null,
-      "sitelinks": 7,
-      "isUnesco": false,
-      "fameScore": 39,
-      "fameTier": "city_highlight",
-      "summary": "Vila de pescadores com barcos coloridos na baía e na areia, que já aparece num mapa de 1747. É o porto de quem vai às grutas de Águas Belas.",
-      "summaryLang": "pt",
-      "practicalTips": "Combine o passeio de barco direto com os pescadores. Peça antes de fotografar o trabalho com as redes e o peixe.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ribeira_da_Barca",
-      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Ribeira_da_Barca_127_Stgo_Cabo_Verde.jpg/960px-Ribeira_da_Barca_127_Stgo_Cabo_Verde.jpg",
-      "photoAuthor": "Christian Pirkl",
-      "photoLicense": "CC BY-SA 4.0",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 1,
-        "panoramicsAndPhoto": 6,
-        "natureAndOutdoors": 3,
-        "architectureAndTowns": 7,
-        "foodAndCoffee": 4,
-        "adventureAndSports": 1,
-        "relaxAndSlow": 7,
-        "nightlifeAndVibe": 3,
-        "iconicMustSee": 4,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          11,
-          12
-        ],
-        "okMonths": [
-          7,
-          8,
-          9,
-          10
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {
-          "summer": "calor; chuva mais provável a partir de agosto",
-          "autumn": "setembro e outubro ainda podem ter chuva",
-          "winter": "época seca, com vento",
-          "spring": "época seca"
-        }
-      },
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 8,
-        "seniors": 8,
-        "budgetTier": "free",
-        "physicalEffort": 2,
-        "needsCar": false,
-        "publicTransportAccess": "limited",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 90,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "low",
-        "estimatedCost": null,
-        "currency": "CVE",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "Confirmar antes de ir",
-        "pairWellWithSlugs": [
-          "assomada-mercado"
-        ]
-      }
-    },
-    {
-      "wikidataId": "sao-vicente-salamansa",
-      "slug": "sao-vicente-salamansa",
-      "wikidata": "Q3469605",
-      "name": "Salamansa",
-      "localName": "Salamansa",
-      "city": "Salamansa",
-      "baseCity": "Mindelo",
-      "countryCode": "CV",
-      "regionId": "sao-vicente",
-      "regionName": "São Vicente",
-      "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 5,
-      "estimatedTravelMinutesFromBase": 0,
-      "category": "village",
-      "lat": 16.902,
-      "lng": -24.944,
-      "address": null,
-      "sitelinks": 7,
-      "isUnesco": false,
-      "fameScore": 39,
-      "fameTier": "city_highlight",
-      "summary": "Vila de pescadores com uma longa praia de areia e mar mais forte que o do Mindelo.",
-      "summaryLang": "pt",
-      "practicalTips": "Entre na água com cuidado. Junte com a Baía das Gatas.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Salamansa",
-      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Salamansa_%28S_Vicente%2C_Cabo_Verde%29.JPG/960px-Salamansa_%28S_Vicente%2C_Cabo_Verde%29.JPG",
-      "photoAuthor": "Manuel de Sousa",
-      "photoLicense": "CC BY-SA 3.0",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 1,
-        "panoramicsAndPhoto": 6,
-        "natureAndOutdoors": 3,
-        "architectureAndTowns": 7,
-        "foodAndCoffee": 4,
-        "adventureAndSports": 1,
-        "relaxAndSlow": 7,
-        "nightlifeAndVibe": 3,
-        "iconicMustSee": 4,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          11,
-          12
-        ],
-        "okMonths": [
-          7,
-          8,
-          9,
-          10
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {
-          "summer": "calor; chuva mais provável a partir de agosto",
-          "autumn": "setembro e outubro ainda podem ter chuva",
-          "winter": "época seca, com vento",
-          "spring": "época seca"
-        }
-      },
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 8,
-        "seniors": 8,
-        "budgetTier": "free",
-        "physicalEffort": 2,
-        "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 90,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "low",
-        "estimatedCost": null,
-        "currency": "CVE",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "Confirmar antes de ir",
-        "pairWellWithSlugs": [
-          "sao-vicente-baia-das-gatas",
-          "sao-vicente-monte-verde"
-        ]
+        "pairWellWithSlugs": []
       }
     },
     {
@@ -13760,9 +11532,7 @@
         "advanceBooking": "none",
         "autoSuggest": false,
         "openingPattern": "Confirmar antes de ir",
-        "pairWellWithSlugs": [
-          "ribeira-grande-cruzinha-e-cha-de-igreja"
-        ]
+        "pairWellWithSlugs": []
       }
     },
     {
@@ -13958,206 +11728,7 @@
         "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "Confirmar antes de ir",
-        "pairWellWithSlugs": [
-          "sao-miguel-calheta"
-        ]
-      }
-    },
-    {
-      "wikidataId": "brava-mato-grande",
-      "slug": "brava-mato-grande",
-      "name": "Mato Grande",
-      "localName": "Mato Grande",
-      "city": "Mato Grande",
-      "baseCity": "Nova Sintra",
-      "countryCode": "CV",
-      "regionId": "brava",
-      "regionName": "Brava",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
-      "estimatedTravelMinutesFromBase": 0,
-      "category": "viewpoint",
-      "lat": 14.86362,
-      "lng": -24.68624,
-      "address": null,
-      "sitelinks": 6,
-      "isUnesco": false,
-      "fameScore": 38,
-      "fameTier": "city_highlight",
-      "summary": "Povoado perto de Nova Sintra com vista ampla da costa leste e do alto de Fontainhas.",
-      "summaryLang": "pt",
-      "practicalTips": "Caminhada curta desde a vila.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mato_Grande",
-      "photoUrl": null,
-      "photoAuthor": null,
-      "photoLicense": null,
-      "scores": {
-        "historyAndCulture": 2,
-        "museums": 0,
-        "panoramicsAndPhoto": 9,
-        "natureAndOutdoors": 7,
-        "architectureAndTowns": 1,
-        "foodAndCoffee": 0,
-        "adventureAndSports": 2,
-        "relaxAndSlow": 6,
-        "nightlifeAndVibe": 0,
-        "iconicMustSee": 4,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          11,
-          12
-        ],
-        "okMonths": [
-          7,
-          8,
-          9,
-          10
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "high",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {
-          "summer": "calor; chuva mais provável a partir de agosto",
-          "autumn": "setembro e outubro ainda podem ter chuva",
-          "winter": "época seca, com vento",
-          "spring": "época seca"
-        }
-      },
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 8,
-        "seniors": 6,
-        "budgetTier": "free",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 60,
-        "tripBlock": "quick",
-        "bestTimeOfDay": [
-          "morning",
-          "sunset"
-        ],
-        "crowdingLevel": "low",
-        "estimatedCost": null,
-        "currency": "CVE",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "Confirmar antes de ir",
-        "pairWellWithSlugs": [
-          "nova-sintra-centro-historico"
-        ]
-      }
-    },
-    {
-      "wikidataId": "sao-nicolau-praia-branca",
-      "slug": "sao-nicolau-praia-branca",
-      "wikidata": "Q7237753",
-      "name": "Praia Branca",
-      "localName": "Praia Branca",
-      "city": "Praia Branca",
-      "baseCity": "Tarrafal de São Nicolau",
-      "countryCode": "CV",
-      "regionId": "sao-nicolau",
-      "regionName": "São Nicolau",
-      "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 8.9,
-      "estimatedTravelMinutesFromBase": 0,
-      "category": "village",
-      "lat": 16.642,
-      "lng": -24.386,
-      "address": null,
-      "sitelinks": 6,
-      "isUnesco": false,
-      "fameScore": 38,
-      "fameTier": "city_highlight",
-      "summary": "Vila de onde sai uma das trilhas mais bonitas da ilha, até Fajã. A Casa da Morna Sodade fica ali.",
-      "summaryLang": "pt",
-      "practicalTips": "Combine a visita ao museu com um passeio pela vila. Para a trilha, saia cedo e com água.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Praia_Branca",
-      "photoUrl": null,
-      "photoAuthor": null,
-      "photoLicense": null,
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 1,
-        "panoramicsAndPhoto": 6,
-        "natureAndOutdoors": 3,
-        "architectureAndTowns": 7,
-        "foodAndCoffee": 4,
-        "adventureAndSports": 1,
-        "relaxAndSlow": 7,
-        "nightlifeAndVibe": 3,
-        "iconicMustSee": 4,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          11,
-          12
-        ],
-        "okMonths": [
-          7,
-          8,
-          9,
-          10
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {
-          "summer": "calor; chuva mais provável a partir de agosto",
-          "autumn": "setembro e outubro ainda podem ter chuva",
-          "winter": "época seca, com vento",
-          "spring": "época seca"
-        }
-      },
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 8,
-        "seniors": 8,
-        "budgetTier": "free",
-        "physicalEffort": 2,
-        "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 60,
-        "tripBlock": "quick",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "low",
-        "estimatedCost": null,
-        "currency": "CVE",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "Confirmar antes de ir",
-        "pairWellWithSlugs": [
-          "sao-nicolau-carbeirinho"
-        ]
+        "pairWellWithSlugs": []
       }
     },
     {
@@ -14259,204 +11830,6 @@
       }
     },
     {
-      "wikidataId": "sao-nicolau-carrical",
-      "slug": "sao-nicolau-carrical",
-      "wikidata": "Q5046484",
-      "name": "Carriçal",
-      "localName": "Carriçal",
-      "city": "Carriçal",
-      "baseCity": "Ribeira Brava",
-      "countryCode": "CV",
-      "regionId": "sao-nicolau",
-      "regionName": "São Nicolau",
-      "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 24.1,
-      "estimatedTravelMinutesFromBase": 0,
-      "category": "village",
-      "lat": 16.554,
-      "lng": -24.081,
-      "address": null,
-      "sitelinks": 5,
-      "isUnesco": false,
-      "fameScore": 37,
-      "fameTier": "city_highlight",
-      "summary": "O povoado mais a leste da ilha, com coqueiros e bananeiras em volta de uma praia escura.",
-      "summaryLang": "pt",
-      "practicalTips": "Fica isolado: combine carro e tempo de viagem antes.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Carri%C3%A7al",
-      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Fishing_boats_Carri%C3%A7al_S%C3%A3o_Nicolau%2C_Cabo_Verde.jpg/960px-Fishing_boats_Carri%C3%A7al_S%C3%A3o_Nicolau%2C_Cabo_Verde.jpg",
-      "photoAuthor": "Herbert wie",
-      "photoLicense": "CC BY-SA 4.0",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 1,
-        "panoramicsAndPhoto": 6,
-        "natureAndOutdoors": 6,
-        "architectureAndTowns": 7,
-        "foodAndCoffee": 4,
-        "adventureAndSports": 1,
-        "relaxAndSlow": 9,
-        "nightlifeAndVibe": 3,
-        "iconicMustSee": 4,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          11,
-          12
-        ],
-        "okMonths": [
-          7,
-          8,
-          9,
-          10
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {
-          "summer": "calor; chuva mais provável a partir de agosto",
-          "autumn": "setembro e outubro ainda podem ter chuva",
-          "winter": "época seca, com vento",
-          "spring": "época seca"
-        }
-      },
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 8,
-        "seniors": 8,
-        "budgetTier": "free",
-        "physicalEffort": 2,
-        "needsCar": true,
-        "publicTransportAccess": "limited",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 180,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "low",
-        "estimatedCost": null,
-        "currency": "CVE",
-        "advanceBooking": "none",
-        "autoSuggest": false,
-        "openingPattern": "Confirmar antes de ir",
-        "pairWellWithSlugs": [
-          "sao-nicolau-juncalinho-piscina-natural"
-        ]
-      }
-    },
-    {
-      "wikidataId": "ribeira-grande-cruzinha-e-cha-de-igreja",
-      "slug": "ribeira-grande-cruzinha-e-cha-de-igreja",
-      "wikidata": "Q5118911",
-      "name": "Cruzinha e Chã de Igreja",
-      "localName": "Cruzinha da Garça e Chã de Igreja",
-      "city": "Cruzinha",
-      "baseCity": "Ponta do Sol",
-      "countryCode": "CV",
-      "regionId": "santo-antao",
-      "regionName": "Santo Antão",
-      "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 9,
-      "estimatedTravelMinutesFromBase": 0,
-      "category": "village",
-      "lat": 17.157084,
-      "lng": -25.163512,
-      "address": null,
-      "sitelinks": 5,
-      "isUnesco": false,
-      "fameScore": 37,
-      "fameTier": "city_highlight",
-      "summary": "Cruzinha é uma aldeia de pescadores isolada, com as únicas dunas costeiras de Santo Antão. Fica no começo da trilha para Ponta do Sol.",
-      "summaryLang": "pt",
-      "practicalTips": "Para quem quer dormir num lugar muito quieto. Combine o transporte antes.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ch%C3%A3_de_Igreja",
-      "photoUrl": null,
-      "photoAuthor": null,
-      "photoLicense": null,
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 1,
-        "panoramicsAndPhoto": 6,
-        "natureAndOutdoors": 6,
-        "architectureAndTowns": 7,
-        "foodAndCoffee": 4,
-        "adventureAndSports": 1,
-        "relaxAndSlow": 8,
-        "nightlifeAndVibe": 3,
-        "iconicMustSee": 4,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          11,
-          12
-        ],
-        "okMonths": [
-          7,
-          8,
-          9,
-          10
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {
-          "summer": "calor; chuva mais provável a partir de agosto",
-          "autumn": "setembro e outubro ainda podem ter chuva",
-          "winter": "época seca, com vento",
-          "spring": "época seca"
-        }
-      },
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 8,
-        "seniors": 8,
-        "budgetTier": "free",
-        "physicalEffort": 2,
-        "needsCar": false,
-        "publicTransportAccess": "limited",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 120,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "low",
-        "estimatedCost": null,
-        "currency": "CVE",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "Confirmar antes de ir",
-        "pairWellWithSlugs": [
-          "ribeira-grande-trilha-cruzinha-ponta-do-sol"
-        ]
-      }
-    },
-    {
       "wikidataId": "sal-rei-ilheu-e-forte-duque-de-braganca",
       "slug": "sal-rei-ilheu-e-forte-duque-de-braganca",
       "name": "Ilhéu de Sal Rei e Forte Duque de Bragança",
@@ -14549,9 +11922,7 @@
         "advanceBooking": "none",
         "autoSuggest": false,
         "openingPattern": "Confirmar antes de ir",
-        "pairWellWithSlugs": [
-          "sal-rei-vila"
-        ]
+        "pairWellWithSlugs": []
       }
     },
     {
@@ -14747,10 +12118,7 @@
         "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "Confirmar antes de ir",
-        "pairWellWithSlugs": [
-          "paul-pombas",
-          "ponta-do-sol-vila"
-        ]
+        "pairWellWithSlugs": []
       }
     },
     {
@@ -15340,9 +12708,7 @@
         "advanceBooking": "none",
         "autoSuggest": false,
         "openingPattern": "Confirmar antes de ir",
-        "pairWellWithSlugs": [
-          "porto-ingles-centro"
-        ]
+        "pairWellWithSlugs": []
       }
     },
     {
@@ -15633,9 +12999,7 @@
         "advanceBooking": "none",
         "autoSuggest": false,
         "openingPattern": "Junho, confirmar a data antes de ir; julho a maio, fechado",
-        "pairWellWithSlugs": [
-          "sao-nicolau-praia-branca"
-        ]
+        "pairWellWithSlugs": []
       }
     },
     {
@@ -16025,7 +13389,6 @@
         "autoSuggest": true,
         "openingPattern": "Segunda a sexta, 8h às 12h30 e 14h às 17h; sábado, 8h às 13h; fechado aos domingos e feriados",
         "pairWellWithSlugs": [
-          "sal-rei-vila",
           "sal-rei-museu-dos-naufragos"
         ]
       }
@@ -16613,7 +13976,6 @@
         "autoSuggest": true,
         "openingPattern": "Confirmar antes de ir",
         "pairWellWithSlugs": [
-          "sao-nicolau-praia-branca",
           "sao-nicolau-carbeirinho"
         ]
       },
@@ -17002,9 +14364,7 @@
         "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "Confirmar antes de ir",
-        "pairWellWithSlugs": [
-          "sal-rei-vila"
-        ]
+        "pairWellWithSlugs": []
       }
     },
     {
@@ -17102,9 +14462,7 @@
         "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "Confirmar antes de ir",
-        "pairWellWithSlugs": [
-          "mindelo-rua-de-lisboa"
-        ]
+        "pairWellWithSlugs": []
       }
     },
     {

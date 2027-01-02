@@ -6,102 +6,6 @@
  "regionId": "boa-vista",
  "places": [
   {
-   "slug": "sal-rei-vila",
-   "name": "Sal Rei",
-   "localName": "Sal Rei",
-   "regionId": "boa-vista",
-   "city": "Sal Rei",
-   "baseCity": "Sal Rei",
-   "isOutsideBaseCity": false,
-   "category": "village",
-   "isUnesco": false,
-   "lat": 16.177,
-   "lng": -22.918,
-   "address": null,
-   "wikipediaTitle": "Sal Rei",
-   "wikipediaLang": "en",
-   "commonsSearchQuery": "Sal Rei",
-   "gem": null,
-   "summary": "A principal vila da ilha e base natural da viagem, com a Praça de Santa Isabel, calçada de pedra e igreja azul e branca.",
-   "practicalTips": "Durma aqui para fazer museus e praia a pé.",
-   "scores": {
-    "historyAndCulture": 5,
-    "museums": 1,
-    "panoramicsAndPhoto": 6,
-    "natureAndOutdoors": 3,
-    "architectureAndTowns": 7,
-    "foodAndCoffee": 6,
-    "adventureAndSports": 1,
-    "relaxAndSlow": 7,
-    "nightlifeAndVibe": 6,
-    "iconicMustSee": 6,
-    "hiddenGem": 0
-   },
-   "seasonality": {
-    "bestMonths": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     11,
-     12
-    ],
-    "okMonths": [
-     7,
-     8,
-     9,
-     10
-    ],
-    "avoidMonths": [],
-    "indoor": false,
-    "weatherSensitivity": "medium",
-    "goodOnRainyDay": false,
-    "seasonalNotes": {
-     "summer": "calor; chuva mais provável a partir de agosto",
-     "autumn": "setembro e outubro ainda podem ter chuva",
-     "winter": "época seca, com vento",
-     "spring": "época seca"
-    }
-   },
-   "tide": null,
-   "travelerFit": {
-    "solo": 8,
-    "couple": 8,
-    "familyKids": 8,
-    "seniors": 9,
-    "budgetTier": "free",
-    "physicalEffort": 1,
-    "needsCar": false,
-    "publicTransportAccess": "walking",
-    "wheelchairFriendly": false
-   },
-   "logistics": {
-    "durationMinutes": 90,
-    "tripBlock": "half_day",
-    "bestTimeOfDay": [
-     "morning",
-     "afternoon"
-    ],
-    "crowdingLevel": "low",
-    "estimatedCost": null,
-    "currency": "CVE",
-    "advanceBooking": "none",
-    "autoSuggest": true,
-    "openingPattern": "Confirmar antes de ir",
-    "pairWellWithSlugs": [
-     "sal-rei-museu-dos-naufragos",
-     "sal-rei-ilheu-e-forte-duque-de-braganca"
-    ]
-   },
-   "sources": [
-    "https://www.barcelo.com/guia-turismo/en/cape-verde/boa-vista-cape-verde/things-to-do/sal-rei-village/"
-   ],
-   "checkedAt": "2026-12-28",
-   "verification": "com_fonte"
-  },
-  {
    "slug": "sal-rei-museu-dos-naufragos",
    "name": "Museu dos Náufragos",
    "localName": "Museu dos Náufragos",
@@ -187,7 +91,6 @@
     "autoSuggest": true,
     "openingPattern": "Segunda a quinta e sábado, 9h às 12h30; sexta, 9h às 12h30 e 18h30 às 23h; fechado aos domingos",
     "pairWellWithSlugs": [
-     "sal-rei-vila",
      "boa-vista-naufragio-cabo-santa-maria"
     ]
    },
@@ -283,9 +186,7 @@
     "advanceBooking": "none",
     "autoSuggest": false,
     "openingPattern": "Confirmar antes de ir",
-    "pairWellWithSlugs": [
-     "sal-rei-vila"
-    ]
+    "pairWellWithSlugs": []
    },
    "sources": [
     "https://en.wikipedia.org/wiki/Forte_Duque_de_Bragança",
@@ -574,7 +475,6 @@
     "autoSuggest": true,
     "openingPattern": "Confirmar antes de ir",
     "pairWellWithSlugs": [
-     "boa-vista-povoacao-velha",
      "boa-vista-varandinha"
     ]
    },
@@ -672,8 +572,7 @@
     "autoSuggest": true,
     "openingPattern": "Confirmar antes de ir",
     "pairWellWithSlugs": [
-     "boa-vista-rabil",
-     "sal-rei-vila"
+     "boa-vista-rabil"
     ]
    },
    "sources": [
@@ -770,110 +669,12 @@
     "autoSuggest": false,
     "openingPattern": "Confirmar antes de ir",
     "pairWellWithSlugs": [
-     "boa-vista-povoacao-velha",
      "boa-vista-praia-de-santa-monica"
     ]
    },
    "sources": [
     "https://www.civitatis.com/br/sal-rei/santa-monica-deserto-viana-varandinha/",
     "https://www.barcelo.com/guia-turismo/en/cape-verde/boa-vista-cape-verde/things-to-do/caves-of-varandinha/"
-   ],
-   "checkedAt": "2026-12-28",
-   "verification": "com_fonte"
-  },
-  {
-   "slug": "boa-vista-povoacao-velha",
-   "name": "Povoação Velha",
-   "localName": "Povoação Velha",
-   "regionId": "boa-vista",
-   "city": "Povoação Velha",
-   "baseCity": "Sal Rei",
-   "isOutsideBaseCity": true,
-   "distanceFromBaseKm": 15.5,
-   "category": "village",
-   "isUnesco": false,
-   "lat": 16.038,
-   "lng": -22.917,
-   "address": null,
-   "wikipediaTitle": "Povoação Velha",
-   "wikipediaLang": "en",
-   "commonsSearchQuery": "Povoação Velha",
-   "gem": null,
-   "summary": "Vila quieta que foi a capital da ilha até 1810, com a igreja de Nossa Senhora da Conceição, de 1828.",
-   "practicalTips": "Fica no caminho das praias do sul: aproveite a mesma saída.",
-   "scores": {
-    "historyAndCulture": 5,
-    "museums": 1,
-    "panoramicsAndPhoto": 6,
-    "natureAndOutdoors": 3,
-    "architectureAndTowns": 7,
-    "foodAndCoffee": 4,
-    "adventureAndSports": 1,
-    "relaxAndSlow": 7,
-    "nightlifeAndVibe": 3,
-    "iconicMustSee": 6,
-    "hiddenGem": 0
-   },
-   "seasonality": {
-    "bestMonths": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     11,
-     12
-    ],
-    "okMonths": [
-     7,
-     8,
-     9,
-     10
-    ],
-    "avoidMonths": [],
-    "indoor": false,
-    "weatherSensitivity": "medium",
-    "goodOnRainyDay": false,
-    "seasonalNotes": {
-     "summer": "calor; chuva mais provável a partir de agosto",
-     "autumn": "setembro e outubro ainda podem ter chuva",
-     "winter": "época seca, com vento",
-     "spring": "época seca"
-    }
-   },
-   "tide": null,
-   "travelerFit": {
-    "solo": 8,
-    "couple": 8,
-    "familyKids": 8,
-    "seniors": 8,
-    "budgetTier": "free",
-    "physicalEffort": 2,
-    "needsCar": false,
-    "publicTransportAccess": "limited",
-    "wheelchairFriendly": false
-   },
-   "logistics": {
-    "durationMinutes": 45,
-    "tripBlock": "quick",
-    "bestTimeOfDay": [
-     "morning",
-     "afternoon"
-    ],
-    "crowdingLevel": "low",
-    "estimatedCost": null,
-    "currency": "CVE",
-    "advanceBooking": "none",
-    "autoSuggest": true,
-    "openingPattern": "Confirmar antes de ir",
-    "pairWellWithSlugs": [
-     "boa-vista-praia-de-santa-monica"
-    ]
-   },
-   "sources": [
-    "https://en.wikipedia.org/wiki/Povoação_Velha",
-    "https://www.boavistaofficial.com/explore/povoacao-velha/"
    ],
    "checkedAt": "2026-12-28",
    "verification": "com_fonte"
@@ -973,7 +774,8 @@
     "https://www.barcelo.com/guia-turismo/en/cape-verde/boa-vista-cape-verde/things-to-do/rabil/"
    ],
    "checkedAt": "2026-12-28",
-   "verification": "com_fonte"
+   "verification": "com_fonte",
+   "porqueEntra": "Escola de olaria onde se veem os ceramistas"
   },
   {
    "slug": "boa-vista-lagoa-de-rabil",
@@ -1167,7 +969,8 @@
     "https://rsis.ramsar.org/ris/1575"
    ],
    "checkedAt": "2026-12-28",
-   "verification": "com_fonte"
+   "verification": "com_fonte",
+   "porqueEntra": "Vila fantasma abandonada pela seca"
   },
   {
    "slug": "boa-vista-praia-de-lacacao",
@@ -1177,7 +980,7 @@
    "city": "Lacacão",
    "baseCity": "Sal Rei",
    "isOutsideBaseCity": true,
-   "distanceFromBaseKm": 23.0,
+   "distanceFromBaseKm": 23,
    "category": "park",
    "isUnesco": false,
    "lat": 15.974367,
@@ -1351,109 +1154,11 @@
     "advanceBooking": "required",
     "autoSuggest": false,
     "openingPattern": "Junho a outubro, só com guia, confirmar antes de ir; novembro a maio, fechado",
-    "pairWellWithSlugs": [
-     "boa-vista-norte-joao-galego-fundo-das-figueiras"
-    ]
+    "pairWellWithSlugs": []
    },
    "sources": [
     "https://www.governo.cv/wp-content/uploads/2024/08/governo-em-acao-na-boa-vista.pdf",
     "https://www.barcelo.com/guia-turismo/en/cape-verde/boa-vista-cape-verde/things-to-do/turtle-reserve-in-boa-vista/"
-   ],
-   "checkedAt": "2026-12-28",
-   "verification": "com_fonte"
-  },
-  {
-   "slug": "boa-vista-norte-joao-galego-fundo-das-figueiras",
-   "name": "João Galego, Fundo das Figueiras e Cabeça dos Tarafes",
-   "localName": "Povoações do Norte",
-   "regionId": "boa-vista",
-   "city": "Fundo das Figueiras",
-   "baseCity": "Sal Rei",
-   "isOutsideBaseCity": true,
-   "distanceFromBaseKm": 18.7,
-   "category": "village",
-   "isUnesco": false,
-   "lat": 16.151,
-   "lng": -22.744,
-   "address": null,
-   "wikipediaTitle": "João Galego",
-   "wikipediaLang": "en",
-   "commonsSearchQuery": "Povoações do Norte",
-   "gem": null,
-   "summary": "João Galego, Fundo das Figueiras e Cabeça dos Tarafes são três povoações rurais coloridas, com murais, que formam o norte da ilha.",
-   "practicalTips": "Vá de carro e pare para comer e conversar. Peça antes de fotografar pessoas.",
-   "scores": {
-    "historyAndCulture": 5,
-    "museums": 1,
-    "panoramicsAndPhoto": 6,
-    "natureAndOutdoors": 3,
-    "architectureAndTowns": 7,
-    "foodAndCoffee": 4,
-    "adventureAndSports": 1,
-    "relaxAndSlow": 7,
-    "nightlifeAndVibe": 3,
-    "iconicMustSee": 6,
-    "hiddenGem": 0
-   },
-   "seasonality": {
-    "bestMonths": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     11,
-     12
-    ],
-    "okMonths": [
-     7,
-     8,
-     9,
-     10
-    ],
-    "avoidMonths": [],
-    "indoor": false,
-    "weatherSensitivity": "medium",
-    "goodOnRainyDay": false,
-    "seasonalNotes": {
-     "summer": "calor; chuva mais provável a partir de agosto",
-     "autumn": "setembro e outubro ainda podem ter chuva",
-     "winter": "época seca, com vento",
-     "spring": "época seca"
-    }
-   },
-   "tide": null,
-   "travelerFit": {
-    "solo": 8,
-    "couple": 8,
-    "familyKids": 8,
-    "seniors": 8,
-    "budgetTier": "free",
-    "physicalEffort": 2,
-    "needsCar": true,
-    "publicTransportAccess": "limited",
-    "wheelchairFriendly": false
-   },
-   "logistics": {
-    "durationMinutes": 150,
-    "tripBlock": "half_day",
-    "bestTimeOfDay": [
-     "morning",
-     "afternoon"
-    ],
-    "crowdingLevel": "low",
-    "estimatedCost": null,
-    "currency": "CVE",
-    "advanceBooking": "none",
-    "autoSuggest": true,
-    "openingPattern": "Confirmar antes de ir",
-    "pairWellWithSlugs": [
-     "boa-vista-reserva-da-tartaruga-morro-negro"
-    ]
-   },
-   "sources": [
-    "https://www.boavistaofficial.com/explore/joao-galego/"
    ],
    "checkedAt": "2026-12-28",
    "verification": "com_fonte"
@@ -1543,9 +1248,7 @@
     "advanceBooking": "none",
     "autoSuggest": true,
     "openingPattern": "Confirmar antes de ir",
-    "pairWellWithSlugs": [
-     "sal-rei-vila"
-    ]
+    "pairWellWithSlugs": []
    },
    "sources": [
     "https://www.routard.com/fr/guide/afrique/cap-vert/ile-de-boa-vista/sal-rei",
@@ -1638,9 +1341,7 @@
     "advanceBooking": "none",
     "autoSuggest": true,
     "openingPattern": "Confirmar antes de ir",
-    "pairWellWithSlugs": [
-     "sal-rei-vila"
-    ]
+    "pairWellWithSlugs": []
    },
    "sources": [
     "https://www.bartsboekje.com/en/boa-vista-kaapverdie-2/"
@@ -1830,7 +1531,6 @@
     "autoSuggest": true,
     "openingPattern": "Segunda a sexta, 8h às 12h30 e 14h às 17h; sábado, 8h às 13h; fechado aos domingos e feriados",
     "pairWellWithSlugs": [
-     "sal-rei-vila",
      "sal-rei-museu-dos-naufragos"
     ]
    },

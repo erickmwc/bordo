@@ -99,98 +99,6 @@
       "verification": "com_fonte"
     },
     {
-      "slug": "la-candelaria",
-      "name": "La Candelaria",
-      "localName": "La Candelaria",
-      "regionId": "bogota",
-      "city": "Bogotá",
-      "baseCity": "Bogotá",
-      "isOutsideBaseCity": false,
-      "category": "attraction",
-      "isUnesco": false,
-      "lat": 4.591722,
-      "lng": -74.074131,
-      "address": "",
-      "wikipediaTitle": "La Candelaria, Bogotá",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "La Candelaria",
-      "gem": null,
-      "summary": "É o bairro histórico central de Bogotá, que reúne arquitetura colonial espanhola, barroca e art déco, além de universidades, bibliotecas e museus. Concentra igrejas históricas como a Catedral Primacial, a Capilla del Sagrario, Santa Clara, Nuestra Señora del Carmen, San Ignacio e San Agustín.",
-      "practicalTips": "Para quem gosta de caminhar por ruas históricas, museus e arquitetura colonial.",
-      "scores": {
-        "historyAndCulture": 6,
-        "museums": 0,
-        "panoramicsAndPhoto": 5,
-        "natureAndOutdoors": 1,
-        "architectureAndTowns": 7,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 1,
-        "relaxAndSlow": 4,
-        "nightlifeAndVibe": 2,
-        "iconicMustSee": 9,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          7,
-          8,
-          12
-        ],
-        "okMonths": [
-          3,
-          4,
-          5,
-          6,
-          9,
-          10,
-          11
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 7,
-        "seniors": 7,
-        "budgetTier": "medium",
-        "physicalEffort": 2,
-        "needsCar": false,
-        "publicTransportAccess": "walk",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 60,
-        "tripBlock": "medium",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "high",
-        "estimatedCost": null,
-        "currency": "COP",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": [
-          "plaza-de-bolivar",
-          "chorro-de-quevedo",
-          "museu-botero"
-        ]
-      },
-      "sources": [
-        "https://en.wikipedia.org/wiki/La_Candelaria,_Bogot%C3%A1"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
       "slug": "chorro-de-quevedo",
       "name": "Chorro de Quevedo",
       "localName": "Chorro de Quevedo",
@@ -271,7 +179,6 @@
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": [
-          "la-candelaria",
           "museu-botero"
         ]
       },
@@ -1098,8 +1005,7 @@
         "openingPattern": "",
         "pairWellWithSlugs": [
           "museu-do-ouro",
-          "palacio-de-san-francisco",
-          "la-candelaria"
+          "palacio-de-san-francisco"
         ]
       },
       "sources": [
@@ -1189,289 +1095,11 @@
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": [
-          "parque-tercer-milenio",
           "estacion-de-la-sabana"
         ]
       },
       "sources": [
         "https://es.wikipedia.org/wiki/Plaza_de_Los_M%C3%A1rtires"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "usaquen",
-      "name": "Usaquén",
-      "localName": "Usaquén",
-      "regionId": "bogota",
-      "city": "Bogotá",
-      "baseCity": "Bogotá",
-      "isOutsideBaseCity": false,
-      "category": "attraction",
-      "isUnesco": false,
-      "lat": 4.695167,
-      "lng": -74.031,
-      "address": "",
-      "wikipediaTitle": "Usaquén",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "Usaquén",
-      "gem": null,
-      "summary": "Antigo povoado na savana de Bogotá onde os espanhóis chegaram em 1537, foi refundado como município em 1846 antes de ser integrado à capital. O núcleo colonial preserva a igreja de Santa Bárbara (1665), a antiga fazenda de mesmo nome e o tradicional mercado de pulgas.",
-      "practicalTips": "Para quem busca um passeio tranquilo no norte de Bogotá, especialmente aos domingos.",
-      "scores": {
-        "historyAndCulture": 6,
-        "museums": 0,
-        "panoramicsAndPhoto": 5,
-        "natureAndOutdoors": 1,
-        "architectureAndTowns": 7,
-        "foodAndCoffee": 5,
-        "adventureAndSports": 1,
-        "relaxAndSlow": 4,
-        "nightlifeAndVibe": 2,
-        "iconicMustSee": 9,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          7,
-          8,
-          12
-        ],
-        "okMonths": [
-          3,
-          4,
-          5,
-          6,
-          9,
-          10,
-          11
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 7,
-        "seniors": 7,
-        "budgetTier": "medium",
-        "physicalEffort": 2,
-        "needsCar": false,
-        "publicTransportAccess": "walk",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 60,
-        "tripBlock": "medium",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "high",
-        "estimatedCost": null,
-        "currency": "COP",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": [
-          "parque-de-la-93",
-          "museo-del-chico"
-        ]
-      },
-      "sources": [
-        "https://en.wikipedia.org/wiki/Usaqu%C3%A9n",
-        "https://es.wikipedia.org/wiki/Usaqu%C3%A9n"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "chapinero",
-      "name": "Chapinero",
-      "localName": "Chapinero",
-      "regionId": "bogota",
-      "city": "Bogotá",
-      "baseCity": "Bogotá",
-      "isOutsideBaseCity": false,
-      "category": "attraction",
-      "isUnesco": false,
-      "lat": 4.645833,
-      "lng": -74.063333,
-      "address": "",
-      "wikipediaTitle": "Chapinero",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "Chapinero",
-      "gem": null,
-      "summary": "Sua Basílica de Nuestra Señora de Lourdes foi inaugurada em 1904, em uma região onde proprietários abastados ergueram vilas e casarões. A parte sul do bairro guarda grandes casas de estilo vitoriano que refletem a influência europeia em Bogotá no início do século XX.",
-      "practicalTips": "Para quem quer conhecer a arquitetura tradicional e a vida urbana fora do centro histórico.",
-      "scores": {
-        "historyAndCulture": 6,
-        "museums": 0,
-        "panoramicsAndPhoto": 5,
-        "natureAndOutdoors": 1,
-        "architectureAndTowns": 7,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 1,
-        "relaxAndSlow": 4,
-        "nightlifeAndVibe": 7,
-        "iconicMustSee": 5,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          7,
-          8,
-          12
-        ],
-        "okMonths": [
-          3,
-          4,
-          5,
-          6,
-          9,
-          10,
-          11
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 7,
-        "seniors": 7,
-        "budgetTier": "medium",
-        "physicalEffort": 2,
-        "needsCar": false,
-        "publicTransportAccess": "walk",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 60,
-        "tripBlock": "medium",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "medium",
-        "estimatedCost": null,
-        "currency": "COP",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": [
-          "iglesia-de-nuestra-senora-de-lourdes",
-          "zona-rosa",
-          "parque-de-la-93"
-        ]
-      },
-      "sources": [
-        "https://es.wikipedia.org/wiki/Chapinero",
-        "https://en.wikipedia.org/wiki/Chapinero"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "zona-rosa",
-      "name": "Zona Rosa",
-      "localName": "Zona Rosa",
-      "regionId": "bogota",
-      "city": "Bogotá",
-      "baseCity": "Bogotá",
-      "isOutsideBaseCity": false,
-      "category": "attraction",
-      "isUnesco": false,
-      "lat": 4.668127,
-      "lng": -74.05489,
-      "address": "Ao redor da rua de pedestres entre as carreras 12 e 13, na altura da Calle 82A (Chapinero)",
-      "wikipediaTitle": null,
-      "wikipediaLang": null,
-      "commonsSearchQuery": "Zona Rosa",
-      "gem": null,
-      "summary": "Área de ruas arborizadas e calçadão em Chapinero, junto à Zona T e aos shoppings Andino, Atlantis Plaza e El Retiro, conhecida pela vida noturna e comércio.",
-      "practicalTips": "Para quem busca passeio noturno, lojas e boa estrutura no norte de Chapinero.",
-      "scores": {
-        "historyAndCulture": 6,
-        "museums": 0,
-        "panoramicsAndPhoto": 5,
-        "natureAndOutdoors": 1,
-        "architectureAndTowns": 7,
-        "foodAndCoffee": 5,
-        "adventureAndSports": 1,
-        "relaxAndSlow": 4,
-        "nightlifeAndVibe": 7,
-        "iconicMustSee": 4,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          7,
-          8,
-          12
-        ],
-        "okMonths": [
-          3,
-          4,
-          5,
-          6,
-          9,
-          10,
-          11
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 7,
-        "seniors": 7,
-        "budgetTier": "medium",
-        "physicalEffort": 2,
-        "needsCar": false,
-        "publicTransportAccess": "walk",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 60,
-        "tripBlock": "medium",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "medium",
-        "estimatedCost": null,
-        "currency": "COP",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": [
-          "parque-urbano-el-virrey",
-          "parque-de-la-93",
-          "chapinero"
-        ]
-      },
-      "sources": [
-        "https://de.wikivoyage.org/wiki/Bogot%C3%A1"
       ],
       "checkedAt": "2027-01-01",
       "verification": "com_fonte"
@@ -1569,97 +1197,6 @@
       "verification": "com_fonte"
     },
     {
-      "slug": "las-cruces",
-      "name": "Las Cruces",
-      "localName": "Las Cruces",
-      "regionId": "bogota",
-      "city": "Bogotá",
-      "baseCity": "Bogotá",
-      "isOutsideBaseCity": false,
-      "category": "attraction",
-      "isUnesco": false,
-      "lat": 4.588959,
-      "lng": -74.080821,
-      "address": "",
-      "wikipediaTitle": "Las Cruces (Bogotá)",
-      "wikipediaLang": "es",
-      "commonsSearchQuery": "Las Cruces",
-      "gem": null,
-      "summary": "Bairro tradicional erguido no fim do século XIX e início do século XX a sudeste do centro de Bogotá, com casario antigo e ruas estreitas e íngremes na parte alta. Destacam-se o mercado tradicional e a praça central, onde ficam as igrejas de Nuestra Señora del Carmen de Las Cruces e Nuestra Señora del Rosario.",
-      "practicalTips": "Para viajantes curiosos por bairros populares antigos fora do roteiro óbvio.",
-      "scores": {
-        "historyAndCulture": 6,
-        "museums": 0,
-        "panoramicsAndPhoto": 5,
-        "natureAndOutdoors": 1,
-        "architectureAndTowns": 7,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 1,
-        "relaxAndSlow": 4,
-        "nightlifeAndVibe": 2,
-        "iconicMustSee": 5,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          7,
-          8,
-          12
-        ],
-        "okMonths": [
-          3,
-          4,
-          5,
-          6,
-          9,
-          10,
-          11
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 7,
-        "seniors": 7,
-        "budgetTier": "medium",
-        "physicalEffort": 2,
-        "needsCar": false,
-        "publicTransportAccess": "walk",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 60,
-        "tripBlock": "medium",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "medium",
-        "estimatedCost": null,
-        "currency": "COP",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": [
-          "la-candelaria",
-          "parque-tercer-milenio"
-        ]
-      },
-      "sources": [
-        "https://es.wikipedia.org/wiki/Las_Cruces_(Bogot%C3%A1)"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
       "slug": "museu-do-ouro",
       "name": "Museu do Ouro",
       "localName": "Museo del Oro",
@@ -1741,8 +1278,7 @@
         "openingPattern": "",
         "pairWellWithSlugs": [
           "eje-ambiental",
-          "iglesia-de-san-francisco",
-          "la-candelaria"
+          "iglesia-de-san-francisco"
         ]
       },
       "sources": [
@@ -1927,8 +1463,7 @@
         "openingPattern": "",
         "pairWellWithSlugs": [
           "museo-casa-de-moneda",
-          "museo-de-arte-miguel-urrutia",
-          "la-candelaria"
+          "museo-de-arte-miguel-urrutia"
         ]
       },
       "sources": [
@@ -2019,8 +1554,7 @@
         "openingPattern": "",
         "pairWellWithSlugs": [
           "museu-botero",
-          "museo-de-arte-miguel-urrutia",
-          "la-candelaria"
+          "museo-de-arte-miguel-urrutia"
         ]
       },
       "sources": [
@@ -2296,8 +1830,7 @@
         "openingPattern": "",
         "pairWellWithSlugs": [
           "museu-botero",
-          "museo-casa-de-moneda",
-          "la-candelaria"
+          "museo-casa-de-moneda"
         ]
       },
       "sources": [
@@ -2389,8 +1922,7 @@
         "openingPattern": "",
         "pairWellWithSlugs": [
           "plaza-de-bolivar",
-          "catedral-primacial-de-bogota",
-          "la-candelaria"
+          "catedral-primacial-de-bogota"
         ]
       },
       "sources": [
@@ -2480,8 +2012,7 @@
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": [
-          "morro-de-monserrate",
-          "la-candelaria"
+          "morro-de-monserrate"
         ]
       },
       "sources": [
@@ -2754,10 +2285,7 @@
         "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
-        "pairWellWithSlugs": [
-          "parque-de-la-93",
-          "parque-urbano-el-virrey"
-        ]
+        "pairWellWithSlugs": []
       },
       "sources": [
         "https://es.wikipedia.org/wiki/Museo_Mercedes_Sierra_de_P%C3%A9rez"
@@ -2846,7 +2374,6 @@
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": [
-          "la-candelaria",
           "museo-santa-clara",
           "iglesia-de-san-agustin"
         ]
@@ -2939,8 +2466,7 @@
         "openingPattern": "",
         "pairWellWithSlugs": [
           "museu-botero",
-          "museo-casa-de-moneda",
-          "la-candelaria"
+          "museo-casa-de-moneda"
         ]
       },
       "sources": [
@@ -3029,9 +2555,7 @@
         "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
-        "pairWellWithSlugs": [
-          "universidade-nacional-da-colombia"
-        ]
+        "pairWellWithSlugs": []
       },
       "sources": [
         "https://es.wikipedia.org/wiki/Museo_Geol%C3%B3gico_Nacional_Jos%C3%A9_Royo_y_G%C3%B3mez"
@@ -3213,8 +2737,7 @@
         "openingPattern": "",
         "pairWellWithSlugs": [
           "casa-de-narino",
-          "museo-santa-clara",
-          "la-candelaria"
+          "museo-santa-clara"
         ]
       },
       "sources": [
@@ -3306,8 +2829,7 @@
         "openingPattern": "",
         "pairWellWithSlugs": [
           "plaza-de-bolivar",
-          "museu-botero",
-          "la-candelaria"
+          "museu-botero"
         ]
       },
       "sources": [
@@ -3578,8 +3100,7 @@
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": [
-          "chorro-de-quevedo",
-          "la-candelaria"
+          "chorro-de-quevedo"
         ]
       },
       "sources": [
@@ -3669,8 +3190,7 @@
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": [
-          "museu-botero",
-          "la-candelaria"
+          "museu-botero"
         ]
       },
       "sources": [
@@ -3945,102 +3465,11 @@
         "openingPattern": "",
         "pairWellWithSlugs": [
           "eje-ambiental",
-          "museu-do-ouro",
-          "la-candelaria"
+          "museu-do-ouro"
         ]
       },
       "sources": [
         "https://en.wikipedia.org/wiki/Universidad_del_Rosario_(Colombia)"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "universidade-nacional-da-colombia",
-      "name": "Universidade Nacional da Colômbia",
-      "localName": "Universidad Nacional de Colombia",
-      "regionId": "bogota",
-      "city": "Bogotá",
-      "baseCity": "Bogotá",
-      "isOutsideBaseCity": false,
-      "category": "attraction",
-      "isUnesco": false,
-      "lat": 4.63777,
-      "lng": -74.084003,
-      "address": "",
-      "wikipediaTitle": "National University of Colombia",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "Universidad Nacional de Colombia",
-      "gem": null,
-      "summary": "Principal universidade pública do país; seu brasão foi desenhado em 1937 e atualizado em 2016. Campus amplo com edifícios acadêmicos, biblioteca, auditório e complexo de bem-estar universitário.",
-      "practicalTips": "Para quem visita o Museu Geológico Nacional ou se interessa por arquitetura universitária.",
-      "scores": {
-        "historyAndCulture": 6,
-        "museums": 0,
-        "panoramicsAndPhoto": 5,
-        "natureAndOutdoors": 1,
-        "architectureAndTowns": 7,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 1,
-        "relaxAndSlow": 4,
-        "nightlifeAndVibe": 2,
-        "iconicMustSee": 5,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          7,
-          8,
-          12
-        ],
-        "okMonths": [
-          3,
-          4,
-          5,
-          6,
-          9,
-          10,
-          11
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 7,
-        "seniors": 7,
-        "budgetTier": "medium",
-        "physicalEffort": 2,
-        "needsCar": false,
-        "publicTransportAccess": "walk",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 60,
-        "tripBlock": "medium",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "medium",
-        "estimatedCost": null,
-        "currency": "COP",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": [
-          "museo-geologico-nacional-jose-royo-y-gomez"
-        ]
-      },
-      "sources": [
-        "https://es.wikipedia.org/wiki/Universidad_Nacional_de_Colombia"
       ],
       "checkedAt": "2027-01-01",
       "verification": "com_fonte"
@@ -4126,7 +3555,6 @@
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": [
-          "la-candelaria",
           "plaza-de-bolivar",
           "museu-botero"
         ]
@@ -4219,7 +3647,6 @@
         "openingPattern": "",
         "pairWellWithSlugs": [
           "museu-do-ouro",
-          "edificio-avianca",
           "eje-ambiental"
         ]
       },
@@ -4493,8 +3920,7 @@
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": [
-          "camarin-del-carmen",
-          "la-candelaria"
+          "camarin-del-carmen"
         ]
       },
       "sources": [
@@ -4675,9 +4101,7 @@
         "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
-        "pairWellWithSlugs": [
-          "chapinero"
-        ]
+        "pairWellWithSlugs": []
       },
       "sources": [
         "https://es.wikipedia.org/wiki/Bas%C3%ADlica_de_Nuestra_Se%C3%B1ora_de_Lourdes_(Bogot%C3%A1)"
@@ -4766,7 +4190,6 @@
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": [
-          "la-candelaria",
           "chorro-de-quevedo",
           "museu-botero"
         ]
@@ -5042,8 +4465,7 @@
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": [
-          "plaza-de-los-martires",
-          "parque-tercer-milenio"
+          "plaza-de-los-martires"
         ]
       },
       "sources": [
@@ -5133,8 +4555,7 @@
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": [
-          "iglesia-de-san-agustin",
-          "la-candelaria"
+          "iglesia-de-san-agustin"
         ]
       },
       "sources": [
@@ -5408,7 +4829,6 @@
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": [
-          "la-candelaria",
           "chorro-de-quevedo"
         ]
       },
@@ -5590,8 +5010,7 @@
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": [
-          "quinta-de-bolivar",
-          "la-candelaria"
+          "quinta-de-bolivar"
         ]
       },
       "sources": [
@@ -5779,98 +5198,6 @@
       },
       "sources": [
         "https://en.wikipedia.org/wiki/Torre_Colpatria"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "bd-bacata",
-      "name": "BD Bacatá",
-      "localName": "BD Bacatá",
-      "regionId": "bogota",
-      "city": "Bogotá",
-      "baseCity": "Bogotá",
-      "isOutsideBaseCity": false,
-      "category": "attraction",
-      "isUnesco": false,
-      "lat": 4.604847,
-      "lng": -74.070526,
-      "address": "Interseção da Carrera 5 com a Calle 19, centro de Bogotá",
-      "wikipediaTitle": "BD Bacatá",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "BD Bacatá",
-      "gem": null,
-      "summary": "Complexo arquitetônico composto por duas torres no centro de Bogotá: a mais alta com 67 andares e 216 metros, e a segunda com 56 andares e 167 metros. As duas torres são conectadas por uma plataforma comercial no primeiro andar e por duas pontes de pedestres nos andares 14 e 25.",
-      "practicalTips": "Para quem se interessa pela arquitetura contemporânea do centro de Bogotá.",
-      "scores": {
-        "historyAndCulture": 6,
-        "museums": 0,
-        "panoramicsAndPhoto": 5,
-        "natureAndOutdoors": 1,
-        "architectureAndTowns": 7,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 1,
-        "relaxAndSlow": 4,
-        "nightlifeAndVibe": 2,
-        "iconicMustSee": 7,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          7,
-          8,
-          12
-        ],
-        "okMonths": [
-          3,
-          4,
-          5,
-          6,
-          9,
-          10,
-          11
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 7,
-        "seniors": 7,
-        "budgetTier": "medium",
-        "physicalEffort": 2,
-        "needsCar": false,
-        "publicTransportAccess": "walk",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 60,
-        "tripBlock": "medium",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "medium",
-        "estimatedCost": null,
-        "currency": "COP",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": [
-          "cinemateca-de-bogota",
-          "edificio-avianca",
-          "torre-colpatria"
-        ]
-      },
-      "sources": [
-        "https://es.wikipedia.org/wiki/BD_Bacat%C3%A1"
       ],
       "checkedAt": "2027-01-01",
       "verification": "com_fonte"
@@ -6139,380 +5466,11 @@
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": [
-          "museu-nacional-da-colombia",
-          "chapinero"
+          "museu-nacional-da-colombia"
         ]
       },
       "sources": [
         "https://es.wikipedia.org/wiki/Parque_nacional_Enrique_Olaya_Herrera"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "parque-de-la-93",
-      "name": "Parque de la 93",
-      "localName": "Parque de la 93",
-      "regionId": "bogota",
-      "city": "Bogotá",
-      "baseCity": "Bogotá",
-      "isOutsideBaseCity": false,
-      "category": "park",
-      "isUnesco": false,
-      "lat": 4.67694,
-      "lng": -74.0486,
-      "address": "",
-      "wikipediaTitle": "93 Park",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "Parque de la 93",
-      "gem": null,
-      "summary": "O parque atual foi revitalizado entre março e junho de 1995 pela Fundación Compartir, transformando um terreno degradado em um dos parques mais movimentados do norte de Bogotá. Recebe exposições temporárias e, no Natal, ganha iluminação especial e uma grande árvore de Natal.",
-      "practicalTips": "Para passear no norte de Bogotá com boa infraestrutura ao redor.",
-      "scores": {
-        "historyAndCulture": 6,
-        "museums": 0,
-        "panoramicsAndPhoto": 5,
-        "natureAndOutdoors": 8,
-        "architectureAndTowns": 5,
-        "foodAndCoffee": 5,
-        "adventureAndSports": 1,
-        "relaxAndSlow": 7,
-        "nightlifeAndVibe": 2,
-        "iconicMustSee": 7,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          7,
-          8,
-          12
-        ],
-        "okMonths": [
-          3,
-          4,
-          5,
-          6,
-          9,
-          10,
-          11
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 7,
-        "seniors": 7,
-        "budgetTier": "medium",
-        "physicalEffort": 2,
-        "needsCar": false,
-        "publicTransportAccess": "walk",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 90,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "medium",
-        "estimatedCost": null,
-        "currency": "COP",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": [
-          "museo-del-chico",
-          "parque-urbano-el-virrey",
-          "zona-rosa"
-        ]
-      },
-      "sources": [
-        "https://es.wikipedia.org/wiki/Parque_de_la_93",
-        "https://en.wikipedia.org/wiki/93_Park"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "parque-urbano-el-virrey",
-      "name": "Parque urbano El Virrey",
-      "localName": "Parque urbano El Virrey",
-      "regionId": "bogota",
-      "city": "Bogotá",
-      "baseCity": "Bogotá",
-      "isOutsideBaseCity": false,
-      "category": "park",
-      "isUnesco": false,
-      "lat": 4.673889,
-      "lng": -74.056111,
-      "address": "",
-      "wikipediaTitle": "Parque urbano El Virrey",
-      "wikipediaLang": "es",
-      "commonsSearchQuery": "Parque urbano El Virrey",
-      "gem": null,
-      "summary": "Desde 2002 recebe anualmente no meio do ano o festival gastronômico Alimentarte e, desde 2006, integra a rota de iluminação natalina da cidade.",
-      "practicalTips": "Para caminhadas agradáveis e arborizadas perto da Zona Rosa e do norte de Chapinero.",
-      "scores": {
-        "historyAndCulture": 6,
-        "museums": 0,
-        "panoramicsAndPhoto": 5,
-        "natureAndOutdoors": 8,
-        "architectureAndTowns": 5,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 1,
-        "relaxAndSlow": 7,
-        "nightlifeAndVibe": 2,
-        "iconicMustSee": 5,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          7,
-          8,
-          12
-        ],
-        "okMonths": [
-          3,
-          4,
-          5,
-          6,
-          9,
-          10,
-          11
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 7,
-        "seniors": 7,
-        "budgetTier": "medium",
-        "physicalEffort": 2,
-        "needsCar": false,
-        "publicTransportAccess": "walk",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 90,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "medium",
-        "estimatedCost": null,
-        "currency": "COP",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": [
-          "zona-rosa",
-          "parque-de-la-93"
-        ]
-      },
-      "sources": [
-        "https://es.wikipedia.org/wiki/Parque_urbano_El_Virrey"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "parque-de-los-periodistas",
-      "name": "Parque de los Periodistas",
-      "localName": "Parque de los Periodistas",
-      "regionId": "bogota",
-      "city": "Bogotá",
-      "baseCity": "Bogotá",
-      "isOutsideBaseCity": false,
-      "category": "park",
-      "isUnesco": false,
-      "lat": 4.6013,
-      "lng": -74.06955,
-      "address": "",
-      "wikipediaTitle": "Parque de los Periodistas",
-      "wikipediaLang": "es",
-      "commonsSearchQuery": "Parque de los Periodistas",
-      "gem": null,
-      "summary": "A estátua original de Simón Bolívar ali instalada foi exibida por apenas um dia antes de ser transferida para Tunja. Fica no encontro do Eje Ambiental com as ruas que sobem para La Candelaria e o Chorro de Quevedo.",
-      "practicalTips": "Ponto de passagem natural ao caminhar pelo Eje Ambiental até La Candelaria.",
-      "scores": {
-        "historyAndCulture": 6,
-        "museums": 0,
-        "panoramicsAndPhoto": 5,
-        "natureAndOutdoors": 8,
-        "architectureAndTowns": 5,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 1,
-        "relaxAndSlow": 7,
-        "nightlifeAndVibe": 2,
-        "iconicMustSee": 5,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          7,
-          8,
-          12
-        ],
-        "okMonths": [
-          3,
-          4,
-          5,
-          6,
-          9,
-          10,
-          11
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 7,
-        "seniors": 7,
-        "budgetTier": "medium",
-        "physicalEffort": 2,
-        "needsCar": false,
-        "publicTransportAccess": "walk",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 90,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "medium",
-        "estimatedCost": null,
-        "currency": "COP",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": [
-          "eje-ambiental",
-          "chorro-de-quevedo",
-          "museu-do-ouro"
-        ]
-      },
-      "sources": [
-        "https://es.wikipedia.org/wiki/Parque_de_los_Periodistas",
-        "https://en.wikivoyage.org/wiki/Bogot%C3%A1"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "parque-tercer-milenio",
-      "name": "Parque Tercer Milenio",
-      "localName": "Parque Tercer Milenio",
-      "regionId": "bogota",
-      "city": "Bogotá",
-      "baseCity": "Bogotá",
-      "isOutsideBaseCity": false,
-      "category": "park",
-      "isUnesco": false,
-      "lat": 4.597628,
-      "lng": -74.081711,
-      "address": "Entre as calles Sexta e Novena e entre a Carrera Décima e a Avenida Caracas, centro de Bogotá",
-      "wikipediaTitle": "Parque Tercer Milenio",
-      "wikipediaLang": "es",
-      "commonsSearchQuery": "Parque Tercer Milenio",
-      "gem": null,
-      "summary": "Iniciado em 1998 como parte do plano de recuperação do centro de Bogotá no terreno do antigo setor de El Cartucho, junto à Plaza de Los Mártires e San Victorino.",
-      "practicalTips": "Para quem passa pelo eixo da Plaza de Los Mártires e Las Cruces.",
-      "scores": {
-        "historyAndCulture": 6,
-        "museums": 0,
-        "panoramicsAndPhoto": 5,
-        "natureAndOutdoors": 8,
-        "architectureAndTowns": 5,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 1,
-        "relaxAndSlow": 7,
-        "nightlifeAndVibe": 2,
-        "iconicMustSee": 5,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          7,
-          8,
-          12
-        ],
-        "okMonths": [
-          3,
-          4,
-          5,
-          6,
-          9,
-          10,
-          11
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 7,
-        "seniors": 7,
-        "budgetTier": "medium",
-        "physicalEffort": 2,
-        "needsCar": false,
-        "publicTransportAccess": "walk",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 90,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "medium",
-        "estimatedCost": null,
-        "currency": "COP",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": [
-          "plaza-de-los-martires",
-          "las-cruces"
-        ]
-      },
-      "sources": [
-        "https://es.wikipedia.org/wiki/Parque_Tercer_Milenio"
       ],
       "checkedAt": "2027-01-01",
       "verification": "com_fonte"
@@ -6871,10 +5829,7 @@
         "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
-        "pairWellWithSlugs": [
-          "chapinero",
-          "zona-rosa"
-        ]
+        "pairWellWithSlugs": []
       },
       "sources": [
         "https://es.wikipedia.org/wiki/Alameda_de_Quebrada_Vieja"
@@ -7235,8 +6190,7 @@
         "openingPattern": "",
         "pairWellWithSlugs": [
           "palacio-de-san-carlos",
-          "plaza-de-bolivar",
-          "la-candelaria"
+          "plaza-de-bolivar"
         ]
       },
       "sources": [
@@ -7509,8 +6463,7 @@
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": [
-          "santuario-nuestra-senora-del-carmen",
-          "la-candelaria"
+          "santuario-nuestra-senora-del-carmen"
         ]
       },
       "sources": [
@@ -7697,97 +6650,6 @@
       },
       "sources": [
         "https://es.wikipedia.org/wiki/Estaci%C3%B3n_de_la_Sabana"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "edificio-avianca",
-      "name": "Edificio Avianca",
-      "localName": "Edificio Avianca",
-      "regionId": "bogota",
-      "city": "Bogotá",
-      "baseCity": "Bogotá",
-      "isOutsideBaseCity": false,
-      "category": "attraction",
-      "isUnesco": false,
-      "lat": 4.60278,
-      "lng": -74.0722,
-      "address": "",
-      "wikipediaTitle": "Avianca Building",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "Edificio Avianca",
-      "gem": null,
-      "summary": "Projetado em 1963 e construído entre 1966 e 1969 no terreno do antigo Hotel Regina, foi inaugurado no fim de 1969 como sede da companhia aérea Avianca.",
-      "practicalTips": "Marco da arquitetura moderna no centro, onde fica o Museu Internacional da Esmeralda.",
-      "scores": {
-        "historyAndCulture": 6,
-        "museums": 0,
-        "panoramicsAndPhoto": 5,
-        "natureAndOutdoors": 1,
-        "architectureAndTowns": 7,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 1,
-        "relaxAndSlow": 4,
-        "nightlifeAndVibe": 2,
-        "iconicMustSee": 4,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          1,
-          2,
-          7,
-          8,
-          12
-        ],
-        "okMonths": [
-          3,
-          4,
-          5,
-          6,
-          9,
-          10,
-          11
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 8,
-        "couple": 8,
-        "familyKids": 7,
-        "seniors": 7,
-        "budgetTier": "medium",
-        "physicalEffort": 2,
-        "needsCar": false,
-        "publicTransportAccess": "walk",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 60,
-        "tripBlock": "medium",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "medium",
-        "estimatedCost": null,
-        "currency": "COP",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": [
-          "fundacion-museo-internacional-de-la-esmeralda",
-          "museu-do-ouro"
-        ]
-      },
-      "sources": [
-        "https://en.wikipedia.org/wiki/Avianca_Building"
       ],
       "checkedAt": "2027-01-01",
       "verification": "com_fonte"

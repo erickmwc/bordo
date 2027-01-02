@@ -85,7 +85,6 @@
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": [
-          "rabat",
           "catedral-de-sao-paulo-mdina"
         ]
       },
@@ -95,7 +94,8 @@
         "https://en.wikivoyage.org/wiki/Mdina"
       ],
       "checkedAt": "2026-12-30",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "porqueEntra": "Cidade murada, antiga capital"
     },
     {
       "slug": "catedral-de-sao-paulo-mdina",
@@ -183,97 +183,6 @@
         "https://www.visitmalta.com/en/a/info/mdinacathedral/",
         "https://en.wikipedia.org/wiki/St_Paul's_Cathedral,_Mdina",
         "https://en.wikivoyage.org/wiki/Mdina"
-      ],
-      "checkedAt": "2026-12-30",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "rabat",
-      "name": "Rabat",
-      "localName": "Rabat",
-      "regionId": "mdina-e-norte",
-      "city": "Rabat",
-      "baseCity": "Mdina",
-      "isOutsideBaseCity": false,
-      "category": "village",
-      "isUnesco": false,
-      "lat": 35.881667,
-      "lng": 14.398889,
-      "address": "",
-      "wikipediaTitle": "Rabat, Malta",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "Rabat Malta",
-      "gem": null,
-      "summary": "A cidade encostada em Mdina, com catacumbas romanas e a casa da Domvs Romana.",
-      "practicalTips": "Visite junto com Mdina.",
-      "scores": {
-        "historyAndCulture": 8,
-        "museums": 0,
-        "panoramicsAndPhoto": 6,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
-        "foodAndCoffee": 0,
-        "adventureAndSports": 1,
-        "relaxAndSlow": 3,
-        "nightlifeAndVibe": 0,
-        "iconicMustSee": 7,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          3,
-          4,
-          5,
-          10,
-          11
-        ],
-        "okMonths": [
-          1,
-          2,
-          6,
-          7,
-          8,
-          9,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 7,
-        "couple": 8,
-        "familyKids": 6,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 2,
-        "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 90,
-        "tripBlock": "medium",
-        "bestTimeOfDay": [
-          "afternoon"
-        ],
-        "crowdingLevel": "medium",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": [
-          "mdina"
-        ]
-      },
-      "sources": [
-        "https://www.visitmalta.com/en/a/info/rabat/",
-        "https://en.wikipedia.org/wiki/Rabat,_Malta",
-        "https://en.wikivoyage.org/wiki/Rabat_(Malta)"
       ],
       "checkedAt": "2026-12-30",
       "verification": "com_fonte"

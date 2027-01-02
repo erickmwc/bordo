@@ -56,54 +56,6 @@
       "observacoes": []
     },
     {
-      "slug": "la-candelaria",
-      "campos": {
-        "funcionando": {
-          "estado": "nao_encontrado"
-        },
-        "horario": {
-          "estado": "nao_encontrado"
-        },
-        "precoAdulto": {
-          "estado": "nao_encontrado"
-        },
-        "endereco": {
-          "estado": "nao_encontrado"
-        },
-        "reserva": {
-          "estado": "nao_encontrado"
-        },
-        "acesso": {
-          "estado": "nao_encontrado"
-        }
-      },
-      "editorial": {
-        "historia": [
-          {
-            "texto": "É o bairro histórico central de Bogotá, que reúne arquitetura colonial espanhola, barroca e art déco, além de universidades, bibliotecas e museus.",
-            "trecho": "La Candelaria is the 17th locality of Bogotá, Colombia. It is a historic neighborhood located in the city's downtown area, similar to the Old City in other cities.[2] The architecture in La Candelaria features Spanish Colonial, Baroque, and art deco styles. The locality is home to several universities, libraries, and museums.",
-            "url": "https://en.wikipedia.org/wiki/La_Candelaria,_Bogot%C3%A1",
-            "consultadoEm": "2027-01-01"
-          }
-        ],
-        "oQueSeVe": [
-          {
-            "texto": "Concentra igrejas históricas como a Catedral Primacial, a Capilla del Sagrario, Santa Clara, Nuestra Señora del Carmen, San Ignacio e San Agustín.",
-            "trecho": "Among its churches, parishes, rectories and sanctuaries, it is worth mentioning the Primatial Cathedral of Bogotá, the Chapel del Sagrario, the Santa Clara Church Museum, the National Sanctuary of Nuestra Señora del Carmen, the San Ignacio Church, the Church of San Agustín, the Ermita del San Miguel del Príncipe, the Parish of Nuestra Señora de Belén, the Church of Nuestra Señora de Las Aguas, the Church of Nuestra Señora de la Candelaria and the Church of Santa Bárbara.",
-            "url": "https://en.wikipedia.org/wiki/La_Candelaria,_Bogot%C3%A1",
-            "consultadoEm": "2027-01-01"
-          }
-        ],
-        "paraQuem": "Para quem gosta de caminhar por ruas históricas, museus e arquitetura colonial.",
-        "combinaCom": [
-          "plaza-de-bolivar",
-          "chorro-de-quevedo",
-          "museu-botero"
-        ]
-      },
-      "observacoes": []
-    },
-    {
       "slug": "chorro-de-quevedo",
       "campos": {
         "funcionando": {
@@ -144,7 +96,6 @@
         ],
         "paraQuem": "Para quem quer sentir o clima boêmio e universitário de La Candelaria.",
         "combinaCom": [
-          "la-candelaria",
           "museu-botero"
         ]
       },
@@ -577,8 +528,7 @@
         "paraQuem": "Para quem explora o centro a pé ligando o Museu do Ouro a La Candelaria e Monserrate.",
         "combinaCom": [
           "museu-do-ouro",
-          "palacio-de-san-francisco",
-          "la-candelaria"
+          "palacio-de-san-francisco"
         ]
       },
       "observacoes": []
@@ -622,147 +572,7 @@
         ],
         "paraQuem": "Para interessados na história da independência e arquitetura republicana do centro.",
         "combinaCom": [
-          "parque-tercer-milenio",
           "estacion-de-la-sabana"
-        ]
-      },
-      "observacoes": []
-    },
-    {
-      "slug": "usaquen",
-      "campos": {
-        "funcionando": {
-          "estado": "nao_encontrado"
-        },
-        "horario": {
-          "estado": "nao_encontrado"
-        },
-        "precoAdulto": {
-          "estado": "nao_encontrado"
-        },
-        "endereco": {
-          "estado": "nao_encontrado"
-        },
-        "reserva": {
-          "estado": "nao_encontrado"
-        },
-        "acesso": {
-          "estado": "nao_encontrado"
-        }
-      },
-      "editorial": {
-        "historia": [
-          {
-            "texto": "Antigo povoado na savana de Bogotá onde os espanhóis chegaram em 1537, foi refundado como município em 1846 antes de ser integrado à capital.",
-            "trecho": "In 1537 conquistador Gonzalo Jiménez de Quesada and his troops arrived on the Bogotá savanna. Usaquén was abandoned by Spanish decree in 1777. It was gradually repopulated by people from Bogotá, and was host to some fighting during the war for Colombian independence. It was re-founded as a municipality in 1846",
-            "url": "https://en.wikipedia.org/wiki/Usaqu%C3%A9n",
-            "consultadoEm": "2027-01-01"
-          }
-        ],
-        "oQueSeVe": [
-          {
-            "texto": "O núcleo colonial preserva a igreja de Santa Bárbara (1665), a antiga fazenda de mesmo nome e o tradicional mercado de pulgas.",
-            "trecho": "La zona colonial, que comprende la parroquia de Santa Bárbara (construida en 1665 y modernizada en el siglo XX), la antigua hacienda del mismo nombre y actual centro comercial, seminarios, colegios y el famoso mercado de las pulgas.",
-            "url": "https://es.wikipedia.org/wiki/Usaqu%C3%A9n",
-            "consultadoEm": "2027-01-01"
-          }
-        ],
-        "paraQuem": "Para quem busca um passeio tranquilo no norte de Bogotá, especialmente aos domingos.",
-        "combinaCom": [
-          "parque-de-la-93",
-          "museo-del-chico"
-        ]
-      },
-      "observacoes": []
-    },
-    {
-      "slug": "chapinero",
-      "campos": {
-        "funcionando": {
-          "estado": "nao_encontrado"
-        },
-        "horario": {
-          "estado": "nao_encontrado"
-        },
-        "precoAdulto": {
-          "estado": "nao_encontrado"
-        },
-        "endereco": {
-          "estado": "nao_encontrado"
-        },
-        "reserva": {
-          "estado": "nao_encontrado"
-        },
-        "acesso": {
-          "estado": "nao_encontrado"
-        }
-      },
-      "editorial": {
-        "historia": [
-          {
-            "texto": "Sua Basílica de Nuestra Señora de Lourdes foi inaugurada em 1904, em uma região onde proprietários abastados ergueram vilas e casarões.",
-            "trecho": "Uno de los lugares de culto comenzó a ser la Basílica de Nuestra Señora de Lourdes, que se inauguró en 1904, aunque solo hasta bien entrado el siglo XX tendría su torre central.[12][13][14][15][16] A finales del XIX, el sector se caracterizó porque ricos propietarios construyeron villas y casonas en sus terrenos.",
-            "url": "https://es.wikipedia.org/wiki/Chapinero",
-            "consultadoEm": "2027-01-01"
-          }
-        ],
-        "oQueSeVe": [
-          {
-            "texto": "A parte sul do bairro guarda grandes casas de estilo vitoriano que refletem a influência europeia em Bogotá no início do século XX.",
-            "trecho": "Together with La Candelaria and Teusaquillo, Chapinero is one of the traditional neighborhoods that is distinctive of a particular era in the city's history and urban growth. A historically upper-class neighborhood, the southern part of Chapinero is famous for areas with large Victorian houses reflecting the influence of European architectural styles in Bogotá at the beginning of the 20th century.",
-            "url": "https://en.wikipedia.org/wiki/Chapinero",
-            "consultadoEm": "2027-01-01"
-          }
-        ],
-        "paraQuem": "Para quem quer conhecer a arquitetura tradicional e a vida urbana fora do centro histórico.",
-        "combinaCom": [
-          "iglesia-de-nuestra-senora-de-lourdes",
-          "zona-rosa",
-          "parque-de-la-93"
-        ]
-      },
-      "observacoes": []
-    },
-    {
-      "slug": "zona-rosa",
-      "campos": {
-        "funcionando": {
-          "estado": "nao_encontrado"
-        },
-        "horario": {
-          "estado": "nao_encontrado"
-        },
-        "precoAdulto": {
-          "estado": "nao_encontrado"
-        },
-        "endereco": {
-          "estado": "encontrado",
-          "valor": "Ao redor da rua de pedestres entre as carreras 12 e 13, na altura da Calle 82A (Chapinero)",
-          "trecho": "Zona Rosa: um die Fußgängerzone zwischen Carreras 12 und 13, bei Calle 82A",
-          "url": "https://de.wikivoyage.org/wiki/Bogot%C3%A1",
-          "consultadoEm": "2027-01-01"
-        },
-        "reserva": {
-          "estado": "nao_encontrado"
-        },
-        "acesso": {
-          "estado": "nao_encontrado"
-        }
-      },
-      "editorial": {
-        "oQueSeVe": [
-          {
-            "texto": "Área de ruas arborizadas e calçadão em Chapinero, junto à Zona T e aos shoppings Andino, Atlantis Plaza e El Retiro, conhecida pela vida noturna e comércio.",
-            "trecho": "Das schickeste Viertel von Bogota, Zona T im Bezirk Chapinero, ist von den gehobenen Einkaufszentren Andino, Atlantis Plaza und El Retiro umgeben",
-            "url": "https://de.wikivoyage.org/wiki/Bogot%C3%A1",
-            "consultadoEm": "2027-01-01"
-          }
-        ],
-        "paraQuem": "Para quem busca passeio noturno, lojas e boa estrutura no norte de Chapinero.",
-        "combinaCom": [
-          "parque-urbano-el-virrey",
-          "parque-de-la-93",
-          "chapinero"
         ]
       },
       "observacoes": []
@@ -816,53 +626,6 @@
       "observacoes": []
     },
     {
-      "slug": "las-cruces",
-      "campos": {
-        "funcionando": {
-          "estado": "nao_encontrado"
-        },
-        "horario": {
-          "estado": "nao_encontrado"
-        },
-        "precoAdulto": {
-          "estado": "nao_encontrado"
-        },
-        "endereco": {
-          "estado": "nao_encontrado"
-        },
-        "reserva": {
-          "estado": "nao_encontrado"
-        },
-        "acesso": {
-          "estado": "nao_encontrado"
-        }
-      },
-      "editorial": {
-        "historia": [
-          {
-            "texto": "Bairro tradicional erguido no fim do século XIX e início do século XX a sudeste do centro de Bogotá, com casario antigo e ruas estreitas e íngremes na parte alta.",
-            "trecho": "Las Cruces es un barrio construido a finales del siglo XIX y principios del XX en la zona suroriental del centro de Bogotá. Cuenta con antiguas residenciales, con puertas y ventanas de estilo colonial. Estas están construidas con materiales artesanales de principios del siglo XX. En su zona altas, sus calles son estrechas y empinadas.",
-            "url": "https://es.wikipedia.org/wiki/Las_Cruces_(Bogot%C3%A1)",
-            "consultadoEm": "2027-01-01"
-          }
-        ],
-        "oQueSeVe": [
-          {
-            "texto": "Destacam-se o mercado tradicional e a praça central, onde ficam as igrejas de Nuestra Señora del Carmen de Las Cruces e Nuestra Señora del Rosario.",
-            "trecho": "Entre sus sitios más destacados se encuentra la plaza de mercado y la plaza central, donde se encuentran las iglesias de Nuestra señora del Carmen de Las Cruces y de Nuestra Señora del Rosario.",
-            "url": "https://es.wikipedia.org/wiki/Las_Cruces_(Bogot%C3%A1)",
-            "consultadoEm": "2027-01-01"
-          }
-        ],
-        "paraQuem": "Para viajantes curiosos por bairros populares antigos fora do roteiro óbvio.",
-        "combinaCom": [
-          "la-candelaria",
-          "parque-tercer-milenio"
-        ]
-      },
-      "observacoes": []
-    },
-    {
       "slug": "museu-do-ouro",
       "campos": {
         "funcionando": {
@@ -904,8 +667,7 @@
         "paraQuem": "Essencial para qualquer visitante em Bogotá; excelente opção para dia de chuva.",
         "combinaCom": [
           "eje-ambiental",
-          "iglesia-de-san-francisco",
-          "la-candelaria"
+          "iglesia-de-san-francisco"
         ]
       },
       "observacoes": []
@@ -1008,8 +770,7 @@
         "paraQuem": "Essencial em Bogotá; visita leve, gratuita e ao lado da Casa de Moneda e do MAMU.",
         "combinaCom": [
           "museo-casa-de-moneda",
-          "museo-de-arte-miguel-urrutia",
-          "la-candelaria"
+          "museo-de-arte-miguel-urrutia"
         ]
       },
       "observacoes": []
@@ -1062,8 +823,7 @@
         "paraQuem": "Para quem já visita o Museu Botero no mesmo quarteirão cultural do Banco de la República.",
         "combinaCom": [
           "museu-botero",
-          "museo-de-arte-miguel-urrutia",
-          "la-candelaria"
+          "museo-de-arte-miguel-urrutia"
         ]
       },
       "observacoes": []
@@ -1206,8 +966,7 @@
         "paraQuem": "Para quem visita o Museu Botero e quer ver arte colombiana e latino-americana moderna no mesmo complexo.",
         "combinaCom": [
           "museu-botero",
-          "museo-casa-de-moneda",
-          "la-candelaria"
+          "museo-casa-de-moneda"
         ]
       },
       "observacoes": []
@@ -1258,8 +1017,7 @@
         "paraQuem": "Para quem quer entender a história da independência colombiana bem na Plaza de Bolívar.",
         "combinaCom": [
           "plaza-de-bolivar",
-          "catedral-primacial-de-bogota",
-          "la-candelaria"
+          "catedral-primacial-de-bogota"
         ]
       },
       "observacoes": []
@@ -1305,8 +1063,7 @@
         ],
         "paraQuem": "Para quem vai subir a Monserrate e gosta de história e jardins coloniais.",
         "combinaCom": [
-          "morro-de-monserrate",
-          "la-candelaria"
+          "morro-de-monserrate"
         ]
       },
       "observacoes": []
@@ -1455,10 +1212,7 @@
           }
         ],
         "paraQuem": "Para um passeio calmo com verde e história no norte da cidade.",
-        "combinaCom": [
-          "parque-de-la-93",
-          "parque-urbano-el-virrey"
-        ]
+        "combinaCom": []
       },
       "observacoes": []
     },
@@ -1503,7 +1257,6 @@
         ],
         "paraQuem": "Para quem gosta de arqueologia pré-colombiana e arquitetura colonial em La Candelaria.",
         "combinaCom": [
-          "la-candelaria",
           "museo-santa-clara",
           "iglesia-de-san-agustin"
         ]
@@ -1552,8 +1305,7 @@
         "paraQuem": "Para quem tem interesse em história militar e visita La Candelaria.",
         "combinaCom": [
           "museu-botero",
-          "museo-casa-de-moneda",
-          "la-candelaria"
+          "museo-casa-de-moneda"
         ]
       },
       "observacoes": []
@@ -1598,9 +1350,7 @@
           }
         ],
         "paraQuem": "Para curiosos por geologia, fósseis e minerais colombianos.",
-        "combinaCom": [
-          "universidade-nacional-da-colombia"
-        ]
+        "combinaCom": []
       },
       "observacoes": []
     },
@@ -1693,8 +1443,7 @@
         "paraQuem": "Para quem quer conhecer arte contemporânea e a memória recente da paz na Colômbia.",
         "combinaCom": [
           "casa-de-narino",
-          "museo-santa-clara",
-          "la-candelaria"
+          "museo-santa-clara"
         ]
       },
       "observacoes": []
@@ -1745,8 +1494,7 @@
         "paraQuem": "Para quem gosta de livros, arquitetura de Salmona e uma pausa tranquila em La Candelaria.",
         "combinaCom": [
           "plaza-de-bolivar",
-          "museu-botero",
-          "la-candelaria"
+          "museu-botero"
         ]
       },
       "observacoes": []
@@ -1885,8 +1633,7 @@
         ],
         "paraQuem": "Para quem gosta de literatura, poesia e casas históricas em La Candelaria.",
         "combinaCom": [
-          "chorro-de-quevedo",
-          "la-candelaria"
+          "chorro-de-quevedo"
         ]
       },
       "observacoes": []
@@ -1932,8 +1679,7 @@
         ],
         "paraQuem": "Para quem procura exposições e programação cultural gratuita em La Candelaria.",
         "combinaCom": [
-          "museu-botero",
-          "la-candelaria"
+          "museu-botero"
         ]
       },
       "observacoes": []
@@ -2063,54 +1809,7 @@
         "paraQuem": "Para quem passa pelo Eje Ambiental e gosta de claustros coloniais históricos.",
         "combinaCom": [
           "eje-ambiental",
-          "museu-do-ouro",
-          "la-candelaria"
-        ]
-      },
-      "observacoes": []
-    },
-    {
-      "slug": "universidade-nacional-da-colombia",
-      "campos": {
-        "funcionando": {
-          "estado": "nao_encontrado"
-        },
-        "horario": {
-          "estado": "nao_encontrado"
-        },
-        "precoAdulto": {
-          "estado": "nao_encontrado"
-        },
-        "endereco": {
-          "estado": "nao_encontrado"
-        },
-        "reserva": {
-          "estado": "nao_encontrado"
-        },
-        "acesso": {
-          "estado": "nao_encontrado"
-        }
-      },
-      "editorial": {
-        "historia": [
-          {
-            "texto": "Principal universidade pública do país; seu brasão foi desenhado em 1937 e atualizado em 2016.",
-            "trecho": "Su escudo fue diseñado en 1937[25] y fue actualizado en 2016.[26]",
-            "url": "https://es.wikipedia.org/wiki/Universidad_Nacional_de_Colombia",
-            "consultadoEm": "2027-01-01"
-          }
-        ],
-        "oQueSeVe": [
-          {
-            "texto": "Campus amplo com edifícios acadêmicos, biblioteca, auditório e complexo de bem-estar universitário.",
-            "trecho": "la Biblioteca de la sede, que funciona en la antigua cafetería y fue recientemente remodelada; el edificio y la torre administrativa, donde funciona el gobierno de las facultades y la sede; el edificio de aulas; una serie de laboratorios y el Auditorio Hernando Patiño Cruz.",
-            "url": "https://es.wikipedia.org/wiki/Universidad_Nacional_de_Colombia",
-            "consultadoEm": "2027-01-01"
-          }
-        ],
-        "paraQuem": "Para quem visita o Museu Geológico Nacional ou se interessa por arquitetura universitária.",
-        "combinaCom": [
-          "museo-geologico-nacional-jose-royo-y-gomez"
+          "museu-do-ouro"
         ]
       },
       "observacoes": []
@@ -2148,7 +1847,6 @@
         ],
         "paraQuem": "Para quem quer entender a história urbana e social de Bogotá em La Candelaria.",
         "combinaCom": [
-          "la-candelaria",
           "plaza-de-bolivar",
           "museu-botero"
         ]
@@ -2193,7 +1891,6 @@
         "paraQuem": "Para quem visita o Museu do Ouro e tem curiosidade pelas esmeraldas colombianas.",
         "combinaCom": [
           "museu-do-ouro",
-          "edificio-avianca",
           "eje-ambiental"
         ]
       },
@@ -2331,8 +2028,7 @@
         ],
         "paraQuem": "Para quem caminha por La Candelaria e busca fachadas marcantes.",
         "combinaCom": [
-          "camarin-del-carmen",
-          "la-candelaria"
+          "camarin-del-carmen"
         ]
       },
       "observacoes": []
@@ -2425,9 +2121,7 @@
           }
         ],
         "paraQuem": "Para quem passeia por Chapinero e aprecia arquitetura neogótica.",
-        "combinaCom": [
-          "chapinero"
-        ]
+        "combinaCom": []
       },
       "observacoes": []
     },
@@ -2472,7 +2166,6 @@
         ],
         "paraQuem": "Para quem passeia por La Candelaria entre o Museu Botero e o Chorro de Quevedo.",
         "combinaCom": [
-          "la-candelaria",
           "chorro-de-quevedo",
           "museu-botero"
         ]
@@ -2612,8 +2305,7 @@
         ],
         "paraQuem": "Para quem visita a Plaza de Los Mártires e a arquitetura republicana do centro.",
         "combinaCom": [
-          "plaza-de-los-martires",
-          "parque-tercer-milenio"
+          "plaza-de-los-martires"
         ]
       },
       "observacoes": []
@@ -2651,8 +2343,7 @@
         ],
         "paraQuem": "Para quem explora o sul de La Candelaria e as igrejas coloniais mais antigas.",
         "combinaCom": [
-          "iglesia-de-san-agustin",
-          "la-candelaria"
+          "iglesia-de-san-agustin"
         ]
       },
       "observacoes": []
@@ -2786,7 +2477,6 @@
         ],
         "paraQuem": "Para quem explora a parte alta de La Candelaria e o bairro Egipto.",
         "combinaCom": [
-          "la-candelaria",
           "chorro-de-quevedo"
         ]
       },
@@ -2888,8 +2578,7 @@
         ],
         "paraQuem": "Essencial em Bogotá; ideal para dias claros e acessível de teleférico ou funicular.",
         "combinaCom": [
-          "quinta-de-bolivar",
-          "la-candelaria"
+          "quinta-de-bolivar"
         ]
       },
       "observacoes": []
@@ -2991,60 +2680,6 @@
         ]
       },
       "observacoes": []
-    },
-    {
-      "slug": "bd-bacata",
-      "campos": {
-        "funcionando": {
-          "estado": "nao_encontrado"
-        },
-        "horario": {
-          "estado": "nao_encontrado"
-        },
-        "precoAdulto": {
-          "estado": "nao_encontrado"
-        },
-        "endereco": {
-          "estado": "encontrado",
-          "valor": "Interseção da Carrera 5 com a Calle 19, centro de Bogotá",
-          "trecho": "El proyecto está ubicado en el centro de la ciudad en la intersección de la carrera 5 y la calle 19.",
-          "url": "https://es.wikipedia.org/wiki/BD_Bacat%C3%A1",
-          "consultadoEm": "2027-01-01"
-        },
-        "reserva": {
-          "estado": "nao_encontrado"
-        },
-        "acesso": {
-          "estado": "nao_encontrado"
-        }
-      },
-      "editorial": {
-        "historia": [
-          {
-            "texto": "Complexo arquitetônico composto por duas torres no centro de Bogotá: a mais alta com 67 andares e 216 metros, e a segunda com 56 andares e 167 metros.",
-            "trecho": "Está compuesto por dos torres: la más alta tiene 67 pisos y mide 216 metros, y la segunda, 56 pisos y 167 metros.[1][4][5][2]",
-            "url": "https://es.wikipedia.org/wiki/BD_Bacat%C3%A1",
-            "consultadoEm": "2027-01-01"
-          }
-        ],
-        "oQueSeVe": [
-          {
-            "texto": "As duas torres são conectadas por uma plataforma comercial no primeiro andar e por duas pontes de pedestres nos andares 14 e 25.",
-            "trecho": "Tiene conexión peatonal en el primer piso a través de la plataforma del centro comercial que es común para ambos edificios y adicionalmente se construyeron dos puentes peatonales en los pisos 14 y 25 de ambas torres.[13]",
-            "url": "https://es.wikipedia.org/wiki/BD_Bacat%C3%A1",
-            "consultadoEm": "2027-01-01"
-          }
-        ],
-        "paraQuem": "Para quem se interessa pela arquitetura contemporânea do centro de Bogotá.",
-        "combinaCom": [
-          "cinemateca-de-bogota",
-          "edificio-avianca",
-          "torre-colpatria"
-        ]
-      },
-      "observacoes": [
-        "A Wikipédia em espanhol registra que parte das obras (30%) ainda estava pendente no início de 2026."
-      ]
     },
     {
       "slug": "jardin-botanico-de-bogota-jose-celestino-mutis",
@@ -3171,186 +2806,7 @@
         ],
         "paraQuem": "Para quem gosta de caminhar em parques arborizados perto dos Cerros Orientales.",
         "combinaCom": [
-          "museu-nacional-da-colombia",
-          "chapinero"
-        ]
-      },
-      "observacoes": []
-    },
-    {
-      "slug": "parque-de-la-93",
-      "campos": {
-        "funcionando": {
-          "estado": "nao_encontrado"
-        },
-        "horario": {
-          "estado": "nao_encontrado"
-        },
-        "precoAdulto": {
-          "estado": "nao_encontrado"
-        },
-        "endereco": {
-          "estado": "nao_encontrado"
-        },
-        "reserva": {
-          "estado": "nao_encontrado"
-        },
-        "acesso": {
-          "estado": "nao_encontrado"
-        }
-      },
-      "editorial": {
-        "historia": [
-          {
-            "texto": "O parque atual foi revitalizado entre março e junho de 1995 pela Fundación Compartir, transformando um terreno degradado em um dos parques mais movimentados do norte de Bogotá.",
-            "trecho": "El actual se desarrolló entre marzo y junio de 1995.[2][3] Las obras de adecuación las realizó la Fundación Compartir, presidida por Pedro Gómez.[3]",
-            "url": "https://es.wikipedia.org/wiki/Parque_de_la_93",
-            "consultadoEm": "2027-01-01"
-          }
-        ],
-        "oQueSeVe": [
-          {
-            "texto": "Recebe exposições temporárias e, no Natal, ganha iluminação especial e uma grande árvore de Natal.",
-            "trecho": "The park also hosts temporary expositions. With Christmas, the park is decorated with lighting and a large Christmas tree is erected in the park.",
-            "url": "https://en.wikipedia.org/wiki/93_Park",
-            "consultadoEm": "2027-01-01"
-          }
-        ],
-        "paraQuem": "Para passear no norte de Bogotá com boa infraestrutura ao redor.",
-        "combinaCom": [
-          "museo-del-chico",
-          "parque-urbano-el-virrey",
-          "zona-rosa"
-        ]
-      },
-      "observacoes": []
-    },
-    {
-      "slug": "parque-urbano-el-virrey",
-      "campos": {
-        "funcionando": {
-          "estado": "nao_encontrado"
-        },
-        "horario": {
-          "estado": "nao_encontrado"
-        },
-        "precoAdulto": {
-          "estado": "nao_encontrado"
-        },
-        "endereco": {
-          "estado": "nao_encontrado"
-        },
-        "reserva": {
-          "estado": "nao_encontrado"
-        },
-        "acesso": {
-          "estado": "nao_encontrado"
-        }
-      },
-      "editorial": {
-        "historia": [
-          {
-            "texto": "Desde 2002 recebe anualmente no meio do ano o festival gastronômico Alimentarte e, desde 2006, integra a rota de iluminação natalina da cidade.",
-            "trecho": "Desda 2002, se realiza anualmente a mitad de año un festival gastronómico llamado \"Alimentarte\", promovido por la Fundación Corazón Verde. Desde 2006 también es una de las sedes utilizadas por el Distrito para ubicar parte de la iluminación navideña.",
-            "url": "https://es.wikipedia.org/wiki/Parque_urbano_El_Virrey",
-            "consultadoEm": "2027-01-01"
-          }
-        ],
-        "paraQuem": "Para caminhadas agradáveis e arborizadas perto da Zona Rosa e do norte de Chapinero.",
-        "combinaCom": [
-          "zona-rosa",
-          "parque-de-la-93"
-        ]
-      },
-      "observacoes": []
-    },
-    {
-      "slug": "parque-de-los-periodistas",
-      "campos": {
-        "funcionando": {
-          "estado": "nao_encontrado"
-        },
-        "horario": {
-          "estado": "nao_encontrado"
-        },
-        "precoAdulto": {
-          "estado": "nao_encontrado"
-        },
-        "endereco": {
-          "estado": "nao_encontrado"
-        },
-        "reserva": {
-          "estado": "nao_encontrado"
-        },
-        "acesso": {
-          "estado": "nao_encontrado"
-        }
-      },
-      "editorial": {
-        "historia": [
-          {
-            "texto": "A estátua original de Simón Bolívar ali instalada foi exibida por apenas um dia antes de ser transferida para Tunja.",
-            "trecho": "La estatua original de Simón Bolívar se exhibió solamente por un día y luego fue enviada y ubicada al Parque Próspero Pinzón en Tunja, para luego ser ubicada en la plaza Mayor de dicha ciudad.",
-            "url": "https://es.wikipedia.org/wiki/Parque_de_los_Periodistas",
-            "consultadoEm": "2027-01-01"
-          }
-        ],
-        "oQueSeVe": [
-          {
-            "texto": "Fica no encontro do Eje Ambiental com as ruas que sobem para La Candelaria e o Chorro de Quevedo.",
-            "trecho": "A few blocks east just past the Parque de los Periodistas the Eje Ambiental starts bending northwise, so leave the axis and turn south instead via one of the small streets that branch into the neighborhood and make your way up to Calle 12b and Carrera 2, el Chorro de Quevedo",
-            "url": "https://en.wikivoyage.org/wiki/Bogot%C3%A1",
-            "consultadoEm": "2027-01-01"
-          }
-        ],
-        "paraQuem": "Ponto de passagem natural ao caminhar pelo Eje Ambiental até La Candelaria.",
-        "combinaCom": [
-          "eje-ambiental",
-          "chorro-de-quevedo",
-          "museu-do-ouro"
-        ]
-      },
-      "observacoes": []
-    },
-    {
-      "slug": "parque-tercer-milenio",
-      "campos": {
-        "funcionando": {
-          "estado": "nao_encontrado"
-        },
-        "horario": {
-          "estado": "nao_encontrado"
-        },
-        "precoAdulto": {
-          "estado": "nao_encontrado"
-        },
-        "endereco": {
-          "estado": "encontrado",
-          "valor": "Entre as calles Sexta e Novena e entre a Carrera Décima e a Avenida Caracas, centro de Bogotá",
-          "trecho": "Se encuentra en la antigua zona de El Cartucho, entre las calles Sexta y Novena, y la carrera Décima y la avenida Caracas.",
-          "url": "https://es.wikipedia.org/wiki/Parque_Tercer_Milenio",
-          "consultadoEm": "2027-01-01"
-        },
-        "reserva": {
-          "estado": "nao_encontrado"
-        },
-        "acesso": {
-          "estado": "nao_encontrado"
-        }
-      },
-      "editorial": {
-        "historia": [
-          {
-            "texto": "Iniciado em 1998 como parte do plano de recuperação do centro de Bogotá no terreno do antigo setor de El Cartucho, junto à Plaza de Los Mártires e San Victorino.",
-            "trecho": "La construcción del parque forma parte de un plan de la ciudad por la recuperación del centro de Bogotá la cual comenzó en 1998. Su nombre provino de la necesidad de la construcción de una obra que marcara la bienvenida al nuevo milenio.",
-            "url": "https://es.wikipedia.org/wiki/Parque_Tercer_Milenio",
-            "consultadoEm": "2027-01-01"
-          }
-        ],
-        "paraQuem": "Para quem passa pelo eixo da Plaza de Los Mártires e Las Cruces.",
-        "combinaCom": [
-          "plaza-de-los-martires",
-          "las-cruces"
+          "museu-nacional-da-colombia"
         ]
       },
       "observacoes": []
@@ -3525,10 +2981,7 @@
           }
         ],
         "paraQuem": "Para quem busca uma trilha verde e urbana junto aos Cerros Orientales em Chapinero.",
-        "combinaCom": [
-          "chapinero",
-          "zona-rosa"
-        ]
+        "combinaCom": []
       },
       "observacoes": []
     },
@@ -3721,8 +3174,7 @@
         "paraQuem": "Para quem aprecia teatros históricos, música clássica e artes cênicas em La Candelaria.",
         "combinaCom": [
           "palacio-de-san-carlos",
-          "plaza-de-bolivar",
-          "la-candelaria"
+          "plaza-de-bolivar"
         ]
       },
       "observacoes": []
@@ -3862,8 +3314,7 @@
         ],
         "paraQuem": "Para quem busca teatro e programação cultural noturna em La Candelaria.",
         "combinaCom": [
-          "santuario-nuestra-senora-del-carmen",
-          "la-candelaria"
+          "santuario-nuestra-senora-del-carmen"
         ]
       },
       "observacoes": []
@@ -3954,45 +3405,6 @@
         "paraQuem": "Para interessados em história ferroviária e arquitetura republicana.",
         "combinaCom": [
           "plaza-de-los-martires"
-        ]
-      },
-      "observacoes": []
-    },
-    {
-      "slug": "edificio-avianca",
-      "campos": {
-        "funcionando": {
-          "estado": "nao_encontrado"
-        },
-        "horario": {
-          "estado": "nao_encontrado"
-        },
-        "precoAdulto": {
-          "estado": "nao_encontrado"
-        },
-        "endereco": {
-          "estado": "nao_encontrado"
-        },
-        "reserva": {
-          "estado": "nao_encontrado"
-        },
-        "acesso": {
-          "estado": "nao_encontrado"
-        }
-      },
-      "editorial": {
-        "historia": [
-          {
-            "texto": "Projetado em 1963 e construído entre 1966 e 1969 no terreno do antigo Hotel Regina, foi inaugurado no fim de 1969 como sede da companhia aérea Avianca.",
-            "trecho": "The design was completed in 1963, and construction took place between 1966 and 1969 on the former site of the demolished Hotel Regina. The building was inaugurated at the end of 1969 as the headquarters of the airline Avianca.",
-            "url": "https://en.wikipedia.org/wiki/Avianca_Building",
-            "consultadoEm": "2027-01-01"
-          }
-        ],
-        "paraQuem": "Marco da arquitetura moderna no centro, onde fica o Museu Internacional da Esmeralda.",
-        "combinaCom": [
-          "fundacion-museo-internacional-de-la-esmeralda",
-          "museu-do-ouro"
         ]
       },
       "observacoes": []

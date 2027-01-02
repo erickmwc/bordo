@@ -231,10 +231,7 @@
           }
         ],
         "paraQuem": "Excelente visita cultural para conhecer a ourivesaria quimbaya e a arquitetura de Salmona.",
-        "combinaCom": [
-          "parque-de-los-fundadores",
-          "parque-de-la-vida"
-        ]
+        "combinaCom": []
       },
       "observacoes": []
     },
@@ -510,84 +507,6 @@
       "observacoes": []
     },
     {
-      "slug": "nevado-el-cisne",
-      "campos": {
-        "funcionando": {
-          "estado": "nao_encontrado"
-        },
-        "horario": {
-          "estado": "nao_encontrado"
-        },
-        "precoAdulto": {
-          "estado": "nao_encontrado"
-        },
-        "endereco": {
-          "estado": "nao_encontrado"
-        },
-        "reserva": {
-          "estado": "nao_encontrado"
-        },
-        "acesso": {
-          "estado": "nao_encontrado"
-        }
-      },
-      "editorial": {
-        "historia": [
-          {
-            "texto": "Foi registrado como montanha nevada até a década de 1960, quando seus glaciares desapareceram.",
-            "trecho": "el Paramillo del Cisne fue reportado como nevado hasta la década de 1960, cuando sus glaciares desaparecieron",
-            "url": "https://es.wikipedia.org/wiki/Paramillo_el_Cisne",
-            "consultadoEm": "2027-01-01"
-          }
-        ],
-        "paraQuem": "Paisagem vulcânica visitada em roteiros pelos Andes centrais.",
-        "combinaCom": [
-          "nevado-del-ruiz",
-          "parque-nacional-natural-los-nevados"
-        ]
-      },
-      "observacoes": []
-    },
-    {
-      "slug": "parque-de-los-fundadores",
-      "campos": {
-        "funcionando": {
-          "estado": "nao_encontrado"
-        },
-        "horario": {
-          "estado": "nao_encontrado"
-        },
-        "precoAdulto": {
-          "estado": "nao_encontrado"
-        },
-        "endereco": {
-          "estado": "nao_encontrado"
-        },
-        "reserva": {
-          "estado": "nao_encontrado"
-        },
-        "acesso": {
-          "estado": "nao_encontrado"
-        }
-      },
-      "editorial": {
-        "historia": [
-          {
-            "texto": "Inaugurado entre 1963 e 1964 na comemoração do aniversário de fundação de Armenia, em homenagem aos fundadores da cidade.",
-            "trecho": "El parque se inauguró entre 1963 y 1964 como parte de la conmemoración de los 75 años de la fundación de la ciudad",
-            "url": "https://es.wikipedia.org/wiki/Parque_de_Los_Fundadores",
-            "consultadoEm": "2027-01-01"
-          }
-        ],
-        "paraQuem": "Praça tradicional de Armenia para caminhar com calma.",
-        "combinaCom": [
-          "parque-de-la-vida",
-          "museu-do-ouro-de-quimbaya"
-        ]
-      },
-      "observacoes": []
-    },
-    {
       "slug": "conservatorio-del-tolima",
       "campos": {
         "funcionando": {
@@ -620,8 +539,7 @@
         ],
         "paraQuem": "Símbolo da tradição musical de Ibagué, conhecida como capital musical da Colômbia.",
         "combinaCom": [
-          "museo-de-arte-del-tolima",
-          "plaza-bolivar"
+          "museo-de-arte-del-tolima"
         ]
       },
       "observacoes": []
@@ -659,8 +577,7 @@
         ],
         "paraQuem": "Para quem visita Ibagué e gosta de arte contemporânea e regional.",
         "combinaCom": [
-          "conservatorio-del-tolima",
-          "plaza-bolivar"
+          "conservatorio-del-tolima"
         ]
       },
       "observacoes": []
@@ -743,45 +660,6 @@
       "observacoes": []
     },
     {
-      "slug": "parque-de-la-vida",
-      "campos": {
-        "funcionando": {
-          "estado": "nao_encontrado"
-        },
-        "horario": {
-          "estado": "nao_encontrado"
-        },
-        "precoAdulto": {
-          "estado": "nao_encontrado"
-        },
-        "endereco": {
-          "estado": "nao_encontrado"
-        },
-        "reserva": {
-          "estado": "nao_encontrado"
-        },
-        "acesso": {
-          "estado": "nao_encontrado"
-        }
-      },
-      "editorial": {
-        "oQueSeVe": [
-          {
-            "texto": "Parque arborizado no norte de Armenia com lago e pequena queda d'água.",
-            "trecho": "Parque de la Vida located in the north of Armenia with a lake and a water cascade.",
-            "url": "https://en.wikivoyage.org/wiki/Armenia_(Colombia)",
-            "consultadoEm": "2027-01-01"
-          }
-        ],
-        "paraQuem": "Bom lugar para caminhada tranquila ao ar livre em Armenia.",
-        "combinaCom": [
-          "parque-de-los-fundadores",
-          "museu-do-ouro-de-quimbaya"
-        ]
-      },
-      "observacoes": []
-    },
-    {
       "slug": "cerro-bravo",
       "campos": {
         "funcionando": {
@@ -855,45 +733,6 @@
         "combinaCom": [
           "canon-del-combeima",
           "nevado-del-tolima"
-        ]
-      },
-      "observacoes": []
-    },
-    {
-      "slug": "plaza-bolivar",
-      "campos": {
-        "funcionando": {
-          "estado": "nao_encontrado"
-        },
-        "horario": {
-          "estado": "nao_encontrado"
-        },
-        "precoAdulto": {
-          "estado": "nao_encontrado"
-        },
-        "endereco": {
-          "estado": "nao_encontrado"
-        },
-        "reserva": {
-          "estado": "nao_encontrado"
-        },
-        "acesso": {
-          "estado": "nao_encontrado"
-        }
-      },
-      "editorial": {
-        "oQueSeVe": [
-          {
-            "texto": "Praça central de Ibagué próxima a edifícios históricos e mirantes do centro.",
-            "trecho": "It's just round the corner from Plaza Bolívar.",
-            "url": "https://en.wikivoyage.org/wiki/Ibagu%C3%A9",
-            "consultadoEm": "2027-01-01"
-          }
-        ],
-        "paraQuem": "Ponto de partida natural para explorar o centro de Ibagué.",
-        "combinaCom": [
-          "conservatorio-del-tolima",
-          "museo-de-arte-del-tolima"
         ]
       },
       "observacoes": []

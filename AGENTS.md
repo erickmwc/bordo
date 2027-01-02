@@ -55,15 +55,26 @@ Decisão do dono em 01/01/2027. Vale para guia básico e completo.
 **Como buscar e filtrar:**
 
 1. **Busca larga, sem limite** de consultas nem de lugares. Número redondo não é meta.
-2. **Primeira passada:** separe da lista tudo o que um viajante poderia querer ver, com festas, trilhas e vilas que o programa não acha.
-3. **Segunda passada, o filtro:** tire repetido, fechado, prédio comum, comércio e o que ninguém sairia do caminho para ver. Lugar secundário que vale a visita fica, com texto curto.
+2. **Primeira passada:** separe da lista tudo o que um viajante poderia querer ver, com festas e trilhas que o programa não acha.
+3. **Segunda passada, o filtro:** aplique a seção "O que entra no guia básico" e tire repetido, fechado, prédio comum, comércio e o que ninguém sairia do caminho para ver. Lugar secundário que vale a visita fica, com texto curto.
 4. Rode a conferência da próxima seção até dar 0 por resolver.
+
+## O que entra no guia básico
+
+Decisão do dono em 02/01/2027, depois de achar Santa Marta e Minca na Colômbia sem história nem nada para ver. **Cada lugar é um ponto específico:** dá para dizer, com fonte, o que se vê ali e por que vale a parada.
+
+- **Não entram:** bairro, cidade inteira, povoado, rua comercial, praça ou parque comum, região, serra inteira. Entre pelas atrações: no lugar de "San Telmo", o mercado; no lugar de "Minca", a cachoeira, se houver fonte.
+- **Ilha e praia** só com algo próprio: recife, fauna, ruína, formação rara ou fama que a fonte confirme. "Areia branca e águas calmas" não basta.
+- **Exceção:** centro histórico ou povoado que é, ele mesmo, a atração (Patrimônio Mundial, cidade murada, vila fantasma, ofício que se vê na rua). Escreva em `porqueEntra`, no lugar do guia, o que se vê, numa frase curta. Na dúvida, não entra.
+- **Nunca escreva texto de enchimento**, como "atrativo descrito na fonte consultada", nem cole como prova um trecho que não fala do lugar. Sem texto de verdade, o lugar fica de fora: conhecido vai para `faltaram.json`, secundário para `recusados.json`.
+
+O `country:build` recusa a montagem quando acha texto vazio (em qualquer guia) ou lugar genérico sem `porqueEntra` (no básico). Para tirar lugares de um guia já montado: `pnpm coleta:tirar <CC> --lista <arquivo.json>`.
 
 ## Nenhum lugar conhecido some calado
 
 Logo depois de escolher, e antes de tirar a região do `descobertos.json`, rode `pnpm coleta:cobertura <CC> --regiao <id>`. Ele compara a sua escolha com os lugares mais citados e termina com erro enquanto houver algum por resolver:
 
-- **Por decidir:** inclua em `candidatos.json` ou escreva o motivo em `recusados.json`. Lugar que um viajante visitaria entra, mesmo que o texto fique curto. Um motivo pode valer para vários: `{ "slugs": ["a", "b"], "motivo": "bairro residencial, sem atração" }`. Nunca recuse só para zerar a lista.
+- **Por decidir:** inclua em `candidatos.json` ou escreva o motivo em `recusados.json`. Lugar específico que um viajante visitaria entra, mesmo que o texto fique curto; bairro, cidade e povoado saem com um motivo só, todos juntos. Um motivo pode valer para vários: `{ "slugs": ["a", "b"], "motivo": "bairro residencial, sem atração" }`. Nunca recuse só para zerar a lista.
 - **Fora da cerca:** se forem vários da mesma cidade, ela faltou em `cidades`, no `regioes.json`. Acrescente-a e peça a lista de novo.
 - **Sem fonte:** lugar que caiu por falta de página precisa de 3 sites diferentes tentados, anotados em `"tentou": ["https://...", ...]` no `faltaram.json`. Comece pelos endereços que o programa mostra; depois, turismo oficial da cidade, prefeitura, museu ou parque. Achou fonte, o lugar volta para `candidatos.json`.
 

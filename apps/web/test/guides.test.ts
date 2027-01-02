@@ -254,7 +254,7 @@ describe('Guia de Malta', () => {
     );
     expect(new Set(guide.places.map((p) => p.slug)).size).toBe(guide.places.length);
     const photos = guide.places.flatMap((p) => (p.photoUrl ? [p.photoUrl] : []));
-    expect(photos.length).toBeGreaterThan(40);
+    expect(photos.length).toBeGreaterThan(35);
     expect(new Set(photos).size).toBe(photos.length);
   });
 
