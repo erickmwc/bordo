@@ -2,11 +2,11 @@
   "pais": "PL",
   "atualizadoEm": "2027-01-02",
   "resumo": {
-    "abriu": 624,
+    "abriu": 622,
     "vazia": 0,
     "recusada": 12,
     "bloqueada": 0,
-    "falhou": 40
+    "falhou": 38
   },
   "paginas": [
     {
@@ -1057,7 +1057,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 7174,
+      "caracteres": 7180,
       "final": "https://teatrwkrakowie.pl/",
       "data": "2027-01-02"
     },
@@ -1420,8 +1420,10 @@
       "slug": "cracovia-cricoteka",
       "url": "http://www.cricoteka.pl/",
       "tipo": "oficial",
-      "estado": "falhou",
-      "motivo": "falha de conexão: fetch failed other side closed UND_ERR_SOCKET",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4564,
+      "final": "https://cricoteka.pl/pl/",
       "data": "2027-01-02"
     },
     {
@@ -1492,8 +1494,9 @@
       "slug": "cracovia-museu-fotografia",
       "url": "https://mufo.krakow.pl/",
       "tipo": "oficial",
-      "estado": "falhou",
-      "motivo": "o site demorou demais para responder",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6363,
       "data": "2027-01-02"
     },
     {
@@ -1653,7 +1656,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 13386,
+      "caracteres": 13403,
       "data": "2027-01-02"
     },
     {
@@ -1688,7 +1691,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 13386,
+      "caracteres": 13403,
       "data": "2027-01-02"
     },
     {
@@ -1722,7 +1725,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 13386,
+      "caracteres": 13403,
       "data": "2027-01-02"
     },
     {
@@ -2298,8 +2301,10 @@
       "slug": "ciezkowice-cidade-de-pedra",
       "url": "http://tubijesercepogorza.pl/",
       "tipo": "oficial",
-      "estado": "falhou",
-      "motivo": "o site demorou demais para responder",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5549,
+      "final": "https://tubijesercepogorza.pl/",
       "data": "2027-01-02"
     },
     {
@@ -2825,9 +2830,8 @@
       "slug": "chabowka-museu-trens",
       "url": "http://skansenchabowka.pl/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 3050,
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2027-01-02"
     },
     {
@@ -4175,7 +4179,7 @@
       "url": "https://www.sztolnialuiza.pl/index.php/pl/",
       "tipo": "oficial",
       "estado": "falhou",
-      "motivo": "falha de conexão: fetch failed 00DD534D507F0000:error:0A000458:SSL routines:ssl3_read_bytes:tlsv1 unrecognized name:../deps/openssl/openss",
+      "motivo": "falha de conexão: fetch failed 00DDF438A77F0000:error:0A000458:SSL routines:ssl3_read_bytes:tlsv1 unrecognized name:../deps/openssl/openss",
       "data": "2027-01-02"
     },
     {
@@ -4836,7 +4840,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 5130,
+      "caracteres": 5128,
       "data": "2027-01-02"
     },
     {
@@ -5220,7 +5224,7 @@
       "tipo": "turismo_publico",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 13386,
+      "caracteres": 13403,
       "data": "2027-01-02"
     },
     {
@@ -5593,43 +5597,6 @@
       "data": "2027-01-02"
     },
     {
-      "slug": "bytom-museu-alta-silesia",
-      "url": "http://muzeum.bytom.pl/",
-      "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 20040,
-      "final": "https://muzeum.bytom.pl/",
-      "data": "2027-01-02"
-    },
-    {
-      "slug": "bytom-museu-alta-silesia",
-      "url": "https://pl.wikipedia.org/wiki/Muzeum_G%C3%B3rno%C5%9Bl%C4%85skie_w_Bytomiu",
-      "tipo": "outra",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 43010,
-      "data": "2027-01-02"
-    },
-    {
-      "slug": "bytom-museu-alta-silesia",
-      "url": "https://pl.wikipedia.org/wiki/Budynek_starostwa_powiatowego_w_Bytomiu",
-      "tipo": "outra",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 7792,
-      "data": "2027-01-02"
-    },
-    {
-      "slug": "bytom-museu-alta-silesia",
-      "url": "https://en.wikivoyage.org/wiki/Bytom",
-      "tipo": "outra",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 11797,
-      "data": "2027-01-02"
-    },
-    {
       "slug": "bytom-usina-szombierki",
       "url": "http://www.ecszombierki.pl/",
       "tipo": "oficial",
@@ -5998,7 +5965,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 5440,
+      "caracteres": 5439,
       "final": "https://www.kielcekatedra.pl",
       "data": "2027-01-02"
     },
