@@ -140,14 +140,6 @@
           "margemKm": 5,
           "divisao": "Кърджали"
         },
-        "Koprivshtitsa (Smolyan)": {
-          "caixas": [
-            [42.5502, 24.2817, 42.6963, 24.4834]
-          ],
-          "margemKm": 5,
-          "isolada": true,
-          "divisao": "Софийска"
-        },
         "Smolyan": {
           "caixas": [
             [41.5754, 24.7127, 41.5754, 24.7127]
@@ -217,6 +209,14 @@
           ],
           "margemKm": 5,
           "divisao": "Стара Загора"
+        },
+        "Koprivshtitsa (Veliko Tarnovo)": {
+          "caixas": [
+            [42.5502, 24.2817, 42.6963, 24.4834]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Софийска"
         },
         "Lovech (Veliko Tarnovo)": {
           "caixas": [
@@ -324,7 +324,7 @@
       },
       "semCerca": []
     },
-    "mar-negro-norte": {
+    "mar-negro": {
       "vaoKm": 13.4,
       "cidades": {
         "Balchik (Varna)": {
@@ -333,6 +333,13 @@
           ],
           "margemKm": 5,
           "divisao": "Добрич"
+        },
+        "Burgas (Varna)": {
+          "caixas": [
+            [42.2956, 27.2089, 42.713, 27.5705]
+          ],
+          "margemKm": 5,
+          "divisao": "Бургас"
         },
         "Kavarna (Varna)": {
           "caixas": [
@@ -349,6 +356,27 @@
           "isolada": true,
           "divisao": "Шумен"
         },
+        "Malko Tarnovo (Varna)": {
+          "caixas": [
+            [41.9044, 27.2562, 42.2058, 27.8374]
+          ],
+          "margemKm": 5,
+          "divisao": "Бургас"
+        },
+        "Nesebar (Varna)": {
+          "caixas": [
+            [42.6357, 27.5767, 42.8895, 27.9019]
+          ],
+          "margemKm": 5,
+          "divisao": "Бургас"
+        },
+        "Pomorie (Varna)": {
+          "caixas": [
+            [42.5505, 27.4187, 42.8988, 27.6686]
+          ],
+          "margemKm": 5,
+          "divisao": "Бургас"
+        },
         "Shumen (Varna)": {
           "caixas": [
             [43.1028, 26.7311, 43.434, 27.2136]
@@ -356,6 +384,21 @@
           "margemKm": 5,
           "isolada": true,
           "divisao": "Шумен"
+        },
+        "Sinemorets (Varna)": {
+          "caixas": [
+            [42.061, 27.9761, 42.0611, 27.9762]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Бургас"
+        },
+        "Sozopol (Varna)": {
+          "caixas": [
+            [42.1777, 27.2817, 42.4636, 27.7353]
+          ],
+          "margemKm": 5,
+          "divisao": "Бургас"
         },
         "Varna": {
           "caixas": [
@@ -374,57 +417,7 @@
         }
       },
       "semCerca": [
-        "Golden Sands"
-      ]
-    },
-    "mar-negro-sul": {
-      "vaoKm": 11.5,
-      "cidades": {
-        "Burgas": {
-          "caixas": [
-            [42.2956, 27.2089, 42.713, 27.5705]
-          ],
-          "margemKm": 5,
-          "divisao": "Бургас"
-        },
-        "Malko Tarnovo (Burgas)": {
-          "caixas": [
-            [41.9044, 27.2562, 42.2058, 27.8374]
-          ],
-          "margemKm": 5,
-          "divisao": "Бургас"
-        },
-        "Nesebar (Burgas)": {
-          "caixas": [
-            [42.6357, 27.5767, 42.8895, 27.9019]
-          ],
-          "margemKm": 5,
-          "divisao": "Бургас"
-        },
-        "Pomorie (Burgas)": {
-          "caixas": [
-            [42.5505, 27.4187, 42.8988, 27.6686]
-          ],
-          "margemKm": 5,
-          "divisao": "Бургас"
-        },
-        "Sinemorets (Burgas)": {
-          "caixas": [
-            [42.061, 27.9761, 42.0611, 27.9762]
-          ],
-          "margemKm": 10,
-          "soPonto": true,
-          "divisao": "Бургас"
-        },
-        "Sozopol (Burgas)": {
-          "caixas": [
-            [42.1777, 27.2817, 42.4636, 27.7353]
-          ],
-          "margemKm": 5,
-          "divisao": "Бургас"
-        }
-      },
-      "semCerca": [
+        "Golden Sands",
         "Sunny Beach"
       ]
     }
