@@ -2,11 +2,11 @@
   "pais": "SK",
   "atualizadoEm": "2027-01-02",
   "resumo": {
-    "abriu": 693,
+    "abriu": 692,
     "vazia": 1,
     "recusada": 10,
     "bloqueada": 0,
-    "falhou": 21
+    "falhou": 22
   },
   "paginas": [
     {
@@ -5613,7 +5613,7 @@
       "url": "http://www.regiontirnavia.sk/co-robit-a-vidiet/top-atrakcie/mestska-veza",
       "tipo": "oficial",
       "estado": "falhou",
-      "motivo": "o site demorou demais para responder",
+      "motivo": "o endereço do site não foi encontrado",
       "data": "2027-01-02"
     },
     {
@@ -6159,9 +6159,8 @@
       "slug": "vhu-vojenske-historicke-muzeum-piestany",
       "url": "https://www.vhu.sk/zakladne-informacie-o-vhm/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 8577,
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2027-01-02"
     },
     {
@@ -6241,7 +6240,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 9631,
+      "caracteres": 9633,
       "data": "2027-01-02"
     },
     {
