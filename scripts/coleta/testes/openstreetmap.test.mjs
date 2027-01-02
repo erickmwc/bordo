@@ -49,3 +49,15 @@ test('acha as opções de cada lugar, as mais próximas primeiro, sem parada de 
   assert.equal(achadas.get('sal-rei')[0].nomeIgual, true);
   assert.deepEqual(achadas.get('nada'), []);
 });
+
+test('com raio, o homônimo longe não entra; lugar sem posição continua vendo todos', () => {
+  const registro = (id, lat) => ({ id, nomes: ['Sal Rei'], lat, lng: -23.5, categoria: 'town' });
+  const registros = [registro('node/1', 14.901), registro('node/2', 16)];
+  const buscar = (lugar) =>
+    opcoesDoOpenStreetMap([lugar], registros, { pais: 'CV', raioKm: 15 })
+      .get(lugar.slug)
+      .map((o) => o.id);
+  const lugar = { slug: 'sal-rei', name: 'Sal Rei', localName: 'Sal Rei', category: 'village' };
+  assert.deepEqual(buscar({ ...lugar, lat: 14.9, lng: -23.5 }), ['node/1']);
+  assert.equal(buscar({ ...lugar, lat: null, lng: null }).length, 2);
+});

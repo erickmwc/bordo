@@ -169,6 +169,8 @@ const daOverture = (registro) => ({
 
 /** Em volta de cada cidade, em graus (perto de 35 km): pega os passeios de um dia */
 const MARGEM_DA_CIDADE = 0.35;
+/** Nesta etapa o mapa só confere o ponto: o homônimo longe não serve e fazia a Polônia passar de 3 horas */
+const RAIO_DO_MAPA_KM = 15;
 
 /** Caixas das cidades cercadas e das ajustadas à mão, de todas as regiões ou de uma. */
 function caixasDasCidades(pais, regiao) {
@@ -498,7 +500,10 @@ async function main(argv) {
   // O OpenStreetMap só ajuda a conferir a posição: não põe lugar na lista
   try {
     const doMapa = await mapaDasAreas(areas, cache);
-    const opcoesDoMapa = opcoesDoOpenStreetMap(lista.lugares, doMapa, { pais });
+    const opcoesDoMapa = opcoesDoOpenStreetMap(lista.lugares, doMapa, {
+      pais,
+      raioKm: RAIO_DO_MAPA_KM,
+    });
     for (const l of lista.lugares) l.opcoesDePosicao.push(...opcoesDoMapa.get(l.slug));
     console.log(`openstreetmap: ${doMapa.length} registro(s) com nome na área`);
   } catch (erro) {

@@ -148,7 +148,7 @@ const palavrasProprias = (nome) => {
  * Registros com o nome de cada lugar, já no formato de `opcoesDePosicao`: os mais próximos quando o
  * lugar tem posição. Devolve um `Map` de slug para lista.
  */
-export function opcoesDoOpenStreetMap(lugares, registros, { pais }) {
+export function opcoesDoOpenStreetMap(lugares, registros, { pais, raioKm = Infinity }) {
   const porPalavra = new Map();
   for (const registro of registros) {
     if (NAO_E_O_LUGAR.has(registro.categoria)) continue;
@@ -161,8 +161,22 @@ export function opcoesDoOpenStreetMap(lugares, registros, { pais }) {
   return new Map(
     lugares.map((lugar) => {
       const palavras = new Set(nomesDoLugar(lugar).flatMap(palavrasProprias));
-      const possiveis = new Set([...palavras].flatMap((p) => porPalavra.get(p) ?? []));
       const temPosicao = Number.isFinite(lugar.lat);
+      const graus = temPosicao ? raioKm / 111 : Infinity;
+      const grausLng = graus / Math.cos(((lugar.lat ?? 0) * Math.PI) / 180);
+      // Palavra comum ("kościół") está em milhares de registros: a posição corta antes do nome
+      const possiveis = new Set();
+      for (const palavra of palavras) {
+        for (const r of porPalavra.get(palavra) ?? []) {
+          if (graus === Infinity) possiveis.add(r);
+          else if (
+            Math.abs(r.lat - lugar.lat) <= graus &&
+            Math.abs(r.lng - lugar.lng) <= grausLng
+          ) {
+            possiveis.add(r);
+          }
+        }
+      }
       const opcoes = [...possiveis]
         .flatMap(({ nomes, ...registro }) => {
           const [melhor] = nomes
