@@ -25,6 +25,8 @@ IS: 58 lugar(es) no guia, 0 negado(s), 0 para conferir.
 ## identidade: ok
 
 ```
+  posição CONFIRMADA: openstreetmap e overture:meta, a 10 m uma da outra
+  4 opção(ões), 4 com o mesmo nome
   ATENÇÃO: opções de mesmo nome a até 61 km uma da outra
 
 faxi (Faxi)
@@ -238,7 +240,6 @@ honnunarsafn-islands (Hönnunarsafn Íslands)
   posição CONFIRMADA: overture:meta e wikipedia:en, a 15 m uma da outra
   3 opção(ões), 3 com o mesmo nome
   site citado: honnunarsafn.is
-  artigo preenchido: "Icelandic Museum of Design and Applied Art" (en)
 
 hafnarborg (Hafnarborg)
   posição CONFIRMADA: overture:meta e wikidata, a 9 m uma da outra
@@ -284,17 +285,16 @@ laugarvatn-fontana (Laugarvatn Fontana)
   posição em dúvida: sem duas origens independentes de acordo
   3 opção(ões), 1 com o mesmo nome
   site citado: fontana.is
+  a posição que já estava preenchida foi mantida
 
 gudlaug (Guðlaug)
   posição CONFIRMADA: openstreetmap e overture:meta, a 7 m uma da outra
   2 opção(ões), 2 com o mesmo nome
-  posição preenchida: 64.31702, -22.059873
 
 brimketill (Brimketill)
   posição CONFIRMADA: openstreetmap e overture:meta, a 126 m uma da outra
   4 opção(ões), 4 com o mesmo nome
   ATENÇÃO: opções de mesmo nome a até 2 km uma da outra
-  posição preenchida: 63.819351, -22.606045
 
 ljosanott (Ljósanótt)
   posição em dúvida: sem duas origens independentes de acordo
@@ -396,11 +396,11 @@ confirmada  bruarfoss | openstreetmap e overture:meta concordam, a 10 m
 confirmada  faxi | openstreetmap e wikidata concordam, a 12 m
 REPROVADA   skalholtskirkja | mesmo ponto de: concertos-de-verao-skalholt
 confirmada  laugarvatnshellar | overture:meta e wikidata concordam, a 90 m
-em dúvida   secret-lagoon | overture:meta põe "Secret Lagoon" longe, a 965 m
+em dúvida   secret-lagoon | wikidata põe "Secret Lagoon" longe, a 965 m
 confirmada  kerid | openstreetmap e wikidata concordam, a 6 m
 confirmada  reykjadalur | openstreetmap e wikidata concordam, a 530 m
 confirmada  the-geothermal-park-hveragerdi | openstreetmap e overture:meta concordam, a 75 m
-REPROVADA   urridafoss | ponto arredondado: só 3 casa(s) decimal(is)
+confirmada  urridafoss | overture:meta e wikipedia:en concordam, a 14 m
 confirmada  the-bobby-fischer-center | wikidata e wikivoyage:en concordam, a 16 m
 confirmada  floi-nature-reserve | overture:meta e wikidata concordam, a 397 m
 confirmada  byggdasafn-arnesinga | overture:microsoft e wikidata concordam, a 151 m
@@ -429,20 +429,20 @@ confirmada  glymur | openstreetmap e wikipedia:is concordam, a 110 m
 confirmada  war-and-peace-museum | openstreetmap e overture:meta concordam, a 9 m
 confirmada  akranesviti | openstreetmap e wikidata concordam, a 15 m
 confirmada  akranes-folk-museum | overture:meta e wikidata concordam, a 32 m
-em dúvida   esja | openstreetmap põe "Esja" longe, a 1,7 km
+em dúvida   esja | wikipedia:en põe "Esja" longe, a 1,3 km
 confirmada  alafoss | openstreetmap e wikidata concordam, a 7 m
 confirmada  gljufrasteinn | overture:meta e wikidata concordam, a 16 m
 confirmada  bessastadir | openstreetmap e wikidata concordam, a 34 m
 confirmada  honnunarsafn-islands | overture:meta e wikipedia:en concordam, a 15 m
 confirmada  hafnarborg | overture:meta e wikidata concordam, a 9 m
-em dúvida   byggdasafn-hafnarfjardar | overture:meta põe "Byggðasafn Hafnarfjarðar" longe, a 377 m
+em dúvida   byggdasafn-hafnarfjardar | wikivoyage:en põe "Hafnarfjörður Museum" longe, a 377 m
 confirmada  hellisgerdi | openstreetmap e wikidata concordam, a 10 m
 confirmada  kopavogskirkja | openstreetmap e wikipedia:is concordam, a 2 m
 confirmada  natturufraedistofa-kopavogs | overture:meta e wikidata concordam, a 6 m
 confirmada  gerdarsafn | openstreetmap e overture:meta concordam, a 9 m
 confirmada  sky-lagoon | overture:microsoft e wikidata concordam, a 25 m
 confirmada  grotta | wikipedia:en e wikivoyage:it concordam, a 10 m
-em dúvida   laugarvatn-fontana | sem posição: sem duas origens independentes de acordo
+em dúvida   laugarvatn-fontana | só a própria fonte da posição a apoia (overture:microsoft)
 confirmada  gudlaug | openstreetmap e overture:meta concordam, a 7 m
 confirmada  brimketill | openstreetmap e overture:meta concordam, a 126 m
 REPROVADA   ljosanott | mesmo ponto de: duus-safnahus
@@ -451,8 +451,8 @@ REPROVADA   concertos-de-verao-skalholt | mesmo ponto de: skalholtskirkja
 em dúvida   irskir-dagar | nenhuma origem tem este nome por perto
 em dúvida   blomstrandi-dagar | nenhuma origem tem este nome por perto
 
-120 lugar(es) em candidatos.json: 86 confirmada(s), 0 provável(is), 16 em dúvida, 18 reprovada(s).
-Confirmadas mais prováveis entre os escolhidos para o guia: 86 de 120 (71,6%). Passa no mínimo de 70%.
+120 lugar(es) em candidatos.json: 87 confirmada(s), 0 provável(is), 16 em dúvida, 17 reprovada(s).
+Confirmadas mais prováveis entre os escolhidos para o guia: 87 de 120 (72,5%). Passa no mínimo de 70%.
 ```
 
 ## baixar: ok
@@ -460,19 +460,17 @@ Confirmadas mais prováveis entre os escolhidos para o guia: 86 de 120 (71,6%). 
 ```
 abriu                               ingvellir  https://pt.wikipedia.org/wiki/%C3%9Eingvellir
 abriu                               ingvellir  https://is.wikipedia.org/wiki/%C3%9Eingvellir
-abriu                               silfra  https://en.wikipedia.org/wiki/Silfra
 abriu                               ingvellir  https://it.wikivoyage.org/wiki/Bl%C3%A1sk%C3%B3gabygg%C3%B0
 abriu                               geysir-2  https://it.wikivoyage.org/wiki/Bl%C3%A1sk%C3%B3gabygg%C3%B0
 abriu                               gullfoss  https://it.wikivoyage.org/wiki/Bl%C3%A1sk%C3%B3gabygg%C3%B0
 abriu                               skalholtskirkja  https://it.wikivoyage.org/wiki/Bl%C3%A1sk%C3%B3gabygg%C3%B0
-abriu                               silfra  https://is.wikipedia.org/wiki/Silfra
+abriu                               silfra  https://en.wikipedia.org/wiki/Silfra
 abriu                               ingvellir  https://www.thingvellir.is/en
+abriu                               silfra  https://de.wikivoyage.org/wiki/%C3%9Eingvellir-Nationalpark
+abriu                               silfra  https://is.wikipedia.org/wiki/Silfra
 abriu                               silfra  https://it.wikivoyage.org/wiki/Parco_nazionale_%C3%9Eingvellir
 abriu                               geysir-2  https://en.wikipedia.org/wiki/Geysir
-abriu                               silfra  https://de.wikivoyage.org/wiki/%C3%9Eingvellir-Nationalpark
 abriu                               geysir-2  https://is.wikipedia.org/wiki/Geysir
-abriu                               floi-nature-reserve  https://it.wikivoyage.org/wiki/Islanda_meridionale
-abriu                               gullfoss  https://en.wikipedia.org/wiki/Gullfoss
 abriu                               reykjanesviti  https://de.wikivoyage.org/wiki/Reykjanes
 abriu                               gunnuhver  https://de.wikivoyage.org/wiki/Reykjanes
 abriu                               bru-milli-heimsalfa  https://de.wikivoyage.org/wiki/Reykjanes
@@ -480,67 +478,69 @@ abriu                               seltun  https://de.wikivoyage.org/wiki/Reykj
 abriu                               kleifarvatn  https://de.wikivoyage.org/wiki/Reykjanes
 abriu                               stekkjarkot  https://de.wikivoyage.org/wiki/Reykjanes
 abriu                               hvalsneskirkja  https://de.wikivoyage.org/wiki/Reykjanes
-abriu                               gullfoss  https://is.wikipedia.org/wiki/Gullfoss
-abriu                               valahnukur  https://it.wikivoyage.org/wiki/Reykjanesb%C3%A6r
-abriu                               the-icelandic-museum-of-rock-n-roll  https://it.wikivoyage.org/wiki/Reykjanesb%C3%A6r
-abriu                               faxi  https://en.wikipedia.org/wiki/Faxi
+abriu                               floi-nature-reserve  https://it.wikivoyage.org/wiki/Islanda_meridionale
+abriu                               gullfoss  https://en.wikipedia.org/wiki/Gullfoss
 abriu                               viking-world  https://de.wikivoyage.org/wiki/Keflav%C3%ADk
 abriu                               stekkjarkot  https://de.wikivoyage.org/wiki/Keflav%C3%ADk
+abriu                               gullfoss  https://is.wikipedia.org/wiki/Gullfoss
+abriu                               faxi  https://en.wikipedia.org/wiki/Faxi
+abriu                               valahnukur  https://it.wikivoyage.org/wiki/Reykjanesb%C3%A6r
+abriu                               the-icelandic-museum-of-rock-n-roll  https://it.wikivoyage.org/wiki/Reykjanesb%C3%A6r
+abriu                               gardskagaviti  https://de.wikivoyage.org/wiki/Gar%C3%B0ur
 abriu                               bruarfoss  https://is.wikipedia.org/wiki/Br%C3%BAarfoss_(Br%C3%BAar%C3%A1)
 abriu                               phare-de-hopsnes  https://it.wikivoyage.org/wiki/Grindav%C3%ADk
 abriu                               skalholtskirkja  https://en.wikipedia.org/wiki/Sk%C3%A1lholt_Cathedral
-abriu                               gardskagaviti  https://de.wikivoyage.org/wiki/Gar%C3%B0ur
-abriu                               faxi  https://is.wikipedia.org/wiki/Faxi_(foss)
-abriu                               kerid  https://en.wikipedia.org/wiki/Keri%C3%B0
-abriu                               sky-lagoon  https://it.wikivoyage.org/wiki/K%C3%B3pavogur
 abriu                               hvalsneskirkja  https://de.wikivoyage.org/wiki/Sandger%C3%B0i
+abriu                               faxi  https://is.wikipedia.org/wiki/Faxi_(foss)
+abriu                               sky-lagoon  https://it.wikivoyage.org/wiki/K%C3%B3pavogur
+abriu                               kerid  https://en.wikipedia.org/wiki/Keri%C3%B0
+abriu                               bessastadir  https://de.wikivoyage.org/wiki/Gar%C3%B0ab%C3%A6r
+abriu                               honnunarsafn-islands  https://de.wikivoyage.org/wiki/Gar%C3%B0ab%C3%A6r
 abriu                               skalholtskirkja  https://is.wikipedia.org/wiki/Sk%C3%A1lholtskirkja
 abriu                               grotta  https://it.wikivoyage.org/wiki/Reykjav%C3%ADk
 abriu                               urridafoss  https://en.wikipedia.org/wiki/Urri%C3%B0afoss
-abriu                               bessastadir  https://de.wikivoyage.org/wiki/Gar%C3%B0ab%C3%A6r
-abriu                               honnunarsafn-islands  https://de.wikivoyage.org/wiki/Gar%C3%B0ab%C3%A6r
 abriu                               geysir-2  http://www.geysir.com/
-abriu                               laugarvatnshellar  https://is.wikipedia.org/wiki/Laugarvatnshellar
-abriu                               the-bobby-fischer-center  https://en.wikipedia.org/wiki/Bobby_Fischer_Center
 abriu                               hafnarborg  https://de.wikivoyage.org/wiki/Hafnarfj%C3%B6r%C3%B0ur
 abriu                               byggdasafn-hafnarfjardar  https://de.wikivoyage.org/wiki/Hafnarfj%C3%B6r%C3%B0ur
-abriu                               kerid  https://is.wikipedia.org/wiki/Keri%C3%B0
+abriu                               laugarvatnshellar  https://is.wikipedia.org/wiki/Laugarvatnshellar
+abriu                               the-bobby-fischer-center  https://en.wikipedia.org/wiki/Bobby_Fischer_Center
 abriu                               gullfoss  https://gullfoss.is/
-abriu                               floi-nature-reserve  https://en.wikipedia.org/wiki/Fl%C3%B3i_Nature_Reserve
+abriu                               bruarfoss  https://guidetoiceland.is/travel-iceland/drive/bruarfoss-waterfall
 abriu                               kopavogskirkja  https://de.wikivoyage.org/wiki/K%C3%B3pavogur
 abriu                               natturufraedistofa-kopavogs  https://de.wikivoyage.org/wiki/K%C3%B3pavogur
-abriu                               bruarfoss  https://guidetoiceland.is/travel-iceland/drive/bruarfoss-waterfall
+abriu                               kerid  https://is.wikipedia.org/wiki/Keri%C3%B0
+abriu                               floi-nature-reserve  https://en.wikipedia.org/wiki/Fl%C3%B3i_Nature_Reserve
 abriu                               bruarfoss  https://perlan.is/articles/bruarfoss-waterfall-iceland
-abriu                               reykjadalur  https://is.wikipedia.org/wiki/Reykjadalur_(%C3%96lfusi)
-abriu                               strandakirkja  https://en.wikipedia.org/wiki/Strandarkirkja
 abriu                               laugarvatnshellar  https://guidetoiceland.is/connect-with-locals/regina/laugarvatnshellir-cave-the-cave-people-in-iceland
+abriu                               reykjadalur  https://is.wikipedia.org/wiki/Reykjadalur_(%C3%96lfusi)
 abriu                               keilir  https://perlan.is/articles/best-hikes-around-reykjavik
-abriu                               urridafoss  https://is.wikipedia.org/wiki/Urri%C3%B0afoss
-abriu                               raufarholshellir  https://en.wikipedia.org/wiki/Raufarh%C3%B3lshellir
+abriu                               strandakirkja  https://en.wikipedia.org/wiki/Strandarkirkja
 abriu                               brimketill  https://guidetoiceland.is/travel-iceland/drive/brimketill-lava-rock-pool
+abriu                               urridafoss  https://is.wikipedia.org/wiki/Urri%C3%B0afoss
 abriu                               skalholtskirkja  https://www.skalholt.is
 abriu                               esja  https://perlan.is/articles/esjan-mountain-guide
+abriu                               raufarholshellir  https://en.wikipedia.org/wiki/Raufarh%C3%B3lshellir
 abriu                               byggdasafn-arnesinga  https://is.wikipedia.org/wiki/Bygg%C3%B0asafn_%C3%81rnesinga
 abriu                               hellisheidarvirkjun  https://en.wikipedia.org/wiki/Hellishei%C3%B0i_Power_Station
 abriu                               brimketill  https://perlan.is/articles/brimketill
 abriu                               kerid  https://en.wikivoyage.org/wiki/Upcountry_%C3%81rness%C3%BDsla
+abriu                               secret-lagoon  http://secretlagoon.is/
 abriu                               strandakirkja  https://is.wikipedia.org/wiki/Strandarkirkja
 abriu                               rihnukagigur  https://en.wikipedia.org/wiki/Thrihnukagigur
-abriu                               secret-lagoon  http://secretlagoon.is/
 abriu                               the-bobby-fischer-center  https://en.wikivoyage.org/wiki/Selfoss
+não existe ou site fora do ar       reykjadalur  http://www.hveragerdi.is/English/  (o site respondeu com erro 404)
+abriu                               the-geothermal-park-hveragerdi  https://www.visithveragerdi.is/service-page/the-geothermal-park?category=3641d90e-0595-40c6-8389-f6dae798e2a7&referral=service_list_widget
 abriu                               raufarholshellir  https://is.wikipedia.org/wiki/Raufarh%C3%B3lshellir
 abriu                               lagoa-azul  https://en.wikipedia.org/wiki/Blue_Lagoon_(geothermal_spa)
-não existe ou site fora do ar       reykjadalur  http://www.hveragerdi.is/English/  (o site respondeu com erro 404)
 abriu                               hellisheidarvirkjun  https://en.wikivoyage.org/wiki/Reykjav%C3%ADk
 abriu                               grotta  https://en.wikivoyage.org/wiki/Reykjav%C3%ADk
-abriu                               the-geothermal-park-hveragerdi  https://www.visithveragerdi.is/service-page/the-geothermal-park?category=3641d90e-0595-40c6-8389-f6dae798e2a7&referral=service_list_widget
+abriu                               the-bobby-fischer-center  http://www.fischersetur.is/index.cfm?lang=en&page=pages/start_en3
 abriu                               hellisheidarvirkjun  https://is.wikipedia.org/wiki/Hellishei%C3%B0arvirkjun
 abriu                               reykjanesviti  https://en.wikipedia.org/wiki/Reykjanesviti
 abriu                               lagoa-azul  https://en.wikivoyage.org/wiki/Southwest_Iceland
 abriu                               bru-milli-heimsalfa  https://en.wikivoyage.org/wiki/Southwest_Iceland
 abriu                               rihnukagigur  https://is.wikipedia.org/wiki/%C3%9Er%C3%ADhn%C3%BAkag%C3%ADgur
 abriu                               gunnuhver  https://en.wikipedia.org/wiki/Gunnuhver
-abriu                               the-bobby-fischer-center  http://www.fischersetur.is/index.cfm?lang=en&page=pages/start_en3
 abriu                               viking-world  https://en.wikivoyage.org/wiki/Keflav%C3%ADk
 abriu                               lagoa-azul  https://is.wikipedia.org/wiki/Bl%C3%A1a_l%C3%B3ni%C3%B0
 abriu                               valahnukur  https://en.wikipedia.org/wiki/Reykjanest%C3%A1
@@ -548,46 +548,46 @@ abriu                               hafnarborg  https://en.wikivoyage.org/wiki/H
 abriu                               byggdasafn-hafnarfjardar  https://en.wikivoyage.org/wiki/Hafnarfj%C3%B6r%C3%B0ur
 abriu                               hellisgerdi  https://en.wikivoyage.org/wiki/Hafnarfj%C3%B6r%C3%B0ur
 abriu                               reykjanesviti  https://is.wikipedia.org/wiki/Reykjanesviti
-abriu                               floi-nature-reserve  https://fuglavernd.is/busvaedavernd/fridlandid-i-floa/
 abriu                               fagradalsfjall  https://en.wikipedia.org/wiki/Fagradalsfjall
 abriu                               gunnuhver  https://is.wikipedia.org/wiki/Gunnuhver
 abriu                               keilir  https://en.wikipedia.org/wiki/Keilir
-não existe ou site fora do ar       strandakirkja  http://kirkjan.is/strandarkirkja/  (o site respondeu com erro 404)
-abriu                               byggdasafn-arnesinga  https://byggdasafn.is/en/
 abriu                               fagradalsfjall  https://is.wikipedia.org/wiki/Fagradalsfjall
 abriu                               kleifarvatn  https://en.wikipedia.org/wiki/Kleifarvatn
-abriu                               raufarholshellir  http://www.thelavatunnel.is
-abriu                               byggdasafn-arnesinga  https://byggdasafn.is/en/the-museum/
+abriu                               byggdasafn-arnesinga  https://byggdasafn.is/en/
 abriu                               keilir  https://is.wikipedia.org/wiki/Keilir
 abriu                               viking-world  https://en.wikipedia.org/wiki/Viking_World_museum
-abriu                               rihnukagigur  https://www.insidethevolcano.com
-recusada pelo site                  lagoa-azul  http://www.bluelagoon.com  (o site recusou o pedido (erro 403))
+abriu                               floi-nature-reserve  https://fuglavernd.is/busvaedavernd/fridlandid-i-floa/
+abriu                               byggdasafn-arnesinga  https://byggdasafn.is/en/the-museum/
 abriu                               seltun  https://is.wikipedia.org/wiki/Selt%C3%BAn
 abriu                               the-icelandic-museum-of-rock-n-roll  https://en.wikipedia.org/wiki/The_Icelandic_Museum_of_Rock_%27n%27_Roll
+abriu                               raufarholshellir  http://www.thelavatunnel.is
+não existe ou site fora do ar       strandakirkja  http://kirkjan.is/strandarkirkja/  (o site respondeu com erro 404)
+abriu                               kleifarvatn  https://is.wikipedia.org/wiki/Kleifarvatn
+abriu                               rihnukagigur  https://www.insidethevolcano.com
+recusada pelo site                  lagoa-azul  http://www.bluelagoon.com  (o site recusou o pedido (erro 403))
+abriu                               the-icelandic-museum-of-rock-n-roll  https://en.wikipedia.org/wiki/The_Icelandic_Museum_of_Rock_'n'_Roll
+abriu                               duus-safnahus  https://is.wikipedia.org/wiki/Duus_Safnah%C3%BAs
 abriu                               reykjanesviti  http://reykjanes.is
 abriu                               gunnuhver  http://reykjanes.is
 abriu                               stekkjarkot  http://reykjanes.is
-abriu                               kleifarvatn  https://is.wikipedia.org/wiki/Kleifarvatn
-abriu                               the-icelandic-museum-of-rock-n-roll  https://en.wikipedia.org/wiki/The_Icelandic_Museum_of_Rock_'n'_Roll
-abriu                               duus-safnahus  https://is.wikipedia.org/wiki/Duus_Safnah%C3%BAs
 abriu                               gardskagaviti  https://en.wikipedia.org/wiki/Gar%C3%B0skagaviti
 abriu                               gardskagaviti  https://is.wikipedia.org/wiki/Gar%C3%B0skagaviti
 abriu                               glymur  https://en.wikipedia.org/wiki/Glymur
-abriu                               valahnukur  https://www.visitreykjanes.is/en/place/valahnukamol
 abriu                               glymur  https://is.wikipedia.org/wiki/Glymur
 abriu                               akranes-folk-museum  https://en.wikipedia.org/wiki/Akranes_Folk_Museum
+abriu                               valahnukur  https://www.visitreykjanes.is/en/place/valahnukamol
 abriu                               akranesviti  https://is.wikipedia.org/wiki/Akranesviti
 abriu                               esja  https://en.wikipedia.org/wiki/Esja
-abriu                               bru-milli-heimsalfa  https://www.visitreykjanes.is
 abriu                               esja  https://is.wikipedia.org/wiki/Esja
 abriu                               alafoss  https://en.wikipedia.org/wiki/%C3%81lafoss
 abriu                               alafoss  https://is.wikipedia.org/wiki/%C3%81lafoss
 abriu                               gljufrasteinn  https://en.wikipedia.org/wiki/Glj%C3%BAfrasteinn
+abriu                               bru-milli-heimsalfa  https://www.visitreykjanes.is
 abriu                               gljufrasteinn  https://is.wikipedia.org/wiki/Glj%C3%BAfrasteinn
 abriu                               bessastadir  https://en.wikipedia.org/wiki/Bessasta%C3%B0ir
-abriu                               phare-de-hopsnes  https://www.visitreykjanes.is/en/place/hopsnes
 abriu                               bessastadir  https://is.wikipedia.org/wiki/Bessasta%C3%B0ir
 abriu                               hafnarborg  https://en.wikipedia.org/wiki/Hafnarborg
+abriu                               phare-de-hopsnes  https://www.visitreykjanes.is/en/place/hopsnes
 abriu                               hellisgerdi  https://is.wikipedia.org/wiki/Hellisger%C3%B0i
 abriu                               kopavogskirkja  https://en.wikipedia.org/wiki/K%C3%B3pavogur_Church
 abriu                               kopavogskirkja  https://is.wikipedia.org/wiki/K%C3%B3pavogskirkja
@@ -595,69 +595,75 @@ abriu                               sky-lagoon  https://en.wikipedia.org/wiki/Sk
 abriu                               natturufraedistofa-kopavogs  https://is.wikipedia.org/wiki/N%C3%A1tt%C3%BArufr%C3%A6%C3%B0istofa_K%C3%B3pavogs
 abriu                               grotta  https://en.wikipedia.org/wiki/Gr%C3%B3tta
 abriu                               natturufraedistofa-kopavogs  https://is.wikipedia.org/wiki/B%C3%B3kasafn_K%C3%B3pavogs
-abriu                               fagradalsfjall  https://visitreykjanes.is/en/volcano-eruption/hiking-trails
 abriu                               fagradalsfjall  https://visiticeland.com/article/safety-at-fagradalsfjall-eruption-site
 abriu                               gerdarsafn  https://is.wikipedia.org/wiki/Ger%C3%B0arsafn
+abriu                               fagradalsfjall  https://visitreykjanes.is/en/volcano-eruption/hiking-trails
 abriu                               grotta  https://is.wikipedia.org/wiki/Gr%C3%B3tta
 abriu                               viking-world  https://www.vikingworld.is/
-não existe ou site fora do ar       seltun  http://www.visitreykjanes.is/en/what-to-see-do/reykjanes-geopark/geosites/index/place/seltun  (o site respondeu com erro 404)
+abriu                               war-and-peace-museum  https://www.visiticeland.com/article/hvalfjordur
 abriu                               the-icelandic-museum-of-rock-n-roll  http://rokksafn.is/en
 abriu                               duus-safnahus  https://www.duushus.is/
 abriu                               gardskagaviti  http://www.gardskagi.com/
-abriu                               laugarvatn-fontana  https://www.visiticeland.com/service-provider/5ec7d096a90548233654e26c
 abriu                               glymur  http://www.hotelglymur.is/
 abriu                               war-and-peace-museum  http://warandpeace.is/
+abriu                               war-and-peace-museum  https://www.west.is/en/service/war-and-peace-museum
+não existe ou site fora do ar       seltun  http://www.visitreykjanes.is/en/what-to-see-do/reykjanes-geopark/geosites/index/place/seltun  (o site respondeu com erro 404)
+abriu                               laugarvatn-fontana  https://www.visiticeland.com/service-provider/5ec7d096a90548233654e26c
+abriu                               irskir-dagar  https://www.west.is/en/events-in-west-iceland/irskir-dagar-2021
+abriu                               krisuvikurberg-cliffs  https://www.visitreykjanes.is/en/place/krysuvikurberg
+abriu                               war-and-peace-museum  https://english.sagatrail.is/?p=1118
 abriu                               esja  https://visitreykjavik.is/service/mount-esja
 abriu                               akranes-folk-museum  http://www.museum.is
-abriu                               krisuvikurberg-cliffs  https://www.visitreykjanes.is/en/place/krysuvikurberg
-abriu                               sky-lagoon  https://visitreykjavik.is/service/sky-lagoon
 abriu                               gljufrasteinn  http://www.gljufrasteinn.is/
-abriu                               honnunarsafn-islands  https://www.honnunarsafn.is/
-abriu                               festival-viking-hafnarfjordur  https://visitreykjavik.is/festivals-and-events-reykjavik/viking-festival-hafnarfjordur
 abriu                               hafnarborg  http://hafnarborg.is
+abriu                               honnunarsafn-islands  https://www.honnunarsafn.is/
+abriu                               sky-lagoon  https://visitreykjavik.is/service/sky-lagoon
 abriu                               byggdasafn-hafnarfjardar  http://byggdasafnid.is/
-não existe ou site fora do ar       hellisgerdi  http://www.visithafnarfjordur.is/history-and-nature/the-hellisgerdi/  (o site respondeu com erro 404)
 abriu                               kopavogskirkja  http://www.kopavogskirkja.is/
+abriu                               festival-viking-hafnarfjordur  https://visitreykjavik.is/festivals-and-events-reykjavik/viking-festival-hafnarfjordur
+não existe ou site fora do ar       hellisgerdi  http://www.visithafnarfjordur.is/history-and-nature/the-hellisgerdi/  (o site respondeu com erro 404)
 abriu                               laugarvatn-fontana  https://fontana.is/about-fontana
+abriu                               gerdarsafn  http://www.gerdarsafn.is/
 abriu                               laugarvatn-fontana  https://fontana.is/baths
 recusada pelo site                  gudlaug  https://icelandmonitor.mbl.is/news/nature_and_travel/2018/12/08/new_geothermal_pool_opened_at_langisandur_beach_in_/  (o site pede uma verificação contra robôs)
-abriu                               gerdarsafn  http://www.gerdarsafn.is/
 abriu                               gudlaug  https://www.archdaily.com/956428/gudlaug-baths-basalt-architects
 recusada pelo site                  ljosanott  https://icelandictimes.com/?p=229056  (o robots.txt do site não permite abrir esta página)
-recusada pelo site                  blomstrandi-dagar  https://icelandmonitor.mbl.is/news/culture_and_living/2015/08/10/blooming_days_in_the_town  (o site pede uma verificação contra robôs)
 não existe ou site fora do ar       ljosanott  https://www.isavia.is/en/corporate/news-and-media/news/isavia-is-a-proud-sponsor-of-ljosanott  (o site respondeu com erro 404)
+abriu                               ljosanott  https://www.kefairport.com/news/kef-sponsors-ljosanott
+recusada pelo site                  blomstrandi-dagar  https://icelandmonitor.mbl.is/news/culture_and_living/2015/08/10/blooming_days_in_the_town  (o site pede uma verificação contra robôs)
+abriu                               ljosanott  https://grapevine.is/?p=9952617
+não existe ou site fora do ar       ljosanott  https://www.reykjanesbaer.is/is/moya/news/do-you-want-to-participate-in-our-cultural-festival  (o site respondeu com erro 404)
 abriu                               festival-viking-hafnarfjordur  https://www.inspiredbyiceland.com/events/viking-festival
 abriu                               concertos-de-verao-skalholt  https://www.english.skalholt.is/summer-concerts
-abriu                               irskir-dagar  https://www.west.is/en/events-in-west-iceland/irskir-dagar-2021
 não existe ou site fora do ar       irskir-dagar  https://icelandonline.com/places/detail/akranes-coast-town-west-iceland  (o site respondeu com erro 404)
-abriu                               concertos-de-verao-skalholt  https://grapevine.is/music/2016/07/02/starting-today-skalholt-summer-concerts
 abriu                               blomstrandi-dagar  https://www.south.is/en/experiences/culture-heritage/events/blomstrandi-dagar-3
+abriu                               concertos-de-verao-skalholt  https://grapevine.is/music/2016/07/02/starting-today-skalholt-summer-concerts
 não existe ou site fora do ar       hellisheidarvirkjun  http://www.or.is/  (o site demorou demais para responder)
 não existe ou site fora do ar       natturufraedistofa-kopavogs  https://www.natkop.is/english/  (a página fica redirecionando sem parar)
 
 62 lugar(es):
-  abriu: 164
+  abriu: 169
   vazia: 0
   recusada pelo site: 4
   bloqueada pela rede deste ambiente: 0
-  não existe ou site fora do ar: 8
+  não existe ou site fora do ar: 9
 ```
 
 ## trechos: ok
 
 ```
 62 lugar(es):
-  com trechos: 54
-    com história: 48
-    com o que se vê: 37
-  com página, mas sem parágrafo útil: 7
-  sem página baixada: 1
+  com trechos: 56
+    com história: 49
+    com o que se vê: 39
+  com página, mas sem parágrafo útil: 6
+  sem página baixada: 0
 Gravado em cache/coleta/IS/trechos-reykjanes-circulo-dourado.json
 ```
 
 ## amostras: ok
 
 ```
-60 lugar(es) com frases, 2 sem.
+62 lugar(es) com frases, 0 sem.
 Gravado em data/coleta/IS/leitura/reykjanes-circulo-dourado.json
 ```
