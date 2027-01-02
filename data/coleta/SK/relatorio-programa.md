@@ -3,157 +3,157 @@
 ## baixar: ok
 
 ```
-abriu                               krajske-muzeum-v-presove  https://en.wikipedia.org/wiki/Pre%C5%A1ov_Regional_Museum
-não existe ou site fora do ar       glanzenberg-adit  https://www.muzeumbs.sk/en/glanzenberg  (o site respondeu com erro 404)
-abriu                               mincovna-kremnica  http://www.mint.sk/onas.php
-não existe ou site fora do ar       mestsky-hrad-v-kremnici  http://www.muzeumkremnica.sk/en/the-town-castle  (o site respondeu com erro 404)
-abriu                               gymes  https://sk.wikipedia.org/wiki/G%C3%BDme%C5%A1
-abriu                               sasov  http://www.hradsasov.sk/
-abriu                               bazilika-svateho-egidia  https://en.wikipedia.org/wiki/Basilica_of_St_Giles
-abriu                               bzovik  https://www.obecbzovik.sk/hrad-bzovik
-abriu                               korlatka  https://sk.wikipedia.org/wiki/Korl%C3%A1tka
-recusada pelo site                  hrad-reviste-veza-obytna  http://www.hradreviste.sk/  (o site recusou o pedido (erro 403))
-abriu                               muralhas-da-cidade  https://en.wikipedia.org/wiki/City_wall
 abriu                               ostry-kamen  https://sk.wikipedia.org/wiki/Ostr%C3%BD_Kame%C5%88
 abriu                               muzeum-moderneho-umenia-andyho-warhola  https://en.wikipedia.org/wiki/Andy_Warhol_Museum_of_Modern_Art
-abriu                               igreja-de-madeira-de-hronsek  http://www.hronsek.sk/dreveny-artikularny-kostol-unesco.phtml?id3=68987
+não existe ou site fora do ar       stary-zamok  https://www.muzeumbs.sk/en/old-castle  (o site respondeu com erro 404)
+abriu                               kalvaria-5  http://www.kalvaria.org/
 abriu                               plavecky-hrad  https://sk.wikipedia.org/wiki/Plaveck%C3%BD_hrad
+abriu                               banskostiavnicky-betlehem  https://www.betlehem.sk/
 abriu                               kastiel-v-humennom  https://en.wikipedia.org/wiki/Humenn%C3%A9_Mansion
-abriu                               donovaly  http://www.parksnow.sk
+abriu                               castelo-de-svaty-anton  https://msa.sk/
 abriu                               pajstun  https://sk.wikipedia.org/wiki/Paj%C5%A1t%C3%BAn
 abriu                               passo-de-dukla  https://en.wikipedia.org/wiki/Dukla_Pass
+abriu                               banske-muzeum-v-prirode  https://www.muzeumbs.sk/sk/banske-muzeum-v-prirode
+abriu                               mincovna-kremnica  http://www.mint.sk/onas.php
 abriu                               dobra-voda  https://sk.wikipedia.org/wiki/Dobr%C3%A1_Voda_(hrad)
+não existe ou site fora do ar       mestsky-hrad-v-kremnici  http://www.muzeumkremnica.sk/en/the-town-castle  (o site respondeu com erro 404)
+não existe ou site fora do ar       glanzenberg-adit  https://www.muzeumbs.sk/en/glanzenberg  (o site respondeu com erro 404)
 abriu                               krasna-horka-2  https://en.wikipedia.org/wiki/Kr%C3%A1sna_H%C3%B4rka_Castle
-abriu                               lupciansky-hrad  https://www.hradlupca.sk/
-abriu                               bazilika-navstivenia-panny-marie  http://www.farnoststarehory.sk/
+abriu                               sasov  http://www.hradsasov.sk/
 abriu                               hrusov-2  https://sk.wikipedia.org/wiki/Hru%C5%A1ov_(hrad)
+abriu                               bzovik  https://www.obecbzovik.sk/hrad-bzovik
 abriu                               turniansky-hrad  https://en.wikipedia.org/wiki/Tur%C5%88a_Castle
-abriu                               bazilika-narodenia-preblahoslavenej-panny-marie  http://www.rajeckalesna.org/
-não existe ou site fora do ar       kastiel-mosovce  http://www.svadbavkastieli.sk/  (o endereço do site não foi encontrado)
+recusada pelo site                  hrad-reviste-veza-obytna  http://www.hradreviste.sk/  (o site recusou o pedido (erro 403))
 abriu                               cerveny-kamen  https://sk.wikipedia.org/wiki/%C4%8Cerven%C3%BD_Kame%C5%88_(hrad)
 abriu                               sarissky-hrad  https://en.wikipedia.org/wiki/%C5%A0ari%C5%A1_Castle
-não existe ou site fora do ar       blatnicka-dolina  http://www.gaderskadolina.sk/galeria01/index.htm  (o site respondeu com erro 404)
-abriu                               castelo-de-orava  https://www.oravskemuzeum.sk/en/exhibition/orava-castle/
+abriu                               igreja-de-madeira-de-hronsek  http://www.hronsek.sk/dreveny-artikularny-kostol-unesco.phtml?id3=68987
 abriu                               nitriansky-hrad  https://sk.wikipedia.org/wiki/Nitriansky_hrad
 abriu                               brekov  https://en.wikipedia.org/wiki/Brekov_Castle
-não existe ou site fora do ar       budatinsky-zamok  http://pmza.sk/eng/?page_id=14  (o site respondeu com erro 404)
-abriu                               likava  http://www.hradlikava.sk/
 abriu                               synagoga-v-nitre  https://sk.wikipedia.org/wiki/Synag%C3%B3ga_v_Nitre
 abriu                               viniansky-hrad  https://en.wikipedia.org/wiki/Viniansky_Castle
-abriu                               hricov  https://www.hradhricov.sk/
-abriu                               liptovske-muzeum  http://www.liptovskemuzeum.sk
+abriu                               donovaly  http://www.parksnow.sk
 abriu                               kalvaria-3  https://sk.wikipedia.org/wiki/Kalv%C3%A1ria_(Nitra)
 abriu                               jasenov  https://en.wikipedia.org/wiki/Jasenov_Castle
-abriu                               havranok  https://liptovskemuzeum.sk/expozicia/havranok/
 abriu                               zobor  https://sk.wikipedia.org/wiki/Zobor_(vrch)
 abriu                               domica  https://en.wikipedia.org/wiki/Domica_Cave
+abriu                               lupciansky-hrad  https://www.hradlupca.sk/
+abriu                               bazilika-navstivenia-panny-marie  http://www.farnoststarehory.sk/
 abriu                               ponitrianske-muzeum-v-nitre  https://sk.wikipedia.org/wiki/Ponitrianske_m%C3%BAzeum
 abriu                               gombasecka-jaskyna  https://en.wikipedia.org/wiki/Gombasek_Cave
-abriu                               povazska-galeria-umenia  http://www.pgu.sk/
+abriu                               bazilika-narodenia-preblahoslavenej-panny-marie  http://www.rajeckalesna.org/
+não existe ou site fora do ar       blatnicka-dolina  http://www.gaderskadolina.sk/galeria01/index.htm  (o site respondeu com erro 404)
+não existe ou site fora do ar       kastiel-mosovce  http://www.svadbavkastieli.sk/  (o endereço do site não foi encontrado)
 abriu                               slovenske-polnohospodarske-muzeum  https://sk.wikipedia.org/wiki/Slovensk%C3%A9_po%C4%BEnohospod%C3%A1rske_m%C3%BAzeum
 abriu                               jasovska-jaskyna  https://en.wikipedia.org/wiki/Jasov_Cave
-abriu                               liptovska-galeria-petera-michala-bohuna  http://www.galerialm.sk/
+abriu                               castelo-de-orava  https://www.oravskemuzeum.sk/en/exhibition/orava-castle/
+não existe ou site fora do ar       budatinsky-zamok  http://pmza.sk/eng/?page_id=14  (o site respondeu com erro 404)
 abriu                               kostol-sv-michala-archanjela  https://sk.wikipedia.org/wiki/Kostol_sv%C3%A4t%C3%A9ho_Michala_archanjela_(Dra%C5%BEovce)
-abriu                               muzeum-janka-krala  http://muzeumjankakrala.sk/
 abriu                               ochtinska-aragonitova-jaskyna  https://en.wikipedia.org/wiki/Ochtinsk%C3%A1_Aragonite_Cave
-abriu                               oravska-galeria  http://www.oravskagaleria.sk
-abriu                               castelo-de-lietava  http://www.hradlietava.sk/
+abriu                               likava  http://www.hradlikava.sk/
+abriu                               hricov  https://www.hradhricov.sk/
 abriu                               katedrala-svateho-jana-krstitela  https://sk.wikipedia.org/wiki/Katedr%C3%A1la_sv%C3%A4t%C3%A9ho_J%C3%A1na_Krstite%C4%BEa_(Trnava)
-abriu                               slovenske-muzeum-ochrany-prirody-a-jaskyniarstva  https://www.smopaj.sk/en
 abriu                               krasnohorska-jaskyna  https://en.wikipedia.org/wiki/Kr%C3%A1snohorsk%C3%A1_Cave
+abriu                               liptovske-muzeum  http://www.liptovskemuzeum.sk
 abriu                               bazilika-svateho-mikulasa  https://sk.wikipedia.org/wiki/Bazilika_sv%C3%A4t%C3%A9ho_Mikul%C3%A1%C5%A1a_(Trnava)
 abriu                               zemplinska-sirava  https://en.wikipedia.org/wiki/Zempl%C3%ADnska_%C5%A1%C3%ADrava
-abriu                               aquapark-tatralandia  http://www.tatralandia.sk/
+abriu                               havranok  https://liptovskemuzeum.sk/expozicia/havranok/
 abriu                               mestska-veza  https://sk.wikipedia.org/wiki/Mestsk%C3%A1_ve%C5%BEa_(Trnava)
 abriu                               herliansky-gejzir  https://en.wikipedia.org/wiki/Her%C4%BEany_geyser
-abriu                               janosikove-diery  https://www.hotel-diery.sk/janosikove-diery
-abriu                               vodny-park-besenova  https://www.besenova.com/en/
 abriu                               synagoga-status-quo-ante  https://sk.wikipedia.org/wiki/Synag%C3%B3ga_status_quo_ante
-abriu                               zoo-kontakt  https://zookontakt.sk/
 abriu                               igreja-do-arcanjo-sao-miguel-de-ladomirova  https://en.wikipedia.org/wiki/Church_of_Saint_Michael_the_Archangel_of_Ladomirov%C3%A1
-abriu                               chopok  http://www.jasna.sk/
+abriu                               povazska-galeria-umenia  http://www.pgu.sk/
 abriu                               zapadoslovenske-muzeum  https://sk.wikipedia.org/wiki/Z%C3%A1padoslovensk%C3%A9_m%C3%BAzeum_v_Trnave
+abriu                               liptovska-galeria-petera-michala-bohuna  http://www.galerialm.sk/
 abriu                               igreja-de-sao-nicolau-de-bodruzal  https://en.wikipedia.org/wiki/Church_of_Saint-Nicolas_of_Bodru%C5%BEal
+abriu                               muzeum-janka-krala  http://muzeumjankakrala.sk/
 abriu                               malokarpatske-muzeum-v-pezinku  https://sk.wikipedia.org/wiki/Malokarpatsk%C3%A9_m%C3%BAzeum_v_Pezinku
 abriu                               igreja-de-sao-francisco-de-assis  https://en.wikipedia.org/wiki/Church_of_Saint-Francis_of_Assisi
-não existe ou site fora do ar       sulovske-skaly-2  http://www.sops.sk/strazovskevrchy  (o endereço do site não foi encontrado)
-abriu                               sutovsky-vodopad  http://www.sutovskyvodopad.sk/
+abriu                               oravska-galeria  http://www.oravskagaleria.sk
+abriu                               slovenske-muzeum-ochrany-prirody-a-jaskyniarstva  https://www.smopaj.sk/en
 abriu                               pezinsky-zamok  https://sk.wikipedia.org/wiki/Pezinsk%C3%BD_z%C3%A1mok
+abriu                               aquapark-tatralandia  http://www.tatralandia.sk/
+abriu                               castelo-de-lietava  http://www.hradlietava.sk/
+abriu                               schaubmarov-mlyn  https://sk.wikipedia.org/wiki/Schaubmarov_mlyn
+abriu                               vodny-park-besenova  https://www.besenova.com/en/
+abriu                               zoo-kontakt  https://zookontakt.sk/
+abriu                               chopok  http://www.jasna.sk/
+abriu                               driny  https://sk.wikipedia.org/wiki/Driny
+abriu                               janosikove-diery  https://www.hotel-diery.sk/janosikove-diery
+não existe ou site fora do ar       sulovske-skaly-2  http://www.sops.sk/strazovskevrchy  (o endereço do site não foi encontrado)
+abriu                               habansky-dvor  https://sk.wikipedia.org/wiki/Hab%C3%A1nsky_dom
 abriu                               vratna-dolina  https://www.vratna.sk
+abriu                               sutovsky-vodopad  http://www.sutovskyvodopad.sk/
+abriu                               holicsky-zamok  https://sk.wikipedia.org/wiki/Hol%C3%AD%C4%8Dsky_hrad
 recusada pelo site                  kostol-svateho-stefana-krala-2  https://www.tikzilina.eu/en/the-church-of-st-stephen-the-king/  (o robots.txt do site não permite abrir esta página)
 não existe ou site fora do ar       artikularny-dreveny-kostol-svaty-kriz  http://drevenykostol.sk  (o site respondeu com erro 404)
 abriu                               narodny-cintorin-v-martine  http://www.narodnycintorin.com/
-abriu                               schaubmarov-mlyn  https://sk.wikipedia.org/wiki/Schaubmarov_mlyn
+abriu                               bazilika-sedembolestnej-panny-marie  https://sk.wikipedia.org/wiki/Bazilika_Sedembolestnej_Panny_M%C3%A1rie
 abriu                               castelo-de-spis  https://www.spisskyhrad.com/english/spis-castle/
 abriu                               vlkolinec  https://www.vlkolinec.sk
-abriu                               spisska-kapitula  https://www.spisskepodhradie.sk/
-abriu                               driny  https://sk.wikipedia.org/wiki/Driny
 abriu                               lubovniansky-skanzen  http://www.hradlubovna.sk/
+abriu                               spisska-kapitula  https://www.spisskepodhradie.sk/
 abriu                               kezmarsky-zamok  https://www.kezmarok.com/?Kezmarsky-hrad
 abriu                               klastorisko  http://www.slovenskyraj.sk/strediska/klastorisko/klastorisko.html
-abriu                               bazilika-svateho-jakuba  https://www.farnostlevoca.sk/prehliadka-baziliky/
-abriu                               habansky-dvor  https://sk.wikipedia.org/wiki/Hab%C3%A1nsky_dom
+abriu                               synagoga-v-malackach  https://sk.wikipedia.org/wiki/Synag%C3%B3ga_v_Malack%C3%A1ch
 não existe ou site fora do ar       basilica-da-visitacao-da-bem-aventurada-virgem-maria  http://rkc.levoca.sk/k_marianskahora.html  (o site respondeu com erro 404)
+abriu                               bazilika-svateho-jakuba  https://www.farnostlevoca.sk/prehliadka-baziliky/
+abriu                               palfiovsky-kastiel  https://sk.wikipedia.org/wiki/P%C3%A1lfiovsk%C3%BD_ka%C5%A1tie%C4%BE_v_Malack%C3%A1ch
 não existe ou site fora do ar       kostol-najsvatejsej-trojice-10  http://www.kezmarok.sk/navstevnik/detail-pamiatky-1.htm  (o site respondeu com erro 404)
-abriu                               konkatedrala-sedembolestnej-panny-marie  https://www.rkcpoprad.sk/konkatedrala/
-abriu                               holicsky-zamok  https://sk.wikipedia.org/wiki/Hol%C3%AD%C4%8Dsky_hrad
-abriu                               podtatranske-muzeum-v-poprade  https://www.muzeumpp.sk/
 não existe ou site fora do ar       neologicka-synagoga-v-ziline  https://novasynagoga.sk/  (o site demorou demais para responder)
+abriu                               konkatedrala-sedembolestnej-panny-marie  https://www.rkcpoprad.sk/konkatedrala/
+abriu                               podtatranske-muzeum-v-poprade  https://www.muzeumpp.sk/
 abriu                               muzeum-spisa-v-spisskej-novej-vsi  https://www.muzeumspisa.com/
+abriu                               rotunda-svateho-juraja  https://sk.wikipedia.org/wiki/Rotunda_sv%C3%A4t%C3%A9ho_Juraja_(Skalica)
 abriu                               cerveny-klastor  https://muzeumcervenyklastor.sk/
-abriu                               bazilika-sedembolestnej-panny-marie  https://sk.wikipedia.org/wiki/Bazilika_Sedembolestnej_Panny_M%C3%A1rie
 não existe ou site fora do ar       bachledova-dolina  http://www.skibachledova.sk/  (o endereço do site não foi encontrado)
 abriu                               vodopad-skok  http://www.portaltatra.sk/sprievodca-turistika_vodopady_vysokych_tatier-vodopad_skok.aspx
-abriu                               synagoga-v-malackach  https://sk.wikipedia.org/wiki/Synag%C3%B3ga_v_Malack%C3%A1ch
+abriu                               spolkovy-dom-v-skalici  https://sk.wikipedia.org/wiki/Spolkov%C3%BD_dom_v_Skalici
 não existe ou site fora do ar       urbanova-veza  https://www.visitkosice.org/en/monuments/urbans-tower  (o site respondeu com erro 404)
 abriu                               dom-svatej-alzbety  http://domsvalzbety.sk/
-abriu                               palfiovsky-kastiel  https://sk.wikipedia.org/wiki/P%C3%A1lfiovsk%C3%BD_ka%C5%A1tie%C4%BE_v_Malack%C3%A1ch
 abriu                               poprad-aquacity  https://www.aquacity.sk/
-não existe ou site fora do ar       miklusova-vaznica  https://www.visitkosice.org/en/monuments/miklus-prison  (o site respondeu com erro 404)
-abriu                               vychodoslovenske-muzeum-v-kosiciach  https://www.vsmuzeum.sk
-abriu                               jakabov-palac  https://www.kosice.sk/city/jacabs-palace
-não existe ou site fora do ar       spievajuca-fontana  http://www.visitkosice.eu/sk/o-kosiciach/fotogaleria/najkrajsie-pamiatky/spievajuca-fontana-a-zvonkohra  (o endereço do site não foi encontrado)
-abriu                               rotunda-svateho-juraja  https://sk.wikipedia.org/wiki/Rotunda_sv%C3%A4t%C3%A9ho_Juraja_(Skalica)
-abriu                               slovenske-technicke-muzeum  https://www.stm-ke.sk
-abriu                               andrasiho-palac  https://www.kosice.sk/city/andrassys-palace
-abriu                               muzeum-letectva-v-kosiciach  https://stm-ke.sk/en/branches/museum-of-aviation-in-kosice/basic-information
-abriu                               spolkovy-dom-v-skalici  https://sk.wikipedia.org/wiki/Spolkov%C3%BD_dom_v_Skalici
-não existe ou site fora do ar       solivar-salt-mining-museum  http://www.stm-ke.sk/index.php/en/detached-expositions/solivar-near-presov  (o site respondeu com erro 404)
 abriu                               kostol-svateho-juraja  https://sk.wikipedia.org/wiki/Kostol_sv%C3%A4t%C3%A9ho_Juraja_(Sv%C3%A4t%C3%BD_Jur)
-abriu                               kosicka-zoologicka-zahrada  https://www.zookosice.sk
+não existe ou site fora do ar       miklusova-vaznica  https://www.visitkosice.org/en/monuments/miklus-prison  (o site respondeu com erro 404)
+abriu                               jakabov-palac  https://www.kosice.sk/city/jacabs-palace
+abriu                               vychodoslovenske-muzeum-v-kosiciach  https://www.vsmuzeum.sk
 abriu                               balneologicke-muzeum-imricha-wintera  https://sk.wikipedia.org/wiki/Balneologick%C3%A9_m%C3%BAzeum_Imricha_Wintera
+não existe ou site fora do ar       spievajuca-fontana  http://www.visitkosice.eu/sk/o-kosiciach/fotogaleria/najkrajsie-pamiatky/spievajuca-fontana-a-zvonkohra  (o endereço do site não foi encontrado)
+abriu                               andrasiho-palac  https://www.kosice.sk/city/andrassys-palace
+abriu                               slovenske-technicke-muzeum  https://www.stm-ke.sk
+abriu                               kolonadovy-most  https://sk.wikipedia.org/wiki/Kolon%C3%A1dov%C3%BD_most_(Pie%C5%A1%C5%A5any)
+abriu                               muzeum-letectva-v-kosiciach  https://stm-ke.sk/en/branches/museum-of-aviation-in-kosice/basic-information
+não existe ou site fora do ar       solivar-salt-mining-museum  http://www.stm-ke.sk/index.php/en/detached-expositions/solivar-near-presov  (o site respondeu com erro 404)
+abriu                               kupele-piestany  https://sk.wikipedia.org/wiki/K%C3%BApele_Pie%C5%A1%C5%A5any
+abriu                               vhu-vojenske-historicke-muzeum-piestany  https://sk.wikipedia.org/wiki/Vojensk%C3%A9_historick%C3%A9_m%C3%BAzeum_Pie%C5%A1%C5%A5any
+abriu                               kosicka-zoologicka-zahrada  https://www.zookosice.sk
+abriu                               mohyla-milana-rastislava-stefanika  https://sk.wikipedia.org/wiki/Mohyla_Milana_Rastislava_%C5%A0tef%C3%A1nika_(Bradlo)
+não existe ou site fora do ar       rodosto  https://www.vsmuzeum.sk/rodosto/  (o site respondeu com erro 404)
 abriu                               kosicka-detska-zeleznica  https://www.detskazeleznica.sk/
+abriu                               kastiel-dolna-krupa  https://sk.wikipedia.org/wiki/Ka%C5%A1tie%C4%BE_v_Dolnej_Krupej
 não existe ou site fora do ar       muzeum-vojtecha-lofflera  https://www.lofflermuzeum.sk/  (falha de conexão: fetch failed unable to verify the first certificate UNABLE_TO_VERIFY_LEAF_SIGNATURE)
 abriu                               nova-ortodoxna-synagoga-v-kosiciach  http://www.kehilakosice.sk/
-abriu                               kolonadovy-most  https://sk.wikipedia.org/wiki/Kolon%C3%A1dov%C3%BD_most_(Pie%C5%A1%C5%A5any)
 não existe ou site fora do ar       konkatedrala-svateho-mikulasa  https://www.presov.rimkat.sk/  (falha de conexão: fetch failed Hostname/IP does not match certificate's altnames: Host: www.presov.rimkat.sk. is not in the cert's altname)
 não existe ou site fora do ar       ortodoxna-synagoga-v-presove  http://www.synagoga-presov.sk/en/  (o site respondeu com erro 404)
-não existe ou site fora do ar       rodosto  https://www.vsmuzeum.sk/rodosto/  (o site respondeu com erro 404)
 abriu                               vychodoslovenska-galeria  https://vsg.sk/
 não existe ou site fora do ar       bazilika-svateho-egidia  http://www.bardejov.rimkat.sk/bazilika-sv-egidia  (o site respondeu com erro 404)
-abriu                               kupele-piestany  https://sk.wikipedia.org/wiki/K%C3%BApele_Pie%C5%A1%C5%A5any
 abriu                               krajske-muzeum-v-presove  http://tripolitana.sk/
+abriu                               arboretum-mlynany-slovenskej-akademie-vied  https://sk.wikipedia.org/wiki/Arbor%C3%A9tum_Mly%C5%88any
 abriu                               muzeum-ludovej-architektury-v-bardejovskych-kupeloch  http://www.muzeumbardejov.sk
 abriu                               castelo-de-betliar  http://muzeumbetliar.sk
-abriu                               vhu-vojenske-historicke-muzeum-piestany  https://sk.wikipedia.org/wiki/Vojensk%C3%A9_historick%C3%A9_m%C3%BAzeum_Pie%C5%A1%C5%A5any
-abriu                               mohyla-milana-rastislava-stefanika  https://sk.wikipedia.org/wiki/Mohyla_Milana_Rastislava_%C5%A0tef%C3%A1nika_(Bradlo)
-abriu                               muzeum-moderneho-umenia-andyho-warhola  https://www.muzeumaw.sk/
-abriu                               turniansky-hrad  http://castrumthorna.eu
-abriu                               kastiel-dolna-krupa  https://sk.wikipedia.org/wiki/Ka%C5%A1tie%C4%BE_v_Dolnej_Krupej
-abriu                               krasna-horka-2  http://www.hradkrasnahorka.sk
-abriu                               brekov  http://www.brekov.eu/
-abriu                               sarissky-hrad  https://www.hradsaris.sk
-abriu                               arboretum-mlynany-slovenskej-akademie-vied  https://sk.wikipedia.org/wiki/Arbor%C3%A9tum_Mly%C5%88any
-não existe ou site fora do ar       domica  http://www.saske.sk/cave/slk/domica.html  (o site respondeu com erro 404)
-não existe ou site fora do ar       herliansky-gejzir  http://www.herlany.ocu.sk/sk/-narodna-prirodna-pamiatka-herliansky-gejzir  (o site respondeu com erro 404)
-abriu                               viniansky-hrad  http://www.krasneslovensko.eu/313/viniansky-hrad
 abriu                               muzeum-holokaustu-v-seredi  https://sk.wikipedia.org/wiki/M%C3%BAzeum_holokaustu_v_Seredi
-abriu                               krasnohorska-jaskyna  http://www.krasnohorskajaskyna.sk/
 abriu                               protiturecka-pevnost  https://sk.wikipedia.org/wiki/Protitureck%C3%A1_pevnos%C5%A5_(Kom%C3%A1rno)
+abriu                               turniansky-hrad  http://castrumthorna.eu
+abriu                               muzeum-moderneho-umenia-andyho-warhola  https://www.muzeumaw.sk/
 abriu                               nadvorie-europy  https://sk.wikipedia.org/wiki/N%C3%A1dvorie_Eur%C3%B3py
+abriu                               krasna-horka-2  http://www.hradkrasnahorka.sk
+abriu                               sarissky-hrad  https://www.hradsaris.sk
 abriu                               podunajske-muzeum-v-komarne-duna-menti-muzeum-komarom  https://sk.wikipedia.org/wiki/Podunajsk%C3%A9_m%C3%BAzeum_v_Kom%C3%A1rne
+não existe ou site fora do ar       domica  http://www.saske.sk/cave/slk/domica.html  (o site respondeu com erro 404)
+abriu                               brekov  http://www.brekov.eu/
+abriu                               viniansky-hrad  http://www.krasneslovensko.eu/313/viniansky-hrad
 abriu                               klatovske-rameno  https://sk.wikipedia.org/wiki/Kl%C3%A1tovsk%C3%A9_rameno
+não existe ou site fora do ar       herliansky-gejzir  http://www.herlany.ocu.sk/sk/-narodna-prirodna-pamiatka-herliansky-gejzir  (o site respondeu com erro 404)
 abriu                               slnecne-jazera  https://sk.wikipedia.org/wiki/Slne%C4%8Dn%C3%A9_jazer%C3%A1
+abriu                               krasnohorska-jaskyna  http://www.krasnohorskajaskyna.sk/
 abriu                               kostol-sv-margity-antiochijskej  https://sk.wikipedia.org/wiki/Kostol_sv%C3%A4tej_Margity_Antiochijskej_(Kop%C4%8Dany)
 abriu                               kostol-a-klastor-sv-katariny-alexandrijskej  https://sk.wikipedia.org/wiki/Kostol_a_kl%C3%A1%C5%A1tor_sv%C3%A4tej_Katar%C3%ADny_Alexandrijskej_(Dechtice)
 abriu                               klastor-hronsky-benadik  https://sk.wikipedia.org/wiki/Kl%C3%A1%C5%A1tor_Hronsk%C3%BD_Be%C5%88adik
@@ -297,53 +297,21 @@ abriu                               sninsky-kamen  https://sk.wikipedia.org/wiki
 abriu                               herliansky-gejzir  https://sk.wikipedia.org/wiki/Herliansky_gejz%C3%ADr
 
 498 lugar(es):
-  abriu: 1226
+  abriu: 1224
   vazia: 1
   recusada pelo site: 12
   bloqueada pela rede deste ambiente: 0
-  não existe ou site fora do ar: 47
+  não existe ou site fora do ar: 49
   sem nenhuma página na lista: vychodna-zigmundova-brana, kostol-sv-filipa-a-jakuba, zrkadlovy-haj, kostol-sv-mikulasa, palugyayov-dom-palac, socha-hansa-christiana-andersena, cintorin-zidovsky, mestske-hradby-veza-i, muzeum-slovenskej-keramickej-plastiky, rozpravkove-cicmany, ola-cicmany-expozicia-pmza
 ```
 
 ## conferir: terminou com avisos ou erro
 
 ```
-REPROVADO  centro-cidades-mineiras.json | prepostska-jaskyna | editorial.oQueSeVe | 1º: o trecho não existe na página baixada: "A cave from Neanderthal times with archeologist's finds." [bate 2 de 49 letras; depois vem: ?; página com 5193 letras]
-REPROVADO  centro-cidades-mineiras.json | stredoslovenske-muzeum | editorial.oQueSeVe | 1º: número ou data do texto que não aparece no trecho: tres
-REPROVADO  centro-cidades-mineiras.json | stary-zamok | editorial.historia | 1º: a página não foi baixada (rode pnpm coleta:baixar): https://www.muzeumbs.sk/en/old-castle
-REPROVADO  centro-cidades-mineiras.json | stary-zamok | editorial.oQueSeVe | 1º: a página não foi baixada (rode pnpm coleta:baixar): https://www.muzeumbs.sk/en/old-castle
-REPROVADO  centro-cidades-mineiras.json | kalvaria-5 | editorial.oQueSeVe | 2º: o trecho não existe na página baixada: "The Calvary is again a very popular touristic site." [bate 13 de 43 letras; depois vem: touristicsite.itsvisitedby70,000visitors; página com 10724 letras]
-REPROVADO  centro-cidades-mineiras.json | banske-muzeum-v-prirode | editorial.oQueSeVe | 1º: o trecho não existe na página baixada: "Prehliadka povrchovej expozície predstaví jedinečné technické banícke pamiatky b" [bate 96 de 97 letras; depois vem: ,aleajnaucnogeologickuexpoziciu,ktoranam; página com 7525 letras]
-REPROVADO  centro-cidades-mineiras.json | banske-muzeum-v-prirode | editorial.oQueSeVe | 2º: o trecho não existe na página baixada: "V podzemnej expozícii je ním Gápel na konský pohon." [bate 42 de 43 letras; depois vem: ,ktoryjejedinykladkovystrojodbanskehovyt; página com 7525 letras]
-REPROVADO  centro-cidades-mineiras.json | banskostiavnicka-botanicka-zahrada | editorial.historia | 1º: número ou data do texto que não aparece no trecho: 1861
-REPROVADO  centro-cidades-mineiras.json | banskostiavnicky-betlehem | editorial.oQueSeVe | 1º: o trecho não existe na página baixada: "One of the biggest wooden Betlehems of the country." [bate 24 de 43 letras; depois vem: hlehemsofthecountry.giantwoodennativitys; página com 20101 letras]
-REPROVADO  centro-cidades-mineiras.json | glanzenberg-adit | editorial.oQueSeVe | 1º: a página não foi baixada (rode pnpm coleta:baixar): https://www.muzeumbs.sk/en/glanzenberg
-REPROVADO  centro-cidades-mineiras.json | glanzenberg-adit | editorial.oQueSeVe | 2º: a página não foi baixada (rode pnpm coleta:baixar): https://www.muzeumbs.sk/en/glanzenberg
-REPROVADO  centro-cidades-mineiras.json | castelo-de-svaty-anton | editorial.historia | 1º: o trecho não existe na página baixada: "In 1744, count Andrew Kohary (1694-1757) decided to move his ancestral seat from" [bate 29 de 93 letras; depois vem: –1757)decidedtomovehisancestralseatfromc; página com 9050 letras]
-REPROVADO  centro-cidades-mineiras.json | igreja-de-madeira-de-hronsek | editorial.historia | 1º: o trecho não existe na página baixada: "Construction of the church started on October 23, 1725 and finished in the autum" [bate 46 de 75 letras; depois vem: ,andfinishedintheautumnof1726.onjuly7,20; página com 5461 letras]
-REPROVADO  centro-cidades-mineiras.json | igreja-de-madeira-de-hronsek | editorial.oQueSeVe | 1º: número ou data do texto que não aparece no trecho: seis
-REPROVADO  leste-kosice-presov.json | urbanova-veza | editorial.historia | 1º: número ou data do texto que não aparece no trecho: 1966
-REPROVADO  leste-kosice-presov.json | solivar-salt-mining-museum | editorial.oQueSeVe | 1º: a página não foi baixada (rode pnpm coleta:baixar): http://www.stm-ke.sk/index.php/en/detached-expositions/solivar-near-presov
-REPROVADO  leste-kosice-presov.json | muzeum-ludovej-architektury-v-bardejovskych-kupeloch | editorial.oQueSeVe | 1º: o trecho não existe na página baixada: "Expozícia prezentuje tradičnú architektúru a život na vidieku koncom 19. storoči" [bate 9 de 71 letras; depois vem: ludovejarchitekturyremeslanasichpredkovb; página com 3159 letras]
-REPROVADO  leste-kosice-presov.json | muzeum-ludovej-architektury-v-bardejovskych-kupeloch | editorial.oQueSeVe | 1º: número ou data do texto que não aparece no trecho: século 19
-REPROVADO  leste-kosice-presov.json | jasenov | editorial.historia | 1º: número ou data do texto que não aparece no trecho: 17, século 17
-REPROVADO  leste-kosice-presov.json | domica | editorial.historia | 1º: número ou data do texto que não aparece no trecho: 1.600
-REPROVADO  leste-kosice-presov.json | ochtinska-aragonitova-jaskyna | editorial.oQueSeVe | 2º: o trecho não existe na página baixada: "is one of only three aragonite caves discovered in the world so far" [bate 4 de 55 letras; depois vem: ?; página com 5625 letras]
-REPROVADO  leste-kosice-presov.json | herliansky-gejzir | editorial.oQueSeVe | 1º: número ou data do texto que não aparece no trecho: 36 horas
-REPROVADO  norte-zilina-orava-liptov.json | janosikove-diery | editorial.oQueSeVe | 2º: o trecho não existe na página baixada: "From Terchová you can then walk 2 km to the entry to Jánošíove Diery." [bate 47 de 56 letras; depois vem: kovediery.(updatedaug2019)49.23424419.06; página com 6995 letras]
-REPROVADO  norte-zilina-orava-liptov.json | katedrala-najsvatejsej-trojice | editorial.historia | 1º: número ou data do texto que não aparece no trecho: tres
-REPROVADO  norte-zilina-orava-liptov.json | kostol-vsetkych-svatych-3 | editorial.historia | 1º: número ou data do texto que não aparece no trecho: 17, século 17
-REPROVADO  norte-zilina-orava-liptov.json | artikularny-dreveny-kostol-svaty-kriz | editorial.historia | 1º: a página não foi baixada (rode pnpm coleta:baixar): http://drevenykostol.sk
-REPROVADO  norte-zilina-orava-liptov.json | artikularny-dreveny-kostol-svaty-kriz | editorial.oQueSeVe | 1º: a página não foi baixada (rode pnpm coleta:baixar): http://drevenykostol.sk
-REPROVADO  oeste-trnava-nitra-trencin.json | driny | editorial.oQueSeVe | 1º: o trecho não existe na página baixada: "Driny is a limestone cave in West Slovakia in the Little Carpathians Mountains." [bate 21 de 67 letras; depois vem: [1]inwestslovakiainthelittlecarpathiansm; página com 2892 letras]
-REPROVADO  tatras-e-spis.json | lubovniansky-hrad | editorial.historia | 1º: o trecho não existe na página baixada: "The castle was built in the late 13th century, when the territory belonged to th" [bate 9 de 84 letras; depois vem: siteinformationtypecastlecontrolledbycul; página com 4324 letras]
-REPROVADO  tatras-e-spis.json | lubovniansky-hrad | editorial.oQueSeVe | 1º: o trecho não existe na página baixada: "an underground torture chamber has also been preserved" [bate 2 de 47 letras; depois vem: ?; página com 4324 letras]
-REPROVADO  tatras-e-spis.json | podtatranske-muzeum-v-poprade | editorial.oQueSeVe | 1º: número ou data do texto que não aparece no trecho: século 17, século 19
-REPROVADO  tatras-e-spis.json | gerlachovsky-stit | editorial.oQueSeVe | 1º: número ou data do texto que não aparece no trecho: 2.654
-REPROVADO  tatras-e-spis.json | belianska-jaskyna | editorial.oQueSeVe | 1º: número ou data do texto que não aparece no trecho: dois
+REPROVADO  oeste-trnava-nitra-trencin.json | galeria-milosa-alexandra-bazovskeho | editorial.oQueSeVe | 1º: a página não foi baixada (rode pnpm coleta:baixar): http://www.gmab.sk/
 
-390 lugar(es): 82 campo(s) encontrado(s), 2258 vazio(s), 0 reprovado(s).
-Editorial: 902 item(ns), 30 reprovado(s).
+386 lugar(es): 82 campo(s) encontrado(s), 2234 vazio(s), 0 reprovado(s).
+Editorial: 895 item(ns), 1 reprovado(s).
 Resultado: NÃO passou.
 ```
 

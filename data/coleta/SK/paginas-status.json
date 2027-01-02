@@ -2,11 +2,11 @@
   "pais": "SK",
   "atualizadoEm": "2027-01-02",
   "resumo": {
-    "abriu": 1226,
+    "abriu": 1224,
     "vazia": 1,
     "recusada": 12,
     "bloqueada": 0,
-    "falhou": 47
+    "falhou": 49
   },
   "paginas": [
     {
@@ -4449,7 +4449,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 3254,
+      "caracteres": 3276,
       "final": "https://www.visitbratislava.com/sights-attractions/",
       "data": "2027-01-02"
     },
@@ -4583,9 +4583,8 @@
       "slug": "trenciansky-hrad",
       "url": "https://www.muzeumtn.sk/en/about-the-castle.html?page_id=406",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 6732,
+      "estado": "falhou",
+      "motivo": "falha de conexão: fetch failed other side closed UND_ERR_SOCKET",
       "data": "2027-01-02"
     },
     {
@@ -4801,10 +4800,8 @@
       "slug": "galeria-milosa-alexandra-bazovskeho",
       "url": "http://www.gmab.sk/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 4920,
-      "final": "https://www.gmab.sk/",
+      "estado": "falhou",
+      "motivo": "falha de conexão: fetch failed other side closed UND_ERR_SOCKET",
       "data": "2027-01-02"
     },
     {
@@ -6241,7 +6238,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 9631,
+      "caracteres": 9633,
       "data": "2027-01-02"
     },
     {
@@ -6750,7 +6747,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 2680,
+      "caracteres": 2633,
       "final": "https://www.katedralabb.sk/",
       "data": "2027-01-02"
     },
@@ -8641,7 +8638,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 3451,
+      "caracteres": 3457,
       "final": "https://vratna.sk/",
       "data": "2027-01-02"
     },
