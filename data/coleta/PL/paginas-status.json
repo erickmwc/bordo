@@ -2,20 +2,58 @@
   "pais": "PL",
   "atualizadoEm": "2027-01-02",
   "resumo": {
-    "abriu": 121,
+    "abriu": 624,
     "vazia": 0,
-    "recusada": 0,
+    "recusada": 12,
     "bloqueada": 0,
-    "falhou": 70
+    "falhou": 40
   },
   "paginas": [
     {
       "slug": "cracovia-torre-prefeitura",
-      "url": "https://en.wikipedia.org/wiki/Town_Hall_Tower,_Krak%C3%B3w",
+      "url": "http://www.mhk.pl/branches/town-hall-tower",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8849,
+      "final": "https://muzeumkrakowa.pl/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-torre-prefeitura",
+      "url": "https://pl.wikipedia.org/wiki/Wie%C5%BCa_ratuszowa_w_Krakowie",
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 6592,
+      "caracteres": 12674,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-torre-prefeitura",
+      "url": "https://en.wikipedia.org/wiki/Town_Hall_Tower",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6549,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-torre-prefeitura",
+      "url": "https://en.wikivoyage.org/wiki/Krak%C3%B3w%2FOld_Town",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 47101,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-santo-adalberto",
+      "url": "http://www.wojciechnarynku.pl",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 2036,
+      "final": "https://wojciechnarynku.pl/",
       "data": "2027-01-02"
     },
     {
@@ -28,17 +66,73 @@
       "data": "2027-01-02"
     },
     {
-      "slug": "cracovia-pedro-e-paulo",
-      "url": "https://en.wikipedia.org/wiki/Saints_Peter_and_Paul_Church,_Krak%C3%B3w",
+      "slug": "cracovia-santo-adalberto",
+      "url": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Wojciecha_w_Krakowie_(Rynek_G%C5%82%C3%B3wny)",
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 13473,
+      "caracteres": 6633,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-santo-adalberto",
+      "url": "https://en.wikivoyage.org/wiki/Krak%C3%B3w%2FOld_Town",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 47101,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-pedro-e-paulo",
+      "url": "http://www.apostolowie.pl/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7771,
+      "final": "https://apostolowie.pl/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-pedro-e-paulo",
+      "url": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Awi%C4%99tych_Aposto%C5%82%C3%B3w_Piotra_i_Paw%C5%82a_w_Krakowie",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 15742,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-pedro-e-paulo",
+      "url": "https://en.wikipedia.org/wiki/Church_of_Saints_Apostles_Peter_and_Paul,_Krak%C3%B3w",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 13417,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-pedro-e-paulo",
+      "url": "https://fr.wikivoyage.org/wiki/Cracovie",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 30560,
       "data": "2027-01-02"
     },
     {
       "slug": "cracovia-santo-andre",
-      "url": "https://en.wikipedia.org/wiki/St._Andrew's_Church,_Krak%C3%B3w",
+      "url": "http://www.klaryski.pl/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 14204,
+      "final": "https://www.klaryski.pl/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-santo-andre",
+      "url": "https://en.wikipedia.org/wiki/St._Andrew%27s_Church,_Krak%C3%B3w",
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
@@ -46,11 +140,65 @@
       "data": "2027-01-02"
     },
     {
-      "slug": "cracovia-dominicanos",
-      "url": "https://pl.wikipedia.org/wiki/Bazylika_Tr%C3%B3jcy_Przenaj%C5%9Bwi%C4%99tszej_w_Krakowie",
+      "slug": "cracovia-santo-andre",
+      "url": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Andrzeja_w_Krakowie",
       "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10607,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-santo-andre",
+      "url": "https://en.wikivoyage.org/wiki/Krak%C3%B3w%2FOld_Town",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 47101,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-dominicanos",
+      "url": "https://krakow.dominikanie.pl/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11938,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-dominicanos",
+      "url": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Awi%C4%99tej_Tr%C3%B3jcy_w_Krakowie_(ul._Stolarska)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 24544,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-dominicanos",
+      "url": "https://en.wikipedia.org/wiki/Church_of_the_Holy_Trinity,_Krak%C3%B3w_(Old_Town)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4604,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-dominicanos",
+      "url": "https://en.wikivoyage.org/wiki/Krak%C3%B3w%2FOld_Town",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 47101,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-santa-ana",
+      "url": "http://www.kolegiata-anna.katolicki.eu/",
+      "tipo": "oficial",
       "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "motivo": "o endereço do site não foi encontrado",
       "data": "2027-01-02"
     },
     {
@@ -63,37 +211,172 @@
       "data": "2027-01-02"
     },
     {
-      "slug": "cracovia-corpus-christi",
-      "url": "https://en.wikipedia.org/wiki/Corpus_Christi_Basilica,_Krak%C3%B3w",
+      "slug": "cracovia-santa-ana",
+      "url": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Anny_w_Krakowie",
       "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 16989,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-santa-ana",
+      "url": "https://en.wikivoyage.org/wiki/Krak%C3%B3w%2FOld_Town",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 47101,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-corpus-christi",
+      "url": "http://www.bozecialo.net/",
+      "tipo": "oficial",
       "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "motivo": "falha de conexão: fetch failed certificate has expired CERT_HAS_EXPIRED",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-corpus-christi",
+      "url": "https://pl.wikipedia.org/wiki/Bazylika_Bo%C5%BCego_Cia%C5%82a_w_Krakowie",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 16900,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-corpus-christi",
+      "url": "https://en.wikipedia.org/wiki/Corpus_Christi_Church,_Krak%C3%B3w",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6287,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-corpus-christi",
+      "url": "https://de.wikivoyage.org/wiki/Krakau",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 114112,
       "data": "2027-01-02"
     },
     {
       "slug": "cracovia-santa-catarina",
-      "url": "https://en.wikipedia.org/wiki/Church_of_St._Catherine,_Krak%C3%B3w",
+      "url": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Katarzyny_Aleksandryjskiej_i_%C5%9Bw._Ma%C5%82gorzaty_w_Krakowie",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 14355,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-santa-catarina",
+      "url": "https://en.wikipedia.org/wiki/Church_of_St._Catherine_of_Alexandria_and_St._Margaret,_Krak%C3%B3w",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5087,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-santa-catarina",
+      "url": "https://de.wikivoyage.org/wiki/Krakau",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 114112,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-santa-catarina",
+      "url": "https://de.wikivoyage.org/wiki/Krakau%2FKazimierz",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 19033,
       "data": "2027-01-02"
     },
     {
       "slug": "cracovia-skalka",
-      "url": "https://en.wikipedia.org/wiki/Ska%C5%82ka",
+      "url": "https://skalka.paulini.pl",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6339,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-skalka",
+      "url": "https://pl.wikipedia.org/wiki/Bazylika_%C5%9Bw._Micha%C5%82a_Archanio%C5%82a_i_%C5%9Bw._Stanis%C5%82awa_Biskupa_w_Krakowie",
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 9106,
+      "caracteres": 29267,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-skalka",
+      "url": "https://pt.wikipedia.org/wiki/Ska%C5%82ka",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4645,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-skalka",
+      "url": "https://en.wikivoyage.org/wiki/Krak%C3%B3w%2FKazimierz",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 25315,
       "data": "2027-01-02"
     },
     {
       "slug": "cracovia-sinagoga-tempel",
-      "url": "https://en.wikipedia.org/wiki/Tempel_Synagogue,_Krak%C3%B3w",
+      "url": "https://en.wikipedia.org/wiki/Tempel_Synagogue_(Krak%C3%B3w)",
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 8180,
+      "caracteres": 8136,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-sinagoga-tempel",
+      "url": "https://pl.wikipedia.org/wiki/Synagoga_Tempel_w_Krakowie",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 20401,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-sinagoga-tempel",
+      "url": "https://en.wikivoyage.org/wiki/Krak%C3%B3w%2FKazimierz",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 25315,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-sinagoga-tempel",
+      "url": "https://fr.wikivoyage.org/wiki/Kazimierz",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 24737,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-sinagoga-isaac",
+      "url": "http://www.chabadkrakow.pl/",
+      "tipo": "oficial",
+      "estado": "recusada",
+      "motivo": "o site recusou o pedido (erro 403)",
       "data": "2027-01-02"
     },
     {
@@ -106,12 +389,56 @@
       "data": "2027-01-02"
     },
     {
-      "slug": "cracovia-sinagoga-alta",
-      "url": "https://en.wikipedia.org/wiki/High_Synagogue,_Krak%C3%B3w",
+      "slug": "cracovia-sinagoga-isaac",
+      "url": "https://pl.wikipedia.org/wiki/Synagoga_Izaaka_Jakubowicza_w_Krakowie",
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 9280,
+      "caracteres": 15757,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-sinagoga-isaac",
+      "url": "https://en.wikivoyage.org/wiki/Krak%C3%B3w%2FKazimierz",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 25315,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-sinagoga-alta",
+      "url": "http://aktualizacja.onet.pl/zumi/1845920,zglos_blad.html",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "o site respondeu com erro 404",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-sinagoga-alta",
+      "url": "https://en.wikipedia.org/wiki/High_Synagogue_(Krak%C3%B3w)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9238,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-sinagoga-alta",
+      "url": "https://pl.wikipedia.org/wiki/Synagoga_Wysoka_w_Krakowie",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 14046,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-sinagoga-alta",
+      "url": "https://en.wikivoyage.org/wiki/Krak%C3%B3w%2FKazimierz",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 25315,
       "data": "2027-01-02"
     },
     {
@@ -124,6 +451,33 @@
       "data": "2027-01-02"
     },
     {
+      "slug": "cracovia-sinagoga-kupa",
+      "url": "https://pl.wikipedia.org/wiki/Synagoga_Kupa_w_Krakowie",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 12862,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-sinagoga-kupa",
+      "url": "https://en.wikivoyage.org/wiki/Krak%C3%B3w%2FKazimierz",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 25315,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-sinagoga-kupa",
+      "url": "https://fr.wikivoyage.org/wiki/Kazimierz",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 24737,
+      "data": "2027-01-02"
+    },
+    {
       "slug": "cracovia-cemiterio-judaico-novo",
       "url": "https://en.wikipedia.org/wiki/New_Jewish_Cemetery,_Krak%C3%B3w",
       "tipo": "outra",
@@ -133,12 +487,75 @@
       "data": "2027-01-02"
     },
     {
+      "slug": "cracovia-cemiterio-judaico-novo",
+      "url": "https://pl.wikipedia.org/wiki/Nowy_cmentarz_%C5%BCydowski_w_Krakowie",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10572,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-cemiterio-judaico-novo",
+      "url": "https://en.wikivoyage.org/wiki/Krak%C3%B3w%2FKazimierz",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 25315,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-museu-galicja",
+      "url": "http://www.galiciajewishmuseum.org/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 15161,
+      "final": "https://galiciajewishmuseum.org/",
+      "data": "2027-01-02"
+    },
+    {
       "slug": "cracovia-museu-galicja",
       "url": "https://en.wikipedia.org/wiki/Galicia_Jewish_Museum",
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 12675,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-museu-galicja",
+      "url": "https://pl.wikipedia.org/wiki/%C5%BBydowskie_Muzeum_Galicja_w_Krakowie",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8189,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-museu-galicja",
+      "url": "https://en.wikivoyage.org/wiki/Krak%C3%B3w%2FKazimierz",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 25315,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-museu-engenharia",
+      "url": "https://www.mimk.com.pl/",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "falha de conexão: fetch failed Hostname/IP does not match certificate's altnames: Host: www.mimk.com.pl. is not in the cert's altnames: DN",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-museu-engenharia",
+      "url": "https://en.wikipedia.org/wiki/Museum_of_Municipal_Engineering,_Krak%C3%B3w",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4856,
       "data": "2027-01-02"
     },
     {
@@ -152,6 +569,15 @@
     },
     {
       "slug": "cracovia-museu-etnografico",
+      "url": "https://etnomuzeum.eu/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5777,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-museu-etnografico",
       "url": "https://en.wikipedia.org/wiki/Ethnographic_Museum_of_Krak%C3%B3w",
       "tipo": "outra",
       "estado": "abriu",
@@ -160,11 +586,66 @@
       "data": "2027-01-02"
     },
     {
-      "slug": "cracovia-palacio-ciolek",
-      "url": "https://en.wikipedia.org/wiki/Bishop_Erazm_Cio%C5%82ek_Palace",
+      "slug": "cracovia-museu-etnografico",
+      "url": "https://pl.wikipedia.org/wiki/Muzeum_Etnograficzne_im._Seweryna_Udzieli_w_Krakowie",
       "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6607,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-museu-etnografico",
+      "url": "https://en.wikivoyage.org/wiki/Krak%C3%B3w%2FKazimierz",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 25315,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-palacio-ciolek",
+      "url": "http://mnk.pl/branch/the-bishop-erazm-ciolek-palace",
+      "tipo": "oficial",
       "estado": "falhou",
       "motivo": "o site respondeu com erro 404",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-palacio-ciolek",
+      "url": "https://pl.wikipedia.org/wiki/Pa%C5%82ac_biskupa_Erazma_Cio%C5%82ka_w_Krakowie",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 19035,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-palacio-ciolek",
+      "url": "https://en.wikivoyage.org/wiki/Krak%C3%B3w%2FOld_Town",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 47101,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-palacio-ciolek",
+      "url": "https://de.wikivoyage.org/wiki/Krakau",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 114112,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-casa-hipolit",
+      "url": "http://www.mhk.pl/oddzialy/kamienica-hipolitow",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8849,
+      "final": "https://muzeumkrakowa.pl/",
       "data": "2027-01-02"
     },
     {
@@ -177,12 +658,75 @@
       "data": "2027-01-02"
     },
     {
+      "slug": "cracovia-casa-hipolit",
+      "url": "https://de.wikivoyage.org/wiki/Krakau",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 114112,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-casa-hipolit",
+      "url": "https://de.wikivoyage.org/wiki/Krakau%2FAltstadt",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 32777,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-museu-arqueologico",
+      "url": "http://ma.krakow.pl",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4485,
+      "final": "https://ma.krakow.pl/en/main-page/",
+      "data": "2027-01-02"
+    },
+    {
       "slug": "cracovia-museu-arqueologico",
       "url": "https://en.wikipedia.org/wiki/Archaeological_Museum_of_Krak%C3%B3w",
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 6928,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-museu-arqueologico",
+      "url": "https://pl.wikipedia.org/wiki/Muzeum_Archeologiczne_w_Krakowie",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 17283,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-museu-arqueologico",
+      "url": "https://en.wikivoyage.org/wiki/Krak%C3%B3w%2FOld_Town",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 47101,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-museu-farmacia",
+      "url": "http://www.muzeumfarmacji.pl/",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "o endereço do site não foi encontrado",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-museu-farmacia",
+      "url": "https://en.wikipedia.org/wiki/Pharmacy_Museum_of_the_Jagiellonian_University_Medical_College",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5463,
       "data": "2027-01-02"
     },
     {
@@ -195,12 +739,57 @@
       "data": "2027-01-02"
     },
     {
+      "slug": "cracovia-museu-farmacia",
+      "url": "https://de.wikivoyage.org/wiki/Krakau",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 114112,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-casa-mehoffer",
+      "url": "https://mnk.pl/oddzial/mnk-mehoffer",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6027,
+      "final": "https://mnk.pl/wystawy/mnk-mehoffer/",
+      "data": "2027-01-02"
+    },
+    {
       "slug": "cracovia-casa-mehoffer",
       "url": "https://pl.wikipedia.org/wiki/Dom_J%C3%B3zefa_Mehoffera_w_Krakowie",
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 8340,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-casa-mehoffer",
+      "url": "https://en.wikivoyage.org/wiki/Krak%C3%B3w%2FOld_Town",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 47101,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-casa-mehoffer",
+      "url": "https://de.wikivoyage.org/wiki/Krakau",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 114112,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-casa-szolayski",
+      "url": "http://mnk.pl/branch/the-szolayski-house",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "o site respondeu com erro 404",
       "data": "2027-01-02"
     },
     {
@@ -213,20 +802,82 @@
       "data": "2027-01-02"
     },
     {
-      "slug": "cracovia-museu-ak",
-      "url": "https://pl.wikipedia.org/wiki/Muzeum_Armii_Krajowej_w_Krakowie",
+      "slug": "cracovia-casa-szolayski",
+      "url": "https://en.wikivoyage.org/wiki/Krak%C3%B3w%2FOld_Town",
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 12596,
+      "caracteres": 47101,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-museu-ak",
+      "url": "https://www.muzeum-ak.pl",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "falha de conexão: fetch failed connect ENETUNREACH 2001:41d0:301:5::27:443 - Local (:::0) ENETUNREACH",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-museu-ak",
+      "url": "https://en.wikipedia.org/wiki/Home_Army_Museum",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7092,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-museu-ak",
+      "url": "https://pl.wikipedia.org/wiki/Muzeum_Armii_Krajowej_im._gen._Emila_Fieldorfa_%E2%80%9ENila%E2%80%9D_w_Krakowie",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 12542,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-museu-ak",
+      "url": "https://de.wikivoyage.org/wiki/Krakau",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 114112,
       "data": "2027-01-02"
     },
     {
       "slug": "cracovia-rua-pomorska",
-      "url": "https://pl.wikipedia.org/wiki/Ulica_Pomorska_(oddzia%C5%82_Muzeum_Krakowa)",
+      "url": "https://muzeumkrakowa.pl/oddzialy/ulica-pomorska",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11960,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-rua-pomorska",
+      "url": "https://en.wikipedia.org/wiki/Pomorska_Street",
       "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6452,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-rua-pomorska",
+      "url": "https://pl.wikipedia.org/wiki/Ulica_Pomorska_(oddzia%C5%82_Muzeum_Historycznego_Miasta_Krakowa)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5022,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-jardim-botanico",
+      "url": "http://www.ogrod.uj.edu.pl/",
+      "tipo": "oficial",
       "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "motivo": "o endereço do site não foi encontrado",
       "data": "2027-01-02"
     },
     {
@@ -239,12 +890,58 @@
       "data": "2027-01-02"
     },
     {
+      "slug": "cracovia-jardim-botanico",
+      "url": "https://pl.wikipedia.org/wiki/Ogr%C3%B3d_Botaniczny_Uniwersytetu_Jagiello%C5%84skiego",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 15874,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-jardim-botanico",
+      "url": "https://en.wikivoyage.org/wiki/Krak%C3%B3w%2FWest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 15309,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-zoo",
+      "url": "http://www.zoo-krakow.pl/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3913,
+      "final": "https://zoo-krakow.pl/",
+      "data": "2027-01-02"
+    },
+    {
       "slug": "cracovia-zoo",
       "url": "https://en.wikipedia.org/wiki/Krak%C3%B3w_Zoo",
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 6757,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-zoo",
+      "url": "https://pl.wikipedia.org/wiki/Ogr%C3%B3d_Zoologiczny_w_Krakowie",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6191,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-zoo",
+      "url": "https://en.wikivoyage.org/wiki/Krak%C3%B3w%2FWest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 15309,
       "data": "2027-01-02"
     },
     {
@@ -257,8 +954,17 @@
       "data": "2027-01-02"
     },
     {
+      "slug": "cracovia-las-wolski",
+      "url": "https://fr.wikivoyage.org/wiki/Ouest_de_Cracovie",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 12746,
+      "data": "2027-01-02"
+    },
+    {
       "slug": "cracovia-kopiec-pilsudski",
-      "url": "https://en.wikipedia.org/wiki/Pi%C5%82sudski's_Mound",
+      "url": "https://en.wikipedia.org/wiki/Pi%C5%82sudski%27s_Mound",
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
@@ -266,20 +972,93 @@
       "data": "2027-01-02"
     },
     {
-      "slug": "cracovia-camaldulenses",
-      "url": "https://en.wikipedia.org/wiki/Camaldolese_Hermit_Monastery,_Krak%C3%B3w",
+      "slug": "cracovia-kopiec-pilsudski",
+      "url": "https://pl.wikipedia.org/wiki/Kopiec_J%C3%B3zefa_Pi%C5%82sudskiego_w_Krakowie",
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 7793,
+      "caracteres": 10546,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-kopiec-pilsudski",
+      "url": "https://en.wikivoyage.org/wiki/Krak%C3%B3w%2FWest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 15309,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-kopiec-pilsudski",
+      "url": "https://fr.wikivoyage.org/wiki/Ouest_de_Cracovie",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 12746,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-camaldulenses",
+      "url": "https://en.wikipedia.org/wiki/Camaldolese_Priory,_Krak%C3%B3w",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7737,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-camaldulenses",
+      "url": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_Wniebowzi%C4%99cia_Naj%C5%9Bwi%C4%99tszej_Maryi_Panny_w_Krakowie_(Bielany)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11490,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-camaldulenses",
+      "url": "https://en.wikivoyage.org/wiki/Krak%C3%B3w%2FWest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 15309,
       "data": "2027-01-02"
     },
     {
       "slug": "cracovia-villa-decius",
-      "url": "https://en.wikipedia.org/wiki/Villa_Decius",
-      "tipo": "outra",
+      "url": "http://villa.org.pl/villa/en/",
+      "tipo": "oficial",
       "estado": "falhou",
       "motivo": "o site respondeu com erro 404",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-villa-decius",
+      "url": "https://pl.wikipedia.org/wiki/Willa_Decjusza",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7261,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-villa-decius",
+      "url": "https://en.wikivoyage.org/wiki/Krak%C3%B3w%2FWest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 15309,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-teatro-slowacki",
+      "url": "http://www.slowacki.krakow.pl/en",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7174,
+      "final": "https://teatrwkrakowie.pl/",
       "data": "2027-01-02"
     },
     {
@@ -292,11 +1071,67 @@
       "data": "2027-01-02"
     },
     {
-      "slug": "cracovia-teatro-stary",
-      "url": "https://en.wikipedia.org/wiki/Helena_Modrzejewska_National_Stary_Theater",
+      "slug": "cracovia-teatro-slowacki",
+      "url": "https://pl.wikipedia.org/wiki/Teatr_im._Juliusza_S%C5%82owackiego_w_Krakowie",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 33270,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-teatro-slowacki",
+      "url": "https://en.wikivoyage.org/wiki/Krak%C3%B3w%2FOld_Town",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 47101,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-teatro-stary",
+      "url": "https://stary.pl/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3811,
+      "final": "https://stary.pl/en/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-teatro-stary",
+      "url": "https://en.wikipedia.org/wiki/Helena_Modrzejewska_National_Old_Theatre",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6624,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-teatro-stary",
+      "url": "https://pl.wikipedia.org/wiki/Stary_Teatr_im._Heleny_Modrzejewskiej_w_Krakowie",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 20406,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-teatro-stary",
+      "url": "https://en.wikivoyage.org/wiki/Krak%C3%B3w%2FOld_Town",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 47101,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-cemiterio-rakowicki",
+      "url": "https://www.zck-krakow.pl/13/graveyards/2/cmentarz_rakowicki",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4907,
       "data": "2027-01-02"
     },
     {
@@ -309,12 +1144,39 @@
       "data": "2027-01-02"
     },
     {
-      "slug": "cracovia-monumento-grunwald",
-      "url": "https://en.wikipedia.org/wiki/Grunwald_Monument,_Krak%C3%B3w",
+      "slug": "cracovia-cemiterio-rakowicki",
+      "url": "https://pl.wikipedia.org/wiki/Cmentarz_Rakowicki",
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 10243,
+      "caracteres": 10098,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-cemiterio-rakowicki",
+      "url": "https://en.wikivoyage.org/wiki/Krak%C3%B3w%2FWest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 15309,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-monumento-grunwald",
+      "url": "https://de.wikivoyage.org/wiki/Krakau%2FWesten",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 16487,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-monumento-grunwald",
+      "url": "https://de.wikivoyage.org/wiki/Krakau",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 114112,
       "data": "2027-01-02"
     },
     {
@@ -337,26 +1199,84 @@
     },
     {
       "slug": "cracovia-passarela-bernatek",
-      "url": "https://en.wikipedia.org/wiki/Father_Bernatek_Footbridge",
+      "url": "https://pl.wikipedia.org/wiki/K%C5%82adka_Ojca_Bernatka",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9481,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-passarela-bernatek",
+      "url": "https://fr.wikivoyage.org/wiki/Kazimierz",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 24737,
       "data": "2027-01-02"
     },
     {
       "slug": "cracovia-pedreira-liban",
-      "url": "https://en.wikipedia.org/wiki/Liban_Quarry",
+      "url": "https://en.wikivoyage.org/wiki/Krak%C3%B3w%2FSouth",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 16337,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-pedreira-liban",
+      "url": "https://fr.wikivoyage.org/wiki/Sud_de_Cracovie",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 16884,
       "data": "2027-01-02"
     },
     {
       "slug": "cracovia-forte-sao-bento",
-      "url": "https://en.wikipedia.org/wiki/Fort_St._Benedict",
+      "url": "https://pl.wikipedia.org/wiki/Fort_31_%E2%80%9E%C5%9Aw._Benedykt%E2%80%9D",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6555,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-forte-sao-bento",
+      "url": "https://en.wikivoyage.org/wiki/Krak%C3%B3w%2FSouth",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 16337,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-forte-sao-bento",
+      "url": "https://de.wikivoyage.org/wiki/Krakau",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 114112,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-forte-sao-bento",
+      "url": "https://de.wikivoyage.org/wiki/Krakau%2FS%C3%BCden",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10931,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-misericordia-divina",
+      "url": "http://www.milosierdzie.pl",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "navegador",
+      "caracteres": 3827,
+      "final": "https://www.milosierdzie.pl",
       "data": "2027-01-02"
     },
     {
@@ -369,36 +1289,176 @@
       "data": "2027-01-02"
     },
     {
-      "slug": "cracovia-santuario-joao-paulo",
-      "url": "https://pl.wikipedia.org/wiki/Sanktuarium_%C5%9Bw._Jana_Paw%C5%82a_II_w_Krakowie",
+      "slug": "cracovia-misericordia-divina",
+      "url": "https://pl.wikipedia.org/wiki/Samodzielny_rektorat_Bo%C5%BCego_Mi%C5%82osierdzia_w_Krakowie_(%C5%81agiewniki)",
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 5657,
+      "caracteres": 7374,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-misericordia-divina",
+      "url": "https://en.wikivoyage.org/wiki/Krak%C3%B3w%2FSouth",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 16337,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-santuario-joao-paulo",
+      "url": "http://www.sanktuariumjp2.pl/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 13643,
+      "final": "https://sjanpawel2.pl/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-santuario-joao-paulo",
+      "url": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Jana_Paw%C5%82a_II_w_Krakowie",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5595,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-santuario-joao-paulo",
+      "url": "https://pt.wikipedia.org/wiki/Igreja_de_S%C3%A3o_Jo%C3%A3o_Paulo_II_(Crac%C3%B3via)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5003,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-santuario-joao-paulo",
+      "url": "https://en.wikivoyage.org/wiki/Krak%C3%B3w%2FSouth",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 16337,
       "data": "2027-01-02"
     },
     {
       "slug": "cracovia-arca-do-senhor",
-      "url": "https://en.wikipedia.org/wiki/Arka_Pana",
+      "url": "http://www.arkapana.pl/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 2540,
+      "final": "https://www.arkapana.pl/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-arca-do-senhor",
+      "url": "https://en.wikipedia.org/wiki/Church_of_Our_Lady_Queen_of_Poland,_Krak%C3%B3w",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7589,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-arca-do-senhor",
+      "url": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_Matki_Bo%C5%BCej_Kr%C3%B3lowej_Polski_w_Krakowie_(Arka_Pana)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9264,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-arca-do-senhor",
+      "url": "https://en.wikivoyage.org/wiki/Krak%C3%B3w%2FEast",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 13140,
       "data": "2027-01-02"
     },
     {
       "slug": "cracovia-jardim-lem",
-      "url": "https://pl.wikipedia.org/wiki/Ogr%C3%B3d_Do%C5%9Bwiadcze%C5%84_im._Stanis%C5%82awa_Lema_w_Krakowie",
+      "url": "https://www.mit.krakow.pl/ogrod/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 14250,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-jardim-lem",
+      "url": "https://pl.wikipedia.org/wiki/Ogr%C3%B3d_Do%C5%9Bwiadcze%C5%84_w_Krakowie",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6037,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-jardim-lem",
+      "url": "https://en.wikivoyage.org/wiki/Krak%C3%B3w%2FEast",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 13140,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-jardim-lem",
+      "url": "https://fr.wikivoyage.org/wiki/Est_de_Cracovie",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 15184,
       "data": "2027-01-02"
     },
     {
       "slug": "cracovia-cricoteka",
-      "url": "https://en.wikipedia.org/wiki/Cricoteka",
-      "tipo": "outra",
+      "url": "http://www.cricoteka.pl/",
+      "tipo": "oficial",
       "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "motivo": "falha de conexão: fetch failed other side closed UND_ERR_SOCKET",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-cricoteka",
+      "url": "https://pl.wikipedia.org/wiki/O%C5%9Brodek_Dokumentacji_Sztuki_Tadeusza_Kantora_Cricoteka",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6925,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-cricoteka",
+      "url": "https://en.wikivoyage.org/wiki/Krak%C3%B3w%2FSouth",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 16337,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-cricoteka",
+      "url": "https://fr.wikivoyage.org/wiki/Sud_de_Cracovie",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 16884,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-muro-do-gueto",
+      "url": "http://www.mhk.pl/oddzialy/fabryka-schindlera",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8849,
+      "final": "https://muzeumkrakowa.pl/",
       "data": "2027-01-02"
     },
     {
@@ -411,12 +1471,55 @@
       "data": "2027-01-02"
     },
     {
+      "slug": "cracovia-muro-do-gueto",
+      "url": "https://pl.wikipedia.org/wiki/Getto_krakowskie",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 16334,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-muro-do-gueto",
+      "url": "https://en.wikivoyage.org/wiki/Krak%C3%B3w%2FSouth",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 16337,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-museu-fotografia",
+      "url": "https://mufo.krakow.pl/",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
+      "data": "2027-01-02"
+    },
+    {
       "slug": "cracovia-museu-fotografia",
       "url": "https://pl.wikipedia.org/wiki/Muzeum_Fotografii_w_Krakowie",
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 30275,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-museu-fotografia",
+      "url": "https://en.wikipedia.org/wiki/Museum_of_Photography_in_Krak%C3%B3w",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6122,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-catedral-wawel",
+      "url": "http://www.katedra-wawelska.pl",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2027-01-02"
     },
     {
@@ -429,12 +1532,47 @@
       "data": "2027-01-02"
     },
     {
+      "slug": "cracovia-catedral-wawel",
+      "url": "https://pt.wikipedia.org/wiki/Catedral_de_Wawel",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7169,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-catedral-wawel",
+      "url": "https://en.wikivoyage.org/wiki/Krak%C3%B3w%2FOld_Town",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 47101,
+      "data": "2027-01-02"
+    },
+    {
       "slug": "cracovia-capela-sigismundo",
-      "url": "https://en.wikipedia.org/wiki/Sigismund's_Chapel",
+      "url": "http://www.malopolska.ru/bartlomiej_berecci.php",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "o endereço do site não foi encontrado",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-capela-sigismundo",
+      "url": "https://en.wikipedia.org/wiki/Sigismund%27s_Chapel",
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 6201,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-capela-sigismundo",
+      "url": "https://pl.wikipedia.org/wiki/Kaplica_Zygmuntowska_na_Wawelu",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 20758,
       "data": "2027-01-02"
     },
     {
@@ -447,12 +1585,57 @@
       "data": "2027-01-02"
     },
     {
+      "slug": "cracovia-collegium-novum",
+      "url": "https://pl.wikipedia.org/wiki/Collegium_Novum_Uniwersytetu_Jagiello%C5%84skiego",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11497,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-collegium-novum",
+      "url": "https://en.wikivoyage.org/wiki/Krak%C3%B3w%2FOld_Town",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 47101,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-museu-nowa-huta",
+      "url": "https://muzeumkrakowa.pl/oddzialy/muzeum-nowej-huty",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11014,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-museu-nowa-huta",
+      "url": "https://en.wikipedia.org/wiki/Museum_of_Nowa_Huta",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3146,
+      "data": "2027-01-02"
+    },
+    {
       "slug": "cracovia-museu-nowa-huta",
       "url": "https://pl.wikipedia.org/wiki/Muzeum_Nowej_Huty",
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 11106,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-museu-nowa-huta",
+      "url": "https://en.wikivoyage.org/wiki/Krak%C3%B3w%2FEast",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 13140,
       "data": "2027-01-02"
     },
     {
@@ -465,6 +1648,15 @@
       "data": "2027-01-02"
     },
     {
+      "slug": "cracovia-lajkonik",
+      "url": "https://www.inyourpocket.com/poland/krakow/articles/krakow-festivals-annual-events",
+      "tipo": "turismo_publico",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 13386,
+      "data": "2027-01-02"
+    },
+    {
       "slug": "cracovia-presepios-szopki",
       "url": "https://en.wikipedia.org/wiki/Szopka",
       "tipo": "outra",
@@ -474,12 +1666,29 @@
       "data": "2027-01-02"
     },
     {
+      "slug": "cracovia-presepios-szopki",
+      "url": "https://visitmalopolska.pl/en/-/festiwale-parady-i-imprezy-przez-caly-rok",
+      "tipo": "turismo_publico",
+      "estado": "recusada",
+      "motivo": "o site pede uma verificação contra robôs",
+      "data": "2027-01-02"
+    },
+    {
       "slug": "cracovia-wianki",
       "url": "https://pl.wikipedia.org/wiki/Wianki_(Krak%C3%B3w)",
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 5786,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-wianki",
+      "url": "https://www.inyourpocket.com/poland/krakow/articles/krakow-festivals-annual-events",
+      "tipo": "turismo_publico",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 13386,
       "data": "2027-01-02"
     },
     {
@@ -500,12 +1709,39 @@
       "data": "2027-01-02"
     },
     {
+      "slug": "cracovia-rekawka",
+      "url": "https://visitmalopolska.pl/en/-/festiwale-parady-i-imprezy-przez-caly-rok",
+      "tipo": "turismo_publico",
+      "estado": "recusada",
+      "motivo": "o site pede uma verificação contra robôs",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-rekawka",
+      "url": "https://www.inyourpocket.com/poland/krakow/articles/krakow-festivals-annual-events",
+      "tipo": "turismo_publico",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 13386,
+      "data": "2027-01-02"
+    },
+    {
       "slug": "cracovia-mercado-hala-targowa",
       "url": "https://pl.wikipedia.org/wiki/Hala_Targowa_w_Krakowie",
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 6630,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "niepolomice-castelo",
+      "url": "http://www.muzeum.niepolomice.pl/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 2097,
+      "final": "https://www.muzeum.niepolomice.pl/",
       "data": "2027-01-02"
     },
     {
@@ -518,6 +1754,24 @@
       "data": "2027-01-02"
     },
     {
+      "slug": "niepolomice-castelo",
+      "url": "https://pl.wikipedia.org/wiki/Zamek_Kr%C3%B3lewski_w_Niepo%C5%82omicach",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7980,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "niepolomice-castelo",
+      "url": "https://en.wikivoyage.org/wiki/Niepo%C5%82omice",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4008,
+      "data": "2027-01-02"
+    },
+    {
       "slug": "niepolomice-floresta",
       "url": "https://en.wikipedia.org/wiki/Niepo%C5%82omice_Forest",
       "tipo": "outra",
@@ -527,11 +1781,48 @@
       "data": "2027-01-02"
     },
     {
-      "slug": "wieliczka-castelo-salinas",
-      "url": "https://pl.wikipedia.org/wiki/Zamek_%C5%BBupny_w_Wieliczce",
+      "slug": "niepolomice-floresta",
+      "url": "https://pl.wikipedia.org/wiki/Puszcza_Niepo%C5%82omicka",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 15326,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "niepolomice-floresta",
+      "url": "https://en.wikivoyage.org/wiki/Niepo%C5%82omice",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4008,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "wieliczka-castelo-salinas",
+      "url": "https://en.wikipedia.org/wiki/%C5%BBupny_Castle",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3902,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "wieliczka-castelo-salinas",
+      "url": "https://pl.wikipedia.org/wiki/Zamek_%C5%BBupny",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10872,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "wieliczka-castelo-salinas",
+      "url": "https://en.wikivoyage.org/wiki/Wieliczka",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8488,
       "data": "2027-01-02"
     },
     {
@@ -553,11 +1844,58 @@
       "data": "2027-01-02"
     },
     {
-      "slug": "ojcow-gruta-lokietek",
-      "url": "https://en.wikipedia.org/wiki/%C5%81okietek's_Cave",
+      "slug": "ojcow-castelo",
+      "url": "https://pl.wikipedia.org/wiki/Zamek_w_Ojcowie",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 14982,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "ojcow-gruta-lokietek",
+      "url": "https://opn.gov.pl/jaskinia-lokietka",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8214,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "ojcow-gruta-lokietek",
+      "url": "https://pl.wikipedia.org/wiki/Jaskinia_%C5%81okietka",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6062,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "ojcow-gruta-lokietek",
+      "url": "https://en.wikivoyage.org/wiki/Ojc%C3%B3w_National_Park",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6946,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "ojcow-gruta-lokietek",
+      "url": "https://de.wikivoyage.org/wiki/Krakau-Tschenstochauer_Jura",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 12167,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "ojcow-gruta-ciemna",
+      "url": "http://www.ciemna.ojcow.pl/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6568,
+      "final": "https://jaskiniaciemna.wordpress.com/",
       "data": "2027-01-02"
     },
     {
@@ -570,11 +1908,38 @@
       "data": "2027-01-02"
     },
     {
-      "slug": "ojcow-capela-sobre-agua",
-      "url": "https://pl.wikipedia.org/wiki/Kaplica_%E2%80%9ENa_Wodzie%E2%80%9D_w_Ojcowie",
+      "slug": "ojcow-gruta-ciemna",
+      "url": "https://de.wikivoyage.org/wiki/Krakau-Tschenstochauer_Jura",
       "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 12167,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "ojcow-capela-sobre-agua",
+      "url": "https://pl.wikipedia.org/wiki/Kaplica_%E2%80%9ENa_Wodzie%E2%80%9D_%C5%9Bw._J%C3%B3zefa_Robotnika_w_Ojcowie",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5309,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "ojcow-capela-sobre-agua",
+      "url": "https://de.wikivoyage.org/wiki/Nationalpark_Ojc%C3%B3w",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6119,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "pieskowa-skala-castelo",
+      "url": "https://pieskowaskala.eu",
+      "tipo": "oficial",
       "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "motivo": "falha de conexão: fetch failed unable to verify the first certificate UNABLE_TO_VERIFY_LEAF_SIGNATURE",
       "data": "2027-01-02"
     },
     {
@@ -587,20 +1952,58 @@
       "data": "2027-01-02"
     },
     {
-      "slug": "czerna-mosteiro-carmelita",
-      "url": "https://pl.wikipedia.org/wiki/Klasztor_Karmelit%C3%B3w_Bosych_w_Czernej",
+      "slug": "pieskowa-skala-castelo",
+      "url": "https://pl.wikipedia.org/wiki/Zamek_Pieskowa_Ska%C5%82a",
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 15587,
+      "caracteres": 14085,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "pieskowa-skala-castelo",
+      "url": "https://en.wikivoyage.org/wiki/Ojc%C3%B3w_National_Park",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6946,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "czerna-mosteiro-carmelita",
+      "url": "https://pl.wikipedia.org/wiki/Klasztor_karmelit%C3%B3w_bosych_w_Czernej",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 15529,
       "data": "2027-01-02"
     },
     {
       "slug": "vales-racawka-bedkowska",
-      "url": "https://en.wikipedia.org/wiki/B%C4%99dkowska_Valley",
+      "url": "https://pl.wikipedia.org/wiki/Rezerwat_przyrody_Dolina_Rac%C5%82awki",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8088,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "vales-racawka-bedkowska",
+      "url": "https://de.wikivoyage.org/wiki/Krakau-Tschenstochauer_Jura",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 12167,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "olkusz-rabsztyn-castelo",
+      "url": "http://www.zamekrabsztyn.pl/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9311,
+      "final": "https://zamekrabsztyn.pl/",
       "data": "2027-01-02"
     },
     {
@@ -610,6 +2013,15 @@
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 5059,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "olkusz-rabsztyn-castelo",
+      "url": "https://pl.wikipedia.org/wiki/Zamek_w_Rabsztynie",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 12865,
       "data": "2027-01-02"
     },
     {
@@ -623,11 +2035,48 @@
     },
     {
       "slug": "oswiecim-museu-judaico",
-      "url": "https://en.wikipedia.org/wiki/Auschwitz_Jewish_Center",
+      "url": "http://ajcf.pl",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3055,
+      "final": "https://ajcfus.org/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "oswiecim-museu-judaico",
+      "url": "https://en.wikipedia.org/wiki/Auschwitz_Jewish_Center_in_O%C5%9Bwi%C4%99cim",
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 13919,
+      "caracteres": 13876,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "oswiecim-museu-judaico",
+      "url": "https://pl.wikipedia.org/wiki/Centrum_%C5%BBydowskie_w_O%C5%9Bwi%C4%99cimiu",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 14314,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "oswiecim-museu-judaico",
+      "url": "https://en.wikivoyage.org/wiki/O%C5%9Bwi%C4%99cim",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 12412,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "oswiecim-castelo",
+      "url": "https://muzeum-zamek.pl/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10981,
       "data": "2027-01-02"
     },
     {
@@ -640,12 +2089,65 @@
       "data": "2027-01-02"
     },
     {
+      "slug": "oswiecim-castelo",
+      "url": "https://pl.wikipedia.org/wiki/Zamek_w_O%C5%9Bwi%C4%99cimiu",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10140,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "oswiecim-castelo",
+      "url": "https://en.wikivoyage.org/wiki/O%C5%9Bwi%C4%99cim",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 12412,
+      "data": "2027-01-02"
+    },
+    {
       "slug": "lipowiec-castelo",
       "url": "https://en.wikipedia.org/wiki/Lipowiec_Castle",
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 4692,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "lipowiec-castelo",
+      "url": "https://pl.wikipedia.org/wiki/Zamek_Lipowiec",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 19615,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "lipowiec-castelo",
+      "url": "https://de.wikivoyage.org/wiki/Babice",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4743,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "sucha-beskidzka-castelo",
+      "url": "http://www.muzeum.sucha-beskidzka.pl/",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "o endereço do site não foi encontrado",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "sucha-beskidzka-castelo",
+      "url": "https://pl.wikipedia.org/wiki/Zamek_w_Suchej_Beskidzkiej",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 13089,
       "data": "2027-01-02"
     },
     {
@@ -658,12 +2160,30 @@
       "data": "2027-01-02"
     },
     {
+      "slug": "sucha-beskidzka-castelo",
+      "url": "https://en.wikivoyage.org/wiki/Sucha_Beskidzka",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4938,
+      "data": "2027-01-02"
+    },
+    {
       "slug": "dobczyce-castelo",
       "url": "https://en.wikipedia.org/wiki/Dobczyce_Castle",
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 3569,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "dobczyce-castelo",
+      "url": "https://pl.wikipedia.org/wiki/Zamek_w_Dobczycach",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7444,
       "data": "2027-01-02"
     },
     {
@@ -676,11 +2196,40 @@
       "data": "2027-01-02"
     },
     {
-      "slug": "tropsztyn-castelo",
-      "url": "https://en.wikipedia.org/wiki/Tropsztyn_Castle",
+      "slug": "szczyrzyc-abadia",
+      "url": "https://pl.wikipedia.org/wiki/Opactwo_Cysters%C3%B3w_w_Szczyrzycu",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 12167,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "tropsztyn-castelo",
+      "url": "https://pl.wikipedia.org/wiki/Zamek_Tropsztyn",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8226,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "tropsztyn-castelo",
+      "url": "https://de.wikivoyage.org/wiki/Czch%C3%B3w",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5980,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "roznow-lago",
+      "url": "http://www.jeziororoznowskie.pl/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3684,
+      "final": "https://jeziororoznowskie.pl/",
       "data": "2027-01-02"
     },
     {
@@ -693,6 +2242,41 @@
       "data": "2027-01-02"
     },
     {
+      "slug": "roznow-lago",
+      "url": "https://pl.wikipedia.org/wiki/Jezioro_Ro%C5%BCnowskie",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8838,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "roznow-lago",
+      "url": "https://de.wikivoyage.org/wiki/Beskiden",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 17869,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "debno-castelo-brzesko",
+      "url": "http://muzeum.tarnow.pl/zwiedzanie/oddzialy/zamek-w-debnie/",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "o site respondeu com erro 404",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "debno-castelo-brzesko",
+      "url": "https://en.wikipedia.org/wiki/D%C4%99bno_Castle",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5874,
+      "data": "2027-01-02"
+    },
+    {
       "slug": "debno-castelo-brzesko",
       "url": "https://pl.wikipedia.org/wiki/Zamek_w_D%C4%99bnie",
       "tipo": "outra",
@@ -702,19 +2286,64 @@
       "data": "2027-01-02"
     },
     {
-      "slug": "ciezkowice-cidade-de-pedra",
-      "url": "https://en.wikipedia.org/wiki/Skamienia%C5%82e_Miasto",
+      "slug": "debno-castelo-brzesko",
+      "url": "https://de.wikivoyage.org/wiki/Brzesko",
       "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5582,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "ciezkowice-cidade-de-pedra",
+      "url": "http://tubijesercepogorza.pl/",
+      "tipo": "oficial",
       "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "motivo": "o site demorou demais para responder",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "ciezkowice-cidade-de-pedra",
+      "url": "https://pl.wikipedia.org/wiki/Rezerwat_przyrody_Skamienia%C5%82e_Miasto",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 12385,
       "data": "2027-01-02"
     },
     {
       "slug": "melsztyn-castelo",
-      "url": "https://en.wikipedia.org/wiki/Melsztyn_Castle",
+      "url": "http://www.zakliczyn.com/wioski/melsztyn.php",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7243,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "melsztyn-castelo",
+      "url": "https://en.wikipedia.org/wiki/Melsztyn",
       "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4266,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "melsztyn-castelo",
+      "url": "https://pl.wikipedia.org/wiki/Melsztyn",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9362,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "tarnow-catedral",
+      "url": "http://www.katedra.tarnow.opoka.org.pl/",
+      "tipo": "oficial",
       "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "motivo": "o endereço do site não foi encontrado",
       "data": "2027-01-02"
     },
     {
@@ -727,6 +2356,41 @@
       "data": "2027-01-02"
     },
     {
+      "slug": "tarnow-catedral",
+      "url": "https://pl.wikipedia.org/wiki/Bazylika_Katedralna_Narodzenia_Naj%C5%9Bwi%C4%99tszej_Maryi_Panny_w_Tarnowie",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 63512,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "tarnow-catedral",
+      "url": "https://en.wikivoyage.org/wiki/Tarn%C3%B3w",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11131,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "tarnow-prefeitura",
+      "url": "https://muzeum.tarnow.pl/en/sightseeing/departments/town-hall/",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "o site respondeu com erro 404",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "tarnow-prefeitura",
+      "url": "https://en.wikipedia.org/wiki/Tarn%C3%B3w_Town_Hall",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3832,
+      "data": "2027-01-02"
+    },
+    {
       "slug": "tarnow-prefeitura",
       "url": "https://pl.wikipedia.org/wiki/Ratusz_w_Tarnowie",
       "tipo": "outra",
@@ -736,11 +2400,30 @@
       "data": "2027-01-02"
     },
     {
-      "slug": "tarnow-bimah",
-      "url": "https://en.wikipedia.org/wiki/Old_Synagogue,_Tarn%C3%B3w",
+      "slug": "tarnow-prefeitura",
+      "url": "https://en.wikivoyage.org/wiki/Tarn%C3%B3w",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11131,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "tarnow-bimah",
+      "url": "https://pl.wikipedia.org/wiki/Stara_Synagoga_w_Tarnowie",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10906,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "tarnow-bimah",
+      "url": "https://en.wikivoyage.org/wiki/Tarn%C3%B3w",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11131,
       "data": "2027-01-02"
     },
     {
@@ -753,18 +2436,47 @@
     },
     {
       "slug": "tarnow-monte-sao-martinho",
-      "url": "https://pl.wikipedia.org/wiki/G%C3%B3ra_%C5%9Awi%C4%99tego_Marcina_(Tarn%C3%B3w)",
+      "url": "https://en.wikipedia.org/wiki/Saint_Martin%27s_Peak",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3190,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "tarnow-monte-sao-martinho",
+      "url": "https://pl.wikipedia.org/wiki/G%C3%B3ra_%C5%9Awi%C4%99tego_Marcina",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5966,
       "data": "2027-01-02"
     },
     {
       "slug": "dabrowa-tarnowska-sinagoga",
-      "url": "https://en.wikipedia.org/wiki/Synagogue_in_D%C4%85browa_Tarnowska",
+      "url": "https://pl.wikipedia.org/wiki/Synagoga_w_D%C4%85browie_Tarnowskiej",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 23107,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "dabrowa-tarnowska-sinagoga",
+      "url": "https://en.wikipedia.org/wiki/D%C4%85browa_Tarnowska_Synagogue",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5652,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "bobowa-sinagoga",
+      "url": "https://pl.wikipedia.org/wiki/Synagoga_w_Bobowej",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10567,
       "data": "2027-01-02"
     },
     {
@@ -777,43 +2489,203 @@
       "data": "2027-01-02"
     },
     {
-      "slug": "binarowa-igreja-madeira",
-      "url": "https://en.wikipedia.org/wiki/Church_of_St._Michael_the_Archangel,_Binarowa",
+      "slug": "bobowa-sinagoga",
+      "url": "https://de.wikivoyage.org/wiki/Bobowa",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6482,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "binarowa-igreja-madeira",
+      "url": "http://www.binarowa.wiara.org.pl",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7640,
+      "final": "https://www.binarowa.wiara.org.pl",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "binarowa-igreja-madeira",
+      "url": "https://en.wikipedia.org/wiki/St._Michael_Archangel%27s_Church,_Binarowa",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5839,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "binarowa-igreja-madeira",
+      "url": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Micha%C5%82a_Archanio%C5%82a_w_Binarowej",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 13525,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "binarowa-igreja-madeira",
+      "url": "https://en.wikivoyage.org/wiki/Biecz",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6339,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "binarowa-igreja-madeira",
+      "url": "https://visitmalopolska.pl/en/obiekt/-/poi/binarowa-kosciol-sw-michala-archaniola",
+      "tipo": "turismo_publico",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8226,
       "data": "2027-01-02"
     },
     {
       "slug": "kwiaton-igreja-madeira",
-      "url": "https://en.wikipedia.org/wiki/Saint_Paraskevi_Church,_Kwiato%C5%84",
+      "url": "https://en.wikipedia.org/wiki/St._Paraskevi_Church,_Kwiato%C5%84",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4232,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "kwiaton-igreja-madeira",
+      "url": "https://pl.wikipedia.org/wiki/Cerkiew_%C5%9Bw._Paraskewy_w_Kwiatoniu",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10464,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "kwiaton-igreja-madeira",
+      "url": "https://fr.wikivoyage.org/wiki/Tserkvas_en_bois_en_Pologne_et_en_Ukraine",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 15616,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "kwiaton-igreja-madeira",
+      "url": "https://visitmalopolska.pl/en/obiekt/-/poi/cerkiew-pw-sw-paraskewii-w-kwiatoniu",
+      "tipo": "turismo_publico",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8043,
       "data": "2027-01-02"
     },
     {
       "slug": "owczary-igreja-madeira",
-      "url": "https://en.wikipedia.org/wiki/Church_of_the_Protection_of_the_Mother_of_God,_Owczary",
+      "url": "https://en.wikipedia.org/wiki/Protection_of_Our_Most_Holy_Lady_Church,_Owczary",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4893,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "owczary-igreja-madeira",
+      "url": "https://pl.wikipedia.org/wiki/Cerkiew_Opieki_Matki_Bo%C5%BCej_w_Owczarach",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10438,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "owczary-igreja-madeira",
+      "url": "https://fr.wikivoyage.org/wiki/Tserkvas_en_bois_en_Pologne_et_en_Ukraine",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 15616,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "owczary-igreja-madeira",
+      "url": "https://visitmalopolska.pl/en/obiekt/-/poi/cerkiew-opieki-bogarodzicy-owczary",
+      "tipo": "turismo_publico",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8694,
       "data": "2027-01-02"
     },
     {
       "slug": "powroznik-igreja-madeira",
-      "url": "https://en.wikipedia.org/wiki/Saint_James_the_Less_Church,_Powro%C5%BAnik",
+      "url": "https://en.wikipedia.org/wiki/St._James_Church,_Powro%C5%BAnik",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4257,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "powroznik-igreja-madeira",
+      "url": "https://pl.wikipedia.org/wiki/Cerkiew_%C5%9Bw._Jakuba_w_Powro%C5%BAniku",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9006,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "powroznik-igreja-madeira",
+      "url": "https://fr.wikivoyage.org/wiki/Tserkvas_en_bois_en_Pologne_et_en_Ukraine",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 15616,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "powroznik-igreja-madeira",
+      "url": "https://visitmalopolska.pl/en/obiekt/-/poi/cerkiew-pw-sw-jakuba-w-powrozniku",
+      "tipo": "turismo_publico",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7274,
       "data": "2027-01-02"
     },
     {
       "slug": "brunary-igreja-madeira",
-      "url": "https://en.wikipedia.org/wiki/Church_of_St._Michael_the_Archangel,_Brunary",
+      "url": "https://en.wikipedia.org/wiki/St._Michael_Archangel%27s_Church,_Brunary",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4454,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "brunary-igreja-madeira",
+      "url": "https://pl.wikipedia.org/wiki/Cerkiew_%C5%9Bw._Micha%C5%82a_Archanio%C5%82a_w_Brunarach",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8199,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "brunary-igreja-madeira",
+      "url": "https://fr.wikivoyage.org/wiki/Tserkvas_en_bois_en_Pologne_et_en_Ukraine",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 15616,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "szymbark-skansen",
+      "url": "http://www.muzeum.gorlice.pl/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7243,
+      "final": "https://www.muzeum.gorlice.pl/",
       "data": "2027-01-02"
     },
     {
@@ -827,8 +2699,25 @@
     },
     {
       "slug": "gorlice-museu-petroleo",
-      "url": "https://pl.wikipedia.org/wiki/Skansen_Przemys%C5%82u_Naftowego_Magdalena_w_Gorlicach",
+      "url": "https://klubpodroznikow.com/relacje/polska-na-weekend/208-malopolskie/3394-skansen-przemyslu-naftowego-magdalena-w-gorlicach",
+      "tipo": "oficial",
+      "estado": "recusada",
+      "motivo": "o site pede uma verificação contra robôs",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "gorlice-museu-petroleo",
+      "url": "https://pl.wikipedia.org/wiki/Skansen_Przemys%C5%82u_Naftowego_%E2%80%9EMagdalena%E2%80%9D_w_Gorlicach",
       "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5710,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "krynica-museu-nikifor",
+      "url": "http://www.muzeum.sacz.pl/48,21,Muzeum_Nikifora_w_KrynicyZdroju.htm",
+      "tipo": "oficial",
       "estado": "falhou",
       "motivo": "o site respondeu com erro 404",
       "data": "2027-01-02"
@@ -843,19 +2732,40 @@
       "data": "2027-01-02"
     },
     {
-      "slug": "krynica-gora-parkowa",
-      "url": "https://en.wikipedia.org/wiki/G%C3%B3ra_Parkowa_Funicular",
+      "slug": "krynica-museu-nikifor",
+      "url": "https://en.wikivoyage.org/wiki/Krynica-Zdr%C3%B3j",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4597,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "krynica-gora-parkowa",
+      "url": "http://www.fabrykaendorfiny.pl/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 531,
+      "final": "https://www.fabrykaendorfiny.pl/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "krynica-gora-parkowa",
+      "url": "https://pl.wikipedia.org/wiki/G%C3%B3ra_Parkowa_(Krynica-Zdr%C3%B3j)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9254,
       "data": "2027-01-02"
     },
     {
       "slug": "krynica-jaworzyna",
-      "url": "https://en.wikipedia.org/wiki/Jaworzyna_Krynicka",
+      "url": "https://pl.wikipedia.org/wiki/Jaworzyna_Krynicka",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8370,
       "data": "2027-01-02"
     },
     {
@@ -868,12 +2778,38 @@
       "data": "2027-01-02"
     },
     {
+      "slug": "muszyna-castelo",
+      "url": "https://de.wikivoyage.org/wiki/Muszyna-Zdr%C3%B3j",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10498,
+      "data": "2027-01-02"
+    },
+    {
       "slug": "rytro-castelo",
       "url": "https://pl.wikipedia.org/wiki/Zamek_w_Rytrze",
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 9753,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "rytro-castelo",
+      "url": "https://de.wikivoyage.org/wiki/Rytro",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5827,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "rabka-museu-orkan",
+      "url": "http://www.muzeum-orkana.pl/index.php",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "a página fica redirecionando sem parar",
       "data": "2027-01-02"
     },
     {
@@ -887,18 +2823,67 @@
     },
     {
       "slug": "chabowka-museu-trens",
-      "url": "https://en.wikipedia.org/wiki/Chab%C3%B3wka_Rolling-Stock_Heritage_Park",
+      "url": "http://skansenchabowka.pl/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3050,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "chabowka-museu-trens",
+      "url": "https://pl.wikipedia.org/wiki/Skansen_taboru_kolejowego_w_Chab%C3%B3wce",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 14432,
       "data": "2027-01-02"
     },
     {
       "slug": "ludzmierz-santuario",
-      "url": "https://pl.wikipedia.org/wiki/Sanktuarium_Matki_Bo%C5%BCej_Lud%C5%BAmierskiej",
+      "url": "http://www.mbludzm.pl/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7074,
+      "final": "https://mbludzm.pl/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "ludzmierz-santuario",
+      "url": "https://en.wikipedia.org/wiki/Sanctuary_of_Our_Lady_of_Lud%C5%BAmierz",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6616,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "ludzmierz-santuario",
+      "url": "https://pl.wikipedia.org/wiki/Bazylika_Wniebowzi%C4%99cia_Naj%C5%9Bwi%C4%99tszej_Marii_Panny_w_Lud%C5%BAmierzu",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 13310,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "ludzmierz-santuario",
+      "url": "https://de.wikivoyage.org/wiki/Lud%C5%BAmierz",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6876,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "gorce-turbacz",
+      "url": "http://www.turbacz.com.pl",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 1524,
+      "final": "https://turbacz.com.pl/",
       "data": "2027-01-02"
     },
     {
@@ -911,20 +2896,56 @@
       "data": "2027-01-02"
     },
     {
-      "slug": "pieniny-sokolica",
-      "url": "https://en.wikipedia.org/wiki/Sokolica",
+      "slug": "gorce-turbacz",
+      "url": "https://pl.wikipedia.org/wiki/Turbacz",
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 2423,
+      "caracteres": 14654,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "gorce-turbacz",
+      "url": "https://de.wikivoyage.org/wiki/Gorce",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7834,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "pieniny-sokolica",
+      "url": "https://pl.wikipedia.org/wiki/Sokolica_(Pieniny)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8920,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "pieniny-sokolica",
+      "url": "https://de.wikivoyage.org/wiki/Pieninen",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8628,
       "data": "2027-01-02"
     },
     {
       "slug": "szczawnica-palenica",
-      "url": "https://pl.wikipedia.org/wiki/Palenica_(Ma%C5%82e_Pieniny)",
-      "tipo": "outra",
+      "url": "http://www.pkl.pl/palenica/home",
+      "tipo": "oficial",
       "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "motivo": "falha de conexão: fetch failed unable to verify the first certificate UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "szczawnica-palenica",
+      "url": "https://pl.wikipedia.org/wiki/Palenica_(Pieniny)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6895,
       "data": "2027-01-02"
     },
     {
@@ -937,44 +2958,121 @@
       "data": "2027-01-02"
     },
     {
-      "slug": "trybsz-igreja-madeira",
-      "url": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._El%C5%BCbiety_w_Trybszu",
+      "slug": "niedzica-barragem",
+      "url": "https://pl.wikipedia.org/wiki/Jezioro_Czorszty%C5%84skie",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 13179,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "niedzica-barragem",
+      "url": "https://de.wikivoyage.org/wiki/Beskiden",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 17869,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "niedzica-barragem",
+      "url": "https://de.wikivoyage.org/wiki/Kleinpolen",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 36549,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "trybsz-igreja-madeira",
+      "url": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._El%C5%BCbiety_W%C4%99gierskiej_w_Trybszu",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5582,
       "data": "2027-01-02"
     },
     {
       "slug": "jurgow-igreja-madeira",
-      "url": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Sebastiana_w_Jurgowie",
+      "url": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Sebastiana_i_Matki_Boskiej_R%C3%B3%C5%BCa%C5%84cowej_w_Jurgowie",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5207,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "jurgow-igreja-madeira",
+      "url": "https://de.wikivoyage.org/wiki/Jurg%C3%B3w",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6573,
       "data": "2027-01-02"
     },
     {
       "slug": "orawka-igreja-madeira",
-      "url": "https://en.wikipedia.org/wiki/St._John_the_Baptist_Church,_Orawka",
+      "url": "http://orawka-kosciol.pl/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 15812,
+      "final": "https://orawka-kosciol.pl/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "orawka-igreja-madeira",
+      "url": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Jana_Chrzciciela_w_Orawce",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10919,
       "data": "2027-01-02"
     },
     {
       "slug": "zakopane-czarny-staw-gasienicowy",
-      "url": "https://en.wikipedia.org/wiki/Czarny_Staw_G%C4%85sienicowy",
+      "url": "https://pl.wikipedia.org/wiki/Czarny_Staw_G%C4%85sienicowy",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9116,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "zakopane-czarny-staw-gasienicowy",
+      "url": "https://de.wikivoyage.org/wiki/Tatra_(Polen)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 108615,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "zakopane-czarny-staw-gasienicowy",
+      "url": "https://de.wikivoyage.org/wiki/Nationalpark_Tatra",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8102,
       "data": "2027-01-02"
     },
     {
       "slug": "zakopane-hala-gasienicowa",
-      "url": "https://en.wikipedia.org/wiki/Hala_G%C4%85sienicowa",
+      "url": "https://pl.wikipedia.org/wiki/Dolina_G%C4%85sienicowa",
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 9459,
+      "caracteres": 8212,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "zakopane-hala-gasienicowa",
+      "url": "https://en.wikivoyage.org/wiki/Tatra_National_Park_(Poland)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 13871,
       "data": "2027-01-02"
     },
     {
@@ -987,19 +3085,75 @@
       "data": "2027-01-02"
     },
     {
-      "slug": "tatras-siklawa",
-      "url": "https://en.wikipedia.org/wiki/Siklawa",
+      "slug": "tatras-czarny-staw-rysy",
+      "url": "https://pl.wikipedia.org/wiki/Czarny_Staw_pod_Rysami",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9963,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "tatras-czarny-staw-rysy",
+      "url": "https://de.wikivoyage.org/wiki/Tatra_(Polen)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 108615,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "tatras-siklawa",
+      "url": "https://en.wikipedia.org/wiki/Siklawa_Falls",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4881,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "tatras-siklawa",
+      "url": "https://pl.wikipedia.org/wiki/Siklawa",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6250,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "tatras-siklawa",
+      "url": "https://en.wikivoyage.org/wiki/Tatra_National_Park_(Poland)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 13871,
       "data": "2027-01-02"
     },
     {
       "slug": "tatras-wodogrzmoty",
-      "url": "https://en.wikipedia.org/wiki/Wodogrzmoty_Mickiewicza",
+      "url": "https://en.wikipedia.org/wiki/Mickiewicz_Falls",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5862,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "tatras-wodogrzmoty",
+      "url": "https://pl.wikipedia.org/wiki/Wodogrzmoty_Mickiewicza",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8221,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "tatras-wodogrzmoty",
+      "url": "https://de.wikivoyage.org/wiki/Tatra_(Polen)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 108615,
       "data": "2027-01-02"
     },
     {
@@ -1012,12 +3166,57 @@
       "data": "2027-01-02"
     },
     {
+      "slug": "tatras-orla-perc",
+      "url": "https://pl.wikipedia.org/wiki/Orla_Per%C4%87",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 16050,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "tatras-orla-perc",
+      "url": "https://de.wikivoyage.org/wiki/Tatra_(Polen)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 108615,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "tatras-orla-perc",
+      "url": "https://de.wikivoyage.org/wiki/Nationalpark_Tatra",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8102,
+      "data": "2027-01-02"
+    },
+    {
       "slug": "tatras-swinica",
       "url": "https://en.wikipedia.org/wiki/%C5%9Awinica",
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 4250,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "tatras-swinica",
+      "url": "https://pl.wikipedia.org/wiki/%C5%9Awinica",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 37514,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "tatras-swinica",
+      "url": "https://de.wikivoyage.org/wiki/Tatra_(Polen)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 108615,
       "data": "2027-01-02"
     },
     {
@@ -1030,11 +3229,30 @@
       "data": "2027-01-02"
     },
     {
-      "slug": "tatras-mnich",
-      "url": "https://en.wikipedia.org/wiki/Mnich_(Tatra_Mountains)",
+      "slug": "tatras-czerwone-wierchy",
+      "url": "https://pl.wikipedia.org/wiki/Czerwone_Wierchy",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9930,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "tatras-mnich",
+      "url": "https://en.wikipedia.org/wiki/Mnich_(mountain)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3597,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "tatras-mnich",
+      "url": "https://pl.wikipedia.org/wiki/Mnich_(Tatry)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 13072,
       "data": "2027-01-02"
     },
     {
@@ -1047,19 +3265,58 @@
       "data": "2027-01-02"
     },
     {
-      "slug": "tatras-sarnia-skala",
-      "url": "https://en.wikipedia.org/wiki/Sarnia_Ska%C5%82a",
+      "slug": "tatras-nosal",
+      "url": "https://pl.wikipedia.org/wiki/Nosal_(Tatry)",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7001,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "tatras-nosal",
+      "url": "https://de.wikivoyage.org/wiki/Tatra_(Polen)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 108615,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "tatras-sarnia-skala",
+      "url": "http://z-ne.pl/w,szlak,20,20.html",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4962,
+      "final": "https://z-ne.pl/wycieczki",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "tatras-sarnia-skala",
+      "url": "https://pl.wikipedia.org/wiki/Sarnia_Ska%C5%82a",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8437,
       "data": "2027-01-02"
     },
     {
       "slug": "tatras-dolina-bialego",
-      "url": "https://en.wikipedia.org/wiki/Dolina_Bia%C5%82ego",
+      "url": "https://pl.wikipedia.org/wiki/Dolina_Bia%C5%82ego",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8910,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "tatras-dolina-bialego",
+      "url": "https://it.wikivoyage.org/wiki/Zakopane",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 24331,
       "data": "2027-01-02"
     },
     {
@@ -1073,34 +3330,128 @@
     },
     {
       "slug": "tatras-smreczynski-staw",
-      "url": "https://en.wikipedia.org/wiki/Smreczy%C5%84ski_Staw",
+      "url": "https://pl.wikipedia.org/wiki/Smreczy%C5%84ski_Staw",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6750,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "tatras-smreczynski-staw",
+      "url": "https://de.wikivoyage.org/wiki/Tatra_(Polen)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 108615,
       "data": "2027-01-02"
     },
     {
       "slug": "tatras-siklawica",
-      "url": "https://en.wikipedia.org/wiki/Siklawica",
+      "url": "https://en.wikipedia.org/wiki/Siklawica_Falls",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4282,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "tatras-siklawica",
+      "url": "https://pl.wikipedia.org/wiki/Siklawica",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4367,
       "data": "2027-01-02"
     },
     {
       "slug": "zakopane-capela-jaszczurowka",
-      "url": "https://en.wikipedia.org/wiki/Jaszczur%C3%B3wka_Chapel",
+      "url": "https://pl.wikipedia.org/wiki/Kaplica_Naj%C5%9Bwi%C4%99tszego_Serca_Jezusa_w_Jaszczur%C3%B3wce",
       "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6654,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "zakopane-capela-jaszczurowka",
+      "url": "https://pt.wikipedia.org/wiki/Capela_do_Sagrado_Cora%C3%A7%C3%A3o_de_Jesus_em_Jaszczur%C3%B3wka",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7855,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "zakopane-capela-jaszczurowka",
+      "url": "https://de.wikivoyage.org/wiki/Tatra_(Polen)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 108615,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "zakopane-capela-jaszczurowka",
+      "url": "https://visitmalopolska.pl/en_GB/obiekt/-/poi/jaszczurowka-kosciol-filialny-parafii-w-toporowej-cyrhli-w-zakopanem",
+      "tipo": "turismo_publico",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7337,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "zakopane-cemiterio-peksowy-brzyzek",
+      "url": "http://www.polskie-cmentarze.com/zakopane",
+      "tipo": "oficial",
       "estado": "falhou",
       "motivo": "o site respondeu com erro 404",
       "data": "2027-01-02"
     },
     {
       "slug": "zakopane-cemiterio-peksowy-brzyzek",
-      "url": "https://en.wikipedia.org/wiki/Cemetery_at_P%C4%99ksowy_Brzyzek",
+      "url": "https://pl.wikipedia.org/wiki/Cmentarz_Zas%C5%82u%C5%BConych_na_P%C4%99ksowym_Brzyzku",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10129,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "zakopane-cemiterio-peksowy-brzyzek",
+      "url": "https://visitmalopolska.pl/en_GB/obiekt/-/poi/cmentarz-na-peksowym-brzyzku-w-zakopanem",
+      "tipo": "turismo_publico",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9573,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "zakopane-cemiterio-peksowy-brzyzek",
+      "url": "https://visitmalopolska.pl/en/obiekt/-/poi/kosciol-pw-matki-boskiej-czestochowskiej-i-sw-klemensa-w-zakopanem",
+      "tipo": "turismo_publico",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8463,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "zakopane-museu-tatra",
+      "url": "https://muzeumtatrzanskie.pl",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7682,
+      "final": "https://muzeumtatrzanskie.pl/en/home-en/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "zakopane-museu-tatra",
+      "url": "https://pl.wikipedia.org/wiki/Muzeum_Tatrza%C5%84skie_im._dra_Tytusa_Cha%C5%82ubi%C5%84skiego_w_Zakopanem",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 13895,
       "data": "2027-01-02"
     },
     {
@@ -1113,51 +3464,141 @@
       "data": "2027-01-02"
     },
     {
-      "slug": "zakopane-villa-atma",
-      "url": "https://pl.wikipedia.org/wiki/Muzeum_Karola_Szymanowskiego_w_Zakopanem",
+      "slug": "zakopane-museu-tatra",
+      "url": "https://en.wikivoyage.org/wiki/Zakopane",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 17806,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "zakopane-villa-atma",
+      "url": "https://mnk.pl/oddzial/mnk-szymanowski",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4403,
+      "final": "https://mnk.pl/wystawy/mnk-szymanowski/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "zakopane-villa-atma",
+      "url": "https://en.wikipedia.org/wiki/Villa_Atma",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5972,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "zakopane-villa-atma",
+      "url": "https://pl.wikipedia.org/wiki/Muzeum_Karola_Szymanowskiego_w_willi_%E2%80%9EAtma%E2%80%9D_w_Zakopanem",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8541,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "zakopane-villa-atma",
+      "url": "https://en.wikivoyage.org/wiki/Zakopane",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 17806,
       "data": "2027-01-02"
     },
     {
       "slug": "zakopane-galeria-hasior",
-      "url": "https://pl.wikipedia.org/wiki/Galeria_W%C5%82adys%C5%82awa_Hasiora_w_Zakopanem",
+      "url": "https://muzeumtatrzanskie.pl/filie/galeria-wladyslawa-hasiora/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11358,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "zakopane-galeria-hasior",
+      "url": "https://pl.wikipedia.org/wiki/Galeria_W%C5%82adys%C5%82awa_Hasiora",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4887,
       "data": "2027-01-02"
     },
     {
       "slug": "zakopane-willa-oksza",
-      "url": "https://pl.wikipedia.org/wiki/Willa_Oksza",
+      "url": "http://www.muzeumtatrzanskie.com.pl",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 107,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "zakopane-willa-oksza",
+      "url": "https://pl.wikipedia.org/wiki/Willa_%E2%80%9EOksza%E2%80%9D",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6109,
       "data": "2027-01-02"
     },
     {
       "slug": "zakopane-willa-pod-jedlami",
-      "url": "https://en.wikipedia.org/wiki/Willa_Pod_Jedlami",
+      "url": "https://pl.wikipedia.org/wiki/Willa_%E2%80%9EPod_Jedlami%E2%80%9D",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5121,
       "data": "2027-01-02"
     },
     {
       "slug": "zakopane-harenda",
-      "url": "https://pl.wikipedia.org/wiki/Muzeum_Jana_Kasprowicza_na_Harendzie",
+      "url": "http://harenda.com.pl/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 129,
+      "final": "https://harenda.com.pl/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "zakopane-harenda",
+      "url": "https://pl.wikipedia.org/wiki/Willa_%E2%80%9EHarenda%E2%80%9D",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6159,
       "data": "2027-01-02"
     },
     {
       "slug": "zakopane-krzeptowki",
-      "url": "https://pl.wikipedia.org/wiki/Sanktuarium_Matki_Bo%C5%BCej_Fatimskiej_na_Krzept%C3%B3wkach_w_Zakopanem",
+      "url": "http://www.smbf.pl",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6091,
+      "final": "https://smbf.pl/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "zakopane-krzeptowki",
+      "url": "https://pl.wikipedia.org/wiki/Sanktuarium_Matki_Bo%C5%BCej_Fatimskiej_w_Zakopanem",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6530,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "zakopane-krzeptowki",
+      "url": "https://en.wikivoyage.org/wiki/Zakopane",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 17806,
       "data": "2027-01-02"
     },
     {
@@ -1169,11 +3610,37 @@
       "data": "2027-01-02"
     },
     {
+      "slug": "zakopane-festival-folclore",
+      "url": "https://visitmalopolska.pl/en/-/festiwale-parady-i-imprezy-przez-caly-rok",
+      "tipo": "turismo_publico",
+      "estado": "recusada",
+      "motivo": "o site pede uma verificação contra robôs",
+      "data": "2027-01-02"
+    },
+    {
       "slug": "lipnica-murowana-palmas",
       "url": "https://pl.wikipedia.org/wiki/Konkurs_palm_wielkanocnych_w_Lipnicy_Murowanej",
       "tipo": "outra",
       "estado": "falhou",
       "motivo": "o site respondeu com erro 404",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "lipnica-murowana-palmas",
+      "url": "https://visitmalopolska.pl/en/-/festiwale-parady-i-imprezy-przez-caly-rok",
+      "tipo": "turismo_publico",
+      "estado": "recusada",
+      "motivo": "o site pede uma verificação contra robôs",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "czestochowa-jasna-gora",
+      "url": "http://www.jasnagora.pl/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3828,
+      "final": "https://www.jasnagora.pl/",
       "data": "2027-01-02"
     },
     {
@@ -1186,12 +3653,67 @@
       "data": "2027-01-02"
     },
     {
+      "slug": "czestochowa-jasna-gora",
+      "url": "https://pl.wikipedia.org/wiki/Jasna_G%C3%B3ra",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 123152,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "czestochowa-jasna-gora",
+      "url": "https://en.wikivoyage.org/wiki/Cz%C4%99stochowa",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 17875,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "olsztyn-jura-castelo",
+      "url": "http://www.zamekolsztyn.pl/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8158,
+      "final": "https://zamekolsztyn.pl/",
+      "data": "2027-01-02"
+    },
+    {
       "slug": "olsztyn-jura-castelo",
       "url": "https://en.wikipedia.org/wiki/Olsztyn_Castle_(Silesian_Voivodeship)",
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 4562,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "olsztyn-jura-castelo",
+      "url": "https://pl.wikipedia.org/wiki/Zamek_w_Olsztynie_(wojew%C3%B3dztwo_%C5%9Bl%C4%85skie)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 14644,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "olsztyn-jura-castelo",
+      "url": "https://en.wikivoyage.org/wiki/Cz%C4%99stochowa",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 17875,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "ogrodzieniec-castelo",
+      "url": "https://www.zamek-ogrodzieniec.pl/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10143,
       "data": "2027-01-02"
     },
     {
@@ -1204,12 +3726,49 @@
       "data": "2027-01-02"
     },
     {
+      "slug": "ogrodzieniec-castelo",
+      "url": "https://pl.wikipedia.org/wiki/Zamek_Ogrodzieniec",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 16172,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "ogrodzieniec-castelo",
+      "url": "https://en.wikivoyage.org/wiki/Ogrodzieniec",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8402,
+      "data": "2027-01-02"
+    },
+    {
       "slug": "bobolice-castelo",
       "url": "https://en.wikipedia.org/wiki/Bobolice_Castle",
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 11150,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "bobolice-castelo",
+      "url": "https://pl.wikipedia.org/wiki/Zamek_w_Bobolicach",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 42899,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "mirow-castelo",
+      "url": "http://zamki.res.pl/mirow.htm",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 28175,
+      "final": "https://zamkomania.pl/mirow.php",
       "data": "2027-01-02"
     },
     {
@@ -1222,12 +3781,57 @@
       "data": "2027-01-02"
     },
     {
+      "slug": "mirow-castelo",
+      "url": "https://pl.wikipedia.org/wiki/Zamek_w_Mirowie",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 15930,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "bedzin-castelo",
+      "url": "https://www.muzeumzaglebia.pl/muzeum-zamkowe",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 2666,
+      "data": "2027-01-02"
+    },
+    {
       "slug": "bedzin-castelo",
       "url": "https://en.wikipedia.org/wiki/B%C4%99dzin_Castle",
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 7626,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "bedzin-castelo",
+      "url": "https://pl.wikipedia.org/wiki/Zamek_w_B%C4%99dzinie",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 22056,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "bedzin-castelo",
+      "url": "https://en.wikivoyage.org/wiki/Sosnowiec",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 27724,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "siewierz-castelo",
+      "url": "https://mgcksit.siewierz.pl/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 13490,
       "data": "2027-01-02"
     },
     {
@@ -1240,12 +3844,67 @@
       "data": "2027-01-02"
     },
     {
+      "slug": "siewierz-castelo",
+      "url": "https://pl.wikipedia.org/wiki/Zamek_biskupi_w_Siewierzu",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 15263,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "siewierz-castelo",
+      "url": "https://es.wikivoyage.org/wiki/D%C4%85browa_G%C3%B3rnicza",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 22479,
+      "data": "2027-01-02"
+    },
+    {
       "slug": "katowice-nikiszowiec",
       "url": "https://en.wikipedia.org/wiki/Nikiszowiec",
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 4499,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "katowice-nikiszowiec",
+      "url": "https://pl.wikipedia.org/wiki/Nikiszowiec",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 71172,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "katowice-nikiszowiec",
+      "url": "https://en.wikivoyage.org/wiki/Katowice",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 35979,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "katowice-nikiszowiec",
+      "url": "https://it.wikivoyage.org/wiki/Katowice",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 40637,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "katowice-museu-silesia",
+      "url": "http://www.muzeumslaskie.pl/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4854,
+      "final": "https://muzeumslaskie.pl/",
       "data": "2027-01-02"
     },
     {
@@ -1258,6 +3917,34 @@
       "data": "2027-01-02"
     },
     {
+      "slug": "katowice-museu-silesia",
+      "url": "https://pl.wikipedia.org/wiki/Muzeum_%C5%9Al%C4%85skie_w_Katowicach",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 74316,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "katowice-museu-silesia",
+      "url": "https://en.wikivoyage.org/wiki/Katowice",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 35979,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "katowice-spodek",
+      "url": "http://www.spodekkatowice.pl",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 2882,
+      "final": "https://www.spodekkatowice.pl/pl/",
+      "data": "2027-01-02"
+    },
+    {
       "slug": "katowice-spodek",
       "url": "https://en.wikipedia.org/wiki/Spodek",
       "tipo": "outra",
@@ -1267,29 +3954,121 @@
       "data": "2027-01-02"
     },
     {
-      "slug": "katowice-nospr",
-      "url": "https://pl.wikipedia.org/wiki/Narodowa_Orkiestra_Symfoniczna_Polskiego_Radia",
+      "slug": "katowice-spodek",
+      "url": "https://pl.wikipedia.org/wiki/Spodek_(hala_widowiskowa)",
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 36092,
+      "caracteres": 50507,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "katowice-spodek",
+      "url": "https://en.wikivoyage.org/wiki/Katowice",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 35979,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "katowice-nospr",
+      "url": "https://nospr.org.pl/en",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7498,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "katowice-nospr",
+      "url": "https://en.wikipedia.org/wiki/Polish_National_Radio_Symphony_Orchestra",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11092,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "katowice-nospr",
+      "url": "https://pl.wikipedia.org/wiki/Narodowa_Orkiestra_Symfoniczna_Polskiego_Radia_w_Katowicach",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 36024,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "katowice-nospr",
+      "url": "https://en.wikivoyage.org/wiki/Katowice",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 35979,
       "data": "2027-01-02"
     },
     {
       "slug": "katowice-catedral",
-      "url": "https://en.wikipedia.org/wiki/Christ_the_King_Cathedral,_Katowice",
+      "url": "https://katedra.wiara.pl/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 2038,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "katowice-catedral",
+      "url": "https://en.wikipedia.org/wiki/Cathedral_of_Christ_the_King,_Katowice",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4441,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "katowice-catedral",
+      "url": "https://pl.wikipedia.org/wiki/Archikatedra_Chrystusa_Kr%C3%B3la_w_Katowicach",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 47317,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "katowice-catedral",
+      "url": "https://en.wikivoyage.org/wiki/Katowice",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 35979,
       "data": "2027-01-02"
     },
     {
       "slug": "katowice-torre-paraquedas",
-      "url": "https://en.wikipedia.org/wiki/Parachute_Tower_Katowice",
+      "url": "https://en.wikipedia.org/wiki/Parachute_Tower_in_Katowice",
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 4318,
+      "caracteres": 4274,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "katowice-torre-paraquedas",
+      "url": "https://pl.wikipedia.org/wiki/Wie%C5%BCa_spadochronowa_w_Katowicach",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 18478,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "chorzow-parque-silesia",
+      "url": "http://www.parkslaski.pl/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3260,
+      "final": "https://parkslaski.pl/",
       "data": "2027-01-02"
     },
     {
@@ -1302,27 +4081,138 @@
       "data": "2027-01-02"
     },
     {
-      "slug": "chorzow-skansen",
-      "url": "https://pl.wikipedia.org/wiki/Muzeum_%E2%80%9EG%C3%B3rno%C5%9Bl%C4%85ski_Park_Etnograficzny_w_Chorzowie%E2%80%9D",
+      "slug": "chorzow-parque-silesia",
+      "url": "https://pl.wikipedia.org/wiki/Park_%C5%9Al%C4%85ski",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 18620,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "chorzow-parque-silesia",
+      "url": "https://it.wikivoyage.org/wiki/Katowice",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 40637,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "chorzow-skansen",
+      "url": "http://www.muzeumgpe-chorzow.pl",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4653,
+      "final": "http://muzeumgpe-chorzow.pl/en/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "chorzow-skansen",
+      "url": "https://en.wikipedia.org/wiki/Upper_Silesian_Ethnographic_Park",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3741,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "chorzow-skansen",
+      "url": "https://pl.wikipedia.org/wiki/G%C3%B3rno%C5%9Bl%C4%85ski_Park_Etnograficzny",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 36769,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "chorzow-skansen",
+      "url": "https://en.wikivoyage.org/wiki/Chorz%C3%B3w",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 17181,
       "data": "2027-01-02"
     },
     {
       "slug": "zabrze-mina-guido",
-      "url": "https://en.wikipedia.org/wiki/Guido_Mine",
+      "url": "http://www.kopalniaguido.pl",
+      "tipo": "oficial",
+      "estado": "recusada",
+      "motivo": "o site recusou o pedido (erro 403)",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "zabrze-mina-guido",
+      "url": "https://en.wikipedia.org/wiki/Guido_Mine_and_Coal_Mining_Museum",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8071,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "zabrze-mina-guido",
+      "url": "https://pl.wikipedia.org/wiki/Kopalnia_Guido",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 18035,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "zabrze-mina-guido",
+      "url": "https://en.wikivoyage.org/wiki/Zabrze",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 12455,
       "data": "2027-01-02"
     },
     {
       "slug": "zabrze-rainha-luisa",
-      "url": "https://en.wikipedia.org/wiki/Queen_Louise_Adit",
-      "tipo": "outra",
+      "url": "https://www.sztolnialuiza.pl/index.php/pl/",
+      "tipo": "oficial",
       "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "motivo": "falha de conexão: fetch failed 00DD534D507F0000:error:0A000458:SSL routines:ssl3_read_bytes:tlsv1 unrecognized name:../deps/openssl/openss",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "zabrze-rainha-luisa",
+      "url": "https://pl.wikipedia.org/wiki/Sztolnia_Kr%C3%B3lowa_Luiza",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 33739,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "zabrze-rainha-luisa",
+      "url": "https://en.wikivoyage.org/wiki/Zabrze",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 12455,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "zabrze-rainha-luisa",
+      "url": "https://de.wikivoyage.org/wiki/Zabrze",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11900,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "tarnowskie-gory-mina-prata",
+      "url": "http://www.kopalniasrebra.pl/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 14409,
+      "final": "https://kopalniasrebra.pl/",
       "data": "2027-01-02"
     },
     {
@@ -1335,12 +4225,66 @@
       "data": "2027-01-02"
     },
     {
+      "slug": "tarnowskie-gory-mina-prata",
+      "url": "https://pl.wikipedia.org/wiki/Zabytkowa_Kopalnia_Srebra",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 19790,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "tarnowskie-gory-mina-prata",
+      "url": "https://en.wikivoyage.org/wiki/Tarnowskie_G%C3%B3ry",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 13206,
+      "data": "2027-01-02"
+    },
+    {
       "slug": "gliwice-torre-radio",
       "url": "https://en.wikipedia.org/wiki/Gliwice_Radio_Tower",
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 7167,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "gliwice-torre-radio",
+      "url": "https://pl.wikipedia.org/wiki/Radiostacja_gliwicka",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 21532,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "gliwice-torre-radio",
+      "url": "https://en.wikivoyage.org/wiki/Gliwice",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 13521,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "gliwice-torre-radio",
+      "url": "https://de.wikivoyage.org/wiki/Gleiwitz",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10464,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "gliwice-palmeraie",
+      "url": "https://mzuk.gliwice.pl/jednostka/palmiarnia/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 17642,
       "data": "2027-01-02"
     },
     {
@@ -1353,12 +4297,68 @@
       "data": "2027-01-02"
     },
     {
+      "slug": "gliwice-palmeraie",
+      "url": "https://en.wikivoyage.org/wiki/Gliwice",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 13521,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "gliwice-palmeraie",
+      "url": "https://de.wikivoyage.org/wiki/Gleiwitz",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10464,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "pszczyna-castelo",
+      "url": "https://zamek-pszczyna.pl/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6893,
+      "final": "https://zamek-pszczyna.pl/en/",
+      "data": "2027-01-02"
+    },
+    {
       "slug": "pszczyna-castelo",
       "url": "https://en.wikipedia.org/wiki/Pszczyna_Castle",
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 7464,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "pszczyna-castelo",
+      "url": "https://pl.wikipedia.org/wiki/Zamek_w_Pszczynie",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 49035,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "pszczyna-castelo",
+      "url": "https://en.wikivoyage.org/wiki/Pszczyna",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4502,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "pszczyna-bisoes",
+      "url": "http://zubry.pszczyna.pl/en/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4099,
+      "final": "https://zubry.pszczyna.pl/en/",
       "data": "2027-01-02"
     },
     {
@@ -1372,10 +4372,56 @@
     },
     {
       "slug": "tychy-museu-cerveja",
-      "url": "https://en.wikipedia.org/wiki/Tychy_Brewing_Museum",
-      "tipo": "outra",
+      "url": "https://browarytyskie.pl/",
+      "tipo": "oficial",
       "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "motivo": "o endereço do site não foi encontrado",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "tychy-museu-cerveja",
+      "url": "https://en.wikipedia.org/wiki/Tyskie_Brewing_Museum",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6242,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "tychy-museu-cerveja",
+      "url": "https://pl.wikipedia.org/wiki/Muzeum_Tyskich_Browar%C3%B3w_Ksi%C4%85%C5%BC%C4%99cych",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5406,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "tychy-museu-cerveja",
+      "url": "https://en.wikivoyage.org/wiki/Tychy",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9901,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "zywiec-castelo",
+      "url": "https://www.muzeum-zywiec.pl/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3182,
+      "final": "https://muzeum-zywiec.pl/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "zywiec-castelo",
+      "url": "https://en.wikipedia.org/wiki/Old_Castle_in_%C5%BBywiec",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4921,
       "data": "2027-01-02"
     },
     {
@@ -1388,20 +4434,66 @@
       "data": "2027-01-02"
     },
     {
-      "slug": "zywiec-museu-cerveja",
-      "url": "https://en.wikipedia.org/wiki/%C5%BBywiec_Brewery",
+      "slug": "zywiec-castelo",
+      "url": "https://en.wikivoyage.org/wiki/%C5%BBywiec",
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 8150,
+      "caracteres": 10358,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "zywiec-museu-cerveja",
+      "url": "http://www.muzeumbrowaru.pl/strona-glowna.html",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "o site respondeu com erro 404",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "zywiec-museu-cerveja",
+      "url": "https://pl.wikipedia.org/wiki/Muzeum_Browaru_%C5%BBywiec",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6770,
       "data": "2027-01-02"
     },
     {
       "slug": "bielsko-biala-castelo",
-      "url": "https://en.wikipedia.org/wiki/Bielsko-Bia%C5%82a_Castle",
+      "url": "http://muzeum.bielsko.pl/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "navegador",
+      "caracteres": 4775,
+      "final": "https://muzeum.bielsko.pl/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "bielsko-biala-castelo",
+      "url": "https://en.wikipedia.org/wiki/Bielsko-Bia%C5%82a_Museum_and_Castle",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 16257,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "bielsko-biala-castelo",
+      "url": "https://pl.wikipedia.org/wiki/Muzeum_Historyczne_w_Bielsku-Bia%C5%82ej_%E2%80%93_Zamek_ksi%C4%85%C5%BC%C4%85t_Su%C5%82kowskich",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 42384,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "bielsko-biala-castelo",
+      "url": "https://en.wikivoyage.org/wiki/Bielsko-Bia%C5%82a",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 13890,
       "data": "2027-01-02"
     },
     {
@@ -1415,18 +4507,30 @@
     },
     {
       "slug": "bielsko-biala-szyndzielnia",
-      "url": "https://en.wikipedia.org/wiki/Szyndzielnia",
+      "url": "https://pl.wikipedia.org/wiki/Szyndzielnia",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7883,
       "data": "2027-01-02"
     },
     {
       "slug": "cieszyn-colina-castelo",
-      "url": "https://en.wikipedia.org/wiki/Rotunda_of_St._Nicholas,_Cieszyn",
+      "url": "https://pl.wikipedia.org/wiki/G%C3%B3ra_Zamkowa_w_Cieszynie",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6263,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cieszyn-museu-impressao",
+      "url": "http://www.muzeumdrukarstwa.pl/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3350,
+      "final": "https://muzeumdrukarstwa.pl/",
       "data": "2027-01-02"
     },
     {
@@ -1439,6 +4543,15 @@
       "data": "2027-01-02"
     },
     {
+      "slug": "cieszyn-museu-impressao",
+      "url": "https://en.wikivoyage.org/wiki/Cieszyn",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9754,
+      "data": "2027-01-02"
+    },
+    {
       "slug": "wisla-barania-gora",
       "url": "https://en.wikipedia.org/wiki/Barania_G%C3%B3ra",
       "tipo": "outra",
@@ -1448,12 +4561,66 @@
       "data": "2027-01-02"
     },
     {
-      "slug": "wisla-trampolim-malysz",
-      "url": "https://en.wikipedia.org/wiki/Malinka",
+      "slug": "wisla-barania-gora",
+      "url": "https://pl.wikipedia.org/wiki/Barania_G%C3%B3ra",
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 3528,
+      "caracteres": 8058,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "wisla-barania-gora",
+      "url": "https://de.wikivoyage.org/wiki/Schlesische_Beskiden",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5841,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "wisla-barania-gora",
+      "url": "https://de.wikivoyage.org/wiki/Wis%C5%82a",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7050,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "wisla-trampolim-malysz",
+      "url": "http://www.wisla-malinka.com/pl/",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "robots.txt respondeu com erro 526",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "wisla-trampolim-malysz",
+      "url": "https://en.wikipedia.org/wiki/Malinka_(ski_jumping_hill)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7834,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "wisla-trampolim-malysz",
+      "url": "https://pl.wikipedia.org/wiki/Skocznia_narciarska_im._Adama_Ma%C5%82ysza",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 18130,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "pilsko-beskid",
+      "url": "http://korbielow.net/korbielow_pilsko/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3985,
+      "final": "https://korbielow.net/korbielow-pilsko/",
       "data": "2027-01-02"
     },
     {
@@ -1466,12 +4633,48 @@
       "data": "2027-01-02"
     },
     {
+      "slug": "pilsko-beskid",
+      "url": "https://pl.wikipedia.org/wiki/Pilsko",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 12239,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "pilsko-beskid",
+      "url": "https://de.wikivoyage.org/wiki/Saybuscher_Beskiden",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7137,
+      "data": "2027-01-02"
+    },
+    {
       "slug": "raciborz-castelo",
       "url": "https://en.wikipedia.org/wiki/Racib%C3%B3rz_Castle",
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 60348,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "raciborz-castelo",
+      "url": "https://pl.wikipedia.org/wiki/Zamek_w_Raciborzu",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 66541,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "rudy-abadia",
+      "url": "https://en.wikipedia.org/wiki/Rudy_Palace-Monastery",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 15623,
       "data": "2027-01-02"
     },
     {
@@ -1485,20 +4688,73 @@
     },
     {
       "slug": "kielce-palacio-bispos",
-      "url": "https://en.wikipedia.org/wiki/Palace_of_the_Krak%C3%B3w_Bishops_in_Kielce",
+      "url": "http://www.mnki.pl/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3556,
+      "final": "https://www.mnki.pl/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "kielce-palacio-bispos",
+      "url": "https://en.wikipedia.org/wiki/Krak%C3%B3w_Bishops_Palace,_Kielce",
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 22178,
+      "caracteres": 22120,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "kielce-palacio-bispos",
+      "url": "https://pl.wikipedia.org/wiki/Pa%C5%82ac_Biskup%C3%B3w_Krakowskich_w_Kielcach",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 14582,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "kielce-palacio-bispos",
+      "url": "https://en.wikivoyage.org/wiki/Kielce",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9294,
       "data": "2027-01-02"
     },
     {
       "slug": "kielce-kadzielnia",
-      "url": "https://en.wikipedia.org/wiki/Kadzielnia",
+      "url": "http://kielce3.um.kielce.pl/turystyka/rezerwaty_przyrody/rezerwat_kadzielnia/",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "o endereço do site não foi encontrado",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "kielce-kadzielnia",
+      "url": "https://pl.wikipedia.org/wiki/Rezerwat_przyrody_Kadzielnia",
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 3543,
+      "caracteres": 6731,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "kielce-kadzielnia",
+      "url": "https://de.wikivoyage.org/wiki/Kielce",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 17939,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "kielce-museu-brinquedos",
+      "url": "http://www.muzeumzabawek.eu",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
       "data": "2027-01-02"
     },
     {
@@ -1508,6 +4764,24 @@
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 4698,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "kielce-museu-brinquedos",
+      "url": "https://en.wikivoyage.org/wiki/Kielce",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9294,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "kielce-museu-brinquedos",
+      "url": "https://de.wikivoyage.org/wiki/Kielce",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 17939,
       "data": "2027-01-02"
     },
     {
@@ -1521,6 +4795,16 @@
     },
     {
       "slug": "checiny-castelo",
+      "url": "https://zamek.checiny.pl/en/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 906,
+      "final": "https://www.zamek.checiny.pl/en",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "checiny-castelo",
       "url": "https://en.wikipedia.org/wiki/Ch%C4%99ciny_Castle",
       "tipo": "outra",
       "estado": "abriu",
@@ -1529,28 +4813,111 @@
       "data": "2027-01-02"
     },
     {
-      "slug": "checiny-gruta-paraiso",
-      "url": "https://en.wikipedia.org/wiki/Raj_Cave",
+      "slug": "checiny-castelo",
+      "url": "https://pl.wikipedia.org/wiki/Zamek_w_Ch%C4%99cinach",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 14629,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "checiny-castelo",
+      "url": "https://en.wikivoyage.org/wiki/Ch%C4%99ciny",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6174,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "checiny-gruta-paraiso",
+      "url": "https://jaskiniaraj.pl/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5130,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "checiny-gruta-paraiso",
+      "url": "https://en.wikipedia.org/wiki/Paradise_Cave",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5852,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "checiny-gruta-paraiso",
+      "url": "https://pl.wikipedia.org/wiki/Raj_(jaskinia)",
+      "tipo": "turismo_publico",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 12991,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "checiny-gruta-paraiso",
+      "url": "https://de.wikivoyage.org/wiki/Ch%C4%99ciny",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7170,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "checiny-gruta-paraiso",
+      "url": "https://pl.wikipedia.org/wiki/Raj_(jaskinia)",
+      "tipo": "turismo_publico",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 12991,
       "data": "2027-01-02"
     },
     {
       "slug": "tokarnia-skansen",
-      "url": "https://en.wikipedia.org/wiki/Museum_of_the_Kielce_Village",
+      "url": "https://www.mwk.com.pl/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5363,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "tokarnia-skansen",
+      "url": "https://pl.wikipedia.org/wiki/Park_Etnograficzny_w_Tokarni",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8705,
       "data": "2027-01-02"
     },
     {
       "slug": "swiety-krzyz-mosteiro",
-      "url": "https://en.wikipedia.org/wiki/%C5%9Awi%C4%99ty_Krzy%C5%BC",
+      "url": "https://pl.wikipedia.org/wiki/%C5%9Awi%C4%99ty_Krzy%C5%BC_(Nowa_S%C5%82upia)",
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 8419,
+      "caracteres": 5463,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "swiety-krzyz-mosteiro",
+      "url": "https://de.wikivoyage.org/wiki/Heiligkreuzgebirge",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6757,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "swiety-krzyz-mosteiro",
+      "url": "https://de.wikivoyage.org/wiki/Nationalpark_Heiligkreuz",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5233,
       "data": "2027-01-02"
     },
     {
@@ -1563,12 +4930,66 @@
       "data": "2027-01-02"
     },
     {
+      "slug": "swietokrzyskie-lysica",
+      "url": "https://pl.wikipedia.org/wiki/%C5%81ysica_(G%C3%B3ry_%C5%9Awi%C4%99tokrzyskie)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6270,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "swietokrzyskie-lysica",
+      "url": "https://de.wikivoyage.org/wiki/Heiligkreuzgebirge",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6757,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "krzyztopor-castelo",
+      "url": "https://krzyztopor.org.pl/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8789,
+      "data": "2027-01-02"
+    },
+    {
       "slug": "krzyztopor-castelo",
       "url": "https://en.wikipedia.org/wiki/Krzy%C5%BCtop%C3%B3r",
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 10544,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "krzyztopor-castelo",
+      "url": "https://pl.wikipedia.org/wiki/Krzy%C5%BCtop%C3%B3r",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 24213,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "krzyztopor-castelo",
+      "url": "https://de.wikivoyage.org/wiki/Ujazd",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6773,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "krzemionki-minas-silex",
+      "url": "https://muzeumostrowiec.pl/en/for-visitors-krzemionki/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6931,
       "data": "2027-01-02"
     },
     {
@@ -1581,12 +5002,30 @@
       "data": "2027-01-02"
     },
     {
-      "slug": "baltow-parque-dinossauros",
-      "url": "https://en.wikipedia.org/wiki/Ba%C5%82t%C3%B3w",
+      "slug": "krzemionki-minas-silex",
+      "url": "https://pl.wikipedia.org/wiki/Krzemionki",
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 2169,
+      "caracteres": 15475,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "krzemionki-minas-silex",
+      "url": "https://en.wikivoyage.org/wiki/Ostrowiec_%C5%9Awi%C4%99tokrzyski",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3663,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "baltow-parque-dinossauros",
+      "url": "https://pl.wikipedia.org/wiki/JuraPark_Ba%C5%82t%C3%B3w",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8490,
       "data": "2027-01-02"
     },
     {
@@ -1599,12 +5038,38 @@
       "data": "2027-01-02"
     },
     {
-      "slug": "zagnansk-carvalho-bartek",
-      "url": "https://en.wikipedia.org/wiki/Bartek_(oak)",
+      "slug": "samsonow-alto-forno",
+      "url": "https://pl.wikipedia.org/wiki/Samson%C3%B3w",
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 4610,
+      "caracteres": 9473,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "zagnansk-carvalho-bartek",
+      "url": "http://www.ratujmybartka.pl/",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "o endereço do site não foi encontrado",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "zagnansk-carvalho-bartek",
+      "url": "https://en.wikipedia.org/wiki/Bartek_(tree)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4578,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "zagnansk-carvalho-bartek",
+      "url": "https://pl.wikipedia.org/wiki/D%C4%85b_Bartek",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8834,
       "data": "2027-01-02"
     },
     {
@@ -1618,35 +5083,91 @@
     },
     {
       "slug": "wislica-colegiada",
-      "url": "https://en.wikipedia.org/wiki/Basilica_of_the_Nativity_of_the_Blessed_Virgin_Mary,_Wi%C5%9Blica",
+      "url": "http://parwislica.kielce.opoka.org.pl",
+      "tipo": "oficial",
+      "estado": "recusada",
+      "motivo": "o site recusou o pedido (erro 403)",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "wislica-colegiada",
+      "url": "https://en.wikipedia.org/wiki/Collegiate_Basilica_of_the_Birth_of_the_Blessed_Virgin_Mary,_Wi%C5%9Blica",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9442,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "wislica-colegiada",
+      "url": "https://pl.wikipedia.org/wiki/Bazylika_kolegiacka_Narodzenia_Naj%C5%9Bwi%C4%99tszej_Marii_Panny_w_Wi%C5%9Blicy",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 23240,
       "data": "2027-01-02"
     },
     {
       "slug": "pinczow-sinagoga",
-      "url": "https://en.wikipedia.org/wiki/Old_Synagogue,_Pi%C5%84cz%C3%B3w",
+      "url": "https://en.wikipedia.org/wiki/Pi%C5%84cz%C3%B3w_Synagogue",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5728,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "pinczow-sinagoga",
+      "url": "https://pl.wikipedia.org/wiki/Stara_Synagoga_w_Pi%C5%84czowie",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 12789,
       "data": "2027-01-02"
     },
     {
       "slug": "busko-zdroj-sanatorio",
-      "url": "https://pl.wikipedia.org/wiki/Sanatorium_%E2%80%9EMarconi%E2%80%9D_w_Busku-Zdroju",
+      "url": "https://en.wikivoyage.org/wiki/Busko-Zdr%C3%B3j",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3407,
       "data": "2027-01-02"
     },
     {
       "slug": "opatow-colegiada",
-      "url": "https://en.wikipedia.org/wiki/St._Martin's_Collegiate_Church,_Opat%C3%B3w",
+      "url": "http://www.kolegiataopatow.sandomierz.opoka.org.pl/parafia.htm",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3678,
+      "final": "https://www.kolegiataopatow.sandomierz.opoka.org.pl/parafia.htm",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "opatow-colegiada",
+      "url": "https://en.wikipedia.org/wiki/St._Martin%27s_Collegiate_Church,_Opat%C3%B3w",
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 5354,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "opatow-colegiada",
+      "url": "https://pl.wikipedia.org/wiki/Kolegiata_%C5%9Bw._Marcina_w_Opatowie",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 20003,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "oblegorek-sienkiewicz",
+      "url": "http://mnki.pl/sienkiewicz/",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "o site respondeu com erro 404",
       "data": "2027-01-02"
     },
     {
@@ -1656,6 +5177,930 @@
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 19071,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "tarnowskie-gory-truta-negra",
+      "url": "http://www.kopalniasrebra.pl/EN/sztolnia/sztolnia.php",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "o site respondeu com erro 404",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "tarnowskie-gory-truta-negra",
+      "url": "https://en.wikipedia.org/wiki/Black_Trout_Adit",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5428,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "tarnowskie-gory-truta-negra",
+      "url": "https://pl.wikipedia.org/wiki/Sztolnia_Czarnego_Pstr%C4%85ga",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 21688,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "tarnowskie-gory-truta-negra",
+      "url": "https://en.wikivoyage.org/wiki/Tarnowskie_G%C3%B3ry",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 13206,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-parada-dragoes",
+      "url": "https://www.inyourpocket.com/poland/krakow/articles/krakow-festivals-annual-events",
+      "tipo": "turismo_publico",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 13386,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-parada-dragoes",
+      "url": "https://visitmalopolska.pl/en/-/festiwale-parady-i-imprezy-przez-caly-rok",
+      "tipo": "turismo_publico",
+      "estado": "recusada",
+      "motivo": "o site pede uma verificação contra robôs",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-casa-matejko",
+      "url": "https://mnk.pl/oddzial/mnk-matejko",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5119,
+      "final": "https://mnk.pl/wystawy/mnk-matejko/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-casa-matejko",
+      "url": "https://en.wikipedia.org/wiki/Jan_Matejko_House",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7774,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-casa-matejko",
+      "url": "https://pl.wikipedia.org/wiki/Dom_Jana_Matejki_w_Krakowie",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9363,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-casa-matejko",
+      "url": "https://en.wikivoyage.org/wiki/Krak%C3%B3w%2FOld_Town",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 47101,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-sinagoga-popper",
+      "url": "https://en.wikipedia.org/wiki/Wolf_Popper_Synagogue",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 12169,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-sinagoga-popper",
+      "url": "https://pl.wikipedia.org/wiki/Synagoga_Poppera_w_Krakowie",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 14000,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-sinagoga-popper",
+      "url": "https://en.wikivoyage.org/wiki/Krak%C3%B3w%2FKazimierz",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 25315,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-sinagoga-popper",
+      "url": "https://fr.wikivoyage.org/wiki/Kazimierz",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 24737,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-palacio-da-arte",
+      "url": "http://palac-sztuki.krakow.pl/en/muzea/palac-sztuki/",
+      "tipo": "oficial",
+      "estado": "recusada",
+      "motivo": "o robots.txt do site não permite abrir esta página",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-palacio-da-arte",
+      "url": "https://pl.wikipedia.org/wiki/Pa%C5%82ac_Sztuki_w_Krakowie",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5769,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-palacio-da-arte",
+      "url": "https://en.wikivoyage.org/wiki/Krak%C3%B3w%2FOld_Town",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 47101,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-palacio-da-arte",
+      "url": "https://de.wikivoyage.org/wiki/Krakau",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 114112,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-bunkier-sztuki",
+      "url": "http://www.bunkier.art.pl/",
+      "tipo": "oficial",
+      "estado": "recusada",
+      "motivo": "o site pede uma verificação contra robôs",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-bunkier-sztuki",
+      "url": "https://pl.wikipedia.org/wiki/Galeria_Sztuki_Wsp%C3%B3%C5%82czesnej_%E2%80%9EBunkier_Sztuki%E2%80%9D",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6780,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-bunkier-sztuki",
+      "url": "https://en.wikipedia.org/wiki/Bunkier_Sztuki",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6055,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-bunkier-sztuki",
+      "url": "https://en.wikivoyage.org/wiki/Krak%C3%B3w%2FOld_Town",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 47101,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-sao-jose-podgorze",
+      "url": "http://jozef.diecezja.pl",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5265,
+      "final": "https://jozef.diecezja.pl",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-sao-jose-podgorze",
+      "url": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._J%C3%B3zefa_w_Krakowie_(Podg%C3%B3rze)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 13675,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-sao-jose-podgorze",
+      "url": "https://en.wikipedia.org/wiki/Church_of_St._Joseph,_Krak%C3%B3w_(Podg%C3%B3rze)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7170,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-sao-jose-podgorze",
+      "url": "https://en.wikivoyage.org/wiki/Krak%C3%B3w%2FOld_Town",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 47101,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-santa-barbara",
+      "url": "https://www.krakow-info.com/koscioly.htm",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "falha de conexão: fetch failed Hostname/IP does not match certificate's altnames: Host: www.krakow-info.com. is not in the cert's altnames",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-santa-barbara",
+      "url": "https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Barbary_w_Krakowie",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8676,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-santa-barbara",
+      "url": "https://en.wikipedia.org/wiki/Church_of_St._Barbara,_Krak%C3%B3w",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4470,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-santa-barbara",
+      "url": "https://en.wikivoyage.org/wiki/Krak%C3%B3w%2FOld_Town",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 47101,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-blonia",
+      "url": "http://bloniapark.com/",
+      "tipo": "oficial",
+      "estado": "recusada",
+      "motivo": "o site pede uma verificação contra robôs",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-blonia",
+      "url": "https://en.wikipedia.org/wiki/B%C5%82onia",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5640,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-blonia",
+      "url": "https://pl.wikipedia.org/wiki/B%C5%82onia_(Krak%C3%B3w)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11624,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-blonia",
+      "url": "https://en.wikivoyage.org/wiki/Krak%C3%B3w%2FWest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 15309,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-parque-jordan",
+      "url": "http://www.parkjordana.org",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4989,
+      "final": "https://www.parkjordana.org/www/index.html",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-parque-jordan",
+      "url": "https://pl.wikipedia.org/wiki/Park_im._Henryka_Jordana_w_Krakowie",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 13882,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-parque-jordan",
+      "url": "https://en.wikipedia.org/wiki/Henryk_Jordan_Park",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6678,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cracovia-parque-jordan",
+      "url": "https://de.wikivoyage.org/wiki/Krakau",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 114112,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "gliwice-castelo-piasta",
+      "url": "http://muzeum.gliwice.pl/pl/zwiedzaj/zamek-piastowski",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11551,
+      "final": "https://muzeum.gliwice.pl/pl/zwiedzaj/zamek-piastowski",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "gliwice-castelo-piasta",
+      "url": "https://en.wikipedia.org/wiki/Gliwice_Castle",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3401,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "gliwice-castelo-piasta",
+      "url": "https://pl.wikipedia.org/wiki/Zamek_Piastowski_w_Gliwicach",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10918,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "gliwice-castelo-piasta",
+      "url": "https://en.wikivoyage.org/wiki/Gliwice",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 13521,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "gliwice-villa-caro",
+      "url": "http://muzeum.gliwice.pl/pl/zwiedzaj/willa-caro",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9846,
+      "final": "https://muzeum.gliwice.pl/pl/zwiedzaj/willa-caro",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "gliwice-villa-caro",
+      "url": "https://pl.wikipedia.org/wiki/Willa_Caro",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6984,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "gliwice-villa-caro",
+      "url": "https://en.wikivoyage.org/wiki/Gliwice",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 13521,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "gliwice-villa-caro",
+      "url": "https://de.wikivoyage.org/wiki/Gleiwitz",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10464,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "bytom-museu-alta-silesia",
+      "url": "http://muzeum.bytom.pl/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 20040,
+      "final": "https://muzeum.bytom.pl/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "bytom-museu-alta-silesia",
+      "url": "https://pl.wikipedia.org/wiki/Muzeum_G%C3%B3rno%C5%9Bl%C4%85skie_w_Bytomiu",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 43010,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "bytom-museu-alta-silesia",
+      "url": "https://pl.wikipedia.org/wiki/Budynek_starostwa_powiatowego_w_Bytomiu",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7792,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "bytom-museu-alta-silesia",
+      "url": "https://en.wikivoyage.org/wiki/Bytom",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11797,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "bytom-usina-szombierki",
+      "url": "http://www.ecszombierki.pl/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 2197,
+      "final": "http://ecszombierki.pl/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "bytom-usina-szombierki",
+      "url": "https://en.wikipedia.org/wiki/Szombierki_Heat_Power_Station",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7650,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "bytom-usina-szombierki",
+      "url": "https://pl.wikipedia.org/wiki/Elektrociep%C5%82ownia_Szombierki",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 14572,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "bytom-usina-szombierki",
+      "url": "https://en.wikivoyage.org/wiki/Bytom",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11797,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "katowice-szyb-wilson",
+      "url": "http://szybwilson.org/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 2879,
+      "final": "https://szybwilson.org/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "katowice-szyb-wilson",
+      "url": "https://pl.wikipedia.org/wiki/Galeria_Szyb_Wilson",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9661,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "katowice-szyb-wilson",
+      "url": "https://en.wikipedia.org/wiki/Szyb_Wilson_Gallery",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9512,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "katowice-szyb-wilson",
+      "url": "https://en.wikivoyage.org/wiki/Katowice",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 35979,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "katowice-museu-zinco",
+      "url": "https://walcownia.muzeatechniki.pl/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 2146,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "katowice-museu-zinco",
+      "url": "https://pl.wikipedia.org/wiki/Walcownia_%E2%80%93_Muzeum_Hutnictwa_Cynku",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11706,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "katowice-museu-zinco",
+      "url": "https://en.wikivoyage.org/wiki/Katowice",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 35979,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "katowice-museu-zinco",
+      "url": "https://it.wikivoyage.org/wiki/Katowice",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 40637,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "katowice-monumento-insurretos",
+      "url": "https://en.wikipedia.org/wiki/Silesian_Insurgents_Memorial",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3864,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "katowice-monumento-insurretos",
+      "url": "https://pl.wikipedia.org/wiki/Pomnik_Powsta%C5%84c%C3%B3w_%C5%9Al%C4%85skich",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11190,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "katowice-monumento-insurretos",
+      "url": "https://en.wikivoyage.org/wiki/Katowice",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 35979,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "katowice-monumento-insurretos",
+      "url": "https://de.wikivoyage.org/wiki/Katowice",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 31650,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "chorzow-zoo",
+      "url": "http://www.zoo.silesia.pl",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4650,
+      "final": "https://slaskiezoo.pl/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "chorzow-zoo",
+      "url": "https://en.wikipedia.org/wiki/Silesian_Zoological_Garden",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4396,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "chorzow-zoo",
+      "url": "https://pl.wikipedia.org/wiki/%C5%9Al%C4%85ski_Ogr%C3%B3d_Zoologiczny",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8010,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "chorzow-zoo",
+      "url": "https://en.wikivoyage.org/wiki/Chorz%C3%B3w",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 17181,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "chorzow-planetario",
+      "url": "https://www.planetarium.edu.pl/english/",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "o site respondeu com erro 404",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "chorzow-planetario",
+      "url": "https://en.wikipedia.org/wiki/Silesian_Planetarium",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6042,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "chorzow-planetario",
+      "url": "https://pl.wikipedia.org/wiki/Planetarium_%C5%9Al%C4%85skie",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11612,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "chorzow-planetario",
+      "url": "https://en.wikivoyage.org/wiki/Chorz%C3%B3w",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 17181,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "chorzow-legendia",
+      "url": "http://www.legendia.pl/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4031,
+      "final": "https://www.legendia.pl/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "chorzow-legendia",
+      "url": "https://en.wikipedia.org/wiki/Legendia",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4596,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "chorzow-legendia",
+      "url": "https://pl.wikipedia.org/wiki/Legendia",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 29110,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "chorzow-legendia",
+      "url": "https://en.wikivoyage.org/wiki/Chorz%C3%B3w",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 17181,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "bedzin-palacio-mieroszewski",
+      "url": "https://www.muzeumzaglebia.pl/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5241,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "bedzin-palacio-mieroszewski",
+      "url": "https://pl.wikipedia.org/wiki/Pa%C5%82ac_Mieroszewskich",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11080,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "bedzin-palacio-mieroszewski",
+      "url": "https://en.wikivoyage.org/wiki/B%C4%99dzin",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 20193,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "bedzin-palacio-mieroszewski",
+      "url": "https://en.wikivoyage.org/wiki/Sosnowiec",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 27724,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cieszyn-museu-silesia",
+      "url": "http://www.muzeumcieszyn.pl/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 12148,
+      "final": "https://www.muzeumcieszyn.pl/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cieszyn-museu-silesia",
+      "url": "https://en.wikipedia.org/wiki/Museum_of_Cieszyn_Silesia",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 22355,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cieszyn-museu-silesia",
+      "url": "https://pl.wikipedia.org/wiki/Muzeum_%C5%9Al%C4%85ska_Cieszy%C5%84skiego",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 28167,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cieszyn-museu-silesia",
+      "url": "https://en.wikivoyage.org/wiki/Cieszyn",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9754,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "myslowice-tres-imperadores",
+      "url": "https://trojkattrzechcesarzy.pl",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "falha de conexão: fetch failed Hostname/IP does not match certificate's altnames: Host: trojkattrzechcesarzy.pl. is not in the cert's altn",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "myslowice-tres-imperadores",
+      "url": "https://en.wikipedia.org/wiki/Three_Emperors%27_Corner",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8185,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "myslowice-tres-imperadores",
+      "url": "https://pl.wikipedia.org/wiki/Tr%C3%B3jk%C4%85t_Trzech_Cesarzy",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 18447,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "myslowice-tres-imperadores",
+      "url": "https://en.wikivoyage.org/wiki/Sosnowiec",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 27724,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "kielce-catedral",
+      "url": "http://www.kielcekatedra.pl",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5440,
+      "final": "https://www.kielcekatedra.pl",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "kielce-catedral",
+      "url": "https://en.wikipedia.org/wiki/Kielce_Cathedral",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4407,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "kielce-catedral",
+      "url": "https://pl.wikipedia.org/wiki/Bazylika_Katedralna_Wniebowzi%C4%99cia_Naj%C5%9Bwi%C4%99tszej_Maryi_Panny_w_Kielcach",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 24734,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "kielce-catedral",
+      "url": "https://en.wikivoyage.org/wiki/Kielce",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9294,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "czestochowa-catedral",
+      "url": "http://www.archikatedra.pl/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 2320,
+      "final": "https://archikatedra.pl/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "czestochowa-catedral",
+      "url": "https://en.wikipedia.org/wiki/Cz%C4%99stochowa_Cathedral",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4307,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "czestochowa-catedral",
+      "url": "https://pl.wikipedia.org/wiki/Bazylika_Archikatedralna_%C5%9Awi%C4%99tej_Rodziny_w_Cz%C4%99stochowie",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 21498,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "czestochowa-catedral",
+      "url": "https://en.wikivoyage.org/wiki/Cz%C4%99stochowa",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 17875,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "katowice-wujek-solidariedade",
+      "url": "http://scwis.pl/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3048,
+      "final": "https://scwis.pl/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "katowice-wujek-solidariedade",
+      "url": "https://pl.wikipedia.org/wiki/%C5%9Al%C4%85skie_Centrum_Wolno%C5%9Bci_i_Solidarno%C5%9Bci_im._Dziewi%C4%99ciu_G%C3%B3rnik%C3%B3w_z_%E2%80%9EWujka%E2%80%9D",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9369,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "katowice-wujek-solidariedade",
+      "url": "https://en.wikivoyage.org/wiki/Katowice",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 35979,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "katowice-wujek-solidariedade",
+      "url": "https://de.wikivoyage.org/wiki/Katowice",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 31650,
       "data": "2027-01-02"
     }
   ]

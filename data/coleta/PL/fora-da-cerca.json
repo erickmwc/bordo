@@ -6,24 +6,65 @@
       "city": "Cracóvia",
       "negadas": [
         {
-          "origem": "openstreetmap",
-          "nome": "Sankt-Adalbert-Kirche",
-          "lat": 51.109346,
-          "lng": 17.039382,
-          "motivo": "fora da cerca da cidade \"Cracóvia\": a 223 km dela"
+          "origem": "overture:meta",
+          "nome": "Kościół św. Wojciecha",
+          "lat": 49.630398,
+          "lng": 19.33326,
+          "motivo": "fora da cerca da cidade \"Cracóvia\": a 50 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Kościół św. Wojciecha",
+          "lat": 49.844208,
+          "lng": 19.99191,
+          "motivo": "fora da cerca da cidade \"Cracóvia\": a 14 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Kościół św. Wojciecha",
+          "lat": 50.847046,
+          "lng": 21.583332,
+          "motivo": "fora da cerca da cidade \"Cracóvia\": a 126 km dela"
         }
       ]
     },
     {
-      "slug": "cracovia-santa-ana",
+      "slug": "cracovia-pedro-e-paulo",
       "city": "Cracóvia",
       "negadas": [
         {
-          "origem": "openstreetmap",
-          "nome": "St. Anne's Church",
-          "lat": 50.300035,
-          "lng": 18.789255,
-          "motivo": "fora da cerca da cidade \"Cracóvia\": a 74 km dela"
+          "origem": "overture:meta",
+          "nome": "Kościół św. Piotra i Pawła",
+          "lat": 50.440426,
+          "lng": 20.937246,
+          "motivo": "fora da cerca da cidade \"Cracóvia\": a 62 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Kościół św. Piotra i Pawła",
+          "lat": 50.558472,
+          "lng": 20.404249,
+          "motivo": "fora da cerca da cidade \"Cracóvia\": a 50 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Kościół Św. Piotra i Pawła",
+          "lat": 50.366421,
+          "lng": 18.99262,
+          "motivo": "fora da cerca da cidade \"Cracóvia\": a 63 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "cracovia-dominicanos",
+      "city": "Cracóvia",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Holy Trinity Church",
+          "lat": 49.334023,
+          "lng": 19.554987,
+          "motivo": "fora da cerca do país: a 9,1 km dela"
         }
       ]
     },
@@ -37,88 +78,6 @@
           "lat": 50.936207,
           "lng": 20.587861,
           "motivo": "fora da cerca da cidade \"Cracóvia\": a 94 km dela"
-        },
-        {
-          "origem": "openstreetmap",
-          "nome": "Skalka",
-          "lat": 49.166645,
-          "lng": 19.619226,
-          "motivo": "fora da cerca do país: a 10 km dela"
-        },
-        {
-          "origem": "openstreetmap",
-          "nome": "Skalka",
-          "lat": 49.169132,
-          "lng": 19.594034,
-          "motivo": "fora da cerca do país: a 12 km dela"
-        },
-        {
-          "origem": "openstreetmap",
-          "nome": "Skalka",
-          "lat": 49.328066,
-          "lng": 19.536525,
-          "motivo": "fora da cerca do país: a 10 km dela"
-        },
-        {
-          "origem": "openstreetmap",
-          "nome": "Skałka",
-          "lat": 49.431473,
-          "lng": 20.118961,
-          "motivo": "fora da cerca da cidade \"Cracóvia\": a 60 km dela"
-        },
-        {
-          "origem": "openstreetmap",
-          "nome": "Skałka",
-          "lat": 49.420399,
-          "lng": 20.16711,
-          "motivo": "fora da cerca da cidade \"Cracóvia\": a 61 km dela"
-        },
-        {
-          "origem": "openstreetmap",
-          "nome": "Skałka",
-          "lat": 49.419899,
-          "lng": 20.185506,
-          "motivo": "fora da cerca da cidade \"Cracóvia\": a 61 km dela"
-        },
-        {
-          "origem": "openstreetmap",
-          "nome": "Skałka",
-          "lat": 49.416622,
-          "lng": 20.197905,
-          "motivo": "fora da cerca da cidade \"Cracóvia\": a 61 km dela"
-        },
-        {
-          "origem": "openstreetmap",
-          "nome": "Skałka",
-          "lat": 49.424023,
-          "lng": 20.192913,
-          "motivo": "fora da cerca da cidade \"Cracóvia\": a 60 km dela"
-        }
-      ]
-    },
-    {
-      "slug": "cracovia-sinagoga-tempel",
-      "city": "Cracóvia",
-      "negadas": [
-        {
-          "origem": "wikipedia:en",
-          "nome": "Tempel Synagogue (Żywiec)",
-          "lat": 49.685,
-          "lng": 19.19,
-          "motivo": "fora da cerca da cidade \"Cracóvia\": a 53 km dela"
-        }
-      ]
-    },
-    {
-      "slug": "cracovia-rua-pomorska",
-      "city": "Cracóvia",
-      "negadas": [
-        {
-          "origem": "overture:meta",
-          "nome": "Ulica Pomorska",
-          "lat": 51.119053,
-          "lng": 17.031301,
-          "motivo": "fora da cerca da cidade \"Cracóvia\": a 224 km dela"
         }
       ]
     },
@@ -136,6 +95,96 @@
       ]
     },
     {
+      "slug": "cracovia-camaldulenses",
+      "city": "Cracóvia",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Kosciol Wniebowziecia NMP",
+          "lat": 49.673378,
+          "lng": 20.692393,
+          "motivo": "fora da cerca da cidade \"Cracóvia\": a 47 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Kosciol Wniebowziecia NMP",
+          "lat": 49.673737,
+          "lng": 20.692444,
+          "motivo": "fora da cerca da cidade \"Cracóvia\": a 47 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Kościół Wniebowzięcia NMP",
+          "lat": 49.937641,
+          "lng": 19.491002,
+          "motivo": "fora da cerca da cidade \"Cracóvia\": a 22 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Kosciol Wniebowziecia NMP",
+          "lat": 50.40992,
+          "lng": 19.137339,
+          "motivo": "fora da cerca da cidade \"Cracóvia\": a 56 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Kościół Wniebowzięcia NMP",
+          "lat": 49.914738,
+          "lng": 20.464559,
+          "motivo": "fora da cerca da cidade \"Cracóvia\": a 19 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Kosciol Wniebowziecia NMP",
+          "lat": 50.229473,
+          "lng": 19.824526,
+          "motivo": "fora da cerca da cidade \"Cracóvia\": a 11 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Kościół Wniebowzięcia NMP",
+          "lat": 50.449986,
+          "lng": 21.065786,
+          "motivo": "fora da cerca da cidade \"Cracóvia\": a 70 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Kosciol Wniebowziecia NMP",
+          "lat": 50.854267,
+          "lng": 20.669718,
+          "motivo": "fora da cerca da cidade \"Cracóvia\": a 87 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Kościół Wniebowzięcia NMP",
+          "lat": 49.660309,
+          "lng": 18.853126,
+          "motivo": "fora da cerca da cidade \"Cracóvia\": a 76 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Kościół Wniebowzięcia NMP",
+          "lat": 49.880878,
+          "lng": 18.613173,
+          "motivo": "fora da cerca da cidade \"Cracóvia\": a 85 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Kosciol Wniebowziecia NMP",
+          "lat": 50.388691,
+          "lng": 18.898036,
+          "motivo": "fora da cerca da cidade \"Cracóvia\": a 70 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Kościół Wniebowzięcia NMP",
+          "lat": 50.938854,
+          "lng": 20.4186,
+          "motivo": "fora da cerca da cidade \"Cracóvia\": a 91 km dela"
+        }
+      ]
+    },
+    {
       "slug": "cracovia-teatro-stary",
       "city": "Cracóvia",
       "negadas": [
@@ -145,6 +194,32 @@
           "lat": 50.025148,
           "lng": 19.20241,
           "motivo": "fora da cerca da cidade \"Cracóvia\": a 42 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "cracovia-monumento-grunwald",
+      "city": "Cracóvia",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Pomnik Grunwaldzki",
+          "lat": 49.686924,
+          "lng": 19.194898,
+          "motivo": "fora da cerca da cidade \"Cracóvia\": a 53 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "cracovia-arca-do-senhor",
+      "city": "Cracóvia",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Kościół Matki Bożej Królowej Polski",
+          "lat": 49.645931,
+          "lng": 20.137065,
+          "motivo": "fora da cerca da cidade \"Cracóvia\": a 36 km dela"
         }
       ]
     },
@@ -167,17 +242,17 @@
       "negadas": [
         {
           "origem": "openstreetmap",
-          "nome": "Szopka",
-          "lat": 49.529652,
-          "lng": 19.224907,
-          "motivo": "fora da cerca da cidade \"Cracóvia\": a 64 km dela"
-        },
-        {
-          "origem": "openstreetmap",
           "nome": "szopka",
           "lat": 49.800722,
           "lng": 19.561949,
           "motivo": "fora da cerca da cidade \"Cracóvia\": a 25 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Szopka",
+          "lat": 49.529652,
+          "lng": 19.224907,
+          "motivo": "fora da cerca da cidade \"Cracóvia\": a 64 km dela"
         }
       ]
     },
@@ -191,80 +266,167 @@
           "lat": 50.797222,
           "lng": 20.460278,
           "motivo": "fora da cerca da cidade \"Niepołomice\": a 78 km dela"
+        },
+        {
+          "origem": "wikivoyage:en",
+          "nome": "Royal Castle in Niepołomice",
+          "lat": 50.797222,
+          "lng": 20.460278,
+          "motivo": "fora da cerca da cidade \"Niepołomice\": a 78 km dela"
         }
       ]
     },
     {
-      "slug": "tarnow-bimah",
-      "city": "Tarnów",
+      "slug": "lipowiec-castelo",
+      "city": "Babice",
       "negadas": [
         {
           "origem": "overture:meta",
-          "nome": "Old Synagogue",
-          "lat": 50.051464,
-          "lng": 19.948591,
-          "motivo": "fora da cerca da cidade \"Tarnów\": a 66 km dela"
+          "nome": "Lipowiec",
+          "lat": 49.760399,
+          "lng": 18.818067,
+          "motivo": "fora da cerca da cidade \"Babice\": a 39 km dela"
         },
         {
           "origem": "openstreetmap",
-          "nome": "Old Synagogue",
-          "lat": 50.051373,
-          "lng": 19.948614,
-          "motivo": "fora da cerca da cidade \"Tarnów\": a 66 km dela"
+          "nome": "Lipowiec",
+          "lat": 49.749588,
+          "lng": 18.828126,
+          "motivo": "fora da cerca da cidade \"Babice\": a 40 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "roznow-lago",
+      "city": "Gródek nad Dunajcem",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Jezioro Rożnowskie",
+          "lat": 49.613907,
+          "lng": 20.694351,
+          "motivo": "fora da cerca da cidade \"Gródek nad Dunajcem\": a 8,9 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "debno-castelo-brzesko",
+      "city": "Dębno (Brzesko)",
+      "negadas": [
+        {
+          "origem": "overture:alltheplaces",
+          "nome": "ZAMEK",
+          "lat": 50.322987,
+          "lng": 19.154323,
+          "motivo": "fora da cerca da cidade \"Dębno (Brzesko)\": a 113 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "dabrowa-tarnowska-sinagoga",
+      "city": "Dąbrowa Tarnowska",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Synagóga",
+          "lat": 49.15107,
+          "lng": 21.314741,
+          "motivo": "fora da cerca do país: a 29 km dela"
         },
         {
-          "origem": "openstreetmap",
-          "nome": "Old Synagogue",
-          "lat": 49.294401,
-          "lng": 21.268664,
-          "motivo": "fora da cerca do país: a 13 km dela"
+          "origem": "overture:meta",
+          "nome": "Synagoga",
+          "lat": 50.470398,
+          "lng": 20.721199,
+          "motivo": "fora da cerca da cidade \"Dąbrowa Tarnowska\": a 29 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Synagoga",
+          "lat": 49.82407,
+          "lng": 19.044427,
+          "motivo": "fora da cerca da cidade \"Dąbrowa Tarnowska\": a 139 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Synagoga",
+          "lat": 50.34774,
+          "lng": 18.924981,
+          "motivo": "fora da cerca da cidade \"Dąbrowa Tarnowska\": a 143 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "owczary-igreja-madeira",
+      "city": "Owczary",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Cerkiew Opieki Matki Bożej w Owczarach",
+          "lat": 49.588589,
+          "lng": 21.191544,
+          "motivo": "fora da cerca da cidade \"Owczary\": a 110 km dela"
         },
         {
           "origem": "wikipedia:en",
-          "nome": "Old Synagogue (Kraków)",
-          "lat": 50.05141,
-          "lng": 19.94857,
-          "motivo": "fora da cerca da cidade \"Tarnów\": a 66 km dela"
+          "nome": "Protection of Our Most Holy Lady Church, Owczary",
+          "lat": 49.5886,
+          "lng": 21.1915,
+          "motivo": "fora da cerca da cidade \"Owczary\": a 110 km dela"
+        },
+        {
+          "origem": "wikipedia:pl",
+          "nome": "Cerkiew Opieki Matki Bożej w Owczarach",
+          "lat": 49.588556,
+          "lng": 21.1915,
+          "motivo": "fora da cerca da cidade \"Owczary\": a 110 km dela"
+        },
+        {
+          "origem": "wikidata",
+          "nome": "Protection of Our Most Holy Lady Church, Owczary",
+          "lat": 49.588571,
+          "lng": 21.191465,
+          "motivo": "fora da cerca da cidade \"Owczary\": a 110 km dela"
+        },
+        {
+          "origem": "wikivoyage:fr",
+          "nome": "Tserkva Notre Dame de Miséricorde d'Owczary",
+          "lat": 49.5833,
+          "lng": 21.1833,
+          "motivo": "fora da cerca da cidade \"Owczary\": a 109 km dela"
         }
       ]
     },
     {
-      "slug": "binarowa-igreja-madeira",
-      "city": "Binarowa",
+      "slug": "muszyna-castelo",
+      "city": "Muszyna",
       "negadas": [
         {
           "origem": "overture:meta",
-          "nome": "Church. St. Michael the Archangel",
-          "lat": 49.949059,
-          "lng": 18.496169,
-          "motivo": "fora da cerca da cidade \"Binarowa\": a 194 km dela"
-        },
-        {
-          "origem": "overture:meta",
-          "nome": "St. Michael the Archangel Church",
-          "lat": 51.120926,
-          "lng": 17.050666,
-          "motivo": "fora da cerca da cidade \"Binarowa\": a 329 km dela"
+          "nome": "Ruiny zamku",
+          "lat": 50.941528,
+          "lng": 20.952321,
+          "motivo": "fora da cerca da cidade \"Muszyna\": a 167 km dela"
         }
       ]
     },
     {
-      "slug": "brunary-igreja-madeira",
-      "city": "Brunary",
+      "slug": "rytro-castelo",
+      "city": "Rytro",
       "negadas": [
         {
           "origem": "overture:meta",
-          "nome": "Church. St. Michael the Archangel",
-          "lat": 49.949059,
-          "lng": 18.496169,
-          "motivo": "fora da cerca da cidade \"Brunary\": a 185 km dela"
+          "nome": "Ruiny Zamku",
+          "lat": 49.353752,
+          "lng": 20.890603,
+          "motivo": "fora da cerca da cidade \"Rytro\": a 15 km dela"
         },
         {
           "origem": "overture:meta",
-          "nome": "St. Michael the Archangel Church",
-          "lat": 51.120926,
-          "lng": 17.050666,
-          "motivo": "fora da cerca da cidade \"Brunary\": a 329 km dela"
+          "nome": "Ruiny zamku",
+          "lat": 50.941528,
+          "lng": 20.952321,
+          "motivo": "fora da cerca da cidade \"Rytro\": a 160 km dela"
         }
       ]
     },
@@ -299,20 +461,6 @@
           "lat": 50.172026,
           "lng": 19.742067,
           "motivo": "fora da cerca da cidade \"Krościenko nad Dunajcem\": a 86 km dela"
-        },
-        {
-          "origem": "wikipedia:pl",
-          "nome": "Sokolica (Dolina Będkowska)",
-          "lat": 50.172222,
-          "lng": 19.741944,
-          "motivo": "fora da cerca da cidade \"Krościenko nad Dunajcem\": a 86 km dela"
-        },
-        {
-          "origem": "wikipedia:pl",
-          "nome": "Sokolica (Beskid Żywiecki)",
-          "lat": 49.584583,
-          "lng": 19.563333,
-          "motivo": "fora da cerca da cidade \"Krościenko nad Dunajcem\": a 56 km dela"
         }
       ]
     },
@@ -344,65 +492,44 @@
         {
           "origem": "openstreetmap",
           "nome": "Palenica",
-          "lat": 49.710831,
-          "lng": 19.031795,
-          "motivo": "fora da cerca da cidade \"Szczawnica\": a 105 km dela"
-        },
-        {
-          "origem": "openstreetmap",
-          "nome": "Palenica",
-          "lat": 49.587994,
-          "lng": 19.039602,
-          "motivo": "fora da cerca da cidade \"Szczawnica\": a 102 km dela"
-        },
-        {
-          "origem": "openstreetmap",
-          "nome": "Palenica",
-          "lat": 49.691578,
-          "lng": 19.062077,
-          "motivo": "fora da cerca da cidade \"Szczawnica\": a 102 km dela"
-        },
-        {
-          "origem": "openstreetmap",
-          "nome": "Palenica",
-          "lat": 49.577793,
-          "lng": 19.126958,
-          "motivo": "fora da cerca da cidade \"Szczawnica\": a 96 km dela"
+          "lat": 49.467916,
+          "lng": 20.317278,
+          "motivo": "fora da cerca da cidade \"Szczawnica\": a 9,0 km dela"
         },
         {
           "origem": "openstreetmap",
           "nome": "Pálenica",
-          "lat": 49.283062,
-          "lng": 19.140568,
-          "motivo": "fora da cerca do país: a 12 km dela"
-        },
-        {
-          "origem": "openstreetmap",
-          "nome": "Palenica",
-          "lat": 49.819332,
-          "lng": 19.238528,
-          "motivo": "fora da cerca da cidade \"Szczawnica\": a 95 km dela"
-        },
-        {
-          "origem": "openstreetmap",
-          "nome": "Palenica",
-          "lat": 49.53537,
-          "lng": 19.281401,
-          "motivo": "fora da cerca da cidade \"Szczawnica\": a 84 km dela"
+          "lat": 49.294586,
+          "lng": 20.415709,
+          "motivo": "fora da cerca do país: a 9,8 km dela"
         },
         {
           "origem": "openstreetmap",
           "nome": "Pálenica",
-          "lat": 49.177397,
-          "lng": 19.600661,
+          "lat": 49.243391,
+          "lng": 20.32141,
           "motivo": "fora da cerca do país: a 11 km dela"
         },
         {
-          "origem": "wikipedia:pl",
-          "nome": "Palenica (688 m)",
-          "lat": 49.78,
-          "lng": 18.966389,
-          "motivo": "fora da cerca da cidade \"Szczawnica\": a 112 km dela"
+          "origem": "openstreetmap",
+          "nome": "Pálenica",
+          "lat": 49.241299,
+          "lng": 20.326777,
+          "motivo": "fora da cerca do país: a 11 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Palenica",
+          "lat": 49.402397,
+          "lng": 20.92043,
+          "motivo": "fora da cerca da cidade \"Szczawnica\": a 22 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Pálenica",
+          "lat": 49.220875,
+          "lng": 20.851299,
+          "motivo": "fora da cerca do país: a 8,6 km dela"
         }
       ]
     },
@@ -420,6 +547,32 @@
       ]
     },
     {
+      "slug": "trybsz-igreja-madeira",
+      "city": "Trybsz",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Kosciol sw. Elzbiety Wegierskiej",
+          "lat": 50.239983,
+          "lng": 19.293287,
+          "motivo": "fora da cerca da cidade \"Trybsz\": a 108 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "jurgow-igreja-madeira",
+      "city": "Jurgów",
+      "negadas": [
+        {
+          "origem": "overture:foursquare",
+          "nome": "kościół św. Sebastiana",
+          "lat": 49.97813,
+          "lng": 20.066756,
+          "motivo": "fora da cerca da cidade \"Jurgów\": a 69 km dela"
+        }
+      ]
+    },
+    {
       "slug": "zakopane-hala-gasienicowa",
       "city": "Zakopane",
       "negadas": [
@@ -429,19 +582,6 @@
           "lat": 50.103954,
           "lng": 20.20077,
           "motivo": "fora da cerca da cidade \"Zakopane\": a 86 km dela"
-        }
-      ]
-    },
-    {
-      "slug": "tatras-swinica",
-      "city": "Zakopane",
-      "negadas": [
-        {
-          "origem": "openstreetmap",
-          "nome": "Świnica",
-          "lat": 50.580559,
-          "lng": 19.156413,
-          "motivo": "fora da cerca da cidade \"Zakopane\": a 149 km dela"
         }
       ]
     },
@@ -464,10 +604,31 @@
       "negadas": [
         {
           "origem": "openstreetmap",
-          "nome": "Mnich",
-          "lat": 50.738268,
-          "lng": 19.272322,
-          "motivo": "fora da cerca da cidade \"Zakopane\": a 163 km dela"
+          "nome": "Mních",
+          "lat": 49.179024,
+          "lng": 19.644872,
+          "motivo": "fora da cerca do país: a 8,1 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Mních",
+          "lat": 49.178986,
+          "lng": 19.64481,
+          "motivo": "fora da cerca do país: a 8,1 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Mních",
+          "lat": 49.175264,
+          "lng": 19.637834,
+          "motivo": "fora da cerca do país: a 8,7 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Mních",
+          "lat": 49.156464,
+          "lng": 19.635304,
+          "motivo": "fora da cerca do país: a 9,9 km dela"
         },
         {
           "origem": "openstreetmap",
@@ -489,34 +650,46 @@
           "lat": 49.186817,
           "lng": 19.590595,
           "motivo": "fora da cerca do país: a 12 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "zakopane-krzeptowki",
+      "city": "Zakopane",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Sanktuarium Matki Bożej Fatimskiej",
+          "lat": 50.292202,
+          "lng": 19.185135,
+          "motivo": "fora da cerca da cidade \"Zakopane\": a 118 km dela"
         },
         {
-          "origem": "openstreetmap",
-          "nome": "Mních",
-          "lat": 49.186649,
-          "lng": 19.590018,
-          "motivo": "fora da cerca do país: a 12 km dela"
+          "origem": "overture:meta",
+          "nome": "Sanktuarium Matki Bożej Fatimskiej",
+          "lat": 50.019413,
+          "lng": 20.993893,
+          "motivo": "fora da cerca da cidade \"Zakopane\": a 102 km dela"
         },
         {
-          "origem": "openstreetmap",
-          "nome": "Mnich",
-          "lat": 50.572802,
-          "lng": 19.494694,
-          "motivo": "fora da cerca da cidade \"Zakopane\": a 141 km dela"
-        },
+          "origem": "overture:meta",
+          "nome": "Sanktuarium Matki Bożej Fatimskiej",
+          "lat": 49.969585,
+          "lng": 18.446864,
+          "motivo": "fora da cerca da cidade \"Zakopane\": a 126 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "czestochowa-jasna-gora",
+      "city": "Częstochowa",
+      "negadas": [
         {
           "origem": "openstreetmap",
-          "nome": "Mnich",
-          "lat": 50.155277,
-          "lng": 19.756255,
-          "motivo": "fora da cerca da cidade \"Zakopane\": a 92 km dela"
-        },
-        {
-          "origem": "openstreetmap",
-          "nome": "Mnich",
-          "lat": 49.841785,
-          "lng": 21.264985,
-          "motivo": "fora da cerca da cidade \"Zakopane\": a 105 km dela"
+          "nome": "Jasna Góra",
+          "lat": 49.62846,
+          "lng": 19.643748,
+          "motivo": "fora da cerca da cidade \"Częstochowa\": a 126 km dela"
         }
       ]
     },
@@ -525,11 +698,71 @@
       "city": "Mirów",
       "negadas": [
         {
+          "origem": "overture:meta",
+          "nome": "Zamek Mirów",
+          "lat": 50.61396,
+          "lng": 19.472432,
+          "motivo": "fora da cerca da cidade \"Mirów\": a 64 km dela"
+        },
+        {
           "origem": "wikipedia:en",
           "nome": "Mirów Castle",
           "lat": 50.614722,
           "lng": 19.475,
           "motivo": "fora da cerca da cidade \"Mirów\": a 64 km dela"
+        },
+        {
+          "origem": "wikipedia:pl",
+          "nome": "Zamek w Mirowie",
+          "lat": 50.61461,
+          "lng": 19.475133,
+          "motivo": "fora da cerca da cidade \"Mirów\": a 64 km dela"
+        },
+        {
+          "origem": "wikidata",
+          "nome": "Mirów Castle",
+          "lat": 50.614722,
+          "lng": 19.475,
+          "motivo": "fora da cerca da cidade \"Mirów\": a 64 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "bedzin-castelo",
+      "city": "Będzin",
+      "negadas": [
+        {
+          "origem": "openstreetmap",
+          "nome": "Zamek w Będzinie",
+          "lat": 49.870132,
+          "lng": 19.410805,
+          "motivo": "fora da cerca da cidade \"Będzin\": a 50 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "katowice-nikiszowiec",
+      "city": "Katowice",
+      "negadas": [
+        {
+          "origem": "wikivoyage:it",
+          "nome": "Nikiszowiec",
+          "lat": 50.410556,
+          "lng": 19.139167,
+          "motivo": "fora da cerca da cidade \"Katowice\": a 13 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "bielsko-biala-castelo",
+      "city": "Bielsko-Biała",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Zamek Książąt Sułkowskich",
+          "lat": 49.973423,
+          "lng": 18.945893,
+          "motivo": "fora da cerca da cidade \"Bielsko-Biała\": a 9,6 km dela"
         }
       ]
     },
@@ -550,13 +783,6 @@
           "lat": 50.84124,
           "lng": 20.887804,
           "motivo": "fora da cerca da cidade \"Wisła\": a 185 km dela"
-        },
-        {
-          "origem": "openstreetmap",
-          "nome": "Góra Barania",
-          "lat": 49.991985,
-          "lng": 22.574514,
-          "motivo": "fora da cerca da cidade \"Wisła\": a 257 km dela"
         }
       ]
     },
@@ -584,47 +810,46 @@
           "lat": 50.012753,
           "lng": 20.970329,
           "motivo": "fora da cerca da cidade \"Wisła\": a 145 km dela"
-        },
-        {
-          "origem": "openstreetmap",
-          "nome": "Malinka",
-          "lat": 50.360764,
-          "lng": 19.563903,
-          "motivo": "fora da cerca da cidade \"Wisła\": a 85 km dela"
-        },
-        {
-          "origem": "openstreetmap",
-          "nome": "Malinka",
-          "lat": 49.851114,
-          "lng": 20.617773,
-          "motivo": "fora da cerca da cidade \"Wisła\": a 116 km dela"
         }
       ]
     },
     {
-      "slug": "kielce-kadzielnia",
+      "slug": "kielce-museu-brinquedos",
       "city": "Kielce",
       "negadas": [
         {
+          "origem": "overture:meta",
+          "nome": "Muzeum",
+          "lat": 49.548027,
+          "lng": 18.706423,
+          "motivo": "fora da cerca do país: a 8,9 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Muzeum",
+          "lat": 50.002342,
+          "lng": 18.465007,
+          "motivo": "fora da cerca da cidade \"Kielce\": a 170 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "checiny-gruta-paraiso",
+      "city": "Chęciny",
+      "negadas": [
+        {
           "origem": "openstreetmap",
-          "nome": "Kadzielnia",
-          "lat": 50.722073,
-          "lng": 19.383954,
-          "motivo": "fora da cerca da cidade \"Kielce\": a 80 km dela"
+          "nome": "Ráj",
+          "lat": 49.851028,
+          "lng": 18.56282,
+          "motivo": "fora da cerca da cidade \"Chęciny\": a 156 km dela"
         },
         {
           "origem": "openstreetmap",
-          "nome": "Kadzielnia",
-          "lat": 50.696396,
-          "lng": 19.382031,
-          "motivo": "fora da cerca da cidade \"Kielce\": a 80 km dela"
-        },
-        {
-          "origem": "openstreetmap",
-          "nome": "Kądzielnia",
-          "lat": 50.262497,
-          "lng": 21.220835,
-          "motivo": "fora da cerca da cidade \"Kielce\": a 69 km dela"
+          "nome": "Raj",
+          "lat": 49.512358,
+          "lng": 18.97324,
+          "motivo": "fora da cerca da cidade \"Chęciny\": a 163 km dela"
         }
       ]
     },
@@ -654,10 +879,38 @@
         },
         {
           "origem": "openstreetmap",
+          "nome": "Łysica",
+          "lat": 50.189697,
+          "lng": 19.610426,
+          "motivo": "fora da cerca da cidade \"Święta Katarzyna\": a 117 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Łysica",
+          "lat": 49.969536,
+          "lng": 19.476373,
+          "motivo": "fora da cerca da cidade \"Święta Katarzyna\": a 141 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Łysica",
+          "lat": 49.485119,
+          "lng": 19.074669,
+          "motivo": "fora da cerca da cidade \"Święta Katarzyna\": a 200 km dela"
+        },
+        {
+          "origem": "openstreetmap",
           "nome": "Lysica",
           "lat": 49.23954,
           "lng": 19.196406,
           "motivo": "fora da cerca do país: a 18 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Lysica",
+          "lat": 49.221489,
+          "lng": 19.184448,
+          "motivo": "fora da cerca do país: a 19 km dela"
         }
       ]
     },
@@ -665,6 +918,13 @@
       "slug": "krzyztopor-castelo",
       "city": "Ujazd",
       "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Instytucja Kultury Zamek Krzyżtopór w Ujeździe",
+          "lat": 50.714005,
+          "lng": 21.310594,
+          "motivo": "fora da cerca da cidade \"Ujazd\": a 123 km dela"
+        },
         {
           "origem": "wikipedia:en",
           "nome": "Krzyżtopór",
@@ -677,6 +937,13 @@
           "nome": "Krzyżtopór",
           "lat": 50.714011,
           "lng": 21.310261,
+          "motivo": "fora da cerca da cidade \"Ujazd\": a 123 km dela"
+        },
+        {
+          "origem": "wikidata",
+          "nome": "Krzyżtopór",
+          "lat": 50.713889,
+          "lng": 21.310556,
           "motivo": "fora da cerca da cidade \"Ujazd\": a 123 km dela"
         }
       ]
@@ -725,54 +992,73 @@
           "lat": 50.192379,
           "lng": 18.631803,
           "motivo": "fora da cerca da cidade \"Zagnańsk\": a 158 km dela"
-        },
-        {
-          "origem": "openstreetmap",
-          "nome": "Bartek",
-          "lat": 49.847893,
-          "lng": 21.312562,
-          "motivo": "fora da cerca da cidade \"Zagnańsk\": a 127 km dela"
-        },
-        {
-          "origem": "openstreetmap",
-          "nome": "Bartek",
-          "lat": 50.117462,
-          "lng": 19.479692,
-          "motivo": "fora da cerca da cidade \"Zagnańsk\": a 118 km dela"
         }
       ]
     },
     {
-      "slug": "pinczow-sinagoga",
-      "city": "Pińczów",
+      "slug": "cracovia-sao-jose-podgorze",
+      "city": "Cracóvia",
       "negadas": [
         {
           "origem": "overture:meta",
-          "nome": "Old Synagogue",
-          "lat": 50.051464,
-          "lng": 19.948591,
-          "motivo": "fora da cerca da cidade \"Pińczów\": a 49 km dela"
+          "nome": "Kościół św. Józefa",
+          "lat": 49.866524,
+          "lng": 19.676069,
+          "motivo": "fora da cerca da cidade \"Cracóvia\": a 14 km dela"
         },
         {
-          "origem": "openstreetmap",
-          "nome": "Old Synagogue",
-          "lat": 50.051373,
-          "lng": 19.948614,
-          "motivo": "fora da cerca da cidade \"Pińczów\": a 49 km dela"
+          "origem": "overture:meta",
+          "nome": "Kościół św. Józefa",
+          "lat": 50.333389,
+          "lng": 19.195829,
+          "motivo": "fora da cerca da cidade \"Cracóvia\": a 48 km dela"
         },
         {
-          "origem": "openstreetmap",
-          "nome": "Old Synagogue",
-          "lat": 49.294401,
-          "lng": 21.268664,
-          "motivo": "fora da cerca do país: a 13 km dela"
+          "origem": "overture:meta",
+          "nome": "Kościół św. Józefa",
+          "lat": 50.801083,
+          "lng": 20.458961,
+          "motivo": "fora da cerca da cidade \"Cracóvia\": a 77 km dela"
         },
         {
-          "origem": "wikipedia:en",
-          "nome": "Old Synagogue (Kraków)",
-          "lat": 50.05141,
-          "lng": 19.94857,
-          "motivo": "fora da cerca da cidade \"Pińczów\": a 49 km dela"
+          "origem": "overture:meta",
+          "nome": "Kościół św. Józefa",
+          "lat": 49.917648,
+          "lng": 18.942936,
+          "motivo": "fora da cerca da cidade \"Cracóvia\": a 61 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Kościół św. Józefa",
+          "lat": 50.65786,
+          "lng": 21.448753,
+          "motivo": "fora da cerca da cidade \"Cracóvia\": a 105 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "chorzow-planetario",
+      "city": "Chorzów",
+      "negadas": [
+        {
+          "origem": "overture:foursquare",
+          "nome": "Planetarium",
+          "lat": 49.999775,
+          "lng": 19.405503,
+          "motivo": "fora da cerca da cidade \"Chorzów\": a 39 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "bedzin-palacio-mieroszewski",
+      "city": "Będzin",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Pałac",
+          "lat": 50.061398,
+          "lng": 19.937199,
+          "motivo": "fora da cerca da cidade \"Będzin\": a 60 km dela"
         }
       ]
     }
