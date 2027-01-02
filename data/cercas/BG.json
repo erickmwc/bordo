@@ -21,11 +21,18 @@
       "semCerca": []
     },
     "rila-pirin-e-oeste": {
-      "vaoKm": 25.4,
+      "vaoKm": 10.2,
       "cidades": {
         "Bansko": {
           "caixas": [
             [41.6932, 23.3777, 41.8731, 23.8341]
+          ],
+          "margemKm": 5,
+          "divisao": "Благоевград"
+        },
+        "Blagoevgrad": {
+          "caixas": [
+            [41.8424, 22.8635, 42.0988, 23.4432]
           ],
           "margemKm": 5,
           "divisao": "Благоевград"
@@ -37,6 +44,15 @@
           "margemKm": 5,
           "divisao": "Благоевград"
         },
+        "Borovets": {
+          "caixas": [
+            [42.1043, 23.0216, 42.1044, 23.0216]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "repetido": true,
+          "divisao": "Кюстендил"
+        },
         "Borovets (Bansko)": {
           "caixas": [
             [42.1043, 23.0216, 42.1044, 23.0216],
@@ -46,12 +62,27 @@
           "soPonto": true,
           "repetido": true
         },
+        "Kyustendil": {
+          "caixas": [
+            [42.0976, 22.3598, 42.4857, 22.8979]
+          ],
+          "margemKm": 5,
+          "divisao": "Кюстендил"
+        },
         "Kyustendil (Bansko)": {
           "caixas": [
             [42.0976, 22.3598, 42.4857, 22.8979]
           ],
           "margemKm": 5,
           "divisao": "Кюстендил"
+        },
+        "Melnik": {
+          "caixas": [
+            [41.5229, 23.3932, 41.5229, 23.3932]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Благоевград"
         },
         "Melnik (Bansko)": {
           "caixas": [
@@ -61,12 +92,26 @@
           "soPonto": true,
           "divisao": "Благоевград"
         },
+        "Rila": {
+          "caixas": [
+            [42.0523, 23.062, 42.1943, 23.5295]
+          ],
+          "margemKm": 5,
+          "divisao": "Кюстендил"
+        },
         "Rila (Bansko)": {
           "caixas": [
             [42.0523, 23.062, 42.1943, 23.5295]
           ],
           "margemKm": 5,
           "divisao": "Кюстендил"
+        },
+        "Samokov": {
+          "caixas": [
+            [42.0839, 23.2183, 42.5335, 23.7427]
+          ],
+          "margemKm": 5,
+          "divisao": "Софийска"
         },
         "Samokov (Bansko)": {
           "caixas": [
@@ -75,12 +120,27 @@
           "margemKm": 5,
           "divisao": "Софийска"
         },
+        "Sandanski": {
+          "caixas": [
+            [41.3754, 23.1497, 41.7452, 23.6609]
+          ],
+          "margemKm": 5,
+          "divisao": "Благоевград"
+        },
         "Sandanski (Bansko)": {
           "caixas": [
             [41.3754, 23.1497, 41.7452, 23.6609]
           ],
           "margemKm": 5,
           "divisao": "Благоевград"
+        },
+        "Sapareva Banya": {
+          "caixas": [
+            [42.2889, 23.2635, 42.2889, 23.2635]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Кюстендил"
         },
         "Sapareva Banya (Bansko)": {
           "caixas": [
