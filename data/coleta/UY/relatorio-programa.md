@@ -1,24 +1,12 @@
 # Relatório do programa: UY, etapa posicoes
 
-## cobertura: terminou com avisos ou erro
+## cobertura: ok
 
 ```
 
-punta-del-este: 17 mais citados, 10 escolhidos, 4 fora com motivo, 3 por resolver
- SEM FONTE: abra outros sites (3 no total) e anote em "tentou"
-  53 | praia | Praia dos Ingleses | praia-dos-ingleses-2
-      motivo: trecho de praia sem atração própria além das praias Brava e Mansa, já na lista
-      ainda não tentada: https://de.wikivoyage.org/wiki/Punta_del_Este
-      ainda não tentada: https://es.wikivoyage.org/wiki/Punta_del_Este
-  44 | praia | Playa el Emir | playa-el-emir
-      motivo: trecho de praia sem atração própria além das praias Brava e Mansa, já na lista
-      ainda não tentada: http://www.elemir.cz/
-      ainda não tentada: https://de.wikivoyage.org/wiki/Punta_del_Este
-  39 | praia | Playa Mansa - Parada 4 | playa-mansa-parada-4
-      motivo: trecho de praia sem atração própria além das praias Brava e Mansa, já na lista
-      ainda não tentada: https://es.wikivoyage.org/wiki/Punta_del_Este
+punta-del-este: 17 mais citados, 10 escolhidos, 7 fora com motivo, 0 por resolver
 
-3 lugar(es) por resolver.
+0 lugar(es) por resolver.
 ```
 
 ## cercar: ok
@@ -55,7 +43,6 @@ mano-de-punta-del-este (Mano de Punta del Este)
   posição CONFIRMADA: overture:meta e wikipedia:en, a 8 m uma da outra
   16 opção(ões), 7 com o mesmo nome
   ATENÇÃO: opções de mesmo nome a até 3 km uma da outra
-  artigo preenchido: "La Mano de Punta del Este" (en)
 
 puerto-de-punta-del-este (Puerto de Punta del Este)
   posição CONFIRMADA: openstreetmap e wikidata, a 28 m uma da outra
@@ -190,7 +177,6 @@ abriu                               praia-mansa  https://de.wikivoyage.org/wiki/
 abriu                               museo-ralli  https://de.wikivoyage.org/wiki/Punta_del_Este
 abriu                               isla-gorriti  http://www.islagorriti.com/
 não existe ou site fora do ar       nuestra-senora-de-la-candelaria  Http://www.diocesismaldonado.org.uy/index.php/home.html  (o endereço está escrito errado)
-não existe ou site fora do ar       praia-brava  https://www.ensepro.com.uy  (o endereço do site não foi encontrado)
 abriu                               faro-de-punta-del-este  https://es.wikivoyage.org/wiki/Punta_del_Este
 abriu                               mano-de-punta-del-este  https://es.wikivoyage.org/wiki/Punta_del_Este
 abriu                               puerto-de-punta-del-este  https://es.wikivoyage.org/wiki/Punta_del_Este
@@ -198,15 +184,16 @@ abriu                               praia-brava  https://es.wikivoyage.org/wiki/
 abriu                               praia-mansa  https://es.wikivoyage.org/wiki/Punta_del_Este
 abriu                               isla-de-lobos  https://es.wikivoyage.org/wiki/Punta_del_Este
 abriu                               feria-artesanos-plaza-artigas  https://es.wikivoyage.org/wiki/Punta_del_Este
+não existe ou site fora do ar       praia-brava  https://www.ensepro.com.uy  (o endereço do site não foi encontrado)
 abriu                               museo-ralli  https://en.wikivoyage.org/wiki/Punta_del_Este
 abriu                               feria-artesanos-plaza-artigas  https://en.wikivoyage.org/wiki/Punta_del_Este
+não existe ou site fora do ar       museo-ralli  https://www.museoralli.com.uy/web/index.html  (o site respondeu com erro 404)
 abriu                               faro-de-punta-del-este  https://en.wikipedia.org/wiki/Punta_del_Este_Lighthouse
 abriu                               faro-de-punta-del-este  https://es.wikipedia.org/wiki/Faro_de_Punta_del_Este
-não existe ou site fora do ar       museo-ralli  https://www.museoralli.com.uy/web/index.html  (o site respondeu com erro 404)
-abriu                               nuestra-senora-de-la-candelaria  https://en.wikipedia.org/wiki/Nuestra_Se%C3%B1ora_de_la_Candelaria,_Punta_del_Este
 abriu                               puerto-de-punta-del-este  https://es.wikipedia.org/wiki/Puerto_de_Punta_del_Este
-abriu                               nuestra-senora-de-la-candelaria  https://es.wikipedia.org/wiki/Iglesia_de_la_Candelaria_(Punta_del_Este)
+abriu                               nuestra-senora-de-la-candelaria  https://en.wikipedia.org/wiki/Nuestra_Se%C3%B1ora_de_la_Candelaria,_Punta_del_Este
 não existe ou site fora do ar       isla-de-lobos  https://en.wikipedia.org/wiki/Isla_de_Lobos_(Uruguay)  (o site respondeu com erro 404)
+abriu                               nuestra-senora-de-la-candelaria  https://es.wikipedia.org/wiki/Iglesia_de_la_Candelaria_(Punta_del_Este)
 abriu                               praia-brava  https://es.wikipedia.org/wiki/Playa_Brava_(Maldonado)
 abriu                               praia-mansa  https://es.wikipedia.org/wiki/Playa_Mansa_(Maldonado)
 abriu                               museo-ralli  https://es.wikipedia.org/wiki/Museo_Ralli_(Punta_del_Este)
