@@ -1,6 +1,6 @@
 {
   "schemaVersion": "bordo-countries-index-v1",
-  "generatedAt": "2027-01-02T08:56:33.067Z",
+  "generatedAt": "2027-01-02T11:56:55.860Z",
   "countries": [
     {
       "code": "IT",
@@ -865,6 +865,85 @@
         ["Valletta", 35.892, 14.513, 22],
         ["Mdina", 35.91, 14.398, 12],
         ["Victoria", 36.054, 14.242, 7]
+      ]
+    },
+    {
+      "code": "SK",
+      "name": "Eslováquia",
+      "continent": "Europa",
+      "schemaVersion": "bordo-country-master-v2",
+      "hasFullGuide": false,
+      "placesCount": 379,
+      "regionsCount": 6,
+      "foodCount": 9,
+      "mediaCount": 8,
+      "sizeBytes": 1003612,
+      "sizeKb": 980,
+      "contentHash": "4f81b4058e37d9a133ba2691d458c0cb972229bac4826212cde9ad0ea099bc5b",
+      "generatedAt": "2027-01-02T09:52:29.485Z",
+      "cover": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Bojnice_%28Bojnitz%29_Castle_%28by_Pudelek%29.jpg/960px-Bojnice_%28Bojnitz%29_Castle_%28by_Pudelek%29.jpg",
+        "author": "Pudelek ( talk )",
+        "license": "CC BY-SA 3.0",
+        "place": "Castelo de Bojnice"
+      },
+      "cities": [
+        ["Bratislava", 48.145, 17.108, 196],
+        ["Trnava", 48.378, 17.59, 56],
+        ["Košice", 48.721, 21.258, 34],
+        ["Žilina", 49.225, 18.737, 34],
+        ["Banská Bystrica", 48.736, 19.146, 32],
+        ["Poprad", 49.061, 20.297, 27]
+      ]
+    },
+    {
+      "code": "BG",
+      "name": "Bulgária",
+      "continent": "Europa",
+      "schemaVersion": "bordo-country-master-v2",
+      "hasFullGuide": false,
+      "placesCount": 210,
+      "regionsCount": 5,
+      "foodCount": 11,
+      "mediaCount": 5,
+      "sizeBytes": 595103,
+      "sizeKb": 581,
+      "contentHash": "b2019ee0de7c84e06b7a5705b83a20eedaf6889edba3d6b52e00631039e8b816",
+      "generatedAt": "2027-01-02T11:55:30.408Z",
+      "cover": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Rila_Monastery%2C_August_2013.jpg/960px-Rila_Monastery%2C_August_2013.jpg",
+        "author": "Raggatt2000",
+        "license": "CC BY-SA 3.0",
+        "place": "Mosteiro de Rila"
+      },
+      "cities": [
+        ["Sofia", 42.695, 23.327, 54],
+        ["Plovdiv", 42.148, 24.751, 23],
+        ["Varna", 43.208, 27.918, 21],
+        ["Ruse", 43.848, 25.96, 15],
+        ["Burgas", 42.496, 27.475, 11],
+        ["Kazanlak", 42.7, 25.351, 8],
+        ["Smolyan", 41.575, 24.66, 8],
+        ["Bansko", 41.782, 23.487, 7],
+        ["Kyustendil", 42.282, 22.689, 7],
+        ["Veliko Tarnovo", 43.117, 25.612, 7],
+        ["Kardzhali", 41.647, 25.248, 6],
+        ["Nesebar", 42.659, 27.736, 6],
+        ["Lovech", 43.233, 24.886, 4],
+        ["Sozopol", 42.389, 27.767, 4],
+        ["Belogradchik", 43.624, 22.677, 3],
+        ["Koprivshtitsa", 42.638, 24.356, 3],
+        ["Melnik", 41.523, 23.398, 3],
+        ["Samokov", 42.339, 23.558, 3],
+        ["Sandanski", 41.567, 23.28, 3],
+        ["Vidin", 43.99, 22.881, 3],
+        ["Blagoevgrad", 42.021, 23.104, 2],
+        ["Borovets", 42.258, 23.596, 2],
+        ["Rila", 42.133, 23.34, 2],
+        ["Stara Zagora", 41.981, 25.738, 2],
+        ["Pleven", 43.399, 24.606, 1],
+        ["Sapareva Banya", 42.203, 23.315, 1],
+        ["Vratsa", 43.175, 24.074, 1]
       ]
     },
     {

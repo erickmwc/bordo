@@ -1,0 +1,2646 @@
+{
+  "schemaVersion": "bordo-country-master-v2",
+  "part": "region_places",
+  "countryCode": "BG",
+  "checkedAt": "2027-01-02",
+  "regionId": "rila-pirin-e-oeste",
+  "places": [
+    {
+      "slug": "mosteiro-de-rila",
+      "name": "Mosteiro de Rila",
+      "localName": "Църква „Рождество Богородично“",
+      "regionId": "rila-pirin-e-oeste",
+      "city": "Rila",
+      "baseCity": "Rila",
+      "isOutsideBaseCity": false,
+      "category": "church",
+      "isUnesco": true,
+      "lat": 42.133333,
+      "lng": 23.340278,
+      "address": "",
+      "wikipediaTitle": "Rila Monastery",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Църква „Рождество Богородично“",
+      "gem": null,
+      "summary": "Reerguido no local atual pelo nobre feudal Hrelja na primeira metade do século XIV; a Torre de Hrelja data de 1334–1335 e a igreja vizinha de 1343.",
+      "practicalTips": "Todos os visitantes; principal monumento histórico e espiritual da Bulgária.",
+      "scores": {
+        "historyAndCulture": 10,
+        "museums": 6,
+        "panoramicsAndPhoto": 10,
+        "natureAndOutdoors": 6,
+        "architectureAndTowns": 10,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 7,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 10,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 8,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "low",
+        "physicalEffort": 2,
+        "needsCar": true,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 150,
+        "tripBlock": "long",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "sedemte-rilski-ezera",
+          "stobski-piramidi"
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rila_Monastery"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "conferido"
+    },
+    {
+      "slug": "sedemte-rilski-ezera",
+      "name": "Sete Lagos de Rila",
+      "localName": "Седемте рилски езера",
+      "regionId": "rila-pirin-e-oeste",
+      "city": "Sapareva Banya",
+      "baseCity": "Sapareva Banya",
+      "isOutsideBaseCity": false,
+      "category": "nature",
+      "isUnesco": false,
+      "lat": 42.2025,
+      "lng": 23.315,
+      "address": "",
+      "wikipediaTitle": "Seven Rila Lakes",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Седемте рилски езера",
+      "gem": null,
+      "summary": "Acesso principal pelo teleférico de Panichishte, a 1.350 m de altitude, inaugurado em 2009 com trajeto de 16 minutos.",
+      "practicalTips": "Caminhantes e amantes de lagos glaciais de montanha.",
+      "scores": {
+        "historyAndCulture": 1,
+        "museums": 0,
+        "panoramicsAndPhoto": 10,
+        "natureAndOutdoors": 10,
+        "architectureAndTowns": 0,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 7,
+        "relaxAndSlow": 7,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 9,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          5,
+          10
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "high",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 8,
+        "couple": 8,
+        "familyKids": 3,
+        "seniors": 1,
+        "budgetTier": "low",
+        "physicalEffort": 4,
+        "needsCar": true,
+        "publicTransportAccess": "none",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 270,
+        "tripBlock": "long",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "mosteiro-de-rila"
+        ]
+      },
+      "sources": [
+        "https://de.wikivoyage.org/wiki/Rilagebirge"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "parque-nacional-pirin",
+      "name": "Parque Nacional Pirin",
+      "localName": "Пирин",
+      "regionId": "rila-pirin-e-oeste",
+      "city": "Bansko",
+      "baseCity": "Bansko",
+      "isOutsideBaseCity": false,
+      "category": "nature",
+      "isUnesco": true,
+      "lat": 41.67,
+      "lng": 23.5,
+      "address": "",
+      "wikipediaTitle": "Pirin National Park",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Пирин",
+      "gem": null,
+      "summary": "Criado em 18 de novembro de 1962 como Parque Nacional Vihren, expandido até 403,56 km² em 1999 e incluído na lista da UNESCO em 1983.",
+      "practicalTips": "Amantes de montanha, natureza alpina e trilhas.",
+      "scores": {
+        "historyAndCulture": 1,
+        "museums": 0,
+        "panoramicsAndPhoto": 10,
+        "natureAndOutdoors": 10,
+        "architectureAndTowns": 0,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 7,
+        "relaxAndSlow": 6,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 9,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          5,
+          10
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "high",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 8,
+        "couple": 8,
+        "familyKids": 3,
+        "seniors": 1,
+        "budgetTier": "low",
+        "physicalEffort": 4,
+        "needsCar": true,
+        "publicTransportAccess": "none",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 240,
+        "tripBlock": "long",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "vihren",
+          "konceto"
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pirin_National_Park"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "vihren",
+      "name": "Pico Vihren",
+      "localName": "Вихрен",
+      "regionId": "rila-pirin-e-oeste",
+      "city": "Bansko",
+      "baseCity": "Bansko",
+      "isOutsideBaseCity": false,
+      "category": "nature",
+      "isUnesco": false,
+      "lat": 41.766389,
+      "lng": 23.399444,
+      "address": "",
+      "wikipediaTitle": "Vihren",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Вихрен",
+      "gem": null,
+      "summary": "Pico de mármore com relevo cárstico, visto de Bansko como uma pirâmide truncada; os lagos mais próximos são os Vlahini.",
+      "practicalTips": "Caminhantes experientes em busca do cume mais alto de Pirin.",
+      "scores": {
+        "historyAndCulture": 0,
+        "museums": 0,
+        "panoramicsAndPhoto": 10,
+        "natureAndOutdoors": 10,
+        "architectureAndTowns": 0,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 9,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 8,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          5,
+          10
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "high",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 8,
+        "couple": 8,
+        "familyKids": 3,
+        "seniors": 1,
+        "budgetTier": "low",
+        "physicalEffort": 5,
+        "needsCar": true,
+        "publicTransportAccess": "none",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 360,
+        "tripBlock": "long",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "konceto",
+          "parque-nacional-pirin"
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Vihren"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "conferido"
+    },
+    {
+      "slug": "musala",
+      "name": "Pico Musala",
+      "localName": "Мусала",
+      "regionId": "rila-pirin-e-oeste",
+      "city": "Borovets",
+      "baseCity": "Borovets",
+      "isOutsideBaseCity": false,
+      "category": "nature",
+      "isUnesco": false,
+      "lat": 42.179167,
+      "lng": 23.585278,
+      "address": "",
+      "wikipediaTitle": "Musala",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Мусала",
+      "gem": null,
+      "summary": "Nome ligado à expressão turco-otomana Mus Allah (\"perto de Deus\"), também associado na tradição a antigas denominações búlgaras.",
+      "practicalTips": "Caminhantes preparados para subida de alta montanha.",
+      "scores": {
+        "historyAndCulture": 1,
+        "museums": 0,
+        "panoramicsAndPhoto": 10,
+        "natureAndOutdoors": 10,
+        "architectureAndTowns": 0,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 8,
+        "relaxAndSlow": 4,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 8,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          5,
+          10
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "high",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 8,
+        "couple": 8,
+        "familyKids": 3,
+        "seniors": 1,
+        "budgetTier": "low",
+        "physicalEffort": 5,
+        "needsCar": true,
+        "publicTransportAccess": "none",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 360,
+        "tripBlock": "long",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "carska-bistrica"
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Musala"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "conferido"
+    },
+    {
+      "slug": "rozenski-manastir",
+      "name": "Mosteiro de Rozhen",
+      "localName": "Роженски манастир",
+      "regionId": "rila-pirin-e-oeste",
+      "city": "Melnik",
+      "baseCity": "Melnik",
+      "isOutsideBaseCity": false,
+      "category": "church",
+      "isUnesco": false,
+      "lat": 41.53048,
+      "lng": 23.42649,
+      "address": "",
+      "wikipediaTitle": "Rozhen Monastery",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Роженски манастир",
+      "gem": null,
+      "summary": "A igreja monástica foi erguida antes do século XV e pintada em 1597; sofreu incêndio entre 1662 e 1674 antes de ser restaurada.",
+      "practicalTips": "Interessados em mosteiros medievais e arquitetura nos arredores de Melnik.",
+      "scores": {
+        "historyAndCulture": 9,
+        "museums": 2,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 5,
+        "architectureAndTowns": 8,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 8,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 8,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 8,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "low",
+        "physicalEffort": 2,
+        "needsCar": true,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 60,
+        "tripBlock": "medium",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "kordopulova-k-a",
+          "istoriceski-muzej-melnik"
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rozhen_Monastery"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "conferido"
+    },
+    {
+      "slug": "kordopulova-k-a",
+      "name": "Casa Kordopulov",
+      "localName": "Кордопулова къща",
+      "regionId": "rila-pirin-e-oeste",
+      "city": "Melnik",
+      "baseCity": "Melnik",
+      "isOutsideBaseCity": false,
+      "category": "museum",
+      "isUnesco": false,
+      "lat": 41.52317,
+      "lng": 23.398251,
+      "address": "",
+      "wikipediaTitle": "Kordopulov House",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Кордопулова къща",
+      "gem": null,
+      "summary": "Residência histórica em Melnik usada como refúgio pelo revolucionário Yane Sandanski antes da Primeira Guerra Mundial.",
+      "practicalTips": "Visitantes interessados em casarões históricos e tradição vinícola de Melnik.",
+      "scores": {
+        "historyAndCulture": 9,
+        "museums": 7,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 2,
+        "architectureAndTowns": 9,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 6,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 8,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 8,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "low",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 60,
+        "tripBlock": "medium",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "rozenski-manastir",
+          "istoriceski-muzej-melnik"
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kordopulov_House"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "conferido"
+    },
+    {
+      "slug": "stobski-piramidi",
+      "name": "Pirâmides de Stob",
+      "localName": "Стобски пирамиди",
+      "regionId": "rila-pirin-e-oeste",
+      "city": "Rila",
+      "baseCity": "Rila",
+      "isOutsideBaseCity": false,
+      "category": "nature",
+      "isUnesco": false,
+      "lat": 42.092301,
+      "lng": 23.121123,
+      "address": "",
+      "wikipediaTitle": "Stob Earth Pyramids",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Стобски пирамиди",
+      "gem": null,
+      "summary": "Formações geológicas compostas por depósitos aluviais, argila, arenito e conglomerados dos períodos Plioceno e Pleistoceno.",
+      "practicalTips": "Caminhantes leves no caminho entre Sófia e o Mosteiro de Rila.",
+      "scores": {
+        "historyAndCulture": 0,
+        "museums": 0,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 9,
+        "architectureAndTowns": 0,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 4,
+        "relaxAndSlow": 5,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 7,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          5,
+          10
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "high",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 8,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 4,
+        "budgetTier": "low",
+        "physicalEffort": 3,
+        "needsCar": true,
+        "publicTransportAccess": "none",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 90,
+        "tripBlock": "medium",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "mosteiro-de-rila"
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Stob_Earth_Pyramids"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "conferido"
+    },
+    {
+      "slug": "konceto",
+      "name": "Crista de Koncheto",
+      "localName": "Кончето",
+      "regionId": "rila-pirin-e-oeste",
+      "city": "Bansko",
+      "baseCity": "Bansko",
+      "isOutsideBaseCity": false,
+      "category": "nature",
+      "isUnesco": false,
+      "lat": 41.782152,
+      "lng": 23.393113,
+      "address": "",
+      "wikipediaTitle": "Koncheto",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Кончето",
+      "gem": null,
+      "summary": "Crista alpina percorrida no inverno pela primeira vez em 1934; recebeu cabo metálico de apoio em 1963 e trilha esculpida em 1969.",
+      "practicalTips": "Montanhistas experientes e sem vertigem.",
+      "scores": {
+        "historyAndCulture": 0,
+        "museums": 0,
+        "panoramicsAndPhoto": 10,
+        "natureAndOutdoors": 9,
+        "architectureAndTowns": 0,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 10,
+        "relaxAndSlow": 1,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 7,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          5,
+          10
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "high",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 8,
+        "couple": 8,
+        "familyKids": 3,
+        "seniors": 1,
+        "budgetTier": "low",
+        "physicalEffort": 5,
+        "needsCar": true,
+        "publicTransportAccess": "none",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 300,
+        "tripBlock": "long",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "vihren",
+          "parque-nacional-pirin"
+        ]
+      },
+      "sources": [
+        "https://bg.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BD%D1%87%D0%B5%D1%82%D0%BE"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "conferido"
+    },
+    {
+      "slug": "cari-mali-grad",
+      "name": "Fortaleza Tsari Mali Grad",
+      "localName": "Цари Мали град",
+      "regionId": "rila-pirin-e-oeste",
+      "city": "Samokov",
+      "baseCity": "Samokov",
+      "isOutsideBaseCity": false,
+      "category": "archaeology",
+      "isUnesco": false,
+      "lat": 42.353884,
+      "lng": 23.382059,
+      "address": "",
+      "wikipediaTitle": "Цари Мали град",
+      "wikipediaLang": "bg",
+      "commonsSearchQuery": "Цари Мали град",
+      "gem": null,
+      "summary": "Fortaleza romana tardia e assentamento fortificado na colina de São Spas sobre a aldeia de Belchin, escavado entre 2007 e 2010.",
+      "practicalTips": "Famílias e interessados em arqueologia romana.",
+      "scores": {
+        "historyAndCulture": 8,
+        "museums": 5,
+        "panoramicsAndPhoto": 7,
+        "natureAndOutdoors": 4,
+        "architectureAndTowns": 7,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 6,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 7,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 8,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "low",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 90,
+        "tripBlock": "medium",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "bajrakli-dzami",
+          "istoriceski-muzej-samokov"
+        ]
+      },
+      "sources": [
+        "https://bg.wikipedia.org/wiki/%D0%A6%D0%B0%D1%80%D0%B8_%D0%9C%D0%B0%D0%BB%D0%B8_%D0%B3%D1%80%D0%B0%D0%B4"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "conferido"
+    },
+    {
+      "slug": "carska-bistrica",
+      "name": "Palácio Tsarska Bistritsa",
+      "localName": "Царска Бистрица",
+      "regionId": "rila-pirin-e-oeste",
+      "city": "Borovets",
+      "baseCity": "Borovets",
+      "isOutsideBaseCity": false,
+      "category": "landmark",
+      "isUnesco": false,
+      "lat": 42.2581,
+      "lng": 23.59567,
+      "address": "",
+      "wikipediaTitle": "Tsarska Bistritsa",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Царска Бистрица",
+      "gem": null,
+      "summary": "Antiga residência real em Borovets onde, em 28 de agosto de 1943, a rainha Joana soube da doença do czar Boris III.",
+      "practicalTips": "Interessados na história da monarquia búlgara.",
+      "scores": {
+        "historyAndCulture": 8,
+        "museums": 5,
+        "panoramicsAndPhoto": 7,
+        "natureAndOutdoors": 6,
+        "architectureAndTowns": 8,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 7,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 6,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 8,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "low",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 60,
+        "tripBlock": "medium",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "musala"
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tsarska_Bistritsa"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "conferido"
+    },
+    {
+      "slug": "bajrakli-dzami",
+      "name": "Mesquita Bayrakli",
+      "localName": "Байракли джамия",
+      "regionId": "rila-pirin-e-oeste",
+      "city": "Samokov",
+      "baseCity": "Samokov",
+      "isOutsideBaseCity": false,
+      "category": "church",
+      "isUnesco": false,
+      "lat": 42.338732,
+      "lng": 23.557653,
+      "address": "",
+      "wikipediaTitle": "Bayrakli Mosque, Samokov",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Байракли джамия",
+      "gem": null,
+      "summary": "Antiga mesquita construída por Koca Hüsrev Mehmed Pasha e amplamente restaurada em 1966 pelo arquiteto Nikola Mushanov.",
+      "practicalTips": "Interessados em patrimônio otomano e arquitetura.",
+      "scores": {
+        "historyAndCulture": 8,
+        "museums": 0,
+        "panoramicsAndPhoto": 6,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 8,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 4,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 6,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 8,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "low",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 30,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "istoriceski-muzej-samokov"
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bayrakli_Mosque,_Samokov"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "conferido"
+    },
+    {
+      "slug": "sveta-troica-14",
+      "name": "Igreja da Santíssima Trindade",
+      "localName": "Света Троица",
+      "regionId": "rila-pirin-e-oeste",
+      "city": "Bansko",
+      "baseCity": "Bansko",
+      "isOutsideBaseCity": false,
+      "category": "church",
+      "isUnesco": false,
+      "lat": 41.835379,
+      "lng": 23.487015,
+      "address": "",
+      "wikipediaTitle": "Trinity Church, Bansko",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Света Троица",
+      "gem": null,
+      "summary": "Palco histórico em 5 de outubro de 1912, quando Peyo Yavorov anunciou no pátio a libertação de Bansko do domínio otomano.",
+      "practicalTips": "Todos os visitantes do centro histórico de Bansko.",
+      "scores": {
+        "historyAndCulture": 8,
+        "museums": 0,
+        "panoramicsAndPhoto": 7,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 8,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 5,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 7,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 8,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "low",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 30,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "vel-nova-k-a",
+          "k-a-muzej-neofit-rilski"
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Trinity_Church,_Bansko"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "conferido"
+    },
+    {
+      "slug": "vel-nova-k-a",
+      "name": "Casa Velyanova",
+      "localName": "Велянова къща",
+      "regionId": "rila-pirin-e-oeste",
+      "city": "Bansko",
+      "baseCity": "Bansko",
+      "isOutsideBaseCity": false,
+      "category": "museum",
+      "isUnesco": false,
+      "lat": 41.835482,
+      "lng": 23.488191,
+      "address": "",
+      "wikipediaTitle": "Велянова къща",
+      "wikipediaLang": "bg",
+      "commonsSearchQuery": "Велянова къща",
+      "gem": null,
+      "summary": "Casa fortificada do Renascimento Búlgaro aberta como museu em 1977, com tetos de madeira entalhada e afrescos de Velyan Ognev.",
+      "practicalTips": "Interessados em arquitetura tradicional e pintura mural.",
+      "scores": {
+        "historyAndCulture": 8,
+        "museums": 6,
+        "panoramicsAndPhoto": 6,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 8,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 5,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 6,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 8,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "low",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 45,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "sveta-troica-14",
+          "k-a-muzej-neofit-rilski"
+        ]
+      },
+      "sources": [
+        "https://banskocity.bg/en/what-to-see-in-bansko/landmarks/museums-and-expositions/533-house-of-velyan"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "conferido"
+    },
+    {
+      "slug": "k-a-muzej-neofit-rilski",
+      "name": "Casa-Museu Neofit Rilski",
+      "localName": "Къща музей „Неофит Рилски“",
+      "regionId": "rila-pirin-e-oeste",
+      "city": "Bansko",
+      "baseCity": "Bansko",
+      "isOutsideBaseCity": false,
+      "category": "museum",
+      "isUnesco": false,
+      "lat": 41.835086,
+      "lng": 23.486747,
+      "address": "",
+      "wikipediaTitle": "Къща музей „Неофит Рилски“",
+      "wikipediaLang": "bg",
+      "commonsSearchQuery": "Къща музей „Неофит Рилски“",
+      "gem": null,
+      "summary": "Restaurada como museu em 1981, guarda mais de 400 documentos e objetos ligados a Neofit Rilski, incluindo sua Gramática Búlgara de 1835.",
+      "practicalTips": "Interessados em história da educação e da cultura búlgara.",
+      "scores": {
+        "historyAndCulture": 8,
+        "museums": 6,
+        "panoramicsAndPhoto": 4,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 6,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 4,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 5,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 8,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "low",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 45,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "vel-nova-k-a",
+          "sveta-troica-14"
+        ]
+      },
+      "sources": [
+        "https://bg.wikipedia.org/wiki/%D0%9A%D1%8A%D1%89%D0%B0_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%E2%80%9E%D0%9D%D0%B5%D0%BE%D1%84%D0%B8%D1%82_%D0%A0%D0%B8%D0%BB%D1%81%D0%BA%D0%B8%E2%80%9C"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "conferido"
+    },
+    {
+      "slug": "hisarl-ka",
+      "name": "Fortaleza Hisarlaka",
+      "localName": "Хисарлъка",
+      "regionId": "rila-pirin-e-oeste",
+      "city": "Kyustendil",
+      "baseCity": "Kyustendil",
+      "isOutsideBaseCity": false,
+      "category": "archaeology",
+      "isUnesco": false,
+      "lat": 42.274921,
+      "lng": 22.691667,
+      "address": "",
+      "wikipediaTitle": "Hisarlaka fortress",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Хисарлъка",
+      "gem": null,
+      "summary": "Fortaleza erguida pelos romanos por volta de 400 d.C. em uma colina a 2 km de Kyustendil e parcialmente destruída pelos otomanos no século XV.",
+      "practicalTips": "Interessados em fortalezas antigas e caminhadas com vista.",
+      "scores": {
+        "historyAndCulture": 8,
+        "museums": 0,
+        "panoramicsAndPhoto": 7,
+        "natureAndOutdoors": 6,
+        "architectureAndTowns": 6,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 3,
+        "relaxAndSlow": 6,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 6,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 8,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 4,
+        "budgetTier": "low",
+        "physicalEffort": 3,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 60,
+        "tripBlock": "medium",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "regionalen-istoriceski-muzej-k-stendil",
+          "sveti-georgi-2-2"
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hisarlaka_fortress"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "conferido"
+    },
+    {
+      "slug": "sveti-georgi-2-2",
+      "name": "Igreja Medieval de São Jorge",
+      "localName": "Свети Георги",
+      "regionId": "rila-pirin-e-oeste",
+      "city": "Kyustendil",
+      "baseCity": "Kyustendil",
+      "isOutsideBaseCity": false,
+      "category": "church",
+      "isUnesco": false,
+      "lat": 42.27075,
+      "lng": 22.677059,
+      "address": "",
+      "wikipediaTitle": "Church of St George, Kyustendil",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Свети Георги",
+      "gem": null,
+      "summary": "Serviu como catedral de Kyustendil até 1816; danificada no período otomano, foi reconstruída entre 1878 e 1880.",
+      "practicalTips": "Interessados em igrejas medievais e afrescos.",
+      "scores": {
+        "historyAndCulture": 9,
+        "museums": 0,
+        "panoramicsAndPhoto": 6,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 7,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 5,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 6,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 8,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "low",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 30,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "hisarl-ka",
+          "regionalen-istoriceski-muzej-k-stendil"
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Church_of_St_George,_Kyustendil"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "conferido"
+    },
+    {
+      "slug": "hudozestvena-galeri-vladimir-dimitrov-majstora",
+      "name": "Galeria Vladimir Dimitrov-Maistora",
+      "localName": "Художествена галерия „Владимир Димитров-Майстора“",
+      "regionId": "rila-pirin-e-oeste",
+      "city": "Kyustendil",
+      "baseCity": "Kyustendil",
+      "isOutsideBaseCity": false,
+      "category": "museum",
+      "isUnesco": false,
+      "lat": 42.282328,
+      "lng": 22.68928,
+      "address": "",
+      "wikipediaTitle": "Художествена галерия „Владимир Димитров – Майстора“",
+      "wikipediaLang": "bg",
+      "commonsSearchQuery": "Художествена галерия „Владимир Димитров-Майстора“",
+      "gem": null,
+      "summary": "Abriga a maior coleção reunida do pintor búlgaro Vladimir Dimitrov (1882–1960), em prédio dos anos 1960.",
+      "practicalTips": "Amantes de pintura moderna e arte búlgara.",
+      "scores": {
+        "historyAndCulture": 6,
+        "museums": 8,
+        "panoramicsAndPhoto": 5,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 4,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 5,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 6,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 8,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "low",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 60,
+        "tripBlock": "medium",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "regionalen-istoriceski-muzej-k-stendil",
+          "k-a-muzej-dimit-r-pesev"
+        ]
+      },
+      "sources": [
+        "https://en.wikivoyage.org/wiki/Kyustendil"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "conferido"
+    },
+    {
+      "slug": "regionalen-istoriceski-muzej-k-stendil",
+      "name": "Museu Histórico Regional de Kyustendil",
+      "localName": "Регионален исторически музей, Кюстендил",
+      "regionId": "rila-pirin-e-oeste",
+      "city": "Kyustendil",
+      "baseCity": "Kyustendil",
+      "isOutsideBaseCity": false,
+      "category": "museum",
+      "isUnesco": false,
+      "lat": 42.28739,
+      "lng": 22.68508,
+      "address": "",
+      "wikipediaTitle": "Регионален исторически музей (Кюстендил)",
+      "wikipediaLang": "bg",
+      "commonsSearchQuery": "Регионален исторически музей, Кюстендил",
+      "gem": null,
+      "summary": "Exibe carruagem trácia, achados romanos de Pautalia e peças medievais de Velbazhd.",
+      "practicalTips": "Interessados em arqueologia e história regional.",
+      "scores": {
+        "historyAndCulture": 7,
+        "museums": 7,
+        "panoramicsAndPhoto": 4,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 3,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 4,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 5,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 8,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "low",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 60,
+        "tripBlock": "medium",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "hudozestvena-galeri-vladimir-dimitrov-majstora",
+          "hisarl-ka"
+        ]
+      },
+      "sources": [
+        "https://en.wikivoyage.org/wiki/Kyustendil"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "conferido"
+    },
+    {
+      "slug": "k-a-muzej-dimit-r-pesev",
+      "name": "Casa-Museu Dimitar Peshev",
+      "localName": "Къща музей \"Димитър Пешев\"",
+      "regionId": "rila-pirin-e-oeste",
+      "city": "Kyustendil",
+      "baseCity": "Kyustendil",
+      "isOutsideBaseCity": false,
+      "category": "museum",
+      "isUnesco": false,
+      "lat": 42.283344,
+      "lng": 22.688954,
+      "address": "",
+      "wikipediaTitle": "Къща музей „Димитър Пешев“",
+      "wikipediaLang": "bg",
+      "commonsSearchQuery": "Къща музей \"Димитър Пешев\"",
+      "gem": null,
+      "summary": "Casa-museu dedicada a Dimitar Peshev (1894–1973), político nascido em Kyustendil que atuou no salvamento de judeus búlgaros na Segunda Guerra Mundial.",
+      "practicalTips": "Interessados em história da Segunda Guerra Mundial.",
+      "scores": {
+        "historyAndCulture": 8,
+        "museums": 6,
+        "panoramicsAndPhoto": 3,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 4,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 4,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 5,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 8,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "low",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 45,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "regionalen-istoriceski-muzej-k-stendil"
+        ]
+      },
+      "sources": [
+        "https://en.wikivoyage.org/wiki/Kyustendil"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "conferido"
+    },
+    {
+      "slug": "dervis-ban",
+      "name": "Banhos Dervish",
+      "localName": "Дервиш баня",
+      "regionId": "rila-pirin-e-oeste",
+      "city": "Kyustendil",
+      "baseCity": "Kyustendil",
+      "isOutsideBaseCity": false,
+      "category": "landmark",
+      "isUnesco": false,
+      "lat": 42.282745,
+      "lng": 22.687233,
+      "address": "",
+      "wikipediaTitle": "Дервиш баня (Кюстендил)",
+      "wikipediaLang": "bg",
+      "commonsSearchQuery": "Дервиш баня",
+      "gem": null,
+      "summary": "Casa de banhos histórica em pedra e tijolos com inscrições de 1604 e 1835 e sala principal com piscina octogonal sob cúpula.",
+      "practicalTips": "Curiosos pela arquitetura termal otomana.",
+      "scores": {
+        "historyAndCulture": 7,
+        "museums": 0,
+        "panoramicsAndPhoto": 5,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 7,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 4,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 5,
+        "hiddenGem": 6
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 8,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "low",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 30,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "cifte-ban"
+        ]
+      },
+      "sources": [
+        "https://bg.wikipedia.org/wiki/%D0%94%D0%B5%D1%80%D0%B2%D0%B8%D1%88_%D0%B1%D0%B0%D0%BD%D1%8F_(%D0%9A%D1%8E%D1%81%D1%82%D0%B5%D0%BD%D0%B4%D0%B8%D0%BB)"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "conferido"
+    },
+    {
+      "slug": "cifte-ban",
+      "name": "Banhos Chifte",
+      "localName": "Чифте баня",
+      "regionId": "rila-pirin-e-oeste",
+      "city": "Kyustendil",
+      "baseCity": "Kyustendil",
+      "isOutsideBaseCity": false,
+      "category": "landmark",
+      "isUnesco": false,
+      "lat": 42.281883,
+      "lng": 22.69285,
+      "address": "",
+      "wikipediaTitle": "Чифте баня (Кюстендил)",
+      "wikipediaLang": "bg",
+      "commonsSearchQuery": "Чифте баня",
+      "gem": null,
+      "summary": "Construída em 1910 sobre as fundações do antigo banho otomano Chifte Hamam, após a captação das águas minerais em 1908.",
+      "practicalTips": "Visitantes interessados na tradição termal de Kyustendil.",
+      "scores": {
+        "historyAndCulture": 7,
+        "museums": 0,
+        "panoramicsAndPhoto": 5,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 6,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 5,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 5,
+        "hiddenGem": 6
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 8,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "low",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 30,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "dervis-ban"
+        ]
+      },
+      "sources": [
+        "https://bg.wikipedia.org/wiki/%D0%A7%D0%B8%D1%84%D1%82%D0%B5_%D0%B1%D0%B0%D0%BD%D1%8F_(%D0%9A%D1%8E%D1%81%D1%82%D0%B5%D0%BD%D0%B4%D0%B8%D0%BB)"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "conferido"
+    },
+    {
+      "slug": "regionalen-istoriceski-muzej-blagoevgrad",
+      "name": "Museu Histórico Regional de Blagoevgrad",
+      "localName": "Регионален исторически музей, Благоевград",
+      "regionId": "rila-pirin-e-oeste",
+      "city": "Blagoevgrad",
+      "baseCity": "Blagoevgrad",
+      "isOutsideBaseCity": false,
+      "category": "museum",
+      "isUnesco": false,
+      "lat": 42.02041,
+      "lng": 23.10292,
+      "address": "",
+      "wikipediaTitle": "Регионален исторически музей (Благоевград)",
+      "wikipediaLang": "bg",
+      "commonsSearchQuery": "Регионален исторически музей, Благоевград",
+      "gem": null,
+      "summary": "Apresenta acervo da pré-história e Antiguidade até coleções etnográficas com trajes camponeses e artesanato do século XIX.",
+      "practicalTips": "Quem para em Blagoevgrad e quer conhecer a história regional.",
+      "scores": {
+        "historyAndCulture": 7,
+        "museums": 7,
+        "panoramicsAndPhoto": 4,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 3,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 4,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 5,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 8,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "low",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 60,
+        "tripBlock": "medium",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "v-vedenie-bogorodicno-2"
+        ]
+      },
+      "sources": [
+        "https://en.wikivoyage.org/wiki/Blagoevgrad"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "conferido"
+    },
+    {
+      "slug": "v-vedenie-bogorodicno-2",
+      "name": "Igreja Apresentação da Virgem",
+      "localName": "Въведение Богородично",
+      "regionId": "rila-pirin-e-oeste",
+      "city": "Blagoevgrad",
+      "baseCity": "Blagoevgrad",
+      "isOutsideBaseCity": false,
+      "category": "church",
+      "isUnesco": false,
+      "lat": 42.021175,
+      "lng": 23.104256,
+      "address": "",
+      "wikipediaTitle": "Въведение Богородично (Благоевград)",
+      "wikipediaLang": "bg",
+      "commonsSearchQuery": "Въведение Богородично",
+      "gem": null,
+      "summary": "Igreja histórica com ícones pintados por Mihalko Golev no século XIX e obras de Dimitar Sirleshtov e Nikola Dospevski.",
+      "practicalTips": "Interessados em arte sacra e iconografia tradicional.",
+      "scores": {
+        "historyAndCulture": 7,
+        "museums": 0,
+        "panoramicsAndPhoto": 5,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 7,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 5,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 5,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 8,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "low",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 30,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "regionalen-istoriceski-muzej-blagoevgrad"
+        ]
+      },
+      "sources": [
+        "https://bg.wikipedia.org/wiki/%D0%92%D1%8A%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5_%D0%91%D0%BE%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%B8%D1%87%D0%BD%D0%BE_(%D0%91%D0%BB%D0%B0%D0%B3%D0%BE%D0%B5%D0%B2%D0%B3%D1%80%D0%B0%D0%B4)"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "conferido"
+    },
+    {
+      "slug": "episkopski-kompleks-s-bazilika",
+      "name": "Complexo Episcopal e Basílica",
+      "localName": "Епископски комплекс с базилика",
+      "regionId": "rila-pirin-e-oeste",
+      "city": "Sandanski",
+      "baseCity": "Sandanski",
+      "isOutsideBaseCity": false,
+      "category": "archaeology",
+      "isUnesco": false,
+      "lat": 41.566513,
+      "lng": 23.280106,
+      "address": "",
+      "wikipediaTitle": "Епископски комплекс с базилика (Сандански)",
+      "wikipediaLang": "bg",
+      "commonsSearchQuery": "Епископски комплекс с базилика",
+      "gem": null,
+      "summary": "Basílica paleocristã com mosaicos revelada entre 1990 e 1995; em 1998 descobriu-se que integrava um complexo episcopal com batistério e átrio.",
+      "practicalTips": "Interessados em arqueologia paleocristã e mosaicos.",
+      "scores": {
+        "historyAndCulture": 8,
+        "museums": 5,
+        "panoramicsAndPhoto": 6,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 7,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 4,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 6,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 8,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "low",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 45,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "popinol-ski-vodopad"
+        ]
+      },
+      "sources": [
+        "https://bg.wikipedia.org/wiki/%D0%95%D0%BF%D0%B8%D1%81%D0%BA%D0%BE%D0%BF%D1%81%D0%BA%D0%B8_%D0%BA%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81_%D1%81_%D0%B1%D0%B0%D0%B7%D0%B8%D0%BB%D0%B8%D0%BA%D0%B0_(%D0%A1%D0%B0%D0%BD%D0%B4%D0%B0%D0%BD%D1%81%D0%BA%D0%B8)"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "conferido"
+    },
+    {
+      "slug": "popinol-ski-vodopad",
+      "name": "Cachoeira Popinolashki",
+      "localName": "Попинолъшки водопад",
+      "regionId": "rila-pirin-e-oeste",
+      "city": "Sandanski",
+      "baseCity": "Sandanski",
+      "isOutsideBaseCity": false,
+      "category": "nature",
+      "isUnesco": false,
+      "lat": 41.673333,
+      "lng": 23.393611,
+      "address": "",
+      "wikipediaTitle": "Popinolashki waterfall",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Попинолъшки водопад",
+      "gem": null,
+      "summary": "Cachoeira de 12 m de altura a 1.230 m de altitude nas montanhas de Pirin, declarada monumento natural em 11 de outubro de 1965.",
+      "practicalTips": "Passeio curto de natureza nos arredores de Sandanski.",
+      "scores": {
+        "historyAndCulture": 0,
+        "museums": 0,
+        "panoramicsAndPhoto": 7,
+        "natureAndOutdoors": 8,
+        "architectureAndTowns": 0,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 4,
+        "relaxAndSlow": 7,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 5,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          5,
+          10
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "high",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 8,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 4,
+        "budgetTier": "low",
+        "physicalEffort": 3,
+        "needsCar": true,
+        "publicTransportAccess": "none",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 60,
+        "tripBlock": "medium",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "episkopski-kompleks-s-bazilika"
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Popinolashki_waterfall"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "conferido"
+    },
+    {
+      "slug": "istoriceski-muzej-samokov",
+      "name": "Museu Histórico de Samokov",
+      "localName": "Исторически музей, Самоков",
+      "regionId": "rila-pirin-e-oeste",
+      "city": "Samokov",
+      "baseCity": "Samokov",
+      "isOutsideBaseCity": false,
+      "category": "museum",
+      "isUnesco": false,
+      "lat": 42.339195,
+      "lng": 23.559988,
+      "address": "",
+      "wikipediaTitle": "Исторически музей (Самоков)",
+      "wikipediaLang": "bg",
+      "commonsSearchQuery": "Исторически музей, Самоков",
+      "gem": null,
+      "summary": "Exibe artefatos antigos e medievais, objetos do passado metalúrgico e artesanal de Samokov e coleção etnográfica.",
+      "practicalTips": "Interessados na história artesanal de Samokov.",
+      "scores": {
+        "historyAndCulture": 7,
+        "museums": 6,
+        "panoramicsAndPhoto": 3,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 4,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 4,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 5,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 8,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "low",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 45,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "bajrakli-dzami"
+        ]
+      },
+      "sources": [
+        "https://en.wikivoyage.org/wiki/Samokov"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "conferido"
+    },
+    {
+      "slug": "malokameniski-ezera",
+      "name": "Lagos Malokamenishki",
+      "localName": "Малокаменишки езера",
+      "regionId": "rila-pirin-e-oeste",
+      "city": "Bansko",
+      "baseCity": "Bansko",
+      "isOutsideBaseCity": false,
+      "category": "nature",
+      "isUnesco": false,
+      "lat": 41.7,
+      "lng": 23.479722,
+      "address": "",
+      "wikipediaTitle": "Malokamenishki Lakes",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Малокаменишки езера",
+      "gem": null,
+      "summary": "Grupo de lagos glaciais na encosta sul de Belemeto, em Pirin, com destaque para o lago 22 a 2.375 m de altitude.",
+      "practicalTips": "Trilheiros de alta montanha no Parque Nacional Pirin.",
+      "scores": {
+        "historyAndCulture": 0,
+        "museums": 0,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 9,
+        "architectureAndTowns": 0,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 7,
+        "relaxAndSlow": 6,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 6,
+        "hiddenGem": 6
+      },
+      "seasonality": {
+        "bestMonths": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          5,
+          10
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "high",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 8,
+        "couple": 8,
+        "familyKids": 3,
+        "seniors": 1,
+        "budgetTier": "low",
+        "physicalEffort": 4,
+        "needsCar": true,
+        "publicTransportAccess": "none",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 240,
+        "tripBlock": "long",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "parque-nacional-pirin"
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Malokamenishki_Lakes"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "conferido"
+    },
+    {
+      "slug": "samuilova-krepost",
+      "name": "Fortaleza de Samuel",
+      "localName": "Самуилова крепост",
+      "regionId": "rila-pirin-e-oeste",
+      "city": "Sandanski",
+      "baseCity": "Sandanski",
+      "isOutsideBaseCity": false,
+      "category": "archaeology",
+      "isUnesco": false,
+      "lat": 41.395119,
+      "lng": 23.032257,
+      "address": "",
+      "wikipediaTitle": "Самуилова крепост (Ключ)",
+      "wikipediaLang": "bg",
+      "commonsSearchQuery": "Самуилова крепост",
+      "gem": null,
+      "summary": "Fortaleza ligada ao Primeiro Império Búlgaro e à batalha de Belasitsa de 1014, sob o czar Samuel.",
+      "practicalTips": "Interessados em história medieval búlgara.",
+      "scores": {
+        "historyAndCulture": 9,
+        "museums": 2,
+        "panoramicsAndPhoto": 6,
+        "natureAndOutdoors": 5,
+        "architectureAndTowns": 5,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 2,
+        "relaxAndSlow": 5,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 6,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 8,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "low",
+        "physicalEffort": 2,
+        "needsCar": true,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 60,
+        "tripBlock": "medium",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "rozenski-manastir"
+        ]
+      },
+      "sources": [
+        "https://bg.wikipedia.org/wiki/%D0%A1%D0%B0%D0%BC%D1%83%D0%B8%D0%BB%D0%BE%D0%B2%D0%B0_%D0%BA%D1%80%D0%B5%D0%BF%D0%BE%D1%81%D1%82_(%D0%9A%D0%BB%D1%8E%D1%87)"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "istoriceski-muzej-melnik",
+      "name": "Museu Histórico de Melnik",
+      "localName": "Исторически музей, Мелник",
+      "regionId": "rila-pirin-e-oeste",
+      "city": "Melnik",
+      "baseCity": "Melnik",
+      "isOutsideBaseCity": false,
+      "category": "museum",
+      "isUnesco": false,
+      "lat": 41.522942,
+      "lng": 23.392902,
+      "address": "",
+      "wikipediaTitle": "Исторически музей (Мелник)",
+      "wikipediaLang": "bg",
+      "commonsSearchQuery": "Исторически музей, Мелник",
+      "gem": null,
+      "summary": "Desde 1968 funcionou na Casa Pashova; mais tarde a exposição foi transferida para outro edifício renovado em 2015.",
+      "practicalTips": "Quem visita Melnik e quer contexto histórico rápido.",
+      "scores": {
+        "historyAndCulture": 7,
+        "museums": 6,
+        "panoramicsAndPhoto": 4,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 5,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 4,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 5,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 8,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "low",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": true
+      },
+      "logistics": {
+        "durationMinutes": 45,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "kordopulova-k-a",
+          "rozenski-manastir"
+        ]
+      },
+      "sources": [
+        "https://bg.wikipedia.org/wiki/%D0%98%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_(%D0%9C%D0%B5%D0%BB%D0%BD%D0%B8%D0%BA)"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "conferido"
+    }
+  ]
+}

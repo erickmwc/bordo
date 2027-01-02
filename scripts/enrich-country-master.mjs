@@ -22,6 +22,7 @@ import { buildCountriesIndex } from './build-countries-index.mjs';
 import { camposDoMapa, lerCercas } from './coleta/cercas.mjs';
 import { conferirCidades, opcoesDosCandidatos } from './coleta/cidades.mjs';
 import { conferirGenericos } from './coleta/genericos.mjs';
+import { conferirVisaoGeral } from './coleta/visao-geral.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -213,6 +214,7 @@ const WIKI_LANGS_BY_COUNTRY = {
   PT: ['pt', 'en'],
   AT: ['en', 'de', 'pt'],
   SI: ['en', 'sl', 'pt'],
+  BG: ['en', 'bg', 'pt'],
   ES: ['en', 'es', 'ca', 'pt'],
   ME: ['en', 'sr', 'sh', 'pt'],
   MK: ['en', 'mk', 'pt'],
@@ -231,6 +233,7 @@ const COUNTRY_NAME_EN = {
   PT: 'Portugal',
   AT: 'Austria',
   SI: 'Slovenia',
+  BG: 'Bulgaria',
   ES: 'Spain',
   ME: 'Montenegro',
   MK: 'North Macedonia',
@@ -539,6 +542,11 @@ async function main() {
 
   if (duplicateSlugs > 0) {
     console.log(`[${guideCode}] Aviso: ${duplicateSlugs} slug(s) duplicado(s) ignorado(s) na fusão dos lotes.`);
+  }
+
+  const problemas = conferirVisaoGeral(overview);
+  if (problemas.length > 0) {
+    throw new Error(`Visão geral fora do formato, o app não abriria o guia: ${problemas.join('; ')}`);
   }
 
   const { niveis } = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/guias.json'), 'utf8'));
