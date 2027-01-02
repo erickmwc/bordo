@@ -2,9 +2,9 @@
   "pais": "UY",
   "atualizadoEm": "2027-01-02",
   "resumo": {
-    "abriu": 313,
+    "abriu": 329,
     "vazia": 0,
-    "recusada": 22,
+    "recusada": 6,
     "bloqueada": 0,
     "falhou": 28
   },
@@ -2226,8 +2226,9 @@
       "slug": "catedral-de-san-fernando-de-maldonado",
       "url": "https://es.wikipedia.org/wiki/Catedral_de_Maldonado",
       "tipo": "outra",
-      "estado": "recusada",
-      "motivo": "o site recusou o pedido (erro 429)",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6576,
       "data": "2027-01-02"
     },
     {
@@ -2368,8 +2369,9 @@
       "slug": "arboretum-lussich",
       "url": "https://en.wikipedia.org/wiki/Lussich_Arboretum",
       "tipo": "outra",
-      "estado": "recusada",
-      "motivo": "o site recusou o pedido (erro 429)",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4837,
       "data": "2027-01-02"
     },
     {
@@ -2502,18 +2504,17 @@
       "slug": "cerro-pan-de-azucar",
       "url": "http://www.piriapolisportal.com.uy/es/servicios/paseos-y-actividades/reserva-de-fauna-y-parque-cerro-pan-de-azucar",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 10608,
-      "final": "https://www.piriapolisportal.com.uy/es/servicios/paseos-y-actividades/reserva-de-fauna-y-parque-cerro-pan-de-azucar",
+      "estado": "recusada",
+      "motivo": "o site pede uma verificação contra robôs",
       "data": "2027-01-02"
     },
     {
       "slug": "cerro-pan-de-azucar",
       "url": "https://en.wikipedia.org/wiki/Cerro_Pan_de_Az%C3%BAcar",
       "tipo": "outra",
-      "estado": "recusada",
-      "motivo": "o site recusou o pedido (erro 429)",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6096,
       "data": "2027-01-02"
     },
     {
@@ -2538,10 +2539,8 @@
       "slug": "estacion-de-cria-de-fauna-y-flora-autoctona-cerro-pan-de-azu",
       "url": "http://www.piriapolisportal.com.uy/es/servicios/paseos-y-actividades/reserva-de-fauna-y-parque-cerro-pan-de-azucar",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 10608,
-      "final": "https://www.piriapolisportal.com.uy/es/servicios/paseos-y-actividades/reserva-de-fauna-y-parque-cerro-pan-de-azucar",
+      "estado": "recusada",
+      "motivo": "o site pede uma verificação contra robôs",
       "data": "2027-01-02"
     },
     {
@@ -2575,8 +2574,9 @@
       "slug": "castelo-de-piria",
       "url": "https://es.wikipedia.org/wiki/Castillo_de_Piria",
       "tipo": "outra",
-      "estado": "recusada",
-      "motivo": "o site recusou o pedido (erro 429)",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11339,
       "data": "2027-01-02"
     },
     {
@@ -2638,16 +2638,18 @@
       "slug": "cerro-san-antonio-2",
       "url": "https://pt.wikipedia.org/wiki/Cerro_San_Antonio",
       "tipo": "outra",
-      "estado": "recusada",
-      "motivo": "o site recusou o pedido (erro 429)",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4174,
       "data": "2027-01-02"
     },
     {
       "slug": "castillo-pittamiglio-2",
       "url": "https://es.wikipedia.org/wiki/Castillo_Pittamiglio_(Las_Flores)",
       "tipo": "outra",
-      "estado": "recusada",
-      "motivo": "o site recusou o pedido (erro 429)",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4896,
       "data": "2027-01-02"
     },
     {
@@ -2770,8 +2772,9 @@
       "slug": "laguna-de-rocha-3",
       "url": "https://en.wikivoyage.org/wiki/Atlantic_Coast_(Uruguay)",
       "tipo": "outra",
-      "estado": "recusada",
-      "motivo": "o site recusou o pedido (erro 429)",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10462,
       "data": "2027-01-02"
     },
     {
@@ -2924,16 +2927,18 @@
       "slug": "punta-del-diablo",
       "url": "https://it.wikivoyage.org/wiki/Montevideo",
       "tipo": "outra",
-      "estado": "recusada",
-      "motivo": "o site recusou o pedido (erro 429)",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 28419,
       "data": "2027-01-02"
     },
     {
       "slug": "punta-del-diablo",
       "url": "https://en.wikivoyage.org/wiki/Atlantic_Coast_(Uruguay)",
       "tipo": "outra",
-      "estado": "recusada",
-      "motivo": "o site recusou o pedido (erro 429)",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10462,
       "data": "2027-01-02"
     },
     {
@@ -2967,8 +2972,9 @@
       "slug": "fortaleza-de-santa-teresa-2",
       "url": "https://fr.wikivoyage.org/wiki/Punta_del_Diablo",
       "tipo": "outra",
-      "estado": "recusada",
-      "motivo": "o site recusou o pedido (erro 429)",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4607,
       "data": "2027-01-02"
     },
     {
@@ -2985,8 +2991,9 @@
       "slug": "parque-nacional-de-santa-teresa",
       "url": "https://en.wikipedia.org/wiki/Santa_Teresa_National_Park",
       "tipo": "outra",
-      "estado": "recusada",
-      "motivo": "o site recusou o pedido (erro 429)",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5468,
       "data": "2027-01-02"
     },
     {
@@ -3002,8 +3009,9 @@
       "slug": "parque-nacional-de-santa-teresa",
       "url": "https://fr.wikivoyage.org/wiki/Punta_del_Diablo",
       "tipo": "outra",
-      "estado": "recusada",
-      "motivo": "o site recusou o pedido (erro 429)",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4607,
       "data": "2027-01-02"
     },
     {
@@ -3054,8 +3062,9 @@
       "slug": "cerro-arequita",
       "url": "https://en.wikivoyage.org/wiki/Minas",
       "tipo": "outra",
-      "estado": "recusada",
-      "motivo": "o site recusou o pedido (erro 429)",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7297,
       "data": "2027-01-02"
     },
     {
@@ -3080,8 +3089,9 @@
       "slug": "salto-del-penitente",
       "url": "https://en.wikivoyage.org/wiki/Minas",
       "tipo": "outra",
-      "estado": "recusada",
-      "motivo": "o site recusou o pedido (erro 429)",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7297,
       "data": "2027-01-02"
     },
     {
@@ -3105,8 +3115,9 @@
       "slug": "parque-salus",
       "url": "https://en.wikivoyage.org/wiki/Minas",
       "tipo": "outra",
-      "estado": "recusada",
-      "motivo": "o site recusou o pedido (erro 429)",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7297,
       "data": "2027-01-02"
     },
     {
@@ -3131,8 +3142,9 @@
       "slug": "teatro-lavalleja",
       "url": "https://en.wikivoyage.org/wiki/Minas",
       "tipo": "outra",
-      "estado": "recusada",
-      "motivo": "o site recusou o pedido (erro 429)",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7297,
       "data": "2027-01-02"
     },
     {
@@ -3166,8 +3178,9 @@
       "slug": "concatedral-nuestra-senora-de-la-inmaculada-concepcion",
       "url": "https://en.wikivoyage.org/wiki/Minas",
       "tipo": "outra",
-      "estado": "recusada",
-      "motivo": "o site recusou o pedido (erro 429)",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7297,
       "data": "2027-01-02"
     },
     {
@@ -3201,8 +3214,9 @@
       "slug": "cerro-verdun",
       "url": "https://en.wikivoyage.org/wiki/Minas",
       "tipo": "outra",
-      "estado": "recusada",
-      "motivo": "o site recusou o pedido (erro 429)",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7297,
       "data": "2027-01-02"
     },
     {

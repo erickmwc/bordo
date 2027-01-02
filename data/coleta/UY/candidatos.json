@@ -11625,7 +11625,7 @@
       "tipo": "ponte",
       "lat": -34.802198,
       "lng": -54.572735,
-      "posicaoConfirmada": false,
+      "posicaoConfirmada": true,
       "wikipediaTitle": "Laguna Garzón Bridge",
       "wikipediaLang": "en",
       "importancia": {
@@ -11686,6 +11686,81 @@
       ],
       "opcoesDePosicao": [
         {
+          "origem": "openstreetmap",
+          "nome": "Puente de Laguna Garzón",
+          "lat": -34.802389,
+          "lng": -54.572067,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "bridge",
+          "id": "relation/11168631",
+          "distanciasM": [0, 65, 3, 3, 3, 3, 3, 4040]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Laguna Garzón Bridge",
+          "lat": -34.802198,
+          "lng": -54.572735,
+          "semelhanca": 1,
+          "sites": [],
+          "localidade": "Rocha",
+          "pais": "UY",
+          "categoria": "bridge",
+          "id": "2835ebd5-8af9-4586-bd92-ba70a2ff0a9d",
+          "nomeIgual": true,
+          "distanciasM": [65, 0, 62, 62, 62, 62, 62, 3993]
+        },
+        {
+          "origem": "wikidata",
+          "nome": "Laguna Garzón Bridge",
+          "lat": -34.8024,
+          "lng": -54.5721,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Q22342143",
+          "distanciasM": [3, 62, 0, 0, 0, 0, 0, 4037]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Laguna Garzón Bridge",
+          "lat": -34.8024,
+          "lng": -54.5721,
+          "semelhanca": 1,
+          "id": "Q22342143",
+          "nomeIgual": true,
+          "distanciasM": [3, 62, 0, 0, 0, 0, 0, 4037]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Laguna Garzón Bridge",
+          "lat": -34.8024,
+          "lng": -54.5721,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Laguna Garzón Bridge",
+          "distanciasM": [3, 62, 0, 0, 0, 0, 0, 4037]
+        },
+        {
+          "origem": "wikipedia:es",
+          "nome": "Puente de Laguna Garzón",
+          "lat": -34.8024,
+          "lng": -54.5721,
+          "semelhanca": 1,
+          "id": "Q22342143",
+          "nomeIgual": true,
+          "distanciasM": [3, 62, 0, 0, 0, 0, 0, 4037]
+        },
+        {
+          "origem": "wikipedia:es",
+          "nome": "Puente de Laguna Garzón",
+          "lat": -34.8024,
+          "lng": -54.5721,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Puente de Laguna Garzón",
+          "distanciasM": [3, 62, 0, 0, 0, 0, 0, 4037]
+        },
+        {
           "origem": "overture:meta",
           "nome": "Laguna Garzon-Rocha",
           "lat": -34.816839,
@@ -11697,14 +11772,14 @@
           "categoria": null,
           "id": "d2d48951-90f1-439e-9f22-9c58f8c5be30",
           "nomeIgual": false,
-          "distanciasM": [0]
+          "distanciasM": [4040, 3993, 4037, 4037, 4037, 4037, 4037, 0]
         }
       ],
       "city": "José Ignacio",
       "nivel": "recomendado",
-      "posicaoSituacao": "reprovada",
+      "posicaoSituacao": "confirmada",
       "posicaoMotivos": [
-        "fora da cerca da cidade \"José Ignacio\": a 5,7 km dela"
+        "openstreetmap e wikidata concordam, a 3 m"
       ]
     },
     {
@@ -13898,7 +13973,7 @@
       "grande": true,
       "lat": -34.623178,
       "lng": -54.289461,
-      "posicaoConfirmada": false,
+      "posicaoConfirmada": true,
       "wikipediaTitle": "Laguna de Rocha",
       "wikipediaLang": "en",
       "importancia": {
@@ -13953,6 +14028,18 @@
       ],
       "opcoesDePosicao": [
         {
+          "origem": "openstreetmap",
+          "nome": "Laguna de Rocha",
+          "lat": -34.61969,
+          "lng": -54.295147,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "lagoon",
+          "id": "relation/2603659",
+          "caixa": [-34.68336, -54.37072, -34.55602, -54.21958],
+          "distanciasM": [0, 8930, 15834, 649, 1132, 1132, 649, 1165, 15503]
+        },
+        {
           "origem": "overture:meta",
           "nome": "Laguna de Rocha",
           "lat": -34.543512,
@@ -13964,7 +14051,7 @@
           "categoria": "lake",
           "id": "c7dca116-20f2-42aa-ad4f-471c923b8045",
           "nomeIgual": true,
-          "distanciasM": [0, 6972, 6686]
+          "distanciasM": [8930, 0, 6972, 9470, 9026, 9026, 9470, 7768, 6686]
         },
         {
           "origem": "overture:meta",
@@ -13980,7 +14067,57 @@
           "categoria": "historic_site",
           "id": "424691e5-49ec-462a-adf5-0b0602ef815a",
           "nomeIgual": true,
-          "distanciasM": [6972, 0, 482]
+          "distanciasM": [15834, 6972, 0, 16340, 15805, 15805, 16340, 14682, 482]
+        },
+        {
+          "origem": "wikidata",
+          "nome": "Laguna de Rocha",
+          "lat": -34.623178,
+          "lng": -54.289461,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Q5969233",
+          "distanciasM": [649, 9470, 16340, 0, 916, 916, 0, 1754, 16000]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Laguna de Rocha",
+          "lat": -34.616667,
+          "lng": -54.283333,
+          "semelhanca": 1,
+          "id": "Q5969233",
+          "nomeIgual": true,
+          "distanciasM": [1132, 9026, 15805, 916, 0, 0, 916, 1696, 15450]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Laguna de Rocha",
+          "lat": -34.616667,
+          "lng": -54.283333,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Laguna de Rocha",
+          "distanciasM": [1132, 9026, 15805, 916, 0, 0, 916, 1696, 15450]
+        },
+        {
+          "origem": "wikipedia:es",
+          "nome": "Laguna de Rocha",
+          "lat": -34.623178,
+          "lng": -54.289461,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Laguna de Rocha (Uruguay)",
+          "distanciasM": [649, 9470, 16340, 0, 916, 916, 0, 1754, 16000]
+        },
+        {
+          "origem": "wikivoyage:en",
+          "nome": "Laguna de Rocha",
+          "lat": -34.61,
+          "lng": -54.3,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Atlantic Coast (Uruguay)",
+          "distanciasM": [1165, 7768, 14682, 1754, 1696, 1696, 1754, 0, 14356]
         },
         {
           "origem": "overture:meta",
@@ -13994,7 +14131,7 @@
           "categoria": "national_park",
           "id": "89b598bb-3a35-4d46-b87d-1b08946ac339",
           "nomeIgual": false,
-          "distanciasM": [6686, 482, 0]
+          "distanciasM": [15503, 6686, 482, 16000, 15450, 15450, 16000, 14356, 0]
         }
       ],
       "mesmoNomeQue": [
@@ -14003,15 +14140,10 @@
       ],
       "city": "Rocha",
       "nivel": "recomendado",
-      "posicaoSituacao": "reprovada",
+      "posicaoSituacao": "confirmada",
       "posicaoMotivos": [
-        "fora da cerca da cidade \"Rocha\": a 13 km dela"
-      ],
-      "posicaoSugerida": {
-        "origem": "overture:meta",
-        "lat": -34.543512,
-        "lng": -54.326046
-      }
+        "openstreetmap e wikidata concordam, a 649 m"
+      ]
     },
     {
       "slug": "faro-cabo-santa-maria",
@@ -14867,7 +14999,7 @@
       "grande": true,
       "lat": -34.359589,
       "lng": -53.86797,
-      "posicaoConfirmada": false,
+      "posicaoConfirmada": true,
       "importancia": {
         "nota": 25,
         "idiomasNaWikipedia": 0,
@@ -14902,12 +15034,57 @@
           "tipo": "outra"
         }
       ],
-      "opcoesDePosicao": [],
+      "opcoesDePosicao": [
+        {
+          "origem": "overture:meta",
+          "nome": "Monte De Ombúes",
+          "lat": -34.358908,
+          "lng": -53.867207,
+          "semelhanca": 1,
+          "sites": [],
+          "localidade": "Rocha",
+          "pais": "UY",
+          "categoria": "arts_and_entertainment",
+          "id": "9f2b1004-58f8-4cfb-a6f7-0364e0e636fb",
+          "nomeIgual": true,
+          "distanciasM": [0, 992, 103, 103]
+        },
+        {
+          "origem": "wikipedia:es",
+          "nome": "Paisaje protegido Laguna de Castillos",
+          "lat": -34.35,
+          "lng": -53.866667,
+          "semelhanca": 1,
+          "id": "Q16798032",
+          "nomeIgual": true,
+          "distanciasM": [992, 0, 1073, 1073]
+        },
+        {
+          "origem": "wikivoyage:en",
+          "nome": "Monte de Ombúes",
+          "lat": -34.359589,
+          "lng": -53.86797,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Barra de Valizas",
+          "distanciasM": [103, 1073, 0, 0]
+        },
+        {
+          "origem": "wikivoyage:es",
+          "nome": "Monte de Ombúes",
+          "lat": -34.359589,
+          "lng": -53.86797,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Barra de Valizas",
+          "distanciasM": [103, 1073, 0, 0]
+        }
+      ],
       "city": "Castillos",
       "nivel": "recomendado",
-      "posicaoSituacao": "reprovada",
+      "posicaoSituacao": "confirmada",
       "posicaoMotivos": [
-        "fora da cerca da cidade \"Castillos\": a 17 km dela"
+        "overture:meta e wikivoyage:en concordam, a 103 m"
       ]
     },
     {
@@ -15298,7 +15475,7 @@
       "tipo": "museu",
       "lat": -33.97243,
       "lng": -53.54911,
-      "posicaoConfirmada": false,
+      "posicaoConfirmada": true,
       "wikipediaTitle": "Fortaleza de Santa Teresa",
       "wikipediaLang": "en",
       "importancia": {
@@ -15382,6 +15559,50 @@
       "opcoesDePosicao": [
         {
           "origem": "overture:meta",
+          "nome": "Fortaleza de Santa Teresa",
+          "lat": -33.972521,
+          "lng": -53.549469,
+          "semelhanca": 1,
+          "sites": [
+            "http://it.wikipedia.org/wiki/index.html?curid=5389675"
+          ],
+          "localidade": "Rocha",
+          "pais": "UY",
+          "categoria": "historic_site",
+          "id": "95626f89-9183-4c96-aaf7-cfa0d99b90e7",
+          "nomeIgual": true,
+          "distanciasM": [0, 1734, 1779, 7549, 3178, 181, 86, 86, 86, 86, 86, 79, 79, 35, 35, 91661, 91840, 35]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Fortaleza Santa Teresa",
+          "lat": -33.974899,
+          "lng": -53.530888,
+          "semelhanca": 1,
+          "sites": [],
+          "localidade": "Rocha",
+          "pais": "UY",
+          "categoria": "historic_site",
+          "id": "de73b646-e3bb-4405-a94c-c1643613330a",
+          "nomeIgual": true,
+          "distanciasM": [1734, 0, 100, 7300, 3608, 1780, 1661, 1661, 1661, 1661, 1661, 1656, 1656, 1703, 1703, 92845, 93031, 1703]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Fortaleza Santa Teresa",
+          "lat": -33.97576,
+          "lng": -53.530571,
+          "semelhanca": 1,
+          "sites": [],
+          "localidade": "Rocha",
+          "pais": "UY",
+          "categoria": "historic_site",
+          "id": "049d75c9-ebbd-4763-818a-1155216f3501",
+          "nomeIgual": true,
+          "distanciasM": [1779, 100, 0, 7209, 3550, 1834, 1709, 1709, 1709, 1709, 1709, 1702, 1702, 1749, 1749, 92809, 92996, 1749]
+        },
+        {
+          "origem": "overture:meta",
           "nome": "Fortaleza Santa Teresa",
           "lat": -34.04003,
           "lng": -53.54084,
@@ -15392,7 +15613,7 @@
           "categoria": "historic_site",
           "id": "facc8220-11f1-4388-8521-df1201e3c454",
           "nomeIgual": true,
-          "distanciasM": [0, 4539, 87837, 88049]
+          "distanciasM": [7549, 7300, 7209, 0, 4539, 7730, 7574, 7574, 7574, 7574, 7574, 7543, 7543, 7555, 7555, 87837, 88049, 7555]
         },
         {
           "origem": "overture:meta",
@@ -15408,7 +15629,111 @@
           "categoria": "beach",
           "id": "7a3482ad-db39-486a-8896-63692e8ea8e3",
           "nomeIgual": true,
-          "distanciasM": [4539, 0, 89368, 89559]
+          "distanciasM": [3178, 3608, 3550, 4539, 0, 3356, 3223, 3223, 3223, 3223, 3223, 3193, 3193, 3193, 3193, 89368, 89559, 3193]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Forte Santa Tereza",
+          "lat": -33.970892,
+          "lng": -53.549572,
+          "semelhanca": 1,
+          "sites": [],
+          "localidade": null,
+          "pais": "UY",
+          "categoria": "park",
+          "id": "47a0f0f0-0619-425d-bace-f92683eafc5c",
+          "nomeIgual": true,
+          "distanciasM": [181, 1780, 1834, 7730, 3356, 0, 172, 172, 172, 172, 172, 200, 200, 176, 176, 91766, 91945, 176]
+        },
+        {
+          "origem": "wikidata",
+          "nome": "Fortaleza de Santa Teresa",
+          "lat": -33.972222,
+          "lng": -53.548611,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Q1438902",
+          "distanciasM": [86, 1661, 1709, 7574, 3223, 172, 0, 0, 0, 0, 0, 31, 31, 52, 52, 91743, 91923, 52]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Fortaleza de Santa Teresa",
+          "lat": -33.972222,
+          "lng": -53.548611,
+          "semelhanca": 1,
+          "id": "Q1438902",
+          "nomeIgual": true,
+          "distanciasM": [86, 1661, 1709, 7574, 3223, 172, 0, 0, 0, 0, 0, 31, 31, 52, 52, 91743, 91923, 52]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Fortaleza de Santa Teresa",
+          "lat": -33.972222,
+          "lng": -53.548611,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Fortaleza de Santa Teresa",
+          "distanciasM": [86, 1661, 1709, 7574, 3223, 172, 0, 0, 0, 0, 0, 31, 31, 52, 52, 91743, 91923, 52]
+        },
+        {
+          "origem": "wikipedia:es",
+          "nome": "Fortaleza de Santa Teresa",
+          "lat": -33.972222,
+          "lng": -53.548611,
+          "semelhanca": 1,
+          "id": "Q1438902",
+          "nomeIgual": true,
+          "distanciasM": [86, 1661, 1709, 7574, 3223, 172, 0, 0, 0, 0, 0, 31, 31, 52, 52, 91743, 91923, 52]
+        },
+        {
+          "origem": "wikipedia:es",
+          "nome": "Fortaleza de Santa Teresa",
+          "lat": -33.972222,
+          "lng": -53.548611,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Fortaleza de Santa Teresa",
+          "distanciasM": [86, 1661, 1709, 7574, 3223, 172, 0, 0, 0, 0, 0, 31, 31, 52, 52, 91743, 91923, 52]
+        },
+        {
+          "origem": "wikipedia:pt",
+          "nome": "Fortaleza de Santa Teresa",
+          "lat": -33.9725,
+          "lng": -53.54861,
+          "semelhanca": 1,
+          "id": "Q1438902",
+          "nomeIgual": true,
+          "distanciasM": [79, 1656, 1702, 7543, 3193, 200, 31, 31, 31, 31, 31, 0, 0, 47, 47, 91724, 91904, 47]
+        },
+        {
+          "origem": "wikipedia:pt",
+          "nome": "Fortaleza de Santa Teresa",
+          "lat": -33.9725,
+          "lng": -53.54861,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Fortaleza de Santa Teresa",
+          "distanciasM": [79, 1656, 1702, 7543, 3193, 200, 31, 31, 31, 31, 31, 0, 0, 47, 47, 91724, 91904, 47]
+        },
+        {
+          "origem": "wikivoyage:es",
+          "nome": "Fuerte histórico de Santa Teresa",
+          "lat": -33.97243,
+          "lng": -53.54911,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Punta del Diablo",
+          "distanciasM": [35, 1703, 1749, 7555, 3193, 176, 52, 52, 52, 52, 52, 47, 47, 0, 0, 91693, 91872, 0]
+        },
+        {
+          "origem": "wikivoyage:fr",
+          "nome": "Fort de Santa Teresa",
+          "lat": -33.97243,
+          "lng": -53.54911,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Punta del Diablo",
+          "distanciasM": [35, 1703, 1749, 7555, 3193, 176, 52, 52, 52, 52, 52, 47, 47, 0, 0, 91693, 91872, 0]
         },
         {
           "origem": "overture:meta",
@@ -15422,7 +15747,7 @@
           "categoria": "historic_site",
           "id": "e0e82b40-987d-47d9-9bbc-8637800b6acd",
           "nomeIgual": false,
-          "distanciasM": [87837, 89368, 0, 482]
+          "distanciasM": [91661, 92845, 92809, 87837, 89368, 91766, 91743, 91743, 91743, 91743, 91743, 91724, 91724, 91693, 91693, 0, 482, 91693]
         },
         {
           "origem": "overture:meta",
@@ -15436,20 +15761,25 @@
           "categoria": "arts_and_entertainment",
           "id": "1feedcea-932e-415a-80ab-0380e5902de8",
           "nomeIgual": false,
-          "distanciasM": [88049, 89559, 482, 0]
+          "distanciasM": [91840, 93031, 92996, 88049, 89559, 91945, 91923, 91923, 91923, 91923, 91923, 91904, 91904, 91872, 91872, 482, 0, 91872]
+        },
+        {
+          "origem": "wikivoyage:en",
+          "nome": "Santa Teresa historic fort",
+          "lat": -33.97243,
+          "lng": -53.54911,
+          "semelhanca": 0.7,
+          "nomeIgual": false,
+          "id": "Punta del Diablo",
+          "distanciasM": [35, 1703, 1749, 7555, 3193, 176, 52, 52, 52, 52, 52, 47, 47, 0, 0, 91693, 91872, 0]
         }
       ],
       "city": "Punta del Diablo",
       "nivel": "essencial",
-      "posicaoSituacao": "reprovada",
+      "posicaoSituacao": "confirmada",
       "posicaoMotivos": [
-        "fora da cerca da região \"costa-leste-e-rocha\": a 36 km dela"
-      ],
-      "posicaoSugerida": {
-        "origem": "overture:meta",
-        "lat": -34.04003,
-        "lng": -53.54084
-      }
+        "overture:meta e wikivoyage:es concordam, a 35 m"
+      ]
     },
     {
       "slug": "parque-nacional-de-santa-teresa",
@@ -15876,7 +16206,7 @@
       "tipo": "atração",
       "lat": -34.2878,
       "lng": -55.2667,
-      "posicaoConfirmada": false,
+      "posicaoConfirmada": true,
       "wikipediaTitle": "Cerro Arequita",
       "wikipediaLang": "en",
       "importancia": {
@@ -15945,12 +16275,140 @@
           "tipo": "outra"
         }
       ],
-      "opcoesDePosicao": [],
+      "opcoesDePosicao": [
+        {
+          "origem": "openstreetmap",
+          "nome": "Cerro Arequita",
+          "lat": -34.29059,
+          "lng": -55.265762,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "peak",
+          "id": "node/1307366995",
+          "distanciasM": [0, 1167, 403, 107, 112, 112, 107, 107, 322, 1132, 1420]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Cerro Arequita",
+          "lat": -34.281584,
+          "lng": -55.272278,
+          "semelhanca": 1,
+          "sites": [],
+          "localidade": "Lavalleja",
+          "pais": "UY",
+          "categoria": "arts_and_entertainment",
+          "id": "75820329-145f-472d-9b8a-d47fe30be941",
+          "nomeIgual": true,
+          "distanciasM": [1167, 0, 775, 1138, 1139, 1139, 1138, 1138, 860, 519, 733]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Cerro Arequita",
+          "lat": -34.287893,
+          "lng": -55.268692,
+          "semelhanca": 1,
+          "sites": [],
+          "localidade": null,
+          "pais": "UY",
+          "categoria": "mountain",
+          "id": "971dba53-edcd-42cd-b383-22c2986c82d5",
+          "nomeIgual": true,
+          "distanciasM": [403, 775, 0, 363, 364, 364, 363, 363, 183, 846, 1051]
+        },
+        {
+          "origem": "wikidata",
+          "nome": "Cerro Arequita",
+          "lat": -34.2908,
+          "lng": -55.2669,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Q374975",
+          "distanciasM": [107, 1138, 363, 0, 5, 5, 0, 0, 334, 1152, 1341]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Cerro Arequita",
+          "lat": -34.290833,
+          "lng": -55.266944,
+          "semelhanca": 1,
+          "id": "Q374975",
+          "nomeIgual": true,
+          "distanciasM": [112, 1139, 364, 5, 0, 0, 5, 5, 338, 1155, 1339]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Cerro Arequita",
+          "lat": -34.290833,
+          "lng": -55.266944,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Cerro Arequita",
+          "distanciasM": [112, 1139, 364, 5, 0, 0, 5, 5, 338, 1155, 1339]
+        },
+        {
+          "origem": "wikipedia:es",
+          "nome": "Cerro Arequita",
+          "lat": -34.2908,
+          "lng": -55.2669,
+          "semelhanca": 1,
+          "id": "Q374975",
+          "nomeIgual": true,
+          "distanciasM": [107, 1138, 363, 0, 5, 5, 0, 0, 334, 1152, 1341]
+        },
+        {
+          "origem": "wikipedia:es",
+          "nome": "Cerro Arequita",
+          "lat": -34.2908,
+          "lng": -55.2669,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Cerro Arequita",
+          "distanciasM": [107, 1138, 363, 0, 5, 5, 0, 0, 334, 1152, 1341]
+        },
+        {
+          "origem": "wikivoyage:en",
+          "nome": "Cerro Arequita",
+          "lat": -34.2878,
+          "lng": -55.2667,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Minas",
+          "distanciasM": [322, 860, 183, 334, 338, 338, 334, 334, 0, 818, 1221]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Cerro Arequita, Minas, Lavalleja",
+          "lat": -34.280443,
+          "lng": -55.266804,
+          "semelhanca": 0.55,
+          "sites": [],
+          "localidade": "Lavalleja",
+          "pais": "UY",
+          "categoria": "geographic_entities",
+          "id": "f25cc5a3-5274-4fce-83a5-dc50c6cdec90",
+          "nomeIgual": false,
+          "distanciasM": [1132, 519, 846, 1152, 1155, 1155, 1152, 1152, 818, 0, 1244]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Cerro Arequita, Minas, Lavalleja",
+          "lat": -34.284567,
+          "lng": -55.279396,
+          "semelhanca": 0.55,
+          "sites": [],
+          "localidade": "Lavalleja",
+          "pais": "UY",
+          "categoria": "geographic_entities",
+          "id": "c7d6df4e-a597-4693-8e44-83454efd806b",
+          "nomeIgual": false,
+          "distanciasM": [1420, 733, 1051, 1341, 1339, 1339, 1341, 1341, 1221, 1244, 0]
+        }
+      ],
       "city": "Minas",
       "nivel": "recomendado",
-      "posicaoSituacao": "reprovada",
+      "posicaoSituacao": "confirmada",
       "posicaoMotivos": [
-        "fora da cerca da cidade \"Minas\": a 6,9 km dela"
+        "overture:meta e wikivoyage:en concordam, a 183 m"
       ]
     },
     {
@@ -15965,7 +16423,7 @@
       "tipo": "cachoeira",
       "lat": -34.3725,
       "lng": -55.052778,
-      "posicaoConfirmada": false,
+      "posicaoConfirmada": true,
       "wikipediaTitle": "Salto del Penitente",
       "wikipediaLang": "en",
       "importancia": {
@@ -16020,6 +16478,17 @@
       ],
       "opcoesDePosicao": [
         {
+          "origem": "openstreetmap",
+          "nome": "Salto del Penitente",
+          "lat": -34.371998,
+          "lng": -55.052757,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "waterfall",
+          "id": "node/1410703427",
+          "distanciasM": [0, 18332, 58, 56, 56, 58, 58, 77]
+        },
+        {
           "origem": "overture:meta",
           "nome": "Salto del Penitente",
           "lat": -34.37929,
@@ -16033,20 +16502,75 @@
           "categoria": "arts_and_entertainment",
           "id": "fa2e9383-2503-44a7-84ba-3b9354a5c00d",
           "nomeIgual": true,
-          "distanciasM": [0]
+          "distanciasM": [18332, 0, 18340, 18327, 18327, 18340, 18340, 18288]
+        },
+        {
+          "origem": "wikidata",
+          "nome": "Salto del Penitente",
+          "lat": -34.37251,
+          "lng": -55.05264,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Q2215452",
+          "distanciasM": [58, 18340, 0, 13, 13, 0, 0, 52]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Salto del Penitente",
+          "lat": -34.3725,
+          "lng": -55.052778,
+          "semelhanca": 1,
+          "id": "Q2215452",
+          "nomeIgual": true,
+          "distanciasM": [56, 18327, 13, 0, 0, 13, 13, 40]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Salto del Penitente",
+          "lat": -34.3725,
+          "lng": -55.052778,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Salto del Penitente",
+          "distanciasM": [56, 18327, 13, 0, 0, 13, 13, 40]
+        },
+        {
+          "origem": "wikipedia:es",
+          "nome": "Salto del Penitente",
+          "lat": -34.37251,
+          "lng": -55.05264,
+          "semelhanca": 1,
+          "id": "Q2215452",
+          "nomeIgual": true,
+          "distanciasM": [58, 18340, 0, 13, 13, 0, 0, 52]
+        },
+        {
+          "origem": "wikipedia:es",
+          "nome": "Salto del Penitente",
+          "lat": -34.37251,
+          "lng": -55.05264,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Salto del Penitente",
+          "distanciasM": [58, 18340, 0, 13, 13, 0, 0, 52]
+        },
+        {
+          "origem": "wikivoyage:en",
+          "nome": "Salto del Penitente",
+          "lat": -34.37259,
+          "lng": -55.0532,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Minas",
+          "distanciasM": [77, 18288, 52, 40, 40, 52, 52, 0]
         }
       ],
       "city": "Minas",
       "nivel": "recomendado",
-      "posicaoSituacao": "reprovada",
+      "posicaoSituacao": "confirmada",
       "posicaoMotivos": [
-        "fora da cerca da cidade \"Minas\": a 14 km dela"
-      ],
-      "posicaoSugerida": {
-        "origem": "overture:meta",
-        "lat": -34.37929,
-        "lng": -55.252308
-      }
+        "wikipedia:en e wikivoyage:en concordam, a 40 m"
+      ]
     },
     {
       "slug": "parque-salus",
@@ -17166,15 +17690,95 @@
           "tipo": "outra"
         }
       ],
-      "opcoesDePosicao": [],
+      "opcoesDePosicao": [
+        {
+          "origem": "openstreetmap",
+          "nome": "Quebrada de los cuervos",
+          "lat": -32.917242,
+          "lng": -54.454721,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "nature_reserve",
+          "id": "way/602061343",
+          "caixa": [-32.92989, -54.46904, -32.9046, -54.44041],
+          "distanciasM": [0, 1418, 1406, 1159, 1159, 1159, 1159]
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Quebrada de los Cuervos",
+          "lat": -32.906393,
+          "lng": -54.44673,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "camp_site",
+          "id": "way/602061396",
+          "distanciasM": [1418, 0, 26, 2533, 2533, 2533, 2533]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Quebrada de los cuervos",
+          "lat": -32.906378,
+          "lng": -54.44701,
+          "semelhanca": 1,
+          "sites": [
+            "http://es.wikipedia.org/wiki/Quebrada_de_los_Cuervos"
+          ],
+          "localidade": "Treinta y Tres",
+          "pais": "UY",
+          "categoria": "amusement_park",
+          "id": "d0fb3e44-83de-482d-984d-0a64b2a5cdd8",
+          "nomeIgual": true,
+          "distanciasM": [1406, 26, 0, 2525, 2525, 2525, 2525]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Quebrada de los Cuervos",
+          "lat": -32.9275,
+          "lng": -54.456944,
+          "semelhanca": 1,
+          "id": "Q6094310",
+          "nomeIgual": true,
+          "distanciasM": [1159, 2533, 2525, 0, 0, 0, 0]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Quebrada de los Cuervos",
+          "lat": -32.9275,
+          "lng": -54.456944,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Quebrada de los Cuervos",
+          "distanciasM": [1159, 2533, 2525, 0, 0, 0, 0]
+        },
+        {
+          "origem": "wikipedia:es",
+          "nome": "Paisaje protegido Quebrada de los Cuervos y Sierras del Yerbal",
+          "lat": -32.9275,
+          "lng": -54.456944,
+          "semelhanca": 1,
+          "id": "Q6094310",
+          "nomeIgual": true,
+          "distanciasM": [1159, 2533, 2525, 0, 0, 0, 0]
+        },
+        {
+          "origem": "wikipedia:es",
+          "nome": "Paisaje protegido Quebrada de los Cuervos y Sierras del Yerbal",
+          "lat": -32.9275,
+          "lng": -54.456944,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Paisaje protegido Quebrada de los Cuervos y Sierras del Yerbal",
+          "distanciasM": [1159, 2533, 2525, 0, 0, 0, 0]
+        }
+      ],
       "mesmoNomeQue": [
         "quebrada-de-los-cuervos-2"
       ],
       "city": "Treinta y Tres",
       "nivel": "recomendado",
-      "posicaoSituacao": "reprovada",
+      "posicaoSituacao": "em_duvida",
       "posicaoMotivos": [
-        "fora da cerca da região \"costa-leste-e-rocha\": a 150 km dela"
+        "overture:meta põe \"Quebrada de los cuervos\" longe, a 2,5 km"
       ]
     }
   ],

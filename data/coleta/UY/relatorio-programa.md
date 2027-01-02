@@ -80,7 +80,6 @@ casapueblo (Museo Casapueblo)
   4 opção(ões), 4 com o mesmo nome
   ATENÇÃO: sites diferentes citados: casapueblo.com.uy, clubhotelcasapueblo.com
   1 de mesmo nome NEGADA(S), fora da cerca
-  artigo preenchido: "Casapueblo" (en)
 
 arboretum-lussich (Arboretum Lussich)
   posição em dúvida: sem duas origens independentes de acordo
@@ -98,10 +97,9 @@ museu-do-mar (Museo del Mar)
   site citado: museodelmar.com.uy
 
 puente-de-laguna-garzon (puente de Laguna Garzón)
-  posição em dúvida: sem duas origens independentes de acordo
-  1 opção(ões), 0 com o mesmo nome
-  8 de mesmo nome NEGADA(S), fora da cerca
-  a posição que já estava preenchida foi mantida
+  posição CONFIRMADA: openstreetmap e wikidata, a 3 m uma da outra
+  8 opção(ões), 7 com o mesmo nome
+  1 de mesmo nome NEGADA(S), fora da cerca
 
 faro-de-jose-ignacio (Faro de José Ignacio)
   posição CONFIRMADA: overture:meta e wikidata, a 10 m uma da outra
@@ -169,12 +167,11 @@ teatro-25-de-mayo (Teatro 25 de Mayo)
   5 opção(ões), 5 com o mesmo nome
 
 laguna-de-rocha-3 (Laguna de Rocha)
-  posição em dúvida: sem duas origens independentes de acordo
-  3 opção(ões), 2 com o mesmo nome
-  ATENÇÃO: opções de mesmo nome a até 7 km uma da outra
+  posição CONFIRMADA: openstreetmap e wikidata, a 649 m uma da outra
+  9 opção(ões), 8 com o mesmo nome
+  ATENÇÃO: opções de mesmo nome a até 16 km uma da outra
   site citado: rocha.gub.uy
-  7 de mesmo nome NEGADA(S), fora da cerca
-  a posição que já estava preenchida foi mantida
+  1 de mesmo nome NEGADA(S), fora da cerca
 
 faro-cabo-santa-maria (Faro Cabo Santa María)
   posição CONFIRMADA: wikipedia:en e wikivoyage:en, a 7 m uma da outra
@@ -197,11 +194,10 @@ duna-valizas (Duna Valizas)
   a posição que já estava preenchida foi mantida
 
 monte-de-ombues (Monte de Ombúes)
-  posição em dúvida: sem duas origens independentes de acordo
-  0 opção(ões), 0 com o mesmo nome
-  nada achado; se o lugar tem outro nome, acrescente "outrosNomes": ["..."]
-  6 de mesmo nome NEGADA(S), fora da cerca
-  a posição que já estava preenchida foi mantida
+  posição CONFIRMADA: overture:meta e wikivoyage:en, a 103 m uma da outra
+  4 opção(ões), 4 com o mesmo nome
+  ATENÇÃO: opções de mesmo nome a até 1 km uma da outra
+  2 de mesmo nome NEGADA(S), fora da cerca
 
 punta-del-diablo (Punta del Diablo)
   posição CONFIRMADA: openstreetmap e wikidata, a 36 m uma da outra
@@ -209,12 +205,10 @@ punta-del-diablo (Punta del Diablo)
   ATENÇÃO: opções de mesmo nome a até 40 km uma da outra
 
 fortaleza-de-santa-teresa-2 (Fortaleza de Santa Teresa)
-  posição em dúvida: overture:meta põe "Forte Santa Teresa" longe, a 3,2 km
-  4 opção(ões), 2 com o mesmo nome
-  ATENÇÃO: opções de mesmo nome a até 5 km uma da outra
-  site citado: fortesantateresa.com
-  13 de mesmo nome NEGADA(S), fora da cerca
-  a posição que já estava preenchida foi mantida
+  posição CONFIRMADA: overture:meta e wikivoyage:es, a 35 m uma da outra
+  18 opção(ões), 15 com o mesmo nome
+  ATENÇÃO: opções de mesmo nome a até 8 km uma da outra
+  ATENÇÃO: sites diferentes citados: it.wikipedia.org, fortesantateresa.com
 
 parque-nacional-de-santa-teresa (Parque Nacional de Santa Teresa)
   posição CONFIRMADA: overture:meta e wikivoyage:fr, a 183 m uma da outra
@@ -229,18 +223,15 @@ forte-de-sao-miguel (Fuerte de San Miguel)
   ATENÇÃO: opções de mesmo nome a até 9 km uma da outra
 
 cerro-arequita (Cerro Arequita)
-  posição em dúvida: sem duas origens independentes de acordo
-  0 opção(ões), 0 com o mesmo nome
-  nada achado; se o lugar tem outro nome, acrescente "outrosNomes": ["..."]
-  9 de mesmo nome NEGADA(S), fora da cerca
-  a posição que já estava preenchida foi mantida
+  posição CONFIRMADA: overture:meta e wikivoyage:en, a 183 m uma da outra
+  11 opção(ões), 9 com o mesmo nome
+  ATENÇÃO: opções de mesmo nome a até 1 km uma da outra
 
 salto-del-penitente (Salto del Penitente)
-  posição em dúvida: sem duas origens independentes de acordo
-  1 opção(ões), 1 com o mesmo nome
+  posição CONFIRMADA: wikipedia:en e wikivoyage:en, a 40 m uma da outra
+  8 opção(ões), 8 com o mesmo nome
+  ATENÇÃO: opções de mesmo nome a até 18 km uma da outra
   site citado: saltodelpenitente.com
-  7 de mesmo nome NEGADA(S), fora da cerca
-  a posição que já estava preenchida foi mantida
 
 parque-salus (Parque Salus)
   posição CONFIRMADA: openstreetmap e overture:meta, a 36 m uma da outra
@@ -269,12 +260,13 @@ cerro-artigas (Cerro Artigas)
 
 quebrada-de-los-cuervos-2 (Quebrada de los Cuervos)
   posição em dúvida: sem duas origens independentes de acordo
-  0 opção(ões), 0 com o mesmo nome
-  nada achado; se o lugar tem outro nome, acrescente "outrosNomes": ["..."]
-  8 de mesmo nome NEGADA(S), fora da cerca
+  7 opção(ões), 7 com o mesmo nome
+  ATENÇÃO: opções de mesmo nome a até 3 km uma da outra
+  site citado: es.wikipedia.org
+  1 de mesmo nome NEGADA(S), fora da cerca
   a posição que já estava preenchida foi mantida
 
-32 de 42 posições confirmadas.
+38 de 42 posições confirmadas.
 ```
 
 ## marcar-posicoes: ok
@@ -358,7 +350,7 @@ confirmada  casapueblo | overture:meta e wikipedia:en concordam, a 33 m
 em dúvida   arboretum-lussich | só a própria fonte da posição a apoia (wikimedia)
 confirmada  puente-leonel-viera | openstreetmap e wikidata concordam, a 4 m
 confirmada  museu-do-mar | openstreetmap e wikipedia:en concordam, a 11 m
-REPROVADA   puente-de-laguna-garzon | fora da cerca da cidade "José Ignacio": a 5,7 km dela
+confirmada  puente-de-laguna-garzon | openstreetmap e wikidata concordam, a 3 m
 confirmada  faro-de-jose-ignacio | overture:meta e wikidata concordam, a 10 m
 confirmada  cerro-pan-de-azucar | openstreetmap e overture:meta concordam, a 36 m
 confirmada  estacion-de-cria-de-fauna-y-flora-autoctona-cerro-pan-de-azu | overture:meta e wikidata concordam, a 158 m
@@ -372,83 +364,83 @@ confirmada  iglesia-de-cristo-obrero-y-nuestra-senora-de-lourdes | overture:meta
 confirmada  el-aguila | overture:meta e wikidata concordam, a 4 m
 confirmada  iglesia-nuestra-senora-de-los-remedios | wikidata e wikivoyage:en concordam, a 7 m
 confirmada  teatro-25-de-mayo | openstreetmap e wikidata concordam, a 5 m
-REPROVADA   laguna-de-rocha-3 | fora da cerca da cidade "Rocha": a 13 km dela
+confirmada  laguna-de-rocha-3 | openstreetmap e wikidata concordam, a 649 m
 confirmada  faro-cabo-santa-maria | wikipedia:en e wikivoyage:en concordam, a 7 m
 confirmada  parque-nacional-cabo-polonio | overture:meta e wikipedia:es concordam, a 627 m
 confirmada  faro-de-cabo-polonio | openstreetmap e wikipedia:en concordam, a 3 m
 em dúvida   duna-valizas | overture:meta põe "Dunas De Valizas" longe, a 790 m
-REPROVADA   monte-de-ombues | fora da cerca da cidade "Castillos": a 17 km dela
+confirmada  monte-de-ombues | overture:meta e wikivoyage:en concordam, a 103 m
 confirmada  punta-del-diablo | openstreetmap e wikidata concordam, a 36 m
-REPROVADA   fortaleza-de-santa-teresa-2 | fora da cerca da região "costa-leste-e-rocha": a 36 km dela
+confirmada  fortaleza-de-santa-teresa-2 | overture:meta e wikivoyage:es concordam, a 35 m
 confirmada  parque-nacional-de-santa-teresa | overture:meta e wikivoyage:fr concordam, a 183 m
 confirmada  forte-de-sao-miguel | overture:meta e wikidata concordam, a 6 m
-REPROVADA   cerro-arequita | fora da cerca da cidade "Minas": a 6,9 km dela
-REPROVADA   salto-del-penitente | fora da cerca da cidade "Minas": a 14 km dela
+confirmada  cerro-arequita | overture:meta e wikivoyage:en concordam, a 183 m
+confirmada  salto-del-penitente | wikipedia:en e wikivoyage:en concordam, a 40 m
 confirmada  parque-salus | openstreetmap e overture:meta concordam, a 36 m
 confirmada  teatro-lavalleja | openstreetmap e overture:meta concordam, a 20 m
 confirmada  concatedral-nuestra-senora-de-la-inmaculada-concepcion | overture:meta e wikivoyage:en concordam, a 42 m
 confirmada  cerro-verdun | overture:meta e wikidata concordam, a 26 m
 confirmada  cerro-artigas | openstreetmap e wikidata concordam, a 6 m
-REPROVADA   quebrada-de-los-cuervos-2 | fora da cerca da região "costa-leste-e-rocha": a 150 km dela
+em dúvida   quebrada-de-los-cuervos-2 | overture:meta põe "Quebrada de los cuervos" longe, a 2,5 km
 
-110 lugar(es) em candidatos.json: 91 confirmada(s), 2 provável(is), 10 em dúvida, 7 reprovada(s).
-Confirmadas mais prováveis entre os escolhidos para o guia: 93 de 110 (84,5%). Passa no mínimo de 70%.
+110 lugar(es) em candidatos.json: 97 confirmada(s), 2 provável(is), 11 em dúvida, 0 reprovada(s).
+Confirmadas mais prováveis entre os escolhidos para o guia: 99 de 110 (90%). Passa no mínimo de 70%.
 ```
 
 ## baixar: ok
 
 ```
-abriu                               catedral-de-san-fernando-de-maldonado  https://es.wikipedia.org/wiki/Catedral_de_Maldonado
-abriu                               catedral-de-san-fernando-de-maldonado  https://en.wikipedia.org/wiki/Cathedral_of_Maldonado
 abriu                               catedral-de-san-fernando-de-maldonado  https://en.wikivoyage.org/wiki/Maldonado
 abriu                               torre-del-vigia  https://en.wikivoyage.org/wiki/Maldonado
 abriu                               cuartel-de-dragones  https://en.wikivoyage.org/wiki/Maldonado
 abriu                               puente-leonel-viera  https://en.wikivoyage.org/wiki/Maldonado
-não existe ou site fora do ar       torre-del-vigia  http://www.puntadeleste.com/es/informacion/punta_del_este/paseos/plaza-torre-del-vigia#  (o site respondeu com erro 404)
-não existe ou site fora do ar       museo-mazzoni  https://museomazzoni.uy/  (falha de conexão: fetch failed other side closed UND_ERR_SOCKET)
+abriu                               catedral-de-san-fernando-de-maldonado  https://en.wikipedia.org/wiki/Cathedral_of_Maldonado
+abriu                               catedral-de-san-fernando-de-maldonado  https://es.wikipedia.org/wiki/Catedral_de_Maldonado
+abriu                               torre-del-vigia  https://en.wikipedia.org/wiki/Torre_del_Vig%C3%ADa
 abriu                               casapueblo  https://en.wikivoyage.org/wiki/Punta_del_Este
 abriu                               museu-do-mar  https://en.wikivoyage.org/wiki/Punta_del_Este
 abriu                               torre-del-vigia  https://es.wikipedia.org/wiki/Torre_del_Vig%C3%ADa
-abriu                               torre-del-vigia  https://en.wikipedia.org/wiki/Torre_del_Vig%C3%ADa
+não existe ou site fora do ar       torre-del-vigia  http://www.puntadeleste.com/es/informacion/punta_del_este/paseos/plaza-torre-del-vigia#  (o site respondeu com erro 404)
+não existe ou site fora do ar       museo-mazzoni  https://museomazzoni.uy/  (falha de conexão: fetch failed other side closed UND_ERR_SOCKET)
 abriu                               atchugarry-museu-de-arte-contemporanea  https://en.wikipedia.org/wiki/Atchugarry_Museum_of_Contemporary_Art
 abriu                               museo-coleccion-nicolas-garcia-uriburu  https://es.wikipedia.org/wiki/Museo_Colecci%C3%B3n_Garc%C3%ADa_Uriburu
 abriu                               cerro-pan-de-azucar  https://en.wikivoyage.org/wiki/Piriapolis
 abriu                               cerro-del-toro  https://en.wikivoyage.org/wiki/Piriapolis
 abriu                               museo-coleccion-nicolas-garcia-uriburu  https://www.gub.uy/ministerio-educacion-cultura/museo/garciauriburu
-abriu                               parque-nacional-cabo-polonio  https://www.gub.uy/ministerio-ambiente/politicas-y-gestion/parque-nacional-cabo-polonio-rocha
-abriu                               atchugarry-museu-de-arte-contemporanea  https://macamuseo.org/
 abriu                               arboretum-lussich  https://en.wikipedia.org/wiki/Lussich_Arboretum
 abriu                               atchugarry-museu-de-arte-contemporanea  https://es.wikipedia.org/wiki/Museo_de_Arte_Contempor%C3%A1neo_Atchugarry
 abriu                               iglesia-de-cristo-obrero-y-nuestra-senora-de-lourdes  https://en.wikivoyage.org/wiki/Atl%C3%A1ntida
-abriu                               casapueblo  https://es.wikipedia.org/wiki/Casapueblo
+abriu                               parque-nacional-cabo-polonio  https://www.gub.uy/ministerio-ambiente/politicas-y-gestion/parque-nacional-cabo-polonio-rocha
+abriu                               atchugarry-museu-de-arte-contemporanea  https://macamuseo.org/
 abriu                               puente-leonel-viera  https://en.wikipedia.org/wiki/Leonel_Viera_Bridge
+abriu                               casapueblo  https://es.wikipedia.org/wiki/Casapueblo
 abriu                               iglesia-nuestra-senora-de-los-remedios  https://en.wikivoyage.org/wiki/Rocha
 abriu                               teatro-25-de-mayo  https://en.wikivoyage.org/wiki/Rocha
-abriu                               arboretum-lussich  https://es.wikipedia.org/wiki/Arboretum_Lussich
+abriu                               casapueblo  http://casapueblo.com.uy/
 abriu                               museu-do-mar  https://en.wikipedia.org/wiki/Museum_of_the_Sea_(Uruguay)
+abriu                               arboretum-lussich  https://es.wikipedia.org/wiki/Arboretum_Lussich
 abriu                               laguna-de-rocha-3  https://en.wikivoyage.org/wiki/Atlantic_Coast_(Uruguay)
 abriu                               punta-del-diablo  https://en.wikivoyage.org/wiki/Atlantic_Coast_(Uruguay)
-abriu                               casapueblo  http://casapueblo.com.uy/
 recusada pelo site                  museu-do-mar  http://museodelmar.com.uy/  (o robots.txt do site não permite abrir esta página)
 abriu                               puente-de-laguna-garzon  https://es.wikivoyage.org/wiki/Punta_del_Este
 abriu                               puente-leonel-viera  https://es.wikipedia.org/wiki/Puente_Leonel_Viera
-abriu                               faro-cabo-santa-maria  https://en.wikivoyage.org/wiki/La_Paloma
 abriu                               puente-de-laguna-garzon  https://en.wikipedia.org/wiki/Laguna_Garz%C3%B3n_Bridge
+abriu                               faro-cabo-santa-maria  https://en.wikivoyage.org/wiki/La_Paloma
 abriu                               cerro-del-toro  https://es.wikivoyage.org/wiki/Piri%C3%A1polis
 abriu                               museu-do-mar  https://es.wikipedia.org/wiki/Museo_del_Mar_(Uruguay)
 abriu                               faro-de-jose-ignacio  https://en.wikipedia.org/wiki/Punta_Jos%C3%A9_Ignacio_Lighthouse
 abriu                               faro-de-cabo-polonio  https://en.wikivoyage.org/wiki/Cabo_Polonio
 abriu                               duna-valizas  https://es.wikivoyage.org/wiki/Barra_de_Valizas
 abriu                               monte-de-ombues  https://es.wikivoyage.org/wiki/Barra_de_Valizas
-abriu                               puente-de-laguna-garzon  https://es.wikipedia.org/wiki/Puente_de_Laguna_Garz%C3%B3n
 abriu                               cerro-pan-de-azucar  https://en.wikipedia.org/wiki/Cerro_Pan_de_Az%C3%BAcar
 abriu                               duna-valizas  https://en.wikivoyage.org/wiki/Barra_de_Valizas
 abriu                               monte-de-ombues  https://en.wikivoyage.org/wiki/Barra_de_Valizas
+abriu                               puente-de-laguna-garzon  https://es.wikipedia.org/wiki/Puente_de_Laguna_Garz%C3%B3n
 abriu                               parque-salus  https://es.wikivoyage.org/wiki/Minas
 abriu                               teatro-lavalleja  https://es.wikivoyage.org/wiki/Minas
 abriu                               concatedral-nuestra-senora-de-la-inmaculada-concepcion  https://es.wikivoyage.org/wiki/Minas
-abriu                               estacion-de-cria-de-fauna-y-flora-autoctona-cerro-pan-de-azu  https://en.wikipedia.org/wiki/Cerro_Pan_de_Az%C3%BAcar_Native_Wildlife_Breeding_Station
 abriu                               faro-de-jose-ignacio  https://es.wikipedia.org/wiki/Faro_de_Jos%C3%A9_Ignacio
+abriu                               estacion-de-cria-de-fauna-y-flora-autoctona-cerro-pan-de-azu  https://en.wikipedia.org/wiki/Cerro_Pan_de_Az%C3%BAcar_Native_Wildlife_Breeding_Station
 abriu                               fortaleza-de-santa-teresa-2  https://en.wikivoyage.org/wiki/Punta_del_Diablo
 abriu                               quebrada-de-los-cuervos-2  https://es.wikivoyage.org/wiki/Uruguay
 abriu                               cerro-pan-de-azucar  https://es.wikipedia.org/wiki/Cerro_Pan_de_Az%C3%BAcar_(Uruguay)
@@ -459,50 +451,50 @@ abriu                               parque-salus  https://en.wikivoyage.org/wiki
 abriu                               teatro-lavalleja  https://en.wikivoyage.org/wiki/Minas
 abriu                               concatedral-nuestra-senora-de-la-inmaculada-concepcion  https://en.wikivoyage.org/wiki/Minas
 abriu                               cerro-verdun  https://en.wikivoyage.org/wiki/Minas
-abriu                               estacion-de-cria-de-fauna-y-flora-autoctona-cerro-pan-de-azu  https://es.wikipedia.org/wiki/Estaci%C3%B3n_de_cr%C3%ADa_de_fauna_aut%C3%B3ctona_Cerro_Pan_de_Az%C3%BAcar
-abriu                               iglesia-san-carlos-borromeo  https://en.wikipedia.org/wiki/San_Carlos_Borromeo,_San_Carlos
-abriu                               quebrada-de-los-cuervos-2  https://en.wikivoyage.org/wiki/Treinta_y_Tres
 abriu                               faro-de-jose-ignacio  http://www.guiapuntadeleste.com
 recusada pelo site                  cerro-pan-de-azucar  http://www.piriapolisportal.com.uy/es/servicios/paseos-y-actividades/reserva-de-fauna-y-parque-cerro-pan-de-azucar  (o site pede uma verificação contra robôs)
 recusada pelo site                  estacion-de-cria-de-fauna-y-flora-autoctona-cerro-pan-de-azu  http://www.piriapolisportal.com.uy/es/servicios/paseos-y-actividades/reserva-de-fauna-y-parque-cerro-pan-de-azucar  (o site pede uma verificação contra robôs)
+abriu                               estacion-de-cria-de-fauna-y-flora-autoctona-cerro-pan-de-azu  https://es.wikipedia.org/wiki/Estaci%C3%B3n_de_cr%C3%ADa_de_fauna_aut%C3%B3ctona_Cerro_Pan_de_Az%C3%BAcar
+abriu                               iglesia-san-carlos-borromeo  https://en.wikipedia.org/wiki/San_Carlos_Borromeo,_San_Carlos
+abriu                               quebrada-de-los-cuervos-2  https://en.wikivoyage.org/wiki/Treinta_y_Tres
 abriu                               castelo-de-piria  https://pt.wikipedia.org/wiki/Castelo_de_Piria
 abriu                               iglesia-de-cristo-obrero-y-nuestra-senora-de-lourdes  https://en.wikipedia.org/wiki/Iglesia_de_Cristo_Obrero_y_Nuestra_Se%C3%B1ora_de_Lourdes
 abriu                               castelo-de-piria  https://es.wikipedia.org/wiki/Castillo_de_Piria
-abriu                               cerro-san-antonio-2  https://pt.wikipedia.org/wiki/Cerro_San_Antonio
 abriu                               castelo-de-piria  https://www.piriapolisportal.com.uy/es/servicios/paseos-y-actividades/castillo-piria?mobile=on
-abriu                               cerro-del-toro  https://es.wikipedia.org/wiki/Cerro_del_Toro
+abriu                               cerro-san-antonio-2  https://pt.wikipedia.org/wiki/Cerro_San_Antonio
 abriu                               laguna-de-rocha-3  https://en.wikipedia.org/wiki/Laguna_de_Rocha
+abriu                               cerro-del-toro  https://es.wikipedia.org/wiki/Cerro_del_Toro
+abriu                               iglesia-de-cristo-obrero-y-nuestra-senora-de-lourdes  https://pt.wikipedia.org/wiki/Iglesia_de_Cristo_Obrero_y_Nuestra_Se%C3%B1ora_de_Lourdes
 abriu                               cerro-san-antonio-2  http://www.panoramio.com/photo/531430
 não existe ou site fora do ar       teatro-25-de-mayo  http://teatro25demayo.com/  (o endereço do site não foi encontrado)
-abriu                               iglesia-de-cristo-obrero-y-nuestra-senora-de-lourdes  https://pt.wikipedia.org/wiki/Iglesia_de_Cristo_Obrero_y_Nuestra_Se%C3%B1ora_de_Lourdes
 abriu                               punta-del-diablo  https://it.wikivoyage.org/wiki/Montevideo
 abriu                               faro-cabo-santa-maria  http://turismorocha.gub.uy/en/attractions/lighthouses/cabo-santa-maria-lighthouse-in-la-paloma-rocha-uruguay-visiting-hours-and-cost
 abriu                               fortaleza-de-santa-teresa-2  https://fr.wikivoyage.org/wiki/Punta_del_Diablo
 abriu                               parque-nacional-de-santa-teresa  https://fr.wikivoyage.org/wiki/Punta_del_Diablo
-abriu                               faro-cabo-santa-maria  https://en.wikipedia.org/wiki/Cabo_Santa_Mar%C3%ADa_Lighthouse
 abriu                               cerro-san-antonio-2  https://es.wikipedia.org/wiki/Cerro_San_Antonio
+abriu                               faro-cabo-santa-maria  https://en.wikipedia.org/wiki/Cabo_Santa_Mar%C3%ADa_Lighthouse
 abriu                               faro-de-cabo-polonio  http://turismorocha.gub.uy/atractivos/faros/faro-de-cabo-polonio
 não existe ou site fora do ar       cerro-arequita  http://www.complejoarequita.com/index.htm {{dead link|December 2020}}  (o endereço do site não foi encontrado)
 abriu                               parque-nacional-de-santa-teresa  http://serviciodeparquesdelejercito.com.uy
 não existe ou site fora do ar       parque-salus  http://www.salus.com.uy/reservasalus/  (o site respondeu com erro 404)
 abriu                               castillo-pittamiglio-2  https://es.wikipedia.org/wiki/Castillo_Pittamiglio_(Las_Flores)
 abriu                               faro-de-cabo-polonio  https://en.wikipedia.org/wiki/Cabo_Polonio_Lighthouse
-abriu                               cerro-de-las-animas  https://es.wikipedia.org/wiki/Cerro_de_las_%C3%81nimas
 abriu                               punta-del-diablo  https://en.wikipedia.org/wiki/Punta_del_Diablo
+abriu                               cerro-de-las-animas  https://es.wikipedia.org/wiki/Cerro_de_las_%C3%81nimas
 abriu                               fortaleza-de-santa-teresa-2  https://en.wikipedia.org/wiki/Fortaleza_de_Santa_Teresa
 abriu                               el-aguila  https://es.wikipedia.org/wiki/El_%C3%81guila_(Villa_Argentina)
 abriu                               parque-nacional-de-santa-teresa  https://en.wikipedia.org/wiki/Santa_Teresa_National_Park
 abriu                               teatro-25-de-mayo  https://es.wikipedia.org/wiki/Teatro_25_de_Mayo
-abriu                               laguna-de-rocha-3  https://es.wikipedia.org/wiki/Laguna_de_Rocha_(Uruguay)
 abriu                               forte-de-sao-miguel  https://en.wikipedia.org/wiki/Fuerte_San_Miguel_(Uruguay)
-abriu                               cerro-arequita  https://en.wikipedia.org/wiki/Cerro_Arequita
+abriu                               laguna-de-rocha-3  https://es.wikipedia.org/wiki/Laguna_de_Rocha_(Uruguay)
 abriu                               faro-cabo-santa-maria  https://es.wikipedia.org/wiki/Faro_de_Cabo_de_Santa_Mar%C3%ADa_(Uruguay)
+abriu                               cerro-arequita  https://en.wikipedia.org/wiki/Cerro_Arequita
 abriu                               salto-del-penitente  https://en.wikipedia.org/wiki/Salto_del_Penitente
 abriu                               parque-nacional-cabo-polonio  https://es.wikipedia.org/wiki/Parque_nacional_Cabo_Polonio
-abriu                               faro-de-cabo-polonio  https://es.wikipedia.org/wiki/Faro_de_Cabo_Polonio
 abriu                               concatedral-nuestra-senora-de-la-inmaculada-concepcion  https://en.wikipedia.org/wiki/Cathedral_of_Minas
-abriu                               cerro-verdun  https://en.wikipedia.org/wiki/Cerro_del_Verd%C3%BAn
+abriu                               faro-de-cabo-polonio  https://es.wikipedia.org/wiki/Faro_de_Cabo_Polonio
 abriu                               punta-del-diablo  https://es.wikipedia.org/wiki/Punta_del_Diablo
+abriu                               cerro-verdun  https://en.wikipedia.org/wiki/Cerro_del_Verd%C3%BAn
 abriu                               fortaleza-de-santa-teresa-2  https://es.wikipedia.org/wiki/Fortaleza_de_Santa_Teresa
 abriu                               quebrada-de-los-cuervos-2  https://en.wikipedia.org/wiki/Quebrada_de_los_Cuervos
 abriu                               parque-nacional-de-santa-teresa  https://es.wikipedia.org/wiki/Parque_nacional_de_Santa_Teresa
