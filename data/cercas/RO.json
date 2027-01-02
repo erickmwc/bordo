@@ -1,0 +1,813 @@
+{
+  "pais": "RO",
+  "versao": "2026-12-16.0",
+  "credito": "© colaboradores do OpenStreetMap, ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+  "ajustes": {},
+  "liberados": {},
+  "nomeNoMapa": {},
+  "regioes": {
+    "bucareste": {
+      "vaoKm": 5,
+      "inteira": [44.3342, 25.9667, 44.5414, 26.2256],
+      "cidades": {
+        "București": {
+          "caixas": [
+            [44.3342, 25.9667, 44.5414, 26.2256]
+          ],
+          "margemKm": 5,
+          "divisao": "București"
+        }
+      },
+      "semCerca": []
+    },
+    "brasov": {
+      "vaoKm": 5,
+      "inteira": [45.3811, 24.6392, 46.1905, 26.1047],
+      "cidades": {
+        "Brașov": {
+          "caixas": [
+            [45.4996, 25.5036, 45.7523, 25.6889]
+          ],
+          "margemKm": 5,
+          "divisao": "Brașov"
+        }
+      },
+      "semCerca": []
+    },
+    "sibiu": {
+      "vaoKm": 5,
+      "inteira": [45.4933, 23.5887, 46.2841, 24.9651],
+      "cidades": {
+        "Sibiu": {
+          "caixas": [
+            [45.6339, 23.9219, 45.8571, 24.2446]
+          ],
+          "margemKm": 5,
+          "divisao": "Sibiu"
+        }
+      },
+      "semCerca": []
+    },
+    "cluj-napoca": {
+      "vaoKm": 5,
+      "inteira": [46.69, 23.4992, 46.8618, 23.7183],
+      "cidades": {
+        "Cluj-Napoca": {
+          "caixas": [
+            [46.69, 23.4992, 46.8618, 23.7183]
+          ],
+          "margemKm": 5,
+          "divisao": "Cluj"
+        }
+      },
+      "semCerca": []
+    },
+    "valaquia-e-carpatos": {
+      "vaoKm": 27.7,
+      "cidades": {
+        "Azuga (Sinaia)": {
+          "caixas": [
+            [45.4097, 25.5317, 45.5006, 25.7117]
+          ],
+          "margemKm": 5,
+          "divisao": "Prahova"
+        },
+        "Băile Herculane (Sinaia)": {
+          "caixas": [
+            [44.8312, 22.3838, 44.9733, 22.5165]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Caraș-Severin"
+        },
+        "Brăila (Sinaia)": {
+          "caixas": [
+            [45.231, 27.9085, 45.3135, 28.0229]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Brăila"
+        },
+        "Bușteni (Sinaia)": {
+          "caixas": [
+            [45.3678, 25.4526, 45.4704, 25.6236]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Prahova"
+        },
+        "Buzău (Sinaia)": {
+          "caixas": [
+            [45.0916, 26.7147, 45.1838, 26.9259]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Buzău"
+        },
+        "Călimănești (Sinaia)": {
+          "caixas": [
+            [45.2044, 24.1976, 45.3231, 24.3994]
+          ],
+          "margemKm": 5,
+          "repetido": true
+        },
+        "Comana (Sinaia)": {
+          "caixas": [
+            [45.8506, 25.1337, 45.9627, 25.4036],
+            [44.0814, 26.0549, 44.24, 26.2027]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "repetido": true
+        },
+        "Craiova (Sinaia)": {
+          "caixas": [
+            [44.2681, 23.7079, 44.3786, 23.9058]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Dolj"
+        },
+        "Curtea de Argeș (Sinaia)": {
+          "caixas": [
+            [45.0907, 24.5997, 45.18, 24.7407],
+            [45.104, 24.6322, 45.1801, 24.7013]
+          ],
+          "margemKm": 5,
+          "divisao": "Argeș"
+        },
+        "Drobeta-Turnu Severin (Sinaia)": {
+          "caixas": [
+            [44.6137, 22.4694, 44.7328, 22.7019]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Mehedinți"
+        },
+        "Giurgiu (Sinaia)": {
+          "caixas": [
+            [43.8591, 25.8811, 43.9361, 26.0339]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Giurgiu"
+        },
+        "Horezu (Sinaia)": {
+          "caixas": [
+            [45.1313, 23.9155, 45.3182, 24.0279],
+            [45.1476, 23.2895, 45.1556, 23.3011]
+          ],
+          "margemKm": 5,
+          "repetido": true
+        },
+        "Mogoșoaia (Sinaia)": {
+          "caixas": [
+            [44.4988, 25.9651, 44.5707, 26.0505]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Ilfov"
+        },
+        "Orșova (Sinaia)": {
+          "caixas": [
+            [44.6794, 22.3506, 44.7819, 22.4729]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "repetido": true
+        },
+        "Pitești (Sinaia)": {
+          "caixas": [
+            [44.8175, 24.7804, 44.8958, 24.9427]
+          ],
+          "margemKm": 5,
+          "divisao": "Argeș"
+        },
+        "Ploiești (Sinaia)": {
+          "caixas": [
+            [44.8961, 25.9179, 44.9684, 26.102]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Prahova"
+        },
+        "Predeal (Sinaia)": {
+          "caixas": [
+            [45.4589, 25.507, 45.6058, 25.7022]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Brașov"
+        },
+        "Râmnicu Vâlcea (Sinaia)": {
+          "caixas": [
+            [45.0093, 24.2597, 45.1403, 24.4503]
+          ],
+          "margemKm": 5,
+          "divisao": "Vâlcea"
+        },
+        "Sinaia": {
+          "caixas": [
+            [45.2964, 25.4677, 45.3886, 25.6277]
+          ],
+          "margemKm": 5,
+          "divisao": "Prahova"
+        },
+        "Slănic (Sinaia)": {
+          "caixas": [
+            [45.1929, 25.894, 45.2842, 25.9798],
+            [45.2227, 24.8768, 45.2381, 24.8945]
+          ],
+          "margemKm": 5,
+          "repetido": true
+        },
+        "Snagov (Sinaia)": {
+          "caixas": [
+            [44.6384, 26.0389, 44.7458, 26.2391]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Ilfov"
+        },
+        "Târgoviște (Sinaia)": {
+          "caixas": [
+            [44.8869, 25.3599, 44.951, 25.5329]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Dâmbovița"
+        },
+        "Târgu Jiu (Sinaia)": {
+          "caixas": [
+            [44.9884, 23.2013, 45.1053, 23.3821]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Gorj"
+        }
+      },
+      "semCerca": []
+    },
+    "transilvania-central-e-sul": {
+      "vaoKm": 30,
+      "cidades": {
+        "Alba Iulia (Sighișoara)": {
+          "caixas": [
+            [45.9957, 23.447, 46.1366, 23.6269]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Alba"
+        },
+        "Băile Tușnad (Sighișoara)": {
+          "caixas": [
+            [46.1209, 25.8501, 46.1601, 25.8735]
+          ],
+          "margemKm": 5,
+          "divisao": "Harghita"
+        },
+        "Biertan (Sighișoara)": {
+          "caixas": [
+            [46.0415, 24.4201, 46.1844, 24.6006]
+          ],
+          "margemKm": 5,
+          "divisao": "Sibiu"
+        },
+        "Bran (Sighișoara)": {
+          "caixas": [
+            [45.4202, 25.3331, 45.5592, 25.4561]
+          ],
+          "margemKm": 5,
+          "repetido": true
+        },
+        "Cârța (Sighișoara)": {
+          "caixas": [
+            [46.5122, 25.5901, 46.6165, 25.8376],
+            [45.756, 24.52, 45.8371, 24.6014]
+          ],
+          "margemKm": 5,
+          "repetido": true
+        },
+        "Deva (Sighișoara)": {
+          "caixas": [
+            [45.8014, 22.847, 45.9101, 22.9755]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Hunedoara"
+        },
+        "Făgăraș (Sighișoara)": {
+          "caixas": [
+            [45.7897, 24.9314, 45.8937, 25.0187]
+          ],
+          "margemKm": 5,
+          "divisao": "Brașov"
+        },
+        "Hărman (Sighișoara)": {
+          "caixas": [
+            [45.6614, 25.6495, 45.7738, 25.7543]
+          ],
+          "margemKm": 5,
+          "divisao": "Brașov"
+        },
+        "Hunedoara (Sighișoara)": {
+          "caixas": [
+            [45.7092, 22.7522, 45.8221, 22.976]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Hunedoara"
+        },
+        "Mediaș (Sighișoara)": {
+          "caixas": [
+            [46.0673, 24.3059, 46.2046, 24.3999]
+          ],
+          "margemKm": 5,
+          "divisao": "Sibiu"
+        },
+        "Miercurea Ciuc (Sighișoara)": {
+          "caixas": [
+            [46.2717, 25.6198, 46.4043, 25.9084]
+          ],
+          "margemKm": 5,
+          "divisao": "Harghita"
+        },
+        "Praid (Sighișoara)": {
+          "caixas": [
+            [46.4973, 25.0689, 46.675, 25.3368]
+          ],
+          "margemKm": 5,
+          "divisao": "Harghita"
+        },
+        "Prejmer (Sighișoara)": {
+          "caixas": [
+            [45.6695, 25.7232, 45.7646, 25.8332]
+          ],
+          "margemKm": 5,
+          "divisao": "Brașov"
+        },
+        "Râșnov (Sighișoara)": {
+          "caixas": [
+            [45.4471, 25.3906, 45.666, 25.5694]
+          ],
+          "margemKm": 5,
+          "divisao": "Brașov"
+        },
+        "Rupea (Sighișoara)": {
+          "caixas": [
+            [46.0003, 25.1021, 46.1093, 25.2797]
+          ],
+          "margemKm": 5,
+          "divisao": "Brașov"
+        },
+        "Saschiz (Sighișoara)": {
+          "caixas": [
+            [46.1089, 24.9009, 46.2359, 25.0793]
+          ],
+          "margemKm": 5,
+          "divisao": "Mureș"
+        },
+        "Sebeș (Sighișoara)": {
+          "caixas": [
+            [45.8873, 23.4968, 46.0248, 23.6573]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "repetido": true
+        },
+        "Sighișoara": {
+          "caixas": [
+            [46.1556, 24.713, 46.2995, 24.8432]
+          ],
+          "margemKm": 5,
+          "divisao": "Mureș"
+        },
+        "Sovata (Sighișoara)": {
+          "caixas": [
+            [46.57, 24.9938, 46.6969, 25.2506]
+          ],
+          "margemKm": 5,
+          "divisao": "Mureș"
+        },
+        "Târgu Mureș (Sighișoara)": {
+          "caixas": [
+            [46.5, 24.4919, 46.5962, 24.6269]
+          ],
+          "margemKm": 5,
+          "divisao": "Mureș"
+        },
+        "Turda (Sighișoara)": {
+          "caixas": [
+            [46.5191, 23.7178, 46.649, 23.8861]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "repetido": true,
+          "divisao": "Cluj"
+        },
+        "Viscri (Sighișoara)": {
+          "caixas": [
+            [46.0567, 25.0974, 46.0567, 25.0974]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Brașov"
+        }
+      },
+      "semCerca": []
+    },
+    "maramures-e-norte": {
+      "vaoKm": 13.1,
+      "cidades": {
+        "Baia Mare (Sighetu Marmației)": {
+          "caixas": [
+            [47.6227, 23.482, 47.8588, 23.7116]
+          ],
+          "margemKm": 5,
+          "divisao": "Maramureș"
+        },
+        "Bârsana (Sighetu Marmației)": {
+          "caixas": [
+            [47.7656, 23.9943, 47.8603, 24.1516]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Maramureș"
+        },
+        "Bistrița (Sighetu Marmației)": {
+          "caixas": [
+            [47.0505, 24.3865, 47.2285, 24.6518]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "repetido": true
+        },
+        "Borșa (Sighetu Marmației)": {
+          "caixas": [
+            [47.5666, 24.6043, 47.7307, 25.0564],
+            [46.8824, 23.5504, 46.9561, 23.734]
+          ],
+          "margemKm": 5,
+          "repetido": true
+        },
+        "Botiza (Sighetu Marmației)": {
+          "caixas": [
+            [47.5946, 24.0268, 47.6942, 24.183]
+          ],
+          "margemKm": 5,
+          "divisao": "Maramureș"
+        },
+        "Colibița (Sighetu Marmației)": {
+          "caixas": [
+            [47.1709, 24.8876, 47.1709, 24.8876]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "isolada": true,
+          "divisao": "Bistrița-Năsăud"
+        },
+        "Ieud (Sighetu Marmației)": {
+          "caixas": [
+            [47.5724, 24.1442, 47.7035, 24.2624]
+          ],
+          "margemKm": 5,
+          "divisao": "Maramureș"
+        },
+        "Săpânța (Sighetu Marmației)": {
+          "caixas": [
+            [47.8378, 23.5625, 47.9954, 23.7598]
+          ],
+          "margemKm": 5,
+          "divisao": "Maramureș"
+        },
+        "Satu Mare (Sighetu Marmației)": {
+          "caixas": [
+            [47.6978, 22.756, 47.8946, 22.9768],
+            [47.7991, 25.9603, 47.8585, 26.0501]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "repetido": true
+        },
+        "Sighetu Marmației": {
+          "caixas": [
+            [47.8424, 23.7268, 47.9522, 23.9746]
+          ],
+          "margemKm": 5,
+          "divisao": "Maramureș"
+        },
+        "Vișeu de Sus (Sighetu Marmației)": {
+          "caixas": [
+            [47.6589, 24.3756, 47.8653, 24.8878]
+          ],
+          "margemKm": 5,
+          "divisao": "Maramureș"
+        }
+      },
+      "semCerca": []
+    },
+    "banato-e-crisana": {
+      "vaoKm": 20.5,
+      "cidades": {
+        "Arad (Timișoara)": {
+          "caixas": [
+            [46.0448, 21.1514, 46.2618, 21.4147]
+          ],
+          "margemKm": 5,
+          "divisao": "Arad"
+        },
+        "Băile Felix (Timișoara)": {
+          "caixas": [
+            [46.9896, 21.9813, 46.9896, 21.9813]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Bihor"
+        },
+        "Ciucea (Timișoara)": {
+          "caixas": [
+            [46.8931, 22.7746, 46.9952, 22.8995]
+          ],
+          "margemKm": 5,
+          "divisao": "Cluj"
+        },
+        "Oradea (Timișoara)": {
+          "caixas": [
+            [47.007, 21.8428, 47.1421, 22.0323]
+          ],
+          "margemKm": 5,
+          "divisao": "Bihor"
+        },
+        "Reșița (Timișoara)": {
+          "caixas": [
+            [45.2099, 21.7997, 45.3879, 22.1127]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Caraș-Severin"
+        },
+        "Timișoara": {
+          "caixas": [
+            [45.6838, 21.1117, 45.8342, 21.3272]
+          ],
+          "margemKm": 5,
+          "divisao": "Timiș"
+        },
+        "Vadu Crișului (Timișoara)": {
+          "caixas": [
+            [46.8839, 22.3715, 47.0225, 22.5669]
+          ],
+          "margemKm": 5,
+          "divisao": "Bihor"
+        }
+      },
+      "semCerca": []
+    },
+    "bucovina-e-moldavia": {
+      "vaoKm": 26.5,
+      "cidades": {
+        "Agapia (Suceava)": {
+          "caixas": [
+            [47.1265, 26.1728, 47.1949, 26.3643]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Neamț"
+        },
+        "Arbore (Suceava)": {
+          "caixas": [
+            [47.7028, 25.7803, 47.7825, 26.0297]
+          ],
+          "margemKm": 5,
+          "divisao": "Suceava"
+        },
+        "Bacău (Suceava)": {
+          "caixas": [
+            [46.5057, 26.863, 46.6215, 26.9547]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Bacău"
+        },
+        "Bicaz (Suceava)": {
+          "caixas": [
+            [46.8772, 25.9425, 47.0255, 26.1529]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "repetido": true,
+          "divisao": "Neamț"
+        },
+        "Botoșani (Suceava)": {
+          "caixas": [
+            [47.7037, 26.6106, 47.8029, 26.7415]
+          ],
+          "margemKm": 5,
+          "divisao": "Botoșani"
+        },
+        "Câmpulung Moldovenesc (Suceava)": {
+          "caixas": [
+            [47.4038, 25.4919, 47.5834, 25.6852]
+          ],
+          "margemKm": 5,
+          "divisao": "Suceava"
+        },
+        "Ciocănești (Suceava)": {
+          "caixas": [
+            [47.4409, 25.1141, 47.5499, 25.3376]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Suceava"
+        },
+        "Galați (Suceava)": {
+          "caixas": [
+            [45.3905, 27.9434, 45.6104, 28.2087]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "repetido": true
+        },
+        "Gura Humorului (Suceava)": {
+          "caixas": [
+            [47.4529, 25.8231, 47.5825, 25.9501]
+          ],
+          "margemKm": 5,
+          "divisao": "Suceava"
+        },
+        "Iași (Suceava)": {
+          "caixas": [
+            [47.0848, 27.4766, 47.2279, 27.6921]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "repetido": true
+        },
+        "Moldovița (Suceava)": {
+          "caixas": [
+            [47.6277, 25.2938, 47.8211, 25.6202]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Suceava"
+        },
+        "Piatra Neamț (Suceava)": {
+          "caixas": [
+            [46.8618, 26.2984, 46.9797, 26.4477]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Neamț"
+        },
+        "Putna (Suceava)": {
+          "caixas": [
+            [47.7768, 25.4947, 47.9195, 25.6728]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Suceava"
+        },
+        "Rădăuți (Suceava)": {
+          "caixas": [
+            [47.8176, 25.8817, 47.8767, 25.9831]
+          ],
+          "margemKm": 5,
+          "divisao": "Suceava"
+        },
+        "Suceava": {
+          "caixas": [
+            [47.6086, 26.2052, 47.7194, 26.3188]
+          ],
+          "margemKm": 5,
+          "divisao": "Suceava"
+        },
+        "Sucevița (Suceava)": {
+          "caixas": [
+            [47.7043, 25.6013, 47.8355, 25.7693]
+          ],
+          "margemKm": 5,
+          "divisao": "Suceava"
+        },
+        "Târgu Neamț (Suceava)": {
+          "caixas": [
+            [47.1721, 26.2948, 47.2362, 26.4471]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Neamț"
+        },
+        "Văratec (Suceava)": {
+          "caixas": [
+            [47.6406, 26.4023, 47.6406, 26.4023]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "repetido": true,
+          "divisao": "Suceava"
+        },
+        "Voroneț (Suceava)": {
+          "caixas": [
+            [47.532, 25.8644, 47.532, 25.8644]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Suceava"
+        }
+      },
+      "semCerca": []
+    },
+    "dobruja-e-delta-do-danubio": {
+      "vaoKm": 18.7,
+      "cidades": {
+        "Adamclisi (Constanța)": {
+          "caixas": [
+            [44.0315, 27.8646, 44.1924, 28.0375]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Constanța"
+        },
+        "Constanța": {
+          "caixas": [
+            [44.0842, 28.5091, 44.2728, 28.7136]
+          ],
+          "margemKm": 5,
+          "divisao": "Constanța"
+        },
+        "Crișan (Constanța)": {
+          "caixas": [
+            [44.9458, 29.2221, 45.2535, 29.5098]
+          ],
+          "margemKm": 5,
+          "repetido": true
+        },
+        "Enisala (Constanța)": {
+          "caixas": [
+            [44.874, 28.8009, 44.8855, 28.8261]
+          ],
+          "margemKm": 5,
+          "divisao": "Tulcea"
+        },
+        "Jurilovca (Constanța)": {
+          "caixas": [
+            [44.659, 28.7802, 44.8686, 29.0289]
+          ],
+          "margemKm": 5,
+          "divisao": "Tulcea"
+        },
+        "Măcin (Constanța)": {
+          "caixas": [
+            [45.2054, 28.05, 45.2881, 28.2178]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Tulcea"
+        },
+        "Mamaia (Constanța)": {
+          "caixas": [
+            [44.2166, 28.6163, 44.2728, 28.6414]
+          ],
+          "margemKm": 5,
+          "divisao": "Constanța"
+        },
+        "Mangalia (Constanța)": {
+          "caixas": [
+            [43.795, 28.4983, 43.9004, 28.6177]
+          ],
+          "margemKm": 5,
+          "divisao": "Constanța"
+        },
+        "Murighiol (Constanța)": {
+          "caixas": [
+            [44.7101, 28.979, 45.1453, 29.3427]
+          ],
+          "margemKm": 5,
+          "divisao": "Tulcea"
+        },
+        "Sulina (Constanța)": {
+          "caixas": [
+            [45.0397, 29.3941, 45.2384, 29.7684]
+          ],
+          "margemKm": 5,
+          "divisao": "Tulcea"
+        },
+        "Tulcea (Constanța)": {
+          "caixas": [
+            [45.0531, 28.6871, 45.2498, 28.913]
+          ],
+          "margemKm": 5,
+          "divisao": "Tulcea"
+        },
+        "Vama Veche (Constanța)": {
+          "caixas": [
+            [43.7525, 28.5722, 43.7525, 28.5722]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Constanța"
+        }
+      },
+      "semCerca": []
+    }
+  }
+}
