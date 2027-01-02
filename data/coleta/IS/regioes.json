@@ -1,0 +1,106 @@
+{
+ "pais": "IS",
+ "regioes": [
+  {
+   "regionId": "reykjavik",
+   "nome": "Reykjavík",
+   "cidadeBase": "Reykjavík",
+   "cidades": [
+    "Reykjavík"
+   ],
+   "porque": "capital: região só dela"
+  },
+  {
+   "regionId": "reykjanes-circulo-dourado",
+   "nome": "Península de Reykjanes e Círculo Dourado",
+   "cidadeBase": "Reykjavík",
+   "cidades": [
+    "Kópavogur",
+    "Hafnarfjörður",
+    "Garðabær",
+    "Mosfellsbær",
+    "Seltjarnarnes",
+    "Reykjanesbær",
+    "Keflavík",
+    "Grindavík",
+    "Sandgerði",
+    "Vogar",
+    "Þorlákshöfn",
+    "Hveragerði",
+    "Selfoss",
+    "Laugarvatn",
+    "Flúðir",
+    "Reykholt",
+    "Þingvellir",
+    "Akranes"
+   ],
+   "porque": "arredores da capital e bate-voltas, na mesma viagem"
+  },
+  {
+   "regionId": "sul",
+   "nome": "Costa Sul, Terras Altas e Ilhas Vestmann",
+   "cidadeBase": "Vík í Mýrdal",
+   "cidades": [
+    "Hella",
+    "Hvolsvöllur",
+    "Vík í Mýrdal",
+    "Skógar",
+    "Kirkjubæjarklaustur",
+    "Skaftafell",
+    "Höfn",
+    "Vestmannaeyjar",
+    "Landmannalaugar"
+   ],
+   "porque": "costa sul até Höfn, uma mesma viagem"
+  },
+  {
+   "regionId": "oeste-fiordes",
+   "nome": "Oeste, Snæfellsnes e Fiordes do Oeste",
+   "cidadeBase": "Stykkishólmur",
+   "cidades": [
+    "Borgarnes",
+    "Reykholt",
+    "Húsafell",
+    "Stykkishólmur",
+    "Grundarfjörður",
+    "Ólafsvík",
+    "Hellissandur",
+    "Arnarstapi",
+    "Búðardalur",
+    "Hólmavík",
+    "Ísafjörður",
+    "Patreksfjörður",
+    "Bíldudalur",
+    "Þingeyri",
+    "Súðavík"
+   ],
+   "porque": "cidades pequenas ligadas por estrada e balsa"
+  },
+  {
+   "regionId": "norte-leste",
+   "nome": "Norte e Leste",
+   "cidadeBase": "Akureyri",
+   "cidades": [
+    "Akureyri",
+    "Húsavík",
+    "Reykjahlíð",
+    "Dalvík",
+    "Siglufjörður",
+    "Sauðárkrókur",
+    "Blönduós",
+    "Hvammstangi",
+    "Kópasker",
+    "Raufarhöfn",
+    "Þórshöfn",
+    "Vopnafjörður",
+    "Egilsstaðir",
+    "Seyðisfjörður",
+    "Borgarfjörður eystri",
+    "Neskaupstaður",
+    "Fáskrúðsfjörður",
+    "Djúpivogur"
+   ],
+   "porque": "onde não há cidade grande, juntar"
+  }
+ ]
+}
