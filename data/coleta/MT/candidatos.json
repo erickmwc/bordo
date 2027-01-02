@@ -4066,6 +4066,124 @@
       "outrosNomes": [
         "Bejn il-Kmiemen Blue Lagoon"
       ]
+    },
+    {
+      "slug": "senglea",
+      "name": "Senglea",
+      "localName": "Senglea",
+      "regionId": "valeta-e-arredores",
+      "city": "Senglea",
+      "baseCity": "Valletta",
+      "nivel": "se sobrar tempo",
+      "category": "village",
+      "porQueEntra": "Outra das Três Cidades, com vista para Valeta.",
+      "lat": 35.887778,
+      "lng": 14.516944,
+      "posicaoFonte": "https://en.wikipedia.org/wiki/Senglea",
+      "wikipediaTitle": "Senglea",
+      "wikipediaLang": "en",
+      "paginas": [
+        {
+          "url": "https://www.visitmalta.com/en/a/info/senglea/",
+          "tipo": "oficial"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Senglea",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Three_Cities",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "openstreetmap",
+          "nome": "Senglea",
+          "lat": 35.887173,
+          "lng": 14.517306,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "town",
+          "id": "node/130931427",
+          "distanciasM": [0, 75, 517, 278, 174, 94]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Senglea",
+          "lat": 35.887778,
+          "lng": 14.516944,
+          "semelhanca": 1,
+          "id": "Q846593",
+          "nomeIgual": true,
+          "distanciasM": [75, 0, 445, 203, 249, 91]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Senglea Point",
+          "lat": 35.890799,
+          "lng": 14.513705,
+          "semelhanca": 0.56,
+          "sites": [],
+          "localidade": "Valletta",
+          "pais": "MT",
+          "categoria": "geographic_entities",
+          "id": "9115c605-a978-46b5-ab24-9937e66266c1",
+          "nomeIgual": false,
+          "distanciasM": [517, 445, 0, 262, 691, 505]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Senglea Suites",
+          "lat": 35.889481,
+          "lng": 14.516118,
+          "semelhanca": 0.54,
+          "sites": [
+            "https://www.booking.com/hotel/mt/senglea-suites.en-gb.html"
+          ],
+          "localidade": "Valletta",
+          "pais": "MT",
+          "categoria": "lodging",
+          "id": "628e0905-877a-4334-b95a-3a5af3732bfb",
+          "nomeIgual": false,
+          "distanciasM": [278, 203, 262, 0, 450, 247]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Parrocca Senglea",
+          "lat": 35.885868,
+          "lng": 14.518379,
+          "semelhanca": 0.54,
+          "sites": [
+            "http://www.sengleaparish.org/"
+          ],
+          "localidade": "Birgu",
+          "pais": "MT",
+          "categoria": "religious_organization",
+          "id": "776b6a2e-4099-450c-9d59-d5def9cddead",
+          "nomeIgual": false,
+          "distanciasM": [174, 249, 691, 450, 0, 222]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Senglea Waterfront",
+          "lat": 35.887836,
+          "lng": 14.517953,
+          "semelhanca": 0.51,
+          "sites": [],
+          "localidade": "Birgu",
+          "pais": "MT",
+          "categoria": "sport_or_fitness_facility",
+          "id": "3ab13c6d-3fe7-491a-9058-3c6ab656ba47",
+          "nomeIgual": false,
+          "distanciasM": [94, 91, 505, 247, 222, 0]
+        }
+      ],
+      "posicaoConfirmada": true,
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "openstreetmap e wikipedia:en concordam, a 75 m"
+      ]
     }
   ],
   "creditoDoOpenStreetMap": "© colaboradores do OpenStreetMap, ODbL 1.0 (https://www.openstreetmap.org/copyright)"

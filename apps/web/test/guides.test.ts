@@ -1,6 +1,13 @@
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { canAutoSuggest, checkOpeningForDate, classifyPlaceThemes } from '@bordo/core';
+import {
+  canAutoSuggest,
+  checkOpeningForDate,
+  classifyPlaceThemes,
+  DEFAULT_TRAVELER_PREFERENCES,
+  preferencesToScoringProfile,
+  scorePlaceForTraveler,
+} from '@bordo/core';
 import type { TFunction } from 'i18next';
 import { describe, expect, it } from 'vitest';
 import { timeZoneOf } from '@/features/reservations/reservationTimeZones';
@@ -395,5 +402,18 @@ describe('Cidade da viagem no guia', () => {
     expect(guideCityFor(madrid, places)).toBeNull();
     expect(guideCityFor(vienna, places)).toBeNull();
     expect(guideCityFor({ ...madrid, countryCode: 'HU' }, places)).toBeNull();
+  });
+});
+
+describe('Ordem da Argentina sem gosto marcado', () => {
+  it('começa pelos imperdíveis, não por um prédio', () => {
+    const profile = preferencesToScoringProfile(DEFAULT_TRAVELER_PREFERENCES, null);
+    const order = load('AR')
+      .places.map((p) => ({ slug: p.slug, total: scorePlaceForTraveler(p, profile).total }))
+      .sort((a, b) => b.total - a.total)
+      .map((p) => p.slug);
+    expect(order.slice(0, 8)).toContain('glaciar-perito-moreno');
+    expect(order.slice(0, 8)).toContain('garganta-do-diabo');
+    expect(order.indexOf('buenos-aires-edificio-kavanagh')).toBeGreaterThan(100);
   });
 });

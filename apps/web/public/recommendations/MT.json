@@ -2,7 +2,7 @@
   "schemaVersion": "bordo-country-master-v2",
   "countryCode": "MT",
   "countryName": "Malta",
-  "generatedAt": "2027-01-02T01:37:26.562Z",
+  "generatedAt": "2027-01-02T01:46:52.299Z",
   "attributions": {
     "wikidata": "Wikidata (CC0 1.0)",
     "wikipedia": "Wikipedia (CC BY-SA 4.0)",
@@ -2501,6 +2501,97 @@
         "pairWellWithSlugs": []
       },
       "mapsArea": "Gozo"
+    },
+    {
+      "wikidataId": "senglea",
+      "slug": "senglea",
+      "wikidata": "Q846593",
+      "name": "Senglea",
+      "localName": "Senglea",
+      "city": "Senglea",
+      "baseCity": "Valletta",
+      "countryCode": "MT",
+      "regionId": "valeta-e-arredores",
+      "regionName": "Valeta e arredores",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0,
+      "estimatedTravelMinutesFromBase": 0,
+      "category": "village",
+      "lat": 35.887778,
+      "lng": 14.516944,
+      "address": "",
+      "sitelinks": 35,
+      "isUnesco": false,
+      "fameScore": 68,
+      "fameTier": "city_highlight",
+      "summary": "Cidade murada estreita, em frente a Birgu, boa para ver Valeta do outro lado da água.",
+      "summaryLang": "pt",
+      "practicalTips": "",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Senglea",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Blick_von_der_Saluting_Battery_auf_Vittoriosa_und_Senglea._-_panoramio.jpg/960px-Blick_von_der_Saluting_Battery_auf_Vittoriosa_und_Senglea._-_panoramio.jpg",
+      "photoAuthor": "Martin Furtschegger",
+      "photoLicense": "CC BY 3.0",
+      "scores": {
+        "historyAndCulture": 7,
+        "museums": 0,
+        "panoramicsAndPhoto": 9,
+        "natureAndOutdoors": 2,
+        "architectureAndTowns": 8,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 6,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          3,
+          4,
+          5,
+          10,
+          11
+        ],
+        "okMonths": [
+          1,
+          2,
+          6,
+          7,
+          8,
+          9,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "travelerFit": {
+        "solo": 7,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 4,
+        "budgetTier": "medium",
+        "physicalEffort": 3,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 60,
+        "tripBlock": "short",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "",
+        "pairWellWithSlugs": []
+      }
     },
     {
       "wikidataId": "catacumbas-de-sao-paulo",

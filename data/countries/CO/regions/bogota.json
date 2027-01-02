@@ -34,7 +34,7 @@
         "adventureAndSports": 1,
         "relaxAndSlow": 4,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 9,
+        "iconicMustSee": 8,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -99,6 +99,104 @@
       "verification": "com_fonte"
     },
     {
+      "slug": "la-candelaria",
+      "name": "La Candelaria",
+      "localName": "La Candelaria",
+      "regionId": "bogota",
+      "city": "Bogotá",
+      "baseCity": "Bogotá",
+      "isOutsideBaseCity": false,
+      "category": "village",
+      "isUnesco": false,
+      "lat": 4.591722,
+      "lng": -74.074131,
+      "address": "",
+      "wikipediaTitle": "La Candelaria, Bogotá",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "La Candelaria",
+      "gem": null,
+      "summary": "É o bairro histórico central de Bogotá, que reúne arquitetura colonial espanhola, barroca e art déco, além de universidades, bibliotecas e museus. Concentra igrejas históricas como a Catedral Primacial, a Capilla del Sagrario, Santa Clara, Nuestra Señora del Carmen, San Ignacio e San Agustín.",
+      "practicalTips": "Para quem gosta de caminhar por ruas históricas, museus e arquitetura colonial.",
+      "scores": {
+        "historyAndCulture": 6,
+        "museums": 0,
+        "panoramicsAndPhoto": 5,
+        "natureAndOutdoors": 1,
+        "architectureAndTowns": 7,
+        "foodAndCoffee": 1,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 4,
+        "nightlifeAndVibe": 2,
+        "iconicMustSee": 9,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          7,
+          8,
+          12
+        ],
+        "okMonths": [
+          3,
+          4,
+          5,
+          6,
+          9,
+          10,
+          11
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 8,
+        "couple": 8,
+        "familyKids": 7,
+        "seniors": 7,
+        "budgetTier": "medium",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "walk",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 60,
+        "tripBlock": "medium",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": null,
+        "currency": "COP",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "",
+        "pairWellWithSlugs": [
+          "plaza-de-bolivar",
+          "chorro-de-quevedo",
+          "museu-botero"
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/La_Candelaria,_Bogot%C3%A1"
+      ],
+      "checkedAt": "2027-01-01",
+      "verification": "com_fonte",
+      "area": {
+        "tipo": "bairro",
+        "rua": "Arquitetura colonial, barroca e art déco",
+        "historia": "Centro antigo de Bogotá, com as igrejas históricas",
+        "fama": "16 idiomas na Wikipédia, 3 guias do Wikivoyage"
+      }
+    },
+    {
       "slug": "chorro-de-quevedo",
       "name": "Chorro de Quevedo",
       "localName": "Chorro de Quevedo",
@@ -127,7 +225,7 @@
         "adventureAndSports": 1,
         "relaxAndSlow": 4,
         "nightlifeAndVibe": 7,
-        "iconicMustSee": 9,
+        "iconicMustSee": 7,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -218,7 +316,7 @@
         "adventureAndSports": 1,
         "relaxAndSlow": 4,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 9,
+        "iconicMustSee": 6,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -768,7 +866,7 @@
         "adventureAndSports": 1,
         "relaxAndSlow": 4,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 7,
+        "iconicMustSee": 4,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -1105,6 +1203,105 @@
       "verification": "com_fonte"
     },
     {
+      "slug": "usaquen",
+      "name": "Usaquén",
+      "localName": "Usaquén",
+      "regionId": "bogota",
+      "city": "Bogotá",
+      "baseCity": "Bogotá",
+      "isOutsideBaseCity": false,
+      "category": "village",
+      "isUnesco": false,
+      "lat": 4.695167,
+      "lng": -74.031,
+      "address": "",
+      "wikipediaTitle": "Usaquén",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Usaquén",
+      "gem": null,
+      "summary": "Antigo povoado na savana de Bogotá onde os espanhóis chegaram em 1537, foi refundado como município em 1846 antes de ser integrado à capital. O núcleo colonial preserva a igreja de Santa Bárbara (1665), a antiga fazenda de mesmo nome e o tradicional mercado de pulgas.",
+      "practicalTips": "Para quem busca um passeio tranquilo no norte de Bogotá, especialmente aos domingos.",
+      "scores": {
+        "historyAndCulture": 6,
+        "museums": 0,
+        "panoramicsAndPhoto": 5,
+        "natureAndOutdoors": 1,
+        "architectureAndTowns": 7,
+        "foodAndCoffee": 5,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 4,
+        "nightlifeAndVibe": 2,
+        "iconicMustSee": 6,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          7,
+          8,
+          12
+        ],
+        "okMonths": [
+          3,
+          4,
+          5,
+          6,
+          9,
+          10,
+          11
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 8,
+        "couple": 8,
+        "familyKids": 7,
+        "seniors": 7,
+        "budgetTier": "medium",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "walk",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 60,
+        "tripBlock": "medium",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": null,
+        "currency": "COP",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "",
+        "pairWellWithSlugs": [
+          "parque-de-la-93",
+          "museo-del-chico"
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Usaqu%C3%A9n",
+        "https://es.wikipedia.org/wiki/Usaqu%C3%A9n",
+        "https://bogota.gov.co/internacional/turismo-en-bogota-plaza-fundacional-de-usaquen-sabor-e-historia"
+      ],
+      "checkedAt": "2027-01-01",
+      "verification": "com_fonte",
+      "area": {
+        "tipo": "bairro",
+        "rua": "Núcleo colonial com mercado de pulgas",
+        "historia": "Povoado de antes de Bogotá crescer; igreja de 1665",
+        "fama": "13 idiomas na Wikipédia"
+      }
+    },
+    {
       "slug": "torres-del-parque",
       "name": "Torres del Parque",
       "localName": "Torres del Parque",
@@ -1225,7 +1422,7 @@
         "adventureAndSports": 1,
         "relaxAndSlow": 4,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 9,
+        "iconicMustSee": 10,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -1317,7 +1514,7 @@
         "adventureAndSports": 1,
         "relaxAndSlow": 4,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 9,
+        "iconicMustSee": 7,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -1592,7 +1789,7 @@
         "adventureAndSports": 1,
         "relaxAndSlow": 4,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 7,
+        "iconicMustSee": 5,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -1685,7 +1882,7 @@
         "adventureAndSports": 1,
         "relaxAndSlow": 4,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 7,
+        "iconicMustSee": 6,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -1869,7 +2066,7 @@
         "adventureAndSports": 1,
         "relaxAndSlow": 4,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 7,
+        "iconicMustSee": 6,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -1960,7 +2157,7 @@
         "adventureAndSports": 1,
         "relaxAndSlow": 4,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 5,
+        "iconicMustSee": 7,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -2050,7 +2247,7 @@
         "adventureAndSports": 1,
         "relaxAndSlow": 4,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 7,
+        "iconicMustSee": 5,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -2142,7 +2339,7 @@
         "adventureAndSports": 1,
         "relaxAndSlow": 4,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 5,
+        "iconicMustSee": 7,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -3138,7 +3335,7 @@
         "adventureAndSports": 1,
         "relaxAndSlow": 4,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 7,
+        "iconicMustSee": 4,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -3321,7 +3518,7 @@
         "adventureAndSports": 1,
         "relaxAndSlow": 4,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 7,
+        "iconicMustSee": 4,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -3412,7 +3609,7 @@
         "adventureAndSports": 1,
         "relaxAndSlow": 4,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 7,
+        "iconicMustSee": 4,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -3776,7 +3973,7 @@
         "adventureAndSports": 1,
         "relaxAndSlow": 4,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 7,
+        "iconicMustSee": 6,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -4413,7 +4610,7 @@
         "adventureAndSports": 1,
         "relaxAndSlow": 4,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 7,
+        "iconicMustSee": 4,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -5049,7 +5246,7 @@
         "adventureAndSports": 1,
         "relaxAndSlow": 4,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 7,
+        "iconicMustSee": 5,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -5139,7 +5336,7 @@
         "adventureAndSports": 1,
         "relaxAndSlow": 4,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 7,
+        "iconicMustSee": 6,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -5231,7 +5428,7 @@
         "adventureAndSports": 1,
         "relaxAndSlow": 4,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 9,
+        "iconicMustSee": 7,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -5323,7 +5520,7 @@
         "adventureAndSports": 1,
         "relaxAndSlow": 7,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 9,
+        "iconicMustSee": 5,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -5414,7 +5611,7 @@
         "adventureAndSports": 1,
         "relaxAndSlow": 7,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 7,
+        "iconicMustSee": 4,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -6137,7 +6334,7 @@
         "adventureAndSports": 1,
         "relaxAndSlow": 4,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 9,
+        "iconicMustSee": 7,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -6320,7 +6517,7 @@
         "adventureAndSports": 1,
         "relaxAndSlow": 4,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 7,
+        "iconicMustSee": 4,
         "hiddenGem": 0
       },
       "seasonality": {
@@ -6501,7 +6698,7 @@
         "adventureAndSports": 1,
         "relaxAndSlow": 4,
         "nightlifeAndVibe": 2,
-        "iconicMustSee": 7,
+        "iconicMustSee": 4,
         "hiddenGem": 0
       },
       "seasonality": {

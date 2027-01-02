@@ -93,7 +93,12 @@
       ],
       "checkedAt": "2026-12-30",
       "verification": "com_fonte",
-      "porqueEntra": "Centro barroco, Patrimônio Mundial"
+      "area": {
+        "tipo": "povoado",
+        "rua": "Centro barroco, Patrimônio Mundial",
+        "historia": "Erguida pelos Cavaleiros de São João",
+        "fama": "Patrimônio Mundial"
+      }
     },
     {
       "slug": "co-catedral-de-sao-joao",
@@ -977,7 +982,12 @@
       ],
       "checkedAt": "2026-12-30",
       "verification": "com_fonte",
-      "porqueEntra": "Primeira base dos Cavaleiros"
+      "area": {
+        "tipo": "povoado",
+        "rua": "Primeira base dos Cavaleiros",
+        "historia": "Primeira base dos Cavaleiros em Malta",
+        "fama": "45 idiomas na Wikipédia"
+      }
     },
     {
       "slug": "forte-de-santo-angelo",
@@ -1069,6 +1079,100 @@
       ],
       "checkedAt": "2026-12-30",
       "verification": "com_fonte"
+    },
+    {
+      "slug": "senglea",
+      "name": "Senglea",
+      "localName": "Senglea",
+      "regionId": "valeta-e-arredores",
+      "city": "Senglea",
+      "baseCity": "Valletta",
+      "isOutsideBaseCity": false,
+      "category": "village",
+      "isUnesco": false,
+      "lat": 35.887778,
+      "lng": 14.516944,
+      "address": "",
+      "wikipediaTitle": "Senglea",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Senglea Malta",
+      "gem": null,
+      "summary": "Cidade murada estreita, em frente a Birgu, boa para ver Valeta do outro lado da água.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 7,
+        "museums": 0,
+        "panoramicsAndPhoto": 9,
+        "natureAndOutdoors": 2,
+        "architectureAndTowns": 8,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 6,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          3,
+          4,
+          5,
+          10,
+          11
+        ],
+        "okMonths": [
+          1,
+          2,
+          6,
+          7,
+          8,
+          9,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 4,
+        "budgetTier": "medium",
+        "physicalEffort": 3,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 60,
+        "tripBlock": "short",
+        "bestTimeOfDay": [
+          "morning"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "",
+        "pairWellWithSlugs": []
+      },
+      "sources": [
+        "https://www.visitmalta.com/en/a/info/senglea/",
+        "https://en.wikipedia.org/wiki/Senglea",
+        "https://en.wikivoyage.org/wiki/Three_Cities"
+      ],
+      "checkedAt": "2026-12-30",
+      "verification": "com_fonte",
+      "area": {
+        "tipo": "povoado",
+        "rua": "Cidade murada estreita, com vista para Valeta",
+        "fama": "35 idiomas na Wikipédia"
+      }
     },
     {
       "slug": "museu-maritimo",

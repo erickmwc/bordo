@@ -5670,6 +5670,87 @@
       "paginas": [],
       "posicaoNota": "Overture e OpenStreetMap concordam a 11 m; as outras \"Luna\" ficam em outras cidades.",
       "paginasNota": "A casa não tem site próprio que se possa confirmar."
+    },
+    {
+      "slug": "tivat-gornja-lastva",
+      "name": "Gornja Lastva",
+      "localName": "Gornja Lastva",
+      "regionId": "baia-de-kotor",
+      "baseCity": "Kotor",
+      "category": "village",
+      "porQueEntra": "Aldeia de pedra a 300 m de altura, com igreja e lagar de azeite: natureza e silêncio perto de Tivat.",
+      "piloto": false,
+      "lat": 42.453417,
+      "lng": 18.707301,
+      "posicaoConfirmada": true,
+      "opcoesDePosicao": [
+        {
+          "origem": "overture:meta",
+          "nome": "Gornja Lastva",
+          "lat": 42.454063,
+          "lng": 18.707378,
+          "semelhanca": 1,
+          "sites": [],
+          "localidade": "Tivat",
+          "pais": "ME",
+          "categoria": "historic_site",
+          "id": "7e131832-c591-4860-a81a-e51d631fdbf0",
+          "nomeIgual": true,
+          "distanciasM": [0, 316, 1818, 72]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Gornja Lastva",
+          "lat": 42.452225,
+          "lng": 18.704444,
+          "semelhanca": 1,
+          "sites": [
+            "http://www.gornjalastva.org/"
+          ],
+          "localidade": null,
+          "pais": "ME",
+          "categoria": "farm",
+          "id": "f8edeb33-ac89-46ee-80bc-c63ca225bb5a",
+          "nomeIgual": true,
+          "distanciasM": [316, 0, 1505, 269]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Gornja Lastva",
+          "lat": 42.442217,
+          "lng": 18.692098,
+          "semelhanca": 1,
+          "sites": [],
+          "localidade": "Tivat",
+          "pais": "ME",
+          "categoria": "historic_site",
+          "id": "95240818-b3d4-4223-888c-9f9f53071dd3",
+          "nomeIgual": true,
+          "distanciasM": [1818, 1505, 0, 1763]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Gornja Lastva",
+          "lat": 42.453417,
+          "lng": 18.707301,
+          "semelhanca": 1,
+          "id": "Q2455130",
+          "nomeIgual": true,
+          "distanciasM": [72, 269, 1763, 0]
+        }
+      ],
+      "wikipediaTitle": "Gornja Lastva",
+      "wikipediaLang": "en",
+      "paginas": [
+        {
+          "url": "https://www.gornjalastva.org/en/gornja-lastva/",
+          "tipo": "oficial"
+        },
+        {
+          "url": "https://tivat.travel/en/the-village-gornja-lastva/",
+          "tipo": "turismo_publico"
+        }
+      ]
     }
   ]
 }

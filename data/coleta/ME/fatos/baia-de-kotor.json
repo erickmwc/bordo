@@ -644,6 +644,42 @@
         "A página é de um portal de restaurantes, não da casa: funcionando ficou vazio.",
         "Horário na página, sem dizer os meses de cada temporada: verão, todos os dias, 7h30 à 1h; inverno, todos os dias, 7h30 às 23h. https://foodbook.me/en/profile/old-winery-wine-bar"
       ]
+    },
+    {
+      "slug": "tivat-gornja-lastva",
+      "campos": {
+        "funcionando": {
+          "estado": "nao_encontrado"
+        },
+        "horario": {
+          "estado": "nao_encontrado"
+        },
+        "precoAdulto": {
+          "estado": "nao_encontrado"
+        },
+        "endereco": {
+          "estado": "encontrado",
+          "valor": "on Vrmac Hill, 3 km away from the Adriatic Highway",
+          "trecho": "Gornja Lastva is a small settlement with a Mediterranean atmosphere situated on Vrmac Hill that separates the Bay of Tivat from the Bay of Kotor. It lies at 300 m above sea level, 3 km away from the Adriatic Highway, to which it is connected by a local asphalt road.",
+          "url": "https://www.gornjalastva.org/en/gornja-lastva/",
+          "consultadoEm": "2026-12-28"
+        },
+        "reserva": {
+          "estado": "nao_encontrado"
+        },
+        "acesso": {
+          "estado": "encontrado",
+          "valor": "Fica a 300 m de altitude, ligada à estrada do litoral por uma estrada local asfaltada.",
+          "trecho": "It lies at 300 m above sea level, 3 km away from the Adriatic Highway, to which it is connected by a local asphalt road.",
+          "url": "https://www.gornjalastva.org/en/gornja-lastva/",
+          "consultadoEm": "2026-12-28"
+        }
+      },
+      "observacoes": [
+        "É uma vila: horário, ingresso e reserva não aparecem nas páginas.",
+        "O festival de Lastva é no primeiro sábado de agosto: https://tivat.travel/en/the-village-gornja-lastva/"
+      ],
+      "editorial": {}
     }
   ]
 }

@@ -496,7 +496,11 @@
       ],
       "checkedAt": "2026-12-28",
       "verification": "com_fonte",
-      "porqueEntra": "Palácios de pedra dos capitães"
+      "area": {
+        "tipo": "povoado",
+        "rua": "Palácios de pedra dos capitães",
+        "fama": "Patrimônio Mundial"
+      }
     },
     {
       "slug": "perast-museu",
@@ -982,6 +986,109 @@
       ],
       "checkedAt": "2026-12-28",
       "verification": "com_fonte"
+    },
+    {
+      "slug": "tivat-gornja-lastva",
+      "name": "Gornja Lastva",
+      "localName": "Gornja Lastva",
+      "regionId": "baia-de-kotor",
+      "city": "Gornja Lastva",
+      "baseCity": "Kotor",
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 6.1,
+      "category": "village",
+      "isUnesco": false,
+      "lat": 42.453417,
+      "lng": 18.707301,
+      "address": null,
+      "wikipediaTitle": "Gornja Lastva",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Gornja Lastva",
+      "gem": null,
+      "summary": "Aldeia de pedra a 300 metros de altura, na encosta do Vrmac, com igreja e um lagar de azeite. É um lugar de silêncio e verde acima de Tivat.",
+      "practicalTips": "Sobe-se por uma estrada local asfaltada a partir da estrada do litoral, a uns 3 km. Não confirmamos ônibus: combine táxi de ida e volta. Há um festival no primeiro sábado de agosto. As ruas são de ladeira.",
+      "scores": {
+        "historyAndCulture": 6,
+        "museums": 2,
+        "panoramicsAndPhoto": 7,
+        "natureAndOutdoors": 8,
+        "architectureAndTowns": 7,
+        "foodAndCoffee": 2,
+        "adventureAndSports": 2,
+        "relaxAndSlow": 8,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 3,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          3,
+          7,
+          8,
+          11
+        ],
+        "avoidMonths": [
+          12,
+          1,
+          2
+        ],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {
+          "summer": "quente: vá cedo",
+          "autumn": "boa época",
+          "winter": "estrada e pedra molhada pedem cuidado",
+          "spring": "boa época"
+        }
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 6,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 4,
+        "budgetTier": "free",
+        "physicalEffort": 4,
+        "needsCar": false,
+        "publicTransportAccess": "none",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 90,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "sunset"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "tivat-museu-naval"
+        ]
+      },
+      "sources": [
+        "https://www.gornjalastva.org/en/gornja-lastva/",
+        "https://tivat.travel/en/the-village-gornja-lastva/"
+      ],
+      "checkedAt": "2026-12-28",
+      "verification": "conferido",
+      "area": {
+        "tipo": "povoado",
+        "rua": "Aldeia de pedra com igreja e lagar de azeite",
+        "fama": "10 idiomas na Wikipédia"
+      }
     },
     {
       "slug": "kotor-restaurante-taraca",

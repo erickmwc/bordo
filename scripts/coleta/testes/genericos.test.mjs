@@ -16,19 +16,45 @@ test('texto vazio não entra em guia nenhum', () => {
   assert.equal(problemaDoLugar(museu, basico), null);
 });
 
-test('no guia básico, bairro, povoado e ilha só entram com o motivo', () => {
-  const casos = [
-    { ...museu, category: 'village' },
+test('no guia básico, ilha e cidade só entram com o motivo', () => {
+  for (const lugar of [
     { ...museu, name: 'Ilha de San Andrés' },
-    { ...museu, summary: 'Antigo povoado na savana de Bogotá.' },
-    { ...museu, summary: 'É o bairro histórico central.' },
-  ];
-  for (const lugar of casos) {
+    { ...museu, summary: 'Cidade na savana de Bogotá.' },
+  ]) {
     assert.match(problemaDoLugar(lugar, basico), /porqueEntra/);
     assert.equal(problemaDoLugar(lugar, { basico: false }), null);
     assert.equal(problemaDoLugar({ ...lugar, porqueEntra: 'Ruínas de 1540' }, basico), null);
     assert.equal(problemaDoLugar({ ...lugar, gem: { why: 'Ruínas' } }, basico), null);
   }
+});
+
+test('bairro precisa de rua, fama e conteúdo; povoado, de rua e mais um', () => {
+  const lugar = (area) => ({ ...museu, slug: 'b', category: 'village', lat: 0, lng: 0, area });
+  const problema = (area, lugares = []) => problemaDoLugar(lugar(area), { basico: true, lugares });
+  const rua = 'Casas pintadas';
+  const fama = '32 idiomas na Wikipédia';
+  const historia = 'Cortiços de imigrantes';
+  const perto = [1, 2, 3].map((n) => ({ ...museu, slug: `m${n}`, lat: 0.001 * n, lng: 0 }));
+
+  assert.match(problema(undefined), /ficha "area"/);
+  assert.equal(problema({ tipo: 'bairro', rua, fama, historia }), null);
+  assert.match(problema({ tipo: 'bairro', fama, historia }), /andar na rua/);
+  assert.match(problema({ tipo: 'bairro', rua, historia }), /fama/);
+  assert.match(problema({ tipo: 'bairro', rua, fama }), /3 atrações a pé/);
+  assert.equal(problema({ tipo: 'bairro', rua, fama }, perto), null);
+  // Restaurante, outro povoado e lugar longe não contam como atração a pé
+  assert.match(
+    problema({ tipo: 'bairro', rua, fama }, [
+      { ...perto[0], category: 'restaurant' },
+      { ...perto[1], category: 'village' },
+      { ...perto[2], lat: 1 },
+      perto[0],
+    ]),
+    /3 atrações a pé/,
+  );
+  assert.equal(problema({ tipo: 'povoado', rua, historia }), null);
+  assert.match(problema({ tipo: 'povoado', rua }), /fama, história/);
+  assert.match(problemaDoLugar({ ...museu, summary: 'É o bairro central.' }, basico), /area/);
 });
 
 test('tirar limpa o guia e a coleta e anota o motivo', () => {

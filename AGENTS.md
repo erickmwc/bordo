@@ -63,18 +63,45 @@ Decisão do dono em 01/01/2027. Vale para guia básico e completo.
 
 Decisão do dono em 02/01/2027, depois de achar Santa Marta e Minca na Colômbia sem história nem nada para ver. **Cada lugar é um ponto específico:** dá para dizer, com fonte, o que se vê ali e por que vale a parada.
 
-- **Não entram:** bairro, cidade inteira, povoado, rua comercial, praça ou parque comum, região, serra inteira. Entre pelas atrações: no lugar de "San Telmo", o mercado; no lugar de "Minca", a cachoeira, se houver fonte.
-- **Ilha e praia** só com algo próprio: recife, fauna, ruína, formação rara ou fama que a fonte confirme. "Areia branca e águas calmas" não basta.
-- **Exceção:** centro histórico ou povoado que é, ele mesmo, a atração (Patrimônio Mundial, cidade murada, vila fantasma, ofício que se vê na rua). Escreva em `porqueEntra`, no lugar do guia, o que se vê, numa frase curta. Na dúvida, não entra.
+- **Não entram:** cidade inteira, rua só de lojas, praça ou parque comum, região, serra inteira. Entre pelas atrações: no lugar de "Medellín", a Plaza Botero.
+- **Ilha e praia** só com algo próprio: recife, fauna, ruína, formação rara ou fama que a fonte confirme. "Areia branca e águas calmas" não basta. Escreva o motivo em `porqueEntra`, numa frase curta.
+- **Bairro e povoado** podem entrar, se passarem nos parâmetros abaixo.
+
+### Parâmetros de bairro e povoado
+
+Use `category: "village"` e a ficha `area: { tipo, rua, historia, fama }`, com `tipo` `"bairro"` ou `"povoado"`. Cada campo é uma frase curta com o fato que a fonte confirma; sem fonte, não escreva o campo.
+
+| Parâmetro | O que conta | O que não conta |
+|---|---|---|
+| `rua` | algo que se vê só de andar e que não há em qualquer cidade: casas coloridas, casario colonial, murais, ofício na porta | hotéis, lojas, "ruas tranquilas", "clima agradável" |
+| `fama` | artigo em 10 ou mais idiomas na Wikipédia, 3 ou mais guias do Wikivoyage, Patrimônio Mundial, ou fonte que o ponha entre os mais conhecidos do país | nota do programa, ser a maior cidade da área |
+| `historia` | um fato que explica por que o lugar é assim | só a data de fundação |
+| atrações a pé | 3 ou mais do guia a até 1,5 km; o programa conta | restaurante e café |
+
+- **Bairro entra com** `rua` + `fama` + (`historia` ou 3 atrações a pé). Passam San Telmo, La Boca e La Candelaria; não passam Belgrano e Retiro (nada na rua) nem Las Cruces (sem fama).
+- **Povoado entra com** `rua` + um dos outros três. Passam Mompox e Fontainhas; não passa Minca.
+- **Não repita o mesmo passeio:** se uma atração do guia já é a visita ao bairro, fica só ela (as escadas rolantes, no lugar da Comuna 13).
+
 - **Nunca escreva texto de enchimento**, como "atrativo descrito na fonte consultada", nem cole como prova um trecho que não fala do lugar. Sem texto de verdade, o lugar fica de fora: conhecido vai para `faltaram.json`, secundário para `recusados.json`.
 
-O `country:build` recusa a montagem quando acha texto vazio (em qualquer guia) ou lugar genérico sem `porqueEntra` (no básico). Para tirar lugares de um guia já montado: `pnpm coleta:tirar <CC> --lista <arquivo.json>`.
+O `country:build` recusa a montagem quando acha texto vazio (em qualquer guia) bairro ou povoado que não passa nos parâmetros, ou ilha e lugar genérico sem `porqueEntra` (no básico). Para tirar lugares de um guia já montado: `pnpm coleta:tirar <CC> --lista <arquivo.json>`.
+
+## Notas de cada lugar (`scores`)
+
+`iconicMustSee` é o que mais pesa na ordem do app: 40 dos 100 pontos, e 70 quando a pessoa não marcou gosto. Dê a nota **lugar a lugar**, nunca um número igual para todo "essencial" ou para a categoria inteira.
+
+- **10:** motivo para viajar ao país (Iguazú, Perito Moreno). Até 6 no guia.
+- **9:** quem está na região não pode perder. Até 20 no guia.
+- **8:** o melhor da cidade. **7:** muito bom. **6:** vale se estiver perto.
+- **5:** bom para quem gosta do tema. **4 ou menos:** prédio que só se olha por fora, praça, estátua, recorde sem nada para visitar (Edifício Kavanagh).
+
+Pergunte: "alguém gostaria de ter ido até lá?" Artigo na Wikipédia, tombamento e idade não são resposta. As outras notas também são do lugar: trilha e geleira não têm `historyAndCulture` alto, praça de cidade não tem `natureAndOutdoors` alto.
 
 ## Nenhum lugar conhecido some calado
 
 Logo depois de escolher, e antes de tirar a região do `descobertos.json`, rode `pnpm coleta:cobertura <CC> --regiao <id>`. Ele compara a sua escolha com os lugares mais citados e termina com erro enquanto houver algum por resolver:
 
-- **Por decidir:** inclua em `candidatos.json` ou escreva o motivo em `recusados.json`. Lugar específico que um viajante visitaria entra, mesmo que o texto fique curto; bairro, cidade e povoado saem com um motivo só, todos juntos. Um motivo pode valer para vários: `{ "slugs": ["a", "b"], "motivo": "bairro residencial, sem atração" }`. Nunca recuse só para zerar a lista.
+- **Por decidir:** inclua em `candidatos.json` ou escreva o motivo em `recusados.json`. Lugar específico que um viajante visitaria entra, mesmo que o texto fique curto; cidade inteira e bairro ou povoado que não passa nos parâmetros saem com um motivo só, todos juntos. Um motivo pode valer para vários: `{ "slugs": ["a", "b"], "motivo": "bairro residencial, sem atração" }`. Nunca recuse só para zerar a lista.
 - **Fora da cerca:** se forem vários da mesma cidade, ela faltou em `cidades`, no `regioes.json`. Acrescente-a e peça a lista de novo.
 - **Sem fonte:** lugar que caiu por falta de página precisa de 3 sites diferentes tentados, anotados em `"tentou": ["https://...", ...]` no `faltaram.json`. Comece pelos endereços que o programa mostra; depois, turismo oficial da cidade, prefeitura, museu ou parque. Achou fonte, o lugar volta para `candidatos.json`.
 

@@ -100,7 +100,12 @@
    ],
    "checkedAt": "2026-12-28",
    "verification": "com_fonte",
-   "porqueEntra": "Centro colonial, sede da diocese até 1943"
+   "area": {
+    "tipo": "povoado",
+    "rua": "Centro colonial, sede da diocese até 1943",
+    "historia": "Sede da diocese de 1786 a 1943",
+    "fama": "16 idiomas na Wikipédia"
+   }
   },
   {
    "slug": "sao-nicolau-monte-gordo",
@@ -394,14 +399,14 @@
   },
   {
    "slug": "sao-nicolau-ribeira-da-prata",
-   "name": "Ribeira da Prata e a Rotcha Scribida",
+   "name": "Rotcha Scribida, em Ribeira da Prata",
    "localName": "Ribeira da Prata",
    "regionId": "sao-nicolau",
    "city": "Ribeira da Prata",
    "baseCity": "Tarrafal de São Nicolau",
    "isOutsideBaseCity": true,
    "distanceFromBaseKm": 10.6,
-   "category": "village",
+   "category": "attraction",
    "isUnesco": false,
    "lat": 16.662,
    "lng": -24.364,
@@ -410,7 +415,7 @@
    "wikipediaLang": null,
    "commonsSearchQuery": "Ribeira da Prata",
    "gem": null,
-   "summary": "Vila conhecida pela Rotcha Scribida, uma rocha com desenhos curiosos. O que parece escrita foi examinado e considerado um fenômeno natural.",
+   "summary": "Rocha com desenhos curiosos, que dá fama à vila de Ribeira da Prata. O que parece escrita foi examinado e considerado um fenômeno natural.",
    "practicalTips": "Vá de carro ou a pé com quem conheça o caminho até a rocha.",
    "scores": {
     "historyAndCulture": 5,

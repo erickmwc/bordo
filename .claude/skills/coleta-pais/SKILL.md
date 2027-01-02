@@ -42,7 +42,9 @@ O dono contratou uma curadoria. Ele não conhece os lugares e não tem como resp
 
 **Guia básico:** use Sonnet, esforço médio, em tudo, e junte as etapas 2 e 4 numa leitura só, pelos trechos. O caminho está em `AGENTS.md`, "Guia básico: o caminho que gasta menos". A tabela acima é do guia completo.
 
-**O que entra:** no guia básico, só lugar específico, com o que se vê e a história. Bairro, cidade, povoado e ilha sem atração própria ficam de fora. Regra em `AGENTS.md`, "O que entra no guia básico".
+**O que entra:** no guia básico, só lugar específico, com o que se vê e a história. Cidade inteira e ilha sem atração própria ficam de fora; bairro e povoado só entram se passarem nos parâmetros (ficha `area`). Regra em `AGENTS.md`, "O que entra no guia básico".
+
+**Notas:** `iconicMustSee` é dado lugar a lugar, pela escala de `AGENTS.md`, "Notas de cada lugar".
 
 **Divisão em regiões:** capital, cidade de 1 milhão ou mais e cidade muito popular, cada uma sozinha; o resto, junto. Regra em `AGENTS.md`, "Padrão das regiões e da busca".
 
