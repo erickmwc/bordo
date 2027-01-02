@@ -24,7 +24,7 @@
       "semCerca": []
     },
     "reykjanes-circulo-dourado": {
-      "vaoKm": 22.2,
+      "vaoKm": 19.6,
       "cidades": {
         "Akranes (Reykjavík)": {
           "caixas": [
@@ -32,6 +32,28 @@
           ],
           "margemKm": 5,
           "divisao": "Vesturland"
+        },
+        "Árborg (Reykjavík)": {
+          "caixas": [
+            [63.8197, -21.229, 63.9821, -20.9192]
+          ],
+          "margemKm": 5,
+          "divisao": "Suðurland"
+        },
+        "Eyrarbakki (Reykjavík)": {
+          "caixas": [
+            [63.863, -21.1481, 63.863, -21.1481]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Suðurland"
+        },
+        "Flóahreppur (Reykjavík)": {
+          "caixas": [
+            [63.7744, -20.9855, 64.0025, -20.5964]
+          ],
+          "margemKm": 5,
+          "divisao": "Suðurland"
         },
         "Flúðir (Reykjavík)": {
           "caixas": [
@@ -99,6 +121,13 @@
           "margemKm": 5,
           "divisao": "Höfuðborgarsvæðið"
         },
+        "Ölfus (Reykjavík)": {
+          "caixas": [
+            [63.8197, -21.9131, 64.1451, -20.9666]
+          ],
+          "margemKm": 5,
+          "divisao": "Suðurland"
+        },
         "Reykholt (Reykjavík)": {
           "caixas": [
             [64.6647, -21.292, 64.6648, -21.292],
@@ -145,6 +174,13 @@
           "margemKm": 5,
           "divisao": "Höfuðborgarsvæðið"
         },
+        "Suðurnesjabær (Reykjavík)": {
+          "caixas": [
+            [63.9457, -22.7538, 64.0831, -22.5612]
+          ],
+          "margemKm": 5,
+          "divisao": "Suðurnes"
+        },
         "Vogar (Reykjavík)": {
           "caixas": [
             [63.9253, -22.4522, 64.0406, -22.0233]
@@ -163,6 +199,10 @@
         }
       },
       "semCerca": [
+        "Bláskógabyggð",
+        "Grímsnes",
+        "Hvalfjörður",
+        "Selvogur",
         "Þingvellir"
       ]
     },

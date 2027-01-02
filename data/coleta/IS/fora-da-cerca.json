@@ -1,4 +1,138 @@
 {
   "pais": "IS",
-  "lugares": []
+  "lugares": [
+    {
+      "slug": "reykjadalur",
+      "city": "Hveragerði",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Reykjadalur",
+          "lat": 64.178501,
+          "lng": -21.618034,
+          "motivo": "fora da cerca da cidade \"Hveragerði\": a 25 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Reykjadalur",
+          "lat": 64.180401,
+          "lng": -21.620837,
+          "motivo": "fora da cerca da cidade \"Hveragerði\": a 26 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Reykjadalur",
+          "lat": 64.163807,
+          "lng": -21.524147,
+          "motivo": "fora da cerca da cidade \"Hveragerði\": a 21 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "lagoa-azul",
+      "city": "Grindavík",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Blue Lagoon Iceland",
+          "lat": 64.139744,
+          "lng": -21.950171,
+          "motivo": "fora da cerca da cidade \"Grindavík\": a 18 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Blue Lagoon Iceland",
+          "lat": 64.143574,
+          "lng": -21.937931,
+          "motivo": "fora da cerca da cidade \"Grindavík\": a 18 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Blue Lagoon, Iceland",
+          "lat": 64.146084,
+          "lng": -21.894029,
+          "motivo": "fora da cerca da cidade \"Grindavík\": a 19 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Blue Lagoon, Reykjavik",
+          "lat": 64.125439,
+          "lng": -21.835885,
+          "motivo": "fora da cerca da cidade \"Grindavík\": a 16 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Blue Lagoon, Reykjavik",
+          "lat": 64.166965,
+          "lng": -21.692763,
+          "motivo": "fora da cerca da cidade \"Grindavík\": a 21 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "reykjanesviti",
+      "city": "Reykjanesbær",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Reykjanesviti",
+          "lat": 64.146976,
+          "lng": -21.924819,
+          "motivo": "fora da cerca da cidade \"Reykjanesbær\": a 26 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "bru-milli-heimsalfa",
+      "city": "Reykjanesbær",
+      "negadas": [
+        {
+          "origem": "wikipedia:en",
+          "nome": "Southern Peninsula (Iceland)",
+          "lat": 63.9,
+          "lng": -22.25,
+          "motivo": "fora da cerca da cidade \"Reykjanesbær\": a 7,3 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "fagradalsfjall",
+      "city": "Grindavík",
+      "negadas": [
+        {
+          "origem": "openstreetmap",
+          "nome": "Fagradalsfjall",
+          "lat": 64.448887,
+          "lng": -20.308141,
+          "motivo": "fora da cerca da cidade \"Grindavík\": a 86 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "kleifarvatn",
+      "city": "Hafnarfjörður",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Kleifarvatn",
+          "lat": 64.140446,
+          "lng": -21.904421,
+          "motivo": "fora da cerca da cidade \"Hafnarfjörður\": a 6,4 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "alafoss",
+      "city": "Mosfellsbær",
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Álafoss",
+          "lat": 64.146351,
+          "lng": -21.93265,
+          "motivo": "fora da cerca da cidade \"Mosfellsbær\": a 8,6 km dela"
+        }
+      ]
+    }
+  ]
 }
