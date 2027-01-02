@@ -1,6 +1,6 @@
 {
   "schemaVersion": "bordo-countries-index-v1",
-  "generatedAt": "2027-01-02T11:56:55.860Z",
+  "generatedAt": "2027-01-02T13:28:40.789Z",
   "countries": [
     {
       "code": "IT",
@@ -812,6 +812,30 @@
         ["Mosteiros", 15.002, -24.345, 1],
         ["Paúl", 17.125, -25.048, 1],
         ["Pedra Badejo", 15.133, -23.533, 1]
+      ]
+    },
+    {
+      "code": "UY",
+      "name": "Uruguai",
+      "continent": "América do Sul",
+      "schemaVersion": "bordo-country-master-v2",
+      "hasFullGuide": true,
+      "placesCount": 57,
+      "regionsCount": 1,
+      "foodCount": 30,
+      "mediaCount": 20,
+      "sizeBytes": 217428,
+      "sizeKb": 212,
+      "contentHash": "e4588516c747d0a105714c8f8a5f9128912caaec9bdda640fa25f5420a38e7fe",
+      "generatedAt": "2027-01-02T13:28:40.533Z",
+      "cover": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Calle_de_la_Ciudad_Vieja_-_panoramio.jpg/960px-Calle_de_la_Ciudad_Vieja_-_panoramio.jpg",
+        "author": "Andrés Franchi Ugart…",
+        "license": "CC BY-SA 3.0",
+        "place": "Ciudad Vieja"
+      },
+      "cities": [
+        ["Montevideo", -34.906, -56.197, 57]
       ]
     },
     {
