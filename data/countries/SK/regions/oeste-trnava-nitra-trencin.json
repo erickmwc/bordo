@@ -3240,7 +3240,7 @@
    },
    "tide": null,
    "sources": [
-    "https://www.zahorskemuzeum.sk/habansky-dom/"
+    "https://en.wikivoyage.org/wiki/Z%C3%A1horie"
    ],
    "checkedAt": "2027-01-02",
    "verification": "com_fonte"
@@ -5041,6 +5041,96 @@
    "tide": null,
    "sources": [
     "http://www.viabenedictina.eu/sk/hronsky-benadik-1"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "levice-levicky-hrad",
+   "slugColeta": "levicky-hrad",
+   "regionId": "oeste-trnava-nitra-trencin",
+   "name": "Levický hrad",
+   "localName": "Levický hrad",
+   "city": "Levice",
+   "baseCity": "Trnava",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 77.0,
+   "category": "monument",
+   "isUnesco": false,
+   "lat": 48.221878,
+   "lng": 18.60141,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Ruínas de um castelo gótico em Levice.",
+   "practicalTips": "",
+   "wikipediaTitle": "Levice Castle",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 1,
+    "panoramicsAndPhoto": 7,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 8,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 5,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 60,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Levice_Castle"
    ],
    "checkedAt": "2027-01-02",
    "verification": "com_fonte"

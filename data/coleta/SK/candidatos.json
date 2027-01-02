@@ -56709,6 +56709,125 @@
       "posicaoMotivos": [
         "só a própria fonte da posição a apoia (overture:meta)"
       ]
+    },
+    {
+      "slug": "levicky-hrad",
+      "name": "Levický hrad",
+      "localName": "Levický hrad",
+      "outrosNomes": [
+        "Levice Castle",
+        "Tekovské múzeum a Levický Hrad",
+        "Levice castle"
+      ],
+      "regionId": "oeste-trnava-nitra-trencin",
+      "category": "monument",
+      "tipo": "fortificação",
+      "lat": 48.221878,
+      "lng": 18.60141,
+      "posicaoConfirmada": true,
+      "wikipediaTitle": "Levice Castle",
+      "wikipediaLang": "en",
+      "importancia": {
+        "nota": 68,
+        "idiomasNaWikipedia": 7,
+        "guiasDoWikivoyage": 1,
+        "basesIndependentes": 3,
+        "patrimonioMundial": false,
+        "patrimonio": false,
+        "siteProprio": false,
+        "confiancaOverture": 0.98
+      },
+      "fontes": [
+        {
+          "origem": "wikidata",
+          "id": "Q8419287",
+          "url": "https://www.wikidata.org/wiki/Q8419287",
+          "licenca": "CC0-1.0"
+        },
+        {
+          "origem": "wikipedia:sk",
+          "id": "Levický hrad",
+          "url": "https://sk.wikipedia.org/wiki/Levick%C3%BD_hrad",
+          "licenca": "CC-BY-SA-4.0"
+        },
+        {
+          "origem": "overture:meta",
+          "id": "fc9d5bbd-1b2e-431c-bdda-6cff8b6c53c3",
+          "url": null,
+          "licenca": "CDLA-Permissive-2.0"
+        },
+        {
+          "origem": "overture:meta",
+          "id": "96ecf4a4-f4e2-4b66-b090-58e5b7b935af",
+          "url": null,
+          "licenca": "CDLA-Permissive-2.0"
+        },
+        {
+          "origem": "wikivoyage:en",
+          "id": "Levice",
+          "url": "https://en.wikivoyage.org/wiki/Levice",
+          "licenca": "CC-BY-SA-4.0"
+        }
+      ],
+      "paginas": [
+        {
+          "url": "https://sk.wikipedia.org/wiki/Levick%C3%BD_hrad",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Levice_Castle",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Levice",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "wikidata",
+          "nome": "Levice Castle",
+          "lat": 48.221667,
+          "lng": 18.600833,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Q8419287"
+        },
+        {
+          "origem": "wikipedia:sk",
+          "nome": "Levický hrad",
+          "lat": 48.22167,
+          "lng": 18.60083,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "id": "Levický hrad"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Tekovské múzeum a Levický Hrad",
+          "lat": 48.221634,
+          "lng": 18.601678,
+          "semelhanca": 0.48,
+          "nomeIgual": false,
+          "pais": "SK",
+          "id": "fc9d5bbd-1b2e-431c-bdda-6cff8b6c53c3"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Levice castle",
+          "lat": 48.221878,
+          "lng": 18.60141,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "pais": "SK",
+          "id": "96ecf4a4-f4e2-4b66-b090-58e5b7b935af"
+        }
+      ],
+      "achadoEm": "centro-cidades-mineiras",
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "wikidata e overture:meta concordam, a 49 m"
+      ]
     }
   ],
   "creditoDoOpenStreetMap": "© colaboradores do OpenStreetMap, ODbL 1.0 (https://www.openstreetmap.org/copyright)"

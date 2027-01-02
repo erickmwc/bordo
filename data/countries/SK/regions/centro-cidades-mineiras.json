@@ -1,0 +1,3159 @@
+{
+ "schemaVersion": "bordo-country-master-v2",
+ "part": "region_places",
+ "countryCode": "SK",
+ "regionId": "centro-cidades-mineiras",
+ "checkedAt": "2027-01-02",
+ "places": [
+  {
+   "slug": "castelo-de-bojnice",
+   "slugColeta": "castelo-de-bojnice",
+   "regionId": "centro-cidades-mineiras",
+   "name": "Castelo de Bojnice",
+   "localName": "Bojnický zámok",
+   "city": "Bojnice",
+   "baseCity": "Banská Bystrica",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 42.0,
+   "category": "monument",
+   "isUnesco": false,
+   "lat": 48.77988,
+   "lng": 18.57774,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Um dos castelos mais conhecidos da Eslováquia, com parque.",
+   "practicalTips": "",
+   "wikipediaTitle": "Bojnice Castle",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 1,
+    "panoramicsAndPhoto": 7,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 8,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 10,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 5,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 60,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bojnice_Castle"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "zoologicka-zahrada-bojnice",
+   "slugColeta": "zoologicka-zahrada-bojnice",
+   "regionId": "centro-cidades-mineiras",
+   "name": "Zoologická záhrada Bojnice",
+   "localName": "Zoologická záhrada Bojnice",
+   "city": "Bojnice",
+   "baseCity": "Banská Bystrica",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 41.9,
+   "category": "attraction",
+   "isUnesco": false,
+   "lat": 48.781471,
+   "lng": 18.578043,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "O zoológico mais antigo e visitado da Eslováquia.",
+   "practicalTips": "",
+   "wikipediaTitle": "Bojnice Zoo",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 6,
+    "museums": 1,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 1,
+    "architectureAndTowns": 6,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 5,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 6,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 45,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bojnice_Zoo"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "bojnice-prepostska-jaskyna",
+   "slugColeta": "prepostska-jaskyna",
+   "regionId": "centro-cidades-mineiras",
+   "name": "Prepoštská jaskyňa",
+   "localName": "Prepoštská jaskyňa",
+   "city": "Bojnice",
+   "baseCity": "Banská Bystrica",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 41.5,
+   "category": "park",
+   "isUnesco": false,
+   "lat": 48.778333,
+   "lng": 18.584167,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Gruta do tempo dos neandertais, em Bojnice.",
+   "practicalTips": "",
+   "wikipediaTitle": "Prepoštská jaskyňa",
+   "wikipediaLang": "sk",
+   "scores": {
+    "historyAndCulture": 2,
+    "museums": 0,
+    "panoramicsAndPhoto": 5,
+    "natureAndOutdoors": 8,
+    "architectureAndTowns": 1,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 8,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 4,
+    "hiddenGem": 7
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 5,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 90,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Bojnice"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "castelo-de-zvolen",
+   "slugColeta": "castelo-de-zvolen",
+   "regionId": "centro-cidades-mineiras",
+   "name": "Castelo de Zvolen",
+   "localName": "Zvolenský hrad",
+   "city": "Zvolen",
+   "baseCity": "Banská Bystrica",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 18.2,
+   "category": "monument",
+   "isUnesco": false,
+   "lat": 48.572884,
+   "lng": 19.127458,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Castelo de Zvolen, hoje com exposições da Galeria Nacional.",
+   "practicalTips": "",
+   "wikipediaTitle": "Zvolen Castle",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 1,
+    "panoramicsAndPhoto": 7,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 8,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 5,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 60,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Zvolen_Castle"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "zvolen-pusty-hrad",
+   "slugColeta": "pusty-hrad",
+   "regionId": "centro-cidades-mineiras",
+   "name": "Pustý hrad",
+   "localName": "Pustý hrad",
+   "city": "Zvolen",
+   "baseCity": "Banská Bystrica",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 20.1,
+   "category": "monument",
+   "isUnesco": false,
+   "lat": 48.556927,
+   "lng": 19.10974,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Ruínas de um dos maiores castelos medievais da Europa, acima de Zvolen.",
+   "practicalTips": "",
+   "wikipediaTitle": "Pustý hrad",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 1,
+    "panoramicsAndPhoto": 7,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 8,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 6,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 5,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 60,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pust%C3%BD_hrad"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "banska-bystrica-katedrala-svateho-frantiska-xaverskeho",
+   "slugColeta": "katedrala-svateho-frantiska-xaverskeho",
+   "regionId": "centro-cidades-mineiras",
+   "name": "Katedrála svätého Františka Xaverského",
+   "localName": "Katedrála svätého Františka Xaverského",
+   "city": "Banská Bystrica",
+   "baseCity": "Banská Bystrica",
+   "isOutsideBaseCity": false,
+   "distanceFromBaseKm": 0.1,
+   "category": "church",
+   "isUnesco": false,
+   "lat": 48.735603,
+   "lng": 19.146384,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Catedral de Banská Bystrica, com duas torres em forma de cebola.",
+   "practicalTips": "",
+   "wikipediaTitle": "St Francis Xavier Cathedral (Banská Bystrica, Slovakia)",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 7,
+    "museums": 0,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 8,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": false,
+    "publicTransportAccess": "walking",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 30,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/St_Francis_Xavier_Cathedral_(Bansk%C3%A1_Bystrica,_Slovakia)"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "banska-bystrica-muzeum-slovenskeho-narodneho-povstania",
+   "slugColeta": "muzeum-slovenskeho-narodneho-povstania",
+   "regionId": "centro-cidades-mineiras",
+   "name": "Múzeum Slovenského národného povstania",
+   "localName": "Múzeum Slovenského národného povstania",
+   "city": "Banská Bystrica",
+   "baseCity": "Banská Bystrica",
+   "isOutsideBaseCity": false,
+   "distanceFromBaseKm": 0.3,
+   "category": "museum",
+   "isUnesco": false,
+   "lat": 48.73523,
+   "lng": 19.14975,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Museu do Levante Nacional Eslovaco, em Banská Bystrica, com parque de equipamentos militares.",
+   "practicalTips": "",
+   "wikipediaTitle": "Múzeum Slovenského národného povstania",
+   "wikipediaLang": "sk",
+   "scores": {
+    "historyAndCulture": 7,
+    "museums": 8,
+    "panoramicsAndPhoto": 3,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 4,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": false,
+    "publicTransportAccess": "walking",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 90,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "http://www.muzeumsnp.sk/"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "banska-bystrica-stredoslovenske-muzeum",
+   "slugColeta": "stredoslovenske-muzeum",
+   "regionId": "centro-cidades-mineiras",
+   "name": "Stredoslovenské múzeum",
+   "localName": "Stredoslovenské múzeum",
+   "city": "Banská Bystrica",
+   "baseCity": "Banská Bystrica",
+   "isOutsideBaseCity": false,
+   "distanceFromBaseKm": 0.1,
+   "category": "museum",
+   "isUnesco": false,
+   "lat": 48.73512,
+   "lng": 19.14555,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Museu da Eslováquia Central, em três prédios de Banská Bystrica.",
+   "practicalTips": "",
+   "wikipediaTitle": "Stredoslovenské múzeum",
+   "wikipediaLang": "sk",
+   "scores": {
+    "historyAndCulture": 7,
+    "museums": 8,
+    "panoramicsAndPhoto": 3,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 4,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": false,
+    "publicTransportAccess": "walking",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 90,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "http://www.ssmuzeum.sk/"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "banska-bystrica-zelena-veza-hodinova-veza",
+   "slugColeta": "zelena-veza-hodinova-veza",
+   "regionId": "centro-cidades-mineiras",
+   "name": "Zelená veža, hodinová veža",
+   "localName": "Zelená veža, hodinová veža",
+   "city": "Banská Bystrica",
+   "baseCity": "Banská Bystrica",
+   "isOutsideBaseCity": false,
+   "distanceFromBaseKm": 0.0,
+   "category": "monument",
+   "isUnesco": false,
+   "lat": 48.735855,
+   "lng": 19.146227,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Torre do relógio, o marco da praça de Banská Bystrica.",
+   "practicalTips": "",
+   "wikipediaTitle": null,
+   "wikipediaLang": null,
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 1,
+    "panoramicsAndPhoto": 7,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 8,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 5,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "walking",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 60,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://www.visitbanskabystrica.sk/art/hodinova-veza/"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "banska-bystrica-urpin",
+   "slugColeta": "urpin",
+   "regionId": "centro-cidades-mineiras",
+   "name": "Urpín",
+   "localName": "Urpín",
+   "city": "Banská Bystrica",
+   "baseCity": "Banská Bystrica",
+   "isOutsideBaseCity": false,
+   "distanceFromBaseKm": 1.3,
+   "category": "attraction",
+   "isUnesco": false,
+   "lat": 48.725281,
+   "lng": 19.14111,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Morro que domina Banská Bystrica, com trilhas saindo do centro.",
+   "practicalTips": "",
+   "wikipediaTitle": "Urpín",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 6,
+    "museums": 1,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 1,
+    "architectureAndTowns": 6,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 5,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": false,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 45,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Urp%C3%ADn"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "banska-bystrica-mestsky-hrad-v-banskej-bystrici",
+   "slugColeta": "mestsky-hrad-v-banskej-bystrici",
+   "regionId": "centro-cidades-mineiras",
+   "name": "Mestský hrad v Banskej Bystrici",
+   "localName": "Mestský hrad v Banskej Bystrici",
+   "city": "Banská Bystrica",
+   "baseCity": "Banská Bystrica",
+   "isOutsideBaseCity": false,
+   "distanceFromBaseKm": 0.0,
+   "category": "monument",
+   "isUnesco": false,
+   "lat": 48.736633,
+   "lng": 19.146376,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Castelo urbano de Banská Bystrica, um conjunto fortificado com igreja.",
+   "practicalTips": "",
+   "wikipediaTitle": "Banská Bystrica Castle",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 1,
+    "panoramicsAndPhoto": 7,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 8,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 6,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 5,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "walking",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 60,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bansk%C3%A1_Bystrica_Castle"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "banska-stiavnica-novy-zamok",
+   "slugColeta": "novy-zamok",
+   "regionId": "centro-cidades-mineiras",
+   "name": "Nový zámok",
+   "localName": "Nový zámok",
+   "city": "Banská Štiavnica",
+   "baseCity": "Banská Bystrica",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 36.2,
+   "category": "monument",
+   "isUnesco": false,
+   "lat": 48.455642,
+   "lng": 18.896058,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Castelo Novo de Banská Štiavnica, com mirante no último andar.",
+   "practicalTips": "",
+   "wikipediaTitle": "Nový zámok",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 1,
+    "panoramicsAndPhoto": 7,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 8,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 5,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 60,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Nov%C3%BD_z%C3%A1mok"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "banska-stiavnica-stary-zamok",
+   "slugColeta": "stary-zamok",
+   "regionId": "centro-cidades-mineiras",
+   "name": "Starý zámok",
+   "localName": "Starý zámok",
+   "city": "Banská Štiavnica",
+   "baseCity": "Banská Bystrica",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 36.0,
+   "category": "attraction",
+   "isUnesco": false,
+   "lat": 48.45969,
+   "lng": 18.89092,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Castelo Velho de Banská Štiavnica, com museu da história da região.",
+   "practicalTips": "",
+   "wikipediaTitle": "Mestský hrad v Banskej Štiavnici",
+   "wikipediaLang": "sk",
+   "scores": {
+    "historyAndCulture": 6,
+    "museums": 1,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 1,
+    "architectureAndTowns": 6,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 5,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 8,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 45,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://www.muzeumbs.sk/en/old-castle"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "banska-stiavnica-kalvaria-5",
+   "slugColeta": "kalvaria-5",
+   "regionId": "centro-cidades-mineiras",
+   "name": "Kalvária",
+   "localName": "Kalvária",
+   "city": "Banská Štiavnica",
+   "baseCity": "Banská Bystrica",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 35.0,
+   "category": "attraction",
+   "isUnesco": false,
+   "lat": 48.461681,
+   "lng": 18.913234,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Calvário barroco de Banská Štiavnica, num morro, aberto o ano todo de graça.",
+   "practicalTips": "",
+   "wikipediaTitle": "Kalvária Banská Štiavnica",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 6,
+    "museums": 1,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 1,
+    "architectureAndTowns": 6,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 5,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 8,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 45,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kalv%C3%A1ria_Bansk%C3%A1_%C5%A0tiavnica"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "banska-stiavnica-klopacka",
+   "slugColeta": "klopacka",
+   "regionId": "centro-cidades-mineiras",
+   "name": "Klopačka",
+   "localName": "Klopačka",
+   "city": "Banská Štiavnica",
+   "baseCity": "Banská Bystrica",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 36.2,
+   "category": "attraction",
+   "isUnesco": false,
+   "lat": 48.45779,
+   "lng": 18.89228,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Torre que batia para chamar os mineiros ao trabalho.",
+   "practicalTips": "",
+   "wikipediaTitle": "Klopačka (Banská Štiavnica)",
+   "wikipediaLang": "sk",
+   "scores": {
+    "historyAndCulture": 6,
+    "museums": 1,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 1,
+    "architectureAndTowns": 6,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 5,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 45,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Bansk%C3%A1_%C5%A0tiavnica"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "banska-stiavnica-kostol-svatej-katariny-3",
+   "slugColeta": "kostol-svatej-katariny-3",
+   "regionId": "centro-cidades-mineiras",
+   "name": "Kostol svätej Kataríny",
+   "localName": "Kostol svätej Kataríny",
+   "city": "Banská Štiavnica",
+   "baseCity": "Banská Bystrica",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 36.0,
+   "category": "church",
+   "isUnesco": false,
+   "lat": 48.45902,
+   "lng": 18.89285,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Igreja gótica tardia de Santa Catarina, em Banská Štiavnica.",
+   "practicalTips": "",
+   "wikipediaTitle": "St. Catherine's Church, Banská Štiavnica, Slovakia",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 7,
+    "museums": 0,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 8,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 6,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 30,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Catherine%27s_Church,_Bansk%C3%A1_%C5%A0tiavnica,_Slovakia"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "banska-stiavnica-kostol-nanebovzatia-panny-marie-11",
+   "slugColeta": "kostol-nanebovzatia-panny-marie-11",
+   "regionId": "centro-cidades-mineiras",
+   "name": "Kostol Nanebovzatia Panny Márie",
+   "localName": "Kostol Nanebovzatia Panny Márie",
+   "city": "Banská Štiavnica",
+   "baseCity": "Banská Bystrica",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 35.9,
+   "category": "church",
+   "isUnesco": false,
+   "lat": 48.45848,
+   "lng": 18.89682,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Igreja da Assunção, chamada de \"igreja alemã\".",
+   "practicalTips": "",
+   "wikipediaTitle": "Kostol Nanebovzatia Panny Márie (Banská Štiavnica)",
+   "wikipediaLang": "sk",
+   "scores": {
+    "historyAndCulture": 7,
+    "museums": 0,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 8,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 3,
+    "hiddenGem": 7
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 30,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Bansk%C3%A1_%C5%A0tiavnica"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "banska-stiavnica-banske-muzeum-v-prirode",
+   "slugColeta": "banske-muzeum-v-prirode",
+   "regionId": "centro-cidades-mineiras",
+   "name": "Banské múzeum v prírode",
+   "localName": "Banské múzeum v prírode",
+   "city": "Banská Štiavnica",
+   "baseCity": "Banská Bystrica",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 37.0,
+   "category": "museum",
+   "isUnesco": false,
+   "lat": 48.45136,
+   "lng": 18.88721,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Museu de mineração ao ar livre, com parte subterrânea.",
+   "practicalTips": "",
+   "wikipediaTitle": null,
+   "wikipediaLang": null,
+   "scores": {
+    "historyAndCulture": 7,
+    "museums": 8,
+    "panoramicsAndPhoto": 3,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 4,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 90,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://www.muzeumbs.sk/sk/banske-muzeum-v-prirode"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "banska-stiavnica-banskostiavnicka-botanicka-zahrada",
+   "slugColeta": "banskostiavnicka-botanicka-zahrada",
+   "regionId": "centro-cidades-mineiras",
+   "name": "Banskoštiavnická botanická záhrada",
+   "localName": "Banskoštiavnická botanická záhrada",
+   "city": "Banská Štiavnica",
+   "baseCity": "Banská Bystrica",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 35.7,
+   "category": "park",
+   "isUnesco": false,
+   "lat": 48.46018,
+   "lng": 18.89839,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Jardim botânico de 3,5 hectares.",
+   "practicalTips": "",
+   "wikipediaTitle": "Banskoštiavnická botanická záhrada",
+   "wikipediaLang": "sk",
+   "scores": {
+    "historyAndCulture": 2,
+    "museums": 0,
+    "panoramicsAndPhoto": 5,
+    "natureAndOutdoors": 8,
+    "architectureAndTowns": 1,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 8,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 4,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 5,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 90,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Bansk%C3%A1_%C5%A0tiavnica"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "banska-stiavnica-banicka-a-lesnicka-akademia",
+   "slugColeta": "banicka-a-lesnicka-akademia",
+   "regionId": "centro-cidades-mineiras",
+   "name": "Banícka a lesnícka akadémia",
+   "localName": "Banícka a lesnícka akadémia",
+   "city": "Banská Štiavnica",
+   "baseCity": "Banská Bystrica",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 35.8,
+   "category": "monument",
+   "isUnesco": false,
+   "lat": 48.45953,
+   "lng": 18.89762,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Prédios da antiga Academia de Mineração.",
+   "practicalTips": "",
+   "wikipediaTitle": "Banícka a lesnícka akadémia (súbor budov)",
+   "wikipediaLang": "sk",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 1,
+    "panoramicsAndPhoto": 7,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 8,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 5,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 60,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Bansk%C3%A1_%C5%A0tiavnica"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "banska-stiavnica-banskostiavnicky-betlehem",
+   "slugColeta": "banskostiavnicky-betlehem",
+   "regionId": "centro-cidades-mineiras",
+   "name": "Banskoštiavnický betlehem",
+   "localName": "Banskoštiavnický betlehem",
+   "city": "Banská Štiavnica",
+   "baseCity": "Banská Bystrica",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 36.1,
+   "category": "attraction",
+   "isUnesco": false,
+   "lat": 48.45834,
+   "lng": 18.8922,
+   "posicaoSituacao": "em_duvida",
+   "address": "",
+   "gem": null,
+   "summary": "Um dos maiores presépios de madeira do país.",
+   "practicalTips": "",
+   "wikipediaTitle": null,
+   "wikipediaLang": null,
+   "scores": {
+    "historyAndCulture": 6,
+    "museums": 1,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 1,
+    "architectureAndTowns": 6,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 5,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 45,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Bansk%C3%A1_%C5%A0tiavnica"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "banska-stiavnica-glanzenberg-adit",
+   "slugColeta": "glanzenberg-adit",
+   "regionId": "centro-cidades-mineiras",
+   "name": "Glanzenberg adit",
+   "localName": "Glanzenberg adit",
+   "city": "Banská Štiavnica",
+   "baseCity": "Banská Bystrica",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 35.9,
+   "category": "attraction",
+   "isUnesco": false,
+   "lat": 48.4575,
+   "lng": 18.8993,
+   "posicaoSituacao": "em_duvida",
+   "address": "",
+   "gem": null,
+   "summary": "Galeria de mina aberta à visita, sob a cidade.",
+   "practicalTips": "",
+   "wikipediaTitle": null,
+   "wikipediaLang": null,
+   "scores": {
+    "historyAndCulture": 6,
+    "museums": 1,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 1,
+    "architectureAndTowns": 6,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 5,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 6,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 45,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://www.muzeumbs.sk/en/glanzenberg"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "banska-stiavnica-pocuvadlianske-jazero",
+   "slugColeta": "pocuvadlianske-jazero",
+   "regionId": "centro-cidades-mineiras",
+   "name": "Počúvadlianske jazero",
+   "localName": "Počúvadlianske jazero",
+   "city": "Banská Štiavnica",
+   "baseCity": "Banská Bystrica",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 42.4,
+   "category": "experience",
+   "isUnesco": false,
+   "lat": 48.4076,
+   "lng": 18.8548,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Lago perto de Banská Štiavnica, procurado no verão.",
+   "practicalTips": "",
+   "wikipediaTitle": "Počúvadlianske jazero",
+   "wikipediaLang": "sk",
+   "scores": {
+    "historyAndCulture": 4,
+    "museums": 0,
+    "panoramicsAndPhoto": 5,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 3,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 5,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 6,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 90,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Bansk%C3%A1_%C5%A0tiavnica"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "castelo-de-svaty-anton",
+   "slugColeta": "castelo-de-svaty-anton",
+   "regionId": "centro-cidades-mineiras",
+   "name": "Castelo de Svätý Anton",
+   "localName": "Kaštieľ Svätý Anton",
+   "city": "Svätý Anton",
+   "baseCity": "Banská Bystrica",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 38.1,
+   "category": "monument",
+   "isUnesco": false,
+   "lat": 48.421395,
+   "lng": 18.943183,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Palácio com parque em Svätý Anton, aberto à visita.",
+   "practicalTips": "",
+   "wikipediaTitle": "Svätý Anton manor house",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 1,
+    "panoramicsAndPhoto": 7,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 8,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 5,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 60,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sv%C3%A4t%C3%BD_Anton_manor_house"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "mincovna-kremnica",
+   "slugColeta": "mincovna-kremnica",
+   "regionId": "centro-cidades-mineiras",
+   "name": "Mincovňa Kremnica",
+   "localName": "Mincovňa Kremnica",
+   "city": "Kremnica",
+   "baseCity": "Banská Bystrica",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 17.2,
+   "category": "attraction",
+   "isUnesco": false,
+   "lat": 48.7053,
+   "lng": 18.91636,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Casa da moeda de Kremnica, criada em 1328.",
+   "practicalTips": "",
+   "wikipediaTitle": "Kremnica Mint",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 6,
+    "museums": 1,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 1,
+    "architectureAndTowns": 6,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 5,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 45,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kremnica_Mint"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "kremnica-mestsky-hrad-v-kremnici",
+   "slugColeta": "mestsky-hrad-v-kremnici",
+   "regionId": "centro-cidades-mineiras",
+   "name": "Mestský hrad v Kremnici",
+   "localName": "Mestský hrad v Kremnici",
+   "city": "Kremnica",
+   "baseCity": "Banská Bystrica",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 17.1,
+   "category": "monument",
+   "isUnesco": false,
+   "lat": 48.70624,
+   "lng": 18.9176,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Castelo urbano de Kremnica, com a igreja de Santa Catarina e torre com vista.",
+   "practicalTips": "",
+   "wikipediaTitle": "Mestský hrad v Kremnici",
+   "wikipediaLang": "sk",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 1,
+    "panoramicsAndPhoto": 7,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 8,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 5,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 60,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Kremnica"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "bzovik",
+   "slugColeta": "bzovik",
+   "regionId": "centro-cidades-mineiras",
+   "name": "Bzovík",
+   "localName": "Bzovík",
+   "city": "Bzovík",
+   "baseCity": "Banská Bystrica",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 47.0,
+   "category": "monument",
+   "isUnesco": false,
+   "lat": 48.315278,
+   "lng": 19.089444,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Ruína fortificada de Bzovík, patrimônio nacional.",
+   "practicalTips": "",
+   "wikipediaTitle": "Bzovík Castle",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 1,
+    "panoramicsAndPhoto": 7,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 8,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 4,
+    "hiddenGem": 7
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 5,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 60,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bzov%C3%ADk_Castle"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "slovenska-lupca-lupciansky-hrad",
+   "slugColeta": "lupciansky-hrad",
+   "regionId": "centro-cidades-mineiras",
+   "name": "Ľupčiansky hrad",
+   "localName": "Ľupčiansky hrad",
+   "city": "Slovenská Ľupča",
+   "baseCity": "Banská Bystrica",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 10.7,
+   "category": "monument",
+   "isUnesco": false,
+   "lat": 48.772514,
+   "lng": 19.280947,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Castelo de Ľupča, no alto, sobre o povoado.",
+   "practicalTips": "",
+   "wikipediaTitle": "Ľupča Castle",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 1,
+    "panoramicsAndPhoto": 7,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 8,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 5,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 60,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/%C4%BDup%C4%8Da_Castle"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "igreja-de-madeira-de-hronsek",
+   "slugColeta": "igreja-de-madeira-de-hronsek",
+   "regionId": "centro-cidades-mineiras",
+   "name": "Igreja de madeira de Hronsek",
+   "localName": "Drevený artikulárny kostol",
+   "city": "Hronsek",
+   "baseCity": "Banská Bystrica",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 9.7,
+   "category": "church",
+   "isUnesco": true,
+   "lat": 48.64896,
+   "lng": 19.154907,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Igreja de madeira do século 18, em forma de cruz, entre tílias antigas.",
+   "practicalTips": "",
+   "wikipediaTitle": "Wooden articular church of Hronsek",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 7,
+    "museums": 0,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 8,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 8,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": false,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 30,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Wooden_articular_church_of_Hronsek"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "spania-dolina",
+   "slugColeta": "spania-dolina",
+   "regionId": "centro-cidades-mineiras",
+   "name": "Špania Dolina",
+   "localName": "Špania Dolina",
+   "city": "Špania Dolina",
+   "baseCity": "Banská Bystrica",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 8.0,
+   "category": "attraction",
+   "isUnesco": false,
+   "lat": 48.8075,
+   "lng": 19.1335,
+   "posicaoSituacao": "em_duvida",
+   "address": "",
+   "gem": null,
+   "summary": "Antigo povoado mineiro nas montanhas, perto de Banská Bystrica.",
+   "practicalTips": "",
+   "wikipediaTitle": null,
+   "wikipediaLang": null,
+   "scores": {
+    "historyAndCulture": 6,
+    "museums": 1,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 1,
+    "architectureAndTowns": 6,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 5,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 6,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": false,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 45,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "http://www.spaniadolina.sk/?lang=en"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "dolny-harmanec-harmanecka-jaskyna",
+   "slugColeta": "harmanecka-jaskyna",
+   "regionId": "centro-cidades-mineiras",
+   "name": "Harmanecká jaskyňa",
+   "localName": "Harmanecká jaskyňa",
+   "city": "Dolný Harmanec",
+   "baseCity": "Banská Bystrica",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 11.6,
+   "category": "park",
+   "isUnesco": false,
+   "lat": 48.813889,
+   "lng": 19.040278,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Caverna aberta à visita desde 1950.",
+   "practicalTips": "",
+   "wikipediaTitle": "Harmanecká Cave",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 2,
+    "museums": 0,
+    "panoramicsAndPhoto": 5,
+    "natureAndOutdoors": 8,
+    "architectureAndTowns": 1,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 8,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 6,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 5,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 90,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harmaneck%C3%A1_Cave"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "blatnica-blatnicka-dolina",
+   "slugColeta": "blatnicka-dolina",
+   "regionId": "centro-cidades-mineiras",
+   "name": "Blatnická dolina",
+   "localName": "Blatnická dolina",
+   "city": "Blatnica",
+   "baseCity": "Banská Bystrica",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 23.1,
+   "category": "park",
+   "isUnesco": false,
+   "lat": 48.90607,
+   "lng": 18.96319,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Vale de caminhada na Grande Fatra, com janela na rocha.",
+   "practicalTips": "",
+   "wikipediaTitle": "Blatnica Valley",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 2,
+    "museums": 0,
+    "panoramicsAndPhoto": 5,
+    "natureAndOutdoors": 8,
+    "architectureAndTowns": 1,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 8,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 6,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 5,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 90,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Blatnica_Valley"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "stare-hory-bazilika-navstivenia-panny-marie",
+   "slugColeta": "bazilika-navstivenia-panny-marie",
+   "regionId": "centro-cidades-mineiras",
+   "name": "Bazilika Navštívenia Panny Márie",
+   "localName": "Bazilika Navštívenia Panny Márie",
+   "city": "Staré Hory",
+   "baseCity": "Banská Bystrica",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 11.1,
+   "category": "church",
+   "isUnesco": false,
+   "lat": 48.834011,
+   "lng": 19.112779,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Santuário mariano de peregrinação em Staré Hory.",
+   "practicalTips": "",
+   "wikipediaTitle": "Bazilika Navštívenia Panny Márie (Staré Hory)",
+   "wikipediaLang": "sk",
+   "scores": {
+    "historyAndCulture": 7,
+    "museums": 0,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 8,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": false,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 30,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "http://www.farnoststarehory.sk/"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "rajecka-lesna-bazilika-narodenia-preblahoslavenej-panny-marie",
+   "slugColeta": "bazilika-narodenia-preblahoslavenej-panny-marie",
+   "regionId": "centro-cidades-mineiras",
+   "name": "Bazilika Narodenia Preblahoslavenej Panny Márie",
+   "localName": "Bazilika Narodenia Preblahoslavenej Panny Márie",
+   "city": "Rajecká Lesná",
+   "baseCity": "Banská Bystrica",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 50.7,
+   "category": "church",
+   "isUnesco": false,
+   "lat": 49.043991,
+   "lng": 18.635192,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Basílica de peregrinação em Rajecká Lesná.",
+   "practicalTips": "",
+   "wikipediaTitle": "Bazilika Narodenia Panny Márie (Rajecká Lesná)",
+   "wikipediaLang": "sk",
+   "scores": {
+    "historyAndCulture": 7,
+    "museums": 0,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 8,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 30,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "http://www.rajeckalesna.org/"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "kastiel-mosovce",
+   "slugColeta": "kastiel-mosovce",
+   "regionId": "centro-cidades-mineiras",
+   "name": "Kaštieľ Mošovce",
+   "localName": "Kaštieľ Mošovce",
+   "city": "Mošovce",
+   "baseCity": "Banská Bystrica",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 27.0,
+   "category": "attraction",
+   "isUnesco": false,
+   "lat": 48.9099,
+   "lng": 18.8889,
+   "posicaoSituacao": "confirmada",
+   "address": "",
+   "gem": null,
+   "summary": "Solar de Mošovce com capela neogótica e pavilhão no jardim.",
+   "practicalTips": "",
+   "wikipediaTitle": "Manor House in Mošovce",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 6,
+    "museums": 1,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 1,
+    "architectureAndTowns": 6,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 5,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 4,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 45,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Manor_House_in_Mo%C5%A1ovce"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  }
+ ]
+}
