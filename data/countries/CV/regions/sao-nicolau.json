@@ -99,7 +99,13 @@
     "https://en.wikipedia.org/wiki/Ribeira_Brava,_Cape_Verde"
    ],
    "checkedAt": "2026-12-28",
-   "verification": "com_fonte"
+   "verification": "com_fonte",
+   "area": {
+    "tipo": "povoado",
+    "rua": "Centro colonial, sede da diocese até 1943",
+    "historia": "Sede da diocese de 1786 a 1943",
+    "fama": "16 idiomas na Wikipédia"
+   }
   },
   {
    "slug": "sao-nicolau-monte-gordo",
@@ -109,7 +115,7 @@
    "city": "Monte Gordo",
    "baseCity": "Ribeira Brava",
    "isOutsideBaseCity": true,
-   "distanceFromBaseKm": 6.0,
+   "distanceFromBaseKm": 6,
    "category": "park",
    "isUnesco": false,
    "lat": 16.62083,
@@ -382,7 +388,6 @@
     "autoSuggest": true,
     "openingPattern": "Confirmar antes de ir",
     "pairWellWithSlugs": [
-     "sao-nicolau-praia-branca",
      "sao-nicolau-ribeira-da-prata"
     ]
    },
@@ -393,110 +398,15 @@
    "verification": "com_fonte"
   },
   {
-   "slug": "sao-nicolau-tarrafal",
-   "name": "Tarrafal de São Nicolau",
-   "localName": "Tarrafal de São Nicolau",
-   "regionId": "sao-nicolau",
-   "city": "Tarrafal de São Nicolau",
-   "baseCity": "Tarrafal de São Nicolau",
-   "isOutsideBaseCity": false,
-   "category": "village",
-   "isUnesco": false,
-   "lat": 16.566,
-   "lng": -24.357,
-   "address": null,
-   "wikipediaTitle": "Tarrafal de São Nicolau, Cape Verde",
-   "wikipediaLang": "en",
-   "commonsSearchQuery": "Tarrafal de São Nicolau",
-   "gem": null,
-   "summary": "Principal vila de praia da ilha, de pesca e conservas de atum. É a base para conhecer o oeste.",
-   "practicalTips": "Fique aqui se quer mar e pesca.",
-   "scores": {
-    "historyAndCulture": 5,
-    "museums": 1,
-    "panoramicsAndPhoto": 6,
-    "natureAndOutdoors": 5,
-    "architectureAndTowns": 7,
-    "foodAndCoffee": 6,
-    "adventureAndSports": 1,
-    "relaxAndSlow": 8,
-    "nightlifeAndVibe": 3,
-    "iconicMustSee": 6,
-    "hiddenGem": 0
-   },
-   "seasonality": {
-    "bestMonths": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     11,
-     12
-    ],
-    "okMonths": [
-     7,
-     8,
-     9,
-     10
-    ],
-    "avoidMonths": [],
-    "indoor": false,
-    "weatherSensitivity": "medium",
-    "goodOnRainyDay": false,
-    "seasonalNotes": {
-     "summer": "calor; chuva mais provável a partir de agosto",
-     "autumn": "setembro e outubro ainda podem ter chuva",
-     "winter": "época seca, com vento",
-     "spring": "época seca"
-    }
-   },
-   "tide": null,
-   "travelerFit": {
-    "solo": 8,
-    "couple": 8,
-    "familyKids": 8,
-    "seniors": 8,
-    "budgetTier": "free",
-    "physicalEffort": 2,
-    "needsCar": false,
-    "publicTransportAccess": "bus",
-    "wheelchairFriendly": false
-   },
-   "logistics": {
-    "durationMinutes": 120,
-    "tripBlock": "half_day",
-    "bestTimeOfDay": [
-     "morning",
-     "afternoon"
-    ],
-    "crowdingLevel": "low",
-    "estimatedCost": null,
-    "currency": "CVE",
-    "advanceBooking": "none",
-    "autoSuggest": true,
-    "openingPattern": "Confirmar antes de ir",
-    "pairWellWithSlugs": [
-     "sao-nicolau-carbeirinho"
-    ]
-   },
-   "sources": [
-    "https://www.deferias.pt/o-que-fazer-sao-nicolau-cabo-verde-locais-visitar-restaurantes/"
-   ],
-   "checkedAt": "2026-12-28",
-   "verification": "com_fonte"
-  },
-  {
    "slug": "sao-nicolau-ribeira-da-prata",
-   "name": "Ribeira da Prata e a Rotcha Scribida",
+   "name": "Rotcha Scribida, em Ribeira da Prata",
    "localName": "Ribeira da Prata",
    "regionId": "sao-nicolau",
    "city": "Ribeira da Prata",
    "baseCity": "Tarrafal de São Nicolau",
    "isOutsideBaseCity": true,
    "distanceFromBaseKm": 10.6,
-   "category": "village",
+   "category": "attraction",
    "isUnesco": false,
    "lat": 16.662,
    "lng": -24.364,
@@ -505,7 +415,7 @@
    "wikipediaLang": null,
    "commonsSearchQuery": "Ribeira da Prata",
    "gem": null,
-   "summary": "Vila conhecida pela Rotcha Scribida, uma rocha com desenhos curiosos. O que parece escrita foi examinado e considerado um fenômeno natural.",
+   "summary": "Rocha com desenhos curiosos, que dá fama à vila de Ribeira da Prata. O que parece escrita foi examinado e considerado um fenômeno natural.",
    "practicalTips": "Vá de carro ou a pé com quem conheça o caminho até a rocha.",
    "scores": {
     "historyAndCulture": 5,
@@ -574,7 +484,6 @@
     "autoSuggest": true,
     "openingPattern": "Confirmar antes de ir",
     "pairWellWithSlugs": [
-     "sao-nicolau-praia-branca",
      "sao-nicolau-carbeirinho"
     ]
    },
@@ -582,103 +491,8 @@
     "https://antoniamarques.pt/blog/2021/07/01/rotcha-scribida/"
    ],
    "checkedAt": "2026-12-28",
-   "verification": "com_fonte"
-  },
-  {
-   "slug": "sao-nicolau-praia-branca",
-   "name": "Praia Branca",
-   "localName": "Praia Branca",
-   "regionId": "sao-nicolau",
-   "city": "Praia Branca",
-   "baseCity": "Tarrafal de São Nicolau",
-   "isOutsideBaseCity": true,
-   "distanceFromBaseKm": 8.9,
-   "category": "village",
-   "isUnesco": false,
-   "lat": 16.642,
-   "lng": -24.386,
-   "address": null,
-   "wikipediaTitle": "Praia Branca",
-   "wikipediaLang": "en",
-   "commonsSearchQuery": "Praia Branca",
-   "gem": null,
-   "summary": "Vila de onde sai uma das trilhas mais bonitas da ilha, até Fajã. A Casa da Morna Sodade fica ali.",
-   "practicalTips": "Combine a visita ao museu com um passeio pela vila. Para a trilha, saia cedo e com água.",
-   "scores": {
-    "historyAndCulture": 5,
-    "museums": 1,
-    "panoramicsAndPhoto": 6,
-    "natureAndOutdoors": 3,
-    "architectureAndTowns": 7,
-    "foodAndCoffee": 4,
-    "adventureAndSports": 1,
-    "relaxAndSlow": 7,
-    "nightlifeAndVibe": 3,
-    "iconicMustSee": 4,
-    "hiddenGem": 0
-   },
-   "seasonality": {
-    "bestMonths": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     11,
-     12
-    ],
-    "okMonths": [
-     7,
-     8,
-     9,
-     10
-    ],
-    "avoidMonths": [],
-    "indoor": false,
-    "weatherSensitivity": "medium",
-    "goodOnRainyDay": false,
-    "seasonalNotes": {
-     "summer": "calor; chuva mais provável a partir de agosto",
-     "autumn": "setembro e outubro ainda podem ter chuva",
-     "winter": "época seca, com vento",
-     "spring": "época seca"
-    }
-   },
-   "tide": null,
-   "travelerFit": {
-    "solo": 8,
-    "couple": 8,
-    "familyKids": 8,
-    "seniors": 8,
-    "budgetTier": "free",
-    "physicalEffort": 2,
-    "needsCar": false,
-    "publicTransportAccess": "bus",
-    "wheelchairFriendly": false
-   },
-   "logistics": {
-    "durationMinutes": 60,
-    "tripBlock": "quick",
-    "bestTimeOfDay": [
-     "morning",
-     "afternoon"
-    ],
-    "crowdingLevel": "low",
-    "estimatedCost": null,
-    "currency": "CVE",
-    "advanceBooking": "none",
-    "autoSuggest": true,
-    "openingPattern": "Confirmar antes de ir",
-    "pairWellWithSlugs": [
-     "sao-nicolau-carbeirinho"
-    ]
-   },
-   "sources": [
-    "https://www.capeverde.com/?p=834"
-   ],
-   "checkedAt": "2026-12-28",
-   "verification": "com_fonte"
+   "verification": "com_fonte",
+   "porqueEntra": "Rotcha Scribida, a rocha dos desenhos"
   },
   {
    "slug": "sao-nicolau-preguica-forte-do-principe-real",
@@ -960,7 +774,6 @@
     "autoSuggest": true,
     "openingPattern": "Terça a sexta, 9h às 13h e 14h às 17h; sábado, 9h às 13h; fechado aos domingos, segundas e feriados",
     "pairWellWithSlugs": [
-     "sao-nicolau-praia-branca",
      "sao-nicolau-carbeirinho"
     ]
    },
@@ -1246,109 +1059,10 @@
     "advanceBooking": "none",
     "autoSuggest": false,
     "openingPattern": "Junho, confirmar a data antes de ir; julho a maio, fechado",
-    "pairWellWithSlugs": [
-     "sao-nicolau-praia-branca"
-    ]
+    "pairWellWithSlugs": []
    },
    "sources": [
     "https://ipc.cv/en/patromonio-imaterial/sao-joao-sao-nicolau/"
-   ],
-   "checkedAt": "2026-12-28",
-   "verification": "com_fonte"
-  },
-  {
-   "slug": "sao-nicolau-carrical",
-   "name": "Carriçal",
-   "localName": "Carriçal",
-   "regionId": "sao-nicolau",
-   "city": "Carriçal",
-   "baseCity": "Ribeira Brava",
-   "isOutsideBaseCity": true,
-   "distanceFromBaseKm": 24.1,
-   "category": "village",
-   "isUnesco": false,
-   "lat": 16.554,
-   "lng": -24.081,
-   "address": null,
-   "wikipediaTitle": "Carriçal",
-   "wikipediaLang": "en",
-   "commonsSearchQuery": "Carriçal",
-   "gem": null,
-   "summary": "O povoado mais a leste da ilha, com coqueiros e bananeiras em volta de uma praia escura.",
-   "practicalTips": "Fica isolado: combine carro e tempo de viagem antes.",
-   "scores": {
-    "historyAndCulture": 5,
-    "museums": 1,
-    "panoramicsAndPhoto": 6,
-    "natureAndOutdoors": 6,
-    "architectureAndTowns": 7,
-    "foodAndCoffee": 4,
-    "adventureAndSports": 1,
-    "relaxAndSlow": 9,
-    "nightlifeAndVibe": 3,
-    "iconicMustSee": 4,
-    "hiddenGem": 0
-   },
-   "seasonality": {
-    "bestMonths": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     11,
-     12
-    ],
-    "okMonths": [
-     7,
-     8,
-     9,
-     10
-    ],
-    "avoidMonths": [],
-    "indoor": false,
-    "weatherSensitivity": "medium",
-    "goodOnRainyDay": false,
-    "seasonalNotes": {
-     "summer": "calor; chuva mais provável a partir de agosto",
-     "autumn": "setembro e outubro ainda podem ter chuva",
-     "winter": "época seca, com vento",
-     "spring": "época seca"
-    }
-   },
-   "tide": null,
-   "travelerFit": {
-    "solo": 8,
-    "couple": 8,
-    "familyKids": 8,
-    "seniors": 8,
-    "budgetTier": "free",
-    "physicalEffort": 2,
-    "needsCar": true,
-    "publicTransportAccess": "limited",
-    "wheelchairFriendly": false
-   },
-   "logistics": {
-    "durationMinutes": 180,
-    "tripBlock": "half_day",
-    "bestTimeOfDay": [
-     "morning",
-     "afternoon"
-    ],
-    "crowdingLevel": "low",
-    "estimatedCost": null,
-    "currency": "CVE",
-    "advanceBooking": "none",
-    "autoSuggest": false,
-    "openingPattern": "Confirmar antes de ir",
-    "pairWellWithSlugs": [
-     "sao-nicolau-juncalinho-piscina-natural"
-    ]
-   },
-   "sources": [
-    "https://holiday-cape-verde.com/cape-verde-islands/sao-nicolau/",
-    "https://en.wikipedia.org/wiki/Carriçal"
    ],
    "checkedAt": "2026-12-28",
    "verification": "com_fonte"

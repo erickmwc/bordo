@@ -1,0 +1,557 @@
+{
+  "schemaVersion": "bordo-country-master-v2",
+  "part": "overview",
+  "countryCode": "BG",
+  "countryName": "Bulgária",
+  "checkedAt": "2027-01-02",
+  "currency": {
+    "code": "EUR",
+    "symbol": "€",
+    "fixedPegToEur": null,
+    "cashVsCardNotes": "A Bulgária usa euro (EUR). Cartões são aceitos na maioria dos estabelecimentos urbanos em Sófia, mas convém ter dinheiro para mercados e transporte."
+  },
+  "practicalInfo": {
+    "languages": [
+      "Búlgaro"
+    ],
+    "englishLevel": "Razoável em pontos turísticos e hotéis de Sófia; limitado fora das áreas centrais.",
+    "plugTypes": [
+      "C",
+      "F"
+    ],
+    "voltage": "230V",
+    "euRoamingIncluded": true,
+    "esimOrSimTip": "não pesquisado",
+    "drivingSide": "right",
+    "borderAndVisaNotes": "não pesquisado",
+    "safetyNotes": "não pesquisado",
+    "intercityTransport": "Rede de ônibus e trens ligando Sófia às demais regiões do país."
+  },
+  "monthlyCalendar": [],
+  "calendarioSemTemperaturas": [
+    {
+      "month": 1,
+      "weatherSummary": "Inverno frio em Sófia, com neve frequente nas encostas do Monte Vitosha.",
+      "crowds": "low",
+      "highlights": "Museus e esqui no Vitosha."
+    },
+    {
+      "month": 2,
+      "weatherSummary": "Inverno ainda frio, com dias secos e neve nas montanhas.",
+      "crowds": "low",
+      "highlights": "Esqui e atrações internas."
+    },
+    {
+      "month": 3,
+      "weatherSummary": "Transição para a primavera, com temperaturas amenas durante o dia.",
+      "crowds": "low",
+      "highlights": "Passeios urbanos e parques começando a florir."
+    },
+    {
+      "month": 4,
+      "weatherSummary": "Primavera agradável com chuvas ocasionais.",
+      "crowds": "medium",
+      "highlights": "Ótimo equilíbrio para caminhar pelo centro histórico."
+    },
+    {
+      "month": 5,
+      "weatherSummary": "Final da primavera com dias longos e clima confortável.",
+      "crowds": "medium",
+      "highlights": "Parques, trilhas leves e igrejas históricas."
+    },
+    {
+      "month": 6,
+      "weatherSummary": "Início do verão, quente e ensolarado.",
+      "crowds": "medium",
+      "highlights": "Boa época para subir o Monte Vitosha."
+    },
+    {
+      "month": 7,
+      "weatherSummary": "Verão quente na capital, mais fresco nas montanhas.",
+      "crowds": "high",
+      "highlights": "Trilhas em Vitosha e parques ao fim da tarde."
+    },
+    {
+      "month": 8,
+      "weatherSummary": "Mês mais quente e seco em Sófia.",
+      "crowds": "high",
+      "highlights": "Natureza em altitude e passeios no início da manhã."
+    },
+    {
+      "month": 9,
+      "weatherSummary": "Início do outono ameno e ensolarado.",
+      "crowds": "medium",
+      "highlights": "Melhor época para combinar cidade e montanha."
+    },
+    {
+      "month": 10,
+      "weatherSummary": "Outono fresco com folhagens coloridas nos parques.",
+      "crowds": "medium",
+      "highlights": "Caminhadas urbanas, parques e museus."
+    },
+    {
+      "month": 11,
+      "weatherSummary": "Outono frio e mais úmido, com dias curtos.",
+      "crowds": "low",
+      "highlights": "Museus, galerias e igrejas."
+    },
+    {
+      "month": 12,
+      "weatherSummary": "Inverno frio com possibilidade de neve em Sófia.",
+      "crowds": "low",
+      "highlights": "Centros culturais e museus aquecidos."
+    }
+  ],
+  "regions": [
+    {
+      "id": "sofia",
+      "name": "Sófia",
+      "baseCities": [
+        "Sofia"
+      ],
+      "center": {
+        "lat": 42.6977,
+        "lng": 23.3219
+      },
+      "recommendedDays": {
+        "quick": 2,
+        "ideal": 3,
+        "deep": 4
+      },
+      "bestMonths": [
+        4,
+        5,
+        6,
+        9,
+        10
+      ],
+      "vibeSummary": "Capital com ruínas romanas, igrejas medievais, museus e trilhas fáceis no Monte Vitosha.",
+      "transportFromCapital": "Ponto de chegada (aeroporto internacional ligado ao centro por metrô e ônibus)."
+    },
+    {
+      "id": "rila-pirin-e-oeste",
+      "name": "Rila, Pirin e oeste",
+      "baseCities": [
+        "Bansko",
+        "Rila",
+        "Sandanski"
+      ],
+      "center": {
+        "lat": 41.95,
+        "lng": 23.4
+      },
+      "recommendedDays": {
+        "quick": 2,
+        "ideal": 3,
+        "deep": 5
+      },
+      "bestMonths": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "vibeSummary": "Mosteiro de Rila, lagos glaciais, montanhas de Pirin e vilas históricas como Melnik.",
+      "transportFromCapital": "Ônibus a partir de Sófia (em torno de 2h a 3h para Rila ou Bansko)."
+    },
+    {
+      "id": "plovdiv-tracia-e-rodopes",
+      "name": "Plovdiv, Trácia e Ródopes",
+      "baseCities": [
+        "Plovdiv",
+        "Smolyan",
+        "Stara Zagora"
+      ],
+      "center": {
+        "lat": 41.9,
+        "lng": 24.75
+      },
+      "recommendedDays": {
+        "quick": 2,
+        "ideal": 4,
+        "deep": 6
+      },
+      "bestMonths": [
+        4,
+        5,
+        6,
+        9,
+        10
+      ],
+      "vibeSummary": "Teatro romano e Cidade Velha de Plovdiv, mosteiros, gargantas e cavernas dos Ródopes.",
+      "transportFromCapital": "Ônibus e trens frequentes de Sófia para Plovdiv."
+    },
+    {
+      "id": "veliko-tarnovo-e-norte",
+      "name": "Veliko Tarnovo, Bálcãs e Danúbio",
+      "baseCities": [
+        "Veliko Tarnovo",
+        "Ruse",
+        "Belogradchik",
+        "Kazanlak"
+      ],
+      "center": {
+        "lat": 43.25,
+        "lng": 25
+      },
+      "recommendedDays": {
+        "quick": 3,
+        "ideal": 5,
+        "deep": 7
+      },
+      "bestMonths": [
+        4,
+        5,
+        6,
+        9,
+        10
+      ],
+      "vibeSummary": "Antiga capital medieval, vilas do Renascimento Búlgaro, Vale das Rosas, Rochas de Belogradchik e patrimônio do Danúbio.",
+      "transportFromCapital": "Ônibus e trem diretos de Sófia para Veliko Tarnovo, Pleven, Vidin e Ruse."
+    },
+    {
+      "id": "mar-negro",
+      "name": "Mar Negro e nordeste",
+      "baseCities": [
+        "Varna",
+        "Burgas",
+        "Nesebar",
+        "Sozopol"
+      ],
+      "center": {
+        "lat": 42.8,
+        "lng": 27.6
+      },
+      "recommendedDays": {
+        "quick": 3,
+        "ideal": 5,
+        "deep": 7
+      },
+      "bestMonths": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "vibeSummary": "Cidades antigas na costa do Mar Negro, sítios históricos do nordeste e litoral.",
+      "transportFromCapital": "Ônibus, trem ou voo de Sófia para Varna ou Burgas."
+    }
+  ],
+  "historyTimeline": [
+    {
+      "period": "c. 4600–4200 a.C.",
+      "title": "Ouro pré-histórico de Varna",
+      "summary": "Escavações da Necrópole de Varna revelaram alguns dos artefatos de ouro trabalhado mais antigos do mundo.",
+      "relatedPlaceSlugs": [
+        "necropole-de-varna",
+        "varnenski-arheologiceski-muzej"
+      ]
+    },
+    {
+      "period": "Séculos V–III a.C.",
+      "title": "Reinos trácios e túmulos pintados",
+      "summary": "Os trácios deixaram santuários megalíticos e câmaras funerárias com afrescos em Kazanlak, Sveshtari e Aleksandrovo.",
+      "relatedPlaceSlugs": [
+        "tumulo-tracio-de-kazanlak",
+        "tumulo-tracio-de-svechtari",
+        "aleksandrovska-grobnica",
+        "perperikon"
+      ]
+    },
+    {
+      "period": "Séculos I–IV",
+      "title": "Período romano (Serdica e Filipópolis)",
+      "summary": "Cidades romanas floresceram com teatros, estádios, termas e basílicas paleocristãs.",
+      "relatedPlaceSlugs": [
+        "teatro-romano-de-filipopolis",
+        "anticen-stadion",
+        "sveti-georgi",
+        "rimski-termi-2"
+      ]
+    },
+    {
+      "period": "681–1018",
+      "title": "Primeiro Império Búlgaro",
+      "summary": "Pliska e depois Veliki Preslav foram capitais do império, marcadas pelo Cavaleiro de Madara.",
+      "relatedPlaceSlugs": [
+        "cavaleiro-de-madara",
+        "nacionalen-istoriko-arheologiceski-rezervat-pliska",
+        "nacionalen-istoriko-arheologiceski-rezervat-i-muzej-veliki-p"
+      ]
+    },
+    {
+      "period": "1185–1396",
+      "title": "Segundo Império Búlgaro",
+      "summary": "Com capital em Veliko Tarnovo, o período produziu a Fortaleza de Tsarevets, as igrejas de Ivanovo e os afrescos de Boyana.",
+      "relatedPlaceSlugs": [
+        "tsarevets",
+        "igreja-de-boyana",
+        "igrejas-rupestres-de-ivanovo"
+      ]
+    },
+    {
+      "period": "1396–1878",
+      "title": "Período otomano e Renascimento Búlgaro",
+      "summary": "Mesquitas e pontes otomanas coexistiram com mosteiros preservados e o florescimento cultural do século XIX.",
+      "relatedPlaceSlugs": [
+        "mosteiro-de-rila",
+        "ban-basi-dzami",
+        "dzuma-dzami",
+        "et-r"
+      ]
+    },
+    {
+      "period": "1877–1878",
+      "title": "Libertação da Bulgária",
+      "summary": "Batalhas decisivas no Passo de Shipka e em Pleven marcaram a independência após a Guerra Russo-Turca.",
+      "relatedPlaceSlugs": [
+        "pametnik-na-svobodata-2",
+        "plevenska-epope",
+        "catedral-de-alexandre-nevsky"
+      ]
+    },
+    {
+      "period": "1944–1989",
+      "title": "República Popular da Bulgária",
+      "summary": "A era socialista deixou monumentos futuristas e espaços dedicados à memória do cotidiano da Guerra Fria.",
+      "relatedPlaceSlugs": [
+        "buzludza-2",
+        "muzej-na-socialisticeskoto-izkustvo",
+        "cerveni-t-apartament"
+      ]
+    }
+  ],
+  "localFoodAndCulture": [
+    {
+      "name": "Shopska salata",
+      "type": "dish",
+      "description": "Salada clássica de tomate, pepino, pimentão e cebola coberta com queijo branco sirene ralado.",
+      "avgPriceLocal": null,
+      "whereToTry": "Em todo o país"
+    },
+    {
+      "name": "Banitsa",
+      "type": "dish",
+      "description": "Torta salgada de massa folhada recheada com queijo sirene e ovos, tradicional no café da manhã.",
+      "avgPriceLocal": null,
+      "whereToTry": "Padarias em Sófia, Plovdiv e Veliko Tarnovo"
+    },
+    {
+      "name": "Tarator",
+      "type": "dish",
+      "description": "Sopa fria de iogurte búlgaro, pepino, alho, endro e nozes, popular no verão.",
+      "avgPriceLocal": null,
+      "whereToTry": "Em todo o país"
+    },
+    {
+      "name": "Kavarma",
+      "type": "dish",
+      "description": "Ensopado lento de carne (geralmente porco ou frango) com legumes e especiarias, servido em panela de barro.",
+      "avgPriceLocal": null,
+      "whereToTry": "Plovdiv e Ródopes"
+    },
+    {
+      "name": "Shkembe chorba",
+      "type": "dish",
+      "description": "Sopa tradicional de dobradinha servida com alho, vinagre e pimenta vermelha.",
+      "avgPriceLocal": null,
+      "whereToTry": "Em todo o país"
+    },
+    {
+      "name": "Kebapche e Kyufte",
+      "type": "dish",
+      "description": "Carnes moídas temperadas e grelhadas na brasa, servidas como prato principal ou lanche.",
+      "avgPriceLocal": null,
+      "whereToTry": "Em todo o país"
+    },
+    {
+      "name": "Patatnik",
+      "type": "dish",
+      "description": "Torta rústica dos Ródopes feita com batata ralada, queijo sirene, ovos e hortelã.",
+      "avgPriceLocal": null,
+      "whereToTry": "Smolyan e região dos Ródopes"
+    },
+    {
+      "name": "Lyutenitsa",
+      "type": "dish",
+      "description": "Pasta de pimentão vermelho e tomate assados, servida no pão ou como acompanhamento.",
+      "avgPriceLocal": null,
+      "whereToTry": "Mercados e supermercados"
+    },
+    {
+      "name": "Ayran",
+      "type": "drink",
+      "description": "Bebida salgada e refrescante de iogurte búlgaro diluído em água.",
+      "avgPriceLocal": null,
+      "whereToTry": "Em todo o país"
+    },
+    {
+      "name": "Rakia",
+      "type": "drink",
+      "description": "Destilado tradicional de frutas (ameixa, uva ou damasco), servido antes das refeições.",
+      "avgPriceLocal": null,
+      "whereToTry": "Em todo o país"
+    },
+    {
+      "name": "Óleo e cosméticos de rosa",
+      "type": "shopping",
+      "description": "Produtos tradicionais feitos com rosa damascena do Vale das Rosas.",
+      "avgPriceLocal": null,
+      "whereToTry": "Kazanlak e mercados históricos"
+    }
+  ],
+  "culturalMedia": [
+    {
+      "title": "Sob o Jugo (Pod Igoto)",
+      "originalTitle": "Под игото",
+      "type": "book",
+      "year": 1894,
+      "creator": "Ivan Vazov",
+      "episodes": null,
+      "episodeMinutes": null,
+      "relatedPlaces": [
+        "Sófia",
+        "Koprivshtitsa"
+      ],
+      "filmedIn": [],
+      "whyWatchOrRead": "Romance clássico sobre a vida na Bulgária otomana às vésperas da Revolta de Abril de 1876.",
+      "contentWarning": null,
+      "relevance": {
+        "history": 35,
+        "places": 20,
+        "importance": 25,
+        "ease": 10,
+        "total": 90,
+        "tier": "essential",
+        "order": 1,
+        "reason": "Obra fundadora da literatura búlgara."
+      },
+      "availability": {
+        "br": "Edição em inglês; edição em português não confirmada",
+        "checkedAt": "2027-01-02"
+      }
+    },
+    {
+      "title": "Border: A Journey to the Edge of Europe",
+      "originalTitle": null,
+      "type": "book",
+      "year": 2017,
+      "creator": "Kapka Kassabova",
+      "episodes": null,
+      "episodeMinutes": null,
+      "relatedPlaces": [
+        "Ródopes",
+        "Mar Negro"
+      ],
+      "filmedIn": [],
+      "whyWatchOrRead": "Livro de viagem pela fronteira entre Bulgária, Grécia e Turquia, misturando história e memória dos Ródopes.",
+      "contentWarning": "Migração e fronteiras",
+      "relevance": {
+        "history": 30,
+        "places": 25,
+        "importance": 18,
+        "ease": 12,
+        "total": 85,
+        "tier": "essential",
+        "order": 2,
+        "reason": "Retrato vivo da região dos Ródopes e da Trácia."
+      },
+      "availability": {
+        "br": "Edição em inglês; edição em português não confirmada",
+        "checkedAt": "2027-01-02"
+      }
+    },
+    {
+      "title": "Time Shelter",
+      "originalTitle": "Времеубежище",
+      "type": "book",
+      "year": 2020,
+      "creator": "Georgi Gospodinov",
+      "episodes": null,
+      "episodeMinutes": null,
+      "relatedPlaces": [
+        "Sófia"
+      ],
+      "filmedIn": [],
+      "whyWatchOrRead": "Romance vencedor do International Booker Prize 2023 que reflete sobre memória e nostalgia na Europa e na Bulgária.",
+      "contentWarning": null,
+      "relevance": {
+        "history": 25,
+        "places": 20,
+        "importance": 25,
+        "ease": 15,
+        "total": 85,
+        "tier": "worthwhile",
+        "order": 3,
+        "reason": "Principal autor contemporâneo búlgaro."
+      },
+      "availability": {
+        "br": "Verificar livrarias e e-book",
+        "checkedAt": "2027-01-02"
+      }
+    },
+    {
+      "title": "The World Is Big and Salvation Lurks Around the Corner",
+      "originalTitle": "Светът е голям и спасение дебне отвсякъде",
+      "type": "movie",
+      "year": 2008,
+      "creator": "Stephan Komandarev",
+      "episodes": null,
+      "episodeMinutes": null,
+      "relatedPlaces": [
+        "Sófia"
+      ],
+      "filmedIn": [
+        "Bulgária"
+      ],
+      "whyWatchOrRead": "Filme búlgaro sobre memória familiar, exílio e retorno às raízes pelos Bálcãs.",
+      "contentWarning": null,
+      "relevance": {
+        "history": 22,
+        "places": 18,
+        "importance": 20,
+        "ease": 12,
+        "total": 72,
+        "tier": "worthwhile",
+        "order": 4,
+        "reason": "Um dos filmes búlgaros mais premiados internacionalmente."
+      },
+      "availability": {
+        "br": "Confirmar disponibilidade em streaming",
+        "checkedAt": "2027-01-02"
+      }
+    },
+    {
+      "title": "Le Mystère des Voix Bulgares",
+      "originalTitle": null,
+      "type": "music",
+      "year": 1975,
+      "creator": "Bulgarian State Television Female Vocal Choir",
+      "episodes": null,
+      "episodeMinutes": null,
+      "relatedPlaces": [
+        "Ródopes",
+        "Sófia"
+      ],
+      "filmedIn": [],
+      "whyWatchOrRead": "Coro feminino célebre mundialmente pelas harmonias vocais tradicionais búlgaras.",
+      "contentWarning": null,
+      "relevance": {
+        "history": 20,
+        "places": 20,
+        "importance": 25,
+        "ease": 20,
+        "total": 85,
+        "tier": "essential",
+        "order": 5,
+        "reason": "Referência global da música folclórica búlgara."
+      },
+      "availability": {
+        "br": "Plataformas de música",
+        "checkedAt": "2027-01-02"
+      }
+    }
+  ]
+}

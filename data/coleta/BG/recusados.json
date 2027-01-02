@@ -1,0 +1,814 @@
+{
+  "pais": "BG",
+  "recusados": [
+    {
+      "slug": "botevgrad",
+      "motivo": "cidade vizinha fora da cerca urbana de Sófia"
+    },
+    {
+      "slug": "pernik",
+      "motivo": "cidade vizinha fora da cerca urbana de Sófia"
+    },
+    {
+      "slug": "vitosha",
+      "motivo": "maciço inteiro; o guia traz pontos específicos (Pico Cherni Vrah, Pontes Douradas, Cachoeira de Boyana e Mosteiro de Dragalevtsi)"
+    },
+    {
+      "slug": "elin-pelin",
+      "motivo": "cidade vizinha fora da cerca urbana de Sófia"
+    },
+    {
+      "slug": "l-lin",
+      "motivo": "serra vizinha sem atração específica no guia básico"
+    },
+    {
+      "slug": "breznik",
+      "motivo": "cidade vizinha fora da cerca urbana de Sófia"
+    },
+    {
+      "slug": "svoge",
+      "motivo": "cidade vizinha fora da cerca urbana de Sófia"
+    },
+    {
+      "slug": "varsec",
+      "motivo": "cidade termal distante, fora da cerca urbana de Sófia"
+    },
+    {
+      "slug": "vratsa",
+      "motivo": "cidade da região noroeste-e-danubio, fora da cerca de Sófia"
+    },
+    {
+      "slug": "bistrisko-brani-e",
+      "motivo": "reserva florestal restrita em Vitosha, já coberta pelos pontos de visita do maciço"
+    },
+    {
+      "slug": "isk-rski-prolom",
+      "motivo": "cânion fora da cerca urbana de Sófia (pertence à região noroeste-e-danubio)"
+    },
+    {
+      "slug": "kn-z-aleksand-r",
+      "motivo": "praça cívica genérica; os marcos do entorno (Galeria Nacional, Mausoléu Battenberg) já estão no guia"
+    },
+    {
+      "slug": "academia-de-ciencias-da-bulgaria",
+      "motivo": "sede institucional sem visitação turística regular no guia básico"
+    },
+    {
+      "slug": "etropole",
+      "motivo": "cidade vizinha fora da cerca urbana de Sófia"
+    },
+    {
+      "slug": "torfeno-brani-e",
+      "motivo": "reserva de acesso restrito no maciço de Vitosha, não parada turística avulsa"
+    },
+    {
+      "slug": "pravec",
+      "motivo": "cidade vizinha fora da cerca urbana de Sófia"
+    },
+    {
+      "slug": "mladost",
+      "motivo": "bairro residencial moderno, sem atração turística nem caráter histórico de rua"
+    },
+    {
+      "slug": "lozenec",
+      "motivo": "bairro residencial, sem conjunto histórico de rua que passe nos parâmetros"
+    },
+    {
+      "slug": "carski-dvorec",
+      "motivo": "duplicata de galeria-de-arte-nacional (a Galeria ocupa o antigo Palácio Real)"
+    },
+    {
+      "slug": "assembleia-nacional-da-bulgaria",
+      "motivo": "edifício legislativo sem visitação turística regular (o entorno está coberto pelo Monumento ao Czar Libertador)"
+    },
+    {
+      "slug": "duhlata",
+      "motivo": "caverna extensa perto de Bosnek/Pernik, visita técnica com guia fora da cerca urbana de Sófia"
+    },
+    {
+      "slug": "kompleks-b-lgari",
+      "motivo": "sala de concertos (Bulgaria Hall), programação cultural fora do guia básico"
+    },
+    {
+      "slug": "mal-k-rezen",
+      "motivo": "cume secundário em Vitosha; o pico principal Cherni Vrah já está no guia"
+    },
+    {
+      "slug": "pametnik-na-s-vetskata-armi",
+      "motivo": "monumento desmontado em dezembro de 2023"
+    },
+    {
+      "slug": "muzej-na-minnoto-delo",
+      "motivo": "museu em Pernik, fora dos limites da cidade de Sófia"
+    },
+    {
+      "slug": "obori-e",
+      "motivo": "bairro residencial central, atrações já incluídas individualmente"
+    },
+    {
+      "slug": "patriarh-evtimij",
+      "motivo": "praça urbana comum de passagem, sem atração própria para parada"
+    },
+    {
+      "slug": "ruski-pametnik",
+      "motivo": "obstrução de trânsito/monumento menor fora do eixo principal de visita"
+    },
+    {
+      "slug": "teat-r-b-lgarska-armi",
+      "motivo": "teatro de repertório local em búlgaro, fora do guia básico"
+    },
+    {
+      "slug": "muzej-za-istori-na-sofi",
+      "motivo": "duplicata de centralna-mineralna-ban (o museu ocupa o prédio dos Banhos Minerais Centrais)"
+    },
+    {
+      "slug": "regionalen-istoriceski-muzej-pernik",
+      "motivo": "museu em Pernik, fora dos limites da cidade de Sófia"
+    },
+    {
+      "slug": "televizionna-kula-kopitoto",
+      "motivo": "torre de telecomunicações sem acesso público interno"
+    },
+    {
+      "slug": "zen-park",
+      "motivo": "parque urbano comum de moradores, sem monumento histórico principal"
+    },
+    {
+      "slug": "estadio-nacional-vasil-levski",
+      "motivo": "estádio esportivo sem visitação turística regular no guia básico"
+    },
+    {
+      "slug": "gol-m-rezen",
+      "motivo": "cume secundário em Vitosha; o pico principal Cherni Vrah já está no guia"
+    },
+    {
+      "slug": "petko-r-slavejkov",
+      "motivo": "praça urbana comum; a visita ao centro histórico cobre o entorno"
+    },
+    {
+      "slug": "studentski-grad",
+      "motivo": "bairro universitário residencial e de vida noturna, fora do escopo do guia básico"
+    },
+    {
+      "slug": "doktorska-gradina",
+      "motivo": "pequeno jardim urbano de bairro, sem atração própria de peso para o guia básico"
+    },
+    {
+      "slug": "muzej-po-paleontologi-i-istoricna-geologi-pri-sofijski-unive",
+      "motivo": "pequeno museu interno universitário, secundário para o guia básico"
+    },
+    {
+      "slug": "sveti-ivan-rilski",
+      "motivo": "igreja de bairro moderna (seminário), sem o peso histórico das igrejas já incluídas"
+    },
+    {
+      "slug": "sgrada-na-narodnoto-s-branie",
+      "motivo": "duplicata de assembleia-nacional-da-bulgaria, sede legislativa sem visitação regular"
+    },
+    {
+      "slug": "balgarska-armiya-stadium",
+      "motivo": "estádio esportivo em reforma/uso de jogos, sem atração para o guia básico"
+    },
+    {
+      "slug": "kominite",
+      "motivo": "rochas secundárias em Vitosha, trilha técnica fora do guia básico"
+    },
+    {
+      "slug": "dragalevci",
+      "motivo": "bairro residencial no sopé de Vitosha; o Mosteiro de Dragalevtsi já está no guia"
+    },
+    {
+      "slug": "casovnikova-kula",
+      "motivo": "torre de relógio em cidade vizinha fora da cerca urbana de Sófia"
+    },
+    {
+      "slug": "ovca-kupel",
+      "motivo": "bairro residencial, sem atração turística"
+    },
+    {
+      "slug": "v-zrazdane",
+      "motivo": "distrito administrativo amplo, atrações já incluídas individualmente"
+    },
+    {
+      "slug": "nadezda",
+      "motivo": "bairro residencial, sem atração turística"
+    },
+    {
+      "slug": "nacionalen-zemedelski-muzej",
+      "motivo": "museu agrícola especializado de baixo interesse geral para o guia básico"
+    },
+    {
+      "slug": "alekovi-vodopadi",
+      "motivo": "cachoeira secundária em Vitosha; a Cachoeira de Boyana já está incluída"
+    },
+    {
+      "slug": "poco-sagrado-de-garlo",
+      "motivo": "sítio arqueológico em Breznik, fora dos limites da cidade de Sófia"
+    },
+    {
+      "slug": "druzba",
+      "motivo": "bairro residencial moderno, sem atração turística"
+    },
+    {
+      "slug": "posolstvo-na-armeni-v-sofi",
+      "motivo": "embaixada sem visitação pública"
+    },
+    {
+      "slug": "krakra",
+      "motivo": "fortaleza em Pernik, fora dos limites da cidade de Sófia"
+    },
+    {
+      "slug": "posolstvo-na-franci-v-sofi",
+      "motivo": "embaixada sem visitação pública"
+    },
+    {
+      "slug": "boiana",
+      "motivo": "bairro residencial no sopé de Vitosha; Igreja, Cachoeira e Lago de Boyana já estão no guia"
+    },
+    {
+      "slug": "germany",
+      "motivo": "entrada genérica de país ou bairro periférico sem atração específica"
+    },
+    {
+      "slug": "bo-nska-c-rkva",
+      "motivo": "duplicata de igreja-de-boyana, já escolhida"
+    },
+    {
+      "slug": "posolstvo-na-itali-v-sofi",
+      "motivo": "embaixada sem visitação pública"
+    },
+    {
+      "slug": "posolstvo-na-republika-polsa-v-sofi",
+      "motivo": "embaixada sem visitação pública"
+    },
+    {
+      "slug": "posolstvo-na-rum-ni-v-sofi",
+      "motivo": "embaixada sem visitação pública"
+    },
+    {
+      "slug": "c-rkva-sveti-georgi",
+      "motivo": "duplicata de sveti-georgi, já escolhida"
+    },
+    {
+      "slug": "dupnitsa",
+      "motivo": "cidade inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "gotse-delchev",
+      "motivo": "cidade inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "belitsa",
+      "motivo": "cidade inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "rila",
+      "motivo": "área inteira do Parque Nacional Rila; o guia traz pontos específicos (Sete Lagos de Rila, Pico Musala e Mosteiro de Rila)"
+    },
+    {
+      "slug": "razlog",
+      "motivo": "cidade inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "bobosevo",
+      "motivo": "cidade inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "petrich",
+      "motivo": "cidade inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "celopec",
+      "motivo": "cidade inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "banski-suhodol",
+      "motivo": "circo glacial secundário em Pirin; Pico Vihren e Crista de Koncheto já cobrem a área"
+    },
+    {
+      "slug": "rila-3",
+      "motivo": "duplicata de rila (Parque Nacional Rila), coberto por pontos específicos"
+    },
+    {
+      "slug": "tumba-2",
+      "motivo": "cume fronteiriço remoto sem estrutura turística para o guia básico"
+    },
+    {
+      "slug": "pametnik-na-goce-delcev",
+      "motivo": "estátua urbana comum sem visitação interna"
+    },
+    {
+      "slug": "zelezen-most",
+      "motivo": "ponte rodoviária comum sem valor turístico próprio"
+    },
+    {
+      "slug": "preobrazenie-gospodne",
+      "motivo": "igreja secundária fora dos eixos principais do guia básico"
+    },
+    {
+      "slug": "pametnik-na-ne-sandanski",
+      "motivo": "estátua urbana comum sem visitação interna"
+    },
+    {
+      "slug": "rila-4",
+      "motivo": "duplicata de rila (maciço de Rila), coberto por pontos específicos"
+    },
+    {
+      "slug": "rodope",
+      "motivo": "cordilheira inteira; o guia traz pontos específicos (Perperikon, Garganta de Trigrad, cavernas e Pontes Maravilhosas)"
+    },
+    {
+      "slug": "strelca-2",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "dimitrovgrad",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "harmanli",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "momcilgrad",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "pazardzhik",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "ljubimec",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "momcilovci",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "siroka-l-ka",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "dospat",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "rakitovo",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "haskovo",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "uspenie-bogorodicno-42",
+      "motivo": "igreja secundária em Plovdiv, não incluída no guia básico"
+    },
+    {
+      "slug": "uspenie-bogorodicno-43",
+      "motivo": "duplicata de uspenie-bogorodicno-42"
+    },
+    {
+      "slug": "batak",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "cepelare",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "ardino",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "zlatograd",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "k-rdzali",
+      "motivo": "entrada genérica da cidade/represa de Kardzhali; atrações específicas já incluídas"
+    },
+    {
+      "slug": "pestera",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "uspenie-bogorodicno-2-4",
+      "motivo": "igreja secundária fora dos eixos principais do guia básico"
+    },
+    {
+      "slug": "regionalen-istoriceski-muzej-pazardzik",
+      "motivo": "museu fora do eixo principal do guia básico"
+    },
+    {
+      "slug": "k-a-muzej-stanislav-dospevski",
+      "motivo": "casa-museu em Pazardzhik, secundária para o guia básico"
+    },
+    {
+      "slug": "sveta-marina-4",
+      "motivo": "duplicata de sveta-marina-3, já escolhida"
+    },
+    {
+      "slug": "muzej-na-hl-ba-i-tradicionnite-hrani",
+      "motivo": "museu temático local em Koprivshtitsa/outro município fora da região"
+    },
+    {
+      "slug": "istoriceski-muzej-4",
+      "motivo": "museu local secundário sem peso para o guia básico"
+    },
+    {
+      "slug": "istoriceski-muzej-2-4",
+      "motivo": "museu local secundário sem peso para o guia básico"
+    },
+    {
+      "slug": "regionalen-istoriceski-muzej-2-2",
+      "motivo": "duplicata de museu histórico regional já incluído"
+    },
+    {
+      "slug": "dom-muzej-pen-o-penev",
+      "motivo": "casa-museu em Dimitrovgrad, secundária para o guia básico"
+    },
+    {
+      "slug": "skumsale",
+      "motivo": "sítio trácio menor perto de Strelcha; Starosel e Perperikon já cobrem o tema"
+    },
+    {
+      "slug": "horizont",
+      "motivo": "monumento/memorial menor em Plovdiv"
+    },
+    {
+      "slug": "istoriceski-muzej-dimitrovgrad",
+      "motivo": "museu em Dimitrovgrad, secundário para o guia básico"
+    },
+    {
+      "slug": "etnografski-arealen-kompleks",
+      "motivo": "página oficial sem texto descritivo útil (apenas aviso de datas); sem fonte secundária",
+      "tentou": [
+        "https://eac-zlatograd.com/",
+        "https://www.tourism.government.bg/en/content/zlatograd-ethnographic-areal-complex",
+        "https://zlatograd.bg/en/about-zlatograd/history-and-culture/museums"
+      ]
+    },
+    {
+      "slug": "centralen-balkan-2",
+      "motivo": "duplicata de centralen-balkan (parque nacional inteiro)"
+    },
+    {
+      "slug": "sopot",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "stara-zagora",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "montana",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "isperih",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "ciprovci",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "kozloduj",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "nicopol",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "ponte-do-danubio",
+      "motivo": "ponte rodoviária internacional de fronteira, não atração de visita"
+    },
+    {
+      "slug": "ponte-nova-europa",
+      "motivo": "ponte rodoviária internacional de fronteira, não atração de visita"
+    },
+    {
+      "slug": "preslav",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "svishtov",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "dolni-dabnik",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "kneza",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "kubrat",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "omurtag",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "bjala-slatina",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "dulovo",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "varbica",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "neolitni-zili-a",
+      "motivo": "museu em Stara Zagora (região plovdiv-tracia-e-rodopes)"
+    },
+    {
+      "slug": "pametnik-na-svobodata-3",
+      "motivo": "duplicata de pametnik-na-svobodata-2 (Monumento da Liberdade em Shipka)"
+    },
+    {
+      "slug": "car-kalojan",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "magliz",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "b-lgarka",
+      "motivo": "parque natural inteiro; o guia traz pontos específicos (Etar, Shipka, Buzludzha e Sokolski)"
+    },
+    {
+      "slug": "cuprene",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "cerven-brjag",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "abrito",
+      "motivo": "sítio romano em Razgrad, fora do eixo principal do guia básico"
+    },
+    {
+      "slug": "dimovo-2",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "ibrahim-pasa-dzami",
+      "motivo": "mesquita em Razgrad, fora do eixo principal do guia básico"
+    },
+    {
+      "slug": "pavel-banja",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "dve-mogili",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "karlovo",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "krivodol",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "polski-trambes",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "razgrad",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "sevlievo",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "shumen",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "sliven",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "targovishte",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "tutrakan",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "yambol",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "regionalen-istoriceski-muzej-pleven",
+      "motivo": "museu regional secundário (Panorama de Pleven já está no guia)"
+    },
+    {
+      "slug": "uspenie-bogorodicno-44",
+      "motivo": "igreja secundária para o guia básico"
+    },
+    {
+      "slug": "centralen-balkan",
+      "motivo": "parque nacional inteiro; o guia traz pontos específicos (Raysko Praskalo, Shipka e mosteiros)"
+    },
+    {
+      "slug": "byala",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "eski-dzami",
+      "motivo": "mesquita histórica em Stara Zagora (região plovdiv-tracia-e-rodopes)"
+    },
+    {
+      "slug": "cordilheira-dos-balcas",
+      "motivo": "cordilheira inteira; o guia traz pontos específicos"
+    },
+    {
+      "slug": "regionalen-istoriceski-muzej-2",
+      "motivo": "duplicata de museu histórico regional"
+    },
+    {
+      "slug": "karlovski-vodopad",
+      "motivo": "cachoeira secundária em Karlovo; Raysko Praskalo e Krushuna já cobrem o tema"
+    },
+    {
+      "slug": "regionalen-istoriceski-muzej-gabrovo",
+      "motivo": "museu regional secundário (Etar e Casa do Humor já cobrem Gabrovo)"
+    },
+    {
+      "slug": "regionalen-istoriceski-muzej-silistra",
+      "motivo": "museu regional secundário (Medzhidi Tabiya, Túmulo Romano e Srebarna já cobrem Silistra)"
+    },
+    {
+      "slug": "izlozba-darenie-svetlin-rusev",
+      "motivo": "coleção de arte em Pleven, secundária para o guia básico"
+    },
+    {
+      "slug": "gradska-gradina-5",
+      "motivo": "parque urbano comum"
+    },
+    {
+      "slug": "hudozestvena-galeri-hristo-cokev",
+      "motivo": "galeria local em Gabrovo, secundária para o guia básico"
+    },
+    {
+      "slug": "gradi-e-9",
+      "motivo": "ruína/fortificação menor secundária para o guia básico"
+    },
+    {
+      "slug": "gradi-e-10",
+      "motivo": "duplicata de gradi-e-9"
+    },
+    {
+      "slug": "panteon-na-v-zrozdencite-2",
+      "motivo": "duplicata de panteon-na-v-zrozdencite (Ruse)"
+    },
+    {
+      "slug": "carevo",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "dobrich",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "primorsko",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "burgasko-ezero",
+      "motivo": "grande lago urbano; Atanasovsko e Poda já cobrem a observação de aves em Burgas"
+    },
+    {
+      "slug": "aitos",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "rio-rezovo",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "sabla",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "sveti-vlas",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "novi-pazar-2",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "karnobat",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "pristani-e-varna",
+      "motivo": "porto comercial em operação, não atração turística"
+    },
+    {
+      "slug": "aksakovo",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "kiten",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "beloslav",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "asparuhov-most",
+      "motivo": "ponte rodoviária comum em Varna"
+    },
+    {
+      "slug": "zlatni-p-s-ci",
+      "motivo": "parque/estância balneária ampla; o Mosteiro de Aladzha já está incluído"
+    },
+    {
+      "slug": "dolni-ciflik",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "kamchiya",
+      "motivo": "reserva ampla sem parada única; Pobiti Kamani e Poda já cobrem natureza na costa"
+    },
+    {
+      "slug": "sozopol",
+      "motivo": "cidade inteira; atrações específicas já incluídas (Museu Arqueológico, Beglik Tash)"
+    },
+    {
+      "slug": "arheologiceski-muzej-3",
+      "motivo": "duplicata de museu arqueológico já incluído (Nesebar/Sozopol/Varna)"
+    },
+    {
+      "slug": "uspenie-bogorodicno-2-6",
+      "motivo": "duplicata de uspenie-bogorodicno-45"
+    },
+    {
+      "slug": "albena",
+      "motivo": "cidade ou vila inteira; o guia básico prioriza pontos específicos de visita"
+    },
+    {
+      "slug": "pristani-e-burgas",
+      "motivo": "porto comercial em operação, não atração turística"
+    },
+    {
+      "slug": "atanasovsko-ezero-2",
+      "motivo": "duplicata de atanasovsko-ezero, já escolhido"
+    },
+    {
+      "slug": "etnografski-muzej-5",
+      "motivo": "museu etnográfico secundário no guia básico da costa"
+    },
+    {
+      "slug": "gradska-gradina-6",
+      "motivo": "parque urbano comum"
+    },
+    {
+      "slug": "istoriceski-muzej-8",
+      "motivo": "museu histórico local secundário"
+    },
+    {
+      "slug": "pasha-dere",
+      "motivo": "praia sem infraestrutura nem destaque histórico/faunístico próprio para o guia básico"
+    },
+    {
+      "slug": "strandzha",
+      "motivo": "cordilheira/parque inteiro sem ponto único especificado no guia básico"
+    },
+    {
+      "slug": "istoriceski-muzej-2-6",
+      "motivo": "museu histórico local secundário"
+    },
+    {
+      "slug": "etnografski-muzej-2-4",
+      "motivo": "duplicata de etnografski-muzej-5"
+    },
+    {
+      "slug": "park-pametnik-na-b-lgaro-s-vetskata-druzba",
+      "motivo": "monumento soviético em área afastada, secundário para o guia básico"
+    },
+    {
+      "slug": "b-lgarsko-cernomorie",
+      "motivo": "faixa litorânea inteira, não é parada específica"
+    }
+  ]
+}

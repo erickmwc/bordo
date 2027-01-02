@@ -1,13 +1,12 @@
 import type { TravelerInterest } from './planner.js';
-import {
-  DEFAULT_TRAVELER_PROFILE,
-  type DiscoveryStyle,
-  type PlaceDimensionScores,
-  type PlaceLogistics,
-  type PlaceSeasonality,
-  type PlaceTravelerFit,
-  type TravelerGroupType,
-  type TravelerScoringProfile,
+import type {
+  DiscoveryStyle,
+  PlaceDimensionScores,
+  PlaceLogistics,
+  PlaceSeasonality,
+  PlaceTravelerFit,
+  TravelerGroupType,
+  TravelerScoringProfile,
 } from './scoring.js';
 
 /**
@@ -471,9 +470,8 @@ export function preferencesToScoringProfile(
   month: number | null,
   rainyDayMode = false,
 ): TravelerScoringProfile {
-  const interests = themesToInterests(prefs.liked);
   return {
-    interests: interests.length > 0 ? interests : DEFAULT_TRAVELER_PROFILE.interests,
+    interests: themesToInterests(prefs.liked),
     likedThemes: prefs.liked,
     month,
     groupType: prefs.party,

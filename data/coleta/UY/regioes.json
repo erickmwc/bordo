@@ -1,0 +1,10 @@
+{
+  "pais": "UY",
+  "regioes": [
+    { "regionId": "montevideu", "nome": "Montevidéu", "cidadeBase": "Montevideo", "cidades": ["Montevideo"], "porque": "Capital e maior cidade do país." },
+    { "regionId": "punta-del-este", "nome": "Punta del Este", "cidadeBase": "Punta del Este", "cidades": ["Punta del Este"], "porque": "Muito popular: é o balneário mais famoso do país e um dos principais motivos da viagem." },
+    { "regionId": "costa-leste-e-rocha", "nome": "Costa leste e Rocha", "cidadeBase": "La Paloma", "cidades": ["Maldonado", "Punta Ballena", "José Ignacio", "Piriápolis", "Minas", "Atlántida", "Canelones", "Rocha", "La Paloma", "La Pedrera", "Cabo Polonio", "Punta del Diablo", "Chuy", "Treinta y Tres"] },
+    { "regionId": "colonia-e-litoral-oeste", "nome": "Colônia e litoral oeste", "cidadeBase": "Colonia del Sacramento", "cidades": ["Colonia del Sacramento", "Carmelo", "Nueva Helvecia", "Conchillas", "Nueva Palmira", "Mercedes", "Fray Bentos"] },
+    { "regionId": "termas-e-interior", "nome": "Termas e interior", "cidadeBase": "Salto", "cidades": ["Salto", "Paysandú", "Tacuarembó", "Rivera", "Artigas", "Melo", "Durazno", "Trinidad", "Florida"] }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "pais": "SK",
+  "regioes": [
+    {
+      "regionId": "bratislava",
+      "nome": "Bratislava",
+      "cidadeBase": "Bratislava",
+      "cidades": [
+        "Bratislava"
+      ]
+    },
+    {
+      "regionId": "oeste-trnava-nitra-trencin",
+      "nome": "Oeste: Trnava, Nitra e Trenčín",
+      "cidadeBase": "Trnava",
+      "cidades": [
+        "Trnava",
+        "Pezinok",
+        "Modra",
+        "Svätý Jur",
+        "Senec",
+        "Smolenice",
+        "Piešťany",
+        "Skalica",
+        "Nitra",
+        "Komárno",
+        "Trenčín",
+        "Beckov",
+        "Čachtice"
+      ]
+    },
+    {
+      "regionId": "centro-cidades-mineiras",
+      "nome": "Centro: Banská Štiavnica e as cidades mineiras",
+      "cidadeBase": "Banská Bystrica",
+      "cidades": [
+        "Banská Bystrica",
+        "Banská Štiavnica",
+        "Kremnica",
+        "Zvolen",
+        "Hronsek",
+        "Špania Dolina",
+        "Donovaly",
+        "Bojnice",
+        "Čičmany"
+      ]
+    },
+    {
+      "regionId": "norte-zilina-orava-liptov",
+      "nome": "Norte: Žilina, Orava e Liptov",
+      "cidadeBase": "Žilina",
+      "cidades": [
+        "Žilina",
+        "Terchová",
+        "Martin",
+        "Ružomberok",
+        "Dolný Kubín",
+        "Oravský Podzámok",
+        "Zuberec",
+        "Liptovský Mikuláš",
+        "Demänovská Dolina",
+        "Pribylina"
+      ]
+    },
+    {
+      "regionId": "tatras-e-spis",
+      "nome": "Montanhas Tatra e Spiš",
+      "cidadeBase": "Poprad",
+      "cidades": [
+        "Poprad",
+        "Vysoké Tatry",
+        "Štrba",
+        "Ždiar",
+        "Kežmarok",
+        "Levoča",
+        "Spišské Podhradie",
+        "Spišská Nová Ves",
+        "Hrabušice",
+        "Dobšiná",
+        "Stará Ľubovňa",
+        "Červený Kláštor"
+      ]
+    },
+    {
+      "regionId": "leste-kosice-presov",
+      "nome": "Leste: Košice e Prešov",
+      "cidadeBase": "Košice",
+      "cidades": [
+        "Košice",
+        "Prešov",
+        "Bardejov",
+        "Svidník",
+        "Medzilaborce",
+        "Snina",
+        "Humenné",
+        "Michalovce",
+        "Rožňava",
+        "Jasov"
+      ]
+    }
+  ]
+}

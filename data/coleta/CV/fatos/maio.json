@@ -2,42 +2,6 @@
   "pais": "CV",
   "lugares": [
     {
-      "slug": "porto-ingles-centro",
-      "campos": {
-        "funcionando": {
-          "estado": "nao_encontrado"
-        },
-        "horario": {
-          "estado": "nao_encontrado"
-        },
-        "precoAdulto": {
-          "estado": "nao_encontrado"
-        },
-        "endereco": {
-          "estado": "nao_encontrado"
-        },
-        "reserva": {
-          "estado": "nao_encontrado"
-        },
-        "acesso": {
-          "estado": "nao_encontrado"
-        }
-      },
-      "editorial": {
-        "oQueSeVe": {
-          "texto": "A vila tem ruas tranquilas com casas coloridas de arquitetura colonial.",
-          "trecho": "ses rues tranquilles bordées de maisons colorées à l’architecture coloniale",
-          "url": "https://www.routard.com/guide_voyage_lieu/34799-ile_de_maio.htm"
-        },
-        "paraQuem": "Para todos; é a base da ilha.",
-        "combinaCom": [
-          "porto-ingles-forte-de-sao-jose",
-          "porto-ingles-salinas"
-        ]
-      },
-      "observacoes": []
-    },
-    {
       "slug": "porto-ingles-forte-de-sao-jose",
       "campos": {
         "funcionando": {
@@ -66,9 +30,7 @@
           "url": "https://www.routard.com/guide_voyage_lieu/34799-ile_de_maio.htm"
         },
         "paraQuem": "Para todos.",
-        "combinaCom": [
-          "porto-ingles-centro"
-        ]
+        "combinaCom": []
       },
       "observacoes": [
         "A Wikipédia dá a construção por volta de 1743."
@@ -104,8 +66,7 @@
         },
         "paraQuem": "Para todos, no começo ou no fim do dia.",
         "combinaCom": [
-          "porto-ingles-praia-bitche-rotcha",
-          "porto-ingles-centro"
+          "porto-ingles-praia-bitche-rotcha"
         ]
       },
       "observacoes": []
@@ -140,86 +101,12 @@
         },
         "paraQuem": "Para todos.",
         "combinaCom": [
-          "porto-ingles-centro",
           "porto-ingles-salinas"
         ]
       },
       "observacoes": [
         "A posição é a do centro de Porto Inglês, ao lado da praia; não achei a da praia em fonte aberta."
       ]
-    },
-    {
-      "slug": "maio-praia-do-morro",
-      "campos": {
-        "funcionando": {
-          "estado": "nao_encontrado"
-        },
-        "horario": {
-          "estado": "nao_encontrado"
-        },
-        "precoAdulto": {
-          "estado": "nao_encontrado"
-        },
-        "endereco": {
-          "estado": "nao_encontrado"
-        },
-        "reserva": {
-          "estado": "nao_encontrado"
-        },
-        "acesso": {
-          "estado": "nao_encontrado"
-        }
-      },
-      "editorial": {
-        "oQueSeVe": {
-          "texto": "O Morro tem artesanato local de potes e outros utensílios de cozinha.",
-          "trecho": "The local handicrafts of pots and other cooking utensils are very",
-          "url": "https://www.maiocapeverde.com/travellers-guide"
-        },
-        "paraQuem": "Para quem gosta de artesanato e de praia vazia.",
-        "combinaCom": [
-          "maio-calheta"
-        ]
-      },
-      "observacoes": [
-        "A posição é a da vila; a praia fica a cerca de 1 km a oeste."
-      ]
-    },
-    {
-      "slug": "maio-calheta",
-      "campos": {
-        "funcionando": {
-          "estado": "nao_encontrado"
-        },
-        "horario": {
-          "estado": "nao_encontrado"
-        },
-        "precoAdulto": {
-          "estado": "nao_encontrado"
-        },
-        "endereco": {
-          "estado": "nao_encontrado"
-        },
-        "reserva": {
-          "estado": "nao_encontrado"
-        },
-        "acesso": {
-          "estado": "nao_encontrado"
-        }
-      },
-      "editorial": {
-        "oQueSeVe": {
-          "texto": "Calheta é um porto de pesca movimentado.",
-          "trecho": "Calheta, un port de pêche animé",
-          "url": "https://www.routard.com/guide_voyage_lieu/34799-ile_de_maio.htm"
-        },
-        "paraQuem": "Para quem gosta de artesanato e vida local.",
-        "combinaCom": [
-          "maio-praia-do-morro",
-          "maio-dunas-do-morrinho"
-        ]
-      },
-      "observacoes": []
     },
     {
       "slug": "maio-dunas-do-morrinho",
@@ -251,7 +138,6 @@
         },
         "paraQuem": "Para quem gosta de caminhar.",
         "combinaCom": [
-          "maio-calheta",
           "maio-terras-salgadas"
         ]
       },
@@ -323,9 +209,7 @@
           "url": "https://www.maiocapeverde.com/travellers-guide"
         },
         "paraQuem": "Para quem gosta de caminhar cedo.",
-        "combinaCom": [
-          "porto-ingles-centro"
-        ]
+        "combinaCom": []
       },
       "observacoes": [
         "O livreto dá 437 metros; a Wikipédia, 436."
@@ -360,9 +244,7 @@
           "url": "https://www.maiocapeverde.com/travellers-guide"
         },
         "paraQuem": "Para quem gosta de vistas.",
-        "combinaCom": [
-          "maio-calheta"
-        ]
+        "combinaCom": []
       },
       "observacoes": []
     },
@@ -395,9 +277,7 @@
           "url": "https://faolex.fao.org/docs/pdf/cvi198137.pdf"
         },
         "paraQuem": "Para quem gosta de aves e de costa selvagem.",
-        "combinaCom": [
-          "porto-ingles-centro"
-        ]
+        "combinaCom": []
       },
       "observacoes": []
     }

@@ -3,223 +3,189 @@
 ## baixar: ok
 
 ```
-abriu                               catedral-de-san-luis  https://www.welcomeargentina.com/sanluis/city-tour-san-luis.html
 abriu                               catedral-de-cordoba  https://en.wikipedia.org/wiki/Cathedral_of_C%C3%B3rdoba%2C_Argentina
-abriu                               merlo  https://es.wikipedia.org/wiki/Villa_de_Merlo
-abriu                               tucuman-museo-pachamama  https://www.welcomeargentina.com/tucuman/museo-pachamama.html
+não existe ou site fora do ar       buenos-aires-asociacion-amigos-del-tranvia  http://www.tranvia.org.ar/THBA/  (o site respondeu com erro 404)
+abriu                               buenos-aires-tierra-santa  http://www.tierrasanta.com.ar
+abriu                               bar-el-federal  https://turismo.buenosaires.gob.ar/es/gastronomico/bar-el-federal
 abriu                               cabildo-de-cordoba  https://en.wikipedia.org/wiki/C%C3%B3rdoba_Cabildo
-abriu                               buenos-aires-floralis-generica  https://turismo.buenosaires.gob.ar/es/otros-establecimientos/floralis-gen%C3%A9rica
-abriu                               salta-maam  https://es.wikipedia.org/wiki/Museo_de_Arqueolog%C3%ADa_de_Alta_Monta%C3%B1a_de_Salta
-abriu                               marco-das-tres-fronteiras  https://www.welcomeargentina.com/puertoiguazu/hito-3-fronteras.html
-abriu                               museo-historico-provincial-marques-de-sobremonte  https://en.wikipedia.org/wiki/Marquis_of_Sobremonte_provincial_historical_museum
-abriu                               salta-teleferico-san-bernardo  https://es.wikipedia.org/wiki/Telef%C3%A9rico_San_Bernardo
-abriu                               museo-provincial-de-bellas-artes-dr-juan-ramon-vidal  https://www.welcomeargentina.com/corrientes/museo-provincial-bellas-artes.html
-abriu                               museo-provincial-de-bellas-artes-emilio-a-caraffa  https://en.wikipedia.org/wiki/Caraffa_Fine_Arts_Museum
-abriu                               salta-tren-a-las-nubes  https://es.wikipedia.org/wiki/Tren_a_las_Nubes
-abriu                               cripta-jesuitica  https://www.welcomeargentina.com/cordoba/cripta-jesuitica.html
-abriu                               museu-de-belas-artes-evita  https://en.wikipedia.org/wiki/Evita_Fine_Arts_Museum
-abriu                               salta-parque-nacional-los-cardones  https://es.wikipedia.org/wiki/Parque_nacional_Los_Cardones
-abriu                               circuito-chico  https://www.welcomeargentina.com/bariloche/circuito-chico-nahuel-huapi.html
-abriu                               parque-sarmiento  https://en.wikipedia.org/wiki/Sarmiento_Park
-abriu                               jujuy-quebrada-de-humahuaca  https://es.wikipedia.org/wiki/Quebrada_de_Humahuaca
-abriu                               cerro-campanario-bariloche  https://www.welcomeargentina.com/bariloche/aerosilla_cerro_campanario.html
-abriu                               faro-del-bicentenario  https://en.wikipedia.org/wiki/Bicentennial_Lighthouse
-abriu                               buenos-aires-malba  https://turismo.buenosaires.gob.ar/es/otros-establecimientos/museo-de-arte-latinoamericano-malba
-abriu                               purmamarca-cerro-de-los-siete-colores  https://es.wikipedia.org/wiki/Cerro_de_los_Siete_Colores
-abriu                               punta-delgada  https://www.welcomeargentina.com/puertopiramides/playa-el-arenal.html
-abriu                               teatro-del-libertador-general-san-martin  https://en.wikipedia.org/wiki/Teatro_del_Libertador_General_San_Mart%C3%ADn
-abriu                               tilcara-pucara-de-tilcara  https://es.wikipedia.org/wiki/Pucar%C3%A1_de_Tilcara
-abriu                               laguna-torre  https://www.welcomeargentina.com/elchalten/laguna_torre_trekking.html
-abriu                               estadio-mario-alberto-kempes  https://en.wikipedia.org/wiki/Estadio_Mario_Alberto_Kempes
-abriu                               humahuaca-serrania-de-hornocal  https://es.wikipedia.org/wiki/Serran%C3%ADa_de_Hornocal
-abriu                               laguna-capri  https://www.welcomeargentina.com/elchalten/trekking-laguna-capri.html
-abriu                               alta-gracia  https://en.wikipedia.org/wiki/Alta_Gracia
-abriu                               jujuy-salinas-grandes  https://es.wikipedia.org/wiki/Salinas_Grandes_(Jujuy_y_Salta)
-abriu                               chorrillo-del-salto  https://www.welcomeargentina.com/elchalten/chorrillo-a-la-vista.html
-abriu                               villa-general-belgrano  https://en.wikipedia.org/wiki/Villa_General_Belgrano
-abriu                               tucuman-casa-historica-de-la-independencia  https://es.wikipedia.org/wiki/Casa_de_Tucum%C3%A1n
-abriu                               glaciar-martial  https://www.welcomeargentina.com/ushuaia/glaciar_martial.html
-abriu                               salta-maam  https://maam.gob.ar/tickets/
-abriu                               la-cumbrecita  https://en.wikipedia.org/wiki/La_Cumbrecita
-abriu                               buenos-aires-museo-evita  https://turismo.buenosaires.gob.ar/es/otros-establecimientos/museo-evita
-abriu                               tucuman-ciudad-sagrada-de-quilmes  https://es.wikipedia.org/wiki/Ruinas_de_Quilmes
-abriu                               salta-teleferico-san-bernardo  https://www.telefericosanbernardo.com/picnic.html
-abriu                               champaqui  https://en.wikipedia.org/wiki/Cerro_Champaqu%C3%AD
-abriu                               tucuman-museo-pachamama  https://es.wikipedia.org/wiki/Museo_Pachamama_(Amaicha_del_Valle)
-abriu                               salta-teleferico-san-bernardo  https://www.telefericosanbernardo.com/
-abriu                               dique-san-roque  https://en.wikipedia.org/wiki/San_Roque_Lake
-abriu                               catedral-de-salta  https://es.wikipedia.org/wiki/Catedral_de_Salta
-abriu                               salta-tren-a-las-nubes  https://trenalasnubes.com.ar/tarifas-es/
-abriu                               uritorco  https://en.wikipedia.org/wiki/Uritorco
-abriu                               museo-historico-del-norte  https://es.wikipedia.org/wiki/Museo_Hist%C3%B3rico_del_Norte
-abriu                               salta-pena-balderrama  https://www.salta.gob.ar/prensa/noticias/la-penia-balderrama-festejo-sus-70-anios-con-miles-de-saltenios-y-turistas-88796
-abriu                               tucuman-casa-historica-de-la-independencia  https://www.tucumanturismo.gob.ar/listas/museos
-abriu                               tucuman-ciudad-sagrada-de-quilmes  https://www.tucumanturismo.gob.ar/listas/museos
-abriu                               tucuman-museo-pachamama  https://www.tucumanturismo.gob.ar/listas/museos
-não existe ou site fora do ar       parque-9-de-julio    (o endereço está escrito errado)
-não existe ou site fora do ar       ponte-colgante    (o endereço está escrito errado)
-não existe ou site fora do ar       catedral-de-san-carlos-de-bariloche    (o endereço está escrito errado)
-não existe ou site fora do ar       gaiman    (o endereço está escrito errado)
-não existe ou site fora do ar       glaciarium    (o endereço está escrito errado)
-não existe ou site fora do ar       lago-del-desierto    (o endereço está escrito errado)
-não existe ou site fora do ar       mar-del-plata-aquarium    (o endereço está escrito errado)
-não existe ou site fora do ar       parque-provincial-ernesto-tornquist    (o endereço está escrito errado)
-abriu                               parque-nacional-quebrada-del-condorito  https://en.wikipedia.org/wiki/Quebrada_del_Condorito_National_Park
-abriu                               rosario-monumento-a-la-bandera  https://rosario.tur.ar/donde-ir/patrimonio/monumento-nacional-a-la-bandera
-abriu                               parque-da-independencia  https://www.rosario.tur.ar/donde-ir/rio-y-naturaleza/parques-y-paseos/parque-de-la-independencia?lang=en
-abriu                               iglesia-de-san-francisco  https://es.wikipedia.org/wiki/Bas%C3%ADlica_y_convento_de_San_Francisco_(Salta)
-abriu                               dique-los-molinos  https://en.wikipedia.org/wiki/Los_Molinos_Dam
-abriu                               buenos-aires-jardin-japones  https://turismo.buenosaires.gob.ar/es/otros-establecimientos/jardin-japones
-abriu                               el-che-guevara-birthplace-house  https://www.rosario.tur.ar/donde-ir/patrimonio/patrimonio/casa-natal-del-che
-abriu                               convento-de-san-bernardo  https://es.wikipedia.org/wiki/Convento_de_San_Bernardo_(Salta)
-abriu                               rosario-monumento-a-la-bandera  https://www.monumentoalabandera.gob.ar/visita
-abriu                               museo-polifacetico-rocsen  https://en.wikipedia.org/wiki/Museo_Rocsen
 abriu                               monumento-a-guemes  https://es.wikipedia.org/wiki/Monumento_a_G%C3%BCemes
-abriu                               eden-hotel  https://en.wikipedia.org/wiki/Eden_Hotel
+abriu                               museo-historico-provincial-marques-de-sobremonte  https://en.wikipedia.org/wiki/Marquis_of_Sobremonte_provincial_historical_museum
 abriu                               plaza-9-de-julio  https://es.wikipedia.org/wiki/Plaza_9_de_Julio_(Salta)
-abriu                               archivo-provincial-de-la-memoria-de-cordoba  https://www.sitesofconscience.org/membership/archivo-de-la-memoria-de-la-provincia-de-cordoba-argentina/
-abriu                               bariloche  https://en.wikipedia.org/wiki/Bariloche
-não existe ou site fora do ar       centro-clandestino-de-detencion-tortura-y-exterminio-la-perl  https://apm.gov.ar/sites/default/files/carta_de_navegacion_perla2_0.pdf  (o endereço do site não foi encontrado)
+abriu                               buenos-aires-teatro-coliseo-podesta  https://www.coliseopodesta.laplata.gob.ar/
+abriu                               museo-provincial-de-bellas-artes-emilio-a-caraffa  https://en.wikipedia.org/wiki/Caraffa_Fine_Arts_Museum
 abriu                               quebrada-de-las-conchas  https://es.wikipedia.org/wiki/Quebrada_de_las_Conchas
-abriu                               centro-clandestino-de-detencion-tortura-y-exterminio-la-perl  https://gba.gob.ar/derechoshumanos/noticias/hallazgo_de_restos_en_ex_centro_clandestino_de_c%C3%B3rdoba
-abriu                               museo-de-la-patagonia-francisco-p-moreno  https://en.wikipedia.org/wiki/Francisco_Moreno_Museum_of_Patagonia
+abriu                               museu-de-belas-artes-evita  https://en.wikipedia.org/wiki/Evita_Fine_Arts_Museum
+abriu                               parque-sarmiento  https://en.wikipedia.org/wiki/Sarmiento_Park
+abriu                               buenos-aires-edificio-kavanagh  http://www.turismo.buenosaires.gob.ar/es/atractivo/edificio-kavanagh
+abriu                               faro-del-bicentenario  https://en.wikipedia.org/wiki/Bicentennial_Lighthouse
 abriu                               cuesta-del-obispo  https://es.wikipedia.org/wiki/Cuesta_del_Obispo
-abriu                               catedral-de-san-carlos-de-bariloche  https://en.wikipedia.org/wiki/Cathedral_of_Our_Lady_of_Nahuel_Huapi
-abriu                               buenos-aires-rosedal-palermo  https://turismo.buenosaires.gob.ar/en/article/el-rosedal
 abriu                               museo-arqueologico-de-cachi  https://es.wikipedia.org/wiki/Museo_Arqueol%C3%B3gico_de_Cachi
-abriu                               museo-anatomico-dr-pedro-ara  https://www.museoara.fcm.unc.edu.ar/historia
-abriu                               reloj-cucu  https://www.c5n.com/sociedad/cuando-fue-inaugurado-el-reloj-cucu-villa-carlos-paz-y-como-se-volvio-un-icono-n203178
-abriu                               parque-nacional-nahuel-huapi  https://en.wikipedia.org/wiki/Nahuel_Huapi_National_Park
-abriu                               bosque-tallado  https://rionegro.gov.ar/articulo/31241/el-bosque-tallado-imperdible-escenario-a-visitar-en-el-bolson
+abriu                               teatro-del-libertador-general-san-martin  https://en.wikipedia.org/wiki/Teatro_del_Libertador_General_San_Mart%C3%ADn
 abriu                               san-isidro-de-iruya  https://es.wikipedia.org/wiki/San_Isidro_de_Iruya
-abriu                               lago-nahuel-huapi  https://en.wikipedia.org/wiki/Nahuel_Huapi_Lake
-abriu                               piedras-coloradas  https://rionegro.gov.ar/articulo/52465/vacacionas-en-las-grutas-no-te-pierdas-estas-increibles-playas
+abriu                               estadio-mario-alberto-kempes  https://en.wikipedia.org/wiki/Estadio_Mario_Alberto_Kempes
+abriu                               buenos-aires-paseo-de-la-historieta  http://www.turismo.buenosaires.gob.ar/es/atractivo/paseo-de-la-historieta
 abriu                               museo-de-la-vid-y-el-vino  https://es.wikipedia.org/wiki/Museo_de_la_Vid_y_el_Vino
-abriu                               muelle-luis-piedrabuena  https://cholilaonline.ar/2022/01/el-muelle-comandante-luis-piedra-buena-cumplio-su-112-aniversario.html
-abriu                               cerro-otto  https://en.wikipedia.org/wiki/Cerro_Otto
 abriu                               parque-nacional-calilegua  https://es.wikipedia.org/wiki/Parque_nacional_Calilegua
-abriu                               parque-nacional-los-arrayanes  https://en.wikipedia.org/wiki/Los_Arrayanes_National_Park
 abriu                               parque-9-de-julio  https://es.wikipedia.org/wiki/Parque_9_de_Julio
-abriu                               centro-de-interpretacion-calafate  https://elcalafate.tur.ar/museum/centro-de-interpretacion-historica.htm
-abriu                               tronador  https://en.wikipedia.org/wiki/Tronador
+abriu                               alta-gracia  https://en.wikipedia.org/wiki/Alta_Gracia
+abriu                               villa-general-belgrano  https://en.wikipedia.org/wiki/Villa_General_Belgrano
 abriu                               catedral-basilica-de-nuestra-senora-del-valle  https://es.wikipedia.org/wiki/Catedral_bas%C3%ADlica_de_Nuestra_Se%C3%B1ora_del_Valle
-abriu                               buenos-aires-planetario-galileo-galilei  https://turismo.buenosaires.gob.ar/es/otros-establecimientos/planetario-galileo-galilei
-abriu                               lago-lacar  https://en.wikipedia.org/wiki/L%C3%A1car_Lake
+abriu                               la-cumbrecita  https://en.wikipedia.org/wiki/La_Cumbrecita
 abriu                               cuesta-del-portezuelo  https://es.wikipedia.org/wiki/Cuesta_del_Portezuelo
-abriu                               parque-nacional-lanin  https://en.wikipedia.org/wiki/Lan%C3%ADn_National_Park
+abriu                               champaqui  https://en.wikipedia.org/wiki/Cerro_Champaqu%C3%AD
 abriu                               museo-arqueologico-adan-quiroga  https://es.wikipedia.org/wiki/Museo_Arqueol%C3%B3gico_Ad%C3%A1n_Quiroga
-abriu                               lago-huechulafquen  https://en.wikipedia.org/wiki/Huechulafquen_Lake
+abriu                               buenos-aires-calle-lanin  https://turismo.buenosaires.gob.ar/es/atractivo/calle-lanin
+abriu                               dique-san-roque  https://en.wikipedia.org/wiki/San_Roque_Lake
 abriu                               puerto-iguazu-parque-nacional-iguazu  https://es.wikipedia.org/wiki/Parque_nacional_Iguaz%C3%BA
-abriu                               parque-nacional-lago-puelo  https://en.wikipedia.org/wiki/Lago_Puelo_National_Park
+abriu                               uritorco  https://en.wikipedia.org/wiki/Uritorco
 abriu                               el-soberbio-saltos-del-mocona  https://es.wikipedia.org/wiki/Saltos_del_Mocon%C3%A1
-abriu                               parque-nacional-los-alerces  https://en.wikipedia.org/wiki/Los_Alerces_National_Park
-abriu                               buenos-aires-museo-sitio-memoria-esma  https://turismo.buenosaires.gob.ar/es/otros-establecimientos/museo-sitio-de-memoria-esma
+abriu                               buenos-aires-museo-musical-de-la-plata-dr-emilio-azzarini  https://museomusical.unlp.edu.ar/
+abriu                               parque-nacional-quebrada-del-condorito  https://en.wikipedia.org/wiki/Quebrada_del_Condorito_National_Park
 abriu                               corrientes-parque-nacional-ibera  https://es.wikipedia.org/wiki/Parque_nacional_Iber%C3%A1
-abriu                               villa-traful  https://en.wikipedia.org/wiki/Villa_Traful
+abriu                               dique-los-molinos  https://en.wikipedia.org/wiki/Los_Molinos_Dam
 abriu                               colon-parque-nacional-el-palmar  https://es.wikipedia.org/wiki/Parque_nacional_El_Palmar
-abriu                               peninsula-valdes  https://en.wikipedia.org/wiki/Vald%C3%A9s_Peninsula
+abriu                               museo-polifacetico-rocsen  https://en.wikipedia.org/wiki/Museo_Rocsen
 abriu                               garganta-do-diabo  https://es.wikipedia.org/wiki/Garganta_del_Diablo
-abriu                               puerto-piramides  https://en.wikipedia.org/wiki/Puerto_Pir%C3%A1mides
+abriu                               eden-hotel  https://en.wikipedia.org/wiki/Eden_Hotel
 abriu                               guira-oga  https://es.wikipedia.org/wiki/Paisaje_protegido_Andr%C3%A9s_Giai
-abriu                               el-calafate  https://en.wikipedia.org/wiki/El_Calafate
+abriu                               buenos-aires-museo-musical-de-la-plata-dr-emilio-azzarini  https://unlp.edu.ar/museo_azzarini
+abriu                               bariloche  https://en.wikipedia.org/wiki/Bariloche
+abriu                               buenos-aires-casa-mariani-teruggi  https://www.tiempoar.com.ar/ta_article/la-casa-mariani-teruggi-ya-se-puede-visitar-virtualmente/
+recusada pelo site                  buenos-aires-casa-mariani-teruggi  http://www.fundacionanahi.wordpress.com  (o robots.txt do site não permite abrir esta página)
 abriu                               la-aripuca  https://es.wikipedia.org/wiki/Complejo_Tur%C3%ADstico_Aripuca
-abriu                               glaciarium  https://en.wikipedia.org/wiki/Glaciarium_(museum)
-abriu                               buenos-aires-cafe-tortoni  https://turismo.buenosaires.gob.ar/es/gastronomico/caf%C3%A9-tortoni
+abriu                               museo-de-la-patagonia-francisco-p-moreno  https://en.wikipedia.org/wiki/Francisco_Moreno_Museum_of_Patagonia
 abriu                               museo-regional-anibal-cambas  https://es.wikipedia.org/wiki/Museo_Regional_An%C3%ADbal_Cambas
-abriu                               lago-argentino  https://en.wikipedia.org/wiki/Lake_Argentino
+abriu                               buenos-aires-museo-las-lilas-de-areco  https://www.infocampo.com.ar/?p=244904
+abriu                               catedral-de-san-carlos-de-bariloche  https://en.wikipedia.org/wiki/Cathedral_of_Our_Lady_of_Nahuel_Huapi
 abriu                               costanera-de-posadas  https://es.wikipedia.org/wiki/Costanera_de_Posadas
-abriu                               monte-fitz-roy  https://en.wikipedia.org/wiki/Fitz_Roy
+abriu                               parque-nacional-nahuel-huapi  https://en.wikipedia.org/wiki/Nahuel_Huapi_National_Park
 abriu                               ponte-rosario-victoria  https://es.wikipedia.org/wiki/Puente_Rosario-Victoria
-abriu                               laguna-torre  https://en.wikipedia.org/wiki/Laguna_Torre
+abriu                               lago-nahuel-huapi  https://en.wikipedia.org/wiki/Nahuel_Huapi_Lake
 abriu                               museu-municipal-de-belas-artes-juan-b-castagnino  https://es.wikipedia.org/wiki/Museo_Municipal_de_Bellas_Artes_Juan_B._Castagnino
-abriu                               lago-del-desierto  https://en.wikipedia.org/wiki/Del_Desierto_Lake
 abriu                               museu-da-memoria  https://es.wikipedia.org/wiki/Museo_de_la_Memoria_(Rosario)
-abriu                               glaciar-viedma  https://en.wikipedia.org/wiki/Viedma_Glacier
-abriu                               buenos-aires-la-biela  https://turismo.buenosaires.gob.ar/es/gastronomico/la-biela
 abriu                               parque-da-independencia  https://es.wikipedia.org/wiki/Parque_de_la_Independencia_(Rosario)
-abriu                               parque-nacional-da-terra-do-fogo  https://en.wikipedia.org/wiki/Tierra_del_Fuego_National_Park
+abriu                               cerro-otto  https://en.wikipedia.org/wiki/Cerro_Otto
+abriu                               parque-nacional-los-arrayanes  https://en.wikipedia.org/wiki/Los_Arrayanes_National_Park
 abriu                               teatro-el-circulo  https://es.wikipedia.org/wiki/Teatro_El_C%C3%ADrculo
-abriu                               tren-del-fin-del-mundo  https://en.wikipedia.org/wiki/Southern_Fuegian_Railway
+abriu                               tronador  https://en.wikipedia.org/wiki/Tronador
 abriu                               acuario-del-rio-parana  https://es.wikipedia.org/wiki/Acuario_del_R%C3%ADo_Paran%C3%A1
-abriu                               beagle-channel  https://en.wikipedia.org/wiki/Beagle_Channel
+abriu                               lago-lacar  https://en.wikipedia.org/wiki/L%C3%A1car_Lake
 abriu                               catedral-nuestra-senora-del-rosario  https://es.wikipedia.org/wiki/Catedral_bas%C3%ADlica_de_Nuestra_Se%C3%B1ora_del_Rosario_(Rosario)
-abriu                               farol-les-eclaireurs  https://en.wikipedia.org/wiki/Les_Eclaireurs_Lighthouse
 abriu                               parque-de-espana  https://es.wikipedia.org/wiki/Parque_de_Espa%C3%B1a
-abriu                               estancia-harberton  https://en.wikipedia.org/wiki/Estancia_Harberton
-abriu                               buenos-aires-las-violetas  https://turismo.buenosaires.gob.ar/es/gastronomico/las-violetas
+abriu                               parque-nacional-lanin  https://en.wikipedia.org/wiki/Lan%C3%ADn_National_Park
+abriu                               lago-huechulafquen  https://en.wikipedia.org/wiki/Huechulafquen_Lake
 abriu                               basilica-nuestra-senora-de-guadalupe  https://es.wikipedia.org/wiki/Bas%C3%ADlica_Nuestra_Se%C3%B1ora_de_Guadalupe_(Santa_Fe)
-abriu                               mar-del-plata  https://en.wikipedia.org/wiki/Mar_del_Plata
 abriu                               convento-de-san-francisco-santa-fe  https://es.wikipedia.org/wiki/Convento_de_San_Francisco_(Santa_Fe)
-abriu                               catedral-de-mar-del-plata  https://en.wikipedia.org/wiki/Mar_del_Plata_Cathedral
+abriu                               parque-nacional-lago-puelo  https://en.wikipedia.org/wiki/Lago_Puelo_National_Park
 abriu                               ponte-colgante  https://es.wikipedia.org/wiki/Puente_Colgante_de_Santa_Fe
-abriu                               torre-tanque  https://en.wikipedia.org/wiki/Torre_Tanque
+abriu                               parque-nacional-los-alerces  https://en.wikipedia.org/wiki/Los_Alerces_National_Park
 abriu                               teatro-juan-de-vera  https://es.wikipedia.org/wiki/Teatro_Vera
-abriu                               villa-ortiz-basualdo  https://en.wikipedia.org/wiki/Juan_Carlos_Castagnino_Municipal_Museum_of_Art
+abriu                               villa-traful  https://en.wikipedia.org/wiki/Villa_Traful
 abriu                               catedral-de-parana  https://es.wikipedia.org/wiki/Catedral_de_Nuestra_Se%C3%B1ora_del_Rosario_(Paran%C3%A1)
-abriu                               laguna-de-los-padres  https://en.wikipedia.org/wiki/Laguna_de_los_Padres
+abriu                               peninsula-valdes  https://en.wikipedia.org/wiki/Vald%C3%A9s_Peninsula
 abriu                               parque-nacional-predelta  https://es.wikipedia.org/wiki/Parque_nacional_Pre-Delta
-abriu                               buenos-aires-pizzeria-guerrin  https://turismo.buenosaires.gob.ar/es/gastronomico/pizzer%C3%ADa-g%C3%BCerr%C3%ADn
-abriu                               cerro-tres-picos  https://en.wikipedia.org/wiki/Cerro_Tres_Picos
+abriu                               puerto-piramides  https://en.wikipedia.org/wiki/Puerto_Pir%C3%A1mides
 abriu                               palacio-san-jose  https://es.wikipedia.org/wiki/Palacio_San_Jos%C3%A9
-abriu                               parque-provincial-ernesto-tornquist  https://en.wikipedia.org/wiki/Ernesto_Tornquist_Provincial_Park
+abriu                               el-calafate  https://en.wikipedia.org/wiki/El_Calafate
 abriu                               sambodromo-de-gualeguaychu  https://es.wikipedia.org/wiki/Cors%C3%B3dromo_de_Gualeguaych%C3%BA
-abriu                               villa-gesell  https://en.wikipedia.org/wiki/Villa_Gesell
+abriu                               glaciarium  https://en.wikipedia.org/wiki/Glaciarium_(museum)
 abriu                               catedral-de-cordoba  https://es.wikipedia.org/wiki/Catedral_de_Nuestra_Se%C3%B1ora_de_la_Asunci%C3%B3n_(C%C3%B3rdoba)
-abriu                               pinamar  https://en.wikipedia.org/wiki/Pinamar
+abriu                               lago-argentino  https://en.wikipedia.org/wiki/Lake_Argentino
 abriu                               cabildo-de-cordoba  https://es.wikipedia.org/wiki/Cabildo_de_C%C3%B3rdoba
-abriu                               carilo  https://en.wikipedia.org/wiki/Caril%C3%B3
-abriu                               buenos-aires-el-cuartito  https://turismo.buenosaires.gob.ar/es/otros-establecimientos/el-cuartito
+abriu                               monte-fitz-roy  https://en.wikipedia.org/wiki/Fitz_Roy
 abriu                               manzana-jesuitica  https://es.wikipedia.org/wiki/Manzana_Jesu%C3%ADtica
-abriu                               miramar  https://en.wikipedia.org/wiki/Miramar%2C_Buenos_Aires
+abriu                               laguna-torre  https://en.wikipedia.org/wiki/Laguna_Torre
 abriu                               museo-historico-provincial-marques-de-sobremonte  https://es.wikipedia.org/wiki/Museo_Hist%C3%B3rico_Provincial_Marqu%C3%A9s_de_Sobremonte
+abriu                               lago-del-desierto  https://en.wikipedia.org/wiki/Del_Desierto_Lake
 abriu                               museo-de-arte-religioso-juan-de-tejeda  https://es.wikipedia.org/wiki/Museo_de_Arte_Religioso_Juan_de_Tejeda
+abriu                               glaciar-viedma  https://en.wikipedia.org/wiki/Viedma_Glacier
 abriu                               museo-provincial-de-bellas-artes-emilio-a-caraffa  https://es.wikipedia.org/wiki/Museo_Provincial_de_Bellas_Artes_Emilio_Caraffa
+abriu                               parque-nacional-da-terra-do-fogo  https://en.wikipedia.org/wiki/Tierra_del_Fuego_National_Park
 abriu                               museu-de-belas-artes-evita  https://es.wikipedia.org/wiki/Museo_Superior_de_Bellas_Artes_Evita
-abriu                               buenos-aires-parrilla-don-julio  https://turismo.buenosaires.gob.ar/es/otros-establecimientos/parrilla-don-julio
+abriu                               tren-del-fin-del-mundo  https://en.wikipedia.org/wiki/Southern_Fuegian_Railway
 abriu                               paseo-del-buen-pastor  https://es.wikipedia.org/wiki/Paseo_del_Buen_Pastor
 abriu                               iglesia-del-sagrado-corazon-de-jesus  https://es.wikipedia.org/wiki/Iglesia_del_Sagrado_Coraz%C3%B3n_(C%C3%B3rdoba)
+abriu                               beagle-channel  https://en.wikipedia.org/wiki/Beagle_Channel
+abriu                               farol-les-eclaireurs  https://en.wikipedia.org/wiki/Les_Eclaireurs_Lighthouse
 abriu                               parque-sarmiento  https://es.wikipedia.org/wiki/Parque_Sarmiento_(C%C3%B3rdoba)
+abriu                               estancia-harberton  https://en.wikipedia.org/wiki/Estancia_Harberton
 abriu                               faro-del-bicentenario  https://es.wikipedia.org/wiki/Faro_del_Bicentenario
+abriu                               mar-del-plata  https://en.wikipedia.org/wiki/Mar_del_Plata
 abriu                               archivo-provincial-de-la-memoria-de-cordoba  https://es.wikipedia.org/wiki/Archivo_Provincial_de_la_Memoria_de_C%C3%B3rdoba
-abriu                               buenos-aires-la-brigada  https://turismo.buenosaires.gob.ar/es/gastronomico/la-brigada
+abriu                               catedral-de-mar-del-plata  https://en.wikipedia.org/wiki/Mar_del_Plata_Cathedral
 abriu                               teatro-del-libertador-general-san-martin  https://es.wikipedia.org/wiki/Teatro_del_Libertador_General_San_Mart%C3%ADn
+abriu                               torre-tanque  https://en.wikipedia.org/wiki/Torre_Tanque
+vazia                               buenos-aires-museo-las-lilas-de-areco  http://www.museolaslilas.org/  (a página não tem texto)
+abriu                               villa-ortiz-basualdo  https://en.wikipedia.org/wiki/Juan_Carlos_Castagnino_Municipal_Museum_of_Art
+abriu                               buenos-aires-plaza-francia  https://www.timeout.com/es/buenos-aires/que-hacer/ferias-mercados-buenos-aires-compras-artesanias
 abriu                               estadio-mario-alberto-kempes  https://es.wikipedia.org/wiki/Estadio_Mario_Alberto_Kempes
 abriu                               alta-gracia  https://es.wikipedia.org/wiki/Alta_Gracia
+abriu                               buenos-aires-palacio-san-martin  https://www.cancilleria.gob.ar/es/institucional/patrimonio/palacio-san-martin
+abriu                               buenos-aires-zoologico-de-buenos-aires  https://pt.wikipedia.org/wiki/Zool%C3%B3gico_de_Buenos_Aires
 abriu                               museo-ernesto-che-guevara  https://es.wikipedia.org/wiki/Museo_Ernesto_Che_Guevara
+não existe ou site fora do ar       buenos-aires-museo-mundial-del-tango  http://www.anacdeltango.org.ar/museo.asp  (o endereço do site não foi encontrado)
+abriu                               laguna-de-los-padres  https://en.wikipedia.org/wiki/Laguna_de_los_Padres
+abriu                               cerro-tres-picos  https://en.wikipedia.org/wiki/Cerro_Tres_Picos
 abriu                               estancia-jesuitica-santa-catalina  https://es.wikipedia.org/wiki/Estancia_Jesu%C3%ADtica_Santa_Catalina
-abriu                               buenos-aires-el-preferido-de-palermo  https://turismo.buenosaires.gob.ar/es/gastronomico/el-preferido-de-palermo
+abriu                               buenos-aires-centro-cultural-de-la-ciencia  https://c3.jefatura.gob.ar/
+abriu                               buenos-aires-museo-naval-de-la-nacion  https://museonavaldelanacion.wordpress.com/
+abriu                               parque-provincial-ernesto-tornquist  https://en.wikipedia.org/wiki/Ernesto_Tornquist_Provincial_Park
+abriu                               buenos-aires-galerias-pacifico  https://www.galeriaspacifico.com.ar/
 abriu                               estancia-jesus-maria-iglesia-y-convento-de-san-isidro  https://es.wikipedia.org/wiki/Estancia_de_Jes%C3%BAs_Mar%C3%ADa_-_Museo_Jesu%C3%ADtico_Nacional
+não existe ou site fora do ar       buenos-aires-avenida-corrientes-buenos-aires  https://ar.parkopedia.com/aparcamiento/garaje/avenida_corrientes_1242/c1043/buenos_aires/?vendor=here  (o site respondeu com erro 405)
+abriu                               villa-gesell  https://en.wikipedia.org/wiki/Villa_Gesell
 abriu                               villa-general-belgrano  https://es.wikipedia.org/wiki/Villa_General_Belgrano
+abriu                               pinamar  https://en.wikipedia.org/wiki/Pinamar
 abriu                               la-cumbrecita  https://es.wikipedia.org/wiki/La_Cumbrecita
+abriu                               carilo  https://en.wikipedia.org/wiki/Caril%C3%B3
 abriu                               champaqui  https://es.wikipedia.org/wiki/Champaqu%C3%AD
 abriu                               dique-san-roque  https://es.wikipedia.org/wiki/Dique_San_Roque
-abriu                               buenos-aires-el-imparcial  https://turismo.buenosaires.gob.ar/es/gastronomico/el-imparcial
 abriu                               uritorco  https://es.wikipedia.org/wiki/Uritorco
+abriu                               miramar  https://en.wikipedia.org/wiki/Miramar%2C_Buenos_Aires
+abriu                               buenos-aires-la-boca  https://en.wikipedia.org/wiki/La_Boca
+vazia                               buenos-aires-museo-de-arte-contemporaneo-latinoamericano-de-la-plata  https://www.macla.ar  (a página não tem texto)
 abriu                               parque-nacional-quebrada-del-condorito  https://es.wikipedia.org/wiki/Parque_nacional_Quebrada_del_Condorito
+abriu                               buenos-aires-recoleta  https://en.wikipedia.org/wiki/Recoleta,_Buenos_Aires
 abriu                               dique-los-molinos  https://es.wikipedia.org/wiki/Dique_Los_Molinos
+abriu                               buenos-aires-palermo  https://en.wikipedia.org/wiki/Palermo,_Buenos_Aires
 abriu                               museo-polifacetico-rocsen  https://es.wikipedia.org/wiki/Museo_Rocsen
+abriu                               buenos-aires-puerto-madero  https://en.wikipedia.org/wiki/Puerto_Madero
 abriu                               la-falda  https://es.wikipedia.org/wiki/La_Falda
-abriu                               buenos-aires-el-globo  https://turismo.buenosaires.gob.ar/es/gastronomico/el-globo
+abriu                               buenos-aires-retiro  https://en.wikipedia.org/wiki/Retiro,_Buenos_Aires
 abriu                               eden-hotel  https://es.wikipedia.org/wiki/Eden_Hotel
+abriu                               buenos-aires-belgrano  https://en.wikipedia.org/wiki/Belgrano,_Buenos_Aires
 abriu                               bariloche  https://es.wikipedia.org/wiki/San_Carlos_de_Bariloche
+abriu                               buenos-aires-edificio-kavanagh  https://en.wikipedia.org/wiki/Kavanagh_Building
 abriu                               centro-civico-bariloche  https://es.wikipedia.org/wiki/Centro_C%C3%ADvico_Bariloche
+abriu                               buenos-aires-piramide-de-mayo  https://en.wikipedia.org/wiki/Pir%C3%A1mide_de_Mayo
 abriu                               museo-de-la-patagonia-francisco-p-moreno  https://es.wikipedia.org/wiki/Museo_de_la_Patagonia
+abriu                               buenos-aires-la-chacarita  https://en.wikipedia.org/wiki/La_Chacarita_Cemetery
 abriu                               catedral-de-san-carlos-de-bariloche  https://es.wikipedia.org/wiki/Catedral_de_Nuestra_Se%C3%B1ora_del_Nahuel_Huapi
-abriu                               buenos-aires-el-puentecito  https://turismo.buenosaires.gob.ar/es/gastronomico/el-puentecito
+abriu                               buenos-aires-ara-uruguay  https://en.wikipedia.org/wiki/ARA_Uruguay
 abriu                               parque-nacional-nahuel-huapi  https://es.wikipedia.org/wiki/Parque_nacional_Nahuel_Huapi
 abriu                               lago-nahuel-huapi  https://es.wikipedia.org/wiki/Lago_Nahuel_Huapi
+abriu                               buenos-aires-museo-de-artes-plasticas-eduardo-sivori  https://en.wikipedia.org/wiki/Eduardo_S%C3%ADvori_Museum
+abriu                               buenos-aires-palacio-de-justicia-de-la-nacion  https://en.wikipedia.org/wiki/Palace_of_Justice_of_the_Argentine_Nation
 abriu                               cerro-catedral  https://es.wikipedia.org/wiki/Cerro_Catedral_(Argentina)
+abriu                               buenos-aires-casa-de-la-cultura-de-buenos-aires  https://en.wikipedia.org/wiki/Buenos_Aires_House_of_Culture
 abriu                               cerro-otto  https://es.wikipedia.org/wiki/Cerro_Otto
+abriu                               buenos-aires-museo-de-la-carcova  https://en.wikipedia.org/wiki/Ernesto_de_la_C%C3%A1rcova_Museum_of_Reproductions_and_Comparative_Sculpture
 abriu                               cerro-lopez  https://es.wikipedia.org/wiki/Cerro_L%C3%B3pez
-abriu                               confiteria-london-city  https://turismo.buenosaires.gob.ar/es/gastronomico/london-city
+abriu                               buenos-aires-tierra-santa  https://en.wikipedia.org/wiki/Tierra_Santa_(theme_park)
 abriu                               isla-victoria  https://es.wikipedia.org/wiki/Isla_Victoria_(Argentina)
+abriu                               buenos-aires-teatro-coliseo-podesta  https://en.wikipedia.org/wiki/Teatro_Municipal_Coliseo_Podest%C3%A1
 abriu                               parque-nacional-los-arrayanes  https://es.wikipedia.org/wiki/Parque_nacional_Los_Arrayanes
+abriu                               buenos-aires-cementerio-de-la-plata  https://en.wikipedia.org/wiki/La_Plata_Cemetery
 abriu                               cerro-bayo  https://es.wikipedia.org/wiki/Cerro_Bayo
+abriu                               buenos-aires-plaza-francia  https://en.wikipedia.org/wiki/Plaza_Francia,_Buenos_Aires
 abriu                               puerto-manzano  https://es.wikipedia.org/wiki/Puerto_Manzano
+abriu                               buenos-aires-palacio-san-martin  https://en.wikipedia.org/wiki/San_Mart%C3%ADn_Palace
 abriu                               tronador  https://es.wikipedia.org/wiki/Cerro_Tronador
-abriu                               bar-el-federal  https://turismo.buenosaires.gob.ar/es/gastronomico/bar-el-federal
+abriu                               buenos-aires-monumento-a-la-carta-magna-y-las-cuatro-regiones-argentinas  https://en.wikipedia.org/wiki/Monument_to_the_Carta_Magna_and_Four_Regions_of_Argentina
 abriu                               lago-lacar  https://es.wikipedia.org/wiki/Lago_L%C3%A1car
+abriu                               buenos-aires-galerias-pacifico  https://en.wikipedia.org/wiki/Galer%C3%ADas_Pac%C3%ADfico
 abriu                               parque-nacional-lanin  https://es.wikipedia.org/wiki/Parque_nacional_Lan%C3%ADn
+abriu                               buenos-aires-avenida-corrientes-buenos-aires  https://en.wikipedia.org/wiki/Avenida_Corrientes
 abriu                               lago-huechulafquen  https://es.wikipedia.org/wiki/Lago_Huechulafquen
 abriu                               camino-de-los-siete-lagos  https://es.wikipedia.org/wiki/Camino_de_los_Siete_Lagos
 abriu                               parque-nacional-lago-puelo  https://es.wikipedia.org/wiki/Parque_nacional_Lago_Puelo
@@ -295,20 +261,221 @@ abriu                               villa-gesell  https://es.wikipedia.org/wiki/
 abriu                               pinamar  https://es.wikipedia.org/wiki/Pinamar
 abriu                               carilo  https://es.wikipedia.org/wiki/Caril%C3%B3
 abriu                               miramar  https://es.wikipedia.org/wiki/Miramar_(Buenos_Aires)
+abriu                               buenos-aires-san-telmo  https://es.wikipedia.org/wiki/San_Telmo_(Buenos_Aires)
+abriu                               buenos-aires-la-boca  https://es.wikipedia.org/wiki/La_Boca
+abriu                               buenos-aires-recoleta  https://es.wikipedia.org/wiki/Recoleta_(Buenos_Aires)
+abriu                               buenos-aires-palermo  https://es.wikipedia.org/wiki/Palermo_(Buenos_Aires)
+abriu                               buenos-aires-puerto-madero  https://es.wikipedia.org/wiki/Puerto_Madero
+abriu                               buenos-aires-retiro  https://es.wikipedia.org/wiki/Retiro_(Buenos_Aires)
+abriu                               buenos-aires-belgrano  https://es.wikipedia.org/wiki/Belgrano_(Buenos_Aires)
+abriu                               buenos-aires-edificio-kavanagh  https://es.wikipedia.org/wiki/Edificio_Kavanagh
+abriu                               buenos-aires-piramide-de-mayo  https://es.wikipedia.org/wiki/Pir%C3%A1mide_de_Mayo
+abriu                               buenos-aires-la-chacarita  https://es.wikipedia.org/wiki/Cementerio_de_la_Chacarita
+abriu                               buenos-aires-ara-uruguay  https://es.wikipedia.org/wiki/ARA_Uruguay
+abriu                               buenos-aires-museo-de-artes-plasticas-eduardo-sivori  https://es.wikipedia.org/wiki/Museo_de_Artes_Pl%C3%A1sticas_Eduardo_S%C3%ADvori
+abriu                               buenos-aires-palacio-de-justicia-de-la-nacion  https://es.wikipedia.org/wiki/Palacio_de_Justicia_de_la_Naci%C3%B3n_(Argentina)
+abriu                               buenos-aires-la-casa-minima  https://es.wikipedia.org/wiki/Casa_M%C3%ADnima
+abriu                               buenos-aires-casa-de-los-pavos-reales  https://es.wikipedia.org/wiki/Casa_de_los_Pavos_Reales
+abriu                               buenos-aires-casa-de-la-cultura-de-buenos-aires  https://es.wikipedia.org/wiki/Casa_de_la_Cultura_(Buenos_Aires)
+abriu                               buenos-aires-museo-de-la-carcova  https://es.wikipedia.org/wiki/Museo_de_la_C%C3%A1rcova
+abriu                               buenos-aires-basilica-san-carlos-borromeo-y-maria-auxiliadora  https://es.wikipedia.org/wiki/Bas%C3%ADlica_Mar%C3%ADa_Auxiliadora_y_San_Carlos_(Buenos_Aires)
+abriu                               buenos-aires-basilica-santuario-de-santa-rosa-de-lima  https://es.wikipedia.org/wiki/Bas%C3%ADlica_Santuario_de_Santa_Rosa_de_Lima
+abriu                               buenos-aires-asociacion-amigos-del-tranvia  https://es.wikipedia.org/wiki/Asociaci%C3%B3n_Amigos_del_Tranv%C3%ADa
+abriu                               buenos-aires-tierra-santa  https://es.wikipedia.org/wiki/Tierra_Santa_(parque_tem%C3%A1tico)
+abriu                               buenos-aires-teatro-coliseo-podesta  https://es.wikipedia.org/wiki/Teatro_Municipal_Coliseo_Podest%C3%A1
+abriu                               buenos-aires-museo-de-arte-contemporaneo-latinoamericano-de-la-plata  https://es.wikipedia.org/wiki/Museo_de_Arte_Contempor%C3%A1neo_Latinoamericano_de_La_Plata
+abriu                               buenos-aires-museo-musical-de-la-plata-dr-emilio-azzarini  https://es.wikipedia.org/wiki/Museo_de_instrumentos_musicales_Emilio_Azzarini
+abriu                               buenos-aires-museo-provincial-de-bellas-artes-emilio-pettoruti  https://es.wikipedia.org/wiki/Museo_Provincial_de_Bellas_Artes_Emilio_Pettoruti
+abriu                               buenos-aires-cementerio-de-la-plata  https://es.wikipedia.org/wiki/Cementerio_de_La_Plata
+abriu                               buenos-aires-plaza-francia  https://es.wikipedia.org/wiki/Plaza_Francia_(Buenos_Aires)
+abriu                               buenos-aires-palacio-san-martin  https://es.wikipedia.org/wiki/Palacio_San_Mart%C3%ADn
+abriu                               buenos-aires-zoologico-de-buenos-aires  https://es.wikipedia.org/wiki/Zool%C3%B3gico_de_Buenos_Aires
+abriu                               buenos-aires-fuente-monumental-las-nereidas  https://es.wikipedia.org/wiki/Fuente_Monumental_Las_Nereidas
+abriu                               buenos-aires-museo  https://es.wikipedia.org/wiki/Buenos_Aires_Museo
+abriu                               buenos-aires-centro-cultural-de-la-ciencia  https://es.wikipedia.org/wiki/Centro_Cultural_de_la_Ciencia
+abriu                               buenos-aires-museo-naval-de-la-nacion  https://es.wikipedia.org/wiki/Museo_Naval_de_la_Naci%C3%B3n
+abriu                               buenos-aires-galerias-pacifico  https://es.wikipedia.org/wiki/Galer%C3%ADas_Pac%C3%ADfico_(centro_comercial)
 
-350 lugar(es):
-  abriu: 510
-  vazia: 0
-  recusada pelo site: 4
+394 lugar(es):
+  abriu: 654
+  vazia: 2
+  recusada pelo site: 11
   bloqueada pela rede deste ambiente: 0
-  não existe ou site fora do ar: 11
+  não existe ou site fora do ar: 18
   sem nenhuma página na lista: el-zanjon-de-granados, esquina-homero-manzi, cafe-de-los-angelitos, bar-britanico, cafe-margot, la-puerto-rico, desnivel, rio-manso
 ```
 
 ## conferir: ok
 
 ```
-342 lugar(es): 250 campo(s) encontrado(s), 1802 vazio(s), 0 reprovado(s).
-Editorial: 564 item(ns), 0 reprovado(s).
+386 lugar(es): 273 campo(s) encontrado(s), 2043 vazio(s), 0 reprovado(s).
+Editorial: 680 item(ns), 0 reprovado(s).
 Resultado: passou.
+```
+
+## cobertura: terminou com avisos ou erro
+
+```
+
+buenos-aires: 196 mais citados, 110 escolhidos, 46 fora com motivo, 0 por resolver
+ SÓ PARA OLHAR, sem precisar explicar: Torre YPF; Vicente López; Instituto Nacional Sanmartiniano; Teatro Maipo; Alejandro Korn; Museo Histórico y Numismático Héctor Carlos Janson; Teatro Gran Rex; Château Puerto Madero Residence; Botica del Ángel; Bolsa de Comércio de Buenos Aires; Reserva Natural Otamendi; Teatro Roma; Parque Sarmiento; Plaza de las Naciones Unidas; Teatro Broadway; Torre BankBoston; Viejo Puente Pueyrredón; Basílica del Sagrado Corazón de Jesús; Catedral Santa Florentina; iglesia Santa Ana; Museo de Bellas Artes Fernán Félix de Amador; Museo de Esculturas Luis Perlotti; Teatro Apolo; Teatro El Nacional Sancor Seguros; Teatro Lola Membrives; Teatro Metropolitan; Barrio Inglés; iglesia de la Santa Cruz; Sinagoga Or Torah de Buenos Aires; puente Bosch; Teatro Opera; Parroquia Nuestra Señora del Carmen Benavidez; Museo De La Reconquista; Casa de Esteban de Luca; Museo De Física; Museo Histórico del Regimiento Granaderos a Caballo "General San Martín"; Iglesia parroquial de Exaltación de la Cruz; Plaza Martín Fierro; Plazoleta de los Suspiros; Quinta de Olivos
+
+cordoba-e-sierras: 73 mais citados, 25 escolhidos, 0 fora com motivo, 38 por resolver
+ POR DECIDIR: inclua em candidatos.json ou escreva o motivo em recusados.json
+  77 | cidade ou vila | Villa Dolores | villa-dolores
+  69 | praça | Plaza San Martín | plaza-san-martin-2
+  68 | templo ou igreja | Bairro Jesuíta e Estâncias de Córdoba | bairro-jesuita-e-estancias-de-cordoba
+  68 | passeio ou atividade | Dique El Cajón | dique-el-cajon
+  66 | templo ou igreja | iglesia María Auxiliadora de Córdoba | iglesia-maria-auxiliadora-de-cordoba
+  66 | museu | Museo de Ciencias Naturales Arturo Illia | museo-de-ciencias-naturales-arturo-illia
+  66 | museu | Museo Genaro Pérez | museo-genaro-perez
+  66 | museu | Museo Iberoamericano de Artesanías | museo-iberoamericano-de-artesanias
+  66 | palácio | Palacio de Justicia de la ciudad de Córdoba | palacio-de-justicia-de-la-ciudad-de-cordoba
+  66 | praça | Plaza de la Intendencia de la ciudad de Córdoba | plaza-de-la-intendencia-de-la-ciudad-de-cordoba
+  66 | praça | Plaza España | plaza-espana
+  65 | bairro | Barrio Cerro de las Rosas | barrio-cerro-de-las-rosas
+  64 | bairro | Barrio Nueva Córdoba | barrio-nueva-cordoba
+  64 | passeio ou atividade | Estádio Julio César Villagra | estadio-julio-cesar-villagra
+  64 | atração | Rectorado de la Universidad Nacional de Córdoba | rectorado-de-la-universidad-nacional-de-cordoba
+  63 | passeio ou atividade | Estádio Juan Domingo Perón | estadio-juan-domingo-peron-2
+  62 | passeio ou atividade | Estadio La Boutique | estadio-la-boutique
+  61 | praça | Plaza Colón | plaza-colon
+  60 | bairro | Barrio Alberdi | barrio-alberdi
+  60 | atração | Colegio Nacional de Monserrat | colegio-nacional-de-monserrat
+  60 | passeio ou atividade | Mediateca del Centro Cultural de España en Córdoba | mediateca-del-centro-cultural-de-espana-en-cordoba
+  60 | museu | Museo Meteorologico Nacional Doctor Benjamin Apthorp Gould | museo-meteorologico-nacional-doctor-benjamin-apthorp-gould
+  60 | museu | Museo Obispo Fray José Antonio De San Alberto | museo-obispo-fray-jose-antonio-de-san-alberto
+  56 | palácio | Palacio Municipal 6 de Julio | palacio-municipal-6-de-julio
+  55 | serra ou montanha | Cerro Wank | cerro-wank
+  55 | parque | Parque Las Heras | parque-las-heras
+  54 | teatro ou ópera | Teatro Griego | teatro-griego
+  51 | templo ou igreja | Capilla Jesuítica del Barrio Quinta Santa Ana | capilla-jesuitica-del-barrio-quinta-santa-ana
+  51 | passeio ou atividade | Universidad Provincial de Córdoba | universidad-provincial-de-cordoba
+  50 | atração | Banco de la Provincia de Córdoba | banco-de-la-provincia-de-cordoba
+  50 | passeio ou atividade | Casa Grote | casa-grote
+  50 | passeio ou atividade | 𝗲𝘀𝗽𝗮𝗰𝗶𝗼 𝗰𝗶𝗿𝘂𝗹𝗮𝘅𝗶𝗮 | espacio-cirulaxia
+  50 | passeio ou atividade | Goethe-Institut | goethe-institut
+  50 | templo ou igreja | Iglesia de Santa Catalina de Siena | iglesia-de-santa-catalina-de-siena
+  50 | museu | Museo de la Industria | museo-de-la-industria
+  50 | passeio ou atividade | Polideportivo Municipal Carlos Cerutti | polideportivo-municipal-carlos-cerutti
+  50 | passeio ou atividade | Studio Theater | studio-theater
+  50 | teatro ou ópera | Teatro Real | teatro-real
+ SÓ PARA OLHAR, sem precisar explicar: Sierras Chicas; Sierras Grandes; Museo Usina Molet; Observatório Astronômico de Córdoba; Parque de las Tejas; Ciudad Universitaria de Córdoba; Parque del Kempes; Sierra Chica; Museo del cuarteto; Plaza Cacique Tulian
+
+iguazu-e-litoral: 66 mais citados, 24 escolhidos, 0 fora com motivo, 29 por resolver
+ POR DECIDIR: inclua em candidatos.json ou escreva o motivo em recusados.json
+  89 | cachoeira | Cataratas do Iguaçu | cataratas-do-iguacu
+  89 | cidade ou vila | Resistência | resistencia | fora da cerca: falta a cidade em regioes.json?
+  86 | atração | Tríplice Fronteira do Iguaçu | triplice-fronteira-do-iguacu
+  78 | atração | Estádio Marcelo Bielsa | estadio-marcelo-bielsa
+  77 | museu | Museo de Arte Contemporáneo de Rosario | museo-de-arte-contemporaneo-de-rosario
+  77 | museu | Museo Municipal de Arte Decorativo Firma y Odilo Estévez | museo-municipal-de-arte-decorativo-firma-y-odilo-estevez
+  75 | praça | Praça 25 de Maio | praca-25-de-maio
+  74 | museu | Museo Histórico Provincial Dr. Julio Marc | museo-historico-provincial-dr-julio-marc
+  71 | atração | Estádio Gigante de Arroyito | estadio-gigante-de-arroyito
+  69 | museu | Museo de la Ciudad de Rosario Wladimir Mikielievich | museo-de-la-ciudad-de-rosario-wladimir-mikielievich
+  66 | museu | Museo Histórico Provincial De Santa Fe Brigadier Estanislao López | museo-historico-provincial-de-santa-fe-brigadier-estanislao
+  66 | museu | Museo Provincial de Bellas Artes Rosa Galisteo de Rodríguez | museo-provincial-de-bellas-artes-rosa-galisteo-de-rodriguez
+  65 | praça | Conjunto Urbano Plaza 25 de Mayo | conjunto-urbano-plaza-25-de-mayo
+  65 | museu | Museo del Deporte Santafesino | museo-del-deporte-santafesino
+  65 | praça | Plaza 25 de Mayo | plaza-25-de-mayo
+  64 | passeio ou atividade | Reserva ecológica Ciudad Universitaria | reserva-ecologica-ciudad-universitaria-2
+  62 | ponte | Ponte Internacional da Fraternidade | ponte-internacional-da-fraternidade
+  60 | lago | Laguna Setúbal | laguna-setubal
+  60 | museu | Museo Provincial De Ciencias Naturales Florentino Ameghino | museo-provincial-de-ciencias-naturales-florentino-ameghino
+  57 | museu | Museo Provincial De Ciencias Naturales Dr. Ángel Gallardo | museo-provincial-de-ciencias-naturales-dr-angel-gallardo
+  54 | parque | Paseo del Caminante | paseo-del-caminante
+  51 | passeio ou atividade | Casino Santa Fe | casino-santa-fe
+  51 | museu | Museo de la Constitución Nacional | museo-de-la-constitucion-nacional
+  50 | parque | Cataratas de Iguazu Argentina | cataratas-de-iguazu-argentina
+  50 | parque | Iguazu Falls | iguazu-falls
+  50 | ilha | Isla de San Martín | isla-de-san-martin
+  50 | museu | Museo del Deporte Santafesino | museo-del-deporte-santafesino-2
+  50 | parque | Parque Urquiza | parque-urquiza
+  50 | bairro | Paseo del Siglo | paseo-del-siglo
+ SÓ PARA OLHAR, sem precisar explicar: Estádio Brigadier General Estanislao López; Rio Iguaçu; Catedral de Resistencia; Estádio 15 de Abril; Balneário La Florida; Museo Etnográfico Y Colonial Juan De Garay; Museo Ichoalay; Museo Provincial de Bellas Artes "Dr. Pedro E. Martínez"; La Bola de Nieve; Plaza 9 de Julio; Museo Del Hombre Chaqueño Prof. Ertivio Acosta; parque Camba Cua; Jardín botánico Alberto Roth
+
+mendoza-e-cuyo: 25 mais citados, 9 escolhidos, 0 fora com motivo, 8 por resolver
+ POR DECIDIR: inclua em candidatos.json ou escreva o motivo em recusados.json
+  82 | cidade ou vila | Godoy Cruz | godoy-cruz
+  66 | praça | Plaza Aberastain | plaza-aberastain
+  65 | praça | Plaza Laprida | plaza-laprida
+  61 | parque | Parque de Mayo | parque-de-mayo
+  61 | praça | Plaza 25 de Mayo | plaza-25-de-mayo-2
+  50 | natureza | Cumbre Cerro Parkinson | cumbre-cerro-parkinson
+  50 | museu | Instituto y Museo de Ciencias Naturales | instituto-y-museo-de-ciencias-naturales
+  49 | museu | Agustín Gnecco | agustin-gnecco
+ SÓ PARA OLHAR, sem precisar explicar: Templo de San Francisco; Cerro Arco; Monumento al Ejército de Los Andes; cathedral of Our Lady of the Rosary of Moreno; Plaza España; Mirador Del Sol; Universidade Nacional de San Luis; Museo Municipal De Historia Natural De San Rafael
+
+norte-andino: 43 mais citados, 20 escolhidos, 1 fora com motivo, 11 por resolver
+ POR DECIDIR: inclua em candidatos.json ou escreva o motivo em recusados.json
+  99 | cânion | Quebrada de Humahuaca | quebrada-de-humahuaca
+  83 | parque nacional | Parque Nacional Baritú | parque-nacional-baritu
+  81 | cidade ou vila | Tafí Viejo | tafi-viejo
+  78 | cidade ou vila | Villa San Lorenzo | villa-san-lorenzo
+  75 | cidade ou vila | Oberá | obera
+  71 | cidade ou vila | Amaicha del Valle | amaicha-del-valle
+  67 | vale | Valles Calchaquíes | valles-calchaquies
+  66 | monumento | Monumento a los Héroes de la Independencia | monumento-a-los-heroes-de-la-independencia
+  63 | sítio arqueológico | Ruinas de Coctaca | ruinas-de-coctaca
+  50 | parque | Parque Nacional Los Cardones | parque-nacional-los-cardones-2
+  50 | lugar histórico | Ruinas de Quilmes | ruinas-de-quilmes-2
+ SÓ PARA OLHAR, sem precisar explicar: Aconquija; Museo de Arte Contemporáneo; Parque de las Naciones; Quebrada del Toro; iglesia de San Francisco de Paula; Cerro Ñuñorco Grande; Universidade Nacional de Jujuy; Museo Histórico Provincial; Museo Folklórico; Museo Provincial De La Fiesta Nacional E Internacional Del Poncho; Santa María la Mayor
+
+pampa-e-costa-atlantica: 25 mais citados, 11 escolhidos, 0 fora com motivo, 12 por resolver
+ POR DECIDIR: inclua em candidatos.json ou escreva o motivo em recusados.json
+  49 | animais | Aquarium Mar Del Plata | aquarium-mar-del-plata
+  45 | praia | Santa Clara Del Mar | santa-clara-del-mar
+  44 | museu | Casa sobre el arroyo | casa-sobre-el-arroyo
+  44 | praia | Costa Atlantica | costa-atlantica
+  44 | animais | Laguna de Los Padres | laguna-de-los-padres-2
+  44 | museu | Museo del Hombre del Puerto Cleto Ciocchini | museo-del-hombre-del-puerto-cleto-ciocchini
+  44 | praça | Peatonal San Martín | peatonal-san-martin
+  42 | lugar histórico | Mar del plata | mar-del-plata-4
+  40 | praia | Waikiki Playa | waikiki-playa
+  39 | lugar histórico | Escollera Sur | escollera-sur
+  39 | praia | Playas del Sur | playas-del-sur
+  39 | praia | Playas Del Sur | playas-del-sur-2
+ SÓ PARA OLHAR, sem precisar explicar: Sierras de Ventania; Universidade Nacional de Mar del Plata
+
+patagonia-atlantica: 25 mais citados, 12 escolhidos, 0 fora com motivo, 12 por resolver
+ POR DECIDIR: inclua em candidatos.json ou escreva o motivo em recusados.json
+  84 | cidade ou vila | San Antonio Oeste | san-antonio-oeste
+  70 | cidade ou vila | Puerto Rawson | puerto-rawson
+  64 | museu | Museo del Soldado de Malvinas | museo-del-soldado-de-malvinas
+  61 | lago | Laguna Chiquichano | laguna-chiquichano
+  60 | templo ou igreja | Capilla Tabernacl | capilla-tabernacl
+  59 | museu | Museo Histórico de la Policía de la Provincia del Chubut | museo-historico-de-la-policia-de-la-provincia-del-chubut
+  54 | farol | Las Grutas Lighthouse | las-grutas-lighthouse
+  50 | templo ou igreja | Catedral de María Auxiliadora | catedral-de-maria-auxiliadora
+  50 | praça | Plaza Independencia | plaza-independencia-2
+  49 | monumento | Monumento al Indio Tehuelche | monumento-al-indio-tehuelche
+  48 | lago | Lago puelo | lago-puelo-2
+  46 | museu | Museo Municipal De Artes Visuales | museo-municipal-de-artes-visuales
+ SÓ PARA OLHAR, sem precisar explicar: Museo Gemas
+
+patagonia-lagos: 31 mais citados, 20 escolhidos, 0 fora com motivo, 9 por resolver
+ POR DECIDIR: inclua em candidatos.json ou escreva o motivo em recusados.json
+  67 | templo ou igreja | Catedral María Auxiliadora | catedral-maria-auxiliadora
+  65 | museu | Museo Gregorio Álvarez | museo-gregorio-alvarez
+  60 | serra ou montanha | Cerro Belvedere | cerro-belvedere
+  60 | museu | Museo De La Ciudad Paraje Confluencia | museo-de-la-ciudad-paraje-confluencia
+  50 | atração | Casa de Gobierno de la Provincia del Neuquén | casa-de-gobierno-de-la-provincia-del-neuquen
+  50 | natureza | Cerro Lopez | cerro-lopez-2
+  50 | ilha | Isla Huemul | isla-huemul
+  50 | parque | Parque Nacional Nahuel Huapi | parque-nacional-nahuel-huapi-2
+  50 | atração | Sala Emilio Saraco | sala-emilio-saraco
+ SÓ PARA OLHAR, sem precisar explicar: Lago Moreno; Lago Puelo
+
+patagonia-sul: 25 mais citados, 16 escolhidos, 0 fora com motivo, 6 por resolver
+ POR DECIDIR: inclua em candidatos.json ou escreva o motivo em recusados.json
+  61 | museu | Museo Ferroviario Roberto Galian | museo-ferroviario-roberto-galian
+  60 | museu | Museo de Arte Eduardo Minnicelli | museo-de-arte-eduardo-minnicelli
+  60 | serra ou montanha | Sierra Valdivieso | sierra-valdivieso
+  55 | museu | Museo De Los Pioneros Casa Parisi | museo-de-los-pioneros-casa-parisi
+  50 | parque | Parque Nacional Tierra del Fuego | parque-nacional-tierra-del-fuego
+  50 | parque | Parque Nacional Tierra del Fuego | parque-nacional-tierra-del-fuego-2
+ SÓ PARA OLHAR, sem precisar explicar: Bahía Ensenada Zaratiegui; Universidade Nacional da Patagonia San Juan Bosco; Ilha Grande da Terra do Fogo
+
+125 lugar(es) por resolver.
 ```
