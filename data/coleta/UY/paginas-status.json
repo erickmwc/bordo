@@ -2,9 +2,9 @@
   "pais": "UY",
   "atualizadoEm": "2027-01-02",
   "resumo": {
-    "abriu": 329,
+    "abriu": 344,
     "vazia": 0,
-    "recusada": 6,
+    "recusada": 4,
     "bloqueada": 0,
     "falhou": 28
   },
@@ -2285,11 +2285,38 @@
       "data": "2027-01-02"
     },
     {
+      "slug": "cuartel-de-dragones",
+      "url": "https://www.gub.uy/ministerio-educacion-cultura/politicas-y-gestion/museo-coleccion-garcia-uriburu-cuartel-dragones",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4538,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cuartel-de-dragones",
+      "url": "https://www.maldonado.gub.uy/pagina/cuartel-dragones",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7210,
+      "data": "2027-01-02"
+    },
+    {
       "slug": "museo-mazzoni",
       "url": "https://museomazzoni.uy/",
       "tipo": "oficial",
       "estado": "falhou",
       "motivo": "falha de conexão: fetch failed other side closed UND_ERR_SOCKET",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "museo-mazzoni",
+      "url": "https://maldonado.gub.uy/cultura-patrimonio",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 17464,
       "data": "2027-01-02"
     },
     {
@@ -2308,6 +2335,24 @@
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 4540,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "museo-coleccion-nicolas-garcia-uriburu",
+      "url": "https://www.gub.uy/ministerio-educacion-cultura/politicas-y-gestion/museo-coleccion-garcia-uriburu-0",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7367,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "museo-coleccion-nicolas-garcia-uriburu",
+      "url": "https://www.gub.uy/ministerio-educacion-cultura/politicas-y-gestion/planifica-visita",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3928,
       "data": "2027-01-02"
     },
     {
@@ -2335,6 +2380,15 @@
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 6277,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "atchugarry-museu-de-arte-contemporanea",
+      "url": "https://macamuseo.org/visitas",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 1222,
       "data": "2027-01-02"
     },
     {
@@ -2504,8 +2558,10 @@
       "slug": "cerro-pan-de-azucar",
       "url": "http://www.piriapolisportal.com.uy/es/servicios/paseos-y-actividades/reserva-de-fauna-y-parque-cerro-pan-de-azucar",
       "tipo": "oficial",
-      "estado": "recusada",
-      "motivo": "o site pede uma verificação contra robôs",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10608,
+      "final": "https://www.piriapolisportal.com.uy/es/servicios/paseos-y-actividades/reserva-de-fauna-y-parque-cerro-pan-de-azucar",
       "data": "2027-01-02"
     },
     {
@@ -2539,8 +2595,10 @@
       "slug": "estacion-de-cria-de-fauna-y-flora-autoctona-cerro-pan-de-azu",
       "url": "http://www.piriapolisportal.com.uy/es/servicios/paseos-y-actividades/reserva-de-fauna-y-parque-cerro-pan-de-azucar",
       "tipo": "oficial",
-      "estado": "recusada",
-      "motivo": "o site pede uma verificação contra robôs",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10608,
+      "final": "https://www.piriapolisportal.com.uy/es/servicios/paseos-y-actividades/reserva-de-fauna-y-parque-cerro-pan-de-azucar",
       "data": "2027-01-02"
     },
     {
@@ -2725,6 +2783,24 @@
       "data": "2027-01-02"
     },
     {
+      "slug": "iglesia-nuestra-senora-de-los-remedios",
+      "url": "https://turismorocha.gub.uy/en/attractions/adventures/self-guided-historical-walk-through-the-city-of-rocha-patrimonial-circuit-in-uruguay",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6611,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "iglesia-nuestra-senora-de-los-remedios",
+      "url": "https://www.montevideo.com.uy/Tiempo-libre/-Me-pellizco-y-no-lo-creo--intendente-de-Rocha-celebro-arribo-de-valioso-organo-suizo-uc949515",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6840,
+      "data": "2027-01-02"
+    },
+    {
       "slug": "teatro-25-de-mayo",
       "url": "http://teatro25demayo.com/",
       "tipo": "oficial",
@@ -2748,6 +2824,15 @@
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 5982,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "teatro-25-de-mayo",
+      "url": "https://turismorocha.gub.uy/en/attractions/adventures/self-guided-historical-walk-through-the-city-of-rocha-patrimonial-circuit-in-uruguay",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6611,
       "data": "2027-01-02"
     },
     {
@@ -2833,6 +2918,15 @@
       "data": "2027-01-02"
     },
     {
+      "slug": "parque-nacional-cabo-polonio",
+      "url": "https://en.wikivoyage.org/wiki/Cabo_Polonio",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7451,
+      "data": "2027-01-02"
+    },
+    {
       "slug": "faro-de-cabo-polonio",
       "url": "http://turismorocha.gub.uy/atractivos/faros/faro-de-cabo-polonio",
       "tipo": "oficial",
@@ -2888,6 +2982,24 @@
       "data": "2027-01-02"
     },
     {
+      "slug": "duna-valizas",
+      "url": "https://turismorocha.gub.uy/en/attractions/beaches/barra-de-valizas-beach-a-landscape-of-huge-dunes-stream-and-ocean-in-uruguay",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3233,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "duna-valizas",
+      "url": "https://turismorocha.gub.uy/en/attractions/nature/cerro-de-la-buena-vista-the-highest-point-of-the-dunes-of-cabo-polonio-and-barra-de-valizas-in-uruguay",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 2772,
+      "data": "2027-01-02"
+    },
+    {
       "slug": "monte-de-ombues",
       "url": "https://en.wikivoyage.org/wiki/Barra_de_Valizas",
       "tipo": "outra",
@@ -2903,6 +3015,15 @@
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 5766,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "monte-de-ombues",
+      "url": "https://turismorocha.gub.uy/en/attractions/nature/monte-de-ombues-the-largest-grouping-of-ombu-trees-of-the-region-over-laguna-de-castillos-in-uruguay",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3901,
       "data": "2027-01-02"
     },
     {

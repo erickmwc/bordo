@@ -1,6 +1,6 @@
 {
   "schemaVersion": "bordo-countries-index-v1",
-  "generatedAt": "2027-01-02T17:33:35.248Z",
+  "generatedAt": "2027-01-02T18:25:09.469Z",
   "countries": [
     {
       "code": "IT",
@@ -820,14 +820,14 @@
       "continent": "América do Sul",
       "schemaVersion": "bordo-country-master-v2",
       "hasFullGuide": true,
-      "placesCount": 68,
-      "regionsCount": 2,
+      "placesCount": 110,
+      "regionsCount": 3,
       "foodCount": 30,
       "mediaCount": 20,
-      "sizeBytes": 249466,
-      "sizeKb": 244,
-      "contentHash": "5bacef5af1f670cd1a56d7dd5a2c9358110aa1d9b4f5964df46e2cb028b50519",
-      "generatedAt": "2027-01-02T17:33:35.002Z",
+      "sizeBytes": 362875,
+      "sizeKb": 354,
+      "contentHash": "cfe6ed41e4a75a4cc657661a548bb92b6f91e4888be6b723b0907b731193259a",
+      "generatedAt": "2027-01-02T18:25:09.306Z",
       "cover": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Calle_de_la_Ciudad_Vieja_-_panoramio.jpg/960px-Calle_de_la_Ciudad_Vieja_-_panoramio.jpg",
         "author": "Andrés Franchi Ugart…",
@@ -836,7 +836,12 @@
       },
       "cities": [
         ["Montevideo", -34.906, -56.197, 57],
-        ["Punta del Este", -34.958, -54.941, 11]
+        ["Piriápolis", -34.815, -55.259, 20],
+        ["Punta del Este", -34.958, -54.941, 11],
+        ["La Paloma", -34.668, -54.153, 9],
+        ["Minas", -34.374, -55.238, 7],
+        ["Punta del Diablo", -33.999, -53.549, 5],
+        ["Treinta y Tres", -32.927, -54.457, 1]
       ]
     },
     {
