@@ -147,7 +147,7 @@ async function procurar(lugar) {
     artigo = r.url;
     juntar(r.arquivos, 'artigo');
   }
-  for (const q of buscas.slice(0, 4)) juntar(await daWikidata(lugar, q), 'artigo');
+  for (const q of comida ? [] : buscas.slice(0, 4)) juntar(await daWikidata(lugar, q), 'artigo');
   for (const q of buscas) {
     if (!comida || lugar.buscas.includes(q)) {
       const cats = await paginas(COMMONS, {
