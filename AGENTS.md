@@ -86,6 +86,17 @@ Use `category: "village"` e a ficha `area: { tipo, rua, historia, fama }`, com `
 
 O `country:build` recusa a montagem quando acha texto vazio (em qualquer guia) bairro ou povoado que não passa nos parâmetros, ou ilha e lugar genérico sem `porqueEntra` (no básico). Para tirar lugares de um guia já montado: `pnpm coleta:tirar <CC> --lista <arquivo.json>`.
 
+## Cidade de cada lugar
+
+Na Colômbia, seis regiões saíram com a cidade principal em todos os lugares: o museu de Ibagué aparecia em Pereira, e o link do mapa sumia. Em cada lugar, no guia e em `candidatos.json`:
+
+- **`city`** é o município onde o lugar fica, nunca a capital da região. Parque e montanha levam a cidade por onde se entra.
+- **`baseCity`** é a cidade onde o viajante dorme. Não escreva à mão: com as `cidades` da região no `regioes.json`, `pnpm coleta:cidades <CC> --bases` reparte os lugares pela distância.
+- **Antes de montar o guia, rode `pnpm coleta:cidades <CC>`.** Ele compara `city` com o contorno oficial dos municípios, de graça, e lista as diferenças. Corrija as erradas; cidade vizinha que é a entrada do lugar pode ficar. Em países sem contorno de município (Argentina, Malta), a lista sai grande e serve só de pista.
+- **Mudou a cidade?** Rode `pnpm coleta:cercas <CC>` de novo.
+
+O `country:build` recusa guia básico com lugar fora da cerca, a mais de 150 km da cidade, ou longe dela quando outra base aberta acha o mesmo nome lá dentro. Só use `liberados` depois de conferir a posição daquele lugar, com um motivo que seja dele: um motivo igual para vários escondeu Moconá a 180 km do lugar certo.
+
 ## Notas de cada lugar (`scores`)
 
 `iconicMustSee` é o que mais pesa na ordem do app: 40 dos 100 pontos, e 70 quando a pessoa não marcou gosto. Dê a nota **lugar a lugar**, nunca um número igual para todo "essencial" ou para a categoria inteira.

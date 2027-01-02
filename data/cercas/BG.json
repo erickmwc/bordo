@@ -3,16 +3,39 @@
   "versao": "2026-12-16.0",
   "credito": "© colaboradores do OpenStreetMap, ODbL 1.0 (https://www.openstreetmap.org/copyright)",
   "ajustes": {},
-  "liberados": {},
+  "liberados": {
+    "muzej-na-mozajkite": "Fica em Devnya, a oeste de Varna, passeio de meio dia a partir de Varna",
+    "aleksandrovska-grobnica": "Túmulo trácio no vilarejo de Aleksandrovo (município de Haskovo), perto de Stara Zagora",
+    "snezanka": "Caverna nos Rodopes em Peshtera, visitada como bate-volta a partir de Plovdiv",
+    "ustra": "Fortaleza medieval nos Rodopes orientais perto de Ustren/Dzhebel, região de Kardzhali",
+    "monument-sveta-bogorodica": "Monumento da Virgem Maria na cidade de Haskovo, visitado na mesma rota de Stara Zagora",
+    "samuilova-krepost": "Fortaleza histórica junto ao vilarejo de Klyuch (Petrich), na fronteira sudoeste perto de Sandanski",
+    "prohodna": "Caverna cárstica em Karlukovo (Lukovit), entre Vratsa e Lovech",
+    "rajsko-pr-skalo": "Cachoeira no Parque Nacional dos Balcãs Centrais perto de Kalofer, próxima à rota de Kazanlak",
+    "dr-novski-manastir-sveti-arhangel-mihail": "Mosteiro no vale do rio Andaka a 5 km de Dryanovo, entre Veliko Tarnovo e Tryavna",
+    "orlova-cuka": "Caverna junto a Pepelina (Dve Mogili), no cânion do rio Cherni Lom ao sul de Ruse",
+    "s-eva-dupka": "Caverna em Brestnitsa (Yablanitsa), a oeste de Lovech",
+    "belenski-most": "Ponte histórica de Kolyu Ficheto sobre o rio Yantra em Byala, ao sul de Ruse"
+  },
   "nomeNoMapa": {},
   "regioes": {
     "sofia": {
       "vaoKm": 5,
-      "inteira": [42.0839, 22.7485, 43.1998, 24.4834],
+      "inteira": [
+        42.0839,
+        22.7485,
+        43.1998,
+        24.4834
+      ],
       "cidades": {
         "Sofia": {
           "caixas": [
-            [42.4124, 23.0511, 42.8966, 23.6787]
+            [
+              42.4124,
+              23.0511,
+              42.8966,
+              23.6787
+            ]
           ],
           "margemKm": 5,
           "divisao": "София-град"
@@ -25,28 +48,48 @@
       "cidades": {
         "Bansko": {
           "caixas": [
-            [41.6932, 23.3777, 41.8731, 23.8341]
+            [
+              41.6932,
+              23.3777,
+              41.8731,
+              23.8341
+            ]
           ],
           "margemKm": 5,
           "divisao": "Благоевград"
         },
         "Blagoevgrad": {
           "caixas": [
-            [41.8424, 22.8635, 42.0988, 23.4432]
+            [
+              41.8424,
+              22.8635,
+              42.0988,
+              23.4432
+            ]
           ],
           "margemKm": 5,
           "divisao": "Благоевград"
         },
         "Blagoevgrad (Bansko)": {
           "caixas": [
-            [41.8424, 22.8635, 42.0988, 23.4432]
+            [
+              41.8424,
+              22.8635,
+              42.0988,
+              23.4432
+            ]
           ],
           "margemKm": 5,
           "divisao": "Благоевград"
         },
         "Borovets": {
           "caixas": [
-            [42.1043, 23.0216, 42.1044, 23.0216]
+            [
+              42.1043,
+              23.0216,
+              42.1044,
+              23.0216
+            ]
           ],
           "margemKm": 10,
           "soPonto": true,
@@ -55,8 +98,18 @@
         },
         "Borovets (Bansko)": {
           "caixas": [
-            [42.1043, 23.0216, 42.1044, 23.0216],
-            [42.2668, 23.6074, 42.2668, 23.6074]
+            [
+              42.1043,
+              23.0216,
+              42.1044,
+              23.0216
+            ],
+            [
+              42.2668,
+              23.6074,
+              42.2668,
+              23.6074
+            ]
           ],
           "margemKm": 10,
           "soPonto": true,
@@ -64,21 +117,36 @@
         },
         "Kyustendil": {
           "caixas": [
-            [42.0976, 22.3598, 42.4857, 22.8979]
+            [
+              42.0976,
+              22.3598,
+              42.4857,
+              22.8979
+            ]
           ],
           "margemKm": 5,
           "divisao": "Кюстендил"
         },
         "Kyustendil (Bansko)": {
           "caixas": [
-            [42.0976, 22.3598, 42.4857, 22.8979]
+            [
+              42.0976,
+              22.3598,
+              42.4857,
+              22.8979
+            ]
           ],
           "margemKm": 5,
           "divisao": "Кюстендил"
         },
         "Melnik": {
           "caixas": [
-            [41.5229, 23.3932, 41.5229, 23.3932]
+            [
+              41.5229,
+              23.3932,
+              41.5229,
+              23.3932
+            ]
           ],
           "margemKm": 10,
           "soPonto": true,
@@ -86,7 +154,12 @@
         },
         "Melnik (Bansko)": {
           "caixas": [
-            [41.5229, 23.3932, 41.5229, 23.3932]
+            [
+              41.5229,
+              23.3932,
+              41.5229,
+              23.3932
+            ]
           ],
           "margemKm": 10,
           "soPonto": true,
@@ -94,49 +167,84 @@
         },
         "Rila": {
           "caixas": [
-            [42.0523, 23.062, 42.1943, 23.5295]
+            [
+              42.0523,
+              23.062,
+              42.1943,
+              23.5295
+            ]
           ],
           "margemKm": 5,
           "divisao": "Кюстендил"
         },
         "Rila (Bansko)": {
           "caixas": [
-            [42.0523, 23.062, 42.1943, 23.5295]
+            [
+              42.0523,
+              23.062,
+              42.1943,
+              23.5295
+            ]
           ],
           "margemKm": 5,
           "divisao": "Кюстендил"
         },
         "Samokov": {
           "caixas": [
-            [42.0839, 23.2183, 42.5335, 23.7427]
+            [
+              42.0839,
+              23.2183,
+              42.5335,
+              23.7427
+            ]
           ],
           "margemKm": 5,
           "divisao": "Софийска"
         },
         "Samokov (Bansko)": {
           "caixas": [
-            [42.0839, 23.2183, 42.5335, 23.7427]
+            [
+              42.0839,
+              23.2183,
+              42.5335,
+              23.7427
+            ]
           ],
           "margemKm": 5,
           "divisao": "Софийска"
         },
         "Sandanski": {
           "caixas": [
-            [41.3754, 23.1497, 41.7452, 23.6609]
+            [
+              41.3754,
+              23.1497,
+              41.7452,
+              23.6609
+            ]
           ],
           "margemKm": 5,
           "divisao": "Благоевград"
         },
         "Sandanski (Bansko)": {
           "caixas": [
-            [41.3754, 23.1497, 41.7452, 23.6609]
+            [
+              41.3754,
+              23.1497,
+              41.7452,
+              23.6609
+            ]
           ],
           "margemKm": 5,
           "divisao": "Благоевград"
         },
         "Sapareva Banya": {
           "caixas": [
-            [42.2889, 23.2635, 42.2889, 23.2635]
+            [
+              42.2889,
+              23.2635,
+              42.2889,
+              23.2635
+            ]
           ],
           "margemKm": 10,
           "soPonto": true,
@@ -144,7 +252,12 @@
         },
         "Sapareva Banya (Bansko)": {
           "caixas": [
-            [42.2889, 23.2635, 42.2889, 23.2635]
+            [
+              42.2889,
+              23.2635,
+              42.2889,
+              23.2635
+            ]
           ],
           "margemKm": 10,
           "soPonto": true,
@@ -158,21 +271,36 @@
       "cidades": {
         "Asenovgrad (Plovdiv)": {
           "caixas": [
-            [41.788, 24.6594, 42.0938, 25.1476]
+            [
+              41.788,
+              24.6594,
+              42.0938,
+              25.1476
+            ]
           ],
           "margemKm": 5,
           "divisao": "Пловдив"
         },
         "Devin (Plovdiv)": {
           "caixas": [
-            [41.5218, 24.3133, 41.9383, 24.5689]
+            [
+              41.5218,
+              24.3133,
+              41.9383,
+              24.5689
+            ]
           ],
           "margemKm": 5,
           "divisao": "Смолян"
         },
         "Hisarya (Plovdiv)": {
           "caixas": [
-            [42.5133, 24.6948, 42.5133, 24.6948]
+            [
+              42.5133,
+              24.6948,
+              42.5133,
+              24.6948
+            ]
           ],
           "margemKm": 10,
           "soPonto": true,
@@ -180,28 +308,48 @@
         },
         "Kardzhali": {
           "caixas": [
-            [41.554, 25.1201, 41.7943, 25.6464]
+            [
+              41.554,
+              25.1201,
+              41.7943,
+              25.6464
+            ]
           ],
           "margemKm": 5,
           "divisao": "Кърджали"
         },
         "Kardzhali (Plovdiv)": {
           "caixas": [
-            [41.554, 25.1201, 41.7943, 25.6464]
+            [
+              41.554,
+              25.1201,
+              41.7943,
+              25.6464
+            ]
           ],
           "margemKm": 5,
           "divisao": "Кърджали"
         },
         "Plovdiv": {
           "caixas": [
-            [42.09, 24.6577, 42.1982, 24.824]
+            [
+              42.09,
+              24.6577,
+              42.1982,
+              24.824
+            ]
           ],
           "margemKm": 5,
           "divisao": "Пловдив"
         },
         "Smolyan": {
           "caixas": [
-            [41.5754, 24.7127, 41.5754, 24.7127]
+            [
+              41.5754,
+              24.7127,
+              41.5754,
+              24.7127
+            ]
           ],
           "margemKm": 10,
           "soPonto": true,
@@ -209,7 +357,12 @@
         },
         "Smolyan (Plovdiv)": {
           "caixas": [
-            [41.5754, 24.7127, 41.5754, 24.7127]
+            [
+              41.5754,
+              24.7127,
+              41.5754,
+              24.7127
+            ]
           ],
           "margemKm": 10,
           "soPonto": true,
@@ -217,14 +370,24 @@
         },
         "Stara Zagora": {
           "caixas": [
-            [42.1798, 25.2787, 42.5613, 25.9144]
+            [
+              42.1798,
+              25.2787,
+              42.5613,
+              25.9144
+            ]
           ],
           "margemKm": 5,
           "divisao": "Стара Загора"
         },
         "Stara Zagora (Plovdiv)": {
           "caixas": [
-            [42.1798, 25.2787, 42.5613, 25.9144]
+            [
+              42.1798,
+              25.2787,
+              42.5613,
+              25.9144
+            ]
           ],
           "margemKm": 5,
           "isolada": true,
@@ -232,7 +395,12 @@
         },
         "Trigrad (Plovdiv)": {
           "caixas": [
-            [41.5991, 24.3778, 41.5991, 24.3778]
+            [
+              41.5991,
+              24.3778,
+              41.5991,
+              24.3778
+            ]
           ],
           "margemKm": 10,
           "soPonto": true,
@@ -240,7 +408,12 @@
         },
         "Trigrad (Smolyan)": {
           "caixas": [
-            [41.5991, 24.3778, 41.5991, 24.3778]
+            [
+              41.5991,
+              24.3778,
+              41.5991,
+              24.3778
+            ]
           ],
           "margemKm": 10,
           "soPonto": true,
@@ -248,7 +421,12 @@
         },
         "Yagodina (Plovdiv)": {
           "caixas": [
-            [41.6358, 24.3523, 41.6358, 24.3523]
+            [
+              41.6358,
+              24.3523,
+              41.6358,
+              24.3523
+            ]
           ],
           "margemKm": 10,
           "soPonto": true,
@@ -256,7 +434,12 @@
         },
         "Yagodina (Smolyan)": {
           "caixas": [
-            [41.6358, 24.3523, 41.6358, 24.3523]
+            [
+              41.6358,
+              24.3523,
+              41.6358,
+              24.3523
+            ]
           ],
           "margemKm": 10,
           "soPonto": true,
@@ -272,21 +455,36 @@
       "cidades": {
         "Arbanasi (Veliko Tarnovo)": {
           "caixas": [
-            [43.0857, 25.6352, 43.1242, 25.6972]
+            [
+              43.0857,
+              25.6352,
+              43.1242,
+              25.6972
+            ]
           ],
           "margemKm": 5,
           "divisao": "Велико Търново"
         },
         "Belogradchik": {
           "caixas": [
-            [43.4616, 22.4395, 43.7502, 22.7787]
+            [
+              43.4616,
+              22.4395,
+              43.7502,
+              22.7787
+            ]
           ],
           "margemKm": 5,
           "divisao": "Видин"
         },
         "Belogradchik (Veliko Tarnovo)": {
           "caixas": [
-            [43.4616, 22.4395, 43.7502, 22.7787]
+            [
+              43.4616,
+              22.4395,
+              43.7502,
+              22.7787
+            ]
           ],
           "margemKm": 5,
           "isolada": true,
@@ -294,7 +492,12 @@
         },
         "Elena (Veliko Tarnovo)": {
           "caixas": [
-            [42.7772, 25.6854, 43.0218, 26.1742]
+            [
+              42.7772,
+              25.6854,
+              43.0218,
+              26.1742
+            ]
           ],
           "margemKm": 5,
           "repetido": true,
@@ -302,7 +505,12 @@
         },
         "Gabrovo (Veliko Tarnovo)": {
           "caixas": [
-            [42.7337, 25.1078, 42.9991, 25.4533]
+            [
+              42.7337,
+              25.1078,
+              42.9991,
+              25.4533
+            ]
           ],
           "margemKm": 5,
           "repetido": true,
@@ -310,7 +518,12 @@
         },
         "Ivanovo (Ruse)": {
           "caixas": [
-            [43.5166, 25.7564, 43.7784, 26.189]
+            [
+              43.5166,
+              25.7564,
+              43.7784,
+              26.189
+            ]
           ],
           "margemKm": 5,
           "repetido": true,
@@ -318,8 +531,18 @@
         },
         "Ivanovo (Veliko Tarnovo)": {
           "caixas": [
-            [43.5166, 25.7564, 43.7784, 26.189],
-            [43.0695, 26.6969, 43.1322, 26.7895]
+            [
+              43.5166,
+              25.7564,
+              43.7784,
+              26.189
+            ],
+            [
+              43.0695,
+              26.6969,
+              43.1322,
+              26.7895
+            ]
           ],
           "margemKm": 5,
           "isolada": true,
@@ -327,28 +550,48 @@
         },
         "Kazanlak": {
           "caixas": [
-            [42.4729, 25.1789, 42.7894, 25.5467]
+            [
+              42.4729,
+              25.1789,
+              42.7894,
+              25.5467
+            ]
           ],
           "margemKm": 5,
           "divisao": "Стара Загора"
         },
         "Kazanlak (Veliko Tarnovo)": {
           "caixas": [
-            [42.4729, 25.1789, 42.7894, 25.5467]
+            [
+              42.4729,
+              25.1789,
+              42.7894,
+              25.5467
+            ]
           ],
           "margemKm": 5,
           "divisao": "Стара Загора"
         },
         "Koprivshtitsa": {
           "caixas": [
-            [42.5502, 24.2817, 42.6963, 24.4834]
+            [
+              42.5502,
+              24.2817,
+              42.6963,
+              24.4834
+            ]
           ],
           "margemKm": 5,
           "divisao": "Софийска"
         },
         "Koprivshtitsa (Veliko Tarnovo)": {
           "caixas": [
-            [42.5502, 24.2817, 42.6963, 24.4834]
+            [
+              42.5502,
+              24.2817,
+              42.6963,
+              24.4834
+            ]
           ],
           "margemKm": 5,
           "isolada": true,
@@ -356,14 +599,24 @@
         },
         "Lovech": {
           "caixas": [
-            [42.9837, 24.5173, 43.3172, 25.016]
+            [
+              42.9837,
+              24.5173,
+              43.3172,
+              25.016
+            ]
           ],
           "margemKm": 5,
           "divisao": "Ловеч"
         },
         "Lovech (Veliko Tarnovo)": {
           "caixas": [
-            [42.9837, 24.5173, 43.3172, 25.016]
+            [
+              42.9837,
+              24.5173,
+              43.3172,
+              25.016
+            ]
           ],
           "margemKm": 5,
           "isolada": true,
@@ -371,14 +624,24 @@
         },
         "Pleven": {
           "caixas": [
-            [43.203, 24.3892, 43.5696, 24.9562]
+            [
+              43.203,
+              24.3892,
+              43.5696,
+              24.9562
+            ]
           ],
           "margemKm": 5,
           "divisao": "Плевен"
         },
         "Pleven (Veliko Tarnovo)": {
           "caixas": [
-            [43.203, 24.3892, 43.5696, 24.9562]
+            [
+              43.203,
+              24.3892,
+              43.5696,
+              24.9562
+            ]
           ],
           "margemKm": 5,
           "isolada": true,
@@ -386,14 +649,24 @@
         },
         "Ruse": {
           "caixas": [
-            [43.6943, 25.862, 43.9839, 26.3588]
+            [
+              43.6943,
+              25.862,
+              43.9839,
+              26.3588
+            ]
           ],
           "margemKm": 5,
           "divisao": "Русе"
         },
         "Ruse (Veliko Tarnovo)": {
           "caixas": [
-            [43.6943, 25.862, 43.9839, 26.3588]
+            [
+              43.6943,
+              25.862,
+              43.9839,
+              26.3588
+            ]
           ],
           "margemKm": 5,
           "isolada": true,
@@ -401,21 +674,36 @@
         },
         "Shipka (Kazanlak)": {
           "caixas": [
-            [42.6839, 25.2967, 42.7572, 25.4109]
+            [
+              42.6839,
+              25.2967,
+              42.7572,
+              25.4109
+            ]
           ],
           "margemKm": 5,
           "divisao": "Стара Загора"
         },
         "Shipka (Veliko Tarnovo)": {
           "caixas": [
-            [42.6839, 25.2967, 42.7572, 25.4109]
+            [
+              42.6839,
+              25.2967,
+              42.7572,
+              25.4109
+            ]
           ],
           "margemKm": 5,
           "divisao": "Стара Загора"
         },
         "Silistra (Ruse)": {
           "caixas": [
-            [43.8941, 27.0029, 44.1486, 27.4341]
+            [
+              43.8941,
+              27.0029,
+              44.1486,
+              27.4341
+            ]
           ],
           "margemKm": 5,
           "isolada": true,
@@ -423,7 +711,12 @@
         },
         "Silistra (Veliko Tarnovo)": {
           "caixas": [
-            [43.8941, 27.0029, 44.1486, 27.4341]
+            [
+              43.8941,
+              27.0029,
+              44.1486,
+              27.4341
+            ]
           ],
           "margemKm": 5,
           "isolada": true,
@@ -431,14 +724,24 @@
         },
         "Sveshtari (Ruse)": {
           "caixas": [
-            [43.7223, 26.7341, 43.7765, 26.8109]
+            [
+              43.7223,
+              26.7341,
+              43.7765,
+              26.8109
+            ]
           ],
           "margemKm": 5,
           "divisao": "Разград"
         },
         "Sveshtari (Veliko Tarnovo)": {
           "caixas": [
-            [43.7223, 26.7341, 43.7765, 26.8109]
+            [
+              43.7223,
+              26.7341,
+              43.7765,
+              26.8109
+            ]
           ],
           "margemKm": 5,
           "isolada": true,
@@ -446,7 +749,12 @@
         },
         "Troyan (Lovech)": {
           "caixas": [
-            [42.7088, 24.4267, 43.0277, 24.8887]
+            [
+              42.7088,
+              24.4267,
+              43.0277,
+              24.8887
+            ]
           ],
           "margemKm": 5,
           "repetido": true,
@@ -454,35 +762,60 @@
         },
         "Troyan (Veliko Tarnovo)": {
           "caixas": [
-            [42.7088, 24.4267, 43.0277, 24.8887]
+            [
+              42.7088,
+              24.4267,
+              43.0277,
+              24.8887
+            ]
           ],
           "margemKm": 5,
           "repetido": true
         },
         "Tryavna (Veliko Tarnovo)": {
           "caixas": [
-            [42.8389, 25.4555, 42.8846, 25.544]
+            [
+              42.8389,
+              25.4555,
+              42.8846,
+              25.544
+            ]
           ],
           "margemKm": 5,
           "divisao": "Габрово"
         },
         "Veliko Tarnovo": {
           "caixas": [
-            [42.7823, 25.2995, 43.2676, 25.8693]
+            [
+              42.7823,
+              25.2995,
+              43.2676,
+              25.8693
+            ]
           ],
           "margemKm": 5,
           "divisao": "Велико Търново"
         },
         "Vidin": {
           "caixas": [
-            [43.7935, 22.5971, 44.1008, 23.0485]
+            [
+              43.7935,
+              22.5971,
+              44.1008,
+              23.0485
+            ]
           ],
           "margemKm": 5,
           "divisao": "Видин"
         },
         "Vidin (Veliko Tarnovo)": {
           "caixas": [
-            [43.7935, 22.5971, 44.1008, 23.0485]
+            [
+              43.7935,
+              22.5971,
+              44.1008,
+              23.0485
+            ]
           ],
           "margemKm": 5,
           "isolada": true,
@@ -490,14 +823,24 @@
         },
         "Vratsa": {
           "caixas": [
-            [43.1099, 23.3892, 43.4908, 23.8911]
+            [
+              43.1099,
+              23.3892,
+              43.4908,
+              23.8911
+            ]
           ],
           "margemKm": 5,
           "divisao": "Враца"
         },
         "Vratsa (Veliko Tarnovo)": {
           "caixas": [
-            [43.1099, 23.3892, 43.4908, 23.8911]
+            [
+              43.1099,
+              23.3892,
+              43.4908,
+              23.8911
+            ]
           ],
           "margemKm": 5,
           "isolada": true,
@@ -511,35 +854,60 @@
       "cidades": {
         "Balchik (Varna)": {
           "caixas": [
-            [43.3192, 27.9495, 43.6329, 28.3091]
+            [
+              43.3192,
+              27.9495,
+              43.6329,
+              28.3091
+            ]
           ],
           "margemKm": 5,
           "divisao": "Добрич"
         },
         "Burgas": {
           "caixas": [
-            [42.2956, 27.2089, 42.713, 27.5705]
+            [
+              42.2956,
+              27.2089,
+              42.713,
+              27.5705
+            ]
           ],
           "margemKm": 5,
           "divisao": "Бургас"
         },
         "Burgas (Varna)": {
           "caixas": [
-            [42.2956, 27.2089, 42.713, 27.5705]
+            [
+              42.2956,
+              27.2089,
+              42.713,
+              27.5705
+            ]
           ],
           "margemKm": 5,
           "divisao": "Бургас"
         },
         "Kavarna (Varna)": {
           "caixas": [
-            [43.3604, 28.2223, 43.6672, 28.5735]
+            [
+              43.3604,
+              28.2223,
+              43.6672,
+              28.5735
+            ]
           ],
           "margemKm": 5,
           "divisao": "Добрич"
         },
         "Madara (Varna)": {
           "caixas": [
-            [43.2638, 27.0366, 43.3166, 27.1211]
+            [
+              43.2638,
+              27.0366,
+              43.3166,
+              27.1211
+            ]
           ],
           "margemKm": 5,
           "isolada": true,
@@ -547,42 +915,72 @@
         },
         "Malko Tarnovo (Varna)": {
           "caixas": [
-            [41.9044, 27.2562, 42.2058, 27.8374]
+            [
+              41.9044,
+              27.2562,
+              42.2058,
+              27.8374
+            ]
           ],
           "margemKm": 5,
           "divisao": "Бургас"
         },
         "Nesebar": {
           "caixas": [
-            [42.6357, 27.5767, 42.8895, 27.9019]
+            [
+              42.6357,
+              27.5767,
+              42.8895,
+              27.9019
+            ]
           ],
           "margemKm": 5,
           "divisao": "Бургас"
         },
         "Nesebar (Varna)": {
           "caixas": [
-            [42.6357, 27.5767, 42.8895, 27.9019]
+            [
+              42.6357,
+              27.5767,
+              42.8895,
+              27.9019
+            ]
           ],
           "margemKm": 5,
           "divisao": "Бургас"
         },
         "Pomorie (Burgas)": {
           "caixas": [
-            [42.5505, 27.4187, 42.8988, 27.6686]
+            [
+              42.5505,
+              27.4187,
+              42.8988,
+              27.6686
+            ]
           ],
           "margemKm": 5,
           "divisao": "Бургас"
         },
         "Pomorie (Varna)": {
           "caixas": [
-            [42.5505, 27.4187, 42.8988, 27.6686]
+            [
+              42.5505,
+              27.4187,
+              42.8988,
+              27.6686
+            ]
           ],
           "margemKm": 5,
           "divisao": "Бургас"
         },
         "Shumen (Varna)": {
           "caixas": [
-            [43.1028, 26.7311, 43.434, 27.2136]
+            [
+              43.1028,
+              26.7311,
+              43.434,
+              27.2136
+            ]
           ],
           "margemKm": 5,
           "isolada": true,
@@ -590,7 +988,12 @@
         },
         "Sinemorets (Varna)": {
           "caixas": [
-            [42.061, 27.9761, 42.0611, 27.9762]
+            [
+              42.061,
+              27.9761,
+              42.0611,
+              27.9762
+            ]
           ],
           "margemKm": 10,
           "soPonto": true,
@@ -598,28 +1001,48 @@
         },
         "Sozopol": {
           "caixas": [
-            [42.1777, 27.2817, 42.4636, 27.7353]
+            [
+              42.1777,
+              27.2817,
+              42.4636,
+              27.7353
+            ]
           ],
           "margemKm": 5,
           "divisao": "Бургас"
         },
         "Sozopol (Varna)": {
           "caixas": [
-            [42.1777, 27.2817, 42.4636, 27.7353]
+            [
+              42.1777,
+              27.2817,
+              42.4636,
+              27.7353
+            ]
           ],
           "margemKm": 5,
           "divisao": "Бургас"
         },
         "Varna": {
           "caixas": [
-            [43.1002, 27.7365, 43.3102, 28.0562]
+            [
+              43.1002,
+              27.7365,
+              43.3102,
+              28.0562
+            ]
           ],
           "margemKm": 5,
           "divisao": "Варна"
         },
         "Veliki Preslav (Varna)": {
           "caixas": [
-            [43.0603, 26.7016, 43.2609, 27.0016]
+            [
+              43.0603,
+              26.7016,
+              43.2609,
+              27.0016
+            ]
           ],
           "margemKm": 5,
           "isolada": true,

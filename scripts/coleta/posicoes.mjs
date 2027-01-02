@@ -1,5 +1,5 @@
 /** Compara nomes e posições das bases abertas com os candidatos. Só contas, sem internet. */
-import { FOLGA_DO_CONTORNO_M, dentroDaArea, distanciaDoContornoM } from './area.mjs';
+import { FOLGA_DO_CONTORNO_M, dentroDaArea, longeDoContornoM } from './area.mjs';
 import { opcaoNaCerca } from './cercas.mjs';
 import { distanciaM, latinizar } from './comum.mjs';
 import {
@@ -497,6 +497,7 @@ export function avaliarPosicoes(
     };
   });
   const comPosicao = avaliados.filter((l) => l.lat !== null);
+  const ilhas = julgar?.ilhas ?? [];
   const iguais = lugaresNoMesmoPonto(comPosicao);
 
   return avaliados.map((lugar) => {
@@ -506,7 +507,7 @@ export function avaliarPosicoes(
       return { slug, situacao: 'em_duvida', motivos: [`sem posição: ${motivo}`] };
     }
     const motivos = [];
-    const longe = distanciaDoContornoM(lugar, contorno);
+    const longe = longeDoContornoM(lugar, contorno, ilhas);
     if (longe !== null && longe > FOLGA_DO_CONTORNO_M) {
       motivos.push(`fora do país: a ${Math.round(longe / 1000)} km dele`);
     } else if (area && !dentroDaArea(lugar, area)) motivos.push('fora da área do guia');
@@ -539,7 +540,7 @@ export function avaliarPosicoes(
           Number.isFinite(o.lat) &&
           distanciaM(o, lugar) > COPIA_M &&
           !motivoDeArredondamento(lugar, o) &&
-          (longe === null || distanciaDoContornoM(o, contorno) <= FOLGA_DO_CONTORNO_M),
+          (longe === null || longeDoContornoM(o, contorno, ilhas) <= FOLGA_DO_CONTORNO_M),
       );
       return {
         ...base,
