@@ -1,0 +1,61 @@
+{
+  "pais": "RO",
+  "recusados": [
+    {
+      "slug": "bucareste",
+      "motivo": "cidade inteira; o guia entra pelas atrações específicas"
+    },
+    {
+      "slug": "palatul-mogosoaia",
+      "motivo": "fica no município de Mogoșoaia, já listado na região valaquia-e-carpatos"
+    },
+    {
+      "slug": "parcul-natural-comana",
+      "motivo": "fica em Comana, já listado na região valaquia-e-carpatos"
+    },
+    {
+      "slugs": ["budesti", "magurele"],
+      "motivo": "cidades satélites inteiras fora de Bucareste, sem atração turística específica listada"
+    },
+    {
+      "slugs": ["piata-universitatii", "piata-romana", "praca-da-uniao", "piata-victoriei", "piata-charles-de-gaulle"],
+      "motivo": "praças urbanas e rotatórias de trânsito comuns, sem monumento visitável próprio além dos prédios do entorno"
+    },
+    {
+      "slug": "palatul-camerei-deputatilor",
+      "motivo": "prédio legislativo histórico fechado à visitação comum; o Parlamento é visitado pelo Palácio do Parlamento"
+    },
+    {
+      "slugs": ["universidade-politecnica-de-bucareste", "universidade-de-bucareste"],
+      "motivo": "campus e prédio universitário em funcionamento, sem visitação turística regular"
+    },
+    {
+      "slug": "palatul-regal",
+      "motivo": "duplicado de national-museum-of-art-of-romania, que ocupa o Palácio Real"
+    },
+    {
+      "slug": "national-bank-of-romania",
+      "motivo": "duplicado de muzeul-bancii-nationale-a-romaniei, a parte visitável do Banco Nacional"
+    },
+    {
+      "slug": "muzeul-national-george-enescu",
+      "motivo": "duplicado de palatul-cantacuzino, que abriga o Museu George Enescu"
+    },
+    {
+      "slug": "k-h-zambaccian-museum",
+      "motivo": "duplicado de muzeul-zambaccian"
+    },
+    {
+      "slug": "muzeul-national-de-arta-contemporana-2",
+      "motivo": "duplicado de muzeul-national-de-arta-contemporana"
+    },
+    {
+      "slug": "gradina-japoneza-parcul-regele-mihai-i",
+      "motivo": "fica dentro do Parque Rei Mihai I (Herăstrău), já incluído no guia"
+    },
+    {
+      "slugs": ["centrul-civic", "dorobanti", "vatra-luminoasa"],
+      "motivo": "bairros residenciais ou administrativos modernos sem conjunto histórico de rua que passe nos parâmetros do guia básico"
+    }
+  ]
+}
