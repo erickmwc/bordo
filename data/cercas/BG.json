@@ -1,0 +1,432 @@
+{
+  "pais": "BG",
+  "versao": "2026-12-16.0",
+  "credito": "© colaboradores do OpenStreetMap, ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+  "ajustes": {},
+  "liberados": {},
+  "nomeNoMapa": {},
+  "regioes": {
+    "sofia": {
+      "vaoKm": 5,
+      "inteira": [42.0839, 22.7485, 43.1998, 24.4834],
+      "cidades": {
+        "Sofia": {
+          "caixas": [
+            [42.4124, 23.0511, 42.8966, 23.6787]
+          ],
+          "margemKm": 5,
+          "divisao": "София-град"
+        }
+      },
+      "semCerca": []
+    },
+    "rila-pirin-e-oeste": {
+      "vaoKm": 25.4,
+      "cidades": {
+        "Bansko": {
+          "caixas": [
+            [41.6932, 23.3777, 41.8731, 23.8341]
+          ],
+          "margemKm": 5,
+          "divisao": "Благоевград"
+        },
+        "Blagoevgrad (Bansko)": {
+          "caixas": [
+            [41.8424, 22.8635, 42.0988, 23.4432]
+          ],
+          "margemKm": 5,
+          "divisao": "Благоевград"
+        },
+        "Borovets (Bansko)": {
+          "caixas": [
+            [42.1043, 23.0216, 42.1044, 23.0216],
+            [42.2668, 23.6074, 42.2668, 23.6074]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "repetido": true
+        },
+        "Kyustendil (Bansko)": {
+          "caixas": [
+            [42.0976, 22.3598, 42.4857, 22.8979]
+          ],
+          "margemKm": 5,
+          "divisao": "Кюстендил"
+        },
+        "Melnik (Bansko)": {
+          "caixas": [
+            [41.5229, 23.3932, 41.5229, 23.3932]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Благоевград"
+        },
+        "Rila (Bansko)": {
+          "caixas": [
+            [42.0523, 23.062, 42.1943, 23.5295]
+          ],
+          "margemKm": 5,
+          "divisao": "Кюстендил"
+        },
+        "Samokov (Bansko)": {
+          "caixas": [
+            [42.0839, 23.2183, 42.5335, 23.7427]
+          ],
+          "margemKm": 5,
+          "divisao": "Софийска"
+        },
+        "Sandanski (Bansko)": {
+          "caixas": [
+            [41.3754, 23.1497, 41.7452, 23.6609]
+          ],
+          "margemKm": 5,
+          "divisao": "Благоевград"
+        },
+        "Sapareva Banya (Bansko)": {
+          "caixas": [
+            [42.2889, 23.2635, 42.2889, 23.2635]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Кюстендил"
+        }
+      },
+      "semCerca": []
+    },
+    "plovdiv": {
+      "vaoKm": 5,
+      "inteira": [41.683, 24.3569, 42.7937, 25.3481],
+      "cidades": {
+        "Plovdiv": {
+          "caixas": [
+            [42.09, 24.6577, 42.1982, 24.824]
+          ],
+          "margemKm": 5,
+          "divisao": "Пловдив"
+        }
+      },
+      "semCerca": []
+    },
+    "tracia-e-rodopes": {
+      "vaoKm": 23.3,
+      "cidades": {
+        "Asenovgrad (Smolyan)": {
+          "caixas": [
+            [41.788, 24.6594, 42.0938, 25.1476]
+          ],
+          "margemKm": 5,
+          "divisao": "Пловдив"
+        },
+        "Devin (Smolyan)": {
+          "caixas": [
+            [41.5218, 24.3133, 41.9383, 24.5689]
+          ],
+          "margemKm": 5,
+          "divisao": "Смолян"
+        },
+        "Hisarya (Smolyan)": {
+          "caixas": [
+            [42.5133, 24.6948, 42.5133, 24.6948]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "isolada": true,
+          "divisao": "Пловдив"
+        },
+        "Kardzhali (Smolyan)": {
+          "caixas": [
+            [41.554, 25.1201, 41.7943, 25.6464]
+          ],
+          "margemKm": 5,
+          "divisao": "Кърджали"
+        },
+        "Koprivshtitsa (Smolyan)": {
+          "caixas": [
+            [42.5502, 24.2817, 42.6963, 24.4834]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Софийска"
+        },
+        "Smolyan": {
+          "caixas": [
+            [41.5754, 24.7127, 41.5754, 24.7127]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Смолян"
+        },
+        "Stara Zagora (Smolyan)": {
+          "caixas": [
+            [42.1798, 25.2787, 42.5613, 25.9144]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Стара Загора"
+        },
+        "Trigrad (Smolyan)": {
+          "caixas": [
+            [41.5991, 24.3778, 41.5991, 24.3778]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Смолян"
+        },
+        "Yagodina (Smolyan)": {
+          "caixas": [
+            [41.6358, 24.3523, 41.6358, 24.3523]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Смолян"
+        }
+      },
+      "semCerca": [
+        "Pamporovo"
+      ]
+    },
+    "veliko-tarnovo-e-balcas-centrais": {
+      "vaoKm": 5,
+      "cidades": {
+        "Arbanasi (Veliko Tarnovo)": {
+          "caixas": [
+            [43.0857, 25.6352, 43.1242, 25.6972]
+          ],
+          "margemKm": 5,
+          "divisao": "Велико Търново"
+        },
+        "Elena (Veliko Tarnovo)": {
+          "caixas": [
+            [42.7772, 25.6854, 43.0218, 26.1742]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Велико Търново"
+        },
+        "Gabrovo (Veliko Tarnovo)": {
+          "caixas": [
+            [42.7337, 25.1078, 42.9991, 25.4533]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Габрово"
+        },
+        "Kazanlak (Veliko Tarnovo)": {
+          "caixas": [
+            [42.4729, 25.1789, 42.7894, 25.5467]
+          ],
+          "margemKm": 5,
+          "divisao": "Стара Загора"
+        },
+        "Lovech (Veliko Tarnovo)": {
+          "caixas": [
+            [42.9837, 24.5173, 43.3172, 25.016]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Ловеч"
+        },
+        "Shipka (Veliko Tarnovo)": {
+          "caixas": [
+            [42.6839, 25.2967, 42.7572, 25.4109]
+          ],
+          "margemKm": 5,
+          "divisao": "Стара Загора"
+        },
+        "Troyan (Veliko Tarnovo)": {
+          "caixas": [
+            [42.7088, 24.4267, 43.0277, 24.8887]
+          ],
+          "margemKm": 5,
+          "repetido": true
+        },
+        "Tryavna (Veliko Tarnovo)": {
+          "caixas": [
+            [42.8389, 25.4555, 42.8846, 25.544]
+          ],
+          "margemKm": 5,
+          "divisao": "Габрово"
+        },
+        "Veliko Tarnovo": {
+          "caixas": [
+            [42.7823, 25.2995, 43.2676, 25.8693]
+          ],
+          "margemKm": 5,
+          "divisao": "Велико Търново"
+        }
+      },
+      "semCerca": []
+    },
+    "noroeste-e-danubio": {
+      "vaoKm": 33.2,
+      "cidades": {
+        "Belogradchik (Ruse)": {
+          "caixas": [
+            [43.4616, 22.4395, 43.7502, 22.7787]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Видин"
+        },
+        "Ivanovo (Ruse)": {
+          "caixas": [
+            [43.5166, 25.7564, 43.7784, 26.189]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Русе"
+        },
+        "Pleven (Ruse)": {
+          "caixas": [
+            [43.203, 24.3892, 43.5696, 24.9562]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Плевен"
+        },
+        "Ruse": {
+          "caixas": [
+            [43.6943, 25.862, 43.9839, 26.3588]
+          ],
+          "margemKm": 5,
+          "divisao": "Русе"
+        },
+        "Silistra (Ruse)": {
+          "caixas": [
+            [43.8941, 27.0029, 44.1486, 27.4341]
+          ],
+          "margemKm": 5,
+          "divisao": "Силистра"
+        },
+        "Sveshtari (Ruse)": {
+          "caixas": [
+            [43.7223, 26.7341, 43.7765, 26.8109]
+          ],
+          "margemKm": 5,
+          "divisao": "Разград"
+        },
+        "Vidin (Ruse)": {
+          "caixas": [
+            [43.7935, 22.5971, 44.1008, 23.0485]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Видин"
+        },
+        "Vratsa (Ruse)": {
+          "caixas": [
+            [43.1099, 23.3892, 43.4908, 23.8911]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Враца"
+        }
+      },
+      "semCerca": []
+    },
+    "mar-negro-norte": {
+      "vaoKm": 13.4,
+      "cidades": {
+        "Balchik (Varna)": {
+          "caixas": [
+            [43.3192, 27.9495, 43.6329, 28.3091]
+          ],
+          "margemKm": 5,
+          "divisao": "Добрич"
+        },
+        "Kavarna (Varna)": {
+          "caixas": [
+            [43.3604, 28.2223, 43.6672, 28.5735]
+          ],
+          "margemKm": 5,
+          "divisao": "Добрич"
+        },
+        "Madara (Varna)": {
+          "caixas": [
+            [43.2638, 27.0366, 43.3166, 27.1211]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Шумен"
+        },
+        "Shumen (Varna)": {
+          "caixas": [
+            [43.1028, 26.7311, 43.434, 27.2136]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Шумен"
+        },
+        "Varna": {
+          "caixas": [
+            [43.1002, 27.7365, 43.3102, 28.0562]
+          ],
+          "margemKm": 5,
+          "divisao": "Варна"
+        },
+        "Veliki Preslav (Varna)": {
+          "caixas": [
+            [43.0603, 26.7016, 43.2609, 27.0016]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Шумен"
+        }
+      },
+      "semCerca": [
+        "Golden Sands"
+      ]
+    },
+    "mar-negro-sul": {
+      "vaoKm": 11.5,
+      "cidades": {
+        "Burgas": {
+          "caixas": [
+            [42.2956, 27.2089, 42.713, 27.5705]
+          ],
+          "margemKm": 5,
+          "divisao": "Бургас"
+        },
+        "Malko Tarnovo (Burgas)": {
+          "caixas": [
+            [41.9044, 27.2562, 42.2058, 27.8374]
+          ],
+          "margemKm": 5,
+          "divisao": "Бургас"
+        },
+        "Nesebar (Burgas)": {
+          "caixas": [
+            [42.6357, 27.5767, 42.8895, 27.9019]
+          ],
+          "margemKm": 5,
+          "divisao": "Бургас"
+        },
+        "Pomorie (Burgas)": {
+          "caixas": [
+            [42.5505, 27.4187, 42.8988, 27.6686]
+          ],
+          "margemKm": 5,
+          "divisao": "Бургас"
+        },
+        "Sinemorets (Burgas)": {
+          "caixas": [
+            [42.061, 27.9761, 42.0611, 27.9762]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Бургас"
+        },
+        "Sozopol (Burgas)": {
+          "caixas": [
+            [42.1777, 27.2817, 42.4636, 27.7353]
+          ],
+          "margemKm": 5,
+          "divisao": "Бургас"
+        }
+      },
+      "semCerca": [
+        "Sunny Beach"
+      ]
+    }
+  }
+}
