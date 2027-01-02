@@ -19,20 +19,6 @@
   "liberados": {},
   "nomeNoMapa": {},
   "regioes": {
-    "reykjavik": {
-      "vaoKm": 5,
-      "inteira": [64.0404, -21.9838, 64.3154, -21.402],
-      "cidades": {
-        "Reykjavík": {
-          "caixas": [
-            [64.0404, -21.9838, 64.3154, -21.402]
-          ],
-          "margemKm": 5,
-          "divisao": "Höfuðborgarsvæðið"
-        }
-      },
-      "semCerca": []
-    },
     "reykjanes-circulo-dourado": {
       "vaoKm": 19.6,
       "cidades": {
@@ -79,6 +65,13 @@
           ],
           "margemKm": 5,
           "divisao": "Höfuðborgarsvæðið"
+        },
+        "Grindavík (Reykjanesbær)": {
+          "caixas": [
+            [63.7999, -22.7113, 63.9778, -21.7136]
+          ],
+          "margemKm": 5,
+          "divisao": "Suðurnes"
         },
         "Grindavík (Reykjavík)": {
           "caixas": [
@@ -147,6 +140,13 @@
           "soPonto": true,
           "repetido": true
         },
+        "Reykjanesbær": {
+          "caixas": [
+            [63.81, -22.7425, 64.0307, -22.3988]
+          ],
+          "margemKm": 5,
+          "divisao": "Suðurnes"
+        },
         "Reykjanesbær (Reykjavík)": {
           "caixas": [
             [63.81, -22.7425, 64.0307, -22.3988]
@@ -184,11 +184,26 @@
           "margemKm": 5,
           "divisao": "Höfuðborgarsvæðið"
         },
+        "Suðurnesjabær (Reykjanesbær)": {
+          "caixas": [
+            [63.9457, -22.7538, 64.0831, -22.5612]
+          ],
+          "margemKm": 5,
+          "divisao": "Suðurnes"
+        },
         "Suðurnesjabær (Reykjavík)": {
           "caixas": [
             [63.9457, -22.7538, 64.0831, -22.5612]
           ],
           "margemKm": 5,
+          "divisao": "Suðurnes"
+        },
+        "Vogar (Reykjanesbær)": {
+          "caixas": [
+            [63.9253, -22.4522, 64.0406, -22.0233]
+          ],
+          "margemKm": 5,
+          "repetido": true,
           "divisao": "Suðurnes"
         },
         "Vogar (Reykjavík)": {
@@ -215,6 +230,20 @@
         "Selvogur",
         "Þingvellir"
       ]
+    },
+    "reykjavik": {
+      "vaoKm": 5,
+      "inteira": [64.0404, -21.9838, 64.3154, -21.402],
+      "cidades": {
+        "Reykjavík": {
+          "caixas": [
+            [64.0404, -21.9838, 64.3154, -21.402]
+          ],
+          "margemKm": 5,
+          "divisao": "Höfuðborgarsvæðið"
+        }
+      },
+      "semCerca": []
     },
     "sul": {
       "vaoKm": 28.8,
