@@ -2,11 +2,11 @@
   "pais": "IS",
   "atualizadoEm": "2027-01-02",
   "resumo": {
-    "abriu": 377,
+    "abriu": 376,
     "vazia": 1,
     "recusada": 9,
     "bloqueada": 0,
-    "falhou": 18
+    "falhou": 19
   },
   "paginas": [
     {
@@ -1277,7 +1277,7 @@
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 7573,
+      "caracteres": 6983,
       "data": "2027-01-02"
     },
     {
@@ -1614,9 +1614,8 @@
       "slug": "lava-show",
       "url": "https://www.icelandreview.com/travel/visit-icelands-hottest-attraction-lava-show-in-reykjavik/",
       "tipo": "outra",
-      "estado": "abriu",
-      "via": "navegador",
-      "caracteres": 207,
+      "estado": "falhou",
+      "motivo": "o site respondeu com erro 520",
       "data": "2027-01-02"
     },
     {
@@ -1925,7 +1924,7 @@
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 4220,
-      "final": "https://geysir-iceland.myshopify.com/?shpxid=1eadab1f-207c-40ea-9797-5ee5337aec0a",
+      "final": "https://geysir-iceland.myshopify.com/?shpxid=4eabd144-a640-4825-b53d-d1ad4a437468",
       "data": "2027-01-02"
     },
     {
