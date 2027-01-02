@@ -10,13 +10,13 @@
       "name": "Parque Arqueológico de San Agustín",
       "localName": "Parque Arqueológico de San Agustín",
       "regionId": "sul-andino",
-      "city": "Popayán",
+      "city": "San Agustín",
       "baseCity": "Popayán",
-      "isOutsideBaseCity": false,
+      "isOutsideBaseCity": true,
       "category": "museum",
       "isUnesco": true,
-      "lat": 1.91667,
-      "lng": -76.2333,
+      "lat": 1.887211,
+      "lng": -76.295422,
       "address": "",
       "wikipediaTitle": "San Agustín Archaeological Park",
       "wikipediaLang": "en",
@@ -93,16 +93,17 @@
         "https://es.wikipedia.org/wiki/Parque_arqueol%C3%B3gico_de_San_Agust%C3%ADn"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 71
     },
     {
       "slug": "santuario-de-las-lajas",
       "name": "Santuário de Las Lajas",
       "localName": "Santuario de Las Lajas",
       "regionId": "sul-andino",
-      "city": "Popayán",
-      "baseCity": "Popayán",
-      "isOutsideBaseCity": false,
+      "city": "Ipiales",
+      "baseCity": "Pasto",
+      "isOutsideBaseCity": true,
       "category": "church",
       "isUnesco": false,
       "lat": 0.805333,
@@ -183,15 +184,16 @@
         "https://en.wikipedia.org/wiki/Sanctuary_of_Las_Lajas"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 57
     },
     {
       "slug": "galeras",
       "name": "Galeras",
       "localName": "Volcán Galeras",
       "regionId": "sul-andino",
-      "city": "Popayán",
-      "baseCity": "Popayán",
+      "city": "Pasto",
+      "baseCity": "Pasto",
       "isOutsideBaseCity": false,
       "category": "park",
       "isUnesco": false,
@@ -271,16 +273,17 @@
         "https://en.wikipedia.org/wiki/Galeras"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "nevado-del-huila",
       "name": "Nevado del Huila",
       "localName": "Nevado del Huila",
       "regionId": "sul-andino",
-      "city": "Popayán",
-      "baseCity": "Popayán",
-      "isOutsideBaseCity": false,
+      "city": "Páez",
+      "baseCity": "Neiva",
+      "isOutsideBaseCity": true,
       "category": "park",
       "isUnesco": false,
       "lat": 2.93,
@@ -359,16 +362,17 @@
         "https://en.wikipedia.org/wiki/Nevado_del_Huila"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 82
     },
     {
       "slug": "parque-arqueologico-nacional-de-tierradentro",
       "name": "Parque Arqueológico Nacional de Tierradentro",
       "localName": "Parque Arqueológico Nacional de Tierradentro",
       "regionId": "sul-andino",
-      "city": "Popayán",
+      "city": "Inzá",
       "baseCity": "Popayán",
-      "isOutsideBaseCity": false,
+      "isOutsideBaseCity": true,
       "category": "museum",
       "isUnesco": true,
       "lat": 2.583,
@@ -449,15 +453,16 @@
         "https://es.wikipedia.org/wiki/Parque_Arqueol%C3%B3gico_Nacional_de_Tierradentro"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 65
     },
     {
       "slug": "lagoa-da-cocha",
       "name": "Lagoa da Cocha",
       "localName": "Laguna de la Cocha",
       "regionId": "sul-andino",
-      "city": "Popayán",
-      "baseCity": "Popayán",
+      "city": "Pasto",
+      "baseCity": "Pasto",
       "isOutsideBaseCity": false,
       "category": "park",
       "isUnesco": false,
@@ -539,16 +544,17 @@
         "https://es.wikipedia.org/wiki/Laguna_de_la_Cocha"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "volcan-purace",
       "name": "Volcán Puracé",
       "localName": "Volcán Puracé",
       "regionId": "sul-andino",
-      "city": "Popayán",
+      "city": "Puracé",
       "baseCity": "Popayán",
-      "isOutsideBaseCity": false,
+      "isOutsideBaseCity": true,
       "category": "park",
       "isUnesco": false,
       "lat": 2.313889,
@@ -627,16 +633,17 @@
         "https://en.wikipedia.org/wiki/Purac%C3%A9"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 27
     },
     {
       "slug": "parque-nacional-natural-munchique",
       "name": "Parque nacional natural Munchique",
       "localName": "Parque nacional natural Munchique",
       "regionId": "sul-andino",
-      "city": "Popayán",
+      "city": "El Tambo",
       "baseCity": "Popayán",
-      "isOutsideBaseCity": false,
+      "isOutsideBaseCity": true,
       "category": "park",
       "isUnesco": false,
       "lat": 2.7,
@@ -715,16 +722,17 @@
         "https://www.parquesnacionales.gov.co/portal/es/parques-nacionales/parque-nacional-natural-munchique/"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 60
     },
     {
       "slug": "parque-nacional-natural-cueva-de-los-guacharos",
       "name": "Parque nacional natural Cueva de los Guácharos",
       "localName": "Parque nacional natural Cueva de los Guácharos",
       "regionId": "sul-andino",
-      "city": "Popayán",
+      "city": "San José del Fragua",
       "baseCity": "Popayán",
-      "isOutsideBaseCity": false,
+      "isOutsideBaseCity": true,
       "category": "park",
       "isUnesco": false,
       "lat": 1.55,
@@ -806,15 +814,16 @@
         "https://es.wikipedia.org/wiki/Parque_nacional_natural_Cueva_de_los_Gu%C3%A1charos"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 112
     },
     {
       "slug": "santuario-de-flora-isla-de-la-corota",
       "name": "Santuario de Flora Isla de La Corota",
       "localName": "Santuario de flora Isla de La Corota",
       "regionId": "sul-andino",
-      "city": "Popayán",
-      "baseCity": "Popayán",
+      "city": "Pasto",
+      "baseCity": "Pasto",
       "isOutsideBaseCity": false,
       "category": "park",
       "isUnesco": false,
@@ -896,7 +905,8 @@
         "https://en.wikipedia.org/wiki/La_Corota_Island_Flora_Sanctuary"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "catedral-basilica-de-nuestra-senora-de-la-asuncion-de-popaya",
@@ -984,7 +994,8 @@
         "https://en.wikipedia.org/wiki/Cathedral_Basilica_of_Our_Lady_of_the_Assumption,_Popay%C3%A1n"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "morro-do-tulcan",
@@ -1072,16 +1083,17 @@
         "https://en.wikipedia.org/wiki/Morro_del_Tulc%C3%A1n"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "parque-nacional-natural-purace",
       "name": "Parque nacional natural Puracé",
       "localName": "Parque nacional natural Puracé",
       "regionId": "sul-andino",
-      "city": "Popayán",
+      "city": "Puracé",
       "baseCity": "Popayán",
-      "isOutsideBaseCity": false,
+      "isOutsideBaseCity": true,
       "category": "park",
       "isUnesco": false,
       "lat": 2.246111,
@@ -1162,7 +1174,8 @@
         "https://en.wikipedia.org/wiki/Purac%C3%A9_National_Natural_Park"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 30
     },
     {
       "slug": "parque-caldas",
@@ -1253,7 +1266,8 @@
         "https://es.wikipedia.org/wiki/Parque_Caldas"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "puente-del-humilladero",
@@ -1341,16 +1355,17 @@
         "https://es.wikipedia.org/wiki/Puente_del_Humilladero"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "laguna-de-cumbal",
       "name": "Laguna de Cumbal",
       "localName": "Laguna de Cumbal",
       "regionId": "sul-andino",
-      "city": "Popayán",
-      "baseCity": "Popayán",
-      "isOutsideBaseCity": false,
+      "city": "Cumbal",
+      "baseCity": "Pasto",
+      "isOutsideBaseCity": true,
       "category": "park",
       "isUnesco": false,
       "lat": 0.951667,
@@ -1429,7 +1444,8 @@
         "https://es.wikipedia.org/wiki/Laguna_de_Cumbal"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 67
     },
     {
       "slug": "iglesia-de-san-jose",
@@ -1517,16 +1533,17 @@
         "https://es.wikipedia.org/wiki/Iglesia_de_San_Jos%C3%A9_(Popay%C3%A1n)"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "salto-de-bordones",
       "name": "Salto de Bordones",
       "localName": "Salto de Bordones",
       "regionId": "sul-andino",
-      "city": "Popayán",
+      "city": "Isnos",
       "baseCity": "Popayán",
-      "isOutsideBaseCity": false,
+      "isOutsideBaseCity": true,
       "category": "park",
       "isUnesco": false,
       "lat": 2.013333,
@@ -1607,15 +1624,16 @@
         "https://es.wikipedia.org/wiki/Salto_de_Bordones"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 68
     },
     {
       "slug": "museo-taminango",
       "name": "Museo Taminango",
       "localName": "Museo Taminango",
       "regionId": "sul-andino",
-      "city": "Popayán",
-      "baseCity": "Popayán",
+      "city": "Pasto",
+      "baseCity": "Pasto",
       "isOutsideBaseCity": false,
       "category": "museum",
       "isUnesco": false,
@@ -1695,7 +1713,8 @@
         "https://de.wikivoyage.org/wiki/Pasto"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "iglesia-la-ermita-2",
@@ -1783,15 +1802,16 @@
         "https://en.wikivoyage.org/wiki/Popay%C3%A1n"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "museo-arqueologico-regional-del-huila",
       "name": "Museo Arqueológico Regional del Huila",
       "localName": "Museo Arqueológico Regional del Huila",
       "regionId": "sul-andino",
-      "city": "Popayán",
-      "baseCity": "Popayán",
+      "city": "Neiva",
+      "baseCity": "Neiva",
       "isOutsideBaseCity": false,
       "category": "museum",
       "isUnesco": false,
@@ -1871,15 +1891,16 @@
         "https://es.wikipedia.org/wiki/Museo_Arqueol%C3%B3gico_Regional_de_Neiva"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "museo-del-oro-narino",
       "name": "Museo del Oro Nariño",
       "localName": "Museo del Oro Nariño",
       "regionId": "sul-andino",
-      "city": "Popayán",
-      "baseCity": "Popayán",
+      "city": "Pasto",
+      "baseCity": "Pasto",
       "isOutsideBaseCity": false,
       "category": "museum",
       "isUnesco": false,
@@ -1961,7 +1982,8 @@
         "https://es.wikipedia.org/wiki/Museo_del_Oro_Nari%C3%B1o"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "national-museum-guillermo-valencia",
@@ -2049,15 +2071,16 @@
         "https://it.wikivoyage.org/wiki/Popay%C3%A1n"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "templo-de-san-felipe",
       "name": "Templo de San Felipe",
       "localName": "Templo de San Felipe",
       "regionId": "sul-andino",
-      "city": "Popayán",
-      "baseCity": "Popayán",
+      "city": "Pasto",
+      "baseCity": "Pasto",
       "isOutsideBaseCity": false,
       "category": "attraction",
       "isUnesco": false,
@@ -2137,7 +2160,8 @@
         "http://www.colombia.com/turismo/sitios-turisticos/pasto/atractivos-turisticos/sdi325/53704/templo-de-san-felipe-neri"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     }
   ]
 }

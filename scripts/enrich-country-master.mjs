@@ -19,7 +19,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { buildCountriesIndex } from './build-countries-index.mjs';
-import { camposDoMapa } from './coleta/cercas.mjs';
+import { camposDoMapa, lerCercas } from './coleta/cercas.mjs';
+import { conferirCidades, opcoesDosCandidatos } from './coleta/cidades.mjs';
 import { conferirGenericos } from './coleta/genericos.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -548,6 +549,25 @@ async function main() {
       `${genericos.length} lugar(es) sem nada específico. Escreva o que se vê ali, com fonte, ` +
         'ou tire com "pnpm coleta:tirar" (AGENTS.md, "O que entra no guia básico")',
     );
+  }
+
+  if (niveis[guideCode] !== 'completo') {
+    const camposDe = camposDoMapa(guideCode);
+    const errados = conferirCidades(
+      rawPlaces.map((p) => ({ ...p, baseCity: p.baseCity ?? p.city })),
+      {
+        cercas: lerCercas(guideCode),
+        foraDaCerca: (p) => Boolean(camposDe(p).outsideFence),
+        opcoes: opcoesDosCandidatos(guideCode),
+      },
+    );
+    if (errados.length > 0) {
+      for (const g of errados) console.error(`  ${g.slug} | ${g.name} | ${g.motivo}`);
+      throw new Error(
+        `${errados.length} lugar(es) com a cidade ou a posição errada. Veja o município com ` +
+          `"pnpm coleta:cidades ${guideCode}" (AGENTS.md, "Cidade de cada lugar")`,
+      );
+    }
   }
 
   const forceRefetch = process.argv.includes('--force');
