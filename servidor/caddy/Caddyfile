@@ -49,7 +49,18 @@
 		respond 204
 	}
 
-	@escrita not method GET HEAD
+	# Viagens surpresa: o único pedaço que aceita gravação. Nada daqui pode ficar guardado no caminho
+	handle /api/surpresas/* {
+		request_body {
+			max_size 5MB
+		}
+		reverse_proxy surpresas:8090
+	}
+
+	@escrita {
+		not method GET HEAD
+		not path /api/surpresas/*
+	}
 	handle @escrita {
 		respond 405
 	}
@@ -99,7 +110,7 @@
 		file_server
 	}
 
-	@fechado path /guias /guias/* /candidatas /fotos /mapas /offline-maps
+	@fechado path /api /guias /guias/* /candidatas /fotos /mapas /offline-maps
 	handle @fechado {
 		respond 404
 	}

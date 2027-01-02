@@ -6,94 +6,6 @@
  "regionId": "patagonia-lagos",
  "places": [
   {
-   "slug": "bariloche",
-   "name": "San Carlos de Bariloche",
-   "localName": "San Carlos de Bariloche",
-   "regionId": "patagonia-lagos",
-   "city": "San Carlos de Bariloche",
-   "baseCity": "San Carlos de Bariloche",
-   "isOutsideBaseCity": false,
-   "category": "village",
-   "isUnesco": false,
-   "lat": -41.149302,
-   "lng": -71.302708,
-   "address": "",
-   "wikipediaTitle": "Bariloche",
-   "wikipediaLang": "en",
-   "commonsSearchQuery": "San Carlos de Bariloche San Carlos de Bariloche",
-   "gem": null,
-   "summary": "Lagos, bosques e montanhas em volta.",
-   "practicalTips": "",
-   "scores": {
-    "historyAndCulture": 4,
-    "museums": 0,
-    "panoramicsAndPhoto": 6,
-    "natureAndOutdoors": 2,
-    "architectureAndTowns": 8,
-    "foodAndCoffee": 0,
-    "adventureAndSports": 1,
-    "relaxAndSlow": 7,
-    "nightlifeAndVibe": 0,
-    "iconicMustSee": 9,
-    "hiddenGem": 0
-   },
-   "seasonality": {
-    "bestMonths": [
-     1,
-     2,
-     3,
-     4,
-     7,
-     8,
-     11,
-     12
-    ],
-    "okMonths": [
-     5,
-     6,
-     9,
-     10
-    ],
-    "avoidMonths": [],
-    "indoor": false,
-    "weatherSensitivity": "medium",
-    "goodOnRainyDay": false,
-    "seasonalNotes": {}
-   },
-   "tide": null,
-   "travelerFit": {
-    "solo": 7,
-    "couple": 8,
-    "familyKids": 6,
-    "seniors": 6,
-    "budgetTier": "low",
-    "physicalEffort": 2,
-    "needsCar": false,
-    "publicTransportAccess": "bus",
-    "wheelchairFriendly": false
-   },
-   "logistics": {
-    "durationMinutes": 120,
-    "tripBlock": "half_day",
-    "bestTimeOfDay": [
-     "morning",
-     "afternoon"
-    ],
-    "crowdingLevel": "high",
-    "estimatedCost": null,
-    "currency": "ARS",
-    "advanceBooking": "none",
-    "autoSuggest": true,
-    "openingPattern": "",
-    "pairWellWithSlugs": []
-   },
-   "sources": [
-    "https://es.wikipedia.org/wiki/San_Carlos_de_Bariloche"
-   ],
-   "checkedAt": "2026-12-31",
-   "verification": "com_fonte"
-  },
-  {
    "slug": "centro-civico-bariloche",
    "name": "Centro Cívico de Bariloche",
    "localName": "Centro Cívico Bariloche",
@@ -122,7 +34,7 @@
     "adventureAndSports": 1,
     "relaxAndSlow": 3,
     "nightlifeAndVibe": 0,
-    "iconicMustSee": 7,
+    "iconicMustSee": 5,
     "hiddenGem": 0
    },
    "seasonality": {
@@ -179,7 +91,8 @@
     "https://es.wikipedia.org/wiki/Centro_C%C3%ADvico_Bariloche"
    ],
    "checkedAt": "2026-12-31",
-   "verification": "com_fonte"
+   "verification": "com_fonte",
+   "distanceFromBaseKm": 0
   },
   {
    "slug": "museo-de-la-patagonia-francisco-p-moreno",
@@ -210,7 +123,7 @@
     "adventureAndSports": 1,
     "relaxAndSlow": 3,
     "nightlifeAndVibe": 0,
-    "iconicMustSee": 7,
+    "iconicMustSee": 5,
     "hiddenGem": 0
    },
    "seasonality": {
@@ -267,7 +180,8 @@
     "https://es.wikipedia.org/wiki/Museo_de_la_Patagonia"
    ],
    "checkedAt": "2026-12-31",
-   "verification": "com_fonte"
+   "verification": "com_fonte",
+   "distanceFromBaseKm": 0
   },
   {
    "slug": "catedral-de-san-carlos-de-bariloche",
@@ -355,7 +269,8 @@
     "https://es.wikipedia.org/wiki/Catedral_de_Nuestra_Se%C3%B1ora_del_Nahuel_Huapi"
    ],
    "checkedAt": "2026-12-31",
-   "verification": "com_fonte"
+   "verification": "com_fonte",
+   "distanceFromBaseKm": 0
   },
   {
    "slug": "parque-nacional-nahuel-huapi",
@@ -443,7 +358,8 @@
     "https://es.wikipedia.org/wiki/Parque_nacional_Nahuel_Huapi"
    ],
    "checkedAt": "2026-12-31",
-   "verification": "com_fonte"
+   "verification": "com_fonte",
+   "distanceFromBaseKm": 0
   },
   {
    "slug": "lago-nahuel-huapi",
@@ -465,11 +381,11 @@
    "summary": "Lago de 557 km² a 764 m de altitude. Várias ilhas; a principal para turismo é a Victoria.",
    "practicalTips": "",
    "scores": {
-    "historyAndCulture": 8,
+    "historyAndCulture": 3,
     "museums": 0,
-    "panoramicsAndPhoto": 6,
-    "natureAndOutdoors": 2,
-    "architectureAndTowns": 4,
+    "panoramicsAndPhoto": 8,
+    "natureAndOutdoors": 9,
+    "architectureAndTowns": 1,
     "foodAndCoffee": 0,
     "adventureAndSports": 1,
     "relaxAndSlow": 3,
@@ -531,7 +447,8 @@
     "https://es.wikipedia.org/wiki/Lago_Nahuel_Huapi"
    ],
    "checkedAt": "2026-12-31",
-   "verification": "com_fonte"
+   "verification": "com_fonte",
+   "distanceFromBaseKm": 0
   },
   {
    "slug": "circuito-chico",
@@ -619,7 +536,8 @@
     "https://www.welcomeargentina.com/bariloche/circuito-chico-nahuel-huapi.html"
    ],
    "checkedAt": "2026-12-31",
-   "verification": "com_fonte"
+   "verification": "com_fonte",
+   "distanceFromBaseKm": 0
   },
   {
    "slug": "cerro-campanario-bariloche",
@@ -650,7 +568,7 @@
     "adventureAndSports": 1,
     "relaxAndSlow": 3,
     "nightlifeAndVibe": 0,
-    "iconicMustSee": 9,
+    "iconicMustSee": 8,
     "hiddenGem": 0
    },
    "seasonality": {
@@ -707,7 +625,8 @@
     "https://www.welcomeargentina.com/bariloche/aerosilla_cerro_campanario.html"
    ],
    "checkedAt": "2026-12-31",
-   "verification": "com_fonte"
+   "verification": "com_fonte",
+   "distanceFromBaseKm": 0
   },
   {
    "slug": "cerro-catedral",
@@ -729,16 +648,16 @@
    "summary": "Ali foi montado o primeiro snowpark da América do Sul.",
    "practicalTips": "",
    "scores": {
-    "historyAndCulture": 8,
+    "historyAndCulture": 3,
     "museums": 0,
-    "panoramicsAndPhoto": 6,
-    "natureAndOutdoors": 2,
-    "architectureAndTowns": 4,
+    "panoramicsAndPhoto": 8,
+    "natureAndOutdoors": 9,
+    "architectureAndTowns": 1,
     "foodAndCoffee": 0,
     "adventureAndSports": 8,
     "relaxAndSlow": 3,
     "nightlifeAndVibe": 0,
-    "iconicMustSee": 7,
+    "iconicMustSee": 6,
     "hiddenGem": 0
    },
    "seasonality": {
@@ -795,7 +714,8 @@
     "https://es.wikipedia.org/wiki/Cerro_Catedral_(Argentina)"
    ],
    "checkedAt": "2026-12-31",
-   "verification": "com_fonte"
+   "verification": "com_fonte",
+   "distanceFromBaseKm": 0
   },
   {
    "slug": "cerro-otto",
@@ -826,7 +746,7 @@
     "adventureAndSports": 1,
     "relaxAndSlow": 3,
     "nightlifeAndVibe": 0,
-    "iconicMustSee": 7,
+    "iconicMustSee": 6,
     "hiddenGem": 0
    },
    "seasonality": {
@@ -883,7 +803,8 @@
     "https://es.wikipedia.org/wiki/Cerro_Otto"
    ],
    "checkedAt": "2026-12-31",
-   "verification": "com_fonte"
+   "verification": "com_fonte",
+   "distanceFromBaseKm": 0
   },
   {
    "slug": "cerro-lopez",
@@ -971,7 +892,8 @@
     "https://es.wikipedia.org/wiki/Cerro_L%C3%B3pez"
    ],
    "checkedAt": "2026-12-31",
-   "verification": "com_fonte"
+   "verification": "com_fonte",
+   "distanceFromBaseKm": 0
   },
   {
    "slug": "colonia-suiza-2",
@@ -1002,7 +924,7 @@
     "adventureAndSports": 1,
     "relaxAndSlow": 7,
     "nightlifeAndVibe": 0,
-    "iconicMustSee": 7,
+    "iconicMustSee": 6,
     "hiddenGem": 0
    },
    "seasonality": {
@@ -1059,7 +981,13 @@
     "https://www.interpatagonia.com/coloniasuiza/"
    ],
    "checkedAt": "2026-12-31",
-   "verification": "com_fonte"
+   "verification": "com_fonte",
+   "area": {
+    "tipo": "povoado",
+    "rua": "Colônia suíça com feira e curanto",
+    "historia": "Fundada por uma família suíça do Valais"
+   },
+   "distanceFromBaseKm": 0
   },
   {
    "slug": "isla-victoria",
@@ -1081,16 +1009,16 @@
    "summary": "Ilha no lago Nahuel Huapi. Cervos são vistos com frequência.",
    "practicalTips": "",
    "scores": {
-    "historyAndCulture": 8,
+    "historyAndCulture": 3,
     "museums": 0,
-    "panoramicsAndPhoto": 6,
-    "natureAndOutdoors": 2,
-    "architectureAndTowns": 4,
+    "panoramicsAndPhoto": 8,
+    "natureAndOutdoors": 9,
+    "architectureAndTowns": 1,
     "foodAndCoffee": 0,
     "adventureAndSports": 1,
     "relaxAndSlow": 3,
     "nightlifeAndVibe": 0,
-    "iconicMustSee": 7,
+    "iconicMustSee": 6,
     "hiddenGem": 0
    },
    "seasonality": {
@@ -1147,7 +1075,9 @@
     "https://es.wikipedia.org/wiki/Isla_Victoria_(Argentina)"
    ],
    "checkedAt": "2026-12-31",
-   "verification": "com_fonte"
+   "verification": "com_fonte",
+   "porqueEntra": "Passeio de barco no Nahuel Huapi, com cervos soltos",
+   "distanceFromBaseKm": 0
   },
   {
    "slug": "parque-nacional-los-arrayanes",
@@ -1155,8 +1085,8 @@
    "localName": "Parque Nacional Los Arrayanes",
    "regionId": "patagonia-lagos",
    "city": "Villa La Angostura",
-   "baseCity": "San Carlos de Bariloche",
-   "isOutsideBaseCity": true,
+   "baseCity": "Villa La Angostura",
+   "isOutsideBaseCity": false,
    "category": "park",
    "isUnesco": false,
    "lat": -40.86139,
@@ -1178,7 +1108,7 @@
     "adventureAndSports": 4,
     "relaxAndSlow": 7,
     "nightlifeAndVibe": 0,
-    "iconicMustSee": 9,
+    "iconicMustSee": 8,
     "hiddenGem": 0
    },
    "seasonality": {
@@ -1235,7 +1165,8 @@
     "https://es.wikipedia.org/wiki/Parque_nacional_Los_Arrayanes"
    ],
    "checkedAt": "2026-12-31",
-   "verification": "com_fonte"
+   "verification": "com_fonte",
+   "distanceFromBaseKm": 0
   },
   {
    "slug": "cerro-bayo",
@@ -1243,8 +1174,8 @@
    "localName": "Cerro Bayo",
    "regionId": "patagonia-lagos",
    "city": "Villa La Angostura",
-   "baseCity": "San Carlos de Bariloche",
-   "isOutsideBaseCity": true,
+   "baseCity": "Villa La Angostura",
+   "isOutsideBaseCity": false,
    "category": "attraction",
    "isUnesco": false,
    "lat": -40.751389,
@@ -1257,11 +1188,11 @@
    "summary": "Do Cerro Bayo se vê o lago Nahuel Huapi.",
    "practicalTips": "",
    "scores": {
-    "historyAndCulture": 8,
+    "historyAndCulture": 3,
     "museums": 0,
-    "panoramicsAndPhoto": 6,
-    "natureAndOutdoors": 2,
-    "architectureAndTowns": 4,
+    "panoramicsAndPhoto": 8,
+    "natureAndOutdoors": 9,
+    "architectureAndTowns": 1,
     "foodAndCoffee": 0,
     "adventureAndSports": 8,
     "relaxAndSlow": 3,
@@ -1323,95 +1254,8 @@
     "https://es.wikipedia.org/wiki/Cerro_Bayo"
    ],
    "checkedAt": "2026-12-31",
-   "verification": "com_fonte"
-  },
-  {
-   "slug": "puerto-manzano",
-   "name": "Puerto Manzano",
-   "localName": "Puerto Manzano",
-   "regionId": "patagonia-lagos",
-   "city": "Villa La Angostura",
-   "baseCity": "San Carlos de Bariloche",
-   "isOutsideBaseCity": true,
-   "category": "attraction",
-   "isUnesco": false,
-   "lat": -40.803056,
-   "lng": -71.596111,
-   "address": "",
-   "wikipediaTitle": "Puerto Manzano",
-   "wikipediaLang": "es",
-   "commonsSearchQuery": "Puerto Manzano Villa La Angostura",
-   "gem": null,
-   "summary": "Bairro de Villa La Angostura, em Neuquén. Fica sobre um braço de terra no lago Nahuel Huapi.",
-   "practicalTips": "",
-   "scores": {
-    "historyAndCulture": 8,
-    "museums": 0,
-    "panoramicsAndPhoto": 6,
-    "natureAndOutdoors": 2,
-    "architectureAndTowns": 4,
-    "foodAndCoffee": 0,
-    "adventureAndSports": 1,
-    "relaxAndSlow": 3,
-    "nightlifeAndVibe": 0,
-    "iconicMustSee": 3,
-    "hiddenGem": 0
-   },
-   "seasonality": {
-    "bestMonths": [
-     1,
-     2,
-     3,
-     4,
-     7,
-     8,
-     11,
-     12
-    ],
-    "okMonths": [
-     5,
-     6,
-     9,
-     10
-    ],
-    "avoidMonths": [],
-    "indoor": false,
-    "weatherSensitivity": "medium",
-    "goodOnRainyDay": false,
-    "seasonalNotes": {}
-   },
-   "tide": null,
-   "travelerFit": {
-    "solo": 7,
-    "couple": 8,
-    "familyKids": 6,
-    "seniors": 6,
-    "budgetTier": "low",
-    "physicalEffort": 2,
-    "needsCar": false,
-    "publicTransportAccess": "bus",
-    "wheelchairFriendly": false
-   },
-   "logistics": {
-    "durationMinutes": 60,
-    "tripBlock": "quick",
-    "bestTimeOfDay": [
-     "morning",
-     "afternoon"
-    ],
-    "crowdingLevel": "medium",
-    "estimatedCost": null,
-    "currency": "ARS",
-    "advanceBooking": "none",
-    "autoSuggest": true,
-    "openingPattern": "",
-    "pairWellWithSlugs": []
-   },
-   "sources": [
-    "https://es.wikipedia.org/wiki/Puerto_Manzano"
-   ],
-   "checkedAt": "2026-12-31",
-   "verification": "com_fonte"
+   "verification": "com_fonte",
+   "distanceFromBaseKm": 0
   },
   {
    "slug": "tronador",
@@ -1499,7 +1343,8 @@
     "https://es.wikipedia.org/wiki/Cerro_Tronador"
    ],
    "checkedAt": "2026-12-31",
-   "verification": "com_fonte"
+   "verification": "com_fonte",
+   "distanceFromBaseKm": 0
   },
   {
    "slug": "lago-lacar",
@@ -1507,7 +1352,7 @@
    "localName": "Lago Lácar",
    "regionId": "patagonia-lagos",
    "city": "San Martín de los Andes",
-   "baseCity": "San Carlos de Bariloche",
+   "baseCity": "Junín de los Andes",
    "isOutsideBaseCity": true,
    "category": "attraction",
    "isUnesco": false,
@@ -1521,16 +1366,16 @@
    "summary": "Lago no departamento Lácar, em Neuquén. Dá para percorrer de caiaque.",
    "practicalTips": "",
    "scores": {
-    "historyAndCulture": 8,
+    "historyAndCulture": 3,
     "museums": 0,
-    "panoramicsAndPhoto": 6,
-    "natureAndOutdoors": 2,
-    "architectureAndTowns": 4,
+    "panoramicsAndPhoto": 8,
+    "natureAndOutdoors": 9,
+    "architectureAndTowns": 1,
     "foodAndCoffee": 0,
     "adventureAndSports": 1,
     "relaxAndSlow": 3,
     "nightlifeAndVibe": 0,
-    "iconicMustSee": 7,
+    "iconicMustSee": 6,
     "hiddenGem": 0
    },
    "seasonality": {
@@ -1587,7 +1432,8 @@
     "https://es.wikipedia.org/wiki/Lago_L%C3%A1car"
    ],
    "checkedAt": "2026-12-31",
-   "verification": "com_fonte"
+   "verification": "com_fonte",
+   "distanceFromBaseKm": 43
   },
   {
    "slug": "parque-nacional-lanin",
@@ -1595,8 +1441,8 @@
    "localName": "Parque Nacional Lanín",
    "regionId": "patagonia-lagos",
    "city": "Junín de los Andes",
-   "baseCity": "San Carlos de Bariloche",
-   "isOutsideBaseCity": true,
+   "baseCity": "Junín de los Andes",
+   "isOutsideBaseCity": false,
    "category": "park",
    "isUnesco": false,
    "lat": -40.1603,
@@ -1675,7 +1521,8 @@
     "https://es.wikipedia.org/wiki/Parque_nacional_Lan%C3%ADn"
    ],
    "checkedAt": "2026-12-31",
-   "verification": "com_fonte"
+   "verification": "com_fonte",
+   "distanceFromBaseKm": 0
   },
   {
    "slug": "lago-huechulafquen",
@@ -1683,8 +1530,8 @@
    "localName": "Lago Huechulafquen",
    "regionId": "patagonia-lagos",
    "city": "Junín de los Andes",
-   "baseCity": "San Carlos de Bariloche",
-   "isOutsideBaseCity": true,
+   "baseCity": "Junín de los Andes",
+   "isOutsideBaseCity": false,
    "category": "attraction",
    "isUnesco": false,
    "lat": -39.776358,
@@ -1697,11 +1544,11 @@
    "summary": "Lago no departamento Huiliches, em Neuquén. Vista da face sul do vulcão Lanín, com geleiras.",
    "practicalTips": "",
    "scores": {
-    "historyAndCulture": 8,
+    "historyAndCulture": 3,
     "museums": 0,
-    "panoramicsAndPhoto": 6,
-    "natureAndOutdoors": 2,
-    "architectureAndTowns": 4,
+    "panoramicsAndPhoto": 8,
+    "natureAndOutdoors": 9,
+    "architectureAndTowns": 1,
     "foodAndCoffee": 0,
     "adventureAndSports": 1,
     "relaxAndSlow": 3,
@@ -1763,7 +1610,8 @@
     "https://es.wikipedia.org/wiki/Lago_Huechulafquen"
    ],
    "checkedAt": "2026-12-31",
-   "verification": "com_fonte"
+   "verification": "com_fonte",
+   "distanceFromBaseKm": 0
   },
   {
    "slug": "cascada-chachin",
@@ -1771,7 +1619,7 @@
    "localName": "Cascada Chachín",
    "regionId": "patagonia-lagos",
    "city": "San Martín de los Andes",
-   "baseCity": "San Carlos de Bariloche",
+   "baseCity": "Junín de los Andes",
    "isOutsideBaseCity": true,
    "category": "attraction",
    "isUnesco": false,
@@ -1851,7 +1699,8 @@
     "https://www.argentina.travel/actividades/cascada-chachin"
    ],
    "checkedAt": "2026-12-31",
-   "verification": "com_fonte"
+   "verification": "com_fonte",
+   "distanceFromBaseKm": 49
   },
   {
    "slug": "camino-de-los-siete-lagos",
@@ -1859,8 +1708,8 @@
    "localName": "Camino de los Siete Lagos",
    "regionId": "patagonia-lagos",
    "city": "Villa La Angostura",
-   "baseCity": "San Carlos de Bariloche",
-   "isOutsideBaseCity": true,
+   "baseCity": "Villa La Angostura",
+   "isOutsideBaseCity": false,
    "category": "scenic_drive",
    "isUnesco": false,
    "lat": -40.633757,
@@ -1939,7 +1788,8 @@
     "https://es.wikipedia.org/wiki/Camino_de_los_Siete_Lagos"
    ],
    "checkedAt": "2026-12-31",
-   "verification": "com_fonte"
+   "verification": "com_fonte",
+   "distanceFromBaseKm": 0
   },
   {
    "slug": "parque-nacional-lago-puelo",
@@ -1947,8 +1797,8 @@
    "localName": "Parque Nacional Lago Puelo",
    "regionId": "patagonia-lagos",
    "city": "El Bolsón",
-   "baseCity": "San Carlos de Bariloche",
-   "isOutsideBaseCity": true,
+   "baseCity": "El Bolsón",
+   "isOutsideBaseCity": false,
    "category": "park",
    "isUnesco": false,
    "lat": -42.023218,
@@ -1970,7 +1820,7 @@
     "adventureAndSports": 4,
     "relaxAndSlow": 7,
     "nightlifeAndVibe": 0,
-    "iconicMustSee": 7,
+    "iconicMustSee": 5,
     "hiddenGem": 0
    },
    "seasonality": {
@@ -2027,7 +1877,8 @@
     "https://es.wikipedia.org/wiki/Parque_nacional_Lago_Puelo"
    ],
    "checkedAt": "2026-12-31",
-   "verification": "com_fonte"
+   "verification": "com_fonte",
+   "distanceFromBaseKm": 0
   },
   {
    "slug": "cerro-piltriquitron",
@@ -2035,8 +1886,8 @@
    "localName": "Cerro Piltriquitrón",
    "regionId": "patagonia-lagos",
    "city": "El Bolsón",
-   "baseCity": "San Carlos de Bariloche",
-   "isOutsideBaseCity": true,
+   "baseCity": "El Bolsón",
+   "isOutsideBaseCity": false,
    "category": "viewpoint",
    "isUnesco": false,
    "lat": -41.985369,
@@ -2115,7 +1966,8 @@
     "https://es.wikipedia.org/wiki/Cerro_Piltriquitr%C3%B3n"
    ],
    "checkedAt": "2026-12-31",
-   "verification": "com_fonte"
+   "verification": "com_fonte",
+   "distanceFromBaseKm": 0
   },
   {
    "slug": "bosque-tallado",
@@ -2123,8 +1975,8 @@
    "localName": "Bosque Tallado",
    "regionId": "patagonia-lagos",
    "city": "El Bolsón",
-   "baseCity": "San Carlos de Bariloche",
-   "isOutsideBaseCity": true,
+   "baseCity": "El Bolsón",
+   "isOutsideBaseCity": false,
    "category": "attraction",
    "isUnesco": false,
    "lat": -41.967778,
@@ -2203,7 +2055,8 @@
     "https://rionegro.gov.ar/articulo/31241/el-bosque-tallado-imperdible-escenario-a-visitar-en-el-bolson"
    ],
    "checkedAt": "2026-12-31",
-   "verification": "com_fonte"
+   "verification": "com_fonte",
+   "distanceFromBaseKm": 0
   },
   {
    "slug": "parque-nacional-los-alerces",
@@ -2211,8 +2064,8 @@
    "localName": "parque nacional Los Alerces",
    "regionId": "patagonia-lagos",
    "city": "Esquel",
-   "baseCity": "San Carlos de Bariloche",
-   "isOutsideBaseCity": true,
+   "baseCity": "Esquel",
+   "isOutsideBaseCity": false,
    "category": "park",
    "isUnesco": false,
    "lat": -42.8075,
@@ -2234,7 +2087,7 @@
     "adventureAndSports": 4,
     "relaxAndSlow": 7,
     "nightlifeAndVibe": 0,
-    "iconicMustSee": 9,
+    "iconicMustSee": 8,
     "hiddenGem": 0
    },
    "seasonality": {
@@ -2291,7 +2144,8 @@
     "https://es.wikipedia.org/wiki/Parque_nacional_Los_Alerces"
    ],
    "checkedAt": "2026-12-31",
-   "verification": "com_fonte"
+   "verification": "com_fonte",
+   "distanceFromBaseKm": 0
   },
   {
    "slug": "la-trochita",
@@ -2299,8 +2153,8 @@
    "localName": "La Trochita",
    "regionId": "patagonia-lagos",
    "city": "Esquel",
-   "baseCity": "San Carlos de Bariloche",
-   "isOutsideBaseCity": true,
+   "baseCity": "Esquel",
+   "isOutsideBaseCity": false,
    "category": "experience",
    "isUnesco": false,
    "lat": -42.9041,
@@ -2379,7 +2233,8 @@
     "https://es.wikipedia.org/wiki/La_Trochita"
    ],
    "checkedAt": "2026-12-31",
-   "verification": "com_fonte"
+   "verification": "com_fonte",
+   "distanceFromBaseKm": 0
   },
   {
    "slug": "cascada-del-nant-y-fall",
@@ -2387,7 +2242,7 @@
    "localName": "Cascada del Nant y Fall",
    "regionId": "patagonia-lagos",
    "city": "Trevelin",
-   "baseCity": "San Carlos de Bariloche",
+   "baseCity": "Esquel",
    "isOutsideBaseCity": true,
    "category": "attraction",
    "isUnesco": false,
@@ -2467,95 +2322,8 @@
     "https://es.wikipedia.org/wiki/Cascada_del_Nant_y_Fall"
    ],
    "checkedAt": "2026-12-31",
-   "verification": "com_fonte"
-  },
-  {
-   "slug": "villa-traful",
-   "name": "Villa Traful",
-   "localName": "Villa Traful",
-   "regionId": "patagonia-lagos",
-   "city": "Villa Traful",
-   "baseCity": "San Carlos de Bariloche",
-   "isOutsideBaseCity": true,
-   "category": "village",
-   "isUnesco": false,
-   "lat": -40.654167,
-   "lng": -71.4,
-   "address": "",
-   "wikipediaTitle": "Villa Traful",
-   "wikipediaLang": "en",
-   "commonsSearchQuery": "Villa Traful Villa Traful",
-   "gem": null,
-   "summary": "Fica dentro do Parque Nacional Nahuel Huapi. Lago, rio e vila num vale glacial.",
-   "practicalTips": "",
-   "scores": {
-    "historyAndCulture": 4,
-    "museums": 0,
-    "panoramicsAndPhoto": 6,
-    "natureAndOutdoors": 2,
-    "architectureAndTowns": 8,
-    "foodAndCoffee": 0,
-    "adventureAndSports": 1,
-    "relaxAndSlow": 7,
-    "nightlifeAndVibe": 0,
-    "iconicMustSee": 3,
-    "hiddenGem": 0
-   },
-   "seasonality": {
-    "bestMonths": [
-     1,
-     2,
-     3,
-     4,
-     7,
-     8,
-     11,
-     12
-    ],
-    "okMonths": [
-     5,
-     6,
-     9,
-     10
-    ],
-    "avoidMonths": [],
-    "indoor": false,
-    "weatherSensitivity": "medium",
-    "goodOnRainyDay": false,
-    "seasonalNotes": {}
-   },
-   "tide": null,
-   "travelerFit": {
-    "solo": 7,
-    "couple": 8,
-    "familyKids": 6,
-    "seniors": 6,
-    "budgetTier": "low",
-    "physicalEffort": 2,
-    "needsCar": false,
-    "publicTransportAccess": "bus",
-    "wheelchairFriendly": false
-   },
-   "logistics": {
-    "durationMinutes": 120,
-    "tripBlock": "half_day",
-    "bestTimeOfDay": [
-     "morning",
-     "afternoon"
-    ],
-    "crowdingLevel": "medium",
-    "estimatedCost": null,
-    "currency": "ARS",
-    "advanceBooking": "none",
-    "autoSuggest": true,
-    "openingPattern": "",
-    "pairWellWithSlugs": []
-   },
-   "sources": [
-    "https://es.wikipedia.org/wiki/Villa_Traful"
-   ],
-   "checkedAt": "2026-12-31",
-   "verification": "com_fonte"
+   "verification": "com_fonte",
+   "distanceFromBaseKm": 44
   },
   {
    "slug": "mnba-neuquen",
@@ -2563,8 +2331,8 @@
    "localName": "MNBA Neuquén",
    "regionId": "patagonia-lagos",
    "city": "Neuquén",
-   "baseCity": "San Carlos de Bariloche",
-   "isOutsideBaseCity": true,
+   "baseCity": "Neuquén",
+   "isOutsideBaseCity": false,
    "category": "museum",
    "isUnesco": false,
    "lat": -38.956601,
@@ -2643,7 +2411,8 @@
     "https://es.wikipedia.org/wiki/MNBA_Neuqu%C3%A9n"
    ],
    "checkedAt": "2026-12-31",
-   "verification": "com_fonte"
+   "verification": "com_fonte",
+   "distanceFromBaseKm": 0
   }
  ]
 }

@@ -3,6 +3,9 @@
 @import 'tailwindcss';
 @import './tokens.css';
 
+/* O tema escuro é o escolhido no app (classe `.dark`), não o do sistema */
+@custom-variant dark (&:where(.dark, .dark *));
+
 @theme inline {
   --color-paper: var(--color-paper);
   --color-surface: var(--color-surface);
@@ -15,8 +18,10 @@
   --color-terracotta: var(--color-terracotta);
   --color-terracotta-hover: var(--color-terracotta-hover);
   --color-terracotta-fg: var(--color-terracotta-fg);
+  --color-terracotta-ink: var(--color-terracotta-ink);
   --color-seagreen: var(--color-seagreen);
   --color-seagreen-soft: var(--color-seagreen-soft);
+  --color-seagreen-ink: var(--color-seagreen-ink);
   --color-amber: var(--color-amber);
   --color-amber-soft: var(--color-amber-soft);
   --color-danger: var(--color-danger);
@@ -41,7 +46,8 @@
   h3,
   .font-editorial {
     font-family: var(--font-serif);
-    font-variation-settings: 'SOFT' 50, 'WONK' 1;
+    /* Sem as letras tortas da Fraunces: o título fica sóbrio, e a foto é que chama atenção */
+    font-variation-settings: 'SOFT' 0, 'WONK' 0;
   }
 
   /* Foco visível acessível AA em todos os controles */
@@ -113,6 +119,15 @@
 .thin-scrollbar::-webkit-scrollbar-thumb {
   background: var(--color-line-strong);
   border-radius: 9999px;
+}
+
+/* Faixa que corre de lado no toque; o corte do último item já mostra que há mais */
+.no-scrollbar {
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
 }
 
 /* Respeito rigoroso a prefers-reduced-motion */

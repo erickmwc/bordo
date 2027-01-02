@@ -38,7 +38,6 @@ import {
 } from './classes.mjs';
 import {
   ErroDeUso,
-  ROOT,
   distanciaM,
   executar,
   gravarJson,
@@ -46,6 +45,7 @@ import {
   hojeLocal,
   lerArgumentos,
   lerJson,
+  lugaresDoGuia,
 } from './comum.mjs';
 import { anotarCitacoes, compararComGuia, montarLista } from './descoberta.mjs';
 import { nomeComum } from './nomes.mjs';
@@ -437,19 +437,11 @@ function prepararRegistros(
 }
 
 function lerPublicados(pais) {
-  const pasta = path.join(ROOT, 'data/countries', pais);
-  const regioes = path.join(pasta, 'regions');
-  const arquivos = [
-    path.join(pasta, 'full.json'),
-    ...(fs.existsSync(regioes)
-      ? fs.readdirSync(regioes).map((nome) => path.join(regioes, nome))
-      : []),
-  ].filter((arquivo) => arquivo.endsWith('.json') && fs.existsSync(arquivo));
-  const porSlug = new Map(
-    arquivos.flatMap((arquivo) => (lerJson(arquivo).places ?? []).map((l) => [l.slug, l])),
-  );
-  if (porSlug.size === 0) throw new ErroDeUso(`Não há guia publicado de "${pais}" para comparar`);
-  return [...porSlug.values()];
+  const publicados = lugaresDoGuia(pais);
+  if (publicados.length === 0) {
+    throw new ErroDeUso(`Não há guia publicado de "${pais}" para comparar`);
+  }
+  return publicados;
 }
 
 const contar = (lista, chave) => {

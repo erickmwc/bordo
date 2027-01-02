@@ -116,10 +116,14 @@ export interface TravelerScoringProfile {
 }
 
 export interface PlaceScoreBreakdown {
+  /** Quanto o lugar vale a visita, no estilo escolhido (0-40) */
+  importance: number;
+  /** Quanto combina com o gosto; sem gosto marcado, segue a importância (0-30) */
   interests: number;
+  /** 0-18 */
   seasonality: number;
+  /** 0-12 */
   fit: number;
-  style: number;
   penalties: number;
 }
 
@@ -134,7 +138,7 @@ export interface PlaceScoreResult {
 }
 
 export const DEFAULT_TRAVELER_PROFILE: TravelerScoringProfile = {
-  interests: ['monuments', 'panoramics'],
+  interests: [],
   month: null,
   groupType: 'couple',
   hasCar: false,
@@ -255,7 +259,7 @@ const THEME_DIMENSION: Record<PlaceTheme, keyof PlaceDimensionScores> = {
   family_fun: 'relaxAndSlow',
 };
 
-/** 0-50 pts: ter um tema desejado já vale bastante; a nota do guia naquele tema desempata. */
+/** 0-10: ter um tema desejado já vale bastante; a nota do guia naquele tema desempata. */
 function computeThemePoints(
   place: ThemedPlace,
   scores: PlaceDimensionScores,
@@ -263,91 +267,79 @@ function computeThemePoints(
 ): number {
   const matched = classifyPlaceThemes(place).filter((theme) => liked.includes(theme));
   if (matched.length === 0) {
-    return Math.round(Math.max(...liked.map((theme) => scores[THEME_DIMENSION[theme]])) * 2);
+    return Math.max(...liked.map((theme) => scores[THEME_DIMENSION[theme]])) * 0.4;
   }
   const best = Math.max(...matched.map((theme) => scores[THEME_DIMENSION[theme]]));
-  return Math.round(clamp(28 + best * 2 + (matched.length - 1) * 2, 0, 50));
+  return clamp(5 + best * 0.45 + (matched.length - 1) * 0.3, 0, 10);
 }
 
-function computeInterestPoints(
+/** O quanto o lugar é imperdível, de 0 a 10. Guia antigo, sem as notas, usa a fama. */
+function iconicOf(place: ScorablePlace): number {
+  return clamp(place.scores?.iconicMustSee ?? (place.fameScore ?? 40) / 10, 0, 10);
+}
+
+/** Importância de 0 a 10 no estilo escolhido: clássicos, joias escondidas ou os dois. */
+function computeImportance(place: ScorablePlace, style: DiscoveryStyle): number {
+  const iconic = iconicOf(place);
+  const gem = isHiddenGem(place);
+  if (style === 'hidden_gems') return gem ? 10 : iconic * 0.5;
+  const unesco = place.isUnesco ? 0.5 : 0;
+  // A joia é pouco famosa por definição: a curadoria é que diz que ela vale a visita
+  const base = gem && style === 'balanced' ? Math.max(iconic, 7.5) : iconic;
+  return clamp(base + unesco, 0, 10);
+}
+
+/** Gosto de 0 a 10, ou `null` quando a pessoa não marcou nada. */
+function computeTaste(
   place: ScorablePlace,
   profile: TravelerScoringProfile,
   reasons: string[],
-): number {
-  const interests = profile.interests;
-  if (place.scores && profile.likedThemes && profile.likedThemes.length > 0) {
-    return computeThemePoints(place, place.scores, profile.likedThemes);
+): number | null {
+  const { interests, likedThemes } = profile;
+  if (place.scores && likedThemes && likedThemes.length > 0) {
+    return computeThemePoints(place, place.scores, likedThemes);
   }
+  if (interests.length === 0) return null;
   if (place.scores) {
     const s = place.scores;
-    if (interests.length === 0) {
-      // Sem filtro específico: média dos 3 pontos mais fortes + destaque geral
-      const coreDims = [
-        s.iconicMustSee,
-        s.historyAndCulture,
-        s.panoramicsAndPhoto,
-        s.natureAndOutdoors,
-        s.architectureAndTowns,
-        s.foodAndCoffee,
-        s.museums,
-      ].sort((a, b) => b - a);
-      const avgTop = ((coreDims[0] ?? 5) + (coreDims[1] ?? 5) + (coreDims[2] ?? 5)) / 3;
-      return Math.round((avgTop / 10) * 50);
-    }
-
-    const perInterest = interests.map((interest) => ({
-      interest,
-      val: computeSingleInterestScore(interest, s),
-    }));
-    perInterest.sort((a, b) => b.val - a.val);
+    const perInterest = interests
+      .map((interest) => ({ interest, val: computeSingleInterestScore(interest, s) }))
+      .sort((a, b) => b.val - a.val);
 
     // Dá peso maior ao melhor interesse atendido (para não punir um museu 10/10
     // só porque o viajante também marcou "panorâmicas")
-    const topVal = perInterest[0]?.val ?? 0;
+    const top = perInterest[0]!;
     const avgVal = perInterest.reduce((acc, item) => acc + item.val, 0) / perInterest.length;
-    const blended = topVal * 0.65 + avgVal * 0.35;
-
-    if (topVal >= 7.5) {
-      const topId = perInterest[0]?.interest;
-      if (topId === 'museums') reasons.push('Forte em museus e história');
-      else if (topId === 'panoramics') reasons.push('Visual panorâmico');
-      else if (topId === 'monuments') reasons.push('Arquitetura e patrimônio');
-      else if (topId === 'food') reasons.push('Gastronomia local');
-      else if (topId === 'nature_daytrips') reasons.push('Natureza e bate-volta');
-      else if (topId === 'adventure') reasons.push('Aventura ao ar livre');
-      else if (topId === 'relax') reasons.push('Ritmo tranquilo');
-    }
-
-    return Math.round((clamp(blended, 0, 10) / 10) * 50);
+    if (top.val >= 7.5) reasons.push(INTEREST_REASON[top.interest]);
+    return clamp(top.val * 0.65 + avgVal * 0.35, 0, 10);
   }
 
-  // Fallback determinístico para países v1 (sem matriz de 11 dimensões)
-  const plannerInterests = interests.filter(
-    (i): i is TravelerInterest =>
-      i === 'museums' ||
-      i === 'panoramics' ||
-      i === 'monuments' ||
-      i === 'food' ||
-      i === 'nature_daytrips',
-  );
+  // Guia antigo, sem as 11 notas: só a categoria diz se combina
   const match = evaluateInterestMatch(
     {
       category: normalizeToPlaceCategory(place.category),
       distanceFromCityKm: place.distanceFromBaseKm ?? 0,
     },
-    plannerInterests,
+    interests.filter((i): i is TravelerInterest => i !== 'adventure' && i !== 'relax'),
   );
-  const fameBase = clamp((place.fameScore ?? 40) / 100, 0, 1) * 18;
-  const matchPts = clamp((match.score / 50) * 32, 0, 32);
-  if (match.matched.length > 0) {
-    reasons.push('Combina com seus interesses');
-  }
-  return Math.round(clamp(fameBase + matchPts, 8, 50));
+  if (match.matched.length > 0) reasons.push('Combina com seus interesses');
+  return clamp(match.score / 5, 0, 10);
 }
+
+const INTEREST_REASON: Record<ScoringInterest, string> = {
+  museums: 'Forte em museus e história',
+  panoramics: 'Visual panorâmico',
+  monuments: 'Arquitetura e patrimônio',
+  food: 'Gastronomia local',
+  nature_daytrips: 'Natureza e bate-volta',
+  adventure: 'Aventura ao ar livre',
+  relax: 'Ritmo tranquilo',
+};
 
 /**
  * Calcula uma pontuação personalizada determinística de 0 a 100 (zero IA / zero tokens)
- * combinando interesses, sazonalidade do mês, perfil do viajante e estilo de descoberta.
+ * O que mais pesa é o quanto o lugar vale a visita; depois vêm o gosto, a época e o perfil. Sem gosto
+ * marcado, nada é presumido: a importância decide.
  */
 export function scorePlaceForTraveler(
   place: ScorablePlace,
@@ -356,11 +348,18 @@ export function scorePlaceForTraveler(
   const reasons: string[] = [];
   const warnings: string[] = [];
 
-  // 1. Interesses (0-50 pts)
-  const interestPts = computeInterestPoints(place, profile, reasons);
+  // 1. Importância (0-40 pts) e gosto (0-30 pts). O famoso que não é o gosto da pessoa perde força.
+  const importance = computeImportance(place, profile.style);
+  const taste = computeTaste(place, profile, reasons);
+  const importancePts = Math.round(
+    importance * 4 * (taste === null ? 1 : 0.6 + 0.04 * taste),
+  );
+  const interestPts = Math.round((taste ?? importance) * 3);
+  if (iconicOf(place) >= 9) reasons.push('Imperdível');
+  if (profile.style === 'hidden_gems' && isHiddenGem(place)) reasons.push('Joia escondida');
 
-  // 2. Sazonalidade do mês (0-25 pts) + modo dia de chuva
-  let seasonPts = 18;
+  // 2. Sazonalidade do mês (0-18 pts) + modo dia de chuva. Sem mês, todos recebem o mesmo.
+  let seasonPts = 13;
   let seasonStatus: SeasonStatus = 'unknown';
   let seasonNote: string | null = null;
   let penalties = 0;
@@ -374,7 +373,7 @@ export function scorePlaceForTraveler(
       seasonNote = sea.seasonalNotes?.[seasonKey] ?? null;
 
       if (sea.bestMonths.includes(m)) {
-        seasonPts = 25;
+        seasonPts = 18;
         seasonStatus = 'best';
         reasons.push(`Ótima época em ${monthLabel}`);
       } else if (sea.avoidMonths.includes(m)) {
@@ -383,18 +382,14 @@ export function scorePlaceForTraveler(
         penalties += 22;
         warnings.push(`Evitar em ${monthLabel}`);
       } else {
-        seasonPts = 16;
+        seasonPts = 12;
         seasonStatus = 'ok';
       }
-    } else {
-      // Sem mês específico: pontua versatilidade ao longo do ano
-      const goodMonthsCount = sea.bestMonths.length + sea.okMonths.length * 0.5;
-      seasonPts = Math.round(clamp((goodMonthsCount / 12) * 25, 10, 25));
     }
 
     if (profile.rainyDayMode) {
       if (sea.goodOnRainyDay || sea.indoor) {
-        seasonPts = clamp(seasonPts + 5, 0, 25);
+        seasonPts = clamp(seasonPts + 4, 0, 18);
         reasons.push('Bom em dia de chuva');
       } else if (sea.weatherSensitivity === 'high') {
         penalties += 18;
@@ -405,8 +400,8 @@ export function scorePlaceForTraveler(
     }
   }
 
-  // 3. Adequação ao perfil e logística (0-15 pts + penalidades práticas)
-  let fitPts = 11;
+  // 3. Adequação ao perfil e logística (0-12 pts + penalidades práticas)
+  let fitPts = 9;
   if (place.travelerFit) {
     const tf = place.travelerFit;
     const groupScore = clamp(tf[profile.groupType] ?? 7, 0, 10);
@@ -447,31 +442,14 @@ export function scorePlaceForTraveler(
       effortPts = Math.min(5, effortPts + 1);
     }
 
-    fitPts = Math.round(clamp(groupPts + effortPts, 0, 15));
-  }
-
-  // 4. Estilo: Clássico vs Equilibrado vs Tesouro Escondido (0-10 pts)
-  let stylePts = 6;
-  if (place.scores) {
-    const iconic = clamp(place.scores.iconicMustSee, 0, 10);
-    const isGem = isHiddenGem(place);
-    if (profile.style === 'iconic') {
-      stylePts = Math.round(clamp(iconic + (place.isUnesco ? 1.5 : 0), 0, 10));
-    } else if (profile.style === 'hidden_gems') {
-      stylePts = Math.round(isGem ? 10 : 3);
-      if (isGem) reasons.push('Joia escondida');
-    } else {
-      stylePts = Math.round(clamp(iconic * 0.65 + (isGem ? 4 : 1.5) + (place.isUnesco ? 1 : 0), 0, 10));
-    }
-  } else if (place.isUnesco) {
-    stylePts = 9;
+    fitPts = Math.round(clamp(groupPts + effortPts, 0, 15) * 0.8);
   }
 
   if (place.isUnesco) {
     reasons.push('Patrimônio UNESCO');
   }
 
-  let total = Math.round(clamp(interestPts + seasonPts + fitPts + stylePts - penalties, 0, 100));
+  let total = Math.round(clamp(importancePts + interestPts + seasonPts + fitPts - penalties, 0, 100));
 
   // Se o mês é expressamente para evitar (ex.: vila isolada pela neve no inverno),
   // garante teto de 42/100 para nunca subir acima de atrações realmente boas na época.
@@ -492,10 +470,10 @@ export function scorePlaceForTraveler(
     total,
     tier,
     breakdown: {
+      importance: importancePts,
       interests: interestPts,
       seasonality: seasonPts,
       fit: fitPts,
-      style: stylePts,
       penalties,
     },
     seasonStatus,

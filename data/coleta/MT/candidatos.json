@@ -1010,124 +1010,6 @@
       ]
     },
     {
-      "slug": "senglea",
-      "name": "Senglea",
-      "localName": "Senglea",
-      "regionId": "valeta-e-arredores",
-      "city": "Senglea",
-      "baseCity": "Valletta",
-      "nivel": "se sobrar tempo",
-      "category": "village",
-      "porQueEntra": "Outra das Três Cidades, com vista para Valeta.",
-      "lat": 35.887778,
-      "lng": 14.516944,
-      "posicaoFonte": "https://en.wikipedia.org/wiki/Senglea",
-      "wikipediaTitle": "Senglea",
-      "wikipediaLang": "en",
-      "paginas": [
-        {
-          "url": "https://www.visitmalta.com/en/a/info/senglea/",
-          "tipo": "oficial"
-        },
-        {
-          "url": "https://en.wikipedia.org/wiki/Senglea",
-          "tipo": "outra"
-        },
-        {
-          "url": "https://en.wikivoyage.org/wiki/Three_Cities",
-          "tipo": "outra"
-        }
-      ],
-      "opcoesDePosicao": [
-        {
-          "origem": "openstreetmap",
-          "nome": "Senglea",
-          "lat": 35.887173,
-          "lng": 14.517306,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "categoria": "town",
-          "id": "node/130931427",
-          "distanciasM": [0, 75, 517, 278, 174, 94]
-        },
-        {
-          "origem": "wikipedia:en",
-          "nome": "Senglea",
-          "lat": 35.887778,
-          "lng": 14.516944,
-          "semelhanca": 1,
-          "id": "Q846593",
-          "nomeIgual": true,
-          "distanciasM": [75, 0, 445, 203, 249, 91]
-        },
-        {
-          "origem": "overture:meta",
-          "nome": "Senglea Point",
-          "lat": 35.890799,
-          "lng": 14.513705,
-          "semelhanca": 0.56,
-          "sites": [],
-          "localidade": "Valletta",
-          "pais": "MT",
-          "categoria": "geographic_entities",
-          "id": "9115c605-a978-46b5-ab24-9937e66266c1",
-          "nomeIgual": false,
-          "distanciasM": [517, 445, 0, 262, 691, 505]
-        },
-        {
-          "origem": "overture:meta",
-          "nome": "Senglea Suites",
-          "lat": 35.889481,
-          "lng": 14.516118,
-          "semelhanca": 0.54,
-          "sites": [
-            "https://www.booking.com/hotel/mt/senglea-suites.en-gb.html"
-          ],
-          "localidade": "Valletta",
-          "pais": "MT",
-          "categoria": "lodging",
-          "id": "628e0905-877a-4334-b95a-3a5af3732bfb",
-          "nomeIgual": false,
-          "distanciasM": [278, 203, 262, 0, 450, 247]
-        },
-        {
-          "origem": "overture:meta",
-          "nome": "Parrocca Senglea",
-          "lat": 35.885868,
-          "lng": 14.518379,
-          "semelhanca": 0.54,
-          "sites": [
-            "http://www.sengleaparish.org/"
-          ],
-          "localidade": "Birgu",
-          "pais": "MT",
-          "categoria": "religious_organization",
-          "id": "776b6a2e-4099-450c-9d59-d5def9cddead",
-          "nomeIgual": false,
-          "distanciasM": [174, 249, 691, 450, 0, 222]
-        },
-        {
-          "origem": "overture:meta",
-          "nome": "Senglea Waterfront",
-          "lat": 35.887836,
-          "lng": 14.517953,
-          "semelhanca": 0.51,
-          "sites": [],
-          "localidade": "Birgu",
-          "pais": "MT",
-          "categoria": "sport_or_fitness_facility",
-          "id": "3ab13c6d-3fe7-491a-9058-3c6ab656ba47",
-          "nomeIgual": false,
-          "distanciasM": [94, 91, 505, 247, 222, 0]
-        }
-      ],
-      "posicaoConfirmada": true,
-      "posicaoSituacao": "confirmada",
-      "posicaoMotivos": [
-        "openstreetmap e wikipedia:en concordam, a 75 m"
-      ]
-    },
-    {
       "slug": "museu-maritimo",
       "name": "Museu Marítimo de Malta",
       "localName": "Malta Maritime Museum",
@@ -1347,116 +1229,6 @@
         "wikipedia:pt e overture:meta concordam, a 215 m"
       ],
       "posicaoFonte": "https://overturemaps.org"
-    },
-    {
-      "slug": "sliema",
-      "name": "Sliema",
-      "localName": "Sliema",
-      "regionId": "valeta-e-arredores",
-      "city": "Sliema",
-      "baseCity": "Valletta",
-      "nivel": "se sobrar tempo",
-      "category": "village",
-      "porQueEntra": "Orla e base para dormir em frente a Valeta.",
-      "lat": 35.912222,
-      "lng": 14.504167,
-      "posicaoFonte": "https://en.wikipedia.org/wiki/Sliema",
-      "wikipediaTitle": "Sliema",
-      "wikipediaLang": "en",
-      "paginas": [
-        {
-          "url": "https://www.visitmalta.com/en/a/info/tassliema/",
-          "tipo": "oficial"
-        },
-        {
-          "url": "https://en.wikipedia.org/wiki/Sliema",
-          "tipo": "outra"
-        },
-        {
-          "url": "https://en.wikivoyage.org/wiki/Sliema",
-          "tipo": "outra"
-        }
-      ],
-      "opcoesDePosicao": [
-        {
-          "origem": "openstreetmap",
-          "nome": "Sliema",
-          "lat": 35.91276,
-          "lng": 14.502071,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "categoria": "town",
-          "id": "node/1501849405",
-          "distanciasM": [0, 46, 461, 198, 198, 442]
-        },
-        {
-          "origem": "overture:meta",
-          "nome": "Sliema",
-          "lat": 35.912378,
-          "lng": 14.501864,
-          "semelhanca": 1,
-          "sites": [],
-          "localidade": "Sliema",
-          "pais": "MT",
-          "categoria": "sport_or_fitness_facility",
-          "id": "7cf86e52-1a27-4447-8ddc-6b65bae62e15",
-          "nomeIgual": true,
-          "distanciasM": [46, 0, 466, 208, 208, 402]
-        },
-        {
-          "origem": "overture:meta",
-          "nome": "Sliema",
-          "lat": 35.914583,
-          "lng": 14.497469,
-          "semelhanca": 1,
-          "sites": [],
-          "localidade": "Sliema",
-          "pais": "MT",
-          "categoria": "private_lodging",
-          "id": "80148f20-2678-4d89-9a98-b3ab664cdce2",
-          "nomeIgual": true,
-          "distanciasM": [461, 466, 0, 658, 658, 787]
-        },
-        {
-          "origem": "wikipedia:en",
-          "nome": "Sliema",
-          "lat": 35.912222,
-          "lng": 14.504167,
-          "semelhanca": 1,
-          "id": "Q39526",
-          "nomeIgual": true,
-          "distanciasM": [198, 208, 658, 0, 0, 409]
-        },
-        {
-          "origem": "wikipedia:pt",
-          "nome": "Sliema",
-          "lat": 35.912222,
-          "lng": 14.504167,
-          "semelhanca": 1,
-          "id": "Q39526",
-          "nomeIgual": true,
-          "distanciasM": [198, 208, 658, 0, 0, 409]
-        },
-        {
-          "origem": "overture:meta",
-          "nome": "Sliema Hotel",
-          "lat": 35.908802,
-          "lng": 14.502503,
-          "semelhanca": 0.52,
-          "sites": [],
-          "localidade": "Sliema",
-          "pais": "MT",
-          "categoria": "hotel",
-          "id": "4790ca15-ab6d-45dd-b40c-ccb945f10e84",
-          "nomeIgual": false,
-          "distanciasM": [442, 402, 787, 409, 409, 0]
-        }
-      ],
-      "posicaoConfirmada": true,
-      "posicaoSituacao": "confirmada",
-      "posicaoMotivos": [
-        "openstreetmap e wikipedia:en concordam, a 198 m"
-      ]
     },
     {
       "slug": "mdina",
@@ -1695,133 +1467,6 @@
       "posicaoSituacao": "confirmada",
       "posicaoMotivos": [
         "overture:meta e wikipedia:en concordam, a 4 m"
-      ]
-    },
-    {
-      "slug": "rabat",
-      "name": "Rabat",
-      "localName": "Rabat",
-      "regionId": "mdina-e-norte",
-      "city": "Rabat",
-      "baseCity": "Mdina",
-      "nivel": "recomendado",
-      "category": "village",
-      "porQueEntra": "Cidade ao lado de Mdina.",
-      "lat": 35.881667,
-      "lng": 14.398889,
-      "posicaoFonte": "https://en.wikipedia.org/wiki/Rabat,_Malta",
-      "wikipediaTitle": "Rabat, Malta",
-      "wikipediaLang": "en",
-      "paginas": [
-        {
-          "url": "https://www.visitmalta.com/en/a/info/rabat/",
-          "tipo": "oficial"
-        },
-        {
-          "url": "https://en.wikipedia.org/wiki/Rabat,_Malta",
-          "tipo": "outra"
-        },
-        {
-          "url": "https://en.wikivoyage.org/wiki/Rabat_(Malta)",
-          "tipo": "outra"
-        }
-      ],
-      "opcoesDePosicao": [
-        {
-          "origem": "openstreetmap",
-          "nome": "Рабат",
-          "lat": 35.881891,
-          "lng": 14.398822,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "categoria": "town",
-          "id": "node/130908825",
-          "distanciasM": [0, 22673, 22917, 26, 581, 22801, 589, 368]
-        },
-        {
-          "origem": "openstreetmap",
-          "nome": "Rabat",
-          "lat": 36.041014,
-          "lng": 14.241299,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "categoria": "residential",
-          "id": "way/29559892",
-          "caixa": [36.03285, 14.23202, 36.04918, 14.25058],
-          "distanciasM": [22673, 0, 246, 22696, 22576, 329, 22539, 22927]
-        },
-        {
-          "origem": "openstreetmap",
-          "nome": "Rabat (Victoria)",
-          "lat": 36.042889,
-          "lng": 14.239847,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "categoria": "city",
-          "id": "node/129953609",
-          "distanciasM": [22917, 246, 0, 22941, 22820, 299, 22782, 23172]
-        },
-        {
-          "origem": "wikipedia:en",
-          "nome": "Rabat, Malta",
-          "lat": 35.881667,
-          "lng": 14.398889,
-          "semelhanca": 1,
-          "id": "Q44381",
-          "nomeIgual": true,
-          "distanciasM": [26, 22696, 22941, 0, 596, 22825, 606, 345]
-        },
-        {
-          "origem": "wikipedia:en",
-          "nome": "Mdina",
-          "lat": 35.885833,
-          "lng": 14.403056,
-          "semelhanca": 1,
-          "id": "Q207277",
-          "nomeIgual": true,
-          "distanciasM": [581, 22576, 22820, 596, 0, 22697, 38, 912]
-        },
-        {
-          "origem": "wikipedia:en",
-          "nome": "Victoria, Malta",
-          "lat": 36.043611,
-          "lng": 14.243056,
-          "semelhanca": 1,
-          "id": "Q752348",
-          "nomeIgual": true,
-          "distanciasM": [22801, 329, 299, 22825, 22697, 0, 22659, 23059]
-        },
-        {
-          "origem": "wikipedia:pt",
-          "nome": "Mdina",
-          "lat": 35.8861,
-          "lng": 14.4028,
-          "semelhanca": 1,
-          "id": "Q207277",
-          "nomeIgual": true,
-          "distanciasM": [589, 22539, 22782, 606, 38, 22659, 0, 928]
-        },
-        {
-          "origem": "overture:meta",
-          "nome": "Museum Rabat",
-          "lat": 35.878611,
-          "lng": 14.398251,
-          "semelhanca": 0.51,
-          "sites": [
-            "http://sdcmuseum.org/"
-          ],
-          "localidade": "Rabat",
-          "pais": "MT",
-          "categoria": "museum",
-          "id": "165d90cb-ebe4-4ce7-908f-a5f078f6bc55",
-          "nomeIgual": false,
-          "distanciasM": [368, 22927, 23172, 345, 912, 23059, 928, 0]
-        }
-      ],
-      "posicaoConfirmada": true,
-      "posicaoSituacao": "confirmada",
-      "posicaoMotivos": [
-        "openstreetmap e wikipedia:en concordam, a 26 m"
       ]
     },
     {
@@ -3474,108 +3119,6 @@
       ]
     },
     {
-      "slug": "victoria-gozo",
-      "name": "Victoria (Rabat de Gozo)",
-      "localName": "Victoria",
-      "regionId": "gozo-e-comino",
-      "city": "Victoria",
-      "baseCity": "Victoria",
-      "nivel": "essencial",
-      "category": "village",
-      "porQueEntra": "Centro de Gozo.",
-      "lat": 36.043611,
-      "lng": 14.243056,
-      "posicaoFonte": "https://en.wikipedia.org/wiki/Victoria,_Malta",
-      "wikipediaTitle": "Victoria, Malta",
-      "wikipediaLang": "en",
-      "paginas": [
-        {
-          "url": "https://www.visitmalta.com/en/a/info/victoria/",
-          "tipo": "oficial"
-        },
-        {
-          "url": "https://en.wikipedia.org/wiki/Victoria,_Malta",
-          "tipo": "outra"
-        },
-        {
-          "url": "https://en.wikivoyage.org/wiki/Gozo",
-          "tipo": "outra"
-        }
-      ],
-      "opcoesDePosicao": [
-        {
-          "origem": "openstreetmap",
-          "nome": "Victoria",
-          "lat": 36.042889,
-          "lng": 14.239847,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "categoria": "city",
-          "id": "node/129953609",
-          "distanciasM": [0, 895, 299, 2382, 369]
-        },
-        {
-          "origem": "overture:meta",
-          "nome": "Victoria",
-          "lat": 36.043745,
-          "lng": 14.249741,
-          "semelhanca": 1,
-          "sites": [],
-          "localidade": "Reġjun Għawdex",
-          "pais": "MT",
-          "categoria": "lodging",
-          "id": "80be7c50-28a7-41b2-a2cd-1e3d22827d74",
-          "nomeIgual": true,
-          "distanciasM": [895, 0, 601, 1514, 1015]
-        },
-        {
-          "origem": "wikipedia:en",
-          "nome": "Victoria, Malta",
-          "lat": 36.043611,
-          "lng": 14.243056,
-          "semelhanca": 1,
-          "id": "Q752348",
-          "nomeIgual": true,
-          "distanciasM": [299, 601, 0, 2083, 541]
-        },
-        {
-          "origem": "overture:meta",
-          "nome": "Victor's",
-          "lat": 36.049221,
-          "lng": 14.26516,
-          "semelhanca": 0.54,
-          "sites": [],
-          "localidade": "Xagħra",
-          "pais": "MT",
-          "categoria": "electronics_store",
-          "id": "e7c5dc01-9fce-4130-ae86-67abd647686f",
-          "nomeIgual": false,
-          "distanciasM": [2382, 1514, 2083, 0, 2528]
-        },
-        {
-          "origem": "overture:meta",
-          "nome": "Museum Victoria",
-          "lat": 36.039576,
-          "lng": 14.239696,
-          "semelhanca": 0.51,
-          "sites": [
-            "https://www.sdcmuseum.org/"
-          ],
-          "localidade": "Victoria",
-          "pais": "MT",
-          "categoria": "religious_organization",
-          "id": "624d95e6-aa7f-4b1a-ba72-356307c5e399",
-          "nomeIgual": false,
-          "distanciasM": [369, 1015, 541, 2528, 0]
-        }
-      ],
-      "posicaoConfirmada": true,
-      "posicaoSituacao": "confirmada",
-      "posicaoMotivos": [
-        "openstreetmap e wikipedia:en concordam, a 299 m"
-      ]
-    },
-    {
       "slug": "cittadella",
       "name": "Cittadella de Gozo",
       "localName": "Ċittadella",
@@ -4035,124 +3578,6 @@
       "outrosNomes": [
         "Qawra tad-Dwejra",
         "Dwejra Inland Sea"
-      ]
-    },
-    {
-      "slug": "xlendi",
-      "name": "Xlendi",
-      "localName": "Xlendi",
-      "regionId": "gozo-e-comino",
-      "city": "Xlendi",
-      "baseCity": "Victoria",
-      "nivel": "se sobrar tempo",
-      "category": "village",
-      "porQueEntra": "Baía com vila para banho e comida.",
-      "lat": 36.029722,
-      "lng": 14.218889,
-      "posicaoFonte": "https://en.wikipedia.org/wiki/Xlendi",
-      "wikipediaTitle": "Xlendi",
-      "wikipediaLang": "en",
-      "paginas": [
-        {
-          "url": "https://www.visitmalta.com/en/a/info/xlendibay/",
-          "tipo": "oficial"
-        },
-        {
-          "url": "https://en.wikipedia.org/wiki/Xlendi",
-          "tipo": "outra"
-        },
-        {
-          "url": "https://en.wikivoyage.org/wiki/Gozo",
-          "tipo": "outra"
-        }
-      ],
-      "opcoesDePosicao": [
-        {
-          "origem": "openstreetmap",
-          "nome": "Xlendi",
-          "lat": 36.031199,
-          "lng": 14.218266,
-          "semelhanca": 1,
-          "nomeIgual": true,
-          "categoria": "village",
-          "id": "node/60796220",
-          "distanciasM": [0, 136, 174, 602, 297, 133]
-        },
-        {
-          "origem": "overture:meta",
-          "nome": "Xlendi",
-          "lat": 36.030548,
-          "lng": 14.216992,
-          "semelhanca": 1,
-          "sites": [],
-          "localidade": "Munxar",
-          "pais": "MT",
-          "categoria": "beach",
-          "id": "be3ed520-88ec-4f5d-93b3-e9346fdc1426",
-          "nomeIgual": true,
-          "distanciasM": [136, 0, 194, 469, 278, 9]
-        },
-        {
-          "origem": "wikipedia:en",
-          "nome": "Xlendi",
-          "lat": 36.029722,
-          "lng": 14.218889,
-          "semelhanca": 1,
-          "id": "Q670218",
-          "nomeIgual": true,
-          "distanciasM": [174, 194, 0, 560, 128, 200]
-        },
-        {
-          "origem": "overture:meta",
-          "nome": "Xlendi Tower",
-          "lat": 36.027639,
-          "lng": 14.213217,
-          "semelhanca": 0.55,
-          "sites": [
-            "https://en.wikipedia.org/wiki/Xlendi_Tower"
-          ],
-          "localidade": null,
-          "pais": "MT",
-          "categoria": "historic_site",
-          "id": "9ad75b28-1e3d-4948-9bf8-fc38efc5e803",
-          "nomeIgual": false,
-          "distanciasM": [602, 469, 560, 0, 520, 473]
-        },
-        {
-          "origem": "overture:meta",
-          "nome": "Xlendi Gardens",
-          "lat": 36.028574,
-          "lng": 14.218884,
-          "semelhanca": 0.53,
-          "sites": [],
-          "localidade": "Munxar",
-          "pais": "MT",
-          "categoria": "historic_site",
-          "id": "89e06a4c-48d3-4edc-b794-e764632d7e74",
-          "nomeIgual": false,
-          "distanciasM": [297, 278, 128, 520, 0, 286]
-        },
-        {
-          "origem": "overture:meta",
-          "nome": "Xlendi Watersports",
-          "lat": 36.030622,
-          "lng": 14.216968,
-          "semelhanca": 0.5,
-          "sites": [
-            "http://www.gozoboathire.com/"
-          ],
-          "localidade": "Munxar",
-          "pais": "MT",
-          "categoria": "recreational_equipment_rental",
-          "id": "369b1940-f6a5-423e-9b76-a79a26cefd5c",
-          "nomeIgual": false,
-          "distanciasM": [133, 9, 200, 473, 286, 0]
-        }
-      ],
-      "posicaoConfirmada": true,
-      "posicaoSituacao": "confirmada",
-      "posicaoMotivos": [
-        "openstreetmap e overture:meta concordam, a 136 m"
       ]
     },
     {
@@ -4640,6 +4065,124 @@
       "posicaoFonte": "https://overturemaps.org",
       "outrosNomes": [
         "Bejn il-Kmiemen Blue Lagoon"
+      ]
+    },
+    {
+      "slug": "senglea",
+      "name": "Senglea",
+      "localName": "Senglea",
+      "regionId": "valeta-e-arredores",
+      "city": "Senglea",
+      "baseCity": "Valletta",
+      "nivel": "se sobrar tempo",
+      "category": "village",
+      "porQueEntra": "Outra das Três Cidades, com vista para Valeta.",
+      "lat": 35.887778,
+      "lng": 14.516944,
+      "posicaoFonte": "https://en.wikipedia.org/wiki/Senglea",
+      "wikipediaTitle": "Senglea",
+      "wikipediaLang": "en",
+      "paginas": [
+        {
+          "url": "https://www.visitmalta.com/en/a/info/senglea/",
+          "tipo": "oficial"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Senglea",
+          "tipo": "outra"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Three_Cities",
+          "tipo": "outra"
+        }
+      ],
+      "opcoesDePosicao": [
+        {
+          "origem": "openstreetmap",
+          "nome": "Senglea",
+          "lat": 35.887173,
+          "lng": 14.517306,
+          "semelhanca": 1,
+          "nomeIgual": true,
+          "categoria": "town",
+          "id": "node/130931427",
+          "distanciasM": [0, 75, 517, 278, 174, 94]
+        },
+        {
+          "origem": "wikipedia:en",
+          "nome": "Senglea",
+          "lat": 35.887778,
+          "lng": 14.516944,
+          "semelhanca": 1,
+          "id": "Q846593",
+          "nomeIgual": true,
+          "distanciasM": [75, 0, 445, 203, 249, 91]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Senglea Point",
+          "lat": 35.890799,
+          "lng": 14.513705,
+          "semelhanca": 0.56,
+          "sites": [],
+          "localidade": "Valletta",
+          "pais": "MT",
+          "categoria": "geographic_entities",
+          "id": "9115c605-a978-46b5-ab24-9937e66266c1",
+          "nomeIgual": false,
+          "distanciasM": [517, 445, 0, 262, 691, 505]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Senglea Suites",
+          "lat": 35.889481,
+          "lng": 14.516118,
+          "semelhanca": 0.54,
+          "sites": [
+            "https://www.booking.com/hotel/mt/senglea-suites.en-gb.html"
+          ],
+          "localidade": "Valletta",
+          "pais": "MT",
+          "categoria": "lodging",
+          "id": "628e0905-877a-4334-b95a-3a5af3732bfb",
+          "nomeIgual": false,
+          "distanciasM": [278, 203, 262, 0, 450, 247]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Parrocca Senglea",
+          "lat": 35.885868,
+          "lng": 14.518379,
+          "semelhanca": 0.54,
+          "sites": [
+            "http://www.sengleaparish.org/"
+          ],
+          "localidade": "Birgu",
+          "pais": "MT",
+          "categoria": "religious_organization",
+          "id": "776b6a2e-4099-450c-9d59-d5def9cddead",
+          "nomeIgual": false,
+          "distanciasM": [174, 249, 691, 450, 0, 222]
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Senglea Waterfront",
+          "lat": 35.887836,
+          "lng": 14.517953,
+          "semelhanca": 0.51,
+          "sites": [],
+          "localidade": "Birgu",
+          "pais": "MT",
+          "categoria": "sport_or_fitness_facility",
+          "id": "3ab13c6d-3fe7-491a-9058-3c6ab656ba47",
+          "nomeIgual": false,
+          "distanciasM": [94, 91, 505, 247, 222, 0]
+        }
+      ],
+      "posicaoConfirmada": true,
+      "posicaoSituacao": "confirmada",
+      "posicaoMotivos": [
+        "openstreetmap e wikipedia:en concordam, a 75 m"
       ]
     }
   ],

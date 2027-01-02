@@ -33,6 +33,7 @@ const ZONE_BY_COUNTRY: Record<string, string> = {
   PL: 'Europe/Warsaw',
   CZ: 'Europe/Prague',
   AT: 'Europe/Vienna',
+  SI: 'Europe/Ljubljana',
   ES: 'Europe/Madrid',
   BR: 'America/Sao_Paulo',
   PT: 'Europe/Lisbon',

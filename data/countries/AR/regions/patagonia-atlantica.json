@@ -11,8 +11,8 @@
    "localName": "Península Valdés",
    "regionId": "patagonia-atlantica",
    "city": "Puerto Pirámides",
-   "baseCity": "Puerto Madryn",
-   "isOutsideBaseCity": true,
+   "baseCity": "Puerto Pirámides",
+   "isOutsideBaseCity": false,
    "category": "park",
    "isUnesco": true,
    "lat": -42.537748,
@@ -91,7 +91,8 @@
     "https://es.wikipedia.org/wiki/Pen%C3%ADnsula_Vald%C3%A9s"
    ],
    "checkedAt": "2026-12-31",
-   "verification": "com_fonte"
+   "verification": "com_fonte",
+   "distanceFromBaseKm": 0
   },
   {
    "slug": "puerto-piramides",
@@ -99,8 +100,8 @@
    "localName": "Puerto Pirámides",
    "regionId": "patagonia-atlantica",
    "city": "Puerto Pirámides",
-   "baseCity": "Puerto Madryn",
-   "isOutsideBaseCity": true,
+   "baseCity": "Puerto Pirámides",
+   "isOutsideBaseCity": false,
    "category": "village",
    "isUnesco": false,
    "lat": -42.570156,
@@ -122,7 +123,7 @@
     "adventureAndSports": 1,
     "relaxAndSlow": 7,
     "nightlifeAndVibe": 0,
-    "iconicMustSee": 9,
+    "iconicMustSee": 8,
     "hiddenGem": 0
    },
    "seasonality": {
@@ -179,7 +180,13 @@
     "https://es.wikipedia.org/wiki/Puerto_Pir%C3%A1mides"
    ],
    "checkedAt": "2026-12-31",
-   "verification": "com_fonte"
+   "verification": "com_fonte",
+   "area": {
+    "tipo": "povoado",
+    "rua": "Saída dos barcos para ver baleias",
+    "fama": "12 idiomas na Wikipédia"
+   },
+   "distanceFromBaseKm": 0
   },
   {
    "slug": "playa-el-doradillo",
@@ -201,11 +208,11 @@
    "summary": "Praia onde se avista a baleia-franca-austral.",
    "practicalTips": "",
    "scores": {
-    "historyAndCulture": 8,
+    "historyAndCulture": 3,
     "museums": 0,
-    "panoramicsAndPhoto": 6,
-    "natureAndOutdoors": 2,
-    "architectureAndTowns": 4,
+    "panoramicsAndPhoto": 8,
+    "natureAndOutdoors": 9,
+    "architectureAndTowns": 1,
     "foodAndCoffee": 0,
     "adventureAndSports": 1,
     "relaxAndSlow": 3,
@@ -267,7 +274,8 @@
     "https://es.wikipedia.org/wiki/Playa_El_Doradillo"
    ],
    "checkedAt": "2026-12-31",
-   "verification": "com_fonte"
+   "verification": "com_fonte",
+   "distanceFromBaseKm": 0
   },
   {
    "slug": "ecocentro-puerto-madryn",
@@ -298,7 +306,7 @@
     "adventureAndSports": 1,
     "relaxAndSlow": 3,
     "nightlifeAndVibe": 0,
-    "iconicMustSee": 7,
+    "iconicMustSee": 5,
     "hiddenGem": 0
    },
    "seasonality": {
@@ -355,7 +363,8 @@
     "https://es.wikipedia.org/wiki/Ecocentro"
    ],
    "checkedAt": "2026-12-31",
-   "verification": "com_fonte"
+   "verification": "com_fonte",
+   "distanceFromBaseKm": 0
   },
   {
    "slug": "museo-provincial-de-ciencias-naturales-y-oceanografico",
@@ -443,7 +452,8 @@
     "https://es.wikipedia.org/wiki/Museo_provincial_del_Hombre_y_el_Mar"
    ],
    "checkedAt": "2026-12-31",
-   "verification": "com_fonte"
+   "verification": "com_fonte",
+   "distanceFromBaseKm": 0
   },
   {
    "slug": "museo-del-desembarco",
@@ -531,7 +541,8 @@
     "https://es.wikipedia.org/wiki/Museo_del_Desembarco"
    ],
    "checkedAt": "2026-12-31",
-   "verification": "com_fonte"
+   "verification": "com_fonte",
+   "distanceFromBaseKm": 0
   },
   {
    "slug": "punta-loma",
@@ -562,7 +573,7 @@
     "adventureAndSports": 4,
     "relaxAndSlow": 7,
     "nightlifeAndVibe": 0,
-    "iconicMustSee": 7,
+    "iconicMustSee": 6,
     "hiddenGem": 0
    },
    "seasonality": {
@@ -619,7 +630,8 @@
     "https://es.wikipedia.org/wiki/Punta_Loma"
    ],
    "checkedAt": "2026-12-31",
-   "verification": "com_fonte"
+   "verification": "com_fonte",
+   "distanceFromBaseKm": 0
   },
   {
    "slug": "muelle-luis-piedrabuena",
@@ -707,7 +719,8 @@
     "https://cholilaonline.ar/2022/01/el-muelle-comandante-luis-piedra-buena-cumplio-su-112-aniversario.html"
    ],
    "checkedAt": "2026-12-31",
-   "verification": "com_fonte"
+   "verification": "com_fonte",
+   "distanceFromBaseKm": 0
   },
   {
    "slug": "museu-paleontologico-egidio-feruglio",
@@ -715,7 +728,7 @@
    "localName": "Museo Paleontológico Egidio Feruglio",
    "regionId": "patagonia-atlantica",
    "city": "Trelew",
-   "baseCity": "Puerto Madryn",
+   "baseCity": "Gaiman",
    "isOutsideBaseCity": true,
    "category": "museum",
    "isUnesco": false,
@@ -738,7 +751,7 @@
     "adventureAndSports": 1,
     "relaxAndSlow": 3,
     "nightlifeAndVibe": 0,
-    "iconicMustSee": 9,
+    "iconicMustSee": 8,
     "hiddenGem": 0
    },
    "seasonality": {
@@ -795,7 +808,8 @@
     "https://es.wikipedia.org/wiki/Museo_paleontol%C3%B3gico_Egidio_Feruglio"
    ],
    "checkedAt": "2026-12-31",
-   "verification": "com_fonte"
+   "verification": "com_fonte",
+   "distanceFromBaseKm": 16
   },
   {
    "slug": "museo-regional-pueblo-de-luis",
@@ -803,7 +817,7 @@
    "localName": "Museo regional Pueblo de Luis",
    "regionId": "patagonia-atlantica",
    "city": "Trelew",
-   "baseCity": "Puerto Madryn",
+   "baseCity": "Gaiman",
    "isOutsideBaseCity": true,
    "category": "museum",
    "isUnesco": false,
@@ -883,7 +897,8 @@
     "https://es.wikipedia.org/wiki/Museo_regional_Pueblo_de_Luis"
    ],
    "checkedAt": "2026-12-31",
-   "verification": "com_fonte"
+   "verification": "com_fonte",
+   "distanceFromBaseKm": 16
   },
   {
    "slug": "museo-historico-regional-de-gaiman",
@@ -891,8 +906,8 @@
    "localName": "Museo histórico regional de Gaiman",
    "regionId": "patagonia-atlantica",
    "city": "Gaiman",
-   "baseCity": "Puerto Madryn",
-   "isOutsideBaseCity": true,
+   "baseCity": "Gaiman",
+   "isOutsideBaseCity": false,
    "category": "museum",
    "isUnesco": false,
    "lat": -43.288611,
@@ -971,7 +986,8 @@
     "https://es.wikipedia.org/wiki/Museo_hist%C3%B3rico_regional_de_Gaiman"
    ],
    "checkedAt": "2026-12-31",
-   "verification": "com_fonte"
+   "verification": "com_fonte",
+   "distanceFromBaseKm": 0
   },
   {
    "slug": "gaiman",
@@ -979,8 +995,8 @@
    "localName": "Gaiman",
    "regionId": "patagonia-atlantica",
    "city": "Gaiman",
-   "baseCity": "Puerto Madryn",
-   "isOutsideBaseCity": true,
+   "baseCity": "Gaiman",
+   "isOutsideBaseCity": false,
    "category": "village",
    "isUnesco": false,
    "lat": -43.288597,
@@ -1002,7 +1018,7 @@
     "adventureAndSports": 1,
     "relaxAndSlow": 7,
     "nightlifeAndVibe": 0,
-    "iconicMustSee": 7,
+    "iconicMustSee": 6,
     "hiddenGem": 0
    },
    "seasonality": {
@@ -1059,7 +1075,14 @@
     "https://es.wikipedia.org/wiki/Gaiman"
    ],
    "checkedAt": "2026-12-31",
-   "verification": "com_fonte"
+   "verification": "com_fonte",
+   "area": {
+    "tipo": "povoado",
+    "rua": "Colônia galesa de 1865, com os costumes mantidos",
+    "historia": "Colônia galesa de 1865",
+    "fama": "20 idiomas na Wikipédia"
+   },
+   "distanceFromBaseKm": 0
   },
   {
    "slug": "tunel-de-gaiman-patagonia",
@@ -1067,8 +1090,8 @@
    "localName": "Túnel de Gaiman",
    "regionId": "patagonia-atlantica",
    "city": "Gaiman",
-   "baseCity": "Puerto Madryn",
-   "isOutsideBaseCity": true,
+   "baseCity": "Gaiman",
+   "isOutsideBaseCity": false,
    "category": "attraction",
    "isUnesco": false,
    "lat": -43.287222,
@@ -1147,7 +1170,8 @@
     "https://es.wikipedia.org/wiki/T%C3%BAnel_de_Gaiman"
    ],
    "checkedAt": "2026-12-31",
-   "verification": "com_fonte"
+   "verification": "com_fonte",
+   "distanceFromBaseKm": 0
   },
   {
    "slug": "isla-de-los-pajaros",
@@ -1155,8 +1179,8 @@
    "localName": "Isla de los Pájaros",
    "regionId": "patagonia-atlantica",
    "city": "Puerto Pirámides",
-   "baseCity": "Puerto Madryn",
-   "isOutsideBaseCity": true,
+   "baseCity": "Puerto Pirámides",
+   "isOutsideBaseCity": false,
    "category": "park",
    "isUnesco": false,
    "lat": -42.420358,
@@ -1235,7 +1259,9 @@
     "https://es.wikipedia.org/wiki/Isla_de_los_P%C3%A1jaros_(Chubut)"
    ],
    "checkedAt": "2026-12-31",
-   "verification": "com_fonte"
+   "verification": "com_fonte",
+   "porqueEntra": "Colônia de muitas espécies de aves",
+   "distanceFromBaseKm": 0
   },
   {
    "slug": "caleta-valdes",
@@ -1243,8 +1269,8 @@
    "localName": "Caleta Valdes",
    "regionId": "patagonia-atlantica",
    "city": "Puerto Pirámides",
-   "baseCity": "Puerto Madryn",
-   "isOutsideBaseCity": true,
+   "baseCity": "Puerto Pirámides",
+   "isOutsideBaseCity": false,
    "category": "attraction",
    "isUnesco": false,
    "lat": -42.768166,
@@ -1257,11 +1283,11 @@
    "summary": "Albufera de 35 km, com elefantes-marinhos.",
    "practicalTips": "",
    "scores": {
-    "historyAndCulture": 8,
+    "historyAndCulture": 3,
     "museums": 0,
-    "panoramicsAndPhoto": 6,
-    "natureAndOutdoors": 2,
-    "architectureAndTowns": 4,
+    "panoramicsAndPhoto": 8,
+    "natureAndOutdoors": 9,
+    "architectureAndTowns": 1,
     "foodAndCoffee": 0,
     "adventureAndSports": 1,
     "relaxAndSlow": 3,
@@ -1323,7 +1349,8 @@
     "https://es.wikipedia.org/wiki/Caleta_Vald%C3%A9s"
    ],
    "checkedAt": "2026-12-31",
-   "verification": "com_fonte"
+   "verification": "com_fonte",
+   "distanceFromBaseKm": 0
   },
   {
    "slug": "balneario-las-grutas",
@@ -1331,8 +1358,8 @@
    "localName": "Balneario las Grutas",
    "regionId": "patagonia-atlantica",
    "city": "Las Grutas",
-   "baseCity": "Puerto Madryn",
-   "isOutsideBaseCity": true,
+   "baseCity": "Las Grutas",
+   "isOutsideBaseCity": false,
    "category": "village",
    "isUnesco": false,
    "lat": -40.806643,
@@ -1354,7 +1381,7 @@
     "adventureAndSports": 1,
     "relaxAndSlow": 7,
     "nightlifeAndVibe": 0,
-    "iconicMustSee": 7,
+    "iconicMustSee": 5,
     "hiddenGem": 0
    },
    "seasonality": {
@@ -1411,7 +1438,13 @@
     "https://es.wikipedia.org/wiki/Las_Grutas_(balneario)"
    ],
    "checkedAt": "2026-12-31",
-   "verification": "com_fonte"
+   "verification": "com_fonte",
+   "area": {
+    "tipo": "povoado",
+    "rua": "Praia com cavidades abertas pelo mar nas falésias",
+    "fama": "Tida como a praia mais famosa da Patagônia"
+   },
+   "distanceFromBaseKm": 0
   },
   {
    "slug": "piedras-coloradas",
@@ -1419,8 +1452,8 @@
    "localName": "Piedras Coloradas",
    "regionId": "patagonia-atlantica",
    "city": "Las Grutas",
-   "baseCity": "Puerto Madryn",
-   "isOutsideBaseCity": true,
+   "baseCity": "Las Grutas",
+   "isOutsideBaseCity": false,
    "category": "attraction",
    "isUnesco": false,
    "lat": -40.840517,
@@ -1499,16 +1532,17 @@
     "https://rionegro.gov.ar/articulo/52465/vacacionas-en-las-grutas-no-te-pierdas-estas-increibles-playas"
    ],
    "checkedAt": "2026-12-31",
-   "verification": "com_fonte"
+   "verification": "com_fonte",
+   "distanceFromBaseKm": 0
   },
   {
    "slug": "salinas-grandes-2",
    "name": "Salinas do Gualicho",
    "localName": "Salinas Grandes",
    "regionId": "patagonia-atlantica",
-   "city": "Las Grutas",
-   "baseCity": "Puerto Madryn",
-   "isOutsideBaseCity": true,
+   "city": "Puerto Pirámides",
+   "baseCity": "Puerto Pirámides",
+   "isOutsideBaseCity": false,
    "category": "attraction",
    "isUnesco": false,
    "lat": -42.636667,
@@ -1521,11 +1555,11 @@
    "summary": "Ficam no centro-sul da península Valdés. Grande depressão circular formada por afundamentos.",
    "practicalTips": "",
    "scores": {
-    "historyAndCulture": 8,
+    "historyAndCulture": 3,
     "museums": 0,
-    "panoramicsAndPhoto": 6,
-    "natureAndOutdoors": 2,
-    "architectureAndTowns": 4,
+    "panoramicsAndPhoto": 8,
+    "natureAndOutdoors": 9,
+    "architectureAndTowns": 1,
     "foodAndCoffee": 0,
     "adventureAndSports": 1,
     "relaxAndSlow": 3,
@@ -1587,7 +1621,8 @@
     "https://es.wikipedia.org/wiki/Salinas_Grandes_(Chubut)"
    ],
    "checkedAt": "2026-12-31",
-   "verification": "com_fonte"
+   "verification": "com_fonte",
+   "distanceFromBaseKm": 0
   }
  ]
 }

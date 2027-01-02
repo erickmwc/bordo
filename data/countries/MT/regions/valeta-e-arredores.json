@@ -92,7 +92,13 @@
         "https://en.wikivoyage.org/wiki/Valletta"
       ],
       "checkedAt": "2026-12-30",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "area": {
+        "tipo": "povoado",
+        "rua": "Centro barroco, Patrimônio Mundial",
+        "historia": "Erguida pelos Cavaleiros de São João",
+        "fama": "Patrimônio Mundial"
+      }
     },
     {
       "slug": "co-catedral-de-sao-joao",
@@ -975,7 +981,13 @@
         "https://en.wikivoyage.org/wiki/Three_Cities"
       ],
       "checkedAt": "2026-12-30",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "area": {
+        "tipo": "povoado",
+        "rua": "Primeira base dos Cavaleiros",
+        "historia": "Primeira base dos Cavaleiros em Malta",
+        "fama": "45 idiomas na Wikipédia"
+      }
     },
     {
       "slug": "forte-de-santo-angelo",
@@ -1155,7 +1167,12 @@
         "https://en.wikivoyage.org/wiki/Three_Cities"
       ],
       "checkedAt": "2026-12-30",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "area": {
+        "tipo": "povoado",
+        "rua": "Cidade murada estreita, com vista para Valeta",
+        "fama": "35 idiomas na Wikipédia"
+      }
     },
     {
       "slug": "museu-maritimo",
@@ -1421,96 +1438,6 @@
         "https://www.visitmalta.com/en/a/info/tarxientemples/",
         "https://en.wikipedia.org/wiki/Tarxien_Temples",
         "https://en.wikivoyage.org/wiki/Malta"
-      ],
-      "checkedAt": "2026-12-30",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "sliema",
-      "name": "Sliema",
-      "localName": "Sliema",
-      "regionId": "valeta-e-arredores",
-      "city": "Sliema",
-      "baseCity": "Valletta",
-      "isOutsideBaseCity": false,
-      "category": "village",
-      "isUnesco": false,
-      "lat": 35.912222,
-      "lng": 14.504167,
-      "address": "",
-      "wikipediaTitle": "Sliema",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "Sliema Malta",
-      "gem": null,
-      "summary": "Bairro à beira-mar em frente a Valeta, com orla, lojas e muita hospedagem.",
-      "practicalTips": "",
-      "scores": {
-        "historyAndCulture": 4,
-        "museums": 0,
-        "panoramicsAndPhoto": 7,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
-        "foodAndCoffee": 5,
-        "adventureAndSports": 2,
-        "relaxAndSlow": 8,
-        "nightlifeAndVibe": 5,
-        "iconicMustSee": 5,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          5,
-          6,
-          9,
-          10
-        ],
-        "okMonths": [
-          3,
-          4,
-          7,
-          8,
-          11
-        ],
-        "avoidMonths": [
-          12,
-          1,
-          2
-        ],
-        "indoor": false,
-        "weatherSensitivity": "high",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 7,
-        "couple": 8,
-        "familyKids": 6,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 2,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 120,
-        "tripBlock": "medium",
-        "bestTimeOfDay": [
-          "afternoon"
-        ],
-        "crowdingLevel": "medium",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://www.visitmalta.com/en/a/info/tassliema/",
-        "https://en.wikipedia.org/wiki/Sliema",
-        "https://en.wikivoyage.org/wiki/Sliema"
       ],
       "checkedAt": "2026-12-30",
       "verification": "com_fonte"

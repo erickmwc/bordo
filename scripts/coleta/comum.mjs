@@ -53,7 +53,12 @@ export function lerJson(arquivo) {
   }
 }
 
-/** Grava por inteiro ou nada. Listas de números ficam numa linha só, para o arquivo ser legível. */
+export const juntarNumeros = (texto) =>
+  texto.replace(
+    /\[\s+(-?[\d.]+(?:,\s+-?[\d.]+)*)\s+\]/g,
+    (_, numeros) => `[${numeros.replace(/\s+/g, ' ')}]`,
+  );
+
 /** Como `gravarJson`, com um lugar por linha: arquivo menor, e um `grep` pelo slug traz o lugar todo. */
 export function gravarLista(arquivo, { lugares, ...resto }) {
   const linhas = lugares.map((l) => `    ${JSON.stringify(l)}`).join(',\n');
@@ -63,14 +68,28 @@ export function gravarLista(arquivo, { lugares, ...resto }) {
   fs.renameSync(`${arquivo}.novo`, arquivo);
 }
 
+/** Grava por inteiro ou nada. Listas de números ficam numa linha só, para o arquivo ser legível. */
 export function gravarJson(arquivo, dados) {
-  const texto = JSON.stringify(dados, null, 2).replace(
-    /\[\s+(-?[\d.]+(?:,\s+-?[\d.]+)*)\s+\]/g,
-    (_, numeros) => `[${numeros.replace(/\s+/g, ' ')}]`,
-  );
+  const texto = juntarNumeros(JSON.stringify(dados, null, 2));
   fs.mkdirSync(path.dirname(arquivo), { recursive: true });
   fs.writeFileSync(`${arquivo}.novo`, `${texto}\n`, 'utf8');
   fs.renameSync(`${arquivo}.novo`, arquivo);
+}
+
+/** Os lugares do guia que já existe em `data/countries/<CC>`, sem repetir `slug`. */
+export function lugaresDoGuia(pais) {
+  const pasta = path.join(ROOT, 'data/countries', pais);
+  const regioes = path.join(pasta, 'regions');
+  const arquivos = [
+    path.join(pasta, 'full.json'),
+    ...(fs.existsSync(regioes)
+      ? fs.readdirSync(regioes).map((nome) => path.join(regioes, nome))
+      : []),
+  ].filter((arquivo) => arquivo.endsWith('.json') && fs.existsSync(arquivo));
+  const porSlug = new Map(
+    arquivos.flatMap((arquivo) => (lerJson(arquivo).places ?? []).map((l) => [l.slug, l])),
+  );
+  return [...porSlug.values()];
 }
 
 /** A lista escolhida; antes de ela existir, a que `coleta:descobrir` montou. */

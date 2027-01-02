@@ -19,8 +19,11 @@
   --color-terracotta: #d9643a;
   --color-terracotta-hover: #c1542d;
   --color-terracotta-fg: #fffdf8;
+  /* Para texto pequeno: o terracota dos botões não tem contraste AA sobre o papel */
+  --color-terracotta-ink: #a8421f;
   --color-seagreen: #2a9d8f;
   --color-seagreen-soft: #e0f2ef;
+  --color-seagreen-ink: #1c6f65;
   --color-amber: #e0a100;
   --color-amber-soft: #fdf4d7;
   --color-danger: #c2412d;
@@ -61,8 +64,10 @@
   --color-terracotta: #e6744c;
   --color-terracotta-hover: #ef835d;
   --color-terracotta-fg: #10242b;
+  --color-terracotta-ink: #f39a78;
   --color-seagreen: #3bb8a8;
   --color-seagreen-soft: #143f40;
+  --color-seagreen-ink: #5ccfc0;
   --color-amber: #f0b429;
   --color-amber-soft: #3a3118;
   --color-danger: #e25d49;

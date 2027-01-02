@@ -117,5 +117,6 @@ bordo recuperar
 ## Para quem mexe no código
 
 - `compose.yml`: programas e versões. `caddy/`: entrega. `tarefas/`: publicação e cópia. `bordo`: comandos.
+- `surpresas/`: serviço das viagens surpresa, o único que aceita gravação pela internet. Os dados ficam em `/srv/bordo/privado/surpresas` e entram na cópia do OneDrive. O destino fica escondido de quem viaja, não de quem administra o servidor: quem entra nele consegue ler o banco.
 - Nada de chaves aqui: elas ficam em `/srv/bordo/segredos`, só no servidor.
 - Testes: `pnpm test:servidor` (rápidos), `servidor/testes/integracao.sh` e `servidor/testes/atualizacao.sh` (precisam do Docker). O GitHub roda todos antes de avançar a `publicado`.

@@ -1,0 +1,215 @@
+/* Viagem surpresa: papel, lacre, carimbo e raspadinha. O resto vem do tema do Bordo. */
+
+.surprise-stamp {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0.28em 0.7em;
+  border: 2px solid currentColor;
+  border-radius: 6px;
+  outline: 1px solid currentColor;
+  outline-offset: 2px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  opacity: 0.88;
+  transform: rotate(var(--tilt, -7deg));
+}
+
+.surprise-ticket-notch::before,
+.surprise-ticket-notch::after {
+  content: '';
+  position: absolute;
+  top: -11px;
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--color-line);
+  border-radius: 50%;
+  background: var(--color-paper);
+}
+.surprise-ticket-notch::before {
+  left: -12px;
+}
+.surprise-ticket-notch::after {
+  right: -12px;
+}
+
+.surprise-redacted {
+  display: inline-block;
+  height: 0.8em;
+  border-radius: 3px;
+  background: repeating-linear-gradient(
+    -45deg,
+    var(--color-ink) 0 9px,
+    color-mix(in srgb, var(--color-ink) 86%, var(--color-surface)) 9px 12px
+  );
+}
+
+.surprise-envelope {
+  position: relative;
+  border-radius: 10px;
+  background: linear-gradient(160deg, #e9d3a8, #d9bd88);
+  box-shadow: 0 24px 50px -18px rgba(0, 0, 0, 0.55);
+}
+.surprise-envelope-flap {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 62%;
+  background: linear-gradient(180deg, #e3c994, #cfae74);
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
+  transform-origin: top;
+  border-radius: 10px 10px 0 0;
+}
+
+/* Fundo da revelação: escuro nos dois temas, para a atenção ficar no envelope */
+.surprise-stage {
+  color: #f6f1e7;
+  background: radial-gradient(120% 90% at 50% 20%, #24505d 0%, #12323c 55%, #0b222a 100%);
+}
+
+.surprise-flap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0.86em;
+  height: 1.32em;
+  border-radius: 4px;
+  color: #fdf4d7;
+  background: linear-gradient(180deg, #2c3438 0 49%, #15191b 50% 52%, #242b2e 53%);
+  font-variant-numeric: tabular-nums;
+}
+
+.surprise-receipt {
+  background: #fffef9;
+  color: #2b2b2b;
+  font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+  -webkit-mask:
+    linear-gradient(#000 0 0) top / 100% calc(100% - 7px) no-repeat,
+    conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) bottom / 14px 7px
+      repeat-x;
+  mask:
+    linear-gradient(#000 0 0) top / 100% calc(100% - 7px) no-repeat,
+    conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) bottom / 14px 7px
+      repeat-x;
+}
+
+.surprise-punch {
+  width: 1.9rem;
+  height: 1.9rem;
+  border: 2px solid var(--color-line-strong);
+  border-radius: 50%;
+  background: var(--color-surface-elevated);
+  transition: background-color 0.15s;
+}
+.surprise-punch[data-on='true'] {
+  border-color: var(--color-terracotta);
+  background: radial-gradient(circle, var(--color-paper) 0 24%, var(--color-terracotta) 27%);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .surprise-stamp-falls {
+    animation: surprise-stamp-falls 0.55s 0.3s cubic-bezier(0.3, 1.4, 0.5, 1) backwards;
+  }
+  .surprise-holding {
+    animation: surprise-sway 5s ease-in-out infinite;
+  }
+  .surprise-seal-breaks-left {
+    animation: surprise-seal-left 0.85s ease-in forwards;
+  }
+  .surprise-seal-breaks-right {
+    animation: surprise-seal-right 0.85s ease-in forwards;
+  }
+  .surprise-flap-opens {
+    animation: surprise-flap-opens 0.6s 0.35s ease-in forwards;
+  }
+  .surprise-rises {
+    animation: surprise-rises 0.6s cubic-bezier(0.2, 0.9, 0.3, 1) backwards;
+  }
+  .surprise-flap-turns {
+    animation: surprise-flap-turns 0.09s linear infinite;
+  }
+  .surprise-posted {
+    animation: surprise-posted 1.3s ease-in forwards;
+  }
+  .surprise-prints {
+    animation: surprise-prints 1.8s steps(16) backwards;
+  }
+  .surprise-sticker-new {
+    animation: surprise-stamp-falls 0.5s backwards;
+  }
+  .surprise-confetti {
+    animation: surprise-confetti var(--time) var(--delay) ease-in forwards;
+  }
+}
+
+@keyframes surprise-stamp-falls {
+  from {
+    opacity: 0;
+    transform: scale(2.4) rotate(calc(var(--tilt, 0deg) + 12deg));
+  }
+}
+@keyframes surprise-sway {
+  50% {
+    transform: translateY(-4px) rotate(3deg);
+  }
+}
+@keyframes surprise-seal-left {
+  to {
+    opacity: 0;
+    transform: translate(-46px, 90px) rotate(-38deg);
+  }
+}
+@keyframes surprise-seal-right {
+  to {
+    opacity: 0;
+    transform: translate(46px, 96px) rotate(34deg);
+  }
+}
+@keyframes surprise-flap-opens {
+  to {
+    transform: rotateX(180deg);
+    opacity: 0.25;
+  }
+}
+@keyframes surprise-rises {
+  from {
+    opacity: 0;
+    transform: translateY(26px);
+  }
+}
+@keyframes surprise-flap-turns {
+  50% {
+    transform: scaleY(0.25);
+    filter: brightness(1.5);
+  }
+}
+@keyframes surprise-posted {
+  25% {
+    transform: translateY(-14px) scale(1.04);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(150px) scale(0.35) rotate(9deg);
+  }
+}
+@keyframes surprise-prints {
+  from {
+    clip-path: inset(0 0 100% 0);
+  }
+  to {
+    clip-path: inset(0);
+  }
+}
+@keyframes surprise-confetti {
+  from {
+    transform: translateY(-12vh) rotate(0);
+    opacity: 1;
+  }
+  to {
+    transform: translateY(112vh) rotate(var(--spin));
+    opacity: 0.9;
+  }
+}

@@ -60,6 +60,7 @@ A estimativa das fotos vem de só 4 imagens medidas (média de 274 KB): a Wikime
 | Fotos | ✅ | só o endereço, o autor e a licença | ✅ |
 | Mapas offline | ✅ gera e entrega | só na reserva | não (são refeitos todo mês) |
 | Viagens sincronizadas (etapa 5, opcional) | ✅ | nunca | ✅ |
+| Viagens surpresa (destino, pistas, caixinha e fotos) | ✅ | nunca | ✅ |
 | Senhas e chaves | ✅ | **nunca** (repositório público) | ✅ |
 
 **Por que o código não sai do GitHub:** sem ele, o Claude só conseguiria editar com uma porta de escrita aberta na sua casa, e ninguém testaria as mudanças antes de irem ao ar. Mas o site não depende dele para funcionar: com o GitHub fora do ar, só as atualizações param.
@@ -167,6 +168,7 @@ A etapa 5 exige um cuidado: hoje a configuração do PocketBase deixa **qualquer
 | Cloudflare pode limitar contas grátis com muita imagem ou arquivo grande | Uso pessoal deve ficar longe disso. Se o app crescer, mapas vão para o Cloudflare R2, já previsto no roadmap |
 | Internet de casa lenta para enviar mapas | Um mapa de cidade tem até 13 MB, e o app o guarda depois de baixar |
 | Servidor queima ou é roubado | Recriar o container e restaurar do OneDrive. As viagens continuam nos aparelhos |
+| Viagem surpresa parada se a internet de casa cair | O app mostra a última tela vista. Depois da revelação, o roteiro já está no celular dos dois |
 | Direitos das fotos | Autor e licença continuam visíveis; capas protegidas não são copiadas |
 
 ## 9. Decisões
