@@ -1,0 +1,3679 @@
+{
+  "pais": "SI",
+  "regiao": "carste-litoral",
+  "conferidoEm": "2026-12-29",
+  "lugares": [
+    {
+      "slug": "postojna-caverna",
+      "selo": "conferido",
+      "campos": {
+        "funcionando": {
+          "resultado": "ok",
+          "nota": "Aberta todos os dias, inclusive feriados; notícias de dezembro de 2026 mostram a caverna funcionando."
+        },
+        "precoAdulto": {
+          "resultado": "ok",
+          "nota": "A página do ingresso confirma: \"Adults 34,90 €\". Estudante de 16 a 25 anos paga 27,80; criança de 6 a 15, 20,70."
+        },
+        "endereco": {
+          "resultado": "ok"
+        },
+        "horario": {
+          "resultado": "corrigido",
+          "valor": "Novembro a março, todos os dias, 10h às 15h; abril e outubro, todos os dias, 10h às 16h; maio, junho e setembro, todos os dias, 9h às 17h; julho e agosto, todos os dias, 9h às 18h",
+          "trecho": "09:00 10:00 10:30 11:00 12:00 13:00 14:00 15:00 15:30 16:00 17:00 18:00 January February March April May June July August September October November December",
+          "url": "https://www.postojnska-jama.eu/en/information/tour-timetables/",
+          "nota": "São a primeira e a última saída da visita guiada. A tabela do site marca os horários com cores e sinais, lidos no código da página.",
+          "consultadoEm": "2026-12-29"
+        },
+        "acesso": {
+          "resultado": "corrigido",
+          "valor": "Visita guiada de cerca de 90 minutos, com 5 km de percurso, sendo 3,7 km de trem; faz entre 8 e 10 °C, leve agasalho.",
+          "trecho": "The guided tour lasts approximately 90 minutes and covers 5 kilometres of the cave, including 3.7 kilometres by the iconic cave train. As the temperature inside the cave remains between 8 and 10°C",
+          "url": "https://postojnsko.si/en/poi/postojna-cave",
+          "consultadoEm": "2026-12-29"
+        }
+      },
+      "editorial": {
+        "lidos": 5,
+        "comMudanca": [
+          {
+            "campo": "historia",
+            "i": 0,
+            "resultado": "corrigido",
+            "texto": "As partes mais bonitas foram descobertas por acaso em 1818 por Luka Čeč, que cuidava da iluminação; a entrada já era conhecida havia séculos.",
+            "trecho": "In 1818, when the cave was being prepared for a visit by Francis I, the first Emperor of Austrian Empire, a new area of the cave was discovered accidentally by Luka Čeč, a local man in charge of lighting lamps in the cave.",
+            "url": "https://en.wikipedia.org/wiki/Postojna_Cave",
+            "nota": "A caverna não foi descoberta em 1818, só a parte nova. O site oficial diz que antes disso se visitavam 300 metros.",
+            "consultadoEm": "2026-12-29"
+          }
+        ]
+      },
+      "notas": [
+        "De novembro a março há só três saídas por dia: 10h, 12h e 15h. Chegue 30 minutos antes.",
+        "De 25 a 30 de dezembro de 2026 há o Presépio Vivo, com ingresso próprio, a partir de 45 euros.",
+        "Caverna mais Castelo de Predjama custam 49,90 euros juntos."
+      ]
+    },
+    {
+      "slug": "postojna-castelo-predjama",
+      "selo": "conferido",
+      "campos": {
+        "funcionando": {
+          "resultado": "corrigido",
+          "valor": "sim",
+          "trecho": "We are open every day, even during holidays and in bad weather.",
+          "url": "https://www.postojnska-jama.eu/en/predjama-castle/",
+          "nota": "Busca feita: nenhuma notícia de fechamento ou obra.",
+          "consultadoEm": "2026-12-29"
+        },
+        "horario": {
+          "resultado": "corrigido",
+          "valor": "Novembro a março, todos os dias, 10h às 16h; abril e outubro, todos os dias, 10h às 17h; maio, junho e setembro, todos os dias, 9h às 18h; julho e agosto, todos os dias, 9h às 19h",
+          "trecho": "Predjama Castle Opening Times 09:00 10:00 11:00 12:00 ... 15:00 16:00 17:00 18:00 19:00 January February March April* May June July August September October November December",
+          "url": "https://www.postojnska-jama.eu/en/information/tour-timetables/",
+          "nota": "A tabela do site marca os horários com cores e sinais, lidos no código da página. Abril tem um asterisco sem explicação.",
+          "consultadoEm": "2026-12-29"
+        },
+        "precoAdulto": {
+          "resultado": "corrigido",
+          "valor": "24",
+          "trecho": "24,00 EUR odrasli",
+          "url": "https://tickets.postojnska-jama.eu/si/burg-predjama/dogodki-3.html",
+          "consultadoEm": "2026-12-29"
+        }
+      },
+      "editorial": {
+        "lidos": 6,
+        "comMudanca": [
+          {
+            "campo": "historia",
+            "i": 0,
+            "resultado": "corrigido",
+            "texto": "A primeira menção escrita é de 1274; o castelo original, gótico, foi obra do Patriarca de Aquileia.",
+            "trecho": "The castle was first mentioned in 1274 with the German name Luegg, when the Patriarch of Aquileia built the castle in Gothic style.",
+            "url": "https://en.wikipedia.org/wiki/Predjama_Castle",
+            "nota": "Ajuste: o site oficial fala em mais de 800 anos, então 1274 é a data da menção, não da obra.",
+            "consultadoEm": "2026-12-29"
+          }
+        ]
+      },
+      "notas": [
+        "A última entrada é 30 minutos antes de fechar.",
+        "O castelo fica na aldeia de Predjama; a Jamska cesta 30, em Postojna, é o escritório da empresa.",
+        "A história do cerco a Erasmo, no século 15, mistura fato e lenda."
+      ]
+    },
+    {
+      "slug": "postojna-gruta-predjama",
+      "selo": "conferido",
+      "campos": {
+        "funcionando": {
+          "resultado": "ok",
+          "nota": "A tabela oficial de visitas também vai de maio a setembro; a loja de ingressos fala em junho a setembro."
+        },
+        "acesso": {
+          "resultado": "ok"
+        },
+        "horario": {
+          "resultado": "corrigido",
+          "valor": "Maio, junho e setembro, todos os dias, 11h; julho e agosto, todos os dias, 11h às 16h; outubro a abril, fechado",
+          "trecho": "Cave under Predjama Castle Tour Times by prior arrangement 11:00 12:00 13:00 14:00 15:00 16:00 17:00 May June July August September*",
+          "url": "https://www.postojnska-jama.eu/en/information/tour-timetables/",
+          "nota": "Em julho e agosto as saídas são às 11h, 13h e 16h. A tabela do site marca os horários com cores e sinais, lidos no código da página.",
+          "consultadoEm": "2026-12-29"
+        },
+        "precoAdulto": {
+          "resultado": "corrigido",
+          "valor": "24",
+          "trecho": "Cave under Predjama Castle Details 24,00 €",
+          "url": "https://www.postojnska-jama.eu/en/tickets/",
+          "consultadoEm": "2026-12-29"
+        }
+      },
+      "editorial": {
+        "lidos": 6,
+        "comMudanca": [
+          {
+            "campo": "historia",
+            "i": 0,
+            "resultado": "corrigido",
+            "texto": "Achados mostram que a gruta foi habitada desde a Idade da Pedra; há assinaturas do século 16.",
+            "trecho": "the cave was inhabited by humans in as early as the Stone Age. Remains from the Roman times were found in the entrance section to the cave called the Stables, whereas the Cave of Names boasts signatures dating back to the 16th century.",
+            "url": "https://www.postojnska-jama.eu/en/attractions-in-the-park/cave-under-predjama-castle/",
+            "nota": "Texto certo; trecho trocado por um que prova a frase inteira.",
+            "consultadoEm": "2026-12-29"
+          },
+          {
+            "campo": "porQueImporta",
+            "i": 0,
+            "resultado": "corrigido",
+            "texto": "É a segunda gruta turística mais longa da Eslovênia, com 14 km conhecidos em quatro andares.",
+            "trecho": "is the second longest Slovenian show cave spreading over four floors, which are all interconnected except for Erazem's Hole and Erazem's Passage on the top floor. The total length of all the cave parts discovered so far is 14 kilometres.",
+            "url": "https://www.postojnska-jama.eu/en/attractions-in-the-park/cave-under-predjama-castle/",
+            "nota": "\"Longest\" é mais longa, não maior.",
+            "consultadoEm": "2026-12-29"
+          }
+        ]
+      },
+      "notas": [
+        "Em setembro a visita diária é às 11h; até o dia 25, nos fins de semana e feriados, também às 13h e às 16h.",
+        "Fecha no inverno por causa dos morcegos que hibernam ali.",
+        "A posição bate com a do turismo oficial. O ingresso é separado do castelo: são duas visitas diferentes."
+      ]
+    },
+    {
+      "slug": "postojna-pivka-preta",
+      "selo": "com_fonte",
+      "campos": {
+        "reserva": {
+          "resultado": "ok",
+          "nota": "O horário é só por combinação."
+        },
+        "acesso": {
+          "resultado": "ok"
+        },
+        "funcionando": {
+          "resultado": "corrigido",
+          "valor": "temporada",
+          "trecho": "Pivka and Black Caves Tour Times by prior arrangement 09:00 17:00 May June July August September",
+          "url": "https://www.postojnska-jama.eu/en/information/tour-timetables/",
+          "nota": "A tabela oficial só marca maio a setembro, sempre por combinação.",
+          "consultadoEm": "2026-12-29"
+        }
+      },
+      "editorial": {
+        "lidos": 4,
+        "comMudanca": []
+      },
+      "notas": [
+        "O site showcaves.com diz que as visitas comuns pararam em 2024 e que ficou só a caminhada pelas três cavernas; o site oficial ainda oferece a visita. Confirme antes pelo telefone +386 5 7000 100.",
+        "A caminhada pelas três cavernas, em julho e agosto, sai todo dia às 14h30 e custa 92,50 euros.",
+        "A entrada é pelo camping Pivka jama; a visita dura 1h30."
+      ],
+      "porQueEntra": "Duas grutas do mesmo sistema de Postojna, visitadas a pé, com o rio Pivka correndo lá dentro."
+    },
+    {
+      "slug": "postojna-expo-vivarium",
+      "selo": "conferido",
+      "campos": {
+        "funcionando": {
+          "resultado": "ok"
+        },
+        "acesso": {
+          "resultado": "ok"
+        },
+        "horario": {
+          "resultado": "corrigido",
+          "valor": "Novembro a março, todos os dias, 10h às 15h; abril e outubro, todos os dias, 10h às 16h; maio, junho e setembro, todos os dias, 9h às 17h; julho e agosto, todos os dias, 9h às 18h",
+          "trecho": "EXPO Cave Karst Exhibition Opening Times 09:00 10:00 10:30 11:00 12:30 ... 15:00 15:30 16:00 17:00 18:00 January February March April* May June July August September October November December",
+          "url": "https://www.postojnska-jama.eu/en/information/tour-timetables/",
+          "nota": "Vale para a Expo; a tabela do Vivarium mostra os mesmos limites. A tabela do site marca os horários com cores e sinais, lidos no código da página.",
+          "consultadoEm": "2026-12-29"
+        },
+        "precoAdulto": {
+          "resultado": "corrigido",
+          "valor": "12,80",
+          "trecho": "Expo Cave Karst Details 12,80 €",
+          "url": "https://www.postojnska-jama.eu/en/tickets/",
+          "nota": "O Vivarium é outro ingresso, também de 12,80 euros.",
+          "consultadoEm": "2026-12-29"
+        }
+      },
+      "editorial": {
+        "lidos": 6,
+        "comMudanca": []
+      },
+      "notas": [
+        "São dois ingressos: 12,80 euros a Expo e 12,80 euros o Vivarium, vendidos na bilheteria. O pacote com a caverna custa 44,40 euros.",
+        "O Vivarium fica junto à entrada da caverna; a Expo é um prédio próximo."
+      ]
+    },
+    {
+      "slug": "postojna-museu-carste",
+      "selo": "conferido",
+      "campos": {
+        "endereco": {
+          "resultado": "ok",
+          "nota": "O número 3 é o que mais fontes trazem, inclusive o turismo de Postojna; o Zeleni kras escreve 5."
+        },
+        "acesso": {
+          "resultado": "ok"
+        },
+        "funcionando": {
+          "resultado": "corrigido",
+          "valor": "sim",
+          "trecho": "Throughout December, the museum will remain open from Tuesday to Sunday, from 10 am to 5 pm, and will be closed on Mondays.",
+          "url": "https://notranjski-muzej.si/Home?lang=en",
+          "consultadoEm": "2026-12-29"
+        },
+        "horario": {
+          "resultado": "corrigido",
+          "valor": "Junho a agosto, terça a domingo, 10h às 18h; setembro a maio, terça a domingo, 10h às 17h; fechado às segundas",
+          "trecho": "LETNI URNIK (junij - avgust): torek - nedelja: 10:00-18:00; ponedeljek zaprto ZIMSKI URNIK (september - maj): torek - nedelja: 10:00-17:00; ponedeljek zaprto",
+          "url": "https://www.notranjski-muzej.si/objava/691366",
+          "consultadoEm": "2026-12-29"
+        },
+        "precoAdulto": {
+          "resultado": "corrigido",
+          "valor": "8",
+          "trecho": "Vstopnica odrasli 8,00 Eur",
+          "url": "https://www.notranjski-muzej.si/objava/691367",
+          "consultadoEm": "2026-12-29"
+        }
+      },
+      "editorial": {
+        "lidos": 4,
+        "comMudanca": []
+      },
+      "notas": [
+        "Fecha em 1º e 2 de janeiro, 1º de novembro, 25 e 31 de dezembro."
+      ],
+      "porQueEntra": "O museu regional que mostra, de forma interativa, como nascem as paisagens e as cavernas do carste."
+    },
+    {
+      "slug": "postojna-planinska-jama",
+      "selo": "com_fonte",
+      "campos": {
+        "funcionando": {
+          "resultado": "corrigido",
+          "valor": "temporada",
+          "trecho": "Due to bridge renovation works, the cave is currently closed to visitors. Planina Cave is expected to reopen on 1 April 2027.",
+          "url": "https://postojnsko.si/en/poi/planina-cave",
+          "nota": "Fechada por obra, com volta prevista; o Zeleni kras dá a mesma data e o parque de Škocjan noticiou a obra em 20/11/2026.",
+          "consultadoEm": "2026-12-29"
+        },
+        "reserva": {
+          "resultado": "ok"
+        },
+        "acesso": {
+          "resultado": "corrigido",
+          "valor": "Só com guia: 500 metros até o encontro dos rios, em cerca de uma hora; faz uns 10 °C, leve agasalho e lanterna.",
+          "trecho": "Visits to Planina Cave are possible only with a guide. The standard guided tour follows a well-maintained 500-metre route leading to the underground confluence of the rivers and lasts approximately one hour. As the temperature inside the cave remains around 10°C",
+          "url": "https://postojnsko.si/en/poi/planina-cave",
+          "consultadoEm": "2026-12-29"
+        }
+      },
+      "editorial": {
+        "lidos": 4,
+        "comMudanca": []
+      },
+      "notas": [
+        "FECHADA para obra nas pontes internas; reabertura prevista para 1º de abril de 2027. Confirme antes de ir: +386 41 338 696.",
+        "O passeio de barco só sai com o nível de água adequado."
+      ],
+      "porQueEntra": "Dois rios se encontram debaixo da terra; está fechada por obra, com volta prevista para abril de 2027."
+    },
+    {
+      "slug": "postojna-planinsko-polje",
+      "selo": "conferido",
+      "campos": {
+        "precoAdulto": {
+          "resultado": "ok",
+          "nota": "Vale para as ruínas do castelo; o campo é área aberta."
+        },
+        "endereco": {
+          "resultado": "ok",
+          "nota": "É o endereço das ruínas do castelo Haasberg."
+        }
+      },
+      "editorial": {
+        "lidos": 5,
+        "comMudanca": [
+          {
+            "campo": "historia",
+            "i": 0,
+            "resultado": "corrigido",
+            "texto": "O castelo Haasberg foi erguido no início do século 17 pelos príncipes de Eggenberg e queimou na Segunda Guerra.",
+            "trecho": "Built in the early 17th century by the Princes of Eggenberg, the estate was once renowned for its lavish interiors and beautifully landscaped park. In the 19th century, it was acquired by the Windischgrätz family, its last owners, before being destroyed by fire during the Second World War.",
+            "url": "https://postojnsko.si/en/poi/haasberg-castle",
+            "nota": "Texto certo; trecho trocado por um que prova a frase inteira.",
+            "consultadoEm": "2026-12-29"
+          }
+        ]
+      },
+      "notas": [
+        "O lago só aparece depois de chuva forte ou do degelo; na seca há campos e o rio Unica.",
+        "Para caminhar, há a trilha educativa Scilka, que sai da torre Ravbar, de Planina, Laze ou Grčarevec."
+      ]
+    },
+    {
+      "slug": "postojna-storja",
+      "selo": "com_fonte",
+      "campos": {
+        "funcionando": {
+          "resultado": "corrigido",
+          "valor": "sim",
+          "trecho": "Vsak delovnik med 11. in 14.30 uro strežemo dnevno sveža kosila.",
+          "url": "https://bistrostorja.si",
+          "nota": "O Gault&Millau de 2026 também traz a casa. Nenhuma notícia de fechamento.",
+          "consultadoEm": "2026-12-29"
+        },
+        "endereco": {
+          "resultado": "duvida",
+          "versoes": [
+            {
+              "valor": "Ulica 1. maja 2, 6230 Postojna",
+              "trecho": "Ulica 1. maja 2 6230 Postojna",
+              "url": "https://bistrostorja.si"
+            },
+            {
+              "valor": "Ulica 1. maja 1, 6230 Postojna",
+              "trecho": "Ulica 1. maja 1, Postojna, 6230, Slovenia",
+              "url": "https://guide.michelin.com/si/en/inner-carniola/postojna_2574384/restaurant/bistro-storja"
+            }
+          ],
+          "nota": "Recomendo o número 2, do site do próprio bistrô. O Michelin e o Gault&Millau dizem 1."
+        },
+        "horario": {
+          "resultado": "duvida",
+          "versoes": [
+            {
+              "valor": "Segunda a sexta, 12h às 20h30; fechado aos sábados e domingos",
+              "trecho": "Monday 12:00-20:30",
+              "url": "https://guide.michelin.com/si/en/inner-carniola/postojna_2574384/restaurant/bistro-storja"
+            },
+            {
+              "valor": "Almoço do dia nos dias úteis, 11h às 14h30",
+              "trecho": "Vsak delovnik med 11. in 14.30 uro strežemo dnevno sveža kosila.",
+              "url": "https://bistrostorja.si"
+            }
+          ],
+          "nota": "Recomendo deixar vazio: o site do bistrô só traz o almoço, e outras listas dizem que abre no sábado."
+        }
+      },
+      "editorial": {
+        "lidos": 1,
+        "comMudanca": [
+          {
+            "campo": "oQueSeVe",
+            "resultado": "novo",
+            "texto": "Cozinha de inspiração regional com toque moderno, como truta marinada com aspargos selvagens, morango e raiz-forte.",
+            "trecho": "The kitchen offers dishes of regional inspiration reinterpreted with a modern touch, such as marinated trout served with wild asparagus, strawberry coulis and horseradish",
+            "url": "https://guide.michelin.com/si/en/inner-carniola/postojna_2574384/restaurant/bistro-storja",
+            "consultadoEm": "2026-12-29"
+          },
+          {
+            "campo": "paraQuem",
+            "resultado": "novo",
+            "texto": "Serve tanto para o almoço do dia, com bom preço, como para uma refeição sem pressa.",
+            "trecho": "ideal both for a business lunch, aided by a well-priced menu of the day, and for a more leisurely visit",
+            "url": "https://guide.michelin.com/si/en/inner-carniola/postojna_2574384/restaurant/bistro-storja",
+            "consultadoEm": "2026-12-29"
+          }
+        ]
+      },
+      "notas": [
+        "Ligue antes para confirmar os dias e reservar: +386 5 992 78 98. No Michelin consta fechado no sábado e no domingo."
+      ],
+      "porQueEntra": "Bistrô com carta de vinhos no centro de Postojna, novidade do Guia Michelin de 2026."
+    },
+    {
+      "slug": "pivka-parque-militar",
+      "selo": "conferido",
+      "campos": {
+        "funcionando": {
+          "resultado": "corrigido",
+          "valor": "sim",
+          "trecho": "from Saturday, December 26, 2026, to Sunday, January 10, 2027, the Park of Military History will be open from 10:00 to 16:00.",
+          "url": "https://www.parkvojaskezgodovine.si/en/working-hours-during-christmas-and-new-year-holidays/",
+          "nota": "O trecho antigo estava cortado.",
+          "consultadoEm": "2026-12-29"
+        },
+        "horario": {
+          "resultado": "corrigido",
+          "valor": "Julho e agosto, todos os dias, 9h às 18h; maio, junho, setembro e outubro, segunda a sexta, 10h às 16h; maio, junho, setembro e outubro, sábado e domingo, 10h às 18h; novembro a abril, segunda a sexta, 10h às 15h; novembro a abril, sábado e domingo, 10h às 16h",
+          "trecho": "JULY, AUGUST Every day: 9.00–18.00 MAY, JUNE, SEPTEMBER, OCTOBER Monday–Friday: 10.00–16.00 Saturday, Sunday, holidays: 10.00–18.00 MARCH, APRIL Monday–Friday: 10.00–15.00 Saturday, Sunday, holidays: 10.00–16.00 JANUARY, FEBRUARY, NOVEMBER, DECEMBER Monday–Friday: 10.00–15.00 Saturday, Sunday, holidays: 10.00–16.00",
+          "url": "https://www.parkvojaskezgodovine.si/en/opening-times/",
+          "consultadoEm": "2026-12-29"
+        },
+        "precoAdulto": {
+          "resultado": "corrigido",
+          "valor": "12",
+          "trecho": "MUSEUM COLLECTIONS AND EXHIBITIONS Adults 12,00 €",
+          "url": "https://www.parkvojaskezgodovine.si/en/prices-3/",
+          "consultadoEm": "2026-12-29"
+        },
+        "endereco": {
+          "resultado": "ok"
+        },
+        "acesso": {
+          "resultado": "ok"
+        }
+      },
+      "editorial": {
+        "lidos": 5,
+        "comMudanca": []
+      },
+      "notas": [
+        "Fecha em 25 de dezembro e 1º de janeiro. De 26/12/2026 a 10/1/2027 abre todos os outros dias das 10h às 16h.",
+        "O interior do submarino custa mais 5 euros e só com reserva: +386 31 775 002.",
+        "Um texto do governo de setembro de 2026 confirma que é o maior complexo de museus do país."
+      ]
+    },
+    {
+      "slug": "pivka-lagos-intermitentes",
+      "selo": "conferido",
+      "campos": {},
+      "editorial": {
+        "lidos": 5,
+        "comMudanca": []
+      },
+      "notas": [
+        "A posição marcada é a do ecomuseu, em Slovenska vas, um bom ponto de partida; os lagos se espalham pelo vale.",
+        "Ecomuseu: fins de semana e feriados, de novembro a abril das 10h às 16h; maio, junho, setembro e outubro das 10h às 17h; julho e agosto das 9h às 18h. Adulto paga 9 euros (https://pivskajezera.si/en/ecomuseum/).",
+        "Os lagos dependem da chuva: na seca, o que se vê são campos."
+      ]
+    },
+    {
+      "slug": "pivka-dina",
+      "selo": "conferido",
+      "campos": {
+        "endereco": {
+          "resultado": "ok"
+        },
+        "funcionando": {
+          "resultado": "corrigido",
+          "valor": "sim",
+          "trecho": "ZAPRTO: 25. december in 1. januar.",
+          "url": "https://www.dinapivka.si/obisci-nas/odpiralni-cas/",
+          "nota": "Abre o ano todo, menos nesses dois dias. Nenhuma notícia de fechamento.",
+          "consultadoEm": "2026-12-29"
+        },
+        "horario": {
+          "resultado": "corrigido",
+          "valor": "Julho e agosto, todos os dias, 9h às 18h; maio, junho, setembro e outubro, segunda a sexta, 10h às 15h; maio, junho, setembro e outubro, sábado e domingo, 10h às 17h; março e abril, segunda a sexta, 11h às 15h; março e abril, sábado e domingo, 10h às 16h; novembro a fevereiro, segunda a sexta, 11h às 14h; novembro a fevereiro, sábado e domingo, 10h às 16h",
+          "trecho": "JULIJ, AVGUST vsak dan: 9.00-18.00 MAJ, JUNIJ, SEPTEMBER, OKTOBER ponedeljek-petek: 10.00-15.00 sobota, nedelja, prazniki: 10.00-17.00 MAREC, APRIL ponedeljek-petek: 11.00-15.00 sobota, nedelja, prazniki: 10.00-16.00 JANUAR, FEBRUAR, NOVEMBER, DECEMBER ponedeljek-petek: 11.00-14.00 sobota, nedelja, prazniki, šolske počitnice: 10.00-16.00",
+          "url": "https://www.dinapivka.si/obisci-nas/odpiralni-cas/",
+          "consultadoEm": "2026-12-29"
+        },
+        "precoAdulto": {
+          "resultado": "corrigido",
+          "valor": "9",
+          "trecho": "9€ / oseba Odrasli",
+          "url": "https://www.dinapivka.si/obisci-nas/cenik/",
+          "consultadoEm": "2026-12-29"
+        }
+      },
+      "editorial": {
+        "lidos": 4,
+        "comMudanca": []
+      },
+      "notas": [
+        "Fecha em 25 de dezembro e 1º de janeiro. Menores de 12 anos só entram com um adulto.",
+        "A posição bate com a do turismo oficial."
+      ]
+    },
+    {
+      "slug": "cerknica-lago",
+      "selo": "conferido",
+      "campos": {},
+      "editorial": {
+        "lidos": 6,
+        "comMudanca": [
+          {
+            "campo": "oQueSeVe",
+            "i": 0,
+            "resultado": "corrigido",
+            "texto": "Um lago que costuma ficar cerca de oito meses por ano e some na seca.",
+            "trecho": "During the dry season, the lake disappears, which enables paddling, fishing, hiking or grass mowing in the same area in just one year.",
+            "url": "https://notranjski-park.si/en/discover/natural-landmarks/lake-cerknica/",
+            "nota": "Texto certo; trecho trocado por um que prova a frase inteira.",
+            "consultadoEm": "2026-12-29"
+          },
+          {
+            "campo": "historia",
+            "i": 0,
+            "resultado": "corrigido",
+            "texto": "Valvasor estudou o funcionamento do lago já no século 17.",
+            "trecho": "Its unusual life was scientifically described by the polyhistor Janez Vajkard Valvasor already in the 17th century.",
+            "url": "https://www.zelenikras.si/en/places-to-visit/lake-cerknica-the-largest-intermittent-lake-in-europe",
+            "nota": "Texto certo; trecho trocado por um que prova a frase inteira.",
+            "consultadoEm": "2026-12-29"
+          }
+        ]
+      },
+      "notas": [
+        "O nível da água muda muito: veja a medição do dia e as câmeras no site do parque (notranjski-park.si) antes de ir.",
+        "O parque se contradiz: uma página diz \"um dos maiores\" lagos intermitentes da Europa, outra diz \"o maior\".",
+        "É proibido estacionar fora dos estacionamentos oficiais."
+      ],
+      "porQueEntra": "O maior lago intermitente da Europa segundo o turismo local: enche na chuva e some na seca."
+    },
+    {
+      "slug": "cerknica-centro-visitantes",
+      "selo": "conferido",
+      "campos": {
+        "endereco": {
+          "resultado": "ok"
+        },
+        "funcionando": {
+          "resultado": "corrigido",
+          "valor": "sim",
+          "trecho": "Winter working hours: from 1st October to 31st March Monday: Closed Tuesday-Friday: 10.00–17.00",
+          "url": "https://notranjski-park.si/en/plan-your-trip/visitor-center-lake-cerknica",
+          "consultadoEm": "2026-12-29"
+        },
+        "horario": {
+          "resultado": "corrigido",
+          "valor": "Outubro a março, terça a domingo, 10h às 17h; abril a setembro, terça a sexta, 9h às 17h; abril a setembro, sábado e domingo, 9h às 18h; fechado às segundas",
+          "trecho": "from 1st October to 31st March Monday: Closed Tuesday-Friday: 10.00–17.00 Saturday, Sunday, holidays: 10.00–17.00 Closed: January 1st and December 25th Summer working hours: from 1st April to 30th September Monday: Closed Tuesday-Friday: 9.00–17.00 Saturday, Sunday, holidays: 9.00–18.00",
+          "url": "https://notranjski-park.si/en/plan-your-trip/visitor-center-lake-cerknica",
+          "consultadoEm": "2026-12-29"
+        },
+        "precoAdulto": {
+          "resultado": "corrigido",
+          "valor": "9",
+          "trecho": "Adults 9.00 € per person",
+          "url": "https://notranjski-park.si/en/plan-your-trip/visitor-center-lake-cerknica",
+          "consultadoEm": "2026-12-29"
+        }
+      },
+      "editorial": {
+        "lidos": 4,
+        "comMudanca": []
+      },
+      "notas": [
+        "Fecha em 1º de janeiro e 25 de dezembro. A visita leva cerca de 1 hora.",
+        "É diferente do Museu do Lago (Jezerski hram), na mesma aldeia: aqui se entra sem marcar."
+      ],
+      "porQueEntra": "Mostra com holograma, sons e cheiros que explica por que o lago aparece e desaparece."
+    },
+    {
+      "slug": "cerknica-jezerski-hram",
+      "selo": "conferido",
+      "campos": {
+        "endereco": {
+          "resultado": "ok",
+          "nota": "O site próprio confirma: Dolenje Jezero 1e."
+        },
+        "acesso": {
+          "resultado": "ok"
+        },
+        "funcionando": {
+          "resultado": "corrigido",
+          "valor": "temporada",
+          "trecho": "1. 10. – 30. 4. OGLEDI PO PREDHODNEM DOGOVORU Najmanj 5 oseb",
+          "url": "https://jezerski-hram.si/",
+          "nota": "De outubro a abril só para grupos de 5 ou mais, combinados antes.",
+          "consultadoEm": "2026-12-29"
+        },
+        "horario": {
+          "resultado": "corrigido",
+          "valor": "Maio a setembro, sábado e domingo, 11h; maio a setembro, fechado às segundas, terças, quartas, quintas e sextas; outubro a abril, fechado",
+          "trecho": "May–September Saturday: 11:00 Sunday: 11:00",
+          "url": "https://notranjski-park.si/en/plan-your-trip/experiences/cerknica-lake-museum",
+          "nota": "É a hora da visita guiada.",
+          "consultadoEm": "2026-12-29"
+        },
+        "precoAdulto": {
+          "resultado": "corrigido",
+          "valor": "10",
+          "trecho": "Adults: 10 € per person",
+          "url": "https://notranjski-park.si/en/plan-your-trip/experiences/cerknica-lake-museum",
+          "consultadoEm": "2026-12-29"
+        },
+        "reserva": {
+          "resultado": "corrigido",
+          "valor": "obrigatória",
+          "trecho": "Tours are conducted by prior arrangement and in the company of a guide",
+          "url": "https://notranjski-park.si/en/plan-your-trip/experiences/cerknica-lake-museum",
+          "consultadoEm": "2026-12-29"
+        }
+      },
+      "editorial": {
+        "lidos": 3,
+        "comMudanca": []
+      },
+      "notas": [
+        "De outubro a abril só abre com reserva de pelo menos 5 dias e grupo de 5 pessoas (ou mínimo de 50 euros): +386 41 561 870.",
+        "A visita dura 1h10 e o pagamento é em dinheiro."
+      ],
+      "porQueEntra": "Maquete viva que enche e seca como o lago, e a oficina das canoas tradicionais de madeira."
+    },
+    {
+      "slug": "cerknica-rakov-skocjan",
+      "selo": "conferido",
+      "campos": {},
+      "editorial": {
+        "lidos": 4,
+        "comMudanca": [
+          {
+            "campo": "historia",
+            "i": 0,
+            "resultado": "corrigido",
+            "texto": "O vale surgiu do desabamento do teto de uma caverna; virou o primeiro parque regional esloveno em 1949.",
+            "trecho": "Rakov Škocjan is a karst valley at the northern slopes of the Javorniki hills, formed by subsidence and collapse of the ceiling of a karst cave.",
+            "url": "https://notranjski-park.si/en/discover/natural-landmarks/rakov-skocjan/",
+            "nota": "Texto certo; trecho trocado por um que prova a frase inteira.",
+            "consultadoEm": "2026-12-29"
+          }
+        ]
+      },
+      "notas": [
+        "O serviço florestal avisou corte de árvores na estrada e na trilha até 31 de dezembro de 2026; respeite os avisos no local.",
+        "A data de 1949, como primeiro parque regional esloveno, está na mesma página oficial.",
+        "Depois de muita chuva, o caminho sob a ponte pequena pode ficar escorregadio ou alagado."
+      ]
+    },
+    {
+      "slug": "cerknica-slivnica",
+      "selo": "conferido",
+      "campos": {
+        "acesso": {
+          "resultado": "corrigido",
+          "valor": "Trilha sinalizada e fácil, de cerca de duas horas; também dá para subir de carro.",
+          "trecho": "You can either hike the hill or drive to the top, and it is also a popular take off spot for parachuting and hang-gliding. The top of the witches' home offers you magical views on Lake Cerknica, the Cerknica Field and the Menišija Plateau. The hut at the top of Slivnica offers you food and refreshments. The ascent to Slivnica is from Cerknica or Grahovo. The trail is marked, easy and takes about two hours.",
+          "url": "https://www.zelenikras.si/en/places-to-visit/slivnica-1114-m",
+          "consultadoEm": "2026-12-29"
+        }
+      },
+      "editorial": {
+        "lidos": 4,
+        "comMudanca": [
+          {
+            "campo": "historia",
+            "i": 0,
+            "resultado": "corrigido",
+            "texto": "Valvasor foi o primeiro a descrever as lendas das bruxas da gruta sob o pico.",
+            "trecho": "Witches' wrongdoings, who supposedly brewed their potions, rain and storms in the Coprniška jama cave beneath the peak, were first described by Johann Weikhard von Valvasor.",
+            "url": "https://notranjski-park.si/en/discover/natural-landmarks/slivnica/",
+            "nota": "Texto certo; trecho trocado por um que prova a frase inteira.",
+            "consultadoEm": "2026-12-29"
+          }
+        ]
+      },
+      "notas": [
+        "O abrigo do topo fecha de segunda a quarta; abre quinta à tarde, sexta, sábado e domingo (https://notranjski-park.si/en/plan-your-trip/cuisine/home-on-slivnica).",
+        "A subida mais curta sai de Grahovo, cerca de 1h30. O parque avisa que há ursos na região."
+      ]
+    },
+    {
+      "slug": "cerknica-krizna-jama",
+      "selo": "conferido",
+      "campos": {
+        "funcionando": {
+          "resultado": "corrigido",
+          "valor": "sim",
+          "trecho": "V decembru je krajši ogled z vožnjo po I. jezeru (1-1,15h) možen za vikende in praznike ob 15.00h.",
+          "url": "https://www.krizna-jama.si/",
+          "nota": "Abre o ano todo, com menos saídas no inverno.",
+          "consultadoEm": "2026-12-29"
+        },
+        "horario": {
+          "resultado": "corrigido",
+          "valor": "Novembro a março, sábado e domingo, 15h; novembro a março, fechado às segundas, terças, quartas, quintas e sextas; abril, maio, junho e outubro, todos os dias, 15h; julho, todos os dias, 11h às 17h; agosto, todos os dias, 9h às 17h; setembro, todos os dias, 11h às 15h",
+          "trecho": "Jan 15.00 Feb 15.00 Mar 15.00 Apr 11.00 15.00 Maj 11.00 15.00 Jun 11.00 15.00 Jul 11.00 13.00 15.00 17.00 Avg 9.00 11.00 13.00 15.00 17.00 Sep 11.00 13.00 15.00 Okt 11.00 15.00 Nov 15.00 Dec 15.00",
+          "url": "https://krizna-jama.si/urnik-ogledov/",
+          "nota": "Saídas da visita curta. A cor de cada célula (todo dia, ou só fim de semana e feriado) foi lida no código da página.",
+          "consultadoEm": "2026-12-29"
+        },
+        "precoAdulto": {
+          "resultado": "corrigido",
+          "valor": "13-15",
+          "trecho": "adults 13,00 EUR (in the July-September season 15,00 EUR)",
+          "url": "https://krizna-jama.si/en/price-list-2026/",
+          "nota": "Visita curta, com barco no primeiro lago.",
+          "consultadoEm": "2026-12-29"
+        },
+        "reserva": {
+          "resultado": "corrigido",
+          "valor": "recomendada",
+          "trecho": "v primeru, da rezervacije ne naredite, imajo prednost tisti, ki rezervacijo imajo",
+          "url": "https://krizna-jama.si/urnik-ogledov/",
+          "nota": "Na visita curta, quem reservou passa na frente; as visitas longas só com reserva.",
+          "consultadoEm": "2026-12-29"
+        },
+        "acesso": {
+          "resultado": "ok"
+        }
+      },
+      "editorial": {
+        "lidos": 5,
+        "comMudanca": [
+          {
+            "campo": "historia",
+            "i": 0,
+            "resultado": "corrigido",
+            "texto": "Documentada em 1832; os trechos com lagos só foram explorados em 1926.",
+            "trecho": "The cave was first documented in 1832, but the part of the cave that includes lakes and stream passages was first explored by Slovene cavers in 1926.",
+            "url": "https://en.wikipedia.org/wiki/Cross_Cave",
+            "nota": "Texto certo; trecho trocado por um que prova a frase inteira.",
+            "consultadoEm": "2026-12-29"
+          },
+          {
+            "campo": "porQueImporta",
+            "i": 0,
+            "resultado": "corrigido",
+            "texto": "Entre as mais bem preservadas grutas abertas ao público no país, com poucos visitantes por dia na parte alagada.",
+            "trecho": "limit daily tourist visits to the flooded part of the cave to four people. As a result, the Cross Cave is among the best-preserved caves, opened to the public in Slovenia.",
+            "url": "https://en.wikipedia.org/wiki/Cross_Cave",
+            "nota": "Texto certo; trecho trocado por um que prova a frase inteira.",
+            "consultadoEm": "2026-12-29"
+          },
+          {
+            "campo": "paraQuem",
+            "i": 0,
+            "resultado": "corrigido",
+            "texto": "Há de passeio curto de 1 h a travessias de 7 h.",
+            "trecho": "Short tour with a boat ride across the first lake (1–1 hr 15 min) Short tour with a boat ride across the first lake and to the Bear Passage (1.5–2 hrs) Water section tour to Calvary (3.5–4 hrs)* Water section tour to Crystal Mountain (6.5–7 hrs)*",
+            "url": "https://www.zelenikras.si/en/places-to-visit/krizna-cave",
+            "nota": "Texto certo; trecho trocado por um que prova a frase inteira.",
+            "consultadoEm": "2026-12-29"
+          }
+        ]
+      },
+      "notas": [
+        "De abril a junho e em outubro há outra saída às 11h nos fins de semana e feriados.",
+        "Pagamento só em dinheiro. As visitas longas custam de 60 a 100 euros e pedem reserva com muita antecedência.",
+        "Em janeiro de 2024, cinco pessoas ficaram presas pela cheia e foram resgatadas; siga a decisão dos guias sobre o tempo."
+      ],
+      "porQueEntra": "Gruta de lagos verdes percorrida de bote e sem luz elétrica: cada visitante leva uma lanterna.",
+      "joiaSugerida": "É mantida sem luz elétrica nem passarela de concreto: você cruza o lago de bote, com lanterna na mão, e a parte alagada recebe no máximo 4 pessoas por dia."
+    },
+    {
+      "slug": "cerknica-carnaval",
+      "selo": "com_fonte",
+      "campos": {
+        "funcionando": {
+          "resultado": "ok",
+          "nota": "Evento anual; em 2026 aconteceu em fevereiro."
+        }
+      },
+      "editorial": {
+        "lidos": 3,
+        "comMudanca": [
+          {
+            "campo": "oQueSeVe",
+            "resultado": "novo",
+            "texto": "No domingo de Carnaval, máscaras e figuras de vários metros desfilam pelas ruas.",
+            "trecho": "On Shrove Sunday, masks and figures come to life in the streets.",
+            "url": "https://www.slovenia.info/en/stories/carnival-in-cerknica",
+            "consultadoEm": "2026-12-29"
+          }
+        ]
+      },
+      "notas": [
+        "Só acontece no Carnaval, entre fevereiro e o começo de março. O programa de 2027 não abriu no site oficial (pust.si); confira antes de planejar.",
+        "A posição é só o centro da cidade: o evento não tem endereço."
+      ]
+    },
+    {
+      "slug": "loska-castelo-sneznik",
+      "selo": "conferido",
+      "campos": {
+        "endereco": {
+          "resultado": "ok"
+        },
+        "funcionando": {
+          "resultado": "corrigido",
+          "valor": "sim",
+          "trecho": "From 1 November to 31 March: From Tuesday to Sunday at 11 am, 12 noon, 1 pm, 2 pm and 3 pm.",
+          "url": "https://www.nms.si/en/plan-your-visit/locations/sneznik-castle",
+          "nota": "Página do Museu Nacional, com o horário de 2026 e 2027.",
+          "consultadoEm": "2026-12-29"
+        },
+        "horario": {
+          "resultado": "corrigido",
+          "valor": "Abril, maio, junho e setembro, segunda a sexta, 11h às 15h; abril, maio, junho e setembro, sábado e domingo, 10h às 16h; julho e agosto, todos os dias, 10h às 17h; outubro, terça a sexta, 11h às 15h; outubro, sábado e domingo, 10h às 16h; novembro a março, terça a domingo, 11h às 15h; outubro a março, fechado às segundas",
+          "trecho": "In Winter (01. 11. 2026 - 31. 03. 2027) Mon Closed Tue 11:00 - 15:00 Wed 11:00 - 15:00 Thu 11:00 - 15:00 Fri 11:00 - 15:00 Sat 11:00 - 15:00 Sun 11:00 - 15:00 In Spring (01. 04. 2027 - 24. 06. 2027) Mon 11:00 - 15:00 Tue 11:00 - 15:00 Wed 11:00 - 15:00 Thu 11:00 - 15:00 Fri 11:00 - 15:00 Sat 10:00 - 16:00 Sun 10:00 - 16:00 In Summer (25. 06. 2026 - 31. 08. 2026) Mon 10:00 - 17:00 Tue 10:00 - 17:00 Wed 10:00 - 17:00 Thu 10:00 - 17:00 Fri 10:00 - 17:00 Sat 10:00 - 17:00 Sun 10:00 - 17:00 September (01. 09. 2026 - 30. 09. 2026) Mon 11:00 - 15:00 Tue 11:00 - 15:00 Wed 11:00 - 15:00 Thu 11:00 - 15:00 Fri 11:00 - 15:00 Sat 10:00 - 16:00 Sun 10:00 - 16:00 October (01. 10. 2026 - 31. 10. 2026) Mon Closed Tue 11:00 - 15:00 Wed 11:00 - 15:00 Thu 11:00 - 15:00 Fri 11:00 - 15:00 Sat 10:00 - 16:00 Sun 10:00 - 16:00",
+          "url": "https://www.nms.si/en/plan-your-visit/locations/sneznik-castle",
+          "nota": "O horário de verão começa em 25 de junho.",
+          "consultadoEm": "2026-12-29"
+        },
+        "precoAdulto": {
+          "resultado": "corrigido",
+          "valor": "8",
+          "trecho": "Adults €8",
+          "url": "https://www.nms.si/en/plan-your-visit/locations/sneznik-castle",
+          "consultadoEm": "2026-12-29"
+        },
+        "reserva": {
+          "resultado": "corrigido",
+          "valor": "recomendada",
+          "trecho": "Prior notice (recommended): from Monday to Friday",
+          "url": "https://www.nms.si/en/plan-your-visit/locations/sneznik-castle",
+          "consultadoEm": "2026-12-29"
+        },
+        "acesso": {
+          "resultado": "corrigido",
+          "valor": "Só com guia do castelo, em visitas de hora em hora no inverno.",
+          "trecho": "From Tuesday to Sunday at 11 am, 12 noon, 1 pm, 2 pm and 3 pm. The castle is closed on Mondays, November 1, December 25 and January 1. Tours by castle guide only.",
+          "url": "https://www.nms.si/en/plan-your-visit/locations/sneznik-castle",
+          "consultadoEm": "2026-12-29"
+        }
+      },
+      "editorial": {
+        "lidos": 5,
+        "comMudanca": [
+          {
+            "campo": "historia",
+            "i": 0,
+            "resultado": "corrigido",
+            "texto": "Citado em 1269; no século 19 os Schönburg-Waldenburg o transformaram em pavilhão de caça romântico.",
+            "trecho": "The history of the castle, first mentioned in 1269, dates back to the time of the Patriarchate of Aquileia. Over the centuries, the castle has changed owners and guises. A touch of 16th-century Renaissance was complemented in the 19th century by the princely family of Schönburg-Waldenburg, who converted the castle into a romantic hunting lodge.",
+            "url": "https://www.zelenikras.si/en/places-to-visit/sneznik-castle-the-romantic-white-castle",
+            "nota": "Texto certo; trecho trocado por um que prova a frase inteira.",
+            "consultadoEm": "2026-12-29"
+          },
+          {
+            "campo": "historia",
+            "i": 1,
+            "resultado": "corrigido",
+            "texto": "O mobiliário sobreviveu intacto à Segunda Guerra graças ao zelador.",
+            "trecho": "During World War II the castle caretaker faithfully guarded the estate, repelling looters; as a consequence, the interior furnishing of the Schoenburgs survive intact.",
+            "url": "https://en.wikipedia.org/wiki/Snežnik_Castle",
+            "nota": "Texto certo; trecho trocado por um que prova a frase inteira.",
+            "consultadoEm": "2026-12-29"
+          }
+        ]
+      },
+      "notas": [
+        "Fecha em 1º de janeiro, 1º de novembro e 25 de dezembro. Em dia de casamento a visita pode mudar.",
+        "De 25 a 30 de junho já vale o horário de verão, das 10h às 17h."
+      ]
+    },
+    {
+      "slug": "loska-museu-arganaz",
+      "selo": "com_fonte",
+      "campos": {
+        "endereco": {
+          "resultado": "ok",
+          "nota": "É o endereço da associação de turismo que cuida do museu, junto ao castelo; confirmado em loskadolina.info."
+        }
+      },
+      "editorial": {
+        "lidos": 5,
+        "comMudanca": []
+      },
+      "notas": [
+        "O arganaz é um pequeno roedor da floresta. O museu fica no anexo do castelo desde 1980.",
+        "Nenhuma página traz o horário nem o preço: ligue antes para a associação, +386 31 288 470."
+      ]
+    },
+    {
+      "slug": "sneznik-monte",
+      "selo": "conferido",
+      "campos": {
+        "acesso": {
+          "resultado": "ok"
+        }
+      },
+      "editorial": {
+        "lidos": 5,
+        "comMudanca": []
+      },
+      "notas": [
+        "O abrigo Draga Karolina abre todos os dias de 15 de julho a 31 de agosto; no resto do ano, só nos fins de semana ou combinando.",
+        "O cume é exposto ao vento: leve corta-vento e bastante água. Há ursos na região."
+      ],
+      "posicao": {
+        "lat": 45.58843,
+        "lng": 14.44727,
+        "fonte": "https://sl.wikipedia.org/wiki/Snežnik",
+        "nota": "A posição atual era arredondada; esta é a do cume."
+      }
+    },
+    {
+      "slug": "bloke-museu-esqui",
+      "selo": "com_fonte",
+      "campos": {
+        "reserva": {
+          "resultado": "ok"
+        },
+        "endereco": {
+          "resultado": "corrigido",
+          "valor": "Nova vas 4a, 1385 Nova vas",
+          "trecho": "Nova vas 4a, SI-1385 Nova vas",
+          "url": "https://culture.si/en/Bloke_Skier_Museum",
+          "nota": "Site do Ministério da Cultura.",
+          "consultadoEm": "2026-12-29"
+        }
+      },
+      "editorial": {
+        "lidos": 4,
+        "comMudanca": [
+          {
+            "campo": "historia",
+            "resultado": "novo",
+            "texto": "O museu abriu em 2014, no salão da prefeitura, com esquis, fotos e jornais reunidos pelos moradores.",
+            "trecho": "The Bloke Skier Museum opened in 2014 with a permanent exhibition, situated in the hall of the municipal building. The local community has collected skiing equipment, old photographs, old newspaper articles",
+            "url": "https://culture.si/en/Bloke_Skier_Museum",
+            "consultadoEm": "2026-12-29"
+          }
+        ]
+      },
+      "notas": [
+        "Só abre com hora marcada: +386 31 326 158 (turismo de Bloke).",
+        "A posição bate com a do turismo oficial."
+      ]
+    },
+    {
+      "slug": "skocjan-cavernas",
+      "selo": "com_fonte",
+      "campos": {
+        "endereco": {
+          "resultado": "ok"
+        },
+        "funcionando": {
+          "resultado": "corrigido",
+          "valor": "sim",
+          "trecho": "The caves are open for tours every day of the year except 25 December and 1 January.",
+          "url": "https://park-skocjanske-jame.si/en/visit/tours-of-the-skocjan-caves",
+          "consultadoEm": "2026-12-29"
+        },
+        "precoAdulto": {
+          "resultado": "corrigido",
+          "valor": "16-20",
+          "trecho": "Jan., Feb., Nov., Dec. €16 €12 €7.5 Mar., Apr., May, Jun., Sept., Oct. €18 €14 €9 Jul., Aug. €20",
+          "url": "https://www.visitkras.info/en/through-the-underground-canyon-of-the-skocjan-caves",
+          "nota": "Preço por época no turismo do Carste: 16 no inverno, 18 na primavera e no outono, 20 em julho e agosto. O site do parque não mostrou a tabela.",
+          "consultadoEm": "2026-12-29"
+        },
+        "acesso": {
+          "resultado": "corrigido",
+          "valor": "Caminhada de 3 km com 500 degraus, usando o elevador no fim; não é indicada para quem tem dificuldade de andar ou medo de altura.",
+          "trecho": "If you use the lift for the final ascent, you will walk 3 kilometres and negotiate 500 steps.",
+          "url": "https://park-skocjanske-jame.si/en/visit/tours-of-the-skocjan-caves",
+          "consultadoEm": "2026-12-29"
+        }
+      },
+      "editorial": {
+        "lidos": 6,
+        "comMudanca": [
+          {
+            "campo": "porQueImporta",
+            "i": 0,
+            "resultado": "corrigido",
+            "texto": "Tem um dos maiores cânions subterrâneos do mundo, segundo o próprio parque.",
+            "trecho": "You enter one of the largest underground canyons in the world.",
+            "url": "https://park-skocjanske-jame.si/en/visit/tours-of-the-skocjan-caves",
+            "nota": "O turismo do Carste diz \"o maior do planeta\", mas o parque diz \"um dos maiores\".",
+            "consultadoEm": "2026-12-29"
+          },
+          {
+            "campo": "historia",
+            "i": 1,
+            "resultado": "corrigido",
+            "texto": "O turismo moderno começou em 1819, com um livro de visitantes.",
+            "trecho": "On 1 January 1819, a visitors' book was introduced, marking the beginning of modern tourism in Škocjan Caves.",
+            "url": "https://en.wikipedia.org/wiki/Škocjan_Caves",
+            "nota": "Texto certo; trecho trocado por um que prova a frase inteira.",
+            "consultadoEm": "2026-12-29"
+          },
+          {
+            "campo": "oQueSeVe",
+            "i": 1,
+            "resultado": "corrigido",
+            "texto": "A ponte Cerkvenik, a 50 metros de altura sobre o rio Reka.",
+            "trecho": "the crossing of the famous Cerkvenik Bridge, built 50 metres above the riverbed",
+            "url": "https://park-skocjanske-jame.si/en/visit/tours-of-the-skocjan-caves",
+            "nota": "Troca: a Sala Martel aparece como a maior câmara, mas nada prova que a visita comum entre nela.",
+            "consultadoEm": "2026-12-29"
+          }
+        ]
+      },
+      "notas": [
+        "Fecha em 25 de dezembro e 1º de janeiro. As saídas mudam conforme o mês e aparecem só na loja do site oficial; confira ao comprar.",
+        "Nos meses quentes, dá para seguir sozinho pelas dolinas depois da visita guiada: ao todo 5 km e cerca de 1.000 degraus.",
+        "É proibido fotografar dentro das cavernas. Faz 12 °C na primeira parte."
+      ],
+      "porQueEntra": "Patrimônio Mundial: um cânion subterrâneo com rio e uma ponte a 50 metros da água."
+    },
+    {
+      "slug": "skocjan-museus-e-trilha",
+      "selo": "conferido",
+      "campos": {
+        "funcionando": {
+          "resultado": "ok",
+          "nota": "Vale para as coleções; a trilha é aberta e pode ser feita fora da temporada."
+        },
+        "endereco": {
+          "resultado": "ok"
+        },
+        "acesso": {
+          "resultado": "ok"
+        }
+      },
+      "editorial": {
+        "lidos": 3,
+        "comMudanca": [
+          {
+            "campo": "oQueSeVe",
+            "resultado": "novo",
+            "texto": "A vista do mirante Štefanija sobre a Velika dolina, uma enorme depressão de rocha.",
+            "trecho": "One of the most striking views is from Štefanija Viewpoint above Velika dolina.",
+            "url": "https://park-skocjanske-jame.si/en/visit/experiences-in-the-park/skocjan-educational-trail",
+            "consultadoEm": "2026-12-29"
+          },
+          {
+            "campo": "paraQuem",
+            "resultado": "novo",
+            "texto": "Quem quer uma volta curta: cerca de 50 minutos de caminhada, ou uma hora e meia com as exposições.",
+            "trecho": "The walk takes approximately 50 minutes, or around an hour and a half if you also visit the exhibitions.",
+            "url": "https://park-skocjanske-jame.si/en/visit/experiences-in-the-park/skocjan-educational-trail",
+            "consultadoEm": "2026-12-29"
+          }
+        ]
+      },
+      "notas": [
+        "A volta de cerca de 2 km, que começa e termina no centro de visitantes, foi confirmada na página oficial do parque.",
+        "As coleções abrem de junho a setembro, das 11h30 às 19h30; a página não diz se é todo dia."
+      ]
+    },
+    {
+      "slug": "lipica-coudelaria",
+      "selo": "com_fonte",
+      "campos": {
+        "funcionando": {
+          "resultado": "ok",
+          "nota": "O site oficial traz a agenda do dia e apresentações até 3 de janeiro de 2027."
+        },
+        "precoAdulto": {
+          "resultado": "corrigido",
+          "valor": "16-23",
+          "trecho": "26 . 3. – 24. 6. 2027 & 6. 9. – 1. 11. 2027 25. 6 – 5. 9. 2027 Adults 20 € 23 € Children (0-5 years) 1 € 1 € Children (6-14 years) 11 € 14 € Students (15 – 24 years) 14 € 17 € Family ticket (2 adults, up to 3 children) 59 € / Tickets can be purchased at the entrance reception of the Lipica Stud Farm or in the online shop. Entrance fee – summer season 26 . 3. – 24. 6. 2027 & 6. 9. – 1. 11. 2027 Adults 20 € Children (0-5 years) 1 € Children (6-14 years) 11 € Students (15 – 24 years) 14 € Family ticket (2 adults, up to 3 children) 59 € 25. 6 – 5. 9. 2027 Adults 23 € Children (0-5 years) 1 € Children (6-14 years) 14 € Students (15 – 24 years) 17 € Family ticket (2 adults, up to 3 children) / Tickets can be purchased at the entrance reception of the Lipica Stud Farm or in the online shop. Entrance fee – winter season 2. 11. 2026 – 25.3. 2027 in 02.11.2027 – 13.04.2028 Adults 16,00 €",
+          "url": "https://www.lipica.org/en/products/visit-to-the-lipica-stud-farm/",
+          "nota": "16 no inverno, 20 na primavera e no outono, 23 de 25 de junho a 5 de setembro de 2027. A apresentação da escola de equitação custa a partir de 24.",
+          "consultadoEm": "2026-12-29"
+        }
+      },
+      "editorial": {
+        "lidos": 5,
+        "comMudanca": []
+      },
+      "notas": [
+        "De outubro a março abre de terça a domingo, das 10h às 16h, e fecha às segundas (https://www.lipica.org/en/contact/). No verão, outra página oficial diz todos os dias, das 9h às 18h, sem dar os meses; por isso o horário ficou vazio.",
+        "Visitas guiadas de cerca de 1 hora: de abril a outubro às 10h, 12h, 14h e 16h; de novembro a março, só no sábado e no domingo, às 10h, 12h e 14h.",
+        "O estacionamento custa 3 euros por dia. Os potros nascem escuros e clareiam com a idade."
+      ]
+    },
+    {
+      "slug": "divaca-gruta",
+      "selo": "com_fonte",
+      "campos": {
+        "funcionando": {
+          "resultado": "ok"
+        },
+        "endereco": {
+          "resultado": "ok"
+        },
+        "horario": {
+          "resultado": "corrigido",
+          "valor": "Março, abril, maio, outubro e novembro, sábado e domingo, 10h às 12h; março, abril, maio, outubro e novembro, fechado às segundas, terças, quartas, quintas e sextas; junho e setembro, todos os dias, 10h às 12h; julho e agosto, todos os dias, 10h às 16h; dezembro a fevereiro, fechado",
+          "trecho": "From 1 March to 30 November: every Saturday and Sunday at 10:00 and 12:00. From 1 June to 30 September: daily at 10:00 and 12:00. In July and August, additional tours are available at 14:00 and 16:00.",
+          "url": "https://www.visitkras.info/en/the-divaca-cave",
+          "nota": "São a primeira e a última saída, às 10h e 12h; em julho e agosto também às 14h e 16h. O site showcaves.com, com dados de 2025, dá uma temporada menor, de abril a outubro.",
+          "consultadoEm": "2026-12-29"
+        },
+        "acesso": {
+          "resultado": "corrigido",
+          "valor": "Caminho iluminado de cerca de 500 metros; faz 8 °C e a visita dura 1,5 hora.",
+          "trecho": "The cave features a well-arranged and illuminated path of about 500 metres that is suitable for visitors of any age. The cave temperature is 8 °C and the visit takes some 1.5 hrs.",
+          "url": "https://www.visitkras.info/en/the-divaca-cave",
+          "consultadoEm": "2026-12-29"
+        }
+      },
+      "editorial": {
+        "lidos": 3,
+        "comMudanca": [
+          {
+            "campo": "historia",
+            "i": 0,
+            "resultado": "corrigido",
+            "texto": "Recebe turistas desde o fim do século 19; o príncipe herdeiro Rodolfo e Sigmund Freud estiveram entre os visitantes.",
+            "trecho": "Cave visitors include the Austro-Hungarian crown prince Rudolph, after whom the cave was for some time named “Rudolf Vilenica”, and Sigmund Freud, the famous psychoanalyst.",
+            "url": "https://www.visitkras.info/en/the-divaca-cave",
+            "nota": "Trecho trocado para provar os visitantes; o fim do século 19 está na mesma página.",
+            "consultadoEm": "2026-12-29"
+          }
+        ]
+      },
+      "notas": [
+        "Não use o site divaska-jama.info, que a página de turismo indica: em 29/12/2026 ele estava cheio de propaganda de cassino, provável invasão. Ligue para +386 31 522 785.",
+        "A página diz que serve para todas as idades, mas o showcaves.com conta uns 400 degraus.",
+        "Preço não confirmado em fonte oficial; o showcaves.com dava 14 euros em 2025."
+      ],
+      "porQueEntra": "Gruta de formações curiosas e caminho iluminado, aberta só na temporada; Freud já a visitou."
+    },
+    {
+      "slug": "divaca-vilenica",
+      "selo": "conferido",
+      "campos": {
+        "funcionando": {
+          "resultado": "ok",
+          "nota": "O site oficial confirma: de novembro a março fecha para visitantes individuais."
+        },
+        "endereco": {
+          "resultado": "ok"
+        },
+        "horario": {
+          "resultado": "corrigido",
+          "valor": "Abril a outubro, domingo, 15h; abril a outubro, fechado às segundas, terças, quartas, quintas, sextas e sábados; novembro a março, fechado",
+          "trecho": "odprta ob nedeljah in praznikih ob 15.00 v obdobju od 1. aprila do 31. oktobra; v zimskem času (od 1. novembra do 31. marca) je za posameznike zaprta",
+          "url": "https://vilenica.com/nacrtuj-obisk/odpiralni-cas/",
+          "consultadoEm": "2026-12-29"
+        },
+        "precoAdulto": {
+          "resultado": "corrigido",
+          "valor": "15",
+          "trecho": "Adults 15.00 €",
+          "url": "https://vilenica.com/en/plan-your-visit/price-list/",
+          "consultadoEm": "2026-12-29"
+        }
+      },
+      "editorial": {
+        "lidos": 4,
+        "comMudanca": []
+      },
+      "notas": [
+        "Abre também nos feriados às 15h. Em agosto, o turismo do Carste anuncia visitas todos os dias às 11h e 15h, só com ingresso pela internet; o site da gruta não repete isso.",
+        "Há uma visita especial em 1º de janeiro de 2027, às 15h.",
+        "A própria gruta diz ser a primeira turística do mundo; a Wikipédia diz a mais antiga da Europa. Fique com \"tida como\"."
+      ]
+    },
+    {
+      "slug": "divaca-museu-cinema",
+      "selo": "conferido",
+      "campos": {
+        "funcionando": {
+          "resultado": "ok",
+          "nota": "O site oficial tem programação de dezembro de 2026."
+        },
+        "horario": {
+          "resultado": "corrigido",
+          "valor": "Maio a setembro, quarta a domingo, 9h às 18h; outubro a abril, quarta a domingo, 10h às 17h; fechado às segundas e terças",
+          "trecho": "saturday, sunday: 9.00 - 18.00 oktober-april/ october-april sreda, četrtek, petek, sobota, nedelja/ wednesday, thursday, friday, saturday, sunday: 10.00 - 17.00",
+          "url": "https://www.muzejdivaca.si",
+          "nota": "O horário coletado, do turismo do Carste, está velho: o site do museu fecha segunda e terça e abre na quinta.",
+          "consultadoEm": "2026-12-29"
+        },
+        "precoAdulto": {
+          "resultado": "corrigido",
+          "valor": "5",
+          "trecho": "odrasli/ adults 5,00 €",
+          "url": "https://www.muzejdivaca.si",
+          "consultadoEm": "2026-12-29"
+        },
+        "endereco": {
+          "resultado": "corrigido",
+          "valor": "Kraška cesta 26, Divača",
+          "trecho": "Kraška cesta 26 6215 Divača",
+          "url": "https://www.visitkras.info/en/the-museum-of-slovenian-film-actors",
+          "consultadoEm": "2026-12-29"
+        }
+      },
+      "editorial": {
+        "lidos": 5,
+        "comMudanca": []
+      },
+      "notas": [
+        "A última entrada é uma hora antes de fechar.",
+        "Fecha em 1º e 2 de janeiro, na Páscoa, em 27 de abril, 1º de maio, 1º de novembro e em 24, 25, 26 e 31 de dezembro."
+      ]
+    },
+    {
+      "slug": "dimnice-gruta",
+      "selo": "com_fonte",
+      "campos": {
+        "funcionando": {
+          "resultado": "ok",
+          "nota": "Em 2026 o ministério renovou o clube como responsável pela gruta e aprovou os preços."
+        },
+        "endereco": {
+          "resultado": "ok"
+        },
+        "horario": {
+          "resultado": "corrigido",
+          "valor": "Domingo, 15h30; fechado às segundas, terças, quartas, quintas, sextas e sábados",
+          "trecho": "Every Sunday at 15.30: other days by prior arrangement.",
+          "url": "https://www.visitkras.info/en/the-dimnice-cave",
+          "nota": "Hora de saída da visita. Confirmado por showcaves.com, com dados de 2026.",
+          "consultadoEm": "2026-12-29"
+        },
+        "precoAdulto": {
+          "resultado": "duvida",
+          "versoes": [
+            {
+              "valor": "15",
+              "trecho": "Adult EUR 15.",
+              "url": "https://showcaves.com/english/si/showcaves/Dimnice.html",
+              "data": "2026"
+            },
+            {
+              "valor": "8,6",
+              "trecho": "v povprečni višini 8,6 EUR",
+              "url": "https://www.gov.si/assets/ministrstva/MOP/MNVP/Dokumenti/Narava/Naravne-vrednote/Sklep_vstopnina_jama_Dimnice.pdf",
+              "data": "13/7/2026"
+            }
+          ],
+          "nota": "Recomendo 15: o valor do ministério é a média por visitante, incluindo grupos e crianças, e não o preço do adulto."
+        }
+      },
+      "editorial": {
+        "lidos": 3,
+        "comMudanca": [
+          {
+            "campo": "oQueSeVe",
+            "resultado": "novo",
+            "texto": "A descida por um caminho em espiral, cortado na parede de um poço de 39 metros.",
+            "trecho": "Today one of the shafts is developed with a path winding around the shaft along the wall, a ledge which was cut into the vertical wall almost one metre wide and two meters high. This spiral staircase is one of the most impressive sights of the cave and very popular with photographers. Once down the 39 m deep entrance pit",
+            "url": "https://showcaves.com/english/si/showcaves/Dimnice.html",
+            "consultadoEm": "2026-12-29"
+          },
+          {
+            "campo": "oQueSeVe",
+            "i": 1,
+            "resultado": "corrigido",
+            "texto": "Dois abismos de quase 40 m que no inverno soltam uma névoa como fumaça, origem do nome.",
+            "trecho": "lie two almost 40-metre deep chasms that are linked by an underground passage. The cold air entering one of the chasms during winter pushes the warmer cave air out from the other chasm, creating a characteristic mist that looks like a column of smoke. This phenomenon gives the cave its name, since ‘dim’ means smoke in Slovenian.",
+            "url": "https://www.visitkras.info/en/the-dimnice-cave",
+            "nota": "Texto certo; trecho trocado por um que prova a frase inteira.",
+            "consultadoEm": "2026-12-29"
+          }
+        ]
+      },
+      "notas": [
+        "A entrada em espiral, citada na chamada, também aparece em reportagem da TV pública RTV Slovenija.",
+        "Fora do domingo, só combinando: +386 41 693 014.",
+        "Leve calçado com boa aderência e agasalho."
+      ],
+      "joiaSugerida": "Só abre uma vez por semana, e a entrada já é a atração: um caminho em espiral cortado na parede de um poço, que leva a colunas de pedra de 22 metros."
+    },
+    {
+      "slug": "rodik-parque-mitico",
+      "selo": "conferido",
+      "campos": {
+        "funcionando": {
+          "resultado": "ok"
+        },
+        "endereco": {
+          "resultado": "ok"
+        },
+        "acesso": {
+          "resultado": "ok"
+        },
+        "horario": {
+          "resultado": "corrigido",
+          "valor": "Janeiro a abril e outubro a dezembro, segunda a sexta, 9h às 15h; janeiro a abril e outubro a dezembro, sábado e domingo, 9h às 16h; maio, junho e setembro, segunda a sexta, 8h às 16h; maio, junho e setembro, sábado e domingo, 8h às 17h; julho e agosto, todos os dias, 8h às 18h",
+          "trecho": "January–April October–December: Mon–Fri: 9:00–15:00; Sat-Sun and holidays: 9:00–16:00 May–June in September: Mon–Fri: 8:00–16:00; Sat–Sun and holidays: 8:00–17:00 July–August: Mon-Sun and holidays: 8:00–18:00",
+          "url": "https://www.visitkras.info/en/the-rodik-mythical-park",
+          "nota": "É o horário do centro de visitantes; os feriados seguem o do fim de semana.",
+          "consultadoEm": "2026-12-29"
+        }
+      },
+      "editorial": {
+        "lidos": 4,
+        "comMudanca": []
+      },
+      "notas": [
+        "O centro de visitantes fecha em 25 de dezembro e 1º de janeiro. O passeio começa nele e pode ser feito por conta própria, com mapa ou aplicativo no celular."
+      ]
+    },
+    {
+      "slug": "lokev-museu-tabor",
+      "selo": "conferido",
+      "campos": {
+        "funcionando": {
+          "resultado": "ok",
+          "nota": "O site do museu confirma o horário."
+        },
+        "endereco": {
+          "resultado": "ok"
+        },
+        "horario": {
+          "resultado": "corrigido",
+          "valor": "Março a dezembro, quarta a domingo, 9h às 12h e 14h às 18h; janeiro e fevereiro, sábado e domingo, 10h às 12h e 14h às 17h; janeiro e fevereiro, fechado às quartas, quintas e sextas; fechado às segundas e terças",
+          "trecho": "Januar, februar: sobota in nedelja: 10.00 – 12.00 in 14.00 – 17.00 Ostali meseci: sreda, četrtek, petek, sobota in nedelja: 9.00 – 12.00 in 14.00 – 18.00",
+          "url": "https://www.vojaskimuzejtabor.eu",
+          "nota": "Mesmo horário, agora do site do museu e escrito de um jeito que o app lê certo em janeiro.",
+          "consultadoEm": "2026-12-29"
+        },
+        "precoAdulto": {
+          "resultado": "corrigido",
+          "valor": "8",
+          "trecho": "Odrasli: 8 EUR",
+          "url": "https://www.vojaskimuzejtabor.eu",
+          "consultadoEm": "2026-12-29"
+        }
+      },
+      "editorial": {
+        "lidos": 5,
+        "comMudanca": [
+          {
+            "campo": "historia",
+            "i": 0,
+            "resultado": "corrigido",
+            "texto": "Torre erguida pelos venezianos em 1485 contra os turcos; depois foi celeiro e hoje é museu.",
+            "trecho": "It was built in 1485 by the Venetians to defend themselves from the Turks. Later on, it was turned into a village granary and, in the last 20 years, it has been the home of the Tabor Military Museum.",
+            "url": "https://www.visitkras.info/en/the-tabor-military-museum-in-lokev",
+            "nota": "Texto certo; trecho trocado por um que prova a frase inteira.",
+            "consultadoEm": "2026-12-29"
+          },
+          {
+            "campo": "combinaCom",
+            "i": 0,
+            "resultado": "corrigido",
+            "texto": "Fica junto à igreja de São Miguel, com afrescos de Tone Kralj.",
+            "trecho": "Saint Michael's Parish Church, which contains frescoes by Tone Kralj.",
+            "url": "https://en.wikipedia.org/wiki/Lokev,_Sežana",
+            "nota": "Texto certo; trecho trocado por um que prova a frase inteira.",
+            "consultadoEm": "2026-12-29"
+          }
+        ]
+      },
+      "notas": [
+        "Fecha no Natal, no Ano-Novo e em 1º de novembro."
+      ]
+    },
+    {
+      "slug": "stanjel-aldeia",
+      "selo": "conferido",
+      "campos": {},
+      "editorial": {
+        "lidos": 5,
+        "comMudanca": [
+          {
+            "campo": "historia",
+            "i": 0,
+            "resultado": "corrigido",
+            "texto": "Citada em 1402, foi murada no século 15 contra os turcos e teve o auge nos séculos 16 e 17.",
+            "trecho": "The village was first mentioned in written sources in 1402. The settlement was walled in the 15th century to protect against invasions by the Turks. Štanjel reached the pinnacle of its development in the 16th and 17th centuries.",
+            "url": "https://www.visitkras.info/en/stanjel",
+            "nota": "Texto certo; trecho trocado por um que prova a frase inteira.",
+            "consultadoEm": "2026-12-29"
+          }
+        ]
+      },
+      "notas": [
+        "A aldeia é aberta. O centro de visitantes, no pátio do castelo, tem mapas e o passeio autoguiado gratuito.",
+        "O texto em inglês fala em \"durante as duas guerras\", mas o jardim Ferrari é descrito como obra do período entre as guerras, o que confirma a nossa frase."
+      ]
+    },
+    {
+      "slug": "stanjel-castelo",
+      "selo": "conferido",
+      "campos": {
+        "endereco": {
+          "resultado": "ok"
+        },
+        "funcionando": {
+          "resultado": "corrigido",
+          "valor": "sim",
+          "trecho": "Urnik vsak dan v času odprtja Centra za obiskovalce Grad Štanjel",
+          "url": "https://www.visitstanjel.si/muzej-grad-stanjel",
+          "nota": "O castelo reabriu todo restaurado em junho de 2025.",
+          "consultadoEm": "2026-12-29"
+        },
+        "horario": {
+          "resultado": "corrigido",
+          "valor": "Outubro a março, todos os dias, 9h às 11h e 12h às 16h; abril a setembro, segunda a sexta, 9h às 11h e 12h às 17h; abril a setembro, sábado e domingo, 9h às 11h e 12h às 18h",
+          "trecho": "April - september: ponedeljek – petek: 9.00 – 11.00 in 12.00 – 17.00 sobota – nedelja: 9.00 – 11.00 in 12.00 – 18.00 Oktober - marec: ponedeljek – nedelja: 9.00 – 11.00 in 12.00 – 16.00",
+          "url": "https://www.visitstanjel.si/informacije/informacijski-center",
+          "nota": "É o horário do centro de visitantes, que o museu segue.",
+          "consultadoEm": "2026-12-29"
+        },
+        "precoAdulto": {
+          "resultado": "corrigido",
+          "valor": "9",
+          "trecho": "Odrasla oseba: 9,00 EUR",
+          "url": "https://www.visitstanjel.si/muzej-grad-stanjel",
+          "nota": "Só o museu; com a Galeria Spacal, 11 euros.",
+          "consultadoEm": "2026-12-29"
+        }
+      },
+      "editorial": {
+        "lidos": 5,
+        "comMudanca": [
+          {
+            "campo": "oQueSeVe",
+            "resultado": "novo",
+            "texto": "O Museu da Língua e do Livro Esloveno, aberto no castelo em 2025.",
+            "trecho": "je Slovenija dobila svoj prvi muzej slovenskega jezika in knjige",
+            "url": "https://www.gov.si/novice/2025-06-19-ministrica-dr-asta-vrecko-odprla-prenovljeni-grad-stanjel-ter-muzej-slovenskega-jezika-in-knjige/",
+            "consultadoEm": "2026-12-29"
+          }
+        ]
+      },
+      "notas": [
+        "Fecha em 25 de dezembro e 1º de janeiro, e todo dia para o almoço, das 11h às 12h.",
+        "O ingresso do museu já inclui o Museu da Língua; a Galeria Spacal é à parte, e o horário dela pode ser diferente: confirme em +386 41 383 986.",
+        "Os horários de 2022 do turismo do Carste estão vencidos."
+      ]
+    },
+    {
+      "slug": "tomaj-kosovel",
+      "selo": "conferido",
+      "campos": {
+        "funcionando": {
+          "resultado": "ok",
+          "nota": "Culture.si confirma a reforma completa de 2026; a página go2025.eu ainda diz \"fechado para obra\" e parece antiga."
+        },
+        "horario": {
+          "resultado": "ok",
+          "nota": "Conferido linha a linha. O trecho para antes do fim, mas a página diz quarta e quinta das 8h às 12h também no inverno."
+        },
+        "precoAdulto": {
+          "resultado": "ok",
+          "nota": "É visita guiada."
+        },
+        "endereco": {
+          "resultado": "ok"
+        }
+      },
+      "editorial": {
+        "lidos": 4,
+        "comMudanca": [
+          {
+            "campo": "historia",
+            "resultado": "novo",
+            "texto": "A casa foi erguida no começo dos anos 1920 pelo pai do poeta; foi nela que Srečko Kosovel morreu, em 1926, com 22 anos.",
+            "trecho": "was built in the beginning of the 1920s by the teacher Anton Kosovel after he was made redundant by the Italian government and had to move out of his previous apartment. This is also the house where Anton’s son, the renowned avantgarde poet Srečko Kosovel, died on 27th May 1926, when he was only 22 years old.",
+            "url": "https://culture.si/en/Kosovel_Homestead",
+            "consultadoEm": "2026-12-29"
+          }
+        ]
+      },
+      "notas": [
+        "O poeta nasceu em Sežana, onde começa a trilha, e viveu em Tomaj.",
+        "Não abre nos fins de semana; grupos podem combinar outra hora: +386 31 602 433."
+      ]
+    },
+    {
+      "slug": "sezana-jardim-botanico",
+      "selo": "conferido",
+      "campos": {
+        "funcionando": {
+          "resultado": "ok"
+        },
+        "horario": {
+          "resultado": "ok",
+          "nota": "Segunda fonte, da prefeitura: https://sezana.si/post/1348076"
+        },
+        "precoAdulto": {
+          "resultado": "ok",
+          "nota": "Mesmo preço em https://sezana.si/post/1348076"
+        },
+        "endereco": {
+          "resultado": "ok"
+        },
+        "acesso": {
+          "resultado": "ok"
+        }
+      },
+      "editorial": {
+        "lidos": 4,
+        "comMudanca": []
+      },
+      "notas": [
+        "Horário e preço são iguais no Visit Kras e na página da prefeitura de Sežana."
+      ],
+      "porQueEntra": "Jardim iniciado por uma família de Trieste em 1848, com casa de palmeiras e plantas do mundo todo."
+    },
+    {
+      "slug": "volcji-grad-debela-griza",
+      "selo": "conferido",
+      "campos": {
+        "acesso": {
+          "resultado": "ok"
+        }
+      },
+      "editorial": {
+        "lidos": 5,
+        "comMudanca": []
+      },
+      "notas": [
+        "Há visita guiada com reserva pela Krasen Kras.",
+        "As datas variam: o Visit Kras fala em cerca do século 8 a.C.; outra fonte (https://kapjasa.si/?p=2088) põe os achados mais antigos por volta de 1200 a.C. e o abandono no século 4 a.C."
+      ],
+      "porQueEntra": "Muralha de pedra seca das idades do Bronze e do Ferro, com até 4 metros de altura, no meio do Carste.",
+      "posicao": {
+        "lat": 45.80399,
+        "lng": 13.74688,
+        "fonte": "https://www.openstreetmap.org/",
+        "nota": "A posição atual cai na sede da associação, dentro da aldeia; o castro fica a noroeste dela, como diz o Visit Kras."
+      },
+      "joiaSugerida": "Castro pré-histórico erguido em terreno plano, com muralhas de até 4 metros de altura ainda de pé, que se visita a pé a partir de uma das aldeias de pedra mais bonitas do Carste."
+    },
+    {
+      "slug": "carste-tone-kralj",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "lidos": 5,
+        "comMudanca": [
+          {
+            "campo": "oQueSeVe",
+            "resultado": "corrigido",
+            "texto": "Em Slivje, os vilões das histórias bíblicas foram pintados como fascistas; as pinturas são de 1943 e 1944.",
+            "trecho": "The artist painted the church in 1943 and 1944. He boldly portrayed negative figures from biblical stories as fascist",
+            "url": "https://www.visitkras.info/en/churches-with-paintings-by-tone-kralj",
+            "i": 1,
+            "nota": "O texto anterior era ambíguo (\"figuras bíblicas más retratadas\").",
+            "consultadoEm": "2026-12-29"
+          }
+        ]
+      },
+      "notas": [
+        "São quatro igrejas em aldeias diferentes: Avber, Slivje, Lokev e Gorjansko. O ponto no mapa é a de Avber.",
+        "Não há horário de abertura publicado: combine antes com o posto de turismo de Sežana ou o de Lokev."
+      ],
+      "posicao": {
+        "lat": 45.78096,
+        "lng": 13.87359,
+        "fonte": "https://www.openstreetmap.org/",
+        "nota": "Igreja de São Nicolau, em Avber, a do retrato de Mussolini; a posição atual não corresponde a nenhuma das quatro igrejas."
+      }
+    },
+    {
+      "slug": "sveto-sao-egidio",
+      "selo": "com_fonte",
+      "campos": {
+        "endereco": {
+          "resultado": "ok"
+        }
+      },
+      "editorial": {
+        "lidos": 4,
+        "comMudanca": []
+      },
+      "notas": [
+        "Sem horário de abertura publicado: combine a visita com o centro de visitantes de Štanjel.",
+        "O pilar central já foi de madeira; a fonte não diz de que é o teto."
+      ],
+      "porQueEntra": "Nave octogonal com teto em forma de guarda-chuva, apoiado num único pilar."
+    },
+    {
+      "slug": "carste-museu-vivo",
+      "selo": "conferido",
+      "campos": {
+        "endereco": {
+          "resultado": "retirar",
+          "nota": "Partizanska cesta 4 é o endereço da prefeitura de Sežana (https://sezana.si/post/1348076), não a entrada das trilhas."
+        },
+        "acesso": {
+          "resultado": "ok"
+        }
+      },
+      "editorial": {
+        "lidos": 4,
+        "comMudanca": []
+      },
+      "notas": [
+        "Segundo a Wikipédia, no lado esloveno a trilha começa perto do quartel dos bombeiros de Sežana (https://en.wikipedia.org/wiki/Karst_Living_Museum).",
+        "Visita guiada pelo posto de turismo de Sežana."
+      ],
+      "porQueEntra": "Trilhas sinalizadas entre dolinas, abrigos de pastor e grutas, junto à fronteira com a Itália."
+    },
+    {
+      "slug": "carste-pepa",
+      "selo": "com_fonte",
+      "campos": {
+        "endereco": {
+          "resultado": "ok",
+          "nota": "Fica em Dutovlje, não em Štanjel."
+        },
+        "reserva": {
+          "resultado": "ok",
+          "nota": "Vale para a visita guiada."
+        }
+      },
+      "editorial": {
+        "lidos": 3,
+        "comMudanca": [
+          {
+            "campo": "oQueSeVe",
+            "resultado": "novo",
+            "texto": "Réplicas dos dois jardins premiados, o Jardim da Pepa e o Conto da Pepa, no pátio da casa Bunčeta.",
+            "trecho": "is home to two masterfully arranged replica gardens, called Pepa's Karst Garden and Pepa's Story",
+            "url": "https://www.visitkras.info/en/pepas-tour-of-the-karst",
+            "consultadoEm": "2026-12-29"
+          }
+        ]
+      },
+      "notas": [
+        "O posto de turismo de Dutovlje fica no mesmo endereço.",
+        "O passeio com a personagem Pepa funciona de abril a outubro, com reserva, a partir de 78 euros por pessoa."
+      ],
+      "porQueEntra": "Réplicas de dois jardins do Carste premiados na Inglaterra, no pátio de uma casa de Dutovlje.",
+      "posicao": {
+        "lat": 45.75604,
+        "lng": 13.83192,
+        "fonte": "https://www.openstreetmap.org/",
+        "nota": "Pepin kraški vrt, Dutovlje 65. A posição atual cai em Štanjel."
+      }
+    },
+    {
+      "slug": "carste-osmica",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "lidos": 2,
+        "comMudanca": [
+          {
+            "campo": "historia",
+            "resultado": "novo",
+            "texto": "Osmica vem de \"oito\": antigamente, a casa só podia vender sem imposto durante 8 dias por ano.",
+            "trecho": "In the past, this period of ‘sales without taxes’ could only last 8 days a year.",
+            "url": "https://www.visitkras.info/en/plan-your-stay/events/osmica-in-the-karst",
+            "consultadoEm": "2026-12-29"
+          },
+          {
+            "campo": "porQueImporta",
+            "resultado": "novo",
+            "texto": "É a venda tradicional de vinho e outros produtos direto na casa do produtor.",
+            "trecho": "Osmica is the traditional sale of wine and other agricultural products directly in homesteads.",
+            "url": "https://www.visitkras.info/en/plan-your-stay/events/osmica-in-the-karst",
+            "consultadoEm": "2026-12-29"
+          },
+          {
+            "campo": "oQueSeVe",
+            "resultado": "corrigido",
+            "texto": "Numa casa de osmica como a Tonhovi, em Vrabče: embutidos, chucrute, nabo azedo, purê de batata e linguiça grelhada.",
+            "trecho": "Our dry-cured meats, sauerkraut and sour turnip, served with pan-fried mashed potato and grilled sausages",
+            "url": "https://www.visitkras.info/en/tonhovi-farm",
+            "i": 1,
+            "consultadoEm": "2026-12-29"
+          }
+        ]
+      },
+      "notas": [
+        "Cada casa abre em datas próprias; confira o calendário antes de ir. Em 2026, a Kosmina, em Brje pri Komnu, fez osmica de 10 a 19 de abril e de 9 a 18 de outubro. As datas de 2027 não foram encontradas.",
+        "A osmica aberta é sinalizada por uma placa de madeira e um ramo de hera.",
+        "Não há endereço único: o ponto no mapa é o posto de turismo de Dutovlje."
+      ],
+      "porQueEntra": "Casas de produtores que abrem por alguns dias para vender vinho teran, presunto e pratos do Carste."
+    },
+    {
+      "slug": "divaca-malovec",
+      "selo": "com_fonte",
+      "campos": {
+        "endereco": {
+          "resultado": "ok"
+        }
+      },
+      "editorial": {
+        "lidos": 1,
+        "comMudanca": []
+      },
+      "notas": [
+        "Aviso no site do hotel: «Na voljo samo po naročilu za zaključene skupine», logo abaixo do restaurante (https://www.hotel-malovec.si)."
+      ],
+      "sairSugerido": {
+        "motivo": "O site do próprio hotel diz que o restaurante só atende por encomenda, para grupos fechados. Não serve ao viajante comum; o Etna, também em Divača, cobre a área."
+      }
+    },
+    {
+      "slug": "divaca-mahorcic",
+      "selo": "conferido",
+      "campos": {
+        "endereco": {
+          "resultado": "ok"
+        },
+        "funcionando": {
+          "resultado": "corrigido",
+          "valor": "sim",
+          "trecho": "Pon – Sre Zaprto Čet 12h–17h · 18h–21h",
+          "url": "https://www.mahorcic.si",
+          "consultadoEm": "2026-12-29"
+        },
+        "horario": {
+          "resultado": "corrigido",
+          "valor": "Quinta a sábado, 12h às 17h e 18h às 21h; domingo, 12h às 15h",
+          "trecho": "Pon – Sre Zaprto Čet 12h–17h · 18h–21h Pet 12h–17h · 18h–21h Sob 12h–17h · 18h–21h Ned 12h – 15h",
+          "url": "https://www.mahorcic.si",
+          "nota": "Igual ao Guia Michelin.",
+          "consultadoEm": "2026-12-29"
+        }
+      },
+      "editorial": {
+        "lidos": 2,
+        "comMudanca": []
+      },
+      "notas": [
+        "O endereço rundictes.si, indicado pelo Visit Kras, abre o mesmo site do restaurante; o atual é mahorcic.si.",
+        "Também tem a Estrela Verde do Guia Michelin e um hotel de seis quartos."
+      ]
+    },
+    {
+      "slug": "divaca-etna",
+      "selo": "conferido",
+      "campos": {
+        "endereco": {
+          "resultado": "ok"
+        },
+        "funcionando": {
+          "resultado": "corrigido",
+          "valor": "sim",
+          "trecho": "torek – sobota: 11h – 22h",
+          "url": "https://www.etna.si",
+          "consultadoEm": "2026-12-29"
+        },
+        "horario": {
+          "resultado": "corrigido",
+          "valor": "Terça a sábado, 11h às 22h; domingo, 12h às 21h30; fechado às segundas",
+          "trecho": "pon: zaprto torek – sobota: 11h – 22h nedelja in prazniki: 12h – 21.30h",
+          "url": "https://www.etna.si",
+          "nota": "Igual ao Guia Michelin.",
+          "consultadoEm": "2026-12-29"
+        }
+      },
+      "editorial": {
+        "lidos": 2,
+        "comMudanca": []
+      },
+      "notas": [
+        "Fechado para descanso de 28 de dezembro de 2026 a 4 de janeiro de 2027.",
+        "Nos feriados vale o horário de domingo."
+      ],
+      "posicao": {
+        "lat": 45.68209,
+        "lng": 13.96738,
+        "fonte": "https://www.openstreetmap.org/",
+        "nota": "Kolodvorska ulica 3a; a posição atual fica a uns 170 m."
+      }
+    },
+    {
+      "slug": "dutovlje-ruj",
+      "selo": "com_fonte",
+      "campos": {
+        "endereco": {
+          "resultado": "ok"
+        }
+      },
+      "editorial": {
+        "lidos": 2,
+        "comMudanca": [
+          {
+            "campo": "porQueImporta",
+            "resultado": "corrigido",
+            "texto": "O anfitrião da casa ganhou o prêmio de serviço do Guia Michelin 2026, pela acolhida calorosa.",
+            "trecho": "The Service Award was presented to Peter Patajc of Gostilnica Ruj (Dol pri Vogljah), who, according to MICHELIN inspectors, stands out for his warmth",
+            "url": "https://www.slovenia.info/en/press-centre/press-releases/38597-slovenia-celebrates-74-michelin-recognised-restaurants-in-2026-hisa-franko-retains-three-stars-and-milka-two-new-opening-of-the-year-award-introduced",
+            "i": 0,
+            "nota": "Nome retirado: as fontes escrevem Patajc e Patajac.",
+            "consultadoEm": "2026-12-29"
+          }
+        ]
+      },
+      "notas": [
+        "O Guia Michelin informa quinta a domingo, 12h às 22h, e fechado de segunda a quarta; o restaurante não tem site próprio que confirme. Ligue antes: +386 5 734 17 20.",
+        "O cardápio é contado à mesa, em voz alta."
+      ],
+      "porQueEntra": "Cozinha local e da estação, com Bib Gourmand e prêmio de serviço do Guia Michelin em 2026."
+    },
+    {
+      "slug": "komen-spacapan",
+      "selo": "com_fonte",
+      "campos": {
+        "funcionando": {
+          "resultado": "ok",
+          "nota": "Aberto só com reserva; segue no Guia Michelin e no Gault&Millau de 2026."
+        },
+        "reserva": {
+          "resultado": "ok"
+        },
+        "endereco": {
+          "resultado": "corrigido",
+          "valor": "Komen 85, 6223 Komen",
+          "trecho": "Komen 85, 6223 Komen",
+          "url": "https://www.spacapan.si/kontakt/",
+          "consultadoEm": "2026-12-29"
+        }
+      },
+      "editorial": {
+        "lidos": 2,
+        "comMudanca": [
+          {
+            "campo": "historia",
+            "resultado": "corrigido",
+            "texto": "A família assumiu a velha taberna da aldeia em 25 de dezembro de 1973 e cuida dela desde então.",
+            "trecho": "že od 25. decembra 1973, ko je družina prevzela staro vaško gostilno v Komnu",
+            "url": "https://www.spacapan.si/gostilna/o-gostilni/",
+            "i": 0,
+            "consultadoEm": "2026-12-29"
+          }
+        ]
+      },
+      "notas": [
+        "O site só diz que abre com reserva. O Guia Michelin informa sexta a domingo, 12h às 22h."
+      ],
+      "porQueEntra": "Antiga taberna de aldeia em Komen, na mesma família desde 1973 e no Guia Michelin."
+    },
+    {
+      "slug": "stanjel-restaurante-castelo",
+      "selo": "conferido",
+      "campos": {
+        "endereco": {
+          "resultado": "ok"
+        },
+        "funcionando": {
+          "resultado": "corrigido",
+          "valor": "sim",
+          "trecho": "ČETRTEK - SOBOTA 10:00 - 21:00",
+          "url": "https://www.gradstanjel.si",
+          "consultadoEm": "2026-12-29"
+        },
+        "horario": {
+          "resultado": "corrigido",
+          "valor": "Quinta a sábado, 10h às 21h; domingo, 10h às 18h",
+          "trecho": "ČETRTEK - SOBOTA 10:00 - 21:00 restaurant & lounge bar NEDELJA 10:00 - 18:00 restaurnat & lounge bar PONEDELJEK - SREDA ZAPRTO",
+          "url": "https://www.gradstanjel.si",
+          "nota": "Igual ao Guia Michelin.",
+          "consultadoEm": "2026-12-29"
+        }
+      },
+      "editorial": {
+        "lidos": 2,
+        "comMudanca": [
+          {
+            "campo": "oQueSeVe",
+            "resultado": "novo",
+            "texto": "Nos dias quentes, mesas no pátio do castelo; no frio, o serviço passa para a sala Belveder, com vista do pátio e da vila.",
+            "trecho": "V toplih dneh se lahko razvajate na grajskem dvorišču. Ko pa zapiha hladen vetrič, vam naše dobrote postrežemo v Belvederju s pogledom na grajsko dvorišče",
+            "url": "https://www.gradstanjel.si",
+            "consultadoEm": "2026-12-29"
+          }
+        ]
+      },
+      "notas": [
+        "Costuma ter descanso de inverno: em 2025 foi de 6 de janeiro a 6 de fevereiro. O de 2027 não estava publicado; confirme antes.",
+        "Fora do horário, só com combinação prévia."
+      ]
+    },
+    {
+      "slug": "brkini",
+      "selo": "conferido",
+      "campos": {},
+      "editorial": {
+        "lidos": 5,
+        "comMudanca": []
+      },
+      "notas": [
+        "Região para percorrer de carro ou bicicleta; confirme com cada produtor antes de visitar."
+      ],
+      "porQueEntra": "Colinas de pomares, com aguardente de ameixa, igrejas no alto e aldeias antigas."
+    },
+    {
+      "slug": "piran-centro-antigo",
+      "selo": "conferido",
+      "campos": {},
+      "editorial": {
+        "lidos": 5,
+        "comMudanca": []
+      },
+      "notas": [
+        "A praça ganhou a forma elíptica nos anos 1980 e é fechada aos carros (https://www.portoroz.si/en/explore-portoroz-piran/explore-piran/tartinis-legacy/)."
+      ],
+      "porQueEntra": "Cidade de ruas estreitas e herança veneziana, em volta de uma praça elíptica sobre o antigo porto."
+    },
+    {
+      "slug": "piran-muralhas",
+      "selo": "com_fonte",
+      "campos": {
+        "funcionando": {
+          "resultado": "ok",
+          "nota": "Busca feita: nenhuma notícia de fechamento."
+        },
+        "precoAdulto": {
+          "resultado": "ok"
+        },
+        "acesso": {
+          "resultado": "ok"
+        }
+      },
+      "editorial": {
+        "lidos": 3,
+        "comMudanca": []
+      },
+      "notas": [
+        "No inverno abre das 8h às 18h30 e no verão das 8h às 21h; a página não diz em que mês muda.",
+        "O passe Discover Culture, de 13,50 euros, junta muralhas, igreja e campanário de São Jorge e Mediadom."
+      ],
+      "porQueEntra": "Muralha com três torres abertas à visita e vista de Piran e do mar."
+    },
+    {
+      "slug": "piran-sao-jorge",
+      "selo": "com_fonte",
+      "campos": {
+        "funcionando": {
+          "resultado": "corrigido",
+          "valor": "sim",
+          "trecho": "Od novembra do marca sta muzej in zvonik odprta samo ob vikendih.",
+          "url": "https://www.zupnija-piran.si/piranske-cerkve/zupnijski-muzej-sv-jurija/",
+          "nota": "Vale para o campanário e o museu paroquial.",
+          "consultadoEm": "2026-12-29"
+        }
+      },
+      "editorial": {
+        "lidos": 5,
+        "comMudanca": []
+      },
+      "notas": [
+        "De novembro a março, o museu e o campanário só abrem nos fins de semana; com mau tempo, o campanário fecha. No verão, o museu abre todos os dias, das 9h às 18h.",
+        "A paróquia informa 46,45 m para o campanário, com a estátua giratória do arcanjo.",
+        "A paróquia explica que a igreja barroca foi erguida depois de 1595 no lugar da gótica, de 1344."
+      ]
+    },
+    {
+      "slug": "piran-casa-tartini",
+      "selo": "conferido",
+      "campos": {
+        "funcionando": {
+          "resultado": "ok"
+        },
+        "precoAdulto": {
+          "resultado": "ok",
+          "nota": "Igual na página do museu: https://pomorskimuzej.si/en/schedules-and-price-lists"
+        },
+        "horario": {
+          "resultado": "corrigido",
+          "valor": "Outubro a maio, terça e quinta, 10h às 13h; outubro a maio, quarta e sexta, 15h às 18h; outubro a maio, sábado, 10h às 18h; outubro a maio, domingo, 10h às 15h; junho a setembro, terça a domingo, 9h às 12h e 18h às 21h; fechado às segundas",
+          "trecho": "October - May Tuesday, Thursday 10 – 13 Wednesday, Friday 15 – 18 Saturday 10 – 18 Sunday 10 – 15 closed on Monday June - July - August - September every day 9 – 12 • 18 – 21 closed on Monday",
+          "url": "https://pomorskimuzej.si/en/schedules-and-price-lists",
+          "nota": "O horário coletado vale só de outubro a maio; no verão muda.",
+          "consultadoEm": "2026-12-29"
+        }
+      },
+      "editorial": {
+        "lidos": 5,
+        "comMudanca": []
+      },
+      "notas": [
+        "O Museu do Mar administra a casa; há ingresso conjunto de 6 euros para quatro unidades do museu.",
+        "Nas festas de fim de ano o museu tem horário especial."
+      ]
+    },
+    {
+      "slug": "piran-museu-do-mar",
+      "selo": "conferido",
+      "campos": {
+        "endereco": {
+          "resultado": "ok"
+        },
+        "funcionando": {
+          "resultado": "corrigido",
+          "valor": "sim",
+          "trecho": "September - June every day 9 – 17 closed on Monday",
+          "url": "https://pomorskimuzej.si/en/schedules-and-price-lists",
+          "consultadoEm": "2026-12-29"
+        },
+        "horario": {
+          "resultado": "corrigido",
+          "valor": "Setembro a junho, terça a domingo, 9h às 17h; julho e agosto, terça a domingo, 9h às 12h e 17h às 21h; fechado às segundas",
+          "trecho": "September - June every day 9 – 17 closed on Monday July - August every day 9 – 12 • 17 – 21 closed on Monday",
+          "url": "https://pomorskimuzej.si/en/schedules-and-price-lists",
+          "nota": "Igual em https://www.portoroz.si/en/objects/sergej-masera-maritime-museum",
+          "consultadoEm": "2026-12-29"
+        },
+        "precoAdulto": {
+          "resultado": "corrigido",
+          "valor": "5",
+          "trecho": "ENTRANCE FEE → Adults 5,00 €",
+          "url": "https://pomorskimuzej.si/en/schedules-and-price-lists",
+          "consultadoEm": "2026-12-29"
+        }
+      },
+      "editorial": {
+        "lidos": 0,
+        "comMudanca": [
+          {
+            "campo": "historia",
+            "resultado": "novo",
+            "texto": "O museu foi criado em 1954 e leva o nome do herói naval Sergej Mašera.",
+            "trecho": "The museum was established in 1954 and named after the maritime hero Sergej Mašera.",
+            "url": "https://www.portoroz.si/en/objects/sergej-masera-maritime-museum",
+            "consultadoEm": "2026-12-29"
+          },
+          {
+            "campo": "oQueSeVe",
+            "resultado": "novo",
+            "texto": "Modelos de navios, instrumentos de navegação, uniformes e mapas, entre eles um mapa-múndi do século 16.",
+            "trecho": "ship models, navigation instruments, naval uniforms, and maps, including a notable 16th-century world map",
+            "url": "https://www.portoroz.si/en/objects/sergej-masera-maritime-museum",
+            "consultadoEm": "2026-12-29"
+          },
+          {
+            "campo": "oQueSeVe",
+            "resultado": "novo",
+            "texto": "Ânforas romanas expostas sob um piso de vidro.",
+            "trecho": "A special exhibit features Roman amphorae displayed under a glass floor.",
+            "url": "https://www.portoroz.si/en/objects/sergej-masera-maritime-museum",
+            "consultadoEm": "2026-12-29"
+          }
+        ]
+      },
+      "notas": [
+        "Ingresso conjunto para quatro unidades do museu: 6 euros.",
+        "Fechado em 25 de dezembro e 1º de janeiro; em 31 de dezembro de 2026 fecha às 15h."
+      ],
+      "porQueEntra": "Modelos de navios, mapas, pesca e ânforas romanas num palácio à beira do porto."
+    },
+    {
+      "slug": "piran-aquario",
+      "selo": "com_fonte",
+      "campos": {
+        "precoAdulto": {
+          "resultado": "ok",
+          "nota": "Igual em https://www.portoroz.si/en/objects/piran-aquarium"
+        },
+        "funcionando": {
+          "resultado": "corrigido",
+          "valor": "sim",
+          "trecho": "Tuesday–Sunday and public holidays: 10:00 AM–7:00 PM",
+          "url": "https://www.portoroz.si/en/objects/piran-aquarium/",
+          "consultadoEm": "2026-12-29"
+        },
+        "horario": {
+          "resultado": "corrigido",
+          "valor": "Terça a domingo, 10h às 19h; fechado às segundas",
+          "trecho": "Monday: closed Tuesday–Sunday and public holidays: 10:00 AM–7:00 PM",
+          "url": "https://www.portoroz.si/en/objects/piran-aquarium/",
+          "consultadoEm": "2026-12-29"
+        }
+      },
+      "editorial": {
+        "lidos": 3,
+        "comMudanca": [
+          {
+            "campo": "paraQuem",
+            "resultado": "corrigido",
+            "texto": "Famílias com crianças.",
+            "trecho": "Aquarium Piran offers a magical underwater experience for the whole family!",
+            "url": "https://www.portoroz.si/en/what-to-do/cultural-landmarks/museum-and-galleries/",
+            "i": 0,
+            "nota": "O trecho coletado falava do passe familiar de três atrações, não do aquário.",
+            "consultadoEm": "2026-12-29"
+          }
+        ]
+      },
+      "notas": [
+        "A última entrada é 20 minutos antes de fechar.",
+        "A fonte do horário é o turismo de Portorož, que não separa verão e inverno; o site do aquário não abriu.",
+        "Ingresso reduzido 4 euros, família 15 euros, menores de 2 anos grátis."
+      ],
+      "porQueEntra": "Peixes e outros animais do Adriático em 25 tanques, para ir com crianças."
+    },
+    {
+      "slug": "piran-mediadom",
+      "selo": "com_fonte",
+      "campos": {
+        "funcionando": {
+          "resultado": "ok",
+          "nota": "Aberto o ano todo, fechado às segundas; o site publicou avisos em dezembro de 2026."
+        },
+        "precoAdulto": {
+          "resultado": "corrigido",
+          "valor": "6",
+          "trecho": "Adults 6,00 EUR",
+          "url": "https://www.mediadom-piran.si/en/obiskovalci/",
+          "consultadoEm": "2026-12-29"
+        },
+        "endereco": {
+          "resultado": "corrigido",
+          "valor": "Kumarjeva ulica 3, 6330 Piran",
+          "trecho": "Kumarjeva ulica 3, 6330 Piran",
+          "url": "https://www.mediadom-piran.si/en/obiskovalci/",
+          "consultadoEm": "2026-12-29"
+        }
+      },
+      "editorial": {
+        "lidos": 4,
+        "comMudanca": [
+          {
+            "campo": "paraQuem",
+            "i": 0,
+            "resultado": "retirar",
+            "nota": "O trecho fala do passe Discover Culture, não do Mediadom."
+          }
+        ]
+      },
+      "notas": [
+        "Horário por mês: outubro a março, 10h às 16h; abril e setembro, 10h às 17h; maio e junho, 9h às 12h e 16h às 19h; julho e agosto, 9h às 12h e 18h às 22h. Fecha às segundas; em parte do ano só abre de quinta a domingo, e o site não diz em quais meses.",
+        "O filme em 3D também tem versão em português.",
+        "A visita leva de 20 a 40 minutos."
+      ]
+    },
+    {
+      "slug": "piran-mosteiro-minorita",
+      "selo": "com_fonte",
+      "campos": {
+        "endereco": {
+          "resultado": "corrigido",
+          "valor": "Bolniška ulica 30, 6330 Piran",
+          "trecho": "Bolniška ulica 30, 6330 Piran",
+          "url": "https://www.portoroz.si/en/objects/minorite-monastery-of-st-francis-and-the-cloister",
+          "consultadoEm": "2026-12-29"
+        }
+      },
+      "editorial": {
+        "lidos": 1,
+        "comMudanca": [
+          {
+            "campo": "oQueSeVe",
+            "resultado": "corrigido",
+            "texto": "O claustro, concluído em 1735 e conhecido pela ótima acústica.",
+            "trecho": "A key feature is the cloister, completed in 1735, known for its excellent acoustics",
+            "url": "https://www.portoroz.si/en/objects/minorite-monastery-of-st-francis-and-the-cloister",
+            "i": 0,
+            "consultadoEm": "2026-12-29"
+          },
+          {
+            "campo": "historia",
+            "resultado": "novo",
+            "texto": "O mosteiro foi fundado antes de 1301, em estilo gótico, e ampliado nos séculos 17 e 18.",
+            "trecho": "Founded before 1301, the monastery was originally built in Gothic style and was renovated and expanded during the 17th and 18th centuries.",
+            "url": "https://www.portoroz.si/en/objects/minorite-monastery-of-st-francis-and-the-cloister",
+            "consultadoEm": "2026-12-29"
+          },
+          {
+            "campo": "porQueImporta",
+            "resultado": "novo",
+            "texto": "O claustro é palco de concertos de música clássica, entre eles os do Festival Tartini.",
+            "trecho": "now used as a venue for classical music concerts, including the Tartini Festival and the Piran Music Evenings",
+            "url": "https://www.portoroz.si/en/objects/minorite-monastery-of-st-francis-and-the-cloister",
+            "consultadoEm": "2026-12-29"
+          }
+        ]
+      },
+      "notas": [
+        "A mesma página dá horário das 9h às 12h e das 15h às 19h, mas também diz que o mosteiro abre ao público durante concertos e eventos: confirme antes."
+      ],
+      "porQueEntra": "Claustro de 1735, de ótima acústica, que recebe concertos de música clássica."
+    },
+    {
+      "slug": "piran-farol-punta",
+      "selo": "conferido",
+      "campos": {
+        "precoAdulto": {
+          "resultado": "ok",
+          "nota": "Igual na página do museu."
+        },
+        "funcionando": {
+          "resultado": "corrigido",
+          "valor": "temporada",
+          "trecho": "from 24.04. 2026 to 31.10. 2026",
+          "url": "https://www.portoroz.si/en/objects/sergej-masera-maritime-museum",
+          "nota": "Período de venda do ingresso do farol em 2026; a página do museu só traz horário de abril a outubro.",
+          "consultadoEm": "2026-12-29"
+        },
+        "horario": {
+          "resultado": "corrigido",
+          "valor": "Abril e maio, sexta a domingo, 11h às 17h; junho, sexta a domingo, 10h às 17h; julho, todos os dias, 9h às 12h e 17h às 21h; agosto, todos os dias, 9h às 12h e 16h às 20h; setembro, todos os dias, 10h às 18h; outubro, todos os dias, 10h às 17h; novembro a março, fechado",
+          "trecho": "April - May Friday, Saturday, Sunday 11:00 – 17:00 June Friday, Saturday, Sunday 10:00 – 17:00 July every day 9:00 – 12:00 • 17:00 – 21:00 August every day 9:00 – 12:00 • 16:00 – 20:00 September every day 10:00 – 18:00 October every day 10:00 – 17:00",
+          "url": "https://pomorskimuzej.si/en/schedules-and-price-lists",
+          "nota": "O turismo de Portorož diz 10h em maio; vale a página do museu, que administra o farol.",
+          "consultadoEm": "2026-12-29"
+        }
+      },
+      "editorial": {
+        "lidos": 6,
+        "comMudanca": []
+      },
+      "notas": [
+        "O ingresso e o horário são do farol; a ponta e o passeio à beira-mar ficam sempre abertos.",
+        "Em 2026 a temporada começou em 24 de abril."
+      ],
+      "porQueEntra": "Farol no fim da península, com vista do mar e dos telhados, bom para o pôr do sol.",
+      "posicao": {
+        "lat": 45.53021,
+        "lng": 13.56319,
+        "fonte": "https://www.openstreetmap.org/",
+        "nota": "Svetilnik, Prešernovo nabrežje; a posição atual fica a uns 180 m."
+      }
+    },
+    {
+      "slug": "piran-fiesa",
+      "selo": "conferido",
+      "campos": {
+        "acesso": {
+          "resultado": "corrigido",
+          "valor": "O caminho a pé desde Piran está fechado por obras, com fim previsto para 28 de fevereiro de 2027.",
+          "trecho": "Celoten projekt bo predvidoma zaključen do 28. februarja 2027. Med izvajanjem del bo veljala popolna zapora pešpoti in dostopov do nje.",
+          "url": "https://n1info.si/novice/slovenija/do-konca-februarja-zaprta-priljubljena-pespot-na-obali/",
+          "nota": "A coleta dizia que se chega a pé pela beira-mar. De carro continua possível, com estacionamento pago.",
+          "consultadoEm": "2026-12-29"
+        }
+      },
+      "editorial": {
+        "lidos": 6,
+        "comMudanca": [
+          {
+            "campo": "combinaCom",
+            "resultado": "corrigido",
+            "texto": "Passeio à beira-mar até Piran, quando o caminho reabrir; o fim das obras está previsto para 28 de fevereiro de 2027.",
+            "trecho": "Celoten projekt bo predvidoma zaključen do 28. februarja 2027. Med izvajanjem del bo veljala popolna zapora pešpoti in dostopov do nje.",
+            "url": "https://n1info.si/novice/slovenija/do-konca-februarja-zaprta-priljubljena-pespot-na-obali/",
+            "i": 0,
+            "consultadoEm": "2026-12-29"
+          },
+          {
+            "campo": "oQueSeVe",
+            "resultado": "novo",
+            "texto": "Área renovada em 2026, com caminhos de arenito, parquinho e dois pontos de observação junto ao lago.",
+            "trecho": "two nature observation points have been installed beside the lake",
+            "url": "https://www.portoroz.si/en/news/read/68553-fiesa-remains-fiesa-only-greener-and-tidier/",
+            "consultadoEm": "2026-12-29"
+          }
+        ]
+      },
+      "notas": [
+        "O caminho entre Piran e Fiesa está totalmente fechado desde 2 de novembro de 2026, para instalar redes contra queda de pedras. Vá de carro; o estacionamento é pago.",
+        "A página dos lagos diz que os dois surgiram da extração de argila; outra página do mesmo turismo diz que um é natural.",
+        "Praia sem salva-vidas; cães não entram."
+      ],
+      "porQueEntra": "Baía com praia de seixos, sombra de pinheiros e dois lagos a poucos metros do mar."
+    },
+    {
+      "slug": "piran-salinas-secovlje",
+      "selo": "conferido",
+      "campos": {
+        "acesso": {
+          "resultado": "corrigido",
+          "valor": "Visita a pé ou de bicicleta, por conta própria ou com guia.",
+          "trecho": "You can visit the park on your own, on foot or by bicycle, or as part of a guided tour.",
+          "url": "https://www.kpss.si/en",
+          "nota": "O site do parque permite bicicleta também em Fontanigge.",
+          "consultadoEm": "2026-12-29"
+        },
+        "funcionando": {
+          "resultado": "corrigido",
+          "valor": "sim",
+          "trecho": "From 1. 11. to 31. 3.: (8.00 - 17.00 h)",
+          "url": "https://www.kpss.si/en/visiting/opening-hours-and-price-list",
+          "consultadoEm": "2026-12-29"
+        },
+        "horario": {
+          "resultado": "corrigido",
+          "valor": "Novembro a março, todos os dias, 8h às 17h; abril e maio, todos os dias, 7h às 19h; junho a agosto, todos os dias, 7h às 21h; setembro e outubro, todos os dias, 7h às 19h",
+          "trecho": "From 1. 11. to 31. 3.: (8.00 - 17.00 h) From 1. 11. to 31. 3.: (8.00 - 17.00) The Saltworks Museum is closed From 1. 4. to 31. 5.: (7.00 - 19.00 h) From 1. 4. to 31. 5.: (9.00 - 17.00 ) Saltworks Museum open until 17.00 h From 1. 9. to 31. 10.: (7.00 - 19.00 h) From 1. 9. to 31. 10.: (9.00 - 17.00 ) Saltworks Museum open until 17.00 h From 1. 6. to 31. 8.: (7.00 - 21.00 h)",
+          "url": "https://www.kpss.si/en/visiting/opening-hours-and-price-list",
+          "nota": "Horário da entrada de Lera.",
+          "consultadoEm": "2026-12-29"
+        },
+        "precoAdulto": {
+          "resultado": "corrigido",
+          "valor": "6-7",
+          "trecho": "Adults 7€ 6€",
+          "url": "https://www.kpss.si/en/visiting/opening-hours-and-price-list",
+          "nota": "7 euros de abril a outubro; 6 euros de novembro a março.",
+          "consultadoEm": "2026-12-29"
+        }
+      },
+      "editorial": {
+        "lidos": 5,
+        "comMudanca": []
+      },
+      "notas": [
+        "O horário é o de Lera. Fontanigge abre às 9h de abril a outubro e fecha às 17h, ou às 20h de junho a agosto.",
+        "O Museu do Sal, em Fontanigge, fecha de novembro a março.",
+        "O ingresso vale no dia para as duas áreas. Cães só em Fontanigge, na guia curta."
+      ]
+    },
+    {
+      "slug": "piran-lepa-vida",
+      "selo": "conferido",
+      "campos": {
+        "funcionando": {
+          "resultado": "ok",
+          "nota": "Reabriu em 1º de junho de 2026 (siol.net, 13/05/2026)."
+        },
+        "horario": {
+          "resultado": "corrigido",
+          "valor": "Junho a agosto, todos os dias, 10h às 20h; setembro, todos os dias, 10h às 18h; outubro a maio, fechado",
+          "trecho": "OCTOBER - MAY CLOSED MAY – AUGUST 10.00 – 20.00 SEPTEMBER 10.00 – 18.00",
+          "url": "https://www.thalasso-lepavida.si/en/what-you-need-to-know/",
+          "nota": "O site põe maio nos dois grupos; em 2026 a temporada só começou em 1º de junho, por isso maio ficou como fechado.",
+          "consultadoEm": "2026-12-29"
+        },
+        "reserva": {
+          "resultado": "ok"
+        },
+        "acesso": {
+          "resultado": "corrigido",
+          "valor": "Não se chega a pé nem de bicicleta: um transporte sai da entrada do parque, onde o estacionamento é grátis.",
+          "trecho": "You can park your car free of charge at the entrance of the park, from where a shuttle service to the Spa is organised. Thalasso Spa Lepa Vida is not accessible on foot or by bicycle.",
+          "url": "https://www.thalasso-lepavida.si/en/what-you-need-to-know/",
+          "nota": "O site também cita acesso por barco.",
+          "consultadoEm": "2026-12-29"
+        }
+      },
+      "editorial": {
+        "lidos": 4,
+        "comMudanca": []
+      },
+      "notas": [
+        "Só para maiores de 12 anos.",
+        "Funciona ao ar livre e fecha com mau tempo.",
+        "Em alguns anos abre já em maio: confirme."
+      ]
+    },
+    {
+      "slug": "piran-strunjan",
+      "selo": "conferido",
+      "campos": {
+        "acesso": {
+          "resultado": "ok"
+        }
+      },
+      "editorial": {
+        "lidos": 6,
+        "comMudanca": [
+          {
+            "campo": "oQueSeVe",
+            "resultado": "corrigido",
+            "texto": "A falésia de até 80 metros, a mais alta de flysch na costa do Adriático.",
+            "trecho": "The Strunjan Cliff is the highest flysch cliff along the Adriatic Sea. It reaches a height of up to 80 meters",
+            "url": "https://www.portoroz.si/en/objects/strunjan-cliff",
+            "i": 0,
+            "nota": "Não é a mais alta de todo o Adriático, só entre as de flysch.",
+            "consultadoEm": "2026-12-29"
+          }
+        ]
+      },
+      "notas": [
+        "O centro de visitantes tem exposição grátis: dias úteis, 9h às 15h; fins de semana, 9h às 17h; fecha em feriados.",
+        "Bicicleta é proibida na falésia e nas salinas com a lagoa."
+      ],
+      "porQueEntra": "Falésia de até 80 metros sobre o mar, trilha pela borda, salinas e lagoa."
+    },
+    {
+      "slug": "piran-baia-da-lua",
+      "selo": "conferido",
+      "campos": {
+        "acesso": {
+          "resultado": "ok"
+        }
+      },
+      "editorial": {
+        "lidos": 4,
+        "comMudanca": []
+      },
+      "notas": [
+        "Há risco de queda de pedras: consulte o mapa de risco do parque e evite os trechos vermelhos e laranja. Não encontramos proibição de acesso em 2026.",
+        "Também é chamada de Baía da Santa Cruz."
+      ]
+    },
+    {
+      "slug": "piran-stjuza",
+      "selo": "conferido",
+      "campos": {},
+      "editorial": {
+        "lidos": 5,
+        "comMudanca": [
+          {
+            "campo": "oQueSeVe",
+            "resultado": "novo",
+            "texto": "Ao lado, as salinas de Strunjan, as menores e mais ao norte do Mediterrâneo, com produção tradicional há mais de 700 anos.",
+            "trecho": "The Strunjan saltpans are the northernmost and smallest saltpans in the Mediterranean, where salt has been produced according to traditional methods for over 700 years.",
+            "url": "https://parkstrunjan.si/en/experience/saltpans/",
+            "consultadoEm": "2026-12-29"
+          }
+        ]
+      },
+      "notas": [
+        "Fica dentro do Parque Natural de Strunjan: combine as duas visitas.",
+        "Bicicleta é proibida na área da lagoa e das salinas."
+      ],
+      "porQueEntra": "A única lagoa marinha da Eslovênia, com salinas pequenas e aves.",
+      "posicao": {
+        "lat": 45.53,
+        "lng": 13.60474,
+        "fonte": "https://www.openstreetmap.org/",
+        "nota": "Stjuža no OpenStreetMap; a posição atual fica a uns 400 m."
+      }
+    },
+    {
+      "slug": "portoroz-orla",
+      "selo": "conferido",
+      "campos": {
+        "acesso": {
+          "resultado": "ok"
+        }
+      },
+      "editorial": {
+        "lidos": 4,
+        "comMudanca": []
+      },
+      "notas": [
+        "Espreguiçadeira 7 euros por dia, guarda-sol 10 euros, banheiro 0,50 euro. A página não diz se a entrada é grátis.",
+        "Cães não entram."
+      ],
+      "porQueEntra": "A maior praia de Portorož, com areia, grama e seixos, hotéis e passeio à beira-mar.",
+      "posicao": {
+        "lat": 45.51314,
+        "lng": 13.59341,
+        "fonte": "https://www.openstreetmap.org/way/270003646",
+        "nota": "Plaža Portorož no OpenStreetMap; a posição atual é a do artigo da Wikipédia sobre a cidade, a cerca de 1 km."
+      }
+    },
+    {
+      "slug": "portoroz-forma-viva",
+      "selo": "conferido",
+      "campos": {
+        "precoAdulto": {
+          "resultado": "ok"
+        },
+        "endereco": {
+          "resultado": "ok"
+        }
+      },
+      "editorial": {
+        "lidos": 3,
+        "comMudanca": [
+          {
+            "campo": "oQueSeVe",
+            "resultado": "corrigido",
+            "texto": "A maior parte de uma coleção de mais de 130 esculturas, num gramado com ciprestes, oliveiras e figueiras.",
+            "trecho": "The collection today boasts more than 130 artworks, and the majority of them sits on a wonderful grassy park, crowded by centennial cypresses, olive trees and fig trees",
+            "url": "https://www.obalne-galerije.si/en/sculpture-park-forma-viva/",
+            "i": 0,
+            "nota": "Nem todas ficam no parque: o resto está em outras cidades da Ístria eslovena.",
+            "consultadoEm": "2026-12-29"
+          }
+        ]
+      },
+      "notas": [
+        "Há poucas vagas perto do parque; em 2026 a prefeitura sugeriu ir a pé desde Lucija.",
+        "Parque ao ar livre; a página não informa horário."
+      ],
+      "porQueEntra": "Parque de esculturas de pedra entre oliveiras, na península de Seča, com vista da baía."
+    },
+    {
+      "slug": "portoroz-fonda",
+      "selo": "com_fonte",
+      "campos": {
+        "endereco": {
+          "resultado": "ok"
+        },
+        "reserva": {
+          "resultado": "ok"
+        },
+        "acesso": {
+          "resultado": "ok"
+        }
+      },
+      "editorial": {
+        "lidos": 4,
+        "comMudanca": [
+          {
+            "campo": "historia",
+            "resultado": "corrigido",
+            "texto": "Criada pela família Fonda, a fazenda quase fechou em 2026, até a família encontrar um comprador.",
+            "trecho": "Morska ribogojnica Fonda je bila skoraj pred zaprtjem. Večinski lastnik, italijansko podjetje Valle Ca' Zuliani, se je odločil, da zanj ni več donosna, zato je zaposlenim že dal odpovedi. A družini Fonda je uspelo najti kupca.",
+            "url": "https://www.rtvslo.si/gospodarstvo/edino-morsko-ribogojnico-pri-nas-bi-skoraj-zaprli/784557",
+            "i": 0,
+            "nota": "A fazenda já não é da família; Irena e Lean Fonda continuam no trabalho.",
+            "consultadoEm": "2026-12-29"
+          }
+        ]
+      },
+      "notas": [
+        "A fazenda mudou de dono em junho de 2026. A página de turismo ainda anuncia a visita, mas confirme antes se os passeios continuam.",
+        "Os preços divergem: a partir de 73 euros por pessoa no turismo de Portorož e 66 euros no turismo da Eslovênia, que cobra 264 euros de grupos de até 4 pessoas.",
+        "Com vento ou mar agitado, a visita é feita em terra."
+      ]
+    },
+    {
+      "slug": "portoroz-casa-tona",
+      "selo": "conferido",
+      "campos": {
+        "funcionando": {
+          "resultado": "ok",
+          "nota": "Igual na página do museu: https://pomorskimuzej.si/en/schedules-and-price-lists"
+        },
+        "horario": {
+          "resultado": "ok",
+          "nota": "Igual na página do museu: https://pomorskimuzej.si/en/schedules-and-price-lists"
+        },
+        "precoAdulto": {
+          "resultado": "ok",
+          "nota": "Igual na página do museu."
+        },
+        "endereco": {
+          "resultado": "ok"
+        }
+      },
+      "editorial": {
+        "lidos": 3,
+        "comMudanca": []
+      },
+      "notas": [
+        "A visita guiada está incluída no preço."
+      ]
+    },
+    {
+      "slug": "piran-padna",
+      "selo": "conferido",
+      "campos": {},
+      "editorial": {
+        "lidos": 6,
+        "comMudanca": [
+          {
+            "campo": "oQueSeVe",
+            "resultado": "corrigido",
+            "texto": "A igreja de São Brás, de 1867, com campanário de 26,5 metros ao lado.",
+            "trecho": "was built in 1867 on the site of a smaller 13th-century chapel",
+            "url": "https://www.portoroz.si/en/objects/church-of-st-blaise-and-the-bell-tower-padna",
+            "i": 1,
+            "nota": "A altura do campanário está na mesma página: \"stands a 26.5-meter-high bell tower\".",
+            "consultadoEm": "2026-12-29"
+          }
+        ]
+      },
+      "notas": [
+        "A galeria de Božidar Jakac só abre de vez em quando.",
+        "No fim de abril há a festa do azeite e da acelga."
+      ],
+      "porQueEntra": "Aldeia de pedra entre oliveiras, numa crista sobre o vale do Drnica."
+    },
+    {
+      "slug": "piran-dragonja",
+      "selo": "conferido",
+      "campos": {
+        "acesso": {
+          "resultado": "corrigido",
+          "valor": "A trilha até a cachoeira Trebeše leva cerca de 15 minutos a pé desde a aldeia de Trebeše.",
+          "trecho": "takes about 15 minutes on foot from the village of Trebeše",
+          "url": "https://www.portoroz.si/en/objects/valley-of-the-river-dragonja",
+          "consultadoEm": "2026-12-29"
+        }
+      },
+      "editorial": {
+        "lidos": 4,
+        "comMudanca": [
+          {
+            "campo": "oQueSeVe",
+            "resultado": "novo",
+            "texto": "A cachoeira Trebeše, a mais alta da Ístria eslovena, com cerca de 20 metros.",
+            "trecho": "A special highlight is the Trebeše Waterfall, the highest in Slovenian Istria, standing at approximately 20 meters.",
+            "url": "https://www.portoroz.si/en/objects/valley-of-the-river-dragonja",
+            "consultadoEm": "2026-12-29"
+          },
+          {
+            "campo": "historia",
+            "resultado": "novo",
+            "texto": "O vale já teve cerca de 40 moinhos.",
+            "trecho": "V dolini Dragonje je nekdaj delovalo približno 40 mlinov.",
+            "url": "https://naravniparkislovenije.si/en/sights/unprotected-areas",
+            "consultadoEm": "2026-12-29"
+          }
+        ]
+      },
+      "notas": [
+        "No verão o rio seca em boa parte: as cachoeiras valem mais depois da chuva.",
+        "Parte do rio é fronteira com a Croácia."
+      ],
+      "porQueEntra": "Vale de cachoeiras, meandros e poços, onde já funcionaram cerca de 40 moinhos."
+    },
+    {
+      "slug": "piran-golfinhos",
+      "selo": "conferido",
+      "campos": {
+        "funcionando": {
+          "resultado": "ok",
+          "nota": "Página oficial: https://www.morigenos.org/center-o-delfinih/"
+        },
+        "horario": {
+          "resultado": "ok",
+          "nota": "Página oficial confirma: quarta a sexta, 10h às 16h; https://www.morigenos.org/center-o-delfinih/"
+        },
+        "precoAdulto": {
+          "resultado": "ok",
+          "nota": "Página oficial confirma 5 €: https://www.morigenos.org/center-o-delfinih/"
+        },
+        "endereco": {
+          "resultado": "corrigido",
+          "valor": "Tartinijev trg 10, 6330 Piran; entrada pela Rozmanova ulica",
+          "trecho": "Tartinijev trg 10, 6330 Piran",
+          "url": "https://www.morigenos.org/",
+          "nota": "O código postal 6320 da página de turismo é de Portorož; a entrada pela Rozmanova está em https://www.morigenos.org/center-o-delfinih/",
+          "consultadoEm": "2026-12-29"
+        }
+      },
+      "editorial": {
+        "lidos": 3,
+        "comMudanca": []
+      },
+      "notas": [
+        "Fecha nos feriados.",
+        "Crianças, estudantes e aposentados pagam 3 €; família, 12 €."
+      ]
+    },
+    {
+      "slug": "piran-stara-gostilna",
+      "selo": "conferido",
+      "campos": {
+        "funcionando": {
+          "resultado": "ok",
+          "nota": "Site oficial de 2026: https://www.stara-gostilna.com/"
+        },
+        "horario": {
+          "resultado": "ok",
+          "nota": "Site oficial confirma: https://www.stara-gostilna.com/"
+        },
+        "endereco": {
+          "resultado": "ok",
+          "nota": "Site oficial confirma: https://www.stara-gostilna.com/"
+        },
+        "reserva": {
+          "resultado": "corrigido",
+          "valor": "obrigatória",
+          "trecho": "PRIOR RESERVATION NECESSARY.",
+          "url": "https://www.stara-gostilna.com/",
+          "consultadoEm": "2026-12-29"
+        }
+      },
+      "editorial": {
+        "lidos": 4,
+        "comMudanca": []
+      },
+      "notas": [
+        "O site anuncia um menu de 3 pratos por 38 €, das 13h às 17h; confirme ao reservar."
+      ]
+    },
+    {
+      "slug": "piran-srebrna-vilica",
+      "selo": "conferido",
+      "campos": {
+        "funcionando": {
+          "resultado": "corrigido",
+          "valor": "sim",
+          "trecho": "Wednesday–Sunday: 4:00 PM – 9:00 PM, Monday and Tuesday: closed",
+          "url": "https://www.hotelzala.com/en/restaurant",
+          "nota": "Página do hotel que abriga o restaurante; pausa só em janeiro de 2027",
+          "consultadoEm": "2026-12-29"
+        },
+        "horario": {
+          "resultado": "corrigido",
+          "valor": "Quarta a domingo, 16h às 21h; fechado às segundas e terças",
+          "trecho": "Wednesday–Sunday: 4:00 PM – 9:00 PM, Monday and Tuesday: closed",
+          "url": "https://www.hotelzala.com/en/restaurant",
+          "nota": "O Guia Michelin mostra os mesmos dias, mas até 22h",
+          "consultadoEm": "2026-12-29"
+        }
+      },
+      "editorial": {
+        "lidos": 1,
+        "comMudanca": [
+          {
+            "campo": "oQueSeVe",
+            "resultado": "novo",
+            "texto": "Cozinha aberta para o salão, com massas caseiras, atum, polvo e carnes.",
+            "trecho": "Srebrna Vilica Restaurant, located on the ground floor of Hotel Zala, delights with its open kitchen concept",
+            "url": "https://www.hotelzala.com/en/restaurant",
+            "consultadoEm": "2026-12-29"
+          },
+          {
+            "campo": "oQueSeVe",
+            "resultado": "novo",
+            "texto": "Fuži, a massa da Ístria, com trufa negra em molho de manteiga.",
+            "trecho": "fuži with Istrian black truffle, coated in a soft buttery sauce",
+            "url": "https://guide.michelin.com/en/coastal%E2%80%93karst/piran/restaurant/srebrna-vilica",
+            "consultadoEm": "2026-12-29"
+          }
+        ]
+      },
+      "notas": [
+        "Fica no térreo do Hotel Zala, na Gregorčičeva ulica 38a.",
+        "Abre todos os dias, das 16h às 22h, de 23 de dezembro de 2026 a 9 de janeiro de 2027, e fecha de 10 a 31 de janeiro de 2027.",
+        "São poucas mesas na rua: o Guia Michelin recomenda reservar para conseguir uma."
+      ]
+    },
+    {
+      "slug": "piran-cafe-cidade",
+      "selo": "com_fonte",
+      "campos": {
+        "funcionando": {
+          "resultado": "ok",
+          "nota": "Só a página de turismo de Piran; nenhuma notícia de fechamento"
+        },
+        "horario": {
+          "resultado": "ok",
+          "nota": "Outro guia (spinach.guide) mostra 8h às 20h de segunda a sábado"
+        },
+        "endereco": {
+          "resultado": "ok"
+        }
+      },
+      "editorial": {
+        "lidos": 3,
+        "comMudanca": []
+      },
+      "notas": [
+        "O horário vem da página de turismo, sem data; pode mudar no inverno."
+      ]
+    },
+    {
+      "slug": "piran-cacao",
+      "selo": "com_fonte",
+      "campos": {
+        "funcionando": {
+          "resultado": "ok",
+          "nota": "O site da rede lista a unidade de Portorož: https://www.cacao.si/lokacije"
+        },
+        "horario": {
+          "resultado": "ok",
+          "nota": "Só a página de turismo traz o horário"
+        },
+        "endereco": {
+          "resultado": "ok",
+          "nota": "O OpenStreetMap confirma Obala 14"
+        }
+      },
+      "editorial": {
+        "lidos": 2,
+        "comMudanca": []
+      },
+      "notas": [
+        "Fica em Portorož, não em Piran.",
+        "É uma unidade da rede Cacao, presente em várias cidades do país.",
+        "O horário vem da página de turismo, sem data; pode mudar no inverno."
+      ],
+      "porQueEntra": "Sorvetes e doces num terraço com palmeiras à beira-mar, no centro de Portorož."
+    },
+    {
+      "slug": "portoroz-cob",
+      "selo": "com_fonte",
+      "campos": {
+        "funcionando": {
+          "resultado": "ok",
+          "nota": "Site oficial ativo: https://www.cob.si/"
+        },
+        "horario": {
+          "resultado": "ok",
+          "nota": "O Guia Michelin confirma sexta, sábado e almoço de domingo, fechado de segunda a quinta; uma versão mostra também jantar no domingo"
+        },
+        "endereco": {
+          "resultado": "ok"
+        }
+      },
+      "editorial": {
+        "lidos": 3,
+        "comMudanca": []
+      },
+      "notas": [
+        "Fechado de segunda a quinta, segundo o Guia Michelin; confirme na reserva, porque o site do restaurante não traz horário.",
+        "Preços no site oficial: menu completo 175 € e menu curto de 5 pratos 125 € por pessoa."
+      ]
+    },
+    {
+      "slug": "portoroz-rizibizi",
+      "selo": "conferido",
+      "campos": {
+        "funcionando": {
+          "resultado": "ok",
+          "nota": "Site oficial e Guia Michelin confirmam"
+        },
+        "horario": {
+          "resultado": "corrigido",
+          "valor": "Terça a domingo, 18h às 23h; fechado às segundas",
+          "trecho": "Delovni čas Tor–ned: 18:00 – 23:00\nPon: zaprto",
+          "url": "https://www.rizibizi.si/",
+          "nota": "A página de turismo (todos os dias, 12h às 23h) está desatualizada; o Guia Michelin concorda com o site oficial",
+          "consultadoEm": "2026-12-29"
+        },
+        "endereco": {
+          "resultado": "ok",
+          "nota": "Site oficial confirma"
+        }
+      },
+      "editorial": {
+        "lidos": 4,
+        "comMudanca": [
+          {
+            "campo": "oQueSeVe",
+            "resultado": "corrigido",
+            "texto": "Terraço aberto com vista da praia, a 50 metros dela, e mais de 300 rótulos de vinho.",
+            "trecho": "Najdete nas na Obali 20, 50 metrov od plaže, ki je vidna iz naše odprte terase.",
+            "url": "https://www.rizibizi.si/",
+            "i": 1,
+            "nota": "O restaurante mudou para o centro de Portorož; o terraço panorâmico pode ser do endereço antigo. Os rótulos estão na mesma página (300+)",
+            "consultadoEm": "2026-12-29"
+          }
+        ]
+      },
+      "notas": [
+        "Só abre para o jantar.",
+        "O restaurante mudou para o centro de Portorož; mapas antigos ainda mostram o endereço anterior."
+      ],
+      "porQueEntra": "Peixe, carnes e trufa a 50 metros da praia, no centro de Portorož e no Guia Michelin.",
+      "posicao": {
+        "lat": 45.51248,
+        "lng": 13.59486,
+        "fonte": "https://www.openstreetmap.org/search?query=Obala%2020%20Portoro%C5%BE",
+        "nota": "A posição coletada (45.51745, 13.5755) é longe da Obala 20 e do centro; o site diz que o restaurante se mudou. Ponto do número 20 da Obala no OpenStreetMap"
+      }
+    },
+    {
+      "slug": "izola-centro-antigo",
+      "selo": "conferido",
+      "campos": {},
+      "editorial": {
+        "lidos": 4,
+        "comMudanca": []
+      },
+      "notas": [],
+      "porQueEntra": "Antiga ilha de pescadores, com ruas cheias de vida, galerias e ateliês."
+    },
+    {
+      "slug": "izola-palacio-besenghi",
+      "selo": "conferido",
+      "campos": {
+        "reserva": {
+          "resultado": "ok"
+        },
+        "acesso": {
+          "resultado": "ok"
+        }
+      },
+      "editorial": {
+        "lidos": 4,
+        "comMudanca": []
+      },
+      "notas": [
+        "A escola de música funciona ali todos os dias; sem visita marcada, dá para ver só a fachada.",
+        "Informações e reserva no posto de turismo de Izola: +386 5 640 10 50."
+      ],
+      "porQueEntra": "Palácio do fim do barroco, com fachada trabalhada e um leão de pedra do século XIII."
+    },
+    {
+      "slug": "izola-museu-izolana",
+      "selo": "com_fonte",
+      "campos": {
+        "endereco": {
+          "resultado": "corrigido",
+          "valor": "Ulica Alme Vivoda 3, 6310 Izola",
+          "trecho": "Location: Alme Vivoda Street 3, 6310 Izola",
+          "url": "https://www.portoroz.si/en/what-to-do/experiences-and-excursions/item/61292-visit-izolana-house-of-the-sea/",
+          "nota": "O nome certo é Alme Vivoda; o OpenStreetMap confirma o número 3",
+          "consultadoEm": "2026-12-29"
+        },
+        "funcionando": {
+          "resultado": "corrigido",
+          "valor": "sim",
+          "trecho": "Izolana – House of the Sea will be open on 11, 12, 18, 19 and 26 December 2026, from 10 am to 4 pm.",
+          "url": "https://www.visitizola.com/en/izolana",
+          "nota": "No inverno abre só em dias escolhidos",
+          "consultadoEm": "2026-12-29"
+        },
+        "precoAdulto": {
+          "resultado": "corrigido",
+          "valor": "7",
+          "trecho": "Adults – €7.00",
+          "url": "https://www.portoroz.si/en/what-to-do/experiences-and-excursions/item/61292-visit-izolana-house-of-the-sea/",
+          "nota": "Página de turismo de Portorož e Piran, que vende a visita",
+          "consultadoEm": "2026-12-29"
+        },
+        "horario": {
+          "resultado": "duvida",
+          "versoes": [
+            {
+              "valor": "Quarta a sábado, 11h às 16h",
+              "trecho": "Wednesday to Saturday: 11:00 AM – 4:00 PM",
+              "url": "https://www.portoroz.si/en/what-to-do/experiences-and-excursions/item/61292-visit-izolana-house-of-the-sea/"
+            },
+            {
+              "valor": "Em dezembro de 2026, só em cinco dias marcados, 10h às 16h",
+              "trecho": "Izolana – House of the Sea will be open on 11, 12, 18, 19 and 26 December 2026, from 10 am to 4 pm.",
+              "url": "https://www.visitizola.com/en/izolana",
+              "data": "2026-12"
+            }
+          ],
+          "nota": "Recomendo deixar o horário vazio e avisar: a página do próprio museu anuncia os dias de cada mês."
+        }
+      },
+      "editorial": {
+        "lidos": 4,
+        "comMudanca": []
+      },
+      "notas": [
+        "Os dias de abertura mudam ao longo do ano: em dezembro de 2026 o museu abriu só em cinco dias. Consulte visitizola.com/en/izolana antes de ir.",
+        "Crianças de 7 a 18 anos, estudantes e idosos pagam 4 €."
+      ],
+      "porQueEntra": "Museu da pesca, dos barcos e das fábricas de peixe de Izola."
+    },
+    {
+      "slug": "izola-san-simon",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "lidos": 5,
+        "comMudanca": []
+      },
+      "notas": [
+        "Não achamos horário nem preço de 2026; o parque pode abrir só na temporada. Pergunte no posto de turismo de Izola: +386 5 640 10 50."
+      ],
+      "posicao": {
+        "lat": 45.53212,
+        "lng": 13.64508,
+        "fonte": "https://www.openstreetmap.org/way/1203544015",
+        "nota": "A posição coletada cai no outro lado de Izola. O parque fica junto à praia de San Simon; este é o ponto da praia no OpenStreetMap, aproximado para o parque"
+      }
+    },
+    {
+      "slug": "izola-parenzana",
+      "selo": "conferido",
+      "campos": {
+        "acesso": {
+          "resultado": "ok",
+          "nota": "A rota inteira até Poreč é de dificuldade média, com terra e cascalho; só o trecho esloveno é todo pavimentado"
+        }
+      },
+      "editorial": {
+        "lidos": 8,
+        "comMudanca": []
+      },
+      "notas": [
+        "De Izola, siga as placas D6. O caminho para Koper vai à beira-mar; o caminho para Portorož passa por dois túneis.",
+        "Fora do trecho entre Škofije e Portorož, a rota tem terra e cascalho e dificuldade média."
+      ],
+      "porQueEntra": "Antiga ferrovia de Trieste a Poreč, hoje ciclovia; no trecho esloveno, asfalto, túneis e mar."
+    },
+    {
+      "slug": "izola-praias",
+      "selo": "conferido",
+      "campos": {
+        "acesso": {
+          "resultado": "ok"
+        }
+      },
+      "editorial": {
+        "lidos": 6,
+        "comMudanca": []
+      },
+      "notas": [
+        "Svetilnik significa farol: é o nome da praia na ponta da cidade."
+      ],
+      "porQueEntra": "Gramado e pedrinhas junto ao centro, e areia na baía de San Simon."
+    },
+    {
+      "slug": "izola-hisa-torkla",
+      "selo": "conferido",
+      "campos": {
+        "funcionando": {
+          "resultado": "ok",
+          "nota": "Site oficial e Guia Michelin 2026"
+        },
+        "endereco": {
+          "resultado": "ok"
+        },
+        "horario": {
+          "resultado": "corrigido",
+          "valor": "Quinta a sábado, 12h às 22h; domingo, 12h às 21h",
+          "trecho": "Thursday 12:00 PM–10:00 PM\nFriday 12:00 PM–10:00 PM\nSaturday 12:00 PM–10:00 PM\nSunday 12:00 PM–9:00 PM",
+          "url": "https://www.hisa-torkla.si/en",
+          "nota": "O Guia Michelin mostra também quarta e só jantar até sexta; vale o site do restaurante",
+          "consultadoEm": "2026-12-29"
+        }
+      },
+      "editorial": {
+        "lidos": 6,
+        "comMudanca": []
+      },
+      "notas": [
+        "Ligue antes de ir: o Guia Michelin mostra horário diferente, com quarta aberta e só jantar de quarta a sexta. Telefone: +386 5 620 96 57.",
+        "O restaurante avisa que o GPS, vindo de Izola, leva por Portorož e alonga o caminho em cerca de 30 minutos."
+      ],
+      "porQueEntra": "Carnes na brasa numa aldeia acima de Izola, no Guia Michelin."
+    },
+    {
+      "slug": "izola-marina",
+      "selo": "conferido",
+      "campos": {
+        "funcionando": {
+          "resultado": "corrigido",
+          "valor": "sim",
+          "trecho": "Pričakujemo vas od ponedeljka do nedelje, med 12. in 22. uro.",
+          "url": "https://www.hotelmarina.si/restavracija",
+          "nota": "Aberto o ano todo",
+          "consultadoEm": "2026-12-29"
+        },
+        "horario": {
+          "resultado": "corrigido",
+          "valor": "Segunda a sábado, 12h às 22h; domingo, 12h às 22h, e no inverno até 18h",
+          "trecho": "Pričakujemo vas od ponedeljka do nedelje, med 12. in 22. uro.\nOd nedelje 8.11.2026 do vključno nedelje 21.3.2027 bo restavracija ob nedeljah obratovala med 12. in 18. uro.",
+          "url": "https://www.hotelmarina.si/restavracija",
+          "consultadoEm": "2026-12-29"
+        },
+        "endereco": {
+          "resultado": "corrigido",
+          "valor": "Veliki trg 11, 6310 Izola",
+          "trecho": "Veliki trg 11\n6310 Izola",
+          "url": "https://www.hotelmarina.si/restavracija",
+          "consultadoEm": "2026-12-29"
+        },
+        "reserva": {
+          "resultado": "corrigido",
+          "valor": "obrigatória",
+          "trecho": "REZERVACIJA JE OBVEZNA!",
+          "url": "https://www.hotelmarina.si/restavracija",
+          "consultadoEm": "2026-12-29"
+        }
+      },
+      "editorial": {
+        "lidos": 1,
+        "comMudanca": [
+          {
+            "campo": "oQueSeVe",
+            "resultado": "novo",
+            "texto": "Salão de frente para a marina, com janelas grandes para o mar.",
+            "trecho": "directly facing the marina, with large windows overlooking the sea",
+            "url": "https://guide.michelin.com/en/coastal%E2%80%93karst/izola/restaurant/marina1160168",
+            "consultadoEm": "2026-12-29"
+          },
+          {
+            "campo": "oQueSeVe",
+            "resultado": "novo",
+            "texto": "Peixes, mariscos e massas, conforme a pesca do dia.",
+            "trecho": "The menu follows the availability of the day, in full respect of seasonality and the catch.",
+            "url": "https://guide.michelin.com/en/coastal%E2%80%93karst/izola/restaurant/marina1160168",
+            "consultadoEm": "2026-12-29"
+          }
+        ]
+      },
+      "notas": [
+        "Aos domingos fecha às 18h de 8 de novembro de 2026 a 21 de março de 2027.",
+        "Reservas: +386 41 605 333."
+      ]
+    },
+    {
+      "slug": "izola-manzioli",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "lidos": 1,
+        "comMudanca": [
+          {
+            "campo": "historia",
+            "resultado": "novo",
+            "texto": "A casa Manzioli, em gótico veneziano, é de 1470 e foi residência de um cronista da Ístria no século XVI.",
+            "trecho": "The Venetian Gothic Manzioli House was built in 1470 and was the residence of an Istrian chronicler in the 16th century.",
+            "url": "https://www.lonelyplanet.com/points-of-interest/manzioli-house/1259370",
+            "consultadoEm": "2026-12-29"
+          },
+          {
+            "campo": "oQueSeVe",
+            "resultado": "novo",
+            "texto": "A igreja de Santa Maria de Alieto, de planta octogonal, reconstruída em 1553.",
+            "trecho": "the old octagonal Parish Church of St. Mary of Haliaetum was reconstructed (1553)",
+            "url": "https://www.revitas.org/en/tourist-itineraries/historic-urban-cores/izola,18/izola,63.html",
+            "nota": "O OpenStreetMap põe a igreja a poucos metros da praça",
+            "consultadoEm": "2026-12-29"
+          }
+        ]
+      },
+      "notas": [
+        "O bar de vinhos fica na casa Manzioli, no número 5 da praça. Não achamos o horário numa página oficial.",
+        "A praça e as fachadas podem ser vistas a qualquer hora."
+      ]
+    },
+    {
+      "slug": "koper-centro-antigo",
+      "selo": "conferido",
+      "campos": {},
+      "editorial": {
+        "lidos": 7,
+        "comMudanca": [
+          {
+            "campo": "combinaCom",
+            "resultado": "corrigido",
+            "texto": "O campanário da catedral, na mesma praça, para ver por fora enquanto a subida está fechada.",
+            "trecho": "The bell tower will remain closed to visitors until further notice.",
+            "url": "https://visitkoper.si/en/sight/koper-bell-tower/",
+            "i": 0,
+            "nota": "O item prometia a vista do alto, mas a torre está fechada",
+            "consultadoEm": "2026-12-29"
+          }
+        ]
+      },
+      "notas": [
+        "Por dentro, o Palácio do Pretório só tem visita guiada em datas escolhidas, com reserva no posto de turismo; adulto paga 5 €."
+      ],
+      "porQueEntra": "Palácio do Pretório, catedral e campanário em volta da praça principal da cidade velha."
+    },
+    {
+      "slug": "koper-torre",
+      "selo": "conferido",
+      "campos": {
+        "funcionando": {
+          "resultado": "ok",
+          "nota": "Aviso atual na página do posto de turismo, que opera a visita; sem data de volta e sem notícia do motivo"
+        },
+        "precoAdulto": {
+          "resultado": "ok",
+          "nota": "Preço da mesma página, válido para quando a torre reabrir"
+        },
+        "acesso": {
+          "resultado": "ok"
+        }
+      },
+      "editorial": {
+        "lidos": 5,
+        "comMudanca": [
+          {
+            "campo": "oQueSeVe",
+            "resultado": "corrigido",
+            "texto": "A vista sobre a cidade e os arredores, quando a subida reabrir.",
+            "trecho": "The City Tower today offers a beautiful view over the city and its surroundings.",
+            "url": "https://visitkoper.si/en/sight/koper-bell-tower/",
+            "i": 1,
+            "consultadoEm": "2026-12-29"
+          }
+        ]
+      },
+      "notas": [
+        "A subida está fechada até segundo aviso. A mesma página ainda mostra o horário normal, das 9h às 17h: confirme no posto de turismo, +386 5 664 6403."
+      ],
+      "porQueEntra": "Campanário de 54 metros ao lado da catedral; a subida está fechada por enquanto."
+    },
+    {
+      "slug": "koper-porta-muda",
+      "selo": "conferido",
+      "campos": {},
+      "editorial": {
+        "lidos": 6,
+        "comMudanca": []
+      },
+      "notas": []
+    },
+    {
+      "slug": "koper-museu-regional",
+      "selo": "conferido",
+      "campos": {
+        "funcionando": {
+          "resultado": "ok",
+          "nota": "Eventos de dezembro de 2026 no site"
+        },
+        "endereco": {
+          "resultado": "ok"
+        },
+        "horario": {
+          "resultado": "corrigido",
+          "valor": "Terça a domingo, 9h às 12h30 e 13h às 17h; fechado às segundas",
+          "trecho": "TUE-SUN: 9.00-12.30, 13.00-17.00; MON: closed",
+          "url": "https://www.pokrajinskimuzejkoper.si/en/",
+          "consultadoEm": "2026-12-29"
+        }
+      },
+      "editorial": {
+        "lidos": 2,
+        "comMudanca": [
+          {
+            "campo": "historia",
+            "resultado": "novo",
+            "texto": "O museu nasceu em 1911 e fica no palácio Belgramoni-Tacco, do começo do século XVII.",
+            "trecho": "Originating in 1911 as the Municipal Museum of History and Art (Museo Civico di Storia e d'Arte), the Koper Regional Museum is housed in the spacious early 17th-century Belgramoni Tacco Palace",
+            "url": "https://culture.ljudmila.net/en/Koper_Regional_Museum",
+            "consultadoEm": "2026-12-29"
+          }
+        ]
+      },
+      "notas": [
+        "Fecha para almoço, das 12h30 às 13h, e em 1º de janeiro, 1º de maio, 1º de novembro e 25 de dezembro.",
+        "Entrada grátis no primeiro domingo do mês, de novembro a abril. Não achamos o preço normal numa página oficial."
+      ]
+    },
+    {
+      "slug": "hrastovlje-santissima-trindade",
+      "selo": "com_fonte",
+      "campos": {
+        "horario": {
+          "resultado": "ok",
+          "nota": "Só com visita combinada; sem notícia de fechamento em 2026"
+        },
+        "precoAdulto": {
+          "resultado": "ok",
+          "nota": "Só a página de turismo de Koper traz o preço"
+        },
+        "endereco": {
+          "resultado": "ok"
+        },
+        "reserva": {
+          "resultado": "ok"
+        }
+      },
+      "editorial": {
+        "lidos": 5,
+        "comMudanca": [
+          {
+            "campo": "porQueImporta",
+            "resultado": "novo",
+            "texto": "Em janeiro de 2026 o governo a declarou monumento cultural de importância nacional.",
+            "trecho": "The government has declared the Holy Trinity Church in Hrastovlje, known for its Gothic frescoes, a cultural monument of national importance.",
+            "url": "https://www.gov.si/en/news/2026-01-23-hrastovlje-church-declared-national-monument/",
+            "consultadoEm": "2026-12-29"
+          }
+        ]
+      },
+      "notas": [
+        "Ligue antes para combinar a visita: +386 31 432 231.",
+        "A origem da igreja é discutida: século XII ou XV."
+      ]
+    },
+    {
+      "slug": "koper-borda-carste",
+      "selo": "conferido",
+      "campos": {
+        "acesso": {
+          "resultado": "ok"
+        }
+      },
+      "editorial": {
+        "lidos": 7,
+        "comMudanca": []
+      },
+      "notas": [
+        "O centro de visitantes, abaixo do viaduto de Črni Kal, tem horário que muda com a época; consulte visitkoper.si."
+      ]
+    },
+    {
+      "slug": "koper-podpec",
+      "selo": "conferido",
+      "campos": {},
+      "editorial": {
+        "lidos": 6,
+        "comMudanca": []
+      },
+      "notas": [
+        "A entrada da torre fica a 4 metros do chão, com plataformas e escadas de madeira.",
+        "Não achamos o horário do museu da casa Prkič nem da igreja."
+      ]
+    },
+    {
+      "slug": "koper-socerb",
+      "selo": "conferido",
+      "campos": {
+        "funcionando": {
+          "resultado": "ok",
+          "nota": "Página de turismo público, sem data; nenhuma notícia de fechamento"
+        }
+      },
+      "editorial": {
+        "lidos": 6,
+        "comMudanca": []
+      },
+      "notas": [
+        "A visita à Gruta Santa é aos domingos, às 14h.",
+        "O castelo tem restaurante, mas não achamos horário atual; telefone +386 41 571 544.",
+        "As fontes discordam da idade: o turismo de Koper fala em século IX; a Wikipédia cita a primeira menção em 948."
+      ],
+      "porQueEntra": "Fortaleza perto da fronteira, num penhasco com vista dos golfos de Trieste e de Koper."
+    },
+    {
+      "slug": "koper-glinscica",
+      "selo": "conferido",
+      "campos": {
+        "acesso": {
+          "resultado": "corrigido",
+          "valor": "A Trilha da Amizade cruza os campos de Beka, entra na mata e desce por encostas íngremes até Botač, na fronteira com a Itália.",
+          "trecho": "leads us across the mead-\nows at Beka before gradually entering dense\nforest. The steep slopes then descend towards\nBotač, on the state border with Italy",
+          "url": "https://zrsvn-varstvonarave.si/wp-content/uploads/2026/04/informativne-table-1.pdf",
+          "nota": "Painel oficial do parque",
+          "consultadoEm": "2026-12-29"
+        }
+      },
+      "editorial": {
+        "lidos": 4,
+        "comMudanca": [
+          {
+            "campo": "oQueSeVe",
+            "resultado": "novo",
+            "texto": "Uma sequência de cascatas, pequenas quedas e poços no leito do rio.",
+            "trecho": "V sosledju kaskad, slapičev in tolmunov",
+            "url": "https://zrsvn-varstvonarave.si/wp-content/uploads/2026/04/brosura.pdf",
+            "consultadoEm": "2026-12-29"
+          }
+        ]
+      },
+      "notas": [
+        "A descida até Botač é íngreme; leve documento, porque a trilha chega à fronteira italiana.",
+        "A cachoeira Supet, a mais conhecida do vale, fica no lado italiano."
+      ],
+      "porQueEntra": "Garganta com cascatas na fronteira italiana, por uma trilha que desce de Beka.",
+      "posicao": {
+        "lat": 45.59923,
+        "lng": 13.89376,
+        "fonte": "https://www.openstreetmap.org/node/910395055",
+        "nota": "A posição coletada é o centro do vale, já no lado italiano; este é o ponto de Beka, onde a trilha começa"
+      }
+    },
+    {
+      "slug": "koper-skocjanski-zatok",
+      "selo": "com_fonte",
+      "campos": {
+        "funcionando": {
+          "resultado": "ok",
+          "nota": "Site oficial com avisos de dezembro de 2026"
+        },
+        "endereco": {
+          "resultado": "ok"
+        },
+        "precoAdulto": {
+          "resultado": "corrigido",
+          "valor": "0",
+          "trecho": "Entrance to the nature reserve is free of charge, while guided tours are charged.",
+          "url": "https://www.skocjanski-zatok.org/en/visit/",
+          "consultadoEm": "2026-12-29"
+        },
+        "acesso": {
+          "resultado": "corrigido",
+          "valor": "Só a pé, pela área de Bertoška bonifika, com caminhos demarcados.",
+          "trecho": "Visitors can enter the reserve in the Bertoška bonifika area. Access is on foot only.",
+          "url": "https://www.skocjanski-zatok.org/en/visit/",
+          "consultadoEm": "2026-12-29"
+        }
+      },
+      "editorial": {
+        "lidos": 0,
+        "comMudanca": [
+          {
+            "campo": "historia",
+            "resultado": "novo",
+            "texto": "É o que sobrou do mar que um dia cercava a cidade de Koper.",
+            "trecho": "predstavlja preostanek morja, ki je nekoč obdajalo mesto",
+            "url": "https://sl.wikipedia.org/wiki/%C5%A0kocjanski_zatok",
+            "consultadoEm": "2026-12-29"
+          },
+          {
+            "campo": "oQueSeVe",
+            "resultado": "novo",
+            "texto": "Aves e outros animais, vistos dos esconderijos de observação ao longo dos caminhos.",
+            "trecho": "Visitors can explore the reserve from the laid-out footpaths and observe the wildlife from the bird hides.",
+            "url": "https://www.skocjanski-zatok.org/en/visit/",
+            "consultadoEm": "2026-12-29"
+          },
+          {
+            "campo": "porQueImporta",
+            "resultado": "novo",
+            "texto": "É o maior pântano de água salobra da Eslovênia.",
+            "trecho": "Škocjanski zatok je največje polslano močvirje v Sloveniji",
+            "url": "https://sl.wikipedia.org/wiki/%C5%A0kocjanski_zatok",
+            "consultadoEm": "2026-12-29"
+          }
+        ]
+      },
+      "notas": [
+        "O horário muda com a estação. Em novembro e dezembro a reserva abre das 7h às 17h, e o centro de visitantes, das 8h às 17h, fechado às segundas.",
+        "Bicicleta só na Parenzana, que passa na borda da reserva."
+      ],
+      "porQueEntra": "Laguna de aves ao lado da cidade, com caminhos a pé e esconderijos de observação."
+    },
+    {
+      "slug": "koper-abitanti",
+      "selo": "conferido",
+      "campos": {
+        "acesso": {
+          "resultado": "ok"
+        }
+      },
+      "editorial": {
+        "lidos": 4,
+        "comMudanca": [
+          {
+            "campo": "oQueSeVe",
+            "resultado": "novo",
+            "texto": "Um carvalho de mais de 400 anos e um poço de 1909.",
+            "trecho": "več kot 400 let starim hrastom in značilno istrsko kamnito in suho zidavo. Uživajte v degustaciji vrhunskega refoška, sprehodite se do zgodovinskega vodnjaka iz leta 1909",
+            "url": "https://visitkoper.si/en/abitanti/",
+            "consultadoEm": "2026-12-29"
+          }
+        ]
+      },
+      "notas": [
+        "A aldeia é pequena, com cerca de 26 moradores, e não achamos restaurante nem loja com horário fixo.",
+        "Segundo o turismo de Koper, os moradores estão voltando nos últimos anos."
+      ],
+      "porQueEntra": "Aldeia de pedra quase vazia, perto da fronteira croata, com um carvalho de mais de 400 anos."
+    },
+    {
+      "slug": "koper-salicornia",
+      "selo": "com_fonte",
+      "campos": {},
+      "editorial": {
+        "lidos": 1,
+        "comMudanca": [
+          {
+            "campo": "oQueSeVe",
+            "resultado": "novo",
+            "texto": "Peixes e frutos do mar comprados todo dia no mercado de peixe.",
+            "trecho": "serve fresh fish and seafood dishes sourced daily from the fish market",
+            "url": "https://guide.michelin.com/en/coastal%E2%80%93karst/koper/restaurant/salicornia",
+            "consultadoEm": "2026-12-29"
+          },
+          {
+            "campo": "oQueSeVe",
+            "resultado": "novo",
+            "texto": "Peixe cru, como carpaccio de atum, e pljukanci caseiros com polvo.",
+            "trecho": "The homemade pljukanci with musky octopus are simply outstanding.",
+            "url": "https://si.gaultmillau.com/en/restaurants/restavracija-salicornia",
+            "nota": "O carpaccio de atum está na mesma resenha de 2026",
+            "consultadoEm": "2026-12-29"
+          }
+        ]
+      },
+      "notas": [
+        "Endereço: Sermin 74, numa área industrial fora do centro de Koper.",
+        "Horário no Guia Michelin: terça a sábado, 12h às 15h e 18h às 22h; fechado domingo e segunda. O site do restaurante não abriu para confirmar."
+      ],
+      "porQueEntra": "Peixe fresco do dia num salão pequeno, fora do centro, no Guia Michelin."
+    },
+    {
+      "slug": "koper-butul",
+      "selo": "com_fonte",
+      "campos": {
+        "endereco": {
+          "resultado": "ok",
+          "nota": "Site oficial confirma"
+        },
+        "reserva": {
+          "resultado": "corrigido",
+          "valor": "obrigatória",
+          "trecho": "Obisk samo po predhodnem dogovoru in potrditvi",
+          "url": "https://butul.net/kulinaricni-atelje/",
+          "consultadoEm": "2026-12-29"
+        },
+        "funcionando": {
+          "resultado": "corrigido",
+          "valor": "sim",
+          "trecho": "Obisk samo po predhodnem dogovoru in potrditvi",
+          "url": "https://butul.net/kulinaricni-atelje/",
+          "nota": "Funciona só com visita combinada",
+          "consultadoEm": "2026-12-29"
+        }
+      },
+      "editorial": {
+        "lidos": 5,
+        "comMudanca": [
+          {
+            "campo": "oQueSeVe",
+            "resultado": "novo",
+            "texto": "Refeições no ateliê, com produtos da fazenda, azeite, ervas, fermentados e vinhos da casa.",
+            "trecho": "Na mizi se srečajo naši pridelki, oljčno olje, zelišča, fermentirani izdelki in vina Butul.",
+            "url": "https://butul.net/kulinaricni-atelje/",
+            "consultadoEm": "2026-12-29"
+          }
+        ]
+      },
+      "notas": [
+        "Não é um restaurante comum: só recebe com reserva confirmada pela fazenda, e as degustações são para no mínimo 4 pessoas.",
+        "Contato: +386 41 718 219."
+      ]
+    },
+    {
+      "slug": "istria-azeite",
+      "selo": "nao_conferido",
+      "campos": {},
+      "editorial": {
+        "lidos": 5,
+        "comMudanca": []
+      },
+      "notas": [],
+      "sairSugerido": {
+        "motivo": "Não é um lugar que se possa visitar com os dados que temos: a prova é de uma fazenda (Olea d’Istria) sem endereço, contato ou horário, e a posição no mapa é de outro produtor (Ronkaldo). A degustação de azeite já aparece na Domačija Butul."
+      }
+    },
+    {
+      "slug": "istria-trufa",
+      "selo": "com_fonte",
+      "campos": {
+        "precoAdulto": {
+          "resultado": "ok",
+          "nota": "Preço por pessoa só da caça; a parte culinária é paga à parte"
+        },
+        "endereco": {
+          "resultado": "corrigido",
+          "valor": "Ponto de ônibus de Gažon, 6274 Šmarje",
+          "trecho": "Start location: Gažon, 6274 Šmarje",
+          "url": "https://booking.loveistria.si/en/experience/detail/tartufi-fuzi/",
+          "nota": "Mesma experiência, na página de reservas; o encontro é no ponto de ônibus da aldeia",
+          "consultadoEm": "2026-12-29"
+        },
+        "reserva": {
+          "resultado": "corrigido",
+          "valor": "obrigatória",
+          "trecho": "please let us know at least 24 hours in advance so that we can check and confirm availability",
+          "url": "https://booking.loveistria.si/en/experience/detail/tartufi-fuzi/",
+          "nota": "O prazo de 24 horas é para a parte culinária; o passeio é vendido por reserva",
+          "consultadoEm": "2026-12-29"
+        }
+      },
+      "editorial": {
+        "lidos": 4,
+        "comMudanca": [
+          {
+            "campo": "oQueSeVe",
+            "resultado": "corrigido",
+            "texto": "Por mais 50 € por pessoa, preparar um prato da Ístria com trufa fresca e provar vinho Malvasia.",
+            "trecho": "The additional fee is €50 per person and is payable directly to the host upon arrival.",
+            "url": "https://booking.loveistria.si/en/experience/detail/tartufi-fuzi/",
+            "i": 1,
+            "consultadoEm": "2026-12-29"
+          }
+        ]
+      },
+      "notas": [
+        "O passeio é em Gažon, entre Izola e Koper, e não em Portorož.",
+        "Outras páginas da região citam temporada de abril a novembro; confirme a data ao reservar."
+      ],
+      "porQueEntra": "Passeio com caçador e cachorro na mata, com prova de trufa opcional.",
+      "posicao": {
+        "lat": 45.51741,
+        "lng": 13.70093,
+        "fonte": "https://www.openstreetmap.org/node/1688797205",
+        "nota": "Ponto de encontro: parada de ônibus de Gažon"
+      }
+    },
+    {
+      "slug": "postojna-unska-kolisevka",
+      "selo": "com_fonte",
+      "campos": {
+        "reserva": {
+          "resultado": "ok"
+        },
+        "acesso": {
+          "resultado": "ok"
+        }
+      },
+      "editorial": {
+        "lidos": 5,
+        "comMudanca": []
+      },
+      "notas": [
+        "Os túneis ficam entre 10 e 15 °C, sem luz: leve agasalho e lanterna de cabeça.",
+        "Reserva pelo telefone +386 41 208 387; a página não traz preço nem calendário.",
+        "O caminho até o fundo é íngreme; prefira a visita guiada."
+      ],
+      "joiaSugerida": "Uma cratera natural de 125 metros com uma rede de túneis militares italianos escondida nas paredes, que se percorre com guia e lanterna."
+    },
+    {
+      "slug": "koper-slavnik",
+      "selo": "conferido",
+      "campos": {
+        "acesso": {
+          "resultado": "ok"
+        }
+      },
+      "editorial": {
+        "lidos": 4,
+        "comMudanca": [
+          {
+            "campo": "oQueSeVe",
+            "resultado": "novo",
+            "texto": "Peônias, narcisos e íris à beira do caminho na segunda metade de maio.",
+            "trecho": "V drugi polovici meseca maja ob poti cvetijo potonike, narcise in perunike.",
+            "url": "https://sl.wikipedia.org/wiki/Slavnik_(gora)",
+            "consultadoEm": "2026-12-29"
+          }
+        ]
+      },
+      "notas": [
+        "O refúgio Tumova koča abre aos sábados, domingos e feriados, segundo página de 2020; confirme antes de contar com ele.",
+        "A subida por Prešnica é uma das mais fáceis: 560 metros de desnível em cerca de duas horas."
+      ]
+    },
+    {
+      "slug": "koper-marezige",
+      "selo": "conferido",
+      "campos": {},
+      "editorial": {
+        "lidos": 6,
+        "comMudanca": [
+          {
+            "campo": "oQueSeVe",
+            "resultado": "corrigido",
+            "texto": "A primeira fonte de vinho da Eslovênia: o pacote inclui a taça e três fichas para se servir.",
+            "trecho": "Ob nakupu prvega vam pripada lasten vinski kozarec Vinske Fontane, nosilna vrečka in trije degustacijski žetoni",
+            "url": "https://www.marezige.si/vinska-fontana",
+            "i": 0,
+            "nota": "A mesma página diz: Prva Vinska Fontana v Sloveniji",
+            "consultadoEm": "2026-12-29"
+          }
+        ]
+      },
+      "notas": [
+        "A fonte de vinho abre todos os dias, das 10h às 17h, segundo o site oficial. Contato: +386 5 655 0555."
+      ]
+    },
+    {
+      "slug": "koper-krkavce",
+      "selo": "conferido",
+      "campos": {},
+      "editorial": {
+        "lidos": 5,
+        "comMudanca": [
+          {
+            "campo": "oQueSeVe",
+            "resultado": "corrigido",
+            "texto": "A pedra de Krkavče, de 2,5 metros e origem misteriosa: na aldeia fica uma réplica; a original está no Museu Regional de Koper.",
+            "trecho": "Under the site of Gradišče, a 2.5m high stone with a relief on both sides was later set up, which represents one of the bigger attractions of the Slovenian Istria. It shows a man (or deity – according to certain theories the sun god) with open arms and rays around his head. Today, the village keeps a replica of the stone, while the original is kept in the Koper Regional Museum.",
+            "url": "https://visitkoper.si/en/krkavce/",
+            "i": 0,
+            "nota": "O texto fazia o visitante crer que a pedra original está na aldeia",
+            "consultadoEm": "2026-12-29"
+          },
+          {
+            "campo": "oQueSeVe",
+            "resultado": "corrigido",
+            "texto": "Nos dois lados da pedra, uma figura de braços abertos com raios em volta da cabeça.",
+            "trecho": "It shows a man (or deity – according to certain theories the sun god) with open arms and rays around his head.",
+            "url": "https://visitkoper.si/en/krkavce/",
+            "i": 1,
+            "consultadoEm": "2026-12-29"
+          }
+        ]
+      },
+      "notas": [
+        "A idade da pedra é incerta: há quem a ligue aos celtas e quem veja nela o deus persa Mitra.",
+        "A casa Vrešje funciona como museu vivo; não achamos o horário."
+      ],
+      "posicao": {
+        "lat": 45.46404,
+        "lng": 13.69268,
+        "fonte": "https://sl.wikipedia.org/wiki/Krkav%C4%8De",
+        "nota": "A posição coletada é o ponto de ônibus, uns 300 metros ao norte; Wikipédia e OpenStreetMap concordam no centro da aldeia"
+      },
+      "joiaSugerida": "Aldeia erguida sobre a rocha viva, com igreja na beira da pedra e o enigma de um menir esculpido que ninguém sabe datar ao certo."
+    }
+  ]
+}

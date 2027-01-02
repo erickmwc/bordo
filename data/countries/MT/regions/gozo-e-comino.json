@@ -6,97 +6,6 @@
   "regionId": "gozo-e-comino",
   "places": [
     {
-      "slug": "victoria-gozo",
-      "name": "Victoria (Rabat de Gozo)",
-      "localName": "Victoria",
-      "regionId": "gozo-e-comino",
-      "city": "Victoria",
-      "baseCity": "Victoria",
-      "isOutsideBaseCity": false,
-      "category": "village",
-      "isUnesco": false,
-      "lat": 36.043611,
-      "lng": 14.243056,
-      "address": "",
-      "wikipediaTitle": "Victoria, Malta",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "Victoria Malta",
-      "gem": null,
-      "summary": "A cidade principal de Gozo, aos pés da Cittadella. Os moradores também a chamam de Rabat.",
-      "practicalTips": "",
-      "scores": {
-        "historyAndCulture": 7,
-        "museums": 0,
-        "panoramicsAndPhoto": 6,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
-        "foodAndCoffee": 0,
-        "adventureAndSports": 1,
-        "relaxAndSlow": 3,
-        "nightlifeAndVibe": 0,
-        "iconicMustSee": 7,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          3,
-          4,
-          5,
-          10,
-          11
-        ],
-        "okMonths": [
-          1,
-          2,
-          6,
-          7,
-          8,
-          9,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 7,
-        "couple": 8,
-        "familyKids": 6,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 2,
-        "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 90,
-        "tripBlock": "medium",
-        "bestTimeOfDay": [
-          "afternoon"
-        ],
-        "crowdingLevel": "medium",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": [
-          "cittadella"
-        ]
-      },
-      "sources": [
-        "https://www.visitmalta.com/en/a/info/victoria/",
-        "https://en.wikipedia.org/wiki/Victoria,_Malta",
-        "https://en.wikivoyage.org/wiki/Gozo"
-      ],
-      "checkedAt": "2026-12-30",
-      "verification": "com_fonte"
-    },
-    {
       "slug": "cittadella",
       "name": "Cittadella de Gozo",
       "localName": "Ċittadella",
@@ -175,9 +84,7 @@
         "advanceBooking": "none",
         "autoSuggest": true,
         "openingPattern": "",
-        "pairWellWithSlugs": [
-          "victoria-gozo"
-        ]
+        "pairWellWithSlugs": []
       },
       "sources": [
         "https://www.visitmalta.com/en/a/info/citadel/",
@@ -539,96 +446,6 @@
       "sources": [
         "https://www.visitmalta.com/en/a/info/inlandsea/",
         "https://en.wikipedia.org/wiki/Inland_Sea,_Gozo",
-        "https://en.wikivoyage.org/wiki/Gozo"
-      ],
-      "checkedAt": "2026-12-30",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "xlendi",
-      "name": "Xlendi",
-      "localName": "Xlendi",
-      "regionId": "gozo-e-comino",
-      "city": "Xlendi",
-      "baseCity": "Victoria",
-      "isOutsideBaseCity": false,
-      "category": "village",
-      "isUnesco": false,
-      "lat": 36.029722,
-      "lng": 14.218889,
-      "address": "",
-      "wikipediaTitle": "Xlendi",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "Xlendi Malta",
-      "gem": null,
-      "summary": "Vila numa enseada funda de Gozo, para banho nas pedras e refeição à beira d'água.",
-      "practicalTips": "",
-      "scores": {
-        "historyAndCulture": 3,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
-        "foodAndCoffee": 5,
-        "adventureAndSports": 3,
-        "relaxAndSlow": 8,
-        "nightlifeAndVibe": 0,
-        "iconicMustSee": 6,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          5,
-          6,
-          9,
-          10
-        ],
-        "okMonths": [
-          3,
-          4,
-          7,
-          8,
-          11
-        ],
-        "avoidMonths": [
-          12,
-          1,
-          2
-        ],
-        "indoor": false,
-        "weatherSensitivity": "high",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 7,
-        "couple": 8,
-        "familyKids": 6,
-        "seniors": 4,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 150,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning"
-        ],
-        "crowdingLevel": "medium",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://www.visitmalta.com/en/a/info/xlendibay/",
-        "https://en.wikipedia.org/wiki/Xlendi",
         "https://en.wikivoyage.org/wiki/Gozo"
       ],
       "checkedAt": "2026-12-30",

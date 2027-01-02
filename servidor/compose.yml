@@ -55,6 +55,20 @@ services:
       - ${BORDO_DADOS:?}/publico:/dados/publico
       - ${BORDO_DADOS:?}/estado:/dados/estado
 
+  # Viagens surpresa: guarda o destino até a hora da revelação. Sem acesso a segredos/ nem à rede de fora
+  surpresas:
+    <<: *tarefas
+    entrypoint: ['node', '/app/index.mjs']
+    command: []
+    environment:
+      TZ: ${TZ:-America/Sao_Paulo}
+      SURPRESAS_DADOS: /dados/surpresas
+      NODE_OPTIONS: --disable-warning=ExperimentalWarning
+      SURPRESAS_TESTE: ${SURPRESAS_TESTE:-}
+    volumes:
+      - ./surpresas:/app:ro
+      - ${BORDO_DADOS:?}/privado:/dados
+
   backup:
     <<: *tarefas
     command: ['backup.mjs', '1800']

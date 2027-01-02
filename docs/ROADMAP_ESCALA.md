@@ -21,6 +21,7 @@ Este documento organiza, em português simples, o plano estratégico para evolui
   - **Montenegro (`ME`, fora da rota 2027, primeiro guia com coleta com prova):** 42 lugares (6 joias) · 4 regiões · 12 itens gastronômicos · 10 marcos de história · 10 obras culturais com ordem (8 capas) · 30 fotos olhadas uma a uma · selos: 11 `conferido` e 31 `com_fonte` (o app ainda não mostra o selo)
   - **Cabo Verde (`CV`, fora da rota 2027):** 169 lugares · 9 ilhas · 12 comidas e compras · 10 marcos de história · 8 obras (sem capa) · 101 fotos · sem joias · publicado em 29/12/2026
   - **Malta (`MT`, teste de coleta básica):** 45 lugares · 42 fotos · 4 regiões · 6 comidas · sem restaurantes, obras nem joias · publicado
+  - **Eslovênia (`SI`, fora da rota 2027):** 783 lugares (5 joias) · 608 fotos · 7 regiões · 31 itens gastronômicos · 12 marcos de história · 19 obras (sem capa) · selos: 510 `conferido` e 273 `com_fonte` · publicado em 01/01/2027
   - *(Total atual v2: **6.319 lugares**, **3.942 com foto** · 60 regiões · **229 obras culturais, 168 com capa/pôster**)*
 
 ---

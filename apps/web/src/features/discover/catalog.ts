@@ -12,7 +12,7 @@ import { haversineKm } from '@bordo/core';
 import { db } from '@/db/database';
 
 /** Lista de fallback caso o índice ainda não tenha sido carregado (novos países vêm dinamicamente de countries-index.json) */
-export const SUPPORTED_RECOMMENDATION_COUNTRIES = ['BA', 'RS', 'HU', 'PL', 'CZ', 'PT', 'AT', 'ES', 'ME', 'CV', 'MT', 'AR', 'MK', 'BR-AL'] as const;
+export const SUPPORTED_RECOMMENDATION_COUNTRIES = ['BA', 'RS', 'HU', 'PL', 'CZ', 'PT', 'AT', 'ES', 'ME', 'CV', 'MT', 'AR', 'MK', 'CO', 'SI', 'BR-AL'] as const;
 export type SupportedRecommendationCountry = string;
 
 export type DiscoverCategory =
@@ -57,6 +57,17 @@ export interface CountryIndexEntry {
   sizeKb: number;
   contentHash: string;
   generatedAt: string;
+  /** Ausentes em índice gravado no aparelho por uma versão antiga do app */
+  cover?: CountryIndexCover | null;
+  /** Cidades-base do guia: nome, latitude, longitude e quantos lugares */
+  cities?: Array<[name: string, lat: number, lng: number, places: number]>;
+}
+
+export interface CountryIndexCover {
+  url: string;
+  author: string | null;
+  license: string | null;
+  place: string;
 }
 
 export interface CountriesIndexDocument {
@@ -79,7 +90,7 @@ export interface CountryMonthlyInfo {
   month: number;
   season: 'spring' | 'summer' | 'autumn' | 'winter';
   avgTempC: { min: number; max: number };
-  crowdLevel: 'low' | 'medium' | 'high';
+  crowdLevel: 'low' | 'medium' | 'high' | 'peak';
   priceLevel: 'low' | 'medium' | 'high';
   overallScore: number;
   highlights: string[];
@@ -100,7 +111,7 @@ export interface CountryRegionInfo {
 
 export interface CountryFoodCultureItem {
   name: string;
-  type: 'dish' | 'dessert' | 'coffee' | 'drink' | 'shopping' | 'experience';
+  type: 'dish' | 'snack' | 'dessert' | 'coffee' | 'drink' | 'product' | 'shopping' | 'experience';
   description: string;
   avgPriceBam?: string;
   avgPriceLocal?: string | null;

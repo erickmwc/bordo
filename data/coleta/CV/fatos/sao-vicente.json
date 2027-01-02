@@ -121,7 +121,6 @@
         },
         "paraQuem": "Para todos.",
         "combinaCom": [
-          "mindelo-rua-de-lisboa",
           "mindelo-mercado-de-peixe"
         ]
       },
@@ -218,47 +217,6 @@
       ]
     },
     {
-      "slug": "mindelo-rua-de-lisboa",
-      "campos": {
-        "funcionando": {
-          "estado": "nao_encontrado"
-        },
-        "horario": {
-          "estado": "nao_encontrado"
-        },
-        "precoAdulto": {
-          "estado": "nao_encontrado"
-        },
-        "endereco": {
-          "estado": "nao_encontrado"
-        },
-        "reserva": {
-          "estado": "nao_encontrado"
-        },
-        "acesso": {
-          "estado": "nao_encontrado"
-        }
-      },
-      "editorial": {
-        "historia": {
-          "texto": "Já se chamou Rua Lisboa; hoje o nome oficial é Rua Libertadores de África.",
-          "trecho": "formerly called Rua Lisboa",
-          "url": "https://en.wikipedia.org/wiki/Rua_Libertadores_de_África"
-        },
-        "oQueSeVe": {
-          "texto": "Uma rua principal animada por cafés e lojas.",
-          "trecho": "Rua de Lisboa (ou Rua Libertadores de África) est une artère principale animée par ses cafés et ses boutiques.",
-          "url": "https://www.routard.com/fr/guide/afrique/cap-vert/ile-de-sao-vicente/mindelo"
-        },
-        "paraQuem": "Para todos.",
-        "combinaCom": [
-          "mindelo-mercado-municipal",
-          "mindelo-palacio-do-povo"
-        ]
-      },
-      "observacoes": []
-    },
-    {
       "slug": "mindelo-palacio-do-povo",
       "campos": {
         "funcionando": {
@@ -287,9 +245,7 @@
           "url": "https://en.wikipedia.org/wiki/Palácio_do_Povo"
         },
         "paraQuem": "Para quem gosta de arquitetura e história.",
-        "combinaCom": [
-          "mindelo-rua-de-lisboa"
-        ]
+        "combinaCom": []
       },
       "observacoes": [
         "A Wikipédia diz que ali funciona um museu do Carnaval; o Lonely Planet fala em exposições variadas."
@@ -537,54 +493,12 @@
         },
         "paraQuem": "Para quem gosta de vistas; a trilha é íngreme.",
         "combinaCom": [
-          "sao-vicente-salamansa",
           "sao-vicente-baia-das-gatas"
         ]
       },
       "observacoes": [
         "O turismo oficial diz que a trilha sai de São Pedro, que fica do outro lado da ilha; confirme o início no local."
       ]
-    },
-    {
-      "slug": "sao-vicente-salamansa",
-      "campos": {
-        "funcionando": {
-          "estado": "nao_encontrado"
-        },
-        "horario": {
-          "estado": "nao_encontrado"
-        },
-        "precoAdulto": {
-          "estado": "nao_encontrado"
-        },
-        "endereco": {
-          "estado": "nao_encontrado"
-        },
-        "reserva": {
-          "estado": "nao_encontrado"
-        },
-        "acesso": {
-          "estado": "nao_encontrado"
-        }
-      },
-      "editorial": {
-        "oQueSeVe": {
-          "texto": "Uma vila de pescadores com uma longa praia de areia.",
-          "trecho": "Salamansa is a fishing village with a long sandy beach.",
-          "url": "https://en.wikipedia.org/wiki/Salamansa"
-        },
-        "porQueImporta": {
-          "texto": "O mar é mais forte do que em Mindelo; entre na água com cuidado.",
-          "trecho": "the sea here is much more powerful than at Mindelo, so be careful when entering the water.",
-          "url": "https://www.bartsboekje.com/en/mooiste-stranden-sao-vicente-kaapverdie/"
-        },
-        "paraQuem": "Para quem gosta de ver a vida de uma vila de pesca.",
-        "combinaCom": [
-          "sao-vicente-baia-das-gatas",
-          "sao-vicente-monte-verde"
-        ]
-      },
-      "observacoes": []
     },
     {
       "slug": "sao-vicente-baia-das-gatas",
@@ -620,54 +534,9 @@
           "url": "https://www.routard.com/fr/guide/afrique/cap-vert/ile-de-sao-vicente/baia-das-gatas"
         },
         "paraQuem": "Para famílias e para quem viaja em agosto.",
-        "combinaCom": [
-          "sao-vicente-salamansa",
-          "sao-vicente-calhau"
-        ]
+        "combinaCom": []
       },
       "observacoes": []
-    },
-    {
-      "slug": "sao-vicente-calhau",
-      "campos": {
-        "funcionando": {
-          "estado": "nao_encontrado"
-        },
-        "horario": {
-          "estado": "nao_encontrado"
-        },
-        "precoAdulto": {
-          "estado": "nao_encontrado"
-        },
-        "endereco": {
-          "estado": "nao_encontrado"
-        },
-        "reserva": {
-          "estado": "nao_encontrado"
-        },
-        "acesso": {
-          "estado": "nao_encontrado"
-        }
-      },
-      "editorial": {
-        "porQueImporta": {
-          "texto": "A vila fica ao pé do vulcão Viana e de outros cones, de frente para o mar.",
-          "trecho": "Le village est dominé par la silhouette du volcan Viana et d’autres cônes volcaniques qui se dressent face à l’océan.",
-          "url": "https://www.routard.com/fr/guide/afrique/cap-vert/ile-de-sao-vicente/calhau"
-        },
-        "oQueSeVe": {
-          "texto": "Calhau é um pequeno povoado costeiro do outro lado da ilha, a cerca de 30 minutos do Mindelo de aluguer.",
-          "trecho": "The small coastal settlement of Calhau is on the opposite side of the island to Mindelo and takes about a 30-minute ride by aluguer (shared minivan).",
-          "url": "https://www.indietraveller.co/sao-vicente-things-to-do/"
-        },
-        "paraQuem": "Para quem quer um domingo tranquilo.",
-        "combinaCom": [
-          "sao-vicente-baia-das-gatas"
-        ]
-      },
-      "observacoes": [
-        "A posição é a do vale da Ribeira de Calhau, um pouco antes da praia."
-      ]
     },
     {
       "slug": "sao-vicente-praia-de-sao-pedro",
@@ -843,9 +712,7 @@
           "url": "https://en.wikipedia.org/wiki/Mindelo"
         },
         "paraQuem": "Para todos.",
-        "combinaCom": [
-          "mindelo-rua-de-lisboa"
-        ]
+        "combinaCom": []
       },
       "observacoes": [
         "O mapa aberto marca o prédio com o nome Alfândega Velha."
@@ -890,8 +757,7 @@
         },
         "paraQuem": "Para quem gosta de festa de rua.",
         "combinaCom": [
-          "mindelo-centro-historico",
-          "mindelo-rua-de-lisboa"
+          "mindelo-centro-historico"
         ]
       },
       "observacoes": [
@@ -976,9 +842,7 @@
           "url": "https://www.routard.com/fr/guide/afrique/cap-vert/ile-de-sao-vicente/calhau"
         },
         "paraQuem": "Para quem gosta de paisagem aberta; vá acompanhado.",
-        "combinaCom": [
-          "sao-vicente-calhau"
-        ]
+        "combinaCom": []
       },
       "observacoes": []
     },
@@ -1015,9 +879,7 @@
           "url": "https://www.arrivalguides.com/en/Travelguide/Capeverde/dining/casa-cafe-mindelo-sao-vicente-116719"
         },
         "paraQuem": "Para café, almoço ou jantar no centro.",
-        "combinaCom": [
-          "mindelo-rua-de-lisboa"
-        ]
+        "combinaCom": []
       },
       "observacoes": [
         "Não confirmei o horário com a casa."

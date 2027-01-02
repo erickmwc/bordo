@@ -71,7 +71,8 @@ test('corta a lista por região e diz quantos ficaram de fora', () => {
 
 test('posições de uma região procuram só os lugares dela', () => {
   const passos = passosDaEtapa({ pais: 'IT', etapa: 'posicoes', regiao: 'toscana' }, () => true);
-  assert.deepEqual(passos[1], ['identidade', 'IT', '--regiao', 'toscana']);
+  const identidade = passos.find(([programa]) => programa === 'identidade');
+  assert.deepEqual(identidade, ['identidade', 'IT', '--regiao', 'toscana']);
 });
 
 test('descoberta: restaurante sai; cidades e lugares fora da cerca vão para o fim', () => {

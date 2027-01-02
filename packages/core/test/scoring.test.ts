@@ -115,6 +115,34 @@ describe('Motor de pontuação personalizada 0-100 (zero IA)', () => {
     expect(adventureLover.total).toBeLessThan(55);
   });
 
+  it('sem gosto marcado, o imperdível vem antes do prédio bonito que só se olha por fora', () => {
+    const landmark: ScorablePlace = {
+      ...MUSEUM_PLACE,
+      category: 'monument',
+      scores: { ...MUSEUM_PLACE.scores!, museums: 0, architectureAndTowns: 10, iconicMustSee: 4 },
+    };
+    const glacier: ScorablePlace = {
+      ...MUSEUM_PLACE,
+      category: 'park',
+      scores: {
+        ...MUSEUM_PLACE.scores!,
+        museums: 0,
+        historyAndCulture: 1,
+        architectureAndTowns: 0,
+        natureAndOutdoors: 9,
+        iconicMustSee: 10,
+      },
+    };
+    const neutral = DEFAULT_TRAVELER_PROFILE;
+    const gap = scorePlaceForTraveler(glacier, neutral).total - scorePlaceForTraveler(landmark, neutral).total;
+    expect(gap).toBeGreaterThan(30);
+
+    // Quem gosta de arquitetura sobe o prédio, sem o deixar com nota de imperdível
+    const fan = scorePlaceForTraveler(landmark, { ...neutral, likedThemes: ['architecture'] });
+    expect(fan.total).toBeGreaterThan(scorePlaceForTraveler(landmark, neutral).total);
+    expect(fan.tier).not.toBe('perfect');
+  });
+
   it('penaliza fortemente e limita teto para meses em avoidMonths (ex.: Lukomir em janeiro vs julho)', () => {
     const winterScore = scorePlaceForTraveler(MOUNTAIN_VILLAGE_PLACE, {
       ...DEFAULT_TRAVELER_PROFILE,

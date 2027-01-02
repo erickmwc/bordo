@@ -308,7 +308,9 @@
       "id": "buenos-aires",
       "name": "Buenos Aires e arredores",
       "baseCities": [
-        "Buenos Aires"
+        "Buenos Aires",
+        "La Plata",
+        "San Antonio de Areco"
       ],
       "center": {
         "lat": -34.6037,
@@ -334,7 +336,13 @@
       "id": "mendoza-e-cuyo",
       "name": "Mendoza e Cuyo",
       "baseCities": [
-        "Mendoza"
+        "Mendoza",
+        "San Juan",
+        "San Luis",
+        "Malargüe",
+        "Uspallata",
+        "San Rafael",
+        "San Agustín de Valle Fértil"
       ],
       "center": {
         "lat": -32.8895,
@@ -359,8 +367,12 @@
       "name": "Norte Andino",
       "baseCities": [
         "Salta",
+        "Cafayate",
+        "Cachi",
+        "San Fernando del Valle de Catamarca",
         "Purmamarca",
-        "Cafayate"
+        "San Miguel de Tucumán",
+        "Villa Unión"
       ],
       "center": {
         "lat": -24.7821,
@@ -388,7 +400,13 @@
       "name": "Iguazú e Litoral",
       "baseCities": [
         "Puerto Iguazú",
-        "Rosario"
+        "Rosario",
+        "San Ignacio",
+        "Santa Fe",
+        "Corrientes",
+        "Colonia Carlos Pellegrini",
+        "Colón",
+        "Gualeguaychú"
       ],
       "center": {
         "lat": -25.5991,
@@ -415,7 +433,8 @@
       "id": "cordoba-e-sierras",
       "name": "Córdoba e Sierras",
       "baseCities": [
-        "Córdoba"
+        "Córdoba",
+        "Nono"
       ],
       "center": {
         "lat": -31.4201,
@@ -442,7 +461,11 @@
       "name": "Patagônia Norte e Lagos Andinos",
       "baseCities": [
         "San Carlos de Bariloche",
-        "San Martín de los Andes"
+        "Villa La Angostura",
+        "El Bolsón",
+        "Esquel",
+        "Junín de los Andes",
+        "Neuquén"
       ],
       "center": {
         "lat": -41.1335,
@@ -470,7 +493,10 @@
       "id": "patagonia-atlantica",
       "name": "Patagônia Atlântica",
       "baseCities": [
-        "Puerto Madryn"
+        "Puerto Madryn",
+        "Puerto Pirámides",
+        "Gaiman",
+        "Las Grutas"
       ],
       "center": {
         "lat": -42.7692,
@@ -495,8 +521,9 @@
       "name": "Patagônia Sul e Terra do Fogo",
       "baseCities": [
         "El Calafate",
+        "Ushuaia",
         "El Chaltén",
-        "Ushuaia"
+        "Río Gallegos"
       ],
       "center": {
         "lat": -50.3379,
@@ -522,7 +549,8 @@
       "name": "Pampa e Costa Atlântica",
       "baseCities": [
         "Mar del Plata",
-        "Tandil"
+        "Tandil",
+        "Sierra de la Ventana"
       ],
       "center": {
         "lat": -38.0055,
