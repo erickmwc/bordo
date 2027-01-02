@@ -47,3 +47,10 @@
 - Lugares em dúvida ou sem ponto: usado o ponto do link de mapa da página do lugar no visitbratislava.com (`posicaoFonte`). Vários ficaram só com essa fonte.
 - Mudaram mais de 500 m, conferir no mapa: `museum-of-trade` (7,4 km), `bratislavsky-lesny-park` (1,9 km), `bade-erlebnispark-divoka-voda` (1,3 km), `zoologicka-zahrada-bratislava` (535 m).
 - Posições: 188 de 243 confirmadas ou prováveis (77,3%). Guia com 200 lugares. `jardim-magico-rudavsky` ganhou ponto, mas não tem texto que sirva de resumo.
+
+## Outras 5 regiões e fotos (02/01/2027)
+
+- Guia: 379 lugares (Bratislava 196, Oeste 56, Centro 32, Norte 34, Tatras e Spiš 27, Leste 34). Fotos: 329, revisadas nas 38 folhas.
+- Perto de 120 lugares escolhidos seguem sem texto (a página não abria na conversa). Rodando `coleta:baixar` e `coleta:trechos` no computador dá para escrevê-los.
+- Regras novas do `AGENTS.md` aplicadas. Mercado Central repetido com a feira da rua Miletičova: tirado.
+- Sem foto livre que mostre o lugar: 50.
