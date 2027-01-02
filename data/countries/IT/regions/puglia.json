@@ -8116,6 +8116,193 @@
       ],
       "checkedAt": "2027-01-01",
       "verification": "com_fonte"
+    },
+    {
+      "slug": "ostuni",
+      "name": "Ostuni",
+      "localName": "Ostuni",
+      "regionId": "puglia",
+      "city": "Ostuni",
+      "baseCity": "Bari",
+      "isOutsideBaseCity": true,
+      "category": "village",
+      "isUnesco": false,
+      "lat": 40.72913,
+      "lng": 17.57675,
+      "address": "",
+      "wikipediaTitle": "Ostuni",
+      "wikipediaLang": "it",
+      "commonsSearchQuery": "Ostuni Apúlia (Puglia) Italy",
+      "gem": null,
+      "summary": "No centro histórico, de vielas de traçado medieval, as casas são caiadas: muros, janelas, portas e escadas, tudo branco. A cal era usada por ser um desinfetante natural, e também clareava as vielas apertadas.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 5,
+        "museums": 0,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 2,
+        "architectureAndTowns": 8,
+        "foodAndCoffee": 1,
+        "adventureAndSports": 2,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 1,
+        "iconicMustSee": 7,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 6,
+        "budgetTier": "medium",
+        "physicalEffort": 3,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 45,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "",
+        "pairWellWithSlugs": []
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Ostuni",
+        "https://en.wikivoyage.org/wiki/Brindisi_(province)"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte",
+      "area": {
+        "tipo": "povoado",
+        "rua": "Centro histórico todo caiado de branco, com vielas medievais e escadas.",
+        "historia": "As casas eram caiadas porque a cal é um desinfetante natural."
+      }
+    },
+    {
+      "slug": "alberobello",
+      "name": "Alberobello",
+      "localName": "Alberobello",
+      "regionId": "puglia",
+      "city": "Alberobello",
+      "baseCity": "Bari",
+      "isOutsideBaseCity": true,
+      "category": "village",
+      "isUnesco": false,
+      "lat": 40.78448,
+      "lng": 17.23618,
+      "address": "",
+      "wikipediaTitle": "Alberobello",
+      "wikipediaLang": "it",
+      "commonsSearchQuery": "Alberobello Apúlia (Puglia) Italy",
+      "gem": null,
+      "summary": "É o único centro habitado com um bairro inteiro de trulli, casas de pedra seca com pináculos decorativos nos telhados, e há oficinas entre eles no Rione Monti. A obrigação de construir só com pedra seca foi um expediente do conde para não pagar tributos.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 5,
+        "museums": 0,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 2,
+        "architectureAndTowns": 8,
+        "foodAndCoffee": 1,
+        "adventureAndSports": 2,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 1,
+        "iconicMustSee": 10,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 8,
+        "familyKids": 6,
+        "seniors": 6,
+        "budgetTier": "medium",
+        "physicalEffort": 3,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 45,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": null,
+        "currency": "EUR",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "",
+        "pairWellWithSlugs": []
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Alberobello"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte",
+      "area": {
+        "tipo": "povoado",
+        "rua": "Um bairro inteiro de trulli, com pináculos decorativos nos telhados.",
+        "historia": "O conde obrigava a construir só com pedra seca para não pagar tributos."
+      }
     }
   ]
 }
