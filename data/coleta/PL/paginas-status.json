@@ -2,11 +2,11 @@
   "pais": "PL",
   "atualizadoEm": "2027-01-02",
   "resumo": {
-    "abriu": 624,
+    "abriu": 635,
     "vazia": 0,
-    "recusada": 13,
+    "recusada": 8,
     "bloqueada": 0,
-    "falhou": 45
+    "falhou": 38
   },
   "paginas": [
     {
@@ -87,8 +87,10 @@
       "slug": "cracovia-pedro-e-paulo",
       "url": "http://www.apostolowie.pl/",
       "tipo": "oficial",
-      "estado": "recusada",
-      "motivo": "o site recusou o pedido (erro 403)",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7771,
+      "final": "https://apostolowie.pl/",
       "data": "2027-01-02"
     },
     {
@@ -122,8 +124,10 @@
       "slug": "cracovia-santo-andre",
       "url": "http://www.klaryski.pl/",
       "tipo": "oficial",
-      "estado": "recusada",
-      "motivo": "o site recusou o pedido (erro 429)",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 14204,
+      "final": "https://www.klaryski.pl/",
       "data": "2027-01-02"
     },
     {
@@ -522,8 +526,10 @@
       "slug": "cracovia-museu-galicja",
       "url": "http://www.galiciajewishmuseum.org/",
       "tipo": "oficial",
-      "estado": "falhou",
-      "motivo": "o site demorou demais para responder",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 15161,
+      "final": "https://galiciajewishmuseum.org/",
       "data": "2027-01-02"
     },
     {
@@ -583,8 +589,9 @@
       "slug": "cracovia-museu-etnografico",
       "url": "https://etnomuzeum.eu/",
       "tipo": "oficial",
-      "estado": "falhou",
-      "motivo": "o site demorou demais para responder",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5777,
       "data": "2027-01-02"
     },
     {
@@ -1068,7 +1075,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 7180,
+      "caracteres": 7174,
       "final": "https://teatrwkrakowie.pl/",
       "data": "2027-01-02"
     },
@@ -1377,8 +1384,10 @@
       "slug": "cracovia-arca-do-senhor",
       "url": "http://www.arkapana.pl/",
       "tipo": "oficial",
-      "estado": "falhou",
-      "motivo": "o site demorou demais para responder",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 2540,
+      "final": "https://www.arkapana.pl/",
       "data": "2027-01-02"
     },
     {
@@ -1522,8 +1531,9 @@
       "slug": "cracovia-museu-fotografia",
       "url": "https://mufo.krakow.pl/",
       "tipo": "oficial",
-      "estado": "falhou",
-      "motivo": "o site demorou demais para responder",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6363,
       "data": "2027-01-02"
     },
     {
@@ -1906,8 +1916,10 @@
       "slug": "ojcow-gruta-ciemna",
       "url": "http://www.ciemna.ojcow.pl/",
       "tipo": "oficial",
-      "estado": "recusada",
-      "motivo": "o site recusou o pedido (erro 403)",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6568,
+      "final": "https://jaskiniaciemna.wordpress.com/",
       "data": "2027-01-02"
     },
     {
@@ -2051,7 +2063,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 74,
+      "caracteres": 3055,
       "final": "https://ajcfus.org/",
       "data": "2027-01-02"
     },
@@ -2310,8 +2322,10 @@
       "slug": "ciezkowice-cidade-de-pedra",
       "url": "http://tubijesercepogorza.pl/",
       "tipo": "oficial",
-      "estado": "falhou",
-      "motivo": "o site demorou demais para responder",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5549,
+      "final": "https://tubijesercepogorza.pl/",
       "data": "2027-01-02"
     },
     {
@@ -2448,10 +2462,11 @@
     },
     {
       "slug": "tarnow-museu-cigano",
-      "url": "https://visitmalopolska.pl/en/obiekt/-/poi/muzeum-etnograficzne-tarnow",
+      "url": "https://muzeum.tarnow.pl/en/node/6",
       "tipo": "outra",
-      "estado": "recusada",
-      "motivo": "o site pede uma verificação contra robôs",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10546,
       "data": "2027-01-02"
     },
     {
@@ -2558,9 +2573,8 @@
       "slug": "binarowa-igreja-madeira",
       "url": "https://visitmalopolska.pl/en/obiekt/-/poi/binarowa-kosciol-sw-michala-archaniola",
       "tipo": "turismo_publico",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 8226,
+      "estado": "recusada",
+      "motivo": "o site pede uma verificação contra robôs",
       "data": "2027-01-02"
     },
     {
@@ -2766,7 +2780,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 74,
+      "caracteres": 531,
       "final": "https://www.fabrykaendorfiny.pl/",
       "data": "2027-01-02"
     },
@@ -2863,8 +2877,10 @@
       "slug": "ludzmierz-santuario",
       "url": "http://www.mbludzm.pl/",
       "tipo": "oficial",
-      "estado": "falhou",
-      "motivo": "o site demorou demais para responder",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7074,
+      "final": "https://mbludzm.pl/",
       "data": "2027-01-02"
     },
     {
@@ -2900,7 +2916,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 74,
+      "caracteres": 1524,
       "final": "https://turbacz.com.pl/",
       "data": "2027-01-02"
     },
@@ -2917,9 +2933,8 @@
       "slug": "gorce-turbacz",
       "url": "https://pl.wikipedia.org/wiki/Turbacz",
       "tipo": "outra",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 14654,
+      "estado": "falhou",
+      "motivo": "falha de conexão: fetch failed other side closed UND_ERR_SOCKET",
       "data": "2027-01-02"
     },
     {
@@ -3035,7 +3050,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 74,
+      "caracteres": 15812,
       "final": "https://orawka-kosciol.pl/",
       "data": "2027-01-02"
     },
@@ -3655,10 +3670,11 @@
     },
     {
       "slug": "lipnica-murowana-palmas",
-      "url": "https://www.inyourpocket.com/krakow/palm-craft-competition-in-lipnica-murowana_6525e",
+      "url": "https://3seaseurope.com/the-polish-village-where-easter-palms-are-30-meters-long/",
       "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 410",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5918,
       "data": "2027-01-02"
     },
     {
@@ -3704,8 +3720,8 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 74,
-      "final": "https://www.zamekolsztyn.pl/",
+      "caracteres": 8158,
+      "final": "https://zamekolsztyn.pl/",
       "data": "2027-01-02"
     },
     {
@@ -3741,7 +3757,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 10142,
+      "caracteres": 10143,
       "data": "2027-01-02"
     },
     {
@@ -4203,7 +4219,7 @@
       "url": "https://www.sztolnialuiza.pl/index.php/pl/",
       "tipo": "oficial",
       "estado": "falhou",
-      "motivo": "falha de conexão: fetch failed 000D3359C67F0000:error:0A000458:SSL routines:ssl3_read_bytes:tlsv1 unrecognized name:../deps/openssl/openss",
+      "motivo": "falha de conexão: fetch failed 009DD1500B7F0000:error:0A000458:SSL routines:ssl3_read_bytes:tlsv1 unrecognized name:../deps/openssl/openss",
       "data": "2027-01-02"
     },
     {
@@ -4656,8 +4672,8 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 74,
-      "final": "https://korbielow.net/korbielow_pilsko/",
+      "caracteres": 3985,
+      "final": "https://korbielow.net/korbielow-pilsko/",
       "data": "2027-01-02"
     },
     {
@@ -4882,7 +4898,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 5115,
+      "caracteres": 5076,
       "data": "2027-01-02"
     },
     {
@@ -5103,10 +5119,11 @@
     },
     {
       "slug": "samsonow-alto-forno",
-      "url": "https://www.erih.net/i-want-to-go-there/site/samsonow-blast-furnace",
+      "url": "https://swietokrzyskie.szlaki.pttk.pl/en/880-swietokrzyskie-remains-of-the-blast-furnace-in-samsonow",
       "tipo": "outra",
-      "estado": "recusada",
-      "motivo": "o site pede uma verificação contra robôs",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4115,
       "data": "2027-01-02"
     },
     {
@@ -5195,14 +5212,6 @@
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 3407,
-      "data": "2027-01-02"
-    },
-    {
-      "slug": "busko-zdroj-sanatorio",
-      "url": "https://swietokrzyskie.travel/en/informator_turystyczny/healthAndBeauty/spa_marconi",
-      "tipo": "outra",
-      "estado": "recusada",
-      "motivo": "o site pede uma verificação contra robôs",
       "data": "2027-01-02"
     },
     {
@@ -5559,8 +5568,8 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 74,
-      "final": "https://www.parkjordana.org",
+      "caracteres": 4989,
+      "final": "https://www.parkjordana.org/www/index.html",
       "data": "2027-01-02"
     },
     {
@@ -6043,7 +6052,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 74,
+      "caracteres": 5439,
       "final": "https://www.kielcekatedra.pl",
       "data": "2027-01-02"
     },
@@ -6078,8 +6087,10 @@
       "slug": "czestochowa-catedral",
       "url": "http://www.archikatedra.pl/",
       "tipo": "oficial",
-      "estado": "falhou",
-      "motivo": "o site demorou demais para responder",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 2320,
+      "final": "https://archikatedra.pl/",
       "data": "2027-01-02"
     },
     {
