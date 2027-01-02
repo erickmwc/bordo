@@ -1,0 +1,295 @@
+{
+  "schemaVersion": "bordo-country-master-v2",
+  "part": "overview",
+  "countryCode": "BG",
+  "countryName": "Bulgária",
+  "checkedAt": "2027-01-02",
+  "currency": {
+    "code": "EUR",
+    "symbol": "€",
+    "fixedPegToEur": null,
+    "cashVsCardNotes": "A Bulgária usa euro (EUR). Cartões são aceitos na maioria dos estabelecimentos urbanos em Sófia, mas convém ter dinheiro para mercados e transporte."
+  },
+  "practicalInfo": {
+    "languages": [
+      "Búlgaro"
+    ],
+    "englishLevel": "Razoável em pontos turísticos e hotéis de Sófia; limitado fora das áreas centrais.",
+    "plugTypes": [
+      "C",
+      "F"
+    ],
+    "voltage": "230V",
+    "euRoamingIncluded": true,
+    "esimOrSimTip": "não pesquisado",
+    "drivingSide": "right",
+    "borderAndVisaNotes": "não pesquisado",
+    "safetyNotes": "não pesquisado",
+    "intercityTransport": "Rede de ônibus e trens ligando Sófia às demais regiões do país."
+  },
+  "monthlyCalendar": [
+    {
+      "month": 1,
+      "weatherSummary": "Inverno frio em Sófia, com neve frequente nas encostas do Monte Vitosha.",
+      "crowds": "low",
+      "highlights": "Museus e esqui no Vitosha."
+    },
+    {
+      "month": 2,
+      "weatherSummary": "Inverno ainda frio, com dias secos e neve nas montanhas.",
+      "crowds": "low",
+      "highlights": "Esqui e atrações internas."
+    },
+    {
+      "month": 3,
+      "weatherSummary": "Transição para a primavera, com temperaturas amenas durante o dia.",
+      "crowds": "low",
+      "highlights": "Passeios urbanos e parques começando a florir."
+    },
+    {
+      "month": 4,
+      "weatherSummary": "Primavera agradável com chuvas ocasionais.",
+      "crowds": "medium",
+      "highlights": "Ótimo equilíbrio para caminhar pelo centro histórico."
+    },
+    {
+      "month": 5,
+      "weatherSummary": "Final da primavera com dias longos e clima confortável.",
+      "crowds": "medium",
+      "highlights": "Parques, trilhas leves e igrejas históricas."
+    },
+    {
+      "month": 6,
+      "weatherSummary": "Início do verão, quente e ensolarado.",
+      "crowds": "medium",
+      "highlights": "Boa época para subir o Monte Vitosha."
+    },
+    {
+      "month": 7,
+      "weatherSummary": "Verão quente na capital, mais fresco nas montanhas.",
+      "crowds": "high",
+      "highlights": "Trilhas em Vitosha e parques ao fim da tarde."
+    },
+    {
+      "month": 8,
+      "weatherSummary": "Mês mais quente e seco em Sófia.",
+      "crowds": "high",
+      "highlights": "Natureza em altitude e passeios no início da manhã."
+    },
+    {
+      "month": 9,
+      "weatherSummary": "Início do outono ameno e ensolarado.",
+      "crowds": "medium",
+      "highlights": "Melhor época para combinar cidade e montanha."
+    },
+    {
+      "month": 10,
+      "weatherSummary": "Outono fresco com folhagens coloridas nos parques.",
+      "crowds": "medium",
+      "highlights": "Caminhadas urbanas, parques e museus."
+    },
+    {
+      "month": 11,
+      "weatherSummary": "Outono frio e mais úmido, com dias curtos.",
+      "crowds": "low",
+      "highlights": "Museus, galerias e igrejas."
+    },
+    {
+      "month": 12,
+      "weatherSummary": "Inverno frio com possibilidade de neve em Sófia.",
+      "crowds": "low",
+      "highlights": "Centros culturais e museus aquecidos."
+    }
+  ],
+  "regions": [
+    {
+      "id": "sofia",
+      "name": "Sófia",
+      "baseCities": [
+        "Sofia"
+      ],
+      "center": {
+        "lat": 42.6977,
+        "lng": 23.3219
+      },
+      "recommendedDays": {
+        "quick": 2,
+        "ideal": 3,
+        "deep": 4
+      },
+      "bestMonths": [
+        4,
+        5,
+        6,
+        9,
+        10
+      ],
+      "vibeSummary": "Capital com ruínas romanas, igrejas medievais, museus e trilhas fáceis no Monte Vitosha.",
+      "transportFromCapital": "Ponto de chegada (aeroporto internacional ligado ao centro por metrô e ônibus)."
+    },
+    {
+      "id": "rila-pirin-e-oeste",
+      "name": "Rila, Pirin e oeste",
+      "baseCities": [
+        "Bansko",
+        "Rila",
+        "Sandanski"
+      ],
+      "center": {
+        "lat": 41.95,
+        "lng": 23.4
+      },
+      "recommendedDays": {
+        "quick": 2,
+        "ideal": 3,
+        "deep": 5
+      },
+      "bestMonths": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "vibeSummary": "Mosteiro de Rila, lagos glaciais, montanhas de Pirin e vilas históricas como Melnik.",
+      "transportFromCapital": "Ônibus a partir de Sófia (em coleta futura)."
+    },
+    {
+      "id": "plovdiv",
+      "name": "Plovdiv",
+      "baseCities": [
+        "Plovdiv"
+      ],
+      "center": {
+        "lat": 42.1354,
+        "lng": 24.7453
+      },
+      "recommendedDays": {
+        "quick": 1,
+        "ideal": 2,
+        "deep": 3
+      },
+      "bestMonths": [
+        4,
+        5,
+        6,
+        9,
+        10
+      ],
+      "vibeSummary": "Segunda maior cidade da Bulgária, conhecida pelo teatro romano e pela Cidade Velha.",
+      "transportFromCapital": "Ônibus e trem diretos de Sófia (em coleta futura)."
+    },
+    {
+      "id": "tracia-e-rodopes",
+      "name": "Trácia e Ródopes",
+      "baseCities": [
+        "Smolyan",
+        "Asenovgrad",
+        "Stara Zagora"
+      ],
+      "center": {
+        "lat": 41.65,
+        "lng": 24.7
+      },
+      "recommendedDays": {
+        "quick": 2,
+        "ideal": 3,
+        "deep": 4
+      },
+      "bestMonths": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "vibeSummary": "Montanhas dos Ródopes, gargantas, cavernas, mosteiros e sítios antigos.",
+      "transportFromCapital": "Ônibus via Plovdiv (em coleta futura)."
+    },
+    {
+      "id": "veliko-tarnovo-e-balcas-centrais",
+      "name": "Veliko Tarnovo e Bálcãs Centrais",
+      "baseCities": [
+        "Veliko Tarnovo",
+        "Gabrovo",
+        "Kazanlak"
+      ],
+      "center": {
+        "lat": 42.9,
+        "lng": 25.45
+      },
+      "recommendedDays": {
+        "quick": 2,
+        "ideal": 3,
+        "deep": 5
+      },
+      "bestMonths": [
+        4,
+        5,
+        6,
+        9,
+        10
+      ],
+      "vibeSummary": "Antiga capital medieval, vilas do Renascimento Búlgaro, passo de Shipka e Vale das Rosas.",
+      "transportFromCapital": "Ônibus e trem de Sófia (em coleta futura)."
+    },
+    {
+      "id": "noroeste-e-danubio",
+      "name": "Noroeste e Danúbio",
+      "baseCities": [
+        "Ruse",
+        "Belogradchik",
+        "Vidin"
+      ],
+      "center": {
+        "lat": 43.7,
+        "lng": 24.5
+      },
+      "recommendedDays": {
+        "quick": 2,
+        "ideal": 3,
+        "deep": 4
+      },
+      "bestMonths": [
+        4,
+        5,
+        6,
+        9,
+        10
+      ],
+      "vibeSummary": "Rochas de Belogradchik, fortalezas e patrimônio ao longo do Danúbio.",
+      "transportFromCapital": "Ônibus e trem de Sófia (em coleta futura)."
+    },
+    {
+      "id": "mar-negro",
+      "name": "Mar Negro e nordeste",
+      "baseCities": [
+        "Varna",
+        "Burgas",
+        "Nesebar",
+        "Sozopol"
+      ],
+      "center": {
+        "lat": 42.8,
+        "lng": 27.6
+      },
+      "recommendedDays": {
+        "quick": 3,
+        "ideal": 5,
+        "deep": 7
+      },
+      "bestMonths": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "vibeSummary": "Cidades antigas na costa do Mar Negro, sítios históricos do nordeste e praias.",
+      "transportFromCapital": "Ônibus, trem ou voo de Sófia (em coleta futura)."
+    }
+  ],
+  "historyTimeline": [],
+  "foodAndShopping": [],
+  "culturalMedia": []
+}
