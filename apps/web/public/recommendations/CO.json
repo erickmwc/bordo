@@ -2,7 +2,7 @@
   "schemaVersion": "bordo-country-master-v2",
   "countryCode": "CO",
   "countryName": "Colômbia",
-  "generatedAt": "2027-01-02T01:46:52.499Z",
+  "generatedAt": "2027-01-02T02:07:33.050Z",
   "attributions": {
     "wikidata": "Wikidata (CC0 1.0)",
     "wikipedia": "Wikipedia (CC BY-SA 4.0)",
@@ -333,7 +333,10 @@
         "id": "boyaca-e-cundinamarca",
         "name": "Boyacá e Cundinamarca",
         "baseCities": [
-          "Villa de Leyva"
+          "Villa de Leyva",
+          "Zipaquirá",
+          "Monguí",
+          "El Cocuy"
         ],
         "center": {
           "lat": 5.6623,
@@ -358,7 +361,12 @@
         "id": "caribe",
         "name": "Caribe",
         "baseCities": [
-          "Cartagena"
+          "Cartagena",
+          "Barranquilla",
+          "Santa Marta",
+          "Uribia",
+          "Riohacha",
+          "Mompós"
         ],
         "center": {
           "lat": 10.4266,
@@ -408,7 +416,8 @@
         "id": "medellin-e-antioquia",
         "name": "Medellín e Antioquia",
         "baseCities": [
-          "Medellín"
+          "Medellín",
+          "Guatapé"
         ],
         "center": {
           "lat": 6.2688,
@@ -433,7 +442,8 @@
         "id": "eixo-cafeeiro",
         "name": "Eixo Cafeeiro",
         "baseCities": [
-          "Pereira"
+          "Pereira",
+          "Ibagué"
         ],
         "center": {
           "lat": 4.7847,
@@ -458,7 +468,8 @@
         "id": "santander",
         "name": "Santander",
         "baseCities": [
-          "Bucaramanga"
+          "Bucaramanga",
+          "Cúcuta"
         ],
         "center": {
           "lat": 7.167,
@@ -483,7 +494,8 @@
         "id": "cali-e-pacifico",
         "name": "Cali e Pacífico",
         "baseCities": [
-          "Cali"
+          "Cali",
+          "Buenaventura"
         ],
         "center": {
           "lat": 3.4106,
@@ -508,7 +520,9 @@
         "id": "sul-andino",
         "name": "Sul Andino",
         "baseCities": [
-          "Popayán"
+          "Popayán",
+          "Pasto",
+          "Neiva"
         ],
         "center": {
           "lat": 2.4425,
@@ -533,7 +547,10 @@
         "id": "amazonia-e-llanos",
         "name": "Amazônia e Llanos",
         "baseCities": [
-          "Villavicencio"
+          "Villavicencio",
+          "La Macarena",
+          "Leticia",
+          "San José del Guaviare"
         ],
         "center": {
           "lat": 4.1117,
@@ -1616,11 +1633,11 @@
       "name": "Centro Histórico de Santa Cruz de Mompox",
       "localName": "Centro histórico de Santa Cruz de Mompox",
       "city": "Mompós",
-      "baseCity": "Cartagena",
+      "baseCity": "Mompós",
       "countryCode": "CO",
       "regionId": "caribe",
       "regionName": "Caribe",
-      "isOutsideBaseCity": true,
+      "isOutsideBaseCity": false,
       "distanceFromBaseKm": 0,
       "estimatedTravelMinutesFromBase": 0,
       "category": "village",
@@ -1708,11 +1725,11 @@
       "name": "Ciudad Perdida (Teyuna)",
       "localName": "Ciudad Perdida",
       "city": "Santa Marta",
-      "baseCity": "Cartagena",
+      "baseCity": "Santa Marta",
       "countryCode": "CO",
       "regionId": "caribe",
       "regionName": "Caribe",
-      "isOutsideBaseCity": true,
+      "isOutsideBaseCity": false,
       "distanceFromBaseKm": 0,
       "estimatedTravelMinutesFromBase": 0,
       "category": "monument",
@@ -1793,7 +1810,8 @@
         "pairWellWithSlugs": [
           "parque-nacional-natural-tayrona"
         ]
-      }
+      },
+      "mapsArea": "Magdalena"
     },
     {
       "wikidataId": "museu-do-ouro",
@@ -1896,17 +1914,17 @@
       "wikidata": "Q2887224",
       "name": "Parque Arqueológico de San Agustín",
       "localName": "Parque Arqueológico de San Agustín",
-      "city": "Popayán",
+      "city": "San Agustín",
       "baseCity": "Popayán",
       "countryCode": "CO",
       "regionId": "sul-andino",
       "regionName": "Sul Andino",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 71,
       "estimatedTravelMinutesFromBase": 0,
       "category": "museum",
-      "lat": 1.91667,
-      "lng": -76.2333,
+      "lat": 1.887211,
+      "lng": -76.295422,
       "address": "",
       "sitelinks": 28,
       "isUnesco": true,
@@ -1982,9 +2000,7 @@
         "pairWellWithSlugs": [
           "salto-de-bordones"
         ]
-      },
-      "mapsArea": "Cauca",
-      "outsideFence": true
+      }
     },
     {
       "wikidataId": "parque-arqueologico-nacional-de-tierradentro",
@@ -1992,13 +2008,13 @@
       "wikidata": "Q179506",
       "name": "Parque Arqueológico Nacional de Tierradentro",
       "localName": "Parque Arqueológico Nacional de Tierradentro",
-      "city": "Popayán",
+      "city": "Inzá",
       "baseCity": "Popayán",
       "countryCode": "CO",
       "regionId": "sul-andino",
       "regionName": "Sul Andino",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 65,
       "estimatedTravelMinutesFromBase": 0,
       "category": "museum",
       "lat": 2.583,
@@ -2078,9 +2094,7 @@
         "pairWellWithSlugs": [
           "parque-arqueologico-de-san-agustin"
         ]
-      },
-      "mapsArea": "Cauca",
-      "outsideFence": true
+      }
     },
     {
       "wikidataId": "parque-nacional-natural-tayrona",
@@ -2088,11 +2102,11 @@
       "name": "Parque Nacional Natural Tayrona",
       "localName": "Parque Nacional Natural Tayrona",
       "city": "Santa Marta",
-      "baseCity": "Cartagena",
+      "baseCity": "Santa Marta",
       "countryCode": "CO",
       "regionId": "caribe",
       "regionName": "Caribe",
-      "isOutsideBaseCity": true,
+      "isOutsideBaseCity": false,
       "distanceFromBaseKm": 0,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
@@ -2173,7 +2187,8 @@
         "pairWellWithSlugs": [
           "cabo-san-juan-del-guia"
         ]
-      }
+      },
+      "mapsArea": "Magdalena"
     },
     {
       "wikidataId": "valle-de-cocora",
@@ -2181,13 +2196,13 @@
       "wikidata": "Q965776",
       "name": "Valle de Cocora",
       "localName": "Valle de Cocora",
-      "city": "Pereira",
-      "baseCity": "Pereira",
+      "city": "Salento",
+      "baseCity": "Ibagué",
       "countryCode": "CO",
       "regionId": "eixo-cafeeiro",
       "regionName": "Eixo Cafeeiro",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 25,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
       "lat": 4.63691,
@@ -2268,8 +2283,7 @@
           "cerro-morro-gacho",
           "parque-nacional-natural-los-nevados"
         ]
-      },
-      "mapsArea": "Risaralda"
+      }
     },
     {
       "wikidataId": "cano-cristales",
@@ -2277,8 +2291,8 @@
       "wikidata": "Q2624957",
       "name": "Caño Cristales",
       "localName": "Caño Cristales",
-      "city": "Villavicencio",
-      "baseCity": "Villavicencio",
+      "city": "La Macarena",
+      "baseCity": "La Macarena",
       "countryCode": "CO",
       "regionId": "amazonia-e-llanos",
       "regionName": "Amazônia e Llanos",
@@ -2365,8 +2379,7 @@
           "jardin-botanico-de-la-macarena"
         ]
       },
-      "mapsArea": "Meta",
-      "outsideFence": true
+      "mapsArea": "Meta"
     },
     {
       "wikidataId": "morro-de-monserrate",
@@ -2566,11 +2579,11 @@
       "name": "Punta Gallinas",
       "localName": "Punta Gallinas",
       "city": "Uribia",
-      "baseCity": "Cartagena",
+      "baseCity": "Uribia",
       "countryCode": "CO",
       "regionId": "caribe",
       "regionName": "Caribe",
-      "isOutsideBaseCity": true,
+      "isOutsideBaseCity": false,
       "distanceFromBaseKm": 0,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
@@ -2659,13 +2672,13 @@
       "wikidata": "Q2227269",
       "name": "Santuário de Las Lajas",
       "localName": "Santuario de Las Lajas",
-      "city": "Popayán",
-      "baseCity": "Popayán",
+      "city": "Ipiales",
+      "baseCity": "Pasto",
       "countryCode": "CO",
       "regionId": "sul-andino",
       "regionName": "Sul Andino",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 57,
       "estimatedTravelMinutesFromBase": 0,
       "category": "church",
       "lat": 0.805333,
@@ -2745,9 +2758,7 @@
         "pairWellWithSlugs": [
           "lagoa-da-cocha"
         ]
-      },
-      "mapsArea": "Cauca",
-      "outsideFence": true
+      }
     },
     {
       "wikidataId": "piedra-del-penol",
@@ -2755,8 +2766,8 @@
       "wikidata": "Q2244727",
       "name": "Piedra del Peñol",
       "localName": "Piedra del Peñol",
-      "city": "Medellín",
-      "baseCity": "Medellín",
+      "city": "Guatapé",
+      "baseCity": "Guatapé",
       "countryCode": "CO",
       "regionId": "medellin-e-antioquia",
       "regionName": "Medellín e Antioquia",
@@ -2842,9 +2853,7 @@
           "guatape",
           "embalse-penol-guatape"
         ]
-      },
-      "mapsArea": "Antioquia",
-      "outsideFence": true
+      }
     },
     {
       "wikidataId": "catedral-de-sal",
@@ -2853,11 +2862,11 @@
       "name": "Catedral de Sal de Zipaquirá",
       "localName": "Catedral de Sal de Zipaquirá",
       "city": "Zipaquirá",
-      "baseCity": "Villa de Leyva",
+      "baseCity": "Zipaquirá",
       "countryCode": "CO",
       "regionId": "boyaca-e-cundinamarca",
       "regionName": "Boyacá e Cundinamarca",
-      "isOutsideBaseCity": true,
+      "isOutsideBaseCity": false,
       "distanceFromBaseKm": 0,
       "estimatedTravelMinutesFromBase": 0,
       "category": "church",
@@ -3044,11 +3053,11 @@
       "name": "Parque nacional natural El Cocuy",
       "localName": "Parque nacional natural El Cocuy",
       "city": "El Cocuy",
-      "baseCity": "Villa de Leyva",
+      "baseCity": "El Cocuy",
       "countryCode": "CO",
       "regionId": "boyaca-e-cundinamarca",
       "regionName": "Boyacá e Cundinamarca",
-      "isOutsideBaseCity": true,
+      "isOutsideBaseCity": false,
       "distanceFromBaseKm": 0,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
@@ -3232,8 +3241,8 @@
       "wikidata": "Q23690085",
       "name": "Guatapé",
       "localName": "Guatapé",
-      "city": "Medellín",
-      "baseCity": "Medellín",
+      "city": "Guatapé",
+      "baseCity": "Guatapé",
       "countryCode": "CO",
       "regionId": "medellin-e-antioquia",
       "regionName": "Medellín e Antioquia",
@@ -3319,9 +3328,7 @@
           "piedra-del-penol",
           "embalse-penol-guatape"
         ]
-      },
-      "mapsArea": "Antioquia",
-      "outsideFence": true
+      }
     },
     {
       "wikidataId": "laguna-de-guatavita",
@@ -3330,12 +3337,12 @@
       "name": "Laguna de Guatavita",
       "localName": "Laguna de Guatavita",
       "city": "Guatavita",
-      "baseCity": "Villa de Leyva",
+      "baseCity": "Zipaquirá",
       "countryCode": "CO",
       "regionId": "boyaca-e-cundinamarca",
       "regionName": "Boyacá e Cundinamarca",
       "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 0,
+      "distanceFromBaseKm": 26,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
       "lat": 4.9775,
@@ -3423,13 +3430,13 @@
       "slug": "parque-nacional-natural-los-nevados",
       "name": "Parque nacional natural Los Nevados",
       "localName": "Parque nacional natural Los Nevados",
-      "city": "Pereira",
+      "city": "Murillo",
       "baseCity": "Pereira",
       "countryCode": "CO",
       "regionId": "eixo-cafeeiro",
       "regionName": "Eixo Cafeeiro",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 36,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
       "lat": 4.8,
@@ -3511,8 +3518,7 @@
           "nevado-de-santa-isabel",
           "laguna-del-otun"
         ]
-      },
-      "mapsArea": "Risaralda"
+      }
     },
     {
       "wikidataId": "palenque-de-sao-basilio",
@@ -3526,7 +3532,7 @@
       "regionId": "caribe",
       "regionName": "Caribe",
       "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 0,
+      "distanceFromBaseKm": 52,
       "estimatedTravelMinutesFromBase": 0,
       "category": "village",
       "lat": 10.103318,
@@ -3711,12 +3717,12 @@
       "name": "Lago de Tota",
       "localName": "Lago de Tota",
       "city": "Aquitania",
-      "baseCity": "Villa de Leyva",
+      "baseCity": "Monguí",
       "countryCode": "CO",
       "regionId": "boyaca-e-cundinamarca",
       "regionName": "Boyacá e Cundinamarca",
       "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 0,
+      "distanceFromBaseKm": 25,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
       "lat": 5.54148,
@@ -3798,7 +3804,8 @@
           "villa-de-mongui",
           "museo-arqueologico-de-sogamoso"
         ]
-      }
+      },
+      "mapsArea": "Boyacá"
     },
     {
       "wikidataId": "nevado-del-ruiz",
@@ -3806,13 +3813,13 @@
       "wikidata": "Q233351",
       "name": "Nevado del Ruiz",
       "localName": "Nevado del Ruiz",
-      "city": "Pereira",
+      "city": "Villamaría",
       "baseCity": "Pereira",
       "countryCode": "CO",
       "regionId": "eixo-cafeeiro",
       "regionName": "Eixo Cafeeiro",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 42,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
       "lat": 4.8925,
@@ -3894,8 +3901,7 @@
           "laguna-del-otun"
         ]
       },
-      "mapsArea": "Risaralda",
-      "outsideFence": true
+      "mapsArea": "Caldas"
     },
     {
       "wikidataId": "nevado-del-tolima",
@@ -3903,8 +3909,8 @@
       "wikidata": "Q144327",
       "name": "Nevado del Tolima",
       "localName": "Nevado del Tolima",
-      "city": "Pereira",
-      "baseCity": "Pereira",
+      "city": "Ibagué",
+      "baseCity": "Ibagué",
       "countryCode": "CO",
       "regionId": "eixo-cafeeiro",
       "regionName": "Eixo Cafeeiro",
@@ -3990,9 +3996,7 @@
           "parque-nacional-natural-los-nevados",
           "valle-de-cocora"
         ]
-      },
-      "mapsArea": "Risaralda",
-      "outsideFence": true
+      }
     },
     {
       "wikidataId": "raquira",
@@ -4006,7 +4010,7 @@
       "regionId": "boyaca-e-cundinamarca",
       "regionName": "Boyacá e Cundinamarca",
       "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 0,
+      "distanceFromBaseKm": 16,
       "estimatedTravelMinutesFromBase": 0,
       "category": "village",
       "lat": 5.538204,
@@ -4096,11 +4100,11 @@
       "name": "Ritacuba Blanco",
       "localName": "Ritacuba Blanco",
       "city": "El Cocuy",
-      "baseCity": "Villa de Leyva",
+      "baseCity": "El Cocuy",
       "countryCode": "CO",
       "regionId": "boyaca-e-cundinamarca",
       "regionName": "Boyacá e Cundinamarca",
-      "isOutsideBaseCity": true,
+      "isOutsideBaseCity": false,
       "distanceFromBaseKm": 0,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
@@ -4285,13 +4289,13 @@
       "wikidata": "Q4121127",
       "name": "Parque Nacional del Café",
       "localName": "Parque Nacional del Café",
-      "city": "Pereira",
+      "city": "Montenegro",
       "baseCity": "Pereira",
       "countryCode": "CO",
       "regionId": "eixo-cafeeiro",
       "regionName": "Eixo Cafeeiro",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 32,
       "estimatedTravelMinutesFromBase": 0,
       "category": "museum",
       "lat": 4.54,
@@ -4373,8 +4377,7 @@
           "museu-do-ouro-de-quimbaya"
         ]
       },
-      "mapsArea": "Risaralda",
-      "outsideFence": true
+      "mapsArea": "Quindío"
     },
     {
       "wikidataId": "cabo-san-juan-del-guia",
@@ -4382,11 +4385,11 @@
       "name": "Cabo San Juan del Guia",
       "localName": "Cabo San Juan del Guia",
       "city": "Santa Marta",
-      "baseCity": "Cartagena",
+      "baseCity": "Santa Marta",
       "countryCode": "CO",
       "regionId": "caribe",
       "regionName": "Caribe",
-      "isOutsideBaseCity": true,
+      "isOutsideBaseCity": false,
       "distanceFromBaseKm": 0,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
@@ -4467,7 +4470,8 @@
         "pairWellWithSlugs": [
           "parque-nacional-natural-tayrona"
         ]
-      }
+      },
+      "mapsArea": "Magdalena"
     },
     {
       "wikidataId": "islas-del-rosario",
@@ -4665,12 +4669,12 @@
       "name": "Parque Nacional Los Katios",
       "localName": "Parque nacional natural Los Katíos",
       "city": "Unguía",
-      "baseCity": "Cartagena",
+      "baseCity": "Mompós",
       "countryCode": "CO",
       "regionId": "caribe",
       "regionName": "Caribe",
       "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 0,
+      "distanceFromBaseKm": 339,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
       "lat": 7.8017,
@@ -4748,16 +4752,15 @@
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
-      },
-      "outsideFence": true
+      }
     },
     {
       "wikidataId": "serrania-de-la-macarena",
       "slug": "serrania-de-la-macarena",
       "name": "Serrania de la Macarena",
       "localName": "Serrania de la Macarena",
-      "city": "Villavicencio",
-      "baseCity": "Villavicencio",
+      "city": "La Macarena",
+      "baseCity": "La Macarena",
       "countryCode": "CO",
       "regionId": "amazonia-e-llanos",
       "regionName": "Amazônia e Llanos",
@@ -4844,8 +4847,7 @@
           "jardin-botanico-de-la-macarena"
         ]
       },
-      "mapsArea": "Meta",
-      "outsideFence": true
+      "mapsArea": "Meta"
     },
     {
       "wikidataId": "villa-de-leyva-2",
@@ -4861,8 +4863,8 @@
       "distanceFromBaseKm": 0,
       "estimatedTravelMinutesFromBase": 0,
       "category": "village",
-      "lat": 5.477475,
-      "lng": -73.449589,
+      "lat": 5.633056,
+      "lng": -73.525556,
       "address": "",
       "sitelinks": 0,
       "isUnesco": false,
@@ -4940,8 +4942,7 @@
           "casa-museo-antonio-narino-villa-de-leyva",
           "parque-arqueologico-de-monquira"
         ]
-      },
-      "outsideFence": true
+      }
     },
     {
       "wikidataId": "museo-de-antioquia",
@@ -5050,7 +5051,7 @@
       "regionId": "san-andres-e-providencia",
       "regionName": "San Andrés e Providencia",
       "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 0,
+      "distanceFromBaseKm": 98,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
       "lat": 13.368889,
@@ -5137,13 +5138,13 @@
       "slug": "parque-nacional-natural-utria",
       "name": "Parque nacional natural Utría",
       "localName": "Parque nacional natural Utría",
-      "city": "Cali",
-      "baseCity": "Cali",
+      "city": "Nuquí",
+      "baseCity": "Buenaventura",
       "countryCode": "CO",
       "regionId": "cali-e-pacifico",
       "regionName": "Cali e Pacífico",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 223,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
       "lat": 5.98333,
@@ -5223,8 +5224,7 @@
         "pairWellWithSlugs": [
           "parque-nacional-natural-uramba-bahia-malaga"
         ]
-      },
-      "outsideFence": true
+      }
     },
     {
       "wikidataId": "igreja-de-sao-pedro-claver",
@@ -5329,13 +5329,13 @@
       "wikidata": "Q252218",
       "name": "Área natural única Los Estoraques",
       "localName": "Área natural única Los Estoraques",
-      "city": "Bucaramanga",
-      "baseCity": "Bucaramanga",
+      "city": "La Playa de Belén",
+      "baseCity": "Cúcuta",
       "countryCode": "CO",
       "regionId": "santander",
       "regionName": "Santander",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 85,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
       "lat": 8.233333,
@@ -5415,8 +5415,7 @@
         "pairWellWithSlugs": [
           "museo-anton-garcia-de-bonilla"
         ]
-      },
-      "outsideFence": true
+      }
     },
     {
       "wikidataId": "ilhota-sucre",
@@ -5517,13 +5516,13 @@
       "slug": "parque-nacional-del-chicamocha",
       "name": "Parque nacional del Chicamocha",
       "localName": "Parque nacional del Chicamocha",
-      "city": "Bucaramanga",
+      "city": "Aratoca",
       "baseCity": "Bucaramanga",
       "countryCode": "CO",
       "regionId": "santander",
       "regionName": "Santander",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 39,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
       "lat": 6.7898,
@@ -5603,8 +5602,7 @@
         "pairWellWithSlugs": [
           "canon-del-chicamocha-2"
         ]
-      },
-      "outsideFence": true
+      }
     },
     {
       "wikidataId": "cayo-cangrejo",
@@ -5618,7 +5616,7 @@
       "regionId": "san-andres-e-providencia",
       "regionName": "San Andrés e Providencia",
       "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 0,
+      "distanceFromBaseKm": 99,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
       "lat": 13.3765,
@@ -5706,8 +5704,8 @@
       "wikidata": "Q235062",
       "name": "Galeras",
       "localName": "Volcán Galeras",
-      "city": "Popayán",
-      "baseCity": "Popayán",
+      "city": "Pasto",
+      "baseCity": "Pasto",
       "countryCode": "CO",
       "regionId": "sul-andino",
       "regionName": "Sul Andino",
@@ -5790,9 +5788,7 @@
         "autoSuggest": false,
         "openingPattern": "",
         "pairWellWithSlugs": []
-      },
-      "mapsArea": "Cauca",
-      "outsideFence": true
+      }
     },
     {
       "wikidataId": "laguna-del-otun",
@@ -5896,13 +5892,13 @@
       "wikidata": "Q648551",
       "name": "Nevado del Huila",
       "localName": "Nevado del Huila",
-      "city": "Popayán",
-      "baseCity": "Popayán",
+      "city": "Páez",
+      "baseCity": "Neiva",
       "countryCode": "CO",
       "regionId": "sul-andino",
       "regionName": "Sul Andino",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 82,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
       "lat": 2.93,
@@ -5981,8 +5977,7 @@
         "openingPattern": "",
         "pairWellWithSlugs": []
       },
-      "mapsArea": "Cauca",
-      "outsideFence": true
+      "mapsArea": "Cauca"
     },
     {
       "wikidataId": "volcan-purace",
@@ -5990,13 +5985,13 @@
       "wikidata": "Q1330927",
       "name": "Volcán Puracé",
       "localName": "Volcán Puracé",
-      "city": "Popayán",
+      "city": "Puracé",
       "baseCity": "Popayán",
       "countryCode": "CO",
       "regionId": "sul-andino",
       "regionName": "Sul Andino",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 27,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
       "lat": 2.313889,
@@ -6074,8 +6069,7 @@
         "autoSuggest": false,
         "openingPattern": "",
         "pairWellWithSlugs": []
-      },
-      "mapsArea": "Cauca"
+      }
     },
     {
       "wikidataId": "catedral-primacial-de-bogota",
@@ -6178,13 +6172,13 @@
       "wikidata": "Q2956713",
       "name": "Nevado de Santa Isabel",
       "localName": "Nevado de Santa Isabel",
-      "city": "Pereira",
+      "city": "Murillo",
       "baseCity": "Pereira",
       "countryCode": "CO",
       "regionId": "eixo-cafeeiro",
       "regionName": "Eixo Cafeeiro",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 36,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
       "lat": 4.816665,
@@ -6265,8 +6259,7 @@
           "parque-nacional-natural-los-nevados",
           "nevado-del-ruiz"
         ]
-      },
-      "mapsArea": "Risaralda"
+      }
     },
     {
       "wikidataId": "jardin-botanico-de-bogota-jose-celestino-mutis",
@@ -6369,12 +6362,12 @@
       "name": "Parque nacional natural Chingaza",
       "localName": "Parque nacional natural Chingaza",
       "city": "La Calera",
-      "baseCity": "Villa de Leyva",
+      "baseCity": "Zipaquirá",
       "countryCode": "CO",
       "regionId": "boyaca-e-cundinamarca",
       "regionName": "Boyacá e Cundinamarca",
       "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 0,
+      "distanceFromBaseKm": 39,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
       "lat": 4.706166,
@@ -6465,11 +6458,11 @@
       "name": "Quinta de San Pedro Alejandrino",
       "localName": "Quinta de San Pedro Alejandrino",
       "city": "Santa Marta",
-      "baseCity": "Cartagena",
+      "baseCity": "Santa Marta",
       "countryCode": "CO",
       "regionId": "caribe",
       "regionName": "Caribe",
-      "isOutsideBaseCity": true,
+      "isOutsideBaseCity": false,
       "distanceFromBaseKm": 0,
       "estimatedTravelMinutesFromBase": 0,
       "category": "museum",
@@ -6551,7 +6544,8 @@
           "catedral-basilica-de-santa-marta",
           "casa-de-la-aduana"
         ]
-      }
+      },
+      "mapsArea": "Magdalena"
     },
     {
       "wikidataId": "torre-colpatria",
@@ -6656,11 +6650,11 @@
       "name": "Cerro Pilón de Azúcar",
       "localName": "Cerro Pilón de Azúcar",
       "city": "Uribia",
-      "baseCity": "Cartagena",
+      "baseCity": "Uribia",
       "countryCode": "CO",
       "regionId": "caribe",
       "regionName": "Caribe",
-      "isOutsideBaseCity": true,
+      "isOutsideBaseCity": false,
       "distanceFromBaseKm": 0,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
@@ -6749,11 +6743,11 @@
       "name": "Dunas De Taroa",
       "localName": "Dunas De Taroa",
       "city": "Uribia",
-      "baseCity": "Cartagena",
+      "baseCity": "Uribia",
       "countryCode": "CO",
       "regionId": "caribe",
       "regionName": "Caribe",
-      "isOutsideBaseCity": true,
+      "isOutsideBaseCity": false,
       "distanceFromBaseKm": 0,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
@@ -7028,8 +7022,8 @@
       "slug": "parque-nacional-natural-amacayacu",
       "name": "Parque nacional natural Amacayacu",
       "localName": "Parque nacional natural Amacayacu",
-      "city": "Villavicencio",
-      "baseCity": "Villavicencio",
+      "city": "Leticia",
+      "baseCity": "Leticia",
       "countryCode": "CO",
       "regionId": "amazonia-e-llanos",
       "regionName": "Amazônia e Llanos",
@@ -7113,16 +7107,15 @@
         "openingPattern": "",
         "pairWellWithSlugs": []
       },
-      "mapsArea": "Meta",
-      "outsideFence": true
+      "mapsArea": "Amazonas"
     },
     {
       "wikidataId": "parque-nacional-natural-uramba-bahia-malaga",
       "slug": "parque-nacional-natural-uramba-bahia-malaga",
       "name": "Parque nacional natural Uramba Bahía Málaga",
       "localName": "Parque nacional natural Uramba Bahía Málaga",
-      "city": "Cali",
-      "baseCity": "Cali",
+      "city": "Buenaventura",
+      "baseCity": "Buenaventura",
       "countryCode": "CO",
       "regionId": "cali-e-pacifico",
       "regionName": "Cali e Pacífico",
@@ -7206,7 +7199,7 @@
         "openingPattern": "",
         "pairWellWithSlugs": []
       },
-      "outsideFence": true
+      "mapsArea": "Valle del Cauca"
     },
     {
       "wikidataId": "puente-de-occidente",
@@ -7214,13 +7207,13 @@
       "wikidata": "Q629828",
       "name": "Puente de Occidente",
       "localName": "Puente de Occidente",
-      "city": "Medellín",
+      "city": "Santa Fe de Antioquia",
       "baseCity": "Medellín",
       "countryCode": "CO",
       "regionId": "medellin-e-antioquia",
       "regionName": "Medellín e Antioquia",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 44,
       "estimatedTravelMinutesFromBase": 0,
       "category": "monument",
       "lat": 6.578002,
@@ -7300,9 +7293,7 @@
         "pairWellWithSlugs": [
           "catedral-basilica-de-la-inmaculada-concepcion-de-santa-fe-de"
         ]
-      },
-      "mapsArea": "Antioquia",
-      "outsideFence": true
+      }
     },
     {
       "wikidataId": "sitio-arqueologico-serrania-la-lindosa",
@@ -7310,8 +7301,8 @@
       "wikidata": "Q109044309",
       "name": "Sítio arqueológico Serrania La Lindosa",
       "localName": "Área arqueológica de La Lindosa",
-      "city": "Villavicencio",
-      "baseCity": "Villavicencio",
+      "city": "San José del Guaviare",
+      "baseCity": "San José del Guaviare",
       "countryCode": "CO",
       "regionId": "amazonia-e-llanos",
       "regionName": "Amazônia e Llanos",
@@ -7394,9 +7385,7 @@
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
-      },
-      "mapsArea": "Meta",
-      "outsideFence": true
+      }
     },
     {
       "wikidataId": "teatro-colon",
@@ -7499,11 +7488,11 @@
       "name": "Villa De Monguí",
       "localName": "Villa De Monguí",
       "city": "Monguí",
-      "baseCity": "Villa de Leyva",
+      "baseCity": "Monguí",
       "countryCode": "CO",
       "regionId": "boyaca-e-cundinamarca",
       "regionName": "Boyacá e Cundinamarca",
-      "isOutsideBaseCity": true,
+      "isOutsideBaseCity": false,
       "distanceFromBaseKm": 0,
       "estimatedTravelMinutesFromBase": 0,
       "category": "village",
@@ -7595,8 +7584,8 @@
       "wikidata": "Q3068877",
       "name": "Lagoa da Cocha",
       "localName": "Laguna de la Cocha",
-      "city": "Popayán",
-      "baseCity": "Popayán",
+      "city": "Pasto",
+      "baseCity": "Pasto",
       "countryCode": "CO",
       "regionId": "sul-andino",
       "regionName": "Sul Andino",
@@ -7681,9 +7670,7 @@
         "pairWellWithSlugs": [
           "santuario-de-flora-isla-de-la-corota"
         ]
-      },
-      "mapsArea": "Cauca",
-      "outsideFence": true
+      }
     },
     {
       "wikidataId": "puente-de-boyaca-2",
@@ -7697,7 +7684,7 @@
       "regionId": "boyaca-e-cundinamarca",
       "regionName": "Boyacá e Cundinamarca",
       "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 0,
+      "distanceFromBaseKm": 23,
       "estimatedTravelMinutesFromBase": 0,
       "category": "monument",
       "lat": 5.45045,
@@ -7978,7 +7965,7 @@
       "regionId": "boyaca-e-cundinamarca",
       "regionName": "Boyacá e Cundinamarca",
       "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 0,
+      "distanceFromBaseKm": 21,
       "estimatedTravelMinutesFromBase": 0,
       "category": "church",
       "lat": 5.53192,
@@ -8068,13 +8055,13 @@
       "wikidata": "Q3049950",
       "name": "Parque nacional natural Cueva de los Guácharos",
       "localName": "Parque nacional natural Cueva de los Guácharos",
-      "city": "Popayán",
+      "city": "San José del Fragua",
       "baseCity": "Popayán",
       "countryCode": "CO",
       "regionId": "sul-andino",
       "regionName": "Sul Andino",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 112,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
       "lat": 1.55,
@@ -8155,22 +8142,20 @@
           "parque-arqueologico-de-san-agustin",
           "salto-de-bordones"
         ]
-      },
-      "mapsArea": "Cauca",
-      "outsideFence": true
+      }
     },
     {
       "wikidataId": "parque-nacional-natural-purace",
       "slug": "parque-nacional-natural-purace",
       "name": "Parque nacional natural Puracé",
       "localName": "Parque nacional natural Puracé",
-      "city": "Popayán",
+      "city": "Puracé",
       "baseCity": "Popayán",
       "countryCode": "CO",
       "regionId": "sul-andino",
       "regionName": "Sul Andino",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 30,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
       "lat": 2.246111,
@@ -8250,9 +8235,7 @@
         "pairWellWithSlugs": [
           "volcan-purace"
         ]
-      },
-      "mapsArea": "Cauca",
-      "outsideFence": true
+      }
     },
     {
       "wikidataId": "santuario-de-flora-isla-de-la-corota",
@@ -8260,8 +8243,8 @@
       "wikidata": "Q3471761",
       "name": "Santuario de Flora Isla de La Corota",
       "localName": "Santuario de flora Isla de La Corota",
-      "city": "Popayán",
-      "baseCity": "Popayán",
+      "city": "Pasto",
+      "baseCity": "Pasto",
       "countryCode": "CO",
       "regionId": "sul-andino",
       "regionName": "Sul Andino",
@@ -8346,9 +8329,7 @@
         "pairWellWithSlugs": [
           "lagoa-da-cocha"
         ]
-      },
-      "mapsArea": "Cauca",
-      "outsideFence": true
+      }
     },
     {
       "wikidataId": "canon-del-chicamocha-2",
@@ -8356,13 +8337,13 @@
       "wikidata": "Q2936924",
       "name": "Cañón del Chicamocha",
       "localName": "Cañón del Chicamocha",
-      "city": "Bucaramanga",
+      "city": "Los Santos",
       "baseCity": "Bucaramanga",
       "countryCode": "CO",
       "regionId": "santander",
       "regionName": "Santander",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 36,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
       "lat": 6.816,
@@ -8443,7 +8424,7 @@
           "parque-nacional-del-chicamocha"
         ]
       },
-      "outsideFence": true
+      "mapsArea": "Santander"
     },
     {
       "wikidataId": "catedral-metropolitana-de-medellin",
@@ -8837,12 +8818,12 @@
       "name": "Mezquita de Omar Ibn Al-Jattab",
       "localName": "Mezquita de Omar Ibn Al-Jattab",
       "city": "Maicao",
-      "baseCity": "Cartagena",
+      "baseCity": "Riohacha",
       "countryCode": "CO",
       "regionId": "caribe",
       "regionName": "Caribe",
       "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 0,
+      "distanceFromBaseKm": 96,
       "estimatedTravelMinutesFromBase": 0,
       "category": "church",
       "lat": 11.378161,
@@ -8930,13 +8911,13 @@
       "wikidata": "Q7272042",
       "name": "Museu do Ouro de Quimbaya",
       "localName": "Museo del Oro Quimbaya",
-      "city": "Pereira",
+      "city": "Armenia",
       "baseCity": "Pereira",
       "countryCode": "CO",
       "regionId": "eixo-cafeeiro",
       "regionName": "Eixo Cafeeiro",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 28,
       "estimatedTravelMinutesFromBase": 0,
       "category": "museum",
       "lat": 4.571274,
@@ -9014,9 +8995,7 @@
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
-      },
-      "mapsArea": "Risaralda",
-      "outsideFence": true
+      }
     },
     {
       "wikidataId": "parque-ecoturistico-arvi",
@@ -9319,7 +9298,7 @@
       "regionId": "caribe",
       "regionName": "Caribe",
       "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 0,
+      "distanceFromBaseKm": 49,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
       "lat": 10.744472,
@@ -9499,13 +9478,13 @@
       "slug": "hacienda-napoles",
       "name": "Hacienda Nápoles",
       "localName": "Hacienda Nápoles",
-      "city": "Medellín",
-      "baseCity": "Medellín",
+      "city": "Puerto Triunfo",
+      "baseCity": "Guatapé",
       "countryCode": "CO",
       "regionId": "medellin-e-antioquia",
       "regionName": "Medellín e Antioquia",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 61,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
       "lat": 5.925542,
@@ -9584,8 +9563,7 @@
         "openingPattern": "",
         "pairWellWithSlugs": []
       },
-      "mapsArea": "Antioquia",
-      "outsideFence": true
+      "mapsArea": "Antioquia"
     },
     {
       "wikidataId": "iglesia-de-san-nicolas-de-tolentino",
@@ -9594,11 +9572,11 @@
       "name": "Iglesia de San Nicolás de Tolentino",
       "localName": "Iglesia de San Nicolás de Tolentino",
       "city": "Barranquilla",
-      "baseCity": "Cartagena",
+      "baseCity": "Barranquilla",
       "countryCode": "CO",
       "regionId": "caribe",
       "regionName": "Caribe",
-      "isOutsideBaseCity": true,
+      "isOutsideBaseCity": false,
       "distanceFromBaseKm": 0,
       "estimatedTravelMinutesFromBase": 0,
       "category": "church",
@@ -10068,11 +10046,11 @@
       "name": "Páramo de Ocetá",
       "localName": "Páramo de Ocetá",
       "city": "Monguí",
-      "baseCity": "Villa de Leyva",
+      "baseCity": "Monguí",
       "countryCode": "CO",
       "regionId": "boyaca-e-cundinamarca",
       "regionName": "Boyacá e Cundinamarca",
-      "isOutsideBaseCity": true,
+      "isOutsideBaseCity": false,
       "distanceFromBaseKm": 0,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
@@ -10264,7 +10242,7 @@
       "regionId": "boyaca-e-cundinamarca",
       "regionName": "Boyacá e Cundinamarca",
       "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 0,
+      "distanceFromBaseKm": 21,
       "estimatedTravelMinutesFromBase": 0,
       "category": "museum",
       "lat": 5.532222,
@@ -10450,13 +10428,13 @@
       "wikidata": "Q20015367",
       "name": "Hacienda El Paraíso",
       "localName": "Hacienda El Paraíso",
-      "city": "Cali",
+      "city": "El Cerrito",
       "baseCity": "Cali",
       "countryCode": "CO",
       "regionId": "cali-e-pacifico",
       "regionName": "Cali e Pacífico",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 43,
       "estimatedTravelMinutesFromBase": 0,
       "category": "museum",
       "lat": 3.640953,
@@ -10537,7 +10515,7 @@
           "basilica-menor-del-senor-de-los-milagros-de-buga"
         ]
       },
-      "outsideFence": true
+      "mapsArea": "Valle del Cauca"
     },
     {
       "wikidataId": "museo-de-arte-moderno-de-bogota",
@@ -10642,11 +10620,11 @@
       "name": "Zoológico de Barranquilla",
       "localName": "Zoológico de Barranquilla",
       "city": "Barranquilla",
-      "baseCity": "Cartagena",
+      "baseCity": "Barranquilla",
       "countryCode": "CO",
       "regionId": "caribe",
       "regionName": "Caribe",
-      "isOutsideBaseCity": true,
+      "isOutsideBaseCity": false,
       "distanceFromBaseKm": 0,
       "estimatedTravelMinutesFromBase": 0,
       "category": "museum",
@@ -10830,11 +10808,11 @@
       "name": "Museo del Carnaval",
       "localName": "Museo del Carnaval",
       "city": "Barranquilla",
-      "baseCity": "Cartagena",
+      "baseCity": "Barranquilla",
       "countryCode": "CO",
       "regionId": "caribe",
       "regionName": "Caribe",
-      "isOutsideBaseCity": true,
+      "isOutsideBaseCity": false,
       "distanceFromBaseKm": 0,
       "estimatedTravelMinutesFromBase": 0,
       "category": "museum",
@@ -11020,13 +10998,13 @@
       "wikidata": "Q2648183",
       "name": "Nevado del Quindío",
       "localName": "Nevado del Quindío",
-      "city": "Pereira",
-      "baseCity": "Pereira",
+      "city": "Santa Isabel",
+      "baseCity": "Ibagué",
       "countryCode": "CO",
       "regionId": "eixo-cafeeiro",
       "regionName": "Eixo Cafeeiro",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 27,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
       "lat": 4.715556,
@@ -11108,7 +11086,7 @@
           "nevado-del-tolima"
         ]
       },
-      "mapsArea": "Risaralda"
+      "mapsArea": "Tolima"
     },
     {
       "wikidataId": "casa-terracota",
@@ -11301,12 +11279,12 @@
       "name": "Ciénaga Grande de Santa Marta",
       "localName": "Ciénaga Grande de Santa Marta",
       "city": "Ciénaga",
-      "baseCity": "Cartagena",
+      "baseCity": "Santa Marta",
       "countryCode": "CO",
       "regionId": "caribe",
       "regionName": "Caribe",
       "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 0,
+      "distanceFromBaseKm": 27,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
       "lat": 11.01155,
@@ -11384,7 +11362,8 @@
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
-      }
+      },
+      "mapsArea": "Magdalena"
     },
     {
       "wikidataId": "iglesia-de-las-nieves-2",
@@ -11398,7 +11377,7 @@
       "regionId": "boyaca-e-cundinamarca",
       "regionName": "Boyacá e Cundinamarca",
       "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 0,
+      "distanceFromBaseKm": 21,
       "estimatedTravelMinutesFromBase": 0,
       "category": "church",
       "lat": 5.535278,
@@ -11582,8 +11561,8 @@
       "slug": "museo-de-arte-del-tolima",
       "name": "Museo de Arte del Tolima",
       "localName": "Museo de Arte del Tolima",
-      "city": "Pereira",
-      "baseCity": "Pereira",
+      "city": "Ibagué",
+      "baseCity": "Ibagué",
       "countryCode": "CO",
       "regionId": "eixo-cafeeiro",
       "regionName": "Eixo Cafeeiro",
@@ -11668,9 +11647,7 @@
         "pairWellWithSlugs": [
           "conservatorio-del-tolima"
         ]
-      },
-      "mapsArea": "Risaralda",
-      "outsideFence": true
+      }
     },
     {
       "wikidataId": "museo-de-arte-moderno-de-medellin",
@@ -11773,8 +11750,8 @@
       "slug": "museo-taminango",
       "name": "Museo Taminango",
       "localName": "Museo Taminango",
-      "city": "Popayán",
-      "baseCity": "Popayán",
+      "city": "Pasto",
+      "baseCity": "Pasto",
       "countryCode": "CO",
       "regionId": "sul-andino",
       "regionName": "Sul Andino",
@@ -11857,9 +11834,7 @@
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
-      },
-      "mapsArea": "Cauca",
-      "outsideFence": true
+      }
     },
     {
       "wikidataId": "playa-blanca-cartagena",
@@ -12246,13 +12221,13 @@
       "wikidata": "Q3364546",
       "name": "Parque nacional natural Tatamá",
       "localName": "Parque nacional natural Tatamá",
-      "city": "Pereira",
+      "city": "San José del Palmar",
       "baseCity": "Pereira",
       "countryCode": "CO",
       "regionId": "eixo-cafeeiro",
       "regionName": "Eixo Cafeeiro",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 60,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
       "lat": 5.1,
@@ -12332,9 +12307,7 @@
         "pairWellWithSlugs": [
           "bioparque-ukumari"
         ]
-      },
-      "mapsArea": "Risaralda",
-      "outsideFence": true
+      }
     },
     {
       "wikidataId": "cerro-bravo",
@@ -12342,13 +12315,13 @@
       "wikidata": "Q590920",
       "name": "Cerro Bravo",
       "localName": "Cerro Bravo",
-      "city": "Pereira",
+      "city": "Herveo",
       "baseCity": "Pereira",
       "countryCode": "CO",
       "regionId": "eixo-cafeeiro",
       "regionName": "Eixo Cafeeiro",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 54,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
       "lat": 5.089167,
@@ -12429,9 +12402,7 @@
           "nevado-del-ruiz",
           "parque-nacional-natural-los-nevados"
         ]
-      },
-      "mapsArea": "Risaralda",
-      "outsideFence": true
+      }
     },
     {
       "wikidataId": "monumento-a-cristo-rey",
@@ -12631,12 +12602,12 @@
       "name": "Museo Arqueológico de Sogamoso",
       "localName": "Museo Arqueológico de Sogamoso",
       "city": "Sogamoso",
-      "baseCity": "Villa de Leyva",
+      "baseCity": "Monguí",
       "countryCode": "CO",
       "regionId": "boyaca-e-cundinamarca",
       "regionName": "Boyacá e Cundinamarca",
       "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 0,
+      "distanceFromBaseKm": 14,
       "estimatedTravelMinutesFromBase": 0,
       "category": "museum",
       "lat": 5.709751,
@@ -12916,11 +12887,11 @@
       "name": "El Abra",
       "localName": "El Abra",
       "city": "Zipaquirá",
-      "baseCity": "Villa de Leyva",
+      "baseCity": "Zipaquirá",
       "countryCode": "CO",
       "regionId": "boyaca-e-cundinamarca",
       "regionName": "Boyacá e Cundinamarca",
-      "isOutsideBaseCity": true,
+      "isOutsideBaseCity": false,
       "distanceFromBaseKm": 0,
       "estimatedTravelMinutesFromBase": 0,
       "category": "attraction",
@@ -13106,13 +13077,13 @@
       "wikidata": "Q6394268",
       "name": "Basílica Menor del Señor de los Milagros de Buga",
       "localName": "Basílica Menor del Señor de los Milagros de Buga",
-      "city": "Cali",
+      "city": "Buga",
       "baseCity": "Cali",
       "countryCode": "CO",
       "regionId": "cali-e-pacifico",
       "regionName": "Cali e Pacífico",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 56,
       "estimatedTravelMinutesFromBase": 0,
       "category": "church",
       "lat": 3.897875,
@@ -13194,7 +13165,7 @@
           "embalse-del-calima"
         ]
       },
-      "outsideFence": true
+      "mapsArea": "Valle del Cauca"
     },
     {
       "wikidataId": "capilla-de-san-antonio",
@@ -13294,8 +13265,8 @@
       "wikidata": "Q546823",
       "name": "Cerro Machín",
       "localName": "Cerro Machín",
-      "city": "Pereira",
-      "baseCity": "Pereira",
+      "city": "Ibagué",
+      "baseCity": "Ibagué",
       "countryCode": "CO",
       "regionId": "eixo-cafeeiro",
       "regionName": "Eixo Cafeeiro",
@@ -13381,9 +13352,7 @@
           "canon-del-combeima",
           "nevado-del-tolima"
         ]
-      },
-      "mapsArea": "Risaralda",
-      "outsideFence": true
+      }
     },
     {
       "wikidataId": "museo-de-la-independencia-casa-del-florero",
@@ -13582,13 +13551,13 @@
       "wikidata": "Q7118157",
       "name": "PANACA",
       "localName": "PANACA",
-      "city": "Pereira",
+      "city": "Quimbaya",
       "baseCity": "Pereira",
       "countryCode": "CO",
       "regionId": "eixo-cafeeiro",
       "regionName": "Eixo Cafeeiro",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 27,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
       "lat": 4.607697,
@@ -13669,9 +13638,7 @@
           "parque-nacional-del-cafe",
           "museu-do-ouro-de-quimbaya"
         ]
-      },
-      "mapsArea": "Risaralda",
-      "outsideFence": true
+      }
     },
     {
       "wikidataId": "punta-sur-isla-de-san-andres",
@@ -13866,12 +13833,12 @@
       "name": "Castillo de San Antonio de Salgar",
       "localName": "Castillo de San Antonio de Salgar",
       "city": "Puerto Colombia",
-      "baseCity": "Cartagena",
+      "baseCity": "Barranquilla",
       "countryCode": "CO",
       "regionId": "caribe",
       "regionName": "Caribe",
       "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 0,
+      "distanceFromBaseKm": 17,
       "estimatedTravelMinutesFromBase": 0,
       "category": "monument",
       "lat": 11.018241,
@@ -13952,7 +13919,8 @@
           "muelle-de-puerto-colombia",
           "ventana-al-mundo"
         ]
-      }
+      },
+      "mapsArea": "Atlántico"
     },
     {
       "wikidataId": "iglesia-de-san-francisco",
@@ -14062,7 +14030,7 @@
       "regionId": "boyaca-e-cundinamarca",
       "regionName": "Boyacá e Cundinamarca",
       "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 0,
+      "distanceFromBaseKm": 31,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
       "lat": 5.466675,
@@ -14244,13 +14212,13 @@
       "slug": "parque-nacional-natural-munchique",
       "name": "Parque nacional natural Munchique",
       "localName": "Parque nacional natural Munchique",
-      "city": "Popayán",
+      "city": "El Tambo",
       "baseCity": "Popayán",
       "countryCode": "CO",
       "regionId": "sul-andino",
       "regionName": "Sul Andino",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 60,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
       "lat": 2.7,
@@ -14329,8 +14297,7 @@
         "openingPattern": "",
         "pairWellWithSlugs": []
       },
-      "mapsArea": "Cauca",
-      "outsideFence": true
+      "mapsArea": "Cauca"
     },
     {
       "wikidataId": "torre-mudejar-de-cali",
@@ -14430,13 +14397,13 @@
       "wikidata": "Q3133513",
       "name": "Embalse del Calima",
       "localName": "Embalse del Calima",
-      "city": "Cali",
+      "city": "Calima",
       "baseCity": "Cali",
       "countryCode": "CO",
       "regionId": "cali-e-pacifico",
       "regionName": "Cali e Pacífico",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 49,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
       "lat": 3.891667,
@@ -14514,8 +14481,7 @@
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
-      },
-      "outsideFence": true
+      }
     },
     {
       "wikidataId": "first-baptist-church",
@@ -14618,11 +14584,11 @@
       "name": "Gran Malecón",
       "localName": "Gran Malecón",
       "city": "Barranquilla",
-      "baseCity": "Cartagena",
+      "baseCity": "Barranquilla",
       "countryCode": "CO",
       "regionId": "caribe",
       "regionName": "Caribe",
-      "isOutsideBaseCity": true,
+      "isOutsideBaseCity": false,
       "distanceFromBaseKm": 0,
       "estimatedTravelMinutesFromBase": 0,
       "category": "attraction",
@@ -15089,13 +15055,13 @@
       "wikidata": "Q2942271",
       "name": "Catedral Basílica Nuestra Señora del Rosario de Manizales",
       "localName": "Catedral Basílica Nuestra Señora del Rosario de Manizales",
-      "city": "Pereira",
+      "city": "Manizales",
       "baseCity": "Pereira",
       "countryCode": "CO",
       "regionId": "eixo-cafeeiro",
       "regionName": "Eixo Cafeeiro",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 34,
       "estimatedTravelMinutesFromBase": 0,
       "category": "church",
       "lat": 5.067632,
@@ -15177,8 +15143,7 @@
           "nevado-del-ruiz"
         ]
       },
-      "mapsArea": "Risaralda",
-      "outsideFence": true
+      "mapsArea": "Caldas"
     },
     {
       "wikidataId": "la-piscinita",
@@ -15281,12 +15246,12 @@
       "name": "Laguna de Suesca",
       "localName": "Laguna de Suesca",
       "city": "Suesca",
-      "baseCity": "Villa de Leyva",
+      "baseCity": "Zipaquirá",
       "countryCode": "CO",
       "regionId": "boyaca-e-cundinamarca",
       "regionName": "Boyacá e Cundinamarca",
       "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 0,
+      "distanceFromBaseKm": 30,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
       "lat": 5.18432,
@@ -15467,13 +15432,13 @@
       "slug": "parque-el-gallineral",
       "name": "Parque El Gallineral",
       "localName": "Parque El Gallineral",
-      "city": "Bucaramanga",
+      "city": "San Gil",
       "baseCity": "Bucaramanga",
       "countryCode": "CO",
       "regionId": "santander",
       "regionName": "Santander",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 63,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
       "lat": 6.55108,
@@ -15551,8 +15516,7 @@
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
-      },
-      "outsideFence": true
+      }
     },
     {
       "wikidataId": "parque-nacional-natural-bahia-portete-kaurrele",
@@ -15560,11 +15524,11 @@
       "name": "Parque nacional natural Bahía Portete-Kaurrele",
       "localName": "Parque nacional natural Bahía Portete-Kaurrele",
       "city": "Uribia",
-      "baseCity": "Cartagena",
+      "baseCity": "Uribia",
       "countryCode": "CO",
       "regionId": "caribe",
       "regionName": "Caribe",
-      "isOutsideBaseCity": true,
+      "isOutsideBaseCity": false,
       "distanceFromBaseKm": 0,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
@@ -16033,13 +15997,13 @@
       "wikidata": "Q5574405",
       "name": "Cerro Tusa",
       "localName": "Cerro Tusa",
-      "city": "Medellín",
+      "city": "Venecia",
       "baseCity": "Medellín",
       "countryCode": "CO",
       "regionId": "medellin-e-antioquia",
       "regionName": "Medellín e Antioquia",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 39,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
       "lat": 5.9643,
@@ -16121,8 +16085,7 @@
           "basilica-de-la-inmaculada-concepcion"
         ]
       },
-      "mapsArea": "Antioquia",
-      "outsideFence": true
+      "mapsArea": "Antioquia"
     },
     {
       "wikidataId": "embalse-penol-guatape",
@@ -16130,8 +16093,8 @@
       "wikidata": "Q3214861",
       "name": "Embalse Peñol-Guatapé",
       "localName": "Embalse Peñol-Guatapé",
-      "city": "Medellín",
-      "baseCity": "Medellín",
+      "city": "Guatapé",
+      "baseCity": "Guatapé",
       "countryCode": "CO",
       "regionId": "medellin-e-antioquia",
       "regionName": "Medellín e Antioquia",
@@ -16217,9 +16180,7 @@
           "guatape",
           "piedra-del-penol"
         ]
-      },
-      "mapsArea": "Antioquia",
-      "outsideFence": true
+      }
     },
     {
       "wikidataId": "parque-metropolitano-simon-bolivar",
@@ -16322,11 +16283,11 @@
       "name": "Parque nacional natural Macuira",
       "localName": "Parque nacional natural Macuira",
       "city": "Uribia",
-      "baseCity": "Cartagena",
+      "baseCity": "Uribia",
       "countryCode": "CO",
       "regionId": "caribe",
       "regionName": "Caribe",
-      "isOutsideBaseCity": true,
+      "isOutsideBaseCity": false,
       "distanceFromBaseKm": 0,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
@@ -16415,13 +16376,13 @@
       "wikidata": "Q6407415",
       "name": "Catedral Basílica de la Inmaculada Concepción de Santa Fe de Antioquia",
       "localName": "Catedral Basílica de la Inmaculada Concepción de Santa Fe de Antioquia",
-      "city": "Medellín",
+      "city": "Santa Fe de Antioquia",
       "baseCity": "Medellín",
       "countryCode": "CO",
       "regionId": "medellin-e-antioquia",
       "regionName": "Medellín e Antioquia",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 44,
       "estimatedTravelMinutesFromBase": 0,
       "category": "church",
       "lat": 6.556891,
@@ -16501,9 +16462,7 @@
         "pairWellWithSlugs": [
           "puente-de-occidente"
         ]
-      },
-      "mapsArea": "Antioquia",
-      "outsideFence": true
+      }
     },
     {
       "wikidataId": "embalse-de-tomine",
@@ -16512,12 +16471,12 @@
       "name": "Embalse de Tominé",
       "localName": "Embalse de Tominé",
       "city": "Guatavita",
-      "baseCity": "Villa de Leyva",
+      "baseCity": "Zipaquirá",
       "countryCode": "CO",
       "regionId": "boyaca-e-cundinamarca",
       "regionName": "Boyacá e Cundinamarca",
       "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 0,
+      "distanceFromBaseKm": 20,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
       "lat": 4.972778,
@@ -16797,12 +16756,12 @@
       "name": "Parque nacional natural Pisba",
       "localName": "Parque nacional natural Pisba",
       "city": "Socotá",
-      "baseCity": "Villa de Leyva",
+      "baseCity": "Monguí",
       "countryCode": "CO",
       "regionId": "boyaca-e-cundinamarca",
       "regionName": "Boyacá e Cundinamarca",
       "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 0,
+      "distanceFromBaseKm": 31,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
       "lat": 5.89002,
@@ -16890,13 +16849,13 @@
       "wikidata": "Q629192",
       "name": "Parque nacional natural Tamá",
       "localName": "Parque nacional natural Tamá",
-      "city": "Bucaramanga",
-      "baseCity": "Bucaramanga",
+      "city": "Toledo",
+      "baseCity": "Cúcuta",
       "countryCode": "CO",
       "regionId": "santander",
       "regionName": "Santander",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 77,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
       "lat": 7.24324,
@@ -16975,7 +16934,7 @@
         "openingPattern": "",
         "pairWellWithSlugs": []
       },
-      "outsideFence": true
+      "mapsArea": "Norte de Santander"
     },
     {
       "wikidataId": "planetario-de-bogota",
@@ -17554,13 +17513,13 @@
       "wikidata": "Q3470251",
       "name": "Salto de Bordones",
       "localName": "Salto de Bordones",
-      "city": "Popayán",
+      "city": "Isnos",
       "baseCity": "Popayán",
       "countryCode": "CO",
       "regionId": "sul-andino",
       "regionName": "Sul Andino",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 68,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
       "lat": 2.013333,
@@ -17640,9 +17599,7 @@
         "pairWellWithSlugs": [
           "parque-arqueologico-de-san-agustin"
         ]
-      },
-      "mapsArea": "Cauca",
-      "outsideFence": true
+      }
     },
     {
       "wikidataId": "salto-del-tequendamita",
@@ -17650,13 +17607,13 @@
       "wikidata": "Q3470258",
       "name": "Salto del Tequendamita",
       "localName": "Salto del Tequendamita",
-      "city": "Medellín",
+      "city": "El Retiro",
       "baseCity": "Medellín",
       "countryCode": "CO",
       "regionId": "medellin-e-antioquia",
       "regionName": "Medellín e Antioquia",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 22,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
       "lat": 6.082222,
@@ -17738,8 +17695,7 @@
           "casa-de-la-convencion"
         ]
       },
-      "mapsArea": "Antioquia",
-      "outsideFence": true
+      "mapsArea": "Antioquia"
     },
     {
       "wikidataId": "santuario-de-fauna-y-flora-los-flamencos",
@@ -17748,11 +17704,11 @@
       "name": "Santuario de fauna y flora los Flamencos",
       "localName": "Santuario de fauna y flora los Flamencos",
       "city": "Riohacha",
-      "baseCity": "Cartagena",
+      "baseCity": "Riohacha",
       "countryCode": "CO",
       "regionId": "caribe",
       "regionName": "Caribe",
-      "isOutsideBaseCity": true,
+      "isOutsideBaseCity": false,
       "distanceFromBaseKm": 0,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
@@ -17938,12 +17894,12 @@
       "name": "Templo del Sol",
       "localName": "Templo del Sol",
       "city": "Sogamoso",
-      "baseCity": "Villa de Leyva",
+      "baseCity": "Monguí",
       "countryCode": "CO",
       "regionId": "boyaca-e-cundinamarca",
       "regionName": "Boyacá e Cundinamarca",
       "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 0,
+      "distanceFromBaseKm": 14,
       "estimatedTravelMinutesFromBase": 0,
       "category": "attraction",
       "lat": 5.709722,
@@ -18221,11 +18177,11 @@
       "name": "Catedral Basílica de Santa Marta",
       "localName": "Catedral Basílica de Santa Marta",
       "city": "Santa Marta",
-      "baseCity": "Cartagena",
+      "baseCity": "Santa Marta",
       "countryCode": "CO",
       "regionId": "caribe",
       "regionName": "Caribe",
-      "isOutsideBaseCity": true,
+      "isOutsideBaseCity": false,
       "distanceFromBaseKm": 0,
       "estimatedTravelMinutesFromBase": 0,
       "category": "church",
@@ -18307,7 +18263,8 @@
           "parque-de-los-novios-2",
           "casa-de-la-aduana"
         ]
-      }
+      },
+      "mapsArea": "Magdalena"
     },
     {
       "wikidataId": "catedral-de-la-santisima-trinidad-y-san-antonio-de-padua-de",
@@ -18316,11 +18273,11 @@
       "name": "Catedral de la Santísima Trinidad y San Antonio de Padua de Zipaquirá",
       "localName": "Catedral de la Santísima Trinidad y San Antonio de Padua de Zipaquirá",
       "city": "Zipaquirá",
-      "baseCity": "Villa de Leyva",
+      "baseCity": "Zipaquirá",
       "countryCode": "CO",
       "regionId": "boyaca-e-cundinamarca",
       "regionName": "Boyacá e Cundinamarca",
-      "isOutsideBaseCity": true,
+      "isOutsideBaseCity": false,
       "distanceFromBaseKm": 0,
       "estimatedTravelMinutesFromBase": 0,
       "category": "church",
@@ -18410,12 +18367,12 @@
       "name": "Embalse del Neusa",
       "localName": "Embalse del Neusa",
       "city": "Cogua",
-      "baseCity": "Villa de Leyva",
+      "baseCity": "Zipaquirá",
       "countryCode": "CO",
       "regionId": "boyaca-e-cundinamarca",
       "regionName": "Boyacá e Cundinamarca",
       "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 0,
+      "distanceFromBaseKm": 14,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
       "lat": 5.13547,
@@ -18504,13 +18461,13 @@
       "wikidata": "Q3216225",
       "name": "Laguna de Cumbal",
       "localName": "Laguna de Cumbal",
-      "city": "Popayán",
-      "baseCity": "Popayán",
+      "city": "Cumbal",
+      "baseCity": "Pasto",
       "countryCode": "CO",
       "regionId": "sul-andino",
       "regionName": "Sul Andino",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 67,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
       "lat": 0.951667,
@@ -18589,8 +18546,7 @@
         "openingPattern": "",
         "pairWellWithSlugs": []
       },
-      "mapsArea": "Cauca",
-      "outsideFence": true
+      "mapsArea": "Nariño"
     },
     {
       "wikidataId": "lagunas-de-siecha",
@@ -18599,12 +18555,12 @@
       "name": "Lagunas de Siecha",
       "localName": "Lagunas de Siecha",
       "city": "Guasca",
-      "baseCity": "Villa de Leyva",
+      "baseCity": "Zipaquirá",
       "countryCode": "CO",
       "regionId": "boyaca-e-cundinamarca",
       "regionName": "Boyacá e Cundinamarca",
       "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 0,
+      "distanceFromBaseKm": 33,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
       "lat": 4.764444,
@@ -19075,12 +19031,12 @@
       "name": "Parque Jaime Duque",
       "localName": "Parque Jaime Duque",
       "city": "Tocancipá",
-      "baseCity": "Villa de Leyva",
+      "baseCity": "Zipaquirá",
       "countryCode": "CO",
       "regionId": "boyaca-e-cundinamarca",
       "regionName": "Boyacá e Cundinamarca",
       "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 0,
+      "distanceFromBaseKm": 9,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
       "lat": 4.94769,
@@ -19169,13 +19125,13 @@
       "wikidata": "Q5721950",
       "name": "Basílica Menor del Señor de los Milagros",
       "localName": "Basílica Menor del Señor de los Milagros",
-      "city": "Medellín",
+      "city": "San Pedro de los Milagros",
       "baseCity": "Medellín",
       "countryCode": "CO",
       "regionId": "medellin-e-antioquia",
       "regionName": "Medellín e Antioquia",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 23,
       "estimatedTravelMinutesFromBase": 0,
       "category": "church",
       "lat": 6.461984,
@@ -19253,9 +19209,7 @@
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
-      },
-      "mapsArea": "Antioquia",
-      "outsideFence": true
+      }
     },
     {
       "wikidataId": "capilla-de-nuestra-senora-de-chiquinquira",
@@ -19263,13 +19217,13 @@
       "wikidata": "Q5748313",
       "name": "Capilla de Nuestra Señora de Chiquinquirá",
       "localName": "Capilla de Nuestra Señora de Chiquinquirá",
-      "city": "Medellín",
+      "city": "La Ceja",
       "baseCity": "Medellín",
       "countryCode": "CO",
       "regionId": "medellin-e-antioquia",
       "regionName": "Medellín e Antioquia",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 29,
       "estimatedTravelMinutesFromBase": 0,
       "category": "church",
       "lat": 6.030569,
@@ -19351,8 +19305,7 @@
           "casa-de-la-convencion"
         ]
       },
-      "mapsArea": "Antioquia",
-      "outsideFence": true
+      "mapsArea": "Antioquia"
     },
     {
       "wikidataId": "casa-de-la-aduana",
@@ -19361,11 +19314,11 @@
       "name": "Casa de la Aduana",
       "localName": "Casa de la Aduana",
       "city": "Santa Marta",
-      "baseCity": "Cartagena",
+      "baseCity": "Santa Marta",
       "countryCode": "CO",
       "regionId": "caribe",
       "regionName": "Caribe",
-      "isOutsideBaseCity": true,
+      "isOutsideBaseCity": false,
       "distanceFromBaseKm": 0,
       "estimatedTravelMinutesFromBase": 0,
       "category": "museum",
@@ -19447,7 +19400,8 @@
           "parque-de-los-novios-2",
           "catedral-basilica-de-santa-marta"
         ]
-      }
+      },
+      "mapsArea": "Magdalena"
     },
     {
       "wikidataId": "casa-del-telegrafista",
@@ -19455,13 +19409,13 @@
       "wikidata": "Q16943927",
       "name": "Casa del Telegrafista",
       "localName": "Casa del Telegrafista",
-      "city": "Cartagena",
-      "baseCity": "Cartagena",
+      "city": "Aracataca",
+      "baseCity": "Santa Marta",
       "countryCode": "CO",
       "regionId": "caribe",
       "regionName": "Caribe",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 72,
       "estimatedTravelMinutesFromBase": 0,
       "category": "museum",
       "lat": 10.594278,
@@ -19539,9 +19493,7 @@
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
-      },
-      "mapsArea": "Bolívar",
-      "outsideFence": true
+      }
     },
     {
       "wikidataId": "castelo-marroquin",
@@ -19550,12 +19502,12 @@
       "name": "Castelo Marroquín",
       "localName": "Castillo Marroquín",
       "city": "Chía",
-      "baseCity": "Villa de Leyva",
+      "baseCity": "Zipaquirá",
       "countryCode": "CO",
       "regionId": "boyaca-e-cundinamarca",
       "regionName": "Boyacá e Cundinamarca",
       "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 0,
+      "distanceFromBaseKm": 18,
       "estimatedTravelMinutesFromBase": 0,
       "category": "attraction",
       "lat": 4.862575,
@@ -19742,7 +19694,7 @@
       "regionId": "boyaca-e-cundinamarca",
       "regionName": "Boyacá e Cundinamarca",
       "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 0,
+      "distanceFromBaseKm": 20,
       "estimatedTravelMinutesFromBase": 0,
       "category": "monument",
       "lat": 5.538158,
@@ -19831,13 +19783,13 @@
       "wikidata": "Q5158261",
       "name": "Concatedral de San Nicolás el Magno de Rionegro",
       "localName": "Concatedral de San Nicolás el Magno de Rionegro",
-      "city": "Medellín",
-      "baseCity": "Medellín",
+      "city": "Rionegro",
+      "baseCity": "Guatapé",
       "countryCode": "CO",
       "regionId": "medellin-e-antioquia",
       "regionName": "Medellín e Antioquia",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 23,
       "estimatedTravelMinutesFromBase": 0,
       "category": "church",
       "lat": 6.153575,
@@ -19919,8 +19871,7 @@
           "salto-del-tequendamita"
         ]
       },
-      "mapsArea": "Antioquia",
-      "outsideFence": true
+      "mapsArea": "Antioquia"
     },
     {
       "wikidataId": "iglesia-de-nuestra-senora-de-lourdes",
@@ -20209,12 +20160,12 @@
       "name": "Muelle de Puerto Colombia",
       "localName": "Muelle de Puerto Colombia",
       "city": "Puerto Colombia",
-      "baseCity": "Cartagena",
+      "baseCity": "Barranquilla",
       "countryCode": "CO",
       "regionId": "caribe",
       "regionName": "Caribe",
       "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 0,
+      "distanceFromBaseKm": 19,
       "estimatedTravelMinutesFromBase": 0,
       "category": "monument",
       "lat": 10.988867,
@@ -20295,7 +20246,8 @@
           "castillo-de-san-antonio-de-salgar",
           "ventana-al-mundo"
         ]
-      }
+      },
+      "mapsArea": "Atlántico"
     },
     {
       "wikidataId": "museo-de-arte-miguel-urrutia",
@@ -20589,13 +20541,13 @@
       "wikidata": "Q6093748",
       "name": "Páramo de Sonsón",
       "localName": "Páramo de Sonsón",
-      "city": "Medellín",
-      "baseCity": "Medellín",
+      "city": "Sonsón",
+      "baseCity": "Guatapé",
       "countryCode": "CO",
       "regionId": "medellin-e-antioquia",
       "regionName": "Medellín e Antioquia",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 58,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
       "lat": 5.71667,
@@ -20675,9 +20627,7 @@
         "pairWellWithSlugs": [
           "cerro-tusa"
         ]
-      },
-      "mapsArea": "Antioquia",
-      "outsideFence": true
+      }
     },
     {
       "wikidataId": "parque-de-bolivar",
@@ -21065,12 +21015,12 @@
       "name": "Templo de la Luna (Chía)",
       "localName": "Templo de la Luna",
       "city": "Chía",
-      "baseCity": "Villa de Leyva",
+      "baseCity": "Zipaquirá",
       "countryCode": "CO",
       "regionId": "boyaca-e-cundinamarca",
       "regionName": "Boyacá e Cundinamarca",
       "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 0,
+      "distanceFromBaseKm": 19,
       "estimatedTravelMinutesFromBase": 0,
       "category": "attraction",
       "lat": 4.869933,
@@ -21357,7 +21307,7 @@
       "regionId": "boyaca-e-cundinamarca",
       "regionName": "Boyacá e Cundinamarca",
       "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 0,
+      "distanceFromBaseKm": 21,
       "estimatedTravelMinutesFromBase": 0,
       "category": "museum",
       "lat": 5.53261,
@@ -21728,13 +21678,13 @@
       "wikidata": "Q21572727",
       "name": "Catedral de Santa Clara",
       "localName": "Catedral de Santa Clara",
-      "city": "Bucaramanga",
-      "baseCity": "Bucaramanga",
+      "city": "Pamplona",
+      "baseCity": "Cúcuta",
       "countryCode": "CO",
       "regionId": "santander",
       "regionName": "Santander",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 59,
       "estimatedTravelMinutesFromBase": 0,
       "category": "church",
       "lat": 7.375834,
@@ -21813,7 +21763,7 @@
         "openingPattern": "",
         "pairWellWithSlugs": []
       },
-      "outsideFence": true
+      "mapsArea": "Norte de Santander"
     },
     {
       "wikidataId": "claustro-de-san-agustin",
@@ -22494,7 +22444,7 @@
       "regionId": "caribe",
       "regionName": "Caribe",
       "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 0,
+      "distanceFromBaseKm": 15,
       "estimatedTravelMinutesFromBase": 0,
       "category": "museum",
       "lat": 10.353894,
@@ -22583,12 +22533,12 @@
       "name": "Lago Sochagota",
       "localName": "Lago Sochagota",
       "city": "Paipa",
-      "baseCity": "Villa de Leyva",
+      "baseCity": "Monguí",
       "countryCode": "CO",
       "regionId": "boyaca-e-cundinamarca",
       "regionName": "Boyacá e Cundinamarca",
       "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 0,
+      "distanceFromBaseKm": 36,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
       "lat": 5.767982,
@@ -22869,13 +22819,13 @@
       "wikidata": "Q110517044",
       "name": "Museo Antón García de Bonilla",
       "localName": "Museo Antón García de Bonilla",
-      "city": "Bucaramanga",
-      "baseCity": "Bucaramanga",
+      "city": "Ocaña",
+      "baseCity": "Cúcuta",
       "countryCode": "CO",
       "regionId": "santander",
       "regionName": "Santander",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 102,
       "estimatedTravelMinutesFromBase": 0,
       "category": "museum",
       "lat": 8.238334,
@@ -22955,8 +22905,7 @@
         "pairWellWithSlugs": [
           "area-natural-unica-los-estoraques"
         ]
-      },
-      "outsideFence": true
+      }
     },
     {
       "wikidataId": "museo-arqueologico-regional-del-huila",
@@ -22964,8 +22913,8 @@
       "wikidata": "Q108791364",
       "name": "Museo Arqueológico Regional del Huila",
       "localName": "Museo Arqueológico Regional del Huila",
-      "city": "Popayán",
-      "baseCity": "Popayán",
+      "city": "Neiva",
+      "baseCity": "Neiva",
       "countryCode": "CO",
       "regionId": "sul-andino",
       "regionName": "Sul Andino",
@@ -23049,8 +22998,7 @@
         "openingPattern": "",
         "pairWellWithSlugs": []
       },
-      "mapsArea": "Cauca",
-      "outsideFence": true
+      "mapsArea": "Huila"
     },
     {
       "wikidataId": "museo-casa-colonial-de-pamplona",
@@ -23058,13 +23006,13 @@
       "wikidata": "Q110269874",
       "name": "Museo Casa Colonial de Pamplona",
       "localName": "Museo Casa Colonial de Pamplona",
-      "city": "Bucaramanga",
-      "baseCity": "Bucaramanga",
+      "city": "Pamplona",
+      "baseCity": "Cúcuta",
       "countryCode": "CO",
       "regionId": "santander",
       "regionName": "Santander",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 59,
       "estimatedTravelMinutesFromBase": 0,
       "category": "museum",
       "lat": 7.377519,
@@ -23145,15 +23093,15 @@
           "catedral-de-santa-clara"
         ]
       },
-      "outsideFence": true
+      "mapsArea": "Norte de Santander"
     },
     {
       "wikidataId": "museo-del-oro-narino",
       "slug": "museo-del-oro-narino",
       "name": "Museo del Oro Nariño",
       "localName": "Museo del Oro Nariño",
-      "city": "Popayán",
-      "baseCity": "Popayán",
+      "city": "Pasto",
+      "baseCity": "Pasto",
       "countryCode": "CO",
       "regionId": "sul-andino",
       "regionName": "Sul Andino",
@@ -23238,9 +23186,7 @@
         "pairWellWithSlugs": [
           "museo-taminango"
         ]
-      },
-      "mapsArea": "Cauca",
-      "outsideFence": true
+      }
     },
     {
       "wikidataId": "museo-geologico-nacional-jose-royo-y-gomez",
@@ -23627,12 +23573,12 @@
       "name": "Puente del Común",
       "localName": "Puente del Común",
       "city": "Chía",
-      "baseCity": "Villa de Leyva",
+      "baseCity": "Zipaquirá",
       "countryCode": "CO",
       "regionId": "boyaca-e-cundinamarca",
       "regionName": "Boyacá e Cundinamarca",
       "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 0,
+      "distanceFromBaseKm": 19,
       "estimatedTravelMinutesFromBase": 0,
       "category": "monument",
       "lat": 4.855556,
@@ -24107,7 +24053,7 @@
       "regionId": "boyaca-e-cundinamarca",
       "regionName": "Boyacá e Cundinamarca",
       "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 0,
+      "distanceFromBaseKm": 5,
       "estimatedTravelMinutesFromBase": 0,
       "category": "attraction",
       "lat": 5.59175,
@@ -24477,13 +24423,13 @@
       "wikidata": "Q5755121",
       "name": "Casa de la Convención",
       "localName": "Casa de la Convención",
-      "city": "Medellín",
-      "baseCity": "Medellín",
+      "city": "Rionegro",
+      "baseCity": "Guatapé",
       "countryCode": "CO",
       "regionId": "medellin-e-antioquia",
       "regionName": "Medellín e Antioquia",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 23,
       "estimatedTravelMinutesFromBase": 0,
       "category": "museum",
       "lat": 6.154283,
@@ -24565,8 +24511,7 @@
           "salto-del-tequendamita"
         ]
       },
-      "mapsArea": "Antioquia",
-      "outsideFence": true
+      "mapsArea": "Antioquia"
     },
     {
       "wikidataId": "cementerio-central-de-bogota",
@@ -25051,7 +24996,7 @@
       "regionId": "boyaca-e-cundinamarca",
       "regionName": "Boyacá e Cundinamarca",
       "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 0,
+      "distanceFromBaseKm": 10,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
       "lat": 5.5765,
@@ -25146,7 +25091,7 @@
       "regionId": "boyaca-e-cundinamarca",
       "regionName": "Boyacá e Cundinamarca",
       "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 0,
+      "distanceFromBaseKm": 5,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
       "lat": 5.629342,
@@ -25620,7 +25565,7 @@
       "regionId": "boyaca-e-cundinamarca",
       "regionName": "Boyacá e Cundinamarca",
       "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 0,
+      "distanceFromBaseKm": 21,
       "estimatedTravelMinutesFromBase": 0,
       "category": "church",
       "lat": 5.53546,
@@ -25716,7 +25661,7 @@
       "regionId": "boyaca-e-cundinamarca",
       "regionName": "Boyacá e Cundinamarca",
       "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 0,
+      "distanceFromBaseKm": 21,
       "estimatedTravelMinutesFromBase": 0,
       "category": "church",
       "lat": 5.53295,
@@ -25806,8 +25751,8 @@
       "wikidata": "Q58356333",
       "name": "Jardín Botánico de La Macarena",
       "localName": "Jardín Botánico de La Macarena",
-      "city": "Villavicencio",
-      "baseCity": "Villavicencio",
+      "city": "La Macarena",
+      "baseCity": "La Macarena",
       "countryCode": "CO",
       "regionId": "amazonia-e-llanos",
       "regionName": "Amazônia e Llanos",
@@ -25891,8 +25836,7 @@
         "openingPattern": "",
         "pairWellWithSlugs": []
       },
-      "mapsArea": "Meta",
-      "outsideFence": true
+      "mapsArea": "Meta"
     },
     {
       "wikidataId": "museo-aeroespacial-colombiano",
@@ -25901,12 +25845,12 @@
       "name": "Museo Aeroespacial Colombiano",
       "localName": "Museo Aeroespacial Colombiano",
       "city": "Tocancipá",
-      "baseCity": "Villa de Leyva",
+      "baseCity": "Zipaquirá",
       "countryCode": "CO",
       "regionId": "boyaca-e-cundinamarca",
       "regionName": "Boyacá e Cundinamarca",
       "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 0,
+      "distanceFromBaseKm": 9,
       "estimatedTravelMinutesFromBase": 0,
       "category": "museum",
       "lat": 4.949842,
@@ -26372,8 +26316,8 @@
       "wikidata": "Q110124193",
       "name": "Norte de Santander and City of Cucutá Museum",
       "localName": "Norte de Santander and City of Cucutá Museum",
-      "city": "Bucaramanga",
-      "baseCity": "Bucaramanga",
+      "city": "Cúcuta",
+      "baseCity": "Cúcuta",
       "countryCode": "CO",
       "regionId": "santander",
       "regionName": "Santander",
@@ -26458,8 +26402,7 @@
         "pairWellWithSlugs": [
           "quinta-teresa"
         ]
-      },
-      "outsideFence": true
+      }
     },
     {
       "wikidataId": "paredon-de-los-martires",
@@ -26473,7 +26416,7 @@
       "regionId": "boyaca-e-cundinamarca",
       "regionName": "Boyacá e Cundinamarca",
       "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 0,
+      "distanceFromBaseKm": 21,
       "estimatedTravelMinutesFromBase": 0,
       "category": "memorial",
       "lat": 5.528083,
@@ -26563,16 +26506,16 @@
       "name": "Parque Cultural del Caribe",
       "localName": "Parque Cultural del Caribe",
       "city": "Barranquilla",
-      "baseCity": "Cartagena",
+      "baseCity": "Barranquilla",
       "countryCode": "CO",
       "regionId": "caribe",
       "regionName": "Caribe",
-      "isOutsideBaseCity": true,
+      "isOutsideBaseCity": false,
       "distanceFromBaseKm": 0,
       "estimatedTravelMinutesFromBase": 0,
       "category": "museum",
-      "lat": 10.5911,
-      "lng": -74.4641,
+      "lat": 10.986383,
+      "lng": -74.778439,
       "address": "",
       "sitelinks": 1,
       "isUnesco": false,
@@ -26753,12 +26696,12 @@
       "name": "Playa Blanca (Lago de Tota)",
       "localName": "Playa Blanca",
       "city": "Tota",
-      "baseCity": "Villa de Leyva",
+      "baseCity": "Monguí",
       "countryCode": "CO",
       "regionId": "boyaca-e-cundinamarca",
       "regionName": "Boyacá e Cundinamarca",
       "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 0,
+      "distanceFromBaseKm": 30,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
       "lat": 5.508611,
@@ -26847,8 +26790,8 @@
       "wikidata": "Q21484141",
       "name": "Quinta Teresa",
       "localName": "Quinta Teresa",
-      "city": "Bucaramanga",
-      "baseCity": "Bucaramanga",
+      "city": "Cúcuta",
+      "baseCity": "Cúcuta",
       "countryCode": "CO",
       "regionId": "santander",
       "regionName": "Santander",
@@ -26933,8 +26876,7 @@
         "pairWellWithSlugs": [
           "norte-de-santander-and-city-of-cucuta-museum"
         ]
-      },
-      "outsideFence": true
+      }
     },
     {
       "wikidataId": "teatro-al-aire-libre-carlos-vieco",
@@ -27044,7 +26986,7 @@
       "regionId": "boyaca-e-cundinamarca",
       "regionName": "Boyacá e Cundinamarca",
       "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 0,
+      "distanceFromBaseKm": 21,
       "estimatedTravelMinutesFromBase": 0,
       "category": "attraction",
       "lat": 5.552456,
@@ -27135,11 +27077,11 @@
       "name": "Acuario y museo del mar del Rodadero",
       "localName": "Acuario y museo del mar del Rodadero",
       "city": "Santa Marta",
-      "baseCity": "Cartagena",
+      "baseCity": "Santa Marta",
       "countryCode": "CO",
       "regionId": "caribe",
       "regionName": "Caribe",
-      "isOutsideBaseCity": true,
+      "isOutsideBaseCity": false,
       "distanceFromBaseKm": 0,
       "estimatedTravelMinutesFromBase": 0,
       "category": "museum",
@@ -27218,7 +27160,8 @@
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
-      }
+      },
+      "mapsArea": "Magdalena"
     },
     {
       "wikidataId": "bocas-de-ceniza",
@@ -27226,11 +27169,11 @@
       "name": "Bocas de Ceniza",
       "localName": "Bocas de Ceniza",
       "city": "Barranquilla",
-      "baseCity": "Cartagena",
+      "baseCity": "Barranquilla",
       "countryCode": "CO",
       "regionId": "caribe",
       "regionName": "Caribe",
-      "isOutsideBaseCity": true,
+      "isOutsideBaseCity": false,
       "distanceFromBaseKm": 0,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
@@ -27600,8 +27543,8 @@
       "slug": "canon-del-combeima",
       "name": "Cañon del Combeima",
       "localName": "Cañon del Combeima",
-      "city": "Pereira",
-      "baseCity": "Pereira",
+      "city": "Ibagué",
+      "baseCity": "Ibagué",
       "countryCode": "CO",
       "regionId": "eixo-cafeeiro",
       "regionName": "Eixo Cafeeiro",
@@ -27687,9 +27630,7 @@
           "nevado-del-tolima",
           "cerro-machin"
         ]
-      },
-      "mapsArea": "Risaralda",
-      "outsideFence": true
+      }
     },
     {
       "wikidataId": "capilla-museo-santa-clara-la-real",
@@ -27702,7 +27643,7 @@
       "regionId": "boyaca-e-cundinamarca",
       "regionName": "Boyacá e Cundinamarca",
       "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 0,
+      "distanceFromBaseKm": 22,
       "estimatedTravelMinutesFromBase": 0,
       "category": "church",
       "lat": 5.53162,
@@ -28167,13 +28108,13 @@
       "slug": "casa-museo-otraparte",
       "name": "Casa Museo Otraparte",
       "localName": "Casa Museo Otraparte",
-      "city": "Medellín",
+      "city": "Envigado",
       "baseCity": "Medellín",
       "countryCode": "CO",
       "regionId": "medellin-e-antioquia",
       "regionName": "Medellín e Antioquia",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 8,
       "estimatedTravelMinutesFromBase": 0,
       "category": "museum",
       "lat": 6.179354,
@@ -28253,21 +28194,20 @@
         "pairWellWithSlugs": [
           "museo-el-castillo"
         ]
-      },
-      "mapsArea": "Antioquia"
+      }
     },
     {
       "wikidataId": "cascadas-de-juan-curi",
       "slug": "cascadas-de-juan-curi",
       "name": "Cascadas De Juan Curi",
       "localName": "Cascadas De Juan Curi",
-      "city": "Bucaramanga",
+      "city": "Páramo",
       "baseCity": "Bucaramanga",
       "countryCode": "CO",
       "regionId": "santander",
       "regionName": "Santander",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 83,
       "estimatedTravelMinutesFromBase": 0,
       "category": "attraction",
       "lat": 6.37229,
@@ -28347,21 +28287,20 @@
         "pairWellWithSlugs": [
           "parque-el-gallineral"
         ]
-      },
-      "outsideFence": true
+      }
     },
     {
       "wikidataId": "catedral-de-la-inmaculada-concepcion",
       "slug": "catedral-de-la-inmaculada-concepcion",
       "name": "Catedral de la Inmaculada Concepcion",
       "localName": "Catedral de la Inmaculada Concepcion",
-      "city": "Bucaramanga",
+      "city": "Barichara",
       "baseCity": "Bucaramanga",
       "countryCode": "CO",
       "regionId": "santander",
       "regionName": "Santander",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 55,
       "estimatedTravelMinutesFromBase": 0,
       "category": "church",
       "lat": 6.636202,
@@ -28439,21 +28378,20 @@
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
-      },
-      "outsideFence": true
+      }
     },
     {
       "wikidataId": "catedral-nuestra-senora-de-las-mercedes",
       "slug": "catedral-nuestra-senora-de-las-mercedes",
       "name": "Catedral Nuestra Señora de Las Mercedes",
       "localName": "Catedral Nuestra Señora de Las Mercedes",
-      "city": "Medellín",
+      "city": "Jericó",
       "baseCity": "Medellín",
       "countryCode": "CO",
       "regionId": "medellin-e-antioquia",
       "regionName": "Medellín e Antioquia",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 57,
       "estimatedTravelMinutesFromBase": 0,
       "category": "church",
       "lat": 5.791053,
@@ -28535,8 +28473,7 @@
           "basilica-de-la-inmaculada-concepcion"
         ]
       },
-      "mapsArea": "Antioquia",
-      "outsideFence": true
+      "mapsArea": "Antioquia"
     },
     {
       "wikidataId": "cerro-el-volador",
@@ -28640,13 +28577,13 @@
       "wikidata": "Q23691555",
       "name": "Cerro Morro Gacho",
       "localName": "Cerro Morro Gacho",
-      "city": "Pereira",
-      "baseCity": "Pereira",
+      "city": "Salento",
+      "baseCity": "Ibagué",
       "countryCode": "CO",
       "regionId": "eixo-cafeeiro",
       "regionName": "Eixo Cafeeiro",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 22,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
       "lat": 4.619444,
@@ -28726,21 +28663,20 @@
         "pairWellWithSlugs": [
           "valle-de-cocora"
         ]
-      },
-      "mapsArea": "Risaralda"
+      }
     },
     {
       "wikidataId": "ecoparque-los-yarumos",
       "slug": "ecoparque-los-yarumos",
       "name": "Ecoparque Los Yarumos",
       "localName": "Ecoparque Los Yarumos",
-      "city": "Pereira",
+      "city": "Manizales",
       "baseCity": "Pereira",
       "countryCode": "CO",
       "regionId": "eixo-cafeeiro",
       "regionName": "Eixo Cafeeiro",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 36,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
       "lat": 5.063795,
@@ -28821,8 +28757,7 @@
           "catedral-basilica-nuestra-senora-del-rosario-de-manizales"
         ]
       },
-      "mapsArea": "Risaralda",
-      "outsideFence": true
+      "mapsArea": "Caldas"
     },
     {
       "wikidataId": "humedal-la-conejera",
@@ -28930,7 +28865,7 @@
       "regionId": "boyaca-e-cundinamarca",
       "regionName": "Boyacá e Cundinamarca",
       "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 0,
+      "distanceFromBaseKm": 21,
       "estimatedTravelMinutesFromBase": 0,
       "category": "church",
       "lat": 5.5314,
@@ -29025,7 +28960,7 @@
       "regionId": "boyaca-e-cundinamarca",
       "regionName": "Boyacá e Cundinamarca",
       "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 0,
+      "distanceFromBaseKm": 21,
       "estimatedTravelMinutesFromBase": 0,
       "category": "church",
       "lat": 5.53007,
@@ -29207,13 +29142,13 @@
       "wikidata": "Q5926763",
       "name": "Jardín botánico Eloy Valenzuela",
       "localName": "Jardín botánico Eloy Valenzuela",
-      "city": "Bucaramanga",
+      "city": "Floridablanca",
       "baseCity": "Bucaramanga",
       "countryCode": "CO",
       "regionId": "santander",
       "regionName": "Santander",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 7,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
       "lat": 7.068538,
@@ -29395,12 +29330,12 @@
       "name": "Mina de Sal de Nemocón",
       "localName": "Mina de Sal de Nemocón",
       "city": "Nemocón",
-      "baseCity": "Villa de Leyva",
+      "baseCity": "Zipaquirá",
       "countryCode": "CO",
       "regionId": "boyaca-e-cundinamarca",
       "regionName": "Boyacá e Cundinamarca",
       "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 0,
+      "distanceFromBaseKm": 15,
       "estimatedTravelMinutesFromBase": 0,
       "category": "attraction",
       "lat": 5.0639,
@@ -29962,8 +29897,8 @@
       "slug": "museo-etnografico-del-banco-de-la-republica",
       "name": "Museo Etnográfico del Banco de la República",
       "localName": "Museo Etnográfico del Banco de la República",
-      "city": "Villavicencio",
-      "baseCity": "Villavicencio",
+      "city": "Leticia",
+      "baseCity": "Leticia",
       "countryCode": "CO",
       "regionId": "amazonia-e-llanos",
       "regionName": "Amazônia e Llanos",
@@ -30047,8 +29982,7 @@
         "openingPattern": "",
         "pairWellWithSlugs": []
       },
-      "mapsArea": "Meta",
-      "outsideFence": true
+      "mapsArea": "Amazonas"
     },
     {
       "wikidataId": "museo-etnografico-madre-laura",
@@ -30149,8 +30083,8 @@
       "slug": "museo-mapuka",
       "name": "Museo Mapuka",
       "localName": "Museo Mapuka",
-      "city": "Cartagena",
-      "baseCity": "Cartagena",
+      "city": "Barranquilla",
+      "baseCity": "Barranquilla",
       "countryCode": "CO",
       "regionId": "caribe",
       "regionName": "Caribe",
@@ -30236,8 +30170,7 @@
           "museo-del-atlantico"
         ]
       },
-      "mapsArea": "Bolívar",
-      "outsideFence": true
+      "mapsArea": "Atlántico"
     },
     {
       "wikidataId": "museo-naval-del-caribe",
@@ -30528,13 +30461,13 @@
       "wikidata": "Q2053994",
       "name": "Parque nacional natural Las Orquídeas",
       "localName": "Parque nacional natural Las Orquídeas",
-      "city": "Medellín",
+      "city": "Urrao",
       "baseCity": "Medellín",
       "countryCode": "CO",
       "regionId": "medellin-e-antioquia",
       "regionName": "Medellín e Antioquia",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 64,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
       "lat": 6.459623,
@@ -30612,22 +30545,20 @@
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
-      },
-      "mapsArea": "Antioquia",
-      "outsideFence": true
+      }
     },
     {
       "wikidataId": "parque-nacional-serrania-de-los-yariguies",
       "slug": "parque-nacional-serrania-de-los-yariguies",
       "name": "Parque Nacional Serranía de los Yariguíes",
       "localName": "Parque nacional natural Serranía de los Yariguíes",
-      "city": "Bucaramanga",
+      "city": "Hato",
       "baseCity": "Bucaramanga",
       "countryCode": "CO",
       "regionId": "santander",
       "regionName": "Santander",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 72,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
       "lat": 6.55,
@@ -30705,8 +30636,7 @@
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
-      },
-      "outsideFence": true
+      }
     },
     {
       "wikidataId": "plaza-de-bolivar-4",
@@ -31100,7 +31030,7 @@
       "regionId": "boyaca-e-cundinamarca",
       "regionName": "Boyacá e Cundinamarca",
       "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 0,
+      "distanceFromBaseKm": 21,
       "estimatedTravelMinutesFromBase": 0,
       "category": "monument",
       "lat": 5.553867,
@@ -31286,12 +31216,12 @@
       "name": "Salina de Manaure",
       "localName": "Salina de Manaure",
       "city": "Manaure",
-      "baseCity": "Cartagena",
+      "baseCity": "Riohacha",
       "countryCode": "CO",
       "regionId": "caribe",
       "regionName": "Caribe",
       "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 0,
+      "distanceFromBaseKm": 77,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
       "lat": 11.761667,
@@ -31376,8 +31306,8 @@
       "slug": "templo-de-san-felipe",
       "name": "Templo de San Felipe",
       "localName": "Templo de San Felipe",
-      "city": "Popayán",
-      "baseCity": "Popayán",
+      "city": "Pasto",
+      "baseCity": "Pasto",
       "countryCode": "CO",
       "regionId": "sul-andino",
       "regionName": "Sul Andino",
@@ -31460,9 +31390,7 @@
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
-      },
-      "mapsArea": "Cauca",
-      "outsideFence": true
+      }
     },
     {
       "wikidataId": "observatorio-astronomico-nacional-de-colombia",
@@ -31943,13 +31871,13 @@
       "wikidata": "Q5645601",
       "name": "Basílica de la Inmaculada Concepción",
       "localName": "Basílica de la Inmaculada Concepción",
-      "city": "Medellín",
+      "city": "Jardín",
       "baseCity": "Medellín",
       "countryCode": "CO",
       "regionId": "medellin-e-antioquia",
       "regionName": "Medellín e Antioquia",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 78,
       "estimatedTravelMinutesFromBase": 0,
       "category": "church",
       "lat": 5.598865,
@@ -32029,9 +31957,7 @@
         "pairWellWithSlugs": [
           "cerro-tusa"
         ]
-      },
-      "mapsArea": "Antioquia",
-      "outsideFence": true
+      }
     },
     {
       "wikidataId": "catedral-metropolitana-maria-reina-de-barranquilla",
@@ -32040,11 +31966,11 @@
       "name": "Catedral Metropolitana María Reina de Barranquilla",
       "localName": "Catedral Metropolitana María Reina de Barranquilla",
       "city": "Barranquilla",
-      "baseCity": "Cartagena",
+      "baseCity": "Barranquilla",
       "countryCode": "CO",
       "regionId": "caribe",
       "regionName": "Caribe",
-      "isOutsideBaseCity": true,
+      "isOutsideBaseCity": false,
       "distanceFromBaseKm": 0,
       "estimatedTravelMinutesFromBase": 0,
       "category": "church",
@@ -32704,13 +32630,13 @@
       "wikidata": "Q3517681",
       "name": "Templo Histórico de Cúcuta",
       "localName": "Templo Histórico de Cúcuta",
-      "city": "Bucaramanga",
-      "baseCity": "Bucaramanga",
+      "city": "Villa del Rosario",
+      "baseCity": "Cúcuta",
       "countryCode": "CO",
       "regionId": "santander",
       "regionName": "Santander",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 7,
       "estimatedTravelMinutesFromBase": 0,
       "category": "church",
       "lat": 7.829541,
@@ -32790,8 +32716,7 @@
         "pairWellWithSlugs": [
           "casa-de-santander"
         ]
-      },
-      "outsideFence": true
+      }
     },
     {
       "wikidataId": "torres-del-parque",
@@ -32896,11 +32821,11 @@
       "name": "Ventana al mundo",
       "localName": "Ventana al mundo",
       "city": "Barranquilla",
-      "baseCity": "Cartagena",
+      "baseCity": "Barranquilla",
       "countryCode": "CO",
       "regionId": "caribe",
       "regionName": "Caribe",
-      "isOutsideBaseCity": true,
+      "isOutsideBaseCity": false,
       "distanceFromBaseKm": 0,
       "estimatedTravelMinutesFromBase": 0,
       "category": "monument",
@@ -32992,8 +32917,8 @@
       "wikidata": "Q5784227",
       "name": "Conservatorio del Tolima",
       "localName": "Conservatorio del Tolima",
-      "city": "Pereira",
-      "baseCity": "Pereira",
+      "city": "Ibagué",
+      "baseCity": "Ibagué",
       "countryCode": "CO",
       "regionId": "eixo-cafeeiro",
       "regionName": "Eixo Cafeeiro",
@@ -33078,9 +33003,7 @@
         "pairWellWithSlugs": [
           "museo-de-arte-del-tolima"
         ]
-      },
-      "mapsArea": "Risaralda",
-      "outsideFence": true
+      }
     },
     {
       "wikidataId": "teatro-jorge-isaacs",
@@ -33373,13 +33296,13 @@
       "wikidata": "Q5915397",
       "name": "Casa de Santander",
       "localName": "Casa de Santander",
-      "city": "Bucaramanga",
-      "baseCity": "Bucaramanga",
+      "city": "Villa del Rosario",
+      "baseCity": "Cúcuta",
       "countryCode": "CO",
       "regionId": "santander",
       "regionName": "Santander",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 7,
       "estimatedTravelMinutesFromBase": 0,
       "category": "museum",
       "lat": 7.833693,
@@ -33459,8 +33382,7 @@
         "pairWellWithSlugs": [
           "templo-historico-de-cucuta"
         ]
-      },
-      "outsideFence": true
+      }
     },
     {
       "wikidataId": "cinemateca-de-bogota",
@@ -34039,11 +33961,11 @@
       "name": "Teatro Amira de la Rosa",
       "localName": "Teatro Amira de la Rosa",
       "city": "Barranquilla",
-      "baseCity": "Cartagena",
+      "baseCity": "Barranquilla",
       "countryCode": "CO",
       "regionId": "caribe",
       "regionName": "Caribe",
-      "isOutsideBaseCity": true,
+      "isOutsideBaseCity": false,
       "distanceFromBaseKm": 0,
       "estimatedTravelMinutesFromBase": 0,
       "category": "attraction",
@@ -34702,11 +34624,11 @@
       "name": "Museo del Atlántico",
       "localName": "Museo del Atlántico",
       "city": "Barranquilla",
-      "baseCity": "Cartagena",
+      "baseCity": "Barranquilla",
       "countryCode": "CO",
       "regionId": "caribe",
       "regionName": "Caribe",
-      "isOutsideBaseCity": true,
+      "isOutsideBaseCity": false,
       "distanceFromBaseKm": 0,
       "estimatedTravelMinutesFromBase": 0,
       "category": "museum",
@@ -35177,11 +35099,11 @@
       "name": "Parque de Los Novios",
       "localName": "Parque de Los Novios",
       "city": "Santa Marta",
-      "baseCity": "Cartagena",
+      "baseCity": "Santa Marta",
       "countryCode": "CO",
       "regionId": "caribe",
       "regionName": "Caribe",
-      "isOutsideBaseCity": true,
+      "isOutsideBaseCity": false,
       "distanceFromBaseKm": 0,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
@@ -35263,20 +35185,21 @@
           "catedral-basilica-de-santa-marta",
           "casa-de-la-aduana"
         ]
-      }
+      },
+      "mapsArea": "Magdalena"
     },
     {
       "wikidataId": "parque-de-los-petroglifos-de-itagui",
       "slug": "parque-de-los-petroglifos-de-itagui",
       "name": "Parque de los Petroglifos de Itagüí",
       "localName": "Parque de los Petroglifos de Itagüí",
-      "city": "Medellín",
+      "city": "Itagüí",
       "baseCity": "Medellín",
       "countryCode": "CO",
       "regionId": "medellin-e-antioquia",
       "regionName": "Medellín e Antioquia",
-      "isOutsideBaseCity": false,
-      "distanceFromBaseKm": 0,
+      "isOutsideBaseCity": true,
+      "distanceFromBaseKm": 10,
       "estimatedTravelMinutesFromBase": 0,
       "category": "park",
       "lat": 6.176334062218906,
@@ -35354,8 +35277,7 @@
         "autoSuggest": true,
         "openingPattern": "",
         "pairWellWithSlugs": []
-      },
-      "mapsArea": "Antioquia"
+      }
     },
     {
       "wikidataId": "parque-pinzon",
@@ -35369,7 +35291,7 @@
       "regionId": "boyaca-e-cundinamarca",
       "regionName": "Boyacá e Cundinamarca",
       "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 0,
+      "distanceFromBaseKm": 21,
       "estimatedTravelMinutesFromBase": 0,
       "category": "monument",
       "lat": 5.5359,
@@ -35464,7 +35386,7 @@
       "regionId": "boyaca-e-cundinamarca",
       "regionName": "Boyacá e Cundinamarca",
       "isOutsideBaseCity": true,
-      "distanceFromBaseKm": 0,
+      "distanceFromBaseKm": 21,
       "estimatedTravelMinutesFromBase": 0,
       "category": "attraction",
       "lat": 5.53257,

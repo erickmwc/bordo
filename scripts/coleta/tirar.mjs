@@ -14,7 +14,7 @@ import path from 'node:path';
 import { ErroDeUso, ROOT, executar, juntarNumeros, lerArgumentos, lerJson } from './comum.mjs';
 
 /** Regrava com o recuo que o arquivo já tinha, para a mudança mostrar só o que saiu. */
-function regravar(arquivo, mudar) {
+export function regravar(arquivo, mudar) {
   if (!fs.existsSync(arquivo)) return;
   const antes = fs.readFileSync(arquivo, 'utf8');
   const dados = JSON.parse(antes);

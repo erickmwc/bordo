@@ -76,6 +76,7 @@ pnpm coleta:descobrir <CC> [--comparar] [--minimo 20]     # guia novo: lista ini
 pnpm coleta:cercas <CC>                                   # guia novo, ANTES da pesquisa: limites do país, das regiões e das cidades (`data/cercas/`); também refaz a lista de conferência
 pnpm coleta:cobertura <CC> [--regiao <id>]                # guia novo, depois da escolha: lugares conhecidos que ficaram de fora sem motivo ou sem 3 sites tentados
 pnpm coleta:tirar <CC> --lista <arquivo.json>              # tira lugares do guia e da coleta e anota o motivo; depois, `country:build --offline`
+pnpm coleta:cidades <CC> [--bases]                        # município oficial de cada lugar x cidade escrita; `--bases` reparte entre as cidades-base
 pnpm coleta:posicoes <CC>                                 # guia novo: posição confirmada, provável, em dúvida ou reprovada, e a trava de 70%
 pnpm coleta:identidade <CC> [--regiao <id>]               # guia novo: posição, artigo e site de cada candidato, em bases abertas; soma as provas de `descobertos.json`
 pnpm coleta:baixar <CC> [--regiao <id>] [--lote piloto]   # guia novo: texto das páginas dos candidatos (cache/, fora do git)
@@ -88,6 +89,7 @@ pnpm coleta:wikidata <CC>                                 # guia pronto: código
 
 ## Dados de países
 - **Cercas (`data/cercas/<CC>.json`):** limite de coordenadas do país, de cada região e de cada cidade, dos contornos oficiais (Overture/OpenStreetMap), feito antes da pesquisa. O que cair fora é negado em `coleta:identidade` e `coleta:posicoes`, e no `country:build` recebe `outsideFence`, que esconde o link do Google Maps. As cercas nunca saem das posições dos lugares. Escritos à mão e nunca apagados: `ajustes` (caixa de cidade sem limite nos mapas), `liberados` (lugar conferido, longe da cidade de propósito) e `nomeNoMapa` (região no link). Listas em `data/cercas/conferencia/`. Depois de mudar um deles, rode `pnpm coleta:cercas <CC> --so-conferir` e `pnpm country:build <CC> --offline`.
+- **Cidade de cada lugar:** `city` é o município, `baseCity` é onde se dorme (calculada por `coleta:cidades --bases`). O `country:build` recusa guia básico com cidade ou posição errada (`scripts/coleta/cidades.mjs`; regras em `AGENTS.md`). Colômbia e Argentina corrigidas em 02/01/2027.
 - **Link do Google Maps:** nome, endereço, cidade, região (`mapsArea`, só onde a cidade tem homônima no país) e país. Não use o nome da região do guia: "Mdina, Rabat e o norte" faz a busca abrir uma lista. O link comum do Google não aceita limite de área, então o país reduz o erro, mas não garante.
 - Conferência de posições (`pnpm coleta:posicoes <CC>`): `confirmada`, `provavel`, `em_duvida` ou `reprovada`, com trava de 70% entre os escolhidos. Regras e medições em `docs/POSICOES_ETAPA_1B.md`.
 - Fontes brutas: `data/countries/<CC>/full.json` (ou `overview.json` + `regions/*.json`).

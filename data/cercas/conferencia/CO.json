@@ -1,29 +1,24 @@
 {
   "pais": "CO",
-  "negados": [
-    {
-      "slug": "villa-de-leyva-2",
-      "nome": "Villa de Leyva",
-      "cidade": "Villa de Leyva",
-      "regiao": "boyaca-e-cundinamarca",
-      "nivel": "cidade",
-      "km": 13.4,
-      "motivo": "fora da cerca da cidade \"Villa de Leyva\": a 13 km dela"
-    },
-    {
-      "slug": "parque-nacional-los-katios",
-      "nome": "Parque Nacional Los Katios",
-      "cidade": "Unguía",
-      "regiao": "caribe",
-      "nivel": "regiao",
-      "km": 244,
-      "motivo": "fora da cerca da região \"caribe\": a 244 km dela"
-    }
-  ],
+  "negados": [],
   "conferir": [
     {
-      "slug": "cabo-de-la-vela-2",
-      "nome": "Cabo de la Vela",
+      "slug": "punta-gallinas",
+      "nome": "Punta Gallinas",
+      "cidade": "Uribia",
+      "regiao": "caribe",
+      "motivo": "longe do ponto de \"Uribia\" nos mapas abertos, que pode ser outro lugar com este nome"
+    },
+    {
+      "slug": "volcan-purace",
+      "nome": "Volcán Puracé",
+      "cidade": "Puracé",
+      "regiao": "sul-andino",
+      "motivo": "longe do ponto de \"Puracé\" nos mapas abertos, que pode ser outro lugar com este nome"
+    },
+    {
+      "slug": "cerro-pilon-de-azucar",
+      "nome": "Cerro Pilón de Azúcar",
       "cidade": "Uribia",
       "regiao": "caribe",
       "motivo": "longe do ponto de \"Uribia\" nos mapas abertos, que pode ser outro lugar com este nome"
@@ -36,11 +31,11 @@
       "motivo": "longe do ponto de \"Uribia\" nos mapas abertos, que pode ser outro lugar com este nome"
     },
     {
-      "slug": "punta-gallinas",
-      "nome": "Punta Gallinas",
-      "cidade": "Uribia",
-      "regiao": "caribe",
-      "motivo": "longe do ponto de \"Uribia\" nos mapas abertos, que pode ser outro lugar com este nome"
+      "slug": "parque-nacional-natural-purace",
+      "nome": "Parque nacional natural Puracé",
+      "cidade": "Puracé",
+      "regiao": "sul-andino",
+      "motivo": "longe do ponto de \"Puracé\" nos mapas abertos, que pode ser outro lugar com este nome"
     },
     {
       "slug": "parque-nacional-natural-bahia-portete-kaurrele",
@@ -57,11 +52,11 @@
       "motivo": "longe do ponto de \"Bogotá\" nos mapas abertos, que pode ser outro lugar com este nome"
     },
     {
-      "slug": "cerro-pilon-de-azucar",
-      "nome": "Cerro Pilón de Azúcar",
-      "cidade": "Uribia",
-      "regiao": "caribe",
-      "motivo": "longe do ponto de \"Uribia\" nos mapas abertos, que pode ser outro lugar com este nome"
+      "slug": "parque-nacional-natural-las-orquideas",
+      "nome": "Parque nacional natural Las Orquídeas",
+      "cidade": "Urrao",
+      "regiao": "medellin-e-antioquia",
+      "motivo": "longe do ponto de \"Urrao\" nos mapas abertos, que pode ser outro lugar com este nome"
     },
     {
       "slug": "teatro-mayor-julio-mario-santo-domingo",
