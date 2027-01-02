@@ -1,0 +1,121 @@
+{
+  "pais": "BG",
+  "nome": "Bulgária",
+  "propostoEm": "2027-01-02",
+  "regioes": [
+    {
+      "regionId": "sofia",
+      "nome": "Sófia",
+      "ordem": 0,
+      "cidadeBase": "Sofia",
+      "cidades": ["Sofia"],
+      "porque": "capital e cidade grande (mais de 1,2 milhão de habitantes)"
+    },
+    {
+      "regionId": "rila-pirin-e-oeste",
+      "nome": "Rila, Pirin e oeste",
+      "ordem": 1,
+      "cidadeBase": "Bansko",
+      "cidades": [
+        "Rila",
+        "Sapareva Banya",
+        "Borovets",
+        "Samokov",
+        "Bansko",
+        "Melnik",
+        "Sandanski",
+        "Blagoevgrad",
+        "Kyustendil"
+      ]
+    },
+    {
+      "regionId": "plovdiv",
+      "nome": "Plovdiv",
+      "ordem": 2,
+      "cidadeBase": "Plovdiv",
+      "cidades": ["Plovdiv"],
+      "porque": "popular (segunda maior cidade do país, patrimônio romano e Cidade Velha)"
+    },
+    {
+      "regionId": "tracia-e-rodopes",
+      "nome": "Trácia e Ródopes",
+      "ordem": 3,
+      "cidadeBase": "Smolyan",
+      "cidades": [
+        "Asenovgrad",
+        "Hisarya",
+        "Stara Zagora",
+        "Smolyan",
+        "Pamporovo",
+        "Devin",
+        "Trigrad",
+        "Yagodina",
+        "Kardzhali",
+        "Koprivshtitsa"
+      ]
+    },
+    {
+      "regionId": "veliko-tarnovo-e-balcas-centrais",
+      "nome": "Veliko Tarnovo e Bálcãs Centrais",
+      "ordem": 4,
+      "cidadeBase": "Veliko Tarnovo",
+      "cidades": [
+        "Veliko Tarnovo",
+        "Arbanasi",
+        "Tryavna",
+        "Gabrovo",
+        "Shipka",
+        "Kazanlak",
+        "Lovech",
+        "Troyan",
+        "Elena"
+      ]
+    },
+    {
+      "regionId": "noroeste-e-danubio",
+      "nome": "Noroeste e Danúbio",
+      "ordem": 5,
+      "cidadeBase": "Ruse",
+      "cidades": [
+        "Belogradchik",
+        "Vidin",
+        "Vratsa",
+        "Pleven",
+        "Ruse",
+        "Ivanovo",
+        "Sveshtari",
+        "Silistra"
+      ]
+    },
+    {
+      "regionId": "mar-negro-norte",
+      "nome": "Mar Negro Norte e Nordeste",
+      "ordem": 6,
+      "cidadeBase": "Varna",
+      "cidades": [
+        "Varna",
+        "Golden Sands",
+        "Balchik",
+        "Kavarna",
+        "Shumen",
+        "Madara",
+        "Veliki Preslav"
+      ]
+    },
+    {
+      "regionId": "mar-negro-sul",
+      "nome": "Mar Negro Sul",
+      "ordem": 7,
+      "cidadeBase": "Burgas",
+      "cidades": [
+        "Burgas",
+        "Nesebar",
+        "Sozopol",
+        "Pomorie",
+        "Sunny Beach",
+        "Sinemorets",
+        "Malko Tarnovo"
+      ]
+    }
+  ]
+}
