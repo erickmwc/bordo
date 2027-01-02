@@ -104,7 +104,7 @@
    "city": "Košice",
    "baseCity": "Košice",
    "isOutsideBaseCity": false,
-   "distanceFromBaseKm": 0,
+   "distanceFromBaseKm": 0.0,
    "category": "monument",
    "isUnesco": false,
    "lat": 48.720654,
@@ -554,7 +554,7 @@
    "city": "Košice",
    "baseCity": "Košice",
    "isOutsideBaseCity": false,
-   "distanceFromBaseKm": 8,
+   "distanceFromBaseKm": 8.0,
    "category": "attraction",
    "isUnesco": false,
    "lat": 48.78354160285627,
@@ -1266,96 +1266,6 @@
    "verification": "com_fonte"
   },
   {
-   "slug": "presov-solivar-salt-mining-museum",
-   "slugColeta": "solivar-salt-mining-museum",
-   "regionId": "leste-kosice-presov",
-   "name": "Solivar Salt mining museum",
-   "localName": "Solivar Salt mining museum",
-   "city": "Prešov",
-   "baseCity": "Košice",
-   "isOutsideBaseCity": true,
-   "distanceFromBaseKm": 28.8,
-   "category": "attraction",
-   "isUnesco": false,
-   "lat": 48.979236,
-   "lng": 21.275492,
-   "posicaoSituacao": "em_duvida",
-   "address": "",
-   "gem": null,
-   "summary": "Antiga salina de Solivar, em Prešov, monumento técnico.",
-   "practicalTips": "",
-   "wikipediaTitle": null,
-   "wikipediaLang": null,
-   "scores": {
-    "historyAndCulture": 6,
-    "museums": 1,
-    "panoramicsAndPhoto": 6,
-    "natureAndOutdoors": 1,
-    "architectureAndTowns": 6,
-    "foodAndCoffee": 0,
-    "adventureAndSports": 0,
-    "relaxAndSlow": 5,
-    "nightlifeAndVibe": 0,
-    "iconicMustSee": 6,
-    "hiddenGem": 0
-   },
-   "travelerFit": {
-    "solo": 7,
-    "couple": 8,
-    "familyKids": 7,
-    "seniors": 7,
-    "budgetTier": "medium",
-    "physicalEffort": 1,
-    "needsCar": true,
-    "publicTransportAccess": "bus",
-    "wheelchairFriendly": false
-   },
-   "logistics": {
-    "durationMinutes": 45,
-    "tripBlock": "quick",
-    "bestTimeOfDay": [
-     "morning",
-     "afternoon"
-    ],
-    "crowdingLevel": "low",
-    "estimatedCost": null,
-    "currency": "EUR",
-    "advanceBooking": "none",
-    "autoSuggest": true,
-    "openingPattern": "Confirmar antes de ir",
-    "pairWellWithSlugs": []
-   },
-   "seasonality": {
-    "bestMonths": [
-     5,
-     6,
-     7,
-     8,
-     9
-    ],
-    "okMonths": [
-     1,
-     2,
-     3,
-     4,
-     10,
-     11,
-     12
-    ],
-    "avoidMonths": [],
-    "indoor": false,
-    "weatherSensitivity": "medium",
-    "goodOnRainyDay": false,
-    "seasonalNotes": {}
-   },
-   "tide": null,
-   "sources": [
-    "http://www.stm-ke.sk/index.php/en/detached-expositions/solivar-near-presov"
-   ],
-   "checkedAt": "2027-01-02",
-   "verification": "com_fonte"
-  },
-  {
    "slug": "bardejov-bazilika-svateho-egidia",
    "slugColeta": "bazilika-svateho-egidia",
    "regionId": "leste-kosice-presov",
@@ -1530,7 +1440,7 @@
    },
    "tide": null,
    "sources": [
-    "http://www.muzeumbardejov.sk"
+    "https://en.wikivoyage.org/wiki/Bardejov"
    ],
    "checkedAt": "2027-01-02",
    "verification": "com_fonte"
@@ -1544,7 +1454,7 @@
    "city": "Medzilaborce",
    "baseCity": "Košice",
    "isOutsideBaseCity": true,
-   "distanceFromBaseKm": 77,
+   "distanceFromBaseKm": 77.0,
    "category": "museum",
    "isUnesco": false,
    "lat": 49.26846,

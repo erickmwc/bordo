@@ -14,7 +14,7 @@
    "city": "Bojnice",
    "baseCity": "Banská Bystrica",
    "isOutsideBaseCity": true,
-   "distanceFromBaseKm": 42,
+   "distanceFromBaseKm": 42.0,
    "category": "monument",
    "isUnesco": false,
    "lat": 48.77988,
@@ -181,96 +181,6 @@
    "tide": null,
    "sources": [
     "https://en.wikipedia.org/wiki/Bojnice_Zoo"
-   ],
-   "checkedAt": "2027-01-02",
-   "verification": "com_fonte"
-  },
-  {
-   "slug": "bojnice-prepostska-jaskyna",
-   "slugColeta": "prepostska-jaskyna",
-   "regionId": "centro-cidades-mineiras",
-   "name": "Prepoštská jaskyňa",
-   "localName": "Prepoštská jaskyňa",
-   "city": "Bojnice",
-   "baseCity": "Banská Bystrica",
-   "isOutsideBaseCity": true,
-   "distanceFromBaseKm": 41.5,
-   "category": "park",
-   "isUnesco": false,
-   "lat": 48.778333,
-   "lng": 18.584167,
-   "posicaoSituacao": "confirmada",
-   "address": "",
-   "gem": null,
-   "summary": "Gruta do tempo dos neandertais, em Bojnice.",
-   "practicalTips": "",
-   "wikipediaTitle": "Prepoštská jaskyňa",
-   "wikipediaLang": "sk",
-   "scores": {
-    "historyAndCulture": 2,
-    "museums": 0,
-    "panoramicsAndPhoto": 5,
-    "natureAndOutdoors": 8,
-    "architectureAndTowns": 1,
-    "foodAndCoffee": 0,
-    "adventureAndSports": 0,
-    "relaxAndSlow": 8,
-    "nightlifeAndVibe": 0,
-    "iconicMustSee": 4,
-    "hiddenGem": 7
-   },
-   "travelerFit": {
-    "solo": 7,
-    "couple": 8,
-    "familyKids": 7,
-    "seniors": 5,
-    "budgetTier": "medium",
-    "physicalEffort": 2,
-    "needsCar": true,
-    "publicTransportAccess": "bus",
-    "wheelchairFriendly": false
-   },
-   "logistics": {
-    "durationMinutes": 90,
-    "tripBlock": "half_day",
-    "bestTimeOfDay": [
-     "morning",
-     "afternoon"
-    ],
-    "crowdingLevel": "low",
-    "estimatedCost": null,
-    "currency": "EUR",
-    "advanceBooking": "none",
-    "autoSuggest": true,
-    "openingPattern": "Confirmar antes de ir",
-    "pairWellWithSlugs": []
-   },
-   "seasonality": {
-    "bestMonths": [
-     5,
-     6,
-     7,
-     8,
-     9
-    ],
-    "okMonths": [
-     1,
-     2,
-     3,
-     4,
-     10,
-     11,
-     12
-    ],
-    "avoidMonths": [],
-    "indoor": false,
-    "weatherSensitivity": "medium",
-    "goodOnRainyDay": false,
-    "seasonalNotes": {}
-   },
-   "tide": null,
-   "sources": [
-    "https://en.wikivoyage.org/wiki/Bojnice"
    ],
    "checkedAt": "2027-01-02",
    "verification": "com_fonte"
@@ -734,7 +644,7 @@
    "city": "Banská Bystrica",
    "baseCity": "Banská Bystrica",
    "isOutsideBaseCity": false,
-   "distanceFromBaseKm": 0,
+   "distanceFromBaseKm": 0.0,
    "category": "monument",
    "isUnesco": false,
    "lat": 48.735855,
@@ -914,7 +824,7 @@
    "city": "Banská Bystrica",
    "baseCity": "Banská Bystrica",
    "isOutsideBaseCity": false,
-   "distanceFromBaseKm": 0,
+   "distanceFromBaseKm": 0.0,
    "category": "monument",
    "isUnesco": false,
    "lat": 48.736633,
@@ -1094,7 +1004,7 @@
    "city": "Banská Štiavnica",
    "baseCity": "Banská Bystrica",
    "isOutsideBaseCity": true,
-   "distanceFromBaseKm": 36,
+   "distanceFromBaseKm": 36.0,
    "category": "attraction",
    "isUnesco": false,
    "lat": 48.45969,
@@ -1170,7 +1080,7 @@
    },
    "tide": null,
    "sources": [
-    "https://www.muzeumbs.sk/en/old-castle"
+    "https://en.wikivoyage.org/wiki/Bansk%C3%A1_%C5%A0tiavnica"
    ],
    "checkedAt": "2027-01-02",
    "verification": "com_fonte"
@@ -1184,7 +1094,7 @@
    "city": "Banská Štiavnica",
    "baseCity": "Banská Bystrica",
    "isOutsideBaseCity": true,
-   "distanceFromBaseKm": 35,
+   "distanceFromBaseKm": 35.0,
    "category": "attraction",
    "isUnesco": false,
    "lat": 48.461681,
@@ -1364,7 +1274,7 @@
    "city": "Banská Štiavnica",
    "baseCity": "Banská Bystrica",
    "isOutsideBaseCity": true,
-   "distanceFromBaseKm": 36,
+   "distanceFromBaseKm": 36.0,
    "category": "church",
    "isUnesco": false,
    "lat": 48.45902,
@@ -1544,7 +1454,7 @@
    "city": "Banská Štiavnica",
    "baseCity": "Banská Bystrica",
    "isOutsideBaseCity": true,
-   "distanceFromBaseKm": 37,
+   "distanceFromBaseKm": 37.0,
    "category": "museum",
    "isUnesco": false,
    "lat": 48.45136,
@@ -1891,96 +1801,6 @@
    "tide": null,
    "sources": [
     "https://en.wikivoyage.org/wiki/Bansk%C3%A1_%C5%A0tiavnica"
-   ],
-   "checkedAt": "2027-01-02",
-   "verification": "com_fonte"
-  },
-  {
-   "slug": "banska-stiavnica-glanzenberg-adit",
-   "slugColeta": "glanzenberg-adit",
-   "regionId": "centro-cidades-mineiras",
-   "name": "Glanzenberg adit",
-   "localName": "Glanzenberg adit",
-   "city": "Banská Štiavnica",
-   "baseCity": "Banská Bystrica",
-   "isOutsideBaseCity": true,
-   "distanceFromBaseKm": 35.9,
-   "category": "attraction",
-   "isUnesco": false,
-   "lat": 48.4575,
-   "lng": 18.8993,
-   "posicaoSituacao": "em_duvida",
-   "address": "",
-   "gem": null,
-   "summary": "Galeria de mina aberta à visita, sob a cidade.",
-   "practicalTips": "",
-   "wikipediaTitle": null,
-   "wikipediaLang": null,
-   "scores": {
-    "historyAndCulture": 6,
-    "museums": 1,
-    "panoramicsAndPhoto": 6,
-    "natureAndOutdoors": 1,
-    "architectureAndTowns": 6,
-    "foodAndCoffee": 0,
-    "adventureAndSports": 0,
-    "relaxAndSlow": 5,
-    "nightlifeAndVibe": 0,
-    "iconicMustSee": 6,
-    "hiddenGem": 0
-   },
-   "travelerFit": {
-    "solo": 7,
-    "couple": 8,
-    "familyKids": 7,
-    "seniors": 7,
-    "budgetTier": "medium",
-    "physicalEffort": 1,
-    "needsCar": true,
-    "publicTransportAccess": "bus",
-    "wheelchairFriendly": false
-   },
-   "logistics": {
-    "durationMinutes": 45,
-    "tripBlock": "quick",
-    "bestTimeOfDay": [
-     "morning",
-     "afternoon"
-    ],
-    "crowdingLevel": "low",
-    "estimatedCost": null,
-    "currency": "EUR",
-    "advanceBooking": "none",
-    "autoSuggest": true,
-    "openingPattern": "Confirmar antes de ir",
-    "pairWellWithSlugs": []
-   },
-   "seasonality": {
-    "bestMonths": [
-     5,
-     6,
-     7,
-     8,
-     9
-    ],
-    "okMonths": [
-     1,
-     2,
-     3,
-     4,
-     10,
-     11,
-     12
-    ],
-    "avoidMonths": [],
-    "indoor": false,
-    "weatherSensitivity": "medium",
-    "goodOnRainyDay": false,
-    "seasonalNotes": {}
-   },
-   "tide": null,
-   "sources": [
-    "https://www.muzeumbs.sk/en/glanzenberg"
    ],
    "checkedAt": "2027-01-02",
    "verification": "com_fonte"
@@ -2354,7 +2174,7 @@
    "city": "Bzovík",
    "baseCity": "Banská Bystrica",
    "isOutsideBaseCity": true,
-   "distanceFromBaseKm": 47,
+   "distanceFromBaseKm": 47.0,
    "category": "monument",
    "isUnesco": false,
    "lat": 48.315278,
@@ -2984,7 +2804,7 @@
    "city": "Mošovce",
    "baseCity": "Banská Bystrica",
    "isOutsideBaseCity": true,
-   "distanceFromBaseKm": 27,
+   "distanceFromBaseKm": 27.0,
    "category": "attraction",
    "isUnesco": false,
    "lat": 48.9099,
