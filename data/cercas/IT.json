@@ -81,8 +81,813 @@
   },
   "nomeNoMapa": {},
   "regioes": {
+    "veneto": {
+      "vaoKm": 13,
+      "inteira": [44.7923, 10.6231, 46.6806, 13.1021],
+      "cidades": {
+        "Adria (Venezia)": {
+          "caixas": [
+            [44.9954, 11.9433, 45.1192, 12.1645]
+          ],
+          "margemKm": 5,
+          "divisao": "Veneto"
+        },
+        "Agugliaro (Vicenza)": {
+          "caixas": [
+            [45.2974, 11.5532, 45.3523, 11.6154]
+          ],
+          "margemKm": 5,
+          "divisao": "Veneto"
+        },
+        "Alleghe (Cortina d'Ampezzo)": {
+          "caixas": [
+            [46.3661, 11.9868, 46.4453, 12.0983]
+          ],
+          "margemKm": 5,
+          "divisao": "Veneto"
+        },
+        "Arquà Petrarca (Vicenza)": {
+          "caixas": [
+            [45.2464, 11.6955, 45.2871, 11.7543]
+          ],
+          "margemKm": 5,
+          "divisao": "Veneto"
+        },
+        "Asiago (Vicenza)": {
+          "caixas": [
+            [45.8119, 11.3723, 46.0145, 11.6346]
+          ],
+          "margemKm": 5,
+          "divisao": "Veneto"
+        },
+        "Asolo (Venezia)": {
+          "caixas": [
+            [45.7555, 11.8747, 45.8239, 11.9484]
+          ],
+          "margemKm": 5,
+          "divisao": "Veneto"
+        },
+        "Asolo (Vicenza)": {
+          "caixas": [
+            [45.7555, 11.8747, 45.8239, 11.9484]
+          ],
+          "margemKm": 5,
+          "divisao": "Veneto"
+        },
+        "Auronzo di Cadore (Cortina d'Ampezzo)": {
+          "caixas": [
+            [46.4961, 12.1907, 46.6331, 12.5075]
+          ],
+          "margemKm": 5,
+          "divisao": "Veneto"
+        },
+        "Bardolino (Venezia)": {
+          "caixas": [
+            [45.4917, 10.6323, 45.5712, 10.7883]
+          ],
+          "margemKm": 5,
+          "divisao": "Veneto"
+        },
+        "Bassano del Grappa (Venezia)": {
+          "caixas": [
+            [45.7232, 11.6444, 45.8221, 11.7632]
+          ],
+          "margemKm": 5,
+          "divisao": "Veneto"
+        },
+        "Bassano del Grappa (Vicenza)": {
+          "caixas": [
+            [45.7232, 11.6444, 45.8221, 11.7632]
+          ],
+          "margemKm": 5,
+          "divisao": "Veneto"
+        },
+        "Belluno (Venezia)": {
+          "caixas": [
+            [46.0363, 12.1184, 46.2336, 12.3067]
+          ],
+          "margemKm": 5,
+          "divisao": "Veneto"
+        },
+        "Borca di Cadore (Cortina d'Ampezzo)": {
+          "caixas": [
+            [46.415, 12.0988, 46.4538, 12.2618]
+          ],
+          "margemKm": 5,
+          "divisao": "Veneto"
+        },
+        "Bosco Chiesanuova (Verona)": {
+          "caixas": [
+            [45.5791, 10.9951, 45.7185, 11.1089]
+          ],
+          "margemKm": 5,
+          "divisao": "Veneto"
+        },
+        "Bussolengo (Verona)": {
+          "caixas": [
+            [45.439, 10.7753, 45.4971, 10.9065]
+          ],
+          "margemKm": 5,
+          "divisao": "Veneto"
+        },
+        "Caorle (Venezia)": {
+          "caixas": [
+            [45.5569, 12.7428, 45.7187, 12.9881]
+          ],
+          "margemKm": 5,
+          "divisao": "Veneto"
+        },
+        "Castelfranco Veneto (Vicenza)": {
+          "caixas": [
+            [45.613, 11.8678, 45.7079, 11.9971]
+          ],
+          "margemKm": 5,
+          "divisao": "Veneto"
+        },
+        "Castelnuovo del Garda (Verona)": {
+          "caixas": [
+            [45.4025, 10.6416, 45.477, 10.8031]
+          ],
+          "margemKm": 5,
+          "divisao": "Veneto"
+        },
+        "Chioggia (Venezia)": {
+          "caixas": [
+            [45.1045, 12.1533, 45.3323, 12.3333]
+          ],
+          "margemKm": 5,
+          "divisao": "Veneto"
+        },
+        "Colle Santa Lucia (Cortina d'Ampezzo)": {
+          "caixas": [
+            [46.4379, 11.9831, 46.502, 12.0549]
+          ],
+          "margemKm": 5,
+          "divisao": "Veneto"
+        },
+        "Conegliano (Venezia)": {
+          "caixas": [
+            [45.8602, 12.2473, 45.9473, 12.3334]
+          ],
+          "margemKm": 5,
+          "divisao": "Veneto"
+        },
+        "Cortina d'Ampezzo": {
+          "caixas": [
+            [46.4618, 11.9885, 46.675, 12.2576]
+          ],
+          "margemKm": 5,
+          "divisao": "Veneto"
+        },
+        "Cortina d'Ampezzo (Venezia)": {
+          "caixas": [
+            [46.4618, 11.9885, 46.675, 12.2576]
+          ],
+          "margemKm": 5,
+          "divisao": "Veneto"
+        },
+        "Erto e Casso (Cortina d'Ampezzo)": {
+          "caixas": [
+            [46.2228, 12.3214, 46.3313, 12.4136]
+          ],
+          "margemKm": 5,
+          "divisao": "Friuli-Venezia Giulia"
+        },
+        "Este (Vicenza)": {
+          "caixas": [
+            [45.1784, 11.6106, 45.2618, 11.7237]
+          ],
+          "margemKm": 5,
+          "divisao": "Veneto"
+        },
+        "Feltre (Vicenza)": {
+          "caixas": [
+            [45.972, 11.8386, 46.1208, 11.9872]
+          ],
+          "margemKm": 5,
+          "divisao": "Veneto"
+        },
+        "Ferrara di Monte Baldo (Verona)": {
+          "caixas": [
+            [45.6457, 10.8139, 45.718, 10.8779]
+          ],
+          "margemKm": 5,
+          "divisao": "Veneto"
+        },
+        "Lugo di Vicenza (Vicenza)": {
+          "caixas": [
+            [45.7394, 11.4965, 45.8155, 11.5507]
+          ],
+          "margemKm": 5,
+          "divisao": "Veneto"
+        },
+        "Malcesine (Venezia)": {
+          "caixas": [
+            [45.706, 10.7628, 45.8318, 10.8878]
+          ],
+          "margemKm": 5,
+          "divisao": "Veneto"
+        },
+        "Malcesine (Verona)": {
+          "caixas": [
+            [45.706, 10.7628, 45.8318, 10.8878]
+          ],
+          "margemKm": 5,
+          "divisao": "Veneto"
+        },
+        "Maser (Vicenza)": {
+          "caixas": [
+            [45.7645, 11.9258, 45.8348, 12.0022]
+          ],
+          "margemKm": 5,
+          "divisao": "Veneto"
+        },
+        "Monselice (Vicenza)": {
+          "caixas": [
+            [45.1876, 11.6966, 45.2868, 11.8169]
+          ],
+          "margemKm": 5,
+          "divisao": "Veneto"
+        },
+        "Montagnana (Vicenza)": {
+          "caixas": [
+            [45.2019, 11.3909, 45.2661, 11.5619]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Veneto"
+        },
+        "Padova (Venezia)": {
+          "caixas": [
+            [45.3396, 11.8054, 45.4574, 11.9764]
+          ],
+          "margemKm": 5,
+          "divisao": "Veneto"
+        },
+        "Padova (Vicenza)": {
+          "caixas": [
+            [45.3396, 11.8054, 45.4574, 11.9764]
+          ],
+          "margemKm": 5,
+          "divisao": "Veneto"
+        },
+        "Peschiera del Garda (Venezia)": {
+          "caixas": [
+            [45.4157, 10.6231, 45.4626, 10.7157]
+          ],
+          "margemKm": 5,
+          "divisao": "Veneto"
+        },
+        "Piazzola sul Brenta (Vicenza)": {
+          "caixas": [
+            [45.4927, 11.7185, 45.5925, 11.8441]
+          ],
+          "margemKm": 5,
+          "divisao": "Veneto"
+        },
+        "Pieve del Grappa (Vicenza)": {
+          "caixas": [
+            [45.8054, 11.7935, 45.9081, 11.8768]
+          ],
+          "margemKm": 5,
+          "divisao": "Veneto"
+        },
+        "Pieve di Cadore (Cortina d'Ampezzo)": {
+          "caixas": [
+            [46.3517, 12.2686, 46.4727, 12.4633]
+          ],
+          "margemKm": 5,
+          "divisao": "Veneto"
+        },
+        "Piombino Dese (Venezia)": {
+          "caixas": [
+            [45.5834, 11.9653, 45.6484, 12.0882]
+          ],
+          "margemKm": 5,
+          "divisao": "Veneto"
+        },
+        "Pojana Maggiore (Vicenza)": {
+          "caixas": [
+            [45.2585, 11.4626, 45.3267, 11.5656]
+          ],
+          "margemKm": 5,
+          "divisao": "Veneto"
+        },
+        "Portogruaro (Venezia)": {
+          "caixas": [
+            [45.6986, 12.7268, 45.8169, 12.9817]
+          ],
+          "margemKm": 5,
+          "divisao": "Veneto"
+        },
+        "Possagno (Vicenza)": {
+          "caixas": [
+            [45.8404, 11.8281, 45.9016, 11.8946]
+          ],
+          "margemKm": 5,
+          "divisao": "Veneto"
+        },
+        "Rosolina (Venezia)": {
+          "caixas": [
+            [45.0448, 12.218, 45.163, 12.3764]
+          ],
+          "margemKm": 5,
+          "divisao": "Veneto"
+        },
+        "San Giovanni di Fassa - Sèn Jan (Cortina d'Ampezzo)": {
+          "caixas": [
+            [46.3784, 11.593, 46.4759, 11.8513]
+          ],
+          "margemKm": 5,
+          "divisao": "Trentino-Alto Adige/Südtirol"
+        },
+        "Sant'Ambrogio di Valpolicella (Verona)": {
+          "caixas": [
+            [45.5043, 10.8034, 45.5821, 10.8697]
+          ],
+          "margemKm": 5,
+          "divisao": "Veneto"
+        },
+        "Sant'Anna d'Alfaedo (Verona)": {
+          "caixas": [
+            [45.58, 10.9051, 45.7019, 10.9866]
+          ],
+          "margemKm": 5,
+          "divisao": "Veneto"
+        },
+        "Soave (Verona)": {
+          "caixas": [
+            [45.397, 11.2145, 45.4749, 11.2736]
+          ],
+          "margemKm": 5,
+          "repetido": true
+        },
+        "Sospirolo (Cortina d'Ampezzo)": {
+          "caixas": [
+            [46.1141, 11.9847, 46.2186, 12.1275]
+          ],
+          "margemKm": 5,
+          "divisao": "Veneto"
+        },
+        "Stra (Venezia)": {
+          "caixas": [
+            [45.3965, 11.9935, 45.4252, 12.0757]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Veneto"
+        },
+        "Tarzo (Venezia)": {
+          "caixas": [
+            [45.9376, 12.1791, 45.9934, 12.2618]
+          ],
+          "margemKm": 5,
+          "divisao": "Veneto"
+        },
+        "Teolo (Vicenza)": {
+          "caixas": [
+            [45.3161, 11.6511, 45.3954, 11.7683]
+          ],
+          "margemKm": 5,
+          "divisao": "Veneto"
+        },
+        "Torreglia (Vicenza)": {
+          "caixas": [
+            [45.3161, 11.6983, 45.3703, 11.7632]
+          ],
+          "margemKm": 5,
+          "divisao": "Veneto"
+        },
+        "Treviso (Venezia)": {
+          "caixas": [
+            [45.6136, 12.1697, 45.7079, 12.2882]
+          ],
+          "margemKm": 5,
+          "divisao": "Veneto"
+        },
+        "Valeggio sul Mincio (Verona)": {
+          "caixas": [
+            [45.2868, 10.6852, 45.4219, 10.792]
+          ],
+          "margemKm": 5,
+          "divisao": "Veneto"
+        },
+        "Vedelago (Vicenza)": {
+          "caixas": [
+            [45.6384, 11.9498, 45.7339, 12.0776]
+          ],
+          "margemKm": 5,
+          "divisao": "Veneto"
+        },
+        "Venezia": {
+          "caixas": [
+            [45.2312, 12.1668, 45.578, 12.5966]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Veneto"
+        },
+        "Verona": {
+          "caixas": [
+            [45.3494, 10.8769, 45.5418, 11.1239]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Veneto"
+        },
+        "Verona (Venezia)": {
+          "caixas": [
+            [45.7696, 12.6854, 45.7697, 12.6854]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "repetido": true,
+          "divisao": "Veneto"
+        },
+        "Vestenanova (Verona)": {
+          "caixas": [
+            [45.5489, 11.1884, 45.6261, 11.2468]
+          ],
+          "margemKm": 5,
+          "divisao": "Veneto"
+        },
+        "Vicenza": {
+          "caixas": [
+            [45.4834, 11.4856, 45.6091, 11.615]
+          ],
+          "margemKm": 5,
+          "divisao": "Veneto"
+        },
+        "Vicenza (Venezia)": {
+          "caixas": [
+            [45.4834, 11.4856, 45.6091, 11.615]
+          ],
+          "margemKm": 5,
+          "divisao": "Veneto"
+        },
+        "Villafranca di Verona (Verona)": {
+          "caixas": [
+            [45.3173, 10.7667, 45.4056, 10.9486]
+          ],
+          "margemKm": 5,
+          "divisao": "Veneto"
+        }
+      },
+      "semCerca": []
+    },
+    "puglia": {
+      "vaoKm": 28,
+      "cidades": {
+        "Alberobello (Bari)": {
+          "caixas": [
+            [40.7574, 17.1845, 40.8263, 17.3101]
+          ],
+          "margemKm": 5,
+          "divisao": "Puglia"
+        },
+        "Alberobello (Monopoli)": {
+          "caixas": [
+            [40.7574, 17.1845, 40.8263, 17.3101]
+          ],
+          "margemKm": 5,
+          "divisao": "Puglia"
+        },
+        "Altamura (Bari)": {
+          "caixas": [
+            [40.726, 16.3444, 40.9798, 16.699]
+          ],
+          "margemKm": 5,
+          "divisao": "Puglia"
+        },
+        "Andria (Bari)": {
+          "caixas": [
+            [41.0086, 16.0841, 41.2715, 16.3635]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Puglia"
+        },
+        "Andria (Trani)": {
+          "caixas": [
+            [41.0086, 16.0841, 41.2715, 16.3635]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Puglia"
+        },
+        "Bari": {
+          "caixas": [
+            [41.0161, 16.7172, 41.1698, 17.0334]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Puglia"
+        },
+        "Brindisi (Bari)": {
+          "caixas": [
+            [40.4784, 17.7317, 40.7085, 18.0453]
+          ],
+          "margemKm": 5,
+          "divisao": "Puglia"
+        },
+        "Brindisi (Lecce)": {
+          "caixas": [
+            [40.4784, 17.7317, 40.7085, 18.0453]
+          ],
+          "margemKm": 5,
+          "divisao": "Puglia"
+        },
+        "Carovigno (Monopoli)": {
+          "caixas": [
+            [40.6445, 17.6194, 40.7687, 17.8101]
+          ],
+          "margemKm": 5,
+          "divisao": "Puglia"
+        },
+        "Carpino (Monte Sant'Angelo)": {
+          "caixas": [
+            [41.7806, 15.7828, 41.8776, 15.9592]
+          ],
+          "margemKm": 5,
+          "divisao": "Puglia"
+        },
+        "Castellana Grotte (Monopoli)": {
+          "caixas": [
+            [40.7993, 17.1169, 40.9238, 17.258]
+          ],
+          "margemKm": 5,
+          "divisao": "Puglia"
+        },
+        "Castrignano del Capo (Bari)": {
+          "caixas": [
+            [39.7896, 18.3188, 39.8616, 18.3731]
+          ],
+          "margemKm": 5,
+          "divisao": "Puglia"
+        },
+        "Castrignano del Capo (Lecce)": {
+          "caixas": [
+            [39.7896, 18.3188, 39.8616, 18.3731]
+          ],
+          "margemKm": 5,
+          "divisao": "Puglia"
+        },
+        "Castro (Lecce)": {
+          "caixas": [
+            [39.994, 18.399, 40.0257, 18.4359]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Puglia"
+        },
+        "Cisternino (Bari)": {
+          "caixas": [
+            [40.7133, 17.3496, 40.7992, 17.4987]
+          ],
+          "margemKm": 5,
+          "divisao": "Puglia"
+        },
+        "Fasano (Monopoli)": {
+          "caixas": [
+            [40.7604, 17.2953, 40.8922, 17.5061]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Puglia"
+        },
+        "Galatina (Lecce)": {
+          "caixas": [
+            [40.1369, 18.0688, 40.2508, 18.2152]
+          ],
+          "margemKm": 5,
+          "divisao": "Puglia"
+        },
+        "Gallipoli (Bari)": {
+          "caixas": [
+            [39.9708, 17.9448, 40.1142, 18.0781]
+          ],
+          "margemKm": 5,
+          "divisao": "Puglia"
+        },
+        "Gallipoli (Lecce)": {
+          "caixas": [
+            [39.9708, 17.9448, 40.1142, 18.0781]
+          ],
+          "margemKm": 5,
+          "divisao": "Puglia"
+        },
+        "Isole Tremiti (Bari)": {
+          "caixas": [
+            [42.1037, 15.475, 42.2265, 15.7517]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Puglia"
+        },
+        "Lecce": {
+          "caixas": [
+            [40.3124, 18.0399, 40.5064, 18.3074]
+          ],
+          "margemKm": 5,
+          "divisao": "Puglia"
+        },
+        "Lecce (Bari)": {
+          "caixas": [
+            [40.3124, 18.0399, 40.5064, 18.3074]
+          ],
+          "margemKm": 5,
+          "divisao": "Puglia"
+        },
+        "Locorotondo (Bari)": {
+          "caixas": [
+            [40.7362, 17.2783, 40.8112, 17.3997]
+          ],
+          "margemKm": 5,
+          "divisao": "Puglia"
+        },
+        "Manfredonia (Monte Sant'Angelo)": {
+          "caixas": [
+            [41.3895, 15.6897, 41.7025, 15.9522]
+          ],
+          "margemKm": 5,
+          "divisao": "Puglia"
+        },
+        "Martina Franca (Monopoli)": {
+          "caixas": [
+            [40.5796, 17.166, 40.8033, 17.4756]
+          ],
+          "margemKm": 5,
+          "divisao": "Puglia"
+        },
+        "Melendugno (Lecce)": {
+          "caixas": [
+            [40.2052, 18.2966, 40.328, 18.4464]
+          ],
+          "margemKm": 5,
+          "divisao": "Puglia"
+        },
+        "Molfetta (Bari)": {
+          "caixas": [
+            [41.1381, 16.5086, 41.2295, 16.6403]
+          ],
+          "margemKm": 5,
+          "divisao": "Puglia"
+        },
+        "Monopoli": {
+          "caixas": [
+            [40.8195, 17.1875, 40.9798, 17.3893]
+          ],
+          "margemKm": 5,
+          "divisao": "Puglia"
+        },
+        "Monopoli (Bari)": {
+          "caixas": [
+            [40.8195, 17.1875, 40.9798, 17.3893]
+          ],
+          "margemKm": 5,
+          "divisao": "Puglia"
+        },
+        "Monte Sant'Angelo": {
+          "caixas": [
+            [41.6386, 15.8026, 41.8312, 16.0779]
+          ],
+          "margemKm": 5,
+          "divisao": "Puglia"
+        },
+        "Monte Sant'Angelo (Bari)": {
+          "caixas": [
+            [41.6386, 15.8026, 41.8312, 16.0779]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Puglia"
+        },
+        "Ostuni (Bari)": {
+          "caixas": [
+            [40.6415, 17.3647, 40.8179, 17.6766]
+          ],
+          "margemKm": 5,
+          "divisao": "Puglia"
+        },
+        "Ostuni (Monopoli)": {
+          "caixas": [
+            [40.6415, 17.3647, 40.8179, 17.6766]
+          ],
+          "margemKm": 5,
+          "divisao": "Puglia"
+        },
+        "Otranto (Bari)": {
+          "caixas": [
+            [40.0766, 18.3931, 40.2543, 18.5205]
+          ],
+          "margemKm": 5,
+          "divisao": "Puglia"
+        },
+        "Otranto (Lecce)": {
+          "caixas": [
+            [40.0766, 18.3931, 40.2543, 18.5205]
+          ],
+          "margemKm": 5,
+          "divisao": "Puglia"
+        },
+        "Peschici (Bari)": {
+          "caixas": [
+            [41.856, 15.9912, 41.9503, 16.0934]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Puglia"
+        },
+        "Polignano a Mare (Bari)": {
+          "caixas": [
+            [40.8958, 17.1405, 41.0368, 17.2593]
+          ],
+          "margemKm": 5,
+          "divisao": "Puglia"
+        },
+        "Polignano a Mare (Monopoli)": {
+          "caixas": [
+            [40.8958, 17.1405, 41.0368, 17.2593]
+          ],
+          "margemKm": 5,
+          "divisao": "Puglia"
+        },
+        "Porto Cesareo (Lecce)": {
+          "caixas": [
+            [40.2363, 17.7625, 40.3374, 17.9308]
+          ],
+          "margemKm": 5,
+          "divisao": "Puglia"
+        },
+        "Ruvo di Puglia (Trani)": {
+          "caixas": [
+            [40.9581, 16.254, 41.1558, 16.5236]
+          ],
+          "margemKm": 5,
+          "divisao": "Puglia"
+        },
+        "San Giovanni Rotondo (Monte Sant'Angelo)": {
+          "caixas": [
+            [41.5145, 15.637, 41.7654, 15.8755]
+          ],
+          "margemKm": 5,
+          "divisao": "Puglia"
+        },
+        "San Nicandro Garganico (Monte Sant'Angelo)": {
+          "caixas": [
+            [41.726, 15.455, 41.9293, 15.6767]
+          ],
+          "margemKm": 5,
+          "divisao": "Puglia"
+        },
+        "Taranto": {
+          "caixas": [
+            [40.3302, 17.1165, 40.5915, 17.4727]
+          ],
+          "margemKm": 5,
+          "divisao": "Puglia"
+        },
+        "Taranto (Bari)": {
+          "caixas": [
+            [40.3302, 17.1165, 40.5915, 17.4727]
+          ],
+          "margemKm": 5,
+          "divisao": "Puglia"
+        },
+        "Trani": {
+          "caixas": [
+            [41.1613, 16.3269, 41.306, 16.4676]
+          ],
+          "margemKm": 5,
+          "divisao": "Puglia"
+        },
+        "Trani (Bari)": {
+          "caixas": [
+            [41.1613, 16.3269, 41.306, 16.4676]
+          ],
+          "margemKm": 5,
+          "divisao": "Puglia"
+        },
+        "Tuglie (Lecce)": {
+          "caixas": [
+            [40.0617, 18.0707, 40.0981, 18.1155]
+          ],
+          "margemKm": 5,
+          "divisao": "Puglia"
+        },
+        "Vieste (Bari)": {
+          "caixas": [
+            [41.7619, 16.0391, 41.933, 16.2014]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Puglia"
+        }
+      },
+      "semCerca": []
+    },
     "roma-e-lacio": {
-      "vaoKm": 15.2,
+      "vaoKm": 18.4,
       "cidades": {
         "Anagni (Roma)": {
           "caixas": [
@@ -98,6 +903,13 @@
           "margemKm": 5,
           "divisao": "Lazio"
         },
+        "Bagnoregio (Viterbo)": {
+          "caixas": [
+            [42.5777, 12.0108, 42.6494, 12.1772]
+          ],
+          "margemKm": 5,
+          "divisao": "Lazio"
+        },
         "Bracciano (Roma)": {
           "caixas": [
             [42.0219, 12.0578, 42.1869, 12.2355]
@@ -106,7 +918,29 @@
           "repetido": true,
           "divisao": "Lazio"
         },
+        "Calcata (Viterbo)": {
+          "caixas": [
+            [42.1796, 12.4107, 42.246, 12.4348]
+          ],
+          "margemKm": 5,
+          "divisao": "Lazio"
+        },
+        "Capodimonte (Viterbo)": {
+          "caixas": [
+            [42.481, 11.8365, 42.5953, 11.9518]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Lazio"
+        },
         "Caprarola (Roma)": {
+          "caixas": [
+            [42.2826, 12.1314, 42.3649, 12.2984]
+          ],
+          "margemKm": 5,
+          "divisao": "Lazio"
+        },
+        "Caprarola (Viterbo)": {
           "caixas": [
             [42.2826, 12.1314, 42.3649, 12.2984]
           ],
@@ -123,6 +957,13 @@
         "Cerveteri (Roma)": {
           "caixas": [
             [41.9369, 11.9958, 42.0785, 12.2043]
+          ],
+          "margemKm": 5,
+          "divisao": "Lazio"
+        },
+        "Cisterna di Latina (Roma)": {
+          "caixas": [
+            [41.4743, 12.7511, 41.6664, 12.9574]
           ],
           "margemKm": 5,
           "divisao": "Lazio"
@@ -154,7 +995,28 @@
             [41.2038, 13.4845, 41.2652, 13.5912]
           ],
           "margemKm": 5,
-          "isolada": true,
+          "divisao": "Lazio"
+        },
+        "Grottaferrata (Roma)": {
+          "caixas": [
+            [41.7564, 12.6346, 41.8097, 12.73]
+          ],
+          "margemKm": 5,
+          "divisao": "Lazio"
+        },
+        "Montalto di Castro (Viterbo)": {
+          "caixas": [
+            [42.2955, 11.4492, 42.4422, 11.7026]
+          ],
+          "margemKm": 5,
+          "divisao": "Lazio"
+        },
+        "Nemi (Roma)": {
+          "caixas": [
+            [41.6921, 12.691, 41.7344, 12.7247]
+          ],
+          "margemKm": 5,
+          "repetido": true,
           "divisao": "Lazio"
         },
         "Ponza (Roma)": {
@@ -162,8 +1024,14 @@
             [40.8397, 12.8419, 40.9739, 13.1031]
           ],
           "margemKm": 5,
-          "isolada": true,
           "repetido": true,
+          "divisao": "Lazio"
+        },
+        "Priverno (Sperlonga)": {
+          "caixas": [
+            [41.4182, 13.1083, 41.517, 13.2272]
+          ],
+          "margemKm": 5,
           "divisao": "Lazio"
         },
         "Roma": {
@@ -174,12 +1042,32 @@
           "repetido": true,
           "divisao": "Lazio"
         },
+        "San Felice Circeo (Sperlonga)": {
+          "caixas": [
+            [41.2218, 13.0331, 41.2854, 13.1354]
+          ],
+          "margemKm": 5,
+          "divisao": "Lazio"
+        },
+        "Sant'Oreste (Viterbo)": {
+          "caixas": [
+            [42.1862, 12.478, 42.2966, 12.5614]
+          ],
+          "margemKm": 5,
+          "divisao": "Lazio"
+        },
+        "Sperlonga": {
+          "caixas": [
+            [41.2367, 13.396, 41.2895, 13.4753]
+          ],
+          "margemKm": 5,
+          "divisao": "Lazio"
+        },
         "Sperlonga (Roma)": {
           "caixas": [
             [41.2367, 13.396, 41.2895, 13.4753]
           ],
           "margemKm": 5,
-          "isolada": true,
           "divisao": "Lazio"
         },
         "Subiaco (Roma)": {
@@ -196,7 +1084,22 @@
           "margemKm": 5,
           "divisao": "Lazio"
         },
+        "Tarquinia (Viterbo)": {
+          "caixas": [
+            [42.1475, 11.6317, 42.3664, 11.8843]
+          ],
+          "margemKm": 5,
+          "divisao": "Lazio"
+        },
         "Terracina (Roma)": {
+          "caixas": [
+            [41.2584, 13.0609, 41.3784, 13.3137]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Lazio"
+        },
+        "Terracina (Sperlonga)": {
           "caixas": [
             [41.2584, 13.0609, 41.3784, 13.3137]
           ],
@@ -212,6 +1115,13 @@
           "repetido": true,
           "divisao": "Lazio"
         },
+        "Viterbo": {
+          "caixas": [
+            [42.2981, 11.9045, 42.5882, 12.2248]
+          ],
+          "margemKm": 5,
+          "divisao": "Lazio"
+        },
         "Viterbo (Roma)": {
           "caixas": [
             [42.2981, 11.9045, 42.5882, 12.2248]
@@ -222,13 +1132,917 @@
       },
       "semCerca": []
     },
+    "sardenha": {
+      "vaoKm": 29.7,
+      "inteira": [38.8591, 8.1308, 41.3131, 9.8293],
+      "cidades": {
+        "'Onne/Fonni (Dorgali)": {
+          "caixas": [
+            [40.0311, 9.2124, 40.169, 9.3616]
+          ],
+          "margemKm": 5,
+          "divisao": "Sardigna/Sardegna"
+        },
+        "Abbasanta (Oristano)": {
+          "caixas": [
+            [40.1038, 8.7154, 40.1794, 8.8315]
+          ],
+          "margemKm": 5,
+          "divisao": "Sardigna/Sardegna"
+        },
+        "Alghero (Cagliari)": {
+          "caixas": [
+            [40.495, 8.1378, 40.674, 8.4203]
+          ],
+          "margemKm": 5,
+          "divisao": "Sardigna/Sardegna"
+        },
+        "Alghero (Sassari)": {
+          "caixas": [
+            [40.495, 8.1378, 40.674, 8.4203]
+          ],
+          "margemKm": 5,
+          "divisao": "Sardigna/Sardegna"
+        },
+        "Arbus (Oristano)": {
+          "caixas": [
+            [39.4464, 8.3793, 39.7697, 8.6204]
+          ],
+          "margemKm": 5,
+          "divisao": "Sardigna/Sardegna"
+        },
+        "Àrthana/Arzana (Dorgali)": {
+          "caixas": [
+            [39.5493, 9.2784, 39.9953, 9.6578]
+          ],
+          "margemKm": 5,
+          "divisao": "Sardigna/Sardegna"
+        },
+        "Arzachena": {
+          "caixas": [
+            [41.0138, 9.2787, 41.1579, 9.5722]
+          ],
+          "margemKm": 5,
+          "divisao": "Sardigna/Sardegna"
+        },
+        "Arzachena (Cagliari)": {
+          "caixas": [
+            [41.0138, 9.2787, 41.1579, 9.5722]
+          ],
+          "margemKm": 5,
+          "divisao": "Sardigna/Sardegna"
+        },
+        "Biddamanna Istrisàili/Villagrande Strisaili (Dorgali)": {
+          "caixas": [
+            [39.927, 9.2936, 40.0944, 9.6266]
+          ],
+          "margemKm": 5,
+          "divisao": "Sardigna/Sardegna"
+        },
+        "Bitti (Dorgali)": {
+          "caixas": [
+            [40.4425, 9.2761, 40.6594, 9.5289]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Sardigna/Sardegna"
+        },
+        "Bosa (Cagliari)": {
+          "caixas": [
+            [40.2619, 8.3766, 40.4078, 8.576]
+          ],
+          "margemKm": 5,
+          "divisao": "Sardigna/Sardegna"
+        },
+        "Bosa (Oristano)": {
+          "caixas": [
+            [40.2619, 8.3766, 40.4078, 8.576]
+          ],
+          "margemKm": 5,
+          "divisao": "Sardigna/Sardegna"
+        },
+        "Cagliari": {
+          "caixas": [
+            [39.158, 9.0063, 39.2828, 9.1818]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Sardigna/Sardegna"
+        },
+        "Carbonia (Sant'Antioco)": {
+          "caixas": [
+            [39.1306, 8.4355, 39.2833, 8.6075]
+          ],
+          "margemKm": 5,
+          "divisao": "Sardigna/Sardegna"
+        },
+        "Carloforte (Cagliari)": {
+          "caixas": [
+            [39.0935, 8.2075, 39.1953, 8.3251]
+          ],
+          "margemKm": 5,
+          "divisao": "Sardigna/Sardegna"
+        },
+        "Casteddu/Cagliari (Cagliari)": {
+          "caixas": [
+            [39.158, 9.0063, 39.2828, 9.1818]
+          ],
+          "margemKm": 5,
+          "divisao": "Sardigna/Sardegna"
+        },
+        "Castelsardo (Cagliari)": {
+          "caixas": [
+            [40.8653, 8.6308, 40.9194, 8.8006]
+          ],
+          "margemKm": 5,
+          "divisao": "Sardigna/Sardegna"
+        },
+        "Castelsardo (Sassari)": {
+          "caixas": [
+            [40.8653, 8.6308, 40.9194, 8.8006]
+          ],
+          "margemKm": 5,
+          "divisao": "Sardigna/Sardegna"
+        },
+        "Codronzanu/Codrongianos (Sassari)": {
+          "caixas": [
+            [40.6131, 8.6491, 40.7054, 8.7175]
+          ],
+          "margemKm": 5,
+          "divisao": "Sardigna/Sardegna"
+        },
+        "Domus De Maria (Sant'Antioco)": {
+          "caixas": [
+            [38.8759, 8.7699, 39.0473, 8.912]
+          ],
+          "margemKm": 5,
+          "divisao": "Sardigna/Sardegna"
+        },
+        "Dorgali": {
+          "caixas": [
+            [40.1863, 9.4117, 40.4033, 9.6779]
+          ],
+          "margemKm": 5,
+          "divisao": "Sardigna/Sardegna"
+        },
+        "Dorgali (Cagliari)": {
+          "caixas": [
+            [40.1863, 9.4117, 40.4033, 9.6779]
+          ],
+          "margemKm": 5,
+          "divisao": "Sardigna/Sardegna"
+        },
+        "Fordongianus (Oristano)": {
+          "caixas": [
+            [39.9391, 8.7772, 40.0397, 8.8477]
+          ],
+          "margemKm": 5,
+          "divisao": "Sardigna/Sardegna"
+        },
+        "La Maddalena (Arzachena)": {
+          "caixas": [
+            [41.0609, 9.3207, 41.3131, 9.6101]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Sardigna/Sardegna"
+        },
+        "La Maddalena (Cagliari)": {
+          "caixas": [
+            [39.1471, 9.0154, 39.1471, 9.0154]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "repetido": true,
+          "divisao": "Sardigna/Sardegna"
+        },
+        "Medio Campidano (Oristano)": {
+          "caixas": [
+            [39.3747, 8.3793, 39.7829, 9.0737]
+          ],
+          "margemKm": 5,
+          "divisao": "Sardigna/Sardegna"
+        },
+        "Nuoro (Cagliari)": {
+          "caixas": [
+            [40.2539, 9.183, 40.411, 9.4261]
+          ],
+          "margemKm": 5,
+          "divisao": "Sardigna/Sardegna"
+        },
+        "Nuoro (Dorgali)": {
+          "caixas": [
+            [40.2539, 9.183, 40.411, 9.4261]
+          ],
+          "margemKm": 5,
+          "divisao": "Sardigna/Sardegna"
+        },
+        "Olbia (Arzachena)": {
+          "caixas": [
+            [40.7314, 9.348, 41.0585, 9.7794]
+          ],
+          "margemKm": 5,
+          "divisao": "Sardigna/Sardegna"
+        },
+        "Olbia (Cagliari)": {
+          "caixas": [
+            [40.7314, 9.348, 41.0585, 9.7794]
+          ],
+          "margemKm": 5,
+          "divisao": "Sardigna/Sardegna"
+        },
+        "Orgosolo (Cagliari)": {
+          "caixas": [
+            [40.0722, 9.2932, 40.2806, 9.5101]
+          ],
+          "margemKm": 5,
+          "divisao": "Sardigna/Sardegna"
+        },
+        "Orgosolo (Dorgali)": {
+          "caixas": [
+            [40.0722, 9.2932, 40.2806, 9.5101]
+          ],
+          "margemKm": 5,
+          "divisao": "Sardigna/Sardegna"
+        },
+        "Oristano": {
+          "caixas": [
+            [39.8591, 8.4874, 39.9709, 8.7297]
+          ],
+          "margemKm": 5,
+          "divisao": "Sardigna/Sardegna"
+        },
+        "Oristano (Cagliari)": {
+          "caixas": [
+            [39.8591, 8.4874, 39.9709, 8.7297]
+          ],
+          "margemKm": 5,
+          "divisao": "Sardigna/Sardegna"
+        },
+        "Orosei (Cagliari)": {
+          "caixas": [
+            [40.3306, 9.6448, 40.4775, 9.8083]
+          ],
+          "margemKm": 5,
+          "divisao": "Sardigna/Sardegna"
+        },
+        "Orthullè/Urzulei (Dorgali)": {
+          "caixas": [
+            [40.0463, 9.4369, 40.2186, 9.5767]
+          ],
+          "margemKm": 5,
+          "divisao": "Sardigna/Sardegna"
+        },
+        "Paulilatino (Oristano)": {
+          "caixas": [
+            [40.0116, 8.6841, 40.1322, 8.8149]
+          ],
+          "margemKm": 5,
+          "divisao": "Sardigna/Sardegna"
+        },
+        "Porto Torres (Sassari)": {
+          "caixas": [
+            [40.7814, 8.2088, 41.1207, 8.4588]
+          ],
+          "margemKm": 5,
+          "divisao": "Sardigna/Sardegna"
+        },
+        "Pula (Cagliari)": {
+          "caixas": [
+            [38.9155, 8.8319, 39.0845, 9.0331]
+          ],
+          "margemKm": 5,
+          "divisao": "Sardigna/Sardegna"
+        },
+        "San Teodoro (Arzachena)": {
+          "caixas": [
+            [40.6967, 9.5776, 40.865, 9.7287]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Sardigna/Sardegna"
+        },
+        "San Teodoro (Cagliari)": {
+          "caixas": [
+            [40.6967, 9.5776, 40.865, 9.7287],
+            [37.8052, 14.6775, 37.8703, 14.72]
+          ],
+          "margemKm": 5,
+          "repetido": true
+        },
+        "Sant'Antioco": {
+          "caixas": [
+            [38.8591, 8.3708, 39.1085, 8.5183]
+          ],
+          "margemKm": 5,
+          "divisao": "Sardigna/Sardegna"
+        },
+        "Sant'Antioco (Cagliari)": {
+          "caixas": [
+            [38.8591, 8.3708, 39.1085, 8.5183]
+          ],
+          "margemKm": 5,
+          "divisao": "Sardigna/Sardegna"
+        },
+        "Sassari": {
+          "caixas": [
+            [40.6517, 8.1308, 40.8693, 8.6436]
+          ],
+          "margemKm": 5,
+          "divisao": "Sardigna/Sardegna"
+        },
+        "Sassari (Cagliari)": {
+          "caixas": [
+            [40.6517, 8.1308, 40.8693, 8.6436]
+          ],
+          "margemKm": 5,
+          "divisao": "Sardigna/Sardegna"
+        },
+        "Stintino (Sassari)": {
+          "caixas": [
+            [40.8155, 8.1733, 40.9726, 8.277]
+          ],
+          "margemKm": 5,
+          "divisao": "Sardigna/Sardegna"
+        },
+        "Tàttari/Sassari (Sassari)": {
+          "caixas": [
+            [40.6517, 8.1308, 40.8693, 8.6436]
+          ],
+          "margemKm": 5,
+          "divisao": "Sardigna/Sardegna"
+        },
+        "Ulìana/Oliena (Dorgali)": {
+          "caixas": [
+            [40.2099, 9.3403, 40.3763, 9.5305]
+          ],
+          "margemKm": 5,
+          "divisao": "Sardigna/Sardegna"
+        },
+        "Villasimius (Cagliari)": {
+          "caixas": [
+            [39.0809, 9.4423, 39.2071, 9.609]
+          ],
+          "margemKm": 5,
+          "divisao": "Sardigna/Sardegna"
+        }
+      },
+      "semCerca": [
+        "Ogliastra",
+        "Sulcis Iglesiente"
+      ]
+    },
+    "lombardia": {
+      "vaoKm": 18.1,
+      "inteira": [44.6799, 8.4979, 46.6354, 11.4276],
+      "cidades": {
+        "Anfo (Brescia)": {
+          "caixas": [
+            [45.7536, 10.4374, 45.8126, 10.5198]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "Bellagio (Milano)": {
+          "caixas": [
+            [45.9123, 9.2097, 46.0035, 9.283]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "Bellagio (Varese)": {
+          "caixas": [
+            [45.9123, 9.2097, 46.0035, 9.283]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "Bellano (Varese)": {
+          "caixas": [
+            [46.0196, 9.2771, 46.0723, 9.3662]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "Bergamo": {
+          "caixas": [
+            [45.6554, 9.6194, 45.7314, 9.7137]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Lombardia"
+        },
+        "Bergamo (Milano)": {
+          "caixas": [
+            [45.6554, 9.6194, 45.7314, 9.7137]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Lombardia"
+        },
+        "Bormio (Milano)": {
+          "caixas": [
+            [46.4441, 10.3537, 46.5413, 10.4767]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "Bormio (Sondrio)": {
+          "caixas": [
+            [46.4441, 10.3537, 46.5413, 10.4767]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "Breno (Sondrio)": {
+          "caixas": [
+            [45.9063, 10.2788, 45.9766, 10.4924]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Lombardia"
+        },
+        "Brescia": {
+          "caixas": [
+            [45.4807, 10.1471, 45.59, 10.3002]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "Brescia (Milano)": {
+          "caixas": [
+            [45.4807, 10.1471, 45.59, 10.3002]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "Capo di Ponte (Sondrio)": {
+          "caixas": [
+            [46.0149, 10.2677, 46.0765, 10.3584]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "Caravaggio (Bergamo)": {
+          "caixas": [
+            [45.4371, 9.6129, 45.5347, 9.6949]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Lombardia"
+        },
+        "Castel Goffredo (Mantova)": {
+          "caixas": [
+            [45.2666, 10.4242, 45.3348, 10.5461]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "Castiglione delle Stiviere (Brescia)": {
+          "caixas": [
+            [45.3289, 10.4498, 45.4191, 10.5435]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "Ceto (Sondrio)": {
+          "caixas": [
+            [45.9591, 10.3346, 46.0286, 10.4724]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "Cividate Camuno (Sondrio)": {
+          "caixas": [
+            [45.9287, 10.2455, 45.9524, 10.2861]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "Colico (Sondrio)": {
+          "caixas": [
+            [46.0924, 9.2926, 46.1517, 9.4154]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "Como (Milano)": {
+          "caixas": [
+            [45.6394, 8.8942, 46.2396, 9.4406]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "Como (Varese)": {
+          "caixas": [
+            [45.6394, 8.8942, 46.2396, 9.4406]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "Cremona": {
+          "caixas": [
+            [45.0893, 9.9423, 45.1836, 10.1098]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "Cremona (Milano)": {
+          "caixas": [
+            [45.0893, 9.9423, 45.1836, 10.1098]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "Crespi d'Adda (Bergamo)": {
+          "caixas": [
+            [45.586, 9.5296, 45.6045, 9.5451]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "Dervio (Sondrio)": {
+          "caixas": [
+            [46.0596, 9.287, 46.0973, 9.3511]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "Desenzano del Garda (Brescia)": {
+          "caixas": [
+            [45.3967, 10.502, 45.5082, 10.6273]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "Desenzano del Garda (Milano)": {
+          "caixas": [
+            [45.3967, 10.502, 45.5082, 10.6273]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "Gardone Riviera (Brescia)": {
+          "caixas": [
+            [45.6032, 10.5321, 45.6766, 10.6321]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "Imbersago (Bergamo)": {
+          "caixas": [
+            [45.6976, 9.4316, 45.7188, 9.4594]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "Lecco (Bergamo)": {
+          "caixas": [
+            [45.6494, 9.2437, 46.1517, 9.5411]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "Lecco (Milano)": {
+          "caixas": [
+            [45.6494, 9.2437, 46.1517, 9.5411]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "Lierna (Bergamo)": {
+          "caixas": [
+            [45.9425, 9.2836, 45.9778, 9.3562]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Lombardia"
+        },
+        "Livigno (Milano)": {
+          "caixas": [
+            [46.421, 10.0391, 46.6259, 10.2191]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "Livigno (Sondrio)": {
+          "caixas": [
+            [46.421, 10.0391, 46.6259, 10.2191]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "Lodi (Milano)": {
+          "caixas": [
+            [45.0526, 9.31, 45.47, 9.901]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "Lovere (Brescia)": {
+          "caixas": [
+            [45.8008, 10.0508, 45.8442, 10.0847]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Lombardia"
+        },
+        "Mantova": {
+          "caixas": [
+            [45.102, 10.7229, 45.1868, 10.9043]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Lombardia"
+        },
+        "Mantova (Milano)": {
+          "caixas": [
+            [45.102, 10.7229, 45.1868, 10.9043]
+          ],
+          "margemKm": 5,
+          "repetido": true
+        },
+        "Mezzoldo (Sondrio)": {
+          "caixas": [
+            [45.9881, 9.6288, 46.061, 9.6907]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "Milano": {
+          "caixas": [
+            [45.3867, 9.0409, 45.5359, 9.2781]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Lombardia"
+        },
+        "Monte Isola (Brescia)": {
+          "caixas": [
+            [45.6883, 10.0588, 45.7281, 10.1034]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "Monza (Milano)": {
+          "caixas": [
+            [45.5533, 9.227, 45.6322, 9.3244]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "Monzambano (Mantova)": {
+          "caixas": [
+            [45.3536, 10.613, 45.4109, 10.7159]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "Morimondo (Milano)": {
+          "caixas": [
+            [45.3167, 8.9128, 45.3865, 8.9966]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "Novate Mezzola (Sondrio)": {
+          "caixas": [
+            [46.1772, 9.4177, 46.3065, 9.5832]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "Paderno d'Adda (Bergamo)": {
+          "caixas": [
+            [45.6637, 9.4272, 45.685, 9.4779]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "Pavia (Milano)": {
+          "caixas": [
+            [45.1557, 9.0904, 45.2333, 9.2406]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "Sabbioneta (Mantova)": {
+          "caixas": [
+            [44.9797, 10.4557, 45.0455, 10.6037]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "Salò (Brescia)": {
+          "caixas": [
+            [45.5801, 10.4832, 45.6469, 10.6291]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "San Felice del Benaco (Brescia)": {
+          "caixas": [
+            [45.5735, 10.5266, 45.6025, 10.6318]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "Saviore dell'Adamello (Sondrio)": {
+          "caixas": [
+            [46.0655, 10.3887, 46.1887, 10.5655]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "Sirmione (Brescia)": {
+          "caixas": [
+            [45.4422, 10.5767, 45.5148, 10.6481]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "Sirmione (Milano)": {
+          "caixas": [
+            [45.4422, 10.5767, 45.5148, 10.6481]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "Solferino (Mantova)": {
+          "caixas": [
+            [45.3425, 10.5344, 45.3898, 10.5819]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "Sondrio": {
+          "caixas": [
+            [46.158, 9.8241, 46.2113, 9.8987]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "Sondrio (Milano)": {
+          "caixas": [
+            [46.158, 9.8241, 46.2113, 9.8987]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "Teglio (Sondrio)": {
+          "caixas": [
+            [46.0508, 10.0066, 46.2277, 10.1849]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "Tirano (Milano)": {
+          "caixas": [
+            [46.1797, 10.135, 46.2583, 10.227]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "Tirano (Sondrio)": {
+          "caixas": [
+            [46.1797, 10.135, 46.2583, 10.227]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "Toscolano Maderno (Brescia)": {
+          "caixas": [
+            [45.6105, 10.5321, 45.7018, 10.6836]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "Tremezzina (Varese)": {
+          "caixas": [
+            [45.9547, 9.1307, 46.012, 9.2386]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "Trezzo sull'Adda (Bergamo)": {
+          "caixas": [
+            [45.5876, 9.4759, 45.6392, 9.5331]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "Val Masino (Sondrio)": {
+          "caixas": [
+            [46.1881, 9.5467, 46.3031, 9.7494]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "Valbondione (Sondrio)": {
+          "caixas": [
+            [45.982, 9.9065, 46.0912, 10.1044]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "Valfurva (Sondrio)": {
+          "caixas": [
+            [46.3348, 10.3912, 46.4984, 10.6328]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "Vaprio d'Adda (Bergamo)": {
+          "caixas": [
+            [45.5529, 9.5003, 45.5917, 9.539]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "Varenna (Milano)": {
+          "caixas": [
+            [45.9632, 9.2654, 46.015, 9.3164]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "Varenna (Varese)": {
+          "caixas": [
+            [45.9632, 9.2654, 46.015, 9.3164]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "Varese": {
+          "caixas": [
+            [45.5583, 8.5522, 46.1223, 9.0663]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "Varese (Milano)": {
+          "caixas": [
+            [45.5583, 8.5522, 46.1223, 9.0663]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "Vigevano (Milano)": {
+          "caixas": [
+            [45.2606, 8.7872, 45.3549, 8.9826]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        }
+      },
+      "semCerca": []
+    },
     "toscana": {
-      "vaoKm": 13.9,
+      "vaoKm": 19.4,
       "inteira": [42.2376, 9.6868, 44.4725, 12.3723],
       "cidades": {
+        "Arezzo (Cortona)": {
+          "caixas": [
+            [43.3276, 11.7408, 43.557, 12.0778]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Toscana"
+        },
         "Arezzo (Firenze)": {
           "caixas": [
             [43.3276, 11.7408, 43.557, 12.0778]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Toscana"
+        },
+        "Capraia (Portoferraio)": {
+          "caixas": [
+            [43.0021, 9.7913, 43.0754, 9.8484]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Toscana"
+        },
+        "Castagneto Carducci (Portoferraio)": {
+          "caixas": [
+            [43.0984, 10.5279, 43.2473, 10.6911]
+          ],
+          "margemKm": 5,
+          "divisao": "Toscana"
+        },
+        "Chiusi (Cortona)": {
+          "caixas": [
+            [42.9761, 11.8568, 43.0757, 11.9828]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Toscana"
+        },
+        "Cortona": {
+          "caixas": [
+            [43.1563, 11.8335, 43.3722, 12.2247]
           ],
           "margemKm": 5,
           "repetido": true,
@@ -239,13 +2053,19 @@
             [43.1563, 11.8335, 43.3722, 12.2247]
           ],
           "margemKm": 5,
-          "isolada": true,
           "repetido": true,
           "divisao": "Toscana"
         },
         "Firenze": {
           "caixas": [
             [43.7259, 11.1498, 43.8355, 11.3389]
+          ],
+          "margemKm": 5,
+          "divisao": "Toscana"
+        },
+        "Gaiole in Chianti (Siena)": {
+          "caixas": [
+            [43.3553, 11.3541, 43.513, 11.5517]
           ],
           "margemKm": 5,
           "divisao": "Toscana"
@@ -257,15 +2077,35 @@
           "margemKm": 5,
           "divisao": "Toscana"
         },
+        "Grosseto": {
+          "caixas": [
+            [42.5561, 10.8802, 42.9238, 11.2308]
+          ],
+          "margemKm": 5,
+          "divisao": "Toscana"
+        },
         "Grosseto (Firenze)": {
           "caixas": [
             [42.5561, 10.8802, 42.9238, 11.2308]
           ],
           "margemKm": 5,
-          "isolada": true,
+          "divisao": "Toscana"
+        },
+        "Isola del Giglio (Grosseto)": {
+          "caixas": [
+            [42.2376, 10.8645, 42.3898, 11.1175]
+          ],
+          "margemKm": 5,
           "divisao": "Toscana"
         },
         "Livorno (Firenze)": {
+          "caixas": [
+            [43.4198, 9.8881, 43.5955, 10.4195]
+          ],
+          "margemKm": 5,
+          "divisao": "Toscana"
+        },
+        "Livorno (Pisa)": {
           "caixas": [
             [43.4198, 9.8881, 43.5955, 10.4195]
           ],
@@ -280,12 +2120,34 @@
           "repetido": true,
           "divisao": "Toscana"
         },
+        "Lucca (Pisa)": {
+          "caixas": [
+            [43.7493, 10.1434, 44.2862, 10.7376]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Toscana"
+        },
         "Manciano (Firenze)": {
           "caixas": [
             [42.4338, 11.2825, 42.7126, 11.6229]
           ],
           "margemKm": 5,
-          "isolada": true,
+          "repetido": true
+        },
+        "Manciano (Grosseto)": {
+          "caixas": [
+            [42.4338, 11.2825, 42.7126, 11.6229]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Toscana"
+        },
+        "Massa (Pisa)": {
+          "caixas": [
+            [43.9801, 10.0598, 44.1218, 10.243]
+          ],
+          "margemKm": 5,
           "repetido": true
         },
         "Montalcino (Firenze)": {
@@ -293,7 +2155,21 @@
             [42.9573, 11.3498, 43.1776, 11.687]
           ],
           "margemKm": 5,
-          "isolada": true,
+          "divisao": "Toscana"
+        },
+        "Montalcino (Siena)": {
+          "caixas": [
+            [42.9573, 11.3498, 43.1776, 11.687]
+          ],
+          "margemKm": 5,
+          "divisao": "Toscana"
+        },
+        "Montepulciano (Cortona)": {
+          "caixas": [
+            [43.0311, 11.7343, 43.1856, 11.9615]
+          ],
+          "margemKm": 5,
+          "repetido": true,
           "divisao": "Toscana"
         },
         "Montepulciano (Firenze)": {
@@ -301,15 +2177,56 @@
             [43.0311, 11.7343, 43.1856, 11.9615]
           ],
           "margemKm": 5,
-          "isolada": true,
           "repetido": true
+        },
+        "Monteriggioni (Siena)": {
+          "caixas": [
+            [43.3167, 11.1214, 43.4185, 11.3147]
+          ],
+          "margemKm": 5,
+          "divisao": "Toscana"
+        },
+        "Orbetello (Grosseto)": {
+          "caixas": [
+            [42.4045, 11.1047, 42.6039, 11.3525]
+          ],
+          "margemKm": 5,
+          "divisao": "Toscana"
+        },
+        "Pienza (Cortona)": {
+          "caixas": [
+            [42.9493, 11.5794, 43.1376, 11.7883]
+          ],
+          "margemKm": 5,
+          "divisao": "Toscana"
         },
         "Pienza (Firenze)": {
           "caixas": [
             [42.9493, 11.5794, 43.1376, 11.7883]
           ],
           "margemKm": 5,
-          "isolada": true,
+          "divisao": "Toscana"
+        },
+        "Pietrasanta (Pisa)": {
+          "caixas": [
+            [43.9105, 10.1666, 44.014, 10.2752]
+          ],
+          "margemKm": 5,
+          "divisao": "Toscana"
+        },
+        "Piombino (Portoferraio)": {
+          "caixas": [
+            [42.9197, 10.483, 43.0261, 10.7516]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Toscana"
+        },
+        "Pisa": {
+          "caixas": [
+            [43.5807, 10.2685, 43.7508, 10.4563]
+          ],
+          "margemKm": 5,
           "divisao": "Toscana"
         },
         "Pisa (Firenze)": {
@@ -331,8 +2248,21 @@
             [42.557, 11.5562, 42.6629, 11.7972]
           ],
           "margemKm": 5,
-          "isolada": true,
           "repetido": true
+        },
+        "Pitigliano (Grosseto)": {
+          "caixas": [
+            [42.557, 11.5562, 42.6629, 11.7972]
+          ],
+          "margemKm": 5,
+          "repetido": true
+        },
+        "Portoferraio": {
+          "caixas": [
+            [42.3133, 10.0641, 42.83, 10.3921]
+          ],
+          "margemKm": 5,
+          "divisao": "Toscana"
         },
         "Portoferraio (Firenze)": {
           "caixas": [
@@ -357,6 +2287,28 @@
           "margemKm": 5,
           "divisao": "Toscana"
         },
+        "San Gimignano (Siena)": {
+          "caixas": [
+            [43.4011, 10.9508, 43.5468, 11.113]
+          ],
+          "margemKm": 5,
+          "divisao": "Toscana"
+        },
+        "San Quirico d'Orcia (Siena)": {
+          "caixas": [
+            [43.02, 11.5521, 43.104, 11.6581]
+          ],
+          "margemKm": 5,
+          "divisao": "Toscana"
+        },
+        "Siena": {
+          "caixas": [
+            [43.2499, 11.23, 43.3663, 11.4286]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Toscana"
+        },
         "Siena (Firenze)": {
           "caixas": [
             [43.2499, 11.23, 43.3663, 11.4286]
@@ -372,7 +2324,28 @@
           "margemKm": 5,
           "divisao": "Toscana"
         },
+        "Viareggio (Pisa)": {
+          "caixas": [
+            [43.8155, 10.2273, 43.8969, 10.3117]
+          ],
+          "margemKm": 5,
+          "divisao": "Toscana"
+        },
+        "Vinci (Firenze)": {
+          "caixas": [
+            [43.7223, 10.8539, 43.8236, 10.9796]
+          ],
+          "margemKm": 5,
+          "divisao": "Toscana"
+        },
         "Volterra (Firenze)": {
+          "caixas": [
+            [43.3021, 10.7698, 43.4974, 11.014]
+          ],
+          "margemKm": 5,
+          "divisao": "Toscana"
+        },
+        "Volterra (Siena)": {
           "caixas": [
             [43.3021, 10.7698, 43.4974, 11.014]
           ],
@@ -380,386 +2353,376 @@
           "divisao": "Toscana"
         }
       },
-      "semCerca": []
+      "semCerca": [
+        "Piazza del Comune"
+      ]
     },
-    "veneto": {
-      "vaoKm": 36.3,
-      "inteira": [44.7923, 10.6231, 46.6806, 13.1021],
+    "umbria-e-marche": {
+      "vaoKm": 10.6,
       "cidades": {
-        "Asolo (Venezia)": {
+        "Ancona": {
           "caixas": [
-            [45.7555, 11.8747, 45.8239, 11.9484]
+            [43.5085, 13.3762, 43.6315, 13.6091]
           ],
           "margemKm": 5,
-          "divisao": "Veneto"
+          "divisao": "Marche"
         },
-        "Bardolino (Venezia)": {
+        "Ancona (Perugia)": {
           "caixas": [
-            [45.4917, 10.6323, 45.5712, 10.7883]
+            [43.5085, 13.3762, 43.6315, 13.6091]
           ],
           "margemKm": 5,
-          "isolada": true,
-          "divisao": "Veneto"
+          "divisao": "Marche"
         },
-        "Bassano del Grappa (Venezia)": {
+        "Ascoli Piceno": {
           "caixas": [
-            [45.7232, 11.6444, 45.8221, 11.7632]
+            [42.6872, 13.1876, 43.0798, 13.9163]
           ],
           "margemKm": 5,
-          "divisao": "Veneto"
+          "divisao": "Marche"
         },
-        "Belluno (Venezia)": {
+        "Ascoli Piceno (Perugia)": {
           "caixas": [
-            [46.0363, 12.1184, 46.2336, 12.3067]
+            [42.6872, 13.1876, 43.0798, 13.9163]
           ],
           "margemKm": 5,
-          "divisao": "Veneto"
+          "divisao": "Marche"
         },
-        "Chioggia (Venezia)": {
+        "Assisi (Perugia)": {
           "caixas": [
-            [45.1045, 12.1533, 45.3323, 12.3333]
+            [43.0108, 12.5107, 43.1587, 12.7271]
           ],
           "margemKm": 5,
-          "divisao": "Veneto"
+          "divisao": "Umbria"
         },
-        "Cortina d'Ampezzo (Venezia)": {
+        "Campello sul Clitunno (Spoleto)": {
           "caixas": [
-            [46.4618, 11.9885, 46.675, 12.2576]
+            [42.8089, 12.7476, 42.8842, 12.8894]
           ],
           "margemKm": 5,
-          "divisao": "Veneto"
+          "divisao": "Umbria"
         },
-        "Malcesine (Venezia)": {
+        "Cascia (Spoleto)": {
           "caixas": [
-            [45.706, 10.7628, 45.8318, 10.8878]
-          ],
-          "margemKm": 5,
-          "isolada": true,
-          "divisao": "Veneto"
-        },
-        "Padova (Venezia)": {
-          "caixas": [
-            [45.3396, 11.8054, 45.4574, 11.9764]
-          ],
-          "margemKm": 5,
-          "divisao": "Veneto"
-        },
-        "Peschiera del Garda (Venezia)": {
-          "caixas": [
-            [45.4157, 10.6231, 45.4626, 10.7157]
-          ],
-          "margemKm": 5,
-          "isolada": true,
-          "divisao": "Veneto"
-        },
-        "Treviso (Venezia)": {
-          "caixas": [
-            [45.6136, 12.1697, 45.7079, 12.2882]
-          ],
-          "margemKm": 5,
-          "divisao": "Veneto"
-        },
-        "Venezia": {
-          "caixas": [
-            [45.2312, 12.1668, 45.578, 12.5966]
+            [42.6231, 12.9459, 42.7847, 13.1621]
           ],
           "margemKm": 5,
           "repetido": true,
-          "divisao": "Veneto"
+          "divisao": "Umbria"
         },
-        "Verona (Venezia)": {
+        "Castelsantangelo sul Nera (Ascoli Piceno)": {
           "caixas": [
-            [45.7696, 12.6854, 45.7697, 12.6854]
+            [42.8318, 13.1122, 42.9276, 13.2418]
+          ],
+          "margemKm": 5,
+          "divisao": "Marche"
+        },
+        "Città di Castello (Perugia)": {
+          "caixas": [
+            [43.2813, 12.0728, 43.6173, 12.4348]
+          ],
+          "margemKm": 5,
+          "divisao": "Umbria"
+        },
+        "Fabriano (Perugia)": {
+          "caixas": [
+            [43.2099, 12.7583, 43.4311, 13.0649]
+          ],
+          "margemKm": 5,
+          "divisao": "Marche"
+        },
+        "Fano (Perugia)": {
+          "caixas": [
+            [43.7535, 12.9014, 43.8817, 13.1206]
+          ],
+          "margemKm": 5,
+          "repetido": true
+        },
+        "Fano (Pesaro)": {
+          "caixas": [
+            [43.7535, 12.9014, 43.8817, 13.1206]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Marche"
+        },
+        "Fermo (Ascoli Piceno)": {
+          "caixas": [
+            [42.8902, 13.216, 43.2943, 13.8497]
+          ],
+          "margemKm": 5,
+          "divisao": "Marche"
+        },
+        "Foligno (Spoleto)": {
+          "caixas": [
+            [42.904, 12.6116, 43.0721, 12.9514]
+          ],
+          "margemKm": 5,
+          "divisao": "Umbria"
+        },
+        "Genga (Ancona)": {
+          "caixas": [
+            [43.3702, 12.867, 43.4833, 12.9995]
+          ],
+          "margemKm": 5,
+          "divisao": "Marche"
+        },
+        "Genga (Perugia)": {
+          "caixas": [
+            [43.3702, 12.867, 43.4833, 12.9995]
+          ],
+          "margemKm": 5,
+          "divisao": "Marche"
+        },
+        "Greccio (Spoleto)": {
+          "caixas": [
+            [42.4297, 12.725, 42.4705, 12.787]
+          ],
+          "margemKm": 5,
+          "divisao": "Lazio"
+        },
+        "Gubbio (Perugia)": {
+          "caixas": [
+            [43.194, 12.3739, 43.5019, 12.7096]
+          ],
+          "margemKm": 5,
+          "divisao": "Umbria"
+        },
+        "Jesi (Ancona)": {
+          "caixas": [
+            [43.4587, 13.169, 43.5882, 13.3444]
+          ],
+          "margemKm": 5,
+          "divisao": "Marche"
+        },
+        "Loreto (Ancona)": {
+          "caixas": [
+            [43.4173, 13.5789, 43.4563, 13.6586]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Marche"
+        },
+        "Loreto (Perugia)": {
+          "caixas": [
+            [42.8405, 12.4594, 42.8405, 12.4594]
           ],
           "margemKm": 10,
           "soPonto": true,
           "repetido": true,
-          "divisao": "Veneto"
+          "divisao": "Umbria"
         },
-        "Vicenza (Venezia)": {
+        "Macerata (Ancona)": {
           "caixas": [
-            [45.4834, 11.4856, 45.6091, 11.615]
-          ],
-          "margemKm": 5,
-          "divisao": "Veneto"
-        }
-      },
-      "semCerca": []
-    },
-    "lombardia": {
-      "vaoKm": 21.4,
-      "inteira": [44.6799, 8.4979, 46.6354, 11.4276],
-      "cidades": {
-        "Bellagio (Milano)": {
-          "caixas": [
-            [45.9123, 9.2097, 46.0035, 9.283]
-          ],
-          "margemKm": 5,
-          "divisao": "Lombardia"
-        },
-        "Bergamo (Milano)": {
-          "caixas": [
-            [45.6554, 9.6194, 45.7314, 9.7137]
+            [43.2507, 13.3781, 43.3602, 13.5347]
           ],
           "margemKm": 5,
           "repetido": true,
-          "divisao": "Lombardia"
+          "divisao": "Marche"
         },
-        "Bormio (Milano)": {
+        "Macerata (Perugia)": {
           "caixas": [
-            [46.4441, 10.3537, 46.5413, 10.4767]
+            [43.2507, 13.3781, 43.3602, 13.5347]
           ],
           "margemKm": 5,
-          "divisao": "Lombardia"
-        },
-        "Brescia (Milano)": {
-          "caixas": [
-            [45.4807, 10.1471, 45.59, 10.3002]
-          ],
-          "margemKm": 5,
-          "isolada": true,
-          "divisao": "Lombardia"
-        },
-        "Como (Milano)": {
-          "caixas": [
-            [45.6394, 8.8942, 46.2396, 9.4406]
-          ],
-          "margemKm": 5,
-          "divisao": "Lombardia"
-        },
-        "Cremona (Milano)": {
-          "caixas": [
-            [45.0893, 9.9423, 45.1836, 10.1098]
-          ],
-          "margemKm": 5,
-          "isolada": true,
-          "divisao": "Lombardia"
-        },
-        "Desenzano del Garda (Milano)": {
-          "caixas": [
-            [45.3967, 10.502, 45.5082, 10.6273]
-          ],
-          "margemKm": 5,
-          "isolada": true,
-          "divisao": "Lombardia"
-        },
-        "Lecco (Milano)": {
-          "caixas": [
-            [45.6494, 9.2437, 46.1517, 9.5411]
-          ],
-          "margemKm": 5,
-          "divisao": "Lombardia"
-        },
-        "Livigno (Milano)": {
-          "caixas": [
-            [46.421, 10.0391, 46.6259, 10.2191]
-          ],
-          "margemKm": 5,
-          "divisao": "Lombardia"
-        },
-        "Mantova (Milano)": {
-          "caixas": [
-            [45.102, 10.7229, 45.1868, 10.9043]
-          ],
-          "margemKm": 5,
-          "isolada": true,
           "repetido": true
         },
-        "Milano": {
+        "Magione (Perugia)": {
           "caixas": [
-            [45.3867, 9.0409, 45.5359, 9.2781]
+            [43.0517, 12.0812, 43.2268, 12.3012]
           ],
           "margemKm": 5,
           "repetido": true,
-          "divisao": "Lombardia"
+          "divisao": "Umbria"
         },
-        "Monza (Milano)": {
+        "Mondavio (Pesaro)": {
           "caixas": [
-            [45.5533, 9.227, 45.6322, 9.3244]
+            [43.6231, 12.9196, 43.7258, 13.0264]
           ],
           "margemKm": 5,
-          "divisao": "Lombardia"
+          "divisao": "Marche"
         },
-        "Pavia (Milano)": {
+        "Montefalco (Perugia)": {
           "caixas": [
-            [45.1557, 9.0904, 45.2333, 9.2406]
-          ],
-          "margemKm": 5,
-          "divisao": "Lombardia"
-        },
-        "Sirmione (Milano)": {
-          "caixas": [
-            [45.4422, 10.5767, 45.5148, 10.6481]
-          ],
-          "margemKm": 5,
-          "isolada": true,
-          "divisao": "Lombardia"
-        },
-        "Sondrio (Milano)": {
-          "caixas": [
-            [46.158, 9.8241, 46.2113, 9.8987]
-          ],
-          "margemKm": 5,
-          "divisao": "Lombardia"
-        },
-        "Tirano (Milano)": {
-          "caixas": [
-            [46.1797, 10.135, 46.2583, 10.227]
-          ],
-          "margemKm": 5,
-          "divisao": "Lombardia"
-        },
-        "Varenna (Milano)": {
-          "caixas": [
-            [45.9632, 9.2654, 46.015, 9.3164]
-          ],
-          "margemKm": 5,
-          "divisao": "Lombardia"
-        },
-        "Varese (Milano)": {
-          "caixas": [
-            [45.5583, 8.5522, 46.1223, 9.0663]
-          ],
-          "margemKm": 5,
-          "divisao": "Lombardia"
-        }
-      },
-      "semCerca": []
-    },
-    "campania": {
-      "vaoKm": 33.4,
-      "cidades": {
-        "Amalfi (Napoli)": {
-          "caixas": [
-            [40.6181, 14.5565, 40.6484, 14.6081]
-          ],
-          "margemKm": 5,
-          "divisao": "Campania"
-        },
-        "Anacapri (Napoli)": {
-          "caixas": [
-            [40.5359, 14.1958, 40.5619, 14.2324]
-          ],
-          "margemKm": 5,
-          "divisao": "Campania"
-        },
-        "Benevento (Napoli)": {
-          "caixas": [
-            [41.0902, 14.709, 41.2248, 14.8697]
-          ],
-          "margemKm": 5,
-          "isolada": true,
-          "divisao": "Campania"
-        },
-        "Capaccio Paestum (Napoli)": {
-          "caixas": [
-            [40.3792, 14.9425, 40.5087, 15.1133]
-          ],
-          "margemKm": 5,
-          "divisao": "Campania"
-        },
-        "Capri (Napoli)": {
-          "caixas": [
-            [40.5396, 14.2176, 40.5613, 14.2664]
-          ],
-          "margemKm": 5,
-          "divisao": "Campania"
-        },
-        "Caserta (Napoli)": {
-          "caixas": [
-            [41.0433, 14.2786, 41.1325, 14.4347]
+            [42.834, 12.5782, 42.928, 12.7031]
           ],
           "margemKm": 5,
           "repetido": true,
-          "divisao": "Campania"
+          "divisao": "Umbria"
         },
-        "Ercolano (Napoli)": {
+        "Montemonaco (Ascoli Piceno)": {
           "caixas": [
-            [40.7914, 14.3382, 40.839, 14.4373]
+            [42.8162, 13.2313, 42.9255, 13.3753]
           ],
           "margemKm": 5,
-          "divisao": "Campania"
+          "divisao": "Marche"
         },
-        "Ischia (Napoli)": {
+        "Norcia (Ascoli Piceno)": {
           "caixas": [
-            [40.7076, 13.9279, 40.7484, 13.9671]
+            [42.6538, 12.9481, 42.8885, 13.2642]
           ],
           "margemKm": 5,
-          "repetido": true,
-          "divisao": "Campania"
+          "divisao": "Umbria"
         },
-        "Napoli": {
+        "Norcia (Perugia)": {
           "caixas": [
-            [40.7912, 14.1321, 40.9161, 14.3538]
+            [42.6538, 12.9481, 42.8885, 13.2642]
           ],
           "margemKm": 5,
-          "divisao": "Campania"
+          "divisao": "Umbria"
         },
-        "Padula (Napoli)": {
+        "Orvieto": {
           "caixas": [
-            [40.2813, 15.606, 40.3983, 15.7211]
+            [42.6281, 11.9821, 42.8157, 12.3156]
           ],
           "margemKm": 5,
-          "isolada": true,
-          "repetido": true
+          "divisao": "Umbria"
         },
-        "Pompei (Napoli)": {
+        "Orvieto (Perugia)": {
           "caixas": [
-            [40.7223, 14.4734, 40.77, 14.5204]
+            [42.6281, 11.9821, 42.8157, 12.3156]
           ],
           "margemKm": 5,
-          "divisao": "Campania"
+          "divisao": "Umbria"
         },
-        "Positano (Napoli)": {
+        "Perugia": {
           "caixas": [
-            [40.5792, 14.4283, 40.6482, 14.5179]
+            [42.9934, 12.1731, 43.2861, 12.565]
           ],
           "margemKm": 5,
-          "divisao": "Campania"
+          "divisao": "Umbria"
         },
-        "Procida (Napoli)": {
+        "Pesaro": {
           "caixas": [
-            [40.7391, 13.9904, 40.7708, 14.0377]
+            [43.7692, 12.771, 43.9655, 12.9628]
           ],
           "margemKm": 5,
-          "divisao": "Campania"
+          "divisao": "Marche"
         },
-        "Ravello (Napoli)": {
+        "Pesaro (Perugia)": {
           "caixas": [
-            [40.6365, 14.5762, 40.6904, 14.6255]
+            [43.7692, 12.771, 43.9655, 12.9628]
           ],
           "margemKm": 5,
-          "repetido": true,
-          "divisao": "Campania"
+          "divisao": "Marche"
         },
-        "Salerno (Napoli)": {
+        "Sirolo (Perugia)": {
           "caixas": [
-            [40.6257, 14.734, 40.727, 14.8743]
+            [43.4791, 13.572, 43.559, 13.6284]
           ],
           "margemKm": 5,
-          "repetido": true,
-          "divisao": "Campania"
+          "divisao": "Marche"
         },
-        "Sorrento (Napoli)": {
+        "Spello (Perugia)": {
           "caixas": [
-            [40.5945, 14.3464, 40.6345, 14.4109]
+            [42.9641, 12.5915, 43.0584, 12.7286]
           ],
           "margemKm": 5,
-          "divisao": "Campania"
+          "divisao": "Umbria"
+        },
+        "Spoleto": {
+          "caixas": [
+            [42.5968, 12.5581, 42.8435, 12.8465]
+          ],
+          "margemKm": 5,
+          "divisao": "Umbria"
+        },
+        "Spoleto (Perugia)": {
+          "caixas": [
+            [42.5968, 12.5581, 42.8435, 12.8465]
+          ],
+          "margemKm": 5,
+          "divisao": "Umbria"
+        },
+        "Terni (Perugia)": {
+          "caixas": [
+            [42.5003, 12.5421, 42.676, 12.7872]
+          ],
+          "margemKm": 5,
+          "divisao": "Umbria"
+        },
+        "Terni (Spoleto)": {
+          "caixas": [
+            [42.5003, 12.5421, 42.676, 12.7872]
+          ],
+          "margemKm": 5,
+          "divisao": "Umbria"
+        },
+        "Todi (Orvieto)": {
+          "caixas": [
+            [42.6733, 12.29, 42.8862, 12.5091]
+          ],
+          "margemKm": 5,
+          "divisao": "Umbria"
+        },
+        "Todi (Perugia)": {
+          "caixas": [
+            [42.6733, 12.29, 42.8862, 12.5091]
+          ],
+          "margemKm": 5,
+          "divisao": "Umbria"
+        },
+        "Urbino (Perugia)": {
+          "caixas": [
+            [43.6613, 12.435, 43.8402, 12.7738]
+          ],
+          "margemKm": 5,
+          "divisao": "Marche"
+        },
+        "Urbino (Pesaro)": {
+          "caixas": [
+            [43.6613, 12.435, 43.8402, 12.7738]
+          ],
+          "margemKm": 5,
+          "divisao": "Marche"
         }
       },
       "semCerca": []
     },
     "emilia-romanha": {
-      "vaoKm": 27.3,
+      "vaoKm": 19.9,
       "inteira": [43.7308, 9.1979, 45.1395, 12.7559],
       "cidades": {
+        "Abbadia Cerreto (Piacenza)": {
+          "caixas": [
+            [45.2993, 9.5714, 45.3405, 9.6165]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "Agazzano (Piacenza)": {
+          "caixas": [
+            [44.9288, 9.4559, 45.0129, 9.548]
+          ],
+          "margemKm": 5,
+          "divisao": "Emilia-Romagna"
+        },
+        "Argenta (Ferrara)": {
+          "caixas": [
+            [44.5466, 11.6148, 44.7293, 12.1565]
+          ],
+          "margemKm": 5,
+          "divisao": "Emilia-Romagna"
+        },
+        "Bagno di Romagna (Rimini)": {
+          "caixas": [
+            [43.7871, 11.7883, 43.9515, 12.112]
+          ],
+          "margemKm": 5,
+          "divisao": "Emilia-Romagna"
+        },
         "Bobbio (Bologna)": {
           "caixas": [
             [44.7248, 9.2849, 44.8574, 9.481]
           ],
           "margemKm": 5,
-          "isolada": true,
+          "divisao": "Emilia-Romagna"
+        },
+        "Bobbio (Piacenza)": {
+          "caixas": [
+            [44.7248, 9.2849, 44.8574, 9.481]
+          ],
+          "margemKm": 5,
           "divisao": "Emilia-Romagna"
         },
         "Bologna": {
@@ -770,11 +2733,89 @@
           "repetido": true,
           "divisao": "Emilia-Romagna"
         },
+        "Brescello (Parma)": {
+          "caixas": [
+            [44.8324, 10.4537, 44.9205, 10.5322]
+          ],
+          "margemKm": 5,
+          "divisao": "Emilia-Romagna"
+        },
         "Brisighella (Bologna)": {
           "caixas": [
             [44.099, 11.5842, 44.279, 11.9286]
           ],
           "margemKm": 5,
+          "divisao": "Emilia-Romagna"
+        },
+        "Brisighella (Ravenna)": {
+          "caixas": [
+            [44.099, 11.5842, 44.279, 11.9286]
+          ],
+          "margemKm": 5,
+          "divisao": "Emilia-Romagna"
+        },
+        "Busseto (Piacenza)": {
+          "caixas": [
+            [44.8879, 9.9884, 45.0131, 10.1469]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Emilia-Romagna"
+        },
+        "Canossa (Parma)": {
+          "caixas": [
+            [44.4983, 10.351, 44.6161, 10.4781]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Emilia-Romagna"
+        },
+        "Carpi (Parma)": {
+          "caixas": [
+            [44.7134, 10.8149, 44.8913, 11.0081]
+          ],
+          "margemKm": 5,
+          "repetido": true
+        },
+        "Casalmaggiore (Parma)": {
+          "caixas": [
+            [44.9377, 10.3815, 45.0435, 10.5967]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Lombardia"
+        },
+        "Castell'Arquato (Piacenza)": {
+          "caixas": [
+            [44.8214, 9.8162, 44.9105, 9.9244]
+          ],
+          "margemKm": 5,
+          "divisao": "Emilia-Romagna"
+        },
+        "Castelnovo ne' Monti (Parma)": {
+          "caixas": [
+            [44.3843, 10.3289, 44.5278, 10.4838]
+          ],
+          "margemKm": 5,
+          "divisao": "Emilia-Romagna"
+        },
+        "Centro (Bologna)": {
+          "caixas": [
+            [45.6891, 8.2151, 45.6891, 8.2151],
+            [45.244, 7.6563, 45.244, 7.6563],
+            [45.5259, 11.1327, 45.5259, 11.1327]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "isolada": true,
+          "repetido": true
+        },
+        "Cervia (Ravenna)": {
+          "caixas": [
+            [44.1906, 12.2301, 44.3092, 12.384]
+          ],
+          "margemKm": 5,
+          "repetido": true,
           "divisao": "Emilia-Romagna"
         },
         "Cesena (Bologna)": {
@@ -784,6 +2825,21 @@
           "margemKm": 5,
           "repetido": true
         },
+        "Cesena (Rimini)": {
+          "caixas": [
+            [44.0203, 12.0945, 44.2332, 12.3622]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Emilia-Romagna"
+        },
+        "Codigoro (Ferrara)": {
+          "caixas": [
+            [44.7826, 12.0063, 44.9315, 12.2786]
+          ],
+          "margemKm": 5,
+          "divisao": "Emilia-Romagna"
+        },
         "Comacchio (Bologna)": {
           "caixas": [
             [44.5495, 11.9594, 44.8207, 12.2859]
@@ -791,12 +2847,42 @@
           "margemKm": 5,
           "divisao": "Emilia-Romagna"
         },
+        "Comacchio (Ravenna)": {
+          "caixas": [
+            [44.5495, 11.9594, 44.8207, 12.2859]
+          ],
+          "margemKm": 5,
+          "divisao": "Emilia-Romagna"
+        },
+        "Crema (Piacenza)": {
+          "caixas": [
+            [45.3392, 9.6289, 45.3929, 9.7396]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
         "Dozza (Bologna)": {
           "caixas": [
             [44.5283, 11.3656, 44.5283, 11.3656]
           ],
           "margemKm": 10,
           "soPonto": true,
+          "repetido": true,
+          "divisao": "Emilia-Romagna"
+        },
+        "Faenza (Ravenna)": {
+          "caixas": [
+            [44.2107, 11.7621, 44.3801, 12.0316]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Emilia-Romagna"
+        },
+        "Ferrara": {
+          "caixas": [
+            [44.6734, 11.4631, 44.9377, 11.877]
+          ],
+          "margemKm": 5,
           "repetido": true,
           "divisao": "Emilia-Romagna"
         },
@@ -815,9 +2901,76 @@
           "margemKm": 5,
           "repetido": true
         },
+        "Forlì (Ravenna)": {
+          "caixas": [
+            [44.1271, 11.9225, 44.3307, 12.2119]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Emilia-Romagna"
+        },
+        "Gropparello (Piacenza)": {
+          "caixas": [
+            [44.741, 9.6518, 44.8757, 9.772]
+          ],
+          "margemKm": 5,
+          "divisao": "Emilia-Romagna"
+        },
+        "Guiglia (Bologna)": {
+          "caixas": [
+            [44.3521, 10.913, 44.444, 11.0056]
+          ],
+          "margemKm": 5,
+          "divisao": "Emilia-Romagna"
+        },
+        "Lugagnano Val d'Arda (Piacenza)": {
+          "caixas": [
+            [44.7644, 9.6984, 44.8684, 9.8482]
+          ],
+          "margemKm": 5,
+          "divisao": "Emilia-Romagna"
+        },
+        "Marzabotto (Bologna)": {
+          "caixas": [
+            [44.2821, 11.1242, 44.3873, 11.2833]
+          ],
+          "margemKm": 5,
+          "divisao": "Emilia-Romagna"
+        },
+        "Mesola (Ravenna)": {
+          "caixas": [
+            [44.1565, 12.2879, 44.1565, 12.2879]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "repetido": true,
+          "divisao": "Emilia-Romagna"
+        },
+        "Mirandola (Ferrara)": {
+          "caixas": [
+            [44.8436, 10.9963, 44.963, 11.2606]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Emilia-Romagna"
+        },
         "Modena (Bologna)": {
           "caixas": [
             [44.5629, 10.7821, 44.7424, 11.0123]
+          ],
+          "margemKm": 5,
+          "divisao": "Emilia-Romagna"
+        },
+        "Ottone (Piacenza)": {
+          "caixas": [
+            [44.5767, 9.1979, 44.6752, 9.4059]
+          ],
+          "margemKm": 5,
+          "divisao": "Emilia-Romagna"
+        },
+        "Parma": {
+          "caixas": [
+            [44.6624, 10.2148, 44.9007, 10.4436]
           ],
           "margemKm": 5,
           "divisao": "Emilia-Romagna"
@@ -829,12 +2982,25 @@
           "margemKm": 5,
           "divisao": "Emilia-Romagna"
         },
+        "Piacenza": {
+          "caixas": [
+            [44.9924, 9.6006, 45.1132, 9.8252]
+          ],
+          "margemKm": 5,
+          "divisao": "Emilia-Romagna"
+        },
         "Piacenza (Bologna)": {
           "caixas": [
             [44.9924, 9.6006, 45.1132, 9.8252]
           ],
           "margemKm": 5,
-          "isolada": true,
+          "divisao": "Emilia-Romagna"
+        },
+        "Ravenna": {
+          "caixas": [
+            [44.2131, 12.0291, 44.6283, 12.3481]
+          ],
+          "margemKm": 5,
           "divisao": "Emilia-Romagna"
         },
         "Ravenna (Bologna)": {
@@ -851,350 +3017,136 @@
           "margemKm": 5,
           "divisao": "Emilia-Romagna"
         },
+        "Reggio Emilia (Parma)": {
+          "caixas": [
+            [44.6245, 10.491, 44.7744, 10.7733]
+          ],
+          "margemKm": 5,
+          "divisao": "Emilia-Romagna"
+        },
+        "Rimini": {
+          "caixas": [
+            [43.7308, 12.0962, 44.1623, 12.7559]
+          ],
+          "margemKm": 5,
+          "divisao": "Emilia-Romagna"
+        },
         "Rimini (Bologna)": {
           "caixas": [
             [43.7308, 12.0962, 44.1623, 12.7559]
           ],
           "margemKm": 5,
           "divisao": "Emilia-Romagna"
-        }
-      },
-      "semCerca": []
-    },
-    "sicilia": {
-      "vaoKm": 29.5,
-      "inteira": [35.493, 11.9259, 38.8177, 15.6531],
-      "cidades": {
-        "Agrigento (Palermo)": {
+        },
+        "Rovigo (Ferrara)": {
           "caixas": [
-            [37.1897, 13.3967, 37.4406, 13.7486]
+            [45.0129, 11.6762, 45.1296, 11.9191]
           ],
           "margemKm": 5,
-          "isolada": true,
-          "divisao": "Sicilia"
+          "divisao": "Veneto"
         },
-        "Catania (Palermo)": {
+        "Sant'Agata Bolognese (Bologna)": {
           "caixas": [
-            [37.3583, 14.9359, 37.5624, 15.1258]
+            [44.6284, 11.078, 44.7023, 11.1833]
           ],
           "margemKm": 5,
-          "divisao": "Sicilia"
+          "divisao": "Emilia-Romagna"
         },
-        "Cefalù (Palermo)": {
+        "Sarsina (Rimini)": {
           "caixas": [
-            [37.9464, 13.9337, 38.0416, 14.103]
+            [43.8476, 12.032, 44.0249, 12.175]
           ],
           "margemKm": 5,
-          "isolada": true,
-          "divisao": "Sicilia"
+          "divisao": "Emilia-Romagna"
         },
-        "Enna (Palermo)": {
+        "Serramazzoni (Bologna)": {
           "caixas": [
-            [37.4243, 14.0868, 37.6789, 14.4993]
+            [44.377, 10.7392, 44.495, 10.8859]
+          ],
+          "margemKm": 5,
+          "divisao": "Emilia-Romagna"
+        },
+        "Soragna (Parma)": {
+          "caixas": [
+            [44.884, 10.074, 44.9862, 10.2042]
+          ],
+          "margemKm": 5,
+          "divisao": "Emilia-Romagna"
+        },
+        "Tre Monti - Zello (Bologna)": {
+          "caixas": [
+            [44.2837, 11.6529, 44.3694, 11.7923]
+          ],
+          "margemKm": 5,
+          "divisao": "Emilia-Romagna"
+        },
+        "Varano de' Melegari (Parma)": {
+          "caixas": [
+            [44.6587, 9.8752, 44.7281, 10.0922]
+          ],
+          "margemKm": 5,
+          "divisao": "Emilia-Romagna"
+        },
+        "Verghereto (Rimini)": {
+          "caixas": [
+            [43.7398, 11.9504, 43.873, 12.151]
           ],
           "margemKm": 5,
           "repetido": true,
-          "divisao": "Sicilia"
+          "divisao": "Emilia-Romagna"
         },
-        "Erice (Palermo)": {
+        "Vernasca (Piacenza)": {
           "caixas": [
-            [37.9546, 12.5289, 38.0705, 12.7329]
+            [44.7101, 9.7603, 44.8588, 9.9499]
           ],
           "margemKm": 5,
-          "isolada": true,
-          "divisao": "Sicilia"
+          "divisao": "Emilia-Romagna"
         },
-        "Favignana (Palermo)": {
+        "Vignola (Bologna)": {
           "caixas": [
-            [37.9038, 12.0282, 38.0207, 12.4267]
-          ],
-          "margemKm": 5,
-          "isolada": true,
-          "divisao": "Sicilia"
-        },
-        "Lampedusa e Linosa (Palermo)": {
-          "caixas": [
-            [35.493, 12.3201, 35.8759, 12.8839]
-          ],
-          "margemKm": 5,
-          "isolada": true,
-          "divisao": "Sicilia"
-        },
-        "Lipari (Palermo)": {
-          "caixas": [
-            [38.3667, 14.339, 38.8177, 15.2527]
-          ],
-          "margemKm": 5,
-          "divisao": "Sicilia"
-        },
-        "Marsala (Palermo)": {
-          "caixas": [
-            [37.7139, 12.4242, 37.9345, 12.6946]
-          ],
-          "margemKm": 5,
-          "isolada": true,
-          "divisao": "Sicilia"
-        },
-        "Messina (Palermo)": {
-          "caixas": [
-            [38.0555, 15.4079, 38.3015, 15.6531]
-          ],
-          "margemKm": 5,
-          "divisao": "Sicilia"
-        },
-        "Milazzo (Palermo)": {
-          "caixas": [
-            [38.1684, 15.2091, 38.2717, 15.273]
-          ],
-          "margemKm": 5,
-          "divisao": "Sicilia"
-        },
-        "Modica (Palermo)": {
-          "caixas": [
-            [36.7037, 14.7125, 37.0387, 14.9383]
-          ],
-          "margemKm": 5,
-          "divisao": "Sicilia"
-        },
-        "Monreale (Palermo)": {
-          "caixas": [
-            [37.7777, 12.9287, 38.1087, 13.424]
-          ],
-          "margemKm": 5,
-          "divisao": "Sicilia"
-        },
-        "Nicolosi (Palermo)": {
-          "caixas": [
-            [37.5971, 14.9872, 37.751, 15.0496]
-          ],
-          "margemKm": 5,
-          "divisao": "Sicilia"
-        },
-        "Noto (Palermo)": {
-          "caixas": [
-            [36.7114, 14.8682, 37.0765, 15.183]
-          ],
-          "margemKm": 5,
-          "divisao": "Sicilia"
-        },
-        "Palermo": {
-          "caixas": [
-            [38.0499, 13.2422, 38.2246, 13.4521]
-          ],
-          "margemKm": 5,
-          "divisao": "Sicilia"
-        },
-        "Pantelleria (Palermo)": {
-          "caixas": [
-            [36.7344, 11.9259, 36.8394, 12.0568]
-          ],
-          "margemKm": 5,
-          "isolada": true,
-          "divisao": "Sicilia"
-        },
-        "Piazza Armerina (Palermo)": {
-          "caixas": [
-            [37.2908, 14.1835, 37.5186, 14.5221]
-          ],
-          "margemKm": 5,
-          "divisao": "Sicilia"
-        },
-        "Ragusa (Palermo)": {
-          "caixas": [
-            [36.6859, 14.3372, 37.1394, 15.0079]
-          ],
-          "margemKm": 5,
-          "divisao": "Sicilia"
-        },
-        "Sciacca (Palermo)": {
-          "caixas": [
-            [37.464, 12.9905, 37.6345, 13.2244]
-          ],
-          "margemKm": 5,
-          "isolada": true,
-          "divisao": "Sicilia"
-        },
-        "Siracusa (Palermo)": {
-          "caixas": [
-            [36.9477, 15.083, 37.1157, 15.3367]
-          ],
-          "margemKm": 5,
-          "divisao": "Sicilia"
-        },
-        "Taormina (Palermo)": {
-          "caixas": [
-            [37.8177, 15.2233, 37.8781, 15.3057]
-          ],
-          "margemKm": 5,
-          "divisao": "Sicilia"
-        },
-        "Trapani (Palermo)": {
-          "caixas": [
-            [37.8368, 12.4385, 38.0435, 12.8009]
-          ],
-          "margemKm": 5,
-          "isolada": true,
-          "divisao": "Sicilia"
-        },
-        "Ustica (Palermo)": {
-          "caixas": [
-            [38.6907, 13.1514, 38.7208, 13.2008]
-          ],
-          "margemKm": 5,
-          "isolada": true,
-          "divisao": "Sicilia"
-        }
-      },
-      "semCerca": []
-    },
-    "puglia": {
-      "vaoKm": 28,
-      "cidades": {
-        "Alberobello (Bari)": {
-          "caixas": [
-            [40.7574, 17.1845, 40.8263, 17.3101]
-          ],
-          "margemKm": 5,
-          "divisao": "Puglia"
-        },
-        "Andria (Bari)": {
-          "caixas": [
-            [41.0086, 16.0841, 41.2715, 16.3635]
+            [44.458, 10.9507, 44.5107, 11.0396]
           ],
           "margemKm": 5,
           "repetido": true,
-          "divisao": "Puglia"
+          "divisao": "Emilia-Romagna"
         },
-        "Bari": {
+        "Vigolzone (Piacenza)": {
           "caixas": [
-            [41.0161, 16.7172, 41.1698, 17.0334]
+            [44.8323, 9.569, 44.9482, 9.7164]
           ],
           "margemKm": 5,
-          "repetido": true,
-          "divisao": "Puglia"
+          "divisao": "Emilia-Romagna"
         },
-        "Brindisi (Bari)": {
+        "Zolino (Bologna)": {
           "caixas": [
-            [40.4784, 17.7317, 40.7085, 18.0453]
+            [44.3405, 11.6126, 44.383, 11.7056]
           ],
           "margemKm": 5,
-          "divisao": "Puglia"
-        },
-        "Castrignano del Capo (Bari)": {
-          "caixas": [
-            [39.7896, 18.3188, 39.8616, 18.3731]
-          ],
-          "margemKm": 5,
-          "divisao": "Puglia"
-        },
-        "Cisternino (Bari)": {
-          "caixas": [
-            [40.7133, 17.3496, 40.7992, 17.4987]
-          ],
-          "margemKm": 5,
-          "divisao": "Puglia"
-        },
-        "Gallipoli (Bari)": {
-          "caixas": [
-            [39.9708, 17.9448, 40.1142, 18.0781]
-          ],
-          "margemKm": 5,
-          "divisao": "Puglia"
-        },
-        "Isole Tremiti (Bari)": {
-          "caixas": [
-            [42.1037, 15.475, 42.2265, 15.7517]
-          ],
-          "margemKm": 5,
-          "isolada": true,
-          "divisao": "Puglia"
-        },
-        "Lecce (Bari)": {
-          "caixas": [
-            [40.3124, 18.0399, 40.5064, 18.3074]
-          ],
-          "margemKm": 5,
-          "divisao": "Puglia"
-        },
-        "Locorotondo (Bari)": {
-          "caixas": [
-            [40.7362, 17.2783, 40.8112, 17.3997]
-          ],
-          "margemKm": 5,
-          "divisao": "Puglia"
-        },
-        "Monopoli (Bari)": {
-          "caixas": [
-            [40.8195, 17.1875, 40.9798, 17.3893]
-          ],
-          "margemKm": 5,
-          "divisao": "Puglia"
-        },
-        "Monte Sant'Angelo (Bari)": {
-          "caixas": [
-            [41.6386, 15.8026, 41.8312, 16.0779]
-          ],
-          "margemKm": 5,
-          "isolada": true,
-          "divisao": "Puglia"
-        },
-        "Ostuni (Bari)": {
-          "caixas": [
-            [40.6415, 17.3647, 40.8179, 17.6766]
-          ],
-          "margemKm": 5,
-          "divisao": "Puglia"
-        },
-        "Otranto (Bari)": {
-          "caixas": [
-            [40.0766, 18.3931, 40.2543, 18.5205]
-          ],
-          "margemKm": 5,
-          "divisao": "Puglia"
-        },
-        "Peschici (Bari)": {
-          "caixas": [
-            [41.856, 15.9912, 41.9503, 16.0934]
-          ],
-          "margemKm": 5,
-          "isolada": true,
-          "divisao": "Puglia"
-        },
-        "Polignano a Mare (Bari)": {
-          "caixas": [
-            [40.8958, 17.1405, 41.0368, 17.2593]
-          ],
-          "margemKm": 5,
-          "divisao": "Puglia"
-        },
-        "Taranto (Bari)": {
-          "caixas": [
-            [40.3302, 17.1165, 40.5915, 17.4727]
-          ],
-          "margemKm": 5,
-          "divisao": "Puglia"
-        },
-        "Trani (Bari)": {
-          "caixas": [
-            [41.1613, 16.3269, 41.306, 16.4676]
-          ],
-          "margemKm": 5,
-          "divisao": "Puglia"
-        },
-        "Vieste (Bari)": {
-          "caixas": [
-            [41.7619, 16.0391, 41.933, 16.2014]
-          ],
-          "margemKm": 5,
-          "isolada": true,
-          "divisao": "Puglia"
+          "divisao": "Emilia-Romagna"
         }
       },
-      "semCerca": []
+      "semCerca": [
+        "Piazza del Duomo"
+      ]
     },
     "piemonte-e-vale-de-aosta": {
-      "vaoKm": 35.7,
+      "vaoKm": 27.7,
       "cidades": {
+        "Agliè (Ivrea)": {
+          "caixas": [
+            [45.3415, 7.7457, 45.3892, 7.803]
+          ],
+          "margemKm": 5,
+          "divisao": "Piemonte"
+        },
+        "Alba (Asti)": {
+          "caixas": [
+            [44.638, 7.9664, 44.7345, 8.0985]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Piemonte"
+        },
         "Alba (Torino)": {
           "caixas": [
             [44.638, 7.9664, 44.7345, 8.0985]
@@ -1203,12 +3155,35 @@
           "repetido": true,
           "divisao": "Piemonte"
         },
+        "Alessandria (Asti)": {
+          "caixas": [
+            [44.8429, 8.5029, 44.9907, 8.79]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Piemonte"
+        },
+        "Aosta": {
+          "caixas": [
+            [45.7263, 7.2386, 45.7727, 7.348]
+          ],
+          "margemKm": 5,
+          "divisao": "Valle d'Aosta / Vallée d'Aoste"
+        },
         "Aosta (Torino)": {
           "caixas": [
             [45.7263, 7.2386, 45.7727, 7.348]
           ],
           "margemKm": 5,
           "divisao": "Valle d'Aosta / Vallée d'Aoste"
+        },
+        "Asti": {
+          "caixas": [
+            [44.841, 8.088, 44.9946, 8.3167]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Piemonte"
         },
         "Asti (Torino)": {
           "caixas": [
@@ -1218,6 +3193,35 @@
           "repetido": true,
           "divisao": "Piemonte"
         },
+        "Avigliana (Torino)": {
+          "caixas": [
+            [45.0431, 7.3482, 45.1019, 7.4344]
+          ],
+          "margemKm": 5,
+          "divisao": "Piemonte"
+        },
+        "Aymavilles (Aosta)": {
+          "caixas": [
+            [45.596, 7.2099, 45.7128, 7.3006]
+          ],
+          "margemKm": 5,
+          "divisao": "Valle d'Aosta / Vallée d'Aoste"
+        },
+        "Balmuccia (Stresa)": {
+          "caixas": [
+            [45.7978, 8.1061, 45.8476, 8.1683]
+          ],
+          "margemKm": 5,
+          "divisao": "Piemonte"
+        },
+        "Bard (Ivrea)": {
+          "caixas": [
+            [45.6026, 7.7361, 45.6267, 7.7631]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Valle d'Aosta / Vallée d'Aoste"
+        },
         "Barolo (Torino)": {
           "caixas": [
             [44.6006, 7.9192, 44.6279, 7.9615]
@@ -1225,9 +3229,109 @@
           "margemKm": 5,
           "divisao": "Piemonte"
         },
+        "Biella (Ivrea)": {
+          "caixas": [
+            [45.3761, 7.8815, 45.7576, 8.3279]
+          ],
+          "margemKm": 5,
+          "divisao": "Piemonte"
+        },
+        "Bra (Asti)": {
+          "caixas": [
+            [44.6654, 7.7563, 44.7477, 7.9162]
+          ],
+          "margemKm": 5,
+          "divisao": "Piemonte"
+        },
+        "Brusson (Aosta)": {
+          "caixas": [
+            [45.7161, 7.6713, 45.7997, 7.8239]
+          ],
+          "margemKm": 5,
+          "divisao": "Valle d'Aosta / Vallée d'Aoste"
+        },
+        "Buttigliera Alta (Torino)": {
+          "caixas": [
+            [45.0587, 7.4173, 45.0897, 7.4571]
+          ],
+          "margemKm": 5,
+          "divisao": "Piemonte"
+        },
+        "Campiglia Cervo (Ivrea)": {
+          "caixas": [
+            [45.6304, 7.9336, 45.7013, 8.0476]
+          ],
+          "margemKm": 5,
+          "divisao": "Piemonte"
+        },
+        "Candelo (Ivrea)": {
+          "caixas": [
+            [45.5189, 8.0856, 45.554, 8.1691]
+          ],
+          "margemKm": 5,
+          "divisao": "Piemonte"
+        },
+        "Caravino (Ivrea)": {
+          "caixas": [
+            [45.3772, 7.9142, 45.4202, 7.9938]
+          ],
+          "margemKm": 5,
+          "divisao": "Piemonte"
+        },
+        "Casale Monferrato (Vercelli)": {
+          "caixas": [
+            [45.041, 8.3594, 45.1757, 8.557]
+          ],
+          "margemKm": 5,
+          "divisao": "Piemonte"
+        },
+        "Cavagnolo (Torino)": {
+          "caixas": [
+            [45.1252, 8.0048, 45.18, 8.0606]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Piemonte"
+        },
+        "Ceresole Reale (Aosta)": {
+          "caixas": [
+            [45.393, 7.0982, 45.5163, 7.2948]
+          ],
+          "margemKm": 5,
+          "divisao": "Piemonte"
+        },
+        "Châtillon (Aosta)": {
+          "caixas": [
+            [45.7005, 7.5863, 45.8173, 7.665]
+          ],
+          "margemKm": 5,
+          "divisao": "Valle d'Aosta / Vallée d'Aoste"
+        },
         "Châtillon (Torino)": {
           "caixas": [
             [45.7005, 7.5863, 45.8173, 7.665]
+          ],
+          "margemKm": 5,
+          "divisao": "Valle d'Aosta / Vallée d'Aoste"
+        },
+        "Chez Sapin (Aosta)": {
+          "caixas": [
+            [45.736, 7.4864, 45.736, 7.4864]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Valle d'Aosta / Vallée d'Aoste"
+        },
+        "Chiusa di Pesio (Cuneo)": {
+          "caixas": [
+            [44.1727, 7.6034, 44.3758, 7.7169]
+          ],
+          "margemKm": 5,
+          "divisao": "Piemonte"
+        },
+        "Cogne (Aosta)": {
+          "caixas": [
+            [45.5126, 7.2571, 45.6671, 7.5062]
           ],
           "margemKm": 5,
           "divisao": "Valle d'Aosta / Vallée d'Aoste"
@@ -1239,12 +3343,41 @@
           "margemKm": 5,
           "divisao": "Valle d'Aosta / Vallée d'Aoste"
         },
+        "Cossogno (Stresa)": {
+          "caixas": [
+            [45.9587, 8.4173, 46.0607, 8.5208]
+          ],
+          "margemKm": 5,
+          "divisao": "Piemonte"
+        },
+        "Courmayeur (Aosta)": {
+          "caixas": [
+            [45.7401, 6.8015, 45.923, 7.1015]
+          ],
+          "margemKm": 5,
+          "divisao": "Valle d'Aosta / Vallée d'Aoste"
+        },
         "Courmayeur (Torino)": {
           "caixas": [
             [45.7401, 6.8015, 45.923, 7.1015]
           ],
           "margemKm": 5,
           "divisao": "Valle d'Aosta / Vallée d'Aoste"
+        },
+        "Cumiana (Torino)": {
+          "caixas": [
+            [44.9251, 7.2895, 45.0082, 7.4737]
+          ],
+          "margemKm": 5,
+          "divisao": "Piemonte"
+        },
+        "Cuneo": {
+          "caixas": [
+            [44.3473, 7.4746, 44.4899, 7.6407]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Piemonte"
         },
         "Cuneo (Torino)": {
           "caixas": [
@@ -1253,9 +3386,130 @@
           "margemKm": 5,
           "repetido": true
         },
+        "Domodossola (Stresa)": {
+          "caixas": [
+            [46.0831, 8.1963, 46.179, 8.3068]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Piemonte"
+        },
+        "Exilles (Torino)": {
+          "caixas": [
+            [45.0603, 6.848, 45.1448, 6.9708]
+          ],
+          "margemKm": 5,
+          "divisao": "Piemonte"
+        },
+        "Fenestrelle (Torino)": {
+          "caixas": [
+            [44.988, 6.9894, 45.0663, 7.1091]
+          ],
+          "margemKm": 5,
+          "divisao": "Piemonte"
+        },
+        "Fossano (Cuneo)": {
+          "caixas": [
+            [44.4567, 7.5785, 44.6169, 7.8031]
+          ],
+          "margemKm": 5,
+          "divisao": "Piemonte"
+        },
+        "Gignese (Stresa)": {
+          "caixas": [
+            [45.8469, 8.4558, 45.8825, 8.5354]
+          ],
+          "margemKm": 5,
+          "divisao": "Piemonte"
+        },
+        "Graglia (Ivrea)": {
+          "caixas": [
+            [45.5295, 7.893, 45.6063, 7.987]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Piemonte"
+        },
+        "Gressoney-La-Trinité (Aosta)": {
+          "caixas": [
+            [45.8187, 7.7804, 45.927, 7.8759]
+          ],
+          "margemKm": 5,
+          "divisao": "Valle d'Aosta / Vallée d'Aoste"
+        },
+        "Gressoney-Saint-Jean (Ivrea)": {
+          "caixas": [
+            [45.7257, 7.7817, 45.84, 7.9313]
+          ],
+          "margemKm": 5,
+          "divisao": "Valle d'Aosta / Vallée d'Aoste"
+        },
+        "Grinzane Cavour (Asti)": {
+          "caixas": [
+            [44.6497, 7.9793, 44.6716, 8.0107]
+          ],
+          "margemKm": 5,
+          "divisao": "Piemonte"
+        },
+        "Ivrea": {
+          "caixas": [
+            [45.4132, 7.8419, 45.4901, 7.9307]
+          ],
+          "margemKm": 5,
+          "divisao": "Piemonte"
+        },
         "Ivrea (Torino)": {
           "caixas": [
             [45.4132, 7.8419, 45.4901, 7.9307]
+          ],
+          "margemKm": 5,
+          "divisao": "Piemonte"
+        },
+        "La Thuile (Aosta)": {
+          "caixas": [
+            [45.6308, 6.808, 45.7636, 7.0283]
+          ],
+          "margemKm": 5,
+          "divisao": "Valle d'Aosta / Vallée d'Aoste"
+        },
+        "Macugnaga (Stresa)": {
+          "caixas": [
+            [45.9006, 7.8684, 45.9995, 8.0453]
+          ],
+          "margemKm": 5,
+          "divisao": "Piemonte"
+        },
+        "Madonna del Sasso (Stresa)": {
+          "caixas": [
+            [45.7669, 8.3151, 45.8091, 8.3772]
+          ],
+          "margemKm": 5,
+          "divisao": "Piemonte"
+        },
+        "Mondovì (Cuneo)": {
+          "caixas": [
+            [44.3509, 7.6894, 44.4664, 7.9055]
+          ],
+          "margemKm": 5,
+          "divisao": "Piemonte"
+        },
+        "Montalto Dora (Ivrea)": {
+          "caixas": [
+            [45.4775, 7.8379, 45.5068, 7.8875]
+          ],
+          "margemKm": 5,
+          "divisao": "Piemonte"
+        },
+        "Noasca (Aosta)": {
+          "caixas": [
+            [45.4105, 7.2227, 45.5172, 7.363]
+          ],
+          "margemKm": 5,
+          "divisao": "Piemonte"
+        },
+        "Novalesa (Torino)": {
+          "caixas": [
+            [45.1694, 6.9866, 45.2257, 7.0772]
           ],
           "margemKm": 5,
           "divisao": "Piemonte"
@@ -1267,6 +3521,13 @@
           "margemKm": 5,
           "divisao": "Piemonte"
         },
+        "Orta San Giulio (Stresa)": {
+          "caixas": [
+            [45.7689, 8.3933, 45.8074, 8.4415]
+          ],
+          "margemKm": 5,
+          "divisao": "Piemonte"
+        },
         "Orta San Giulio (Torino)": {
           "caixas": [
             [45.7689, 8.3933, 45.8074, 8.4415]
@@ -1274,9 +3535,88 @@
           "margemKm": 5,
           "divisao": "Piemonte"
         },
+        "Pettenasco (Stresa)": {
+          "caixas": [
+            [45.8075, 8.3884, 45.8543, 8.4242]
+          ],
+          "margemKm": 5,
+          "divisao": "Piemonte"
+        },
+        "Pinerolo (Torino)": {
+          "caixas": [
+            [44.8442, 7.2796, 44.9758, 7.4217]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Piemonte"
+        },
+        "Pollone (Ivrea)": {
+          "caixas": [
+            [45.5672, 7.8966, 45.6362, 8.0195]
+          ],
+          "margemKm": 5,
+          "divisao": "Piemonte"
+        },
+        "Rivoli (Torino)": {
+          "caixas": [
+            [45.039, 7.4761, 45.0959, 7.5798]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Piemonte"
+        },
+        "Saint-Pierre (Aosta)": {
+          "caixas": [
+            [45.7024, 7.1532, 45.7791, 7.2478]
+          ],
+          "margemKm": 5,
+          "divisao": "Valle d'Aosta / Vallée d'Aoste"
+        },
+        "Saint-Rhémy-en-Bosses (Aosta)": {
+          "caixas": [
+            [45.7762, 7.077, 45.8793, 7.2019]
+          ],
+          "margemKm": 5,
+          "divisao": "Valle d'Aosta / Vallée d'Aoste"
+        },
+        "Saluzzo (Cuneo)": {
+          "caixas": [
+            [44.6081, 7.4301, 44.7594, 7.5486]
+          ],
+          "margemKm": 5,
+          "divisao": "Piemonte"
+        },
         "Saluzzo (Torino)": {
           "caixas": [
             [44.6081, 7.4301, 44.7594, 7.5486]
+          ],
+          "margemKm": 5,
+          "divisao": "Piemonte"
+        },
+        "Sant'Ambrogio di Torino (Torino)": {
+          "caixas": [
+            [45.0835, 7.3374, 45.1115, 7.39]
+          ],
+          "margemKm": 5,
+          "divisao": "Piemonte"
+        },
+        "Savigliano (Cuneo)": {
+          "caixas": [
+            [44.5366, 7.5571, 44.6897, 7.7146]
+          ],
+          "margemKm": 5,
+          "divisao": "Piemonte"
+        },
+        "Serralunga di Crea (Asti)": {
+          "caixas": [
+            [45.0813, 8.264, 45.1125, 8.3196]
+          ],
+          "margemKm": 5,
+          "divisao": "Piemonte"
+        },
+        "Stresa": {
+          "caixas": [
+            [45.8516, 8.4464, 45.9186, 8.5869]
           ],
           "margemKm": 5,
           "divisao": "Piemonte"
@@ -1304,6 +3644,34 @@
           "repetido": true,
           "divisao": "Piemonte"
         },
+        "Valdilana (Ivrea)": {
+          "caixas": [
+            [45.6159, 8.0071, 45.7388, 8.2164]
+          ],
+          "margemKm": 5,
+          "divisao": "Piemonte"
+        },
+        "Valperga (Ivrea)": {
+          "caixas": [
+            [45.3427, 7.6273, 45.3859, 7.6954]
+          ],
+          "margemKm": 5,
+          "divisao": "Piemonte"
+        },
+        "Valsavarenche (Aosta)": {
+          "caixas": [
+            [45.4705, 7.1369, 45.6528, 7.285]
+          ],
+          "margemKm": 5,
+          "divisao": "Valle d'Aosta / Vallée d'Aoste"
+        },
+        "Valtournenche (Aosta)": {
+          "caixas": [
+            [45.8465, 7.5488, 45.9767, 7.7351]
+          ],
+          "margemKm": 5,
+          "divisao": "Valle d'Aosta / Vallée d'Aoste"
+        },
         "Valtournenche (Torino)": {
           "caixas": [
             [45.8465, 7.5488, 45.9767, 7.7351]
@@ -1311,9 +3679,37 @@
           "margemKm": 5,
           "divisao": "Valle d'Aosta / Vallée d'Aoste"
         },
+        "Varallo (Stresa)": {
+          "caixas": [
+            [45.7658, 8.1784, 45.9098, 8.3359]
+          ],
+          "margemKm": 5,
+          "divisao": "Piemonte"
+        },
+        "Varzo (Stresa)": {
+          "caixas": [
+            [46.1683, 8.0804, 46.3034, 8.2911]
+          ],
+          "margemKm": 5,
+          "divisao": "Piemonte"
+        },
+        "Verbania (Stresa)": {
+          "caixas": [
+            [45.9013, 8.4428, 45.9734, 8.6087]
+          ],
+          "margemKm": 5,
+          "divisao": "Piemonte"
+        },
         "Verbania (Torino)": {
           "caixas": [
             [45.9013, 8.4428, 45.9734, 8.6087]
+          ],
+          "margemKm": 5,
+          "divisao": "Piemonte"
+        },
+        "Vercelli": {
+          "caixas": [
+            [45.2777, 8.3162, 45.3723, 8.5137]
           ],
           "margemKm": 5,
           "divisao": "Piemonte"
@@ -1324,13 +3720,907 @@
           ],
           "margemKm": 5,
           "divisao": "Piemonte"
+        },
+        "Vicoforte (Cuneo)": {
+          "caixas": [
+            [44.3277, 7.8332, 44.3944, 7.9025]
+          ],
+          "margemKm": 5,
+          "divisao": "Piemonte"
+        },
+        "Villeneuve (Aosta)": {
+          "caixas": [
+            [45.6507, 7.1835, 45.7126, 7.2322]
+          ],
+          "margemKm": 5,
+          "divisao": "Valle d'Aosta / Vallée d'Aoste"
+        },
+        "Vinadio (Cuneo)": {
+          "caixas": [
+            [44.1972, 6.9946, 44.3541, 7.221]
+          ],
+          "margemKm": 5,
+          "divisao": "Piemonte"
+        },
+        "Viverone (Ivrea)": {
+          "caixas": [
+            [45.3966, 8.0219, 45.4448, 8.0717]
+          ],
+          "margemKm": 5,
+          "divisao": "Piemonte"
+        },
+        "Zubiena (Ivrea)": {
+          "caixas": [
+            [45.4711, 7.9734, 45.5082, 8.0395]
+          ],
+          "margemKm": 5,
+          "divisao": "Piemonte"
+        }
+      },
+      "semCerca": [
+        "Piazzale Giovanni Paolo II"
+      ]
+    },
+    "campania": {
+      "vaoKm": 25.9,
+      "cidades": {
+        "Agerola (Salerno)": {
+          "caixas": [
+            [40.6208, 14.5094, 40.6732, 14.5805]
+          ],
+          "margemKm": 5,
+          "divisao": "Campania"
+        },
+        "Amalfi (Napoli)": {
+          "caixas": [
+            [40.6181, 14.5565, 40.6484, 14.6081]
+          ],
+          "margemKm": 5,
+          "divisao": "Campania"
+        },
+        "Amalfi (Salerno)": {
+          "caixas": [
+            [40.6181, 14.5565, 40.6484, 14.6081]
+          ],
+          "margemKm": 5,
+          "divisao": "Campania"
+        },
+        "Anacapri (Napoli)": {
+          "caixas": [
+            [40.5359, 14.1958, 40.5619, 14.2324]
+          ],
+          "margemKm": 5,
+          "divisao": "Campania"
+        },
+        "Ariano Irpino (Benevento)": {
+          "caixas": [
+            [41.0809, 14.9896, 41.2648, 15.2237]
+          ],
+          "margemKm": 5,
+          "divisao": "Campania"
+        },
+        "Ascea (Padula)": {
+          "caixas": [
+            [40.1239, 15.1391, 40.1896, 15.2696]
+          ],
+          "margemKm": 5,
+          "divisao": "Campania"
+        },
+        "Atrani (Salerno)": {
+          "caixas": [
+            [40.6344, 14.6054, 40.639, 14.6104]
+          ],
+          "margemKm": 5,
+          "divisao": "Campania"
+        },
+        "Avellino (Benevento)": {
+          "caixas": [
+            [40.8799, 14.7475, 40.946, 14.8317]
+          ],
+          "margemKm": 5,
+          "divisao": "Campania"
+        },
+        "Bacoli (Napoli)": {
+          "caixas": [
+            [40.7777, 14.0429, 40.8461, 14.0911]
+          ],
+          "margemKm": 5,
+          "divisao": "Campania"
+        },
+        "Benevento": {
+          "caixas": [
+            [41.0902, 14.709, 41.2248, 14.8697]
+          ],
+          "margemKm": 5,
+          "divisao": "Campania"
+        },
+        "Benevento (Napoli)": {
+          "caixas": [
+            [41.0902, 14.709, 41.2248, 14.8697]
+          ],
+          "margemKm": 5,
+          "divisao": "Campania"
+        },
+        "Capaccio Paestum (Napoli)": {
+          "caixas": [
+            [40.3792, 14.9425, 40.5087, 15.1133]
+          ],
+          "margemKm": 5,
+          "divisao": "Campania"
+        },
+        "Capaccio Paestum (Salerno)": {
+          "caixas": [
+            [40.3792, 14.9425, 40.5087, 15.1133]
+          ],
+          "margemKm": 5,
+          "divisao": "Campania"
+        },
+        "Caposele (Salerno)": {
+          "caixas": [
+            [40.7904, 15.161, 40.8464, 15.2955]
+          ],
+          "margemKm": 5,
+          "divisao": "Campania"
+        },
+        "Capri (Napoli)": {
+          "caixas": [
+            [40.5396, 14.2176, 40.5613, 14.2664]
+          ],
+          "margemKm": 5,
+          "divisao": "Campania"
+        },
+        "Capua (Napoli)": {
+          "caixas": [
+            [41.0878, 14.122, 41.1487, 14.3192]
+          ],
+          "margemKm": 5,
+          "divisao": "Campania"
+        },
+        "Caserta (Napoli)": {
+          "caixas": [
+            [41.0433, 14.2786, 41.1325, 14.4347]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Campania"
+        },
+        "Castellammare di Stabia (Salerno)": {
+          "caixas": [
+            [40.6654, 14.4418, 40.7418, 14.5024]
+          ],
+          "margemKm": 5,
+          "divisao": "Campania"
+        },
+        "Conca dei Marini (Salerno)": {
+          "caixas": [
+            [40.6113, 14.5544, 40.6225, 14.5782]
+          ],
+          "margemKm": 5,
+          "divisao": "Campania"
+        },
+        "Eboli (Salerno)": {
+          "caixas": [
+            [40.4811, 14.906, 40.6521, 15.0986]
+          ],
+          "margemKm": 5,
+          "divisao": "Campania"
+        },
+        "Ercolano (Napoli)": {
+          "caixas": [
+            [40.7914, 14.3382, 40.839, 14.4373]
+          ],
+          "margemKm": 5,
+          "divisao": "Campania"
+        },
+        "Forio (Napoli)": {
+          "caixas": [
+            [40.6968, 13.8509, 40.7618, 13.8937]
+          ],
+          "margemKm": 5,
+          "divisao": "Campania"
+        },
+        "Ischia (Napoli)": {
+          "caixas": [
+            [40.7076, 13.9279, 40.7484, 13.9671]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Campania"
+        },
+        "Lacco Ameno (Napoli)": {
+          "caixas": [
+            [40.7362, 13.8777, 40.7596, 13.8977]
+          ],
+          "margemKm": 5,
+          "divisao": "Campania"
+        },
+        "Massa Lubrense (Napoli)": {
+          "caixas": [
+            [40.569, 14.3204, 40.6281, 14.3985]
+          ],
+          "margemKm": 5,
+          "divisao": "Campania"
+        },
+        "Napoli": {
+          "caixas": [
+            [40.7912, 14.1321, 40.9161, 14.3538]
+          ],
+          "margemKm": 5,
+          "divisao": "Campania"
+        },
+        "Padula": {
+          "caixas": [
+            [40.2813, 15.606, 40.3983, 15.7211]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Campania"
+        },
+        "Padula (Napoli)": {
+          "caixas": [
+            [40.2813, 15.606, 40.3983, 15.7211]
+          ],
+          "margemKm": 5,
+          "repetido": true
+        },
+        "Pannarano (Benevento)": {
+          "caixas": [
+            [40.975, 14.6789, 41.0337, 14.7156]
+          ],
+          "margemKm": 5,
+          "divisao": "Campania"
+        },
+        "Pompei (Napoli)": {
+          "caixas": [
+            [40.7223, 14.4734, 40.77, 14.5204]
+          ],
+          "margemKm": 5,
+          "divisao": "Campania"
+        },
+        "Portici (Napoli)": {
+          "caixas": [
+            [40.8044, 14.3203, 40.8303, 14.3602]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Campania"
+        },
+        "Positano (Napoli)": {
+          "caixas": [
+            [40.5792, 14.4283, 40.6482, 14.5179]
+          ],
+          "margemKm": 5,
+          "divisao": "Campania"
+        },
+        "Positano (Salerno)": {
+          "caixas": [
+            [40.5792, 14.4283, 40.6482, 14.5179]
+          ],
+          "margemKm": 5,
+          "divisao": "Campania"
+        },
+        "Pozzuoli (Napoli)": {
+          "caixas": [
+            [40.8168, 14.0405, 40.8792, 14.1613]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Campania"
+        },
+        "Procida (Napoli)": {
+          "caixas": [
+            [40.7391, 13.9904, 40.7708, 14.0377]
+          ],
+          "margemKm": 5,
+          "divisao": "Campania"
+        },
+        "Ravello (Napoli)": {
+          "caixas": [
+            [40.6365, 14.5762, 40.6904, 14.6255]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Campania"
+        },
+        "Ravello (Salerno)": {
+          "caixas": [
+            [40.6365, 14.5762, 40.6904, 14.6255]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Campania"
+        },
+        "Sala Consilina (Padula)": {
+          "caixas": [
+            [40.3526, 15.5467, 40.4436, 15.6664]
+          ],
+          "margemKm": 5,
+          "divisao": "Campania"
+        },
+        "Salerno": {
+          "caixas": [
+            [40.6257, 14.734, 40.727, 14.8743]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Campania"
+        },
+        "Salerno (Napoli)": {
+          "caixas": [
+            [40.6257, 14.734, 40.727, 14.8743]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Campania"
+        },
+        "Scala (Salerno)": {
+          "caixas": [
+            [40.6357, 14.5552, 40.6881, 14.6118]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Campania"
+        },
+        "Serrara Fontana (Napoli)": {
+          "caixas": [
+            [40.692, 13.8814, 40.7331, 13.9065]
+          ],
+          "margemKm": 5,
+          "divisao": "Campania"
+        },
+        "Serre (Salerno)": {
+          "caixas": [
+            [40.5108, 15.0199, 40.6163, 15.206]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Campania"
+        },
+        "Sorrento (Napoli)": {
+          "caixas": [
+            [40.5945, 14.3464, 40.6345, 14.4109]
+          ],
+          "margemKm": 5,
+          "divisao": "Campania"
+        },
+        "Tocco Caudio (Benevento)": {
+          "caixas": [
+            [41.0967, 14.5579, 41.1469, 14.6577]
+          ],
+          "margemKm": 5,
+          "divisao": "Campania"
+        },
+        "Torre Annunziata (Napoli)": {
+          "caixas": [
+            [40.7286, 14.4261, 40.7672, 14.4804]
+          ],
+          "margemKm": 5,
+          "divisao": "Campania"
+        },
+        "Torre del Greco (Napoli)": {
+          "caixas": [
+            [40.7514, 14.3564, 40.8214, 14.4345]
+          ],
+          "margemKm": 5,
+          "divisao": "Campania"
+        }
+      },
+      "semCerca": []
+    },
+    "trentino-alto-adige-e-friuli": {
+      "vaoKm": 13.5,
+      "cidades": {
+        "Aquileia (Bolzano)": {
+          "caixas": [
+            [45.7236, 13.2705, 45.8012, 13.4184]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Friuli-Venezia Giulia"
+        },
+        "Aquileia (Trieste)": {
+          "caixas": [
+            [45.7236, 13.2705, 45.8012, 13.4184]
+          ],
+          "margemKm": 5,
+          "divisao": "Friuli-Venezia Giulia"
+        },
+        "Arco (Trento)": {
+          "caixas": [
+            [45.8736, 10.8486, 45.9911, 10.9857]
+          ],
+          "margemKm": 5,
+          "divisao": "Trentino-Alto Adige/Südtirol"
+        },
+        "Auronzo di Cadore (Bolzano)": {
+          "caixas": [
+            [46.4961, 12.1907, 46.6331, 12.5075]
+          ],
+          "margemKm": 5,
+          "divisao": "Veneto"
+        },
+        "Barbiano (Bolzano)": {
+          "caixas": [
+            [46.5794, 11.4485, 46.6336, 11.5385]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Trentino-Alto Adige/Südtirol"
+        },
+        "Besenello (Trento)": {
+          "caixas": [
+            [45.9226, 11.0951, 45.9858, 11.1943]
+          ],
+          "margemKm": 5,
+          "divisao": "Trentino-Alto Adige/Südtirol"
+        },
+        "Bolzano": {
+          "caixas": [
+            [46.4449, 11.2754, 46.5304, 11.4326]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Trentino-Alto Adige/Südtirol"
+        },
+        "Bolzano - Bozen (Bolzano)": {
+          "caixas": [
+            [46.4449, 11.2754, 46.5304, 11.4326]
+          ],
+          "margemKm": 5,
+          "divisao": "Trentino-Alto Adige/Südtirol"
+        },
+        "Bressanone (Bolzano)": {
+          "caixas": [
+            [46.6577, 11.5843, 46.7493, 11.7936]
+          ],
+          "margemKm": 5,
+          "divisao": "Trentino-Alto Adige/Südtirol"
+        },
+        "Brunico (Bolzano)": {
+          "caixas": [
+            [46.7388, 11.9017, 46.8471, 11.9946]
+          ],
+          "margemKm": 5,
+          "divisao": "Trentino-Alto Adige/Südtirol"
+        },
+        "Caldaro (Bolzano)": {
+          "caixas": [
+            [46.3239, 11.1994, 46.4439, 11.2935]
+          ],
+          "margemKm": 5,
+          "divisao": "Trentino-Alto Adige/Südtirol"
+        },
+        "Campitello di Fassa (Bolzano)": {
+          "caixas": [
+            [46.4616, 11.6317, 46.5141, 11.7694]
+          ],
+          "margemKm": 5,
+          "divisao": "Trentino-Alto Adige/Südtirol"
+        },
+        "Canazei (Bolzano)": {
+          "caixas": [
+            [46.425, 11.7438, 46.533, 11.8906]
+          ],
+          "margemKm": 5
+        },
+        "Cividale del Friuli (Bolzano)": {
+          "caixas": [
+            [46.016, 13.3849, 46.1303, 13.5069]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Friuli-Venezia Giulia"
+        },
+        "Cividale del Friuli (Udine)": {
+          "caixas": [
+            [46.016, 13.3849, 46.1303, 13.5069]
+          ],
+          "margemKm": 5,
+          "divisao": "Friuli-Venezia Giulia"
+        },
+        "Codroipo (Udine)": {
+          "caixas": [
+            [45.9003, 12.9037, 46.0089, 13.0501]
+          ],
+          "margemKm": 5,
+          "divisao": "Friuli-Venezia Giulia"
+        },
+        "Dobbiaco (Bolzano)": {
+          "caixas": [
+            [46.5944, 12.1442, 46.7924, 12.3277]
+          ],
+          "margemKm": 5,
+          "divisao": "Trentino-Alto Adige/Südtirol"
+        },
+        "Fiè allo Sciliar (Bolzano)": {
+          "caixas": [
+            [46.4736, 11.448, 46.55, 11.6158]
+          ],
+          "margemKm": 5,
+          "divisao": "Trentino-Alto Adige/Südtirol"
+        },
+        "Fierozzo (Trento)": {
+          "caixas": [
+            [46.0767, 11.3002, 46.1284, 11.3767]
+          ],
+          "margemKm": 5,
+          "divisao": "Trentino-Alto Adige/Südtirol"
+        },
+        "Franzensfeste - Fortezza (Bolzano)": {
+          "caixas": [
+            [46.7612, 11.4809, 46.8337, 11.6328]
+          ],
+          "margemKm": 5,
+          "divisao": "Trentino-Alto Adige/Südtirol"
+        },
+        "Gorizia (Bolzano)": {
+          "caixas": [
+            [45.6621, 13.2371, 46.0513, 13.6431]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "repetido": true
+        },
+        "Gorizia (Udine)": {
+          "caixas": [
+            [45.6621, 13.2371, 46.0513, 13.6431]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Friuli-Venezia Giulia"
+        },
+        "Grado (Trieste)": {
+          "caixas": [
+            [45.6621, 13.2371, 45.7572, 13.5528]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Friuli-Venezia Giulia"
+        },
+        "Kastelbell-Tschars - Castelbello-Ciardes (Bolzano)": {
+          "caixas": [
+            [46.5723, 10.865, 46.672, 10.9775]
+          ],
+          "margemKm": 5,
+          "divisao": "Trentino-Alto Adige/Südtirol"
+        },
+        "Klausen - Chiusa (Bolzano)": {
+          "caixas": [
+            [46.6201, 11.4555, 46.7239, 11.6463]
+          ],
+          "margemKm": 5,
+          "divisao": "Trentino-Alto Adige/Südtirol"
+        },
+        "Lavarone (Trento)": {
+          "caixas": [
+            [45.9166, 11.2379, 45.9655, 11.3529]
+          ],
+          "margemKm": 5,
+          "divisao": "Trentino-Alto Adige/Südtirol"
+        },
+        "Ledro (Trento)": {
+          "caixas": [
+            [45.8021, 10.6113, 45.9699, 10.8365]
+          ],
+          "margemKm": 5,
+          "divisao": "Trentino-Alto Adige/Südtirol"
+        },
+        "Levico Terme (Trento)": {
+          "caixas": [
+            [45.9422, 11.2649, 46.05, 11.3835]
+          ],
+          "margemKm": 5,
+          "divisao": "Trentino-Alto Adige/Südtirol"
+        },
+        "Malcesine (Trento)": {
+          "caixas": [
+            [45.706, 10.7628, 45.8318, 10.8878]
+          ],
+          "margemKm": 5,
+          "divisao": "Veneto"
+        },
+        "Marano Lagunare (Udine)": {
+          "caixas": [
+            [45.6856, 13.0645, 45.7753, 13.2482]
+          ],
+          "margemKm": 5,
+          "divisao": "Friuli-Venezia Giulia"
+        },
+        "Mazzin (Bolzano)": {
+          "caixas": [
+            [46.4401, 11.6436, 46.4876, 11.7642]
+          ],
+          "margemKm": 5,
+          "divisao": "Trentino-Alto Adige/Südtirol"
+        },
+        "Merano (Bolzano)": {
+          "caixas": [
+            [46.6168, 11.1364, 46.6945, 11.2397]
+          ],
+          "margemKm": 5,
+          "divisao": "Trentino-Alto Adige/Südtirol"
+        },
+        "Nova Levante (Bolzano)": {
+          "caixas": [
+            [46.3814, 11.4764, 46.4625, 11.6201]
+          ],
+          "margemKm": 5,
+          "divisao": "Trentino-Alto Adige/Südtirol"
+        },
+        "Nova Ponente (Bolzano)": {
+          "caixas": [
+            [46.3446, 11.3396, 46.4599, 11.5649]
+          ],
+          "margemKm": 5,
+          "divisao": "Trentino-Alto Adige/Südtirol"
+        },
+        "Ortisei (Bolzano)": {
+          "caixas": [
+            [46.5647, 11.641, 46.6168, 11.7281]
+          ],
+          "margemKm": 5,
+          "divisao": "Trentino-Alto Adige/Südtirol"
+        },
+        "Palmanova (Udine)": {
+          "caixas": [
+            [45.8907, 13.2882, 45.9249, 13.3651]
+          ],
+          "margemKm": 5,
+          "divisao": "Friuli-Venezia Giulia"
+        },
+        "Pordenone (Bolzano)": {
+          "caixas": [
+            [45.9023, 12.6107, 46.0033, 12.7026]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Friuli-Venezia Giulia"
+        },
+        "Prepotto (Udine)": {
+          "caixas": [
+            [46.0054, 13.4522, 46.1163, 13.6024]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Friuli-Venezia Giulia"
+        },
+        "Pulfero (Udine)": {
+          "caixas": [
+            [46.1324, 13.4229, 46.2261, 13.5297]
+          ],
+          "margemKm": 5,
+          "divisao": "Friuli-Venezia Giulia"
+        },
+        "Riva del Garda (Bolzano)": {
+          "caixas": [
+            [45.8318, 10.7646, 45.9418, 10.8753]
+          ],
+          "margemKm": 5,
+          "divisao": "Trentino-Alto Adige/Südtirol"
+        },
+        "Riva del Garda (Trento)": {
+          "caixas": [
+            [45.8318, 10.7646, 45.9418, 10.8753]
+          ],
+          "margemKm": 5,
+          "divisao": "Trentino-Alto Adige/Südtirol"
+        },
+        "Rocca Pietore (Bolzano)": {
+          "caixas": [
+            [46.3895, 11.8384, 46.4776, 12.0161]
+          ],
+          "margemKm": 5,
+          "divisao": "Veneto"
+        },
+        "Rovereto (Bolzano)": {
+          "caixas": [
+            [45.8002, 10.9975, 45.9189, 11.1241]
+          ],
+          "margemKm": 5,
+          "repetido": true
+        },
+        "Rovereto (Trento)": {
+          "caixas": [
+            [45.8002, 10.9975, 45.9189, 11.1241]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Trentino-Alto Adige/Südtirol"
+        },
+        "San Candido (Bolzano)": {
+          "caixas": [
+            [46.6385, 12.2434, 46.7807, 12.3841]
+          ],
+          "margemKm": 5,
+          "repetido": true
+        },
+        "San Giovanni di Fassa - Sèn Jan (Bolzano)": {
+          "caixas": [
+            [46.3784, 11.593, 46.4759, 11.8513]
+          ],
+          "margemKm": 5,
+          "divisao": "Trentino-Alto Adige/Südtirol"
+        },
+        "Santa Cristina Gherdëina - St. Christina in Gröden - Santa Cristina Valgardena (Bolzano)": {
+          "caixas": [
+            [46.5102, 11.6863, 46.6159, 11.7961]
+          ],
+          "margemKm": 5,
+          "divisao": "Trentino-Alto Adige/Südtirol"
+        },
+        "Sappada (Bolzano)": {
+          "caixas": [
+            [46.5121, 12.6189, 46.6315, 12.7496]
+          ],
+          "margemKm": 5,
+          "divisao": "Friuli-Venezia Giulia"
+        },
+        "Sëlva - Wolkenstein - Selva di Val Gardena (Bolzano)": {
+          "caixas": [
+            [46.505, 11.7256, 46.6013, 11.8361]
+          ],
+          "margemKm": 5,
+          "divisao": "Trentino-Alto Adige/Südtirol"
+        },
+        "Spilimbergo (Bolzano)": {
+          "caixas": [
+            [46.0603, 12.8033, 46.1572, 12.9435]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Friuli-Venezia Giulia"
+        },
+        "Stenico (Trento)": {
+          "caixas": [
+            [46.0371, 10.7845, 46.1896, 10.9051]
+          ],
+          "margemKm": 5,
+          "divisao": "Trentino-Alto Adige/Südtirol"
+        },
+        "Strembo (Trento)": {
+          "caixas": [
+            [46.1108, 10.5906, 46.2239, 10.7556]
+          ],
+          "margemKm": 5,
+          "divisao": "Trentino-Alto Adige/Südtirol"
+        },
+        "Tenno (Trento)": {
+          "caixas": [
+            [45.9079, 10.7659, 45.9648, 10.8609]
+          ],
+          "margemKm": 5,
+          "divisao": "Trentino-Alto Adige/Südtirol"
+        },
+        "Tiers - Tires (Bolzano)": {
+          "caixas": [
+            [46.4409, 11.4947, 46.501, 11.6503]
+          ],
+          "margemKm": 5,
+          "divisao": "Trentino-Alto Adige/Südtirol"
+        },
+        "Tirol - Tirolo (Bolzano)": {
+          "caixas": [
+            [46.6715, 11.0607, 46.7455, 11.178]
+          ],
+          "margemKm": 5,
+          "divisao": "Trentino-Alto Adige/Südtirol"
+        },
+        "Tre Ville (Trento)": {
+          "caixas": [
+            [46.0374, 10.7177, 46.2656, 10.9039]
+          ],
+          "margemKm": 5,
+          "divisao": "Trentino-Alto Adige/Südtirol"
+        },
+        "Trento": {
+          "caixas": [
+            [45.9757, 11.0215, 46.1522, 11.1939]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Trentino-Alto Adige/Südtirol"
+        },
+        "Trento (Bolzano)": {
+          "caixas": [
+            [45.9757, 11.0215, 46.1522, 11.1939]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Trentino-Alto Adige/Südtirol"
+        },
+        "Trieste": {
+          "caixas": [
+            [45.5809, 13.5758, 45.8082, 13.9187]
+          ],
+          "margemKm": 5,
+          "divisao": "Friuli-Venezia Giulia"
+        },
+        "Trieste (Bolzano)": {
+          "caixas": [
+            [45.5809, 13.5758, 45.8082, 13.9187]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Friuli-Venezia Giulia"
+        },
+        "Udine": {
+          "caixas": [
+            [46.0017, 13.1845, 46.1171, 13.2945]
+          ],
+          "margemKm": 5,
+          "divisao": "Friuli-Venezia Giulia"
+        },
+        "Udine (Bolzano)": {
+          "caixas": [
+            [46.0017, 13.1845, 46.1171, 13.2945]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Friuli-Venezia Giulia"
+        },
+        "Vahrn - Varna (Bolzano)": {
+          "caixas": [
+            [46.7064, 11.4848, 46.782, 11.6583]
+          ],
+          "margemKm": 5,
+          "divisao": "Trentino-Alto Adige/Südtirol"
+        },
+        "Venzone (Bolzano)": {
+          "caixas": [
+            [46.314, 13.0957, 46.3904, 13.2548]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Friuli-Venezia Giulia"
+        },
+        "Ville d'Anaunia (Trento)": {
+          "caixas": [
+            [46.1887, 10.8862, 46.3582, 11.0654]
+          ],
+          "margemKm": 5,
+          "divisao": "Trentino-Alto Adige/Südtirol"
+        },
+        "Villnöß - Funes (Bolzano)": {
+          "caixas": [
+            [46.6012, 11.5951, 46.6742, 11.8086]
+          ],
+          "margemKm": 5,
+          "divisao": "Trentino-Alto Adige/Südtirol"
+        },
+        "Vipiteno (Bolzano)": {
+          "caixas": [
+            [46.8796, 11.3554, 46.9386, 11.5024]
+          ],
+          "margemKm": 5,
+          "divisao": "Trentino-Alto Adige/Südtirol"
+        },
+        "Völs am Schlern - Fiè allo Sciliar (Bolzano)": {
+          "caixas": [
+            [46.4736, 11.448, 46.55, 11.6158]
+          ],
+          "margemKm": 5,
+          "divisao": "Trentino-Alto Adige/Südtirol"
         }
       },
       "semCerca": []
     },
     "liguria": {
-      "vaoKm": 10.1,
+      "vaoKm": 7.3,
       "cidades": {
+        "Alassio (Albenga)": {
+          "caixas": [
+            [43.9897, 8.124, 44.0378, 8.2085]
+          ],
+          "margemKm": 5,
+          "divisao": "Liguria"
+        },
+        "Albenga": {
+          "caixas": [
+            [44.0229, 8.0994, 44.1012, 8.2299]
+          ],
+          "margemKm": 5,
+          "divisao": "Liguria"
+        },
         "Albenga (Genova)": {
           "caixas": [
             [44.0229, 8.0994, 44.1012, 8.2299]
@@ -1338,9 +4628,73 @@
           "margemKm": 5,
           "divisao": "Liguria"
         },
+        "Ameglia (Portovenere)": {
+          "caixas": [
+            [44.0354, 9.9427, 44.0813, 9.999]
+          ],
+          "margemKm": 5,
+          "divisao": "Liguria"
+        },
+        "Bergeggi (Albenga)": {
+          "caixas": [
+            [44.2336, 8.4131, 44.2676, 8.4564]
+          ],
+          "margemKm": 5,
+          "divisao": "Liguria"
+        },
+        "Bordighera (Sanremo)": {
+          "caixas": [
+            [43.7757, 7.6463, 43.8123, 7.702]
+          ],
+          "margemKm": 5,
+          "divisao": "Liguria"
+        },
+        "Borgio Verezzi (Albenga)": {
+          "caixas": [
+            [44.1557, 8.2911, 44.1745, 8.3235]
+          ],
+          "margemKm": 5,
+          "divisao": "Liguria"
+        },
+        "Borzonasca (Genova)": {
+          "caixas": [
+            [44.4008, 9.3198, 44.4909, 9.479]
+          ],
+          "margemKm": 5,
+          "divisao": "Liguria"
+        },
+        "Busalla (Genova)": {
+          "caixas": [
+            [44.5524, 8.9192, 44.618, 9.0145]
+          ],
+          "margemKm": 5,
+          "divisao": "Liguria"
+        },
         "Camogli (Genova)": {
           "caixas": [
             [44.3087, 9.145, 44.3576, 9.1941]
+          ],
+          "margemKm": 5,
+          "divisao": "Liguria"
+        },
+        "Chiavari (Genova)": {
+          "caixas": [
+            [44.3096, 9.2806, 44.3459, 9.3529]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Liguria"
+        },
+        "Dolceacqua (Sanremo)": {
+          "caixas": [
+            [43.8369, 7.5626, 43.9025, 7.6522]
+          ],
+          "margemKm": 5,
+          "divisao": "Liguria"
+        },
+        "Finale Ligure (Albenga)": {
+          "caixas": [
+            [44.1602, 8.2769, 44.2206, 8.4153]
           ],
           "margemKm": 5,
           "divisao": "Liguria"
@@ -1374,7 +4728,51 @@
           "margemKm": 5,
           "divisao": "Liguria"
         },
+        "La Spezia (Portovenere)": {
+          "caixas": [
+            [44.0232, 9.4657, 44.4416, 10.0715]
+          ],
+          "margemKm": 5,
+          "divisao": "Liguria"
+        },
+        "Lavagna (Genova)": {
+          "caixas": [
+            [44.2835, 9.3318, 44.3243, 9.4072]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Liguria"
+        },
+        "Lerici (Portovenere)": {
+          "caixas": [
+            [44.0476, 9.8774, 44.1009, 9.9665]
+          ],
+          "margemKm": 5,
+          "divisao": "Liguria"
+        },
+        "Levante (Genova)": {
+          "caixas": [
+            [44.3785, 8.9764, 44.4366, 9.0956]
+          ],
+          "margemKm": 5,
+          "divisao": "Liguria"
+        },
+        "Luni (Portovenere)": {
+          "caixas": [
+            [44.0566, 9.9995, 44.1155, 10.0715]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Liguria"
+        },
         "Monterosso al Mare (Genova)": {
+          "caixas": [
+            [44.1335, 9.6244, 44.1855, 9.7019]
+          ],
+          "margemKm": 5,
+          "divisao": "Liguria"
+        },
+        "Monterosso al Mare (Portovenere)": {
           "caixas": [
             [44.1335, 9.6244, 44.1855, 9.7019]
           ],
@@ -1384,6 +4782,13 @@
         "Portofino (Genova)": {
           "caixas": [
             [44.2984, 9.18, 44.322, 9.219]
+          ],
+          "margemKm": 5,
+          "divisao": "Liguria"
+        },
+        "Portovenere": {
+          "caixas": [
+            [44.0232, 9.8031, 44.0835, 9.8586]
           ],
           "margemKm": 5,
           "divisao": "Liguria"
@@ -1402,9 +4807,30 @@
           "margemKm": 5,
           "divisao": "Liguria"
         },
+        "Rezzoaglio (Genova)": {
+          "caixas": [
+            [44.4361, 9.2536, 44.6008, 9.4463]
+          ],
+          "margemKm": 5,
+          "divisao": "Liguria"
+        },
         "Riomaggiore (Genova)": {
           "caixas": [
             [44.0831, 9.7167, 44.129, 9.775]
+          ],
+          "margemKm": 5,
+          "divisao": "Liguria"
+        },
+        "Riomaggiore (Portovenere)": {
+          "caixas": [
+            [44.0831, 9.7167, 44.129, 9.775]
+          ],
+          "margemKm": 5,
+          "divisao": "Liguria"
+        },
+        "Sanremo": {
+          "caixas": [
+            [43.796, 7.7082, 43.8765, 7.847]
           ],
           "margemKm": 5,
           "divisao": "Liguria"
@@ -1423,6 +4849,28 @@
           "margemKm": 5,
           "divisao": "Liguria"
         },
+        "Santo Stefano d'Aveto (Genova)": {
+          "caixas": [
+            [44.4757, 9.4041, 44.5756, 9.5046]
+          ],
+          "margemKm": 5,
+          "divisao": "Liguria"
+        },
+        "Sarzana (Portovenere)": {
+          "caixas": [
+            [44.0444, 9.9321, 44.1694, 10.027]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Liguria"
+        },
+        "Savona (Albenga)": {
+          "caixas": [
+            [44.2811, 8.3426, 44.3881, 8.505]
+          ],
+          "margemKm": 5,
+          "divisao": "Liguria"
+        },
         "Savona (Genova)": {
           "caixas": [
             [44.2811, 8.3426, 44.3881, 8.505]
@@ -1437,7 +4885,50 @@
           "margemKm": 5,
           "divisao": "Liguria"
         },
+        "Stella (Genova)": {
+          "caixas": [
+            [44.3584, 8.4408, 44.4408, 8.561]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Liguria"
+        },
+        "Taggia (Sanremo)": {
+          "caixas": [
+            [43.8283, 7.7977, 43.914, 7.8805]
+          ],
+          "margemKm": 5,
+          "divisao": "Liguria"
+        },
+        "Toirano (Albenga)": {
+          "caixas": [
+            [44.1095, 8.1374, 44.1695, 8.2291]
+          ],
+          "margemKm": 5,
+          "divisao": "Liguria"
+        },
+        "Torriglia (Genova)": {
+          "caixas": [
+            [44.4765, 9.0913, 44.5552, 9.2202]
+          ],
+          "margemKm": 5,
+          "divisao": "Liguria"
+        },
+        "Triora (Sanremo)": {
+          "caixas": [
+            [43.9643, 7.6615, 44.0799, 7.7796]
+          ],
+          "margemKm": 5,
+          "divisao": "Liguria"
+        },
         "Ventimiglia (Genova)": {
+          "caixas": [
+            [43.7797, 7.5021, 43.8728, 7.6304]
+          ],
+          "margemKm": 5,
+          "divisao": "Liguria"
+        },
+        "Ventimiglia (Sanremo)": {
           "caixas": [
             [43.7797, 7.5021, 43.8728, 7.6304]
           ],
@@ -1450,463 +4941,27 @@
           ],
           "margemKm": 5,
           "divisao": "Liguria"
-        }
-      },
-      "semCerca": []
-    },
-    "trentino-alto-adige-e-friuli": {
-      "vaoKm": 27.4,
-      "cidades": {
-        "Aquileia (Bolzano)": {
+        },
+        "Vernazza (Portovenere)": {
           "caixas": [
-            [45.7236, 13.2705, 45.8012, 13.4184]
+            [44.118, 9.6655, 44.1644, 9.7295]
           ],
           "margemKm": 5,
-          "isolada": true,
-          "divisao": "Friuli-Venezia Giulia"
-        },
-        "Bolzano": {
-          "caixas": [
-            [46.4449, 11.2754, 46.5304, 11.4326]
-          ],
-          "margemKm": 5,
-          "repetido": true,
-          "divisao": "Trentino-Alto Adige/Südtirol"
-        },
-        "Bressanone (Bolzano)": {
-          "caixas": [
-            [46.6577, 11.5843, 46.7493, 11.7936]
-          ],
-          "margemKm": 5,
-          "divisao": "Trentino-Alto Adige/Südtirol"
-        },
-        "Brunico (Bolzano)": {
-          "caixas": [
-            [46.7388, 11.9017, 46.8471, 11.9946]
-          ],
-          "margemKm": 5,
-          "divisao": "Trentino-Alto Adige/Südtirol"
-        },
-        "Canazei (Bolzano)": {
-          "caixas": [
-            [46.425, 11.7438, 46.533, 11.8906]
-          ],
-          "margemKm": 5
-        },
-        "Cividale del Friuli (Bolzano)": {
-          "caixas": [
-            [46.016, 13.3849, 46.1303, 13.5069]
-          ],
-          "margemKm": 5,
-          "isolada": true,
-          "divisao": "Friuli-Venezia Giulia"
-        },
-        "Dobbiaco (Bolzano)": {
-          "caixas": [
-            [46.5944, 12.1442, 46.7924, 12.3277]
-          ],
-          "margemKm": 5,
-          "divisao": "Trentino-Alto Adige/Südtirol"
-        },
-        "Gorizia (Bolzano)": {
-          "caixas": [
-            [45.6621, 13.2371, 46.0513, 13.6431]
-          ],
-          "margemKm": 5,
-          "isolada": true,
-          "repetido": true
-        },
-        "Merano (Bolzano)": {
-          "caixas": [
-            [46.6168, 11.1364, 46.6945, 11.2397]
-          ],
-          "margemKm": 5,
-          "divisao": "Trentino-Alto Adige/Südtirol"
-        },
-        "Ortisei (Bolzano)": {
-          "caixas": [
-            [46.5647, 11.641, 46.6168, 11.7281]
-          ],
-          "margemKm": 5,
-          "divisao": "Trentino-Alto Adige/Südtirol"
-        },
-        "Pordenone (Bolzano)": {
-          "caixas": [
-            [45.9023, 12.6107, 46.0033, 12.7026]
-          ],
-          "margemKm": 5,
-          "isolada": true,
-          "divisao": "Friuli-Venezia Giulia"
-        },
-        "Riva del Garda (Bolzano)": {
-          "caixas": [
-            [45.8318, 10.7646, 45.9418, 10.8753]
-          ],
-          "margemKm": 5,
-          "isolada": true,
-          "divisao": "Trentino-Alto Adige/Südtirol"
-        },
-        "Rovereto (Bolzano)": {
-          "caixas": [
-            [45.8002, 10.9975, 45.9189, 11.1241]
-          ],
-          "margemKm": 5,
-          "isolada": true,
-          "repetido": true
-        },
-        "San Candido (Bolzano)": {
-          "caixas": [
-            [46.6385, 12.2434, 46.7807, 12.3841]
-          ],
-          "margemKm": 5,
-          "repetido": true
-        },
-        "Sappada (Bolzano)": {
-          "caixas": [
-            [46.5121, 12.6189, 46.6315, 12.7496]
-          ],
-          "margemKm": 5,
-          "divisao": "Friuli-Venezia Giulia"
-        },
-        "Spilimbergo (Bolzano)": {
-          "caixas": [
-            [46.0603, 12.8033, 46.1572, 12.9435]
-          ],
-          "margemKm": 5,
-          "isolada": true,
-          "divisao": "Friuli-Venezia Giulia"
-        },
-        "Trento (Bolzano)": {
-          "caixas": [
-            [45.9757, 11.0215, 46.1522, 11.1939]
-          ],
-          "margemKm": 5,
-          "repetido": true,
-          "divisao": "Trentino-Alto Adige/Südtirol"
-        },
-        "Trieste (Bolzano)": {
-          "caixas": [
-            [45.5809, 13.5758, 45.8082, 13.9187]
-          ],
-          "margemKm": 5,
-          "isolada": true,
-          "divisao": "Friuli-Venezia Giulia"
-        },
-        "Udine (Bolzano)": {
-          "caixas": [
-            [46.0017, 13.1845, 46.1171, 13.2945]
-          ],
-          "margemKm": 5,
-          "isolada": true,
-          "divisao": "Friuli-Venezia Giulia"
-        },
-        "Venzone (Bolzano)": {
-          "caixas": [
-            [46.314, 13.0957, 46.3904, 13.2548]
-          ],
-          "margemKm": 5,
-          "repetido": true,
-          "divisao": "Friuli-Venezia Giulia"
-        },
-        "Vipiteno (Bolzano)": {
-          "caixas": [
-            [46.8796, 11.3554, 46.9386, 11.5024]
-          ],
-          "margemKm": 5,
-          "divisao": "Trentino-Alto Adige/Südtirol"
-        }
-      },
-      "semCerca": []
-    },
-    "umbria-e-marche": {
-      "vaoKm": 18.1,
-      "cidades": {
-        "Ancona (Perugia)": {
-          "caixas": [
-            [43.5085, 13.3762, 43.6315, 13.6091]
-          ],
-          "margemKm": 5,
-          "divisao": "Marche"
-        },
-        "Ascoli Piceno (Perugia)": {
-          "caixas": [
-            [42.6872, 13.1876, 43.0798, 13.9163]
-          ],
-          "margemKm": 5,
-          "divisao": "Marche"
-        },
-        "Assisi (Perugia)": {
-          "caixas": [
-            [43.0108, 12.5107, 43.1587, 12.7271]
-          ],
-          "margemKm": 5,
-          "divisao": "Umbria"
-        },
-        "Fano (Perugia)": {
-          "caixas": [
-            [43.7535, 12.9014, 43.8817, 13.1206]
-          ],
-          "margemKm": 5,
-          "repetido": true
-        },
-        "Genga (Perugia)": {
-          "caixas": [
-            [43.3702, 12.867, 43.4833, 12.9995]
-          ],
-          "margemKm": 5,
-          "divisao": "Marche"
-        },
-        "Gubbio (Perugia)": {
-          "caixas": [
-            [43.194, 12.3739, 43.5019, 12.7096]
-          ],
-          "margemKm": 5,
-          "divisao": "Umbria"
-        },
-        "Loreto (Perugia)": {
-          "caixas": [
-            [42.8405, 12.4594, 42.8405, 12.4594]
-          ],
-          "margemKm": 10,
-          "soPonto": true,
-          "repetido": true,
-          "divisao": "Umbria"
-        },
-        "Macerata (Perugia)": {
-          "caixas": [
-            [43.2507, 13.3781, 43.3602, 13.5347]
-          ],
-          "margemKm": 5,
-          "repetido": true
-        },
-        "Montefalco (Perugia)": {
-          "caixas": [
-            [42.834, 12.5782, 42.928, 12.7031]
-          ],
-          "margemKm": 5,
-          "repetido": true,
-          "divisao": "Umbria"
-        },
-        "Norcia (Perugia)": {
-          "caixas": [
-            [42.6538, 12.9481, 42.8885, 13.2642]
-          ],
-          "margemKm": 5,
-          "divisao": "Umbria"
-        },
-        "Orvieto (Perugia)": {
-          "caixas": [
-            [42.6281, 11.9821, 42.8157, 12.3156]
-          ],
-          "margemKm": 5,
-          "divisao": "Umbria"
-        },
-        "Perugia": {
-          "caixas": [
-            [42.9934, 12.1731, 43.2861, 12.565]
-          ],
-          "margemKm": 5,
-          "divisao": "Umbria"
-        },
-        "Pesaro (Perugia)": {
-          "caixas": [
-            [43.7692, 12.771, 43.9655, 12.9628]
-          ],
-          "margemKm": 5,
-          "divisao": "Marche"
-        },
-        "Sirolo (Perugia)": {
-          "caixas": [
-            [43.4791, 13.572, 43.559, 13.6284]
-          ],
-          "margemKm": 5,
-          "divisao": "Marche"
-        },
-        "Spello (Perugia)": {
-          "caixas": [
-            [42.9641, 12.5915, 43.0584, 12.7286]
-          ],
-          "margemKm": 5,
-          "divisao": "Umbria"
-        },
-        "Spoleto (Perugia)": {
-          "caixas": [
-            [42.5968, 12.5581, 42.8435, 12.8465]
-          ],
-          "margemKm": 5,
-          "divisao": "Umbria"
-        },
-        "Terni (Perugia)": {
-          "caixas": [
-            [42.5003, 12.5421, 42.676, 12.7872]
-          ],
-          "margemKm": 5,
-          "divisao": "Umbria"
-        },
-        "Todi (Perugia)": {
-          "caixas": [
-            [42.6733, 12.29, 42.8862, 12.5091]
-          ],
-          "margemKm": 5,
-          "divisao": "Umbria"
-        },
-        "Urbino (Perugia)": {
-          "caixas": [
-            [43.6613, 12.435, 43.8402, 12.7738]
-          ],
-          "margemKm": 5,
-          "divisao": "Marche"
-        }
-      },
-      "semCerca": []
-    },
-    "sardenha": {
-      "vaoKm": 5.8,
-      "inteira": [38.8591, 8.1308, 41.3131, 9.8293],
-      "cidades": {
-        "Alghero (Cagliari)": {
-          "caixas": [
-            [40.495, 8.1378, 40.674, 8.4203]
-          ],
-          "margemKm": 5,
-          "isolada": true,
-          "divisao": "Sardigna/Sardegna"
-        },
-        "Arzachena (Cagliari)": {
-          "caixas": [
-            [41.0138, 9.2787, 41.1579, 9.5722]
-          ],
-          "margemKm": 5,
-          "divisao": "Sardigna/Sardegna"
-        },
-        "Bosa (Cagliari)": {
-          "caixas": [
-            [40.2619, 8.3766, 40.4078, 8.576]
-          ],
-          "margemKm": 5,
-          "isolada": true,
-          "divisao": "Sardigna/Sardegna"
-        },
-        "Cagliari": {
-          "caixas": [
-            [39.158, 9.0063, 39.2828, 9.1818]
-          ],
-          "margemKm": 5,
-          "repetido": true,
-          "divisao": "Sardigna/Sardegna"
-        },
-        "Carloforte (Cagliari)": {
-          "caixas": [
-            [39.0935, 8.2075, 39.1953, 8.3251]
-          ],
-          "margemKm": 5,
-          "isolada": true,
-          "divisao": "Sardigna/Sardegna"
-        },
-        "Castelsardo (Cagliari)": {
-          "caixas": [
-            [40.8653, 8.6308, 40.9194, 8.8006]
-          ],
-          "margemKm": 5,
-          "isolada": true,
-          "divisao": "Sardigna/Sardegna"
-        },
-        "Dorgali (Cagliari)": {
-          "caixas": [
-            [40.1863, 9.4117, 40.4033, 9.6779]
-          ],
-          "margemKm": 5,
-          "divisao": "Sardigna/Sardegna"
-        },
-        "La Maddalena (Cagliari)": {
-          "caixas": [
-            [39.1471, 9.0154, 39.1471, 9.0154]
-          ],
-          "margemKm": 10,
-          "soPonto": true,
-          "repetido": true,
-          "divisao": "Sardigna/Sardegna"
-        },
-        "Nuoro (Cagliari)": {
-          "caixas": [
-            [40.2539, 9.183, 40.411, 9.4261]
-          ],
-          "margemKm": 5,
-          "divisao": "Sardigna/Sardegna"
-        },
-        "Olbia (Cagliari)": {
-          "caixas": [
-            [40.7314, 9.348, 41.0585, 9.7794]
-          ],
-          "margemKm": 5,
-          "divisao": "Sardigna/Sardegna"
-        },
-        "Orgosolo (Cagliari)": {
-          "caixas": [
-            [40.0722, 9.2932, 40.2806, 9.5101]
-          ],
-          "margemKm": 5,
-          "divisao": "Sardigna/Sardegna"
-        },
-        "Oristano (Cagliari)": {
-          "caixas": [
-            [39.8591, 8.4874, 39.9709, 8.7297]
-          ],
-          "margemKm": 5,
-          "isolada": true,
-          "divisao": "Sardigna/Sardegna"
-        },
-        "Orosei (Cagliari)": {
-          "caixas": [
-            [40.3306, 9.6448, 40.4775, 9.8083]
-          ],
-          "margemKm": 5,
-          "divisao": "Sardigna/Sardegna"
-        },
-        "Pula (Cagliari)": {
-          "caixas": [
-            [38.9155, 8.8319, 39.0845, 9.0331]
-          ],
-          "margemKm": 5,
-          "divisao": "Sardigna/Sardegna"
-        },
-        "San Teodoro (Cagliari)": {
-          "caixas": [
-            [40.6967, 9.5776, 40.865, 9.7287],
-            [37.8052, 14.6775, 37.8703, 14.72]
-          ],
-          "margemKm": 5,
-          "repetido": true
-        },
-        "Sant'Antioco (Cagliari)": {
-          "caixas": [
-            [38.8591, 8.3708, 39.1085, 8.5183]
-          ],
-          "margemKm": 5,
-          "isolada": true,
-          "divisao": "Sardigna/Sardegna"
-        },
-        "Sassari (Cagliari)": {
-          "caixas": [
-            [40.6517, 8.1308, 40.8693, 8.6436]
-          ],
-          "margemKm": 5,
-          "isolada": true,
-          "divisao": "Sardigna/Sardegna"
-        },
-        "Villasimius (Cagliari)": {
-          "caixas": [
-            [39.0809, 9.4423, 39.2071, 9.609]
-          ],
-          "margemKm": 5,
-          "divisao": "Sardigna/Sardegna"
+          "divisao": "Liguria"
         }
       },
       "semCerca": []
     },
     "calabria-basilicata-abruzzo-molise": {
-      "vaoKm": 36.9,
+      "vaoKm": 18.8,
       "cidades": {
+        "Aielli (L'Aquila)": {
+          "caixas": [
+            [42.0106, 13.5492, 42.1303, 13.6332]
+          ],
+          "margemKm": 5,
+          "divisao": "Abruzzo"
+        },
         "Altomonte (Matera)": {
           "caixas": [
             [39.6523, 16.1003, 39.7198, 16.2632]
@@ -1914,6 +4969,49 @@
           "margemKm": 5,
           "isolada": true,
           "divisao": "Calabria"
+        },
+        "Amantea (Cosenza)": {
+          "caixas": [
+            [39.0488, 16.0651, 39.1534, 16.1292]
+          ],
+          "margemKm": 5,
+          "divisao": "Calabria"
+        },
+        "Anversa degli Abruzzi (Isernia)": {
+          "caixas": [
+            [41.9606, 13.7685, 42.0323, 13.866]
+          ],
+          "margemKm": 5,
+          "divisao": "Abruzzo"
+        },
+        "Atri (Pescara)": {
+          "caixas": [
+            [42.5316, 13.8948, 42.6454, 14.0681]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Abruzzo"
+        },
+        "Barrea (Isernia)": {
+          "caixas": [
+            [41.7036, 13.8976, 41.8467, 14.0367]
+          ],
+          "margemKm": 5,
+          "divisao": "Abruzzo"
+        },
+        "Calascio (L'Aquila)": {
+          "caixas": [
+            [42.3036, 13.66, 42.4441, 13.7432]
+          ],
+          "margemKm": 5,
+          "divisao": "Abruzzo"
+        },
+        "Campobasso (Isernia)": {
+          "caixas": [
+            [41.5288, 14.5945, 41.619, 14.727]
+          ],
+          "margemKm": 5,
+          "divisao": "Molise"
         },
         "Campobasso (Matera)": {
           "caixas": [
@@ -1929,12 +5027,47 @@
           "margemKm": 5,
           "divisao": "Basilicata"
         },
+        "Castelsaraceno (Maratea)": {
+          "caixas": [
+            [40.1132, 15.918, 40.2106, 16.0353]
+          ],
+          "margemKm": 5,
+          "divisao": "Basilicata"
+        },
+        "Chieti (Pescara)": {
+          "caixas": [
+            [42.3167, 14.0815, 42.4247, 14.2289]
+          ],
+          "margemKm": 5,
+          "divisao": "Abruzzo"
+        },
+        "Cosenza": {
+          "caixas": [
+            [39.2307, 16.2187, 39.3336, 16.3243]
+          ],
+          "margemKm": 5,
+          "divisao": "Calabria"
+        },
         "Cosenza (Matera)": {
           "caixas": [
             [39.2307, 16.2187, 39.3336, 16.3243]
           ],
           "margemKm": 5,
           "isolada": true,
+          "divisao": "Calabria"
+        },
+        "Craco (Matera)": {
+          "caixas": [
+            [40.3159, 16.3677, 40.4196, 16.5187]
+          ],
+          "margemKm": 5,
+          "divisao": "Basilicata"
+        },
+        "Crotone": {
+          "caixas": [
+            [38.9993, 17.0002, 39.2137, 17.2064]
+          ],
+          "margemKm": 5,
           "divisao": "Calabria"
         },
         "Crotone (Matera)": {
@@ -1945,6 +5078,20 @@
           "isolada": true,
           "divisao": "Calabria"
         },
+        "Fano Adriano (L'Aquila)": {
+          "caixas": [
+            [42.4733, 13.4798, 42.5728, 13.6003]
+          ],
+          "margemKm": 5,
+          "divisao": "Abruzzo"
+        },
+        "Fossacesia (Pescara)": {
+          "caixas": [
+            [42.2075, 14.4225, 42.2657, 14.5429]
+          ],
+          "margemKm": 5,
+          "divisao": "Abruzzo"
+        },
         "Gerace (Matera)": {
           "caixas": [
             [38.2521, 16.1355, 38.3299, 16.252]
@@ -1953,12 +5100,41 @@
           "isolada": true,
           "divisao": "Calabria"
         },
+        "Gerace (Reggio Calabria)": {
+          "caixas": [
+            [38.2521, 16.1355, 38.3299, 16.252]
+          ],
+          "margemKm": 5,
+          "divisao": "Calabria"
+        },
+        "Isernia": {
+          "caixas": [
+            [41.3877, 13.9411, 41.9118, 14.5223]
+          ],
+          "margemKm": 5,
+          "divisao": "Molise"
+        },
         "Isernia (Matera)": {
           "caixas": [
             [41.3877, 13.9411, 41.9118, 14.5223]
           ],
           "margemKm": 5,
           "divisao": "Molise"
+        },
+        "Isola del Gran Sasso d'Italia (L'Aquila)": {
+          "caixas": [
+            [42.4388, 13.5648, 42.5399, 13.7094]
+          ],
+          "margemKm": 5,
+          "divisao": "Abruzzo"
+        },
+        "L'Aquila": {
+          "caixas": [
+            [42.1767, 13.1772, 42.5315, 13.6541]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Abruzzo"
         },
         "L'Aquila (Matera)": {
           "caixas": [
@@ -1967,6 +5143,27 @@
           "margemKm": 5,
           "repetido": true
         },
+        "Larino (Isernia)": {
+          "caixas": [
+            [41.7654, 14.8544, 41.8966, 14.9817]
+          ],
+          "margemKm": 5,
+          "divisao": "Molise"
+        },
+        "Locri (Reggio Calabria)": {
+          "caixas": [
+            [38.2053, 16.1979, 38.2684, 16.2821]
+          ],
+          "margemKm": 5,
+          "divisao": "Calabria"
+        },
+        "Maratea": {
+          "caixas": [
+            [39.9226, 15.6446, 40.0549, 15.7903]
+          ],
+          "margemKm": 5,
+          "divisao": "Basilicata"
+        },
         "Maratea (Matera)": {
           "caixas": [
             [39.9226, 15.6446, 40.0549, 15.7903]
@@ -1974,6 +5171,13 @@
           "margemKm": 5,
           "isolada": true,
           "divisao": "Basilicata"
+        },
+        "Massa d'Albe (L'Aquila)": {
+          "caixas": [
+            [42.0715, 13.369, 42.1688, 13.4903]
+          ],
+          "margemKm": 5,
+          "divisao": "Abruzzo"
         },
         "Matera": {
           "caixas": [
@@ -1991,6 +5195,50 @@
           "isolada": true,
           "divisao": "Basilicata"
         },
+        "Opi (Isernia)": {
+          "caixas": [
+            [41.7282, 13.8046, 41.8173, 13.9034]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Abruzzo"
+        },
+        "Ortucchio (L'Aquila)": {
+          "caixas": [
+            [41.9159, 13.5687, 41.9827, 13.6774]
+          ],
+          "margemKm": 5,
+          "divisao": "Abruzzo"
+        },
+        "Pacentro (Pescara)": {
+          "caixas": [
+            [42.0172, 13.9545, 42.1034, 14.1049]
+          ],
+          "margemKm": 5,
+          "divisao": "Abruzzo"
+        },
+        "Palmi (Reggio Calabria)": {
+          "caixas": [
+            [38.3329, 15.8302, 38.4216, 15.9088]
+          ],
+          "margemKm": 5,
+          "divisao": "Calabria"
+        },
+        "Papasidero (Maratea)": {
+          "caixas": [
+            [39.827, 15.849, 39.9165, 15.9605]
+          ],
+          "margemKm": 5,
+          "divisao": "Calabria"
+        },
+        "Pescara": {
+          "caixas": [
+            [42.074, 13.7662, 42.5455, 14.254]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Abruzzo"
+        },
         "Pescara (Matera)": {
           "caixas": [
             [42.074, 13.7662, 42.5455, 14.254]
@@ -2004,6 +5252,23 @@
           ],
           "margemKm": 5,
           "divisao": "Basilicata"
+        },
+        "Pineto (Pescara)": {
+          "caixas": [
+            [42.5751, 14.0009, 42.6551, 14.0956]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Abruzzo"
+        },
+        "Pizzo (Cosenza)": {
+          "caixas": [
+            [38.707, 16.1469, 38.8124, 16.2319]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "repetido": true,
+          "divisao": "Calabria"
         },
         "Pizzo (Matera)": {
           "caixas": [
@@ -2023,12 +5288,49 @@
           "repetido": true,
           "divisao": "Basilicata"
         },
+        "Praia a Mare (Maratea)": {
+          "caixas": [
+            [39.8622, 15.768, 39.9355, 15.8492]
+          ],
+          "margemKm": 5,
+          "divisao": "Calabria"
+        },
+        "Reggio Calabria": {
+          "caixas": [
+            [37.9918, 15.6302, 38.2141, 15.865]
+          ],
+          "margemKm": 5,
+          "divisao": "Calabria"
+        },
         "Reggio Calabria (Matera)": {
           "caixas": [
             [37.9918, 15.6302, 38.2141, 15.865]
           ],
           "margemKm": 5,
           "isolada": true,
+          "divisao": "Calabria"
+        },
+        "Ricadi (Reggio Calabria)": {
+          "caixas": [
+            [38.6032, 15.8234, 38.6722, 15.8871]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Calabria"
+        },
+        "San Luca (Reggio Calabria)": {
+          "caixas": [
+            [38.1036, 15.9126, 38.2058, 16.1268]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Calabria"
+        },
+        "Santa Severina (Crotone)": {
+          "caixas": [
+            [39.1104, 16.8448, 39.1947, 16.989]
+          ],
+          "margemKm": 5,
           "divisao": "Calabria"
         },
         "Santo Stefano di Sessanio (Matera)": {
@@ -2053,7 +5355,51 @@
           "isolada": true,
           "divisao": "Calabria"
         },
+        "Scilla (Reggio Calabria)": {
+          "caixas": [
+            [38.1579, 15.687, 38.2684, 15.8771]
+          ],
+          "margemKm": 5,
+          "divisao": "Calabria"
+        },
+        "Sepino (Isernia)": {
+          "caixas": [
+            [41.3641, 14.5646, 41.4499, 14.7006]
+          ],
+          "margemKm": 5,
+          "divisao": "Molise"
+        },
+        "Serra San Bruno (Reggio Calabria)": {
+          "caixas": [
+            [38.5165, 16.2628, 38.5903, 16.3731]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Calabria"
+        },
+        "Spezzano della Sila (Cosenza)": {
+          "caixas": [
+            [39.2954, 16.3293, 39.3962, 16.6061]
+          ],
+          "margemKm": 5,
+          "divisao": "Calabria"
+        },
+        "Stilo (Reggio Calabria)": {
+          "caixas": [
+            [38.4228, 16.3452, 38.5738, 16.5717]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Calabria"
+        },
         "Sulmona (Matera)": {
+          "caixas": [
+            [42.011, 13.8632, 42.1269, 13.9801]
+          ],
+          "margemKm": 5,
+          "divisao": "Abruzzo"
+        },
+        "Sulmona (Pescara)": {
           "caixas": [
             [42.011, 13.8632, 42.1269, 13.9801]
           ],
@@ -2075,6 +5421,22 @@
           "isolada": true,
           "divisao": "Calabria"
         },
+        "Tropea (Reggio Calabria)": {
+          "caixas": [
+            [38.6591, 15.8713, 38.6835, 15.9146]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Calabria"
+        },
+        "Vasto (Pescara)": {
+          "caixas": [
+            [42.0414, 14.6419, 42.1918, 14.752]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Abruzzo"
+        },
         "Venosa (Matera)": {
           "caixas": [
             [40.9138, 15.7358, 41.0921, 15.9766]
@@ -2082,9 +5444,685 @@
           "margemKm": 5,
           "isolada": true,
           "divisao": "Basilicata"
+        },
+        "Viggianello (Maratea)": {
+          "caixas": [
+            [39.9024, 16.0261, 40.0506, 16.1788]
+          ],
+          "margemKm": 5,
+          "divisao": "Basilicata"
+        },
+        "Villalago (Isernia)": {
+          "caixas": [
+            [41.8987, 13.7783, 41.9708, 13.8669]
+          ],
+          "margemKm": 5,
+          "divisao": "Abruzzo"
         }
       },
       "semCerca": []
+    },
+    "sicilia": {
+      "vaoKm": 14.6,
+      "inteira": [35.493, 11.9259, 38.8177, 15.6531],
+      "cidades": {
+        "Aci Castello (Taormina)": {
+          "caixas": [
+            [37.5345, 15.1157, 37.5804, 15.1693]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Agrigento": {
+          "caixas": [
+            [37.1897, 13.3967, 37.4406, 13.7486]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Agrigento (Palermo)": {
+          "caixas": [
+            [37.1897, 13.3967, 37.4406, 13.7486]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Aidone (Enna)": {
+          "caixas": [
+            [37.3483, 14.3862, 37.5091, 14.6337]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Alcamo (Palermo)": {
+          "caixas": [
+            [37.897, 12.8964, 38.0399, 13.054]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Augusta (Siracusa)": {
+          "caixas": [
+            [37.1823, 15.0325, 37.3447, 15.258]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Sicilia"
+        },
+        "Avola (Siracusa)": {
+          "caixas": [
+            [36.8748, 15.0669, 36.9737, 15.1902]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Bagheria (Palermo)": {
+          "caixas": [
+            [38.0354, 13.4648, 38.12, 13.5331]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Borgo-Sanzio (Taormina)": {
+          "caixas": [
+            [37.5095, 15.0686, 37.5285, 15.0988]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Bronte (Taormina)": {
+          "caixas": [
+            [37.7106, 14.7139, 37.9534, 14.994]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Calatafimi Segesta (Marsala)": {
+          "caixas": [
+            [37.8209, 12.7843, 37.9874, 12.9587]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Caltagirone (Ragusa)": {
+          "caixas": [
+            [37.0503, 14.3735, 37.3085, 14.6645]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Campobello di Mazara (Marsala)": {
+          "caixas": [
+            [37.5595, 12.654, 37.6625, 12.7733]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Castelbuono (Cefalù)": {
+          "caixas": [
+            [37.8749, 14.0427, 37.9875, 14.1567]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Sicilia"
+        },
+        "Castellammare del Golfo (Palermo)": {
+          "caixas": [
+            [37.9491, 12.7161, 38.0822, 12.9214]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Castelmola (Taormina)": {
+          "caixas": [
+            [37.8423, 15.2352, 37.8894, 15.2894]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Castelvetrano (Marsala)": {
+          "caixas": [
+            [37.577, 12.7147, 37.7525, 12.9166]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Catania (Palermo)": {
+          "caixas": [
+            [37.3583, 14.9359, 37.5624, 15.1258]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Catania (Taormina)": {
+          "caixas": [
+            [37.3583, 14.9359, 37.5624, 15.1258]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Catânia (Taormina)": {
+          "caixas": [
+            [37.3583, 14.9359, 37.5624, 15.1258]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Cattolica Eraclea (Agrigento)": {
+          "caixas": [
+            [37.3887, 13.2702, 37.4666, 13.4851]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Cefalù": {
+          "caixas": [
+            [37.9464, 13.9337, 38.0416, 14.103]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Cefalù (Palermo)": {
+          "caixas": [
+            [37.9464, 13.9337, 38.0416, 14.103]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Centro storico (Taormina)": {
+          "caixas": [
+            [37.4838, 15.0673, 37.5133, 15.1005]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Sicilia"
+        },
+        "Centuripe (Enna)": {
+          "caixas": [
+            [37.5016, 14.6617, 37.7124, 14.8298]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Custonaci (Marsala)": {
+          "caixas": [
+            [38.0368, 12.6451, 38.1147, 12.8119]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Enna": {
+          "caixas": [
+            [37.4243, 14.0868, 37.6789, 14.4993]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Sicilia"
+        },
+        "Enna (Palermo)": {
+          "caixas": [
+            [37.4243, 14.0868, 37.6789, 14.4993]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Sicilia"
+        },
+        "Erice (Marsala)": {
+          "caixas": [
+            [37.9546, 12.5289, 38.0705, 12.7329]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Erice (Palermo)": {
+          "caixas": [
+            [37.9546, 12.5289, 38.0705, 12.7329]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Favignana (Marsala)": {
+          "caixas": [
+            [37.9038, 12.0282, 38.0207, 12.4267]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Favignana (Palermo)": {
+          "caixas": [
+            [37.9038, 12.0282, 38.0207, 12.4267]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Galati Mamertino (Taormina)": {
+          "caixas": [
+            [37.9625, 14.7547, 38.0534, 14.8384]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Gela (Ragusa)": {
+          "caixas": [
+            [37.0021, 14.115, 37.1721, 14.4441]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Gibellina (Marsala)": {
+          "caixas": [
+            [37.7694, 12.8654, 37.8449, 13.0192]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Ilha de Linosa (Lampedusa e Linosa)": {
+          "caixas": [
+            [35.8594, 12.8633, 35.8594, 12.8633]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Sicilia"
+        },
+        "Isnello (Cefalù)": {
+          "caixas": [
+            [37.868, 13.9619, 37.9547, 14.0604]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Lampedusa e Linosa": {
+          "caixas": [
+            [35.493, 12.3201, 35.8759, 12.8839]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Lampedusa e Linosa (Palermo)": {
+          "caixas": [
+            [35.493, 12.3201, 35.8759, 12.8839]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Sicilia"
+        },
+        "Leni (Lipari)": {
+          "caixas": [
+            [38.5382, 14.7959, 38.5689, 14.8491]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Letojanni (Taormina)": {
+          "caixas": [
+            [37.8755, 15.2799, 37.9097, 15.3359]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Lipari": {
+          "caixas": [
+            [38.3667, 14.339, 38.8177, 15.2527]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Lipari (Palermo)": {
+          "caixas": [
+            [38.3667, 14.339, 38.8177, 15.2527]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Marsala": {
+          "caixas": [
+            [37.7139, 12.4242, 37.9345, 12.6946]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Marsala (Palermo)": {
+          "caixas": [
+            [37.7139, 12.4242, 37.9345, 12.6946]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Mazara del Vallo (Marsala)": {
+          "caixas": [
+            [37.5751, 12.5162, 37.8029, 12.7611]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Messina": {
+          "caixas": [
+            [38.0555, 15.4079, 38.3015, 15.6531]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Messina (Palermo)": {
+          "caixas": [
+            [38.0555, 15.4079, 38.3015, 15.6531]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Milazzo (Messina)": {
+          "caixas": [
+            [38.1684, 15.2091, 38.2717, 15.273]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Milazzo (Palermo)": {
+          "caixas": [
+            [38.1684, 15.2091, 38.2717, 15.273]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Modica (Palermo)": {
+          "caixas": [
+            [36.7037, 14.7125, 37.0387, 14.9383]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Modica (Ragusa)": {
+          "caixas": [
+            [36.7037, 14.7125, 37.0387, 14.9383]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Monreale (Palermo)": {
+          "caixas": [
+            [37.7777, 12.9287, 38.1087, 13.424]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Montalbano Elicona (Taormina)": {
+          "caixas": [
+            [37.9452, 14.9486, 38.0892, 15.0582]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Motta Camastra (Taormina)": {
+          "caixas": [
+            [37.8671, 15.155, 37.9401, 15.2174]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Nicolosi (Palermo)": {
+          "caixas": [
+            [37.5971, 14.9872, 37.751, 15.0496]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Noto (Palermo)": {
+          "caixas": [
+            [36.7114, 14.8682, 37.0765, 15.183]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Noto (Siracusa)": {
+          "caixas": [
+            [36.7114, 14.8682, 37.0765, 15.183]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Palazzolo Acreide (Ragusa)": {
+          "caixas": [
+            [37.0087, 14.8488, 37.1122, 15.0939]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Palermo": {
+          "caixas": [
+            [38.0499, 13.2422, 38.2246, 13.4521]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Pantelleria": {
+          "caixas": [
+            [36.7344, 11.9259, 36.8394, 12.0568]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Pantelleria (Palermo)": {
+          "caixas": [
+            [36.7344, 11.9259, 36.8394, 12.0568]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Sicilia"
+        },
+        "Patti (Lipari)": {
+          "caixas": [
+            [38.0721, 14.9322, 38.1577, 15.065]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Petralia Soprana (Cefalù)": {
+          "caixas": [
+            [37.7227, 14.0666, 37.8607, 14.1759]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Petralia Sottana (Cefalù)": {
+          "caixas": [
+            [37.5855, 13.8982, 37.9109, 14.1106]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Piazza Armerina (Enna)": {
+          "caixas": [
+            [37.2908, 14.1835, 37.5186, 14.5221]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Piazza Armerina (Palermo)": {
+          "caixas": [
+            [37.2908, 14.1835, 37.5186, 14.5221]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Pozzallo (Ragusa)": {
+          "caixas": [
+            [36.7076, 14.8207, 36.7607, 14.8962]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Sicilia"
+        },
+        "Ragusa": {
+          "caixas": [
+            [36.6859, 14.3372, 37.1394, 15.0079]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Ragusa (Palermo)": {
+          "caixas": [
+            [36.6859, 14.3372, 37.1394, 15.0079]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "San Cipirello (Palermo)": {
+          "caixas": [
+            [37.9019, 13.1447, 37.9709, 13.2102]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "San Vito Lo Capo (Marsala)": {
+          "caixas": [
+            [38.0582, 12.7107, 38.1896, 12.8113]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Sant'Alfio (Taormina)": {
+          "caixas": [
+            [37.7315, 14.994, 37.7843, 15.1515]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Santa Flavia (Palermo)": {
+          "caixas": [
+            [38.0193, 13.4798, 38.1137, 13.5442]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Sciacca (Palermo)": {
+          "caixas": [
+            [37.464, 12.9905, 37.6345, 13.2244]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Scicli (Ragusa)": {
+          "caixas": [
+            [36.71, 14.5945, 36.8396, 14.7738]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Scopello (Marsala)": {
+          "caixas": [
+            [38.0704, 12.8182, 38.0704, 12.8182]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "repetido": true,
+          "divisao": "Sicilia"
+        },
+        "Siracusa": {
+          "caixas": [
+            [36.9477, 15.083, 37.1157, 15.3367]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Siracusa (Palermo)": {
+          "caixas": [
+            [36.9477, 15.083, 37.1157, 15.3367]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Sortino (Siracusa)": {
+          "caixas": [
+            [37.0949, 14.9518, 37.1848, 15.1332]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Sperlinga (Enna)": {
+          "caixas": [
+            [37.6909, 14.2606, 37.8008, 14.367]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Sicilia"
+        },
+        "Taormina": {
+          "caixas": [
+            [37.8177, 15.2233, 37.8781, 15.3057]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Taormina (Palermo)": {
+          "caixas": [
+            [37.8177, 15.2233, 37.8781, 15.3057]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Termini Imerese (Cefalù)": {
+          "caixas": [
+            [37.91, 13.6214, 37.999, 13.8434]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Trapani (Marsala)": {
+          "caixas": [
+            [37.8368, 12.4385, 38.0435, 12.8009]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Trapani (Palermo)": {
+          "caixas": [
+            [37.8368, 12.4385, 38.0435, 12.8009]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Ustica (Palermo)": {
+          "caixas": [
+            [38.6907, 13.1514, 38.7208, 13.2008]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Sicilia"
+        },
+        "VI Circoscrizione (Palermo)": {
+          "caixas": [
+            [38.1318, 13.2528, 38.1771, 13.3551]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Sicilia"
+        },
+        "VII Circoscrizione (Palermo)": {
+          "caixas": [
+            [38.1461, 13.2584, 38.2246, 13.3766]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Sicilia"
+        },
+        "VIII Circoscrizione (Palermo)": {
+          "caixas": [
+            [38.1191, 13.3294, 38.1868, 13.3805]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        },
+        "Zafferana Etnea (Taormina)": {
+          "caixas": [
+            [37.6489, 14.994, 37.7599, 15.1305]
+          ],
+          "margemKm": 5,
+          "divisao": "Sicilia"
+        }
+      },
+      "semCerca": [
+        "Largo Torres Truppia",
+        "Piazza Colonnello Giuseppe Russo"
+      ]
     }
   }
 }

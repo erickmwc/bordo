@@ -231,7 +231,9 @@
       "id": "roma-e-lacio",
       "name": "Roma e Lácio",
       "baseCities": [
-        "Roma"
+        "Roma",
+        "Viterbo",
+        "Sperlonga"
       ],
       "center": {
         "lat": 41.8902,
@@ -256,7 +258,12 @@
       "id": "toscana",
       "name": "Toscana",
       "baseCities": [
-        "Firenze"
+        "Firenze",
+        "Siena",
+        "Pisa",
+        "Portoferraio",
+        "Cortona",
+        "Grosseto"
       ],
       "center": {
         "lat": 43.7696,
@@ -281,7 +288,10 @@
       "id": "veneto",
       "name": "Vêneto",
       "baseCities": [
-        "Venezia"
+        "Venezia",
+        "Verona",
+        "Vicenza",
+        "Cortina d'Ampezzo"
       ],
       "center": {
         "lat": 45.4408,
@@ -306,7 +316,13 @@
       "id": "lombardia",
       "name": "Lombardia",
       "baseCities": [
-        "Milano"
+        "Milano",
+        "Mantova",
+        "Bergamo",
+        "Brescia",
+        "Varese",
+        "Cremona",
+        "Sondrio"
       ],
       "center": {
         "lat": 45.4642,
@@ -331,7 +347,10 @@
       "id": "campania",
       "name": "Campânia e Costa Amalfitana",
       "baseCities": [
-        "Napoli"
+        "Napoli",
+        "Salerno",
+        "Benevento",
+        "Padula"
       ],
       "center": {
         "lat": 40.8518,
@@ -356,7 +375,12 @@
       "id": "emilia-romanha",
       "name": "Emília-Romanha",
       "baseCities": [
-        "Bologna"
+        "Bologna",
+        "Ravenna",
+        "Ferrara",
+        "Parma",
+        "Rimini",
+        "Piacenza"
       ],
       "center": {
         "lat": 44.4949,
@@ -381,7 +405,18 @@
       "id": "sicilia",
       "name": "Sicília",
       "baseCities": [
-        "Palermo"
+        "Palermo",
+        "Siracusa",
+        "Agrigento",
+        "Taormina",
+        "Ragusa",
+        "Marsala",
+        "Pantelleria",
+        "Cefalù",
+        "Lampedusa e Linosa",
+        "Enna",
+        "Messina",
+        "Lipari"
       ],
       "center": {
         "lat": 38.1157,
@@ -406,7 +441,12 @@
       "id": "puglia",
       "name": "Apúlia (Puglia)",
       "baseCities": [
-        "Bari"
+        "Bari",
+        "Lecce",
+        "Taranto",
+        "Trani",
+        "Monopoli",
+        "Monte Sant'Angelo"
       ],
       "center": {
         "lat": 41.1171,
@@ -431,7 +471,13 @@
       "id": "piemonte-e-vale-de-aosta",
       "name": "Piemonte e Vale de Aosta",
       "baseCities": [
-        "Torino"
+        "Torino",
+        "Aosta",
+        "Asti",
+        "Stresa",
+        "Vercelli",
+        "Ivrea",
+        "Cuneo"
       ],
       "center": {
         "lat": 45.0703,
@@ -456,7 +502,10 @@
       "id": "liguria",
       "name": "Ligúria e Cinque Terre",
       "baseCities": [
-        "Genova"
+        "Genova",
+        "Portovenere",
+        "Sanremo",
+        "Albenga"
       ],
       "center": {
         "lat": 44.4056,
@@ -481,7 +530,10 @@
       "id": "trentino-alto-adige-e-friuli",
       "name": "Dolomitas, Trentino-Alto Ádige e Friul",
       "baseCities": [
-        "Bolzano"
+        "Bolzano",
+        "Trieste",
+        "Trento",
+        "Udine"
       ],
       "center": {
         "lat": 46.4983,
@@ -506,7 +558,12 @@
       "id": "umbria-e-marche",
       "name": "Úmbria e Marcas",
       "baseCities": [
-        "Perugia"
+        "Perugia",
+        "Ancona",
+        "Spoleto",
+        "Orvieto",
+        "Ascoli Piceno",
+        "Pesaro"
       ],
       "center": {
         "lat": 43.1107,
@@ -531,7 +588,12 @@
       "id": "sardenha",
       "name": "Sardenha",
       "baseCities": [
-        "Cagliari"
+        "Cagliari",
+        "Sassari",
+        "Dorgali",
+        "Oristano",
+        "Arzachena",
+        "Sant'Antioco"
       ],
       "center": {
         "lat": 39.2238,
@@ -556,7 +618,14 @@
       "id": "calabria-basilicata-abruzzo-molise",
       "name": "Basilicata, Calábria, Abruzzo e Molise",
       "baseCities": [
-        "Matera"
+        "Matera",
+        "Reggio Calabria",
+        "L'Aquila",
+        "Crotone",
+        "Pescara",
+        "Cosenza",
+        "Maratea",
+        "Isernia"
       ],
       "center": {
         "lat": 40.6664,

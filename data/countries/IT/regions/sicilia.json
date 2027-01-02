@@ -11,8 +11,8 @@
       "localName": "Valle dei Templi",
       "regionId": "sicilia",
       "city": "Agrigento",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Agrigento",
+      "isOutsideBaseCity": false,
       "category": "historic_site",
       "isUnesco": true,
       "lat": 37.289722,
@@ -92,7 +92,8 @@
         "https://it.wikipedia.org/wiki/Valle_dei_Templi"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "villa-romana-del-casale",
@@ -100,7 +101,7 @@
       "localName": "Villa romana del Casale",
       "regionId": "sicilia",
       "city": "Piazza Armerina",
-      "baseCity": "Palermo",
+      "baseCity": "Enna",
       "isOutsideBaseCity": true,
       "category": "museum",
       "isUnesco": true,
@@ -181,7 +182,8 @@
       ],
       "checkedAt": "2027-01-01",
       "verification": "com_fonte",
-      "porqueEntra": "Mosaicos romanos, como a Grande Caça"
+      "porqueEntra": "Mosaicos romanos, como a Grande Caça",
+      "distanceFromBaseKm": 23
     },
     {
       "slug": "catedral-de-monreale",
@@ -190,7 +192,7 @@
       "regionId": "sicilia",
       "city": "Monreale",
       "baseCity": "Palermo",
-      "isOutsideBaseCity": false,
+      "isOutsideBaseCity": true,
       "category": "church",
       "isUnesco": false,
       "lat": 38.082115,
@@ -269,7 +271,8 @@
         "https://en.wikipedia.org/wiki/Monreale_Cathedral"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 7
     },
     {
       "slug": "catedral-de-palermo",
@@ -357,7 +360,8 @@
         "https://en.wikipedia.org/wiki/Palermo_Cathedral"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "catedral-de-cefalu",
@@ -365,8 +369,8 @@
       "localName": "Duomo di Cefalù",
       "regionId": "sicilia",
       "city": "Cefalù",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Cefalù",
+      "isOutsideBaseCity": false,
       "category": "church",
       "isUnesco": false,
       "lat": 38.039931,
@@ -445,7 +449,8 @@
         "https://en.wikipedia.org/wiki/Cefal%C3%B9_Cathedral"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "necropole-rochosa-de-pantalica",
@@ -453,7 +458,7 @@
       "localName": "Pantalica",
       "regionId": "sicilia",
       "city": "Sortino",
-      "baseCity": "Palermo",
+      "baseCity": "Siracusa",
       "isOutsideBaseCity": true,
       "category": "historic_site",
       "isUnesco": false,
@@ -533,7 +538,8 @@
         "https://en.wikipedia.org/wiki/Necropolis_of_Pantalica"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 25
     },
     {
       "slug": "segesta",
@@ -541,7 +547,7 @@
       "localName": "Segesta",
       "regionId": "sicilia",
       "city": "Calatafimi Segesta",
-      "baseCity": "Palermo",
+      "baseCity": "Marsala",
       "isOutsideBaseCity": true,
       "category": "historic_site",
       "isUnesco": false,
@@ -621,7 +627,8 @@
         "https://en.wikipedia.org/wiki/Segesta"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 35
     },
     {
       "slug": "selinunte",
@@ -629,7 +636,7 @@
       "localName": "Selinunte",
       "regionId": "sicilia",
       "city": "Castelvetrano",
-      "baseCity": "Palermo",
+      "baseCity": "Marsala",
       "isOutsideBaseCity": true,
       "category": "historic_site",
       "isUnesco": false,
@@ -709,7 +716,8 @@
         "https://en.wikipedia.org/wiki/Selinunte"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 45
     },
     {
       "slug": "cappella-palatina",
@@ -798,7 +806,8 @@
         "https://it.wikipedia.org/wiki/Cappella_Palatina_(Palermo)"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "chiesa-della-martorana",
@@ -886,7 +895,8 @@
         "https://turismo.comune.palermo.it/palermo-welcome-luogo-dettaglio.php?tp=68&det=16&id=224"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "palazzo-dei-normanni",
@@ -974,7 +984,8 @@
         "https://en.wikipedia.org/wiki/Palazzo_dei_Normanni"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "catedral-de-sant-agata",
@@ -982,7 +993,7 @@
       "localName": "cattedrale di Sant'Agata",
       "regionId": "sicilia",
       "city": "Catânia",
-      "baseCity": "Palermo",
+      "baseCity": "Taormina",
       "isOutsideBaseCity": true,
       "category": "church",
       "isUnesco": false,
@@ -1062,7 +1073,8 @@
         "https://en.wikipedia.org/wiki/Catania_Cathedral"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 43
     },
     {
       "slug": "ortigia",
@@ -1070,8 +1082,8 @@
       "localName": "isola di Ortigia",
       "regionId": "sicilia",
       "city": "Siracusa",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Siracusa",
+      "isOutsideBaseCity": false,
       "category": "neighborhood",
       "isUnesco": false,
       "lat": 37.061,
@@ -1150,7 +1162,8 @@
         "https://pt.wikipedia.org/wiki/Ort%C3%ADgia_(Siracusa)"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "catacumbas-dos-capuchinhos",
@@ -1238,7 +1251,8 @@
         "https://en.wikipedia.org/wiki/Catacombe_dei_Cappuccini"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "castello-ursino",
@@ -1246,7 +1260,7 @@
       "localName": "castello Ursino",
       "regionId": "sicilia",
       "city": "Catânia",
-      "baseCity": "Palermo",
+      "baseCity": "Taormina",
       "isOutsideBaseCity": true,
       "category": "historic_site",
       "isUnesco": false,
@@ -1326,7 +1340,8 @@
         "https://en.wikipedia.org/wiki/Castello_Ursino"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 43
     },
     {
       "slug": "etna",
@@ -1334,7 +1349,7 @@
       "localName": "Etna",
       "regionId": "sicilia",
       "city": "Bronte",
-      "baseCity": "Palermo",
+      "baseCity": "Taormina",
       "isOutsideBaseCity": true,
       "category": "nature",
       "isUnesco": false,
@@ -1414,7 +1429,8 @@
         "https://it.wikipedia.org/wiki/Etna"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 28
     },
     {
       "slug": "la-zisa",
@@ -1502,7 +1518,8 @@
         "https://en.wikipedia.org/wiki/Zisa,_Palermo"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "solunto",
@@ -1590,7 +1607,8 @@
         "https://en.wikipedia.org/wiki/Soluntum"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 15
     },
     {
       "slug": "stromboli",
@@ -1598,8 +1616,8 @@
       "localName": "isola di Stromboli",
       "regionId": "sicilia",
       "city": "Lipari",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Lipari",
+      "isOutsideBaseCity": false,
       "category": "nature",
       "isUnesco": false,
       "lat": 38.793374,
@@ -1679,7 +1697,8 @@
         "https://en.wikipedia.org/wiki/Stromboli"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "catedral-de-noto",
@@ -1687,7 +1706,7 @@
       "localName": "cattedrale di Noto",
       "regionId": "sicilia",
       "city": "Noto",
-      "baseCity": "Palermo",
+      "baseCity": "Siracusa",
       "isOutsideBaseCity": true,
       "category": "church",
       "isUnesco": false,
@@ -1767,7 +1786,8 @@
         "https://en.wikipedia.org/wiki/Noto_Cathedral"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 28
     },
     {
       "slug": "madonias",
@@ -1775,7 +1795,7 @@
       "localName": "Madonie",
       "regionId": "sicilia",
       "city": "Isnello",
-      "baseCity": "Palermo",
+      "baseCity": "Cefalù",
       "isOutsideBaseCity": true,
       "category": "nature",
       "isUnesco": false,
@@ -1855,7 +1875,8 @@
         "https://en.wikipedia.org/wiki/Madonie"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 17
     },
     {
       "slug": "scala-dei-turchi",
@@ -1863,8 +1884,8 @@
       "localName": "Scala dei Turchi",
       "regionId": "sicilia",
       "city": "Agrigento",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Agrigento",
+      "isOutsideBaseCity": false,
       "category": "nature",
       "isUnesco": false,
       "lat": 37.289978,
@@ -1943,7 +1964,8 @@
         "https://it.wikipedia.org/wiki/Scala_dei_Turchi"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "camarina",
@@ -1951,8 +1973,8 @@
       "localName": "Kamarina",
       "regionId": "sicilia",
       "city": "Ragusa",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Ragusa",
+      "isOutsideBaseCity": false,
       "category": "historic_site",
       "isUnesco": false,
       "lat": 36.872065,
@@ -2032,7 +2054,8 @@
         "https://en.wikipedia.org/wiki/Kamarina,_Sicily"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "museu-arqueologico-regional-de-siracusa",
@@ -2040,8 +2063,8 @@
       "localName": "Museo archeologico regionale Paolo Orsi",
       "regionId": "sicilia",
       "city": "Siracusa",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Siracusa",
+      "isOutsideBaseCity": false,
       "category": "museum",
       "isUnesco": false,
       "lat": 37.07581,
@@ -2120,7 +2143,8 @@
         "https://it.wikipedia.org/wiki/Museo_archeologico_regionale_Paolo_Orsi"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "cattedrale-di-san-gerlando",
@@ -2128,8 +2152,8 @@
       "localName": "Cattedrale di San Gerlando",
       "regionId": "sicilia",
       "city": "Agrigento",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Agrigento",
+      "isOutsideBaseCity": false,
       "category": "church",
       "isUnesco": false,
       "lat": 37.314016,
@@ -2209,7 +2233,8 @@
         "https://it.wikipedia.org/wiki/Cattedrale_di_San_Gerlando"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "cattedrale-di-san-giovanni-battista",
@@ -2217,8 +2242,8 @@
       "localName": "cattedrale di San Giovanni Battista",
       "regionId": "sicilia",
       "city": "Ragusa",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Ragusa",
+      "isOutsideBaseCity": false,
       "category": "church",
       "isUnesco": false,
       "lat": 36.925524,
@@ -2298,7 +2323,8 @@
         "https://it.wikipedia.org/wiki/Cattedrale_di_San_Giovanni_Battista_(Ragusa)"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "eraclea-minoa",
@@ -2306,7 +2332,7 @@
       "localName": "Eraclea Minoa",
       "regionId": "sicilia",
       "city": "Cattolica Eraclea",
-      "baseCity": "Palermo",
+      "baseCity": "Agrigento",
       "isOutsideBaseCity": true,
       "category": "historic_site",
       "isUnesco": false,
@@ -2387,7 +2413,8 @@
       ],
       "checkedAt": "2027-01-01",
       "verification": "com_fonte",
-      "porqueEntra": "Ruínas da antiga cidade, que foi de Akragas e depois de Cartago"
+      "porqueEntra": "Ruínas da antiga cidade, que foi de Akragas e depois de Cartago",
+      "distanceFromBaseKm": 29
     },
     {
       "slug": "galleria-regionale-della-sicilia",
@@ -2475,7 +2502,8 @@
         "https://en.wikipedia.org/wiki/Palazzo_Abatellis"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "museu-arqueologico-regional-antonio-salinas",
@@ -2563,7 +2591,8 @@
         "https://en.wikipedia.org/wiki/Antonino_Salinas_Regional_Archaeological_Museum"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "palazzo-chiaramonte",
@@ -2651,7 +2680,8 @@
         "https://en.wikipedia.org/wiki/Palazzo_Chiaramonte"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "fontana-pretoria",
@@ -2739,7 +2769,8 @@
         "https://en.wikipedia.org/wiki/Fontana_Pretoria"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "orecchio-di-dionisio",
@@ -2747,8 +2778,8 @@
       "localName": "Orecchio di Dionisio",
       "regionId": "sicilia",
       "city": "Siracusa",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Siracusa",
+      "isOutsideBaseCity": false,
       "category": "nature",
       "isUnesco": false,
       "lat": 37.07632,
@@ -2827,7 +2858,8 @@
         "https://en.wikipedia.org/wiki/Ear_of_Dionysius"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "ponte-do-almirante",
@@ -2915,7 +2947,8 @@
         "https://en.wikipedia.org/wiki/Ponte_dell%27Ammiraglio"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "templo-de-concordia",
@@ -2923,8 +2956,8 @@
       "localName": "tempio della Concordia",
       "regionId": "sicilia",
       "city": "Agrigento",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Agrigento",
+      "isOutsideBaseCity": false,
       "category": "historic_site",
       "isUnesco": false,
       "lat": 37.289692,
@@ -3003,7 +3036,8 @@
         "https://en.wikipedia.org/wiki/Temple_of_Concordia,_Agrigento"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "castello-di-donnafugata",
@@ -3011,8 +3045,8 @@
       "localName": "castello di Donnafugata",
       "regionId": "sicilia",
       "city": "Ragusa",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Ragusa",
+      "isOutsideBaseCity": false,
       "category": "historic_site",
       "isUnesco": false,
       "lat": 36.8815,
@@ -3091,7 +3125,8 @@
         "https://en.wikipedia.org/wiki/Donnafugata_Castle"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "castello-eurialo",
@@ -3099,8 +3134,8 @@
       "localName": "castello Eurialo",
       "regionId": "sicilia",
       "city": "Siracusa",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Siracusa",
+      "isOutsideBaseCity": false,
       "category": "historic_site",
       "isUnesco": false,
       "lat": 37.0912,
@@ -3179,7 +3214,8 @@
         "https://en.wikipedia.org/wiki/Euryalus_fortress"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "palazzo-biscari",
@@ -3187,7 +3223,7 @@
       "localName": "Palazzo Biscari",
       "regionId": "sicilia",
       "city": "Catânia",
-      "baseCity": "Palermo",
+      "baseCity": "Taormina",
       "isOutsideBaseCity": true,
       "category": "historic_site",
       "isUnesco": false,
@@ -3267,7 +3303,8 @@
         "https://it.wikipedia.org/wiki/Palazzo_Biscari"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 43
     },
     {
       "slug": "quattro-canti",
@@ -3355,7 +3392,8 @@
         "https://it.wikipedia.org/wiki/Quattro_Canti_(Palermo)"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "basilica-cattedrale-del-santissimo-salvatore",
@@ -3363,7 +3401,7 @@
       "localName": "basilica Cattedrale del Santissimo Salvatore",
       "regionId": "sicilia",
       "city": "Mazara del Vallo",
-      "baseCity": "Palermo",
+      "baseCity": "Marsala",
       "isOutsideBaseCity": true,
       "category": "church",
       "isUnesco": false,
@@ -3443,7 +3481,8 @@
         "https://it.wikipedia.org/wiki/Cattedrale_del_Santissimo_Salvatore_(Mazara_del_Vallo)"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 27
     },
     {
       "slug": "duomo-di-messina",
@@ -3451,8 +3490,8 @@
       "localName": "duomo di Messina",
       "regionId": "sicilia",
       "city": "Messina",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Messina",
+      "isOutsideBaseCity": false,
       "category": "church",
       "isUnesco": false,
       "lat": 38.192179,
@@ -3531,7 +3570,8 @@
         "https://en.wikipedia.org/wiki/Messina_Cathedral"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "duomo-di-san-giorgio",
@@ -3539,7 +3579,7 @@
       "localName": "duomo di San Giorgio",
       "regionId": "sicilia",
       "city": "Modica",
-      "baseCity": "Palermo",
+      "baseCity": "Ragusa",
       "isOutsideBaseCity": true,
       "category": "church",
       "isUnesco": false,
@@ -3620,7 +3660,8 @@
         "https://it.wikipedia.org/wiki/Duomo_di_San_Giorgio_(Modica)"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 7
     },
     {
       "slug": "lago-pergusa",
@@ -3628,8 +3669,8 @@
       "localName": "lago Pergusa",
       "regionId": "sicilia",
       "city": "Enna",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Enna",
+      "isOutsideBaseCity": false,
       "category": "nature",
       "isUnesco": false,
       "lat": 37.513889,
@@ -3708,7 +3749,8 @@
         "https://en.wikipedia.org/wiki/Pergusa_Lake"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "teatro-massimo-vincenzo-bellini",
@@ -3716,7 +3758,7 @@
       "localName": "Teatro Massimo Vincenzo Bellini",
       "regionId": "sicilia",
       "city": "Catânia",
-      "baseCity": "Palermo",
+      "baseCity": "Taormina",
       "isOutsideBaseCity": true,
       "category": "historic_site",
       "isUnesco": false,
@@ -3796,7 +3838,8 @@
         "https://en.wikipedia.org/wiki/Teatro_Massimo_Bellini"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 42
     },
     {
       "slug": "teatro-politeama",
@@ -3884,7 +3927,8 @@
         "https://en.wikipedia.org/wiki/Teatro_Politeama,_Palermo"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "akrai",
@@ -3892,7 +3936,7 @@
       "localName": "Akrai",
       "regionId": "sicilia",
       "city": "Palazzolo Acreide",
-      "baseCity": "Palermo",
+      "baseCity": "Ragusa",
       "isOutsideBaseCity": true,
       "category": "historic_site",
       "isUnesco": false,
@@ -3972,7 +4016,8 @@
         "https://en.wikipedia.org/wiki/Akrai"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 21
     },
     {
       "slug": "castello-dei-conti-di-modica",
@@ -4060,7 +4105,8 @@
         "https://en.wikivoyage.org/wiki/Alcamo"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 38
     },
     {
       "slug": "fonte-aretusa",
@@ -4068,8 +4114,8 @@
       "localName": "fonte Aretusa",
       "regionId": "sicilia",
       "city": "Siracusa",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Siracusa",
+      "isOutsideBaseCity": false,
       "category": "monument",
       "isUnesco": false,
       "lat": 37.05727,
@@ -4148,7 +4194,8 @@
         "https://en.wikipedia.org/wiki/Fountain_of_Arethusa"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "morgantina",
@@ -4156,7 +4203,7 @@
       "localName": "Morgantina",
       "regionId": "sicilia",
       "city": "Aidone",
-      "baseCity": "Palermo",
+      "baseCity": "Enna",
       "isOutsideBaseCity": true,
       "category": "historic_site",
       "isUnesco": false,
@@ -4236,7 +4283,8 @@
         "https://en.wikipedia.org/wiki/Morgantina"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 23
     },
     {
       "slug": "museo-etnografico-siciliano-giuseppe-pitre",
@@ -4245,7 +4293,7 @@
       "regionId": "sicilia",
       "city": "VII Circoscrizione",
       "baseCity": "Palermo",
-      "isOutsideBaseCity": false,
+      "isOutsideBaseCity": true,
       "category": "museum",
       "isUnesco": false,
       "lat": 38.166704,
@@ -4324,7 +4372,8 @@
         "https://en.wikipedia.org/wiki/Sicilian_Ethnographic_Museum_Giuseppe_Pitr%C3%A8"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 6
     },
     {
       "slug": "museu-arqueologico-de-aidone",
@@ -4332,7 +4381,7 @@
       "localName": "Museo archeologico di Aidone",
       "regionId": "sicilia",
       "city": "Largo Torres Truppia",
-      "baseCity": "Palermo",
+      "baseCity": "Enna",
       "isOutsideBaseCity": true,
       "category": "museum",
       "isUnesco": false,
@@ -4412,7 +4461,8 @@
         "https://en.wikivoyage.org/wiki/Aidone"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 22
     },
     {
       "slug": "palazzo-bellomo-museum",
@@ -4420,8 +4470,8 @@
       "localName": "Museo di Palazzo Bellomo",
       "regionId": "sicilia",
       "city": "Siracusa",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Siracusa",
+      "isOutsideBaseCity": false,
       "category": "museum",
       "isUnesco": false,
       "lat": 37.05766,
@@ -4500,7 +4550,8 @@
         "https://en.wikipedia.org/wiki/Bellomo_Palace_Regional_Gallery"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "palazzo-della-cuba",
@@ -4588,7 +4639,8 @@
         "https://en.wikipedia.org/wiki/Cuba_Palace"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "parco-archeologico-della-neapolis",
@@ -4596,8 +4648,8 @@
       "localName": "parco archeologico della Neapolis",
       "regionId": "sicilia",
       "city": "Siracusa",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Siracusa",
+      "isOutsideBaseCity": false,
       "category": "historic_site",
       "isUnesco": false,
       "lat": 37.075346,
@@ -4676,7 +4728,8 @@
         "https://it.wikipedia.org/wiki/Parco_archeologico_della_Neapolis"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "teatro-greco-di-siracusa",
@@ -4684,8 +4737,8 @@
       "localName": "Teatro greco di Siracusa",
       "regionId": "sicilia",
       "city": "Siracusa",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Siracusa",
+      "isOutsideBaseCity": false,
       "category": "historic_site",
       "isUnesco": false,
       "lat": 37.07598,
@@ -4764,7 +4817,8 @@
         "https://en.wikipedia.org/wiki/Greek_Theatre_of_Syracuse"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "museo-internazionale-delle-marionette-antonio-pasqualino",
@@ -4852,7 +4906,8 @@
         "https://en.wikipedia.org/wiki/Antonio_Pasqualino_International_Puppet_Museum"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "riserva-naturale-orientata-saline-di-trapani-e-paceco",
@@ -4860,7 +4915,7 @@
       "localName": "Riserva naturale orientata Saline di Trapani e Paceco",
       "regionId": "sicilia",
       "city": "Trapani",
-      "baseCity": "Palermo",
+      "baseCity": "Marsala",
       "isOutsideBaseCity": true,
       "category": "nature",
       "isUnesco": false,
@@ -4940,7 +4995,8 @@
         "https://it.wikipedia.org/wiki/Riserva_naturale_orientata_Saline_di_Trapani_e_Paceco"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 15
     },
     {
       "slug": "villa-palagonia",
@@ -5028,7 +5084,8 @@
         "https://en.wikipedia.org/wiki/Villa_Palagonia"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 14
     },
     {
       "slug": "anfiteatro-romano-di-catania",
@@ -5036,7 +5093,7 @@
       "localName": "Anfiteatro romano di Catania",
       "regionId": "sicilia",
       "city": "Centro storico",
-      "baseCity": "Palermo",
+      "baseCity": "Taormina",
       "isOutsideBaseCity": true,
       "category": "historic_site",
       "isUnesco": false,
@@ -5116,7 +5173,8 @@
         "https://en.wikipedia.org/wiki/Amphitheatre_of_Catania"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 42
     },
     {
       "slug": "castanheiro-dos-cem-cavalos",
@@ -5124,7 +5182,7 @@
       "localName": "castagno dei Cento Cavalli",
       "regionId": "sicilia",
       "city": "Sant'Alfio",
-      "baseCity": "Palermo",
+      "baseCity": "Taormina",
       "isOutsideBaseCity": true,
       "category": "historic_site",
       "isUnesco": false,
@@ -5204,7 +5262,8 @@
         "https://en.wikipedia.org/wiki/Hundred_Horse_Chestnut"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 18
     },
     {
       "slug": "fontana-dell-elefante",
@@ -5212,7 +5271,7 @@
       "localName": "Fontana dell'Elefante",
       "regionId": "sicilia",
       "city": "Catânia",
-      "baseCity": "Palermo",
+      "baseCity": "Taormina",
       "isOutsideBaseCity": true,
       "category": "monument",
       "isUnesco": false,
@@ -5292,7 +5351,8 @@
         "https://en.wikipedia.org/wiki/Elephant_Fountain"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 43
     },
     {
       "slug": "iaitas",
@@ -5380,7 +5440,8 @@
         "https://it.wikipedia.org/wiki/Iaitas"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 22
     },
     {
       "slug": "isola-bella-taormina",
@@ -5388,8 +5449,8 @@
       "localName": "Isola Bella",
       "regionId": "sicilia",
       "city": "Taormina",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Taormina",
+      "isOutsideBaseCity": false,
       "category": "nature",
       "isUnesco": false,
       "lat": 37.850278,
@@ -5470,7 +5531,8 @@
       ],
       "checkedAt": "2027-01-01",
       "verification": "com_fonte",
-      "porqueEntra": "Ilhota que é reserva natural desde 1998"
+      "porqueEntra": "Ilhota que é reserva natural desde 1998",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "jardim-botanico-de-palermo",
@@ -5558,7 +5620,8 @@
         "https://en.wikipedia.org/wiki/Orto_botanico_di_Palermo"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "megara-iblea",
@@ -5566,7 +5629,7 @@
       "localName": "Megara Iblea",
       "regionId": "sicilia",
       "city": "Augusta",
-      "baseCity": "Palermo",
+      "baseCity": "Siracusa",
       "isOutsideBaseCity": true,
       "category": "historic_site",
       "isUnesco": false,
@@ -5646,7 +5709,8 @@
         "https://de.wikivoyage.org/wiki/Augusta_(Sizilien)"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 18
     },
     {
       "slug": "mosteiro-beneditino-de-san-nicolo-l-arena",
@@ -5654,7 +5718,7 @@
       "localName": "monastero di San Nicolò l'Arena",
       "regionId": "sicilia",
       "city": "Centro storico",
-      "baseCity": "Palermo",
+      "baseCity": "Taormina",
       "isOutsideBaseCity": true,
       "category": "church",
       "isUnesco": false,
@@ -5734,7 +5798,8 @@
         "https://en.wikipedia.org/wiki/Monastery_of_San_Nicol%C3%B2_l%27Arena"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 43
     },
     {
       "slug": "palazzina-cinese",
@@ -5743,7 +5808,7 @@
       "regionId": "sicilia",
       "city": "VII Circoscrizione",
       "baseCity": "Palermo",
-      "isOutsideBaseCity": false,
+      "isOutsideBaseCity": true,
       "category": "museum",
       "isUnesco": false,
       "lat": 38.16667,
@@ -5822,7 +5887,8 @@
         "https://turismo.comune.palermo.it/palermo-welcome-luogo-dettaglio.php?tp=68&det=20&id=273"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 6
     },
     {
       "slug": "santuario-della-madonna-delle-lacrime",
@@ -5830,8 +5896,8 @@
       "localName": "santuario della Madonna delle Lacrime",
       "regionId": "sicilia",
       "city": "Siracusa",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Siracusa",
+      "isOutsideBaseCity": false,
       "category": "church",
       "isUnesco": false,
       "lat": 37.074703,
@@ -5910,7 +5976,8 @@
         "https://en.wikipedia.org/wiki/Madonna_delle_Lacrime,_Siracusa"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "torre-di-ligny",
@@ -5918,7 +5985,7 @@
       "localName": "Torre di Ligny",
       "regionId": "sicilia",
       "city": "Trapani",
-      "baseCity": "Palermo",
+      "baseCity": "Marsala",
       "isOutsideBaseCity": true,
       "category": "historic_site",
       "isUnesco": false,
@@ -5998,7 +6065,8 @@
         "https://en.wikipedia.org/wiki/Ligny_Tower"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 18
     },
     {
       "slug": "gole-dell-alcantara",
@@ -6006,7 +6074,7 @@
       "localName": "Gole dell'Alcantara",
       "regionId": "sicilia",
       "city": "Motta Camastra",
-      "baseCity": "Palermo",
+      "baseCity": "Taormina",
       "isOutsideBaseCity": true,
       "category": "nature",
       "isUnesco": false,
@@ -6086,7 +6154,8 @@
         "https://it.wikipedia.org/wiki/Gole_dell%27Alcantara"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 11
     },
     {
       "slug": "museo-mandralisca",
@@ -6094,8 +6163,8 @@
       "localName": "Museo Mandralisca",
       "regionId": "sicilia",
       "city": "Cefalù",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Cefalù",
+      "isOutsideBaseCity": false,
       "category": "museum",
       "isUnesco": false,
       "lat": 38.039697,
@@ -6174,7 +6243,8 @@
         "https://it.wikipedia.org/wiki/Museo_Mandralisca"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "museo-regionale-agostino-pepoli",
@@ -6182,7 +6252,7 @@
       "localName": "Museo regionale Agostino Pepoli",
       "regionId": "sicilia",
       "city": "Trapani",
-      "baseCity": "Palermo",
+      "baseCity": "Marsala",
       "isOutsideBaseCity": true,
       "category": "museum",
       "isUnesco": false,
@@ -6262,7 +6332,8 @@
         "https://en.wikipedia.org/wiki/Museo_regionale_Agostino_Pepoli"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 19
     },
     {
       "slug": "museu-arqueologico-regional-de-centuripe",
@@ -6270,7 +6341,7 @@
       "localName": "Museo archeologico regionale di Centuripe",
       "regionId": "sicilia",
       "city": "Centuripe",
-      "baseCity": "Palermo",
+      "baseCity": "Enna",
       "isOutsideBaseCity": true,
       "category": "museum",
       "isUnesco": false,
@@ -6350,7 +6421,8 @@
         "https://en.wikivoyage.org/wiki/Centuripe"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 41
     },
     {
       "slug": "museu-regional-de-messina",
@@ -6358,8 +6430,8 @@
       "localName": "Museo regionale di Messina",
       "regionId": "sicilia",
       "city": "Messina",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Messina",
+      "isOutsideBaseCity": false,
       "category": "museum",
       "isUnesco": false,
       "lat": 38.2166,
@@ -6438,7 +6510,8 @@
         "https://it.wikipedia.org/wiki/Museo_regionale_di_Messina"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "teatro-romano-di-catania",
@@ -6446,7 +6519,7 @@
       "localName": "Teatro romano di Catania",
       "regionId": "sicilia",
       "city": "Catânia",
-      "baseCity": "Palermo",
+      "baseCity": "Taormina",
       "isOutsideBaseCity": true,
       "category": "historic_site",
       "isUnesco": false,
@@ -6526,7 +6599,8 @@
         "https://en.wikipedia.org/wiki/Roman_Theatre_of_Catania"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 43
     },
     {
       "slug": "torre-cabrera",
@@ -6534,7 +6608,7 @@
       "localName": "Torre Cabrera",
       "regionId": "sicilia",
       "city": "Pozzallo",
-      "baseCity": "Palermo",
+      "baseCity": "Ragusa",
       "isOutsideBaseCity": true,
       "category": "monument",
       "isUnesco": false,
@@ -6614,7 +6688,8 @@
         "https://en.wikipedia.org/wiki/Torre_Cabrera_(Pozzallo)"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 24
     },
     {
       "slug": "basilica-santuario-di-maria-santissima-annunziata",
@@ -6622,7 +6697,7 @@
       "localName": "basilica-santuario di Maria Santissima Annunziata",
       "regionId": "sicilia",
       "city": "Trapani",
-      "baseCity": "Palermo",
+      "baseCity": "Marsala",
       "isOutsideBaseCity": true,
       "category": "church",
       "isUnesco": false,
@@ -6702,7 +6777,8 @@
         "https://en.wikipedia.org/wiki/Madonna_of_Trapani"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 19
     },
     {
       "slug": "castello-di-milazzo",
@@ -6710,7 +6786,7 @@
       "localName": "castello di Milazzo",
       "regionId": "sicilia",
       "city": "Milazzo",
-      "baseCity": "Palermo",
+      "baseCity": "Messina",
       "isOutsideBaseCity": true,
       "category": "historic_site",
       "isUnesco": false,
@@ -6790,7 +6866,8 @@
         "https://en.wikipedia.org/wiki/Castello_di_Milazzo"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 28
     },
     {
       "slug": "catedral-de-san-giorgio",
@@ -6798,8 +6875,8 @@
       "localName": "duomo di San Giorgio",
       "regionId": "sicilia",
       "city": "Ragusa",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Ragusa",
+      "isOutsideBaseCity": false,
       "category": "church",
       "isUnesco": false,
       "lat": 36.9264,
@@ -6878,7 +6955,8 @@
         "https://en.wikipedia.org/wiki/Duomo_of_San_Giorgio,_Ragusa"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "chiesa-di-san-giovanni-degli-eremiti",
@@ -6966,7 +7044,8 @@
         "https://en.wikipedia.org/wiki/San_Giovanni_degli_Eremiti"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "duomo-di-enna",
@@ -6974,8 +7053,8 @@
       "localName": "duomo di Enna",
       "regionId": "sicilia",
       "city": "Enna",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Enna",
+      "isOutsideBaseCity": false,
       "category": "church",
       "isUnesco": false,
       "lat": 37.56712,
@@ -7054,7 +7133,8 @@
         "https://it.wikipedia.org/wiki/Duomo_di_Enna"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "igreja-de-sao-cataldo",
@@ -7142,7 +7222,8 @@
         "https://en.wikipedia.org/wiki/Church_of_San_Cataldo"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "museo-archeologico-regionale-eoliano-luigi-bernabo-brea",
@@ -7150,8 +7231,8 @@
       "localName": "Museo archeologico regionale eoliano \"Luigi Bernabò Brea\"",
       "regionId": "sicilia",
       "city": "Lipari",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Lipari",
+      "isOutsideBaseCity": false,
       "category": "museum",
       "isUnesco": false,
       "lat": 38.467222,
@@ -7230,7 +7311,8 @@
         "https://it.wikipedia.org/wiki/Museo_archeologico_regionale_eoliano"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "oratorio-del-rosario-di-san-domenico",
@@ -7318,7 +7400,8 @@
         "https://turismo.comune.palermo.it/palermo-welcome-luogo-dettaglio.php?tp=68&det=16&id=65"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "parco-della-favorita",
@@ -7327,7 +7410,7 @@
       "regionId": "sicilia",
       "city": "VI Circoscrizione",
       "baseCity": "Palermo",
-      "isOutsideBaseCity": false,
+      "isOutsideBaseCity": true,
       "category": "park",
       "isUnesco": false,
       "lat": 38.162222,
@@ -7406,7 +7489,8 @@
         "https://it.wikipedia.org/wiki/Parco_della_Favorita"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 6
     },
     {
       "slug": "reserva-natural-do-zingaro",
@@ -7414,7 +7498,7 @@
       "localName": "Riserva naturale orientata dello Zingaro",
       "regionId": "sicilia",
       "city": "San Vito Lo Capo",
-      "baseCity": "Palermo",
+      "baseCity": "Marsala",
       "isOutsideBaseCity": true,
       "category": "nature",
       "isUnesco": false,
@@ -7494,7 +7578,8 @@
         "https://en.wikipedia.org/wiki/Riserva_naturale_dello_Zingaro"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 40
     },
     {
       "slug": "duomo-di-siracusa",
@@ -7502,8 +7587,8 @@
       "localName": "duomo di Siracusa",
       "regionId": "sicilia",
       "city": "Siracusa",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Siracusa",
+      "isOutsideBaseCity": false,
       "category": "church",
       "isUnesco": false,
       "lat": 37.05958,
@@ -7582,7 +7667,8 @@
         "https://en.wikipedia.org/wiki/Cathedral_of_Syracuse"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "pizzo-carbonara",
@@ -7590,7 +7676,7 @@
       "localName": "Pizzo Carbonara",
       "regionId": "sicilia",
       "city": "Petralia Sottana",
-      "baseCity": "Palermo",
+      "baseCity": "Cefalù",
       "isOutsideBaseCity": true,
       "category": "nature",
       "isUnesco": false,
@@ -7670,7 +7756,8 @@
         "https://en.wikipedia.org/wiki/Pizzo_Carbonara"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 16
     },
     {
       "slug": "castello-maniace",
@@ -7678,8 +7765,8 @@
       "localName": "castello Maniace",
       "regionId": "sicilia",
       "city": "Siracusa",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Siracusa",
+      "isOutsideBaseCity": false,
       "category": "museum",
       "isUnesco": false,
       "lat": 37.05344,
@@ -7758,7 +7845,8 @@
         "https://it.wikipedia.org/wiki/Castello_Maniace"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "ilha-de-salina",
@@ -7766,7 +7854,7 @@
       "localName": "isola di Salina",
       "regionId": "sicilia",
       "city": "Leni",
-      "baseCity": "Palermo",
+      "baseCity": "Lipari",
       "isOutsideBaseCity": true,
       "category": "nature",
       "isUnesco": false,
@@ -7847,7 +7935,8 @@
       ],
       "checkedAt": "2027-01-01",
       "verification": "com_fonte",
-      "porqueEntra": "Seis vulcões, entre eles o Monte Fossa delle Felci"
+      "porqueEntra": "Seis vulcões, entre eles o Monte Fossa delle Felci",
+      "distanceFromBaseKm": 15
     },
     {
       "slug": "motia",
@@ -7855,8 +7944,8 @@
       "localName": "Mozia",
       "regionId": "sicilia",
       "city": "Marsala",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Marsala",
+      "isOutsideBaseCity": false,
       "category": "historic_site",
       "isUnesco": false,
       "lat": 37.8682,
@@ -7935,7 +8024,8 @@
         "https://it.wikipedia.org/wiki/Mozia"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "museo-archeologico-baglio-anselmi",
@@ -7943,8 +8033,8 @@
       "localName": "Museo archeologico Baglio Anselmi",
       "regionId": "sicilia",
       "city": "Marsala",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Marsala",
+      "isOutsideBaseCity": false,
       "category": "museum",
       "isUnesco": false,
       "lat": 37.8009,
@@ -8023,7 +8113,8 @@
         "https://it.wikipedia.org/wiki/Museo_archeologico_Baglio_Anselmi"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "palazzo-corvaja",
@@ -8031,8 +8122,8 @@
       "localName": "Palazzo Corvaja",
       "regionId": "sicilia",
       "city": "Taormina",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Taormina",
+      "isOutsideBaseCity": false,
       "category": "historic_site",
       "isUnesco": false,
       "lat": 37.853907,
@@ -8111,7 +8202,8 @@
         "https://en.wikipedia.org/wiki/Palazzo_Corvaja"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "castello-di-sperlinga",
@@ -8119,7 +8211,7 @@
       "localName": "Castello di Sperlinga",
       "regionId": "sicilia",
       "city": "Sperlinga",
-      "baseCity": "Palermo",
+      "baseCity": "Enna",
       "isOutsideBaseCity": true,
       "category": "museum",
       "isUnesco": false,
@@ -8199,7 +8291,8 @@
         "https://it.wikipedia.org/wiki/Castello_di_Sperlinga"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 23
     },
     {
       "slug": "castello-di-venere",
@@ -8207,7 +8300,7 @@
       "localName": "Castello di Venere",
       "regionId": "sicilia",
       "city": "Erice",
-      "baseCity": "Palermo",
+      "baseCity": "Marsala",
       "isOutsideBaseCity": true,
       "category": "historic_site",
       "isUnesco": false,
@@ -8287,7 +8380,8 @@
         "https://it.wikipedia.org/wiki/Castello_di_Venere"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 23
     },
     {
       "slug": "isola-di-favignana",
@@ -8295,7 +8389,7 @@
       "localName": "Isola di Favignana",
       "regionId": "sicilia",
       "city": "Favignana",
-      "baseCity": "Palermo",
+      "baseCity": "Marsala",
       "isOutsideBaseCity": true,
       "category": "nature",
       "isUnesco": false,
@@ -8376,7 +8470,8 @@
       ],
       "checkedAt": "2027-01-01",
       "verification": "com_fonte",
-      "porqueEntra": "Rocha branca de calcarenita, usada por séculos na construção"
+      "porqueEntra": "Rocha branca de calcarenita, usada por séculos na construção",
+      "distanceFromBaseKm": 13
     },
     {
       "slug": "museo-archeologico-ibleo",
@@ -8384,8 +8479,8 @@
       "localName": "Museo archeologico ibleo",
       "regionId": "sicilia",
       "city": "Ragusa",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Ragusa",
+      "isOutsideBaseCity": false,
       "category": "museum",
       "isUnesco": false,
       "lat": 36.923972,
@@ -8464,7 +8559,8 @@
         "https://it.wikipedia.org/wiki/Museo_archeologico_ibleo"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "oratorio-de-sao-lourenco",
@@ -8552,7 +8648,8 @@
         "https://en.wikipedia.org/wiki/Oratory_of_San_Lorenzo"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "teatro-antigo-de-taormina",
@@ -8560,8 +8657,8 @@
       "localName": "Teatro antico di Taormina",
       "regionId": "sicilia",
       "city": "Taormina",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Taormina",
+      "isOutsideBaseCity": false,
       "category": "historic_site",
       "isUnesco": false,
       "lat": 37.852352,
@@ -8640,7 +8737,8 @@
         "https://en.wikipedia.org/wiki/Ancient_theatre_of_Taormina"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "villino-florio",
@@ -8728,7 +8826,8 @@
         "https://it.wikipedia.org/wiki/Villino_Florio"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "argimusco",
@@ -8736,7 +8835,7 @@
       "localName": "Argimusco",
       "regionId": "sicilia",
       "city": "Montalbano Elicona",
-      "baseCity": "Palermo",
+      "baseCity": "Taormina",
       "isOutsideBaseCity": true,
       "category": "historic_site",
       "isUnesco": false,
@@ -8816,7 +8915,8 @@
         "https://en.wikipedia.org/wiki/Argimusco"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 26
     },
     {
       "slug": "museo-regionale-della-ceramica-di-caltagirone",
@@ -8824,7 +8924,7 @@
       "localName": "Museo regionale della ceramica di Caltagirone",
       "regionId": "sicilia",
       "city": "Caltagirone",
-      "baseCity": "Palermo",
+      "baseCity": "Ragusa",
       "isOutsideBaseCity": true,
       "category": "museum",
       "isUnesco": false,
@@ -8904,7 +9004,8 @@
         "https://it.wikivoyage.org/wiki/Caltagirone"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 39
     },
     {
       "slug": "real-casina-di-caccia-di-ficuzza",
@@ -8992,7 +9093,8 @@
         "https://it.wikipedia.org/wiki/Real_Casina_di_Caccia_di_Ficuzza"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 26
     },
     {
       "slug": "riserva-naturale-orientata-oasi-faunistica-di-vendicari",
@@ -9000,7 +9102,7 @@
       "localName": "Riserva naturale orientata Oasi Faunistica di Vendicari",
       "regionId": "sicilia",
       "city": "Noto",
-      "baseCity": "Palermo",
+      "baseCity": "Siracusa",
       "isOutsideBaseCity": true,
       "category": "nature",
       "isUnesco": false,
@@ -9080,7 +9182,8 @@
         "https://en.wikipedia.org/wiki/Riserva_naturale_orientata_Oasi_Faunistica_di_Vendicari"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 35
     },
     {
       "slug": "teatro-massimo-vittorio-emanuele",
@@ -9168,7 +9271,8 @@
         "https://it.wikipedia.org/wiki/Teatro_Massimo_Vittorio_Emanuele"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "marettimo",
@@ -9176,7 +9280,7 @@
       "localName": "Isola di Marettimo",
       "regionId": "sicilia",
       "city": "Favignana",
-      "baseCity": "Palermo",
+      "baseCity": "Marsala",
       "isOutsideBaseCity": true,
       "category": "nature",
       "isUnesco": false,
@@ -9256,7 +9360,8 @@
         "https://it.wikipedia.org/wiki/Isola_di_Marettimo"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 37
     },
     {
       "slug": "museo-diocesano-di-palermo",
@@ -9344,7 +9449,8 @@
         "https://it.wikipedia.org/wiki/Museo_diocesano_(Palermo)"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "orto-botanico-di-catania",
@@ -9352,7 +9458,7 @@
       "localName": "Orto botanico di Catania",
       "regionId": "sicilia",
       "city": "Borgo-Sanzio",
-      "baseCity": "Palermo",
+      "baseCity": "Taormina",
       "isOutsideBaseCity": true,
       "category": "park",
       "isUnesco": false,
@@ -9433,7 +9539,8 @@
         "https://en.wikipedia.org/wiki/Orto_Botanico_dell%27Universit%C3%A0_di_Catania"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 42
     },
     {
       "slug": "rocca-di-cefalu",
@@ -9441,8 +9548,8 @@
       "localName": "Rocca di Cefalù",
       "regionId": "sicilia",
       "city": "Cefalù",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Cefalù",
+      "isOutsideBaseCity": false,
       "category": "nature",
       "isUnesco": false,
       "lat": 38.0395,
@@ -9521,7 +9628,8 @@
         "https://it.wikipedia.org/wiki/Rocca_di_Cefal%C3%B9"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "santuario-di-gibilmanna",
@@ -9529,8 +9637,8 @@
       "localName": "santuario di Gibilmanna",
       "regionId": "sicilia",
       "city": "Cefalù",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Cefalù",
+      "isOutsideBaseCity": false,
       "category": "church",
       "isUnesco": false,
       "lat": 37.987065,
@@ -9609,7 +9717,8 @@
         "https://en.wikipedia.org/wiki/Sanctuary_of_Gibilmanna"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "giardino-della-kolymbetra",
@@ -9617,8 +9726,8 @@
       "localName": "giardino della Kolymbetra",
       "regionId": "sicilia",
       "city": "Agrigento",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Agrigento",
+      "isOutsideBaseCity": false,
       "category": "park",
       "isUnesco": false,
       "lat": 37.29198,
@@ -9697,7 +9806,8 @@
         "https://it.wikipedia.org/wiki/Giardino_della_Kolymbethra"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "museo-archeologico-regionale-di-gela",
@@ -9705,7 +9815,7 @@
       "localName": "Museo Archeologico Regionale di Gela",
       "regionId": "sicilia",
       "city": "Gela",
-      "baseCity": "Palermo",
+      "baseCity": "Ragusa",
       "isOutsideBaseCity": true,
       "category": "museum",
       "isUnesco": false,
@@ -9785,7 +9895,8 @@
         "https://it.wikipedia.org/wiki/Museo_archeologico_regionale_di_Gela"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 45
     },
     {
       "slug": "museo-aretuseo-dei-pupi",
@@ -9793,8 +9904,8 @@
       "localName": "Museo aretuseo dei pupi",
       "regionId": "sicilia",
       "city": "Siracusa",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Siracusa",
+      "isOutsideBaseCity": false,
       "category": "museum",
       "isUnesco": false,
       "lat": 37.05915,
@@ -9873,7 +9984,8 @@
         "https://it.wikipedia.org/wiki/Museo_aretuseo_dei_pupi"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "museo-civico-di-marsala",
@@ -9881,8 +9993,8 @@
       "localName": "Museo civico di Marsala",
       "regionId": "sicilia",
       "city": "Marsala",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Marsala",
+      "isOutsideBaseCity": false,
       "category": "museum",
       "isUnesco": false,
       "lat": 37.799881,
@@ -9961,7 +10073,8 @@
         "https://it.wikipedia.org/wiki/Museo_civico_di_Marsala"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "museo-del-satiro-danzante",
@@ -9969,7 +10082,7 @@
       "localName": "Museo del Satiro danzante",
       "regionId": "sicilia",
       "city": "Mazara del Vallo",
-      "baseCity": "Palermo",
+      "baseCity": "Marsala",
       "isOutsideBaseCity": true,
       "category": "museum",
       "isUnesco": false,
@@ -10050,7 +10163,8 @@
         "https://it.wikivoyage.org/wiki/Mazara_del_Vallo"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 26
     },
     {
       "slug": "museo-diocesano-di-agrigento",
@@ -10058,8 +10172,8 @@
       "localName": "Museo diocesano di Agrigento",
       "regionId": "sicilia",
       "city": "Agrigento",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Agrigento",
+      "isOutsideBaseCity": false,
       "category": "museum",
       "isUnesco": false,
       "lat": 37.313602,
@@ -10138,7 +10252,8 @@
         "https://it.wikipedia.org/wiki/Museo_diocesano_(Agrigento)"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "oratorio-del-rosario-di-santa-cita",
@@ -10226,7 +10341,8 @@
         "https://en.wikipedia.org/wiki/Oratorio_del_Rosario_di_Santa_Cita,_Palermo"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "riserva-naturale-integrale-macalube-di-aragona",
@@ -10234,8 +10350,8 @@
       "localName": "riserva naturale integrale Macalube di Aragona",
       "regionId": "sicilia",
       "city": "Agrigento",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Agrigento",
+      "isOutsideBaseCity": false,
       "category": "nature",
       "isUnesco": false,
       "lat": 37.3757,
@@ -10314,7 +10430,8 @@
         "https://it.wikipedia.org/wiki/Riserva_naturale_integrale_Macalube_di_Aragona"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "riserva-naturale-orientata-capo-gallo",
@@ -10323,7 +10440,7 @@
       "regionId": "sicilia",
       "city": "VII Circoscrizione",
       "baseCity": "Palermo",
-      "isOutsideBaseCity": false,
+      "isOutsideBaseCity": true,
       "category": "nature",
       "isUnesco": false,
       "lat": 38.2105,
@@ -10402,7 +10519,8 @@
         "https://it.wikipedia.org/wiki/Riserva_naturale_orientata_Capo_Gallo"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 12
     },
     {
       "slug": "tindari",
@@ -10410,7 +10528,7 @@
       "localName": "Tindari",
       "regionId": "sicilia",
       "city": "Patti",
-      "baseCity": "Palermo",
+      "baseCity": "Lipari",
       "isOutsideBaseCity": true,
       "category": "historic_site",
       "isUnesco": false,
@@ -10491,7 +10609,8 @@
       ],
       "checkedAt": "2027-01-01",
       "verification": "com_fonte",
-      "porqueEntra": "Trechos das muralhas antigas no alto da colina"
+      "porqueEntra": "Trechos das muralhas antigas no alto da colina",
+      "distanceFromBaseKm": 36
     },
     {
       "slug": "tonnara-di-scopello",
@@ -10579,7 +10698,8 @@
         "https://it.wikipedia.org/wiki/Tonnara_di_Scopello"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 47
     },
     {
       "slug": "latomia-dei-cappuccini",
@@ -10587,8 +10707,8 @@
       "localName": "latomia dei Cappuccini",
       "regionId": "sicilia",
       "city": "Siracusa",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Siracusa",
+      "isOutsideBaseCity": false,
       "category": "historic_site",
       "isUnesco": false,
       "lat": 37.07895,
@@ -10667,7 +10787,8 @@
         "https://it.wikipedia.org/wiki/Latomia_dei_Cappuccini"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "museo-guttuso",
@@ -10676,7 +10797,7 @@
       "regionId": "sicilia",
       "city": "Palermo",
       "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "isOutsideBaseCity": false,
       "category": "museum",
       "isUnesco": false,
       "lat": 38.089899,
@@ -10755,7 +10876,8 @@
         "https://it.wikipedia.org/wiki/Museo_Guttuso"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "vulcano",
@@ -10763,8 +10885,8 @@
       "localName": "isola di Vulcano",
       "regionId": "sicilia",
       "city": "Lipari",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Lipari",
+      "isOutsideBaseCity": false,
       "category": "nature",
       "isUnesco": false,
       "lat": 38.4042,
@@ -10843,7 +10965,8 @@
         "https://en.wikipedia.org/wiki/Vulcano"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "museo-d-arte-contemporanea-di-gibellina",
@@ -10851,7 +10974,7 @@
       "localName": "Museo d'arte contemporanea di Gibellina",
       "regionId": "sicilia",
       "city": "Gibellina",
-      "baseCity": "Palermo",
+      "baseCity": "Marsala",
       "isOutsideBaseCity": true,
       "category": "museum",
       "isUnesco": false,
@@ -10931,7 +11054,8 @@
         "https://it.wikipedia.org/wiki/Museo_d%27arte_contemporanea_di_Gibellina"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 38
     },
     {
       "slug": "oratorio-di-san-mercurio",
@@ -11019,7 +11143,8 @@
         "https://en.wikipedia.org/wiki/Oratorio_di_San_Mercurio,_Palermo"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "monte-cofano",
@@ -11027,7 +11152,7 @@
       "localName": "Monte Cofano",
       "regionId": "sicilia",
       "city": "Custonaci",
-      "baseCity": "Palermo",
+      "baseCity": "Marsala",
       "isOutsideBaseCity": true,
       "category": "nature",
       "isUnesco": false,
@@ -11107,7 +11232,8 @@
         "https://it.wikipedia.org/wiki/Monte_Cofano"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 33
     },
     {
       "slug": "santuario-nuovo-di-tindari",
@@ -11115,7 +11241,7 @@
       "localName": "santuario nuovo di Tindari",
       "regionId": "sicilia",
       "city": "Patti",
-      "baseCity": "Palermo",
+      "baseCity": "Lipari",
       "isOutsideBaseCity": true,
       "category": "church",
       "isUnesco": false,
@@ -11195,7 +11321,8 @@
         "https://it.wikipedia.org/wiki/Santuario_di_Tindari"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 37
     },
     {
       "slug": "museu-diocesano-de-monreale",
@@ -11204,7 +11331,7 @@
       "regionId": "sicilia",
       "city": "Monreale",
       "baseCity": "Palermo",
-      "isOutsideBaseCity": false,
+      "isOutsideBaseCity": true,
       "category": "museum",
       "isUnesco": false,
       "lat": 38.082129,
@@ -11283,7 +11410,8 @@
         "https://it.wikipedia.org/wiki/Museo_diocesano_(Monreale)"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 7
     },
     {
       "slug": "valle-del-bove",
@@ -11291,7 +11419,7 @@
       "localName": "Valle del Bove",
       "regionId": "sicilia",
       "city": "Zafferana Etnea",
-      "baseCity": "Palermo",
+      "baseCity": "Taormina",
       "isOutsideBaseCity": true,
       "category": "nature",
       "isUnesco": false,
@@ -11371,7 +11499,8 @@
         "https://it.wikipedia.org/wiki/Valle_del_Bove"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 25
     },
     {
       "slug": "riserva-naturale-integrale-isola-lachea-e-faraglioni-dei-cic",
@@ -11379,7 +11508,7 @@
       "localName": "Riserva naturale integrale Isola Lachea e faraglioni dei Ciclopi",
       "regionId": "sicilia",
       "city": "Aci Castello",
-      "baseCity": "Palermo",
+      "baseCity": "Taormina",
       "isOutsideBaseCity": true,
       "category": "nature",
       "isUnesco": false,
@@ -11460,7 +11589,8 @@
       ],
       "checkedAt": "2027-01-01",
       "verification": "com_fonte",
-      "porqueEntra": "Rochas e argilas antigas que subiram do mar"
+      "porqueEntra": "Rochas e argilas antigas que subiram do mar",
+      "distanceFromBaseKm": 34
     },
     {
       "slug": "museo-archeologico-regionale-pietro-griffo",
@@ -11468,8 +11598,8 @@
       "localName": "Museo archeologico regionale Pietro Griffo",
       "regionId": "sicilia",
       "city": "Agrigento",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Agrigento",
+      "isOutsideBaseCity": false,
       "category": "museum",
       "isUnesco": false,
       "lat": 37.29696,
@@ -11548,7 +11678,8 @@
         "https://en.wikivoyage.org/wiki/Valley_of_the_Temples"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "museu-arqueologico-regional-de-enna",
@@ -11556,8 +11687,8 @@
       "localName": "Museo archeologico regionale di Enna",
       "regionId": "sicilia",
       "city": "Enna",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Enna",
+      "isOutsideBaseCity": false,
       "category": "museum",
       "isUnesco": false,
       "lat": 37.566553,
@@ -11636,7 +11767,8 @@
         "https://pt.wikipedia.org/wiki/Museu_Arqueol%C3%B3gico_Regional_de_Enna"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "cave-di-cusa",
@@ -11644,7 +11776,7 @@
       "localName": "Cave di Cusa",
       "regionId": "sicilia",
       "city": "Campobello di Mazara",
-      "baseCity": "Palermo",
+      "baseCity": "Marsala",
       "isOutsideBaseCity": true,
       "category": "historic_site",
       "isUnesco": false,
@@ -11724,7 +11856,8 @@
         "https://en.wikipedia.org/wiki/Cave_di_Cusa"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 36
     },
     {
       "slug": "himera",
@@ -11732,7 +11865,7 @@
       "localName": "Imera",
       "regionId": "sicilia",
       "city": "Termini Imerese",
-      "baseCity": "Palermo",
+      "baseCity": "Cefalù",
       "isOutsideBaseCity": true,
       "category": "historic_site",
       "isUnesco": false,
@@ -11812,7 +11945,8 @@
         "https://it.wikipedia.org/wiki/Imera_(citt%C3%A0_antica)"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 19
     },
     {
       "slug": "monte-pellegrino",
@@ -11821,7 +11955,7 @@
       "regionId": "sicilia",
       "city": "VIII Circoscrizione",
       "baseCity": "Palermo",
-      "isOutsideBaseCity": false,
+      "isOutsideBaseCity": true,
       "category": "nature",
       "isUnesco": false,
       "lat": 38.17,
@@ -11900,7 +12034,8 @@
         "https://en.wikipedia.org/wiki/Mount_Pellegrino"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 6
     },
     {
       "slug": "villa-romana-del-tellaro",
@@ -11908,7 +12043,7 @@
       "localName": "Villa del Tellaro",
       "regionId": "sicilia",
       "city": "Noto",
-      "baseCity": "Palermo",
+      "baseCity": "Siracusa",
       "isOutsideBaseCity": true,
       "category": "museum",
       "isUnesco": false,
@@ -11989,7 +12124,8 @@
       ],
       "checkedAt": "2027-01-01",
       "verification": "com_fonte",
-      "porqueEntra": "Mosaicos romanos, como a caça com banquete ao ar livre"
+      "porqueEntra": "Mosaicos romanos, como a caça com banquete ao ar livre",
+      "distanceFromBaseKm": 32
     },
     {
       "slug": "casa-cuseni",
@@ -11997,8 +12133,8 @@
       "localName": "Casa Cuseni",
       "regionId": "sicilia",
       "city": "Taormina",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Taormina",
+      "isOutsideBaseCity": false,
       "category": "museum",
       "isUnesco": false,
       "lat": 37.852736,
@@ -12077,7 +12213,8 @@
         "https://it.wikipedia.org/wiki/Casa_Cuseni"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "castello-di-maredolce",
@@ -12165,7 +12302,8 @@
         "https://en.wikipedia.org/wiki/Castello_di_Maredolce"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "faraglioni-di-scopello",
@@ -12173,7 +12311,7 @@
       "localName": "Faraglioni di Scopello",
       "regionId": "sicilia",
       "city": "Scopello",
-      "baseCity": "Palermo",
+      "baseCity": "Marsala",
       "isOutsideBaseCity": true,
       "category": "nature",
       "isUnesco": false,
@@ -12253,7 +12391,8 @@
         "https://it.wikipedia.org/wiki/Faraglioni_di_Scopello"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 40
     },
     {
       "slug": "fonte-ciane",
@@ -12261,8 +12400,8 @@
       "localName": "Fonte Ciane",
       "regionId": "sicilia",
       "city": "Siracusa",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Siracusa",
+      "isOutsideBaseCity": false,
       "category": "historic_site",
       "isUnesco": false,
       "lat": 37.041981,
@@ -12341,7 +12480,8 @@
         "https://it.wikipedia.org/wiki/Fonte_Ciane"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "orestiadi-di-gibellina",
@@ -12349,7 +12489,7 @@
       "localName": "Orestiadi di Gibellina",
       "regionId": "sicilia",
       "city": "Gibellina",
-      "baseCity": "Palermo",
+      "baseCity": "Marsala",
       "isOutsideBaseCity": true,
       "category": "museum",
       "isUnesco": false,
@@ -12429,7 +12569,8 @@
         "https://it.wikipedia.org/wiki/Orestiadi_di_Gibellina"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 39
     },
     {
       "slug": "stanze-al-genio",
@@ -12517,7 +12658,8 @@
         "https://it.wikipedia.org/wiki/Stanze_al_Genio"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "ex-stabilimento-florio-delle-tonnare-di-favignana-e-formica",
@@ -12525,7 +12667,7 @@
       "localName": "Ex Stabilimento Florio delle Tonnare di Favignana e Formica",
       "regionId": "sicilia",
       "city": "Favignana",
-      "baseCity": "Palermo",
+      "baseCity": "Marsala",
       "isOutsideBaseCity": true,
       "category": "museum",
       "isUnesco": false,
@@ -12605,7 +12747,8 @@
         "https://www.visitsicily.info/en/attrazione/ex-stabilimento-tonnara-florio-di-favignana-e-formica/"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 13
     },
     {
       "slug": "noto-antica",
@@ -12613,7 +12756,7 @@
       "localName": "Noto antica",
       "regionId": "sicilia",
       "city": "Noto",
-      "baseCity": "Palermo",
+      "baseCity": "Siracusa",
       "isOutsideBaseCity": true,
       "category": "historic_site",
       "isUnesco": false,
@@ -12694,7 +12837,8 @@
       ],
       "checkedAt": "2027-01-01",
       "verification": "com_fonte",
-      "porqueEntra": "Ruínas da cidade destruída pelo terremoto de 1693"
+      "porqueEntra": "Ruínas da cidade destruída pelo terremoto de 1693",
+      "distanceFromBaseKm": 27
     },
     {
       "slug": "cascata-del-catafurco",
@@ -12702,7 +12846,7 @@
       "localName": "Cascata del Catafurco",
       "regionId": "sicilia",
       "city": "Galati Mamertino",
-      "baseCity": "Palermo",
+      "baseCity": "Taormina",
       "isOutsideBaseCity": true,
       "category": "nature",
       "isUnesco": false,
@@ -12782,7 +12926,8 @@
         "https://it.wikivoyage.org/wiki/Galati_Mamertino"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 45
     },
     {
       "slug": "parco-dei-nebrodi-4",
@@ -12790,7 +12935,7 @@
       "localName": "Parco Dei Nebrodi",
       "regionId": "sicilia",
       "city": "Galati Mamertino",
-      "baseCity": "Palermo",
+      "baseCity": "Taormina",
       "isOutsideBaseCity": true,
       "category": "park",
       "isUnesco": false,
@@ -12870,7 +13015,8 @@
         "https://it.wikivoyage.org/wiki/Parco_dei_Nebrodi"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 48
     },
     {
       "slug": "milazzo",
@@ -12878,7 +13024,7 @@
       "localName": "Milazzo",
       "regionId": "sicilia",
       "city": "Milazzo",
-      "baseCity": "Palermo",
+      "baseCity": "Messina",
       "isOutsideBaseCity": true,
       "category": "historic_site",
       "isUnesco": false,
@@ -12959,7 +13105,8 @@
         "https://en.wikivoyage.org/wiki/Messina_(province)"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 28
     },
     {
       "slug": "agrigento",
@@ -12967,8 +13114,8 @@
       "localName": "Agrigento",
       "regionId": "sicilia",
       "city": "Agrigento",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Agrigento",
+      "isOutsideBaseCity": false,
       "category": "historic_site",
       "isUnesco": false,
       "lat": 37.3111,
@@ -13047,7 +13194,8 @@
         "https://en.wikipedia.org/wiki/Agrigento"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "taormina",
@@ -13055,8 +13203,8 @@
       "localName": "Taormina",
       "regionId": "sicilia",
       "city": "Taormina",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Taormina",
+      "isOutsideBaseCity": false,
       "category": "village",
       "isUnesco": false,
       "lat": 37.85206,
@@ -13140,7 +13288,8 @@
         "tipo": "povoado",
         "rua": "Ruas em terraços com vistas amplas e palácios medievais",
         "fama": "3 guias do Wikivoyage"
-      }
+      },
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "noto",
@@ -13148,7 +13297,7 @@
       "localName": "Noto",
       "regionId": "sicilia",
       "city": "Noto",
-      "baseCity": "Palermo",
+      "baseCity": "Siracusa",
       "isOutsideBaseCity": true,
       "category": "village",
       "isUnesco": false,
@@ -13234,7 +13383,8 @@
         "rua": "Prédios barrocos reconstruídos em estilo exuberante",
         "historia": "Reconstruída depois do terremoto de 1693",
         "fama": "Patrimônio Mundial (Val di Noto)"
-      }
+      },
+      "distanceFromBaseKm": 28
     },
     {
       "slug": "ragusa-ibla",
@@ -13242,8 +13392,8 @@
       "localName": "Ragusa Ibla",
       "regionId": "sicilia",
       "city": "Ragusa",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Ragusa",
+      "isOutsideBaseCity": false,
       "category": "village",
       "isUnesco": false,
       "lat": 36.926532,
@@ -13328,7 +13478,8 @@
         "rua": "Ruas de traçado medieval",
         "historia": "Boa parte da reconstrução depois de 1693 foi feita no alto, e Ibla manteve o traçado antigo",
         "fama": "4 guias do Wikivoyage"
-      }
+      },
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "erice",
@@ -13336,7 +13487,7 @@
       "localName": "Erice",
       "regionId": "sicilia",
       "city": "Erice",
-      "baseCity": "Palermo",
+      "baseCity": "Marsala",
       "isOutsideBaseCity": true,
       "category": "village",
       "isUnesco": false,
@@ -13421,7 +13572,8 @@
         "tipo": "povoado",
         "rua": "Labirinto de ruas de pedra e muralhas antigas, com vista para o mar",
         "historia": "Fundações dos élimos; o castelo ocupa uma antiga acrópole religiosa"
-      }
+      },
+      "distanceFromBaseKm": 23
     },
     {
       "slug": "messina",
@@ -13429,8 +13581,8 @@
       "localName": "Messina",
       "regionId": "sicilia",
       "city": "Messina",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Messina",
+      "isOutsideBaseCity": false,
       "category": "historic_site",
       "isUnesco": false,
       "lat": 38.1936,
@@ -13509,7 +13661,8 @@
         "https://en.wikipedia.org/wiki/Messina"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "scicli",
@@ -13517,7 +13670,7 @@
       "localName": "Scicli",
       "regionId": "sicilia",
       "city": "Scicli",
-      "baseCity": "Palermo",
+      "baseCity": "Ragusa",
       "isOutsideBaseCity": true,
       "category": "village",
       "isUnesco": false,
@@ -13603,7 +13756,8 @@
         "rua": "Arquitetura barroca siciliana",
         "historia": "Reconstruída depois do terremoto de 1693",
         "fama": "Patrimônio Mundial (Val di Noto)"
-      }
+      },
+      "distanceFromBaseKm": 15
     },
     {
       "slug": "castellammare-del-golfo",
@@ -13697,7 +13851,8 @@
         "rua": "Castelo no porto",
         "historia": "Castelo provavelmente árabe, ampliado pelos normandos e fortificado pelos suábios",
         "fama": "3 guias do Wikivoyage"
-      }
+      },
+      "distanceFromBaseKm": 43
     },
     {
       "slug": "petralia-soprana",
@@ -13705,7 +13860,7 @@
       "localName": "Petralia Soprana",
       "regionId": "sicilia",
       "city": "Petralia Soprana",
-      "baseCity": "Palermo",
+      "baseCity": "Cefalù",
       "isOutsideBaseCity": true,
       "category": "village",
       "isUnesco": false,
@@ -13790,7 +13945,8 @@
         "tipo": "povoado",
         "rua": "Castelo, torres e bastiões que a vila ainda conserva",
         "historia": "Fortificada pelos normandos depois de 1062"
-      }
+      },
+      "distanceFromBaseKm": 28
     },
     {
       "slug": "palazzolo-acreide",
@@ -13798,7 +13954,7 @@
       "localName": "Palazzolo Acreide",
       "regionId": "sicilia",
       "city": "Palazzolo Acreide",
-      "baseCity": "Palermo",
+      "baseCity": "Ragusa",
       "isOutsideBaseCity": true,
       "category": "village",
       "isUnesco": false,
@@ -13884,7 +14040,8 @@
         "rua": "Igrejas barrocas e ruínas arqueológicas",
         "historia": "Reconstruída em estilo barroco depois de 1693",
         "fama": "Patrimônio Mundial (Val di Noto)"
-      }
+      },
+      "distanceFromBaseKm": 22
     },
     {
       "slug": "ballaro",
@@ -13972,7 +14129,8 @@
         "https://it.wikipedia.org/wiki/Ballar%C3%B2_(Palermo)"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "villa-romana-di-patti",
@@ -13980,7 +14138,7 @@
       "localName": "Villa di Patti",
       "regionId": "sicilia",
       "city": "Patti",
-      "baseCity": "Palermo",
+      "baseCity": "Lipari",
       "isOutsideBaseCity": true,
       "category": "museum",
       "isUnesco": false,
@@ -14060,7 +14218,8 @@
         "https://it.wikipedia.org/wiki/Villa_di_Patti"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 35
     },
     {
       "slug": "cretto-burri",
@@ -14068,7 +14227,7 @@
       "localName": "Cretto Burri",
       "regionId": "sicilia",
       "city": "Gibellina",
-      "baseCity": "Palermo",
+      "baseCity": "Marsala",
       "isOutsideBaseCity": true,
       "category": "historic_site",
       "isUnesco": false,
@@ -14148,7 +14307,8 @@
         "https://en.wikivoyage.org/wiki/Gibellina"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 47
     },
     {
       "slug": "saline-ettore-e-infersa",
@@ -14156,8 +14316,8 @@
       "localName": "Saline Ettore e Infersa",
       "regionId": "sicilia",
       "city": "Marsala",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Marsala",
+      "isOutsideBaseCity": false,
       "category": "nature",
       "isUnesco": false,
       "lat": 37.86306,
@@ -14236,7 +14396,8 @@
         "https://it.wikivoyage.org/wiki/Riserva_naturale_orientata_%22Isole_dello_Stagnone_di_Marsala%22"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "cala-rossa",
@@ -14244,7 +14405,7 @@
       "localName": "Cala Rossa",
       "regionId": "sicilia",
       "city": "Favignana",
-      "baseCity": "Palermo",
+      "baseCity": "Marsala",
       "isOutsideBaseCity": true,
       "category": "nature",
       "isUnesco": false,
@@ -14324,7 +14485,8 @@
         "https://en.wikivoyage.org/wiki/Favignana"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 10
     },
     {
       "slug": "funivia-erice",
@@ -14332,7 +14494,7 @@
       "localName": "Funivia Erice",
       "regionId": "sicilia",
       "city": "Erice",
-      "baseCity": "Palermo",
+      "baseCity": "Marsala",
       "isOutsideBaseCity": true,
       "category": "historic_site",
       "isUnesco": false,
@@ -14412,7 +14574,8 @@
         "https://www.funiviaerice.it"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 23
     },
     {
       "slug": "villa-comunale-di-taormina",
@@ -14420,8 +14583,8 @@
       "localName": "Villa comunale di Taormina",
       "regionId": "sicilia",
       "city": "Taormina",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Taormina",
+      "isOutsideBaseCity": false,
       "category": "park",
       "isUnesco": false,
       "lat": 37.850946,
@@ -14500,7 +14663,8 @@
         "https://it.wikivoyage.org/wiki/Taormina"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "museu-do-papiro-de-siracusa",
@@ -14508,8 +14672,8 @@
       "localName": "Museo del Papiro",
       "regionId": "sicilia",
       "city": "Siracusa",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Siracusa",
+      "isOutsideBaseCity": false,
       "category": "museum",
       "isUnesco": false,
       "lat": 37.06054,
@@ -14588,7 +14752,8 @@
         "https://it.wikipedia.org/wiki/Museo_del_papiro"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "giardino-ibleo",
@@ -14596,8 +14761,8 @@
       "localName": "Giardino Ibleo",
       "regionId": "sicilia",
       "city": "Ragusa",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Ragusa",
+      "isOutsideBaseCity": false,
       "category": "park",
       "isUnesco": false,
       "lat": 36.92622,
@@ -14676,7 +14841,8 @@
         "https://it.wikipedia.org/wiki/Giardino_Ibleo"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "palazzo-nicolaci-di-villadorata",
@@ -14684,7 +14850,7 @@
       "localName": "Palazzo Nicolaci di Villadorata",
       "regionId": "sicilia",
       "city": "Noto",
-      "baseCity": "Palermo",
+      "baseCity": "Siracusa",
       "isOutsideBaseCity": true,
       "category": "historic_site",
       "isUnesco": false,
@@ -14764,7 +14930,8 @@
         "https://en.wikipedia.org/wiki/Palazzo_Nicolaci_di_Villadorata"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 28
     },
     {
       "slug": "piazza-ix-aprile",
@@ -14772,8 +14939,8 @@
       "localName": "Piazza IX Aprile",
       "regionId": "sicilia",
       "city": "Taormina",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Taormina",
+      "isOutsideBaseCity": false,
       "category": "square",
       "isUnesco": false,
       "lat": 37.85156,
@@ -14852,7 +15019,8 @@
         "https://de.wikivoyage.org/wiki/Taormina"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "riserva-naturale-regionale-delle-isole-dello-stagnone-di-mar",
@@ -14860,8 +15028,8 @@
       "localName": "Riserva naturale regionale delle Isole dello Stagnone di Marsala",
       "regionId": "sicilia",
       "city": "Marsala",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Marsala",
+      "isOutsideBaseCity": false,
       "category": "nature",
       "isUnesco": false,
       "lat": 37.866667,
@@ -14940,7 +15108,8 @@
         "https://it.wikipedia.org/wiki/Riserva_naturale_orientata_Isole_dello_Stagnone_di_Marsala"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "templo-de-apolo-siracusa",
@@ -14948,8 +15117,8 @@
       "localName": "Tempio di Apollo",
       "regionId": "sicilia",
       "city": "Siracusa",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Siracusa",
+      "isOutsideBaseCity": false,
       "category": "historic_site",
       "isUnesco": false,
       "lat": 37.06388,
@@ -15028,7 +15197,8 @@
         "https://it.wikipedia.org/wiki/Tempio_di_Apollo_(Siracusa)"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "duomo-di-taormina",
@@ -15036,8 +15206,8 @@
       "localName": "duomo di Taormina",
       "regionId": "sicilia",
       "city": "Taormina",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Taormina",
+      "isOutsideBaseCity": false,
       "category": "church",
       "isUnesco": false,
       "lat": 37.851007,
@@ -15116,7 +15286,8 @@
         "https://it.wikivoyage.org/wiki/Taormina"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "castelbuono",
@@ -15124,7 +15295,7 @@
       "localName": "Castelbuono",
       "regionId": "sicilia",
       "city": "Castelbuono",
-      "baseCity": "Palermo",
+      "baseCity": "Cefalù",
       "isOutsideBaseCity": true,
       "category": "village",
       "isUnesco": false,
@@ -15209,7 +15380,8 @@
         "tipo": "povoado",
         "rua": "Castelo do século XIV e igreja com pórtico renascentista sobre ruínas de um templo",
         "historia": "O castelo foi começado em 1316 pelo conde Francesco I de Ventimiglia"
-      }
+      },
+      "distanceFromBaseKm": 14
     },
     {
       "slug": "castelmola",
@@ -15217,7 +15389,7 @@
       "localName": "Castelmola",
       "regionId": "sicilia",
       "city": "Castelmola",
-      "baseCity": "Palermo",
+      "baseCity": "Taormina",
       "isOutsideBaseCity": true,
       "category": "village",
       "isUnesco": false,
@@ -15302,7 +15474,8 @@
         "tipo": "povoado",
         "rua": "Vila no alto de um morro a pique sobre o mar Jônico",
         "historia": "Serviu de praça-forte nos combates de 1718 a 1720"
-      }
+      },
+      "distanceFromBaseKm": 1
     },
     {
       "slug": "marzamemi",
@@ -15310,8 +15483,8 @@
       "localName": "Marzamemi",
       "regionId": "sicilia",
       "city": "Siracusa",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Siracusa",
+      "isOutsideBaseCity": false,
       "category": "historic_site",
       "isUnesco": false,
       "lat": 37.099033,
@@ -15390,7 +15563,8 @@
         "https://it.wikipedia.org/wiki/Marzamemi"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "forza-d-agro",
@@ -15398,7 +15572,7 @@
       "localName": "Forza d'Agró",
       "regionId": "sicilia",
       "city": "Letojanni",
-      "baseCity": "Palermo",
+      "baseCity": "Taormina",
       "isOutsideBaseCity": true,
       "category": "monument",
       "isUnesco": false,
@@ -15478,7 +15652,8 @@
         "https://it.wikipedia.org/wiki/Forza_d'Agr%C3%B2"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 3
     },
     {
       "slug": "la-vucciria",
@@ -15566,7 +15741,8 @@
         "https://it.wikipedia.org/wiki/Vucciria"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "antico-mercato-di-ortigia",
@@ -15574,8 +15750,8 @@
       "localName": "Antico Mercato di Ortigia",
       "regionId": "sicilia",
       "city": "Siracusa",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Siracusa",
+      "isOutsideBaseCity": false,
       "category": "historic_site",
       "isUnesco": false,
       "lat": 37.064544,
@@ -15654,7 +15830,8 @@
         "https://it.wikipedia.org/wiki/Ortigia"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "pescheria",
@@ -15662,7 +15839,7 @@
       "localName": "Pescheria",
       "regionId": "sicilia",
       "city": "Catania",
-      "baseCity": "Palermo",
+      "baseCity": "Taormina",
       "isOutsideBaseCity": true,
       "category": "historic_site",
       "isUnesco": false,
@@ -15742,7 +15919,8 @@
         "https://it.wikipedia.org/wiki/Pescheria_di_Catania"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 43
     },
     {
       "slug": "infiorata-di-noto",
@@ -15750,7 +15928,7 @@
       "localName": "Infiorata di Noto",
       "regionId": "sicilia",
       "city": "Noto",
-      "baseCity": "Palermo",
+      "baseCity": "Siracusa",
       "isOutsideBaseCity": true,
       "category": "historic_site",
       "isUnesco": false,
@@ -15830,7 +16008,8 @@
         "https://it.wikipedia.org/wiki/Infiorata_di_Noto"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 28
     },
     {
       "slug": "riserva-naturale-orientata-cavagrande-del-cassibile-2",
@@ -15838,7 +16017,7 @@
       "localName": "Riserva Naturale Orientata Cavagrande del Cassibile",
       "regionId": "sicilia",
       "city": "Avola",
-      "baseCity": "Palermo",
+      "baseCity": "Siracusa",
       "isOutsideBaseCity": true,
       "category": "historic_site",
       "isUnesco": false,
@@ -15918,7 +16097,8 @@
         "https://it.wikivoyage.org/wiki/Riserva_naturale_orientata_Oasi_Faunistica_di_Vendicari"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 21
     },
     {
       "slug": "lago-specchio-di-venere",
@@ -15926,8 +16106,8 @@
       "localName": "Lago Specchio di Venere",
       "regionId": "sicilia",
       "city": "Pantelleria",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Pantelleria",
+      "isOutsideBaseCity": false,
       "category": "nature",
       "isUnesco": false,
       "lat": 36.815811,
@@ -16007,7 +16187,8 @@
         "https://de.wikivoyage.org/wiki/Pantelleria"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "arco-dell-elefante",
@@ -16015,8 +16196,8 @@
       "localName": "Arco dell'elefante",
       "regionId": "sicilia",
       "city": "Pantelleria",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Pantelleria",
+      "isOutsideBaseCity": false,
       "category": "historic_site",
       "isUnesco": false,
       "lat": 36.79304251526385,
@@ -16095,7 +16276,8 @@
         "https://es.wikivoyage.org/wiki/Pantelaria"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "sesi",
@@ -16103,8 +16285,8 @@
       "localName": "Sesi",
       "regionId": "sicilia",
       "city": "Pantelleria",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Pantelleria",
+      "isOutsideBaseCity": false,
       "category": "historic_site",
       "isUnesco": false,
       "lat": 36.808035,
@@ -16184,7 +16366,8 @@
         "https://en.wikipedia.org/wiki/Pantelleria"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "castello-di-pantelleria",
@@ -16192,8 +16375,8 @@
       "localName": "Castello di Pantelleria",
       "regionId": "sicilia",
       "city": "Pantelleria",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Pantelleria",
+      "isOutsideBaseCity": false,
       "category": "historic_site",
       "isUnesco": false,
       "lat": 36.831427,
@@ -16272,7 +16455,8 @@
         "https://it.wikipedia.org/wiki/Castello_di_Pantelleria"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "ilha-de-linosa",
@@ -16280,7 +16464,7 @@
       "localName": "Isola di Linosa",
       "regionId": "sicilia",
       "city": "Ilha de Linosa",
-      "baseCity": "Palermo",
+      "baseCity": "Lampedusa e Linosa",
       "isOutsideBaseCity": true,
       "category": "nature",
       "isUnesco": false,
@@ -16361,7 +16545,8 @@
       ],
       "checkedAt": "2027-01-01",
       "verification": "com_fonte",
-      "porqueEntra": "Ilha vulcânica com falésias de lava negra e casas coloridas no porto"
+      "porqueEntra": "Ilha vulcânica com falésias de lava negra e casas coloridas no porto",
+      "distanceFromBaseKm": 43
     },
     {
       "slug": "ilha-de-lampione",
@@ -16369,8 +16554,8 @@
       "localName": "Isola Lampione",
       "regionId": "sicilia",
       "city": "Lampedusa e Linosa",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Lampedusa e Linosa",
+      "isOutsideBaseCity": false,
       "category": "nature",
       "isUnesco": false,
       "lat": 35.551815,
@@ -16450,7 +16635,8 @@
       ],
       "checkedAt": "2027-01-01",
       "verification": "com_fonte",
-      "porqueEntra": "Lagartixa endêmica, que só se encontra ali e em Linosa"
+      "porqueEntra": "Lagartixa endêmica, que só se encontra ali e em Linosa",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "spiaggia-dei-conigli",
@@ -16458,8 +16644,8 @@
       "localName": "Spiaggia dei Conigli",
       "regionId": "sicilia",
       "city": "Lampedusa e Linosa",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Lampedusa e Linosa",
+      "isOutsideBaseCity": false,
       "category": "nature",
       "isUnesco": false,
       "lat": 35.51349,
@@ -16539,7 +16725,8 @@
         "https://it.wikipedia.org/wiki/Isola_dei_Conigli"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "area-marina-protetta-isole-pelagie",
@@ -16547,8 +16734,8 @@
       "localName": "Area marina protetta Isole Pelagie",
       "regionId": "sicilia",
       "city": "Lampedusa e Linosa",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Lampedusa e Linosa",
+      "isOutsideBaseCity": false,
       "category": "nature",
       "isUnesco": false,
       "lat": 35.8724,
@@ -16627,7 +16814,8 @@
         "https://it.wikipedia.org/wiki/Area_marina_protetta_Isole_Pelagie"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "ustica",
@@ -16716,7 +16904,8 @@
       ],
       "checkedAt": "2027-01-01",
       "verification": "com_fonte",
-      "porqueEntra": "Litoral cheio de rochas e grutas"
+      "porqueEntra": "Litoral cheio de rochas e grutas",
+      "distanceFromBaseKm": 68
     },
     {
       "slug": "lampedusa-ilha",
@@ -16724,8 +16913,8 @@
       "localName": "Lampedusa",
       "regionId": "sicilia",
       "city": "Lampedusa e Linosa",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Lampedusa e Linosa",
+      "isOutsideBaseCity": false,
       "category": "nature",
       "isUnesco": false,
       "lat": 35.515,
@@ -16804,7 +16993,8 @@
         "https://it.wikipedia.org/wiki/Lampedusa"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "ilha-de-pantelaria",
@@ -16812,8 +17002,8 @@
       "localName": "Isola di Pantelleria",
       "regionId": "sicilia",
       "city": "Pantelleria",
-      "baseCity": "Palermo",
-      "isOutsideBaseCity": true,
+      "baseCity": "Pantelleria",
+      "isOutsideBaseCity": false,
       "category": "nature",
       "isUnesco": false,
       "lat": 36.790833,
@@ -16894,14 +17084,15 @@
       ],
       "checkedAt": "2027-01-01",
       "verification": "com_fonte",
-      "porqueEntra": "Ilha vulcânica com cratera extinta e fontes de água quente"
+      "porqueEntra": "Ilha vulcânica com cratera extinta e fontes de água quente",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "mondello",
       "name": "Mondello",
       "localName": "Mondello",
       "regionId": "sicilia",
-      "city": "Mondello",
+      "city": "Palermo",
       "baseCity": "Palermo",
       "isOutsideBaseCity": false,
       "category": "village",
@@ -16989,15 +17180,16 @@
         "rua": "Vilas em estilo floreale, a versão italiana do Art Nouveau.",
         "fama": "A praia é a mais famosa de Palermo.",
         "historia": "Uma nova fase de crescimento começou com o príncipe de Scalea."
-      }
+      },
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "aci-trezza",
       "name": "Aci Trezza",
       "localName": "Aci Trezza",
       "regionId": "sicilia",
-      "city": "Aci Trezza",
-      "baseCity": "Palermo",
+      "city": "Aci Castello",
+      "baseCity": "Taormina",
       "isOutsideBaseCity": true,
       "category": "village",
       "isUnesco": false,
@@ -17084,7 +17276,8 @@
         "rua": "Barcos de pesca no porto, os faraglioni ao fundo e lugares descritos por Verga.",
         "fama": "Tem artigo na Wikipédia em 11 idiomas.",
         "historia": "Foi fundado oficialmente no fim do século XVII por Stefano Riggio."
-      }
+      },
+      "distanceFromBaseKm": 34
     }
   ]
 }

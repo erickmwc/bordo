@@ -6,95 +6,6 @@
   "regionId": "trentino-alto-adige-e-friuli",
   "places": [
     {
-      "slug": "dolomitas-trentino-alto-adige-e-friuli",
-      "name": "Dolomitas",
-      "localName": "Dolomiti",
-      "regionId": "trentino-alto-adige-e-friuli",
-      "city": "Bolzano - Bozen",
-      "baseCity": "Bolzano",
-      "isOutsideBaseCity": true,
-      "category": "nature",
-      "isUnesco": true,
-      "lat": 46.744194,
-      "lng": 11.97284,
-      "address": "",
-      "wikipediaTitle": "Dolomites",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "Dolomiti Dolomitas, Trentino-Alto Ádige e Friul Italy",
-      "gem": null,
-      "summary": "Muita gente vai pelas vias ferratas, trilhas protegidas nas paredes, abertas na guerra. A rocha nasceu de conchas, corais e algas acumulados num mar tropical.",
-      "practicalTips": "",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 8,
-        "architectureAndTowns": 4,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 2,
-        "relaxAndSlow": 6,
-        "nightlifeAndVibe": 1,
-        "iconicMustSee": 10,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          4,
-          5,
-          6,
-          9,
-          10
-        ],
-        "okMonths": [
-          1,
-          2,
-          3,
-          7,
-          8,
-          11,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 7,
-        "couple": 8,
-        "familyKids": 6,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 45,
-        "tripBlock": "short",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "medium",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://en.wikipedia.org/wiki/Dolomites",
-        "https://it.wikipedia.org/wiki/Dolomiti"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
       "slug": "marmolada-trentino-alto-adige-e-friuli",
       "name": "Marmolada",
       "localName": "Marmolada",
@@ -181,7 +92,8 @@
         "https://en.wikipedia.org/wiki/Marmolada"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 39
     },
     {
       "slug": "tres-cumes-do-lavaredo",
@@ -269,7 +181,8 @@
         "https://en.wikipedia.org/wiki/Tre_Cime_di_Lavaredo"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 74
     },
     {
       "slug": "dolomitas-de-brenta",
@@ -277,7 +190,7 @@
       "localName": "Dolomiti di Brenta",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Tre Ville",
-      "baseCity": "Bolzano",
+      "baseCity": "Trento",
       "isOutsideBaseCity": true,
       "category": "nature",
       "isUnesco": false,
@@ -357,7 +270,8 @@
         "https://en.wikipedia.org/wiki/Brenta_group"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 22
     },
     {
       "slug": "passo-sella",
@@ -445,14 +359,15 @@
         "https://it.wikipedia.org/wiki/Passo_Sella"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 31
     },
     {
       "slug": "passo-gardena",
       "name": "passo Gardena",
       "localName": "passo Gardena",
       "regionId": "trentino-alto-adige-e-friuli",
-      "city": "Bolzano - Bozen",
+      "city": "Corvara in Badia",
       "baseCity": "Bolzano",
       "isOutsideBaseCity": true,
       "category": "historic_site",
@@ -533,7 +448,8 @@
         "https://it.wikipedia.org/wiki/Passo_Gardena"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 35
     },
     {
       "slug": "passo-fedaia",
@@ -621,7 +537,8 @@
         "https://it.wikipedia.org/wiki/Passo_Fedaia"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 41
     },
     {
       "slug": "sassolungo",
@@ -709,7 +626,8 @@
         "https://en.wikipedia.org/wiki/Langkofel"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 29
     },
     {
       "slug": "sassopiatto",
@@ -797,7 +715,8 @@
         "https://it.wikipedia.org/wiki/Sassopiatto"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 28
     },
     {
       "slug": "piz-boe",
@@ -885,7 +804,8 @@
         "https://it.wikipedia.org/wiki/Piz_Bo%C3%A8"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 36
     },
     {
       "slug": "sasso-pordoi",
@@ -973,7 +893,8 @@
         "https://it.wikivoyage.org/wiki/Gruppo_del_Sella"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 35
     },
     {
       "slug": "gruppo-del-catinaccio",
@@ -1061,7 +982,8 @@
         "https://en.wikipedia.org/wiki/Rosengarten_group"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 21
     },
     {
       "slug": "torri-del-vajolet",
@@ -1149,7 +1071,8 @@
         "https://it.wikipedia.org/wiki/Torri_del_Vajolet"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 21
     },
     {
       "slug": "latemar",
@@ -1158,7 +1081,7 @@
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Nova Ponente",
       "baseCity": "Bolzano",
-      "isOutsideBaseCity": false,
+      "isOutsideBaseCity": true,
       "category": "nature",
       "isUnesco": false,
       "lat": 46.346514,
@@ -1237,7 +1160,8 @@
         "https://it.wikipedia.org/wiki/Latemar"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 22
     },
     {
       "slug": "val-gardena",
@@ -1325,7 +1249,8 @@
         "https://en.wikipedia.org/wiki/Val_Gardena"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 28
     },
     {
       "slug": "val-di-fassa",
@@ -1413,7 +1338,8 @@
         "https://it.wikipedia.org/wiki/Val_di_Fassa"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 27
     },
     {
       "slug": "val-di-funes",
@@ -1501,14 +1427,15 @@
         "https://it.wikipedia.org/wiki/Val_di_Funes"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 29
     },
     {
       "slug": "val-badia",
       "name": "Val Badia",
       "localName": "Val Badia",
       "regionId": "trentino-alto-adige-e-friuli",
-      "city": "Bolzano - Bozen",
+      "city": "San Martino in Badia",
       "baseCity": "Bolzano",
       "isOutsideBaseCity": true,
       "category": "nature",
@@ -1589,14 +1516,15 @@
         "https://it.wikipedia.org/wiki/Val_Badia"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 46
     },
     {
       "slug": "val-fiscalina",
       "name": "Val Fiscalina",
       "localName": "Val Fiscalina",
       "regionId": "trentino-alto-adige-e-friuli",
-      "city": "Bolzano - Bozen",
+      "city": "Sesto",
       "baseCity": "Bolzano",
       "isOutsideBaseCity": true,
       "category": "nature",
@@ -1678,7 +1606,8 @@
         "https://it.wikivoyage.org/wiki/Sesto_(Italia)"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 78
     },
     {
       "slug": "val-d-ega",
@@ -1766,7 +1695,8 @@
         "https://it.wikipedia.org/wiki/Val_d%27Ega"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "val-di-cembra",
@@ -1774,8 +1704,8 @@
       "localName": "Val di Cembra",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Trento",
-      "baseCity": "Bolzano",
-      "isOutsideBaseCity": true,
+      "baseCity": "Trento",
+      "isOutsideBaseCity": false,
       "category": "nature",
       "isUnesco": false,
       "lat": 46.17575,
@@ -1854,7 +1784,8 @@
         "https://it.wikipedia.org/wiki/Val_di_Cembra"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "valle-di-ledro",
@@ -1862,7 +1793,7 @@
       "localName": "Valle di Ledro",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Ledro",
-      "baseCity": "Bolzano",
+      "baseCity": "Trento",
       "isOutsideBaseCity": true,
       "category": "nature",
       "isUnesco": false,
@@ -1942,7 +1873,8 @@
         "https://it.wikipedia.org/wiki/Valle_di_Ledro"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 35
     },
     {
       "slug": "valle-dei-mocheni",
@@ -1950,7 +1882,7 @@
       "localName": "Valle dei Mocheni",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Fierozzo",
-      "baseCity": "Bolzano",
+      "baseCity": "Trento",
       "isOutsideBaseCity": true,
       "category": "nature",
       "isUnesco": false,
@@ -2030,7 +1962,8 @@
         "https://it.wikipedia.org/wiki/Valle_dei_Mocheni"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 17
     },
     {
       "slug": "altopiano-del-renon",
@@ -2118,7 +2051,8 @@
         "https://it.wikipedia.org/wiki/Altopiano_del_Renon"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "corno-del-renon",
@@ -2127,7 +2061,7 @@
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Barbiano",
       "baseCity": "Bolzano",
-      "isOutsideBaseCity": false,
+      "isOutsideBaseCity": true,
       "category": "nature",
       "isUnesco": false,
       "lat": 46.61475,
@@ -2207,7 +2141,8 @@
         "https://www.ritten.com/rittnerhorn"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 15
     },
     {
       "slug": "piramidi-di-terra-del-renon",
@@ -2296,7 +2231,8 @@
         "https://it.wikivoyage.org/wiki/Renon"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "monte-baldo",
@@ -2304,7 +2240,7 @@
       "localName": "monte Baldo",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Malcesine",
-      "baseCity": "Bolzano",
+      "baseCity": "Trento",
       "isOutsideBaseCity": true,
       "category": "nature",
       "isUnesco": false,
@@ -2384,7 +2320,8 @@
         "https://it.wikipedia.org/wiki/Monte_Baldo"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 43
     },
     {
       "slug": "parco-naturale-puez-odle",
@@ -2472,7 +2409,8 @@
         "https://it.wikipedia.org/wiki/Parco_naturale_Puez-Odle"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 34
     },
     {
       "slug": "parco-naturale-tre-cime",
@@ -2560,7 +2498,8 @@
         "https://it.wikipedia.org/wiki/Parco_naturale_Tre_Cime"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 74
     },
     {
       "slug": "parco-naturale-adamello-brenta",
@@ -2568,7 +2507,7 @@
       "localName": "Parco naturale Adamello Brenta",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Strembo",
-      "baseCity": "Bolzano",
+      "baseCity": "Trento",
       "isOutsideBaseCity": true,
       "category": "nature",
       "isUnesco": false,
@@ -2648,7 +2587,8 @@
         "https://en.wikipedia.org/wiki/Adamello_Brenta_Natural_Park"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 29
     },
     {
       "slug": "parco-naturale-dello-sciliar-catinaccio",
@@ -2736,14 +2676,15 @@
         "https://it.wikipedia.org/wiki/Parco_naturale_dello_Sciliar-Catinaccio"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 17
     },
     {
       "slug": "parco-naturale-vedrette-di-ries-aurina",
       "name": "Parco naturale Vedrette di Ries-Aurina",
       "localName": "Parco naturale Vedrette di Ries-Aurina",
       "regionId": "trentino-alto-adige-e-friuli",
-      "city": "Bolzano - Bozen",
+      "city": "Campo Tures",
       "baseCity": "Bolzano",
       "isOutsideBaseCity": true,
       "category": "nature",
@@ -2825,7 +2766,8 @@
         "https://parchi-naturali.provincia.bz.it/parco-naturale-vedrette-di-ries-aurina.asp"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 70
     },
     {
       "slug": "lago-di-carezza",
@@ -2834,7 +2776,7 @@
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Nova Levante",
       "baseCity": "Bolzano",
-      "isOutsideBaseCity": false,
+      "isOutsideBaseCity": true,
       "category": "nature",
       "isUnesco": false,
       "lat": 46.409289,
@@ -2913,7 +2855,8 @@
         "https://it.wikipedia.org/wiki/Lago_di_Carezza"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 20
     },
     {
       "slug": "lago-di-tovel",
@@ -2921,7 +2864,7 @@
       "localName": "lago di Tovel",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Ville d'Anaunia",
-      "baseCity": "Bolzano",
+      "baseCity": "Trento",
       "isOutsideBaseCity": true,
       "category": "nature",
       "isUnesco": false,
@@ -3001,7 +2944,8 @@
         "https://it.wikipedia.org/wiki/Lago_di_Tovel"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 25
     },
     {
       "slug": "lago-di-molveno",
@@ -3009,8 +2953,8 @@
       "localName": "Lago di Molveno",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Trento",
-      "baseCity": "Bolzano",
-      "isOutsideBaseCity": true,
+      "baseCity": "Trento",
+      "isOutsideBaseCity": false,
       "category": "nature",
       "isUnesco": false,
       "lat": 46.125556,
@@ -3089,7 +3033,8 @@
         "https://en.wikipedia.org/wiki/Lake_Molveno"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "lago-di-ledro",
@@ -3097,7 +3042,7 @@
       "localName": "lago di Ledro",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Ledro",
-      "baseCity": "Bolzano",
+      "baseCity": "Trento",
       "isOutsideBaseCity": true,
       "category": "nature",
       "isUnesco": false,
@@ -3177,7 +3122,8 @@
         "https://en.wikipedia.org/wiki/Lago_di_Ledro"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 36
     },
     {
       "slug": "lago-di-levico",
@@ -3185,7 +3131,7 @@
       "localName": "lago di Levico",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Levico Terme",
-      "baseCity": "Bolzano",
+      "baseCity": "Trento",
       "isOutsideBaseCity": true,
       "category": "nature",
       "isUnesco": false,
@@ -3266,7 +3212,8 @@
         "https://it.wikipedia.org/wiki/Lago_di_Levico"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 13
     },
     {
       "slug": "lago-di-caldonazzo",
@@ -3274,8 +3221,8 @@
       "localName": "lago di Caldonazzo",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Trento",
-      "baseCity": "Bolzano",
-      "isOutsideBaseCity": true,
+      "baseCity": "Trento",
+      "isOutsideBaseCity": false,
       "category": "nature",
       "isUnesco": false,
       "lat": 46.018889,
@@ -3354,7 +3301,8 @@
         "https://en.wikipedia.org/wiki/Lake_Caldonazzo"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "lago-di-caldaro",
@@ -3363,7 +3311,7 @@
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Caldaro",
       "baseCity": "Bolzano",
-      "isOutsideBaseCity": false,
+      "isOutsideBaseCity": true,
       "category": "nature",
       "isUnesco": false,
       "lat": 46.379758,
@@ -3442,7 +3390,8 @@
         "https://it.wikipedia.org/wiki/Lago_di_Caldaro"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 15
     },
     {
       "slug": "lago-di-toblino",
@@ -3450,8 +3399,8 @@
       "localName": "lago di Toblino",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Trento",
-      "baseCity": "Bolzano",
-      "isOutsideBaseCity": true,
+      "baseCity": "Trento",
+      "isOutsideBaseCity": false,
       "category": "nature",
       "isUnesco": false,
       "lat": 46.053361,
@@ -3530,7 +3479,8 @@
         "https://en.wikipedia.org/wiki/Lago_di_Toblino"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "lago-di-tenno",
@@ -3538,7 +3488,7 @@
       "localName": "lago di Tenno",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Tenno",
-      "baseCity": "Bolzano",
+      "baseCity": "Trento",
       "isOutsideBaseCity": true,
       "category": "nature",
       "isUnesco": false,
@@ -3618,7 +3568,8 @@
         "https://it.wikivoyage.org/wiki/Tenno"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 28
     },
     {
       "slug": "lago-di-lavarone",
@@ -3626,7 +3577,7 @@
       "localName": "Lago di Lavarone",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Lavarone",
-      "baseCity": "Bolzano",
+      "baseCity": "Trento",
       "isOutsideBaseCity": true,
       "category": "nature",
       "isUnesco": false,
@@ -3706,14 +3657,15 @@
         "https://en.wikipedia.org/wiki/Lake_Lavarone"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 18
     },
     {
       "slug": "lago-di-anterselva",
       "name": "lago di Anterselva",
       "localName": "lago di Anterselva",
       "regionId": "trentino-alto-adige-e-friuli",
-      "city": "Bolzano - Bozen",
+      "city": "Rasun-Anterselva",
       "baseCity": "Bolzano",
       "isOutsideBaseCity": true,
       "category": "nature",
@@ -3794,7 +3746,8 @@
         "https://it.wikipedia.org/wiki/Lago_di_Anterselva"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 75
     },
     {
       "slug": "lago-di-fie",
@@ -3803,7 +3756,7 @@
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Fiè allo Sciliar",
       "baseCity": "Bolzano",
-      "isOutsideBaseCity": false,
+      "isOutsideBaseCity": true,
       "category": "nature",
       "isUnesco": false,
       "lat": 46.523474,
@@ -3882,7 +3835,8 @@
         "https://it.wikipedia.org/wiki/Lago_di_Fi%C3%A8"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 13
     },
     {
       "slug": "cascate-del-varone",
@@ -3890,7 +3844,7 @@
       "localName": "cascate del Varone",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Tenno",
-      "baseCity": "Bolzano",
+      "baseCity": "Trento",
       "isOutsideBaseCity": true,
       "category": "nature",
       "isUnesco": false,
@@ -3970,14 +3924,15 @@
         "https://en.wikipedia.org/wiki/Cascate_del_Varone"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 28
     },
     {
       "slug": "cascate-di-riva",
       "name": "Cascate di Riva",
       "localName": "Cascate di Riva",
       "regionId": "trentino-alto-adige-e-friuli",
-      "city": "Bolzano - Bozen",
+      "city": "Campo Tures",
       "baseCity": "Bolzano",
       "isOutsideBaseCity": true,
       "category": "nature",
@@ -4058,7 +4013,8 @@
         "https://www.ahrntal.com/reinbach-waterfalls"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 67
     },
     {
       "slug": "castello-del-buonconsiglio",
@@ -4066,8 +4022,8 @@
       "localName": "Castello del Buonconsiglio",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Trento",
-      "baseCity": "Bolzano",
-      "isOutsideBaseCity": true,
+      "baseCity": "Trento",
+      "isOutsideBaseCity": false,
       "category": "historic_site",
       "isUnesco": false,
       "lat": 46.071571,
@@ -4147,7 +4103,8 @@
         "https://en.wikipedia.org/wiki/Buonconsiglio_Castle"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "catedral-de-trento",
@@ -4155,8 +4112,8 @@
       "localName": "cattedrale di San Vigilio",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Trento",
-      "baseCity": "Bolzano",
-      "isOutsideBaseCity": true,
+      "baseCity": "Trento",
+      "isOutsideBaseCity": false,
       "category": "church",
       "isUnesco": false,
       "lat": 46.066936,
@@ -4235,7 +4192,8 @@
         "https://en.wikipedia.org/wiki/Trento_Cathedral"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "museo-d-arte-moderna-e-contemporanea-di-trento-e-rovereto",
@@ -4243,7 +4201,7 @@
       "localName": "Museo d'arte moderna e contemporanea di Trento e Rovereto",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Rovereto",
-      "baseCity": "Bolzano",
+      "baseCity": "Trento",
       "isOutsideBaseCity": true,
       "category": "museum",
       "isUnesco": false,
@@ -4324,7 +4282,8 @@
         "https://en.wikipedia.org/wiki/Museum_of_Modern_and_Contemporary_Art_of_Trento_and_Rovereto"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 20
     },
     {
       "slug": "muse",
@@ -4332,8 +4291,8 @@
       "localName": "MUSE",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Trento",
-      "baseCity": "Bolzano",
-      "isOutsideBaseCity": true,
+      "baseCity": "Trento",
+      "isOutsideBaseCity": false,
       "category": "museum",
       "isUnesco": false,
       "lat": 46.06259,
@@ -4412,7 +4371,8 @@
         "https://en.wikipedia.org/wiki/Museo_delle_Scienze"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "museo-dell-aeronautica-gianni-caproni",
@@ -4420,8 +4380,8 @@
       "localName": "Museo dell'aeronautica Gianni Caproni",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Trento",
-      "baseCity": "Bolzano",
-      "isOutsideBaseCity": true,
+      "baseCity": "Trento",
+      "isOutsideBaseCity": false,
       "category": "museum",
       "isUnesco": false,
       "lat": 46.0209,
@@ -4500,7 +4460,8 @@
         "https://en.wikipedia.org/wiki/Gianni_Caproni_Museum_of_Aeronautics"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "museo-diocesano-tridentino",
@@ -4508,8 +4469,8 @@
       "localName": "Museo diocesano tridentino",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Trento",
-      "baseCity": "Bolzano",
-      "isOutsideBaseCity": true,
+      "baseCity": "Trento",
+      "isOutsideBaseCity": false,
       "category": "museum",
       "isUnesco": false,
       "lat": 46.067436,
@@ -4588,7 +4549,8 @@
         "https://it.wikipedia.org/wiki/Museo_diocesano_tridentino"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "torre-vanga",
@@ -4596,8 +4558,8 @@
       "localName": "torre Vanga",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Trento",
-      "baseCity": "Bolzano",
-      "isOutsideBaseCity": true,
+      "baseCity": "Trento",
+      "isOutsideBaseCity": false,
       "category": "monument",
       "isUnesco": false,
       "lat": 46.06976,
@@ -4676,7 +4638,8 @@
         "https://it.wikipedia.org/wiki/Torre_Vanga"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "doss-trento",
@@ -4684,8 +4647,8 @@
       "localName": "Doss Trento",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Trento",
-      "baseCity": "Bolzano",
-      "isOutsideBaseCity": true,
+      "baseCity": "Trento",
+      "isOutsideBaseCity": false,
       "category": "nature",
       "isUnesco": false,
       "lat": 46.073236,
@@ -4764,7 +4727,8 @@
         "https://de.wikivoyage.org/wiki/Trient"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "spazio-archeologico-sotterraneo-del-sas",
@@ -4772,8 +4736,8 @@
       "localName": "Spazio Archeologico Sotterraneo del Sas",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Trento",
-      "baseCity": "Bolzano",
-      "isOutsideBaseCity": true,
+      "baseCity": "Trento",
+      "isOutsideBaseCity": false,
       "category": "museum",
       "isUnesco": false,
       "lat": 46.068779,
@@ -4852,7 +4816,8 @@
         "http://www.cultura.trentino.it/temi/archeologia"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "castello-di-arco",
@@ -4860,7 +4825,7 @@
       "localName": "Castello di Arco",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Arco",
-      "baseCity": "Bolzano",
+      "baseCity": "Trento",
       "isOutsideBaseCity": true,
       "category": "historic_site",
       "isUnesco": false,
@@ -4940,7 +4905,8 @@
         "https://en.wikivoyage.org/wiki/Arco"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 24
     },
     {
       "slug": "mag-museo-alto-garda",
@@ -4948,7 +4914,7 @@
       "localName": "MAG Museo Alto Garda",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Riva del Garda",
-      "baseCity": "Bolzano",
+      "baseCity": "Trento",
       "isOutsideBaseCity": true,
       "category": "museum",
       "isUnesco": false,
@@ -5028,7 +4994,8 @@
         "https://it.wikipedia.org/wiki/MAG_Museo_Alto_Garda"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 30
     },
     {
       "slug": "torre-apponale",
@@ -5036,7 +5003,7 @@
       "localName": "Torre Apponale",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Riva del Garda",
-      "baseCity": "Bolzano",
+      "baseCity": "Trento",
       "isOutsideBaseCity": true,
       "category": "monument",
       "isUnesco": false,
@@ -5116,7 +5083,8 @@
         "https://it.wikipedia.org/wiki/Torre_Apponale"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 30
     },
     {
       "slug": "rocca-di-riva-del-garda",
@@ -5124,7 +5092,7 @@
       "localName": "Rocca di Riva del Garda",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Riva del Garda",
-      "baseCity": "Bolzano",
+      "baseCity": "Trento",
       "isOutsideBaseCity": true,
       "category": "historic_site",
       "isUnesco": false,
@@ -5204,7 +5172,8 @@
         "https://en.wikivoyage.org/wiki/Riva_del_Garda"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 30
     },
     {
       "slug": "museo-delle-palafitte-del-lago-di-ledro",
@@ -5212,7 +5181,7 @@
       "localName": "Museo delle palafitte del lago di Ledro",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Ledro",
-      "baseCity": "Bolzano",
+      "baseCity": "Trento",
       "isOutsideBaseCity": true,
       "category": "museum",
       "isUnesco": false,
@@ -5292,7 +5261,8 @@
         "https://it.wikipedia.org/wiki/Museo_delle_palafitte_del_lago_di_Ledro"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 35
     },
     {
       "slug": "fondazione-opera-campana-dei-caduti",
@@ -5300,7 +5270,7 @@
       "localName": "Fondazione Opera Campana dei Caduti",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Rovereto",
-      "baseCity": "Bolzano",
+      "baseCity": "Trento",
       "isOutsideBaseCity": true,
       "category": "museum",
       "isUnesco": false,
@@ -5380,7 +5350,8 @@
         "https://it.wikipedia.org/wiki/Campana_dei_Caduti"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 22
     },
     {
       "slug": "museo-storico-italiano-della-guerra",
@@ -5388,7 +5359,7 @@
       "localName": "Museo Storico Italiano della Guerra",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Rovereto",
-      "baseCity": "Bolzano",
+      "baseCity": "Trento",
       "isOutsideBaseCity": true,
       "category": "museum",
       "isUnesco": false,
@@ -5468,7 +5439,8 @@
         "https://it.wikipedia.org/wiki/Museo_storico_italiano_della_guerra"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 21
     },
     {
       "slug": "casa-d-arte-futurista-depero",
@@ -5476,7 +5448,7 @@
       "localName": "Casa d'arte futurista Depero",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Rovereto",
-      "baseCity": "Bolzano",
+      "baseCity": "Trento",
       "isOutsideBaseCity": true,
       "category": "museum",
       "isUnesco": false,
@@ -5556,7 +5528,8 @@
         "https://it.wikipedia.org/wiki/Casa_d%27arte_futurista_Depero"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 21
     },
     {
       "slug": "castello-di-rovereto",
@@ -5564,7 +5537,7 @@
       "localName": "Castello di Rovereto",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Rovereto",
-      "baseCity": "Bolzano",
+      "baseCity": "Trento",
       "isOutsideBaseCity": true,
       "category": "historic_site",
       "isUnesco": false,
@@ -5645,7 +5618,8 @@
         "https://it.wikipedia.org/wiki/Castello_di_Rovereto"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 21
     },
     {
       "slug": "museo-civico-di-rovereto",
@@ -5653,7 +5627,7 @@
       "localName": "Museo civico di Rovereto",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Rovereto",
-      "baseCity": "Bolzano",
+      "baseCity": "Trento",
       "isOutsideBaseCity": true,
       "category": "museum",
       "isUnesco": false,
@@ -5733,7 +5707,8 @@
         "https://it.wikipedia.org/wiki/Museo_civico_di_Rovereto"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 21
     },
     {
       "slug": "castel-beseno",
@@ -5741,7 +5716,7 @@
       "localName": "Castel Beseno",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Besenello",
-      "baseCity": "Bolzano",
+      "baseCity": "Trento",
       "isOutsideBaseCity": true,
       "category": "historic_site",
       "isUnesco": false,
@@ -5821,7 +5796,8 @@
         "https://it.wikipedia.org/wiki/Castel_Beseno"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 15
     },
     {
       "slug": "castel-stenico",
@@ -5829,7 +5805,7 @@
       "localName": "Castel Stenico",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Stenico",
-      "baseCity": "Bolzano",
+      "baseCity": "Trento",
       "isOutsideBaseCity": true,
       "category": "historic_site",
       "isUnesco": false,
@@ -5909,7 +5885,8 @@
         "http://www.buonconsiglio.it/index.php/it/castello-di-stenico"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 21
     },
     {
       "slug": "castel-toblino",
@@ -5917,8 +5894,8 @@
       "localName": "Castel Toblino",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Trento",
-      "baseCity": "Bolzano",
-      "isOutsideBaseCity": true,
+      "baseCity": "Trento",
+      "isOutsideBaseCity": false,
       "category": "historic_site",
       "isUnesco": false,
       "lat": 46.054965,
@@ -5997,7 +5974,8 @@
         "https://www.casteltoblino.it/"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "castel-tirolo",
@@ -6085,7 +6063,8 @@
         "https://en.wikipedia.org/wiki/Tyrol_Castle"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 27
     },
     {
       "slug": "museion",
@@ -6173,7 +6152,8 @@
         "https://en.wikipedia.org/wiki/Museion_(Bolzano)"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "museo-della-val-gardena",
@@ -6262,7 +6242,8 @@
         "https://it.wikipedia.org/wiki/Museo_della_Val_Gardena"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 26
     },
     {
       "slug": "museu-das-mulheres-meran",
@@ -6351,7 +6332,8 @@
         "https://it.wikipedia.org/wiki/Museo_delle_Donne"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 24
     },
     {
       "slug": "museo-archeologico-dell-alto-adige",
@@ -6439,7 +6421,8 @@
         "http://www.iceman.it"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "duomo-di-bolzano",
@@ -6528,7 +6511,8 @@
         "https://it.wikipedia.org/wiki/Duomo_di_Bolzano"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "duomo-di-bressanone",
@@ -6616,7 +6600,8 @@
         "https://en.wikivoyage.org/wiki/Brixen"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 33
     },
     {
       "slug": "castel-roncolo",
@@ -6704,7 +6689,8 @@
         "https://it.wikipedia.org/wiki/Castel_Roncolo"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "monumento-alla-vittoria",
@@ -6792,7 +6778,8 @@
         "https://en.wikipedia.org/wiki/Bolzano_Victory_Monument"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "museo-civico-di-bolzano",
@@ -6880,7 +6867,8 @@
         "https://it.wikipedia.org/wiki/Museo_civico_(Bolzano)"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "museo-di-scienze-naturali-dell-alto-adige",
@@ -6968,7 +6956,8 @@
         "https://it.wikipedia.org/wiki/Museo_di_scienze_naturali_dell%27Alto_Adige"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "chiesa-dei-domenicani",
@@ -7056,7 +7045,8 @@
         "https://en.wikipedia.org/wiki/Chiesa_dei_Domenicani"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "stazione-di-bolzano",
@@ -7144,7 +7134,8 @@
         "https://it.wikipedia.org/wiki/Stazione_di_Bolzano"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "castelo-de-trauttmansdorff",
@@ -7232,7 +7223,8 @@
         "https://en.wikipedia.org/wiki/Trauttmansdorff_Castle"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 22
     },
     {
       "slug": "jardins-do-castelo-de-trauttmansdorf",
@@ -7320,7 +7312,8 @@
         "https://en.wikipedia.org/wiki/Trauttmansdorff_Castle_Gardens"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 22
     },
     {
       "slug": "touriseum",
@@ -7408,7 +7401,8 @@
         "https://it.wikipedia.org/wiki/Touriseum_e_giardini_di_castel_Trauttmansdorff"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 22
     },
     {
       "slug": "abbazia-di-novacella",
@@ -7496,7 +7490,8 @@
         "https://en.wikipedia.org/wiki/Neustift_Abbey"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 35
     },
     {
       "slug": "abadia-de-saben",
@@ -7584,7 +7579,8 @@
         "https://en.wikipedia.org/wiki/S%C3%A4ben_Abbey"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 23
     },
     {
       "slug": "messner-mountain-museum-juval",
@@ -7672,7 +7668,8 @@
         "https://www.messner-mountain-museum.it/de/juval/museum/"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 34
     },
     {
       "slug": "castel-juval",
@@ -7760,7 +7757,8 @@
         "https://en.wikipedia.org/wiki/Juval_Castle"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 34
     },
     {
       "slug": "museo-provinciale-del-vino",
@@ -7848,7 +7846,8 @@
         "https://it.wikivoyage.org/wiki/Caldaro_sulla_Strada_del_Vino"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "forte-di-fortezza",
@@ -7936,14 +7935,15 @@
         "https://it.wikipedia.org/wiki/Forte_di_Fortezza"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 37
     },
     {
       "slug": "castel-taufers",
       "name": "Castel Taufers",
       "localName": "Castel Taufers",
       "regionId": "trentino-alto-adige-e-friuli",
-      "city": "Bolzano - Bozen",
+      "city": "Campo Tures",
       "baseCity": "Bolzano",
       "isOutsideBaseCity": true,
       "category": "historic_site",
@@ -8024,7 +8024,8 @@
         "https://it.wikipedia.org/wiki/Castello_di_Tures"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 65
     },
     {
       "slug": "collegiata-di-san-candido",
@@ -8112,7 +8113,8 @@
         "https://it.wikipedia.org/wiki/Collegiata_di_San_Candido"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 76
     },
     {
       "slug": "castelo-de-miramare",
@@ -8120,8 +8122,8 @@
       "localName": "Castello di Miramare",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Trieste",
-      "baseCity": "Bolzano",
-      "isOutsideBaseCity": true,
+      "baseCity": "Trieste",
+      "isOutsideBaseCity": false,
       "category": "historic_site",
       "isUnesco": false,
       "lat": 45.70253,
@@ -8200,7 +8202,8 @@
         "https://en.wikipedia.org/wiki/Miramare_Castle"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "catedral-de-trieste",
@@ -8208,8 +8211,8 @@
       "localName": "cattedrale di San Giusto",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Trieste",
-      "baseCity": "Bolzano",
-      "isOutsideBaseCity": true,
+      "baseCity": "Trieste",
+      "isOutsideBaseCity": false,
       "category": "church",
       "isUnesco": false,
       "lat": 45.64628,
@@ -8288,7 +8291,8 @@
         "https://en.wikipedia.org/wiki/Trieste_Cathedral"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "piazza-unita-d-italia",
@@ -8296,8 +8300,8 @@
       "localName": "piazza Unità d'Italia",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Trieste",
-      "baseCity": "Bolzano",
-      "isOutsideBaseCity": true,
+      "baseCity": "Trieste",
+      "isOutsideBaseCity": false,
       "category": "square",
       "isUnesco": false,
       "lat": 45.65,
@@ -8377,7 +8381,8 @@
         "https://it.wikipedia.org/wiki/Piazza_Unit%C3%A0_d%27Italia"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "canal-grande-di-trieste",
@@ -8385,8 +8390,8 @@
       "localName": "Canal Grande di Trieste",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Trieste",
-      "baseCity": "Bolzano",
-      "isOutsideBaseCity": true,
+      "baseCity": "Trieste",
+      "isOutsideBaseCity": false,
       "category": "historic_site",
       "isUnesco": false,
       "lat": 45.65233,
@@ -8465,7 +8470,8 @@
         "https://en.wikipedia.org/wiki/Canal_Grande_(Trieste)"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "chiesa-di-sant-antonio-nuovo",
@@ -8473,8 +8479,8 @@
       "localName": "chiesa di Sant'Antonio Nuovo",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Trieste",
-      "baseCity": "Bolzano",
-      "isOutsideBaseCity": true,
+      "baseCity": "Trieste",
+      "isOutsideBaseCity": false,
       "category": "church",
       "isUnesco": false,
       "lat": 45.651508,
@@ -8553,7 +8559,8 @@
         "https://en.wikipedia.org/wiki/Sant%27Antonio_Taumaturgo,_Trieste"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "teatro-romano-di-trieste",
@@ -8561,8 +8568,8 @@
       "localName": "teatro romano di Trieste",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Trieste",
-      "baseCity": "Bolzano",
-      "isOutsideBaseCity": true,
+      "baseCity": "Trieste",
+      "isOutsideBaseCity": false,
       "category": "historic_site",
       "isUnesco": false,
       "lat": 45.649097,
@@ -8641,7 +8648,8 @@
         "https://en.wikivoyage.org/wiki/Trieste"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "castello-di-san-giusto",
@@ -8649,8 +8657,8 @@
       "localName": "castello di San Giusto",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Trieste",
-      "baseCity": "Bolzano",
-      "isOutsideBaseCity": true,
+      "baseCity": "Trieste",
+      "isOutsideBaseCity": false,
       "category": "historic_site",
       "isUnesco": false,
       "lat": 45.6469,
@@ -8729,7 +8737,8 @@
         "https://castellodisangiustotrieste.it/"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "risiera-di-san-sabba",
@@ -8737,8 +8746,8 @@
       "localName": "Risiera di San Sabba",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Trieste",
-      "baseCity": "Bolzano",
-      "isOutsideBaseCity": true,
+      "baseCity": "Trieste",
+      "isOutsideBaseCity": false,
       "category": "museum",
       "isUnesco": false,
       "lat": 45.620811,
@@ -8817,7 +8826,8 @@
         "https://en.wikipedia.org/wiki/Risiera_di_San_Sabba"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "museo-revoltella",
@@ -8825,8 +8835,8 @@
       "localName": "Museo Revoltella",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Trieste",
-      "baseCity": "Bolzano",
-      "isOutsideBaseCity": true,
+      "baseCity": "Trieste",
+      "isOutsideBaseCity": false,
       "category": "museum",
       "isUnesco": false,
       "lat": 45.64698,
@@ -8905,7 +8915,8 @@
         "https://en.wikipedia.org/wiki/Revoltella_Museum"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "civico-museo-sartorio",
@@ -8913,8 +8924,8 @@
       "localName": "Civico museo Sartorio",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Trieste",
-      "baseCity": "Bolzano",
-      "isOutsideBaseCity": true,
+      "baseCity": "Trieste",
+      "isOutsideBaseCity": false,
       "category": "museum",
       "isUnesco": false,
       "lat": 45.64626,
@@ -8993,7 +9004,8 @@
         "https://en.wikipedia.org/wiki/Museo_Sartorio"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "faro-della-vittoria",
@@ -9001,8 +9013,8 @@
       "localName": "Faro della Vittoria",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Trieste",
-      "baseCity": "Bolzano",
-      "isOutsideBaseCity": true,
+      "baseCity": "Trieste",
+      "isOutsideBaseCity": false,
       "category": "historic_site",
       "isUnesco": false,
       "lat": 45.675566,
@@ -9081,7 +9093,8 @@
         "https://en.wikipedia.org/wiki/Vittoria_Light"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "molo-audace",
@@ -9089,8 +9102,8 @@
       "localName": "molo Audace",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Trieste",
-      "baseCity": "Bolzano",
-      "isOutsideBaseCity": true,
+      "baseCity": "Trieste",
+      "isOutsideBaseCity": false,
       "category": "historic_site",
       "isUnesco": false,
       "lat": 45.6522,
@@ -9169,7 +9182,8 @@
         "https://en.wikipedia.org/wiki/Molo_Audace"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "sinagoga-di-trieste",
@@ -9177,8 +9191,8 @@
       "localName": "sinagoga di Trieste",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Trieste",
-      "baseCity": "Bolzano",
-      "isOutsideBaseCity": true,
+      "baseCity": "Trieste",
+      "isOutsideBaseCity": false,
       "category": "church",
       "isUnesco": false,
       "lat": 45.653175,
@@ -9258,7 +9272,8 @@
         "https://it.wikipedia.org/wiki/Sinagoga_di_Trieste"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "tempio-serbo-ortodosso-della-santissima-trinita-e-di-san-spi",
@@ -9266,8 +9281,8 @@
       "localName": "tempio serbo-ortodosso della Santissima Trinità e di San Spiridione",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Trieste",
-      "baseCity": "Bolzano",
-      "isOutsideBaseCity": true,
+      "baseCity": "Trieste",
+      "isOutsideBaseCity": false,
       "category": "church",
       "isUnesco": false,
       "lat": 45.65149,
@@ -9346,7 +9361,8 @@
         "https://en.wikipedia.org/wiki/Saint_Spyridon_Serbian_Orthodox_Church_(Trieste)"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "piazza-della-borsa",
@@ -9354,8 +9370,8 @@
       "localName": "piazza della Borsa",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Trieste",
-      "baseCity": "Bolzano",
-      "isOutsideBaseCity": true,
+      "baseCity": "Trieste",
+      "isOutsideBaseCity": false,
       "category": "square",
       "isUnesco": false,
       "lat": 45.65037,
@@ -9434,7 +9450,8 @@
         "https://it.wikipedia.org/wiki/Piazza_della_Borsa_(Trieste)"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "santuario-mariano-di-monte-grisa",
@@ -9442,8 +9459,8 @@
       "localName": "santuario Mariano di Monte Grisa",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Trieste",
-      "baseCity": "Bolzano",
-      "isOutsideBaseCity": true,
+      "baseCity": "Trieste",
+      "isOutsideBaseCity": false,
       "category": "church",
       "isUnesco": false,
       "lat": 45.693222,
@@ -9522,7 +9539,8 @@
         "https://en.wikipedia.org/wiki/Temple_of_Monte_Grisa"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "grotta-gigante",
@@ -9530,8 +9548,8 @@
       "localName": "Grotta Gigante",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Trieste",
-      "baseCity": "Bolzano",
-      "isOutsideBaseCity": true,
+      "baseCity": "Trieste",
+      "isOutsideBaseCity": false,
       "category": "historic_site",
       "isUnesco": false,
       "lat": 45.709914,
@@ -9611,7 +9629,8 @@
         "https://it.wikipedia.org/wiki/Grotta_Gigante"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "sentiero-rilke",
@@ -9619,8 +9638,8 @@
       "localName": "Sentiero Rilke",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Trieste",
-      "baseCity": "Bolzano",
-      "isOutsideBaseCity": true,
+      "baseCity": "Trieste",
+      "isOutsideBaseCity": false,
       "category": "historic_site",
       "isUnesco": false,
       "lat": 45.771942,
@@ -9700,7 +9719,8 @@
         "https://en.wikipedia.org/wiki/Rilke_trail"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "castelo-de-duino",
@@ -9708,8 +9728,8 @@
       "localName": "castello di Duino",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Trieste",
-      "baseCity": "Bolzano",
-      "isOutsideBaseCity": true,
+      "baseCity": "Trieste",
+      "isOutsideBaseCity": false,
       "category": "historic_site",
       "isUnesco": false,
       "lat": 45.771781,
@@ -9789,7 +9809,8 @@
         "https://en.wikipedia.org/wiki/Duino_Castle"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "riserva-naturale-delle-falesie-di-duino",
@@ -9797,8 +9818,8 @@
       "localName": "Riserva naturale delle Falesie di Duino",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Trieste",
-      "baseCity": "Bolzano",
-      "isOutsideBaseCity": true,
+      "baseCity": "Trieste",
+      "isOutsideBaseCity": false,
       "category": "nature",
       "isUnesco": false,
       "lat": 45.7714,
@@ -9877,7 +9898,8 @@
         "https://it.wikivoyage.org/wiki/Duino"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "val-rosandra",
@@ -9885,8 +9907,8 @@
       "localName": "Val Rosandra",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Trieste",
-      "baseCity": "Bolzano",
-      "isOutsideBaseCity": true,
+      "baseCity": "Trieste",
+      "isOutsideBaseCity": false,
       "category": "nature",
       "isUnesco": false,
       "lat": 45.616344,
@@ -9965,7 +9987,8 @@
         "https://en.wikipedia.org/wiki/Rosandra_Valley"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "museo-di-storia-naturale-di-trieste",
@@ -9973,8 +9996,8 @@
       "localName": "museo di storia naturale di Trieste",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Trieste",
-      "baseCity": "Bolzano",
-      "isOutsideBaseCity": true,
+      "baseCity": "Trieste",
+      "isOutsideBaseCity": false,
       "category": "museum",
       "isUnesco": false,
       "lat": 45.64689,
@@ -10053,7 +10076,8 @@
         "https://it.wikipedia.org/wiki/Museo_di_storia_naturale_(Trieste)"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "museo-ferroviario-di-trieste-campo-marzio",
@@ -10061,8 +10085,8 @@
       "localName": "Museo ferroviario di Trieste Campo Marzio",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Trieste",
-      "baseCity": "Bolzano",
-      "isOutsideBaseCity": true,
+      "baseCity": "Trieste",
+      "isOutsideBaseCity": false,
       "category": "museum",
       "isUnesco": false,
       "lat": 45.645943,
@@ -10141,7 +10165,8 @@
         "https://en.wikipedia.org/wiki/Trieste_Campo_Marzio_Railway_Museum"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "museo-teatrale-carlo-schmidl",
@@ -10149,8 +10174,8 @@
       "localName": "Museo teatrale Carlo Schmidl",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Trieste",
-      "baseCity": "Bolzano",
-      "isOutsideBaseCity": true,
+      "baseCity": "Trieste",
+      "isOutsideBaseCity": false,
       "category": "museum",
       "isUnesco": false,
       "lat": 45.652912,
@@ -10229,7 +10254,8 @@
         "https://it.wikipedia.org/wiki/Civico_museo_teatrale_Carlo_Schmidl"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "arco-di-riccardo",
@@ -10237,8 +10263,8 @@
       "localName": "Arco di Riccardo",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Trieste",
-      "baseCity": "Bolzano",
-      "isOutsideBaseCity": true,
+      "baseCity": "Trieste",
+      "isOutsideBaseCity": false,
       "category": "historic_site",
       "isUnesco": false,
       "lat": 45.6477713,
@@ -10317,7 +10343,8 @@
         "https://en.wikipedia.org/wiki/Arco_di_Riccardo"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "castello-di-muggia",
@@ -10325,8 +10352,8 @@
       "localName": "Castello di Muggia",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Trieste",
-      "baseCity": "Bolzano",
-      "isOutsideBaseCity": true,
+      "baseCity": "Trieste",
+      "isOutsideBaseCity": false,
       "category": "historic_site",
       "isUnesco": false,
       "lat": 45.604797,
@@ -10405,7 +10432,8 @@
         "https://en.wikipedia.org/wiki/Muggia_castle"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "museo-archeologico-nazionale-di-aquileia",
@@ -10413,7 +10441,7 @@
       "localName": "Museo archeologico nazionale di Aquileia",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Aquileia",
-      "baseCity": "Bolzano",
+      "baseCity": "Trieste",
       "isOutsideBaseCity": true,
       "category": "museum",
       "isUnesco": false,
@@ -10493,7 +10521,8 @@
         "https://it.wikipedia.org/wiki/Museo_archeologico_nazionale_di_Aquileia"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 34
     },
     {
       "slug": "basilica-di-santa-maria-assunta-in-cielo-e-santi-ermagora-e",
@@ -10501,7 +10530,7 @@
       "localName": "basilica di Santa Maria Assunta in Cielo e Santi Ermagora e Fortunato",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Aquileia",
-      "baseCity": "Bolzano",
+      "baseCity": "Trieste",
       "isOutsideBaseCity": true,
       "category": "church",
       "isUnesco": false,
@@ -10582,7 +10611,8 @@
         "https://www.basilicadiaquileia.it/it/basilica"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 33
     },
     {
       "slug": "museo-paleocristiano-di-aquileia",
@@ -10590,7 +10620,7 @@
       "localName": "Museo paleocristiano di Aquileia",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Aquileia",
-      "baseCity": "Bolzano",
+      "baseCity": "Trieste",
       "isOutsideBaseCity": true,
       "category": "museum",
       "isUnesco": false,
@@ -10670,7 +10700,8 @@
         "https://it.wikipedia.org/wiki/Museo_paleocristiano_di_Monastero"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 34
     },
     {
       "slug": "battistero-di-grado",
@@ -10678,7 +10709,7 @@
       "localName": "battistero di Grado",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Grado",
-      "baseCity": "Bolzano",
+      "baseCity": "Trieste",
       "isOutsideBaseCity": true,
       "category": "church",
       "isUnesco": false,
@@ -10758,7 +10789,8 @@
         "https://it.wikivoyage.org/wiki/Grado_(Italia)"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 30
     },
     {
       "slug": "laguna-di-marano",
@@ -10766,7 +10798,7 @@
       "localName": "Laguna di Marano",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Marano Lagunare",
-      "baseCity": "Bolzano",
+      "baseCity": "Udine",
       "isOutsideBaseCity": true,
       "category": "nature",
       "isUnesco": false,
@@ -10846,7 +10878,8 @@
         "https://en.wikipedia.org/wiki/Marano_Lagoon"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 37
     },
     {
       "slug": "cattedrale-di-udine",
@@ -10854,8 +10887,8 @@
       "localName": "Cattedrale di Udine",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Udine",
-      "baseCity": "Bolzano",
-      "isOutsideBaseCity": true,
+      "baseCity": "Udine",
+      "isOutsideBaseCity": false,
       "category": "church",
       "isUnesco": false,
       "lat": 46.062317,
@@ -10934,7 +10967,8 @@
         "https://it.wikipedia.org/wiki/Cattedrale_di_Udine"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "castello-di-udine",
@@ -10942,8 +10976,8 @@
       "localName": "Castello di Udine",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Udine",
-      "baseCity": "Bolzano",
-      "isOutsideBaseCity": true,
+      "baseCity": "Udine",
+      "isOutsideBaseCity": false,
       "category": "historic_site",
       "isUnesco": false,
       "lat": 46.064747,
@@ -11022,7 +11056,8 @@
         "https://it.wikivoyage.org/wiki/Udine"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "museo-diocesano-e-gallerie-del-tiepolo",
@@ -11030,8 +11065,8 @@
       "localName": "Museo diocesano e gallerie del Tiepolo",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Udine",
-      "baseCity": "Bolzano",
-      "isOutsideBaseCity": true,
+      "baseCity": "Udine",
+      "isOutsideBaseCity": false,
       "category": "museum",
       "isUnesco": false,
       "lat": 46.063828,
@@ -11110,7 +11145,8 @@
         "https://it.wikipedia.org/wiki/Museo_diocesano_e_gallerie_del_Tiepolo"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "museo-etnografico-del-friuli",
@@ -11118,8 +11154,8 @@
       "localName": "Museo etnografico del Friuli",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Udine",
-      "baseCity": "Bolzano",
-      "isOutsideBaseCity": true,
+      "baseCity": "Udine",
+      "isOutsideBaseCity": false,
       "category": "museum",
       "isUnesco": false,
       "lat": 46.0595,
@@ -11198,7 +11234,8 @@
         "https://it.wikivoyage.org/wiki/Udine"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "tempietto-longobardo",
@@ -11206,7 +11243,7 @@
       "localName": "Tempietto longobardo",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Cividale del Friuli",
-      "baseCity": "Bolzano",
+      "baseCity": "Udine",
       "isOutsideBaseCity": true,
       "category": "museum",
       "isUnesco": false,
@@ -11286,7 +11323,8 @@
         "https://en.wikipedia.org/wiki/Oratorio_di_Santa_Maria_in_Valle"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 15
     },
     {
       "slug": "museo-cristiano-e-tesoro-del-duomo-di-cividale-del-friuli",
@@ -11294,7 +11332,7 @@
       "localName": "Museo cristiano e tesoro del duomo di Cividale del Friuli",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Cividale del Friuli",
-      "baseCity": "Bolzano",
+      "baseCity": "Udine",
       "isOutsideBaseCity": true,
       "category": "museum",
       "isUnesco": false,
@@ -11374,7 +11412,8 @@
         "https://it.wikipedia.org/wiki/Museo_cristiano_e_tesoro_del_duomo_di_Cividale_del_Friuli"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 15
     },
     {
       "slug": "ponte-del-diavolo",
@@ -11382,7 +11421,7 @@
       "localName": "Ponte del Diavolo",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Cividale del Friuli",
-      "baseCity": "Bolzano",
+      "baseCity": "Udine",
       "isOutsideBaseCity": true,
       "category": "historic_site",
       "isUnesco": false,
@@ -11462,7 +11501,8 @@
         "https://it.wikipedia.org/wiki/Ponte_del_Diavolo_(Cividale_del_Friuli)"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 15
     },
     {
       "slug": "san-giovanni-d-antro",
@@ -11470,7 +11510,7 @@
       "localName": "San Giovanni d'Antro",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Pulfero",
-      "baseCity": "Bolzano",
+      "baseCity": "Udine",
       "isOutsideBaseCity": true,
       "category": "historic_site",
       "isUnesco": false,
@@ -11550,7 +11590,8 @@
         "http://www.grottadantro.it/"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 21
     },
     {
       "slug": "santuario-della-beata-vergine-di-castelmonte",
@@ -11558,7 +11599,7 @@
       "localName": "santuario della Beata Vergine di Castelmonte",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Prepotto",
-      "baseCity": "Bolzano",
+      "baseCity": "Udine",
       "isOutsideBaseCity": true,
       "category": "church",
       "isUnesco": false,
@@ -11638,7 +11679,8 @@
         "https://it.wikipedia.org/wiki/Santuario_della_Beata_Vergine_di_Castelmonte"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 22
     },
     {
       "slug": "villa-manin",
@@ -11646,7 +11688,7 @@
       "localName": "Villa Manin",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Codroipo",
-      "baseCity": "Bolzano",
+      "baseCity": "Udine",
       "isOutsideBaseCity": true,
       "category": "historic_site",
       "isUnesco": false,
@@ -11727,7 +11769,8 @@
       ],
       "checkedAt": "2027-01-01",
       "verification": "com_fonte",
-      "porqueEntra": "Grande vila erguida entre 1650 e 1660 pelo conde Antonio Manin"
+      "porqueEntra": "Grande vila erguida entre 1650 e 1660 pelo conde Antonio Manin",
+      "distanceFromBaseKm": 22
     },
     {
       "slug": "castello-di-gorizia",
@@ -11735,7 +11778,7 @@
       "localName": "castello di Gorizia",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Gorizia",
-      "baseCity": "Bolzano",
+      "baseCity": "Udine",
       "isOutsideBaseCity": true,
       "category": "historic_site",
       "isUnesco": false,
@@ -11815,7 +11858,8 @@
         "https://en.wikipedia.org/wiki/Gorizia_Castle"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 33
     },
     {
       "slug": "sinagoga-di-gorizia",
@@ -11823,7 +11867,7 @@
       "localName": "sinagoga di Gorizia",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Gorizia",
-      "baseCity": "Bolzano",
+      "baseCity": "Udine",
       "isOutsideBaseCity": true,
       "category": "church",
       "isUnesco": false,
@@ -11903,7 +11947,8 @@
         "https://en.wikipedia.org/wiki/Synagogue_of_Gorizia"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 33
     },
     {
       "slug": "duomo-di-gorizia",
@@ -11911,7 +11956,7 @@
       "localName": "duomo di Gorizia",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Gorizia",
-      "baseCity": "Bolzano",
+      "baseCity": "Udine",
       "isOutsideBaseCity": true,
       "category": "church",
       "isUnesco": false,
@@ -11991,7 +12036,8 @@
         "https://it.wikivoyage.org/wiki/Gorizia"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 33
     },
     {
       "slug": "museo-della-grande-guerra-di-gorizia",
@@ -11999,7 +12045,7 @@
       "localName": "Museo della Grande Guerra di Gorizia",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Gorizia",
-      "baseCity": "Bolzano",
+      "baseCity": "Udine",
       "isOutsideBaseCity": true,
       "category": "museum",
       "isUnesco": false,
@@ -12079,7 +12125,8 @@
         "https://it.wikivoyage.org/wiki/Fogliano_Redipuglia"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 33
     },
     {
       "slug": "piazza-della-transalpina",
@@ -12087,7 +12134,7 @@
       "localName": "piazza della Transalpina",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Gorizia",
-      "baseCity": "Bolzano",
+      "baseCity": "Udine",
       "isOutsideBaseCity": true,
       "category": "square",
       "isUnesco": false,
@@ -12167,7 +12214,8 @@
         "https://en.wikipedia.org/wiki/Transalpina/Europe_Square"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 33
     },
     {
       "slug": "sacrario-militar-de-redipuglia",
@@ -12175,7 +12223,7 @@
       "localName": "Sacrario militare di Redipuglia",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Gorizia",
-      "baseCity": "Bolzano",
+      "baseCity": "Udine",
       "isOutsideBaseCity": true,
       "category": "monument",
       "isUnesco": false,
@@ -12255,7 +12303,8 @@
         "https://en.wikipedia.org/wiki/Redipuglia_War_Memorial"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 31
     },
     {
       "slug": "rocca-di-monfalcone",
@@ -12263,7 +12312,7 @@
       "localName": "Rocca di Monfalcone",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Gorizia",
-      "baseCity": "Bolzano",
+      "baseCity": "Udine",
       "isOutsideBaseCity": true,
       "category": "historic_site",
       "isUnesco": false,
@@ -12343,7 +12392,8 @@
         "https://it.wikipedia.org/wiki/Rocca_di_Monfalcone"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 36
     },
     {
       "slug": "museo-storico-militare-di-palmanova",
@@ -12351,7 +12401,7 @@
       "localName": "Museo storico militare di Palmanova",
       "regionId": "trentino-alto-adige-e-friuli",
       "city": "Palmanova",
-      "baseCity": "Bolzano",
+      "baseCity": "Udine",
       "isOutsideBaseCity": true,
       "category": "museum",
       "isUnesco": false,
@@ -12431,7 +12481,8 @@
         "https://de.wikivoyage.org/wiki/Palmanova"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 19
     }
   ]
 }

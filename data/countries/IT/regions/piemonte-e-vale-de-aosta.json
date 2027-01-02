@@ -92,7 +92,8 @@
         "http://www.museocinema.it/it/museo-e-fondazione-ma-prolo/mole-antonelliana"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "museu-egipcio",
@@ -180,7 +181,8 @@
         "https://en.wikipedia.org/wiki/Museo_Egizio"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "catedral-de-turim",
@@ -269,7 +271,8 @@
         "https://en.wikivoyage.org/wiki/Turin"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "palacio-real-de-turim",
@@ -357,7 +360,8 @@
         "https://en.wikipedia.org/wiki/Royal_Palace_of_Turin"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "reggia-di-venaria-reale",
@@ -445,7 +449,8 @@
         "https://en.wikipedia.org/wiki/Palace_of_Venaria"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "palazzo-madama-e-casaforte-degli-acaja",
@@ -533,7 +538,8 @@
         "https://en.wikipedia.org/wiki/Palazzo_Madama,_Turin"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "armeria-reale",
@@ -621,7 +627,8 @@
         "https://en.wikipedia.org/wiki/Royal_Armoury_of_Turin"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "palazzo-carignano",
@@ -709,7 +716,8 @@
         "https://en.wikipedia.org/wiki/Palazzo_Carignano"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "galleria-sabauda",
@@ -797,7 +805,8 @@
         "https://it.wikipedia.org/wiki/Galleria_Sabauda"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "museo-nazionale-del-cinema",
@@ -886,7 +895,8 @@
         "https://en.wikipedia.org/wiki/National_Museum_of_Cinema"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "basilica-de-superga",
@@ -975,7 +985,8 @@
         "https://en.wikipedia.org/wiki/Basilica_of_Superga"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "isola-bella",
@@ -983,8 +994,8 @@
       "localName": "Isola Bella",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Stresa",
-      "baseCity": "Torino",
-      "isOutsideBaseCity": true,
+      "baseCity": "Stresa",
+      "isOutsideBaseCity": false,
       "category": "nature",
       "isUnesco": false,
       "lat": 45.89538,
@@ -1064,7 +1075,8 @@
       ],
       "checkedAt": "2027-01-01",
       "verification": "com_fonte",
-      "porqueEntra": "Ilha com o palácio começado em 1632 por Carlos III Borromeu"
+      "porqueEntra": "Ilha com o palácio começado em 1632 por Carlos III Borromeu",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "lago-d-orta",
@@ -1072,7 +1084,7 @@
       "localName": "lago d'Orta",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Pettenasco",
-      "baseCity": "Torino",
+      "baseCity": "Stresa",
       "isOutsideBaseCity": true,
       "category": "nature",
       "isUnesco": false,
@@ -1153,7 +1165,8 @@
         "https://it.wikipedia.org/wiki/Lago_d%27Orta"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 13
     },
     {
       "slug": "sacro-monte-di-oropa",
@@ -1161,7 +1174,7 @@
       "localName": "sacro monte di Oropa",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Biella",
-      "baseCity": "Torino",
+      "baseCity": "Ivrea",
       "isOutsideBaseCity": true,
       "category": "church",
       "isUnesco": false,
@@ -1242,7 +1255,8 @@
         "https://it.wikipedia.org/wiki/Sacro_Monte_di_Oropa"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 19
     },
     {
       "slug": "santuario-di-oropa",
@@ -1250,7 +1264,7 @@
       "localName": "santuario di Oropa",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Biella",
-      "baseCity": "Torino",
+      "baseCity": "Ivrea",
       "isOutsideBaseCity": true,
       "category": "church",
       "isUnesco": false,
@@ -1330,7 +1344,8 @@
         "https://en.wikipedia.org/wiki/Sanctuary_of_Oropa"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 19
     },
     {
       "slug": "parque-nacional-do-grande-paraiso",
@@ -1338,7 +1353,7 @@
       "localName": "parco nazionale del Gran Paradiso",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Noasca",
-      "baseCity": "Torino",
+      "baseCity": "Aosta",
       "isOutsideBaseCity": true,
       "category": "nature",
       "isUnesco": false,
@@ -1418,7 +1433,8 @@
         "https://en.wikipedia.org/wiki/Gran_Paradiso_National_Park"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 26
     },
     {
       "slug": "monte-branco",
@@ -1426,7 +1442,7 @@
       "localName": "Monte Bianco",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Courmayeur",
-      "baseCity": "Torino",
+      "baseCity": "Aosta",
       "isOutsideBaseCity": true,
       "category": "nature",
       "isUnesco": false,
@@ -1506,7 +1522,8 @@
         "https://en.wikipedia.org/wiki/Mont_Blanc"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 37
     },
     {
       "slug": "matterhorn",
@@ -1514,7 +1531,7 @@
       "localName": "Cervino",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Valtournenche",
-      "baseCity": "Torino",
+      "baseCity": "Aosta",
       "isOutsideBaseCity": true,
       "category": "nature",
       "isUnesco": false,
@@ -1594,7 +1611,8 @@
         "https://en.wikipedia.org/wiki/Matterhorn"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 37
     },
     {
       "slug": "piazza-san-carlo",
@@ -1682,7 +1700,8 @@
         "https://it.wikipedia.org/wiki/Piazza_San_Carlo"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "porta-palatina",
@@ -1771,7 +1790,8 @@
         "https://de.wikivoyage.org/wiki/Turin"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "museo-dell-automobile-di-torino",
@@ -1860,7 +1880,8 @@
         "https://en.wikipedia.org/wiki/Museo_Nazionale_dell%27Automobile"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "arco-de-augusto",
@@ -1868,8 +1889,8 @@
       "localName": "Arco d'Augusto",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Aosta",
-      "baseCity": "Torino",
-      "isOutsideBaseCity": true,
+      "baseCity": "Aosta",
+      "isOutsideBaseCity": false,
       "category": "monument",
       "isUnesco": false,
       "lat": 45.739277,
@@ -1948,7 +1969,8 @@
         "https://it.wikipedia.org/wiki/Arco_di_Augusto_(Aosta)"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "residencias-da-casa-de-saboia",
@@ -2036,7 +2058,8 @@
         "https://pt.wikipedia.org/wiki/Resid%C3%AAncias_da_Casa_de_Saboia"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "grande-sao-bernardo",
@@ -2044,7 +2067,7 @@
       "localName": "Colle del Gran San Bernardo",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Saint-Rhémy-en-Bosses",
-      "baseCity": "Torino",
+      "baseCity": "Aosta",
       "isOutsideBaseCity": true,
       "category": "historic_site",
       "isUnesco": false,
@@ -2124,7 +2147,8 @@
         "https://en.wikipedia.org/wiki/Great_St_Bernard_Pass"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 19
     },
     {
       "slug": "igreja-de-sao-lourenco",
@@ -2212,7 +2236,8 @@
         "https://it.wikipedia.org/wiki/Chiesa_di_San_Lorenzo_(Torino)"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "biblioteca-reale",
@@ -2300,7 +2325,8 @@
         "https://en.wikipedia.org/wiki/Royal_Library_of_Turin"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "basilica-di-maria-ausiliatrice",
@@ -2389,7 +2415,8 @@
         "https://en.wikipedia.org/wiki/Basilica_of_Our_Lady_Help_of_Christians,_Turin"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "castello-di-moncalieri",
@@ -2477,7 +2504,8 @@
         "https://it.wikipedia.org/wiki/Castello_di_Moncalieri"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "museo-d-arte-orientale",
@@ -2565,7 +2593,8 @@
         "https://it.wikipedia.org/wiki/Museo_d%27arte_orientale_(Torino)"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "pinacoteca-giovanni-e-marella-agnelli",
@@ -2653,7 +2682,8 @@
         "https://en.wikipedia.org/wiki/Pinacoteca_Giovanni_e_Marella_Agnelli"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "villa-della-regina",
@@ -2742,7 +2772,8 @@
         "https://en.wikipedia.org/wiki/Villa_della_Regina"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "castelo-de-ivrea",
@@ -2750,8 +2781,8 @@
       "localName": "castello di Ivrea",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Ivrea",
-      "baseCity": "Torino",
-      "isOutsideBaseCity": true,
+      "baseCity": "Ivrea",
+      "isOutsideBaseCity": false,
       "category": "museum",
       "isUnesco": false,
       "lat": 45.46794,
@@ -2831,7 +2862,8 @@
         "https://en.wikipedia.org/wiki/Ivrea_Castle"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "sacro-monte-calvario-di-domodossola",
@@ -2839,7 +2871,7 @@
       "localName": "sacro monte Calvario di Domodossola",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Domodossola",
-      "baseCity": "Torino",
+      "baseCity": "Stresa",
       "isOutsideBaseCity": true,
       "category": "historic_site",
       "isUnesco": false,
@@ -2919,7 +2951,8 @@
         "https://en.wikipedia.org/wiki/Sacred_Mount_Calvary_of_Domodossola"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 31
     },
     {
       "slug": "galleria-civica-d-arte-moderna-e-contemporanea-di-torino",
@@ -3007,7 +3040,8 @@
         "https://en.wikipedia.org/wiki/Turin_Civic_Gallery_of_Modern_and_Contemporary_Art"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "museo-nazionale-del-risorgimento-italiano",
@@ -3095,7 +3129,8 @@
         "https://it.wikipedia.org/wiki/Museo_nazionale_del_Risorgimento_italiano"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "cappella-della-sacra-sindone",
@@ -3183,7 +3218,8 @@
         "https://en.wikipedia.org/wiki/Chapel_of_the_Holy_Shroud"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "duomo-di-alba",
@@ -3191,7 +3227,7 @@
       "localName": "duomo di Alba",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Alba",
-      "baseCity": "Torino",
+      "baseCity": "Asti",
       "isOutsideBaseCity": true,
       "category": "church",
       "isUnesco": false,
@@ -3271,7 +3307,8 @@
         "https://en.wikipedia.org/wiki/Alba_Cathedral"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 26
     },
     {
       "slug": "basilica-di-sant-andrea",
@@ -3279,8 +3316,8 @@
       "localName": "basilica di Sant'Andrea",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Vercelli",
-      "baseCity": "Torino",
-      "isOutsideBaseCity": true,
+      "baseCity": "Vercelli",
+      "isOutsideBaseCity": false,
       "category": "church",
       "isUnesco": false,
       "lat": 45.32876,
@@ -3359,7 +3396,8 @@
         "https://en.wikipedia.org/wiki/Basilica_di_Sant%27Andrea"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "duomo-di-vercelli",
@@ -3367,8 +3405,8 @@
       "localName": "duomo di Vercelli",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Vercelli",
-      "baseCity": "Torino",
-      "isOutsideBaseCity": true,
+      "baseCity": "Vercelli",
+      "isOutsideBaseCity": false,
       "category": "church",
       "isUnesco": false,
       "lat": 45.33013,
@@ -3447,7 +3485,8 @@
         "https://en.wikipedia.org/wiki/Vercelli_Cathedral"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "teatro-regio-di-torino",
@@ -3535,7 +3574,8 @@
         "https://it.wikipedia.org/wiki/Teatro_Regio_(Torino)"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "palazzina-di-caccia-di-stupinigi",
@@ -3623,7 +3663,8 @@
         "https://en.wikipedia.org/wiki/Palazzina_di_caccia_of_Stupinigi"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "castello-ducale-di-aglie",
@@ -3631,7 +3672,7 @@
       "localName": "Castello Ducale di Agliè",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Agliè",
-      "baseCity": "Torino",
+      "baseCity": "Ivrea",
       "isOutsideBaseCity": true,
       "category": "museum",
       "isUnesco": false,
@@ -3711,7 +3752,8 @@
         "https://en.wikipedia.org/wiki/Agli%C3%A8_Castle"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 14
     },
     {
       "slug": "borgo-e-rocca-medievale-di-torino",
@@ -3799,7 +3841,8 @@
         "https://it.wikipedia.org/wiki/Borgo_Medioevale_di_Torino"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "museo-civico-pier-alessandro-garda",
@@ -3807,8 +3850,8 @@
       "localName": "Museo civico Pier Alessandro Garda",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Ivrea",
-      "baseCity": "Torino",
-      "isOutsideBaseCity": true,
+      "baseCity": "Ivrea",
+      "isOutsideBaseCity": false,
       "category": "museum",
       "isUnesco": false,
       "lat": 45.467709,
@@ -3887,7 +3930,8 @@
         "https://it.wikipedia.org/wiki/Museo_civico_Pier_Alessandro_Garda"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "torre-troyana",
@@ -3895,8 +3939,8 @@
       "localName": "Torre Troyana",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Asti",
-      "baseCity": "Torino",
-      "isOutsideBaseCity": true,
+      "baseCity": "Asti",
+      "isOutsideBaseCity": false,
       "category": "museum",
       "isUnesco": false,
       "lat": 44.90088,
@@ -3975,7 +4019,8 @@
         "https://it.wikipedia.org/wiki/Torre_Troyana"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "sacro-monte-di-crea",
@@ -3983,7 +4028,7 @@
       "localName": "Sacro Monte di Crea",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Serralunga di Crea",
-      "baseCity": "Torino",
+      "baseCity": "Asti",
       "isOutsideBaseCity": true,
       "category": "historic_site",
       "isUnesco": false,
@@ -4063,7 +4108,8 @@
         "http://www.parcocrea.com"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 22
     },
     {
       "slug": "chiesa-della-gran-madre-di-dio",
@@ -4152,7 +4198,8 @@
         "https://en.wikipedia.org/wiki/Gran_Madre_di_Dio,_Turin"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "parco-del-valentino",
@@ -4241,7 +4288,8 @@
         "https://it.wikipedia.org/wiki/Parco_del_Valentino"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "castello-del-valentino",
@@ -4329,7 +4377,8 @@
         "https://it.wikipedia.org/wiki/Castello_del_Valentino"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "cattedrale-di-aosta",
@@ -4337,8 +4386,8 @@
       "localName": "cattedrale di Aosta",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Aosta",
-      "baseCity": "Torino",
-      "isOutsideBaseCity": true,
+      "baseCity": "Aosta",
+      "isOutsideBaseCity": false,
       "category": "church",
       "isUnesco": false,
       "lat": 45.738026,
@@ -4417,7 +4466,8 @@
         "https://en.wikipedia.org/wiki/Aosta_Cathedral"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "cattedrale-di-san-donato",
@@ -4505,7 +4555,8 @@
         "https://it.wikipedia.org/wiki/Cattedrale_di_San_Donato_(Pinerolo)"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 35
     },
     {
       "slug": "duomo-di-biella",
@@ -4513,7 +4564,7 @@
       "localName": "duomo di Biella",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Biella",
-      "baseCity": "Torino",
+      "baseCity": "Ivrea",
       "isOutsideBaseCity": true,
       "category": "church",
       "isUnesco": false,
@@ -4593,7 +4644,8 @@
         "https://en.wikipedia.org/wiki/Biella_Cathedral"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 18
     },
     {
       "slug": "duomo-di-saluzzo",
@@ -4601,7 +4653,7 @@
       "localName": "duomo di Saluzzo",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Saluzzo",
-      "baseCity": "Torino",
+      "baseCity": "Cuneo",
       "isOutsideBaseCity": true,
       "category": "church",
       "isUnesco": false,
@@ -4682,7 +4734,8 @@
         "https://it.wikipedia.org/wiki/Duomo_di_Saluzzo"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 28
     },
     {
       "slug": "sacro-monte-di-belmonte",
@@ -4690,7 +4743,7 @@
       "localName": "sacro monte di Belmonte",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Valperga",
-      "baseCity": "Torino",
+      "baseCity": "Ivrea",
       "isOutsideBaseCity": true,
       "category": "church",
       "isUnesco": false,
@@ -4770,7 +4823,8 @@
         "https://it.wikipedia.org/wiki/Sacro_Monte_di_Belmonte"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 22
     },
     {
       "slug": "santuario-della-consolata",
@@ -4858,7 +4912,8 @@
         "https://en.wikipedia.org/wiki/Santuario_della_Consolata"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "cattedrale-di-ivrea",
@@ -4866,8 +4921,8 @@
       "localName": "cattedrale di Ivrea",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Ivrea",
-      "baseCity": "Torino",
-      "isOutsideBaseCity": true,
+      "baseCity": "Ivrea",
+      "isOutsideBaseCity": false,
       "category": "church",
       "isUnesco": false,
       "lat": 45.4683,
@@ -4946,7 +5001,8 @@
         "https://it.wikipedia.org/wiki/Duomo_di_Ivrea"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "santuario-di-vicoforte",
@@ -4954,7 +5010,7 @@
       "localName": "santuario di Vicoforte",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Vicoforte",
-      "baseCity": "Torino",
+      "baseCity": "Cuneo",
       "isOutsideBaseCity": true,
       "category": "church",
       "isUnesco": false,
@@ -5034,7 +5090,8 @@
         "https://it.wikivoyage.org/wiki/Vicoforte"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 25
     },
     {
       "slug": "basilica-di-san-giulio",
@@ -5042,7 +5099,7 @@
       "localName": "basilica di San Giulio",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Orta San Giulio",
-      "baseCity": "Torino",
+      "baseCity": "Stresa",
       "isOutsideBaseCity": true,
       "category": "church",
       "isUnesco": false,
@@ -5122,7 +5179,8 @@
         "https://en.wikipedia.org/wiki/Basilica_di_San_Giulio"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 15
     },
     {
       "slug": "cattedrale-di-san-giusto",
@@ -5210,7 +5268,8 @@
         "https://en.wikipedia.org/wiki/Susa_Cathedral"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 51
     },
     {
       "slug": "sinagoga-di-vercelli",
@@ -5218,8 +5277,8 @@
       "localName": "sinagoga di Vercelli",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Vercelli",
-      "baseCity": "Torino",
-      "isOutsideBaseCity": true,
+      "baseCity": "Vercelli",
+      "isOutsideBaseCity": false,
       "category": "church",
       "isUnesco": false,
       "lat": 45.32574,
@@ -5298,7 +5357,8 @@
         "https://it.wikipedia.org/wiki/Sinagoga_di_Vercelli"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "arco-di-augusto",
@@ -5386,7 +5446,8 @@
         "https://en.wikipedia.org/wiki/Arch_of_Augustus_(Susa)"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 51
     },
     {
       "slug": "castelo-de-masino",
@@ -5394,7 +5455,7 @@
       "localName": "castello di Masino",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Caravino",
-      "baseCity": "Torino",
+      "baseCity": "Ivrea",
       "isOutsideBaseCity": true,
       "category": "museum",
       "isUnesco": false,
@@ -5475,7 +5536,8 @@
         "https://it.wikipedia.org/wiki/Castello_di_Masino"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 11
     },
     {
       "slug": "museo-alpino-duca-degli-abruzzi",
@@ -5483,7 +5545,7 @@
       "localName": "Museo alpino \"Duca degli Abruzzi\"",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Courmayeur",
-      "baseCity": "Torino",
+      "baseCity": "Aosta",
       "isOutsideBaseCity": true,
       "category": "museum",
       "isUnesco": false,
@@ -5564,7 +5626,8 @@
         "https://it.wikipedia.org/wiki/Museo_alpino_Duca_degli_Abruzzi"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 28
     },
     {
       "slug": "museo-nazionale-della-montagna",
@@ -5652,7 +5715,8 @@
         "https://it.wikipedia.org/wiki/Museo_nazionale_della_montagna"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "isola-madre",
@@ -5660,8 +5724,8 @@
       "localName": "Isola Madre",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Stresa",
-      "baseCity": "Torino",
-      "isOutsideBaseCity": true,
+      "baseCity": "Stresa",
+      "isOutsideBaseCity": false,
       "category": "nature",
       "isUnesco": false,
       "lat": 45.911111,
@@ -5741,7 +5805,8 @@
       ],
       "checkedAt": "2027-01-01",
       "verification": "com_fonte",
-      "porqueEntra": "A \"escada dos mortos\" no jardim, que lembra o antigo cemitério"
+      "porqueEntra": "A \"escada dos mortos\" no jardim, que lembra o antigo cemitério",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "forte-di-fenestrelle",
@@ -5830,7 +5895,8 @@
         "https://en.wikipedia.org/wiki/Fenestrelle_Fort"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 49
     },
     {
       "slug": "forte-di-exilles",
@@ -5918,7 +5984,8 @@
         "https://en.wikipedia.org/wiki/Fort_of_Exilles"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 59
     },
     {
       "slug": "forte-di-bard",
@@ -5926,7 +5993,7 @@
       "localName": "forte di Bard",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Bard",
-      "baseCity": "Torino",
+      "baseCity": "Ivrea",
       "isOutsideBaseCity": true,
       "category": "museum",
       "isUnesco": false,
@@ -6006,7 +6073,8 @@
         "https://en.wikipedia.org/wiki/Fort_Bard"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 19
     },
     {
       "slug": "forte-di-vinadio",
@@ -6014,7 +6082,7 @@
       "localName": "Forte di Vinadio",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Vinadio",
-      "baseCity": "Torino",
+      "baseCity": "Cuneo",
       "isOutsideBaseCity": true,
       "category": "museum",
       "isUnesco": false,
@@ -6094,7 +6162,8 @@
         "https://en.wikipedia.org/wiki/Forte_Albertino"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 31
     },
     {
       "slug": "castelo-de-montalto-dora",
@@ -6102,7 +6171,7 @@
       "localName": "castello di Montalto Dora",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Montalto Dora",
-      "baseCity": "Torino",
+      "baseCity": "Ivrea",
       "isOutsideBaseCity": true,
       "category": "historic_site",
       "isUnesco": false,
@@ -6182,7 +6251,8 @@
         "https://it.wikipedia.org/wiki/Castello_di_Montalto_Dora"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 3
     },
     {
       "slug": "castelo-de-fenis",
@@ -6190,7 +6260,7 @@
       "localName": "castello di Fénis",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Chez Sapin",
-      "baseCity": "Torino",
+      "baseCity": "Aosta",
       "isOutsideBaseCity": true,
       "category": "museum",
       "isUnesco": false,
@@ -6271,7 +6341,8 @@
         "https://en.wikipedia.org/wiki/F%C3%A9nis_Castle"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 13
     },
     {
       "slug": "castello-di-ussel",
@@ -6279,7 +6350,7 @@
       "localName": "castello di Ussel",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Châtillon",
-      "baseCity": "Torino",
+      "baseCity": "Aosta",
       "isOutsideBaseCity": true,
       "category": "historic_site",
       "isUnesco": false,
@@ -6359,7 +6430,8 @@
         "https://en.wikipedia.org/wiki/Ussel_Castle"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 24
     },
     {
       "slug": "cittadella-di-alessandria",
@@ -6367,7 +6439,7 @@
       "localName": "Cittadella di Alessandria",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Alessandria",
-      "baseCity": "Torino",
+      "baseCity": "Asti",
       "isOutsideBaseCity": true,
       "category": "historic_site",
       "isUnesco": false,
@@ -6447,7 +6519,8 @@
         "https://en.wikipedia.org/wiki/Cittadella_of_Alessandria"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 32
     },
     {
       "slug": "chatel-argent",
@@ -6455,7 +6528,7 @@
       "localName": "Châtel-Argent",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Villeneuve",
-      "baseCity": "Torino",
+      "baseCity": "Aosta",
       "isOutsideBaseCity": true,
       "category": "historic_site",
       "isUnesco": false,
@@ -6535,7 +6608,8 @@
         "https://en.wikipedia.org/wiki/Ch%C3%A2tel-Argent"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 10
     },
     {
       "slug": "porta-pretoria",
@@ -6543,8 +6617,8 @@
       "localName": "Porta Pretoria",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Aosta",
-      "baseCity": "Torino",
-      "isOutsideBaseCity": true,
+      "baseCity": "Aosta",
+      "isOutsideBaseCity": false,
       "category": "historic_site",
       "isUnesco": false,
       "lat": 45.737903,
@@ -6623,7 +6697,8 @@
         "https://de.wikivoyage.org/wiki/Aosta"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "castello-di-pollenzo",
@@ -6631,7 +6706,7 @@
       "localName": "castello di Pollenzo",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Bra",
-      "baseCity": "Torino",
+      "baseCity": "Asti",
       "isOutsideBaseCity": true,
       "category": "historic_site",
       "isUnesco": false,
@@ -6711,7 +6786,8 @@
         "https://pt.wikipedia.org/wiki/Castello_di_Pollenzo"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 34
     },
     {
       "slug": "castello-di-grinzane-cavour",
@@ -6719,7 +6795,7 @@
       "localName": "castello di Grinzane Cavour",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Grinzane Cavour",
-      "baseCity": "Torino",
+      "baseCity": "Asti",
       "isOutsideBaseCity": true,
       "category": "historic_site",
       "isUnesco": false,
@@ -6799,7 +6875,8 @@
         "https://en.wikipedia.org/wiki/Grinzane_Cavour_Castle"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 32
     },
     {
       "slug": "castello-sarriod-de-la-tour",
@@ -6807,7 +6884,7 @@
       "localName": "castello Sarriod de la Tour",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Saint-Pierre",
-      "baseCity": "Torino",
+      "baseCity": "Aosta",
       "isOutsideBaseCity": true,
       "category": "museum",
       "isUnesco": false,
@@ -6887,7 +6964,8 @@
         "https://en.wikipedia.org/wiki/Sarriod_de_la_Tour_Castle"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 8
     },
     {
       "slug": "castello-di-aymavilles",
@@ -6895,7 +6973,7 @@
       "localName": "castello di Aymavilles",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Aymavilles",
-      "baseCity": "Torino",
+      "baseCity": "Aosta",
       "isOutsideBaseCity": true,
       "category": "museum",
       "isUnesco": false,
@@ -6975,7 +7053,8 @@
         "https://it.wikipedia.org/wiki/Castello_di_Aymavilles"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 7
     },
     {
       "slug": "castello-di-rivoli",
@@ -6984,7 +7063,7 @@
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Rivoli",
       "baseCity": "Torino",
-      "isOutsideBaseCity": false,
+      "isOutsideBaseCity": true,
       "category": "museum",
       "isUnesco": false,
       "lat": 45.0698,
@@ -7063,7 +7142,8 @@
         "https://en.wikipedia.org/wiki/Rivoli_Castle"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 14
     },
     {
       "slug": "castelo-saboia",
@@ -7071,7 +7151,7 @@
       "localName": "Castel Savoia",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Gressoney-Saint-Jean",
-      "baseCity": "Torino",
+      "baseCity": "Ivrea",
       "isOutsideBaseCity": true,
       "category": "museum",
       "isUnesco": false,
@@ -7153,7 +7233,8 @@
       ],
       "checkedAt": "2027-01-01",
       "verification": "com_fonte",
-      "porqueEntra": "Salões, varanda semicircular e escada de carvalho da vila da rainha Margarida"
+      "porqueEntra": "Salões, varanda semicircular e escada de carvalho da vila da rainha Margarida",
+      "distanceFromBaseKm": 33
     },
     {
       "slug": "castello-di-saint-pierre",
@@ -7161,7 +7242,7 @@
       "localName": "castello di Saint-Pierre",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Saint-Pierre",
-      "baseCity": "Torino",
+      "baseCity": "Aosta",
       "isOutsideBaseCity": true,
       "category": "museum",
       "isUnesco": false,
@@ -7241,7 +7322,8 @@
         "http://www.regione.vda.it/cultura/patrimonio/castelli/castello_saintpierre/default_f.asp"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 8
     },
     {
       "slug": "ricetto-di-candelo",
@@ -7249,7 +7331,7 @@
       "localName": "ricetto di Candelo",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Candelo",
-      "baseCity": "Torino",
+      "baseCity": "Ivrea",
       "isOutsideBaseCity": true,
       "category": "historic_site",
       "isUnesco": false,
@@ -7330,7 +7412,8 @@
         "https://it.wikipedia.org/wiki/Ricetto_di_Candelo"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 20
     },
     {
       "slug": "sacra-di-san-michele",
@@ -7418,7 +7501,8 @@
         "https://en.wikipedia.org/wiki/Sacra_di_San_Michele"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 27
     },
     {
       "slug": "biblioteca-della-sacra-di-san-michele",
@@ -7506,7 +7590,8 @@
         "https://it.wikivoyage.org/wiki/Avigliana"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 27
     },
     {
       "slug": "museo-di-antropologia-criminale-cesare-lombroso",
@@ -7594,7 +7679,8 @@
         "https://it.wikipedia.org/wiki/Museo_di_antropologia_criminale_Cesare_Lombroso"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "museo-storico-dell-arma-di-cavalleria",
@@ -7682,7 +7768,8 @@
         "http://www.museocavalleria.it"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 34
     },
     {
       "slug": "casa-cavassa",
@@ -7690,7 +7777,7 @@
       "localName": "Casa Cavassa",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Saluzzo",
-      "baseCity": "Torino",
+      "baseCity": "Cuneo",
       "isOutsideBaseCity": true,
       "category": "museum",
       "isUnesco": false,
@@ -7770,7 +7857,8 @@
         "https://it.wikipedia.org/wiki/Casa_Cavassa"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 28
     },
     {
       "slug": "megamuseo",
@@ -7778,8 +7866,8 @@
       "localName": "MegaMuseo",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Aosta",
-      "baseCity": "Torino",
-      "isOutsideBaseCity": true,
+      "baseCity": "Aosta",
+      "isOutsideBaseCity": false,
       "category": "museum",
       "isUnesco": false,
       "lat": 45.735271,
@@ -7858,7 +7946,8 @@
         "https://en.wikipedia.org/wiki/Saint-Martin-de-Corl%C3%A9ans_Megalithic_Area"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "museo-accorsi-ometto",
@@ -7946,7 +8035,8 @@
         "https://en.wikipedia.org/wiki/Accorsi-Ometto_Museum"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "museo-regionale-di-scienze-naturali",
@@ -8034,7 +8124,8 @@
         "https://en.wikipedia.org/wiki/Turin_Museum_of_Natural_History"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "teatro-romano-di-aosta",
@@ -8042,8 +8133,8 @@
       "localName": "teatro romano di Aosta",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Aosta",
-      "baseCity": "Torino",
-      "isOutsideBaseCity": true,
+      "baseCity": "Aosta",
+      "isOutsideBaseCity": false,
       "category": "historic_site",
       "isUnesco": false,
       "lat": 45.738564,
@@ -8122,7 +8213,8 @@
         "https://it.wikivoyage.org/wiki/Aosta"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "museo-francesco-borgogna",
@@ -8130,8 +8222,8 @@
       "localName": "Museo Francesco Borgogna",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Vercelli",
-      "baseCity": "Torino",
-      "isOutsideBaseCity": true,
+      "baseCity": "Vercelli",
+      "isOutsideBaseCity": false,
       "category": "museum",
       "isUnesco": false,
       "lat": 45.32554,
@@ -8210,7 +8302,8 @@
         "https://en.wikipedia.org/wiki/Museo_Francesco_Borgogna"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "museo-leone",
@@ -8218,8 +8311,8 @@
       "localName": "Museo Leone",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Vercelli",
-      "baseCity": "Torino",
-      "isOutsideBaseCity": true,
+      "baseCity": "Vercelli",
+      "isOutsideBaseCity": false,
       "category": "museum",
       "isUnesco": false,
       "lat": 45.326714,
@@ -8298,7 +8391,8 @@
         "https://it.wikipedia.org/wiki/Museo_Leone"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "museo-dell-ombrello-e-del-parasole",
@@ -8306,7 +8400,7 @@
       "localName": "museo dell'Ombrello e del Parasole",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Gignese",
-      "baseCity": "Torino",
+      "baseCity": "Stresa",
       "isOutsideBaseCity": true,
       "category": "museum",
       "isUnesco": false,
@@ -8386,7 +8480,8 @@
         "https://it.wikipedia.org/wiki/Museo_dell%27ombrello_e_del_parasole"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 3
     },
     {
       "slug": "laboratorio-museo-tecnologicamente",
@@ -8394,8 +8489,8 @@
       "localName": "laboratorio Museo Tecnologicamente",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Ivrea",
-      "baseCity": "Torino",
-      "isOutsideBaseCity": true,
+      "baseCity": "Ivrea",
+      "isOutsideBaseCity": false,
       "category": "museum",
       "isUnesco": false,
       "lat": 45.460026,
@@ -8474,7 +8569,8 @@
         "https://it.wikipedia.org/wiki/Laboratorio-Museo_Tecnologicamente"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "palazzo-mazzetti",
@@ -8482,8 +8578,8 @@
       "localName": "Palazzo Mazzetti",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Asti",
-      "baseCity": "Torino",
-      "isOutsideBaseCity": true,
+      "baseCity": "Asti",
+      "isOutsideBaseCity": false,
       "category": "museum",
       "isUnesco": false,
       "lat": 44.899454,
@@ -8562,7 +8658,8 @@
         "https://pt.wikipedia.org/wiki/Palazzo_Mazzetti"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "museo-del-paesaggio",
@@ -8570,7 +8667,7 @@
       "localName": "Museo del paesaggio",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Verbania",
-      "baseCity": "Torino",
+      "baseCity": "Stresa",
       "isOutsideBaseCity": true,
       "category": "museum",
       "isUnesco": false,
@@ -8650,7 +8747,8 @@
         "https://it.wikipedia.org/wiki/Museo_del_paesaggio"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 4
     },
     {
       "slug": "museo-del-territorio-biellese",
@@ -8658,7 +8756,7 @@
       "localName": "Museo del Territorio biellese",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Biella",
-      "baseCity": "Torino",
+      "baseCity": "Ivrea",
       "isOutsideBaseCity": true,
       "category": "museum",
       "isUnesco": false,
@@ -8739,7 +8837,8 @@
         "https://it.wikipedia.org/wiki/Museo_del_Territorio_biellese"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 17
     },
     {
       "slug": "museo-della-sindone",
@@ -8827,7 +8926,8 @@
         "https://it.wikipedia.org/wiki/Museo_della_Sindone"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "museo-pietro-micca",
@@ -8915,7 +9015,8 @@
         "https://it.wikipedia.org/wiki/Museo_Civico_Pietro_Micca_e_dell%27Assedio_di_Torino_del_1706"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "museo-ferroviario-piemontese",
@@ -8923,7 +9024,7 @@
       "localName": "Museo Ferroviario Piemontese",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Savigliano",
-      "baseCity": "Torino",
+      "baseCity": "Cuneo",
       "isOutsideBaseCity": true,
       "category": "museum",
       "isUnesco": false,
@@ -9003,7 +9104,8 @@
         "https://it.wikipedia.org/wiki/Museo_ferroviario_piemontese"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 29
     },
     {
       "slug": "anfiteatro-romano-di-aosta",
@@ -9011,8 +9113,8 @@
       "localName": "anfiteatro romano di Aosta",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Aosta",
-      "baseCity": "Torino",
-      "isOutsideBaseCity": true,
+      "baseCity": "Aosta",
+      "isOutsideBaseCity": false,
       "category": "historic_site",
       "isUnesco": false,
       "lat": 45.73841,
@@ -9091,7 +9193,8 @@
         "https://it.wikipedia.org/wiki/Anfiteatro_romano_di_Aosta"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "museo-archeologico-regionale-della-valle-d-aosta",
@@ -9099,8 +9202,8 @@
       "localName": "Museo archeologico regionale della Valle d'Aosta",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Aosta",
-      "baseCity": "Torino",
-      "isOutsideBaseCity": true,
+      "baseCity": "Aosta",
+      "isOutsideBaseCity": false,
       "category": "museum",
       "isUnesco": false,
       "lat": 45.738661,
@@ -9179,7 +9282,8 @@
         "https://it.wikivoyage.org/wiki/Aosta"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "museo-dell-artigianato-valdostano-di-tradizione",
@@ -9187,7 +9291,7 @@
       "localName": "Museo dell'artigianato valdostano di tradizione",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Chez Sapin",
-      "baseCity": "Torino",
+      "baseCity": "Aosta",
       "isOutsideBaseCity": true,
       "category": "museum",
       "isUnesco": false,
@@ -9267,7 +9371,8 @@
         "https://it.wikipedia.org/wiki/Museo_dell%27artigianato_valdostano_di_tradizione"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 13
     },
     {
       "slug": "sacro-monte-di-varallo",
@@ -9275,7 +9380,7 @@
       "localName": "sacro monte di Varallo",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Varallo",
-      "baseCity": "Torino",
+      "baseCity": "Stresa",
       "isOutsideBaseCity": true,
       "category": "historic_site",
       "isUnesco": false,
@@ -9355,7 +9460,8 @@
         "https://en.wikipedia.org/wiki/Sacro_Monte_di_Varallo"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 23
     },
     {
       "slug": "sacro-monte-di-andorno",
@@ -9363,7 +9469,7 @@
       "localName": "sacro monte di Andorno",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Campiglia Cervo",
-      "baseCity": "Torino",
+      "baseCity": "Ivrea",
       "isOutsideBaseCity": true,
       "category": "historic_site",
       "isUnesco": false,
@@ -9443,7 +9549,8 @@
         "https://en.wikipedia.org/wiki/Sacro_Monte_di_Andorno"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 23
     },
     {
       "slug": "sacro-monte-di-graglia",
@@ -9451,7 +9558,7 @@
       "localName": "sacro monte di Graglia",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Graglia",
-      "baseCity": "Torino",
+      "baseCity": "Ivrea",
       "isOutsideBaseCity": true,
       "category": "church",
       "isUnesco": false,
@@ -9532,7 +9639,8 @@
         "https://en.wikipedia.org/wiki/Sacro_Monte_di_Graglia"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 12
     },
     {
       "slug": "sacro-monte-di-orta",
@@ -9540,7 +9648,7 @@
       "localName": "Sacro Monte di Orta",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Orta San Giulio",
-      "baseCity": "Torino",
+      "baseCity": "Stresa",
       "isOutsideBaseCity": true,
       "category": "historic_site",
       "isUnesco": false,
@@ -9620,7 +9728,8 @@
         "https://en.wikipedia.org/wiki/Sacro_Monte_di_Orta"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 14
     },
     {
       "slug": "j-museum",
@@ -9708,7 +9817,8 @@
         "https://it.wikipedia.org/wiki/J-Museum"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "fondazione-sandretto-re-rebaudengo",
@@ -9796,7 +9906,8 @@
         "https://en.wikipedia.org/wiki/Fondazione_Sandretto_Re_Rebaudengo"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "filatoio-rosso-di-caraglio",
@@ -9804,8 +9915,8 @@
       "localName": "Filatoio Rosso di Caraglio",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Cuneo",
-      "baseCity": "Torino",
-      "isOutsideBaseCity": true,
+      "baseCity": "Cuneo",
+      "isOutsideBaseCity": false,
       "category": "museum",
       "isUnesco": false,
       "lat": 44.425186,
@@ -9884,7 +9995,8 @@
         "https://en.wikipedia.org/wiki/Silk_Mill_of_Caraglio"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "abbazia-di-novalesa",
@@ -9972,7 +10084,8 @@
         "https://en.wikipedia.org/wiki/Novalesa_Abbey"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 54
     },
     {
       "slug": "abbazia-di-sant-antonio-di-ranverso",
@@ -9981,7 +10094,7 @@
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Buttigliera Alta",
       "baseCity": "Torino",
-      "isOutsideBaseCity": false,
+      "isOutsideBaseCity": true,
       "category": "church",
       "isUnesco": false,
       "lat": 45.081039,
@@ -10060,7 +10173,8 @@
         "https://it.wikipedia.org/wiki/Abbazia_di_Sant%27Antonio_di_Ranverso"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 19
     },
     {
       "slug": "collegiata-di-sant-orso",
@@ -10068,8 +10182,8 @@
       "localName": "collegiata di Sant'Orso",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Aosta",
-      "baseCity": "Torino",
-      "isOutsideBaseCity": true,
+      "baseCity": "Aosta",
+      "isOutsideBaseCity": false,
       "category": "church",
       "isUnesco": false,
       "lat": 45.739363,
@@ -10148,7 +10262,8 @@
         "https://en.wikipedia.org/wiki/Collegiate_church_of_Saint_Ursus"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "abbazia-di-santa-fede",
@@ -10236,7 +10351,8 @@
         "https://it.wikipedia.org/wiki/Abbazia_di_Santa_Fede"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 29
     },
     {
       "slug": "duomo-di-cuneo",
@@ -10244,8 +10360,8 @@
       "localName": "duomo di Cuneo",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Cuneo",
-      "baseCity": "Torino",
-      "isOutsideBaseCity": true,
+      "baseCity": "Cuneo",
+      "isOutsideBaseCity": false,
       "category": "church",
       "isUnesco": false,
       "lat": 44.390663,
@@ -10324,7 +10440,8 @@
         "https://it.wikipedia.org/wiki/Duomo_di_Cuneo"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "duomo-di-fossano",
@@ -10332,7 +10449,7 @@
       "localName": "duomo di Fossano",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Fossano",
-      "baseCity": "Torino",
+      "baseCity": "Cuneo",
       "isOutsideBaseCity": true,
       "category": "church",
       "isUnesco": false,
@@ -10412,7 +10529,8 @@
         "http://www.cittaecattedrali.it/fr/bces/44-cathedrale-de-san-giovenale-nostra-signora-assunta"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 22
     },
     {
       "slug": "basilica-di-san-vittore",
@@ -10420,7 +10538,7 @@
       "localName": "basilica di San Vittore",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Verbania",
-      "baseCity": "Torino",
+      "baseCity": "Stresa",
       "isOutsideBaseCity": true,
       "category": "church",
       "isUnesco": false,
@@ -10500,7 +10618,8 @@
         "https://it.wikipedia.org/wiki/Basilica_di_San_Vittore_(Verbania)"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 6
     },
     {
       "slug": "basilica-di-san-sebastiano",
@@ -10508,7 +10627,7 @@
       "localName": "basilica di San Sebastiano",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Biella",
-      "baseCity": "Torino",
+      "baseCity": "Ivrea",
       "isOutsideBaseCity": true,
       "category": "church",
       "isUnesco": false,
@@ -10588,7 +10707,8 @@
         "https://it.wikipedia.org/wiki/Basilica_di_San_Sebastiano_(Biella)"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 17
     },
     {
       "slug": "cappella-dei-mercanti-di-torino",
@@ -10676,7 +10796,8 @@
         "https://en.wikipedia.org/wiki/Cappella_dei_Mercanti,_Turin"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "chiesa-di-san-filippo-neri",
@@ -10764,7 +10885,8 @@
         "https://en.wikipedia.org/wiki/San_Filippo_Neri,_Turin"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "sinagoga-di-mondovi",
@@ -10772,7 +10894,7 @@
       "localName": "sinagoga di Mondovì",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Mondovì",
-      "baseCity": "Torino",
+      "baseCity": "Cuneo",
       "isOutsideBaseCity": true,
       "category": "church",
       "isUnesco": false,
@@ -10852,7 +10974,8 @@
         "https://en.wikipedia.org/wiki/Synagogue_of_Mondov%C3%AC"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 23
     },
     {
       "slug": "sinagoga-di-cuneo",
@@ -10860,8 +10983,8 @@
       "localName": "sinagoga di Cuneo",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Cuneo",
-      "baseCity": "Torino",
-      "isOutsideBaseCity": true,
+      "baseCity": "Cuneo",
+      "isOutsideBaseCity": false,
       "category": "church",
       "isUnesco": false,
       "lat": 44.392214,
@@ -10940,7 +11063,8 @@
         "https://en.wikipedia.org/wiki/Synagogue_of_Cuneo"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "sinagoga-e-museo-ebraico-di-asti",
@@ -10948,8 +11072,8 @@
       "localName": "Sinagoga e museo ebraico di Asti",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Asti",
-      "baseCity": "Torino",
-      "isOutsideBaseCity": true,
+      "baseCity": "Asti",
+      "isOutsideBaseCity": false,
       "category": "museum",
       "isUnesco": false,
       "lat": 44.89946,
@@ -11028,7 +11152,8 @@
         "https://it.wikipedia.org/wiki/Sinagoga_e_museo_ebraico_di_Asti"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "collegiata-di-san-secondo",
@@ -11036,8 +11161,8 @@
       "localName": "collegiata di San Secondo",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Asti",
-      "baseCity": "Torino",
-      "isOutsideBaseCity": true,
+      "baseCity": "Asti",
+      "isOutsideBaseCity": false,
       "category": "church",
       "isUnesco": false,
       "lat": 44.89933,
@@ -11116,7 +11241,8 @@
         "https://it.wikivoyage.org/wiki/Asti"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "santuario-della-madonna-del-sasso",
@@ -11124,7 +11250,7 @@
       "localName": "santuario della Madonna del Sasso",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Madonna del Sasso",
-      "baseCity": "Torino",
+      "baseCity": "Stresa",
       "isOutsideBaseCity": true,
       "category": "church",
       "isUnesco": false,
@@ -11204,7 +11330,8 @@
         "https://en.wikipedia.org/wiki/Sanctuary_of_Madonna_del_Sasso"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 17
     },
     {
       "slug": "basilica-mauriziana",
@@ -11292,7 +11419,8 @@
         "https://it.wikipedia.org/wiki/Basilica_Mauriziana"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "chiesa-cattedrale-dei-santi-pietro-e-marco-in-alessandria",
@@ -11300,7 +11428,7 @@
       "localName": "chiesa cattedrale dei Santi Pietro e Marco in Alessandria",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Alessandria",
-      "baseCity": "Torino",
+      "baseCity": "Asti",
       "isOutsideBaseCity": true,
       "category": "church",
       "isUnesco": false,
@@ -11380,7 +11508,8 @@
         "https://en.wikipedia.org/wiki/Alessandria_Cathedral"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 33
     },
     {
       "slug": "chiesa-di-san-domenico-2",
@@ -11388,7 +11517,7 @@
       "localName": "chiesa di San Domenico",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Casale Monferrato",
-      "baseCity": "Torino",
+      "baseCity": "Vercelli",
       "isOutsideBaseCity": true,
       "category": "church",
       "isUnesco": false,
@@ -11468,7 +11597,8 @@
         "https://it.wikipedia.org/wiki/Chiesa_di_San_Domenico_(Casale_Monferrato)"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 21
     },
     {
       "slug": "piazza-carlo-felice",
@@ -11556,7 +11686,8 @@
         "https://en.wikivoyage.org/wiki/Turin"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "piazza-carlo-alberto",
@@ -11644,7 +11775,8 @@
         "https://it.wikipedia.org/wiki/Piazza_Carlo_Alberto_(Torino)"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "piazza-castello",
@@ -11732,7 +11864,8 @@
         "https://pt.wikivoyage.org/wiki/Turim"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "piazza-galimberti",
@@ -11740,8 +11873,8 @@
       "localName": "piazza Galimberti",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Cuneo",
-      "baseCity": "Torino",
-      "isOutsideBaseCity": true,
+      "baseCity": "Cuneo",
+      "isOutsideBaseCity": false,
       "category": "square",
       "isUnesco": false,
       "lat": 44.3896511,
@@ -11820,7 +11953,8 @@
         "https://it.wikipedia.org/wiki/Piazza_Galimberti"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "teatro-carignano",
@@ -11909,7 +12043,8 @@
         "https://it.wikipedia.org/wiki/Teatro_Carignano"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "teatro-vittorio-alfieri",
@@ -11917,8 +12052,8 @@
       "localName": "Teatro Vittorio Alfieri",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Asti",
-      "baseCity": "Torino",
-      "isOutsideBaseCity": true,
+      "baseCity": "Asti",
+      "isOutsideBaseCity": false,
       "category": "historic_site",
       "isUnesco": false,
       "lat": 44.9,
@@ -11997,7 +12132,8 @@
         "https://it.wikipedia.org/wiki/Teatro_Vittorio_Alfieri_(Asti)"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "palazzo-alfieri",
@@ -12005,8 +12141,8 @@
       "localName": "Palazzo Alfieri",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Asti",
-      "baseCity": "Torino",
-      "isOutsideBaseCity": true,
+      "baseCity": "Asti",
+      "isOutsideBaseCity": false,
       "category": "historic_site",
       "isUnesco": false,
       "lat": 44.899143,
@@ -12085,7 +12221,8 @@
         "https://pt.wikipedia.org/wiki/Palazzo_Alfieri"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "palazzo-bolongaro",
@@ -12093,8 +12230,8 @@
       "localName": "Palazzo Bolongaro",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Stresa",
-      "baseCity": "Torino",
-      "isOutsideBaseCity": true,
+      "baseCity": "Stresa",
+      "isOutsideBaseCity": false,
       "category": "historic_site",
       "isUnesco": false,
       "lat": 45.884373,
@@ -12173,7 +12310,8 @@
         "https://it.wikipedia.org/wiki/Palazzo_Bolongaro"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "palazzo-chiablese",
@@ -12261,7 +12399,8 @@
         "https://it.wikipedia.org/wiki/Palazzo_Chiablese"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "lingotto",
@@ -12349,7 +12488,8 @@
         "https://it.wikipedia.org/wiki/Lingotto_(comprensorio)"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "porta-palazzo",
@@ -12437,7 +12577,8 @@
         "https://it.wikipedia.org/wiki/Porta_Palazzo"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "cavallerizza-reale",
@@ -12525,7 +12666,8 @@
         "https://it.wikipedia.org/wiki/Cavallerizza_Reale"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "mausoleo-della-bela-rosin",
@@ -12613,7 +12755,8 @@
         "https://en.wikivoyage.org/wiki/Turin"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "laghi-di-avigliana",
@@ -12622,7 +12765,7 @@
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Avigliana",
       "baseCity": "Torino",
-      "isOutsideBaseCity": false,
+      "isOutsideBaseCity": true,
       "category": "nature",
       "isUnesco": false,
       "lat": 45.065556,
@@ -12701,7 +12844,8 @@
         "https://it.wikipedia.org/wiki/Laghi_di_Avigliana"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 23
     },
     {
       "slug": "lago-di-viverone",
@@ -12709,7 +12853,7 @@
       "localName": "lago di Viverone",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Viverone",
-      "baseCity": "Torino",
+      "baseCity": "Ivrea",
       "isOutsideBaseCity": true,
       "category": "nature",
       "isUnesco": false,
@@ -12789,7 +12933,8 @@
         "https://it.wikipedia.org/wiki/Lago_di_Viverone"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 14
     },
     {
       "slug": "lago-di-ceresole",
@@ -12797,7 +12942,7 @@
       "localName": "lago di Ceresole",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Ceresole Reale",
-      "baseCity": "Torino",
+      "baseCity": "Aosta",
       "isOutsideBaseCity": true,
       "category": "nature",
       "isUnesco": false,
@@ -12877,7 +13022,8 @@
         "https://en.wikipedia.org/wiki/Lago_di_Ceresole"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 35
     },
     {
       "slug": "lago-del-miage",
@@ -12885,7 +13031,7 @@
       "localName": "lago del Miage",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Courmayeur",
-      "baseCity": "Torino",
+      "baseCity": "Aosta",
       "isOutsideBaseCity": true,
       "category": "nature",
       "isUnesco": false,
@@ -12965,7 +13111,8 @@
         "https://it.wikipedia.org/wiki/Lago_del_Miage"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 35
     },
     {
       "slug": "parco-naturale-la-mandria",
@@ -13054,7 +13201,8 @@
         "https://en.wikipedia.org/wiki/La_Mandria_Regional_Park"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "parco-nazionale-della-val-grande",
@@ -13062,7 +13210,7 @@
       "localName": "parco nazionale della Val Grande",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Cossogno",
-      "baseCity": "Torino",
+      "baseCity": "Stresa",
       "isOutsideBaseCity": true,
       "category": "nature",
       "isUnesco": false,
@@ -13142,7 +13290,8 @@
         "https://en.wikipedia.org/wiki/Val_Grande_National_Park"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 17
     },
     {
       "slug": "oasi-zegna",
@@ -13150,7 +13299,7 @@
       "localName": "Oasi Zegna",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Valdilana",
-      "baseCity": "Torino",
+      "baseCity": "Ivrea",
       "isOutsideBaseCity": true,
       "category": "nature",
       "isUnesco": false,
@@ -13231,7 +13380,8 @@
         "https://en.wikipedia.org/wiki/Oasi_Zegna"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 32
     },
     {
       "slug": "riserva-naturale-della-bessa",
@@ -13239,7 +13389,7 @@
       "localName": "riserva naturale della Bessa",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Zubiena",
-      "baseCity": "Torino",
+      "baseCity": "Ivrea",
       "isOutsideBaseCity": true,
       "category": "nature",
       "isUnesco": false,
@@ -13319,7 +13469,8 @@
         "https://it.wikipedia.org/wiki/Riserva_naturale_speciale_della_Bessa"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 13
     },
     {
       "slug": "parco-naturale-del-marguareis",
@@ -13327,7 +13478,7 @@
       "localName": "parco naturale del Marguareis",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Chiusa di Pesio",
-      "baseCity": "Torino",
+      "baseCity": "Cuneo",
       "isOutsideBaseCity": true,
       "category": "nature",
       "isUnesco": false,
@@ -13408,7 +13559,8 @@
         "https://en.wikipedia.org/wiki/Natural_Park_of_Marguareis"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 20
     },
     {
       "slug": "riserva-naturale-del-parco-burcina-felice-piacenza",
@@ -13416,7 +13568,7 @@
       "localName": "riserva naturale del Parco Burcina-Felice Piacenza",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Pollone",
-      "baseCity": "Torino",
+      "baseCity": "Ivrea",
       "isOutsideBaseCity": true,
       "category": "nature",
       "isUnesco": false,
@@ -13497,7 +13649,8 @@
         "https://www.parcoburcina.org"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 17
     },
     {
       "slug": "giardino-botanico-alpinia",
@@ -13505,8 +13658,8 @@
       "localName": "Giardino botanico Alpinia",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Stresa",
-      "baseCity": "Torino",
-      "isOutsideBaseCity": true,
+      "baseCity": "Stresa",
+      "isOutsideBaseCity": false,
       "category": "park",
       "isUnesco": false,
       "lat": 45.881451,
@@ -13585,7 +13738,8 @@
         "https://en.wikipedia.org/wiki/Giardino_Botanico_Alpinia"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "giardino-botanico-alpino-paradisia",
@@ -13593,7 +13747,7 @@
       "localName": "Giardino botanico alpino Paradisia",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Cogne",
-      "baseCity": "Torino",
+      "baseCity": "Aosta",
       "isOutsideBaseCity": true,
       "category": "park",
       "isUnesco": false,
@@ -13673,7 +13827,8 @@
         "https://en.wikipedia.org/wiki/Paradisia_Alpine_Botanical_Garden"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 17
     },
     {
       "slug": "giardini-botanici-di-villa-taranto",
@@ -13681,7 +13836,7 @@
       "localName": "Giardini botanici di Villa Taranto",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Verbania",
-      "baseCity": "Torino",
+      "baseCity": "Stresa",
       "isOutsideBaseCity": true,
       "category": "park",
       "isUnesco": false,
@@ -13761,7 +13916,8 @@
         "https://en.wikipedia.org/wiki/Giardini_Botanici_Villa_Taranto"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 5
     },
     {
       "slug": "giardino-botanico-di-oropa",
@@ -13769,7 +13925,7 @@
       "localName": "giardino botanico di Oropa",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Piazzale Giovanni Paolo II",
-      "baseCity": "Torino",
+      "baseCity": "Ivrea",
       "isOutsideBaseCity": true,
       "category": "park",
       "isUnesco": false,
@@ -13849,7 +14005,8 @@
         "https://en.wikipedia.org/wiki/Giardino_Botanico_di_Oropa"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 20
     },
     {
       "slug": "villa-pallavicino",
@@ -13857,8 +14014,8 @@
       "localName": "Villa Pallavicino",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Stresa",
-      "baseCity": "Torino",
-      "isOutsideBaseCity": true,
+      "baseCity": "Stresa",
+      "isOutsideBaseCity": false,
       "category": "park",
       "isUnesco": false,
       "lat": 45.88105,
@@ -13937,7 +14094,8 @@
         "https://it.wikivoyage.org/wiki/Stresa"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "zoom-torino",
@@ -13946,7 +14104,7 @@
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Cumiana",
       "baseCity": "Torino",
-      "isOutsideBaseCity": false,
+      "isOutsideBaseCity": true,
       "category": "historic_site",
       "isUnesco": false,
       "lat": 44.93224,
@@ -14025,7 +14183,8 @@
         "https://it.wikipedia.org/wiki/Zoom_Torino"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 26
     },
     {
       "slug": "mottarone",
@@ -14033,8 +14192,8 @@
       "localName": "Mottarone",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Stresa",
-      "baseCity": "Torino",
-      "isOutsideBaseCity": true,
+      "baseCity": "Stresa",
+      "isOutsideBaseCity": false,
       "category": "nature",
       "isUnesco": false,
       "lat": 45.880278,
@@ -14114,7 +14273,8 @@
         "https://it.wikipedia.org/wiki/Mottarone"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "gran-paradiso",
@@ -14122,7 +14282,7 @@
       "localName": "Gran Paradiso",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Noasca",
-      "baseCity": "Torino",
+      "baseCity": "Aosta",
       "isOutsideBaseCity": true,
       "category": "nature",
       "isUnesco": false,
@@ -14202,7 +14362,8 @@
         "http://www.grand-paradis.fr/"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 25
     },
     {
       "slug": "macico-do-monte-rosa",
@@ -14210,7 +14371,7 @@
       "localName": "Monte Rosa",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Gressoney-La-Trinité",
-      "baseCity": "Torino",
+      "baseCity": "Aosta",
       "isOutsideBaseCity": true,
       "category": "nature",
       "isUnesco": false,
@@ -14290,7 +14451,8 @@
         "https://en.wikipedia.org/wiki/Monte_Rosa"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 48
     },
     {
       "slug": "grandes-jorasses",
@@ -14298,7 +14460,7 @@
       "localName": "Grandes Jorasses",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Courmayeur",
-      "baseCity": "Torino",
+      "baseCity": "Aosta",
       "isOutsideBaseCity": true,
       "category": "nature",
       "isUnesco": false,
@@ -14378,7 +14540,8 @@
         "https://it.wikipedia.org/wiki/Grandes_Jorasses"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 30
     },
     {
       "slug": "colle-del-nivolet",
@@ -14386,7 +14549,7 @@
       "localName": "Colle del Nivolet",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Valsavarenche",
-      "baseCity": "Torino",
+      "baseCity": "Aosta",
       "isOutsideBaseCity": true,
       "category": "historic_site",
       "isUnesco": false,
@@ -14466,7 +14629,8 @@
         "https://it.wikipedia.org/wiki/Colle_del_Nivolet"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 32
     },
     {
       "slug": "passo-do-pequeno-sao-bernardo",
@@ -14474,7 +14638,7 @@
       "localName": "Colle del Piccolo San Bernardo",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "La Thuile",
-      "baseCity": "Torino",
+      "baseCity": "Aosta",
       "isOutsideBaseCity": true,
       "category": "historic_site",
       "isUnesco": false,
@@ -14554,7 +14718,8 @@
         "https://it.wikipedia.org/wiki/Colle_del_Piccolo_San_Bernardo"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 34
     },
     {
       "slug": "valsesia",
@@ -14562,7 +14727,7 @@
       "localName": "Valsesia",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Balmuccia",
-      "baseCity": "Torino",
+      "baseCity": "Stresa",
       "isOutsideBaseCity": true,
       "category": "nature",
       "isUnesco": false,
@@ -14642,7 +14807,8 @@
         "https://it.wikipedia.org/wiki/Valsesia"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 33
     },
     {
       "slug": "val-divedro",
@@ -14650,7 +14816,7 @@
       "localName": "Val Divedro",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Varzo",
-      "baseCity": "Torino",
+      "baseCity": "Stresa",
       "isOutsideBaseCity": true,
       "category": "nature",
       "isUnesco": false,
@@ -14730,7 +14896,8 @@
         "https://de.wikivoyage.org/wiki/Weissmiesgruppe"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 46
     },
     {
       "slug": "val-di-cogne",
@@ -14738,7 +14905,7 @@
       "localName": "Val di Cogne",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Cogne",
-      "baseCity": "Torino",
+      "baseCity": "Aosta",
       "isOutsideBaseCity": true,
       "category": "nature",
       "isUnesco": false,
@@ -14818,7 +14985,8 @@
         "https://it.wikipedia.org/wiki/Val_di_Cogne"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 13
     },
     {
       "slug": "val-d-ayas",
@@ -14826,7 +14994,7 @@
       "localName": "Val d'Ayas",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Brusson",
-      "baseCity": "Torino",
+      "baseCity": "Aosta",
       "isOutsideBaseCity": true,
       "category": "nature",
       "isUnesco": false,
@@ -14906,7 +15074,8 @@
         "https://it.wikipedia.org/wiki/Val_d%27Ayas"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 30
     },
     {
       "slug": "passo-del-monte-moro",
@@ -14914,7 +15083,7 @@
       "localName": "Passo del Monte Moro",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Macugnaga",
-      "baseCity": "Torino",
+      "baseCity": "Stresa",
       "isOutsideBaseCity": true,
       "category": "nature",
       "isUnesco": false,
@@ -14994,7 +15163,8 @@
         "https://it.wikipedia.org/wiki/Passo_del_Monte_Moro"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 45
     },
     {
       "slug": "passo-dei-salati",
@@ -15002,7 +15172,7 @@
       "localName": "Passo dei Salati",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Gressoney-La-Trinité",
-      "baseCity": "Torino",
+      "baseCity": "Aosta",
       "isOutsideBaseCity": true,
       "category": "nature",
       "isUnesco": false,
@@ -15083,7 +15253,8 @@
         "https://en.wikipedia.org/wiki/Passo_dei_Salati"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 45
     },
     {
       "slug": "cascate-di-lillaz",
@@ -15091,7 +15262,7 @@
       "localName": "cascate di Lillaz",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Cogne",
-      "baseCity": "Torino",
+      "baseCity": "Aosta",
       "isOutsideBaseCity": true,
       "category": "nature",
       "isUnesco": false,
@@ -15171,7 +15342,8 @@
         "https://it.wikipedia.org/wiki/Cascate_di_Lillaz"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 17
     },
     {
       "slug": "miniere-di-cogne",
@@ -15179,7 +15351,7 @@
       "localName": "Miniere di Cogne",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Cogne",
-      "baseCity": "Torino",
+      "baseCity": "Aosta",
       "isOutsideBaseCity": true,
       "category": "historic_site",
       "isUnesco": false,
@@ -15259,7 +15431,8 @@
         "https://it.wikipedia.org/wiki/Miniere_di_Cogne"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 14
     },
     {
       "slug": "ponte-acquedotto-di-grand-arvou",
@@ -15267,8 +15440,8 @@
       "localName": "Ponte acquedotto di Grand-Arvou",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Aosta",
-      "baseCity": "Torino",
-      "isOutsideBaseCity": true,
+      "baseCity": "Aosta",
+      "isOutsideBaseCity": false,
       "category": "historic_site",
       "isUnesco": false,
       "lat": 45.75816,
@@ -15347,7 +15520,8 @@
         "https://it.wikipedia.org/wiki/Ponte_acquedotto_di_Grand_Arvou"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "ponte-vittorio-emanuele-i",
@@ -15435,7 +15609,8 @@
         "https://en.wikipedia.org/wiki/Victor_Emmanuel_I_Bridge"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "marengo-museum",
@@ -15443,7 +15618,7 @@
       "localName": "Marengo Museum",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Alessandria",
-      "baseCity": "Torino",
+      "baseCity": "Asti",
       "isOutsideBaseCity": true,
       "category": "museum",
       "isUnesco": false,
@@ -15523,7 +15698,8 @@
         "https://it.wikipedia.org/wiki/Marengo_Museum"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 37
     },
     {
       "slug": "museo-lavazza",
@@ -15611,7 +15787,8 @@
         "https://it.wikipedia.org/wiki/Museo_Lavazza"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "museo-del-tesoro-del-duomo",
@@ -15619,8 +15796,8 @@
       "localName": "Museo del Tesoro del Duomo",
       "regionId": "piemonte-e-vale-de-aosta",
       "city": "Vercelli",
-      "baseCity": "Torino",
-      "isOutsideBaseCity": true,
+      "baseCity": "Vercelli",
+      "isOutsideBaseCity": false,
       "category": "museum",
       "isUnesco": false,
       "lat": 45.325544,
@@ -15699,7 +15876,8 @@
         "https://it.wikipedia.org/wiki/Museo_del_Tesoro_del_Duomo_di_Vercelli"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     },
     {
       "slug": "museo-civico-d-arte-antica",
@@ -15787,7 +15965,8 @@
         "https://en.wikipedia.org/wiki/Museo_Civico_d%27Arte_Antica"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "distanceFromBaseKm": 0
     }
   ]
 }
