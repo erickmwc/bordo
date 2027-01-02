@@ -1,0 +1,516 @@
+{
+  "pais": "IS",
+  "versao": "2026-12-16.0",
+  "credito": "© colaboradores do OpenStreetMap, ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+  "ajustes": {},
+  "liberados": {},
+  "nomeNoMapa": {},
+  "regioes": {
+    "reykjavik": {
+      "vaoKm": 5,
+      "inteira": [64.0404, -21.9838, 64.3154, -21.402],
+      "cidades": {
+        "Reykjavík": {
+          "caixas": [
+            [64.0404, -21.9838, 64.3154, -21.402]
+          ],
+          "margemKm": 5,
+          "divisao": "Höfuðborgarsvæðið"
+        }
+      },
+      "semCerca": []
+    },
+    "reykjanes-circulo-dourado": {
+      "vaoKm": 22.2,
+      "cidades": {
+        "Akranes (Reykjavík)": {
+          "caixas": [
+            [64.3076, -22.1098, 64.3542, -21.9977]
+          ],
+          "margemKm": 5,
+          "divisao": "Vesturland"
+        },
+        "Flúðir (Reykjavík)": {
+          "caixas": [
+            [64.1306, -20.3209, 64.1306, -20.3209]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Suðurland"
+        },
+        "Garðabær (Reykjavík)": {
+          "caixas": [
+            [64.0094, -22.0441, 64.1198, -21.7991]
+          ],
+          "margemKm": 5,
+          "divisao": "Höfuðborgarsvæðið"
+        },
+        "Grindavík (Reykjavík)": {
+          "caixas": [
+            [63.7999, -22.7113, 63.9778, -21.7136]
+          ],
+          "margemKm": 5,
+          "divisao": "Suðurnes"
+        },
+        "Hafnarfjörður (Reykjavík)": {
+          "caixas": [
+            [63.8294, -22.1309, 64.0832, -21.6484]
+          ],
+          "margemKm": 5,
+          "divisao": "Höfuðborgarsvæðið"
+        },
+        "Hveragerði (Reykjavík)": {
+          "caixas": [
+            [63.9796, -21.2338, 64.0228, -21.1483]
+          ],
+          "margemKm": 5,
+          "divisao": "Suðurland"
+        },
+        "Keflavík (Reykjavík)": {
+          "caixas": [
+            [63.9998, -22.5565, 63.9998, -22.5565]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Suðurnes"
+        },
+        "Kópavogur (Reykjavík)": {
+          "caixas": [
+            [63.9692, -21.9478, 64.1178, -21.5042]
+          ],
+          "margemKm": 5,
+          "divisao": "Höfuðborgarsvæðið"
+        },
+        "Laugarvatn (Reykjavík)": {
+          "caixas": [
+            [64.2172, -20.7334, 64.2172, -20.7334]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Suðurland"
+        },
+        "Mosfellsbær (Reykjavík)": {
+          "caixas": [
+            [64.0718, -21.7546, 64.2202, -21.3719]
+          ],
+          "margemKm": 5,
+          "divisao": "Höfuðborgarsvæðið"
+        },
+        "Reykholt (Reykjavík)": {
+          "caixas": [
+            [64.6647, -21.292, 64.6648, -21.292],
+            [64.1783, -20.4461, 64.1783, -20.4461]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "repetido": true
+        },
+        "Reykjanesbær (Reykjavík)": {
+          "caixas": [
+            [63.81, -22.7425, 64.0307, -22.3988]
+          ],
+          "margemKm": 5,
+          "divisao": "Suðurnes"
+        },
+        "Reykjavík": {
+          "caixas": [
+            [64.0404, -21.9838, 64.3154, -21.402]
+          ],
+          "margemKm": 5,
+          "divisao": "Höfuðborgarsvæðið"
+        },
+        "Sandgerði (Reykjavík)": {
+          "caixas": [
+            [64.0388, -22.7059, 64.0388, -22.7059]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Suðurnes"
+        },
+        "Selfoss (Reykjavík)": {
+          "caixas": [
+            [63.9368, -21.0035, 63.9368, -21.0035]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Suðurland"
+        },
+        "Seltjarnarnes (Reykjavík)": {
+          "caixas": [
+            [64.1448, -22.0364, 64.1654, -21.9761]
+          ],
+          "margemKm": 5,
+          "divisao": "Höfuðborgarsvæðið"
+        },
+        "Vogar (Reykjavík)": {
+          "caixas": [
+            [63.9253, -22.4522, 64.0406, -22.0233]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Suðurnes"
+        },
+        "Þorlákshöfn (Reykjavík)": {
+          "caixas": [
+            [63.8562, -21.3866, 63.8562, -21.3866]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Suðurland"
+        }
+      },
+      "semCerca": [
+        "Þingvellir"
+      ]
+    },
+    "sul": {
+      "vaoKm": 28.8,
+      "cidades": {
+        "Hella (Vík í Mýrdal)": {
+          "caixas": [
+            [63.8355, -20.3987, 63.8355, -20.3987]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Suðurland"
+        },
+        "Höfn (Vík í Mýrdal)": {
+          "caixas": [
+            [64.2533, -15.208, 64.2533, -15.208]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "isolada": true,
+          "divisao": "Suðurland"
+        },
+        "Hvolsvöllur (Vík í Mýrdal)": {
+          "caixas": [
+            [63.7508, -20.2238, 63.7508, -20.2238]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Suðurland"
+        },
+        "Kirkjubæjarklaustur (Vík í Mýrdal)": {
+          "caixas": [
+            [63.7931, -18.0419, 63.7931, -18.0419]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "isolada": true,
+          "divisao": "Suðurland"
+        },
+        "Skógar (Vík í Mýrdal)": {
+          "caixas": [
+            [63.527, -19.4944, 63.527, -19.4944]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Suðurland"
+        },
+        "Vestmannaeyjar (Vík í Mýrdal)": {
+          "caixas": [
+            [63.2961, -20.6175, 63.492, -20.1681]
+          ],
+          "margemKm": 5,
+          "divisao": "Suðurland"
+        },
+        "Vík í Mýrdal": {
+          "caixas": [
+            [63.4188, -19.0055, 63.4188, -19.0055]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Suðurland"
+        }
+      },
+      "semCerca": [
+        "Landmannalaugar",
+        "Skaftafell"
+      ]
+    },
+    "oeste-fiordes": {
+      "vaoKm": 35.2,
+      "cidades": {
+        "Arnarstapi (Stykkishólmur)": {
+          "caixas": [
+            [64.7667, -23.6281, 64.7667, -23.6281]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Vesturland"
+        },
+        "Bíldudalur (Stykkishólmur)": {
+          "caixas": [
+            [65.6859, -23.5989, 65.6859, -23.5989]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "isolada": true,
+          "divisao": "Vestfirðir"
+        },
+        "Borgarnes (Stykkishólmur)": {
+          "caixas": [
+            [64.5383, -21.9202, 64.5383, -21.9202]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "isolada": true,
+          "divisao": "Vesturland"
+        },
+        "Búðardalur (Stykkishólmur)": {
+          "caixas": [
+            [65.1098, -21.7668, 65.1098, -21.7668]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Vesturland"
+        },
+        "Grundarfjörður (Stykkishólmur)": {
+          "caixas": [
+            [64.8745, -23.4845, 65.0113, -23.0125]
+          ],
+          "margemKm": 5,
+          "divisao": "Vesturland"
+        },
+        "Hellissandur (Stykkishólmur)": {
+          "caixas": [
+            [64.9172, -23.8825, 64.9172, -23.8825]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Vesturland"
+        },
+        "Hólmavík (Stykkishólmur)": {
+          "caixas": [
+            [65.7065, -21.6692, 65.7065, -21.6692]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "isolada": true,
+          "divisao": "Vestfirðir"
+        },
+        "Ísafjörður (Stykkishólmur)": {
+          "caixas": [
+            [66.0727, -23.1194, 66.0727, -23.1194]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "isolada": true,
+          "divisao": "Vestfirðir"
+        },
+        "Ólafsvík (Stykkishólmur)": {
+          "caixas": [
+            [64.8959, -23.7084, 64.8959, -23.7084]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Vesturland"
+        },
+        "Patreksfjörður (Stykkishólmur)": {
+          "caixas": [
+            [65.5973, -24.0009, 65.5973, -24.0009]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "isolada": true,
+          "divisao": "Vestfirðir"
+        },
+        "Reykholt (Stykkishólmur)": {
+          "caixas": [
+            [64.6647, -21.292, 64.6648, -21.292],
+            [64.1783, -20.4461, 64.1783, -20.4461]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "isolada": true,
+          "repetido": true
+        },
+        "Stykkishólmur": {
+          "caixas": [
+            [64.8782, -23.0583, 65.0813, -22.5164]
+          ],
+          "margemKm": 5,
+          "divisao": "Vesturland"
+        },
+        "Súðavík (Stykkishólmur)": {
+          "caixas": [
+            [65.7266, -23.1877, 66.0806, -22.4154]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Vestfirðir"
+        },
+        "Þingeyri (Stykkishólmur)": {
+          "caixas": [
+            [65.8791, -23.4924, 65.8791, -23.4924]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "isolada": true,
+          "divisao": "Vestfirðir"
+        }
+      },
+      "semCerca": [
+        "Húsafell"
+      ]
+    },
+    "norte-leste": {
+      "vaoKm": 33.1,
+      "cidades": {
+        "Akureyri": {
+          "caixas": [
+            [65.6604, -18.1595, 65.7074, -18.0658]
+          ],
+          "margemKm": 5,
+          "divisao": "Norðurland eystra"
+        },
+        "Blönduós (Akureyri)": {
+          "caixas": [
+            [65.6601, -20.281, 65.6601, -20.281]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "isolada": true,
+          "divisao": "Norðurland vestra"
+        },
+        "Borgarfjörður eystri (Akureyri)": {
+          "caixas": [
+            [65.527, -13.8161, 65.527, -13.8161]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Austurland"
+        },
+        "Dalvík (Akureyri)": {
+          "caixas": [
+            [65.6914, -18.9849, 66.0953, -18.2646]
+          ],
+          "margemKm": 5,
+          "divisao": "Norðurland eystra"
+        },
+        "Djúpivogur (Akureyri)": {
+          "caixas": [
+            [64.6558, -14.2821, 64.6558, -14.2821]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Austurland"
+        },
+        "Egilsstaðir (Akureyri)": {
+          "caixas": [
+            [65.2521, -14.4195, 65.2727, -14.3785]
+          ],
+          "margemKm": 5,
+          "divisao": "Austurland"
+        },
+        "Fáskrúðsfjörður (Akureyri)": {
+          "caixas": [
+            [64.93, -14.0084, 64.93, -14.0084]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Austurland"
+        },
+        "Húsavík (Akureyri)": {
+          "caixas": [
+            [66.0433, -17.341, 66.0433, -17.341]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "isolada": true,
+          "divisao": "Norðurland eystra"
+        },
+        "Hvammstangi (Akureyri)": {
+          "caixas": [
+            [65.397, -20.944, 65.397, -20.944]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "isolada": true,
+          "divisao": "Norðurland vestra"
+        },
+        "Kópasker (Akureyri)": {
+          "caixas": [
+            [66.3009, -16.4466, 66.3009, -16.4466]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "isolada": true,
+          "divisao": "Norðurland eystra"
+        },
+        "Neskaupstaður (Akureyri)": {
+          "caixas": [
+            [65.1487, -13.6889, 65.1487, -13.6889]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Austurland"
+        },
+        "Raufarhöfn (Akureyri)": {
+          "caixas": [
+            [66.453, -15.9509, 66.453, -15.9509]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "isolada": true,
+          "divisao": "Norðurland eystra"
+        },
+        "Reykjahlíð (Akureyri)": {
+          "caixas": [
+            [65.6416, -16.91, 65.6416, -16.91]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "isolada": true,
+          "divisao": "Norðurland eystra"
+        },
+        "Sauðárkrókur (Akureyri)": {
+          "caixas": [
+            [65.7443, -19.6386, 65.7443, -19.6386]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "isolada": true,
+          "divisao": "Norðurland vestra"
+        },
+        "Seyðisfjörður (Akureyri)": {
+          "caixas": [
+            [65.2598, -14.0049, 65.2598, -14.0049]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Austurland"
+        },
+        "Siglufjörður (Akureyri)": {
+          "caixas": [
+            [66.1505, -18.9096, 66.1505, -18.9096]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "isolada": true,
+          "divisao": "Norðurland eystra"
+        },
+        "Vopnafjörður (Akureyri)": {
+          "caixas": [
+            [65.7541, -14.8295, 65.7541, -14.8295]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "isolada": true,
+          "divisao": "Austurland"
+        },
+        "Þórshöfn (Akureyri)": {
+          "caixas": [
+            [66.1981, -15.3359, 66.1981, -15.3359]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "isolada": true,
+          "divisao": "Norðurland eystra"
+        }
+      },
+      "semCerca": []
+    }
+  }
+}
