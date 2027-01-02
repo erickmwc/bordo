@@ -49,6 +49,14 @@
     "costa-leste-e-rocha": {
       "vaoKm": 25.2,
       "cidades": {
+        "Atlántida": {
+          "caixas": [
+            [-34.782, -55.8448, -34.6053, -55.7036]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Canelones"
+        },
         "Atlántida (La Paloma)": {
           "caixas": [
             [-34.782, -55.8448, -34.6053, -55.7036]
@@ -56,6 +64,13 @@
           "margemKm": 5,
           "isolada": true,
           "divisao": "Canelones"
+        },
+        "Cabo Polonio": {
+          "caixas": [
+            [-34.4078, -53.8095, -34.3904, -53.7764]
+          ],
+          "margemKm": 5,
+          "divisao": "Rocha"
         },
         "Cabo Polonio (La Paloma)": {
           "caixas": [
@@ -72,6 +87,22 @@
           "isolada": true,
           "divisao": "Canelones"
         },
+        "Castillos": {
+          "caixas": [
+            [-34.207, -53.8835, -34.1852, -53.8365]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Rocha"
+        },
+        "Chuy": {
+          "caixas": [
+            [-33.7875, -53.5773, -33.6891, -53.4241]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Rocha"
+        },
         "Chuy (La Paloma)": {
           "caixas": [
             [-33.7875, -53.5773, -33.6891, -53.4241]
@@ -80,9 +111,23 @@
           "isolada": true,
           "divisao": "Rocha"
         },
+        "José Ignacio": {
+          "caixas": [
+            [-34.8485, -54.6588, -34.8228, -54.63]
+          ],
+          "margemKm": 5,
+          "divisao": "Maldonado"
+        },
         "José Ignacio (La Paloma)": {
           "caixas": [
             [-34.8485, -54.6588, -34.8228, -54.63]
+          ],
+          "margemKm": 5,
+          "divisao": "Maldonado"
+        },
+        "La Barra": {
+          "caixas": [
+            [-34.919, -54.8727, -34.8976, -54.8392]
           ],
           "margemKm": 5,
           "divisao": "Maldonado"
@@ -103,6 +148,14 @@
           "repetido": true,
           "divisao": "Rocha"
         },
+        "Maldonado": {
+          "caixas": [
+            [-34.9322, -55.1077, -34.7332, -54.8616],
+            [-34.933, -55.0139, -34.8535, -54.8723]
+          ],
+          "margemKm": 5,
+          "divisao": "Maldonado"
+        },
         "Maldonado (La Paloma)": {
           "caixas": [
             [-34.9322, -55.1077, -34.7332, -54.8616],
@@ -111,17 +164,37 @@
           "margemKm": 5,
           "divisao": "Maldonado"
         },
+        "Minas": {
+          "caixas": [
+            [-34.4035, -55.2832, -34.3496, -55.2048]
+          ],
+          "margemKm": 5,
+          "divisao": "Lavalleja"
+        },
         "Minas (La Paloma)": {
           "caixas": [
             [-34.4035, -55.2832, -34.3496, -55.2048]
           ],
           "margemKm": 5,
-          "isolada": true,
           "divisao": "Lavalleja"
+        },
+        "Piriápolis": {
+          "caixas": [
+            [-34.9045, -55.324, -34.7853, -55.0667]
+          ],
+          "margemKm": 5,
+          "divisao": "Maldonado"
         },
         "Piriápolis (La Paloma)": {
           "caixas": [
             [-34.9045, -55.324, -34.7853, -55.0667]
+          ],
+          "margemKm": 5,
+          "divisao": "Maldonado"
+        },
+        "Punta Ballena": {
+          "caixas": [
+            [-34.9173, -55.0816, -34.8462, -55.0003]
           ],
           "margemKm": 5,
           "divisao": "Maldonado"
@@ -133,6 +206,14 @@
           "margemKm": 5,
           "divisao": "Maldonado"
         },
+        "Punta del Diablo": {
+          "caixas": [
+            [-34.0568, -53.5741, -34.0284, -53.5335]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Rocha"
+        },
         "Punta del Diablo (La Paloma)": {
           "caixas": [
             [-34.0568, -53.5741, -34.0284, -53.5335]
@@ -141,12 +222,34 @@
           "isolada": true,
           "divisao": "Rocha"
         },
+        "Rocha": {
+          "caixas": [
+            [-34.5041, -54.3578, -34.4551, -54.2942]
+          ],
+          "margemKm": 5,
+          "divisao": "Rocha"
+        },
         "Rocha (La Paloma)": {
           "caixas": [
             [-34.5041, -54.3578, -34.4551, -54.2942]
           ],
           "margemKm": 5,
           "divisao": "Rocha"
+        },
+        "San Carlos": {
+          "caixas": [
+            [-34.919, -55.1921, -34.4009, -54.6628]
+          ],
+          "margemKm": 5,
+          "divisao": "Maldonado"
+        },
+        "Treinta y Tres": {
+          "caixas": [
+            [-33.2654, -54.4091, -33.1965, -54.3356]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Treinta y Tres"
         },
         "Treinta y Tres (La Paloma)": {
           "caixas": [
@@ -157,7 +260,9 @@
           "divisao": "Treinta y Tres"
         }
       },
-      "semCerca": []
+      "semCerca": [
+        "Valizas"
+      ]
     },
     "colonia-e-litoral-oeste": {
       "vaoKm": 29.9,
