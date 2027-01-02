@@ -2,8 +2,8 @@
   "pais": "RO",
   "atualizadoEm": "2027-01-02",
   "resumo": {
-    "abriu": 475,
-    "vazia": 3,
+    "abriu": 474,
+    "vazia": 4,
     "recusada": 4,
     "bloqueada": 0,
     "falhou": 18
@@ -3725,10 +3725,8 @@
       "slug": "prima-scoala-romaneasca",
       "url": "http://www.primascoalaromaneasca.ro/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "navegador",
-      "caracteres": 5627,
-      "final": "https://www.primascoalaromaneasca.ro/",
+      "estado": "vazia",
+      "motivo": "a página depende de JavaScript e o navegador não abriu",
       "data": "2027-01-02"
     },
     {
@@ -4081,7 +4079,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 8988,
+      "caracteres": 8975,
       "final": "https://teatrulsicaalexandrescu.ro/",
       "data": "2027-01-02"
     },

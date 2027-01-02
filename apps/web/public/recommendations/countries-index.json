@@ -1,6 +1,6 @@
 {
   "schemaVersion": "bordo-countries-index-v1",
-  "generatedAt": "2027-01-02T15:58:45.007Z",
+  "generatedAt": "2027-01-02T16:48:30.714Z",
   "countries": [
     {
       "code": "IT",
@@ -772,6 +772,31 @@
       ]
     },
     {
+      "code": "RO",
+      "name": "Romênia",
+      "continent": "Mundo",
+      "schemaVersion": "bordo-country-master-v2",
+      "hasFullGuide": true,
+      "placesCount": 151,
+      "regionsCount": 10,
+      "foodCount": 33,
+      "mediaCount": 27,
+      "sizeBytes": 472596,
+      "sizeKb": 462,
+      "contentHash": "c07dad49967353161d1fe0d16bb06c298d0e15a0b7590832b51e437e4dbde6eb",
+      "generatedAt": "2027-01-02T16:48:30.058Z",
+      "cover": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Avenida_de_la_Uni%C3%B3n%2C_Bucarest%2C_Ruman%C3%ADa%2C_2016-05-29%2C_DD_57.jpg/960px-Avenida_de_la_Uni%C3%B3n%2C_Bucarest%2C_Ruman%C3%ADa%2C_2016-05-29%2C_DD_57.jpg",
+        "author": "Diego Delso",
+        "license": "CC BY-SA 4.0",
+        "place": "Palácio do Parlamento"
+      },
+      "cities": [
+        ["București", 44.437, 26.097, 120],
+        ["Brașov", 45.642, 25.589, 31]
+      ]
+    },
+    {
       "code": "CV",
       "name": "Cabo Verde",
       "continent": "África",
@@ -812,30 +837,6 @@
         ["Mosteiros", 15.002, -24.345, 1],
         ["Paúl", 17.125, -25.048, 1],
         ["Pedra Badejo", 15.133, -23.533, 1]
-      ]
-    },
-    {
-      "code": "RO",
-      "name": "Romênia",
-      "continent": "Mundo",
-      "schemaVersion": "bordo-country-master-v2",
-      "hasFullGuide": true,
-      "placesCount": 120,
-      "regionsCount": 10,
-      "foodCount": 33,
-      "mediaCount": 27,
-      "sizeBytes": 396409,
-      "sizeKb": 387,
-      "contentHash": "eaca174e7ce373b999f62afb869db94757faf8daedd79a707f92dc91f743a088",
-      "generatedAt": "2027-01-02T15:58:44.775Z",
-      "cover": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Avenida_de_la_Uni%C3%B3n%2C_Bucarest%2C_Ruman%C3%ADa%2C_2016-05-29%2C_DD_57.jpg/960px-Avenida_de_la_Uni%C3%B3n%2C_Bucarest%2C_Ruman%C3%ADa%2C_2016-05-29%2C_DD_57.jpg",
-        "author": "Diego Delso",
-        "license": "CC BY-SA 4.0",
-        "place": "Palácio do Parlamento"
-      },
-      "cities": [
-        ["București", 44.437, 26.097, 120]
       ]
     },
     {
