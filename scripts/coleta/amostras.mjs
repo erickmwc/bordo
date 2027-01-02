@@ -6,7 +6,8 @@
  * Uso: pnpm coleta:amostras <CC> --regiao <id> [--pasta <pasta de ensaio>]
  *
  * Lê o que `coleta:baixar` guardou e grava `data/coleta/<CC>/leitura/<regionId>.json`. Nunca guarda
- * a página: no máximo duas passagens de 320 caracteres por lugar.
+ * a página: no máximo duas passagens de 320 caracteres por lugar. Da Wikipédia (CC BY-SA 4.0, com o
+ * endereço ao lado) vem também o começo do artigo, até 600: é ali que ela diz o que o lugar é.
  */
 import path from 'node:path';
 import {
@@ -22,14 +23,16 @@ import {
 import { encurtar, escolherTrechos } from './selecao.mjs';
 
 const LIMITE = 320;
+const LIMITE_DO_COMECO = 600;
+const WIKIPEDIA = /^https:\/\/[a-z-]+\.wikipedia\.org\//;
 
 /** O primeiro parágrafo corrido da primeira página: diz o que o lugar é. */
-function abertura(copias) {
+function abertura(copias, limite = LIMITE) {
   for (const { url, texto } of copias) {
     const linha = texto
       .split('\n')
       .find((l) => l.length >= 80 && !l.includes('\t') && /[.!?] |[.!?](\[\d+\])*$/.test(l));
-    if (linha) return { tema: 'oQueSeVe', url, texto: encurtar(linha.trim(), LIMITE) };
+    if (linha) return { tema: 'oQueSeVe', url, texto: encurtar(linha.trim(), limite, () => true) };
   }
   return null;
 }
@@ -41,6 +44,14 @@ export function amostrasDoLugar(lugar, copias, soDele) {
   const escolhidos = [historia, vista]
     .filter(Boolean)
     .map((t) => ({ ...t, texto: encurtar(t.texto, LIMITE) }));
+  const comeco = abertura(
+    copias.filter((c) => soDele(c.url) && WIKIPEDIA.test(c.url)),
+    LIMITE_DO_COMECO,
+  );
+  if (comeco) {
+    const novos = escolhidos.filter((t) => !comeco.texto.includes(t.texto));
+    return [{ ...comeco, tema: 'comeco' }, ...novos];
+  }
   if (escolhidos.length > 0) return escolhidos;
   const primeiro = abertura(copias.filter((c) => soDele(c.url)));
   return primeiro ? [primeiro] : [];
