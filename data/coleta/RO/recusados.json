@@ -14,11 +14,20 @@
       "motivo": "fica em Comana, já listado na região valaquia-e-carpatos"
     },
     {
-      "slugs": ["budesti", "magurele"],
+      "slugs": [
+        "budesti",
+        "magurele"
+      ],
       "motivo": "cidades satélites inteiras fora de Bucareste, sem atração turística específica listada"
     },
     {
-      "slugs": ["piata-universitatii", "piata-romana", "praca-da-uniao", "piata-victoriei", "piata-charles-de-gaulle"],
+      "slugs": [
+        "piata-universitatii",
+        "piata-romana",
+        "praca-da-uniao",
+        "piata-victoriei",
+        "piata-charles-de-gaulle"
+      ],
       "motivo": "praças urbanas e rotatórias de trânsito comuns, sem monumento visitável próprio além dos prédios do entorno"
     },
     {
@@ -26,7 +35,10 @@
       "motivo": "prédio legislativo histórico fechado à visitação comum; o Parlamento é visitado pelo Palácio do Parlamento"
     },
     {
-      "slugs": ["universidade-politecnica-de-bucareste", "universidade-de-bucareste"],
+      "slugs": [
+        "universidade-politecnica-de-bucareste",
+        "universidade-de-bucareste"
+      ],
       "motivo": "campus e prédio universitário em funcionamento, sem visitação turística regular"
     },
     {
@@ -54,8 +66,19 @@
       "motivo": "fica dentro do Parque Rei Mihai I (Herăstrău), já incluído no guia"
     },
     {
-      "slugs": ["centrul-civic", "dorobanti", "vatra-luminoasa"],
+      "slugs": [
+        "centrul-civic",
+        "dorobanti",
+        "vatra-luminoasa"
+      ],
       "motivo": "bairros residenciais ou administrativos modernos sem conjunto histórico de rua que passe nos parâmetros do guia básico"
+    },
+    {
+      "slugs": [
+        "piata-dorobantilor",
+        "piata-domenii"
+      ],
+      "motivo": "mercados municipais comuns de compras diárias de bairro, sem valor arquitetônico ou histórico comparável à Hala Traian"
     }
   ]
 }

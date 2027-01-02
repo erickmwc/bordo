@@ -2,9 +2,9 @@
   "pais": "RO",
   "atualizadoEm": "2027-01-02",
   "resumo": {
-    "abriu": 385,
-    "vazia": 0,
-    "recusada": 6,
+    "abriu": 384,
+    "vazia": 3,
+    "recusada": 4,
     "bloqueada": 0,
     "falhou": 17
   },
@@ -551,10 +551,8 @@
       "slug": "parcul-carol-i",
       "url": "http://www.carolpark.com/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "navegador",
-      "caracteres": 340,
-      "final": "https://www.carolpark.com/",
+      "estado": "vazia",
+      "motivo": "a página depende de JavaScript e o navegador não abriu",
       "data": "2027-01-02"
     },
     {
@@ -807,7 +805,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 2196,
+      "caracteres": 138,
       "final": "https://www.biserici.org/index.php?menu=BIB3&code=4143&criteria=&quick=&order=P.TOWN,C.NAME,P.NAME",
       "data": "2027-01-02"
     },
@@ -1225,10 +1223,8 @@
       "slug": "muzeul-national-de-arta-contemporana",
       "url": "http://www.mnac.ro/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "navegador",
-      "caracteres": 3744,
-      "final": "https://www.mnac.ro/",
+      "estado": "vazia",
+      "motivo": "a página depende de JavaScript e o navegador não abriu",
       "data": "2027-01-02"
     },
     {
@@ -2146,7 +2142,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 4806,
+      "caracteres": 4693,
       "final": "https://mnlr.ro/",
       "data": "2027-01-02"
     },
@@ -2328,7 +2324,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 4806,
+      "caracteres": 4693,
       "data": "2027-01-02"
     },
     {
@@ -2417,7 +2413,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 7881,
+      "caracteres": 7862,
       "final": "https://sfantuldumitruposta.ro/",
       "data": "2027-01-02"
     },
@@ -2552,8 +2548,9 @@
       "slug": "muzeul-de-arta-veche-apuseana-ing-dumitru-minovici",
       "url": "https://muzeuldeartavecheapuseana.blogspot.com/",
       "tipo": "oficial",
-      "estado": "recusada",
-      "motivo": "o site recusou o pedido (erro 429)",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6304,
       "data": "2027-01-02"
     },
     {
@@ -2804,10 +2801,8 @@
       "slug": "muzeul-cfr",
       "url": "http://www.cenafer.ro/",
       "tipo": "oficial",
-      "estado": "abriu",
-      "via": "navegador",
-      "caracteres": 19983,
-      "final": "https://www.cenafer.ro/",
+      "estado": "vazia",
+      "motivo": "a página depende de JavaScript e o navegador não abriu",
       "data": "2027-01-02"
     },
     {
@@ -3310,8 +3305,10 @@
       "slug": "muzeul-de-arta-recenta",
       "url": "https://www.mare.ro/",
       "tipo": "oficial",
-      "estado": "recusada",
-      "motivo": "o site pede uma verificação contra robôs",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 17906,
+      "final": "https://mare.ro/",
       "data": "2027-01-02"
     },
     {

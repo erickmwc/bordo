@@ -316,7 +316,78 @@
       ]
     }
   ],
-  "regions": [],
+  "regions": [
+    {
+      "regionId": "bucareste",
+      "name": "Bucareste",
+      "order": 0,
+      "baseCity": "București",
+      "description": "capital e cidade grande (mais de 1,7 milhão de habitantes no município)"
+    },
+    {
+      "regionId": "brasov",
+      "name": "Brașov",
+      "order": 1,
+      "baseCity": "Brașov",
+      "description": "muito popular: um dos principais destinos históricos e de montanha da Romênia, rende 3 dias sozinha"
+    },
+    {
+      "regionId": "sibiu",
+      "name": "Sibiu",
+      "order": 2,
+      "baseCity": "Sibiu",
+      "description": "muito popular: um dos centros medievais saxões mais bem preservados da Romênia e antiga Capital Europeia da Cultura; na dúvida, separada"
+    },
+    {
+      "regionId": "cluj-napoca",
+      "name": "Cluj-Napoca",
+      "order": 3,
+      "baseCity": "Cluj-Napoca",
+      "description": "segunda maior cidade da Romênia e principal polo cultural e universitário da Transilvânia; na dúvida, separada"
+    },
+    {
+      "regionId": "valaquia-e-carpatos",
+      "name": "Valáquia, Prahova e Oltênia",
+      "order": 4,
+      "baseCity": "Sinaia",
+      "description": "Região de Valáquia, Prahova e Oltênia, na Romênia."
+    },
+    {
+      "regionId": "transilvania-central-e-sul",
+      "name": "Transilvânia Central e Sul",
+      "order": 5,
+      "baseCity": "Sighișoara",
+      "description": "Região de Transilvânia Central e Sul, na Romênia."
+    },
+    {
+      "regionId": "maramures-e-norte",
+      "name": "Maramureș e Norte",
+      "order": 6,
+      "baseCity": "Sighetu Marmației",
+      "description": "Região de Maramureș e Norte, na Romênia."
+    },
+    {
+      "regionId": "banato-e-crisana",
+      "name": "Banato e Crișana",
+      "order": 7,
+      "baseCity": "Timișoara",
+      "description": "Região de Banato e Crișana, na Romênia."
+    },
+    {
+      "regionId": "bucovina-e-moldavia",
+      "name": "Bucovina e Moldávia",
+      "order": 8,
+      "baseCity": "Suceava",
+      "description": "Região de Bucovina e Moldávia, na Romênia."
+    },
+    {
+      "regionId": "dobruja-e-delta-do-danubio",
+      "name": "Dobruja, Mar Negro e Delta do Danúbio",
+      "order": 9,
+      "baseCity": "Constanța",
+      "description": "Região de Dobruja, Mar Negro e Delta do Danúbio, na Romênia."
+    }
+  ],
   "localFoodAndCulture": [
     {
       "name": "Sarmale",
