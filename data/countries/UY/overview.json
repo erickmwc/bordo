@@ -305,7 +305,129 @@
       ]
     }
   ],
-  "regions": [],
+  "regions": [
+    {
+      "id": "montevideu",
+      "name": "Montevidéu",
+      "baseCities": [
+        "Montevideo"
+      ],
+      "center": {
+        "lat": -34.906,
+        "lng": -56.191
+      },
+      "recommendedDays": {
+        "quick": 1,
+        "ideal": 2,
+        "deep": 4
+      },
+      "bestMonths": [
+        3,
+        4,
+        10,
+        11,
+        12
+      ],
+      "vibeSummary": "A capital: centro histórico, rambla à beira do Rio da Prata, museus e mercados.",
+      "transportFromCapital": ""
+    },
+    {
+      "id": "punta-del-este",
+      "name": "Punta del Este",
+      "baseCities": [
+        "Punta del Este"
+      ],
+      "center": {
+        "lat": -34.962,
+        "lng": -54.95
+      },
+      "recommendedDays": {
+        "quick": 1,
+        "ideal": 3,
+        "deep": 4
+      },
+      "bestMonths": [
+        12,
+        1,
+        2,
+        3
+      ],
+      "vibeSummary": "O balneário mais famoso do país.",
+      "transportFromCapital": ""
+    },
+    {
+      "id": "costa-leste-e-rocha",
+      "name": "Costa leste e Rocha",
+      "baseCities": [
+        "La Paloma"
+      ],
+      "center": {
+        "lat": -34.66,
+        "lng": -54.16
+      },
+      "recommendedDays": {
+        "quick": 2,
+        "ideal": 3,
+        "deep": 5
+      },
+      "bestMonths": [
+        12,
+        1,
+        2,
+        3
+      ],
+      "vibeSummary": "Praias, faróis e povoados do litoral atlântico.",
+      "transportFromCapital": ""
+    },
+    {
+      "id": "colonia-e-litoral-oeste",
+      "name": "Colônia e litoral oeste",
+      "baseCities": [
+        "Colonia del Sacramento"
+      ],
+      "center": {
+        "lat": -34.471,
+        "lng": -57.844
+      },
+      "recommendedDays": {
+        "quick": 1,
+        "ideal": 2,
+        "deep": 3
+      },
+      "bestMonths": [
+        3,
+        4,
+        10,
+        11
+      ],
+      "vibeSummary": "A cidade colonial de Colônia e o litoral do rio.",
+      "transportFromCapital": ""
+    },
+    {
+      "id": "termas-e-interior",
+      "name": "Termas e interior",
+      "baseCities": [
+        "Salto"
+      ],
+      "center": {
+        "lat": -31.383,
+        "lng": -57.967
+      },
+      "recommendedDays": {
+        "quick": 1,
+        "ideal": 2,
+        "deep": 4
+      },
+      "bestMonths": [
+        4,
+        5,
+        9,
+        10
+      ],
+      "vibeSummary": "Águas termais e o interior do país.",
+      "transportFromCapital": ""
+    }
+  ],
   "localFoodAndCulture": [
     {
       "name": "Chivito",
