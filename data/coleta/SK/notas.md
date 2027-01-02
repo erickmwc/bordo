@@ -54,3 +54,9 @@
 - Perto de 120 lugares escolhidos seguem sem texto (a página não abria na conversa). Rodando `coleta:baixar` e `coleta:trechos` no computador dá para escrevê-los.
 - Regras novas do `AGENTS.md` aplicadas. Mercado Central repetido com a feira da rua Miletičova: tirado.
 - Sem foto livre que mostre o lugar: 50.
+
+## Publicação (02/01/2027, com o sim do dono)
+
+- Faltam: clima mês a mês, regras de entrada para brasileiros e perto de 120 lugares sem texto.
+- As 5 regiões fora de Bratislava entraram na visão geral na hora de publicar. Dias sugeridos, melhores meses e a frase de cada região não foram pesquisados.
+- Muitos nomes fora de Bratislava estão em eslovaco.

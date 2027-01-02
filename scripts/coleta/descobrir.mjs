@@ -18,16 +18,17 @@ import path from 'node:path';
 import {
   AREA_PARA_DIVIDIR,
   FOLGA_DO_CONTORNO_M,
+  caixasDeIlha,
   areaDoGuia,
   contornoDoPais,
   dentroDaArea,
   dentroDeAlguma,
-  distanciaDoContornoM,
+  longeDoContornoM,
   juntarCaixas,
   retanguloDoPais,
   tamanhoEmGraus,
 } from './area.mjs';
-import { lerCercas, regiaoDoPonto } from './cercas.mjs';
+import { caixasDasIlhas, lerCercas, regiaoDoPonto } from './cercas.mjs';
 import {
   RAIZES,
   classificarFicha,
@@ -200,9 +201,9 @@ export function areasDaBusca({ pais, informada, regiao, caixas }) {
 }
 
 /** Sem posição não dá para saber: `false`. */
-function foraDoPais(ponto, { pais, areas, contorno, paises = [] }) {
+function foraDoPais(ponto, { pais, areas, contorno, ilhas = [], paises = [] }) {
   if (!Number.isFinite(ponto.lat)) return false;
-  const longe = distanciaDoContornoM(ponto, contorno);
+  const longe = longeDoContornoM(ponto, contorno, ilhas);
   return (
     !dentroDeAlguma(ponto, areas) ||
     (longe !== null && longe > FOLGA_DO_CONTORNO_M) ||
@@ -211,7 +212,7 @@ function foraDoPais(ponto, { pais, areas, contorno, paises = [] }) {
 }
 
 /** Consulta as quatro bases. A que falhar entra em `falhas` e não derruba as outras. */
-async function consultarBases({ pais, area, contorno, cache, refazer }) {
+async function consultarBases({ pais, area, contorno, ilhas, cache, refazer }) {
   const falhas = new Map();
   const idiomas = idiomasDoPais(pais);
   const tentar = async (nome, buscar, vazio, extra) => {
@@ -269,10 +270,10 @@ async function consultarBases({ pais, area, contorno, cache, refazer }) {
         idiomas,
         raizes: RAIZES,
         extras,
-        noPais: (ponto) => !foraDoPais(ponto, { pais, areas: [area], contorno }),
+        noPais: (ponto) => !foraDoPais(ponto, { pais, areas: [area], contorno, ilhas }),
         interessa: (item) =>
           [null, 'fechado ou extinto'].includes(classificarItem(item).descarte) &&
-          !foraDoPais(item, { pais, areas: [area], contorno, paises: item.paises }),
+          !foraDoPais(item, { pais, areas: [area], contorno, ilhas, paises: item.paises }),
       }),
     [],
     RAIZES,
@@ -281,7 +282,7 @@ async function consultarBases({ pais, area, contorno, cache, refazer }) {
 }
 
 /** Uma área por vez; o que aparece em duas entra uma vez só. */
-async function consultarAreas({ pais, areas, contorno, cache, refazer }) {
+async function consultarAreas({ pais, areas, contorno, ilhas, cache, refazer }) {
   const juntos = {
     overture: new Map(),
     artigos: new Map(),
@@ -295,7 +296,7 @@ async function consultarAreas({ pais, areas, contorno, cache, refazer }) {
     const [s, o, n, l] = [area.south, area.west, area.north, area.east].map((v) => v.toFixed(2));
     console.log(`\n--- área ${i + 1} de ${areas.length}: ${s},${o},${n},${l}`);
     const pasta = areas.length > 1 ? path.join(cache, `area-${i}`) : cache;
-    const bases = await consultarBases({ pais, area, contorno, cache: pasta, refazer });
+    const bases = await consultarBases({ pais, area, contorno, ilhas, cache: pasta, refazer });
     ({ idiomas } = bases);
     for (const r of bases.overture) juntos.overture.set(r.id, r);
     for (const a of bases.artigos) juntos.artigos.set(`${a.idioma} ${a.titulo}`, a);
@@ -391,7 +392,7 @@ function regiaoMaisPerto(lugares, pais) {
 /** Do que veio das bases aos registros que valem; o resto sai com o motivo. */
 function prepararRegistros(
   { overture, artigos, paginas, fichas, itens },
-  { pais, areas, contorno },
+  { pais, areas, contorno, ilhas },
 ) {
   const itemPorId = new Map(itens.map((i) => [i.id, i]));
   const classePorItem = new Map(itens.map((i) => [i.id, classificarItem(i)]));
@@ -400,7 +401,8 @@ function prepararRegistros(
   const guardar = (registro, { classe, descarte }, paises = []) => {
     let motivo = descarte;
     // O de outro país nem teve o nome pedido: este motivo vem antes de "sem nome"
-    if (!motivo && foraDoPais(registro, { pais, areas, contorno, paises })) motivo = 'fora do país';
+    const onde = { pais, areas, contorno, ilhas, paises };
+    if (!motivo && foraDoPais(registro, onde)) motivo = 'fora do país';
     if (!motivo && registro.nomes.length === 0) motivo = 'sem nome';
     if (motivo) descartados.push({ motivo, registros: [{ ...registro, classe }] });
     else registros.push({ ...registro, classe });
@@ -473,16 +475,19 @@ async function main(argv) {
   const caixas = caixasDasCidades(pais, regiao);
   const areas = areasDaBusca({ pais, informada, regiao, caixas });
   const contorno = contornoDoPais(pais);
+  // Ilha pequena não está no contorno: vale o que está na caixa de uma cidade cercada nela
+  const ilhas = caixasDeIlha(caixasDasIlhas(lerCercas(pais) ?? {}), contorno);
   console.log(`${areas.length} área(s) para consultar`);
 
   const bases = await consultarAreas({
     pais,
     areas,
     contorno,
+    ilhas,
     cache,
     refazer: opcoes.refazer,
   });
-  const { registros, descartados } = prepararRegistros(bases, { pais, areas, contorno });
+  const { registros, descartados } = prepararRegistros(bases, { pais, areas, contorno, ilhas });
   console.log(`\nJuntando ${registros.length} registro(s) em lugares...`);
   const peso = criarPesos(registros.map((r) => r.nomes.map(nomeComum)));
   const lista = montarLista(registros, { pais, idiomas: bases.idiomas, peso, minimo });

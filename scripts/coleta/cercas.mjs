@@ -7,7 +7,12 @@
  */
 import fs from 'node:fs';
 import path from 'node:path';
-import { FOLGA_DO_CONTORNO_M, contornoDoPais, distanciaDoContornoM } from './area.mjs';
+import {
+  FOLGA_DO_CONTORNO_M,
+  caixasDeIlha,
+  contornoDoPais,
+  longeDoContornoM,
+} from './area.mjs';
 import { ROOT, distanciaM, latinizar, lerJson } from './comum.mjs';
 
 /** Praia, trilha e parque ficam um pouco para fora do município que lhes dá o nome */
@@ -295,6 +300,16 @@ function acharCidade(regioes, { regionId, city, baseCity }) {
   return cidades[chaveDaCidade(city, baseCity)] ?? cidades[city] ?? null;
 }
 
+/** Toda caixa que pode cercar uma ilha: as das cidades e as acertadas à mão. */
+export function caixasDasIlhas({ regioes = {}, ajustes = {} } = {}) {
+  return [
+    ...Object.values(regioes)
+      .flatMap((r) => Object.values(r.cidades ?? {}))
+      .flatMap((c) => c.caixas),
+    ...Object.values(ajustes),
+  ];
+}
+
 /**
  * Monta o juiz de um país: `julgar(lugar)` devolve `{ situacao, nivel, km, motivo }`.
  * - `dentro`: está na cerca da cidade ou, sem ela, na da região;
@@ -323,8 +338,9 @@ export function criarCerca(dados, contorno = []) {
   const margemDaRegiao = (regionId) => Math.max(MARGEM_DA_REGIAO_KM, regioes[regionId]?.vaoKm ?? 0);
   const ate = (ponto, caixas) =>
     Math.min(Infinity, ...caixas.map((c) => distanciaDaCaixaKm(ponto, c)));
+  const ilhas = caixasDeIlha(caixasDasIlhas(dados), contorno);
 
-  return function julgar({ slug, lat, lng, city, baseCity, regionId }) {
+  function julgar({ slug, lat, lng, city, baseCity, regionId }) {
     if (!Number.isFinite(lat) || !Number.isFinite(lng))
       return { situacao: 'conferir', motivo: 'sem posição' };
     const ponto = { lat, lng };
@@ -334,7 +350,7 @@ export function criarCerca(dados, contorno = []) {
       km: Number(km.toFixed(1)),
       motivo: `fora da cerca ${nome}: a ${arredondar(km)} km dela`,
     });
-    const doPais = distanciaDoContornoM(ponto, contorno);
+    const doPais = longeDoContornoM(ponto, contorno, ilhas);
     const foraDoPais = doPais !== null && doPais > FOLGA_DO_CONTORNO_M;
     if (foraDoPais && !(liberados[slug] && doPais <= ILHOTA_M)) {
       return fora('pais', doPais / 1000, 'do país');
@@ -358,7 +374,9 @@ export function criarCerca(dados, contorno = []) {
         ? `longe do ponto de "${city}" nos mapas abertos, que pode ser outro lugar com este nome`
         : `os mapas abertos não têm a cerca de "${city}"`,
     };
-  };
+  }
+  julgar.ilhas = ilhas;
+  return julgar;
 }
 
 /**

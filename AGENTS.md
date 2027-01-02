@@ -174,10 +174,6 @@ O ramo precisa ter saído de um que já tenha `.github/workflows/coleta.yml`. No
 Decisão do dono em 01/01/2027. Ainda não medido: na primeira região, anote o gasto e os erros achados.
 
 1. **GitHub:** pedidos `lista` e `posicoes`, a parte pesada.
-   **Na escolha dos lugares:** parta das atrações do turismo oficial da cidade e do país, e compare os nomes com 3 a 5 artigos de viagem conhecidos. O que aparece em 2 ou mais entra ou ganha um motivo em `faltaram`. Artigo só dá nome, nunca prova.
-   **Não escolha só os famosos.** Entra todo lugar que dá para visitar ou ver no caminho: museu pequeno, igreja com algo a mostrar, estátua, ponte, parque, lago, mirante, rua histórica, compras, passeio. O guia ordena pela nota; a lista não é o lugar de cortar. Lugar que se visita sozinho não entra "junto com" outro. Ficam fora só repetidos, praças de trânsito, escritórios, o que não abre nem se vê de fora, e o que já não existe.
-   **Trava:** antes de pedir `posicoes`, rode `pnpm coleta:escolha <CC> --regiao <id>` até passar. Ele lista os achados conhecidos que não foram escolhidos nem têm motivo em `faltaram`. Motivo genérico ("pouco citado", "há melhores") não vale.
-   A lista sai em três faixas: **passeio** e **olhar**, que pedem decisão, e **pouco provável**, só os nomes (se algum for passeio de verdade, escolha). "Parece X" é aviso de repetido, não prova: confira antes de tirar. Repetido vai para `faltaram` com o motivo "repetido de <slug>".
 2. **Computador do dono (principal):** na pasta do projeto, `git pull`, depois `pnpm coleta:baixar <CC> --regiao <id>` e `pnpm coleta:trechos <CC> --regiao <id>`. Os textos ficam em `cache/coleta/<CC>/`, que não vai para o GitHub.
    **Nuvem (reserva, com o computador desligado):** rode os mesmos dois comandos no começo da conversa. O arquivo some quando ela acaba.
 3. **Uma conversa por região**, em lotes de 25 lugares. Leia só os trechos e escreva fatos e textos de uma vez. Abra a página inteira só se faltar a história ou o que se vê de um lugar importante.

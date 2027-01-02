@@ -159,7 +159,7 @@ Leia o documento antes e mande `ifVersion`. Sem essas ferramentas, siga o trabal
 
 Quando o dono pedir o guia econômico ou básico, vale esta seção sobre as anteriores. Onde rodar os programas, capital separada e leitura só dos trechos: `AGENTS.md`, "Guia básico: o caminho que gasta menos".
 
-- **Tudo em Sonnet**, inclusive as etapas 1 e 3. Sem limite de lugares na lista: o que não for pesquisado fica em `faltaram`. Antes das posições, `pnpm coleta:escolha <CC> --regiao <id>` precisa passar.
+- **Tudo em Sonnet**, inclusive as etapas 1 e 3. Sem limite de lugares na lista: o que não for pesquisado fica em `faltaram`.
 - **Com rede aberta:** os programas (`coleta:descobrir`, `baixar`, `trechos`, `posicoes`, `conferir`) fazem a varredura; o Claude completa festas e trilhas (sem restaurantes nem cafés), escreve em lotes de 25 (um contexto novo por lote) e lê só o reprovado e acesso, reserva e melhor horário. Lugar pouco conhecido entra com texto curto.
 - **No Claude Duet (rede bloqueia Wikipédia, Wikidata e Nominatim):** pesquisar por WebSearch/WebFetch, muitos pedidos em paralelo por vez. As posições saem da Overture, lida direto do S3 (sem custo de IA). Os trechos ficam sem conferência por programa: entregar em `bordo-duet-1` para o Painel conferir.
 - **Comece pelo folheto do turismo oficial do país:** um arquivo costuma citar quase todos os lugares e dá a segunda fonte.
