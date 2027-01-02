@@ -1,0 +1,285 @@
+{
+  "pais": "UY",
+  "versao": "2026-12-16.0",
+  "credito": "© colaboradores do OpenStreetMap, ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+  "ajustes": {},
+  "liberados": {},
+  "nomeNoMapa": {},
+  "regioes": {
+    "montevideu": {
+      "vaoKm": 5,
+      "cidades": {
+        "Montevideo": {
+          "caixas": [
+            [-34.9381, -56.4314, -34.7019, -56.0172]
+          ],
+          "margemKm": 5,
+          "divisao": "Montevideo"
+        }
+      },
+      "semCerca": []
+    },
+    "punta-del-este": {
+      "vaoKm": 5,
+      "inteira": [-34.9739, -54.958, -34.9132, -54.8656],
+      "cidades": {
+        "Punta del Este": {
+          "caixas": [
+            [-34.9739, -54.9571, -34.9116, -54.8661],
+            [-34.9739, -54.958, -34.9132, -54.8656]
+          ],
+          "margemKm": 5,
+          "divisao": "Maldonado"
+        }
+      },
+      "semCerca": []
+    },
+    "costa-leste-e-rocha": {
+      "vaoKm": 25.2,
+      "cidades": {
+        "Atlántida (La Paloma)": {
+          "caixas": [
+            [-34.782, -55.8448, -34.6053, -55.7036]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Canelones"
+        },
+        "Cabo Polonio (La Paloma)": {
+          "caixas": [
+            [-34.4078, -53.8095, -34.3904, -53.7764]
+          ],
+          "margemKm": 5,
+          "divisao": "Rocha"
+        },
+        "Canelones (La Paloma)": {
+          "caixas": [
+            [-34.6304, -56.3435, -34.4316, -56.1638]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Canelones"
+        },
+        "Chuy (La Paloma)": {
+          "caixas": [
+            [-33.7875, -53.5773, -33.6891, -53.4241]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Rocha"
+        },
+        "José Ignacio (La Paloma)": {
+          "caixas": [
+            [-34.8485, -54.6588, -34.8228, -54.63]
+          ],
+          "margemKm": 5,
+          "divisao": "Maldonado"
+        },
+        "La Paloma": {
+          "caixas": [
+            [-34.6817, -54.2701, -34.4638, -54.0558]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Rocha"
+        },
+        "La Pedrera (La Paloma)": {
+          "caixas": [
+            [-34.5987, -54.1357, -34.583, -54.1199]
+          ],
+          "margemKm": 5,
+          "repetido": true,
+          "divisao": "Rocha"
+        },
+        "Maldonado (La Paloma)": {
+          "caixas": [
+            [-34.9322, -55.1077, -34.7332, -54.8616],
+            [-34.933, -55.0139, -34.8535, -54.8723]
+          ],
+          "margemKm": 5,
+          "divisao": "Maldonado"
+        },
+        "Minas (La Paloma)": {
+          "caixas": [
+            [-34.4035, -55.2832, -34.3496, -55.2048]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Lavalleja"
+        },
+        "Piriápolis (La Paloma)": {
+          "caixas": [
+            [-34.9045, -55.324, -34.7853, -55.0667]
+          ],
+          "margemKm": 5,
+          "divisao": "Maldonado"
+        },
+        "Punta Ballena (La Paloma)": {
+          "caixas": [
+            [-34.9173, -55.0816, -34.8462, -55.0003]
+          ],
+          "margemKm": 5,
+          "divisao": "Maldonado"
+        },
+        "Punta del Diablo (La Paloma)": {
+          "caixas": [
+            [-34.0568, -53.5741, -34.0284, -53.5335]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Rocha"
+        },
+        "Rocha (La Paloma)": {
+          "caixas": [
+            [-34.5041, -54.3578, -34.4551, -54.2942]
+          ],
+          "margemKm": 5,
+          "divisao": "Rocha"
+        },
+        "Treinta y Tres (La Paloma)": {
+          "caixas": [
+            [-33.2654, -54.4091, -33.1965, -54.3356]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Treinta y Tres"
+        }
+      },
+      "semCerca": []
+    },
+    "colonia-e-litoral-oeste": {
+      "vaoKm": 29.9,
+      "cidades": {
+        "Carmelo (Colonia del Sacramento)": {
+          "caixas": [
+            [-34.208, -58.4266, -33.8747, -57.9821]
+          ],
+          "margemKm": 5,
+          "divisao": "Colonia"
+        },
+        "Colonia del Sacramento": {
+          "caixas": [
+            [-34.4762, -57.8893, -34.4233, -57.7885]
+          ],
+          "margemKm": 5,
+          "divisao": "Colonia"
+        },
+        "Conchillas (Colonia del Sacramento)": {
+          "caixas": [
+            [-34.1677, -58.0378, -34.1571, -58.026]
+          ],
+          "margemKm": 5,
+          "divisao": "Colonia"
+        },
+        "Fray Bentos (Colonia del Sacramento)": {
+          "caixas": [
+            [-33.1455, -58.3221, -33.108, -58.2758]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Río Negro"
+        },
+        "Mercedes (Colonia del Sacramento)": {
+          "caixas": [
+            [-33.2724, -58.0586, -33.2379, -58.0024]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Soriano"
+        },
+        "Nueva Helvecia (Colonia del Sacramento)": {
+          "caixas": [
+            [-34.3567, -57.2847, -34.2528, -57.1409]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Colonia"
+        },
+        "Nueva Palmira (Colonia del Sacramento)": {
+          "caixas": [
+            [-33.8845, -58.432, -33.8075, -58.2619],
+            [-33.925, -58.4226, -33.84, -58.3844]
+          ],
+          "margemKm": 5,
+          "divisao": "Colonia"
+        }
+      },
+      "semCerca": []
+    },
+    "termas-e-interior": {
+      "vaoKm": 33.6,
+      "cidades": {
+        "Artigas (Salto)": {
+          "caixas": [
+            [-30.4304, -56.4984, -30.3853, -56.4447]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Artigas"
+        },
+        "Durazno (Salto)": {
+          "caixas": [
+            [-33.423, -56.5561, -33.334, -56.4919]
+          ],
+          "margemKm": 5,
+          "divisao": "Durazno"
+        },
+        "Florida (Salto)": {
+          "caixas": [
+            [-34.1155, -56.2431, -34.0761, -56.2027]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Florida"
+        },
+        "Melo (Salto)": {
+          "caixas": [
+            [-32.3935, -54.205, -32.3416, -54.136]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Cerro Largo"
+        },
+        "Paysandú (Salto)": {
+          "caixas": [
+            [-32.3473, -58.1079, -32.29, -58.0504]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Paysandú"
+        },
+        "Rivera (Salto)": {
+          "caixas": [
+            [-30.9447, -55.5995, -30.8692, -55.508]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Rivera"
+        },
+        "Salto": {
+          "caixas": [
+            [-31.4162, -57.9965, -31.3629, -57.8792]
+          ],
+          "margemKm": 5,
+          "divisao": "Salto"
+        },
+        "Tacuarembó (Salto)": {
+          "caixas": [
+            [-31.7511, -56.0425, -31.6823, -55.9323]
+          ],
+          "margemKm": 5,
+          "isolada": true,
+          "divisao": "Tacuarembó"
+        },
+        "Trinidad (Salto)": {
+          "caixas": [
+            [-33.5366, -56.9139, -33.5026, -56.8852]
+          ],
+          "margemKm": 5,
+          "divisao": "Flores"
+        }
+      },
+      "semCerca": []
+    }
+  }
+}
