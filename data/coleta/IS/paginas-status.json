@@ -2,23 +2,13 @@
   "pais": "IS",
   "atualizadoEm": "2027-01-02",
   "resumo": {
-    "abriu": 192,
+    "abriu": 185,
     "vazia": 1,
-    "recusada": 7,
+    "recusada": 5,
     "bloqueada": 0,
-    "falhou": 14
+    "falhou": 10
   },
   "paginas": [
-    {
-      "slug": "hallgrimskirkja",
-      "url": "http://www.hallgrimskirkja.is/",
-      "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 87040,
-      "final": "https://www.hallgrimskirkja.is/",
-      "data": "2027-01-02"
-    },
     {
       "slug": "hallgrimskirkja",
       "url": "https://en.wikipedia.org/wiki/Hallgr%C3%ADmskirkja",
@@ -44,14 +34,6 @@
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 88632,
-      "data": "2027-01-02"
-    },
-    {
-      "slug": "hallgrimskirkja",
-      "url": "https://architectuul.com/architecture/hallgrimskirkja",
-      "tipo": "outra",
-      "estado": "recusada",
-      "motivo": "o site pede uma verificação contra robôs",
       "data": "2027-01-02"
     },
     {
@@ -223,7 +205,7 @@
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 28528,
+      "caracteres": 28535,
       "data": "2027-01-02"
     },
     {
@@ -232,7 +214,7 @@
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 19728,
+      "caracteres": 19735,
       "data": "2027-01-02"
     },
     {
@@ -562,33 +544,6 @@
       "via": "pagina",
       "caracteres": 5898,
       "final": "https://borgarsogusafn.is/en",
-      "data": "2027-01-02"
-    },
-    {
-      "slug": "arbaejarsafn",
-      "url": "https://en.wikipedia.org/wiki/%C3%81rb%C3%A6jarsafn",
-      "tipo": "outra",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 8242,
-      "data": "2027-01-02"
-    },
-    {
-      "slug": "arbaejarsafn",
-      "url": "https://is.wikipedia.org/wiki/%C3%81rb%C3%A6jarsafn",
-      "tipo": "outra",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 5641,
-      "data": "2027-01-02"
-    },
-    {
-      "slug": "arbaejarsafn",
-      "url": "https://en.wikivoyage.org/wiki/Reykjav%C3%ADk",
-      "tipo": "outra",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 88632,
       "data": "2027-01-02"
     },
     {
@@ -1309,28 +1264,11 @@
     },
     {
       "slug": "holavallagardur",
-      "url": "https://is.wikipedia.org/wiki/H%C3%B3lavallagar%C3%B0ur",
-      "tipo": "outra",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 9291,
-      "data": "2027-01-02"
-    },
-    {
-      "slug": "holavallagardur",
-      "url": "https://www.icelandreview.com/news/society/holavallagardur-cemetery-celebrates-180-years/",
-      "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 520",
-      "data": "2027-01-02"
-    },
-    {
-      "slug": "holavallagardur",
       "url": "https://www.atlasobscura.com/places/holavallagardur",
       "tipo": "outra",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 6983,
+      "caracteres": 7992,
       "data": "2027-01-02"
     },
     {
@@ -1673,15 +1611,6 @@
     },
     {
       "slug": "menningarnott",
-      "url": "https://en.wikipedia.org/wiki/Menningarn%C3%B3tt",
-      "tipo": "outra",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 4072,
-      "data": "2027-01-02"
-    },
-    {
-      "slug": "menningarnott",
       "url": "https://www.inspiredbyiceland.com/stories/reykjavik-culture-night",
       "tipo": "outra",
       "estado": "abriu",
@@ -1697,14 +1626,6 @@
       "via": "pagina",
       "caracteres": 7848,
       "final": "https://reykjavik.is/en/citylife/festivals",
-      "data": "2027-01-02"
-    },
-    {
-      "slug": "menningarnott",
-      "url": "https://www.whatson.is/reykjavik-culture-night-menningarnott/",
-      "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 520",
       "data": "2027-01-02"
     },
     {
@@ -1724,16 +1645,6 @@
       "via": "pagina",
       "caracteres": 7848,
       "final": "https://reykjavik.is/en/citylife/festivals",
-      "data": "2027-01-02"
-    },
-    {
-      "slug": "iceland-airwaves",
-      "url": "https://grapevine.is/music/2024/11/05/iceland-airwaves-celebrates-25-years-of-staying-alive/",
-      "tipo": "outra",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 16738,
-      "final": "https://grapevine.is/music/festivals/iceland-airwaves/2024/11/05/iceland-airwaves-celebrates-25-years-of-staying-alive/",
       "data": "2027-01-02"
     },
     {
@@ -1774,15 +1685,6 @@
     },
     {
       "slug": "festival-luzes-inverno",
-      "url": "https://reykjavik.is/en/winter-lights-festival/program",
-      "tipo": "outra",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 2672,
-      "data": "2027-01-02"
-    },
-    {
-      "slug": "festival-luzes-inverno",
       "url": "https://reykjavik.is/en/borgin-okkar/festivals-reykjavik",
       "tipo": "outra",
       "estado": "abriu",
@@ -1812,14 +1714,6 @@
     },
     {
       "slug": "designmarch",
-      "url": "https://en.wikipedia.org/wiki/DesignMarch",
-      "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
-      "data": "2027-01-02"
-    },
-    {
-      "slug": "designmarch",
       "url": "https://reykjavik.is/en/borgin-okkar/festivals-reykjavik",
       "tipo": "outra",
       "estado": "abriu",
@@ -1840,11 +1734,20 @@
     },
     {
       "slug": "designmarch",
-      "url": "https://www.honnunarmidstod.is/en/honnunarmars",
+      "url": "https://www.honnunarmidstod.is/en/verkefni/honnunarmars",
       "tipo": "outra",
       "estado": "abriu",
-      "via": "navegador",
-      "caracteres": 308,
+      "via": "pagina",
+      "caracteres": 5204,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "designmarch",
+      "url": "https://reykjavik.is/en/news/2026/designmarch-2026-packed-program-across-city",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4971,
       "data": "2027-01-02"
     },
     {
@@ -1916,14 +1819,6 @@
     },
     {
       "slug": "reveillon-reykjavik",
-      "url": "https://visitreykjavik.is/new-years-eve-reykjavik-0",
-      "tipo": "outra",
-      "estado": "falhou",
-      "motivo": "o site respondeu com erro 404",
-      "data": "2027-01-02"
-    },
-    {
-      "slug": "reveillon-reykjavik",
       "url": "https://visitreykjavik.is/index.php/festivals-and-events-reykjavik",
       "tipo": "outra",
       "estado": "abriu",
@@ -1939,14 +1834,6 @@
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 4639,
-      "data": "2027-01-02"
-    },
-    {
-      "slug": "reveillon-reykjavik",
-      "url": "https://www.icelandair.com/en-ca/blog/new-years-eve-in-iceland/",
-      "tipo": "outra",
-      "estado": "recusada",
-      "motivo": "o site pede uma verificação contra robôs",
       "data": "2027-01-02"
     }
   ]

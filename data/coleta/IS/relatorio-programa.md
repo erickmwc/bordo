@@ -410,7 +410,6 @@ abriu                               torre-imagine-a-paz  https://en.wikivoyage.o
 abriu                               videy  https://en.wikivoyage.org/wiki/Reykjav%C3%ADk
 abriu                               listasafn-islands  https://en.wikivoyage.org/wiki/Reykjav%C3%ADk
 abriu                               grasagardur-reykjavikur  https://en.wikivoyage.org/wiki/Reykjav%C3%ADk
-abriu                               arbaejarsafn  https://en.wikivoyage.org/wiki/Reykjav%C3%ADk
 abriu                               radhus-reykjavikur  https://en.wikivoyage.org/wiki/Reykjav%C3%ADk
 abriu                               jodmenningarhusid  https://en.wikivoyage.org/wiki/Reykjav%C3%ADk
 abriu                               ljosmyndasafn-reykjavikur  https://en.wikivoyage.org/wiki/Reykjav%C3%ADk
@@ -425,68 +424,69 @@ abriu                               laugardalslaug  https://en.wikivoyage.org/wi
 abriu                               sundholl-reykjavikur  https://en.wikivoyage.org/wiki/Reykjav%C3%ADk
 abriu                               vesturbaejarlaug  https://en.wikivoyage.org/wiki/Reykjav%C3%ADk
 abriu                               nautholsvik-thermal-beach  https://en.wikivoyage.org/wiki/Reykjav%C3%ADk
-recusada pelo site                  hallgrimskirkja  https://architectuul.com/architecture/hallgrimskirkja  (o site pede uma verificação contra robôs)
 abriu                               hallgrimskirkja  https://www.icelandunlimited.is/attractions/hallgrimskirkja-church
-abriu                               hallgrimskirkja  http://www.hallgrimskirkja.is/
 abriu                               museu-nacional-da-islandia  http://www.thjodminjasafn.is
-abriu                               museu-nacional-da-islandia  https://is.wikipedia.org/wiki/%C3%9Ej%C3%B3%C3%B0minjasafn_%C3%8Dslands
 abriu                               museu-nacional-da-islandia  https://en.wikipedia.org/wiki/National_Museum_of_Iceland
+abriu                               museu-nacional-da-islandia  https://is.wikipedia.org/wiki/%C3%9Ej%C3%B3%C3%B0minjasafn_%C3%8Dslands
 abriu                               museu-nacional-da-islandia  https://www.icelandunlimited.is/attractions/thjodminjasafn-national-museum
 abriu                               harpa  https://www.harpa.is/
-abriu                               harpa  https://en.wikipedia.org/wiki/Harpa_(concert_hall)
-abriu                               harpa  https://is.wikipedia.org/wiki/Harpa_(t%C3%B3nlistar-_og_r%C3%A1%C3%B0stefnuh%C3%BAs)
 recusada pelo site                  museu-nacional-da-islandia  https://www.goicetravel.is/en/attractions/national-museum-iceland  (o site recusou o pedido (erro 429))
 abriu                               perlan  https://perlan.is/
+abriu                               harpa  https://is.wikipedia.org/wiki/Harpa_(t%C3%B3nlistar-_og_r%C3%A1%C3%B0stefnuh%C3%BAs)
+abriu                               harpa  https://en.wikipedia.org/wiki/Harpa_(concert_hall)
 abriu                               perlan  https://de.wikivoyage.org/wiki/Reykjav%C3%ADk
 abriu                               tjornin  https://de.wikivoyage.org/wiki/Reykjav%C3%ADk
 abriu                               fjolskyldu-og-husdyragardurinn  https://de.wikivoyage.org/wiki/Reykjav%C3%ADk
-abriu                               perlan  https://is.wikipedia.org/wiki/Perlan
-abriu                               solfarid  https://en.wikipedia.org/wiki/Sun_Voyager
 abriu                               museu-falologico-islandes  https://www.phallus.is/
 recusada pelo site                  al-ingishusid  http://www.althingi.is/vefur/upplens.html  (o site pede uma verificação contra robôs)
+abriu                               solfarid  https://en.wikipedia.org/wiki/Sun_Voyager
+abriu                               perlan  https://is.wikipedia.org/wiki/Perlan
 abriu                               solfarid  https://visitreykjavik.is/index.php/see-and-do/activities/popular-sights-reykjavik
-abriu                               perlan  https://en.wikipedia.org/wiki/Perlan
-abriu                               museu-falologico-islandes  https://is.wikipedia.org/wiki/Hi%C3%B0_%C3%ADslenzka_re%C3%B0asafn
 abriu                               al-ingishusid  https://nat.is/althingishusid/
 recusada pelo site                  al-ingishusid  https://structurae.net/en/structures/althingishusid  (o site pede uma verificação contra robôs)
+abriu                               perlan  https://en.wikipedia.org/wiki/Perlan
 abriu                               hafnarhusid  https://visitreykjavik.is/reykjavik-art-museum-hafnarhus
+abriu                               museu-falologico-islandes  https://is.wikipedia.org/wiki/Hi%C3%B0_%C3%ADslenzka_re%C3%B0asafn
 abriu                               al-ingishusid  https://is.wikipedia.org/wiki/Al%C3%BEingish%C3%BAsi%C3%B0
-abriu                               museu-falologico-islandes  https://en.wikipedia.org/wiki/Icelandic_Phallological_Museum
-abriu                               domkirkjan-i-reykjavik  http://domkirkjan.is/
 abriu                               nordic-house  https://visitreykjavik.is/service/nordic-house
+abriu                               domkirkjan-i-reykjavik  http://domkirkjan.is/
+não existe ou site fora do ar       hofdi-house  http://www.visitreykjavik.is/hofdi-house  (o site respondeu com erro 404)
 abriu                               domkirkjan-i-reykjavik  https://is.wikipedia.org/wiki/D%C3%B3mkirkjan_%C3%AD_Reykjav%C3%ADk
+abriu                               museu-falologico-islandes  https://en.wikipedia.org/wiki/Icelandic_Phallological_Museum
 abriu                               al-ingishusid  https://en.wikipedia.org/wiki/Al%C3%BEingish%C3%BAsi%C3%B0
 abriu                               basilica-do-cristo-rei  http://catholica.is/
-não existe ou site fora do ar       hofdi-house  http://www.visitreykjavik.is/hofdi-house  (o site respondeu com erro 404)
-abriu                               torre-imagine-a-paz  http://imaginepeacetower.com
 abriu                               basilica-do-cristo-rei  https://is.wikipedia.org/wiki/Basil%C3%ADka_Krists_konungs
-abriu                               domkirkjan-i-reykjavik  https://en.wikipedia.org/wiki/Reykjav%C3%ADk_Cathedral
+abriu                               torre-imagine-a-paz  http://imaginepeacetower.com
 abriu                               lava-show  https://www.visitreykjavik.is/news/lava-show-open-reykjavik
-abriu                               basilica-do-cristo-rei  https://en.wikipedia.org/wiki/Christ_the_King_Cathedral_(Reykjav%C3%ADk)
+abriu                               domkirkjan-i-reykjavik  https://en.wikipedia.org/wiki/Reykjav%C3%ADk_Cathedral
 abriu                               tjornin  https://is.wikipedia.org/wiki/Tj%C3%B6rnin
+abriu                               basilica-do-cristo-rei  https://en.wikipedia.org/wiki/Christ_the_King_Cathedral_(Reykjav%C3%ADk)
 abriu                               torre-imagine-a-paz  https://is.wikipedia.org/wiki/Fri%C3%B0ars%C3%BAlan
-abriu                               tjornin  https://en.wikipedia.org/wiki/Tj%C3%B6rnin
 abriu                               lava-show  https://visitreykjavik.is/index.php/service/lava-show
+abriu                               tjornin  https://en.wikipedia.org/wiki/Tj%C3%B6rnin
 abriu                               videy  https://is.wikipedia.org/wiki/Vi%C3%B0ey
 abriu                               torre-imagine-a-paz  https://en.wikipedia.org/wiki/Imagine_Peace_Tower
 abriu                               videy  http://www.videy.com
 abriu                               listasafn-islands  http://www.listasafn.is
-abriu                               listasafn-islands  https://is.wikipedia.org/wiki/Listasafn_%C3%8Dslands
-abriu                               videy  https://en.wikipedia.org/wiki/Vi%C3%B0ey
-abriu                               jodmenningarhusid  https://www.listasafn.is/heimsaekja/safnahusid/
 abriu                               festival-luzes-inverno  https://visitreykjavik.is/index.php/festivals-and-events-reykjavik
 abriu                               designmarch  https://visitreykjavik.is/index.php/festivals-and-events-reykjavik
 abriu                               dia-nacional-17-junho  https://visitreykjavik.is/index.php/festivals-and-events-reykjavik
 abriu                               reveillon-reykjavik  https://visitreykjavik.is/index.php/festivals-and-events-reykjavik
-abriu                               listasafn-islands  https://en.wikipedia.org/wiki/National_Gallery_of_Iceland
+abriu                               listasafn-islands  https://is.wikipedia.org/wiki/Listasafn_%C3%8Dslands
+abriu                               videy  https://en.wikipedia.org/wiki/Vi%C3%B0ey
+abriu                               jodmenningarhusid  https://www.listasafn.is/heimsaekja/safnahusid/
 abriu                               grasagardur-reykjavikur  https://is.wikipedia.org/wiki/Grasagar%C3%B0ur_Reykjav%C3%ADkur
-abriu                               grasagardur-reykjavikur  http://www.grasagardur.is
-não existe ou site fora do ar       reveillon-reykjavik  https://visitreykjavik.is/new-years-eve-reykjavik-0  (o site respondeu com erro 404)
-abriu                               arbaejarsafn  https://is.wikipedia.org/wiki/%C3%81rb%C3%A6jarsafn
-abriu                               grasagardur-reykjavikur  https://en.wikipedia.org/wiki/Reykjav%C3%ADk_Botanic_Garden
-abriu                               arbaejarsafn  https://reykjavikcitymuseum.is/arbaer-open-air-museum
-abriu                               arbaejarsafn  https://www.visiticeland.com/things-to-do/arbaer-open-air-museum/
 abriu                               reveillon-reykjavik  https://visitreykjavik.is/festivals-and-events-reykjavik/new-years-eve-reykjavik
+abriu                               listasafn-islands  https://en.wikipedia.org/wiki/National_Gallery_of_Iceland
+abriu                               arbaejarsafn  https://reykjavikcitymuseum.is/arbaer-open-air-museum
+abriu                               radhus-reykjavikur  https://is.wikipedia.org/wiki/R%C3%A1%C3%B0h%C3%BAs_Reykjav%C3%ADkur
+abriu                               grasagardur-reykjavikur  http://www.grasagardur.is
+abriu                               arbaejarsafn  https://www.visiticeland.com/things-to-do/arbaer-open-air-museum/
+abriu                               grasagardur-reykjavikur  https://en.wikipedia.org/wiki/Reykjav%C3%ADk_Botanic_Garden
+abriu                               jodmenningarhusid  https://is.wikipedia.org/wiki/Safnah%C3%BAsi%C3%B0_vi%C3%B0_Hverfisg%C3%B6tu
+abriu                               radhus-reykjavikur  https://en.wikipedia.org/wiki/Reykjav%C3%ADk_Town_Hall
+abriu                               sjominjasafnid-i-reykjavik  https://is.wikipedia.org/wiki/Sj%C3%B3minjasafni%C3%B0_%C3%AD_Reykjav%C3%ADk
+abriu                               jodmenningarhusid  https://en.wikipedia.org/wiki/Safnah%C3%BAsi%C3%B0
 abriu                               radhus-reykjavikur  https://it.wikivoyage.org/wiki/Reykjav%C3%ADk
 abriu                               the-icelandic-punk-museum  https://it.wikivoyage.org/wiki/Reykjav%C3%ADk
 abriu                               reykjavikurhofn  https://it.wikivoyage.org/wiki/Reykjav%C3%ADk
@@ -496,16 +496,14 @@ abriu                               asmundarsafn  https://it.wikivoyage.org/wiki
 abriu                               listasafn-einars-jonssonar  https://it.wikivoyage.org/wiki/Reykjav%C3%ADk
 abriu                               kolaportid  https://it.wikivoyage.org/wiki/Reykjav%C3%ADk
 abriu                               nautholsvik-thermal-beach  https://it.wikivoyage.org/wiki/Reykjav%C3%ADk
-abriu                               arbaejarsafn  https://en.wikipedia.org/wiki/%C3%81rb%C3%A6jarsafn
-abriu                               radhus-reykjavikur  https://is.wikipedia.org/wiki/R%C3%A1%C3%B0h%C3%BAs_Reykjav%C3%ADkur
-abriu                               jodmenningarhusid  https://is.wikipedia.org/wiki/Safnah%C3%BAsi%C3%B0_vi%C3%B0_Hverfisg%C3%B6tu
-abriu                               radhus-reykjavikur  https://en.wikipedia.org/wiki/Reykjav%C3%ADk_Town_Hall
 abriu                               arbaejarsafn  https://www.icelandtravel.is/attractions/arbaer-museum
-abriu                               jodmenningarhusid  https://en.wikipedia.org/wiki/Safnah%C3%BAsi%C3%B0
-abriu                               sjominjasafnid-i-reykjavik  https://is.wikipedia.org/wiki/Sj%C3%B3minjasafni%C3%B0_%C3%AD_Reykjav%C3%ADk
-não existe ou site fora do ar       sjominjasafnid-i-reykjavik  http://www.maritimemuseum.is/english/home/  (o site respondeu com erro 404)
 abriu                               ljosmyndasafn-reykjavikur  https://is.wikipedia.org/wiki/Lj%C3%B3smyndasafn_Reykjav%C3%ADkur
 abriu                               sjominjasafnid-i-reykjavik  https://en.wikipedia.org/wiki/Reykjav%C3%ADk_Maritime_Museum
+abriu                               jodleikhusid  https://is.wikipedia.org/wiki/%C3%9Ej%C3%B3%C3%B0leikh%C3%BAsi%C3%B0
+abriu                               ljosmyndasafn-reykjavikur  https://en.wikipedia.org/wiki/Reykjav%C3%ADk_Museum_of_Photography
+abriu                               fjolskyldu-og-husdyragardurinn  https://is.wikipedia.org/wiki/Fj%C3%B6lskyldu-_og_h%C3%BAsd%C3%BDragar%C3%B0urinn
+abriu                               jodleikhusid  https://en.wikipedia.org/wiki/National_Theatre_of_Iceland
+não existe ou site fora do ar       sjominjasafnid-i-reykjavik  http://www.maritimemuseum.is/english/home/  (o site respondeu com erro 404)
 abriu                               sjominjasafnid-i-reykjavik  https://fr.wikivoyage.org/wiki/Reykjavik
 abriu                               landnamssyningin  https://fr.wikivoyage.org/wiki/Reykjavik
 abriu                               hafnarhusid  https://fr.wikivoyage.org/wiki/Reykjavik
@@ -515,84 +513,78 @@ abriu                               listasafn-einars-jonssonar  https://fr.wikiv
 abriu                               listasafn-sigurjons-olafssonar  https://fr.wikivoyage.org/wiki/Reykjavik
 abriu                               nordic-house  https://fr.wikivoyage.org/wiki/Reykjavik
 abriu                               hofdi-house  https://fr.wikivoyage.org/wiki/Reykjavik
-abriu                               jodleikhusid  https://is.wikipedia.org/wiki/%C3%9Ej%C3%B3%C3%B0leikh%C3%BAsi%C3%B0
-abriu                               hofdi-house  https://www.icelandtravel.is/attractions/hofdi
-abriu                               ljosmyndasafn-reykjavikur  https://en.wikipedia.org/wiki/Reykjav%C3%ADk_Museum_of_Photography
-não existe ou site fora do ar       ljosmyndasafn-reykjavikur  http://borgarsogusafn.is/is/ljosmyndasafn-reykjavikur/  (o site respondeu com erro 404)
-abriu                               fjolskyldu-og-husdyragardurinn  https://is.wikipedia.org/wiki/Fj%C3%B6lskyldu-_og_h%C3%BAsd%C3%BDragar%C3%B0urinn
-abriu                               jodleikhusid  https://en.wikipedia.org/wiki/National_Theatre_of_Iceland
-abriu                               jodleikhusid  https://leikhusid.is
-abriu                               jodleikhusid  https://www.fartravel.is/iceland/attractions/the-national-theatre-of-iceland
 abriu                               reykjavikurhofn  https://is.wikipedia.org/wiki/Reykjav%C3%ADkurh%C3%B6fn
 abriu                               landnamssyningin  https://en.wikipedia.org/wiki/The_Settlement_Exhibition
-abriu                               aurora-reykjavik  https://www.icelandtravel.is/attractions/the-northern-lights-center-aurora-reykjavik
-abriu                               hafnarhusid  https://www.fartravel.is/iceland/attractions/reykjavik-art-museum-hafnarhus
-abriu                               the-icelandic-punk-museum  https://en.wikipedia.org/wiki/Icelandic_Punk_Museum
+abriu                               hofdi-house  https://www.icelandtravel.is/attractions/hofdi
 abriu                               lundey  https://is.wikipedia.org/wiki/Lundey_(Kollafir%C3%B0i)
-abriu                               nordic-house  https://www.fartravel.is/iceland/attractions/nordic-house
+abriu                               the-icelandic-punk-museum  https://en.wikipedia.org/wiki/Icelandic_Punk_Museum
+não existe ou site fora do ar       ljosmyndasafn-reykjavikur  http://borgarsogusafn.is/is/ljosmyndasafn-reykjavikur/  (o site respondeu com erro 404)
 abriu                               kjarvalsstadir  https://is.wikipedia.org/wiki/Kjarvalssta%C3%B0ir
 abriu                               lundey  https://en.wikipedia.org/wiki/Lundey,_Faxafl%C3%B3i
-não existe ou site fora do ar       landnamssyningin  http://www.minjasafnreykjavikur.is/english/desktopdefault.aspx/tabid-4206/  (o site respondeu com erro 404)
-abriu                               kolaportid  https://www.fartravel.is/iceland/attractions/kolaportid
+abriu                               aurora-reykjavik  https://www.icelandtravel.is/attractions/the-northern-lights-center-aurora-reykjavik
 abriu                               asmundarsafn  https://is.wikipedia.org/wiki/%C3%81smundarsafn
+abriu                               jodleikhusid  https://leikhusid.is
+abriu                               jodleikhusid  https://www.fartravel.is/iceland/attractions/the-national-theatre-of-iceland
 abriu                               nylistasafnid  https://en.wikipedia.org/wiki/The_Living_Art_Museum
-abriu                               aurora-reykjavik  https://www.fartravel.is/iceland/attractions/aurora-reykjavik-the-northern-lights-center
-não existe ou site fora do ar       the-icelandic-punk-museum  http://thepunkmuseum.is/  (o endereço do site não foi encontrado)
-abriu                               arnarholl  https://en.wikipedia.org/wiki/Arnarh%C3%B3ll
 abriu                               listasafn-einars-jonssonar  https://is.wikipedia.org/wiki/Listasafn_Einars_J%C3%B3nssonar
-abriu                               reykjavikurhofn  https://www.faxafloahafnir.is/
-abriu                               fjolskyldu-og-husdyragardurinn  http://www.mu.is/en/
-abriu                               whale-watching  https://elding.is/
+abriu                               hafnarhusid  https://www.fartravel.is/iceland/attractions/reykjavik-art-museum-hafnarhus
+abriu                               arnarholl  https://en.wikipedia.org/wiki/Arnarh%C3%B3ll
 abriu                               listasafn-sigurjons-olafssonar  https://is.wikipedia.org/wiki/Listasafn_Sigurj%C3%B3ns_%C3%93lafssonar
+abriu                               nordic-house  https://www.fartravel.is/iceland/attractions/nordic-house
+não existe ou site fora do ar       landnamssyningin  http://www.minjasafnreykjavikur.is/english/desktopdefault.aspx/tabid-4206/  (o site respondeu com erro 404)
 abriu                               laugardalslaug  https://en.wikipedia.org/wiki/Laugardalslaug
-abriu                               listasafn-einars-jonssonar  https://lej.is/en/
-não existe ou site fora do ar       hafnarhusid  http://www.listasafnreykjavikur.is/desktopdefault.aspx/tabid-2172/3366_read-6270/  (o site respondeu com erro 404)
-abriu                               sundholl-reykjavikur  https://en.wikipedia.org/wiki/Sundh%C3%B6ll_Reykjav%C3%ADkur
+abriu                               kolaportid  https://www.fartravel.is/iceland/attractions/kolaportid
 abriu                               nylistasafnid  https://is.wikipedia.org/wiki/N%C3%BDlistasafni%C3%B0
+abriu                               sundholl-reykjavikur  https://en.wikipedia.org/wiki/Sundh%C3%B6ll_Reykjav%C3%ADkur
+abriu                               aurora-reykjavik  https://www.fartravel.is/iceland/attractions/aurora-reykjavik-the-northern-lights-center
 abriu                               arnarholl  https://is.wikipedia.org/wiki/Arnarh%C3%B3ll
+não existe ou site fora do ar       the-icelandic-punk-museum  http://thepunkmuseum.is/  (o endereço do site não foi encontrado)
 abriu                               vesturbaejarlaug  https://en.wikipedia.org/wiki/Vesturb%C3%A6jarlaug
-não existe ou site fora do ar       kjarvalsstadir  http://www.listasafnreykjavikur.is/desktopdefault.aspx/tabid-2173/3432_read-6298/  (o site respondeu com erro 404)
-abriu                               holavallagardur  https://is.wikipedia.org/wiki/H%C3%B3lavallagar%C3%B0ur
-abriu                               heidmork  https://en.wikipedia.org/wiki/Hei%C3%B0m%C3%B6rk
-vazia                               listasafn-sigurjons-olafssonar  http://lso.is/index_e.htm  (a página não tem texto)
-abriu                               nylistasafnid  http://www.nylo.is/
-abriu                               kjarvalsstadir  https://listasafnreykjavikur.is/en/saga-kjarvalsstada-en
+abriu                               fjolskyldu-og-husdyragardurinn  http://www.mu.is/en/
+abriu                               reykjavikurhofn  https://www.faxafloahafnir.is/
 abriu                               laugardalslaug  https://is.wikipedia.org/wiki/Laugardalslaug
-abriu                               raudholar  https://en.wikipedia.org/wiki/Rau%C3%B0h%C3%B3lar_(Reykjav%C3%ADk)
-abriu                               asmundarsafn  https://listasafnreykjavikur.is/en/asmundarsafn-en
+abriu                               heidmork  https://en.wikipedia.org/wiki/Hei%C3%B0m%C3%B6rk
+abriu                               whale-watching  https://elding.is/
+abriu                               listasafn-einars-jonssonar  https://lej.is/en/
 abriu                               sundholl-reykjavikur  https://is.wikipedia.org/wiki/Sundh%C3%B6ll_Reykjav%C3%ADkur
-abriu                               verfellshorn  https://en.wikipedia.org/wiki/%C3%9Everfellshorn
-abriu                               hofdi-house  https://www.inspiredbyiceland.com/stories/reykjavik-summit-1986
+abriu                               raudholar  https://en.wikipedia.org/wiki/Rau%C3%B0h%C3%B3lar_(Reykjav%C3%ADk)
+não existe ou site fora do ar       hafnarhusid  http://www.listasafnreykjavikur.is/desktopdefault.aspx/tabid-2172/3366_read-6270/  (o site respondeu com erro 404)
 abriu                               vesturbaejarlaug  https://is.wikipedia.org/wiki/Vesturb%C3%A6jarlaug
-abriu                               whales-of-iceland  https://en.wikipedia.org/wiki/Whales_of_Iceland
-abriu                               nordic-house  http://www.nordichouse.is
-abriu                               menningarnott  https://www.inspiredbyiceland.com/stories/reykjavik-culture-night
-abriu                               arnarholl  http://www.reykjavik.is
-abriu                               arnarholl  https://reykjavik.is/en/arnarholl
+abriu                               verfellshorn  https://en.wikipedia.org/wiki/%C3%9Everfellshorn
 abriu                               heidmork  https://is.wikipedia.org/wiki/Hei%C3%B0m%C3%B6rk
-abriu                               menningarnott  https://en.wikipedia.org/wiki/Menningarn%C3%B3tt
-abriu                               reykjavik-pride  https://www.inspiredbyiceland.com/stories/reykjavik-pride
-não existe ou site fora do ar       arnarholl  https://safneign.listasafnreykjavikur.is/en/verk/H-007  (o endereço do site não foi encontrado)
+abriu                               whales-of-iceland  https://en.wikipedia.org/wiki/Whales_of_Iceland
+não existe ou site fora do ar       kjarvalsstadir  http://www.listasafnreykjavikur.is/desktopdefault.aspx/tabid-2173/3432_read-6298/  (o site respondeu com erro 404)
+vazia                               listasafn-sigurjons-olafssonar  http://lso.is/index_e.htm  (a página não tem texto)
 abriu                               raudholar  https://is.wikipedia.org/wiki/Rau%C3%B0h%C3%B3lar
+abriu                               nylistasafnid  http://www.nylo.is/
 abriu                               iceland-airwaves  https://en.wikipedia.org/wiki/Iceland_Airwaves
-abriu                               laugardalslaug  http://reykjavik.is/stadir/laugardalslaug
+abriu                               kjarvalsstadir  https://listasafnreykjavikur.is/en/saga-kjarvalsstada-en
 abriu                               ellidaardalur  https://is.wikipedia.org/wiki/Elli%C3%B0a%C3%A1rdalur
 não existe ou site fora do ar       reykjavik-pride  https://en.wikipedia.org/wiki/Reykjav%C3%ADk_Pride  (o site respondeu com erro 404)
-abriu                               holavallagardur  https://www.atlasobscura.com/places/holavallagardur
-abriu                               kolaportid  https://kolaportid.is/en-is/pages/about-the-market
-não existe ou site fora do ar       designmarch  https://en.wikipedia.org/wiki/DesignMarch  (o site respondeu com erro 404)
-abriu                               sundholl-reykjavikur  http://reykjavik.is/stadir/sundholl-reykjavikur
-abriu                               nautholsvik-thermal-beach  https://nautholsvik.is/en/
+abriu                               hofdi-house  https://www.inspiredbyiceland.com/stories/reykjavik-summit-1986
+abriu                               asmundarsafn  https://listasafnreykjavikur.is/en/asmundarsafn-en
+abriu                               arnarholl  http://www.reykjavik.is
 abriu                               riff  https://en.wikipedia.org/wiki/Reykjav%C3%ADk_International_Film_Festival
+abriu                               menningarnott  https://www.inspiredbyiceland.com/stories/reykjavik-culture-night
+abriu                               arnarholl  https://reykjavik.is/en/arnarholl
+abriu                               nordic-house  http://www.nordichouse.is
+não existe ou site fora do ar       arnarholl  https://safneign.listasafnreykjavikur.is/en/verk/H-007  (o endereço do site não foi encontrado)
+abriu                               holavallagardur  https://www.atlasobscura.com/places/holavallagardur
 abriu                               festival-artes-reykjavik  https://en.wikipedia.org/wiki/Reykjav%C3%ADk_Arts_Festival
-abriu                               vesturbaejarlaug  http://reykjavik.is/stadir/vesturbaejarlaug
+abriu                               reykjavik-pride  https://www.inspiredbyiceland.com/stories/reykjavik-pride
+abriu                               kolaportid  https://kolaportid.is/en-is/pages/about-the-market
 abriu                               dia-nacional-17-junho  https://en.wikipedia.org/wiki/Icelandic_National_Day
-abriu                               heidmork  http://www.heidmork.is/
+abriu                               nautholsvik-thermal-beach  https://nautholsvik.is/en/
+abriu                               laugardalslaug  http://reykjavik.is/stadir/laugardalslaug
 abriu                               whales-of-iceland  https://www.whalesoficeland.is/
 abriu                               flyover-iceland  http://www.flyovericeland.com/
 abriu                               flyover-iceland  https://icelandplaces.com/attraction/flyover-iceland
-recusada pelo site                  flyover-iceland  https://reykjavikattractions.is/attraction/flyover-iceland/  (o site pede uma verificação contra robôs)
 recusada pelo site                  aurora-reykjavik  https://www.aurorareykjavik.is/  (o site recusou o pedido (erro 403))
+recusada pelo site                  flyover-iceland  https://reykjavikattractions.is/attraction/flyover-iceland/  (o site pede uma verificação contra robôs)
+abriu                               heidmork  http://www.heidmork.is/
+abriu                               designmarch  https://www.honnunarmidstod.is/en/verkefni/honnunarmars
+abriu                               sundholl-reykjavikur  http://reykjavik.is/stadir/sundholl-reykjavikur
+abriu                               vesturbaejarlaug  http://reykjavik.is/stadir/vesturbaejarlaug
 abriu                               menningarnott  https://reykjavik.is/en/borgin-okkar/festivals-reykjavik
 abriu                               iceland-airwaves  https://reykjavik.is/en/borgin-okkar/festivals-reykjavik
 abriu                               reykjavik-pride  https://reykjavik.is/en/borgin-okkar/festivals-reykjavik
@@ -601,32 +593,27 @@ abriu                               designmarch  https://reykjavik.is/en/borgin-
 abriu                               riff  https://reykjavik.is/en/borgin-okkar/festivals-reykjavik
 abriu                               festival-artes-reykjavik  https://reykjavik.is/en/borgin-okkar/festivals-reykjavik
 abriu                               dia-nacional-17-junho  https://reykjavik.is/en/borgin-okkar/festivals-reykjavik
-abriu                               iceland-airwaves  https://grapevine.is/music/2024/11/05/iceland-airwaves-celebrates-25-years-of-staying-alive/
 abriu                               iceland-airwaves  https://reykjavik.is/en/news/2025/iceland-airwaves-music-festival-starts-tomorrow
-abriu                               festival-luzes-inverno  https://reykjavik.is/en/winter-lights-festival/program
-abriu                               designmarch  https://www.honnunarmidstod.is/en/honnunarmars
-recusada pelo site                  reveillon-reykjavik  https://www.icelandair.com/en-ca/blog/new-years-eve-in-iceland/  (o site pede uma verificação contra robôs)
 abriu                               festival-luzes-inverno  https://reykjavik.is/en/news/2026/culture-magnificent-darkness-winter-lights-festival-2026
-não existe ou site fora do ar       holavallagardur  https://www.icelandreview.com/news/society/holavallagardur-cemetery-celebrates-180-years/  (o site respondeu com erro 520)
-não existe ou site fora do ar       menningarnott  https://www.whatson.is/reykjavik-culture-night-menningarnott/  (o site respondeu com erro 520)
+abriu                               designmarch  https://reykjavik.is/en/news/2026/designmarch-2026-packed-program-across-city
 não existe ou site fora do ar       lava-show  https://www.icelandreview.com/travel/visit-icelands-hottest-attraction-lava-show-in-reykjavik/  (o site respondeu com erro 520)
 
 58 lugar(es):
-  abriu: 192
+  abriu: 185
   vazia: 1
-  recusada pelo site: 7
+  recusada pelo site: 5
   bloqueada pela rede deste ambiente: 0
-  não existe ou site fora do ar: 14
+  não existe ou site fora do ar: 10
 ```
 
 ## trechos: ok
 
 ```
 58 lugar(es):
-  com trechos: 49
-    com história: 49
-    com o que se vê: 39
-  com página, mas sem parágrafo útil: 9
+  com trechos: 50
+    com história: 50
+    com o que se vê: 38
+  com página, mas sem parágrafo útil: 8
   sem página baixada: 0
 Gravado em cache/coleta/IS/trechos-reykjavik.json
 ```
