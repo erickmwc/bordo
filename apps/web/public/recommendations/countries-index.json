@@ -1,6 +1,6 @@
 {
   "schemaVersion": "bordo-countries-index-v1",
-  "generatedAt": "2027-01-02T13:28:40.789Z",
+  "generatedAt": "2027-01-02T17:37:57.739Z",
   "countries": [
     {
       "code": "IT",
@@ -812,6 +812,30 @@
         ["Mosteiros", 15.002, -24.345, 1],
         ["Paúl", 17.125, -25.048, 1],
         ["Pedra Badejo", 15.133, -23.533, 1]
+      ]
+    },
+    {
+      "code": "IS",
+      "name": "Islândia",
+      "continent": "Mundo",
+      "schemaVersion": "bordo-country-master-v2",
+      "hasFullGuide": true,
+      "placesCount": 58,
+      "regionsCount": 0,
+      "foodCount": 24,
+      "mediaCount": 19,
+      "sizeBytes": 208857,
+      "sizeKb": 204,
+      "contentHash": "f6120ace166cfb3ddc4656c4a9c6143e06e24e83b2473ed0d40aaee99dc753dc",
+      "generatedAt": "2027-01-02T17:37:57.440Z",
+      "cover": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Church_Hallgr%C3%ADmskirkja_-_2013.08_-_panoramio.jpg/960px-Church_Hallgr%C3%ADmskirkja_-_2013.08_-_panoramio.jpg",
+        "author": "rheins",
+        "license": "Public domain",
+        "place": "Hallgrímskirkja"
+      },
+      "cities": [
+        ["Reykjavík", 64.147, -21.933, 58]
       ]
     },
     {
