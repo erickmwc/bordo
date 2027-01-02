@@ -1133,7 +1133,7 @@
       "semCerca": []
     },
     "sardenha": {
-      "vaoKm": 29.7,
+      "vaoKm": 18.4,
       "inteira": [38.8591, 8.1308, 41.3131, 9.8293],
       "cidades": {
         "'Onne/Fonni (Dorgali)": {
@@ -1239,13 +1239,6 @@
         "Carloforte (Cagliari)": {
           "caixas": [
             [39.0935, 8.2075, 39.1953, 8.3251]
-          ],
-          "margemKm": 5,
-          "divisao": "Sardigna/Sardegna"
-        },
-        "Casteddu/Cagliari (Cagliari)": {
-          "caixas": [
-            [39.158, 9.0063, 39.2828, 9.1818]
           ],
           "margemKm": 5,
           "divisao": "Sardigna/Sardegna"
@@ -1414,6 +1407,13 @@
           "margemKm": 5,
           "divisao": "Sardigna/Sardegna"
         },
+        "Quartucciu (Cagliari)": {
+          "caixas": [
+            [39.2365, 9.1534, 39.2872, 9.3857]
+          ],
+          "margemKm": 5,
+          "divisao": "Sardigna/Sardegna"
+        },
         "San Teodoro (Arzachena)": {
           "caixas": [
             [40.6967, 9.5776, 40.865, 9.7287]
@@ -1465,9 +1465,9 @@
           "margemKm": 5,
           "divisao": "Sardigna/Sardegna"
         },
-        "Tàttari/Sassari (Sassari)": {
+        "Torralba (Sassari)": {
           "caixas": [
-            [40.6517, 8.1308, 40.8693, 8.6436]
+            [40.4668, 8.7408, 40.526, 8.8648]
           ],
           "margemKm": 5,
           "divisao": "Sardigna/Sardegna"
@@ -1636,6 +1636,13 @@
         "Como (Varese)": {
           "caixas": [
             [45.6394, 8.8942, 46.2396, 9.4406]
+          ],
+          "margemKm": 5,
+          "divisao": "Lombardia"
+        },
+        "Crema (Cremona)": {
+          "caixas": [
+            [45.3392, 9.6289, 45.3929, 9.7396]
           ],
           "margemKm": 5,
           "divisao": "Lombardia"
@@ -1998,7 +2005,7 @@
       "semCerca": []
     },
     "toscana": {
-      "vaoKm": 19.4,
+      "vaoKm": 36.7,
       "inteira": [42.2376, 9.6868, 44.4725, 12.3723],
       "cidades": {
         "Arezzo (Cortona)": {
@@ -2269,7 +2276,6 @@
             [42.3133, 10.0641, 42.83, 10.3921]
           ],
           "margemKm": 5,
-          "isolada": true,
           "divisao": "Toscana"
         },
         "Prato (Firenze)": {
@@ -2297,6 +2303,13 @@
         "San Quirico d'Orcia (Siena)": {
           "caixas": [
             [43.02, 11.5521, 43.104, 11.6581]
+          ],
+          "margemKm": 5,
+          "divisao": "Toscana"
+        },
+        "Scarlino (Grosseto)": {
+          "caixas": [
+            [42.8428, 10.7684, 42.9634, 10.8931]
           ],
           "margemKm": 5,
           "divisao": "Toscana"
@@ -4162,13 +4175,6 @@
           "repetido": true,
           "divisao": "Trentino-Alto Adige/Südtirol"
         },
-        "Bolzano - Bozen (Bolzano)": {
-          "caixas": [
-            [46.4449, 11.2754, 46.5304, 11.4326]
-          ],
-          "margemKm": 5,
-          "divisao": "Trentino-Alto Adige/Südtirol"
-        },
         "Bressanone (Bolzano)": {
           "caixas": [
             [46.6577, 11.5843, 46.7493, 11.7936]
@@ -4193,6 +4199,13 @@
         "Campitello di Fassa (Bolzano)": {
           "caixas": [
             [46.4616, 11.6317, 46.5141, 11.7694]
+          ],
+          "margemKm": 5,
+          "divisao": "Trentino-Alto Adige/Südtirol"
+        },
+        "Campo Tures (Bolzano)": {
+          "caixas": [
+            [46.8731, 11.8849, 47.008, 12.1687]
           ],
           "margemKm": 5,
           "divisao": "Trentino-Alto Adige/Südtirol"
@@ -4224,6 +4237,13 @@
           ],
           "margemKm": 5,
           "divisao": "Friuli-Venezia Giulia"
+        },
+        "Corvara in Badia (Bolzano)": {
+          "caixas": [
+            [46.5089, 11.8021, 46.5973, 11.9162]
+          ],
+          "margemKm": 5,
+          "divisao": "Trentino-Alto Adige/Südtirol"
         },
         "Dobbiaco (Bolzano)": {
           "caixas": [
@@ -4391,6 +4411,13 @@
           "margemKm": 5,
           "divisao": "Friuli-Venezia Giulia"
         },
+        "Rasun-Anterselva (Bolzano)": {
+          "caixas": [
+            [46.7643, 11.9797, 46.9138, 12.2197]
+          ],
+          "margemKm": 5,
+          "divisao": "Trentino-Alto Adige/Südtirol"
+        },
         "Riva del Garda (Bolzano)": {
           "caixas": [
             [45.8318, 10.7646, 45.9418, 10.8753]
@@ -4441,6 +4468,13 @@
           "margemKm": 5,
           "divisao": "Trentino-Alto Adige/Südtirol"
         },
+        "San Martino in Badia (Bolzano)": {
+          "caixas": [
+            [46.5943, 11.7812, 46.7077, 11.927]
+          ],
+          "margemKm": 5,
+          "divisao": "Trentino-Alto Adige/Südtirol"
+        },
         "Santa Cristina Gherdëina - St. Christina in Gröden - Santa Cristina Valgardena (Bolzano)": {
           "caixas": [
             [46.5102, 11.6863, 46.6159, 11.7961]
@@ -4461,6 +4495,14 @@
           ],
           "margemKm": 5,
           "divisao": "Trentino-Alto Adige/Südtirol"
+        },
+        "Sesto (Bolzano)": {
+          "caixas": [
+            [46.6194, 12.3081, 46.7246, 12.478],
+            [45.8201, 12.7711, 45.8949, 12.912]
+          ],
+          "margemKm": 5,
+          "repetido": true
         },
         "Spilimbergo (Bolzano)": {
           "caixas": [
