@@ -12,7 +12,7 @@ import path from 'node:path';
 import { setTimeout as sleep } from 'node:timers/promises';
 import { citesPlace, readFile } from '../../servidor/tarefas/candidatas.mjs';
 import { USER_AGENT } from '../../servidor/tarefas/fotos.mjs';
-import { createWikimedia, inBatches } from '../../servidor/tarefas/wikimedia.mjs';
+import { SearchBusy, createWikimedia, inBatches } from '../../servidor/tarefas/wikimedia.mjs';
 import { ROOT, distanciaM, gravarJson, lerJson } from './comum.mjs';
 import { nomeDoArquivo } from './escolher-fotos.mjs';
 import { folha } from './navegador.mjs';
@@ -35,22 +35,66 @@ const pais = process.argv[2];
 if (!/^[A-Z]{2}(-[A-Z]{2})?$/.test(pais ?? '')) throw new Error('Informe o código do país');
 const [parte, partes] = (process.env.FATIA ?? '0/1').split('/').map(Number);
 const pasta = path.join(ROOT, 'data/coleta', pais, 'fotos');
-const lugares = lerJson(path.join(pasta, 'busca-ampla.json')).filter((_, i) => i % partes === parte);
 const registro = lerJson(path.join(ROOT, 'data/countries', pais, 'photos.json')).places;
+const lugares = lerJson(path.join(pasta, 'busca-ampla.json'))
+  .filter((l) => !registro[l.slug]?.photoUrl)
+  .filter((_, i) => i % partes === parte);
 const usadas = new Set(
   Object.values(registro).filter((f) => f?.photoUrl).map((f) => nomeDoArquivo(f.source)),
 );
+// Recusadas numa rodada anterior: não voltam às folhas
+const arquivoVistas = path.join(pasta, 'ja-vistas.json');
+if (fs.existsSync(arquivoVistas)) lerJson(arquivoVistas).forEach((f) => usadas.add(nomeDoArquivo(f)));
 const wiki = createWikimedia({ intervalMs: 1000 });
 const avisos = [];
 
-/** Uma consulta que falha não derruba as outras. */
-async function paginas(host, params) {
-  try {
-    return (await wiki.pages(host, params)).pages;
-  } catch (err) {
-    avisos.push(err.message);
-    return [];
+let falhas = 0;
+
+/** Uma consulta que falha não derruba as outras; busca ocupada é repetida com pausas crescentes. */
+async function insistir(consulta, vazio) {
+  for (let vez = 1; ; vez++) {
+    try {
+      return await consulta();
+    } catch (err) {
+      if (err instanceof SearchBusy && vez < 6) {
+        await sleep(8000 * vez);
+        continue;
+      }
+      falhas += 1;
+      avisos.push(err.message);
+      return vazio;
+    }
   }
+}
+
+const paginas = (host, params) =>
+  insistir(async () => (await wiki.pages(host, params)).pages, []);
+
+/** Foto e categoria do item da Wikidata com esse nome, se ele ficar perto do lugar. */
+async function daWikidata(lugar, nome) {
+  const perguntar = (params) => insistir(() => wiki.ask('www.wikidata.org', params), {});
+  const ids = new Set();
+  for (const language of ['sl', 'en']) {
+    const r = await perguntar({ action: 'wbsearchentities', search: nome, language, limit: '5' });
+    for (const x of r.search ?? []) ids.add(x.id);
+  }
+  if (ids.size === 0) return [];
+  const { entities } = await perguntar({
+    action: 'wbgetentities',
+    ids: [...ids].join('|'),
+    props: 'claims',
+  });
+  const saida = [];
+  for (const e of Object.values(entities ?? {})) {
+    const valor = (p) => e.claims?.[p]?.[0]?.mainsnak?.datavalue?.value;
+    const c = valor('P625');
+    if (!c || distanciaM(lugar, { lat: c.latitude, lng: c.longitude }) > 3000) continue;
+    if (valor('P18')) {
+      saida.push(...(await paginas(COMMONS, { titles: `File:${valor('P18')}`, ...ARQUIVO })));
+    }
+    if (valor('P373')) saida.push(...(await naCategoria(`Category:${valor('P373')}`)));
+  }
+  return saida;
 }
 
 const naCategoria = (nome) =>
@@ -65,7 +109,7 @@ const naCategoria = (nome) =>
 async function dosArtigos(lugar) {
   const arquivos = new Set();
   let url = null;
-  for (const lang of ['sl', 'en']) {
+  for (const lang of ['sl', 'en', 'de', 'it']) {
     const achados = await paginas(`${lang}.wikipedia.org`, {
       generator: 'search',
       gsrsearch: lugar.local,
@@ -103,13 +147,14 @@ async function procurar(lugar) {
     artigo = r.url;
     juntar(r.arquivos, 'artigo');
   }
+  for (const q of buscas.slice(0, 4)) juntar(await daWikidata(lugar, q), 'artigo');
   for (const q of buscas) {
     if (!comida || lugar.buscas.includes(q)) {
       const cats = await paginas(COMMONS, {
         generator: 'search',
         gsrnamespace: '14',
         gsrsearch: q,
-        gsrlimit: '2',
+        gsrlimit: '4',
         prop: 'info',
       });
       for (const c of cats) juntar(await naCategoria(c.title), 'categoria');
@@ -119,7 +164,7 @@ async function procurar(lugar) {
         generator: 'search',
         gsrnamespace: '6',
         gsrsearch: `${q} filetype:bitmap`,
-        gsrlimit: '20',
+        gsrlimit: '40',
         ...ARQUIVO,
       }),
       'busca',
@@ -171,6 +216,7 @@ async function procurar(lugar) {
   return {
     wikipediaUrl: artigo,
     sitelinks: null,
+    falhas,
     candidatas: ordem.slice(0, QUANTAS).map(({ f, origem, km, cita }) => ({
       photoUrl: f.photoUrl,
       previewUrl: f.previewUrl,
@@ -202,12 +248,13 @@ async function baixar(url) {
 
 const destino = path.join(pasta, `ampla-${parte}`);
 const saida = {};
-const limite = Date.now() + 75 * 60_000;
+const limite = Date.now() + 110 * 60_000;
 for (const lugar of lugares) {
   if (Date.now() > limite) {
     avisos.push(`Tempo acabou em ${lugar.slug}`);
     break;
   }
+  falhas = 0;
   saida[lugar.slug] = await procurar(lugar);
   gravarJson(path.join(destino, 'candidatas.json'), saida);
 }
