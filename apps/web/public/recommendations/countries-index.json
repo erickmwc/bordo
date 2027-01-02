@@ -1,6 +1,6 @@
 {
   "schemaVersion": "bordo-countries-index-v1",
-  "generatedAt": "2027-01-02T13:28:40.789Z",
+  "generatedAt": "2027-01-02T16:40:57.190Z",
   "countries": [
     {
       "code": "IT",
@@ -362,6 +362,47 @@
       ]
     },
     {
+      "code": "PL",
+      "name": "Polônia",
+      "continent": "Europa",
+      "schemaVersion": "bordo-country-master-v2",
+      "hasFullGuide": true,
+      "placesCount": 708,
+      "regionsCount": 6,
+      "foodCount": 26,
+      "mediaCount": 22,
+      "sizeBytes": 2358966,
+      "sizeKb": 2304,
+      "contentHash": "3b3286db0fce9b250c97790923aef0375feae53f5616f09ed3393f89e83258c6",
+      "generatedAt": "2027-01-02T16:40:56.957Z",
+      "cover": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Zesp%C3%B3%C5%82_Zamku_Krzy%C5%BCackiego_MALBORK_01.jpg/960px-Zesp%C3%B3%C5%82_Zamku_Krzy%C5%BCackiego_MALBORK_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "author": "Gregy",
+        "license": "CC BY-SA 3.0 pl",
+        "place": "Castelo de Malbork"
+      },
+      "cities": [
+        ["Cracóvia", 50.057, 19.94, 236],
+        ["Varsóvia", 52.239, 21.011, 61],
+        ["Gdańsk", 54.351, 18.653, 59],
+        ["Zakopane", 49.27, 19.966, 56],
+        ["Poznań", 52.408, 16.934, 51],
+        ["Wrocław", 51.11, 17.038, 48],
+        ["Sanok", 49.574, 22.213, 25],
+        ["Białystok", 53.143, 23.159, 23],
+        ["Lublin", 51.249, 22.569, 22],
+        ["Karpacz", 50.78, 15.74, 20],
+        ["Mikołajki", 53.8, 21.583, 20],
+        ["Kłodzko", 50.441, 16.653, 19],
+        ["Bydgoszcz", 53.122, 17.999, 14],
+        ["Łódź", 51.768, 19.475, 14],
+        ["Gniezno", 52.534, 17.601, 11],
+        ["Szczecin", 53.426, 14.55, 11],
+        ["Toruń", 53.009, 18.605, 9],
+        ["Zamość", 50.718, 23.254, 9]
+      ]
+    },
+    {
       "code": "HU",
       "name": "Hungria",
       "continent": "Europa",
@@ -520,47 +561,6 @@
         ["Tešanj", 44.615, 17.989, 6],
         ["Neum", 42.924, 17.615, 5],
         ["Brčko", 44.879, 18.81, 4]
-      ]
-    },
-    {
-      "code": "PL",
-      "name": "Polônia",
-      "continent": "Europa",
-      "schemaVersion": "bordo-country-master-v2",
-      "hasFullGuide": true,
-      "placesCount": 492,
-      "regionsCount": 6,
-      "foodCount": 26,
-      "mediaCount": 22,
-      "sizeBytes": 1744536,
-      "sizeKb": 1704,
-      "contentHash": "9dcf5a66671ed0ffb7f558f3b34536da23a7090acb3239fc90012869f779767a",
-      "generatedAt": "2026-12-31T23:02:45.270Z",
-      "cover": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Zesp%C3%B3%C5%82_Zamku_Krzy%C5%BCackiego_MALBORK_01.jpg/960px-Zesp%C3%B3%C5%82_Zamku_Krzy%C5%BCackiego_MALBORK_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "author": "Gregy",
-        "license": "CC BY-SA 3.0 pl",
-        "place": "Castelo de Malbork"
-      },
-      "cities": [
-        ["Varsóvia", 52.239, 21.011, 61],
-        ["Gdańsk", 54.351, 18.653, 59],
-        ["Cracóvia", 50.058, 19.939, 55],
-        ["Poznań", 52.408, 16.934, 51],
-        ["Wrocław", 51.11, 17.038, 48],
-        ["Sanok", 49.574, 22.213, 25],
-        ["Białystok", 53.143, 23.159, 23],
-        ["Lublin", 51.249, 22.569, 22],
-        ["Zakopane", 49.279, 19.954, 21],
-        ["Karpacz", 50.78, 15.74, 20],
-        ["Mikołajki", 53.8, 21.583, 20],
-        ["Kłodzko", 50.441, 16.653, 19],
-        ["Bydgoszcz", 53.122, 17.999, 14],
-        ["Łódź", 51.768, 19.475, 14],
-        ["Gniezno", 52.534, 17.601, 11],
-        ["Szczecin", 53.426, 14.55, 11],
-        ["Toruń", 53.009, 18.605, 9],
-        ["Zamość", 50.718, 23.254, 9]
       ]
     },
     {
