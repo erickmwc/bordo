@@ -1,7 +1,44 @@
 {
   "schemaVersion": "bordo-countries-index-v1",
-  "generatedAt": "2027-01-02T02:07:39.809Z",
+  "generatedAt": "2027-01-02T07:04:21.418Z",
   "countries": [
+    {
+      "code": "IT",
+      "name": "Itália",
+      "continent": "Europa",
+      "schemaVersion": "bordo-country-master-v2",
+      "hasFullGuide": true,
+      "placesCount": 2101,
+      "regionsCount": 14,
+      "foodCount": 15,
+      "mediaCount": 14,
+      "sizeBytes": 5482446,
+      "sizeKb": 5354,
+      "contentHash": "550450e393109118e577bcb40a4146fdce6cfae3eab8783b5d19685cc41a9499",
+      "generatedAt": "2027-01-02T07:04:20.916Z",
+      "cover": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Vista_di_Crespi_d%27Adda.JPG/960px-Vista_di_Crespi_d%27Adda.JPG",
+        "author": "Dario Crespi",
+        "license": "CC BY-SA 3.0",
+        "place": "Crespi d'Adda"
+      },
+      "cities": [
+        ["Milano", 45.467, 9.19, 254],
+        ["Bologna", 44.494, 11.344, 230],
+        ["Venezia", 45.437, 12.338, 219],
+        ["Napoli", 40.847, 14.25, 209],
+        ["Palermo", 38.116, 13.357, 191],
+        ["Torino", 45.07, 7.685, 179],
+        ["Bolzano", 46.5, 11.357, 141],
+        ["Genova", 44.41, 8.932, 134],
+        ["Perugia", 43.112, 12.389, 107],
+        ["Cagliari", 39.222, 9.117, 105],
+        ["Bari", 41.126, 16.868, 92],
+        ["Matera", 40.666, 16.61, 86],
+        ["Roma", 41.896, 12.481, 80],
+        ["Firenze", 43.77, 11.256, 74]
+      ]
+    },
     {
       "code": "ES",
       "name": "Espanha",

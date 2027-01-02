@@ -6,103 +6,14 @@
   "regionId": "campania",
   "places": [
     {
-      "slug": "napoles",
-      "name": "Nápoles",
-      "localName": "Napoli",
-      "regionId": "campania",
-      "city": "Nápoles",
-      "baseCity": "Napoli",
-      "isOutsideBaseCity": true,
-      "category": "village",
-      "isUnesco": false,
-      "lat": 40.835833,
-      "lng": 14.248611,
-      "address": "",
-      "wikipediaTitle": "Naples",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "Napoli Campânia e Costa Amalfitana Italy",
-      "gem": null,
-      "summary": "A Universidade de Nápoles, fundada por Frederico II, foi a primeira da Europa voltada a formar administradores leigos e fez da cidade o centro intelectual do reino. A área do porto tem cais que se estendem por cerca de 20 km de frente para o mar.",
-      "practicalTips": "",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 2,
-        "relaxAndSlow": 3,
-        "nightlifeAndVibe": 1,
-        "iconicMustSee": 10,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          4,
-          5,
-          6,
-          9,
-          10
-        ],
-        "okMonths": [
-          1,
-          2,
-          3,
-          7,
-          8,
-          11,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 7,
-        "couple": 8,
-        "familyKids": 6,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 45,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "high",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://en.wikipedia.org/wiki/Naples",
-        "https://it.wikipedia.org/wiki/Napoli"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
       "slug": "spaccanapoli",
       "name": "Spaccanapoli",
       "localName": "Spaccanapoli",
       "regionId": "campania",
-      "city": "Spaccanapoli",
+      "city": "Napoli",
       "baseCity": "Napoli",
       "isOutsideBaseCity": true,
-      "category": "village",
+      "category": "historic_site",
       "isUnesco": false,
       "lat": 40.849564,
       "lng": 14.2587,
@@ -3720,7 +3631,7 @@
       "name": "Museo nazionale ferroviario di Pietrarsa",
       "localName": "Museo nazionale ferroviario di Pietrarsa",
       "regionId": "campania",
-      "city": "Ercolano",
+      "city": "Napoli",
       "baseCity": "Napoli",
       "isOutsideBaseCity": true,
       "category": "museum",
@@ -5302,94 +5213,6 @@
       "verification": "com_fonte"
     },
     {
-      "slug": "vomero",
-      "name": "Vomero",
-      "localName": "Vomero",
-      "regionId": "campania",
-      "city": "Napoli",
-      "baseCity": "Napoli",
-      "isOutsideBaseCity": false,
-      "category": "neighborhood",
-      "isUnesco": false,
-      "lat": 40.8436,
-      "lng": 14.227,
-      "address": "",
-      "wikipediaTitle": "Vomero",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "Vomero Campânia e Costa Amalfitana Italy",
-      "gem": null,
-      "summary": "Bairro em que as ruas costumam homenagear pintores, escultores, músicos e arquitetos.",
-      "practicalTips": "",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 0,
-        "panoramicsAndPhoto": 6,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 4,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 2,
-        "relaxAndSlow": 3,
-        "nightlifeAndVibe": 5,
-        "iconicMustSee": 7,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          4,
-          5,
-          6,
-          9,
-          10
-        ],
-        "okMonths": [
-          1,
-          2,
-          3,
-          7,
-          8,
-          11,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 7,
-        "couple": 8,
-        "familyKids": 6,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 45,
-        "tripBlock": "short",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "medium",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://en.wikipedia.org/wiki/Vomero"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
       "slug": "rione-sanita",
       "name": "Rione Sanità",
       "localName": "Rione Sanità",
@@ -5561,94 +5384,6 @@
       },
       "sources": [
         "https://en.wikipedia.org/wiki/Posillipo"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "via-toledo",
-      "name": "Via Toledo",
-      "localName": "Via Toledo",
-      "regionId": "campania",
-      "city": "Via Toledo",
-      "baseCity": "Napoli",
-      "isOutsideBaseCity": true,
-      "category": "village",
-      "isUnesco": false,
-      "lat": 40.845598,
-      "lng": 14.249201,
-      "address": "",
-      "wikipediaTitle": "Via Toledo",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "Via Toledo Campânia e Costa Amalfitana Italy",
-      "gem": null,
-      "summary": "Na via Toledo fica a entrada da galeria construída entre 1887 e 1890, com ruas cruzadas sob ferro e vidro.",
-      "practicalTips": "",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 2,
-        "relaxAndSlow": 3,
-        "nightlifeAndVibe": 1,
-        "iconicMustSee": 7,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          4,
-          5,
-          6,
-          9,
-          10
-        ],
-        "okMonths": [
-          1,
-          2,
-          3,
-          7,
-          8,
-          11,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 7,
-        "couple": 8,
-        "familyKids": 6,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 45,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "high",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://it.wikivoyage.org/wiki/Chiaia_e_i_Quartieri_spagnoli"
       ],
       "checkedAt": "2027-01-01",
       "verification": "com_fonte"
@@ -6444,95 +6179,6 @@
       },
       "sources": [
         "http://www.areamarinaprotettagaiola.it/"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "isola-di-nisida",
-      "name": "isola di Nisida",
-      "localName": "isola di Nisida",
-      "regionId": "campania",
-      "city": "Napoli",
-      "baseCity": "Napoli",
-      "isOutsideBaseCity": false,
-      "category": "nature",
-      "isUnesco": false,
-      "lat": 40.795278,
-      "lng": 14.163333,
-      "address": "",
-      "wikipediaTitle": "Nisida",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "isola di Nisida Campânia e Costa Amalfitana Italy",
-      "gem": null,
-      "summary": "Pequena ilha vulcânica das ilhas Flégreas, na ponta da colina de Posillipo. No século 19 teve uma prisão bourbônica famosa, criticada por Gladstone depois de visitá-la em 1851.",
-      "practicalTips": "",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 8,
-        "architectureAndTowns": 4,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 2,
-        "relaxAndSlow": 6,
-        "nightlifeAndVibe": 1,
-        "iconicMustSee": 7,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          4,
-          5,
-          6,
-          9,
-          10
-        ],
-        "okMonths": [
-          1,
-          2,
-          3,
-          7,
-          8,
-          11,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 7,
-        "couple": 8,
-        "familyKids": 6,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 45,
-        "tripBlock": "short",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "medium",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://it.wikipedia.org/wiki/Isola_di_Nisida",
-        "https://en.wikipedia.org/wiki/Nisida"
       ],
       "checkedAt": "2027-01-01",
       "verification": "com_fonte"
@@ -8303,7 +7949,7 @@
       "name": "Villa di Poppea",
       "localName": "Villa di Poppea",
       "regionId": "campania",
-      "city": "Pompei",
+      "city": "Torre Annunziata",
       "baseCity": "Napoli",
       "isOutsideBaseCity": true,
       "category": "historic_site",
@@ -8391,7 +8037,7 @@
       "name": "Villa Arianna",
       "localName": "Villa Arianna",
       "regionId": "campania",
-      "city": "Pompei",
+      "city": "Castellammare di Stabia",
       "baseCity": "Napoli",
       "isOutsideBaseCity": true,
       "category": "historic_site",
@@ -9096,7 +8742,7 @@
       "name": "Reggia di Portici",
       "localName": "Reggia di Portici",
       "regionId": "campania",
-      "city": "Ercolano",
+      "city": "Portici",
       "baseCity": "Napoli",
       "isOutsideBaseCity": true,
       "category": "historic_site",
@@ -9272,7 +8918,7 @@
       "name": "Villa delle Ginestre",
       "localName": "Villa delle Ginestre",
       "regionId": "campania",
-      "city": "Ercolano",
+      "city": "Torre del Greco",
       "baseCity": "Napoli",
       "isOutsideBaseCity": true,
       "category": "historic_site",
@@ -9537,7 +9183,7 @@
       "name": "parco nazionale del Vesuvio",
       "localName": "parco nazionale del Vesuvio",
       "regionId": "campania",
-      "city": "Ercolano",
+      "city": "Torre del Greco",
       "baseCity": "Napoli",
       "isOutsideBaseCity": true,
       "category": "nature",
@@ -9971,7 +9617,14 @@
         "https://en.wikipedia.org/wiki/Rione_Terra"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "porqueEntra": "Ruas estreitas de um bairro esvaziado em 1970 quando o solo se ergueu",
+      "area": {
+        "tipo": "bairro",
+        "rua": "Ruas estreitas e antigas de um bairro esvaziado",
+        "historia": "Esvaziado em 1970, quando o solo se ergueu 1,7 m",
+        "fama": "3 guias do Wikivoyage"
+      }
     },
     {
       "slug": "catedral-de-pozzuoli",
@@ -10154,7 +9807,7 @@
       "name": "Baias",
       "localName": "Baia",
       "regionId": "campania",
-      "city": "Procida",
+      "city": "Bacoli",
       "baseCity": "Napoli",
       "isOutsideBaseCity": true,
       "category": "historic_site",
@@ -10242,7 +9895,7 @@
       "name": "Museo archeologico dei Campi Flegrei",
       "localName": "Museo archeologico dei Campi Flegrei",
       "regionId": "campania",
-      "city": "Procida",
+      "city": "Bacoli",
       "baseCity": "Napoli",
       "isOutsideBaseCity": true,
       "category": "museum",
@@ -10330,7 +9983,7 @@
       "name": "Piscina mirabilis",
       "localName": "Piscina mirabilis",
       "regionId": "campania",
-      "city": "Procida",
+      "city": "Bacoli",
       "baseCity": "Napoli",
       "isOutsideBaseCity": true,
       "category": "museum",
@@ -10418,7 +10071,7 @@
       "name": "Cumas",
       "localName": "Cuma",
       "regionId": "campania",
-      "city": "Procida",
+      "city": "Pozzuoli",
       "baseCity": "Napoli",
       "isOutsideBaseCity": true,
       "category": "historic_site",
@@ -10595,7 +10248,7 @@
       "name": "castello Aragonese",
       "localName": "castello Aragonese",
       "regionId": "campania",
-      "city": "Procida",
+      "city": "Bacoli",
       "baseCity": "Napoli",
       "isOutsideBaseCity": true,
       "category": "historic_site",
@@ -10683,7 +10336,7 @@
       "name": "Casina Vanvitelliana",
       "localName": "Casina Vanvitelliana",
       "regionId": "campania",
-      "city": "Procida",
+      "city": "Bacoli",
       "baseCity": "Napoli",
       "isOutsideBaseCity": true,
       "category": "historic_site",
@@ -10772,7 +10425,7 @@
       "name": "lago Fusaro",
       "localName": "lago Fusaro",
       "regionId": "campania",
-      "city": "Procida",
+      "city": "Bacoli",
       "baseCity": "Napoli",
       "isOutsideBaseCity": true,
       "category": "nature",
@@ -10860,7 +10513,7 @@
       "name": "lago d'Averno",
       "localName": "lago d'Averno",
       "regionId": "campania",
-      "city": "Procida",
+      "city": "Pozzuoli",
       "baseCity": "Napoli",
       "isOutsideBaseCity": true,
       "category": "nature",
@@ -10939,94 +10592,6 @@
       },
       "sources": [
         "https://en.wikipedia.org/wiki/Lake_Avernus"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "caserta",
-      "name": "Caserta",
-      "localName": "Caserta",
-      "regionId": "campania",
-      "city": "Caserta",
-      "baseCity": "Napoli",
-      "isOutsideBaseCity": true,
-      "category": "village",
-      "isUnesco": false,
-      "lat": 41.067,
-      "lng": 14.33,
-      "address": "",
-      "wikipediaTitle": "Caserta",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "Caserta Campânia e Costa Amalfitana Italy",
-      "gem": null,
-      "summary": "No centro da praça há uma estátua de Luigi Vanvitelli, arquiteto do Palácio Real.",
-      "practicalTips": "",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 2,
-        "relaxAndSlow": 3,
-        "nightlifeAndVibe": 1,
-        "iconicMustSee": 10,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          4,
-          5,
-          6,
-          9,
-          10
-        ],
-        "okMonths": [
-          1,
-          2,
-          3,
-          7,
-          8,
-          11,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 7,
-        "couple": 8,
-        "familyKids": 6,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 45,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "high",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://en.wikipedia.org/wiki/Caserta"
       ],
       "checkedAt": "2027-01-01",
       "verification": "com_fonte"
@@ -11298,95 +10863,6 @@
       "verification": "com_fonte"
     },
     {
-      "slug": "san-leucio",
-      "name": "San Leucio",
-      "localName": "San Leucio",
-      "regionId": "campania",
-      "city": "San Leucio",
-      "baseCity": "Napoli",
-      "isOutsideBaseCity": true,
-      "category": "village",
-      "isUnesco": false,
-      "lat": 41.100975,
-      "lng": 14.316407,
-      "address": "",
-      "wikipediaTitle": "San Leucio",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "San Leucio Campânia e Costa Amalfitana Italy",
-      "gem": null,
-      "summary": "Um museu vivo da seda no pátio do Belvedere mostra todas as fases da produção, com teares antigos restaurados. O Arco Borbonico é a entrada do conjunto e já existia em 1600.",
-      "practicalTips": "",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 2,
-        "relaxAndSlow": 3,
-        "nightlifeAndVibe": 1,
-        "iconicMustSee": 7,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          4,
-          5,
-          6,
-          9,
-          10
-        ],
-        "okMonths": [
-          1,
-          2,
-          3,
-          7,
-          8,
-          11,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 7,
-        "couple": 8,
-        "familyKids": 6,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 45,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "high",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://en.wikipedia.org/wiki/San_Leucio",
-        "https://it.wikipedia.org/wiki/San_Leucio_(Caserta)"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
       "slug": "mitreo-di-santa-maria-capua-vetere",
       "name": "Mitreo di Santa Maria Capua Vetere",
       "localName": "Mitreo di Santa Maria Capua Vetere",
@@ -11567,7 +11043,7 @@
       "name": "duomo di Capua",
       "localName": "duomo di Capua",
       "regionId": "campania",
-      "city": "Caserta",
+      "city": "Capua",
       "baseCity": "Napoli",
       "isOutsideBaseCity": true,
       "category": "church",
@@ -11655,7 +11131,7 @@
       "name": "Museo provinciale campano di Capua",
       "localName": "Museo provinciale campano di Capua",
       "regionId": "campania",
-      "city": "Caserta",
+      "city": "Capua",
       "baseCity": "Napoli",
       "isOutsideBaseCity": true,
       "category": "museum",
@@ -12009,7 +11485,7 @@
       "name": "Eleia",
       "localName": "Elea-Velia",
       "regionId": "campania",
-      "city": "Capaccio Paestum",
+      "city": "Ascea",
       "baseCity": "Napoli",
       "isOutsideBaseCity": true,
       "category": "historic_site",
@@ -12269,187 +11745,11 @@
       "verification": "com_fonte"
     },
     {
-      "slug": "santa-maria-di-castellabate",
-      "name": "Santa Maria di Castellabate",
-      "localName": "Santa Maria di Castellabate",
-      "regionId": "campania",
-      "city": "Santa Maria di Castellabate",
-      "baseCity": "Napoli",
-      "isOutsideBaseCity": true,
-      "category": "village",
-      "isUnesco": false,
-      "lat": 40.29782,
-      "lng": 14.95214,
-      "address": "",
-      "wikipediaTitle": "Santa Maria di Castellabate",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "Santa Maria di Castellabate Campânia e Costa Amalfitana Italy",
-      "gem": null,
-      "summary": "O santuário de Santa Maria a Mare, de três naves e campanário hexagonal, foi erguido em 1836 junto à praia. Há uma estátua de bronze da santa no fundo do mar, posta por mergulhadores.",
-      "practicalTips": "",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 2,
-        "relaxAndSlow": 3,
-        "nightlifeAndVibe": 1,
-        "iconicMustSee": 7,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          4,
-          5,
-          6,
-          9,
-          10
-        ],
-        "okMonths": [
-          1,
-          2,
-          3,
-          7,
-          8,
-          11,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 7,
-        "couple": 8,
-        "familyKids": 6,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 45,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "high",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://it.wikipedia.org/wiki/Santa_Maria_di_Castellabate"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "acciaroli",
-      "name": "Acciaroli",
-      "localName": "Acciaroli",
-      "regionId": "campania",
-      "city": "Acciaroli",
-      "baseCity": "Napoli",
-      "isOutsideBaseCity": true,
-      "category": "village",
-      "isUnesco": false,
-      "lat": 40.181003,
-      "lng": 15.028033,
-      "address": "",
-      "wikipediaTitle": "Acciaroli",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "Acciaroli Campânia e Costa Amalfitana Italy",
-      "gem": null,
-      "summary": "Depois da Segunda Guerra, Ernest Hemingway escolheu Acciaroli para se hospedar em viagens à Itália.",
-      "practicalTips": "",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 2,
-        "relaxAndSlow": 3,
-        "nightlifeAndVibe": 1,
-        "iconicMustSee": 7,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          4,
-          5,
-          6,
-          9,
-          10
-        ],
-        "okMonths": [
-          1,
-          2,
-          3,
-          7,
-          8,
-          11,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 7,
-        "couple": 8,
-        "familyKids": 6,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 45,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "high",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://en.wikipedia.org/wiki/Acciaroli"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
       "slug": "museo-archeologico-della-media-valle-del-sele",
       "name": "Museo archeologico della media valle del Sele",
       "localName": "Museo archeologico della media valle del Sele",
       "regionId": "campania",
-      "city": "Capaccio Paestum",
+      "city": "Eboli",
       "baseCity": "Napoli",
       "isOutsideBaseCity": true,
       "category": "museum",
@@ -12537,7 +11837,7 @@
       "name": "Calore Lucano",
       "localName": "Calore Lucano",
       "regionId": "campania",
-      "city": "Capaccio Paestum",
+      "city": "Eboli",
       "baseCity": "Napoli",
       "isOutsideBaseCity": true,
       "category": "nature",
@@ -12625,7 +11925,7 @@
       "name": "Oasi di Persano",
       "localName": "Oasi di Persano",
       "regionId": "campania",
-      "city": "Capaccio Paestum",
+      "city": "Serre",
       "baseCity": "Napoli",
       "isOutsideBaseCity": true,
       "category": "nature",
@@ -12704,94 +12004,6 @@
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Oasi_di_Persano"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "salerno",
-      "name": "Salerno",
-      "localName": "Salerno",
-      "regionId": "campania",
-      "city": "Salerno",
-      "baseCity": "Napoli",
-      "isOutsideBaseCity": true,
-      "category": "village",
-      "isUnesco": false,
-      "lat": 40.680556,
-      "lng": 14.759444,
-      "address": "",
-      "wikipediaTitle": "Salerno",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "Salerno Campânia e Costa Amalfitana Italy",
-      "gem": null,
-      "summary": "Em 1943, o desembarque aliado da Operação Avalanche causou muitos danos à cidade.",
-      "practicalTips": "",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 2,
-        "relaxAndSlow": 3,
-        "nightlifeAndVibe": 1,
-        "iconicMustSee": 10,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          4,
-          5,
-          6,
-          9,
-          10
-        ],
-        "okMonths": [
-          1,
-          2,
-          3,
-          7,
-          8,
-          11,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 7,
-        "couple": 8,
-        "familyKids": 6,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 45,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "high",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://en.wikipedia.org/wiki/Salerno"
       ],
       "checkedAt": "2027-01-01",
       "verification": "com_fonte"
@@ -13678,182 +12890,6 @@
       "verification": "com_fonte"
     },
     {
-      "slug": "costa-amalfitana",
-      "name": "Costa Amalfitana",
-      "localName": "Costiera amalfitana",
-      "regionId": "campania",
-      "city": "Costa Amalfitana",
-      "baseCity": "Napoli",
-      "isOutsideBaseCity": true,
-      "category": "village",
-      "isUnesco": true,
-      "lat": 40.633333,
-      "lng": 14.602778,
-      "address": "",
-      "wikipediaTitle": "Amalfi Coast",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "Costiera amalfitana Campânia e Costa Amalfitana Italy",
-      "gem": null,
-      "summary": "A costa apareceu em filmes como Roma, de Fellini, e Mulher-Maravilha, como a ilha das amazonas.",
-      "practicalTips": "",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 2,
-        "relaxAndSlow": 3,
-        "nightlifeAndVibe": 1,
-        "iconicMustSee": 10,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          4,
-          5,
-          6,
-          9,
-          10
-        ],
-        "okMonths": [
-          1,
-          2,
-          3,
-          7,
-          8,
-          11,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 7,
-        "couple": 8,
-        "familyKids": 6,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 45,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "high",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://en.wikipedia.org/wiki/Amalfi_Coast"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "amalfi",
-      "name": "Amalfi",
-      "localName": "Amalfi",
-      "regionId": "campania",
-      "city": "Amalfi",
-      "baseCity": "Napoli",
-      "isOutsideBaseCity": true,
-      "category": "village",
-      "isUnesco": false,
-      "lat": 40.6349,
-      "lng": 14.60238,
-      "address": "",
-      "wikipediaTitle": "",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "Amalfi Campânia e Costa Amalfitana Italy",
-      "gem": null,
-      "summary": "Ataques normandos, desastres naturais e brigas internas fizeram a cidade virar pouco mais que uma vila de pescadores.",
-      "practicalTips": "",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 2,
-        "relaxAndSlow": 3,
-        "nightlifeAndVibe": 1,
-        "iconicMustSee": 10,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          4,
-          5,
-          6,
-          9,
-          10
-        ],
-        "okMonths": [
-          1,
-          2,
-          3,
-          7,
-          8,
-          11,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 7,
-        "couple": 8,
-        "familyKids": 6,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 45,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "high",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://de.wikivoyage.org/wiki/Amalfik%C3%BCste"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
       "slug": "duomo-di-amalfi",
       "name": "duomo di Amalfi",
       "localName": "duomo di Amalfi",
@@ -14113,182 +13149,6 @@
       },
       "sources": [
         "http://www.museodellacarta.it"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "positano",
-      "name": "Positano",
-      "localName": "Positano",
-      "regionId": "campania",
-      "city": "Positano",
-      "baseCity": "Napoli",
-      "isOutsideBaseCity": true,
-      "category": "village",
-      "isUnesco": false,
-      "lat": 40.62829,
-      "lng": 14.48427,
-      "address": "",
-      "wikipediaTitle": "",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "Positano Campânia e Costa Amalfitana Italy",
-      "gem": null,
-      "summary": "O Sentiero degli Dei, trilha espetacular da Costa Amalfitana, vai de Bomerano a Nocelle, acima de Positano.",
-      "practicalTips": "",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 2,
-        "relaxAndSlow": 3,
-        "nightlifeAndVibe": 1,
-        "iconicMustSee": 10,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          4,
-          5,
-          6,
-          9,
-          10
-        ],
-        "okMonths": [
-          1,
-          2,
-          3,
-          7,
-          8,
-          11,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 7,
-        "couple": 8,
-        "familyKids": 6,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 45,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "high",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://en.wikivoyage.org/wiki/Amalfi_Coast"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "ravello",
-      "name": "Ravello",
-      "localName": "Ravello",
-      "regionId": "campania",
-      "city": "Ravello",
-      "baseCity": "Napoli",
-      "isOutsideBaseCity": true,
-      "category": "village",
-      "isUnesco": false,
-      "lat": 40.64932,
-      "lng": 14.61167,
-      "address": "",
-      "wikipediaTitle": "",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "Ravello Campânia e Costa Amalfitana Italy",
-      "gem": null,
-      "summary": "Uma villa histórica com jardins sobre o mar é sede do Festival de Ravello.",
-      "practicalTips": "",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 2,
-        "relaxAndSlow": 3,
-        "nightlifeAndVibe": 1,
-        "iconicMustSee": 10,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          4,
-          5,
-          6,
-          9,
-          10
-        ],
-        "okMonths": [
-          1,
-          2,
-          3,
-          7,
-          8,
-          11,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 7,
-        "couple": 8,
-        "familyKids": 6,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 45,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "high",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://de.wikivoyage.org/wiki/Amalfik%C3%BCste"
       ],
       "checkedAt": "2027-01-01",
       "verification": "com_fonte"
@@ -14563,7 +13423,7 @@
       "name": "Atrani Costiera Amalfitana",
       "localName": "Atrani Costiera Amalfitana",
       "regionId": "campania",
-      "city": "Amalfi",
+      "city": "Atrani",
       "baseCity": "Napoli",
       "isOutsideBaseCity": true,
       "category": "historic_site",
@@ -14651,7 +13511,7 @@
       "name": "Museo Civico e della Ceramica",
       "localName": "Museo Civico e della Ceramica",
       "regionId": "campania",
-      "city": "Benevento",
+      "city": "Ariano Irpino",
       "baseCity": "Napoli",
       "isOutsideBaseCity": true,
       "category": "museum",
@@ -14739,7 +13599,7 @@
       "name": "riserva statale Valle delle Ferriere",
       "localName": "riserva statale Valle delle Ferriere",
       "regionId": "campania",
-      "city": "Amalfi",
+      "city": "Scala",
       "baseCity": "Napoli",
       "isOutsideBaseCity": true,
       "category": "nature",
@@ -14915,7 +13775,7 @@
       "name": "Sentiero Degli Dei",
       "localName": "Sentiero Degli Dei",
       "regionId": "campania",
-      "city": "Amalfi",
+      "city": "Agerola",
       "baseCity": "Napoli",
       "isOutsideBaseCity": true,
       "category": "historic_site",
@@ -15003,7 +13863,7 @@
       "name": "Gruta Esmeralda",
       "localName": "grotta dello Smeraldo",
       "regionId": "campania",
-      "city": "Amalfi",
+      "city": "Conca dei Marini",
       "baseCity": "Napoli",
       "isOutsideBaseCity": true,
       "category": "historic_site",
@@ -15091,7 +13951,7 @@
       "name": "capo Conca",
       "localName": "capo Conca",
       "regionId": "campania",
-      "city": "Amalfi",
+      "city": "Conca dei Marini",
       "baseCity": "Napoli",
       "isOutsideBaseCity": true,
       "category": "historic_site",
@@ -15528,100 +14388,11 @@
       "verification": "com_fonte"
     },
     {
-      "slug": "castellammare-di-stabia",
-      "name": "Castellammare di Stabia",
-      "localName": "Castellammare di Stabia",
-      "regionId": "campania",
-      "city": "Castellammare di Stabia",
-      "baseCity": "Napoli",
-      "isOutsideBaseCity": true,
-      "category": "village",
-      "isUnesco": false,
-      "lat": 40.694722,
-      "lng": 14.480278,
-      "address": "",
-      "wikipediaTitle": "Castellammare di Stabia",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "Castellammare di Stabia Campânia e Costa Amalfitana Italy",
-      "gem": null,
-      "summary": "É chamada a metrópole das águas, com 28 tipos diferentes de fontes. As antigas termas foram inauguradas em 1836.",
-      "practicalTips": "",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 2,
-        "relaxAndSlow": 3,
-        "nightlifeAndVibe": 1,
-        "iconicMustSee": 7,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          4,
-          5,
-          6,
-          9,
-          10
-        ],
-        "okMonths": [
-          1,
-          2,
-          3,
-          7,
-          8,
-          11,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 7,
-        "couple": 8,
-        "familyKids": 6,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 45,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "high",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://en.wikipedia.org/wiki/Castellammare_di_Stabia",
-        "https://it.wikipedia.org/wiki/Castellammare_di_Stabia"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
       "slug": "scavi-archeologici-di-stabia",
       "name": "scavi archeologici di Stabia",
       "localName": "scavi archeologici di Stabia",
       "regionId": "campania",
-      "city": "Pompei",
+      "city": "Castellammare di Stabia",
       "baseCity": "Napoli",
       "isOutsideBaseCity": true,
       "category": "historic_site",
@@ -15709,7 +14480,7 @@
       "name": "Area naturale marina protetta Punta Campanella",
       "localName": "Area naturale marina protetta Punta Campanella",
       "regionId": "campania",
-      "city": "Sorrento",
+      "city": "Massa Lubrense",
       "baseCity": "Napoli",
       "isOutsideBaseCity": true,
       "category": "nature",
@@ -15797,7 +14568,7 @@
       "name": "Area naturale Baia di Ieranto",
       "localName": "Area naturale Baia di Ieranto",
       "regionId": "campania",
-      "city": "Sorrento",
+      "city": "Massa Lubrense",
       "baseCity": "Napoli",
       "isOutsideBaseCity": true,
       "category": "nature",
@@ -16062,7 +14833,7 @@
       "name": "Forio d'Ischia",
       "localName": "Forio d'Ischia",
       "regionId": "campania",
-      "city": "Ischia",
+      "city": "Forio",
       "baseCity": "Napoli",
       "isOutsideBaseCity": true,
       "category": "historic_site",
@@ -16150,7 +14921,7 @@
       "name": "Monte Epomeo",
       "localName": "Monte Epomeo",
       "regionId": "campania",
-      "city": "Ischia",
+      "city": "Serrara Fontana",
       "baseCity": "Napoli",
       "isOutsideBaseCity": true,
       "category": "historic_site",
@@ -16238,7 +15009,7 @@
       "name": "Museo archeologico di Pithecusae",
       "localName": "Museo archeologico di Pithecusae",
       "regionId": "campania",
-      "city": "Ischia",
+      "city": "Lacco Ameno",
       "baseCity": "Napoli",
       "isOutsideBaseCity": true,
       "category": "museum",
@@ -16326,7 +15097,7 @@
       "name": "Giardini Ravino",
       "localName": "Giardini Ravino",
       "regionId": "campania",
-      "city": "Ischia",
+      "city": "Forio",
       "baseCity": "Napoli",
       "isOutsideBaseCity": true,
       "category": "park",
@@ -16414,7 +15185,7 @@
       "name": "spiaggia di Citara",
       "localName": "spiaggia di Citara",
       "regionId": "campania",
-      "city": "Ischia",
+      "city": "Forio",
       "baseCity": "Napoli",
       "isOutsideBaseCity": true,
       "category": "nature",
@@ -17203,99 +15974,11 @@
       "verification": "com_fonte"
     },
     {
-      "slug": "avellino",
-      "name": "Avellino",
-      "localName": "Avellino",
-      "regionId": "campania",
-      "city": "Avellino",
-      "baseCity": "Napoli",
-      "isOutsideBaseCity": true,
-      "category": "village",
-      "isUnesco": false,
-      "lat": 40.91494,
-      "lng": 14.79103,
-      "address": "",
-      "wikipediaTitle": "",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "Avellino Campânia e Costa Amalfitana Italy",
-      "gem": null,
-      "summary": "A província tem santuários como o de Montevergine, a estação de esqui de Laceno e o castelo normando de Ariano Irpino.",
-      "practicalTips": "",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 2,
-        "relaxAndSlow": 3,
-        "nightlifeAndVibe": 1,
-        "iconicMustSee": 7,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          4,
-          5,
-          6,
-          9,
-          10
-        ],
-        "okMonths": [
-          1,
-          2,
-          3,
-          7,
-          8,
-          11,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 7,
-        "couple": 8,
-        "familyKids": 6,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 45,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "high",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://en.wikivoyage.org/wiki/Avellino_(province)"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
       "slug": "santuario-di-san-gerardo-maiella",
       "name": "santuario di san Gerardo Maiella",
       "localName": "santuario di san Gerardo Maiella",
       "regionId": "campania",
-      "city": "Salerno",
+      "city": "Caposele",
       "baseCity": "Napoli",
       "isOutsideBaseCity": true,
       "category": "church",
@@ -17383,7 +16066,7 @@
       "name": "Museo irpino",
       "localName": "Museo irpino",
       "regionId": "campania",
-      "city": "Salerno",
+      "city": "Avellino",
       "baseCity": "Napoli",
       "isOutsideBaseCity": true,
       "category": "museum",
@@ -17471,7 +16154,7 @@
       "name": "parco regionale del Taburno - Camposauro",
       "localName": "parco regionale del Taburno - Camposauro",
       "regionId": "campania",
-      "city": "Benevento",
+      "city": "Tocco Caudio",
       "baseCity": "Napoli",
       "isOutsideBaseCity": true,
       "category": "nature",
@@ -17559,7 +16242,7 @@
       "name": "Taburno Camposauro",
       "localName": "Taburno Camposauro",
       "regionId": "campania",
-      "city": "Benevento",
+      "city": "Tocco Caudio",
       "baseCity": "Napoli",
       "isOutsideBaseCity": true,
       "category": "nature",
@@ -17647,7 +16330,7 @@
       "name": "parco regionale del Partenio",
       "localName": "parco regionale del Partenio",
       "regionId": "campania",
-      "city": "Benevento",
+      "city": "Pannarano",
       "baseCity": "Napoli",
       "isOutsideBaseCity": true,
       "category": "nature",
@@ -17823,7 +16506,7 @@
       "name": "acquedotto romano del Serino",
       "localName": "acquedotto romano del Serino",
       "regionId": "campania",
-      "city": "Procida",
+      "city": "Bacoli",
       "baseCity": "Napoli",
       "isOutsideBaseCity": true,
       "category": "historic_site",
@@ -17915,7 +16598,7 @@
       "city": "Capri",
       "baseCity": "Napoli",
       "isOutsideBaseCity": true,
-      "category": "village",
+      "category": "nature",
       "isUnesco": false,
       "lat": 40.550889,
       "lng": 14.2426,
@@ -17993,7 +16676,8 @@
         "https://en.wikipedia.org/wiki/Capri"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "porqueEntra": "Faraglioni no mar, grutas como a Gruta Azul e falésias altas"
     },
     {
       "slug": "procida",
@@ -18003,7 +16687,7 @@
       "city": "Procida",
       "baseCity": "Napoli",
       "isOutsideBaseCity": true,
-      "category": "village",
+      "category": "nature",
       "isUnesco": false,
       "lat": 40.7611,
       "lng": 14.0193,
@@ -18081,7 +16765,8 @@
         "https://en.wikivoyage.org/wiki/Procida"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "porqueEntra": "Vila medieval de Terra Murata e povoado de pescadores da Corricella"
     },
     {
       "slug": "grotta-azzurra",
@@ -18441,7 +17126,7 @@
       "name": "Cartuxa de Padula",
       "localName": "Certosa di San Lorenzo",
       "regionId": "campania",
-      "city": "Capaccio Paestum",
+      "city": "Padula",
       "baseCity": "Napoli",
       "isOutsideBaseCity": true,
       "category": "historic_site",
@@ -18520,182 +17205,6 @@
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Certosa_di_Padula"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "agropoli",
-      "name": "Agropoli",
-      "localName": "Agropoli",
-      "regionId": "campania",
-      "city": "Agropoli",
-      "baseCity": "Napoli",
-      "isOutsideBaseCity": true,
-      "category": "village",
-      "isUnesco": false,
-      "lat": 40.346907,
-      "lng": 14.996552,
-      "address": "",
-      "wikipediaTitle": "Agropoli",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "Agropoli Campânia e Costa Amalfitana Italy",
-      "gem": null,
-      "summary": "Tem ruínas medievais do convento de São Francisco e várias igrejas.",
-      "practicalTips": "",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 2,
-        "relaxAndSlow": 3,
-        "nightlifeAndVibe": 1,
-        "iconicMustSee": 7,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          4,
-          5,
-          6,
-          9,
-          10
-        ],
-        "okMonths": [
-          1,
-          2,
-          3,
-          7,
-          8,
-          11,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 7,
-        "couple": 8,
-        "familyKids": 6,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 45,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "high",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://en.wikipedia.org/wiki/Agropoli"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "anacapri",
-      "name": "Anacapri",
-      "localName": "Anacapri",
-      "regionId": "campania",
-      "city": "Anacapri",
-      "baseCity": "Napoli",
-      "isOutsideBaseCity": true,
-      "category": "village",
-      "isUnesco": false,
-      "lat": 40.5517,
-      "lng": 14.21225,
-      "address": "",
-      "wikipediaTitle": "Anacapri",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "Anacapri Campânia e Costa Amalfitana Italy",
-      "gem": null,
-      "summary": "A Villa San Michele, em Anacapri, foi a casa do médico sueco Axel Munthe, tema do livro A História de San Michele. Em dia claro, a vista do golfo de Nápoles do alto é belíssima, e há jardins e pomares no caminho.",
-      "practicalTips": "",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 2,
-        "relaxAndSlow": 3,
-        "nightlifeAndVibe": 1,
-        "iconicMustSee": 7,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          4,
-          5,
-          6,
-          9,
-          10
-        ],
-        "okMonths": [
-          1,
-          2,
-          3,
-          7,
-          8,
-          11,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 7,
-        "couple": 8,
-        "familyKids": 6,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 45,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "high",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://en.wikivoyage.org/wiki/Capri"
       ],
       "checkedAt": "2027-01-01",
       "verification": "com_fonte"
@@ -19852,7 +18361,7 @@
       "name": "battistero di San Giovanni in Fonte",
       "localName": "battistero di San Giovanni in Fonte",
       "regionId": "campania",
-      "city": "Capaccio Paestum",
+      "city": "Sala Consilina",
       "baseCity": "Napoli",
       "isOutsideBaseCity": true,
       "category": "church",

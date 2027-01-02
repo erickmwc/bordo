@@ -2291,7 +2291,8 @@
         "https://en.wikipedia.org/wiki/Tiber_Island"
       ],
       "checkedAt": "2026-12-31",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "porqueEntra": "Única ilha fluvial no trecho do Tibre que cruza Roma"
     },
     {
       "slug": "jardins-da-villa-borghese",
@@ -5902,182 +5903,6 @@
       "verification": "com_fonte"
     },
     {
-      "slug": "ostia-antica",
-      "name": "Ostia Antica",
-      "localName": "Ostia Antica",
-      "regionId": "roma-e-lacio",
-      "city": "Roma",
-      "baseCity": "Roma",
-      "isOutsideBaseCity": false,
-      "category": "village",
-      "isUnesco": false,
-      "lat": 41.75878,
-      "lng": 12.299211,
-      "address": "",
-      "wikipediaTitle": "Ostia Antica (district)",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "Ostia Antica Italy",
-      "gem": null,
-      "summary": "35ª zona de Roma, a quatro quilômetros da costa, distinta da moderna Ostia.",
-      "practicalTips": "",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 2,
-        "relaxAndSlow": 3,
-        "nightlifeAndVibe": 1,
-        "iconicMustSee": 10,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          4,
-          5,
-          6,
-          9,
-          10
-        ],
-        "okMonths": [
-          1,
-          2,
-          3,
-          7,
-          8,
-          11,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 7,
-        "couple": 8,
-        "familyKids": 6,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 45,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "high",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://en.wikipedia.org/wiki/Ostia_Antica_(district)"
-      ],
-      "checkedAt": "2026-12-31",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "lido-di-ostia",
-      "name": "Lido di Ostia",
-      "localName": "Lido di Ostia",
-      "regionId": "roma-e-lacio",
-      "city": "Roma",
-      "baseCity": "Roma",
-      "isOutsideBaseCity": false,
-      "category": "neighborhood",
-      "isUnesco": false,
-      "lat": 41.733244,
-      "lng": 12.278939,
-      "address": "",
-      "wikipediaTitle": "Ostia (Rome)",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "Lido di Ostia Italy",
-      "gem": null,
-      "summary": "Bairro litorâneo do município de Roma no mar Tirreno, vizinho ao sítio arqueológico de Ostia Antica.",
-      "practicalTips": "",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 0,
-        "panoramicsAndPhoto": 6,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 4,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 2,
-        "relaxAndSlow": 3,
-        "nightlifeAndVibe": 5,
-        "iconicMustSee": 4,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          4,
-          5,
-          6,
-          9,
-          10
-        ],
-        "okMonths": [
-          1,
-          2,
-          3,
-          7,
-          8,
-          11,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 7,
-        "couple": 8,
-        "familyKids": 6,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 45,
-        "tripBlock": "short",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "medium",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://en.wikipedia.org/wiki/Ostia_(Rome)"
-      ],
-      "checkedAt": "2026-12-31",
-      "verification": "com_fonte"
-    },
-    {
       "slug": "palacio-de-castel-gandolfo",
       "name": "Palácio de Castel Gandolfo",
       "localName": "Palazzo Pontificio",
@@ -6258,7 +6083,7 @@
       "name": "Lago Bolsena",
       "localName": "lago di Bolsena",
       "regionId": "roma-e-lacio",
-      "city": "Bagnoregio",
+      "city": "Capodimonte",
       "baseCity": "Roma",
       "isOutsideBaseCity": true,
       "category": "nature",
@@ -6786,7 +6611,7 @@
       "name": "Vulci",
       "localName": "Vulci",
       "regionId": "roma-e-lacio",
-      "city": "Tarquinia",
+      "city": "Montalto di Castro",
       "baseCity": "Roma",
       "isOutsideBaseCity": true,
       "category": "historic_site",
@@ -7138,7 +6963,7 @@
       "name": "parco nazionale del Circeo",
       "localName": "parco nazionale del Circeo",
       "regionId": "roma-e-lacio",
-      "city": "Terracina",
+      "city": "San Felice Circeo",
       "baseCity": "Roma",
       "isOutsideBaseCity": true,
       "category": "park",
@@ -7217,94 +7042,6 @@
       },
       "sources": [
         "https://en.wikipedia.org/wiki/Circeo_National_Park"
-      ],
-      "checkedAt": "2026-12-31",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "castel-gandolfo",
-      "name": "Castel Gandolfo",
-      "localName": "Castel Gandolfo",
-      "regionId": "roma-e-lacio",
-      "city": "Castel Gandolfo",
-      "baseCity": "Roma",
-      "isOutsideBaseCity": true,
-      "category": "village",
-      "isUnesco": false,
-      "lat": 41.74875,
-      "lng": 12.64975,
-      "address": "",
-      "wikipediaTitle": "",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "Castel Gandolfo Italy",
-      "gem": null,
-      "summary": "Vila dos Castelli Romani listada no guia do Wikivoyage.",
-      "practicalTips": "",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 2,
-        "relaxAndSlow": 3,
-        "nightlifeAndVibe": 1,
-        "iconicMustSee": 7,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          4,
-          5,
-          6,
-          9,
-          10
-        ],
-        "okMonths": [
-          1,
-          2,
-          3,
-          7,
-          8,
-          11,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 7,
-        "couple": 8,
-        "familyKids": 6,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "bus",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 45,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "medium",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://en.wikivoyage.org/wiki/Castelli_Romani"
       ],
       "checkedAt": "2026-12-31",
       "verification": "com_fonte"

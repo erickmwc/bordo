@@ -6,94 +6,6 @@
   "regionId": "veneto",
   "places": [
     {
-      "slug": "veneza",
-      "name": "Veneza",
-      "localName": "Venezia",
-      "regionId": "veneto",
-      "city": "Veneza",
-      "baseCity": "Venezia",
-      "isOutsideBaseCity": true,
-      "category": "village",
-      "isUnesco": false,
-      "lat": 45.4375,
-      "lng": 12.335833,
-      "address": "",
-      "wikipediaTitle": "Venice",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "Venezia Vêneto Italy",
-      "gem": null,
-      "summary": "Veneza teve muitos territórios no Mediterrâneo e na península italiana, e essa herança ainda aparece na arquitetura e na cultura da cidade.",
-      "practicalTips": "",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 2,
-        "relaxAndSlow": 3,
-        "nightlifeAndVibe": 1,
-        "iconicMustSee": 10,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          4,
-          5,
-          6,
-          9,
-          10
-        ],
-        "okMonths": [
-          1,
-          2,
-          3,
-          7,
-          8,
-          11,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 7,
-        "couple": 8,
-        "familyKids": 6,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 45,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "high",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://en.wikipedia.org/wiki/Venice"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
       "slug": "praca-de-sao-marcos",
       "name": "Praça de São Marcos",
       "localName": "piazza San Marco",
@@ -4944,7 +4856,13 @@
         "https://en.wikipedia.org/wiki/Cannaregio"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "area": {
+        "tipo": "bairro",
+        "rua": "O canal de Cannaregio atravessa o bairro",
+        "historia": "Foi a principal entrada da cidade até a ferrovia ligar Veneza ao continente",
+        "fama": "27 idiomas na Wikipédia, 5 guias do Wikivoyage"
+      }
     },
     {
       "slug": "igreja-de-santa-maria-de-nazare",
@@ -7500,94 +7418,6 @@
       "verification": "com_fonte"
     },
     {
-      "slug": "mazzorbo",
-      "name": "Mazzorbo",
-      "localName": "Mazzorbo",
-      "regionId": "veneto",
-      "city": "Mazzorbo",
-      "baseCity": "Venezia",
-      "isOutsideBaseCity": true,
-      "category": "village",
-      "isUnesco": false,
-      "lat": 45.4873,
-      "lng": 12.41007,
-      "address": "",
-      "wikipediaTitle": "Mazzorbo",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "Mazzorbo Vêneto Italy",
-      "gem": null,
-      "summary": "Segundo uma crônica de 1715, o convento de Santa Caterina, na ilha, foi erguido em 783 e refeito entre 1283 e 1291.",
-      "practicalTips": "",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 2,
-        "relaxAndSlow": 3,
-        "nightlifeAndVibe": 1,
-        "iconicMustSee": 5,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          4,
-          5,
-          6,
-          9,
-          10
-        ],
-        "okMonths": [
-          1,
-          2,
-          3,
-          7,
-          8,
-          11,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 7,
-        "couple": 8,
-        "familyKids": 6,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 45,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "high",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://en.wikipedia.org/wiki/Mazzorbo"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
       "slug": "museo-m9",
       "name": "Museo M9",
       "localName": "Museo M9",
@@ -9615,94 +9445,6 @@
       "verification": "com_fonte"
     },
     {
-      "slug": "vicenza",
-      "name": "Vicenza",
-      "localName": "Vicenza",
-      "regionId": "veneto",
-      "city": "Vicenza",
-      "baseCity": "Venezia",
-      "isOutsideBaseCity": true,
-      "category": "village",
-      "isUnesco": false,
-      "lat": 45.55729,
-      "lng": 11.5409,
-      "address": "",
-      "wikipediaTitle": "Vicenza",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "Vicenza Vêneto Italy",
-      "gem": null,
-      "summary": "Do Piazzale della Vittoria, no alto do monte Berico, tem-se uma vista espetacular da cidade e da planície.",
-      "practicalTips": "",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 2,
-        "relaxAndSlow": 3,
-        "nightlifeAndVibe": 1,
-        "iconicMustSee": 10,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          4,
-          5,
-          6,
-          9,
-          10
-        ],
-        "okMonths": [
-          1,
-          2,
-          3,
-          7,
-          8,
-          11,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 7,
-        "couple": 8,
-        "familyKids": 6,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 45,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "high",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://it.wikipedia.org/wiki/Vicenza"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
       "slug": "basilica-palladiana",
       "name": "Basilica Palladiana",
       "localName": "Basilica Palladiana",
@@ -11029,7 +10771,7 @@
       "name": "Villa Barbaro",
       "localName": "Villa Barbaro",
       "regionId": "veneto",
-      "city": "Asolo",
+      "city": "Maser",
       "baseCity": "Venezia",
       "isOutsideBaseCity": true,
       "category": "historic_site",
@@ -11117,7 +10859,7 @@
       "name": "Villa Emo",
       "localName": "Villa Emo",
       "regionId": "veneto",
-      "city": "Asolo",
+      "city": "Vedelago",
       "baseCity": "Venezia",
       "isOutsideBaseCity": true,
       "category": "museum",
@@ -11293,7 +11035,7 @@
       "name": "Villa Pisani",
       "localName": "Villa Pisani",
       "regionId": "veneto",
-      "city": "Padova",
+      "city": "Stra",
       "baseCity": "Venezia",
       "isOutsideBaseCity": true,
       "category": "museum",
@@ -11381,7 +11123,7 @@
       "name": "Villa Godi",
       "localName": "Villa Godi",
       "regionId": "veneto",
-      "city": "Bassano del Grappa",
+      "city": "Lugo di Vicenza",
       "baseCity": "Venezia",
       "isOutsideBaseCity": true,
       "category": "park",
@@ -11558,7 +11300,7 @@
       "name": "Villa Cornaro",
       "localName": "Villa Cornaro",
       "regionId": "veneto",
-      "city": "Treviso",
+      "city": "Piombino Dese",
       "baseCity": "Venezia",
       "isOutsideBaseCity": true,
       "category": "historic_site",
@@ -11646,7 +11388,7 @@
       "name": "Villa Pojana",
       "localName": "Villa Pojana",
       "regionId": "veneto",
-      "city": "Vicenza",
+      "city": "Pojana Maggiore",
       "baseCity": "Venezia",
       "isOutsideBaseCity": true,
       "category": "historic_site",
@@ -11734,7 +11476,7 @@
       "name": "Villa Saraceno",
       "localName": "Villa Saraceno",
       "regionId": "veneto",
-      "city": "Vicenza",
+      "city": "Agugliaro",
       "baseCity": "Venezia",
       "isOutsideBaseCity": true,
       "category": "historic_site",
@@ -11910,7 +11652,7 @@
       "name": "Villa Contarini",
       "localName": "Villa Contarini",
       "regionId": "veneto",
-      "city": "Padova",
+      "city": "Piazzola sul Brenta",
       "baseCity": "Venezia",
       "isOutsideBaseCity": true,
       "category": "museum",
@@ -11998,7 +11740,7 @@
       "name": "Villa dei Vescovi",
       "localName": "Villa dei Vescovi",
       "regionId": "veneto",
-      "city": "Padova",
+      "city": "Torreglia",
       "baseCity": "Venezia",
       "isOutsideBaseCity": true,
       "category": "historic_site",
@@ -12175,7 +11917,7 @@
       "name": "Villa Foscarini Rossi",
       "localName": "Villa Foscarini Rossi",
       "regionId": "veneto",
-      "city": "Padova",
+      "city": "Stra",
       "baseCity": "Venezia",
       "isOutsideBaseCity": true,
       "category": "museum",
@@ -12254,94 +11996,6 @@
       },
       "sources": [
         "https://en.wikipedia.org/wiki/Villa_Foscarini_Rossi_a_Stra"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "treviso",
-      "name": "Treviso",
-      "localName": "Treviso",
-      "regionId": "veneto",
-      "city": "Treviso",
-      "baseCity": "Venezia",
-      "isOutsideBaseCity": true,
-      "category": "village",
-      "isUnesco": false,
-      "lat": 45.6658,
-      "lng": 12.2456,
-      "address": "",
-      "wikipediaTitle": "Treviso",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "Treviso Vêneto Italy",
-      "gem": null,
-      "summary": "A igreja de San Francesco, do fim do românico e começo do gótico, foi construída entre 1231 e 1270 e serviu de estábulo às tropas de Napoleão.",
-      "practicalTips": "",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 2,
-        "relaxAndSlow": 3,
-        "nightlifeAndVibe": 1,
-        "iconicMustSee": 10,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          4,
-          5,
-          6,
-          9,
-          10
-        ],
-        "okMonths": [
-          1,
-          2,
-          3,
-          7,
-          8,
-          11,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 7,
-        "couple": 8,
-        "familyKids": 6,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 45,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "high",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://en.wikipedia.org/wiki/Treviso"
       ],
       "checkedAt": "2027-01-01",
       "verification": "com_fonte"
@@ -12784,7 +12438,8 @@
         "https://it.wikipedia.org/wiki/Isola_della_Pescheria"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "porqueEntra": "Ilha artificial de 1856 que uniu três ilhotas"
     },
     {
       "slug": "piazza-dei-signori-3",
@@ -12879,7 +12534,7 @@
       "name": "Colinas de Prosecco",
       "localName": "Colline del Prosecco di Conegliano e Valdobbiadene",
       "regionId": "veneto",
-      "city": "Belluno",
+      "city": "Tarzo",
       "baseCity": "Venezia",
       "isOutsideBaseCity": true,
       "category": "park",
@@ -12964,99 +12619,11 @@
       "verification": "com_fonte"
     },
     {
-      "slug": "conegliano",
-      "name": "Conegliano",
-      "localName": "Conegliano",
-      "regionId": "veneto",
-      "city": "Conegliano",
-      "baseCity": "Venezia",
-      "isOutsideBaseCity": true,
-      "category": "village",
-      "isUnesco": false,
-      "lat": 45.88805,
-      "lng": 12.30201,
-      "address": "",
-      "wikipediaTitle": "Conegliano",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "Conegliano Vêneto Italy",
-      "gem": null,
-      "summary": "As Colinas do Prosecco foram inscritas no Patrimônio Mundial por seu relevo de cristas paralelas, que forma uma paisagem panorâmica.",
-      "practicalTips": "",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 2,
-        "relaxAndSlow": 3,
-        "nightlifeAndVibe": 1,
-        "iconicMustSee": 7,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          4,
-          5,
-          6,
-          9,
-          10
-        ],
-        "okMonths": [
-          1,
-          2,
-          3,
-          7,
-          8,
-          11,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 7,
-        "couple": 8,
-        "familyKids": 6,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 45,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "high",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://it.wikivoyage.org/wiki/Colline_del_Prosecco_di_Conegliano_e_Valdobbiadene"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
       "slug": "castello-di-conegliano",
       "name": "castello di Conegliano",
       "localName": "castello di Conegliano",
       "regionId": "veneto",
-      "city": "Treviso",
+      "city": "Conegliano",
       "baseCity": "Venezia",
       "isOutsideBaseCity": true,
       "category": "historic_site",
@@ -13144,7 +12711,7 @@
       "name": "Museu Canoviano",
       "localName": "Gipsoteca canoviana",
       "regionId": "veneto",
-      "city": "Asolo",
+      "city": "Possagno",
       "baseCity": "Venezia",
       "isOutsideBaseCity": true,
       "category": "museum",
@@ -13233,7 +12800,7 @@
       "name": "Templo Canoviano",
       "localName": "Tempio Canoviano",
       "regionId": "veneto",
-      "city": "Asolo",
+      "city": "Possagno",
       "baseCity": "Venezia",
       "isOutsideBaseCity": true,
       "category": "church",
@@ -13488,94 +13055,6 @@
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Castello_di_Asolo"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "bassano-del-grappa",
-      "name": "Bassano del Grappa",
-      "localName": "Bassano del Grappa",
-      "regionId": "veneto",
-      "city": "Bassano del Grappa",
-      "baseCity": "Venezia",
-      "isOutsideBaseCity": true,
-      "category": "village",
-      "isUnesco": false,
-      "lat": 45.76656,
-      "lng": 11.72739,
-      "address": "",
-      "wikipediaTitle": "",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "Bassano del Grappa Vêneto Italy",
-      "gem": null,
-      "summary": "A Porta delle Grazie faz parte das antigas muralhas da cidade.",
-      "practicalTips": "",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 2,
-        "relaxAndSlow": 3,
-        "nightlifeAndVibe": 1,
-        "iconicMustSee": 10,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          4,
-          5,
-          6,
-          9,
-          10
-        ],
-        "okMonths": [
-          1,
-          2,
-          3,
-          7,
-          8,
-          11,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 7,
-        "couple": 8,
-        "familyKids": 6,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 45,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "high",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://it.wikivoyage.org/wiki/Bassano_del_Grappa"
       ],
       "checkedAt": "2027-01-01",
       "verification": "com_fonte"
@@ -13850,7 +13329,7 @@
       "name": "Monte Grappa",
       "localName": "Monte Grappa",
       "regionId": "veneto",
-      "city": "Asolo",
+      "city": "Pieve del Grappa",
       "baseCity": "Venezia",
       "isOutsideBaseCity": true,
       "category": "nature",
@@ -13934,99 +13413,11 @@
       "verification": "com_fonte"
     },
     {
-      "slug": "castelfranco-veneto",
-      "name": "Castelfranco Veneto",
-      "localName": "Castelfranco Veneto",
-      "regionId": "veneto",
-      "city": "Castelfranco Veneto",
-      "baseCity": "Venezia",
-      "isOutsideBaseCity": true,
-      "category": "village",
-      "isUnesco": false,
-      "lat": 45.67146,
-      "lng": 11.92755,
-      "address": "",
-      "wikipediaTitle": "",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "Castelfranco Veneto Vêneto Italy",
-      "gem": null,
-      "summary": "Castelfranco sofreu cercos dos paduanos, o primeiro em 1215.",
-      "practicalTips": "",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 2,
-        "relaxAndSlow": 3,
-        "nightlifeAndVibe": 1,
-        "iconicMustSee": 7,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          4,
-          5,
-          6,
-          9,
-          10
-        ],
-        "okMonths": [
-          1,
-          2,
-          3,
-          7,
-          8,
-          11,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 7,
-        "couple": 8,
-        "familyKids": 6,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 45,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "high",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://it.wikivoyage.org/wiki/Castelfranco_Veneto"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
       "slug": "duomo-di-castelfranco-veneto",
       "name": "duomo di Castelfranco Veneto",
       "localName": "duomo di Castelfranco Veneto",
       "regionId": "veneto",
-      "city": "Asolo",
+      "city": "Castelfranco Veneto",
       "baseCity": "Venezia",
       "isOutsideBaseCity": true,
       "category": "church",
@@ -14114,7 +13505,7 @@
       "name": "Casa Giorgione",
       "localName": "Casa Giorgione",
       "regionId": "veneto",
-      "city": "Asolo",
+      "city": "Castelfranco Veneto",
       "baseCity": "Venezia",
       "isOutsideBaseCity": true,
       "category": "museum",
@@ -14198,99 +13589,11 @@
       "verification": "com_fonte"
     },
     {
-      "slug": "arqua-petrarca",
-      "name": "Arquà Petrarca",
-      "localName": "Arquà Petrarca",
-      "regionId": "veneto",
-      "city": "Arquà Petrarca",
-      "baseCity": "Venezia",
-      "isOutsideBaseCity": true,
-      "category": "village",
-      "isUnesco": false,
-      "lat": 45.2698,
-      "lng": 11.7166,
-      "address": "",
-      "wikipediaTitle": "",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "Arquà Petrarca Vêneto Italy",
-      "gem": null,
-      "summary": "Arquà Petrarca é muito antiga, com achados arqueológicos que remontam à Idade do Bronze.",
-      "practicalTips": "",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 2,
-        "relaxAndSlow": 3,
-        "nightlifeAndVibe": 1,
-        "iconicMustSee": 10,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          4,
-          5,
-          6,
-          9,
-          10
-        ],
-        "okMonths": [
-          1,
-          2,
-          3,
-          7,
-          8,
-          11,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 7,
-        "couple": 8,
-        "familyKids": 6,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 45,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "high",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "http://www.arquapetrarca.com"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
       "slug": "casa-del-petrarca",
       "name": "casa del Petrarca",
       "localName": "casa del Petrarca",
       "regionId": "veneto",
-      "city": "Padova",
+      "city": "Arquà Petrarca",
       "baseCity": "Venezia",
       "isOutsideBaseCity": true,
       "category": "museum",
@@ -14466,7 +13769,7 @@
       "name": "abbazia di Praglia",
       "localName": "abbazia di Praglia",
       "regionId": "veneto",
-      "city": "Padova",
+      "city": "Teolo",
       "baseCity": "Venezia",
       "isOutsideBaseCity": true,
       "category": "church",
@@ -14554,7 +13857,7 @@
       "name": "Castello carrarese di Este",
       "localName": "Castello carrarese di Este",
       "regionId": "veneto",
-      "city": "Padova",
+      "city": "Este",
       "baseCity": "Venezia",
       "isOutsideBaseCity": true,
       "category": "historic_site",
@@ -14642,7 +13945,7 @@
       "name": "Museo nazionale atestino",
       "localName": "Museo nazionale atestino",
       "regionId": "veneto",
-      "city": "Padova",
+      "city": "Este",
       "baseCity": "Venezia",
       "isOutsideBaseCity": true,
       "category": "museum",
@@ -14730,7 +14033,7 @@
       "name": "Castello di Monselice",
       "localName": "Castello di Monselice",
       "regionId": "veneto",
-      "city": "Padova",
+      "city": "Monselice",
       "baseCity": "Venezia",
       "isOutsideBaseCity": true,
       "category": "museum",
@@ -14818,7 +14121,7 @@
       "name": "Adria",
       "localName": "Adria",
       "regionId": "veneto",
-      "city": "Chioggia",
+      "city": "Adria",
       "baseCity": "Venezia",
       "isOutsideBaseCity": true,
       "category": "historic_site",
@@ -14906,7 +14209,7 @@
       "name": "Museo archeologico nazionale di Adria",
       "localName": "Museo archeologico nazionale di Adria",
       "regionId": "veneto",
-      "city": "Chioggia",
+      "city": "Adria",
       "baseCity": "Venezia",
       "isOutsideBaseCity": true,
       "category": "museum",
@@ -15082,7 +14385,7 @@
       "name": "Museo archeologico nazionale concordiese",
       "localName": "Museo archeologico nazionale concordiese",
       "regionId": "veneto",
-      "city": "Treviso",
+      "city": "Portogruaro",
       "baseCity": "Venezia",
       "isOutsideBaseCity": true,
       "category": "museum",
@@ -15170,7 +14473,7 @@
       "name": "duomo di Caorle",
       "localName": "duomo di Caorle",
       "regionId": "veneto",
-      "city": "Venezia",
+      "city": "Caorle",
       "baseCity": "Venezia",
       "isOutsideBaseCity": false,
       "category": "church",
@@ -15258,7 +14561,7 @@
       "name": "santuario della Madonna dell'Angelo",
       "localName": "santuario della Madonna dell'Angelo",
       "regionId": "veneto",
-      "city": "Venezia",
+      "city": "Caorle",
       "baseCity": "Venezia",
       "isOutsideBaseCity": false,
       "category": "church",
@@ -15337,94 +14640,6 @@
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Santuario_della_Madonna_dell%27Angelo"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "lido-di-jesolo",
-      "name": "Lido di Jesolo",
-      "localName": "Lido di Jesolo",
-      "regionId": "veneto",
-      "city": "Lido di Jesolo",
-      "baseCity": "Venezia",
-      "isOutsideBaseCity": true,
-      "category": "village",
-      "isUnesco": false,
-      "lat": 45.50197,
-      "lng": 12.63254,
-      "address": "",
-      "wikipediaTitle": "Lido di Jesolo",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "Lido di Jesolo Vêneto Italy",
-      "gem": null,
-      "summary": "Entre os parques do Lido di Jesolo estão o Grifone, com brinquedos e áreas de descanso, e o Trieste.",
-      "practicalTips": "",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 2,
-        "relaxAndSlow": 3,
-        "nightlifeAndVibe": 1,
-        "iconicMustSee": 7,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          4,
-          5,
-          6,
-          9,
-          10
-        ],
-        "okMonths": [
-          1,
-          2,
-          3,
-          7,
-          8,
-          11,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 7,
-        "couple": 8,
-        "familyKids": 6,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 45,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "high",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://en.wikipedia.org/wiki/Lido_di_Jesolo"
       ],
       "checkedAt": "2027-01-01",
       "verification": "com_fonte"
@@ -15522,7 +14737,7 @@
       "name": "Giardino botanico litoraneo di Porto Caleri",
       "localName": "Giardino botanico litoraneo di Porto Caleri",
       "regionId": "veneto",
-      "city": "Chioggia",
+      "city": "Rosolina",
       "baseCity": "Venezia",
       "isOutsideBaseCity": true,
       "category": "park",
@@ -15601,94 +14816,6 @@
       },
       "sources": [
         "https://en.wikipedia.org/wiki/Giardino_Botanico_Litoraneo_di_Porto_Caleri"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "cortina-d-ampezzo",
-      "name": "Cortina d'Ampezzo",
-      "localName": "Cortina d'Ampezzo",
-      "regionId": "veneto",
-      "city": "Cortina d'Ampezzo",
-      "baseCity": "Venezia",
-      "isOutsideBaseCity": true,
-      "category": "village",
-      "isUnesco": false,
-      "lat": 46.533,
-      "lng": 12.133,
-      "address": "",
-      "wikipediaTitle": "Cortina d'Ampezzo",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "Cortina d'Ampezzo Vêneto Italy",
-      "gem": null,
-      "summary": "Na Idade Média pertenceu ao Patriarcado de Aquileia e em 1420 foi conquistada por Veneza. No verão há trilhas, ciclismo, escalada e muitas vias ferratas nas montanhas ao redor.",
-      "practicalTips": "",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 2,
-        "relaxAndSlow": 3,
-        "nightlifeAndVibe": 1,
-        "iconicMustSee": 10,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          4,
-          5,
-          6,
-          9,
-          10
-        ],
-        "okMonths": [
-          1,
-          2,
-          3,
-          7,
-          8,
-          11,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 7,
-        "couple": 8,
-        "familyKids": 6,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 45,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "high",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://en.wikipedia.org/wiki/Cortina_d'Ampezzo"
       ],
       "checkedAt": "2027-01-01",
       "verification": "com_fonte"
@@ -15874,7 +15001,7 @@
       "name": "passo di Giau",
       "localName": "passo di Giau",
       "regionId": "veneto",
-      "city": "Cortina d'Ampezzo",
+      "city": "Colle Santa Lucia",
       "baseCity": "Venezia",
       "isOutsideBaseCity": true,
       "category": "nature",
@@ -16314,7 +15441,7 @@
       "name": "lago di Misurina",
       "localName": "lago di Misurina",
       "regionId": "veneto",
-      "city": "Cortina d'Ampezzo",
+      "city": "Auronzo di Cadore",
       "baseCity": "Venezia",
       "isOutsideBaseCity": true,
       "category": "nature",
@@ -16666,7 +15793,7 @@
       "name": "Monte Civetta",
       "localName": "Monte Civetta",
       "regionId": "veneto",
-      "city": "Cortina d'Ampezzo",
+      "city": "Alleghe",
       "baseCity": "Venezia",
       "isOutsideBaseCity": true,
       "category": "nature",
@@ -16754,7 +15881,7 @@
       "name": "Pelmo",
       "localName": "Pelmo",
       "regionId": "veneto",
-      "city": "Cortina d'Ampezzo",
+      "city": "Borca di Cadore",
       "baseCity": "Venezia",
       "isOutsideBaseCity": true,
       "category": "nature",
@@ -16838,99 +15965,11 @@
       "verification": "com_fonte"
     },
     {
-      "slug": "pieve-di-cadore",
-      "name": "Pieve di Cadore",
-      "localName": "Pieve di Cadore",
-      "regionId": "veneto",
-      "city": "Pieve di Cadore",
-      "baseCity": "Venezia",
-      "isOutsideBaseCity": true,
-      "category": "village",
-      "isUnesco": false,
-      "lat": 46.42466,
-      "lng": 12.36416,
-      "address": "",
-      "wikipediaTitle": "",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "Pieve di Cadore Vêneto Italy",
-      "gem": null,
-      "summary": "Na subida de Tai a Pieve di Cadore passa-se por um grande e maciço edifício de pedra das Dolomitas.",
-      "practicalTips": "",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 2,
-        "relaxAndSlow": 3,
-        "nightlifeAndVibe": 1,
-        "iconicMustSee": 7,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          4,
-          5,
-          6,
-          9,
-          10
-        ],
-        "okMonths": [
-          1,
-          2,
-          3,
-          7,
-          8,
-          11,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 7,
-        "couple": 8,
-        "familyKids": 6,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 45,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "high",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "http://www.minube.it/posto-preferito/caserma-pietro-fortunato-calvi-a3663948"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
       "slug": "casa-natale-di-tiziano-vecellio",
       "name": "Casa natale di Tiziano Vecellio",
       "localName": "Casa natale di Tiziano Vecellio",
       "regionId": "veneto",
-      "city": "Cortina d'Ampezzo",
+      "city": "Pieve di Cadore",
       "baseCity": "Venezia",
       "isOutsideBaseCity": true,
       "category": "museum",
@@ -17018,7 +16057,7 @@
       "name": "parco nazionale delle Dolomiti Bellunesi",
       "localName": "parco nazionale delle Dolomiti Bellunesi",
       "regionId": "veneto",
-      "city": "Belluno",
+      "city": "Sospirolo",
       "baseCity": "Venezia",
       "isOutsideBaseCity": true,
       "category": "nature",
@@ -17102,99 +16141,11 @@
       "verification": "com_fonte"
     },
     {
-      "slug": "mel",
-      "name": "Mel",
-      "localName": "Mel",
-      "regionId": "veneto",
-      "city": "Mel",
-      "baseCity": "Venezia",
-      "isOutsideBaseCity": true,
-      "category": "village",
-      "isUnesco": false,
-      "lat": 46.062194,
-      "lng": 12.079806,
-      "address": "",
-      "wikipediaTitle": "Mel, Veneto",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "Mel Vêneto Italy",
-      "gem": null,
-      "summary": "O castelo tem a forma atual desde 1311, mas o local já era fortificado na época romana.",
-      "practicalTips": "",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 2,
-        "relaxAndSlow": 3,
-        "nightlifeAndVibe": 1,
-        "iconicMustSee": 7,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          4,
-          5,
-          6,
-          9,
-          10
-        ],
-        "okMonths": [
-          1,
-          2,
-          3,
-          7,
-          8,
-          11,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 7,
-        "couple": 8,
-        "familyKids": 6,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 45,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "high",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://en.wikipedia.org/wiki/Mel,_Veneto"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
       "slug": "basilica-santuario-dei-santi-vittore-e-corona",
       "name": "basilica santuario dei Santi Vittore e Corona",
       "localName": "basilica santuario dei Santi Vittore e Corona",
       "regionId": "veneto",
-      "city": "Asolo",
+      "city": "Feltre",
       "baseCity": "Venezia",
       "isOutsideBaseCity": true,
       "category": "church",
@@ -17282,7 +16233,7 @@
       "name": "Barragem do Vajont",
       "localName": "diga del Vajont",
       "regionId": "veneto",
-      "city": "Belluno",
+      "city": "Erto e Casso",
       "baseCity": "Venezia",
       "isOutsideBaseCity": true,
       "category": "historic_site",
@@ -17371,7 +16322,7 @@
       "name": "sacrario militare di Asiago",
       "localName": "sacrario militare di Asiago",
       "regionId": "veneto",
-      "city": "Bassano del Grappa",
+      "city": "Asiago",
       "baseCity": "Venezia",
       "isOutsideBaseCity": true,
       "category": "museum",
@@ -17459,7 +16410,7 @@
       "name": "parco naturale regionale della Lessinia",
       "localName": "parco naturale regionale della Lessinia",
       "regionId": "veneto",
-      "city": "Malcesine",
+      "city": "Bosco Chiesanuova",
       "baseCity": "Venezia",
       "isOutsideBaseCity": true,
       "category": "nature",
@@ -17547,7 +16498,7 @@
       "name": "Museo dei fossili di Bolca",
       "localName": "Museo dei fossili di Bolca",
       "regionId": "veneto",
-      "city": "Verona",
+      "city": "Vestenanova",
       "baseCity": "Venezia",
       "isOutsideBaseCity": true,
       "category": "museum",
@@ -17626,94 +16577,6 @@
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Museo_dei_fossili_di_Bolca"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "verona",
-      "name": "Verona",
-      "localName": "Verona",
-      "regionId": "veneto",
-      "city": "Verona",
-      "baseCity": "Venezia",
-      "isOutsideBaseCity": true,
-      "category": "village",
-      "isUnesco": true,
-      "lat": 45.438611,
-      "lng": 10.992778,
-      "address": "",
-      "wikipediaTitle": "Verona",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "Verona Vêneto Italy",
-      "gem": null,
-      "summary": "Um dos conjuntos da cidade fica onde ergueram a primeira basílica cristã de Verona, com mosaicos ainda visíveis.",
-      "practicalTips": "",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 2,
-        "relaxAndSlow": 3,
-        "nightlifeAndVibe": 1,
-        "iconicMustSee": 10,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          4,
-          5,
-          6,
-          9,
-          10
-        ],
-        "okMonths": [
-          1,
-          2,
-          3,
-          7,
-          8,
-          11,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 7,
-        "couple": 8,
-        "familyKids": 6,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 45,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "high",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://it.wikipedia.org/wiki/Verona"
       ],
       "checkedAt": "2027-01-01",
       "verification": "com_fonte"
@@ -19487,7 +18350,7 @@
       "name": "santuario della Madonna della Corona",
       "localName": "santuario della Madonna della Corona",
       "regionId": "veneto",
-      "city": "Malcesine",
+      "city": "Ferrara di Monte Baldo",
       "baseCity": "Venezia",
       "isOutsideBaseCity": true,
       "category": "church",
@@ -19575,7 +18438,7 @@
       "name": "pieve di San Giorgio di Valpolicella",
       "localName": "pieve di San Giorgio di Valpolicella",
       "regionId": "veneto",
-      "city": "Bardolino",
+      "city": "Sant'Ambrogio di Valpolicella",
       "baseCity": "Venezia",
       "isOutsideBaseCity": true,
       "category": "church",
@@ -19663,7 +18526,7 @@
       "name": "Castello Scaligero di Villafranca",
       "localName": "Castello Scaligero di Villafranca",
       "regionId": "veneto",
-      "city": "Verona",
+      "city": "Villafranca di Verona",
       "baseCity": "Venezia",
       "isOutsideBaseCity": true,
       "category": "historic_site",
@@ -19751,7 +18614,7 @@
       "name": "parco giardino Sigurtà",
       "localName": "parco giardino Sigurtà",
       "regionId": "veneto",
-      "city": "Peschiera del Garda",
+      "city": "Valeggio sul Mincio",
       "baseCity": "Venezia",
       "isOutsideBaseCity": true,
       "category": "park",
@@ -19836,99 +18699,11 @@
       "verification": "com_fonte"
     },
     {
-      "slug": "borghetto",
-      "name": "Borghetto",
-      "localName": "Borghetto",
-      "regionId": "veneto",
-      "city": "Borghetto",
-      "baseCity": "Venezia",
-      "isOutsideBaseCity": true,
-      "category": "village",
-      "isUnesco": false,
-      "lat": 45.35383,
-      "lng": 10.72373,
-      "address": "",
-      "wikipediaTitle": "Borghetto (Valeggio sul Mincio)",
-      "wikipediaLang": "it",
-      "commonsSearchQuery": "Borghetto Vêneto Italy",
-      "gem": null,
-      "summary": "Em 9 de abril de 1848 houve ali um combate entre piemonteses e austríacos nas guerras de unificação.",
-      "practicalTips": "",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 2,
-        "relaxAndSlow": 3,
-        "nightlifeAndVibe": 1,
-        "iconicMustSee": 7,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          4,
-          5,
-          6,
-          9,
-          10
-        ],
-        "okMonths": [
-          1,
-          2,
-          3,
-          7,
-          8,
-          11,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 7,
-        "couple": 8,
-        "familyKids": 6,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 45,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "high",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://it.wikipedia.org/wiki/Borghetto_(Valeggio_sul_Mincio)"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
       "slug": "castelo-de-soave",
       "name": "castelo de Soave",
       "localName": "castello scaligero di Soave",
       "regionId": "veneto",
-      "city": "Verona",
+      "city": "Soave",
       "baseCity": "Venezia",
       "isOutsideBaseCity": true,
       "category": "historic_site",
@@ -20009,14 +18784,15 @@
         "https://en.wikivoyage.org/wiki/Soave"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "porqueEntra": "Muralhas que descem do castelo medieval e cercam a vila"
     },
     {
       "slug": "parco-delle-cascate-di-molina",
       "name": "parco delle cascate di Molina",
       "localName": "parco delle cascate di Molina",
       "regionId": "veneto",
-      "city": "Bardolino",
+      "city": "Sant'Anna d'Alfaedo",
       "baseCity": "Venezia",
       "isOutsideBaseCity": true,
       "category": "nature",
@@ -20095,94 +18871,6 @@
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Parco_delle_cascate_di_Molina"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "garda",
-      "name": "Garda",
-      "localName": "Garda",
-      "regionId": "veneto",
-      "city": "Garda",
-      "baseCity": "Venezia",
-      "isOutsideBaseCity": true,
-      "category": "village",
-      "isUnesco": false,
-      "lat": 45.5725,
-      "lng": 10.671667,
-      "address": "",
-      "wikipediaTitle": "Garda, Veneto",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "Garda Vêneto Italy",
-      "gem": null,
-      "summary": "A igreja paroquial foi reconstruída depois do terremoto de 1117, e o campanário é de 1571.",
-      "practicalTips": "",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 2,
-        "relaxAndSlow": 3,
-        "nightlifeAndVibe": 1,
-        "iconicMustSee": 7,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          4,
-          5,
-          6,
-          9,
-          10
-        ],
-        "okMonths": [
-          1,
-          2,
-          3,
-          7,
-          8,
-          11,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 7,
-        "couple": 8,
-        "familyKids": 6,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 45,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "high",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://it.wikipedia.org/wiki/Garda_(comune)"
       ],
       "checkedAt": "2027-01-01",
       "verification": "com_fonte"
@@ -20280,7 +18968,7 @@
       "name": "Gardaland",
       "localName": "Gardaland",
       "regionId": "veneto",
-      "city": "Peschiera del Garda",
+      "city": "Castelnuovo del Garda",
       "baseCity": "Venezia",
       "isOutsideBaseCity": true,
       "category": "historic_site",
@@ -20368,7 +19056,7 @@
       "name": "Parco Natura Viva",
       "localName": "Parco Natura Viva",
       "regionId": "veneto",
-      "city": "Bardolino",
+      "city": "Bussolengo",
       "baseCity": "Venezia",
       "isOutsideBaseCity": true,
       "category": "historic_site",
@@ -20448,446 +19136,6 @@
       "sources": [
         "https://it.wikipedia.org/wiki/Parco_Natura_Viva",
         "https://en.wikipedia.org/wiki/Parco_Natura_Viva"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "chioggia",
-      "name": "Chioggia",
-      "localName": "Chioggia",
-      "regionId": "veneto",
-      "city": "Chioggia",
-      "baseCity": "Venezia",
-      "isOutsideBaseCity": true,
-      "category": "village",
-      "isUnesco": false,
-      "lat": 45.21891,
-      "lng": 12.27854,
-      "address": "",
-      "wikipediaTitle": "Chioggia",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "Chioggia Vêneto Italy",
-      "gem": null,
-      "summary": "Os documentos mais antigos são do século 6, e a cidade, destruída no século 9, renasceu em torno do sal. A igreja de Santo André tem um Crucifixo de Palma, o Velho, e um campanário dos séculos 11 a 12.",
-      "practicalTips": "",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 2,
-        "relaxAndSlow": 3,
-        "nightlifeAndVibe": 1,
-        "iconicMustSee": 7,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          4,
-          5,
-          6,
-          9,
-          10
-        ],
-        "okMonths": [
-          1,
-          2,
-          3,
-          7,
-          8,
-          11,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 7,
-        "couple": 8,
-        "familyKids": 6,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 45,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "high",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://en.wikipedia.org/wiki/Chioggia"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "asolo",
-      "name": "Asolo",
-      "localName": "Asolo",
-      "regionId": "veneto",
-      "city": "Asolo",
-      "baseCity": "Venezia",
-      "isOutsideBaseCity": true,
-      "category": "village",
-      "isUnesco": false,
-      "lat": 45.800724,
-      "lng": 11.914244,
-      "address": "",
-      "wikipediaTitle": "Asolo",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "Asolo Vêneto Italy",
-      "gem": null,
-      "summary": "A antiga catedral é a igreja da Assunta, com a Virgem num mosaico na fachada.",
-      "practicalTips": "",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 2,
-        "relaxAndSlow": 3,
-        "nightlifeAndVibe": 1,
-        "iconicMustSee": 7,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          4,
-          5,
-          6,
-          9,
-          10
-        ],
-        "okMonths": [
-          1,
-          2,
-          3,
-          7,
-          8,
-          11,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 7,
-        "couple": 8,
-        "familyKids": 6,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 45,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "high",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://en.wikipedia.org/wiki/Asolo"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "marostica",
-      "name": "Marostica",
-      "localName": "Marostica",
-      "regionId": "veneto",
-      "city": "Marostica",
-      "baseCity": "Venezia",
-      "isOutsideBaseCity": true,
-      "category": "village",
-      "isUnesco": false,
-      "lat": 45.745556,
-      "lng": 11.655278,
-      "address": "",
-      "wikipediaTitle": "Marostica",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "Marostica Vêneto Italy",
-      "gem": null,
-      "summary": "Foi muito influenciada pela família medieval dos Ezzelini, derrotados em 1260. A famosa partida de xadrez é encenada na praça em frente ao Castelo Inferior.",
-      "practicalTips": "",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 2,
-        "relaxAndSlow": 3,
-        "nightlifeAndVibe": 1,
-        "iconicMustSee": 7,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          4,
-          5,
-          6,
-          9,
-          10
-        ],
-        "okMonths": [
-          1,
-          2,
-          3,
-          7,
-          8,
-          11,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 7,
-        "couple": 8,
-        "familyKids": 6,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 45,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "high",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://en.wikipedia.org/wiki/Marostica"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "este",
-      "name": "Este",
-      "localName": "Este",
-      "regionId": "veneto",
-      "city": "Este",
-      "baseCity": "Venezia",
-      "isOutsideBaseCity": true,
-      "category": "village",
-      "isUnesco": false,
-      "lat": 45.228056,
-      "lng": 11.655278,
-      "address": "",
-      "wikipediaTitle": "Este, Veneto",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "Este Vêneto Italy",
-      "gem": null,
-      "summary": "No século 3 a.C. Este passou pacificamente ao domínio de Roma, como a colônia de Ateste.",
-      "practicalTips": "",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 2,
-        "relaxAndSlow": 3,
-        "nightlifeAndVibe": 1,
-        "iconicMustSee": 7,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          4,
-          5,
-          6,
-          9,
-          10
-        ],
-        "okMonths": [
-          1,
-          2,
-          3,
-          7,
-          8,
-          11,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 7,
-        "couple": 8,
-        "familyKids": 6,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 45,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "high",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://en.wikipedia.org/wiki/Este,_Veneto"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "monselice",
-      "name": "Monselice",
-      "localName": "Monselice",
-      "regionId": "veneto",
-      "city": "Monselice",
-      "baseCity": "Venezia",
-      "isOutsideBaseCity": true,
-      "category": "village",
-      "isUnesco": false,
-      "lat": 45.233,
-      "lng": 11.75,
-      "address": "",
-      "wikipediaTitle": "Monselice",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "Monselice Vêneto Italy",
-      "gem": null,
-      "summary": "Tem as ruínas de um castelo no alto da colina, com uma bela vista sobre a planície.",
-      "practicalTips": "",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 2,
-        "relaxAndSlow": 3,
-        "nightlifeAndVibe": 1,
-        "iconicMustSee": 7,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          4,
-          5,
-          6,
-          9,
-          10
-        ],
-        "okMonths": [
-          1,
-          2,
-          3,
-          7,
-          8,
-          11,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 7,
-        "couple": 8,
-        "familyKids": 6,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 45,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "high",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://en.wikipedia.org/wiki/Monselice"
       ],
       "checkedAt": "2027-01-01",
       "verification": "com_fonte"
@@ -20978,366 +19226,19 @@
         "https://en.wikipedia.org/wiki/Montagnana"
       ],
       "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "belluno",
-      "name": "Belluno",
-      "localName": "Belluno",
-      "regionId": "veneto",
-      "city": "Belluno",
-      "baseCity": "Venezia",
-      "isOutsideBaseCity": true,
-      "category": "village",
-      "isUnesco": false,
-      "lat": 46.140833,
-      "lng": 12.215556,
-      "address": "",
-      "wikipediaTitle": "Belluno",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "Belluno Vêneto Italy",
-      "gem": null,
-      "summary": "A cidade antiga fica sobre um esporão rochoso onde o torrente Ardo encontra o rio Piave, com as Dolomitas ao norte.",
-      "practicalTips": "",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 2,
-        "relaxAndSlow": 3,
-        "nightlifeAndVibe": 1,
-        "iconicMustSee": 7,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          4,
-          5,
-          6,
-          9,
-          10
-        ],
-        "okMonths": [
-          1,
-          2,
-          3,
-          7,
-          8,
-          11,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 7,
-        "couple": 8,
-        "familyKids": 6,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 45,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "high",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://en.wikipedia.org/wiki/Belluno"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "feltre",
-      "name": "Feltre",
-      "localName": "Feltre",
-      "regionId": "veneto",
-      "city": "Feltre",
-      "baseCity": "Venezia",
-      "isOutsideBaseCity": true,
-      "category": "village",
-      "isUnesco": false,
-      "lat": 46.018611,
-      "lng": 11.91,
-      "address": "",
-      "wikipediaTitle": "Feltre",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "Feltre Vêneto Italy",
-      "gem": null,
-      "summary": "Destruída em boa parte em 1509, na guerra contra a Liga de Cambrai, foi refeita no estilo do século 16. Fora da cidade, o santuário dos santos Vittore e Corona mistura estilos bizantino e renascentista, com afrescos do século 14.",
-      "practicalTips": "",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 2,
-        "relaxAndSlow": 3,
-        "nightlifeAndVibe": 1,
-        "iconicMustSee": 7,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          4,
-          5,
-          6,
-          9,
-          10
-        ],
-        "okMonths": [
-          1,
-          2,
-          3,
-          7,
-          8,
-          11,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 7,
-        "couple": 8,
-        "familyKids": 6,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 45,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "high",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://en.wikipedia.org/wiki/Feltre"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "caorle",
-      "name": "Caorle",
-      "localName": "Caorle",
-      "regionId": "veneto",
-      "city": "Caorle",
-      "baseCity": "Venezia",
-      "isOutsideBaseCity": true,
-      "category": "village",
-      "isUnesco": false,
-      "lat": 45.600261,
-      "lng": 12.887575,
-      "address": "",
-      "wikipediaTitle": "Caorle",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "Caorle Vêneto Italy",
-      "gem": null,
-      "summary": "Cidade fundada pelos romanos no século 1 a.C.",
-      "practicalTips": "",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 2,
-        "relaxAndSlow": 3,
-        "nightlifeAndVibe": 1,
-        "iconicMustSee": 7,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          4,
-          5,
-          6,
-          9,
-          10
-        ],
-        "okMonths": [
-          1,
-          2,
-          3,
-          7,
-          8,
-          11,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 7,
-        "couple": 8,
-        "familyKids": 6,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 45,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "high",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://en.wikipedia.org/wiki/Caorle"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
-    },
-    {
-      "slug": "malcesine",
-      "name": "Malcesine",
-      "localName": "Malcesine",
-      "regionId": "veneto",
-      "city": "Malcesine",
-      "baseCity": "Venezia",
-      "isOutsideBaseCity": true,
-      "category": "village",
-      "isUnesco": false,
-      "lat": 45.764347,
-      "lng": 10.810061,
-      "address": "",
-      "wikipediaTitle": "Malcesine",
-      "wikipediaLang": "en",
-      "commonsSearchQuery": "Malcesine Vêneto Italy",
-      "gem": null,
-      "summary": "Depois de ataques húngaros o castelo passou ao bispo de Verona, e de 1277 a 1387 ficou com os della Scala. Às margens do lago de Garda, tem a igreja de Santo Estêvão e o Castello Scaligero.",
-      "practicalTips": "",
-      "scores": {
-        "historyAndCulture": 5,
-        "museums": 0,
-        "panoramicsAndPhoto": 8,
-        "natureAndOutdoors": 2,
-        "architectureAndTowns": 8,
-        "foodAndCoffee": 1,
-        "adventureAndSports": 2,
-        "relaxAndSlow": 3,
-        "nightlifeAndVibe": 1,
-        "iconicMustSee": 7,
-        "hiddenGem": 0
-      },
-      "seasonality": {
-        "bestMonths": [
-          4,
-          5,
-          6,
-          9,
-          10
-        ],
-        "okMonths": [
-          1,
-          2,
-          3,
-          7,
-          8,
-          11,
-          12
-        ],
-        "avoidMonths": [],
-        "indoor": false,
-        "weatherSensitivity": "medium",
-        "goodOnRainyDay": false,
-        "seasonalNotes": {}
-      },
-      "tide": null,
-      "travelerFit": {
-        "solo": 7,
-        "couple": 8,
-        "familyKids": 6,
-        "seniors": 6,
-        "budgetTier": "medium",
-        "physicalEffort": 3,
-        "needsCar": false,
-        "publicTransportAccess": "walking",
-        "wheelchairFriendly": false
-      },
-      "logistics": {
-        "durationMinutes": 45,
-        "tripBlock": "half_day",
-        "bestTimeOfDay": [
-          "morning",
-          "afternoon"
-        ],
-        "crowdingLevel": "high",
-        "estimatedCost": null,
-        "currency": "EUR",
-        "advanceBooking": "none",
-        "autoSuggest": true,
-        "openingPattern": "",
-        "pairWellWithSlugs": []
-      },
-      "sources": [
-        "https://en.wikipedia.org/wiki/Malcesine"
-      ],
-      "checkedAt": "2027-01-01",
-      "verification": "com_fonte"
+      "verification": "com_fonte",
+      "area": {
+        "tipo": "povoado",
+        "rua": "Muralhas em volta da cidade, com o antigo fosso hoje gramado",
+        "historia": "O fosso era cheio com a água do rio Frassine"
+      }
     },
     {
       "slug": "marmolada",
       "name": "Marmolada",
       "localName": "Marmolada",
       "regionId": "veneto",
-      "city": "Cortina d'Ampezzo",
+      "city": "San Giovanni di Fassa - Sèn Jan",
       "baseCity": "Venezia",
       "isOutsideBaseCity": true,
       "category": "nature",
