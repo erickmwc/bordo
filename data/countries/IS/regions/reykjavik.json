@@ -1,0 +1,5511 @@
+{
+  "schemaVersion": "bordo-country-master-v2",
+  "part": "region_places",
+  "countryCode": "IS",
+  "checkedAt": "2027-01-02",
+  "regionId": "reykjavik",
+  "places": [
+    {
+      "slug": "hallgrimskirkja",
+      "name": "Hallgrímskirkja",
+      "localName": "Hallgrímskirkja",
+      "regionId": "reykjavik",
+      "city": "Reykjavík",
+      "baseCity": "Reykjavík",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.9,
+      "estimatedTravelMinutesFromBase": 5,
+      "category": "church",
+      "isUnesco": false,
+      "lat": 64.1419,
+      "lng": -21.9275,
+      "posicaoSituacao": "reprovada",
+      "address": null,
+      "wikipediaTitle": "Hallgrímskirkja",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Hallgrímskirkja",
+      "gem": null,
+      "summary": "Com 74,5 metros, é a maior igreja da Islândia e o segundo prédio mais alto do país; é uma igreja paroquial luterana. A torre é ladeada por alas curvas, onde ficam as áreas de serviço.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 8,
+        "museums": 2,
+        "panoramicsAndPhoto": 4,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 8,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 4,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 9,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          4,
+          10,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "low",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 45,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": null,
+        "currency": "ISK",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "festival-luzes-inverno",
+          "reveillon-reykjavik",
+          "listasafn-einars-jonssonar"
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hallgr%C3%ADmskirkja"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "museu-nacional-da-islandia",
+      "name": "Museu Nacional da Islândia",
+      "localName": "Þjóðminjasafn Íslands",
+      "regionId": "reykjavik",
+      "city": "Reykjavík",
+      "baseCity": "Reykjavík",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.6,
+      "estimatedTravelMinutesFromBase": 5,
+      "category": "museum",
+      "isUnesco": false,
+      "lat": 64.14194,
+      "lng": -21.94805,
+      "posicaoSituacao": "confirmada",
+      "address": null,
+      "wikipediaTitle": "National Museum of Iceland",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Þjóðminjasafn Íslands",
+      "gem": null,
+      "summary": "A exposição permanente, Making of a Nation, mostra cerca de 2.000 objetos em ordem cronológica, do povoamento viking ao século XX. Fundado em 1863, está no endereço atual desde 1950.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 8,
+        "museums": 9,
+        "panoramicsAndPhoto": 2,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 4,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 8,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "medium",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 120,
+        "tripBlock": "short",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": null,
+        "currency": "ISK",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "holavallagardur",
+          "menningarnott",
+          "riff"
+        ]
+      },
+      "sources": [
+        "https://www.icelandunlimited.is/attractions/thjodminjasafn-national-museum"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "harpa",
+      "name": "Harpa, sala de concertos",
+      "localName": "Harpa",
+      "regionId": "reykjavik",
+      "city": "Reykjavík",
+      "baseCity": "Reykjavík",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.6,
+      "estimatedTravelMinutesFromBase": 5,
+      "category": "attraction",
+      "isUnesco": false,
+      "lat": 64.15045,
+      "lng": -21.93284,
+      "posicaoSituacao": "reprovada",
+      "address": null,
+      "wikipediaTitle": "Harpa (concert hall)",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Harpa",
+      "gem": null,
+      "summary": "Na água ao lado fica a escultura O Músico (1970), um violoncelista feito pela islandesa Ólöf Pálsdóttir. A obra começou em 2007, parou com a crise financeira islandesa e só seguiu depois que o governo decidiu, em 2008, bancar o restante.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 5,
+        "museums": 2,
+        "panoramicsAndPhoto": 5,
+        "natureAndOutdoors": 3,
+        "architectureAndTowns": 5,
+        "foodAndCoffee": 1,
+        "adventureAndSports": 3,
+        "relaxAndSlow": 4,
+        "nightlifeAndVibe": 1,
+        "iconicMustSee": 8,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "free",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 45,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": null,
+        "currency": "ISK",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "designmarch",
+          "festival-artes-reykjavik",
+          "iceland-airwaves"
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Harpa_(concert_hall)"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "solfarid",
+      "name": "Viajante do Sol (Sólfar)",
+      "localName": "Sólfarið",
+      "regionId": "reykjavik",
+      "city": "Reykjavík",
+      "baseCity": "Reykjavík",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 1.0,
+      "estimatedTravelMinutesFromBase": 5,
+      "category": "monument",
+      "isUnesco": false,
+      "lat": 64.147572,
+      "lng": -21.922359,
+      "posicaoSituacao": "em_duvida",
+      "address": null,
+      "wikipediaTitle": "Sun Voyager",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Sólfarið",
+      "gem": null,
+      "summary": "Um barco do sol à beira-mar, que simboliza a promessa de um território novo, ainda não descoberto. A ideia original de Árnason, o autor, era pôr o barco na colina de Landakot, com a proa voltada para o centro da cidade.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 8,
+        "museums": 2,
+        "panoramicsAndPhoto": 6,
+        "natureAndOutdoors": 1,
+        "architectureAndTowns": 8,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 8,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          4,
+          10,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "free",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 20,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": null,
+        "currency": "ISK",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Ao ar livre",
+        "pairWellWithSlugs": [
+          "nylistasafnid",
+          "jodleikhusid",
+          "jodmenningarhusid"
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sun_Voyager"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "perlan",
+      "name": "Perlan",
+      "localName": "Perlan",
+      "regionId": "reykjavik",
+      "city": "Reykjavík",
+      "baseCity": "Reykjavík",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 2.2,
+      "estimatedTravelMinutesFromBase": 25,
+      "category": "museum",
+      "isUnesco": false,
+      "lat": 64.129261,
+      "lng": -21.918877,
+      "posicaoSituacao": "confirmada",
+      "address": null,
+      "wikipediaTitle": "Perlan",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Perlan",
+      "gem": null,
+      "summary": "Dentro há um planetário com um show de aurora boreal, uma caverna de gelo de 100 metros e uma exposição interativa sobre geleiras. Tem também uma réplica de dez metros de altura do penhasco de Látrabjarg, cheio de aves marinhas. Tudo começou em 1939, com um tanque de água quente no morro Öskjuhlíð, alto o bastante para dar pressão à água da cidade.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 8,
+        "museums": 9,
+        "panoramicsAndPhoto": 2,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 4,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 8,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "medium",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 120,
+        "tripBlock": "short",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": null,
+        "currency": "ISK",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "kjarvalsstadir",
+          "nautholsvik-thermal-beach",
+          "listasafn-einars-jonssonar"
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Perlan"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "museu-falologico-islandes",
+      "name": "Museu Falológico da Islândia",
+      "localName": "Hið íslenzka reðasafn",
+      "regionId": "reykjavik",
+      "city": "Reykjavík",
+      "baseCity": "Reykjavík",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.4,
+      "estimatedTravelMinutesFromBase": 5,
+      "category": "museum",
+      "isUnesco": false,
+      "lat": 64.14851,
+      "lng": -21.935806,
+      "posicaoSituacao": "confirmada",
+      "address": null,
+      "wikipediaTitle": "Icelandic Phallological Museum",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Hið íslenzka reðasafn",
+      "gem": null,
+      "summary": "Museu de pênis de animais: de baleias, focas e mamíferos terrestres, além de peças do folclore, ligadas a elfos e trolls. A menor peça é o osso peniano de um hamster, de 2 mm, que só se vê com lupa. Em 2014 o acervo tinha pouco mais de 280 peças, de 93 espécies; em 2026 já passava de 300.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 8,
+        "museums": 9,
+        "panoramicsAndPhoto": 2,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 4,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 7,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "medium",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 60,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "ISK",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "arnarholl",
+          "kolaportid",
+          "the-icelandic-punk-museum"
+        ]
+      },
+      "sources": [
+        "https://is.wikipedia.org/wiki/Hi%C3%B0_%C3%ADslenzka_re%C3%B0asafn",
+        "https://en.wikipedia.org/wiki/Icelandic_Phallological_Museum"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "al-ingishusid",
+      "name": "Casa do Parlamento (Alþingishúsið)",
+      "localName": "Alþingishúsið",
+      "regionId": "reykjavik",
+      "city": "Reykjavík",
+      "baseCity": "Reykjavík",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.1,
+      "estimatedTravelMinutesFromBase": 5,
+      "category": "monument",
+      "isUnesco": false,
+      "lat": 64.14667,
+      "lng": -21.94026,
+      "posicaoSituacao": "reprovada",
+      "address": null,
+      "wikipediaTitle": "Alþingishúsið",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Alþingishúsið",
+      "gem": null,
+      "summary": "O Alþingi, o parlamento islandês, foi recriado em 1845 como conselho do rei e recuperou o poder de legislar em 1874.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 8,
+        "museums": 2,
+        "panoramicsAndPhoto": 6,
+        "natureAndOutdoors": 1,
+        "architectureAndTowns": 8,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 7,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          4,
+          10,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "low",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 20,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "ISK",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "dia-nacional-17-junho",
+          "reykjavik-pride",
+          "domkirkjan-i-reykjavik"
+        ]
+      },
+      "sources": [
+        "https://en.wikivoyage.org/wiki/Reykjav%C3%ADk",
+        "https://nat.is/althingishusid/"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "domkirkjan-i-reykjavik",
+      "name": "Catedral de Reykjavík (Dómkirkjan)",
+      "localName": "Dómkirkjan í Reykjavík",
+      "regionId": "reykjavik",
+      "city": "Reykjavík",
+      "baseCity": "Reykjavík",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.2,
+      "estimatedTravelMinutesFromBase": 5,
+      "category": "church",
+      "isUnesco": false,
+      "lat": 64.146671,
+      "lng": -21.939404,
+      "posicaoSituacao": "confirmada",
+      "address": null,
+      "wikipediaTitle": "Reykjavík Cathedral",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Dómkirkjan í Reykjavík",
+      "gem": null,
+      "summary": "É a sede do bispo da Islândia, a igreja-mãe da Igreja Luterana do país e a paróquia do centro antigo. Ao lado do Parlamento, parece menor do que é e foi restaurada por dentro e por fora para retomar a arquitetura original do século XVIII. A catedral construída em 1787 foi demolida em 1847 para dar lugar a uma um pouco maior.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 8,
+        "museums": 2,
+        "panoramicsAndPhoto": 4,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 8,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 4,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 6,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          4,
+          10,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "low",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 20,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "ISK",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "al-ingishusid",
+          "dia-nacional-17-junho",
+          "reykjavik-pride"
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Reykjav%C3%ADk_Cathedral",
+        "https://en.wikivoyage.org/wiki/Reykjav%C3%ADk"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "basilica-do-cristo-rei",
+      "name": "Basílica de Cristo Rei (Landakotskirkja)",
+      "localName": "Basilíka Krists konungs",
+      "regionId": "reykjavik",
+      "city": "Reykjavík",
+      "baseCity": "Reykjavík",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.3,
+      "estimatedTravelMinutesFromBase": 5,
+      "category": "church",
+      "isUnesco": false,
+      "lat": 64.147495,
+      "lng": -21.948563,
+      "posicaoSituacao": "confirmada",
+      "address": null,
+      "wikipediaTitle": "Christ the King Cathedral (Reykjavík)",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Basilíka Krists konungs",
+      "gem": null,
+      "summary": "Entre as peças estão o altar de São José, de 1905, o altar de Maria, de 1928, e o púlpito, de 1929. Os católicos começaram com uma capela em 1864, depois tiveram uma igreja de madeira perto de Landakot e, após a Primeira Guerra, viram que precisavam de uma maior.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 8,
+        "museums": 2,
+        "panoramicsAndPhoto": 4,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 8,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 0,
+        "relaxAndSlow": 4,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 5,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          4,
+          10,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "low",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 20,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": null,
+        "currency": "ISK",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "landnamssyningin",
+          "holavallagardur",
+          "radhus-reykjavikur"
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Christ_the_King_Cathedral_(Reykjav%C3%ADk)"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "tjornin",
+      "name": "Lago Tjörnin",
+      "localName": "Tjörnin",
+      "regionId": "reykjavik",
+      "city": "Reykjavík",
+      "baseCity": "Reykjavík",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.2,
+      "estimatedTravelMinutesFromBase": 5,
+      "category": "attraction",
+      "isUnesco": false,
+      "lat": 64.1445,
+      "lng": -21.9422,
+      "posicaoSituacao": "reprovada",
+      "address": null,
+      "wikipediaTitle": "Tjörnin",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Tjörnin",
+      "gem": null,
+      "summary": "Uma ponte cruza o lago: a de madeira, de 1920, foi trocada em 1942 pela de concreto usada até hoje. O lago nasceu de uma lagoa junto a um recife que existia onde hoje é a rua Hafnarstræti.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 5,
+        "museums": 2,
+        "panoramicsAndPhoto": 5,
+        "natureAndOutdoors": 3,
+        "architectureAndTowns": 5,
+        "foodAndCoffee": 1,
+        "adventureAndSports": 3,
+        "relaxAndSlow": 4,
+        "nightlifeAndVibe": 1,
+        "iconicMustSee": 7,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          4,
+          10,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "free",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 45,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "ISK",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Ao ar livre",
+        "pairWellWithSlugs": [
+          "menningarnott",
+          "riff",
+          "listasafn-islands"
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tj%C3%B6rnin"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "torre-imagine-a-paz",
+      "name": "Torre Imagine Peace (Viðey)",
+      "localName": "Friðarsúlan",
+      "regionId": "reykjavik",
+      "city": "Reykjavík",
+      "baseCity": "Reykjavík",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 4.4,
+      "estimatedTravelMinutesFromBase": 20,
+      "category": "monument",
+      "isUnesco": false,
+      "lat": 64.16328,
+      "lng": -21.8593,
+      "posicaoSituacao": "confirmada",
+      "address": null,
+      "wikipediaTitle": "Imagine Peace Tower",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Friðarsúlan",
+      "gem": null,
+      "summary": "Uma torre de luz sai de um monumento de pedra branca com as palavras \"Imagine Peace\" gravadas em 24 línguas. Obra de Yoko Ono em memória de John Lennon, inaugurada em 9 de outubro de 2007, data do aniversário dele.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 8,
+        "museums": 2,
+        "panoramicsAndPhoto": 6,
+        "natureAndOutdoors": 1,
+        "architectureAndTowns": 8,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 6,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          4,
+          10,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "free",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 30,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "ISK",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Ao ar livre",
+        "pairWellWithSlugs": [
+          "videy",
+          "listasafn-sigurjons-olafssonar",
+          "laugardalslaug"
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Imagine_Peace_Tower",
+        "https://is.wikipedia.org/wiki/Fri%C3%B0ars%C3%BAlan"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "videy",
+      "name": "Ilha de Viðey",
+      "localName": "Viðey",
+      "regionId": "reykjavik",
+      "city": "Reykjavík",
+      "baseCity": "Reykjavík",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 4.8,
+      "estimatedTravelMinutesFromBase": 20,
+      "category": "park",
+      "isUnesco": false,
+      "lat": 64.166088,
+      "lng": -21.853785,
+      "posicaoSituacao": "confirmada",
+      "address": null,
+      "wikipediaTitle": "Viðey",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Viðey",
+      "gem": null,
+      "summary": "O americano Richard Serra, convidado pela Galeria Nacional, instalou na ilha a obra Áfangar (1990). Uma das ilhas mais históricas do país, guarda vestígios da época do povoamento e duas das construções mais antigas da Islândia, a igreja e a casa de Viðey.",
+      "practicalTips": "Fica a poucos minutos da cidade, de barco.",
+      "scores": {
+        "historyAndCulture": 2,
+        "museums": 0,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 9,
+        "architectureAndTowns": 0,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 6,
+        "relaxAndSlow": 7,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 7,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          4,
+          10,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 6,
+        "budgetTier": "low",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 180,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "ISK",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "torre-imagine-a-paz",
+          "listasafn-sigurjons-olafssonar",
+          "laugardalslaug"
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Vi%C3%B0ey",
+        "http://www.videy.com",
+        "https://elding.is/"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte",
+      "porqueEntra": "Ilha junto à cidade com a igreja e a casa de Viðey, vestígios do povoamento, a obra de Richard Serra e a torre de Yoko Ono."
+    },
+    {
+      "slug": "listasafn-islands",
+      "name": "Galeria Nacional da Islândia",
+      "localName": "Listasafn Íslands",
+      "regionId": "reykjavik",
+      "city": "Reykjavík",
+      "baseCity": "Reykjavík",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.3,
+      "estimatedTravelMinutesFromBase": 5,
+      "category": "museum",
+      "isUnesco": false,
+      "lat": 64.14411,
+      "lng": -21.93921,
+      "posicaoSituacao": "confirmada",
+      "address": null,
+      "wikipediaTitle": "National Gallery of Iceland",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Listasafn Íslands",
+      "gem": null,
+      "summary": "As exposições se revezam entre obras do acervo e mostras de artistas islandeses e estrangeiros. O acervo ficou exposto na Casa do Parlamento de 1885 a 1950, quando passou para o prédio do Museu Nacional.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 8,
+        "museums": 9,
+        "panoramicsAndPhoto": 2,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 4,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 7,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "medium",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 90,
+        "tripBlock": "short",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "ISK",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "menningarnott",
+          "riff",
+          "tjornin"
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Gallery_of_Iceland"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "grasagardur-reykjavikur",
+      "name": "Jardim Botânico de Reykjavík",
+      "localName": "Grasagarður Reykjavíkur",
+      "regionId": "reykjavik",
+      "city": "Reykjavík",
+      "baseCity": "Reykjavík",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 3.6,
+      "estimatedTravelMinutesFromBase": 15,
+      "category": "park",
+      "isUnesco": false,
+      "lat": 64.139735,
+      "lng": -21.869,
+      "posicaoSituacao": "confirmada",
+      "address": null,
+      "wikipediaTitle": "Reykjavík Botanic Garden",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Grasagarður Reykjavíkur",
+      "gem": null,
+      "summary": "Guarda mais de 5.000 espécies de plantas em oito coleções e atrai muitas aves, principalmente gansos.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 2,
+        "museums": 0,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 9,
+        "architectureAndTowns": 0,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 6,
+        "relaxAndSlow": 7,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 6,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          4,
+          10,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "free",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 60,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "ISK",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Ao ar livre",
+        "pairWellWithSlugs": [
+          "fjolskyldu-og-husdyragardurinn",
+          "asmundarsafn",
+          "laugardalslaug"
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Reykjav%C3%ADk_Botanic_Garden"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "arbaejarsafn",
+      "name": "Museu ao ar livre Árbæjarsafn",
+      "localName": "Árbæjarsafn",
+      "regionId": "reykjavik",
+      "city": "Reykjavík",
+      "baseCity": "Reykjavík",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 6.8,
+      "estimatedTravelMinutesFromBase": 25,
+      "category": "museum",
+      "isUnesco": false,
+      "lat": 64.1184,
+      "lng": -21.8185,
+      "posicaoSituacao": "confirmada",
+      "address": null,
+      "wikipediaTitle": "Árbæjarsafn",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Árbæjarsafn",
+      "gem": null,
+      "summary": "Mais de 20 construções formam uma praça, uma vila e uma fazenda; a maioria veio do centro de Reykjavík. Árbær foi uma fazenda até bem dentro do século XX, e o museu abriu ali em 1957.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 8,
+        "museums": 9,
+        "panoramicsAndPhoto": 2,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 4,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 7,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 6,
+        "budgetTier": "medium",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 120,
+        "tripBlock": "short",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "ISK",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "ellidaardalur",
+          "grasagardur-reykjavikur",
+          "fjolskyldu-og-husdyragardurinn"
+        ]
+      },
+      "sources": [
+        "https://www.visiticeland.com/things-to-do/arbaer-open-air-museum/"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "radhus-reykjavikur",
+      "name": "Prefeitura e mapa em relevo da Islândia",
+      "localName": "Ráðhús Reykjavíkur",
+      "regionId": "reykjavik",
+      "city": "Reykjavík",
+      "baseCity": "Reykjavík",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.1,
+      "estimatedTravelMinutesFromBase": 5,
+      "category": "attraction",
+      "isUnesco": false,
+      "lat": 64.1461,
+      "lng": -21.94218,
+      "posicaoSituacao": "confirmada",
+      "address": null,
+      "wikipediaTitle": "Reykjavík Town Hall",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Ráðhús Reykjavíkur",
+      "gem": null,
+      "summary": "À beira do lago Tjörnin, tem um grande mapa em 3D da Islândia e às vezes recebe exposições e música ao vivo. O prédio ficou pronto em 1992 e começou a ser usado em 1994.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 5,
+        "museums": 2,
+        "panoramicsAndPhoto": 5,
+        "natureAndOutdoors": 3,
+        "architectureAndTowns": 5,
+        "foodAndCoffee": 1,
+        "adventureAndSports": 3,
+        "relaxAndSlow": 4,
+        "nightlifeAndVibe": 1,
+        "iconicMustSee": 6,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "free",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 30,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "ISK",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "al-ingishusid",
+          "dia-nacional-17-junho",
+          "reykjavik-pride"
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Reykjav%C3%ADk_Town_Hall",
+        "https://is.wikipedia.org/wiki/R%C3%A1%C3%B0h%C3%BAs_Reykjav%C3%ADkur"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "jodmenningarhusid",
+      "name": "Casa da Cultura (Safnahúsið)",
+      "localName": "Þjóðmenningarhúsið",
+      "regionId": "reykjavik",
+      "city": "Reykjavík",
+      "baseCity": "Reykjavík",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.5,
+      "estimatedTravelMinutesFromBase": 5,
+      "category": "museum",
+      "isUnesco": false,
+      "lat": 64.14728,
+      "lng": -21.932142,
+      "posicaoSituacao": "confirmada",
+      "address": null,
+      "wikipediaTitle": "Safnahúsið",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Þjóðmenningarhúsið",
+      "gem": null,
+      "summary": "Abriga a exposição Resistance, que aproxima artes visuais e ciência. Começou a ser erguida em 1906, com projeto do dinamarquês Johannes Magdahl Nielsen, para a Biblioteca Nacional e o Arquivo Nacional.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 8,
+        "museums": 9,
+        "panoramicsAndPhoto": 2,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 4,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 5,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "medium",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 60,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": null,
+        "currency": "ISK",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "jodleikhusid",
+          "arnarholl",
+          "the-icelandic-punk-museum"
+        ]
+      },
+      "sources": [
+        "https://en.wikivoyage.org/wiki/Reykjav%C3%ADk",
+        "https://en.wikipedia.org/wiki/Safnah%C3%BAsi%C3%B0"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "sjominjasafnid-i-reykjavik",
+      "name": "Museu Marítimo de Reykjavík",
+      "localName": "Sjóminjasafnið í Reykjavík",
+      "regionId": "reykjavik",
+      "city": "Reykjavík",
+      "baseCity": "Reykjavík",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.8,
+      "estimatedTravelMinutesFromBase": 5,
+      "category": "museum",
+      "isUnesco": false,
+      "lat": 64.153268,
+      "lng": -21.94883,
+      "posicaoSituacao": "confirmada",
+      "address": null,
+      "wikipediaTitle": "Reykjavík Maritime Museum",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Sjóminjasafnið í Reykjavík",
+      "gem": null,
+      "summary": "São sete exposições sobre a história marítima islandesa, do povoamento ao fim do século XX. Um dos destaques é o Óðinn, navio de resgate da Guarda Costeira.",
+      "practicalTips": "O café tem vista ampla do porto, e o píer em frente é bom para ver o movimento.",
+      "scores": {
+        "historyAndCulture": 8,
+        "museums": 9,
+        "panoramicsAndPhoto": 2,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 4,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 6,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "medium",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 90,
+        "tripBlock": "short",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "ISK",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "whales-of-iceland",
+          "flyover-iceland",
+          "whale-watching"
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Reykjav%C3%ADk_Maritime_Museum"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "ljosmyndasafn-reykjavikur",
+      "name": "Museu de Fotografia de Reykjavík",
+      "localName": "Ljósmyndasafn Reykjavíkur",
+      "regionId": "reykjavik",
+      "city": "Reykjavík",
+      "baseCity": "Reykjavík",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.3,
+      "estimatedTravelMinutesFromBase": 5,
+      "category": "museum",
+      "isUnesco": false,
+      "lat": 64.149334,
+      "lng": -21.941547,
+      "posicaoSituacao": "confirmada",
+      "address": null,
+      "wikipediaTitle": "Reykjavík Museum of Photography",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Ljósmyndasafn Reykjavíkur",
+      "gem": null,
+      "summary": "Museu bem pequeno, no 6º andar do prédio Grófarhús, com sala de leitura cheia de livros de fotografia. Começou em 1981, a partir de uma coleção particular, e ganhou o nome atual em 1987, quando a prefeitura assumiu.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 8,
+        "museums": 9,
+        "panoramicsAndPhoto": 2,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 4,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 4,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "medium",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 45,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": null,
+        "currency": "ISK",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "hafnarhusid",
+          "kolaportid",
+          "landnamssyningin"
+        ]
+      },
+      "sources": [
+        "https://en.wikivoyage.org/wiki/Reykjav%C3%ADk",
+        "https://en.wikipedia.org/wiki/Reykjav%C3%ADk_Museum_of_Photography"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "jodleikhusid",
+      "name": "Teatro Nacional",
+      "localName": "Þjóðleikhúsið",
+      "regionId": "reykjavik",
+      "city": "Reykjavík",
+      "baseCity": "Reykjavík",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.5,
+      "estimatedTravelMinutesFromBase": 5,
+      "category": "monument",
+      "isUnesco": false,
+      "lat": 64.14717,
+      "lng": -21.93137,
+      "posicaoSituacao": "confirmada",
+      "address": null,
+      "wikipediaTitle": "National Theatre of Iceland",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Þjóðleikhúsið",
+      "gem": null,
+      "summary": "Mesmo sem assistir a nada, vale olhar: é um dos prédios mais marcantes da arquitetura do século XX na cidade. Abriu oficialmente em 1950 e recebe cerca de 100.000 espectadores por temporada.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 8,
+        "museums": 2,
+        "panoramicsAndPhoto": 6,
+        "natureAndOutdoors": 1,
+        "architectureAndTowns": 8,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 4,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          4,
+          10,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "low",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 15,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": null,
+        "currency": "ISK",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "jodmenningarhusid",
+          "arnarholl",
+          "the-icelandic-punk-museum"
+        ]
+      },
+      "sources": [
+        "https://www.fartravel.is/iceland/attractions/the-national-theatre-of-iceland"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "landnamssyningin",
+      "name": "Exposição do Povoamento (871±2)",
+      "localName": "Landnámssýningin",
+      "regionId": "reykjavik",
+      "city": "Reykjavík",
+      "baseCity": "Reykjavík",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.1,
+      "estimatedTravelMinutesFromBase": 5,
+      "category": "museum",
+      "isUnesco": false,
+      "lat": 64.147486,
+      "lng": -21.94268,
+      "posicaoSituacao": "confirmada",
+      "address": null,
+      "wikipediaTitle": "The Settlement Exhibition",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Landnámssýningin",
+      "gem": null,
+      "summary": "As escavações acharam uma fazenda no local e mostraram que a área já era habitada por volta do ano 871. Quando se decidiu construir um hotel no terreno, os vestígios foram preservados e expostos no subsolo do novo prédio.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 8,
+        "museums": 9,
+        "panoramicsAndPhoto": 2,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 4,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 7,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "medium",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 60,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "ISK",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "al-ingishusid",
+          "dia-nacional-17-junho",
+          "reykjavik-pride"
+        ]
+      },
+      "sources": [
+        "https://fr.wikivoyage.org/wiki/Reykjavik",
+        "https://en.wikipedia.org/wiki/The_Settlement_Exhibition"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "fjolskyldu-og-husdyragardurinn",
+      "name": "Zoológico e parque da família",
+      "localName": "Fjölskyldu- og húsdýragarðurinn",
+      "regionId": "reykjavik",
+      "city": "Reykjavík",
+      "baseCity": "Reykjavík",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 3.5,
+      "estimatedTravelMinutesFromBase": 15,
+      "category": "park",
+      "isUnesco": false,
+      "lat": 64.1387,
+      "lng": -21.8718,
+      "posicaoSituacao": "confirmada",
+      "address": null,
+      "wikipediaTitle": "Fjölskyldu- og húsdýragarðurinn",
+      "wikipediaLang": "is",
+      "commonsSearchQuery": "Fjölskyldu- og húsdýragarðurinn",
+      "gem": null,
+      "summary": "O parque dos animais de fazenda abriu em 1990 e o parque da família em 1993; juntos viraram um só.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 2,
+        "museums": 0,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 9,
+        "architectureAndTowns": 0,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 6,
+        "relaxAndSlow": 7,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 5,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          4,
+          10,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "low",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 150,
+        "tripBlock": "short",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": null,
+        "currency": "ISK",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "grasagardur-reykjavikur",
+          "asmundarsafn",
+          "laugardalslaug"
+        ]
+      },
+      "sources": [
+        "https://is.wikipedia.org/wiki/Fj%C3%B6lskyldu-_og_h%C3%BAsd%C3%BDragar%C3%B0urinn"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "the-icelandic-punk-museum",
+      "name": "Museu Punk da Islândia",
+      "localName": "The Icelandic Punk Museum",
+      "regionId": "reykjavik",
+      "city": "Reykjavík",
+      "baseCity": "Reykjavík",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.3,
+      "estimatedTravelMinutesFromBase": 5,
+      "category": "museum",
+      "isUnesco": false,
+      "lat": 64.147076,
+      "lng": -21.935906,
+      "posicaoSituacao": "confirmada",
+      "address": null,
+      "wikipediaTitle": "Icelandic Punk Museum",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "The Icelandic Punk Museum",
+      "gem": null,
+      "summary": "Conta a história do punk islandês desde 1978, com a banda Fræbbblarnir, até 1992, quando os Sugarcubes acabaram.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 8,
+        "museums": 9,
+        "panoramicsAndPhoto": 2,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 4,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 5,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "medium",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 30,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": null,
+        "currency": "ISK",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "arnarholl",
+          "museu-falologico-islandes",
+          "domkirkjan-i-reykjavik"
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Icelandic_Punk_Museum"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "reykjavikurhofn",
+      "name": "Porto Velho de Reykjavík",
+      "localName": "Reykjavíkurhöfn",
+      "regionId": "reykjavik",
+      "city": "Reykjavík",
+      "baseCity": "Reykjavík",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.7,
+      "estimatedTravelMinutesFromBase": 5,
+      "category": "attraction",
+      "isUnesco": false,
+      "lat": 64.152222,
+      "lng": -21.938333,
+      "posicaoSituacao": "confirmada",
+      "address": null,
+      "wikipediaTitle": "Reykjavíkurhöfn",
+      "wikipediaLang": "is",
+      "commonsSearchQuery": "Reykjavíkurhöfn",
+      "gem": null,
+      "summary": "É na área chamada Ægisgarður que ficam as empresas de observação de baleias. A parte mais antiga, o quebra-mar Ingólfsgarður, é de 1913 a 1915; desde então o porto mudou com grandes aterros e dragagens.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 5,
+        "museums": 2,
+        "panoramicsAndPhoto": 5,
+        "natureAndOutdoors": 3,
+        "architectureAndTowns": 5,
+        "foodAndCoffee": 1,
+        "adventureAndSports": 3,
+        "relaxAndSlow": 4,
+        "nightlifeAndVibe": 1,
+        "iconicMustSee": 7,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          4,
+          10,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "free",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 90,
+        "tripBlock": "short",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "ISK",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Ao ar livre",
+        "pairWellWithSlugs": [
+          "whale-watching",
+          "designmarch",
+          "festival-artes-reykjavik"
+        ]
+      },
+      "sources": [
+        "https://it.wikivoyage.org/wiki/Reykjav%C3%ADk",
+        "https://is.wikipedia.org/wiki/Reykjav%C3%ADkurh%C3%B6fn"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "whale-watching",
+      "name": "Passeio de observação de baleias no Porto Velho",
+      "localName": "Whale watching",
+      "regionId": "reykjavik",
+      "city": "Reykjavík",
+      "baseCity": "Reykjavík",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.6,
+      "estimatedTravelMinutesFromBase": 5,
+      "category": "experience",
+      "isUnesco": false,
+      "lat": 64.15209,
+      "lng": -21.94134,
+      "posicaoSituacao": "confirmada",
+      "address": null,
+      "wikipediaTitle": null,
+      "wikipediaLang": null,
+      "commonsSearchQuery": "Whale watching",
+      "gem": null,
+      "summary": "Os barcos saem do Porto Velho, na área de Ægisgarður, e seguem todos para a mesma baía.",
+      "practicalTips": "O tempo muda bastante: escolha um bom barco.",
+      "scores": {
+        "historyAndCulture": 6,
+        "museums": 1,
+        "panoramicsAndPhoto": 5,
+        "natureAndOutdoors": 2,
+        "architectureAndTowns": 3,
+        "foodAndCoffee": 2,
+        "adventureAndSports": 4,
+        "relaxAndSlow": 4,
+        "nightlifeAndVibe": 3,
+        "iconicMustSee": 8,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          4,
+          10,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 6,
+        "budgetTier": "low",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 180,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "high",
+        "estimatedCost": null,
+        "currency": "ISK",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "reykjavikurhofn",
+          "ljosmyndasafn-reykjavikur",
+          "hafnarhusid"
+        ]
+      },
+      "sources": [
+        "https://it.wikivoyage.org/wiki/Reykjav%C3%ADk"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "lundey",
+      "name": "Ilha Lundey (papagaios-do-mar)",
+      "localName": "Lundey",
+      "regionId": "reykjavik",
+      "city": "Reykjavík",
+      "baseCity": "Reykjavík",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 7.1,
+      "estimatedTravelMinutesFromBase": 30,
+      "category": "experience",
+      "isUnesco": false,
+      "lat": 64.187222,
+      "lng": -21.830556,
+      "posicaoSituacao": "confirmada",
+      "address": null,
+      "wikipediaTitle": "Lundey, Faxaflói",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Lundey",
+      "gem": null,
+      "summary": "Ilhota desabitada na baía de Faxaflói, a menos de 7 km do centro; o nome quer dizer ilha dos papagaios-do-mar. Mede cerca de 400 metros de comprimento por 150 de largura.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 6,
+        "museums": 1,
+        "panoramicsAndPhoto": 5,
+        "natureAndOutdoors": 2,
+        "architectureAndTowns": 3,
+        "foodAndCoffee": 2,
+        "adventureAndSports": 4,
+        "relaxAndSlow": 4,
+        "nightlifeAndVibe": 3,
+        "iconicMustSee": 6,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          4,
+          9,
+          10,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "low",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 90,
+        "tripBlock": "short",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "ISK",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "videy",
+          "torre-imagine-a-paz",
+          "listasafn-sigurjons-olafssonar"
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lundey,_Faxafl%C3%B3i"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte",
+      "porqueEntra": "Ilhota desabitada que deve o nome aos papagaios-do-mar, vista em passeio de barco."
+    },
+    {
+      "slug": "hafnarhusid",
+      "name": "Museu de Arte de Reykjavík – Hafnarhús",
+      "localName": "Hafnarhúsið",
+      "regionId": "reykjavik",
+      "city": "Reykjavík",
+      "baseCity": "Reykjavík",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.3,
+      "estimatedTravelMinutesFromBase": 5,
+      "category": "museum",
+      "isUnesco": false,
+      "lat": 64.149121,
+      "lng": -21.940966,
+      "posicaoSituacao": "confirmada",
+      "address": null,
+      "wikipediaTitle": null,
+      "wikipediaLang": null,
+      "commonsSearchQuery": "Hafnarhúsið",
+      "gem": null,
+      "summary": "Mantém as antigas docas de caminhão e tem um corte diagonal que liga a entrada ao porto. Antigo armazém do porto, virou museu em projeto do escritório Studio Granda, escolhido após um concurso de 1998.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 8,
+        "museums": 9,
+        "panoramicsAndPhoto": 2,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 4,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 6,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "medium",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 60,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "ISK",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "ljosmyndasafn-reykjavikur",
+          "kolaportid",
+          "landnamssyningin"
+        ]
+      },
+      "sources": [
+        "https://www.fartravel.is/iceland/attractions/reykjavik-art-museum-hafnarhus"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "kjarvalsstadir",
+      "name": "Museu de Arte de Reykjavík – Kjarvalsstaðir",
+      "localName": "Kjarvalsstaðir",
+      "regionId": "reykjavik",
+      "city": "Reykjavík",
+      "baseCity": "Reykjavík",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 1.7,
+      "estimatedTravelMinutesFromBase": 20,
+      "category": "museum",
+      "isUnesco": false,
+      "lat": 64.137592,
+      "lng": -21.913093,
+      "posicaoSituacao": "confirmada",
+      "address": null,
+      "wikipediaTitle": "Kjarvalsstaðir",
+      "wikipediaLang": "is",
+      "commonsSearchQuery": "Kjarvalsstaðir",
+      "gem": null,
+      "summary": "Além de Kjarval, expõe pintura, escultura e projetos de arquitetura de artistas consagrados. Inaugurado em 1973, guarda o grande acervo de obras e objetos que o pintor Jóhannes Kjarval deixou para a cidade.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 8,
+        "museums": 9,
+        "panoramicsAndPhoto": 2,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 4,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 5,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "medium",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 60,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": null,
+        "currency": "ISK",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "sundholl-reykjavikur",
+          "listasafn-einars-jonssonar",
+          "festival-luzes-inverno"
+        ]
+      },
+      "sources": [
+        "https://listasafnreykjavikur.is/en/saga-kjarvalsstada-en"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "asmundarsafn",
+      "name": "Museu de Arte de Reykjavík – Ásmundarsafn",
+      "localName": "Ásmundarsafn",
+      "regionId": "reykjavik",
+      "city": "Reykjavík",
+      "baseCity": "Reykjavík",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 2.8,
+      "estimatedTravelMinutesFromBase": 35,
+      "category": "museum",
+      "isUnesco": false,
+      "lat": 64.141438,
+      "lng": -21.88546,
+      "posicaoSituacao": "confirmada",
+      "address": null,
+      "wikipediaTitle": "Ásmundarsafn",
+      "wikipediaLang": "is",
+      "commonsSearchQuery": "Ásmundarsafn",
+      "gem": null,
+      "summary": "No jardim ficam muitas obras dele, ampliadas ou feitas para o ar livre. O escultor Ásmundur Sveinsson, um dos pioneiros da escultura na Islândia, projetou o prédio quase todo sozinho, entre 1942 e 1959.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 8,
+        "museums": 9,
+        "panoramicsAndPhoto": 2,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 4,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 5,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "medium",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 60,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": null,
+        "currency": "ISK",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "laugardalslaug",
+          "fjolskyldu-og-husdyragardurinn",
+          "grasagardur-reykjavikur"
+        ]
+      },
+      "sources": [
+        "https://listasafnreykjavikur.is/en/asmundarsafn-en"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "listasafn-einars-jonssonar",
+      "name": "Museu Einar Jónsson",
+      "localName": "Listasafn Einars Jónssonar",
+      "regionId": "reykjavik",
+      "city": "Reykjavík",
+      "baseCity": "Reykjavík",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 1.0,
+      "estimatedTravelMinutesFromBase": 15,
+      "category": "museum",
+      "isUnesco": false,
+      "lat": 64.14029,
+      "lng": -21.92651,
+      "posicaoSituacao": "confirmada",
+      "address": null,
+      "wikipediaTitle": "Listasafn Einars Jónssonar",
+      "wikipediaLang": "is",
+      "commonsSearchQuery": "Listasafn Einars Jónssonar",
+      "gem": null,
+      "summary": "No jardim de esculturas atrás do museu há 26 bronzes, com entrada livre. O escultor desenhou a casa, às vezes chamada Hnitbjörg, por volta de 1916, e morou nela com a mulher, Anna, a partir de 1920.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 8,
+        "museums": 9,
+        "panoramicsAndPhoto": 2,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 4,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 6,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "medium",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 60,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "ISK",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "festival-luzes-inverno",
+          "hallgrimskirkja",
+          "reveillon-reykjavik"
+        ]
+      },
+      "sources": [
+        "https://fr.wikivoyage.org/wiki/Reykjavik",
+        "https://lej.is/en/"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "listasafn-sigurjons-olafssonar",
+      "name": "Museu Sigurjón Ólafsson",
+      "localName": "Listasafn Sigurjóns Ólafssonar",
+      "regionId": "reykjavik",
+      "city": "Reykjavík",
+      "baseCity": "Reykjavík",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 2.8,
+      "estimatedTravelMinutesFromBase": 35,
+      "category": "museum",
+      "isUnesco": false,
+      "lat": 64.153017,
+      "lng": -21.886893,
+      "posicaoSituacao": "confirmada",
+      "address": null,
+      "wikipediaTitle": "Listasafn Sigurjóns Ólafssonar",
+      "wikipediaLang": "is",
+      "commonsSearchQuery": "Listasafn Sigurjóns Ólafssonar",
+      "gem": null,
+      "summary": "Reúne obras do escultor Sigurjón Ólafsson, na ponta de Laugarnes. Funcionou como instituição própria a partir de 1989, dirigida pela viúva do escultor, Birgitta Spur.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 8,
+        "museums": 9,
+        "panoramicsAndPhoto": 2,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 4,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 4,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "medium",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 45,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": null,
+        "currency": "ISK",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "laugardalslaug",
+          "hofdi-house",
+          "asmundarsafn"
+        ]
+      },
+      "sources": [
+        "https://is.wikipedia.org/wiki/Listasafn_Sigurj%C3%B3ns_%C3%93lafssonar"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "nylistasafnid",
+      "name": "Museu de Arte Viva (Nýló)",
+      "localName": "Nýlistasafnið",
+      "regionId": "reykjavik",
+      "city": "Reykjavík",
+      "baseCity": "Reykjavík",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 1.1,
+      "estimatedTravelMinutesFromBase": 15,
+      "category": "museum",
+      "isUnesco": false,
+      "lat": 64.145496,
+      "lng": -21.919626,
+      "posicaoSituacao": "confirmada",
+      "address": null,
+      "wikipediaTitle": "The Living Art Museum",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Nýlistasafnið",
+      "gem": null,
+      "summary": "A galeria do Museu de Arte Viva abriu em 1981; passou a expor além de colecionar e virou um dos principais espaços de performance dos anos 1980.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 8,
+        "museums": 9,
+        "panoramicsAndPhoto": 2,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 4,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 4,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "medium",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 45,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": null,
+        "currency": "ISK",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "solfarid",
+          "sundholl-reykjavikur",
+          "festival-luzes-inverno"
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Living_Art_Museum"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "nordic-house",
+      "name": "Casa Nórdica (Alvar Aalto)",
+      "localName": "Nordic House",
+      "regionId": "reykjavik",
+      "city": "Reykjavík",
+      "baseCity": "Reykjavík",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 1.0,
+      "estimatedTravelMinutesFromBase": 5,
+      "category": "monument",
+      "isUnesco": false,
+      "lat": 64.13813,
+      "lng": -21.94677,
+      "posicaoSituacao": "confirmada",
+      "address": null,
+      "wikipediaTitle": "Nordic House (Iceland)",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Nordic House",
+      "gem": null,
+      "summary": "Tem uma bonita biblioteca e exposições gratuitas de artistas nórdicos e de fora. Aberta em 1968, é dedicada à arte, à literatura, à música, ao design e à cultura dos países nórdicos.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 8,
+        "museums": 2,
+        "panoramicsAndPhoto": 6,
+        "natureAndOutdoors": 1,
+        "architectureAndTowns": 8,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 5,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          4,
+          10,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "low",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 30,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": null,
+        "currency": "ISK",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "museu-nacional-da-islandia",
+          "holavallagardur",
+          "menningarnott"
+        ]
+      },
+      "sources": [
+        "https://visitreykjavik.is/service/nordic-house"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "hofdi-house",
+      "name": "Casa Höfði",
+      "localName": "Höfði House",
+      "regionId": "reykjavik",
+      "city": "Reykjavík",
+      "baseCity": "Reykjavík",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 1.8,
+      "estimatedTravelMinutesFromBase": 20,
+      "category": "monument",
+      "isUnesco": false,
+      "lat": 64.146511,
+      "lng": -21.906345,
+      "posicaoSituacao": "confirmada",
+      "address": null,
+      "wikipediaTitle": null,
+      "wikipediaLang": null,
+      "commonsSearchQuery": "Höfði House",
+      "gem": null,
+      "summary": "Casa branca à beira da baía, com o monte Esja do outro lado da água. Construída em 1909 para o cônsul francês, foi casa do poeta Einar Benediktsson e embaixada britânica até a cidade comprá-la em 1958.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 8,
+        "museums": 2,
+        "panoramicsAndPhoto": 6,
+        "natureAndOutdoors": 1,
+        "architectureAndTowns": 8,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 6,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          4,
+          10,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "free",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 20,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "ISK",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Ao ar livre",
+        "pairWellWithSlugs": [
+          "nylistasafnid",
+          "solfarid",
+          "sundholl-reykjavikur"
+        ]
+      },
+      "sources": [
+        "https://www.inspiredbyiceland.com/stories/reykjavik-summit-1986"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "arnarholl",
+      "name": "Colina Arnarhóll e estátua de Ingólfur",
+      "localName": "Arnarhóll",
+      "regionId": "reykjavik",
+      "city": "Reykjavík",
+      "baseCity": "Reykjavík",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.4,
+      "estimatedTravelMinutesFromBase": 5,
+      "category": "monument",
+      "isUnesco": false,
+      "lat": 64.1479,
+      "lng": -21.934,
+      "posicaoSituacao": "confirmada",
+      "address": null,
+      "wikipediaTitle": "Arnarhóll",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Arnarhóll",
+      "gem": null,
+      "summary": "Do alto se tem uma bela vista do centro da cidade e do estreito. Um documento de 1787 previa juntar a colina ao terreno da cidade recém-criada, o que acabou não acontecendo.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 8,
+        "museums": 2,
+        "panoramicsAndPhoto": 6,
+        "natureAndOutdoors": 1,
+        "architectureAndTowns": 8,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 5,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          4,
+          10,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "free",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 20,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": null,
+        "currency": "ISK",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Ao ar livre",
+        "pairWellWithSlugs": [
+          "museu-falologico-islandes",
+          "jodmenningarhusid",
+          "the-icelandic-punk-museum"
+        ]
+      },
+      "sources": [
+        "https://reykjavik.is/en/arnarholl",
+        "https://is.wikipedia.org/wiki/Arnarh%C3%B3ll"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "holavallagardur",
+      "name": "Cemitério Hólavallagarður",
+      "localName": "Hólavallagarður",
+      "regionId": "reykjavik",
+      "city": "Reykjavík",
+      "baseCity": "Reykjavík",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.3,
+      "estimatedTravelMinutesFromBase": 5,
+      "category": "attraction",
+      "isUnesco": false,
+      "lat": 64.144594,
+      "lng": -21.94796,
+      "posicaoSituacao": "confirmada",
+      "address": null,
+      "wikipediaTitle": "Hólavallagarður",
+      "wikipediaLang": "is",
+      "commonsSearchQuery": "Hólavallagarður",
+      "gem": null,
+      "summary": "Aberto em 1838, tem como guardiã, pela tradição islandesa, a primeira pessoa enterrada ali, Guðrún Oddsdóttir.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 5,
+        "museums": 2,
+        "panoramicsAndPhoto": 5,
+        "natureAndOutdoors": 3,
+        "architectureAndTowns": 5,
+        "foodAndCoffee": 1,
+        "adventureAndSports": 3,
+        "relaxAndSlow": 4,
+        "nightlifeAndVibe": 1,
+        "iconicMustSee": 5,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          4,
+          10,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "free",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 45,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": null,
+        "currency": "ISK",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Ao ar livre",
+        "pairWellWithSlugs": [
+          "menningarnott",
+          "riff",
+          "tjornin"
+        ]
+      },
+      "sources": [
+        "https://www.atlasobscura.com/places/holavallagardur"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "kolaportid",
+      "name": "Mercado de pulgas Kolaportið",
+      "localName": "Kolaportið",
+      "regionId": "reykjavik",
+      "city": "Reykjavík",
+      "baseCity": "Reykjavík",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.3,
+      "estimatedTravelMinutesFromBase": 5,
+      "category": "attraction",
+      "isUnesco": false,
+      "lat": 64.1488,
+      "lng": -21.938,
+      "posicaoSituacao": "confirmada",
+      "address": null,
+      "wikipediaTitle": "Kolaportið",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Kolaportið",
+      "gem": null,
+      "summary": "Nos fins de semana há de roupas vintage e discos de vinil a suéteres de lã tricotados à mão e comidas típicas. Aberto em 1989, funciona no antigo prédio da alfândega, junto ao porto.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 5,
+        "museums": 2,
+        "panoramicsAndPhoto": 5,
+        "natureAndOutdoors": 3,
+        "architectureAndTowns": 5,
+        "foodAndCoffee": 1,
+        "adventureAndSports": 3,
+        "relaxAndSlow": 4,
+        "nightlifeAndVibe": 1,
+        "iconicMustSee": 6,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "low",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 60,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "ISK",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "museu-falologico-islandes",
+          "hafnarhusid",
+          "ljosmyndasafn-reykjavikur"
+        ]
+      },
+      "sources": [
+        "https://kolaportid.is/en-is/pages/about-the-market"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "laugardalslaug",
+      "name": "Piscina termal Laugardalslaug",
+      "localName": "Laugardalslaug",
+      "regionId": "reykjavik",
+      "city": "Reykjavík",
+      "baseCity": "Reykjavík",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 3.1,
+      "estimatedTravelMinutesFromBase": 10,
+      "category": "experience",
+      "isUnesco": false,
+      "lat": 64.145799,
+      "lng": -21.879645,
+      "posicaoSituacao": "confirmada",
+      "address": null,
+      "wikipediaTitle": "Laugardalslaug",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Laugardalslaug",
+      "gem": null,
+      "summary": "O complexo foi construído entre 1958 e 1968, com projeto de Einar Sveinsson, arquiteto da cidade, e ampliado depois.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 6,
+        "museums": 1,
+        "panoramicsAndPhoto": 5,
+        "natureAndOutdoors": 2,
+        "architectureAndTowns": 3,
+        "foodAndCoffee": 2,
+        "adventureAndSports": 4,
+        "relaxAndSlow": 4,
+        "nightlifeAndVibe": 3,
+        "iconicMustSee": 7,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          4,
+          10,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 6,
+        "budgetTier": "low",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 120,
+        "tripBlock": "short",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "ISK",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "asmundarsafn",
+          "grasagardur-reykjavikur",
+          "listasafn-sigurjons-olafssonar"
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Laugardalslaug"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "sundholl-reykjavikur",
+      "name": "Piscina Sundhöll",
+      "localName": "Sundhöll Reykjavíkur",
+      "regionId": "reykjavik",
+      "city": "Reykjavík",
+      "baseCity": "Reykjavík",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 1.2,
+      "estimatedTravelMinutesFromBase": 15,
+      "category": "experience",
+      "isUnesco": false,
+      "lat": 64.14186,
+      "lng": -21.920179,
+      "posicaoSituacao": "confirmada",
+      "address": null,
+      "wikipediaTitle": "Sundhöll Reykjavíkur",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Sundhöll Reykjavíkur",
+      "gem": null,
+      "summary": "Projetada pelo arquiteto Guðjón Samúelsson, abriu em 1937 na rua Barónsstígur.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 6,
+        "museums": 1,
+        "panoramicsAndPhoto": 5,
+        "natureAndOutdoors": 2,
+        "architectureAndTowns": 3,
+        "foodAndCoffee": 2,
+        "adventureAndSports": 4,
+        "relaxAndSlow": 4,
+        "nightlifeAndVibe": 3,
+        "iconicMustSee": 6,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          4,
+          10,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 6,
+        "budgetTier": "low",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 90,
+        "tripBlock": "short",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "ISK",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "listasafn-einars-jonssonar",
+          "festival-luzes-inverno",
+          "hallgrimskirkja"
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sundh%C3%B6ll_Reykjav%C3%ADkur"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "vesturbaejarlaug",
+      "name": "Piscina Vesturbæjarlaug",
+      "localName": "Vesturbæjarlaug",
+      "regionId": "reykjavik",
+      "city": "Reykjavík",
+      "baseCity": "Reykjavík",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 1.0,
+      "estimatedTravelMinutesFromBase": 10,
+      "category": "experience",
+      "isUnesco": false,
+      "lat": 64.14446,
+      "lng": -21.96294,
+      "posicaoSituacao": "confirmada",
+      "address": null,
+      "wikipediaTitle": "Vesturbæjarlaug",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Vesturbæjarlaug",
+      "gem": null,
+      "summary": "As banheiras quentes têm medidas baseadas na piscina de Snorri Sturluson, em Reykholt. Aberta em 25 de novembro de 1961, estreou duas novidades nas piscinas islandesas: a grande piscina de brincar para crianças e as banheiras quentes em espiral.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 6,
+        "museums": 1,
+        "panoramicsAndPhoto": 5,
+        "natureAndOutdoors": 2,
+        "architectureAndTowns": 3,
+        "foodAndCoffee": 2,
+        "adventureAndSports": 4,
+        "relaxAndSlow": 4,
+        "nightlifeAndVibe": 3,
+        "iconicMustSee": 5,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          4,
+          10,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 6,
+        "budgetTier": "low",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 90,
+        "tripBlock": "short",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": null,
+        "currency": "ISK",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "holavallagardur",
+          "basilica-do-cristo-rei",
+          "museu-nacional-da-islandia"
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Vesturb%C3%A6jarlaug"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "nautholsvik-thermal-beach",
+      "name": "Praia geotermal de Nauthólsvík",
+      "localName": "Nautholsvík Thermal Beach",
+      "regionId": "reykjavik",
+      "city": "Reykjavík",
+      "baseCity": "Reykjavík",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 2.9,
+      "estimatedTravelMinutesFromBase": 35,
+      "category": "attraction",
+      "isUnesco": false,
+      "lat": 64.12083,
+      "lng": -21.92952,
+      "posicaoSituacao": "em_duvida",
+      "address": null,
+      "wikipediaTitle": null,
+      "wikipediaLang": null,
+      "commonsSearchQuery": "Nautholsvík Thermal Beach",
+      "gem": null,
+      "summary": "Praia na cidade para aproveitar o mar, o sol e o descanso o ano inteiro.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 5,
+        "museums": 2,
+        "panoramicsAndPhoto": 5,
+        "natureAndOutdoors": 3,
+        "architectureAndTowns": 5,
+        "foodAndCoffee": 1,
+        "adventureAndSports": 3,
+        "relaxAndSlow": 4,
+        "nightlifeAndVibe": 1,
+        "iconicMustSee": 6,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          4,
+          10,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 6,
+        "budgetTier": "low",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 90,
+        "tripBlock": "short",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "ISK",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "perlan",
+          "kjarvalsstadir",
+          "nordic-house"
+        ]
+      },
+      "sources": [
+        "https://nautholsvik.is/en/"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "heidmork",
+      "name": "Reserva de Heiðmörk",
+      "localName": "Heiðmörk",
+      "regionId": "reykjavik",
+      "city": "Reykjavík",
+      "baseCity": "Reykjavík",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 12.3,
+      "estimatedTravelMinutesFromBase": 30,
+      "category": "park",
+      "isUnesco": false,
+      "lat": 64.0675,
+      "lng": -21.764167,
+      "posicaoSituacao": "confirmada",
+      "address": null,
+      "wikipediaTitle": "Heiðmörk",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Heiðmörk",
+      "gem": null,
+      "summary": "Área protegida de 3.200 hectares, muito usada para lazer, onde ficam os reservatórios e poços de água potável da cidade. As colinas de Rauðhólar, dentro da cerca de Heiðmörk, viraram monumento natural em 1961.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 2,
+        "museums": 0,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 9,
+        "architectureAndTowns": 0,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 6,
+        "relaxAndSlow": 7,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 6,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          4,
+          10,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 5,
+        "budgetTier": "free",
+        "physicalEffort": 3,
+        "needsCar": true,
+        "publicTransportAccess": "limited",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 180,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "ISK",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Ao ar livre",
+        "pairWellWithSlugs": [
+          "raudholar",
+          "ellidaardalur",
+          "arbaejarsafn"
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hei%C3%B0m%C3%B6rk"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "raudholar",
+      "name": "Rauðhólar (colinas vermelhas)",
+      "localName": "Rauðhólar",
+      "regionId": "reykjavik",
+      "city": "Reykjavík",
+      "baseCity": "Reykjavík",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 11.2,
+      "estimatedTravelMinutesFromBase": 30,
+      "category": "viewpoint",
+      "isUnesco": false,
+      "lat": 64.094989,
+      "lng": -21.744765,
+      "posicaoSituacao": "confirmada",
+      "address": null,
+      "wikipediaTitle": "Rauðhólar (Reykjavík)",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Rauðhólar",
+      "gem": null,
+      "summary": "São pseudocrateras, cones sem raiz formados pela lava de um vulcão-escudo em Hellisheiði. Eram mais de 100 crateras, mas o cascalho foi retirado para obras como o aeroporto de Reykjavík e estradas, sobretudo por volta da Segunda Guerra.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 2,
+        "museums": 0,
+        "panoramicsAndPhoto": 10,
+        "natureAndOutdoors": 7,
+        "architectureAndTowns": 2,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 5,
+        "relaxAndSlow": 6,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 5,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          4,
+          10,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 6,
+        "budgetTier": "free",
+        "physicalEffort": 2,
+        "needsCar": true,
+        "publicTransportAccess": "limited",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 60,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": null,
+        "currency": "ISK",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Ao ar livre",
+        "pairWellWithSlugs": [
+          "heidmork",
+          "ellidaardalur",
+          "arbaejarsafn"
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rau%C3%B0h%C3%B3lar_(Reykjav%C3%ADk)"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "ellidaardalur",
+      "name": "Vale do rio Elliðaár",
+      "localName": "Elliðaárdalur",
+      "regionId": "reykjavik",
+      "city": "Reykjavík",
+      "baseCity": "Reykjavík",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 7.9,
+      "estimatedTravelMinutesFromBase": 30,
+      "category": "park",
+      "isUnesco": false,
+      "lat": 64.112762,
+      "lng": -21.799913,
+      "posicaoSituacao": "em_duvida",
+      "address": null,
+      "wikipediaTitle": "Elliðaárdalur",
+      "wikipediaLang": "is",
+      "commonsSearchQuery": "Elliðaárdalur",
+      "gem": null,
+      "summary": "Vale do Elliðaár, que vai do lago Elliðavatn até Elliðavogur, com o fundo coberto de lava.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 2,
+        "museums": 0,
+        "panoramicsAndPhoto": 8,
+        "natureAndOutdoors": 9,
+        "architectureAndTowns": 0,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 6,
+        "relaxAndSlow": 7,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 5,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          4,
+          10,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 6,
+        "budgetTier": "free",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "bus",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 90,
+        "tripBlock": "short",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": null,
+        "currency": "ISK",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Ao ar livre",
+        "pairWellWithSlugs": [
+          "arbaejarsafn",
+          "raudholar",
+          "grasagardur-reykjavikur"
+        ]
+      },
+      "sources": [
+        "https://is.wikipedia.org/wiki/Elli%C3%B0a%C3%A1rdalur"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "verfellshorn",
+      "name": "Trilha do monte Esja até Þverfellshorn",
+      "localName": "Þverfellshorn",
+      "regionId": "reykjavik",
+      "city": "Reykjavík",
+      "baseCity": "Reykjavík",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 14.7,
+      "estimatedTravelMinutesFromBase": 35,
+      "category": "viewpoint",
+      "isUnesco": false,
+      "lat": 64.231944,
+      "lng": -21.711111,
+      "posicaoSituacao": "confirmada",
+      "address": null,
+      "wikipediaTitle": "Þverfellshorn",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Þverfellshorn",
+      "gem": null,
+      "summary": "Pico do monte Esja, cerca de 15 km a nordeste de Reykjavík; é um dos mais visitados da Islândia, procurado pela vista.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 2,
+        "museums": 0,
+        "panoramicsAndPhoto": 10,
+        "natureAndOutdoors": 7,
+        "architectureAndTowns": 2,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 5,
+        "relaxAndSlow": 6,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 7,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          10,
+          11,
+          12
+        ],
+        "avoidMonths": [],
+        "indoor": false,
+        "weatherSensitivity": "high",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 4,
+        "budgetTier": "free",
+        "physicalEffort": 4,
+        "needsCar": true,
+        "publicTransportAccess": "limited",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 240,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "ISK",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Ao ar livre",
+        "pairWellWithSlugs": [
+          "lundey",
+          "videy",
+          "torre-imagine-a-paz"
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/%C3%9Everfellshorn"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "whales-of-iceland",
+      "name": "Whales of Iceland (museu das baleias)",
+      "localName": "Whales of Iceland",
+      "regionId": "reykjavik",
+      "city": "Reykjavík",
+      "baseCity": "Reykjavík",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 1.0,
+      "estimatedTravelMinutesFromBase": 10,
+      "category": "museum",
+      "isUnesco": false,
+      "lat": 64.155415,
+      "lng": -21.948212,
+      "posicaoSituacao": "confirmada",
+      "address": null,
+      "wikipediaTitle": "Whales of Iceland",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Whales of Iceland",
+      "gem": null,
+      "summary": "Modelos em tamanho real de 23 espécies, ossos, dentes e barbatanas, peças interativas e uma sala de documentários. Museu de história natural no bairro portuário de Grandi, aberto em 2015, sobre as baleias e golfinhos já vistos nas águas islandesas.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 8,
+        "museums": 9,
+        "panoramicsAndPhoto": 2,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 4,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 5,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "medium",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 60,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": null,
+        "currency": "ISK",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "flyover-iceland",
+          "aurora-reykjavik",
+          "sjominjasafnid-i-reykjavik"
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Whales_of_Iceland"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "aurora-reykjavik",
+      "name": "Aurora Reykjavík (centro das auroras)",
+      "localName": "Aurora Reykjavik",
+      "regionId": "reykjavik",
+      "city": "Reykjavík",
+      "baseCity": "Reykjavík",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 1.1,
+      "estimatedTravelMinutesFromBase": 15,
+      "category": "museum",
+      "isUnesco": false,
+      "lat": 64.156475,
+      "lng": -21.944993,
+      "posicaoSituacao": "em_duvida",
+      "address": null,
+      "wikipediaTitle": null,
+      "wikipediaLang": null,
+      "commonsSearchQuery": "Aurora Reykjavik",
+      "gem": null,
+      "summary": "Museu sobre a aurora boreal no bairro portuário de Grandi, a 15 minutos a pé do centro. Foi fundado por um casal da cidade, Katarina Raker e Grétar Jónsson.",
+      "practicalTips": "Serve para noite nublada de inverno ou para os meses claros, de meados de abril ao fim de agosto, em que não se vê aurora.",
+      "scores": {
+        "historyAndCulture": 8,
+        "museums": 9,
+        "panoramicsAndPhoto": 2,
+        "natureAndOutdoors": 0,
+        "architectureAndTowns": 4,
+        "foodAndCoffee": 0,
+        "adventureAndSports": 1,
+        "relaxAndSlow": 3,
+        "nightlifeAndVibe": 0,
+        "iconicMustSee": 4,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "medium",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 45,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": null,
+        "currency": "ISK",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "lava-show",
+          "flyover-iceland",
+          "whales-of-iceland"
+        ]
+      },
+      "sources": [
+        "https://www.fartravel.is/iceland/attractions/aurora-reykjavik-the-northern-lights-center"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "flyover-iceland",
+      "name": "FlyOver Iceland",
+      "localName": "Flyover Iceland",
+      "regionId": "reykjavik",
+      "city": "Reykjavík",
+      "baseCity": "Reykjavík",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 1.2,
+      "estimatedTravelMinutesFromBase": 15,
+      "category": "attraction",
+      "isUnesco": false,
+      "lat": 64.156605,
+      "lng": -21.948833,
+      "posicaoSituacao": "em_duvida",
+      "address": null,
+      "wikipediaTitle": null,
+      "wikipediaLang": null,
+      "commonsSearchQuery": "Flyover Iceland",
+      "gem": null,
+      "summary": "É um cinema em que o público tem a sensação de voar, no bairro portuário de Grandi. Antes do voo, num salão ao estilo viking, um contador narra histórias islandesas com projeções de sombras.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 5,
+        "museums": 2,
+        "panoramicsAndPhoto": 5,
+        "natureAndOutdoors": 3,
+        "architectureAndTowns": 5,
+        "foodAndCoffee": 1,
+        "adventureAndSports": 3,
+        "relaxAndSlow": 4,
+        "nightlifeAndVibe": 1,
+        "iconicMustSee": 5,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "low",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 45,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": null,
+        "currency": "ISK",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "whales-of-iceland",
+          "aurora-reykjavik",
+          "lava-show"
+        ]
+      },
+      "sources": [
+        "https://icelandplaces.com/attraction/flyover-iceland"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "lava-show",
+      "name": "Lava Show",
+      "localName": "Icelandic Lava Show",
+      "regionId": "reykjavik",
+      "city": "Reykjavík",
+      "baseCity": "Reykjavík",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 1.1,
+      "estimatedTravelMinutesFromBase": 15,
+      "category": "attraction",
+      "isUnesco": false,
+      "lat": 64.156902,
+      "lng": -21.942938,
+      "posicaoSituacao": "em_duvida",
+      "address": null,
+      "wikipediaTitle": null,
+      "wikipediaLang": null,
+      "commonsSearchQuery": "Icelandic Lava Show",
+      "gem": null,
+      "summary": "Lava derretida de verdade escorre diante do público: dá para ver, ouvir o chiado e sentir o calor.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 5,
+        "museums": 2,
+        "panoramicsAndPhoto": 5,
+        "natureAndOutdoors": 3,
+        "architectureAndTowns": 5,
+        "foodAndCoffee": 1,
+        "adventureAndSports": 3,
+        "relaxAndSlow": 4,
+        "nightlifeAndVibe": 1,
+        "iconicMustSee": 7,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [],
+        "indoor": true,
+        "weatherSensitivity": "low",
+        "goodOnRainyDay": true,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "low",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 60,
+        "tripBlock": "quick",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "ISK",
+        "advanceBooking": "none",
+        "autoSuggest": true,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "aurora-reykjavik",
+          "flyover-iceland",
+          "whales-of-iceland"
+        ]
+      },
+      "sources": [
+        "https://www.visitreykjavik.is/news/lava-show-open-reykjavik"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "menningarnott",
+      "name": "Noite da Cultura (Menningarnótt)",
+      "localName": "Menningarnótt",
+      "regionId": "reykjavik",
+      "city": "Reykjavík",
+      "baseCity": "Reykjavík",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.2,
+      "estimatedTravelMinutesFromBase": 5,
+      "category": "experience",
+      "isUnesco": false,
+      "lat": 64.1445,
+      "lng": -21.9422,
+      "posicaoSituacao": "reprovada",
+      "address": null,
+      "wikipediaTitle": "Menningarnótt",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Menningarnótt",
+      "gem": null,
+      "summary": "É o maior festival anual da Islândia: num sábado de agosto, as ruas se enchem de música, arte e festas ao ar livre.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 6,
+        "museums": 1,
+        "panoramicsAndPhoto": 5,
+        "natureAndOutdoors": 2,
+        "architectureAndTowns": 3,
+        "foodAndCoffee": 2,
+        "adventureAndSports": 4,
+        "relaxAndSlow": 4,
+        "nightlifeAndVibe": 3,
+        "iconicMustSee": 7,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          8
+        ],
+        "okMonths": [],
+        "avoidMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          9,
+          10,
+          11,
+          12
+        ],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 6,
+        "budgetTier": "free",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 300,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "ISK",
+        "advanceBooking": "none",
+        "autoSuggest": false,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "riff",
+          "tjornin",
+          "listasafn-islands"
+        ]
+      },
+      "sources": [
+        "https://www.inspiredbyiceland.com/stories/reykjavik-culture-night"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "iceland-airwaves",
+      "name": "Festival Iceland Airwaves",
+      "localName": "Iceland Airwaves",
+      "regionId": "reykjavik",
+      "city": "Reykjavík",
+      "baseCity": "Reykjavík",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.6,
+      "estimatedTravelMinutesFromBase": 5,
+      "category": "experience",
+      "isUnesco": false,
+      "lat": 64.15045,
+      "lng": -21.93284,
+      "posicaoSituacao": "reprovada",
+      "address": null,
+      "wikipediaTitle": "Iceland Airwaves",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Iceland Airwaves",
+      "gem": null,
+      "summary": "Festival de música cancelado em 2020 e 2021 pela pandemia; voltou em 2022 e 2023 com três dias em vez de quatro.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 6,
+        "museums": 1,
+        "panoramicsAndPhoto": 5,
+        "natureAndOutdoors": 2,
+        "architectureAndTowns": 3,
+        "foodAndCoffee": 2,
+        "adventureAndSports": 4,
+        "relaxAndSlow": 4,
+        "nightlifeAndVibe": 3,
+        "iconicMustSee": 6,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          11
+        ],
+        "okMonths": [],
+        "avoidMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12
+        ],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 6,
+        "budgetTier": "low",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 240,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "ISK",
+        "advanceBooking": "none",
+        "autoSuggest": false,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "designmarch",
+          "festival-artes-reykjavik",
+          "harpa"
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Iceland_Airwaves"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "reykjavik-pride",
+      "name": "Parada do Orgulho (Reykjavík Pride)",
+      "localName": "Hinsegin dagar",
+      "regionId": "reykjavik",
+      "city": "Reykjavík",
+      "baseCity": "Reykjavík",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.1,
+      "estimatedTravelMinutesFromBase": 5,
+      "category": "experience",
+      "isUnesco": false,
+      "lat": 64.14667,
+      "lng": -21.94026,
+      "posicaoSituacao": "reprovada",
+      "address": null,
+      "wikipediaTitle": "Reykjavík Pride",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Hinsegin dagar",
+      "gem": null,
+      "summary": "Em agosto, a festa atrai mais de 100.000 pessoas a uma cidade de cerca de 140.000 habitantes. As ruas se enchem de música, bandeiras e roupas de arco-íris.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 6,
+        "museums": 1,
+        "panoramicsAndPhoto": 5,
+        "natureAndOutdoors": 2,
+        "architectureAndTowns": 3,
+        "foodAndCoffee": 2,
+        "adventureAndSports": 4,
+        "relaxAndSlow": 4,
+        "nightlifeAndVibe": 3,
+        "iconicMustSee": 6,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          8
+        ],
+        "okMonths": [],
+        "avoidMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          9,
+          10,
+          11,
+          12
+        ],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 6,
+        "budgetTier": "free",
+        "physicalEffort": 2,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 240,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "ISK",
+        "advanceBooking": "none",
+        "autoSuggest": false,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "al-ingishusid",
+          "dia-nacional-17-junho",
+          "domkirkjan-i-reykjavik"
+        ]
+      },
+      "sources": [
+        "https://www.inspiredbyiceland.com/stories/reykjavik-pride"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "festival-luzes-inverno",
+      "name": "Festival das Luzes de Inverno",
+      "localName": "Vetrarhátíð",
+      "regionId": "reykjavik",
+      "city": "Reykjavík",
+      "baseCity": "Reykjavík",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.9,
+      "estimatedTravelMinutesFromBase": 5,
+      "category": "experience",
+      "isUnesco": false,
+      "lat": 64.1419,
+      "lng": -21.9275,
+      "posicaoSituacao": "reprovada",
+      "address": null,
+      "wikipediaTitle": null,
+      "wikipediaLang": null,
+      "commonsSearchQuery": "Vetrarhátíð",
+      "gem": null,
+      "summary": "Em fevereiro, a cidade ganha uma programação ligada à luz e à escuridão; em 2026 foram mais de 150 atrações gratuitas.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 6,
+        "museums": 1,
+        "panoramicsAndPhoto": 5,
+        "natureAndOutdoors": 2,
+        "architectureAndTowns": 3,
+        "foodAndCoffee": 2,
+        "adventureAndSports": 4,
+        "relaxAndSlow": 4,
+        "nightlifeAndVibe": 3,
+        "iconicMustSee": 5,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          2
+        ],
+        "okMonths": [],
+        "avoidMonths": [
+          1,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "free",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 120,
+        "tripBlock": "short",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": null,
+        "currency": "ISK",
+        "advanceBooking": "none",
+        "autoSuggest": false,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "hallgrimskirkja",
+          "reveillon-reykjavik",
+          "listasafn-einars-jonssonar"
+        ]
+      },
+      "sources": [
+        "https://reykjavik.is/en/news/2026/culture-magnificent-darkness-winter-lights-festival-2026"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "designmarch",
+      "name": "DesignMarch",
+      "localName": "HönnunarMars",
+      "regionId": "reykjavik",
+      "city": "Reykjavík",
+      "baseCity": "Reykjavík",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.6,
+      "estimatedTravelMinutesFromBase": 5,
+      "category": "experience",
+      "isUnesco": false,
+      "lat": 64.15045,
+      "lng": -21.93284,
+      "posicaoSituacao": "reprovada",
+      "address": null,
+      "wikipediaTitle": "DesignMarch",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "HönnunarMars",
+      "gem": null,
+      "summary": "Espalha pela cidade mais de 100 exposições e 150 eventos, com cerca de 400 criadores.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 6,
+        "museums": 1,
+        "panoramicsAndPhoto": 5,
+        "natureAndOutdoors": 2,
+        "architectureAndTowns": 3,
+        "foodAndCoffee": 2,
+        "adventureAndSports": 4,
+        "relaxAndSlow": 4,
+        "nightlifeAndVibe": 3,
+        "iconicMustSee": 4,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "okMonths": [],
+        "avoidMonths": [
+          1,
+          2,
+          3,
+          4,
+          10,
+          11,
+          12
+        ],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "low",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 120,
+        "tripBlock": "short",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": null,
+        "currency": "ISK",
+        "advanceBooking": "none",
+        "autoSuggest": false,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "festival-artes-reykjavik",
+          "harpa",
+          "iceland-airwaves"
+        ]
+      },
+      "sources": [
+        "https://reykjavik.is/en/news/2026/designmarch-2026-packed-program-across-city"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "riff",
+      "name": "Festival Internacional de Cinema (RIFF)",
+      "localName": "Alþjóðleg kvikmyndahátíð í Reykjavík (RIFF)",
+      "regionId": "reykjavik",
+      "city": "Reykjavík",
+      "baseCity": "Reykjavík",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.2,
+      "estimatedTravelMinutesFromBase": 5,
+      "category": "experience",
+      "isUnesco": false,
+      "lat": 64.1445,
+      "lng": -21.9422,
+      "posicaoSituacao": "reprovada",
+      "address": null,
+      "wikipediaTitle": "Reykjavík International Film Festival",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Alþjóðleg kvikmyndahátíð í Reykjavík (RIFF)",
+      "gem": null,
+      "summary": "No décimo aniversário, em 2013, houve sessões em caverna e no restaurante Borg.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 6,
+        "museums": 1,
+        "panoramicsAndPhoto": 5,
+        "natureAndOutdoors": 2,
+        "architectureAndTowns": 3,
+        "foodAndCoffee": 2,
+        "adventureAndSports": 4,
+        "relaxAndSlow": 4,
+        "nightlifeAndVibe": 3,
+        "iconicMustSee": 4,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          9,
+          10
+        ],
+        "okMonths": [],
+        "avoidMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          11,
+          12
+        ],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "low",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 150,
+        "tripBlock": "short",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": null,
+        "currency": "ISK",
+        "advanceBooking": "none",
+        "autoSuggest": false,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "menningarnott",
+          "tjornin",
+          "listasafn-islands"
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Reykjav%C3%ADk_International_Film_Festival"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "festival-artes-reykjavik",
+      "name": "Festival de Artes de Reykjavík",
+      "localName": "Listahátíð í Reykjavík",
+      "regionId": "reykjavik",
+      "city": "Reykjavík",
+      "baseCity": "Reykjavík",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.6,
+      "estimatedTravelMinutesFromBase": 5,
+      "category": "experience",
+      "isUnesco": false,
+      "lat": 64.15045,
+      "lng": -21.93284,
+      "posicaoSituacao": "reprovada",
+      "address": null,
+      "wikipediaTitle": "Reykjavík Arts Festival",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Listahátíð í Reykjavík",
+      "gem": null,
+      "summary": "Criado em 1970, é bienal, mas foi anual entre 2005 e 2016.",
+      "practicalTips": "Desde 2016 voltou a ser bienal: confira se há edição no ano da viagem.",
+      "scores": {
+        "historyAndCulture": 6,
+        "museums": 1,
+        "panoramicsAndPhoto": 5,
+        "natureAndOutdoors": 2,
+        "architectureAndTowns": 3,
+        "foodAndCoffee": 2,
+        "adventureAndSports": 4,
+        "relaxAndSlow": 4,
+        "nightlifeAndVibe": 3,
+        "iconicMustSee": 4,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          6
+        ],
+        "okMonths": [],
+        "avoidMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "low",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 150,
+        "tripBlock": "short",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": null,
+        "currency": "ISK",
+        "advanceBooking": "none",
+        "autoSuggest": false,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "designmarch",
+          "harpa",
+          "iceland-airwaves"
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Reykjav%C3%ADk_Arts_Festival"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "dia-nacional-17-junho",
+      "name": "Dia Nacional, 17 de junho",
+      "localName": "Þjóðhátíðardagurinn",
+      "regionId": "reykjavik",
+      "city": "Reykjavík",
+      "baseCity": "Reykjavík",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.1,
+      "estimatedTravelMinutesFromBase": 5,
+      "category": "experience",
+      "isUnesco": false,
+      "lat": 64.14667,
+      "lng": -21.94026,
+      "posicaoSituacao": "reprovada",
+      "address": null,
+      "wikipediaTitle": "Icelandic National Day",
+      "wikipediaLang": "en",
+      "commonsSearchQuery": "Þjóðhátíðardagurinn",
+      "gem": null,
+      "summary": "O feriado celebra a fundação da República da Islândia, em 17 de junho de 1944, e o fim de séculos de ligação com a Dinamarca.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 6,
+        "museums": 1,
+        "panoramicsAndPhoto": 5,
+        "natureAndOutdoors": 2,
+        "architectureAndTowns": 3,
+        "foodAndCoffee": 2,
+        "adventureAndSports": 4,
+        "relaxAndSlow": 4,
+        "nightlifeAndVibe": 3,
+        "iconicMustSee": 5,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          6
+        ],
+        "okMonths": [],
+        "avoidMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "free",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 180,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "low",
+        "estimatedCost": null,
+        "currency": "ISK",
+        "advanceBooking": "none",
+        "autoSuggest": false,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "al-ingishusid",
+          "reykjavik-pride",
+          "domkirkjan-i-reykjavik"
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Icelandic_National_Day"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte"
+    },
+    {
+      "slug": "reveillon-reykjavik",
+      "name": "Réveillon com fogos",
+      "localName": "Gamlárskvöld",
+      "regionId": "reykjavik",
+      "city": "Reykjavík",
+      "baseCity": "Reykjavík",
+      "isOutsideBaseCity": false,
+      "distanceFromBaseKm": 0.9,
+      "estimatedTravelMinutesFromBase": 5,
+      "category": "experience",
+      "isUnesco": false,
+      "lat": 64.1419,
+      "lng": -21.9275,
+      "posicaoSituacao": "reprovada",
+      "address": null,
+      "wikipediaTitle": null,
+      "wikipediaLang": null,
+      "commonsSearchQuery": "Gamlárskvöld",
+      "gem": null,
+      "summary": "Não há show oficial de fogos na cidade: quem faz a noite são os próprios moradores.",
+      "practicalTips": "",
+      "scores": {
+        "historyAndCulture": 6,
+        "museums": 1,
+        "panoramicsAndPhoto": 5,
+        "natureAndOutdoors": 2,
+        "architectureAndTowns": 3,
+        "foodAndCoffee": 2,
+        "adventureAndSports": 4,
+        "relaxAndSlow": 4,
+        "nightlifeAndVibe": 3,
+        "iconicMustSee": 7,
+        "hiddenGem": 0
+      },
+      "seasonality": {
+        "bestMonths": [
+          12
+        ],
+        "okMonths": [],
+        "avoidMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "indoor": false,
+        "weatherSensitivity": "medium",
+        "goodOnRainyDay": false,
+        "seasonalNotes": {}
+      },
+      "tide": null,
+      "travelerFit": {
+        "solo": 7,
+        "couple": 7,
+        "familyKids": 6,
+        "seniors": 7,
+        "budgetTier": "free",
+        "physicalEffort": 1,
+        "needsCar": false,
+        "publicTransportAccess": "walking",
+        "wheelchairFriendly": false
+      },
+      "logistics": {
+        "durationMinutes": 180,
+        "tripBlock": "half_day",
+        "bestTimeOfDay": [
+          "morning",
+          "afternoon"
+        ],
+        "crowdingLevel": "medium",
+        "estimatedCost": null,
+        "currency": "ISK",
+        "advanceBooking": "none",
+        "autoSuggest": false,
+        "openingPattern": "Confirmar antes de ir",
+        "pairWellWithSlugs": [
+          "festival-luzes-inverno",
+          "hallgrimskirkja",
+          "listasafn-einars-jonssonar"
+        ]
+      },
+      "sources": [
+        "https://visitreykjavik.is/festivals-and-events-reykjavik/new-years-eve-reykjavik"
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "com_fonte"
+    }
+  ]
+}
