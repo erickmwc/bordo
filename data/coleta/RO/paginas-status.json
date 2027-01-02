@@ -2,11 +2,11 @@
   "pais": "RO",
   "atualizadoEm": "2027-01-02",
   "resumo": {
-    "abriu": 474,
+    "abriu": 530,
     "vazia": 4,
-    "recusada": 4,
+    "recusada": 9,
     "bloqueada": 0,
-    "falhou": 18
+    "falhou": 23
   },
   "paginas": [
     {
@@ -4193,34 +4193,6 @@
       "data": "2027-01-02"
     },
     {
-      "slug": "muzeul-de-etnografie-din-brasov",
-      "url": "http://www.etnobrasov.ro/",
-      "tipo": "oficial",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 891,
-      "final": "https://etnobrasov.ro/",
-      "data": "2027-01-02"
-    },
-    {
-      "slug": "muzeul-de-etnografie-din-brasov",
-      "url": "https://ro.wikipedia.org/wiki/Muzeul_de_Etnografie_din_Bra%C8%99ov",
-      "tipo": "outra",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 5490,
-      "data": "2027-01-02"
-    },
-    {
-      "slug": "muzeul-de-etnografie-din-brasov",
-      "url": "https://de.wikivoyage.org/wiki/Bra%C8%99ov",
-      "tipo": "outra",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 18303,
-      "data": "2027-01-02"
-    },
-    {
       "slug": "muzeul-de-arta-din-brasov",
       "url": "http://muzeulartabv.ro/",
       "tipo": "oficial",
@@ -4448,15 +4420,6 @@
       "data": "2027-01-02"
     },
     {
-      "slug": "aleea-dupa-ziduri",
-      "url": "https://de.wikivoyage.org/wiki/Bra%C8%99ov",
-      "tipo": "outra",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 18303,
-      "data": "2027-01-02"
-    },
-    {
       "slug": "biserica-sfanta-treime-greceasca-din-brasov",
       "url": "https://en.wikipedia.org/wiki/Greek_Church_(Bra%C8%99ov)",
       "tipo": "outra",
@@ -4526,6 +4489,629 @@
       "estado": "abriu",
       "via": "pagina",
       "caracteres": 5585,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "catedral-da-santa-trindade",
+      "url": "http://catedralamitropolitanasibiu.ro/",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "catedral-da-santa-trindade",
+      "url": "https://en.wikipedia.org/wiki/Holy_Trinity_Cathedral,_Sibiu",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7062,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "catedral-da-santa-trindade",
+      "url": "https://pt.wikipedia.org/wiki/Catedral_da_Santa_Trindade_(Sibiu)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10163,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "catedral-da-santa-trindade",
+      "url": "https://de.wikivoyage.org/wiki/Sibiu",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 29775,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "catedral-evangelica-de-sibiu",
+      "url": "http://hermannstadt.evang.ro/ro/home/",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "o site respondeu com erro 404",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "catedral-evangelica-de-sibiu",
+      "url": "https://en.wikipedia.org/wiki/Sibiu_Lutheran_Cathedral",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6166,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "catedral-evangelica-de-sibiu",
+      "url": "https://pt.wikipedia.org/wiki/Catedral_Evang%C3%A9lica_de_Sibiu",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7889,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "catedral-evangelica-de-sibiu",
+      "url": "https://de.wikivoyage.org/wiki/Sibiu",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 29775,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-brukenthal",
+      "url": "https://www.brukenthalmuseum.ro/",
+      "tipo": "oficial",
+      "estado": "recusada",
+      "motivo": "o robots.txt do site não permite abrir esta página",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-brukenthal",
+      "url": "https://en.wikipedia.org/wiki/Brukenthal_National_Museum",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8917,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-brukenthal",
+      "url": "https://ro.wikipedia.org/wiki/Muzeul_Na%C8%9Bional_Brukenthal_din_Sibiu",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 36569,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-brukenthal",
+      "url": "https://en.wikivoyage.org/wiki/Sibiu",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 19487,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "podul-minciunilor-din-sibiu",
+      "url": "https://www.creativart.ro/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6421,
+      "final": "https://creativart.ro/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "podul-minciunilor-din-sibiu",
+      "url": "https://en.wikipedia.org/wiki/Bridge_of_Lies",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6111,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "podul-minciunilor-din-sibiu",
+      "url": "https://ro.wikipedia.org/wiki/Podul_Minciunilor_din_Sibiu",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 14536,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "podul-minciunilor-din-sibiu",
+      "url": "https://de.wikivoyage.org/wiki/Sibiu",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 29775,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-civilizatiei-populare-traditionale-astra-din-sibiu",
+      "url": "http://www.mcpt.muzeulastra.ro/",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "robots.txt respondeu com erro 500",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-civilizatiei-populare-traditionale-astra-din-sibiu",
+      "url": "https://ro.wikipedia.org/wiki/Muzeul_Civiliza%C8%9Biei_Populare_Tradi%C8%9Bionale_%E2%80%9EASTRA%E2%80%9D_din_Sibiu",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 14796,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-civilizatiei-populare-traditionale-astra-din-sibiu",
+      "url": "https://en.wikivoyage.org/wiki/Sibiu",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 19487,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-civilizatiei-populare-traditionale-astra-din-sibiu",
+      "url": "https://de.wikivoyage.org/wiki/Sibiu",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 29775,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-de-istorie-a-farmaciei-din-sibiu",
+      "url": "https://www.brukenthalmuseum.ro/farmacie/",
+      "tipo": "oficial",
+      "estado": "recusada",
+      "motivo": "o robots.txt do site não permite abrir esta página",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-de-istorie-a-farmaciei-din-sibiu",
+      "url": "https://ro.wikipedia.org/wiki/Muzeul_de_Istorie_a_Farmaciei_din_Sibiu",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8679,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-de-istorie-a-farmaciei-din-sibiu",
+      "url": "https://de.wikivoyage.org/wiki/Sibiu",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 29775,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-de-istorie-a-farmaciei-din-sibiu",
+      "url": "https://it.wikivoyage.org/wiki/Sibiu",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 15285,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-de-istorie-casa-altemberger",
+      "url": "https://www.brukenthalmuseum.ro/istorie/",
+      "tipo": "oficial",
+      "estado": "recusada",
+      "motivo": "o robots.txt do site não permite abrir esta página",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-de-istorie-casa-altemberger",
+      "url": "https://ro.wikipedia.org/wiki/Muzeul_de_Istorie_din_Sibiu",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9181,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-de-istorie-casa-altemberger",
+      "url": "https://de.wikivoyage.org/wiki/Sibiu",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 29775,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-de-etnografie-universala-franz-binder",
+      "url": "http://www.franzbinder.sibiu.ro/",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "o endereço do site não foi encontrado",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-de-etnografie-universala-franz-binder",
+      "url": "https://ro.wikipedia.org/wiki/Muzeul_de_Etnografie_Universal%C4%83_%E2%80%9EFranz_Binder%E2%80%9D",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9772,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-de-etnografie-universala-franz-binder",
+      "url": "https://en.wikivoyage.org/wiki/Sibiu",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 19487,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-de-etnografie-universala-franz-binder",
+      "url": "https://de.wikivoyage.org/wiki/Sibiu",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 29775,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "igreja-jesuita",
+      "url": "https://en.wikipedia.org/wiki/Jesuit_Church,_Sibiu",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4319,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "igreja-jesuita",
+      "url": "https://pt.wikipedia.org/wiki/Igreja_Jesu%C3%ADta_(Sibiu)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6313,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "igreja-jesuita",
+      "url": "https://it.wikivoyage.org/wiki/Sibiu",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 15285,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-locomotivelor-cu-abur-din-sibiu",
+      "url": "https://en.wikipedia.org/wiki/Sibiu_Steam_Locomotives_Museum",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3684,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-locomotivelor-cu-abur-din-sibiu",
+      "url": "https://ro.wikipedia.org/wiki/Muzeul_Locomotivelor_cu_Abur_din_Sibiu",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 2658,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-locomotivelor-cu-abur-din-sibiu",
+      "url": "https://en.wikivoyage.org/wiki/Sibiu",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 19487,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-de-istorie-naturala-din-sibiu",
+      "url": "https://www.brukenthalmuseum.ro/sectoare/naturale",
+      "tipo": "oficial",
+      "estado": "recusada",
+      "motivo": "o robots.txt do site não permite abrir esta página",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-de-istorie-naturala-din-sibiu",
+      "url": "https://ro.wikipedia.org/wiki/Muzeul_de_Istorie_Natural%C4%83_din_Sibiu",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9287,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-de-istorie-naturala-din-sibiu",
+      "url": "https://de.wikivoyage.org/wiki/Sibiu",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 29775,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-de-etnografie-si-arta-populara-saseasca-emil-sigerus",
+      "url": "https://ro.wikipedia.org/wiki/Muzeul_de_Etnografie_%C8%99i_Art%C4%83_Popular%C4%83_S%C4%83seasc%C4%83_%E2%80%9EEmil_Sigerus%E2%80%9D",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8522,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-de-etnografie-si-arta-populara-saseasca-emil-sigerus",
+      "url": "https://de.wikivoyage.org/wiki/Sibiu",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 29775,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "turnul-sfatului-din-sibiu",
+      "url": "https://en.wikipedia.org/wiki/Council_Tower_of_Sibiu",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3612,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "turnul-sfatului-din-sibiu",
+      "url": "https://ro.wikipedia.org/wiki/Turnul_Sfatului_din_Sibiu",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 13683,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "turnul-sfatului-din-sibiu",
+      "url": "https://en.wikivoyage.org/wiki/Sibiu",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 19487,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "turnul-sfatului-din-sibiu",
+      "url": "https://de.wikivoyage.org/wiki/Sibiu",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 29775,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "pasajul-scarilor",
+      "url": "https://transfagarasan.travel/ghid/locatie/pasajul-scarilor/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9722,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "pasajul-scarilor",
+      "url": "https://en.wikivoyage.org/wiki/Sibiu",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 19487,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "pasajul-scarilor",
+      "url": "https://es.wikivoyage.org/wiki/Sibiu",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 22144,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-dintre-brazi-din-sibiu",
+      "url": "http://bisericadintrebrazi.ro/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 87,
+      "final": "https://bisericadintrebrazi.ro/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-dintre-brazi-din-sibiu",
+      "url": "https://en.wikipedia.org/wiki/Church_between_the_Fir_trees",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4039,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-dintre-brazi-din-sibiu",
+      "url": "https://ro.wikipedia.org/wiki/Biserica_dintre_Brazi_din_Sibiu",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 16449,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-ursulinelor-din-sibiu",
+      "url": "http://patrimoniu.sibiu.ro/biserici/detail/26",
+      "tipo": "oficial",
+      "estado": "recusada",
+      "motivo": "o robots.txt do site não permite abrir esta página",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-ursulinelor-din-sibiu",
+      "url": "https://ro.wikipedia.org/wiki/Biserica_ursulinelor_din_Sibiu",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 17351,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "sinagoga-mare-din-sibiu",
+      "url": "https://ro.wikipedia.org/wiki/Sinagoga_Mare_din_Sibiu",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 20022,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-de-vanatoare-august-von-spiess",
+      "url": "https://ro.wikipedia.org/wiki/Muzeul_de_V%C3%A2n%C4%83toare_%E2%80%9EAugust_von_Spiess%E2%80%9D",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4447,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-de-vanatoare-august-von-spiess",
+      "url": "https://it.wikivoyage.org/wiki/Sibiu",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 15285,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-evanghelica-din-turnisor",
+      "url": "https://ro.wikipedia.org/wiki/Biserica_evanghelic%C4%83_din_Turni%C8%99or",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 17044,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "teatro-nacional-radu-stanca",
+      "url": "http://www.tnrs.ro/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5660,
+      "final": "https://www.tnrs.ro/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "teatro-nacional-radu-stanca",
+      "url": "https://en.wikipedia.org/wiki/Radu_Stanca_National_Theatre",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9436,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "teatro-nacional-radu-stanca",
+      "url": "https://pt.wikipedia.org/wiki/Teatro_Nacional_Radu_Stanca",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5387,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "turnul-gros-din-sibiu",
+      "url": "https://transfagarasan.travel/ghid/locatie/turnul-gros/",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "o site respondeu com erro 404",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "turnul-gros-din-sibiu",
+      "url": "https://en.wikipedia.org/wiki/Thick_Tower,_Sibiu",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4065,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "turnul-gros-din-sibiu",
+      "url": "https://ro.wikipedia.org/wiki/Turnul_Gros_din_Sibiu",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10924,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "parcul-natural-dumbrava-sibiului",
+      "url": "https://en.wikipedia.org/wiki/Dumbrava_Sibiului_Natural_Park",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6765,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "parcul-natural-dumbrava-sibiului",
+      "url": "https://ro.wikipedia.org/wiki/Rezerva%C8%9Bia_natural%C4%83_%E2%80%9EParcul_Natural_Dumbrava_Sibiului%E2%80%9D",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8248,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-reformata-din-sibiu",
+      "url": "https://ro.wikipedia.org/wiki/Biserica_reformat%C4%83_din_Sibiu",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 19730,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "igreja-de-sao-joao",
+      "url": "https://en.wikipedia.org/wiki/Saint_John%27s_Church,_Sibiu",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3457,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "igreja-de-sao-joao",
+      "url": "https://pt.wikipedia.org/wiki/Igreja_de_S%C3%A3o_Jo%C3%A3o_(Sibiu)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5282,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "capela-sfanta-cruce-din-sibiu",
+      "url": "https://ro.wikipedia.org/wiki/Capela_Sf%C3%A2nta_Cruce_din_Sibiu",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11469,
       "data": "2027-01-02"
     }
   ]
