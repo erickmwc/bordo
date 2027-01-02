@@ -178,6 +178,13 @@
           "soPonto": true,
           "divisao": "Пловдив"
         },
+        "Kardzhali": {
+          "caixas": [
+            [41.554, 25.1201, 41.7943, 25.6464]
+          ],
+          "margemKm": 5,
+          "divisao": "Кърджали"
+        },
         "Kardzhali (Plovdiv)": {
           "caixas": [
             [41.554, 25.1201, 41.7943, 25.6464]
@@ -192,6 +199,14 @@
           "margemKm": 5,
           "divisao": "Пловдив"
         },
+        "Smolyan": {
+          "caixas": [
+            [41.5754, 24.7127, 41.5754, 24.7127]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Смолян"
+        },
         "Smolyan (Plovdiv)": {
           "caixas": [
             [41.5754, 24.7127, 41.5754, 24.7127]
@@ -199,6 +214,13 @@
           "margemKm": 10,
           "soPonto": true,
           "divisao": "Смолян"
+        },
+        "Stara Zagora": {
+          "caixas": [
+            [42.1798, 25.2787, 42.5613, 25.9144]
+          ],
+          "margemKm": 5,
+          "divisao": "Стара Загора"
         },
         "Stara Zagora (Plovdiv)": {
           "caixas": [
@@ -216,7 +238,23 @@
           "soPonto": true,
           "divisao": "Смолян"
         },
+        "Trigrad (Smolyan)": {
+          "caixas": [
+            [41.5991, 24.3778, 41.5991, 24.3778]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Смолян"
+        },
         "Yagodina (Plovdiv)": {
+          "caixas": [
+            [41.6358, 24.3523, 41.6358, 24.3523]
+          ],
+          "margemKm": 10,
+          "soPonto": true,
+          "divisao": "Смолян"
+        },
+        "Yagodina (Smolyan)": {
           "caixas": [
             [41.6358, 24.3523, 41.6358, 24.3523]
           ],
