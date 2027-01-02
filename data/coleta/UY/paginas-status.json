@@ -2,9 +2,9 @@
   "pais": "UY",
   "atualizadoEm": "2027-01-02",
   "resumo": {
-    "abriu": 206,
+    "abriu": 198,
     "vazia": 0,
-    "recusada": 2,
+    "recusada": 10,
     "bloqueada": 0,
     "falhou": 24
   },
@@ -1852,9 +1852,8 @@
       "slug": "faro-de-punta-del-este",
       "url": "https://es.wikivoyage.org/wiki/Punta_del_Este",
       "tipo": "outra",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 18644,
+      "estado": "recusada",
+      "motivo": "o site recusou o pedido (erro 429)",
       "data": "2027-01-02"
     },
     {
@@ -1870,9 +1869,8 @@
       "slug": "mano-de-punta-del-este",
       "url": "https://es.wikivoyage.org/wiki/Punta_del_Este",
       "tipo": "outra",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 18644,
+      "estado": "recusada",
+      "motivo": "o site recusou o pedido (erro 429)",
       "data": "2027-01-02"
     },
     {
@@ -1888,9 +1886,8 @@
       "slug": "puerto-de-punta-del-este",
       "url": "https://es.wikivoyage.org/wiki/Punta_del_Este",
       "tipo": "outra",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 18644,
+      "estado": "recusada",
+      "motivo": "o site recusou o pedido (erro 429)",
       "data": "2027-01-02"
     },
     {
@@ -1933,7 +1930,7 @@
       "url": "https://www.ensepro.com.uy",
       "tipo": "oficial",
       "estado": "falhou",
-      "motivo": "o endereço do site não foi encontrado",
+      "motivo": "o site demorou demais para responder",
       "data": "2027-01-02"
     },
     {
@@ -1958,9 +1955,8 @@
       "slug": "praia-brava",
       "url": "https://es.wikivoyage.org/wiki/Punta_del_Este",
       "tipo": "outra",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 18644,
+      "estado": "recusada",
+      "motivo": "o site recusou o pedido (erro 429)",
       "data": "2027-01-02"
     },
     {
@@ -1985,9 +1981,8 @@
       "slug": "praia-mansa",
       "url": "https://es.wikivoyage.org/wiki/Punta_del_Este",
       "tipo": "outra",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 18644,
+      "estado": "recusada",
+      "motivo": "o site recusou o pedido (erro 429)",
       "data": "2027-01-02"
     },
     {
@@ -2055,18 +2050,16 @@
       "slug": "isla-de-lobos",
       "url": "https://es.wikivoyage.org/wiki/Punta_del_Este",
       "tipo": "outra",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 18644,
+      "estado": "recusada",
+      "motivo": "o site recusou o pedido (erro 429)",
       "data": "2027-01-02"
     },
     {
       "slug": "feria-artesanos-plaza-artigas",
       "url": "https://es.wikivoyage.org/wiki/Punta_del_Este",
       "tipo": "outra",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 18644,
+      "estado": "recusada",
+      "motivo": "o site recusou o pedido (erro 429)",
       "data": "2027-01-02"
     },
     {
@@ -2082,9 +2075,8 @@
       "slug": "feria-artesanos-plaza-artigas",
       "url": "https://es.wikipedia.org/wiki/Punta_del_Este",
       "tipo": "outra",
-      "estado": "abriu",
-      "via": "pagina",
-      "caracteres": 36703,
+      "estado": "recusada",
+      "motivo": "o site recusou o pedido (erro 429)",
       "data": "2027-01-02"
     }
   ]
