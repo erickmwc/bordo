@@ -1,6 +1,6 @@
 {
   "schemaVersion": "bordo-countries-index-v1",
-  "generatedAt": "2027-01-02T15:16:47.588Z",
+  "generatedAt": "2027-01-02T15:58:45.007Z",
   "countries": [
     {
       "code": "IT",
@@ -824,11 +824,16 @@
       "regionsCount": 10,
       "foodCount": 33,
       "mediaCount": 27,
-      "sizeBytes": 366930,
-      "sizeKb": 358,
-      "contentHash": "69c50dab144638d7751e8c97612b4b6550ce81643f225391133a23e088ce327d",
-      "generatedAt": "2027-01-02T15:16:47.359Z",
-      "cover": null,
+      "sizeBytes": 396409,
+      "sizeKb": 387,
+      "contentHash": "eaca174e7ce373b999f62afb869db94757faf8daedd79a707f92dc91f743a088",
+      "generatedAt": "2027-01-02T15:58:44.775Z",
+      "cover": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Avenida_de_la_Uni%C3%B3n%2C_Bucarest%2C_Ruman%C3%ADa%2C_2016-05-29%2C_DD_57.jpg/960px-Avenida_de_la_Uni%C3%B3n%2C_Bucarest%2C_Ruman%C3%ADa%2C_2016-05-29%2C_DD_57.jpg",
+        "author": "Diego Delso",
+        "license": "CC BY-SA 4.0",
+        "place": "Palácio do Parlamento"
+      },
       "cities": [
         ["București", 44.437, 26.097, 120]
       ]
