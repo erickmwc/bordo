@@ -2,9 +2,9 @@
   "pais": "RO",
   "atualizadoEm": "2027-01-02",
   "resumo": {
-    "abriu": 829,
+    "abriu": 831,
     "vazia": 5,
-    "recusada": 13,
+    "recusada": 11,
     "bloqueada": 0,
     "falhou": 33
   },
@@ -6940,8 +6940,10 @@
       "slug": "pestera-ialomitei",
       "url": "http://magiamuntelui.blogspot.ro/2011/01/manastirea-pestera-ialomitei.html",
       "tipo": "oficial",
-      "estado": "recusada",
-      "motivo": "o site recusou o pedido (erro 429)",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10269,
+      "final": "https://magiamuntelui.blogspot.com/2011/01/manastirea-pestera-ialomitei.html",
       "data": "2027-01-02"
     },
     {
@@ -7014,7 +7016,7 @@
       "tipo": "oficial",
       "estado": "abriu",
       "via": "pagina",
-      "caracteres": 7362,
+      "caracteres": 7340,
       "final": "https://www.crestinortodox.ro/biserici-manastiri/mitropolia-olteniei/manastirea-polovragi-68217.html",
       "data": "2027-01-02"
     },
@@ -7402,7 +7404,7 @@
       "url": "http://muzeuldeartacraiova.ro/",
       "tipo": "oficial",
       "estado": "vazia",
-      "motivo": "a página não tem texto",
+      "motivo": "a página depende de JavaScript e o navegador não abriu",
       "data": "2027-01-02"
     },
     {
@@ -7509,8 +7511,10 @@
       "slug": "ruinele-cetatii-severinului",
       "url": "http://palatulculturiiseverin.ro/",
       "tipo": "oficial",
-      "estado": "recusada",
-      "motivo": "o site pede uma verificação contra robôs",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4332,
+      "final": "https://palatulculturiiseverin.ro/",
       "data": "2027-01-02"
     },
     {
