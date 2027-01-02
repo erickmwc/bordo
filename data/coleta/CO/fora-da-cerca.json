@@ -52,6 +52,13 @@
           "lat": 4.55,
           "lng": -73.7,
           "motivo": "fora da cerca da região \"boyaca-e-cundinamarca\": a 11 km dela"
+        },
+        {
+          "origem": "wikidata",
+          "nome": "Chingaza National Natural Park",
+          "lat": 4.55,
+          "lng": -73.7,
+          "motivo": "fora da cerca da região \"boyaca-e-cundinamarca\": a 11 km dela"
         }
       ]
     },
@@ -1549,13 +1556,6 @@
         },
         {
           "origem": "overture:meta",
-          "nome": "Ciudad Perdida",
-          "lat": 11.24513,
-          "lng": -73.546906,
-          "motivo": "fora da cerca da região \"caribe\": a 87 km dela"
-        },
-        {
-          "origem": "overture:meta",
           "nome": "Buritaca",
           "lat": 11.2215,
           "lng": -74.158661,
@@ -1997,13 +1997,6 @@
           "lat": 4.639963,
           "lng": -75.568409,
           "motivo": "fora da cerca da região \"caribe\": a 529 km dela"
-        },
-        {
-          "origem": "overture:meta",
-          "nome": "Rincon del mar",
-          "lat": 11.248033,
-          "lng": -73.559841,
-          "motivo": "fora da cerca da região \"caribe\": a 88 km dela"
         }
       ]
     },
@@ -2572,20 +2565,6 @@
           "motivo": "fora da cerca da região \"medellin-e-antioquia\": a 499 km dela"
         },
         {
-          "origem": "overture:meta",
-          "nome": "Parque Simón Bolívar",
-          "lat": 10.512289,
-          "lng": -74.203815,
-          "motivo": "fora da cerca da região \"medellin-e-antioquia\": a 459 km dela"
-        },
-        {
-          "origem": "overture:meta",
-          "nome": "Parque Simon Bolivar",
-          "lat": 10.593575,
-          "lng": -74.192738,
-          "motivo": "fora da cerca da região \"medellin-e-antioquia\": a 468 km dela"
-        },
-        {
           "origem": "openstreetmap",
           "nome": "Parque de Bolivar",
           "lat": 5.608568,
@@ -2959,6 +2938,19 @@
       ]
     },
     {
+      "slug": "cueva-del-esplendor",
+      "city": null,
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "A Y E",
+          "lat": 4.645487,
+          "lng": -74.065102,
+          "motivo": "fora da cerca da região \"medellin-e-antioquia\": a 179 km dela"
+        }
+      ]
+    },
+    {
       "slug": "nevado-del-ruiz",
       "city": null,
       "negadas": [
@@ -3316,6 +3308,54 @@
       ]
     },
     {
+      "slug": "parque-olaya-herrera",
+      "city": null,
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Parque Olaya Herrera",
+          "lat": 4.574574,
+          "lng": -74.108166,
+          "motivo": "fora da cerca da região \"eixo-cafeeiro\": a 84 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Parque De Olaya Herrera",
+          "lat": 10.410126,
+          "lng": -75.485218,
+          "motivo": "fora da cerca da região \"eixo-cafeeiro\": a 570 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Parque Olaya Herrera",
+          "lat": 6.091557,
+          "lng": -75.638611,
+          "motivo": "fora da cerca da região \"eixo-cafeeiro\": a 103 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Parque Olaya Herrera",
+          "lat": 6.219928,
+          "lng": -75.585735,
+          "motivo": "fora da cerca da região \"eixo-cafeeiro\": a 117 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Parque Olaya Herrera",
+          "lat": 7.1153,
+          "lng": -73.115364,
+          "motivo": "fora da cerca da região \"eixo-cafeeiro\": a 266 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Parque Olaya Herrera",
+          "lat": 9.235479,
+          "lng": -74.744308,
+          "motivo": "fora da cerca da região \"eixo-cafeeiro\": a 435 km dela"
+        }
+      ]
+    },
+    {
       "slug": "parque-de-la-vida",
       "city": null,
       "negadas": [
@@ -3546,6 +3586,179 @@
           "lat": 4.26038,
           "lng": -73.565445,
           "motivo": "fora da cerca da região \"eixo-cafeeiro\": a 154 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "parque-el-lago",
+      "city": null,
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Parque El Lago",
+          "lat": 4.652714,
+          "lng": -74.081608,
+          "motivo": "fora da cerca da região \"eixo-cafeeiro\": a 82 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Parque Del Lago",
+          "lat": 3.363755,
+          "lng": -76.536587,
+          "motivo": "fora da cerca da região \"eixo-cafeeiro\": a 141 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Parque El Lago",
+          "lat": 4.655558,
+          "lng": -74.081989,
+          "motivo": "fora da cerca da região \"eixo-cafeeiro\": a 82 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Parque El Lago",
+          "lat": 4.655318,
+          "lng": -74.079025,
+          "motivo": "fora da cerca da região \"eixo-cafeeiro\": a 82 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "parroquia-de-san-francisco-de-asis",
+      "city": null,
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Parroquia San Francisco de Asis",
+          "lat": 4.563822,
+          "lng": -74.148502,
+          "motivo": "fora da cerca da região \"eixo-cafeeiro\": a 82 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Parroquia San Francisco de Asis",
+          "lat": 4.611367,
+          "lng": -74.211391,
+          "motivo": "fora da cerca da região \"eixo-cafeeiro\": a 73 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Parroquia San Francisco de Asís",
+          "lat": 11.54054,
+          "lng": -72.9123,
+          "motivo": "fora da cerca da região \"eixo-cafeeiro\": a 719 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Parroquia San Francisco De Asis",
+          "lat": 11.536196,
+          "lng": -72.914345,
+          "motivo": "fora da cerca da região \"eixo-cafeeiro\": a 719 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Parroquia San Francisco De Asis",
+          "lat": 11.538542,
+          "lng": -72.916988,
+          "motivo": "fora da cerca da região \"eixo-cafeeiro\": a 719 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Parroquia San Francisco de Asís",
+          "lat": 10.458235,
+          "lng": -73.260113,
+          "motivo": "fora da cerca da região \"eixo-cafeeiro\": a 593 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Parroquia San Francisco De Asis",
+          "lat": 12.55515,
+          "lng": -81.717716,
+          "motivo": "fora da cerca da região \"eixo-cafeeiro\": a 1056 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Parroquia San Francisco de Asis",
+          "lat": 12.563434,
+          "lng": -81.710991,
+          "motivo": "fora da cerca da região \"eixo-cafeeiro\": a 1056 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Parroquia San Francisco de Asis",
+          "lat": 6.240851,
+          "lng": -75.545795,
+          "motivo": "fora da cerca da região \"eixo-cafeeiro\": a 119 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Parroquia san francisco de asis",
+          "lat": 5.94954,
+          "lng": -75.068562,
+          "motivo": "fora da cerca da região \"eixo-cafeeiro\": a 73 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Parroquia San Francisco de Asís",
+          "lat": 7.909237,
+          "lng": -72.488644,
+          "motivo": "fora da cerca da região \"eixo-cafeeiro\": a 378 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "Parroquia San Francisco de Asis",
+          "lat": 4.118208,
+          "lng": -73.625751,
+          "motivo": "fora da cerca da região \"eixo-cafeeiro\": a 149 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "San Francisco de Asis",
+          "lat": 10.354614,
+          "lng": -75.491211,
+          "motivo": "fora da cerca da região \"eixo-cafeeiro\": a 564 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "San Francisco de Asis",
+          "lat": 11.011024,
+          "lng": -74.91325,
+          "motivo": "fora da cerca da região \"eixo-cafeeiro\": a 633 km dela"
+        },
+        {
+          "origem": "overture:meta",
+          "nome": "I. E. San Francisco de Asis",
+          "lat": 7.11834,
+          "lng": -73.136791,
+          "motivo": "fora da cerca da região \"eixo-cafeeiro\": a 265 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Parroquia San Francisco de Asis",
+          "lat": 5.066013,
+          "lng": -73.876743,
+          "motivo": "fora da cerca da região \"eixo-cafeeiro\": a 92 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Parroquia San Francisco de Asís",
+          "lat": 7.131301,
+          "lng": -73.123657,
+          "motivo": "fora da cerca da região \"eixo-cafeeiro\": a 267 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Parroquia San Francisco de Asís",
+          "lat": 1.288801,
+          "lng": -77.357704,
+          "motivo": "fora da cerca da região \"eixo-cafeeiro\": a 386 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Parroquia San Francisco de Asís",
+          "lat": 10.386072,
+          "lng": -73.167843,
+          "motivo": "fora da cerca da região \"eixo-cafeeiro\": a 588 km dela"
         }
       ]
     },
@@ -4080,6 +4293,33 @@
           "lat": 5.068295,
           "lng": -75.518482,
           "motivo": "fora da cerca da região \"santander\": a 131 km dela"
+        }
+      ]
+    },
+    {
+      "slug": "capilla-de-san-antonio-2",
+      "city": null,
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Capilla de San Antonio",
+          "lat": 4.915767,
+          "lng": -74.098511,
+          "motivo": "fora da cerca da região \"santander\": a 88 km dela"
+        },
+        {
+          "origem": "openstreetmap",
+          "nome": "Capilla de San Antonio",
+          "lat": 3.447505,
+          "lng": -76.541924,
+          "motivo": "fora da cerca da região \"santander\": a 336 km dela"
+        },
+        {
+          "origem": "wikipedia:es",
+          "nome": "Capilla de San Antonio (Cali)",
+          "lat": 3.44759,
+          "lng": -76.542,
+          "motivo": "fora da cerca da região \"santander\": a 336 km dela"
         }
       ]
     },
@@ -5418,13 +5658,6 @@
           "motivo": "fora da cerca da região \"sul-andino\": a 80 km dela"
         },
         {
-          "origem": "overture:meta",
-          "nome": "Iglesia de San Jose",
-          "lat": 10.594085,
-          "lng": -74.192623,
-          "motivo": "fora da cerca da região \"sul-andino\": a 895 km dela"
-        },
-        {
           "origem": "openstreetmap",
           "nome": "Iglesia San Jose",
           "lat": 4.809423,
@@ -6434,6 +6667,26 @@
       ]
     },
     {
+      "slug": "parque-nacional-natural-sierra-de-la-macarena",
+      "city": null,
+      "negadas": [
+        {
+          "origem": "overture:meta",
+          "nome": "Parque Nacional Natural Sierra de La Macarena",
+          "lat": 2.6333,
+          "lng": -73.838703,
+          "motivo": "fora da cerca da região \"amazonia-e-llanos\": a 37 km dela"
+        },
+        {
+          "origem": "wikidata",
+          "nome": "Parque Nacional Natural Sierra de la Macarena",
+          "lat": 2.633333,
+          "lng": -73.838611,
+          "motivo": "fora da cerca da região \"amazonia-e-llanos\": a 37 km dela"
+        }
+      ]
+    },
+    {
       "slug": "museo-etnografico-del-banco-de-la-republica",
       "city": null,
       "negadas": [
@@ -6906,282 +7159,6 @@
           "lat": 9.199327,
           "lng": -74.737881,
           "motivo": "fora da cerca da região \"amazonia-e-llanos\": a 556 km dela"
-        }
-      ]
-    },
-    {
-      "slug": "sierra-nevada-de-santa-marta",
-      "city": null,
-      "negadas": [
-        {
-          "origem": "overture:meta",
-          "nome": "Sierra nevada de santa Marta",
-          "lat": 4.645525,
-          "lng": -74.156784,
-          "motivo": "fora da cerca da região \"caribe\": a 547 km dela"
-        },
-        {
-          "origem": "overture:meta",
-          "nome": "Sierra Nevada de Santa Marta",
-          "lat": 4.696085,
-          "lng": -74.083252,
-          "motivo": "fora da cerca da região \"caribe\": a 543 km dela"
-        },
-        {
-          "origem": "overture:meta",
-          "nome": "Sierra Nevada de Santa Marta",
-          "lat": 4.708194,
-          "lng": -74.057247,
-          "motivo": "fora da cerca da região \"caribe\": a 543 km dela"
-        },
-        {
-          "origem": "overture:meta",
-          "nome": "Sierra Nevada De Santa Marta",
-          "lat": 11.226059,
-          "lng": -74.214195,
-          "motivo": "fora da cerca da região \"caribe\": a 119 km dela"
-        },
-        {
-          "origem": "overture:meta",
-          "nome": "Sierra Nevada de Santa Marta",
-          "lat": 11.234302,
-          "lng": -74.191624,
-          "motivo": "fora da cerca da região \"caribe\": a 122 km dela"
-        },
-        {
-          "origem": "overture:meta",
-          "nome": "Sierra Nevada de Santa Marta",
-          "lat": 11.235693,
-          "lng": -74.194057,
-          "motivo": "fora da cerca da região \"caribe\": a 122 km dela"
-        },
-        {
-          "origem": "overture:meta",
-          "nome": "Sierra Nevada de Santa Marta",
-          "lat": 10.989406,
-          "lng": -74.811291,
-          "motivo": "fora da cerca da região \"caribe\": a 49 km dela"
-        },
-        {
-          "origem": "overture:meta",
-          "nome": "Sierra nevada, Santa Marta",
-          "lat": 11.008535,
-          "lng": -74.798275,
-          "motivo": "fora da cerca da região \"caribe\": a 51 km dela"
-        },
-        {
-          "origem": "overture:meta",
-          "nome": "Sierra nevada, Santa Marta",
-          "lat": 11.006448,
-          "lng": -74.793407,
-          "motivo": "fora da cerca da região \"caribe\": a 52 km dela"
-        },
-        {
-          "origem": "overture:meta",
-          "nome": "Sierra Nevada de Santa Marta",
-          "lat": 10.973286,
-          "lng": -74.733948,
-          "motivo": "fora da cerca da região \"caribe\": a 56 km dela"
-        },
-        {
-          "origem": "overture:meta",
-          "nome": "Сьерра-Невада-де-Санта-Марта",
-          "lat": 10.866666,
-          "lng": -73.719997,
-          "motivo": "fora da cerca da região \"caribe\": a 61 km dela"
-        },
-        {
-          "origem": "openstreetmap",
-          "nome": "Sierra Nevada de Santa Marta",
-          "lat": 10.835,
-          "lng": -73.674995,
-          "motivo": "fora da cerca da região \"caribe\": a 55 km dela"
-        },
-        {
-          "origem": "wikipedia:en",
-          "nome": "Sierra Nevada de Santa Marta",
-          "lat": 10.866667,
-          "lng": -73.72,
-          "motivo": "fora da cerca da região \"caribe\": a 61 km dela"
-        },
-        {
-          "origem": "wikipedia:es",
-          "nome": "Sierra Nevada de Santa Marta",
-          "lat": 10.866667,
-          "lng": -73.72,
-          "motivo": "fora da cerca da região \"caribe\": a 61 km dela"
-        },
-        {
-          "origem": "wikipedia:pt",
-          "nome": "Sierra Nevada de Santa Marta",
-          "lat": 10.867,
-          "lng": -73.717,
-          "motivo": "fora da cerca da região \"caribe\": a 61 km dela"
-        },
-        {
-          "origem": "wikidata",
-          "nome": "Sierra Nevada de Santa Marta",
-          "lat": 10.866667,
-          "lng": -73.72,
-          "motivo": "fora da cerca da região \"caribe\": a 61 km dela"
-        },
-        {
-          "origem": "wikipedia:en",
-          "nome": "Sierra Nevada de Santa Marta",
-          "lat": 10.866667,
-          "lng": -73.72,
-          "motivo": "fora da cerca da região \"caribe\": a 61 km dela"
-        },
-        {
-          "origem": "wikipedia:es",
-          "nome": "Sierra Nevada de Santa Marta",
-          "lat": 10.866667,
-          "lng": -73.72,
-          "motivo": "fora da cerca da região \"caribe\": a 61 km dela"
-        },
-        {
-          "origem": "wikipedia:pt",
-          "nome": "Sierra Nevada de Santa Marta",
-          "lat": 10.867,
-          "lng": -73.717,
-          "motivo": "fora da cerca da região \"caribe\": a 61 km dela"
-        }
-      ]
-    },
-    {
-      "slug": "palomino",
-      "city": null,
-      "negadas": [
-        {
-          "origem": "overture:meta",
-          "nome": "Palomino",
-          "lat": 11.244328,
-          "lng": -73.558937,
-          "motivo": "fora da cerca da região \"caribe\": a 87 km dela"
-        },
-        {
-          "origem": "overture:meta",
-          "nome": "Palomino",
-          "lat": 11.254687,
-          "lng": -73.556435,
-          "motivo": "fora da cerca da região \"caribe\": a 88 km dela"
-        },
-        {
-          "origem": "openstreetmap",
-          "nome": "Palomino",
-          "lat": 11.244892,
-          "lng": -73.559811,
-          "motivo": "fora da cerca da região \"caribe\": a 88 km dela"
-        },
-        {
-          "origem": "wikipedia:en",
-          "nome": "Palomino, Colombia",
-          "lat": 11.244167,
-          "lng": -73.5625,
-          "motivo": "fora da cerca da região \"caribe\": a 88 km dela"
-        },
-        {
-          "origem": "wikipedia:en",
-          "nome": "Palomino, Colombia",
-          "lat": 11.244167,
-          "lng": -73.5625,
-          "motivo": "fora da cerca da região \"caribe\": a 88 km dela"
-        },
-        {
-          "origem": "wikipedia:es",
-          "nome": "Palomino",
-          "lat": 11.244167,
-          "lng": -73.5625,
-          "motivo": "fora da cerca da região \"caribe\": a 88 km dela"
-        },
-        {
-          "origem": "wikivoyage:de",
-          "nome": "Palomino",
-          "lat": 11.2568,
-          "lng": -73.5609,
-          "motivo": "fora da cerca da região \"caribe\": a 89 km dela"
-        },
-        {
-          "origem": "openstreetmap",
-          "nome": "Palomino",
-          "lat": 8.9379,
-          "lng": -74.441143,
-          "motivo": "fora da cerca da região \"caribe\": a 121 km dela"
-        }
-      ]
-    },
-    {
-      "slug": "casa-del-telegrafista",
-      "city": null,
-      "negadas": [
-        {
-          "origem": "overture:meta",
-          "nome": "Casa del Telegrafista",
-          "lat": 10.594278,
-          "lng": -74.192616,
-          "motivo": "fora da cerca da região \"caribe\": a 98 km dela"
-        },
-        {
-          "origem": "wikipedia:en",
-          "nome": "Casa del Telegrafista",
-          "lat": 10.594295,
-          "lng": -74.192658,
-          "motivo": "fora da cerca da região \"caribe\": a 98 km dela"
-        },
-        {
-          "origem": "wikipedia:es",
-          "nome": "Casa del Telegrafista",
-          "lat": 10.594295,
-          "lng": -74.192658,
-          "motivo": "fora da cerca da região \"caribe\": a 98 km dela"
-        },
-        {
-          "origem": "wikidata",
-          "nome": "Casa del Telegrafista",
-          "lat": 10.594295,
-          "lng": -74.192658,
-          "motivo": "fora da cerca da região \"caribe\": a 98 km dela"
-        },
-        {
-          "origem": "wikipedia:en",
-          "nome": "Casa del Telegrafista",
-          "lat": 10.594295,
-          "lng": -74.192658,
-          "motivo": "fora da cerca da região \"caribe\": a 98 km dela"
-        },
-        {
-          "origem": "wikipedia:es",
-          "nome": "Casa del Telegrafista",
-          "lat": 10.594295,
-          "lng": -74.192658,
-          "motivo": "fora da cerca da região \"caribe\": a 98 km dela"
-        }
-      ]
-    },
-    {
-      "slug": "museo-mapuka",
-      "city": null,
-      "negadas": [
-        {
-          "origem": "overture:meta",
-          "nome": "Museo Mapuka",
-          "lat": 11.020195,
-          "lng": -74.85107,
-          "motivo": "fora da cerca da região \"caribe\": a 47 km dela"
-        },
-        {
-          "origem": "wikivoyage:en",
-          "nome": "Museo Mapuka",
-          "lat": 11.02022,
-          "lng": -74.85578,
-          "motivo": "fora da cerca da região \"caribe\": a 47 km dela"
-        },
-        {
-          "origem": "wikivoyage:de",
-          "nome": "Museo Mapuka",
-          "lat": 11.020241054143233,
-          "lng": -74.8511842964845,
-          "motivo": "fora da cerca da região \"caribe\": a 47 km dela"
         }
       ]
     }
