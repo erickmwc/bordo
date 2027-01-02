@@ -1,6 +1,6 @@
 {
   "schemaVersion": "bordo-countries-index-v1",
-  "generatedAt": "2027-01-02T02:35:56.240Z",
+  "generatedAt": "2027-01-02T08:05:37.330Z",
   "countries": [
     {
       "code": "ES",
@@ -574,6 +574,56 @@
       ]
     },
     {
+      "code": "BG",
+      "name": "Bulgária",
+      "continent": "Mundo",
+      "schemaVersion": "bordo-country-master-v2",
+      "hasFullGuide": true,
+      "placesCount": 210,
+      "regionsCount": 5,
+      "foodCount": 0,
+      "mediaCount": 5,
+      "sizeBytes": 554125,
+      "sizeKb": 541,
+      "contentHash": "40b346345debded8303779d9f2564190cbc3a83da8da24eea26e27d05322663d",
+      "generatedAt": "2027-01-02T08:05:36.899Z",
+      "cover": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Boyana_Church_2_TB.JPG/960px-Boyana_Church_2_TB.JPG",
+        "author": "Todor Bozhinov / Тодор Божинов",
+        "license": "CC BY-SA 3.0",
+        "place": "Igreja de Boyana"
+      },
+      "cities": [
+        ["Sofia", 42.695, 23.327, 54],
+        ["Plovdiv", 42.148, 24.751, 23],
+        ["Varna", 43.208, 27.918, 21],
+        ["Ruse", 43.848, 25.96, 15],
+        ["Burgas", 42.496, 27.475, 11],
+        ["Kazanlak", 42.7, 25.351, 8],
+        ["Smolyan", 41.575, 24.66, 8],
+        ["Bansko", 41.782, 23.487, 7],
+        ["Kyustendil", 42.282, 22.689, 7],
+        ["Veliko Tarnovo", 43.117, 25.612, 7],
+        ["Kardzhali", 41.647, 25.248, 6],
+        ["Nesebar", 42.659, 27.736, 6],
+        ["Lovech", 43.233, 24.886, 4],
+        ["Sozopol", 42.389, 27.767, 4],
+        ["Belogradchik", 43.624, 22.677, 3],
+        ["Koprivshtitsa", 42.638, 24.356, 3],
+        ["Melnik", 41.523, 23.398, 3],
+        ["Samokov", 42.339, 23.558, 3],
+        ["Sandanski", 41.567, 23.28, 3],
+        ["Vidin", 43.99, 22.881, 3],
+        ["Blagoevgrad", 42.021, 23.104, 2],
+        ["Borovets", 42.258, 23.596, 2],
+        ["Rila", 42.133, 23.34, 2],
+        ["Stara Zagora", 41.981, 25.738, 2],
+        ["Pleven", 43.399, 24.606, 1],
+        ["Sapareva Banya", 42.203, 23.315, 1],
+        ["Vratsa", 43.175, 24.074, 1]
+      ]
+    },
+    {
       "code": "BR-AL",
       "countryCode": "BR",
       "bounds": {
@@ -654,30 +704,6 @@
         ["Mosteiros", 15.002, -24.345, 1],
         ["Paúl", 17.125, -25.048, 1],
         ["Pedra Badejo", 15.133, -23.533, 1]
-      ]
-    },
-    {
-      "code": "BG",
-      "name": "Bulgária",
-      "continent": "Mundo",
-      "schemaVersion": "bordo-country-master-v2",
-      "hasFullGuide": true,
-      "placesCount": 54,
-      "regionsCount": 1,
-      "foodCount": 0,
-      "mediaCount": 0,
-      "sizeBytes": 157743,
-      "sizeKb": 154,
-      "contentHash": "1b2bb4fcc8ec5d7954be317997e4b7f6848f4a02eaf3a19de2ff4950294ea05f",
-      "generatedAt": "2027-01-02T02:35:55.799Z",
-      "cover": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Boyana_Church_2_TB.JPG/960px-Boyana_Church_2_TB.JPG",
-        "author": "Todor Bozhinov / Тодор Божинов",
-        "license": "CC BY-SA 3.0",
-        "place": "Igreja de Boyana"
-      },
-      "cities": [
-        ["Sofia", 42.695, 23.327, 54]
       ]
     },
     {
