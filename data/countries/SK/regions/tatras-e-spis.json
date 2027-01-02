@@ -1,0 +1,2439 @@
+{
+ "schemaVersion": "bordo-country-master-v2",
+ "part": "region_places",
+ "countryCode": "SK",
+ "regionId": "tatras-e-spis",
+ "checkedAt": "2027-01-02",
+ "places": [
+  {
+   "slug": "zehra-castelo-de-spis",
+   "slugColeta": "castelo-de-spis",
+   "regionId": "tatras-e-spis",
+   "name": "Castelo de Spiš",
+   "localName": "Spišský hrad",
+   "city": "Žehra",
+   "baseCity": "Poprad",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 34.9,
+   "category": "monument",
+   "isUnesco": false,
+   "lat": 49.000556,
+   "lng": 20.768333,
+   "posicaoSituacao": null,
+   "address": "",
+   "gem": null,
+   "summary": "Um dos maiores e mais famosos castelos da Eslováquia.",
+   "practicalTips": "",
+   "wikipediaTitle": "Spiš Castle",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 1,
+    "panoramicsAndPhoto": 7,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 8,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 10,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 5,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 60,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Spi%C5%A1_Castle"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "spisske-podhradie-spisska-kapitula",
+   "slugColeta": "spisska-kapitula",
+   "regionId": "tatras-e-spis",
+   "name": "Spišská Kapitula",
+   "localName": "Spišská Kapitula",
+   "city": "Spišské Podhradie",
+   "baseCity": "Poprad",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 33.0,
+   "category": "village",
+   "isUnesco": false,
+   "lat": 49.000556,
+   "lng": 20.741111,
+   "posicaoSituacao": null,
+   "address": "",
+   "gem": null,
+   "summary": "Conjunto eclesiástico murado, com vista para o Castelo de Spiš.",
+   "practicalTips": "",
+   "wikipediaTitle": "Spišská Kapitula",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 6,
+    "museums": 1,
+    "panoramicsAndPhoto": 7,
+    "natureAndOutdoors": 3,
+    "architectureAndTowns": 8,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 7,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 90,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Spi%C5%A1sk%C3%A1_Kapitula"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "stara-lubovna-lubovniansky-hrad",
+   "slugColeta": "lubovniansky-hrad",
+   "regionId": "tatras-e-spis",
+   "name": "Ľubovniansky hrad",
+   "localName": "Ľubovniansky hrad",
+   "city": "Stará Ľubovňa",
+   "baseCity": "Poprad",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 40.8,
+   "category": "monument",
+   "isUnesco": false,
+   "lat": 49.31533,
+   "lng": 20.69957,
+   "posicaoSituacao": null,
+   "address": "",
+   "gem": null,
+   "summary": "Castelo em parte ruína, em parte reconstruído, em Stará Ľubovňa.",
+   "practicalTips": "",
+   "wikipediaTitle": "Ľubovňa Castle",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 1,
+    "panoramicsAndPhoto": 7,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 8,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 5,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 60,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/%C4%BDubov%C5%88a_Castle"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "stara-lubovna-lubovniansky-skanzen",
+   "slugColeta": "lubovniansky-skanzen",
+   "regionId": "tatras-e-spis",
+   "name": "Ľubovniansky skanzen",
+   "localName": "Ľubovniansky skanzen",
+   "city": "Stará Ľubovňa",
+   "baseCity": "Poprad",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 40.7,
+   "category": "museum",
+   "isUnesco": false,
+   "lat": 49.31715,
+   "lng": 20.695296,
+   "posicaoSituacao": null,
+   "address": "",
+   "gem": null,
+   "summary": "Museu a céu aberto aos pés do castelo de Ľubovňa.",
+   "practicalTips": "",
+   "wikipediaTitle": "Národopisná expozícia v prírode v Starej Ľubovni",
+   "wikipediaLang": "sk",
+   "scores": {
+    "historyAndCulture": 7,
+    "museums": 8,
+    "panoramicsAndPhoto": 3,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 4,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 6,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 90,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "http://www.hradlubovna.sk/"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "kezmarok-kezmarsky-zamok",
+   "slugColeta": "kezmarsky-zamok",
+   "regionId": "tatras-e-spis",
+   "name": "Kežmarský zámok",
+   "localName": "Kežmarský zámok",
+   "city": "Kežmarok",
+   "baseCity": "Poprad",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 13.4,
+   "category": "monument",
+   "isUnesco": false,
+   "lat": 49.13995,
+   "lng": 20.4336,
+   "posicaoSituacao": null,
+   "address": "",
+   "gem": null,
+   "summary": "Castelo de Kežmarok, com parte do museu da cidade.",
+   "practicalTips": "",
+   "wikipediaTitle": "Kežmarský zámok",
+   "wikipediaLang": "sk",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 1,
+    "panoramicsAndPhoto": 7,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 8,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 6,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 5,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": false,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 60,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Ke%C5%BEmarok"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "muran-2",
+   "slugColeta": "muran-2",
+   "regionId": "tatras-e-spis",
+   "name": "Muráň",
+   "localName": "Muráň",
+   "city": "Muráň",
+   "baseCity": "Poprad",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 37.7,
+   "category": "monument",
+   "isUnesco": false,
+   "lat": 48.759148,
+   "lng": 20.05888,
+   "posicaoSituacao": null,
+   "address": "",
+   "gem": null,
+   "summary": "Ruína de castelo num penhasco acima de Muráň.",
+   "practicalTips": "",
+   "wikipediaTitle": "Muráň Castle",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 8,
+    "museums": 1,
+    "panoramicsAndPhoto": 7,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 8,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 5,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 60,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mur%C3%A1%C5%88_Castle"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "letanovce-klastorisko",
+   "slugColeta": "klastorisko",
+   "regionId": "tatras-e-spis",
+   "name": "Kláštorisko",
+   "localName": "Kláštorisko",
+   "city": "Letanovce",
+   "baseCity": "Poprad",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 15.7,
+   "category": "attraction",
+   "isUnesco": false,
+   "lat": 48.9444425,
+   "lng": 20.4215869,
+   "posicaoSituacao": null,
+   "address": "",
+   "gem": null,
+   "summary": "Ruínas de um mosteiro cartuxo no Paraíso Eslovaco.",
+   "practicalTips": "",
+   "wikipediaTitle": "Kláštorisko",
+   "wikipediaLang": "sk",
+   "scores": {
+    "historyAndCulture": 6,
+    "museums": 1,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 1,
+    "architectureAndTowns": 6,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 5,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 45,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Slovak_Paradise_National_Park"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "levoca-bazilika-svateho-jakuba",
+   "slugColeta": "bazilika-svateho-jakuba",
+   "regionId": "tatras-e-spis",
+   "name": "Bazilika svätého Jakuba",
+   "localName": "Bazilika svätého Jakuba",
+   "city": "Levoča",
+   "baseCity": "Poprad",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 21.6,
+   "category": "church",
+   "isUnesco": false,
+   "lat": 49.026371,
+   "lng": 20.589174,
+   "posicaoSituacao": null,
+   "address": "",
+   "gem": null,
+   "summary": "Basílica de Levoča, com o altar de Mestre Paulo e 18 altares.",
+   "practicalTips": "",
+   "wikipediaTitle": "Basilica of St. James, Levoča",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 7,
+    "museums": 0,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 8,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 9,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 30,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Basilica_of_St._James,_Levo%C4%8Da"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "levoca-basilica-da-visitacao-da-bem-aventurada-virgem-maria",
+   "slugColeta": "basilica-da-visitacao-da-bem-aventurada-virgem-maria",
+   "regionId": "tatras-e-spis",
+   "name": "Basílica da Visitação da Bem-Aventurada Virgem Maria",
+   "localName": "Bazilika Navštívenia Panny Márie na Mariánskej hore",
+   "city": "Levoča",
+   "baseCity": "Poprad",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 22.0,
+   "category": "church",
+   "isUnesco": false,
+   "lat": 49.0433,
+   "lng": 20.5978,
+   "posicaoSituacao": null,
+   "address": "",
+   "gem": null,
+   "summary": "Basílica de peregrinação no monte Mariánska hora, em Levoča.",
+   "practicalTips": "",
+   "wikipediaTitle": "Basilica of the Visitation of the Blessed Virgin Mary, Levoča",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 7,
+    "museums": 0,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 8,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 6,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 30,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Basilica_of_the_Visitation_of_the_Blessed_Virgin_Mary,_Levo%C4%8Da"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "levoca-historicka-radnica-v-levoci",
+   "slugColeta": "historicka-radnica-v-levoci",
+   "regionId": "tatras-e-spis",
+   "name": "Historická radnica v Levoči",
+   "localName": "Historická radnica v Levoči",
+   "city": "Levoča",
+   "baseCity": "Poprad",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 21.5,
+   "category": "museum",
+   "isUnesco": false,
+   "lat": 49.025826,
+   "lng": 20.588535,
+   "posicaoSituacao": null,
+   "address": "",
+   "gem": null,
+   "summary": "Antiga prefeitura renascentista de Levoča, com pinturas na fachada.",
+   "practicalTips": "",
+   "wikipediaTitle": "Old Town Hall, Levoča",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 7,
+    "museums": 8,
+    "panoramicsAndPhoto": 3,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 4,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 6,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 90,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Old_Town_Hall,_Levo%C4%8Da"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "kezmarok-kostol-najsvatejsej-trojice-10",
+   "slugColeta": "kostol-najsvatejsej-trojice-10",
+   "regionId": "tatras-e-spis",
+   "name": "Kostol Najsvätejšej Trojice",
+   "localName": "Kostol Najsvätejšej Trojice",
+   "city": "Kežmarok",
+   "baseCity": "Poprad",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 12.6,
+   "category": "church",
+   "isUnesco": false,
+   "lat": 49.133209,
+   "lng": 20.428392,
+   "posicaoSituacao": null,
+   "address": "",
+   "gem": null,
+   "summary": "Igreja articular de madeira de Kežmarok.",
+   "practicalTips": "",
+   "wikipediaTitle": "Articular church, Kežmarok",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 7,
+    "museums": 0,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 8,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 8,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": false,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 30,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Articular_church,_Ke%C5%BEmarok"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "kezmarok-novy-evanjelicky-kostol",
+   "slugColeta": "novy-evanjelicky-kostol",
+   "regionId": "tatras-e-spis",
+   "name": "Nový evanjelický kostol",
+   "localName": "Nový evanjelický kostol",
+   "city": "Kežmarok",
+   "baseCity": "Poprad",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 12.6,
+   "category": "church",
+   "isUnesco": false,
+   "lat": 49.133622,
+   "lng": 20.428728,
+   "posicaoSituacao": null,
+   "address": "",
+   "gem": null,
+   "summary": "Igreja luterana do século 19 em Kežmarok, com o mausoléu de Thököly.",
+   "practicalTips": "",
+   "wikipediaTitle": "Nový evanjelický kostol (Kežmarok)",
+   "wikipediaLang": "sk",
+   "scores": {
+    "historyAndCulture": 7,
+    "museums": 0,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 8,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": false,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 30,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Ke%C5%BEmarok"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "poprad-konkatedrala-sedembolestnej-panny-marie",
+   "slugColeta": "konkatedrala-sedembolestnej-panny-marie",
+   "regionId": "tatras-e-spis",
+   "name": "Konkatedrála Sedembolestnej Panny Márie",
+   "localName": "Konkatedrála Sedembolestnej Panny Márie",
+   "city": "Poprad",
+   "baseCity": "Poprad",
+   "isOutsideBaseCity": false,
+   "distanceFromBaseKm": 0.4,
+   "category": "church",
+   "isUnesco": false,
+   "lat": 49.056072,
+   "lng": 20.297276,
+   "posicaoSituacao": null,
+   "address": "",
+   "gem": null,
+   "summary": "Concatedral moderna de Poprad.",
+   "practicalTips": "",
+   "wikipediaTitle": "Co-Cathedral of Our Lady of Sorrows, Poprad",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 7,
+    "museums": 0,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 8,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 3,
+    "hiddenGem": 7
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": false,
+    "publicTransportAccess": "walking",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 30,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Co-Cathedral_of_Our_Lady_of_Sorrows,_Poprad"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "cerveny-klastor",
+   "slugColeta": "cerveny-klastor",
+   "regionId": "tatras-e-spis",
+   "name": "Červený kláštor",
+   "localName": "Červený kláštor",
+   "city": "Červený Kláštor",
+   "baseCity": "Poprad",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 38.7,
+   "category": "church",
+   "isUnesco": false,
+   "lat": 49.398611,
+   "lng": 20.417222,
+   "posicaoSituacao": null,
+   "address": "",
+   "gem": null,
+   "summary": "Mosteiro histórico no vale do Dunajec, aberto como museu.",
+   "practicalTips": "",
+   "wikipediaTitle": "Červený Kláštor (monastery)",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 7,
+    "museums": 0,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 8,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 30,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/%C4%8Cerven%C3%BD_Kl%C3%A1%C5%A1tor_(monastery)"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "podtatranske-muzeum-v-poprade",
+   "slugColeta": "podtatranske-muzeum-v-poprade",
+   "regionId": "tatras-e-spis",
+   "name": "Podtatranské múzeum v Poprade",
+   "localName": "Podtatranské múzeum v Poprade",
+   "city": "Poprad",
+   "baseCity": "Poprad",
+   "isOutsideBaseCity": false,
+   "distanceFromBaseKm": 0.6,
+   "category": "museum",
+   "isUnesco": false,
+   "lat": 49.053632,
+   "lng": 20.297226,
+   "posicaoSituacao": null,
+   "address": "",
+   "gem": null,
+   "summary": "Museu de Poprad e da região dos Tatras.",
+   "practicalTips": "",
+   "wikipediaTitle": "Podtatranské múzeum v Poprade",
+   "wikipediaLang": "sk",
+   "scores": {
+    "historyAndCulture": 7,
+    "museums": 8,
+    "panoramicsAndPhoto": 3,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 4,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 3,
+    "hiddenGem": 7
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": false,
+    "publicTransportAccess": "walking",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 90,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://www.muzeumpp.sk/"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "spisska-nova-ves-muzeum-spisa-v-spisskej-novej-vsi",
+   "slugColeta": "muzeum-spisa-v-spisskej-novej-vsi",
+   "regionId": "tatras-e-spis",
+   "name": "Múzeum Spiša v Spišskej Novej Vsi",
+   "localName": "Múzeum Spiša v Spišskej Novej Vsi",
+   "city": "Spišská Nová Ves",
+   "baseCity": "Poprad",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 23.5,
+   "category": "museum",
+   "isUnesco": false,
+   "lat": 48.944664,
+   "lng": 20.568426,
+   "posicaoSituacao": null,
+   "address": "",
+   "gem": null,
+   "summary": "Museu de Spiš, sobre a etnologia e a história da região.",
+   "practicalTips": "",
+   "wikipediaTitle": null,
+   "wikipediaLang": null,
+   "scores": {
+    "historyAndCulture": 7,
+    "museums": 8,
+    "panoramicsAndPhoto": 3,
+    "natureAndOutdoors": 0,
+    "architectureAndTowns": 4,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 3,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 3,
+    "hiddenGem": 7
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 90,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": true,
+    "weatherSensitivity": "low",
+    "goodOnRainyDay": true,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikivoyage.org/wiki/Levo%C4%8Da"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "poprad-tatranske-elektricke-zeleznice",
+   "slugColeta": "tatranske-elektricke-zeleznice",
+   "regionId": "tatras-e-spis",
+   "name": "Tatranské elektrické železnice",
+   "localName": "Tatranské elektrické železnice",
+   "city": "Poprad",
+   "baseCity": "Poprad",
+   "isOutsideBaseCity": false,
+   "distanceFromBaseKm": 10.4,
+   "category": "attraction",
+   "isUnesco": false,
+   "lat": 49.14003,
+   "lng": 20.2253,
+   "posicaoSituacao": null,
+   "address": "",
+   "gem": null,
+   "summary": "Trenzinho elétrico que liga Poprad às estações dos Tatras.",
+   "practicalTips": "",
+   "wikipediaTitle": "Tatra Electric Railway",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 6,
+    "museums": 1,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 1,
+    "architectureAndTowns": 6,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 5,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": false,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 45,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tatra_Electric_Railway"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "poprad-aquacity",
+   "slugColeta": "poprad-aquacity",
+   "regionId": "tatras-e-spis",
+   "name": "Poprad Aquacity",
+   "localName": "Poprad Aquacity",
+   "city": "Poprad",
+   "baseCity": "Poprad",
+   "isOutsideBaseCity": false,
+   "distanceFromBaseKm": 0.8,
+   "category": "attraction",
+   "isUnesco": false,
+   "lat": 49.060614,
+   "lng": 20.307844,
+   "posicaoSituacao": null,
+   "address": "",
+   "gem": null,
+   "summary": "Parque de águas termais e saunas em Poprad.",
+   "practicalTips": "",
+   "wikipediaTitle": null,
+   "wikipediaLang": null,
+   "scores": {
+    "historyAndCulture": 6,
+    "museums": 1,
+    "panoramicsAndPhoto": 6,
+    "natureAndOutdoors": 1,
+    "architectureAndTowns": 6,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 5,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 5,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 7,
+    "budgetTier": "medium",
+    "physicalEffort": 1,
+    "needsCar": false,
+    "publicTransportAccess": "walking",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 45,
+    "tripBlock": "quick",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://www.aquacity.sk/"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "vysoke-tatry-lomnicky-stit",
+   "slugColeta": "lomnicky-stit",
+   "regionId": "tatras-e-spis",
+   "name": "Lomnický štít",
+   "localName": "Lomnický štít",
+   "city": "Vysoké Tatry",
+   "baseCity": "Poprad",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 16.4,
+   "category": "park",
+   "isUnesco": false,
+   "lat": 49.195833,
+   "lng": 20.212778,
+   "posicaoSituacao": null,
+   "address": "",
+   "gem": null,
+   "summary": "Pico dos Altos Tatras aonde se chega de teleférico.",
+   "practicalTips": "",
+   "wikipediaTitle": "Lomnický štít",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 2,
+    "museums": 0,
+    "panoramicsAndPhoto": 5,
+    "natureAndOutdoors": 8,
+    "architectureAndTowns": 1,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 8,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 9,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 5,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 90,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lomnick%C3%BD_%C5%A1t%C3%ADt"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "vysoke-tatry-skalnate-pleso",
+   "slugColeta": "skalnate-pleso",
+   "regionId": "tatras-e-spis",
+   "name": "Skalnaté pleso",
+   "localName": "Skalnaté pleso",
+   "city": "Vysoké Tatry",
+   "baseCity": "Poprad",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 15.1,
+   "category": "park",
+   "isUnesco": false,
+   "lat": 49.188407,
+   "lng": 20.232664,
+   "posicaoSituacao": null,
+   "address": "",
+   "gem": null,
+   "summary": "Lago a 1751 m, aos pés do Lomnický štít.",
+   "practicalTips": "",
+   "wikipediaTitle": "Skalnaté Pleso (lake)",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 2,
+    "museums": 0,
+    "panoramicsAndPhoto": 5,
+    "natureAndOutdoors": 8,
+    "architectureAndTowns": 1,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 8,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 5,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 90,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Skalnat%C3%A9_Pleso_(lake)"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "strba-strbske-pleso-2",
+   "slugColeta": "strbske-pleso-2",
+   "regionId": "tatras-e-spis",
+   "name": "Štrbské pleso",
+   "localName": "Štrbské pleso",
+   "city": "Štrba",
+   "baseCity": "Poprad",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 18.8,
+   "category": "park",
+   "isUnesco": false,
+   "lat": 49.1225,
+   "lng": 20.05806,
+   "posicaoSituacao": null,
+   "address": "",
+   "gem": null,
+   "summary": "Lago glacial, um dos destinos mais procurados dos Altos Tatras.",
+   "practicalTips": "",
+   "wikipediaTitle": "Štrbské pleso",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 2,
+    "museums": 0,
+    "panoramicsAndPhoto": 5,
+    "natureAndOutdoors": 8,
+    "architectureAndTowns": 1,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 8,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 9,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 5,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 90,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/%C5%A0trbsk%C3%A9_pleso"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "vysoke-tatry-popradske-pleso",
+   "slugColeta": "popradske-pleso",
+   "regionId": "tatras-e-spis",
+   "name": "Popradské pleso",
+   "localName": "Popradské pleso",
+   "city": "Vysoké Tatry",
+   "baseCity": "Poprad",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 19.0,
+   "category": "park",
+   "isUnesco": false,
+   "lat": 49.15333,
+   "lng": 20.07972,
+   "posicaoSituacao": null,
+   "address": "",
+   "gem": null,
+   "summary": "Lago na trilha principal dos Tatras, com cemitério simbólico perto.",
+   "practicalTips": "",
+   "wikipediaTitle": "Popradské pleso",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 2,
+    "museums": 0,
+    "panoramicsAndPhoto": 5,
+    "natureAndOutdoors": 8,
+    "architectureAndTowns": 1,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 8,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 5,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 90,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Popradsk%C3%A9_pleso"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "vysoke-tatry-gerlachovsky-stit",
+   "slugColeta": "gerlachovsky-stit",
+   "regionId": "tatras-e-spis",
+   "name": "Gerlachovský štít",
+   "localName": "Gerlachovský štít",
+   "city": "Vysoké Tatry",
+   "baseCity": "Poprad",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 16.7,
+   "category": "park",
+   "isUnesco": false,
+   "lat": 49.164167,
+   "lng": 20.133889,
+   "posicaoSituacao": null,
+   "address": "",
+   "gem": null,
+   "summary": "O pico mais alto dos Tatras, subida com guia.",
+   "practicalTips": "",
+   "wikipediaTitle": "Gerlachovský štít",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 2,
+    "museums": 0,
+    "panoramicsAndPhoto": 5,
+    "natureAndOutdoors": 8,
+    "architectureAndTowns": 1,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 8,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 6,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 5,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 90,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gerlachovsk%C3%BD_%C5%A1t%C3%ADt"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "vysoke-tatry-krivan-2",
+   "slugColeta": "krivan-2",
+   "regionId": "tatras-e-spis",
+   "name": "Kriváň",
+   "localName": "Kriváň",
+   "city": "Vysoké Tatry",
+   "baseCity": "Poprad",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 24.5,
+   "category": "park",
+   "isUnesco": false,
+   "lat": 49.162833,
+   "lng": 20.000047,
+   "posicaoSituacao": null,
+   "address": "",
+   "gem": null,
+   "summary": "Pico símbolo da Eslováquia, votado o mais bonito do país.",
+   "practicalTips": "",
+   "wikipediaTitle": "Kriváň (peak)",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 2,
+    "museums": 0,
+    "panoramicsAndPhoto": 5,
+    "natureAndOutdoors": 8,
+    "architectureAndTowns": 1,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 8,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 5,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 90,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kriv%C3%A1%C5%88_(peak)"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "vysoke-tatry-vodopad-skok",
+   "slugColeta": "vodopad-skok",
+   "regionId": "tatras-e-spis",
+   "name": "Vodopád Skok",
+   "localName": "Vodopád Skok",
+   "city": "Vysoké Tatry",
+   "baseCity": "Poprad",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 21.1,
+   "category": "park",
+   "isUnesco": false,
+   "lat": 49.152686,
+   "lng": 20.045672,
+   "posicaoSituacao": null,
+   "address": "",
+   "gem": null,
+   "summary": "Cachoeira de 25 m, caminhada fácil nos Altos Tatras.",
+   "practicalTips": "",
+   "wikipediaTitle": "Skok (vodopád)",
+   "wikipediaLang": "sk",
+   "scores": {
+    "historyAndCulture": 2,
+    "museums": 0,
+    "panoramicsAndPhoto": 5,
+    "natureAndOutdoors": 8,
+    "architectureAndTowns": 1,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 8,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 6,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 5,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 90,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "http://www.portaltatra.sk/sprievodca-turistika_vodopady_vysokych_tatier-vodopad_skok.aspx"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "dobsina-dobsinska-ladova-jaskyna",
+   "slugColeta": "dobsinska-ladova-jaskyna",
+   "regionId": "tatras-e-spis",
+   "name": "Dobšinská ľadová jaskyňa",
+   "localName": "Dobšinská ľadová jaskyňa",
+   "city": "Dobšiná",
+   "baseCity": "Poprad",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 21.3,
+   "category": "park",
+   "isUnesco": false,
+   "lat": 48.868333,
+   "lng": 20.304444,
+   "posicaoSituacao": null,
+   "address": "",
+   "gem": null,
+   "summary": "Caverna de gelo famosa em Dobšiná.",
+   "practicalTips": "",
+   "wikipediaTitle": "Dobšiná Ice Cave",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 2,
+    "museums": 0,
+    "panoramicsAndPhoto": 5,
+    "natureAndOutdoors": 8,
+    "architectureAndTowns": 1,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 8,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 8,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 5,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 90,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dob%C5%A1in%C3%A1_Ice_Cave"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  },
+  {
+   "slug": "vysoke-tatry-belianska-jaskyna",
+   "slugColeta": "belianska-jaskyna",
+   "regionId": "tatras-e-spis",
+   "name": "Belianska jaskyňa",
+   "localName": "Belianska jaskyňa",
+   "city": "Vysoké Tatry",
+   "baseCity": "Poprad",
+   "isOutsideBaseCity": true,
+   "distanceFromBaseKm": 18.9,
+   "category": "park",
+   "isUnesco": false,
+   "lat": 49.228889,
+   "lng": 20.311389,
+   "posicaoSituacao": null,
+   "address": "",
+   "gem": null,
+   "summary": "Caverna aberta à visita nos Altos Tatras.",
+   "practicalTips": "",
+   "wikipediaTitle": "Belianska Cave",
+   "wikipediaLang": "en",
+   "scores": {
+    "historyAndCulture": 2,
+    "museums": 0,
+    "panoramicsAndPhoto": 5,
+    "natureAndOutdoors": 8,
+    "architectureAndTowns": 1,
+    "foodAndCoffee": 0,
+    "adventureAndSports": 0,
+    "relaxAndSlow": 8,
+    "nightlifeAndVibe": 0,
+    "iconicMustSee": 7,
+    "hiddenGem": 0
+   },
+   "travelerFit": {
+    "solo": 7,
+    "couple": 8,
+    "familyKids": 7,
+    "seniors": 5,
+    "budgetTier": "medium",
+    "physicalEffort": 2,
+    "needsCar": true,
+    "publicTransportAccess": "bus",
+    "wheelchairFriendly": false
+   },
+   "logistics": {
+    "durationMinutes": 90,
+    "tripBlock": "half_day",
+    "bestTimeOfDay": [
+     "morning",
+     "afternoon"
+    ],
+    "crowdingLevel": "low",
+    "estimatedCost": null,
+    "currency": "EUR",
+    "advanceBooking": "none",
+    "autoSuggest": true,
+    "openingPattern": "Confirmar antes de ir",
+    "pairWellWithSlugs": []
+   },
+   "seasonality": {
+    "bestMonths": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "okMonths": [
+     1,
+     2,
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "avoidMonths": [],
+    "indoor": false,
+    "weatherSensitivity": "medium",
+    "goodOnRainyDay": false,
+    "seasonalNotes": {}
+   },
+   "tide": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Belianska_Cave"
+   ],
+   "checkedAt": "2027-01-02",
+   "verification": "com_fonte"
+  }
+ ]
+}
