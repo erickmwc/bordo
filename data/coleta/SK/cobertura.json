@@ -3,8 +3,8 @@
   "regioes": {
     "oeste-trnava-nitra-trencin": {
       "conferidoEm": "2027-01-02",
-      "escolhidos": 47,
-      "comMotivo": 36,
+      "escolhidos": 48,
+      "comMotivo": 39,
       "porResolver": [],
       "citados": [
         {
@@ -5271,9 +5271,13 @@
     },
     "norte-zilina-orava-liptov": {
       "conferidoEm": "2027-01-02",
-      "escolhidos": 37,
+      "escolhidos": 38,
       "comMotivo": 41,
-      "porResolver": [],
+      "porResolver": [
+        "zapadne-tatry",
+        "dumbier-2",
+        "nizke-tatry-3"
+      ],
       "citados": [
         {
           "slug": "castelo-de-orava",
@@ -5517,6 +5521,36 @@
           ]
         },
         {
+          "slug": "zapadne-tatry",
+          "name": "Západné Tatry",
+          "outrosNomes": [
+            "Western Tatras",
+            "Tatry Zachodnie"
+          ],
+          "tipo": "serra ou montanha",
+          "category": "park",
+          "grande": true,
+          "lat": 49.183,
+          "lng": 19.717,
+          "wikipediaTitle": "Western Tatras",
+          "importancia": {
+            "nota": 83,
+            "guiasDoWikivoyage": 2,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Western_Tatras"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Z%C3%A1padn%C3%A9_Tatry"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Western_Tatras"
+            }
+          ]
+        },
+        {
           "slug": "castelo-de-lietava",
           "name": "Castelo de Lietava",
           "localName": "Lietava",
@@ -5573,6 +5607,38 @@
             },
             {
               "url": "https://sk.wikipedia.org/wiki/Chopok"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Low_Tatras"
+            }
+          ]
+        },
+        {
+          "slug": "dumbier-2",
+          "name": "Ďumbier",
+          "outrosNomes": [
+            "Národná prírodná rezervácia Ďumbier"
+          ],
+          "tipo": "serra ou montanha",
+          "category": "park",
+          "grande": true,
+          "lat": 48.9365,
+          "lng": 19.640361,
+          "wikipediaTitle": "Ďumbier",
+          "importancia": {
+            "nota": 79,
+            "guiasDoWikivoyage": 1,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "http://www.napant.sk/"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/%C4%8Eumbier"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/%C4%8Eumbier_(vrch)"
             },
             {
               "url": "https://en.wikivoyage.org/wiki/Low_Tatras"
@@ -5776,6 +5842,37 @@
             },
             {
               "url": "https://en.wikivoyage.org/wiki/Liptovsk%C3%BD_Mikul%C3%A1%C5%A1"
+            }
+          ]
+        },
+        {
+          "slug": "oravska-priehrada",
+          "name": "Oravská priehrada",
+          "outrosNomes": [
+            "Orava",
+            "Vodná nádrž Orava",
+            "Jezioro Orawskie",
+            "Orava Dam"
+          ],
+          "tipo": "passeio ou atividade",
+          "category": "experience",
+          "lat": 49.382147,
+          "lng": 19.557722,
+          "wikipediaTitle": "Orava (reservoir)",
+          "importancia": {
+            "nota": 74,
+            "guiasDoWikivoyage": 1,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Orava_(reservoir)"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Orava_(vodn%C3%A1_n%C3%A1dr%C5%BE)"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Tvrdo%C5%A1%C3%ADn"
             }
           ]
         },
@@ -6131,6 +6228,69 @@
           ]
         },
         {
+          "slug": "muzeum-liptovskej-dediny",
+          "name": "Múzeum liptovskej dediny",
+          "outrosNomes": [
+            "Liptov Village Museum",
+            "Liptov village museum",
+            "Múzeum liptovskej dediny Pribylina",
+            "Dorfmuseum Liptov"
+          ],
+          "tipo": "museu",
+          "category": "museum",
+          "lat": 49.1068,
+          "lng": 19.8045,
+          "wikipediaTitle": "Múzeum liptovskej dediny",
+          "importancia": {
+            "nota": 71,
+            "guiasDoWikivoyage": 1,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "http://www.liptovskemuzeum.sk"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/M%C3%BAzeum_liptovskej_dediny"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Liptovsk%C3%BD_Mikul%C3%A1%C5%A1"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Liptovsk%C3%BD_Hr%C3%A1dok"
+            }
+          ]
+        },
+        {
+          "slug": "banikov",
+          "name": "Baníkov",
+          "outrosNomes": [
+            "banikov"
+          ],
+          "tipo": "serra ou montanha",
+          "category": "park",
+          "grande": true,
+          "lat": 49.1979,
+          "lng": 19.7098,
+          "wikipediaTitle": "Baníkov",
+          "importancia": {
+            "nota": 70,
+            "guiasDoWikivoyage": 1,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Ban%C3%ADkov"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Ban%C3%ADkov"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Western_Tatras"
+            }
+          ]
+        },
+        {
           "slug": "derese",
           "name": "Dereše",
           "tipo": "serra ou montanha",
@@ -6153,6 +6313,38 @@
             },
             {
               "url": "https://en.wikivoyage.org/wiki/Low_Tatras"
+            }
+          ]
+        },
+        {
+          "slug": "muzeum-oravskej-dediny",
+          "name": "Múzeum oravskej dediny",
+          "outrosNomes": [
+            "Múzeum oravskej dediny Zuberec– Brestová",
+            "Orava village museum"
+          ],
+          "tipo": "museu",
+          "category": "museum",
+          "lat": 49.2607,
+          "lng": 19.6612,
+          "wikipediaTitle": "Múzeum oravskej dediny",
+          "importancia": {
+            "nota": 70,
+            "guiasDoWikivoyage": 1,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "http://muzeum.zuberec.sk/"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/M%C3%BAzeum_oravskej_dediny"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Tvrdo%C5%A1%C3%ADn"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Western_Tatras"
             }
           ]
         },
@@ -6240,6 +6432,35 @@
             },
             {
               "url": "https://en.wikivoyage.org/wiki/Turiec"
+            }
+          ]
+        },
+        {
+          "slug": "brestovska-jaskyna",
+          "name": "Brestovská jaskyňa",
+          "outrosNomes": [
+            "Brestovská cave",
+            "Brestovská Jaskyňa"
+          ],
+          "tipo": "caverna",
+          "category": "park",
+          "lat": 49.258167,
+          "lng": 19.660983,
+          "wikipediaTitle": "Brestovská jaskyňa",
+          "importancia": {
+            "nota": 69,
+            "guiasDoWikivoyage": 1,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "http://www.ssj.sk/en/jaskyna/397-brestovska-cave"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Brestovsk%C3%A1_jasky%C5%88a"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Western_Tatras"
             }
           ]
         },
@@ -6470,6 +6691,36 @@
           ]
         },
         {
+          "slug": "sivy-vrch",
+          "name": "Sivý vrch",
+          "outrosNomes": [
+            "Sivý Vrch",
+            "Sivý vrch - 1805 m n. m."
+          ],
+          "tipo": "serra ou montanha",
+          "category": "park",
+          "grande": true,
+          "lat": 49.2111477,
+          "lng": 19.6421749,
+          "wikipediaTitle": "Sivý vrch (Západné Tatry)",
+          "importancia": {
+            "nota": 69,
+            "guiasDoWikivoyage": 1,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://sk.wikipedia.org/wiki/Siv%C3%BD_vrch_(Z%C3%A1padn%C3%A9_Tatry)"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Siv%C3%BD_vrch_(geomorfologick%C3%A1_%C4%8Das%C5%A5)"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Western_Tatras"
+            }
+          ]
+        },
+        {
           "slug": "stary-hrad",
           "name": "Starý hrad",
           "outrosNomes": [
@@ -6532,6 +6783,35 @@
           ]
         },
         {
+          "slug": "klin",
+          "name": "Klin",
+          "outrosNomes": [
+            "Starorobociański Wierch"
+          ],
+          "tipo": "serra ou montanha",
+          "category": "park",
+          "grande": true,
+          "lat": 49.1994,
+          "lng": 19.8198,
+          "wikipediaTitle": "Klin (mountain)",
+          "importancia": {
+            "nota": 68,
+            "guiasDoWikivoyage": 1,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Klin_(mountain)"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Klin_(Z%C3%A1padn%C3%A9_Tatry)"
+            },
+            {
+              "url": "https://de.wikivoyage.org/wiki/Tatra_(Polen)"
+            }
+          ]
+        },
+        {
           "slug": "havranok",
           "name": "Havránok",
           "outrosNomes": [
@@ -6563,6 +6843,35 @@
           ]
         },
         {
+          "slug": "jaskyna-mrtvych-netopierov",
+          "name": "Jaskyňa mŕtvych netopierov",
+          "outrosNomes": [
+            "Jaskyna mrtvych netopierov",
+            "Cave of dead bats"
+          ],
+          "tipo": "caverna",
+          "category": "park",
+          "lat": 48.925,
+          "lng": 19.638889,
+          "wikipediaTitle": "Jaskyňa mŕtvych netopierov",
+          "importancia": {
+            "nota": 67,
+            "guiasDoWikivoyage": 1,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "http://jmn.sk/"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Jasky%C5%88a_m%C5%95tvych_netopierov"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Low_Tatras"
+            }
+          ]
+        },
+        {
           "slug": "ostra",
           "name": "Ostrá",
           "tipo": "serra ou montanha",
@@ -6585,6 +6894,36 @@
             },
             {
               "url": "https://en.wikivoyage.org/wiki/Great_Fatra"
+            }
+          ]
+        },
+        {
+          "slug": "liptovsky-hradok",
+          "name": "Liptovský hrádok",
+          "outrosNomes": [
+            "Liptovský Hrádok Castle",
+            "Hrad Liptovský Hrádok",
+            "Liptovský Hrádok castle"
+          ],
+          "tipo": "fortificação",
+          "category": "monument",
+          "lat": 49.04586,
+          "lng": 19.73328,
+          "wikipediaTitle": "Liptovský hrádok",
+          "importancia": {
+            "nota": 66,
+            "guiasDoWikivoyage": 1,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "http://www.grandcastle.sk/"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Liptovsk%C3%BD_hr%C3%A1dok"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Liptovsk%C3%BD_Hr%C3%A1dok"
             }
           ]
         },
@@ -6694,6 +7033,40 @@
           ]
         },
         {
+          "slug": "kostol-vsetkych-svatych-4",
+          "name": "Kostol Všetkých svätých",
+          "outrosNomes": [
+            "Church of All Saints of Tvrdošín",
+            "drevený kostol Všetkých svätýc",
+            "Église de Tous-les-Saints à Tvrdošín",
+            "Wooden church"
+          ],
+          "tipo": "templo ou igreja",
+          "category": "church",
+          "lat": 49.336667,
+          "lng": 19.559167,
+          "wikipediaTitle": "Church of All Saints of Tvrdošín",
+          "importancia": {
+            "nota": 65,
+            "guiasDoWikivoyage": 2,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Church_of_All_Saints_of_Tvrdo%C5%A1%C3%ADn"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Kostol_V%C5%A1etk%C3%BDch_sv%C3%A4t%C3%BDch_(Tvrdo%C5%A1%C3%ADn)"
+            },
+            {
+              "url": "https://fr.wikivoyage.org/wiki/%C3%89glises_en_bois_de_Slovaquie"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Tvrdo%C5%A1%C3%ADn"
+            }
+          ]
+        },
+        {
           "slug": "maly-rozsutec",
           "name": "Malý Rozsutec",
           "tipo": "serra ou montanha",
@@ -6739,6 +7112,32 @@
             },
             {
               "url": "https://en.wikivoyage.org/wiki/Ruzomberok"
+            }
+          ]
+        },
+        {
+          "slug": "ostry-rohac",
+          "name": "Ostrý Roháč",
+          "outrosNomes": [
+            "Ostry Rohac"
+          ],
+          "tipo": "serra ou montanha",
+          "category": "park",
+          "grande": true,
+          "lat": 49.2001,
+          "lng": 19.7578,
+          "wikipediaTitle": "Ostrý Roháč",
+          "importancia": {
+            "nota": 64,
+            "guiasDoWikivoyage": 1,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://sk.wikipedia.org/wiki/Ostr%C3%BD_Roh%C3%A1%C4%8D"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Western_Tatras"
             }
           ]
         },
@@ -6908,6 +7307,91 @@
             },
             {
               "url": "https://en.wikivoyage.org/wiki/Cho%C4%8D_Mountains"
+            }
+          ]
+        },
+        {
+          "slug": "smreciny",
+          "name": "Smrečiny",
+          "outrosNomes": [
+            "Smreczyński Wierch"
+          ],
+          "tipo": "serra ou montanha",
+          "category": "park",
+          "grande": true,
+          "lat": 49.204444,
+          "lng": 19.881139,
+          "wikipediaTitle": "Smrečiny (vrch v Západných Tatrách)",
+          "importancia": {
+            "nota": 63,
+            "guiasDoWikivoyage": 1,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://sk.wikipedia.org/wiki/Smre%C4%8Diny_(vrch_v_Z%C3%A1padn%C3%BDch_Tatr%C3%A1ch)"
+            },
+            {
+              "url": "https://de.wikivoyage.org/wiki/Tatra_(Polen)"
+            }
+          ]
+        },
+        {
+          "slug": "rohacske-plesa-2",
+          "name": "Roháčske plesá",
+          "outrosNomes": [
+            "Dolné Roháčske pleso",
+            "Druhé Roháčske pleso",
+            "Horné Roháčske pleso",
+            "Roháčske pleso",
+            "Štvrté Roháčske pleso",
+            "Tretie Roháčske pleso"
+          ],
+          "tipo": "lago",
+          "category": "park",
+          "grande": true,
+          "lat": 49.208333,
+          "lng": 19.738333,
+          "wikipediaTitle": "Roháčske plesá",
+          "importancia": {
+            "nota": 62,
+            "guiasDoWikivoyage": 1,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://sk.wikipedia.org/wiki/Roh%C3%A1%C4%8Dske_ples%C3%A1"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Roh%C3%A1%C4%8Dske_ples%C3%A1_(n%C3%A1rodn%C3%A1_pr%C3%ADrodn%C3%A1_rezerv%C3%A1cia)"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Western_Tatras"
+            }
+          ]
+        },
+        {
+          "slug": "rohacsky-vodopad",
+          "name": "Roháčsky vodopád",
+          "outrosNomes": [
+            "Roháč waterfall"
+          ],
+          "tipo": "cachoeira",
+          "category": "park",
+          "lat": 49.215386,
+          "lng": 19.729472,
+          "wikipediaTitle": "Roháčsky vodopád",
+          "importancia": {
+            "nota": 62,
+            "guiasDoWikivoyage": 1,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://sk.wikipedia.org/wiki/Roh%C3%A1%C4%8Dsky_vodop%C3%A1d"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Western_Tatras"
             }
           ]
         },
@@ -7214,6 +7698,29 @@
           ]
         },
         {
+          "slug": "poludnica",
+          "name": "Poludnica",
+          "tipo": "serra ou montanha",
+          "category": "park",
+          "grande": true,
+          "lat": 49.0212,
+          "lng": 19.6317,
+          "wikipediaTitle": "Poludnica (vrch)",
+          "importancia": {
+            "nota": 60,
+            "guiasDoWikivoyage": 1,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://sk.wikipedia.org/wiki/Poludnica_(vrch)"
+            },
+            {
+              "url": "https://fr.wikivoyage.org/wiki/Liptovsk%C3%BD_J%C3%A1n"
+            }
+          ]
+        },
+        {
           "slug": "stoh",
           "name": "Stoh",
           "tipo": "serra ou montanha",
@@ -7369,6 +7876,33 @@
           ]
         },
         {
+          "slug": "nizke-tatry-3",
+          "name": "Nízke Tatry",
+          "outrosNomes": [
+            "Low Tatras",
+            "Nizke Tatry"
+          ],
+          "tipo": "serra ou montanha",
+          "category": "park",
+          "grande": true,
+          "lat": 48.970933,
+          "lng": 19.772275,
+          "wikipediaTitle": "Low Tatras",
+          "importancia": {
+            "nota": 55,
+            "guiasDoWikivoyage": 3,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://sk.wikipedia.org/wiki/N%C3%ADzke_Tatry"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Low_Tatras"
+            }
+          ]
+        },
+        {
           "slug": "oravska-galeria",
           "name": "Oravská galéria",
           "outrosNomes": [
@@ -7482,6 +8016,35 @@
         },
         {
           "slug": "kostol-svateho-mikulasa-4",
+          "name": "kostol svätého Mikuláša",
+          "outrosNomes": [
+            "Church of St Nicholas, Liptovský Mikuláš",
+            "kostol sv. Mikuláša",
+            "Kostol svätého Mikuláša",
+            "Church of St. Nicholas",
+            "Kostol sv. Mikuláša"
+          ],
+          "tipo": "templo ou igreja",
+          "category": "church",
+          "lat": 49.083,
+          "lng": 19.6125,
+          "wikipediaTitle": "Kostol svätého Mikuláša (Liptovský Mikuláš)",
+          "importancia": {
+            "nota": 54,
+            "guiasDoWikivoyage": 1,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://sk.wikipedia.org/wiki/Kostol_sv%C3%A4t%C3%A9ho_Mikul%C3%A1%C5%A1a_(Liptovsk%C3%BD_Mikul%C3%A1%C5%A1)"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Liptovsk%C3%BD_Mikul%C3%A1%C5%A1"
+            }
+          ]
+        },
+        {
+          "slug": "kostol-svateho-mikulasa-6",
           "name": "kostol svätého Mikuláša",
           "outrosNomes": [
             "Church of St Nicholas, Liptovský Mikuláš",
@@ -7653,6 +8216,34 @@
           ]
         },
         {
+          "slug": "stanisovska-jaskyna",
+          "name": "Stanišovská jaskyňa",
+          "outrosNomes": [
+            "Stanisovska jaskyna"
+          ],
+          "tipo": "caverna",
+          "category": "park",
+          "lat": 49.008481,
+          "lng": 19.675189,
+          "wikipediaTitle": "Stanišovská jaskyňa (národná prírodná pamiatka)",
+          "importancia": {
+            "nota": 52,
+            "guiasDoWikivoyage": 1,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "http://www.stanisovska.sk/"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Stani%C5%A1ovsk%C3%A1_jasky%C5%88a_(n%C3%A1rodn%C3%A1_pr%C3%ADrodn%C3%A1_pamiatka)"
+            },
+            {
+              "url": "https://fr.wikivoyage.org/wiki/Liptovsk%C3%BD_J%C3%A1n"
+            }
+          ]
+        },
+        {
           "slug": "narodny-park-mala-fatra",
           "name": "Národný park Malá Fatra",
           "outrosNomes": [
@@ -7716,9 +8307,12 @@
     },
     "tatras-e-spis": {
       "conferidoEm": "2027-01-02",
-      "escolhidos": 30,
+      "escolhidos": 33,
       "comMotivo": 73,
-      "porResolver": [],
+      "porResolver": [
+        "evanjelicky-kostol-svatej-trojice-4",
+        "tatransky-narodny-park-5"
+      ],
       "citados": [
         {
           "slug": "spisska-kapitula",
@@ -8107,6 +8701,42 @@
           ]
         },
         {
+          "slug": "kostol-najsvatejsej-trojice-11",
+          "name": "Kostol Najsvätejšej Trojice",
+          "outrosNomes": [
+            "Church of the Holy Trinity",
+            "drevený artikulárny kostol",
+            "Articular church, Kežmarok",
+            "Église articulaire",
+            "Église de la Sainte-Trinité",
+            "Kostol Najsvätejšej Trojice | Evanjelický drevený artikulárny kostol"
+          ],
+          "tipo": "templo ou igreja",
+          "category": "church",
+          "lat": 49.133209,
+          "lng": 20.428392,
+          "wikipediaTitle": "Articular church, Kežmarok",
+          "importancia": {
+            "nota": 86,
+            "guiasDoWikivoyage": 2,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "http://www.kezmarok.sk/navstevnik/detail-pamiatky-1.htm"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Articular_church,_Ke%C5%BEmarok"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Kostol_Najsv%C3%A4tej%C5%A1ej_Trojice_(Ke%C5%BEmarok)"
+            },
+            {
+              "url": "https://fr.wikivoyage.org/wiki/Ke%C5%BEmarok"
+            }
+          ]
+        },
+        {
           "slug": "narodny-park-muranska-planina",
           "name": "Národný park Muránska planina",
           "outrosNomes": [
@@ -8373,6 +9003,42 @@
         },
         {
           "slug": "muran-2",
+          "name": "Muráň",
+          "outrosNomes": [
+            "Muráň Castle",
+            "Muránsky hrad",
+            "Muráň castle",
+            "Château de Muraň",
+            "Hrad Muráň",
+            "Muransky Hrad"
+          ],
+          "tipo": "fortificação",
+          "category": "monument",
+          "lat": 48.759148,
+          "lng": 20.05888,
+          "wikipediaTitle": "Muráň Castle",
+          "importancia": {
+            "nota": 80,
+            "guiasDoWikivoyage": 2,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "http://slovakia.travel/hrad-muran"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Mur%C3%A1%C5%88_Castle"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Mur%C3%A1%C5%88_(hrad)"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Mur%C3%A1nska_planina_National_Park"
+            }
+          ]
+        },
+        {
+          "slug": "muran-3",
           "name": "Muráň",
           "outrosNomes": [
             "Muráň Castle",
@@ -8989,6 +9655,41 @@
           ]
         },
         {
+          "slug": "kostol-svateho-juraja-5",
+          "name": "Kostol svätého Juraja",
+          "outrosNomes": [
+            "Church of St George, Spišská Sobota",
+            "Church of St. George",
+            "Chiesa di San Giorgio",
+            "Kostol Svätého Juraja",
+            "St.-Georgen-Kirche Spišská Sobota"
+          ],
+          "tipo": "templo ou igreja",
+          "category": "church",
+          "lat": 49.0655,
+          "lng": 20.3149,
+          "wikipediaTitle": "Kostol svätého Juraja (Spišská Sobota)",
+          "importancia": {
+            "nota": 74,
+            "guiasDoWikivoyage": 3,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://sk.wikipedia.org/wiki/Kostol_sv%C3%A4t%C3%A9ho_Juraja_(Spi%C5%A1sk%C3%A1_Sobota)"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Poprad"
+            },
+            {
+              "url": "https://it.wikivoyage.org/wiki/Poprad"
+            },
+            {
+              "url": "https://de.wikivoyage.org/wiki/Poprad"
+            }
+          ]
+        },
+        {
           "slug": "lubovniansky-skanzen",
           "name": "Ľubovniansky skanzen",
           "outrosNomes": [
@@ -9358,6 +10059,38 @@
           ]
         },
         {
+          "slug": "revuca-3",
+          "name": "Revúca",
+          "outrosNomes": [
+            "Revuca"
+          ],
+          "tipo": "cidade ou vila",
+          "category": "village",
+          "grande": true,
+          "lat": 48.683056,
+          "lng": 20.113333,
+          "wikipediaTitle": "Revúca",
+          "importancia": {
+            "nota": 70,
+            "guiasDoWikivoyage": 1,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "http://www.revuca.sk/"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Rev%C3%BAca"
+            },
+            {
+              "url": "https://pt.wikipedia.org/wiki/Rev%C3%BAca"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Gemer"
+            }
+          ]
+        },
+        {
           "slug": "slavkovsky-stit",
           "name": "Slavkovský štít",
           "tipo": "serra ou montanha",
@@ -9547,6 +10280,40 @@
         },
         {
           "slug": "evanjelicky-kostol-svatej-trojice-3",
+          "name": "Evanjelický kostol Svätej Trojice",
+          "outrosNomes": [
+            "Evangelical church",
+            "Evangelical Church of the Holy Trinity in Poprad",
+            "Evangelische Kirche",
+            "Chiesa evangelica"
+          ],
+          "tipo": "templo ou igreja",
+          "category": "church",
+          "lat": 49.055072,
+          "lng": 20.302377,
+          "wikipediaTitle": "Evanjelický kostol Svätej Trojice (Poprad)",
+          "importancia": {
+            "nota": 68,
+            "guiasDoWikivoyage": 3,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://sk.wikipedia.org/wiki/Evanjelick%C3%BD_kostol_Sv%C3%A4tej_Trojice_(Poprad)"
+            },
+            {
+              "url": "https://de.wikivoyage.org/wiki/Poprad"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Poprad"
+            },
+            {
+              "url": "https://it.wikivoyage.org/wiki/Poprad"
+            }
+          ]
+        },
+        {
+          "slug": "evanjelicky-kostol-svatej-trojice-4",
           "name": "Evanjelický kostol Svätej Trojice",
           "outrosNomes": [
             "Evangelical church",
@@ -9827,6 +10594,34 @@
         },
         {
           "slug": "kostol-sv-ladislava-3",
+          "name": "Kostol sv. Ladislava",
+          "outrosNomes": [
+            "Church of Saint Ladislaus",
+            "minoritský kostol",
+            "Kostol svätého Ladislava",
+            "Church of St. Ladislaus"
+          ],
+          "tipo": "templo ou igreja",
+          "category": "church",
+          "lat": 49.0025,
+          "lng": 20.4629,
+          "wikipediaTitle": "Kostol svätého Ladislava (Spišský Štvrtok)",
+          "importancia": {
+            "nota": 64,
+            "guiasDoWikivoyage": 1,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://sk.wikipedia.org/wiki/Kostol_sv%C3%A4t%C3%A9ho_Ladislava_(Spi%C5%A1sk%C3%BD_%C5%A0tvrtok)"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Spi%C5%A1sk%C3%BD_%C5%A0tvrtok"
+            }
+          ]
+        },
+        {
+          "slug": "kostol-sv-ladislava-4",
           "name": "Kostol sv. Ladislava",
           "outrosNomes": [
             "Church of Saint Ladislaus",
@@ -10179,6 +10974,36 @@
           ]
         },
         {
+          "slug": "tatransky-narodny-park-5",
+          "name": "Tatranský národný park",
+          "outrosNomes": [
+            "Tatra National Park",
+            "TANAP"
+          ],
+          "tipo": "parque nacional",
+          "category": "park",
+          "grande": true,
+          "lat": 49.16667,
+          "lng": 20.16667,
+          "wikipediaTitle": "Tatra National Park, Slovakia",
+          "importancia": {
+            "nota": 60,
+            "guiasDoWikivoyage": 2,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "http://spravatanap.sk/"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Tatransk%C3%BD_n%C3%A1rodn%C3%BD_park"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Tatra_National_Park,_Slovakia"
+            }
+          ]
+        },
+        {
           "slug": "spadova-kopa",
           "name": "Spádová kopa",
           "outrosNomes": [
@@ -10410,6 +11235,29 @@
         },
         {
           "slug": "kostol-ducha-svateho-3",
+          "name": "Kostol Ducha Svätého",
+          "outrosNomes": [
+            "Church of the Holy Spirit",
+            "Baroque Church of the Holy Spirit",
+            "Barokový Kostol Svätého Ducha"
+          ],
+          "tipo": "templo ou igreja",
+          "category": "church",
+          "lat": 49.0269,
+          "lng": 20.5931,
+          "importancia": {
+            "nota": 55,
+            "guiasDoWikivoyage": 1,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://en.wikivoyage.org/wiki/Levo%C4%8Da"
+            }
+          ]
+        },
+        {
+          "slug": "kostol-ducha-svateho-4",
           "name": "Kostol Ducha Svätého",
           "outrosNomes": [
             "Church of the Holy Spirit",
@@ -15820,6 +16668,2170 @@
             },
             {
               "url": "https://fr.wikivoyage.org/wiki/Michalovce"
+            }
+          ]
+        }
+      ]
+    },
+    "bratislava": {
+      "conferidoEm": "2027-01-02",
+      "escolhidos": 56,
+      "comMotivo": 11,
+      "porResolver": [
+        "stare-mesto"
+      ],
+      "citados": [
+        {
+          "slug": "devin",
+          "name": "Devín",
+          "outrosNomes": [
+            "Devín Castle",
+            "Hrad Devín",
+            "Devin Castle",
+            "Devínsky hrad",
+            "Devin",
+            "Bratislava – mestská časť Devín"
+          ],
+          "tipo": "fortificação",
+          "category": "monument",
+          "lat": 48.173842,
+          "lng": 16.978122,
+          "wikipediaTitle": "Devín Castle",
+          "importancia": {
+            "nota": 95,
+            "guiasDoWikivoyage": 5,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://muzeumbratislava.sk/hrad-devin"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Dev%C3%ADn_Castle"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Dev%C3%ADn_(hrad)"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Bratislava"
+            }
+          ]
+        },
+        {
+          "slug": "katedrala-svateho-martina",
+          "name": "Katedrála svätého Martina",
+          "outrosNomes": [
+            "St. Martin's Cathedral, Bratislava",
+            "Katedrála sv. Martina",
+            "St Martin's Cathedral, Bratislava",
+            "St. Martin's Cathedral",
+            "Dóm sv. Martina",
+            "Martinsdom"
+          ],
+          "tipo": "templo ou igreja",
+          "category": "church",
+          "lat": 48.1421,
+          "lng": 17.1049,
+          "wikipediaTitle": "St Martin's Cathedral, Bratislava",
+          "importancia": {
+            "nota": 95,
+            "guiasDoWikivoyage": 3,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://dom.fara.sk"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/St_Martin%27s_Cathedral,_Bratislava"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Katedr%C3%A1la_sv%C3%A4t%C3%A9ho_Martina_(Bratislava)"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Bratislava"
+            }
+          ]
+        },
+        {
+          "slug": "castelo-de-bratislava",
+          "name": "Castelo de Bratislava",
+          "localName": "Bratislavský hrad",
+          "outrosNomes": [
+            "Bratislava Castle",
+            "Burg von Pressburg",
+            "Le château",
+            "Castillo de Bratislava",
+            "Castello di Bratislava",
+            "Pozsonyi vár"
+          ],
+          "tipo": "fortificação",
+          "category": "monument",
+          "lat": 48.14233,
+          "lng": 17.100057,
+          "wikipediaTitle": "Bratislava Castle",
+          "importancia": {
+            "nota": 94,
+            "guiasDoWikivoyage": 5,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "http://www.bratislava-hrad.sk/"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Bratislava_Castle"
+            },
+            {
+              "url": "https://pt.wikipedia.org/wiki/Castelo_de_Bratislava"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Bratislava"
+            }
+          ]
+        },
+        {
+          "slug": "most-snp",
+          "name": "Most SNP",
+          "outrosNomes": [
+            "Bridge of the Slovak National Uprising",
+            "Nový most",
+            "New Bridge",
+            "Most Slovenskeho narodneho povstania",
+            "Most Slovenského národného povstania",
+            "Kaviareň Bystrica"
+          ],
+          "tipo": "mirante",
+          "category": "viewpoint",
+          "lat": 48.1384,
+          "lng": 17.104581,
+          "wikipediaTitle": "Most SNP",
+          "importancia": {
+            "nota": 94,
+            "guiasDoWikivoyage": 5,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "http://www.u-f-o.sk/de/index.html"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Most_SNP"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Most_SNP"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Bratislava"
+            }
+          ]
+        },
+        {
+          "slug": "kostol-svatej-alzbety",
+          "name": "Kostol svätej Alžbety",
+          "outrosNomes": [
+            "Church of St. Elisabeth",
+            "Blue Church",
+            "Modrý kostolík",
+            "St. Elisabeth-Kirche",
+            "L'église Sainte-Élisabeth",
+            "Iglesia de St. Elizabeth"
+          ],
+          "tipo": "templo ou igreja",
+          "category": "church",
+          "lat": 48.143379,
+          "lng": 17.116782,
+          "wikipediaTitle": "Blue Church",
+          "importancia": {
+            "nota": 92,
+            "guiasDoWikivoyage": 5,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://modrykostol.fara.sk/"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Blue_Church"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Kostol_sv%C3%A4tej_Al%C5%BEbety_(Modr%C3%BD_kostol%C3%ADk)"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Bratislava"
+            }
+          ]
+        },
+        {
+          "slug": "palacio-de-grassalkovich",
+          "name": "Palácio de Grassalkovich",
+          "localName": "Grasalkovičov palác",
+          "outrosNomes": [
+            "Grassalkovich Palace",
+            "Grassalkovich Palace and gardens",
+            "Grassalkovičov palác",
+            "Palais Grassalkovich",
+            "Palazzo Grassalkovich",
+            "Graalkovich Place"
+          ],
+          "tipo": "palácio",
+          "category": "monument",
+          "lat": 48.14919,
+          "lng": 17.10778,
+          "wikipediaTitle": "Grassalkovich Palace",
+          "importancia": {
+            "nota": 92,
+            "guiasDoWikivoyage": 3,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "http://bratislava-slovakia.eu/places/sightseeing/presidential-grassalkovich-palace-garden"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Grasalkovi%C4%8Dov_pal%C3%A1c"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Grassalkovich_Palace"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Bratislava"
+            }
+          ]
+        },
+        {
+          "slug": "slovenske-narodne-divadlo",
+          "name": "Slovenské národné divadlo",
+          "outrosNomes": [
+            "Slovak National Theatre",
+            "SND",
+            "Old building of the Slovak National Theatre",
+            "Historická budova Slovenského národného divadla",
+            "Nationaltheater",
+            "historické SND"
+          ],
+          "tipo": "teatro ou ópera",
+          "category": "attraction",
+          "lat": 48.142339,
+          "lng": 17.110087,
+          "wikipediaTitle": "Slovak National Theatre",
+          "importancia": {
+            "nota": 92,
+            "guiasDoWikivoyage": 3,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "http://www.snd.sk"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Slovak_National_Theatre"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Slovensk%C3%A9_n%C3%A1rodn%C3%A9_divadlo"
+            },
+            {
+              "url": "https://de.wikivoyage.org/wiki/Bratislava"
+            }
+          ]
+        },
+        {
+          "slug": "slavin",
+          "name": "Slavín",
+          "outrosNomes": [
+            "Slavin",
+            "Slavín monument",
+            "Slavìn"
+          ],
+          "tipo": "atração",
+          "category": "attraction",
+          "lat": 48.153896,
+          "lng": 17.09962,
+          "wikipediaTitle": "Slavín",
+          "importancia": {
+            "nota": 90,
+            "guiasDoWikivoyage": 5,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "http://bratislava-slovakia.eu/places/sightseeing/slavin"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Slav%C3%ADn"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Slav%C3%ADn_(Bratislava)"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Bratislava"
+            }
+          ]
+        },
+        {
+          "slug": "universitas-istropolitana",
+          "name": "Universitas Istropolitana",
+          "outrosNomes": [
+            "Academia Istropolitana",
+            "Accademia Istropolitana"
+          ],
+          "tipo": "atração",
+          "category": "attraction",
+          "lat": 48.142339,
+          "lng": 17.10635,
+          "wikipediaTitle": "Universitas Istropolitana",
+          "importancia": {
+            "nota": 90,
+            "guiasDoWikivoyage": 2,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "http://www.acadistr.sk/"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Universitas_Istropolitana"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Universitas_Istropolitana"
+            },
+            {
+              "url": "https://it.wikivoyage.org/wiki/Bratislava"
+            }
+          ]
+        },
+        {
+          "slug": "michalska-brana",
+          "name": "Michalská brána",
+          "outrosNomes": [
+            "Michael's Gate",
+            "St. Michael's Gate",
+            "Michael's Gate with Tower",
+            "Michaelertor",
+            "La porte Michel",
+            "La Puerta Michel"
+          ],
+          "tipo": "fortificação",
+          "category": "monument",
+          "lat": 48.14513,
+          "lng": 17.10674,
+          "wikipediaTitle": "Michael's Gate",
+          "importancia": {
+            "nota": 89,
+            "guiasDoWikivoyage": 5,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://muzeumbratislava.sk/en/michaels-tower"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Michael%27s_Gate"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Michalsk%C3%A1_br%C3%A1na"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Bratislava"
+            }
+          ]
+        },
+        {
+          "slug": "slovenske-narodne-muzeum",
+          "name": "Slovenské národné múzeum",
+          "outrosNomes": [
+            "Slovak National Museum",
+            "Slovenské vlastivedné múzeum",
+            "SNM",
+            "Nationalmuseum",
+            "Museo nazionale slovacco",
+            "Slovenské národné múzeum - GR"
+          ],
+          "tipo": "museu",
+          "category": "museum",
+          "lat": 48.14021,
+          "lng": 17.113,
+          "wikipediaTitle": "Slovak National Museum",
+          "importancia": {
+            "nota": 88,
+            "guiasDoWikivoyage": 2,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://www.snm.sk/"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Slovak_National_Museum"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Slovensk%C3%A9_n%C3%A1rodn%C3%A9_m%C3%BAzeum"
+            },
+            {
+              "url": "https://de.wikivoyage.org/wiki/Bratislava"
+            }
+          ]
+        },
+        {
+          "slug": "stare-mesto",
+          "name": "Staré Mesto",
+          "outrosNomes": [
+            "Old Town of Bratislava",
+            "Stare Mesto",
+            "Old Town, Bratislava",
+            "Bratislava – mestská časť Staré Mesto",
+            "Bratislava Stare Mesto Centrum",
+            "Bratislava - Staré Mesto"
+          ],
+          "tipo": "cidade ou vila",
+          "category": "village",
+          "grande": true,
+          "lat": 48.143333,
+          "lng": 17.1075,
+          "wikipediaTitle": "Old Town, Bratislava",
+          "importancia": {
+            "nota": 88,
+            "guiasDoWikivoyage": 5,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://www.staremesto.sk/"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Old_Town,_Bratislava"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Bratislava_%E2%80%93_mestsk%C3%A1_%C4%8Das%C5%A5_Star%C3%A9_Mesto"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Bratislava"
+            }
+          ]
+        },
+        {
+          "slug": "kostol-zvestovania-pana",
+          "name": "Kostol Zvestovania Pána",
+          "outrosNomes": [
+            "Franciscan Church",
+            "Františkánsky kostol",
+            "Františkánsky kostol a kláštor",
+            "Franciscan Church, Bratislava",
+            "Church of the Annunciation",
+            "Kostol Zvestovania / Františkáni / Františkánsky kostol"
+          ],
+          "tipo": "templo ou igreja",
+          "category": "church",
+          "lat": 48.14489,
+          "lng": 17.10836,
+          "wikipediaTitle": "Franciscan Church, Bratislava",
+          "importancia": {
+            "nota": 86,
+            "guiasDoWikivoyage": 3,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "http://www.frantiskani.sk"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Franciscan_Church,_Bratislava"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Kostol_Zvestovania_P%C3%A1na_(Bratislava)"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Bratislava"
+            }
+          ]
+        },
+        {
+          "slug": "galeria-nacional-eslovaca",
+          "name": "Galeria Nacional Eslovaca",
+          "localName": "Slovenská národná galéria",
+          "outrosNomes": [
+            "Slovak National Gallery",
+            "SNG",
+            "Nationalgalerie",
+            "Galleria Nazionale Slovacca",
+            "Slovenská Národná Galéria"
+          ],
+          "tipo": "museu",
+          "category": "museum",
+          "lat": 48.14008,
+          "lng": 17.10858,
+          "wikipediaTitle": "Slovak National Gallery",
+          "importancia": {
+            "nota": 85,
+            "guiasDoWikivoyage": 3,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "http://www.sng.sk/"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Slovak_National_Gallery"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Slovensk%C3%A1_n%C3%A1rodn%C3%A1_gal%C3%A9ria"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Bratislava"
+            }
+          ]
+        },
+        {
+          "slug": "dom-u-dobreho-pastiera",
+          "name": "Dom U dobrého pastiera",
+          "outrosNomes": [
+            "House of the Good Shepherd",
+            "Museo degli orologi"
+          ],
+          "tipo": "museu",
+          "category": "museum",
+          "lat": 48.142281,
+          "lng": 17.10406,
+          "wikipediaTitle": "House of the Good Shepherd",
+          "importancia": {
+            "nota": 84,
+            "guiasDoWikivoyage": 2,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://en.wikipedia.org/wiki/House_of_the_Good_Shepherd"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Dom_U_dobr%C3%A9ho_pastiera"
+            },
+            {
+              "url": "https://it.wikivoyage.org/wiki/Bratislava"
+            },
+            {
+              "url": "https://de.wikivoyage.org/wiki/Bratislava"
+            }
+          ]
+        },
+        {
+          "slug": "muzeum-mesta-bratislavy",
+          "name": "Múzeum mesta Bratislavy",
+          "outrosNomes": [
+            "Bratislava City Museum",
+            "Stadtmuseum",
+            "Stará radnica/Múzeum mesta Bratislavy"
+          ],
+          "tipo": "museu",
+          "category": "museum",
+          "lat": 48.14377,
+          "lng": 17.10875,
+          "wikipediaTitle": "Bratislava City Museum",
+          "importancia": {
+            "nota": 84,
+            "guiasDoWikivoyage": 3,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "http://www.muzeum.bratislava.sk/"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Bratislava_City_Museum"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/M%C3%BAzeum_mesta_Bratislavy"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Bratislava"
+            }
+          ]
+        },
+        {
+          "slug": "slovak-national-philharmonic-orchestra",
+          "name": "Slovak National Philharmonic Orchestra",
+          "localName": "Slovenská filharmónia",
+          "outrosNomes": [
+            "Slovak Philharmonic",
+            "Slovak Philharmonic Orchestra",
+            "Slowakische Philharmonie",
+            "Orchestra Filarmonica Slovacca"
+          ],
+          "tipo": "atração",
+          "category": "attraction",
+          "lat": 48.14107,
+          "lng": 17.10986,
+          "wikipediaTitle": "Slovak Philharmonic",
+          "importancia": {
+            "nota": 84,
+            "guiasDoWikivoyage": 3,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "http://www.filharmonia.sk/"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Slovak_Philharmonic"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Slovensk%C3%A1_filharm%C3%B3nia"
+            },
+            {
+              "url": "https://de.wikivoyage.org/wiki/Bratislava"
+            }
+          ]
+        },
+        {
+          "slug": "letny-arcibiskupsky-palac",
+          "name": "Letný arcibiskupský palác",
+          "outrosNomes": [
+            "Summer Archbishop's Palace",
+            "Episcopal Summer Palace, Bratislava",
+            "Palazzo arcivescovile d'estate",
+            "Letni pałac arcybiskupi w Bratysławie"
+          ],
+          "tipo": "palácio",
+          "category": "monument",
+          "lat": 48.1525,
+          "lng": 17.109444,
+          "wikipediaTitle": "Episcopal Summer Palace, Bratislava",
+          "importancia": {
+            "nota": 82,
+            "guiasDoWikivoyage": 1,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Episcopal_Summer_Palace,_Bratislava"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Letn%C3%BD_arcibiskupsk%C3%BD_pal%C3%A1c"
+            },
+            {
+              "url": "https://it.wikivoyage.org/wiki/Bratislava"
+            }
+          ]
+        },
+        {
+          "slug": "mirbachov-palac",
+          "name": "Mirbachov palác",
+          "outrosNomes": [
+            "Mirbach Palace",
+            "Palazzo Mirbach"
+          ],
+          "tipo": "palácio",
+          "category": "monument",
+          "lat": 48.144707,
+          "lng": 17.107833,
+          "wikipediaTitle": "Mirbach Palace",
+          "importancia": {
+            "nota": 82,
+            "guiasDoWikivoyage": 2,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://www.gmb.sk/en"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Mirbach_Palace"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Mirbachov_pal%C3%A1c"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Bratislava"
+            }
+          ]
+        },
+        {
+          "slug": "hviezdoslavovo-namestie",
+          "name": "Hviezdoslavovo námestie",
+          "outrosNomes": [
+            "Hviezdoslavovo namestie",
+            "Hviezdoslav-Platz",
+            "Piazza Hviezdoslav"
+          ],
+          "tipo": "praça",
+          "category": "attraction",
+          "lat": 48.1415,
+          "lng": 17.10763,
+          "wikipediaTitle": "Hviezdoslavovo námestie (Bratislava)",
+          "importancia": {
+            "nota": 81,
+            "guiasDoWikivoyage": 4,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Hviezdoslavovo_n%C3%A1mestie_(Bratislava)"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Hviezdoslavovo_n%C3%A1mestie_(Bratislava)"
+            },
+            {
+              "url": "https://de.wikivoyage.org/wiki/Bratislava"
+            },
+            {
+              "url": "https://it.wikivoyage.org/wiki/Bratislava"
+            }
+          ]
+        },
+        {
+          "slug": "devinska-kobyla",
+          "name": "Devínska Kobyla",
+          "outrosNomes": [
+            "Devinska Kobyla"
+          ],
+          "tipo": "serra ou montanha",
+          "category": "park",
+          "grande": true,
+          "lat": 48.1894,
+          "lng": 16.9955,
+          "wikipediaTitle": "Devínska Kobyla",
+          "importancia": {
+            "nota": 80,
+            "guiasDoWikivoyage": 2,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Dev%C3%ADnska_Kobyla"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Dev%C3%ADnska_Kobyla_(vrch)"
+            },
+            {
+              "url": "https://it.wikivoyage.org/wiki/Bratislava"
+            },
+            {
+              "url": "https://de.wikivoyage.org/wiki/Dev%C3%ADn"
+            }
+          ]
+        },
+        {
+          "slug": "kostol-svateho-jana-z-mathy",
+          "name": "Kostol svätého Jána z Mathy",
+          "outrosNomes": [
+            "Trinitarian Church of Bratislava",
+            "Kostol Najsvätejšej Trojice",
+            "Katedrála svätých Jána z Mathy a Felixa z Valois",
+            "Kostol svätého Jána z Mathy a svätého Felixa z Valois",
+            "Kostol svätých Jána z Mathy a Felixa z Valois",
+            "Kostol trinitárov"
+          ],
+          "tipo": "templo ou igreja",
+          "category": "church",
+          "lat": 48.146072,
+          "lng": 17.106778,
+          "wikipediaTitle": "Old Cathedral of Saint John of Matha and Saint Felix of Valois",
+          "importancia": {
+            "nota": 80,
+            "guiasDoWikivoyage": 1,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://podhradie.fara.sk/"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Old_Cathedral_of_Saint_John_of_Matha_and_Saint_Felix_of_Valois"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Kostol_sv%C3%A4t%C3%A9ho_J%C3%A1na_z_Mathy_(Bratislava)"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Bratislava"
+            }
+          ]
+        },
+        {
+          "slug": "galeria-municipal-de-bratislava",
+          "name": "Galeria Municipal de Bratislava",
+          "localName": "Galéria mesta Bratislavy",
+          "outrosNomes": [
+            "Bratislava City Gallery",
+            "GMB",
+            "Städtische Galerie",
+            "Galéria mesta Bratislavy | Pálffyho palác"
+          ],
+          "tipo": "museu",
+          "category": "museum",
+          "lat": 48.144833,
+          "lng": 17.107871,
+          "wikipediaTitle": "Bratislava City Gallery",
+          "importancia": {
+            "nota": 79,
+            "guiasDoWikivoyage": 2,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "http://www.gmb.sk"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Bratislava_City_Gallery"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Bratislava"
+            },
+            {
+              "url": "https://de.wikivoyage.org/wiki/Bratislava"
+            }
+          ]
+        },
+        {
+          "slug": "slovenske-narodne-muzeum-muzeum-zidovskej-kultury",
+          "name": "Slovenské národné múzeum – Múzeum židovskej kultúry",
+          "outrosNomes": [
+            "Slovak National Museum –Museum of Jewish Culture",
+            "Museum of Jewish Culture",
+            "Múzeum židovskej kultúry",
+            "SNM –  Múzeum židovskej kultúry",
+            "SNM – Museum of Jewish Culture",
+            "Museum für jüdische Kultur"
+          ],
+          "tipo": "museu",
+          "category": "museum",
+          "lat": 48.144081,
+          "lng": 17.103597,
+          "wikipediaTitle": "Museum of Jewish Culture",
+          "importancia": {
+            "nota": 79,
+            "guiasDoWikivoyage": 2,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://www.snm.sk/?about-the-museum-11"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Museum_of_Jewish_Culture"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Slovensk%C3%A9_n%C3%A1rodn%C3%A9_m%C3%BAzeum_%E2%80%93_M%C3%BAzeum_%C5%BEidovskej_kult%C3%BAry"
+            },
+            {
+              "url": "https://de.wikivoyage.org/wiki/Bratislava"
+            }
+          ]
+        },
+        {
+          "slug": "danubiana-meulensteen-art-museum",
+          "name": "Danubiana Meulensteen Art Museum",
+          "outrosNomes": [
+            "Danubiana, Meulensteen Art Museum",
+            "Danubiana",
+            "Múzeum Danubiana"
+          ],
+          "tipo": "museu",
+          "category": "museum",
+          "lat": 48.035178,
+          "lng": 17.231608,
+          "wikipediaTitle": "Danubiana Meulensteen Art Museum",
+          "importancia": {
+            "nota": 78,
+            "guiasDoWikivoyage": 2,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "http://www.danubiana.sk"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Danubiana_Meulensteen_Art_Museum"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Bratislava"
+            },
+            {
+              "url": "https://it.wikivoyage.org/wiki/Bratislava"
+            }
+          ]
+        },
+        {
+          "slug": "namestie-slovenskeho-narodneho-povstania",
+          "name": "Námestie Slovenského národného povstania",
+          "outrosNomes": [
+            "SNP Square",
+            "Marktplatz",
+            "Námestie SNP",
+            "Slovak National Uprising Square",
+            "Nám. SNP",
+            "SzNF tere"
+          ],
+          "tipo": "praça",
+          "category": "attraction",
+          "lat": 48.145851,
+          "lng": 17.109775,
+          "wikipediaTitle": "SNP Square (Bratislava)",
+          "importancia": {
+            "nota": 78,
+            "guiasDoWikivoyage": 3,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://en.wikipedia.org/wiki/SNP_Square_(Bratislava)"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/N%C3%A1mestie_Slovensk%C3%A9ho_n%C3%A1rodn%C3%A9ho_povstania_(Bratislava)"
+            },
+            {
+              "url": "https://de.wikivoyage.org/wiki/Bratislava"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Bratislava"
+            }
+          ]
+        },
+        {
+          "slug": "sad-janka-krala",
+          "name": "Sad Janka Kráľa",
+          "outrosNomes": [
+            "Janko Kráľ Park",
+            "Aupark"
+          ],
+          "tipo": "parque",
+          "category": "park",
+          "grande": true,
+          "lat": 48.1353,
+          "lng": 17.1092,
+          "wikipediaTitle": "Janko Kráľ Park",
+          "importancia": {
+            "nota": 78,
+            "guiasDoWikivoyage": 4,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Janko_Kr%C3%A1%C4%BE_Park"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Sad_Janka_Kr%C3%A1%C4%BEa"
+            },
+            {
+              "url": "https://de.wikivoyage.org/wiki/Bratislava"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Bratislava"
+            }
+          ]
+        },
+        {
+          "slug": "hodzovo-namestie",
+          "name": "Hodžovo námestie",
+          "outrosNomes": [
+            "Hodža-Platz"
+          ],
+          "tipo": "praça",
+          "category": "attraction",
+          "lat": 48.14862,
+          "lng": 17.10768,
+          "wikipediaTitle": "Hodžovo námestie",
+          "importancia": {
+            "nota": 77,
+            "guiasDoWikivoyage": 3,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "http://www.dpb.sk/"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Hod%C5%BEovo_n%C3%A1mestie"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Hod%C5%BEovo_n%C3%A1mestie"
+            },
+            {
+              "url": "https://de.wikivoyage.org/wiki/Bratislava"
+            }
+          ]
+        },
+        {
+          "slug": "zlate-piesky",
+          "name": "Zlaté piesky",
+          "outrosNomes": [
+            "Zlaté Piesky",
+            "Zlate Piesky",
+            "Zlaté Pieski"
+          ],
+          "tipo": "lago",
+          "category": "park",
+          "grande": true,
+          "lat": 48.184722,
+          "lng": 17.189444,
+          "wikipediaTitle": "Zlaté Piesky",
+          "importancia": {
+            "nota": 77,
+            "guiasDoWikivoyage": 4,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "http://www.starz.sk"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Zlat%C3%A9_Piesky"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Zlat%C3%A9_piesky_(Bratislava)"
+            },
+            {
+              "url": "https://de.wikivoyage.org/wiki/Bratislava"
+            }
+          ]
+        },
+        {
+          "slug": "kostol-najsvatejsieho-spasitela",
+          "name": "Kostol Najsvätejšieho Spasiteľa",
+          "outrosNomes": [
+            "Jesuit Church, Bratislava",
+            "Jezuitský kostol a kláštor",
+            "Church of the Holy Savior",
+            "Kostol Najsvätejšieho Spasitel'a",
+            "Church of the Most Holy Savior"
+          ],
+          "tipo": "templo ou igreja",
+          "category": "church",
+          "lat": 48.14397,
+          "lng": 17.108541,
+          "wikipediaTitle": "Jesuit Church, Bratislava",
+          "importancia": {
+            "nota": 76,
+            "guiasDoWikivoyage": 1,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Jesuit_Church,_Bratislava"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Kostol_Najsv%C3%A4tej%C5%A1ieho_Spasite%C4%BEa_(Bratislava)"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Bratislava"
+            }
+          ]
+        },
+        {
+          "slug": "ortodoxna-synagoga-v-bratislave",
+          "name": "Ortodoxná synagóga v Bratislave",
+          "outrosNomes": [
+            "Orthodox synagogue in Bratislava",
+            "Heydukova Street Synagogue"
+          ],
+          "tipo": "templo ou igreja",
+          "category": "church",
+          "lat": 48.1469,
+          "lng": 17.112321,
+          "wikipediaTitle": "Heydukova Street Synagogue",
+          "importancia": {
+            "nota": 76,
+            "guiasDoWikivoyage": 1,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "http://www.synagogue.sk/"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Heydukova_Street_Synagogue"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Ortodoxn%C3%A1_synag%C3%B3ga_v_Bratislave"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Bratislava"
+            }
+          ]
+        },
+        {
+          "slug": "maximilianova-fontana",
+          "name": "Maximiliánova fontána",
+          "outrosNomes": [
+            "Roland Fountain",
+            "Rolandova fontána",
+            "Fontana di Orlando",
+            "Rolandova fontàna",
+            "Maximiliánova Fontána"
+          ],
+          "tipo": "fonte",
+          "category": "monument",
+          "lat": 48.14335,
+          "lng": 17.10814,
+          "wikipediaTitle": "Roland Fountain",
+          "importancia": {
+            "nota": 75,
+            "guiasDoWikivoyage": 2,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Roland_Fountain"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Maximili%C3%A1nova_font%C3%A1na"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Bratislava"
+            },
+            {
+              "url": "https://it.wikivoyage.org/wiki/Bratislava"
+            }
+          ]
+        },
+        {
+          "slug": "pristavny-most",
+          "name": "Prístavný most",
+          "outrosNomes": [
+            "Harbour Bridge",
+            "Dukla Heroes' Bridge",
+            "Most hrdinov Dukly"
+          ],
+          "tipo": "ponte",
+          "category": "monument",
+          "lat": 48.134624,
+          "lng": 17.139846,
+          "wikipediaTitle": "Prístavný most",
+          "importancia": {
+            "nota": 75,
+            "guiasDoWikivoyage": 1,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Pr%C3%ADstavn%C3%BD_most"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Pr%C3%ADstavn%C3%BD_most"
+            },
+            {
+              "url": "https://de.wikivoyage.org/wiki/Hainburg_an_der_Donau"
+            }
+          ]
+        },
+        {
+          "slug": "stara-radnica",
+          "name": "Stará radnica",
+          "outrosNomes": [
+            "Old Town Hall",
+            "L'ancien hôtel de ville",
+            "El viejo hotel",
+            "Antico palazzo municipale"
+          ],
+          "tipo": "atração",
+          "category": "attraction",
+          "lat": 48.143611,
+          "lng": 17.108889,
+          "wikipediaTitle": "Old Town Hall (Bratislava)",
+          "importancia": {
+            "nota": 75,
+            "guiasDoWikivoyage": 4,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://muzeumbratislava.sk/en/old-town-hall"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Old_Town_Hall_(Bratislava)"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Star%C3%A1_radnica_(Bratislava)"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Bratislava"
+            }
+          ]
+        },
+        {
+          "slug": "trnavske-myto",
+          "name": "Trnavské mýto",
+          "outrosNomes": [
+            "Námestie Františka Zupku",
+            "Tyrnauer Maut",
+            "Main Indoor Market",
+            "Tržnica at Trnavské mýto",
+            "Nová tržnica - Trnavské mýto"
+          ],
+          "tipo": "praça",
+          "category": "attraction",
+          "lat": 48.158337,
+          "lng": 17.128055,
+          "wikipediaTitle": "Trnavské mýto",
+          "importancia": {
+            "nota": 75,
+            "guiasDoWikivoyage": 4,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://www.ekovps.sk/strediska/trznica"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Trnavsk%C3%A9_m%C3%BDto"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Trnavsk%C3%A9_m%C3%BDto"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Bratislava"
+            }
+          ]
+        },
+        {
+          "slug": "muzeum-dopravy-v-bratislave",
+          "name": "Múzeum dopravy v Bratislave",
+          "outrosNomes": [
+            "Bratislava Transport Museum",
+            "Transport Museum, Bratislava",
+            "Museum of Transport",
+            "Museo dei Trasporti",
+            "Múzeum dopravy Bratislava",
+            "Múzeum dopravy Bratislava - pobočka STM"
+          ],
+          "tipo": "museu",
+          "category": "museum",
+          "lat": 48.155533,
+          "lng": 17.106561,
+          "wikipediaTitle": "Bratislava Transport Museum",
+          "importancia": {
+            "nota": 74,
+            "guiasDoWikivoyage": 2,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "http://www.muzeumdopravy.com/"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Bratislava_Transport_Museum"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/M%C3%BAzeum_dopravy_v_Bratislave"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Bratislava"
+            }
+          ]
+        },
+        {
+          "slug": "namestie-slobody",
+          "name": "Námestie slobody",
+          "outrosNomes": [
+            "Námestie Slobody",
+            "Namestie Slobody",
+            "Gottwaldovo námestie",
+            "Platz der Freiheit",
+            "Piazza della Libertà",
+            "Park Námestie Slobody"
+          ],
+          "tipo": "praça",
+          "category": "attraction",
+          "lat": 48.152113,
+          "lng": 17.111699,
+          "wikipediaTitle": "Námestie Slobody",
+          "importancia": {
+            "nota": 72,
+            "guiasDoWikivoyage": 2,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://en.wikipedia.org/wiki/N%C3%A1mestie_Slobody"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/N%C3%A1mestie_slobody_(Bratislava)"
+            },
+            {
+              "url": "https://de.wikivoyage.org/wiki/Bratislava"
+            },
+            {
+              "url": "https://it.wikivoyage.org/wiki/Bratislava"
+            }
+          ]
+        },
+        {
+          "slug": "primacialne-namestie",
+          "name": "Primaciálne námestie",
+          "outrosNomes": [
+            "Primate's Square"
+          ],
+          "tipo": "praça",
+          "category": "attraction",
+          "lat": 48.144161,
+          "lng": 17.109984,
+          "wikipediaTitle": "Primate's Square",
+          "importancia": {
+            "nota": 72,
+            "guiasDoWikivoyage": 3,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Primate%27s_Square"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Primaci%C3%A1lne_n%C3%A1mestie"
+            },
+            {
+              "url": "https://es.wikivoyage.org/wiki/Bratislava"
+            },
+            {
+              "url": "https://it.wikivoyage.org/wiki/Bratislava"
+            }
+          ]
+        },
+        {
+          "slug": "divadlo-pavla-orszagha-hviezdoslava",
+          "name": "Divadlo Pavla Országha Hviezdoslava",
+          "outrosNomes": [
+            "Pavol Országh Hviezdoslav Theatre",
+            "Chodník Slávy - Divadlo Pavla Országha Hviezdoslava",
+            "Pavol Országh Hviezdoslav"
+          ],
+          "tipo": "teatro ou ópera",
+          "category": "attraction",
+          "lat": 48.14399,
+          "lng": 17.111663,
+          "wikipediaTitle": "Divadlo Pavla Országha Hviezdoslava",
+          "importancia": {
+            "nota": 70,
+            "guiasDoWikivoyage": 1,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "http://www.mestskedivadlo.sk/"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Divadlo_Pavla_Orsz%C3%A1gha_Hviezdoslava"
+            },
+            {
+              "url": "https://it.wikivoyage.org/wiki/Bratislava"
+            }
+          ]
+        },
+        {
+          "slug": "kamenne-namestie",
+          "name": "Kamenné námestie",
+          "tipo": "praça",
+          "category": "attraction",
+          "lat": 48.144981,
+          "lng": 17.113458,
+          "wikipediaTitle": "Kamenné námestie",
+          "importancia": {
+            "nota": 70,
+            "guiasDoWikivoyage": 3,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://sk.wikipedia.org/wiki/Kamenn%C3%A9_n%C3%A1mestie"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Bratislava"
+            },
+            {
+              "url": "https://es.wikivoyage.org/wiki/Bratislava"
+            },
+            {
+              "url": "https://it.wikivoyage.org/wiki/Bratislava"
+            }
+          ]
+        },
+        {
+          "slug": "racianske-myto",
+          "name": "Račianske mýto",
+          "tipo": "praça",
+          "category": "attraction",
+          "lat": 48.158051,
+          "lng": 17.119596,
+          "wikipediaTitle": "Račianske mýto",
+          "importancia": {
+            "nota": 70,
+            "guiasDoWikivoyage": 3,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Ra%C4%8Dianske_m%C3%BDto"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Ra%C4%8Dianske_m%C3%BDto"
+            },
+            {
+              "url": "https://es.wikivoyage.org/wiki/Bratislava"
+            },
+            {
+              "url": "https://it.wikivoyage.org/wiki/Bratislava"
+            }
+          ]
+        },
+        {
+          "slug": "primacialny-palac",
+          "name": "Primaciálny palác",
+          "outrosNomes": [
+            "Primate's Palace",
+            "Palác grófskej rodiny Batthyány",
+            "Primate's Palace, Bratislava",
+            "Primatialpalais",
+            "Palazzo arcivescovile"
+          ],
+          "tipo": "palácio",
+          "category": "monument",
+          "lat": 48.143962,
+          "lng": 17.108674,
+          "wikipediaTitle": "Primate's Palace, Bratislava",
+          "importancia": {
+            "nota": 69,
+            "guiasDoWikivoyage": 3,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Primate%27s_Palace,_Bratislava"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Primaci%C3%A1lny_pal%C3%A1c"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Bratislava"
+            },
+            {
+              "url": "https://de.wikivoyage.org/wiki/Bratislava"
+            }
+          ]
+        },
+        {
+          "slug": "botanicka-zahrada",
+          "name": "Botanická záhrada",
+          "outrosNomes": [
+            "Botanical Garden of the Comenius University",
+            "Botanická záhrada UK",
+            "Botanická záhrada Univerzity Komenského",
+            "Univerzita Komenského v Bratislave, Botanická záhrada",
+            "Jardín Botánico de Bratislava",
+            "Botanischer Garten"
+          ],
+          "tipo": "jardim",
+          "category": "park",
+          "lat": 48.148333,
+          "lng": 17.107222,
+          "wikipediaTitle": "Botanical Garden of the Comenius University",
+          "importancia": {
+            "nota": 68,
+            "guiasDoWikivoyage": 1,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Botanical_Garden_of_the_Comenius_University"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Univerzita_Komensk%C3%A9ho_v_Bratislave,_Botanick%C3%A1_z%C3%A1hrada"
+            },
+            {
+              "url": "https://de.wikivoyage.org/wiki/Bratislava"
+            }
+          ]
+        },
+        {
+          "slug": "bratislavsky-lesny-park",
+          "name": "Bratislavský lesný park",
+          "tipo": "parque",
+          "category": "park",
+          "grande": true,
+          "lat": 48.205278,
+          "lng": 17.093056,
+          "wikipediaTitle": "Bratislavský lesný park",
+          "importancia": {
+            "nota": 68,
+            "guiasDoWikivoyage": 1,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Bratislavsk%C3%BD_lesn%C3%BD_park"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Bratislavsk%C3%BD_lesn%C3%BD_park"
+            },
+            {
+              "url": "https://it.wikivoyage.org/wiki/Bratislava"
+            }
+          ]
+        },
+        {
+          "slug": "gerulata",
+          "name": "Gerulata",
+          "outrosNomes": [
+            "Castra Gerulata",
+            "Gerulatis",
+            "Kastell Gerulata"
+          ],
+          "tipo": "sítio arqueológico",
+          "category": "attraction",
+          "lat": 48.0557,
+          "lng": 17.1494,
+          "wikipediaTitle": "Gerulata",
+          "importancia": {
+            "nota": 68,
+            "guiasDoWikivoyage": 3,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://muzeumbratislava.sk/muzeum-anticka-gerulata"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Gerulata"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Gerulata"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Bratislava"
+            }
+          ]
+        },
+        {
+          "slug": "laurinska-brana",
+          "name": "Laurinská brána",
+          "outrosNomes": [
+            "Laurinc Gate",
+            "Laurin's Gate",
+            "Laurinská Brana"
+          ],
+          "tipo": "fortificação",
+          "category": "monument",
+          "lat": 48.144024,
+          "lng": 17.111817,
+          "wikipediaTitle": "Laurinc Gate",
+          "importancia": {
+            "nota": 68,
+            "guiasDoWikivoyage": 1,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Laurinc_Gate"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Laurinsk%C3%A1_br%C3%A1na"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Bratislava"
+            }
+          ]
+        },
+        {
+          "slug": "safarikovo-namestie",
+          "name": "Šafárikovo námestie",
+          "outrosNomes": [
+            "Šafárik square"
+          ],
+          "tipo": "praça",
+          "category": "attraction",
+          "lat": 48.141663,
+          "lng": 17.116143,
+          "wikipediaTitle": "Šafárikovo námestie (Bratislava)",
+          "importancia": {
+            "nota": 67,
+            "guiasDoWikivoyage": 2,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://sk.wikipedia.org/wiki/%C5%A0af%C3%A1rikovo_n%C3%A1mestie_(Bratislava)"
+            },
+            {
+              "url": "https://es.wikivoyage.org/wiki/Bratislava"
+            },
+            {
+              "url": "https://it.wikivoyage.org/wiki/Bratislava"
+            }
+          ]
+        },
+        {
+          "slug": "mauzoleum-chatama-sofera",
+          "name": "Mauzóleum Chatama Sófera",
+          "outrosNomes": [
+            "Chatam Sofer Memorial",
+            "Mauzóleum Chatama Sofera",
+            "Chatam Sofer Mausoleum"
+          ],
+          "tipo": "atração",
+          "category": "attraction",
+          "lat": 48.14189,
+          "lng": 17.09188,
+          "wikipediaTitle": "Chatam Sofer Memorial",
+          "importancia": {
+            "nota": 66,
+            "guiasDoWikivoyage": 1,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "http://www.chatamsofer.sk"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Chatam_Sofer_Memorial"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Mauz%C3%B3leum_Chatama_Sofera"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Bratislava"
+            }
+          ]
+        },
+        {
+          "slug": "muzeum-farmacie",
+          "name": "Múzeum farmácie",
+          "outrosNomes": [
+            "Red Crayfish Pharmacy",
+            "Red Crayfish Pharmacy Pharmacological Museum",
+            "Farmaceutické múzeum"
+          ],
+          "tipo": "museu",
+          "category": "museum",
+          "lat": 48.14526,
+          "lng": 17.106715,
+          "wikipediaTitle": "Red Crayfish Pharmacy",
+          "importancia": {
+            "nota": 64,
+            "guiasDoWikivoyage": 1,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "http://www.muzeum.bratislava.sk/vismo/dokumenty2.asp?id_org=700015&id=1039&p1=52"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Red_Crayfish_Pharmacy"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Bratislava"
+            }
+          ]
+        },
+        {
+          "slug": "kostol-a-klastor-klarisiek",
+          "name": "Kostol a kláštor klarisiek",
+          "outrosNomes": [
+            "Clarissine Church",
+            "klariský kláštor, kostol",
+            "Chiesa di Santa Clara",
+            "Kostol sv. Klàry",
+            "St. Clare's Church",
+            "Kostol sv. Kláry"
+          ],
+          "tipo": "templo ou igreja",
+          "category": "church",
+          "lat": 48.143889,
+          "lng": 17.105278,
+          "wikipediaTitle": "Clarissine Church (Bratislava)",
+          "importancia": {
+            "nota": 63,
+            "guiasDoWikivoyage": 2,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Clarissine_Church_(Bratislava)"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Kostol_a_kl%C3%A1%C5%A1tor_klarisiek_(Bratislava)"
+            },
+            {
+              "url": "https://it.wikivoyage.org/wiki/Bratislava"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Bratislava"
+            }
+          ]
+        },
+        {
+          "slug": "kostol-povysenia-svateho-kriza",
+          "name": "Kostol Povýšenia svätého Kríža",
+          "outrosNomes": [
+            "kostol Povýšenia sv. Kríža",
+            "Kostol Povysenia Svateho kriza"
+          ],
+          "tipo": "templo ou igreja",
+          "category": "church",
+          "lat": 48.128075,
+          "lng": 17.098601,
+          "wikipediaTitle": "Kostol Povýšenia svätého Kríža (Petržalka)",
+          "importancia": {
+            "nota": 63,
+            "guiasDoWikivoyage": 1,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://sk.wikipedia.org/wiki/Kostol_Pov%C3%BD%C5%A1enia_sv%C3%A4t%C3%A9ho_Kr%C3%AD%C5%BEa_(Petr%C5%BEalka)"
+            },
+            {
+              "url": "https://de.wikivoyage.org/wiki/Bratislava%2FPetr%C5%BEalka"
+            }
+          ]
+        },
+        {
+          "slug": "palfiho-palac",
+          "name": "Pálfiho palác",
+          "outrosNomes": [
+            "Johann Pálffy Palace",
+            "Johann Palffy Palace",
+            "Pálffyho palác",
+            "Pálffy Palace",
+            "Palffy Palace",
+            "Palazzo Pálffy"
+          ],
+          "tipo": "palácio",
+          "category": "monument",
+          "lat": 48.142778,
+          "lng": 17.106667,
+          "wikipediaTitle": "Johann Pálffy Palace",
+          "importancia": {
+            "nota": 63,
+            "guiasDoWikivoyage": 2,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Johann_P%C3%A1lffy_Palace"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/P%C3%A1lffyho_pal%C3%A1c_(Pansk%C3%A1)"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Bratislava"
+            },
+            {
+              "url": "https://it.wikivoyage.org/wiki/Bratislava"
+            }
+          ]
+        },
+        {
+          "slug": "hlavne-namestie",
+          "name": "Hlavné námestie",
+          "outrosNomes": [
+            "Hlavne namestie",
+            "Hauptplatz"
+          ],
+          "tipo": "praça",
+          "category": "attraction",
+          "lat": 48.14349,
+          "lng": 17.10829,
+          "wikipediaTitle": "Hlavné námestie (Bratislava)",
+          "importancia": {
+            "nota": 62,
+            "guiasDoWikivoyage": 2,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Hlavn%C3%A9_n%C3%A1mestie_(Bratislava)"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Hlavn%C3%A9_n%C3%A1mestie_(Bratislava)"
+            },
+            {
+              "url": "https://de.wikivoyage.org/wiki/Bratislava"
+            },
+            {
+              "url": "https://it.wikivoyage.org/wiki/Bratislava"
+            }
+          ]
+        },
+        {
+          "slug": "chorvatske-rameno",
+          "name": "Chorvátske rameno",
+          "tipo": "área protegida",
+          "category": "park",
+          "grande": true,
+          "lat": 48.10046,
+          "lng": 17.12593,
+          "wikipediaTitle": "Chorvátske rameno",
+          "importancia": {
+            "nota": 61,
+            "guiasDoWikivoyage": 1,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://sk.wikipedia.org/wiki/Chorv%C3%A1tske_rameno"
+            },
+            {
+              "url": "https://de.wikivoyage.org/wiki/Bratislava%2FPetr%C5%BEalka"
+            }
+          ]
+        },
+        {
+          "slug": "kollarovo-namestie",
+          "name": "Kollárovo námestie",
+          "tipo": "praça",
+          "category": "attraction",
+          "lat": 48.149654,
+          "lng": 17.112705,
+          "wikipediaTitle": "Kollárovo námestie (Bratislava)",
+          "importancia": {
+            "nota": 61,
+            "guiasDoWikivoyage": 3,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://sk.wikipedia.org/wiki/Koll%C3%A1rovo_n%C3%A1mestie_(Bratislava)"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Bratislava"
+            },
+            {
+              "url": "https://es.wikivoyage.org/wiki/Bratislava"
+            },
+            {
+              "url": "https://it.wikivoyage.org/wiki/Bratislava"
+            }
+          ]
+        },
+        {
+          "slug": "velky-drazdiak",
+          "name": "Veľký Draždiak",
+          "tipo": "lago",
+          "category": "park",
+          "grande": true,
+          "lat": 48.103792,
+          "lng": 17.11245,
+          "wikipediaTitle": "Veľký Draždiak",
+          "importancia": {
+            "nota": 61,
+            "guiasDoWikivoyage": 1,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://sk.wikipedia.org/wiki/Ve%C4%BEk%C3%BD_Dra%C5%BEdiak"
+            },
+            {
+              "url": "https://de.wikivoyage.org/wiki/Bratislava%2FPetr%C5%BEalka"
+            }
+          ]
+        },
+        {
+          "slug": "zupne-namestie",
+          "name": "Župné námestie",
+          "outrosNomes": [
+            "Župné námestie, Bratislava"
+          ],
+          "tipo": "praça",
+          "category": "attraction",
+          "lat": 48.145599,
+          "lng": 17.105501,
+          "wikipediaTitle": "Župné námestie (Bratislava)",
+          "importancia": {
+            "nota": 61,
+            "guiasDoWikivoyage": 1,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://sk.wikipedia.org/wiki/%C5%BDupn%C3%A9_n%C3%A1mestie_(Bratislava)"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Bratislava"
+            }
+          ]
+        },
+        {
+          "slug": "pansky-diel",
+          "name": "Panský diel",
+          "outrosNomes": [
+            "Pansky diel"
+          ],
+          "tipo": "área protegida",
+          "category": "park",
+          "grande": true,
+          "lat": 48.102263,
+          "lng": 17.159947,
+          "wikipediaTitle": "Panský diel",
+          "importancia": {
+            "nota": 59,
+            "guiasDoWikivoyage": 1,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Pansk%C3%BD_diel"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Pansk%C3%BD_diel_(Bratislava)"
+            },
+            {
+              "url": "https://fr.wikivoyage.org/wiki/Bratislava"
+            }
+          ]
+        },
+        {
+          "slug": "televizna-veza-na-kamziku",
+          "name": "Televízna veža na Kamzíku",
+          "outrosNomes": [
+            "Kamzík TV Tower",
+            "Kamzik TV Tower",
+            "Televízna veža Kamzík",
+            "Torre della TV Kamzík"
+          ],
+          "tipo": "mirante",
+          "category": "viewpoint",
+          "lat": 48.1825,
+          "lng": 17.094444,
+          "wikipediaTitle": "Kamzík TV Tower",
+          "importancia": {
+            "nota": 59,
+            "guiasDoWikivoyage": 1,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Kamz%C3%ADk_TV_Tower"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Telev%C3%ADzna_ve%C5%BEa_na_Kamz%C3%ADku"
+            },
+            {
+              "url": "https://it.wikivoyage.org/wiki/Bratislava"
+            }
+          ]
+        },
+        {
+          "slug": "brana-slobody",
+          "name": "Brána Slobody",
+          "outrosNomes": [
+            "Memorial of Iron Curtain"
+          ],
+          "tipo": "memorial",
+          "category": "memorial",
+          "lat": 48.175194,
+          "lng": 16.978843,
+          "importancia": {
+            "nota": 58,
+            "guiasDoWikivoyage": 1,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://de.wikivoyage.org/wiki/Dev%C3%ADn"
+            }
+          ]
+        },
+        {
+          "slug": "maly-drazdiak",
+          "name": "Malý Draždiak",
+          "tipo": "lago",
+          "category": "park",
+          "grande": true,
+          "lat": 48.109036,
+          "lng": 17.119961,
+          "wikipediaTitle": "Malý Draždiak",
+          "importancia": {
+            "nota": 58,
+            "guiasDoWikivoyage": 1,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://sk.wikipedia.org/wiki/Mal%C3%BD_Dra%C5%BEdiak"
+            },
+            {
+              "url": "https://de.wikivoyage.org/wiki/Bratislava%2FPetr%C5%BEalka"
+            }
+          ]
+        },
+        {
+          "slug": "budova-slovenskeho-rozhlasu",
+          "name": "Budova Slovenského rozhlasu",
+          "outrosNomes": [
+            "Slovak Radio Building",
+            "Slovenský rozhlas",
+            "Gebäude des Slowakischen Rundfunks"
+          ],
+          "tipo": "atração",
+          "category": "attraction",
+          "lat": 48.154167,
+          "lng": 17.114167,
+          "wikipediaTitle": "Slovak Radio Building",
+          "importancia": {
+            "nota": 56,
+            "guiasDoWikivoyage": 2,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Slovak_Radio_Building"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Budova_Slovensk%C3%A9ho_rozhlasu"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Bratislava"
+            },
+            {
+              "url": "https://de.wikivoyage.org/wiki/Bratislava"
+            }
+          ]
+        },
+        {
+          "slug": "namestie-alexandra-dubceka",
+          "name": "Námestie Alexandra Dubčeka",
+          "tipo": "praça",
+          "category": "attraction",
+          "lat": 48.14257,
+          "lng": 17.09863,
+          "wikipediaTitle": "Námestie Alexandra Dubčeka (Bratislava)",
+          "importancia": {
+            "nota": 55,
+            "guiasDoWikivoyage": 1,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://sk.wikipedia.org/wiki/N%C3%A1mestie_Alexandra_Dub%C4%8Deka_(Bratislava)"
+            },
+            {
+              "url": "https://es.wikivoyage.org/wiki/Bratislava"
+            }
+          ]
+        },
+        {
+          "slug": "namestie-eugena-suchona",
+          "name": "Námestie Eugena Suchoňa",
+          "tipo": "praça",
+          "category": "attraction",
+          "lat": 48.141602,
+          "lng": 17.109635,
+          "wikipediaTitle": "Námestie Eugena Suchoňa",
+          "importancia": {
+            "nota": 55,
+            "guiasDoWikivoyage": 1,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://sk.wikipedia.org/wiki/N%C3%A1mestie_Eugena_Sucho%C5%88a"
+            },
+            {
+              "url": "https://de.wikivoyage.org/wiki/Bratislava"
+            }
+          ]
+        },
+        {
+          "slug": "villa-rustica",
+          "name": "Villa rustica",
+          "outrosNomes": [
+            "Villa Rustica"
+          ],
+          "tipo": "sítio arqueológico",
+          "category": "attraction",
+          "lat": 48.1956,
+          "lng": 17.0158,
+          "importancia": {
+            "nota": 54,
+            "guiasDoWikivoyage": 1,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://de.wikivoyage.org/wiki/Bad_Deutsch-Altenburg"
+            }
+          ]
+        },
+        {
+          "slug": "zidovske-komunitne-muzeum",
+          "name": "Židovské komunitné múzeum",
+          "outrosNomes": [
+            "Jewish Community Museum",
+            "Židovské komunitné múzeum v Bratislave"
+          ],
+          "tipo": "museu",
+          "category": "museum",
+          "lat": 48.147312,
+          "lng": 17.112857,
+          "importancia": {
+            "nota": 54,
+            "guiasDoWikivoyage": 1,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "http://www.synagogue.sk/museum/"
+            },
+            {
+              "url": "https://en.wikivoyage.org/wiki/Bratislava"
+            }
+          ]
+        },
+        {
+          "slug": "chram-povysenia-vzneseneho-a-zivotodarneho-kriza",
+          "name": "Chrám Povýšenia vznešeného a životodarného kríža",
+          "outrosNomes": [
+            "Cathedral of the Exaltation of the Holy Cross, Bratislava",
+            "Kostol Povýšenia svätého Kríža",
+            "Cathedral of the Exaltation of the Holy Cross"
+          ],
+          "tipo": "templo ou igreja",
+          "category": "church",
+          "lat": 48.14785,
+          "lng": 17.121198,
+          "wikipediaTitle": "Cathedral of the Exaltation of the Holy Cross, Bratislava",
+          "importancia": {
+            "nota": 51,
+            "guiasDoWikivoyage": 0,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "http://www.grkat.net/Bratislava/english.html"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Cathedral_of_the_Exaltation_of_the_Holy_Cross,_Bratislava"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/Chr%C3%A1m_Pov%C3%BD%C5%A1enia_vzne%C5%A1en%C3%A9ho_a_%C5%BEivotodarn%C3%A9ho_kr%C3%AD%C5%BEa"
+            }
+          ]
+        },
+        {
+          "slug": "namestie-ludovita-stura",
+          "name": "Námestie Ľudovíta Štúra",
+          "outrosNomes": [
+            "Námestie Ľudovíta Štúra, Bratislava",
+            "Námestie Ľ. Štúra",
+            "Ľudovít Štúr Square",
+            "Ľudovít-Štúr-Platz"
+          ],
+          "tipo": "praça",
+          "category": "attraction",
+          "lat": 48.140229,
+          "lng": 17.109832,
+          "wikipediaTitle": "Ľudovít Štúr Square",
+          "importancia": {
+            "nota": 51,
+            "guiasDoWikivoyage": 1,
+            "patrimonioMundial": false
+          },
+          "paginas": [
+            {
+              "url": "https://en.wikipedia.org/wiki/%C4%BDudov%C3%ADt_%C5%A0t%C3%BAr_Square"
+            },
+            {
+              "url": "https://sk.wikipedia.org/wiki/N%C3%A1mestie_%C4%BDudov%C3%ADta_%C5%A0t%C3%BAra"
+            },
+            {
+              "url": "https://de.wikivoyage.org/wiki/Bratislava"
             }
           ]
         }
