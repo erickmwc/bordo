@@ -1,0 +1,3701 @@
+{
+  "pais": "RO",
+  "atualizadoEm": "2027-01-02",
+  "resumo": {
+    "abriu": 385,
+    "vazia": 0,
+    "recusada": 6,
+    "bloqueada": 0,
+    "falhou": 17
+  },
+  "paginas": [
+    {
+      "slug": "ateneu-romeno",
+      "url": "https://fge.org.ro",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "falha de conexão: fetch failed Hostname/IP does not match certificate's altnames: Host: fge.org.ro. is not in the cert's altnames: DNS:mai",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "ateneu-romeno",
+      "url": "https://en.wikipedia.org/wiki/Romanian_Athenaeum",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6692,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "ateneu-romeno",
+      "url": "https://pt.wikipedia.org/wiki/Ateneu_Romeno",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 12383,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "ateneu-romeno",
+      "url": "https://en.wikivoyage.org/wiki/Bucharest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 85949,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "arcul-de-triumf",
+      "url": "https://en.wikipedia.org/wiki/Arcul_de_Triumf",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5856,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "arcul-de-triumf",
+      "url": "https://pt.wikipedia.org/wiki/Arco_do_Triunfo_(Bucareste)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3614,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "arcul-de-triumf",
+      "url": "https://en.wikivoyage.org/wiki/Bucharest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 85949,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "arcul-de-triumf",
+      "url": "https://de.wikivoyage.org/wiki/Bukarest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 66554,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "catedrala-patriarhala-din-bucuresti",
+      "url": "http://patriarhia.ro/palatul-patriarhiei-778.html",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7550,
+      "final": "https://patriarhia.ro/patriarhul/ansamblul-patriarhal/palatul-patriarhiei/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "catedrala-patriarhala-din-bucuresti",
+      "url": "https://en.wikipedia.org/wiki/Romanian_Patriarchal_Cathedral",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5256,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "catedrala-patriarhala-din-bucuresti",
+      "url": "https://ro.wikipedia.org/wiki/Catedrala_Patriarhal%C4%83_din_Bucure%C8%99ti",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7541,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "catedrala-patriarhala-din-bucuresti",
+      "url": "https://en.wikivoyage.org/wiki/Bucharest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 85949,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-national-al-taranului-roman",
+      "url": "http://www.muzeultaranuluiroman.ro",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5734,
+      "final": "https://www.mntr.ro/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-national-al-taranului-roman",
+      "url": "https://en.wikipedia.org/wiki/National_Museum_of_the_Romanian_Peasant",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10046,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-national-al-taranului-roman",
+      "url": "https://ro.wikipedia.org/wiki/Muzeul_Na%C8%9Bional_al_%C8%9A%C4%83ranului_Rom%C3%A2n",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8015,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-national-al-taranului-roman",
+      "url": "https://en.wikivoyage.org/wiki/Bucharest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 85949,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "catedrala-mantuirii-neamului",
+      "url": "https://catedrala-nationala.ro/",
+      "tipo": "oficial",
+      "estado": "recusada",
+      "motivo": "o site pede uma verificação contra robôs",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "catedrala-mantuirii-neamului",
+      "url": "https://ro.wikipedia.org/wiki/Catedrala_M%C3%A2ntuirii_Neamului",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 27978,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "catedrala-mantuirii-neamului",
+      "url": "https://en.wikipedia.org/wiki/National_Cathedral_of_Romania",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 99772,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "catedrala-mantuirii-neamului",
+      "url": "https://de.wikivoyage.org/wiki/Bukarest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 66554,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "museu-nacional-da-aldeia-dimitrie-gusti",
+      "url": "http://www.muzeul-satului.ro/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4044,
+      "final": "https://muzeul-satului.ro/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "museu-nacional-da-aldeia-dimitrie-gusti",
+      "url": "https://en.wikipedia.org/wiki/Dimitrie_Gusti_National_Village_Museum",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6665,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "museu-nacional-da-aldeia-dimitrie-gusti",
+      "url": "https://pt.wikipedia.org/wiki/Museu_Nacional_da_Aldeia_Dimitrie_Gusti",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7383,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "museu-nacional-da-aldeia-dimitrie-gusti",
+      "url": "https://en.wikivoyage.org/wiki/Bucharest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 85949,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "palacio-cotroceni",
+      "url": "http://www.muzeulcotroceni.ro/",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "palacio-cotroceni",
+      "url": "https://en.wikipedia.org/wiki/Cotroceni_Palace",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 21907,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "palacio-cotroceni",
+      "url": "https://pt.wikipedia.org/wiki/Pal%C3%A1cio_Cotroceni",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 12120,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "palacio-cotroceni",
+      "url": "https://en.wikivoyage.org/wiki/Bucharest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 85949,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "palacio-do-parlamento",
+      "url": "http://cic.cdep.ro/en/opening-hours-and-tariffs",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "palacio-do-parlamento",
+      "url": "https://en.wikipedia.org/wiki/Palace_of_the_Parliament",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 26918,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "palacio-do-parlamento",
+      "url": "https://pt.wikipedia.org/wiki/Pal%C3%A1cio_do_Parlamento",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11822,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "palacio-do-parlamento",
+      "url": "https://en.wikivoyage.org/wiki/Bucharest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 85949,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "gradina-botanica-din-bucuresti",
+      "url": "https://gradina-botanica.unibuc.ro/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3488,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "gradina-botanica-din-bucuresti",
+      "url": "https://en.wikipedia.org/wiki/Bucharest_Botanical_Garden",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5695,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "gradina-botanica-din-bucuresti",
+      "url": "https://ro.wikipedia.org/wiki/Gr%C4%83dina_Botanic%C4%83_%E2%80%9EDimitrie_Br%C3%A2ndz%C4%83%E2%80%9D_a_Universit%C4%83%C8%9Bii_din_Bucure%C8%99ti",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 27455,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "gradina-botanica-din-bucuresti",
+      "url": "https://en.wikivoyage.org/wiki/Bucharest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 85949,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-kretzulescu",
+      "url": "https://www.crestinortodox.ro/biserici-manastiri/mitropolia-munteniei-dobrogei/biserica-kretzulescu-cretulescu-68177.html",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8272,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-kretzulescu",
+      "url": "https://en.wikipedia.org/wiki/Kretzulescu_Church",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4653,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-kretzulescu",
+      "url": "https://ro.wikipedia.org/wiki/Biserica_Kretzulescu",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6545,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-kretzulescu",
+      "url": "https://en.wikivoyage.org/wiki/Bucharest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 85949,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "national-museum-of-art-of-romania",
+      "url": "https://mnar.ro",
+      "tipo": "oficial",
+      "estado": "recusada",
+      "motivo": "o site pede uma verificação contra robôs",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "national-museum-of-art-of-romania",
+      "url": "https://en.wikipedia.org/wiki/National_Museum_of_Art_of_Romania",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9157,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "national-museum-of-art-of-romania",
+      "url": "https://ro.wikipedia.org/wiki/Muzeul_Na%C8%9Bional_de_Art%C4%83_al_Rom%C3%A2niei",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 12544,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "national-museum-of-art-of-romania",
+      "url": "https://en.wikivoyage.org/wiki/Bucharest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 85949,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "palatul-cantacuzino",
+      "url": "https://en.wikipedia.org/wiki/Cantacuzino_Palace",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8299,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "palatul-cantacuzino",
+      "url": "https://ro.wikipedia.org/wiki/Palatul_Cantacuzino_(Bucure%C8%99ti)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 12920,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "palatul-cantacuzino",
+      "url": "https://de.wikivoyage.org/wiki/Bukarest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 66554,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "palatul-cantacuzino",
+      "url": "https://en.wikivoyage.org/wiki/Bucharest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 85949,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "parcul-cismigiu",
+      "url": "http://www.cismigiuparc.ro/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7792,
+      "final": "https://cismigiuparc.ro/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "parcul-cismigiu",
+      "url": "https://en.wikipedia.org/wiki/Ci%C8%99migiu_Gardens",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 12799,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "parcul-cismigiu",
+      "url": "https://ro.wikipedia.org/wiki/Parcul_Ci%C8%99migiu",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9623,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "parcul-cismigiu",
+      "url": "https://en.wikivoyage.org/wiki/Bucharest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 85949,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "museu-nacional-de-historia-da-romenia",
+      "url": "https://www.mnir.ro/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11787,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "museu-nacional-de-historia-da-romenia",
+      "url": "https://en.wikipedia.org/wiki/National_History_Museum_of_Romania",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7636,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "museu-nacional-de-historia-da-romenia",
+      "url": "https://pt.wikipedia.org/wiki/Museu_Nacional_de_Hist%C3%B3ria_da_Rom%C3%AAnia",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4661,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "museu-nacional-de-historia-da-romenia",
+      "url": "https://en.wikivoyage.org/wiki/Bucharest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 85949,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "parcul-regele-mihai-i-al-romaniei",
+      "url": "https://www.herastrauparc.ro/",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "parcul-regele-mihai-i-al-romaniei",
+      "url": "https://en.wikipedia.org/wiki/King_Michael_I_Park",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8782,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "parcul-regele-mihai-i-al-romaniei",
+      "url": "https://ro.wikipedia.org/wiki/Parcul_Regele_Mihai_I_al_Rom%C3%A2niei",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11328,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "parcul-regele-mihai-i-al-romaniei",
+      "url": "https://en.wikivoyage.org/wiki/Bucharest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 85949,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "parcul-carol-i",
+      "url": "http://www.carolpark.com/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "navegador",
+      "caracteres": 340,
+      "final": "https://www.carolpark.com/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "parcul-carol-i",
+      "url": "https://en.wikipedia.org/wiki/Carol_Park",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 12818,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "parcul-carol-i",
+      "url": "https://ro.wikipedia.org/wiki/Parcul_Carol_I",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11471,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "parcul-carol-i",
+      "url": "https://en.wikivoyage.org/wiki/Bucharest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 85949,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "teatrul-national-ion-luca-caragiale",
+      "url": "https://www.tnb.ro",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "teatrul-national-ion-luca-caragiale",
+      "url": "https://en.wikipedia.org/wiki/National_Theatre_Bucharest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 12541,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "teatrul-national-ion-luca-caragiale",
+      "url": "https://ro.wikipedia.org/wiki/Teatrul_Na%C8%9Bional_%E2%80%9EIon_Luca_Caragiale%E2%80%9D_din_Bucure%C8%99ti",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 22106,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "teatrul-national-ion-luca-caragiale",
+      "url": "https://de.wikivoyage.org/wiki/Bukarest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 66554,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-national-de-istorie-naturala-grigore-antipa",
+      "url": "http://www.antipa.ro",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3914,
+      "final": "https://antipa.ro/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-national-de-istorie-naturala-grigore-antipa",
+      "url": "https://en.wikipedia.org/wiki/Grigore_Antipa_National_Museum_of_Natural_History",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5116,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-national-de-istorie-naturala-grigore-antipa",
+      "url": "https://ro.wikipedia.org/wiki/Muzeul_Na%C8%9Bional_de_Istorie_Natural%C4%83_%E2%80%9EGrigore_Antipa%E2%80%9D",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 25986,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-national-de-istorie-naturala-grigore-antipa",
+      "url": "https://en.wikivoyage.org/wiki/Bucharest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 85949,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "praca-da-revolucao",
+      "url": "https://en.wikipedia.org/wiki/Revolution_Square,_Bucharest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6691,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "praca-da-revolucao",
+      "url": "https://pt.wikipedia.org/wiki/Pra%C3%A7a_da_Revolu%C3%A7%C3%A3o_(Bucareste)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11564,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "praca-da-revolucao",
+      "url": "https://en.wikivoyage.org/wiki/Bucharest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 85949,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "praca-da-revolucao",
+      "url": "https://de.wikivoyage.org/wiki/Bukarest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 66554,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "manastirea-antim",
+      "url": "http://manastireaantim.ro",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7200,
+      "final": "https://manastireaantim.ro",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "manastirea-antim",
+      "url": "https://en.wikipedia.org/wiki/Antim_Monastery",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5971,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "manastirea-antim",
+      "url": "https://ro.wikipedia.org/wiki/M%C4%83n%C4%83stirea_Antim",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 12355,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "manastirea-antim",
+      "url": "https://en.wikivoyage.org/wiki/Bucharest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 85949,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "pasajul-macca-villacrosse",
+      "url": "https://en.wikipedia.org/wiki/Pasajul_Macca-Vilacrosse",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4543,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "pasajul-macca-villacrosse",
+      "url": "https://ro.wikipedia.org/wiki/Pasajul_Macca-Villacrosse",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8782,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "pasajul-macca-villacrosse",
+      "url": "https://de.wikivoyage.org/wiki/Bukarest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 66554,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "pasajul-macca-villacrosse",
+      "url": "https://it.wikivoyage.org/wiki/Bucarest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 90659,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "manastirea-mihai-voda",
+      "url": "https://manastireamihaivoda.ro/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3709,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "manastirea-mihai-voda",
+      "url": "https://en.wikipedia.org/wiki/Mihai_Vod%C4%83_Monastery",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7614,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "manastirea-mihai-voda",
+      "url": "https://ro.wikipedia.org/wiki/M%C4%83n%C4%83stirea_Mihai_Vod%C4%83",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 33592,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "manastirea-mihai-voda",
+      "url": "https://de.wikivoyage.org/wiki/Bukarest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 66554,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "sinagoga-mare-din-bucuresti",
+      "url": "http://www.biserici.org/index.php?menu=BIB3&code=4143&criteria=&quick=&order=P.TOWN,C.NAME,P.NAME",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 2196,
+      "final": "https://www.biserici.org/index.php?menu=BIB3&code=4143&criteria=&quick=&order=P.TOWN,C.NAME,P.NAME",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "sinagoga-mare-din-bucuresti",
+      "url": "https://ro.wikipedia.org/wiki/Sinagoga_Mare_din_Bucure%C8%99ti",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7821,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "sinagoga-mare-din-bucuresti",
+      "url": "https://en.wikipedia.org/wiki/Great_Synagogue_(Bucharest)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5431,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "sinagoga-mare-din-bucuresti",
+      "url": "https://en.wikivoyage.org/wiki/Bucharest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 85949,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "templul-unirea-sfanta-din-bucuresti",
+      "url": "http://www.museum.jewishfed.ro/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10874,
+      "final": "https://www.museum.jewishfed.ro/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "templul-unirea-sfanta-din-bucuresti",
+      "url": "https://en.wikipedia.org/wiki/Jewish_Museum_(Bucharest)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6122,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "templul-unirea-sfanta-din-bucuresti",
+      "url": "https://ro.wikipedia.org/wiki/Templul_Unirea_Sf%C3%A2nt%C4%83_din_Bucure%C8%99ti",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9923,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "templul-unirea-sfanta-din-bucuresti",
+      "url": "https://en.wikivoyage.org/wiki/Bucharest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 85949,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "foisorul-de-foc",
+      "url": "https://muzeu.igsu.ro/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 1626,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "foisorul-de-foc",
+      "url": "https://en.wikipedia.org/wiki/Foi%C8%99orul_de_Foc",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8366,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "foisorul-de-foc",
+      "url": "https://ro.wikipedia.org/wiki/Foi%C8%99orul_de_Foc",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 12685,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "foisorul-de-foc",
+      "url": "https://en.wikivoyage.org/wiki/Bucharest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 85949,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "parcul-tineretului",
+      "url": "http://www.inparc.ro/parcuri/tineretului.html",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6976,
+      "final": "https://www.sportinfo.ro/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "parcul-tineretului",
+      "url": "https://en.wikipedia.org/wiki/Tineretului_Park",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5172,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "parcul-tineretului",
+      "url": "https://ro.wikipedia.org/wiki/Parcul_Tineretului",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7386,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "parcul-tineretului",
+      "url": "https://en.wikivoyage.org/wiki/Bucharest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 85949,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-bucur",
+      "url": "https://en.wikipedia.org/wiki/Bucur_Church",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7238,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-bucur",
+      "url": "https://ro.wikipedia.org/wiki/Biserica_Bucur",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9085,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-bucur",
+      "url": "https://de.wikivoyage.org/wiki/Bukarest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 66554,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-bucur",
+      "url": "https://de.wikivoyage.org/wiki/Bukarest%2FCentrul_Civic",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8000,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-curtea-veche",
+      "url": "http://www.biserica-sfantul-anton.ro/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3951,
+      "final": "https://biserica-sfantul-anton.ro/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-curtea-veche",
+      "url": "https://en.wikipedia.org/wiki/Curtea_Veche_Church",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8228,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-curtea-veche",
+      "url": "https://ro.wikipedia.org/wiki/Biserica_Curtea_Veche",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5694,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-curtea-veche",
+      "url": "https://en.wikivoyage.org/wiki/Bucharest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 85949,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-colectiilor-de-arta",
+      "url": "http://www.mnar.arts.ro/muzeul-colectiilor-de-arta",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5184,
+      "final": "https://www.mnar.arts.ro/muzeul-colectiilor-de-arta",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-colectiilor-de-arta",
+      "url": "https://en.wikipedia.org/wiki/Museum_of_Art_Collections",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7449,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-colectiilor-de-arta",
+      "url": "https://ro.wikipedia.org/wiki/Muzeul_Colec%C8%9Biilor_de_Art%C4%83",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3740,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-colectiilor-de-arta",
+      "url": "https://it.wikivoyage.org/wiki/Bucarest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 90659,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "palatul-cercului-militar-national",
+      "url": "https://en.wikipedia.org/wiki/Palace_of_the_National_Military_Circle",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6828,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "palatul-cercului-militar-national",
+      "url": "https://ro.wikipedia.org/wiki/Palatul_Cercului_Militar_Na%C8%9Bional",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 14541,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "palatul-cercului-militar-national",
+      "url": "https://de.wikivoyage.org/wiki/Bukarest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 66554,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "palatul-cretulescu",
+      "url": "https://en.wikipedia.org/wiki/Kretzulescu_Palace",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4694,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "palatul-cretulescu",
+      "url": "https://ro.wikipedia.org/wiki/Palatul_Cre%C8%9Bulescu",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9530,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "palatul-cretulescu",
+      "url": "https://de.wikivoyage.org/wiki/Bukarest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 66554,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "palatul-primaverii",
+      "url": "https://casaceausescu.ro/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 703,
+      "final": "https://casaceausescu.ro/en/rezervati-3/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "palatul-primaverii",
+      "url": "https://ro.wikipedia.org/wiki/Palatul_Prim%C4%83verii",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3871,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "palatul-primaverii",
+      "url": "https://en.wikipedia.org/wiki/Prim%C4%83verii_Palace",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5103,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "palatul-primaverii",
+      "url": "https://en.wikivoyage.org/wiki/Bucharest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 85949,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-domnita-balasa",
+      "url": "https://www.historia.ro/sectiune/travel/articol/biserica-domnita-balasa-lacasul-in-care-nu-s-au-oficiat-niciodata-inmormantari",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5770,
+      "final": "https://historia.ro/sectiune/travel/biserica-domnita-balasa-lacasul-in-care-nu-s-au-578921.html",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-domnita-balasa",
+      "url": "https://en.wikipedia.org/wiki/Domni%C8%9Ba_B%C4%83la%C8%99a_Church",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9535,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-domnita-balasa",
+      "url": "https://ro.wikipedia.org/wiki/Biserica_Domni%C8%9Ba_B%C4%83la%C8%99a",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10724,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-domnita-balasa",
+      "url": "https://de.wikivoyage.org/wiki/Bukarest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 66554,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-national-al-aviatiei-romane",
+      "url": "http://www.roaf.ro/?page_id=854",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "o site respondeu com erro 404",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-national-al-aviatiei-romane",
+      "url": "https://en.wikipedia.org/wiki/National_Museum_of_Romanian_Aviation",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8812,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-national-al-aviatiei-romane",
+      "url": "https://ro.wikipedia.org/wiki/Muzeul_Na%C8%9Bional_al_Avia%C8%9Biei_Rom%C3%A2ne",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3893,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-national-al-aviatiei-romane",
+      "url": "https://en.wikivoyage.org/wiki/Bucharest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 85949,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-national-de-arta-contemporana",
+      "url": "http://www.mnac.ro/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "navegador",
+      "caracteres": 3744,
+      "final": "https://www.mnac.ro/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-national-de-arta-contemporana",
+      "url": "https://en.wikipedia.org/wiki/National_Museum_of_Contemporary_Art_(Romania)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4499,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-national-de-arta-contemporana",
+      "url": "https://ro.wikipedia.org/wiki/Muzeul_Na%C8%9Bional_de_Art%C4%83_Contemporan%C4%83",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3497,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-national-de-arta-contemporana",
+      "url": "https://en.wikivoyage.org/wiki/Bucharest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 85949,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "palatul-sutu",
+      "url": "https://muzeulbucurestiului.ro/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 2367,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "palatul-sutu",
+      "url": "https://ro.wikipedia.org/wiki/Palatul_Su%C8%9Bu",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4968,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "palatul-sutu",
+      "url": "https://en.wikivoyage.org/wiki/Bucharest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 85949,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "palatul-sutu",
+      "url": "https://de.wikivoyage.org/wiki/Bukarest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 66554,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "igreja-branca",
+      "url": "https://www.bisericaalbabucuresti.ro/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8023,
+      "final": "https://bisericaalbabucuresti.ro/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "igreja-branca",
+      "url": "https://en.wikipedia.org/wiki/White_Church,_Bucharest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5997,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "igreja-branca",
+      "url": "https://pt.wikipedia.org/wiki/Igreja_Branca_(Bucareste)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5285,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "igreja-branca",
+      "url": "https://de.wikivoyage.org/wiki/Bukarest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 66554,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "templul-coral-din-bucuresti",
+      "url": "https://en.wikipedia.org/wiki/Choral_Temple_(Bucharest)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5541,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "templul-coral-din-bucuresti",
+      "url": "https://ro.wikipedia.org/wiki/Templul_Coral_din_Bucure%C8%99ti",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10718,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "templul-coral-din-bucuresti",
+      "url": "https://de.wikivoyage.org/wiki/Bukarest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 66554,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "templul-coral-din-bucuresti",
+      "url": "https://de.wikivoyage.org/wiki/Bukarest%2FLipscani",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 21064,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-baratia-din-bucuresti",
+      "url": "https://en.wikipedia.org/wiki/Bucharest_B%C4%83r%C4%83%C8%9Bia",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5668,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-baratia-din-bucuresti",
+      "url": "https://ro.wikipedia.org/wiki/Biserica_B%C4%83r%C4%83%C8%9Bia_din_Bucure%C8%99ti",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5968,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-baratia-din-bucuresti",
+      "url": "https://de.wikivoyage.org/wiki/Bukarest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 66554,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-baratia-din-bucuresti",
+      "url": "https://de.wikivoyage.org/wiki/Bukarest%2FLipscani",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 21064,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-italiana-din-bucuresti",
+      "url": "https://en.wikipedia.org/wiki/Italian_Church_(Bucharest)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3483,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-italiana-din-bucuresti",
+      "url": "https://ro.wikipedia.org/wiki/Biserica_italian%C4%83_din_Bucure%C8%99ti",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6817,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-italiana-din-bucuresti",
+      "url": "https://de.wikivoyage.org/wiki/Bukarest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 66554,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "curtea-veche",
+      "url": "http://museum.ici.ro/mbucur/romanian/curteaveche.htm",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "curtea-veche",
+      "url": "https://en.wikipedia.org/wiki/Curtea_Veche",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7527,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "curtea-veche",
+      "url": "https://pt.wikipedia.org/wiki/Curtea_Veche",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3238,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "curtea-veche",
+      "url": "https://en.wikivoyage.org/wiki/Bucharest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 85949,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "memorialul-renasterii",
+      "url": "https://en.wikipedia.org/wiki/Memorial_of_Rebirth",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7834,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "memorialul-renasterii",
+      "url": "https://ro.wikipedia.org/wiki/Memorialul_Rena%C8%99terii",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7997,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "memorialul-renasterii",
+      "url": "https://it.wikivoyage.org/wiki/Bucarest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 90659,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-militar-national-regele-ferdinand-i",
+      "url": "https://www.muzeulmilitar.ro/",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-militar-national-regele-ferdinand-i",
+      "url": "https://en.wikipedia.org/wiki/National_Military_Museum,_Romania",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4882,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-militar-national-regele-ferdinand-i",
+      "url": "https://ro.wikipedia.org/wiki/Muzeul_Militar_Na%C8%9Bional_%E2%80%9ERegele_Ferdinand_I%E2%80%9D",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7853,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-militar-national-regele-ferdinand-i",
+      "url": "https://en.wikivoyage.org/wiki/Bucharest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 85949,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "opera-nacional-de-bucareste",
+      "url": "https://operanb.ro",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6668,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "opera-nacional-de-bucareste",
+      "url": "https://en.wikipedia.org/wiki/Romanian_National_Opera,_Bucharest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7940,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "opera-nacional-de-bucareste",
+      "url": "https://ro.wikipedia.org/wiki/Opera_Na%C8%9Bional%C4%83_Bucure%C8%99ti",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 12167,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "opera-nacional-de-bucareste",
+      "url": "https://en.wikivoyage.org/wiki/Bucharest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 85949,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "teatrul-evreiesc-de-stat",
+      "url": "https://www.teatrul-evreiesc.com.ro/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6579,
+      "final": "https://teatrul-evreiesc.com.ro/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "teatrul-evreiesc-de-stat",
+      "url": "https://en.wikipedia.org/wiki/State_Jewish_Theater_(Romania)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 19253,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "teatrul-evreiesc-de-stat",
+      "url": "https://ro.wikipedia.org/wiki/Teatrul_Evreiesc_de_Stat_din_Bucure%C8%99ti",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 13143,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "teatrul-evreiesc-de-stat",
+      "url": "https://de.wikivoyage.org/wiki/Bukarest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 66554,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "igreja-zlatari",
+      "url": "http://www.zlatari.ro",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 1539,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "igreja-zlatari",
+      "url": "https://en.wikipedia.org/wiki/Zl%C4%83tari_Church",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6143,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "igreja-zlatari",
+      "url": "https://pt.wikipedia.org/wiki/Igreja_Zl%C4%83tari",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6868,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "igreja-zlatari",
+      "url": "https://de.wikivoyage.org/wiki/Bukarest%2FLipscani",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 21064,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "mosteiro-de-stavropoleos",
+      "url": "http://www.stavropoleos.ro",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11737,
+      "final": "https://stavropoleos.ro/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "mosteiro-de-stavropoleos",
+      "url": "https://en.wikipedia.org/wiki/Stavropoleos_Monastery",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8696,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "mosteiro-de-stavropoleos",
+      "url": "https://pt.wikipedia.org/wiki/Mosteiro_de_Stavropoleos",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7265,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "mosteiro-de-stavropoleos",
+      "url": "https://en.wikivoyage.org/wiki/Bucharest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 85949,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-theodor-pallady",
+      "url": "https://www.mnar.arts.ro/muzeul-theodor-pallady",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4036,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-theodor-pallady",
+      "url": "https://en.wikipedia.org/wiki/Theodor_Pallady_Museum",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4489,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-theodor-pallady",
+      "url": "https://ro.wikipedia.org/wiki/Muzeul_%E2%80%9ETheodor_Pallady%E2%80%9D",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3579,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-theodor-pallady",
+      "url": "https://it.wikivoyage.org/wiki/Bucarest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 90659,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "strada-lipscani",
+      "url": "http://www.lipscanibucharest.com/",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "o endereço do site não foi encontrado",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "strada-lipscani",
+      "url": "https://en.wikipedia.org/wiki/Lipscani",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7110,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "strada-lipscani",
+      "url": "https://ro.wikipedia.org/wiki/Strada_Lipscani",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9370,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "strada-lipscani",
+      "url": "https://de.wikivoyage.org/wiki/Bukarest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 66554,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biblioteca-centrala-universitara-din-bucuresti",
+      "url": "https://www.bcub.ro/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9516,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biblioteca-centrala-universitara-din-bucuresti",
+      "url": "https://en.wikipedia.org/wiki/Central_University_Library,_Bucharest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7015,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biblioteca-centrala-universitara-din-bucuresti",
+      "url": "https://ro.wikipedia.org/wiki/Biblioteca_Central%C4%83_Universitar%C4%83_din_Bucure%C8%99ti",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11042,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biblioteca-centrala-universitara-din-bucuresti",
+      "url": "https://de.wikivoyage.org/wiki/Bukarest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 66554,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "igreja-doamnei",
+      "url": "https://en.wikipedia.org/wiki/Lady%27s_Church",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6950,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "igreja-doamnei",
+      "url": "https://pt.wikipedia.org/wiki/Igreja_Doamnei",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6151,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "igreja-doamnei",
+      "url": "https://de.wikivoyage.org/wiki/Bukarest%2FLipscani",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 21064,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "igreja-doamnei",
+      "url": "https://fr.wikivoyage.org/wiki/Bucarest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 18375,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "monumentul-eroilor-aerului",
+      "url": "https://en.wikipedia.org/wiki/Monument_to_the_Heroes_of_the_Air",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7006,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "monumentul-eroilor-aerului",
+      "url": "https://ro.wikipedia.org/wiki/Monumentul_Eroilor_Aerului",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10220,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "monumentul-eroilor-aerului",
+      "url": "https://de.wikivoyage.org/wiki/Bukarest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 66554,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "teatro-odeon",
+      "url": "https://www.teatrul-odeon.ro",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 15994,
+      "final": "https://teatrul-odeon.ro/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "teatro-odeon",
+      "url": "https://en.wikipedia.org/wiki/Odeon_Theatre_(Bucharest)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4989,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "teatro-odeon",
+      "url": "https://pt.wikipedia.org/wiki/Teatro_Odeon_(Bucareste)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4423,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "teatro-odeon",
+      "url": "https://de.wikivoyage.org/wiki/Bukarest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 66554,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "teatrul-national-de-opereta-si-musical-ion-dacian",
+      "url": "https://www.opereta.ro",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 14793,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "teatrul-national-de-opereta-si-musical-ion-dacian",
+      "url": "https://ro.wikipedia.org/wiki/Teatrul_Na%C8%9Bional_de_Operet%C4%83_%C8%99i_Musical_%E2%80%9EIon_Dacian%E2%80%9D",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 108186,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "teatrul-national-de-opereta-si-musical-ion-dacian",
+      "url": "https://en.wikipedia.org/wiki/Ion_Dacian_National_Operetta_and_Musical_Theatre",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 124052,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "teatrul-national-de-opereta-si-musical-ion-dacian",
+      "url": "https://en.wikivoyage.org/wiki/Bucharest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 85949,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biblioteca-nacional-da-romenia",
+      "url": "http://www.bibnat.ro/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10213,
+      "final": "https://bibnat.ro/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biblioteca-nacional-da-romenia",
+      "url": "https://en.wikipedia.org/wiki/National_Library_of_Romania",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8236,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biblioteca-nacional-da-romenia",
+      "url": "https://pt.wikipedia.org/wiki/Biblioteca_Nacional_da_Rom%C3%A9nia",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7986,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biblioteca-nacional-da-romenia",
+      "url": "https://de.wikivoyage.org/wiki/Bukarest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 66554,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-tehnic-dimitrie-leonida",
+      "url": "https://www.mnt-leonida.ro/",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "o site demorou demais para responder",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-tehnic-dimitrie-leonida",
+      "url": "https://en.wikipedia.org/wiki/Dimitrie_Leonida_Technical_Museum",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4217,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-tehnic-dimitrie-leonida",
+      "url": "https://ro.wikipedia.org/wiki/Muzeul_Na%C8%9Bional_Tehnic_%E2%80%9EProf._ing._Dimitrie_Leonida%E2%80%9D",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9390,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-tehnic-dimitrie-leonida",
+      "url": "https://en.wikivoyage.org/wiki/Bucharest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 85949,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "teatrul-bulandra",
+      "url": "https://www.bulandra.ro",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 14736,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "teatrul-bulandra",
+      "url": "https://en.wikipedia.org/wiki/Bulandra_Theatre",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6103,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "teatrul-bulandra",
+      "url": "https://ro.wikipedia.org/wiki/Teatrul_Bulandra",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11119,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "teatrul-bulandra",
+      "url": "https://de.wikivoyage.org/wiki/Bukarest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 66554,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-anglicana-din-bucuresti",
+      "url": "https://en.wikipedia.org/wiki/Anglican_Church_(Bucharest)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8538,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-anglicana-din-bucuresti",
+      "url": "https://ro.wikipedia.org/wiki/Biserica_anglican%C4%83_din_Bucure%C8%99ti",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8738,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-anglicana-din-bucuresti",
+      "url": "https://de.wikivoyage.org/wiki/Bukarest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 66554,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-armeneasca-din-bucuresti",
+      "url": "https://en.wikipedia.org/wiki/Armenian_Church,_Bucharest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6762,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-armeneasca-din-bucuresti",
+      "url": "https://ro.wikipedia.org/wiki/Biserica_armeneasc%C4%83_din_Bucure%C8%99ti",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3832,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-armeneasca-din-bucuresti",
+      "url": "https://it.wikivoyage.org/wiki/Bucarest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 90659,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-sfantul-elefterie-vechi",
+      "url": "https://en.wikipedia.org/wiki/Old_St._Eleftherios_Church",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5289,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-sfantul-elefterie-vechi",
+      "url": "https://ro.wikipedia.org/wiki/Biserica_Sf%C3%A2ntul_Elefterie_Vechi_din_Bucure%C8%99ti",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4553,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-sfantul-elefterie-vechi",
+      "url": "https://de.wikivoyage.org/wiki/Bukarest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 66554,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-sfantul-gheorghe-vechi-din-bucuresti",
+      "url": "http://www.sfantulgheorghenou.ro/",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "o site respondeu com erro 500",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-sfantul-gheorghe-vechi-din-bucuresti",
+      "url": "https://en.wikipedia.org/wiki/Old_St._George_Church",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5008,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-sfantul-gheorghe-vechi-din-bucuresti",
+      "url": "https://ro.wikipedia.org/wiki/Biserica_Sf%C3%A2ntul_Gheorghe_Vechi_din_Bucure%C8%99ti",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3750,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-sfantul-gheorghe-vechi-din-bucuresti",
+      "url": "https://de.wikivoyage.org/wiki/Bukarest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 66554,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "casa-memoriala-tudor-arghezi",
+      "url": "http://www.mnlr.ro/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4806,
+      "final": "https://mnlr.ro/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "casa-memoriala-tudor-arghezi",
+      "url": "https://en.wikipedia.org/wiki/Tudor_Arghezi_House",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7684,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "casa-memoriala-tudor-arghezi",
+      "url": "https://ro.wikipedia.org/wiki/Casa_Memorial%C4%83_%E2%80%9ETudor_Arghezi%E2%80%9D",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4826,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "casa-memoriala-tudor-arghezi",
+      "url": "https://de.wikivoyage.org/wiki/Bukarest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 66554,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "hanul-lui-manuc",
+      "url": "https://www.hanumanucrestaurant.ro/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 2001,
+      "final": "https://hanumanucrestaurant.ro/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "hanul-lui-manuc",
+      "url": "https://en.wikipedia.org/wiki/Manuc%27s_Inn",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6594,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "hanul-lui-manuc",
+      "url": "https://ro.wikipedia.org/wiki/Hanul_lui_Manuc",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 12276,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "hanul-lui-manuc",
+      "url": "https://en.wikivoyage.org/wiki/Bucharest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 85949,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-de-arta-frederic-storck-si-cecilia-cutescu-storck",
+      "url": "https://muzeulbucurestiului.ro/en/the-frederic-storck-and-cecilia-cutescu-storck-museum.html",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3990,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-de-arta-frederic-storck-si-cecilia-cutescu-storck",
+      "url": "https://en.wikipedia.org/wiki/Frederic_and_Cecilia_Cu%C8%9Bescu-Storck_Art_Museum",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5402,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-de-arta-frederic-storck-si-cecilia-cutescu-storck",
+      "url": "https://ro.wikipedia.org/wiki/Muzeul_de_Art%C4%83_%E2%80%9EFrederic_Storck_%C8%99i_Cecilia_Cu%C8%9Bescu-Storck%E2%80%9D",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8268,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-de-arta-frederic-storck-si-cecilia-cutescu-storck",
+      "url": "https://en.wikivoyage.org/wiki/Bucharest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 85949,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-de-arta-populara-prof-dr-nicolae-minovici",
+      "url": "http://www.minovici.ro/index.php?option=com_content&task=view&id=4",
+      "tipo": "oficial",
+      "estado": "recusada",
+      "motivo": "o site recusou o pedido (erro 403)",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-de-arta-populara-prof-dr-nicolae-minovici",
+      "url": "https://en.wikipedia.org/wiki/Nicolae_Minovici_Folk_Art_Museum",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4543,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-de-arta-populara-prof-dr-nicolae-minovici",
+      "url": "https://ro.wikipedia.org/wiki/Muzeul_de_Art%C4%83_Popular%C4%83_%E2%80%9EProf._Dr._Nicolae_Minovici%E2%80%9D",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5142,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-de-arta-populara-prof-dr-nicolae-minovici",
+      "url": "https://en.wikivoyage.org/wiki/Bucharest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 85949,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-geologic-national",
+      "url": "http://www.geology.ro/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4183,
+      "final": "https://geology.ro/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-geologic-national",
+      "url": "https://en.wikipedia.org/wiki/National_Geological_Museum",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4396,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-geologic-national",
+      "url": "https://ro.wikipedia.org/wiki/Muzeul_Geologic_Na%C8%9Bional",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3644,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-geologic-national",
+      "url": "https://en.wikivoyage.org/wiki/Bucharest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 85949,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-literaturii-romane",
+      "url": "https://mnlr.ro/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4806,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-literaturii-romane",
+      "url": "https://ro.wikipedia.org/wiki/Muzeul_Na%C8%9Bional_al_Literaturii_Rom%C3%A2ne_din_Bucure%C8%99ti",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5918,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-literaturii-romane",
+      "url": "https://en.wikivoyage.org/wiki/Bucharest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 85949,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "parcul-alexandru-ioan-cuza",
+      "url": "https://ro.wikipedia.org/wiki/Parcul_Alexandru_Ioan_Cuza",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 13129,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "parcul-alexandru-ioan-cuza",
+      "url": "https://en.wikivoyage.org/wiki/Bucharest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 85949,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "parcul-alexandru-ioan-cuza",
+      "url": "https://de.wikivoyage.org/wiki/Bukarest%2FTitan",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5221,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-amzei",
+      "url": "https://www.bisericaromana.ro/",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "o endereço do site não foi encontrado",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-amzei",
+      "url": "https://en.wikipedia.org/wiki/Amzei_Church",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5132,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-amzei",
+      "url": "https://ro.wikipedia.org/wiki/Biserica_Amzei",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6586,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-amzei",
+      "url": "https://de.wikivoyage.org/wiki/Bukarest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 66554,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-sfantul-dumitru-posta",
+      "url": "http://sfantuldumitruposta.ro/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7881,
+      "final": "https://sfantuldumitruposta.ro/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-sfantul-dumitru-posta",
+      "url": "https://ro.wikipedia.org/wiki/Biserica_Sf%C3%A2ntul_Dumitru_-_Po%C8%99t%C4%83",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 14036,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-sfantul-dumitru-posta",
+      "url": "https://en.wikipedia.org/wiki/St._Demetrius%E2%80%93Po%C8%99t%C4%83_Church",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5503,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-sfantul-dumitru-posta",
+      "url": "https://de.wikivoyage.org/wiki/Bukarest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 66554,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "catedrala-sfantul-iosif-din-bucuresti",
+      "url": "https://www.catedralasfantuliosif.ro/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3742,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "catedrala-sfantul-iosif-din-bucuresti",
+      "url": "https://en.wikipedia.org/wiki/Saint_Joseph_Cathedral,_Bucharest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 15575,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "catedrala-sfantul-iosif-din-bucuresti",
+      "url": "https://ro.wikipedia.org/wiki/Catedrala_Sf%C3%A2ntul_Iosif_din_Bucure%C8%99ti",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 16469,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "catedrala-sfantul-iosif-din-bucuresti",
+      "url": "https://de.wikivoyage.org/wiki/Bukarest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 66554,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "manastirea-radu-voda",
+      "url": "http://www.manastirearaduvoda.ro/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 1207,
+      "final": "https://manastirearaduvoda.ro/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "manastirea-radu-voda",
+      "url": "https://en.wikipedia.org/wiki/Radu_Vod%C4%83_Monastery",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5947,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "manastirea-radu-voda",
+      "url": "https://ro.wikipedia.org/wiki/M%C4%83n%C4%83stirea_Radu_Vod%C4%83",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6955,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "manastirea-radu-voda",
+      "url": "https://de.wikivoyage.org/wiki/Bukarest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 66554,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "estacao-do-norte-de-bucareste",
+      "url": "https://en.wikipedia.org/wiki/Bucharest_North_railway_station",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11466,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "estacao-do-norte-de-bucareste",
+      "url": "https://pt.wikipedia.org/wiki/Esta%C3%A7%C3%A3o_do_Norte_de_Bucareste",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5271,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "estacao-do-norte-de-bucareste",
+      "url": "https://de.wikivoyage.org/wiki/Bukarest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 66554,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-de-arta-veche-apuseana-ing-dumitru-minovici",
+      "url": "https://muzeuldeartavecheapuseana.blogspot.com/",
+      "tipo": "oficial",
+      "estado": "recusada",
+      "motivo": "o site recusou o pedido (erro 429)",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-de-arta-veche-apuseana-ing-dumitru-minovici",
+      "url": "https://ro.wikipedia.org/wiki/Muzeul_de_Art%C4%83_Veche_Apusean%C4%83_%E2%80%9EIng._Dumitru_Minovici%E2%80%9D",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6595,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-de-arta-veche-apuseana-ing-dumitru-minovici",
+      "url": "https://en.wikivoyage.org/wiki/Bucharest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 85949,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-george-severeanu",
+      "url": "http://muzeulbucurestiului.ro/muzeul-george-severeanu.html",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5986,
+      "final": "https://muzeulbucurestiului.ro/muzeul-george-severeanu.html",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-george-severeanu",
+      "url": "https://ro.wikipedia.org/wiki/Muzeul_George_Severeanu",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8236,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-george-severeanu",
+      "url": "https://en.wikivoyage.org/wiki/Bucharest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 85949,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-national-al-hartilor-si-cartii-vechi",
+      "url": "https://www.muzeulhartilor.ro/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6530,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-national-al-hartilor-si-cartii-vechi",
+      "url": "https://ro.wikipedia.org/wiki/Muzeul_Na%C8%9Bional_al_H%C4%83r%C8%9Bilor_%C8%99i_C%C4%83r%C8%9Bii_Vechi",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5203,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-national-al-hartilor-si-cartii-vechi",
+      "url": "https://en.wikivoyage.org/wiki/Bucharest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 85949,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "palatul-ghica-tei",
+      "url": "https://www.palatulghicatei.ro/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6783,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "palatul-ghica-tei",
+      "url": "https://ro.wikipedia.org/wiki/Palatul_Ghica_Tei",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6764,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "palatul-ghica-tei",
+      "url": "https://de.wikivoyage.org/wiki/Bukarest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 66554,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "pasajul-englez",
+      "url": "https://en.wikipedia.org/wiki/English_Passage",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6872,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "pasajul-englez",
+      "url": "https://ro.wikipedia.org/wiki/Pasajul_Englez",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6391,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "pasajul-englez",
+      "url": "https://de.wikivoyage.org/wiki/Bukarest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 66554,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "palacio-cec",
+      "url": "https://en.wikipedia.org/wiki/CEC_Palace",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5803,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "palacio-cec",
+      "url": "https://pt.wikipedia.org/wiki/Pal%C3%A1cio_CEC",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4310,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "palacio-cec",
+      "url": "https://de.wikivoyage.org/wiki/Bukarest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 66554,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "palacio-cec",
+      "url": "https://de.wikivoyage.org/wiki/Bukarest%2FLipscani",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 21064,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "palatul-stirbei-din-bucuresti",
+      "url": "http://palat-stirbei.ro/",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "o endereço do site não foi encontrado",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "palatul-stirbei-din-bucuresti",
+      "url": "https://ro.wikipedia.org/wiki/Palatul_%C8%98tirbei_din_Bucure%C8%99ti",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5901,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "palatul-stirbei-din-bucuresti",
+      "url": "https://de.wikivoyage.org/wiki/Bukarest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 66554,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "parcul-drumul-taberei",
+      "url": "https://ro.wikipedia.org/wiki/Parcul_Drumul_Taberei",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9149,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "parcul-drumul-taberei",
+      "url": "https://en.wikipedia.org/wiki/Drumul_Taberei_Park",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5752,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "parcul-drumul-taberei",
+      "url": "https://de.wikivoyage.org/wiki/Bukarest%2FDrumul_Taberei",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9102,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "teatrul-nottara",
+      "url": "http://nottara.ro/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 13304,
+      "final": "https://nottara.ro/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "teatrul-nottara",
+      "url": "https://ro.wikipedia.org/wiki/Teatrul_Nottara",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8718,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "teatrul-nottara",
+      "url": "https://de.wikivoyage.org/wiki/Bukarest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 66554,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-cfr",
+      "url": "http://www.cenafer.ro/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "navegador",
+      "caracteres": 19983,
+      "final": "https://www.cenafer.ro/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-cfr",
+      "url": "https://ro.wikipedia.org/wiki/Muzeul_C%C4%83ilor_Ferate_Rom%C3%A2ne",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 13490,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-cfr",
+      "url": "https://en.wikivoyage.org/wiki/Bucharest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 85949,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-sfantul-gheorghe-nou-din-bucuresti",
+      "url": "http://www.sfantulgheorghenou.ro",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "o site respondeu com erro 500",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-sfantul-gheorghe-nou-din-bucuresti",
+      "url": "https://en.wikipedia.org/wiki/New_St._George_Church",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10356,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-sfantul-gheorghe-nou-din-bucuresti",
+      "url": "https://ro.wikipedia.org/wiki/Biserica_Sf%C3%A2ntul_Gheorghe_Nou_din_Bucure%C8%99ti",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5453,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-sfantul-gheorghe-nou-din-bucuresti",
+      "url": "https://en.wikivoyage.org/wiki/Bucharest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 85949,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-gheorghe-tattarescu",
+      "url": "https://ro.wikipedia.org/wiki/Muzeul_Gheorghe_Tattarescu",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 15896,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-gheorghe-tattarescu",
+      "url": "https://de.wikivoyage.org/wiki/Bukarest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 66554,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "palatul-de-justitie-din-bucuresti",
+      "url": "https://en.wikipedia.org/wiki/Palace_of_Justice,_Bucharest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4367,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "palatul-de-justitie-din-bucuresti",
+      "url": "https://ro.wikipedia.org/wiki/Palatul_de_Justi%C8%9Bie_din_Bucure%C8%99ti",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 13533,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "palatul-de-justitie-din-bucuresti",
+      "url": "https://de.wikivoyage.org/wiki/Bukarest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 66554,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "palatul-de-justitie-din-bucuresti",
+      "url": "https://de.wikivoyage.org/wiki/Bukarest%2FCentrul_Civic",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8000,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "parcul-circul-de-stat",
+      "url": "https://ro.wikipedia.org/wiki/Parcul_Circul_de_Stat",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7801,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "parcul-circul-de-stat",
+      "url": "https://de.wikivoyage.org/wiki/Bukarest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 66554,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "gradina-zoologica-din-bucuresti",
+      "url": "http://www.zoobucuresti.com/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6798,
+      "final": "https://www.zoobucuresti.com/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "gradina-zoologica-din-bucuresti",
+      "url": "https://en.wikipedia.org/wiki/Zoo_B%C4%83neasa",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3861,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "gradina-zoologica-din-bucuresti",
+      "url": "https://ro.wikipedia.org/wiki/Gr%C4%83dina_Zoologic%C4%83_din_Bucure%C8%99ti",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4417,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "gradina-zoologica-din-bucuresti",
+      "url": "https://de.wikivoyage.org/wiki/Bukarest%2FB%C4%83neasa",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8437,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "observatorul-astronomic-amiral-vasile-urseanu",
+      "url": "https://www.astro-urseanu.ro/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 2679,
+      "final": "https://astro-urseanu.ro/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "observatorul-astronomic-amiral-vasile-urseanu",
+      "url": "https://en.wikipedia.org/wiki/Bucharest_Observatory",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5286,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "observatorul-astronomic-amiral-vasile-urseanu",
+      "url": "https://ro.wikipedia.org/wiki/Observatorul_Astronomic_%E2%80%9EAmiral_Vasile_Urseanu%E2%80%9D",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7232,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "observatorul-astronomic-amiral-vasile-urseanu",
+      "url": "https://de.wikivoyage.org/wiki/Bukarest%2FDoroban%C8%9Bi",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9043,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-rusa-din-bucuresti",
+      "url": "https://en.wikipedia.org/wiki/Bucharest_Russian_Church",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6444,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-rusa-din-bucuresti",
+      "url": "https://ro.wikipedia.org/wiki/Biserica_Rus%C4%83_din_Bucure%C8%99ti",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7349,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-rusa-din-bucuresti",
+      "url": "https://de.wikivoyage.org/wiki/Bukarest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 66554,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-coltea",
+      "url": "https://www.bisericacoltea.ro/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 2802,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-coltea",
+      "url": "https://en.wikipedia.org/wiki/Col%C8%9Bea_Church",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9480,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-coltea",
+      "url": "https://ro.wikipedia.org/wiki/Biserica_Col%C8%9Bea",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10262,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-coltea",
+      "url": "https://en.wikivoyage.org/wiki/Bucharest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 85949,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-zambaccian",
+      "url": "https://mnar.ro/en/k-h-zambaccian-museum",
+      "tipo": "oficial",
+      "estado": "recusada",
+      "motivo": "o site pede uma verificação contra robôs",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-zambaccian",
+      "url": "https://en.wikipedia.org/wiki/Zambaccian_Museum",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5823,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-zambaccian",
+      "url": "https://ro.wikipedia.org/wiki/Muzeul_%E2%80%9EZambaccian%E2%80%9D",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7476,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-zambaccian",
+      "url": "https://it.wikivoyage.org/wiki/Bucarest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 90659,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "palatul-bragadiru",
+      "url": "https://ro.wikipedia.org/wiki/Palatul_Bragadiru",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6052,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "palatul-bragadiru",
+      "url": "https://de.wikivoyage.org/wiki/Bukarest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 66554,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-sfantul-spiridon-nou",
+      "url": "https://en.wikipedia.org/wiki/Saint_Spyridon_the_New_Church",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4122,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-sfantul-spiridon-nou",
+      "url": "https://ro.wikipedia.org/wiki/Biserica_Sf%C3%A2ntul_Spiridon_Nou_din_Bucure%C8%99ti",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6982,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-sfantul-spiridon-nou",
+      "url": "https://de.wikivoyage.org/wiki/Bukarest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 66554,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "palatul-telefoanelor-din-bucuresti",
+      "url": "https://en.wikipedia.org/wiki/Telephones_Company_Building",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11814,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "palatul-telefoanelor-din-bucuresti",
+      "url": "https://ro.wikipedia.org/wiki/Palatul_Telefoanelor_din_Bucure%C8%99ti",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6503,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "palatul-telefoanelor-din-bucuresti",
+      "url": "https://de.wikivoyage.org/wiki/Bukarest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 66554,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "manastirea-plumbuita",
+      "url": "http://www.manastirea-plumbuita.ro/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 2313,
+      "final": "https://manastirea-plumbuita.ro/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "manastirea-plumbuita",
+      "url": "https://en.wikipedia.org/wiki/Plumbuita_Monastery",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9561,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "manastirea-plumbuita",
+      "url": "https://ro.wikipedia.org/wiki/M%C4%83n%C4%83stirea_Plumbuita",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 13208,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "manastirea-plumbuita",
+      "url": "https://en.wikivoyage.org/wiki/Bucharest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 85949,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "palatul-elisabeta",
+      "url": "https://familiaregala.ro/resedinte/palatul-elisabeta",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "não é uma página de texto (image/jpeg)",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "palatul-elisabeta",
+      "url": "https://en.wikipedia.org/wiki/Elisabeta_Palace",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 11383,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "palatul-elisabeta",
+      "url": "https://ro.wikipedia.org/wiki/Palatul_Elisabeta",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 22391,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "piata-dorobantilor",
+      "url": "https://en.wikivoyage.org/wiki/Bucharest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 85949,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "piata-dorobantilor",
+      "url": "https://es.wikivoyage.org/wiki/Bucarest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 49283,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "piata-dorobantilor",
+      "url": "https://de.wikivoyage.org/wiki/Bukarest%2FDoroban%C8%9Bi",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9043,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "piata-dorobantilor",
+      "url": "https://de.wikivoyage.org/wiki/Bukarest%2FFloreasca",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8766,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-bancii-nationale-a-romaniei",
+      "url": "https://www.bnr.ro/Muzeul-Bancii-Nationale-a-Romaniei-707.aspx",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8383,
+      "final": "https://www.bnr.ro/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-bancii-nationale-a-romaniei",
+      "url": "https://ro.wikipedia.org/wiki/Muzeul_B%C4%83ncii_Na%C8%9Bionale_a_Rom%C3%A2niei",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3995,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-bancii-nationale-a-romaniei",
+      "url": "https://it.wikivoyage.org/wiki/Bucarest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 90659,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-de-arta-recenta",
+      "url": "https://www.mare.ro/",
+      "tipo": "oficial",
+      "estado": "recusada",
+      "motivo": "o site pede uma verificação contra robôs",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-de-arta-recenta",
+      "url": "https://en.wikipedia.org/wiki/Museum_of_Recent_Art",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6415,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-de-arta-recenta",
+      "url": "https://en.wikivoyage.org/wiki/Bucharest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 85949,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "gradina-icoanei",
+      "url": "http://www.panoramio.com/photo/45199625",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 1341,
+      "final": "https://www.panoramio.com/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "gradina-icoanei",
+      "url": "https://en.wikipedia.org/wiki/Gr%C4%83dina_Icoanei",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 7477,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "gradina-icoanei",
+      "url": "https://ro.wikipedia.org/wiki/Gr%C4%83dina_Icoanei",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4501,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-theodor-aman",
+      "url": "http://muzeulbucurestiului.ro/muzeul-theodor-aman.html",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3537,
+      "final": "https://muzeulbucurestiului.ro/muzeul-theodor-aman.html",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-theodor-aman",
+      "url": "https://en.wikipedia.org/wiki/Theodor_Aman_Museum",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5441,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-theodor-aman",
+      "url": "https://ro.wikipedia.org/wiki/Muzeul_%E2%80%9ETheodor_Aman%E2%80%9D",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 10207,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "parcul-natural-vacaresti",
+      "url": "https://parcnaturalvacaresti.ro/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8679,
+      "final": "https://parculnaturalbucuresti.ro/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "parcul-natural-vacaresti",
+      "url": "https://en.wikipedia.org/wiki/V%C4%83c%C4%83re%C8%99ti_Nature_Park",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5259,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "parcul-natural-vacaresti",
+      "url": "https://ro.wikipedia.org/wiki/Parcul_Natural_V%C4%83c%C4%83re%C8%99ti",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 21668,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "sinagoga-esua-tova-din-bucuresti",
+      "url": "https://en.wikipedia.org/wiki/Yeshua_Tova_Synagogue",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5465,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "sinagoga-esua-tova-din-bucuresti",
+      "url": "https://ro.wikipedia.org/wiki/Sinagoga_E%C8%99ua_Tova_din_Bucure%C8%99ti",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6044,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "teatrul-de-comedie",
+      "url": "https://ro.wikipedia.org/wiki/Teatrul_de_Comedie_din_Bucure%C8%99ti",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3057,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "casa-dissescu",
+      "url": "https://istoria-artei.ro/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 2243,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "casa-dissescu",
+      "url": "https://ro.wikipedia.org/wiki/Casa_Dissescu",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5332,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "casa-ion-mincu",
+      "url": "http://www.oar.org.ro/content.php?page=22",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "o site respondeu com erro 404",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "casa-ion-mincu",
+      "url": "https://ro.wikipedia.org/wiki/Casa_Ion_Mincu",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4285,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "fantana-miorita",
+      "url": "https://ro.wikipedia.org/wiki/F%C3%A2nt%C3%A2na_Miori%C8%9Ba",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5068,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "hala-traian",
+      "url": "https://www.mega-image.ro/corporate/magazin_detalii.php?oras=bucuresti&magazin=HALA+TRAIAN",
+      "tipo": "oficial",
+      "estado": "falhou",
+      "motivo": "o site respondeu com erro 404",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "hala-traian",
+      "url": "https://ro.wikipedia.org/wiki/Hala_Traian_din_Bucure%C8%99ti",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3790,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "statuia-lupoaicei-din-bucuresti",
+      "url": "https://en.wikipedia.org/wiki/Capitoline_Wolf,_Bucharest",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4800,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "statuia-lupoaicei-din-bucuresti",
+      "url": "https://ro.wikipedia.org/wiki/Statuia_Lupoaicei_din_Bucure%C8%99ti",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4959,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "casa-mita-biciclista",
+      "url": "http://www.lamitabiciclista.ro",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4859,
+      "final": "https://lamitabiciclista.ro/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "casa-mita-biciclista",
+      "url": "https://ro.wikipedia.org/wiki/Casa_Mi%C8%9Ba_Biciclista",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5243,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "mausoleul-din-parcul-carol",
+      "url": "https://ro.wikipedia.org/wiki/Mausoleul_din_Parcul_Carol",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 15358,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cemiterio-bellu",
+      "url": "http://accu.ro/cimitirul-bellu/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5652,
+      "final": "https://adpmb.ro/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cemiterio-bellu",
+      "url": "https://en.wikipedia.org/wiki/Bellu_Cemetery",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 14637,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "cemiterio-bellu",
+      "url": "https://pt.wikipedia.org/wiki/Cemit%C3%A9rio_Bellu",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5200,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "palatul-bancii-marmorosch-blank",
+      "url": "https://ro.wikipedia.org/wiki/Palatul_B%C4%83ncii_Marmorosch_Blank",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6812,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "parcul-kiseleff",
+      "url": "https://en.wikipedia.org/wiki/Kiseleff_Park",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5367,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "parcul-kiseleff",
+      "url": "https://ro.wikipedia.org/wiki/Parcul_Kiseleff",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4956,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "romanian-kitsch-museum",
+      "url": "https://kitschmuseum.ro/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 16629,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "romanian-kitsch-museum",
+      "url": "https://ro.wikipedia.org/wiki/Romanian_Kitsch_Museum",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 6360,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "biserica-fundenii-doamnei",
+      "url": "https://ro.wikipedia.org/wiki/Biserica_Fundenii_Doamnei",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 5614,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "tiriac-collection",
+      "url": "http://www.tiriaccollection.ro/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 1865,
+      "final": "https://www.tiriaccollection.ro/",
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "tiriac-collection",
+      "url": "https://ro.wikipedia.org/wiki/%C8%9Airiac_Collection",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 8801,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "casa-vernescu",
+      "url": "https://ro.wikipedia.org/wiki/Casa_Vernescu",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9363,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "memorialul-holocaustului",
+      "url": "https://ro.wikipedia.org/wiki/Memorialul_Holocaustului_(Bucure%C8%99ti)",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9265,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-varstelor",
+      "url": "https://muzeulbucurestiului.ro/casa-filipescu-cesianu-muzeul-varstelor/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 3123,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-varstelor",
+      "url": "https://ro.wikipedia.org/wiki/Muzeul_V%C3%A2rstelor",
+      "tipo": "outra",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 4839,
+      "data": "2027-01-02"
+    },
+    {
+      "slug": "muzeul-comunismului-din-bucuresti",
+      "url": "http://undevaincomunism.com/",
+      "tipo": "oficial",
+      "estado": "abriu",
+      "via": "pagina",
+      "caracteres": 9394,
+      "final": "https://undevaincomunism.com/",
+      "data": "2027-01-02"
+    }
+  ]
+}
