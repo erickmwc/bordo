@@ -2,7 +2,11 @@
   "pais": "PL",
   "versao": "2026-12-16.0",
   "credito": "© colaboradores do OpenStreetMap, ODbL 1.0 (https://www.openstreetmap.org/copyright)",
-  "ajustes": {},
+  "ajustes": {
+    "krakow-lesser-poland-tatras|Szymbark (Gorlice)": [49.58, 21.05, 49.68, 21.15],
+    "krakow-lesser-poland-tatras|Dębno (Brzesko)": [49.93, 20.66, 50.0, 20.76],
+    "krakow-lesser-poland-tatras|Olsztyn (Jura)": [50.71, 19.22, 50.79, 19.32]
+  },
   "liberados": {
     "tatras-rysy": "conferido no OpenStreetMap: a posição está certa",
     "zalipie-aldeia-pintada": "conferido na Overture Maps: a posição está certa",
@@ -16,388 +20,283 @@
       "vaoKm": 10.6,
       "cidades": {
         "Biecz (Cracóvia)": {
-          "caixas": [
-            [49.665, 21.095, 49.7817, 21.3314]
-          ],
+          "caixas": [[49.665, 21.095, 49.7817, 21.3314]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Małopolskie"
         },
         "Bochnia (Cracóvia)": {
-          "caixas": [
-            [49.8814, 20.3002, 50.1039, 20.534]
-          ],
+          "caixas": [[49.8814, 20.3002, 50.1039, 20.534]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Małopolskie"
         },
         "Bukowina Tatrzańska (Zakopane)": {
-          "caixas": [
-            [49.1785, 20.0065, 49.4284, 20.1903]
-          ],
+          "caixas": [[49.1785, 20.0065, 49.4284, 20.1903]],
           "margemKm": 5,
           "divisao": "Woj Małopolskie"
         },
         "Chochołów (Zakopane)": {
-          "caixas": [
-            [49.3475, 19.7907, 49.3922, 19.8438]
-          ],
+          "caixas": [[49.3475, 19.7907, 49.3922, 19.8438]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Małopolskie"
         },
         "Cracóvia": {
-          "caixas": [
-            [49.9677, 19.7922, 50.1261, 20.2173]
-          ],
+          "caixas": [[49.9677, 19.7922, 50.1261, 20.2173]],
           "margemKm": 5,
           "divisao": "Woj Małopolskie"
         },
         "Czorsztyn (Zakopane)": {
-          "caixas": [
-            [49.3904, 20.2235, 49.4969, 20.437]
-          ],
+          "caixas": [[49.3904, 20.2235, 49.4969, 20.437]],
           "margemKm": 5,
           "divisao": "Woj Małopolskie"
         },
         "Dębno (Zakopane)": {
-          "caixas": [
-            [49.4488, 20.1728, 49.4758, 20.2293]
-          ],
+          "caixas": [[49.4488, 20.1728, 49.4758, 20.2293]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Małopolskie"
         },
         "Kalwaria Zebrzydowska (Cracóvia)": {
-          "caixas": [
-            [49.8434, 19.5776, 49.9343, 19.7732]
-          ],
+          "caixas": [[49.8434, 19.5776, 49.9343, 19.7732]],
           "margemKm": 5,
           "divisao": "Woj Małopolskie"
         },
         "Klucze (Cracóvia)": {
-          "caixas": [
-            [50.3106, 19.4564, 50.4203, 19.6846]
-          ],
+          "caixas": [[50.3106, 19.4564, 50.4203, 19.6846]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Małopolskie"
         },
         "Krynica-Zdrój (Cracóvia)": {
-          "caixas": [
-            [49.3585, 20.8753, 49.5322, 21.1041]
-          ],
+          "caixas": [[49.3585, 20.8753, 49.5322, 21.1041]],
           "margemKm": 5,
           "divisao": "Woj Małopolskie"
         },
         "Lanckorona (Cracóvia)": {
-          "caixas": [
-            [49.8036, 19.6838, 49.9026, 19.8116]
-          ],
+          "caixas": [[49.8036, 19.6838, 49.9026, 19.8116]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Małopolskie"
         },
         "Łapszanka (Zakopane)": {
-          "caixas": [
-            [49.3377, 20.1665, 49.3756, 20.2194]
-          ],
+          "caixas": [[49.3377, 20.1665, 49.3756, 20.2194]],
           "margemKm": 5,
           "divisao": "Woj Małopolskie"
         },
         "Lipnica Murowana (Cracóvia)": {
-          "caixas": [
-            [49.7974, 20.4583, 49.8979, 20.5805]
-          ],
+          "caixas": [[49.7974, 20.4583, 49.8979, 20.5805]],
           "margemKm": 5,
           "divisao": "Woj Małopolskie"
         },
         "Niedzica (Zakopane)": {
-          "caixas": [
-            [49.3743, 20.2558, 49.4345, 20.3375]
-          ],
+          "caixas": [[49.3743, 20.2558, 49.4345, 20.3375]],
           "margemKm": 5,
           "divisao": "Woj Małopolskie"
         },
         "Nowy Sącz (Cracóvia)": {
-          "caixas": [
-            [49.5549, 20.6484, 49.6656, 20.7649]
-          ],
+          "caixas": [[49.5549, 20.6484, 49.6656, 20.7649]],
           "margemKm": 5,
           "divisao": "Woj Małopolskie"
         },
         "Nowy Wiśnicz (Cracóvia)": {
-          "caixas": [
-            [49.8408, 20.3805, 49.9526, 20.5688]
-          ],
+          "caixas": [[49.8408, 20.3805, 49.9526, 20.5688]],
           "margemKm": 5,
           "divisao": "Woj Małopolskie"
         },
         "Ojców (Cracóvia)": {
-          "caixas": [
-            [50.1802, 19.7823, 50.2226, 19.8439]
-          ],
+          "caixas": [[50.1802, 19.7823, 50.2226, 19.8439]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Małopolskie"
         },
         "Oświęcim (Cracóvia)": {
-          "caixas": [
-            [49.9614, 19.1319, 50.0678, 19.3552]
-          ],
+          "caixas": [[49.9614, 19.1319, 50.0678, 19.3552]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Małopolskie"
         },
         "Rudno (Cracóvia)": {
-          "caixas": [
-            [50.0816, 19.5414, 50.1181, 19.5934]
-          ],
+          "caixas": [[50.0816, 19.5414, 50.1181, 19.5934]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Małopolskie"
         },
         "Sękowa (Cracóvia)": {
-          "caixas": [
-            [49.4325, 21.136, 49.6408, 21.4217]
-          ],
+          "caixas": [[49.4325, 21.136, 49.6408, 21.4217]],
           "margemKm": 5,
           "divisao": "Woj Małopolskie"
         },
         "Sromowce Wyżne (Zakopane)": {
-          "caixas": [
-            [49.3982, 20.3225, 49.4287, 20.3808]
-          ],
+          "caixas": [[49.3982, 20.3225, 49.4287, 20.3808]],
           "margemKm": 5,
           "divisao": "Woj Małopolskie"
         },
         "Stary Sącz (Cracóvia)": {
-          "caixas": [
-            [49.4657, 20.5349, 49.5891, 20.7346]
-          ],
+          "caixas": [[49.4657, 20.5349, 49.5891, 20.7346]],
           "margemKm": 5,
           "divisao": "Woj Małopolskie"
         },
         "Szczawnica (Zakopane)": {
-          "caixas": [
-            [49.3761, 20.4413, 49.4731, 20.6171]
-          ],
+          "caixas": [[49.3761, 20.4413, 49.4731, 20.6171]],
           "margemKm": 5,
           "divisao": "Woj Małopolskie"
         },
         "Tarnów (Cracóvia)": {
-          "caixas": [
-            [49.9299, 20.8739, 50.075, 21.1694]
-          ],
+          "caixas": [[49.9299, 20.8739, 50.075, 21.1694]],
           "margemKm": 5,
           "repetido": true
         },
         "Wadowice (Cracóvia)": {
-          "caixas": [
-            [49.7956, 19.4119, 49.9246, 19.6482]
-          ],
+          "caixas": [[49.7956, 19.4119, 49.9246, 19.6482]],
           "margemKm": 5,
           "divisao": "Woj Małopolskie"
         },
         "Wieliczka (Cracóvia)": {
-          "caixas": [
-            [49.906, 19.9629, 50.046, 20.1569]
-          ],
+          "caixas": [[49.906, 19.9629, 50.046, 20.1569]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Małopolskie"
         },
         "Wierzchowie (Cracóvia)": {
-          "caixas": [
-            [50.1628, 19.7908, 50.1789, 19.8216]
-          ],
+          "caixas": [[50.1628, 19.7908, 50.1789, 19.8216]],
           "margemKm": 5,
           "divisao": "Woj Małopolskie"
         },
         "Wygiełzów (Cracóvia)": {
-          "caixas": [
-            [50.0709, 19.4183, 50.0818, 19.4466]
-          ],
+          "caixas": [[50.0709, 19.4183, 50.0818, 19.4466]],
           "margemKm": 5,
           "repetido": true
         },
         "Zakopane": {
-          "caixas": [
-            [49.2183, 19.9004, 49.3332, 20.0432]
-          ],
+          "caixas": [[49.2183, 19.9004, 49.3332, 20.0432]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Małopolskie"
         },
         "Zakopane, Parque Nacional Tatra (Zakopane)": {
-          "caixas": [
-            [49.2183, 19.9004, 49.3332, 20.0432]
-          ],
+          "caixas": [[49.2183, 19.9004, 49.3332, 20.0432]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Małopolskie"
         },
         "Zalipie (Cracóvia)": {
-          "caixas": [
-            [50.179, 20.1605, 50.179, 20.1605]
-          ],
+          "caixas": [[50.179, 20.1605, 50.179, 20.1605]],
           "margemKm": 10,
           "soPonto": true,
           "repetido": true,
           "divisao": "Woj Małopolskie"
         },
         "Zator (Cracóvia)": {
-          "caixas": [
-            [49.9365, 19.39, 50.0403, 19.5103]
-          ],
+          "caixas": [[49.9365, 19.39, 50.0403, 19.5103]],
           "margemKm": 5,
           "repetido": true
         },
         "Zawoja (Cracóvia)": {
-          "caixas": [
-            [49.5721, 19.4674, 49.6987, 19.6762]
-          ],
+          "caixas": [[49.5721, 19.4674, 49.6987, 19.6762]],
           "margemKm": 5,
           "divisao": "Woj Małopolskie"
         },
         "Zubrzyca Górna (Zakopane)": {
-          "caixas": [
-            [49.5451, 19.5818, 49.6237, 19.6888]
-          ],
+          "caixas": [[49.5451, 19.5818, 49.6237, 19.6888]],
           "margemKm": 5,
           "divisao": "Woj Małopolskie"
         }
       },
-      "semCerca": [
-        "Parque Nacional Pieniny",
-        "Parque Nacional Tatra"
-      ]
+      "semCerca": ["Parque Nacional Pieniny", "Parque Nacional Tatra"]
     },
     "gdansk-pomerania-baltic": {
       "vaoKm": 23.3,
       "cidades": {
         "Buczyniec (Gdańsk)": {
-          "caixas": [
-            [53.9696, 19.5842, 53.9696, 19.5842]
-          ],
+          "caixas": [[53.9696, 19.5842, 53.9696, 19.5842]],
           "margemKm": 10,
           "soPonto": true,
           "divisao": "Woj Warmińsko-Mazurskie"
         },
         "Bytów (Gdańsk)": {
-          "caixas": [
-            [54.0557, 17.3588, 54.2607, 17.6195]
-          ],
+          "caixas": [[54.0557, 17.3588, 54.2607, 17.6195]],
           "margemKm": 5,
           "divisao": "Woj Pomorskie"
         },
         "Chełmno (Toruń)": {
-          "caixas": [
-            [53.2601, 18.318, 53.4313, 18.6508]
-          ],
+          "caixas": [[53.2601, 18.318, 53.4313, 18.6508]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Kujawsko-Pomorskie"
         },
         "Czołpino (Gdańsk)": {
-          "caixas": [
-            [54.7083, 17.2335, 54.7083, 17.2335]
-          ],
+          "caixas": [[54.7083, 17.2335, 54.7083, 17.2335]],
           "margemKm": 10,
           "soPonto": true,
           "divisao": "Woj Pomorskie"
         },
         "Darłowo (Gdańsk)": {
-          "caixas": [
-            [54.2828, 16.2137, 54.514, 16.5872]
-          ],
+          "caixas": [[54.2828, 16.2137, 54.514, 16.5872]],
           "margemKm": 5,
           "divisao": "Woj Zachodniopomorskie"
         },
         "Elbląg (Gdańsk)": {
-          "caixas": [
-            [54.0325, 19.2463, 54.2831, 19.59]
-          ],
+          "caixas": [[54.0325, 19.2463, 54.2831, 19.59]],
           "margemKm": 5,
           "divisao": "Woj Warmińsko-Mazurskie"
         },
         "Frombork (Gdańsk)": {
-          "caixas": [
-            [54.2593, 19.6191, 54.4533, 19.7837]
-          ],
+          "caixas": [[54.2593, 19.6191, 54.4533, 19.7837]],
           "margemKm": 5,
           "divisao": "Woj Warmińsko-Mazurskie"
         },
         "Gdańsk": {
-          "caixas": [
-            [54.2749, 18.4295, 54.5827, 19.0703]
-          ],
+          "caixas": [[54.2749, 18.4295, 54.5827, 19.0703]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Pomorskie"
         },
         "Gdynia (Gdańsk)": {
-          "caixas": [
-            [54.4227, 18.358, 54.6242, 18.9098]
-          ],
+          "caixas": [[54.4227, 18.358, 54.6242, 18.9098]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Pomorskie"
         },
         "Gniew (Gdańsk)": {
-          "caixas": [
-            [53.6838, 18.6841, 53.9279, 18.8888]
-          ],
+          "caixas": [[53.6838, 18.6841, 53.9279, 18.8888]],
           "margemKm": 5,
           "divisao": "Woj Pomorskie"
         },
         "Golub-Dobrzyń (Toruń)": {
-          "caixas": [
-            [53.0318, 18.9487, 53.2377, 19.2539]
-          ],
+          "caixas": [[53.0318, 18.9487, 53.2377, 19.2539]],
           "margemKm": 5,
           "divisao": "Woj Kujawsko-Pomorskie"
         },
         "Grudziądz (Toruń)": {
-          "caixas": [
-            [53.3622, 18.5967, 53.6109, 18.8921]
-          ],
+          "caixas": [[53.3622, 18.5967, 53.6109, 18.8921]],
           "margemKm": 5,
           "divisao": "Woj Kujawsko-Pomorskie"
         },
         "Hel (Gdańsk)": {
-          "caixas": [
-            [54.5669, 18.6215, 54.6808, 18.8671]
-          ],
+          "caixas": [[54.5669, 18.6215, 54.6808, 18.8671]],
           "margemKm": 5,
           "divisao": "Woj Pomorskie"
         },
         "Jastarnia (Gdańsk)": {
-          "caixas": [
-            [54.6285, 18.476, 54.7554, 18.7351]
-          ],
+          "caixas": [[54.6285, 18.476, 54.7554, 18.7351]],
           "margemKm": 5,
           "divisao": "Woj Pomorskie"
         },
         "Kamień Pomorski (Szczecin)": {
-          "caixas": [
-            [53.8594, 14.6574, 54.0384, 14.9918]
-          ],
+          "caixas": [[53.8594, 14.6574, 54.0384, 14.9918]],
           "margemKm": 5,
           "isolada": true,
           "divisao": "Woj Zachodniopomorskie"
         },
         "Kartuzy (Gdańsk)": {
-          "caixas": [
-            [54.2549, 17.9189, 54.4345, 18.3155]
-          ],
+          "caixas": [[54.2549, 17.9189, 54.4345, 18.3155]],
           "margemKm": 5,
           "divisao": "Woj Pomorskie"
         },
         "Kluki (Gdańsk)": {
-          "caixas": [
-            [54.6626, 17.3257, 54.691, 17.3613]
-          ],
+          "caixas": [[54.6626, 17.3257, 54.691, 17.3613]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Pomorskie"
@@ -412,46 +311,34 @@
           "divisao": "Woj Zachodniopomorskie"
         },
         "Krynica Morska (Gdańsk)": {
-          "caixas": [
-            [54.3201, 19.3314, 54.4592, 19.6487]
-          ],
+          "caixas": [[54.3201, 19.3314, 54.4592, 19.6487]],
           "margemKm": 5,
           "divisao": "Woj Pomorskie"
         },
         "Łeba (Gdańsk)": {
-          "caixas": [
-            [54.7373, 17.4912, 54.7833, 17.6725]
-          ],
+          "caixas": [[54.7373, 17.4912, 54.7833, 17.6725]],
           "margemKm": 5,
           "divisao": "Woj Pomorskie"
         },
         "Malbork (Gdańsk)": {
-          "caixas": [
-            [53.988, 18.9437, 54.1113, 19.1424]
-          ],
+          "caixas": [[53.988, 18.9437, 54.1113, 19.1424]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Pomorskie"
         },
         "Międzyzdroje (Szczecin)": {
-          "caixas": [
-            [53.7726, 14.391, 53.9889, 14.6044]
-          ],
+          "caixas": [[53.7726, 14.391, 53.9889, 14.6044]],
           "margemKm": 5,
           "divisao": "Woj Zachodniopomorskie"
         },
         "Mikoszewo (Gdańsk)": {
-          "caixas": [
-            [54.3114, 18.9338, 54.3608, 18.9976]
-          ],
+          "caixas": [[54.3114, 18.9338, 54.3608, 18.9976]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Pomorskie"
         },
         "Niechorze (Szczecin)": {
-          "caixas": [
-            [54.0748, 15.0392, 54.1026, 15.1139]
-          ],
+          "caixas": [[54.0748, 15.0392, 54.1026, 15.1139]],
           "margemKm": 5,
           "isolada": true,
           "divisao": "Woj Zachodniopomorskie"
@@ -476,86 +363,64 @@
           "repetido": true
         },
         "Ostrzyce (Gdańsk)": {
-          "caixas": [
-            [54.2568, 18.1114, 54.2568, 18.1114]
-          ],
+          "caixas": [[54.2568, 18.1114, 54.2568, 18.1114]],
           "margemKm": 10,
           "soPonto": true,
           "repetido": true,
           "divisao": "Woj Pomorskie"
         },
         "Pelplin (Gdańsk)": {
-          "caixas": [
-            [53.8654, 18.6026, 53.9845, 18.8723]
-          ],
+          "caixas": [[53.8654, 18.6026, 53.9845, 18.8723]],
           "margemKm": 5,
           "divisao": "Woj Pomorskie"
         },
         "Puck (Gdańsk)": {
-          "caixas": [
-            [54.6109, 18.1635, 54.82, 18.552]
-          ],
+          "caixas": [[54.6109, 18.1635, 54.82, 18.552]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Pomorskie"
         },
         "Rozewie (Gdańsk)": {
-          "caixas": [
-            [54.8156, 18.3303, 54.8343, 18.3505]
-          ],
+          "caixas": [[54.8156, 18.3303, 54.8343, 18.3505]],
           "margemKm": 5,
           "divisao": "Woj Pomorskie"
         },
         "Sopot (Gdańsk)": {
-          "caixas": [
-            [54.4197, 18.5045, 54.4664, 18.6165]
-          ],
+          "caixas": [[54.4197, 18.5045, 54.4664, 18.6165]],
           "margemKm": 5,
           "divisao": "Woj Pomorskie"
         },
         "Świnoujście (Szczecin)": {
-          "caixas": [
-            [53.7685, 14.1853, 53.9376, 14.441]
-          ],
+          "caixas": [[53.7685, 14.1853, 53.9376, 14.441]],
           "margemKm": 5,
           "divisao": "Woj Zachodniopomorskie"
         },
         "Szczecin": {
-          "caixas": [
-            [53.3217, 14.4438, 53.5377, 14.8054]
-          ],
+          "caixas": [[53.3217, 14.4438, 53.5377, 14.8054]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Zachodniopomorskie"
         },
         "Sztutowo (Gdańsk)": {
-          "caixas": [
-            [54.2658, 19.1382, 54.4344, 19.415]
-          ],
+          "caixas": [[54.2658, 19.1382, 54.4344, 19.415]],
           "margemKm": 5,
           "divisao": "Woj Pomorskie"
         },
         "Szymbark (Gdańsk)": {
-          "caixas": [
-            [54.2189, 18.1025, 54.2189, 18.1026]
-          ],
+          "caixas": [[54.2189, 18.1025, 54.2189, 18.1026]],
           "margemKm": 10,
           "soPonto": true,
           "repetido": true,
           "divisao": "Woj Pomorskie"
         },
         "Toruń": {
-          "caixas": [
-            [52.9631, 18.4607, 53.0659, 18.7422]
-          ],
+          "caixas": [[52.9631, 18.4607, 53.0659, 18.7422]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Kujawsko-Pomorskie"
         },
         "Ustka (Gdańsk)": {
-          "caixas": [
-            [54.4846, 16.699, 54.681, 17.1378]
-          ],
+          "caixas": [[54.4846, 16.699, 54.681, 17.1378]],
           "margemKm": 5,
           "divisao": "Woj Pomorskie"
         },
@@ -570,17 +435,13 @@
           "divisao": "Woj Zachodniopomorskie"
         },
         "Wdzydze Kiszewskie (Gdańsk)": {
-          "caixas": [
-            [54.0125, 17.9354, 54.0125, 17.9354]
-          ],
+          "caixas": [[54.0125, 17.9354, 54.0125, 17.9354]],
           "margemKm": 10,
           "soPonto": true,
           "divisao": "Woj Pomorskie"
         },
         "Wejherowo (Gdańsk)": {
-          "caixas": [
-            [54.49, 18.0714, 54.6997, 18.405]
-          ],
+          "caixas": [[54.49, 18.0714, 54.6997, 18.405]],
           "margemKm": 5,
           "divisao": "Woj Pomorskie"
         }
@@ -591,159 +452,117 @@
       "vaoKm": 38.8,
       "cidades": {
         "Czersk (Varsóvia)": {
-          "caixas": [
-            [51.9398, 21.2119, 51.9811, 21.275]
-          ],
+          "caixas": [[51.9398, 21.2119, 51.9811, 21.275]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Mazowieckie"
         },
         "Granica (Kampinos) (Varsóvia)": {
-          "caixas": [
-            [52.1299, 20.7842, 52.1456, 20.8234]
-          ],
+          "caixas": [[52.1299, 20.7842, 52.1456, 20.8234]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Mazowieckie"
         },
         "Konstancin-Jeziorna (Varsóvia)": {
-          "caixas": [
-            [52.033, 21.0436, 52.1447, 21.2167]
-          ],
+          "caixas": [[52.033, 21.0436, 52.1447, 21.2167]],
           "margemKm": 5,
           "divisao": "Woj Mazowieckie"
         },
         "Łęczyca (Łódź)": {
-          "caixas": [
-            [52.0007, 19.0312, 52.1343, 19.2724]
-          ],
+          "caixas": [[52.0007, 19.0312, 52.1343, 19.2724]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Łódzkie"
         },
         "Łódź": {
-          "caixas": [
-            [51.6861, 19.3209, 51.8599, 19.6399]
-          ],
+          "caixas": [[51.6861, 19.3209, 51.8599, 19.6399]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Łódzkie"
         },
         "Łowicz (Varsóvia)": {
-          "caixas": [
-            [52.0331, 19.7583, 52.1757, 20.0458]
-          ],
+          "caixas": [[52.0331, 19.7583, 52.1757, 20.0458]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Łódzkie"
         },
         "Nieborów (Varsóvia)": {
-          "caixas": [
-            [52.0038, 19.9776, 52.1526, 20.1287]
-          ],
+          "caixas": [[52.0038, 19.9776, 52.1526, 20.1287]],
           "margemKm": 5,
           "divisao": "Woj Łódzkie"
         },
         "Nowy Dwór Mazowiecki (Varsóvia)": {
-          "caixas": [
-            [52.4064, 20.6169, 52.4621, 20.7667]
-          ],
+          "caixas": [[52.4064, 20.6169, 52.4621, 20.7667]],
           "margemKm": 5,
           "divisao": "Woj Mazowieckie"
         },
         "Opinogóra Górna (Varsóvia)": {
-          "caixas": [
-            [52.8513, 20.6326, 52.9986, 20.8521]
-          ],
+          "caixas": [[52.8513, 20.6326, 52.9986, 20.8521]],
           "margemKm": 5,
           "divisao": "Woj Mazowieckie"
         },
         "Otwock (Varsóvia)": {
-          "caixas": [
-            [52.0834, 21.2103, 52.1488, 21.3684]
-          ],
+          "caixas": [[52.0834, 21.2103, 52.1488, 21.3684]],
           "margemKm": 5,
           "divisao": "Woj Mazowieckie"
         },
         "Palmiry (Varsóvia)": {
-          "caixas": [
-            [52.3255, 20.7458, 52.3811, 20.7929]
-          ],
+          "caixas": [[52.3255, 20.7458, 52.3811, 20.7929]],
           "margemKm": 5,
           "divisao": "Woj Mazowieckie"
         },
         "Płock (Varsóvia)": {
-          "caixas": [
-            [52.4737, 19.6241, 52.5971, 19.8059]
-          ],
+          "caixas": [[52.4737, 19.6241, 52.5971, 19.8059]],
           "margemKm": 5,
           "isolada": true,
           "divisao": "Woj Mazowieckie"
         },
         "Pułtusk (Varsóvia)": {
-          "caixas": [
-            [52.6497, 20.9776, 52.8038, 21.1906]
-          ],
+          "caixas": [[52.6497, 20.9776, 52.8038, 21.1906]],
           "margemKm": 5,
           "divisao": "Woj Mazowieckie"
         },
         "Sierpc (Varsóvia)": {
-          "caixas": [
-            [52.7608, 19.5088, 52.9042, 19.7868]
-          ],
+          "caixas": [[52.7608, 19.5088, 52.9042, 19.7868]],
           "margemKm": 5,
           "isolada": true,
           "divisao": "Woj Mazowieckie"
         },
         "Sulejów (Łódź)": {
-          "caixas": [
-            [51.2634, 19.6964, 51.4401, 19.9276]
-          ],
+          "caixas": [[51.2634, 19.6964, 51.4401, 19.9276]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Łódzkie"
         },
         "Tomaszów Mazowiecki (Łódź)": {
-          "caixas": [
-            [51.4199, 19.8562, 51.5913, 20.1653]
-          ],
+          "caixas": [[51.4199, 19.8562, 51.5913, 20.1653]],
           "margemKm": 5,
           "divisao": "Woj Łódzkie"
         },
         "Uniejów (Łódź)": {
-          "caixas": [
-            [51.9178, 18.715, 52.0765, 18.8858]
-          ],
+          "caixas": [[51.9178, 18.715, 52.0765, 18.8858]],
           "margemKm": 5,
           "divisao": "Woj Łódzkie"
         },
         "Varsóvia": {
-          "caixas": [
-            [52.0978, 20.8517, 52.3682, 21.2712]
-          ],
+          "caixas": [[52.0978, 20.8517, 52.3682, 21.2712]],
           "margemKm": 5,
           "divisao": "Woj Mazowieckie"
         },
         "Wólka Okrąglik (Kosów Lacki) (Varsóvia)": {
-          "caixas": [
-            [52.6281, 22.0769, 52.6281, 22.0769]
-          ],
+          "caixas": [[52.6281, 22.0769, 52.6281, 22.0769]],
           "margemKm": 10,
           "soPonto": true,
           "isolada": true,
           "divisao": "Woj Mazowieckie"
         },
         "Żelazowa Wola (Varsóvia)": {
-          "caixas": [
-            [52.2544, 20.3034, 52.2618, 20.3243]
-          ],
+          "caixas": [[52.2544, 20.3034, 52.2618, 20.3243]],
           "margemKm": 5,
           "divisao": "Woj Mazowieckie"
         },
         "Żyrardów (Varsóvia)": {
-          "caixas": [
-            [52.0305, 20.4064, 52.0806, 20.4748]
-          ],
+          "caixas": [[52.0305, 20.4064, 52.0806, 20.4748]],
           "margemKm": 5,
           "divisao": "Woj Mazowieckie"
         }
@@ -763,9 +582,7 @@
           "repetido": true
         },
         "Bełżec (Zamość)": {
-          "caixas": [
-            [50.3448, 23.3662, 50.4054, 23.4965]
-          ],
+          "caixas": [[50.3448, 23.3662, 50.4054, 23.4965]],
           "margemKm": 5,
           "divisao": "Woj Lubelskie"
         },
@@ -779,17 +596,13 @@
           "repetido": true
         },
         "Białystok": {
-          "caixas": [
-            [53.0666, 23.0658, 53.1886, 23.2472]
-          ],
+          "caixas": [[53.0666, 23.0658, 53.1886, 23.2472]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Podlaskie"
         },
         "Blizne (Sanok)": {
-          "caixas": [
-            [49.7211, 21.9451, 49.7769, 22.0305]
-          ],
+          "caixas": [[49.7211, 21.9451, 49.7769, 22.0305]],
           "margemKm": 5,
           "divisao": "Woj Podkarpackie"
         },
@@ -803,69 +616,51 @@
           "divisao": "Woj Podkarpackie"
         },
         "Bohoniki (Białystok)": {
-          "caixas": [
-            [53.3794, 23.5687, 53.4173, 23.6146]
-          ],
+          "caixas": [[53.3794, 23.5687, 53.4173, 23.6146]],
           "margemKm": 5,
           "divisao": "Woj Podlaskie"
         },
         "Bolestraszyce (Sanok)": {
-          "caixas": [
-            [49.7955, 22.8219, 49.8369, 22.9032]
-          ],
+          "caixas": [[49.7955, 22.8219, 49.8369, 22.9032]],
           "margemKm": 5,
           "divisao": "Woj Podkarpackie"
         },
         "Chełm (Lublin)": {
-          "caixas": [
-            [51.0384, 23.3008, 51.2643, 23.5939]
-          ],
+          "caixas": [[51.0384, 23.3008, 51.2643, 23.5939]],
           "margemKm": 5,
           "repetido": true
         },
         "Chotyniec (Sanok)": {
-          "caixas": [
-            [49.9343, 22.9349, 49.9745, 23.0527]
-          ],
+          "caixas": [[49.9343, 22.9349, 49.9745, 23.0527]],
           "margemKm": 5,
           "divisao": "Woj Podkarpackie"
         },
         "Duszatyn (Sanok)": {
-          "caixas": [
-            [49.3118, 22.1187, 49.3118, 22.1187]
-          ],
+          "caixas": [[49.3118, 22.1187, 49.3118, 22.1187]],
           "margemKm": 10,
           "soPonto": true,
           "divisao": "Woj Podkarpackie"
         },
         "Gierłoż (Mikołajki)": {
-          "caixas": [
-            [54.0786, 21.4936, 54.0786, 21.4936]
-          ],
+          "caixas": [[54.0786, 21.4936, 54.0786, 21.4936]],
           "margemKm": 10,
           "soPonto": true,
           "repetido": true,
           "divisao": "Woj Warmińsko-Mazurskie"
         },
         "Gietrzwałd (Mikołajki)": {
-          "caixas": [
-            [53.6549, 20.1103, 53.7937, 20.414]
-          ],
+          "caixas": [[53.6549, 20.1103, 53.7937, 20.414]],
           "margemKm": 5,
           "isolada": true,
           "divisao": "Woj Warmińsko-Mazurskie"
         },
         "Giżycko (Mikołajki)": {
-          "caixas": [
-            [53.9333, 21.5578, 54.117, 21.958]
-          ],
+          "caixas": [[53.9333, 21.5578, 54.117, 21.958]],
           "margemKm": 5,
           "divisao": "Woj Warmińsko-Mazurskie"
         },
         "Goniądz (Białystok)": {
-          "caixas": [
-            [53.3994, 22.5351, 53.6901, 22.9195]
-          ],
+          "caixas": [[53.3994, 22.5351, 53.6901, 22.9195]],
           "margemKm": 5,
           "divisao": "Woj Podlaskie"
         },
@@ -879,101 +674,75 @@
           "repetido": true
         },
         "Haczów (Sanok)": {
-          "caixas": [
-            [49.6179, 21.8505, 49.72, 22.0291]
-          ],
+          "caixas": [[49.6179, 21.8505, 49.72, 22.0291]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Podkarpackie"
         },
         "Hajnówka (Białystok)": {
-          "caixas": [
-            [52.6023, 23.4142, 52.845, 23.7189]
-          ],
+          "caixas": [[52.6023, 23.4142, 52.845, 23.7189]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Podlaskie"
         },
         "Janowiec (Lublin)": {
-          "caixas": [
-            [51.2747, 21.783, 51.3846, 21.9851]
-          ],
+          "caixas": [[51.2747, 21.783, 51.3846, 21.9851]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Lubelskie"
         },
         "Kadzidłowo (Mikołajki)": {
-          "caixas": [
-            [53.7123, 21.4888, 53.7123, 21.4888]
-          ],
+          "caixas": [[53.7123, 21.4888, 53.7123, 21.4888]],
           "margemKm": 10,
           "soPonto": true,
           "divisao": "Woj Warmińsko-Mazurskie"
         },
         "Kalwaria Pacławska (Sanok)": {
-          "caixas": [
-            [49.6076, 22.6873, 49.6415, 22.7256]
-          ],
+          "caixas": [[49.6076, 22.6873, 49.6415, 22.7256]],
           "margemKm": 5,
           "divisao": "Woj Podkarpackie"
         },
         "Kazimierz Dolny (Lublin)": {
-          "caixas": [
-            [51.2697, 21.8906, 51.3824, 22.0849]
-          ],
+          "caixas": [[51.2697, 21.8906, 51.3824, 22.0849]],
           "margemKm": 5,
           "divisao": "Woj Lubelskie"
         },
         "Kozłówka (Lublin)": {
-          "caixas": [
-            [51.4236, 22.4681, 51.4642, 22.537]
-          ],
+          "caixas": [[51.4236, 22.4681, 51.4642, 22.537]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Lubelskie"
         },
         "Krasiczyn (Sanok)": {
-          "caixas": [
-            [49.6821, 22.5334, 49.8244, 22.7374]
-          ],
+          "caixas": [[49.6821, 22.5334, 49.8244, 22.7374]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Podkarpackie"
         },
         "Krasnobród (Zamość)": {
-          "caixas": [
-            [50.4741, 23.03, 50.5842, 23.3269]
-          ],
+          "caixas": [[50.4741, 23.03, 50.5842, 23.3269]],
           "margemKm": 5,
           "divisao": "Woj Lubelskie"
         },
         "Krosno (Sanok)": {
-          "caixas": [
-            [49.6465, 21.6947, 49.732, 21.828]
-          ],
+          "caixas": [[49.6465, 21.6947, 49.732, 21.828]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Podkarpackie"
         },
         "Kruszyniany (Białystok)": {
-          "caixas": [
-            [53.1497, 23.7733, 53.2036, 23.8506]
-          ],
+          "caixas": [[53.1497, 23.7733, 53.2036, 23.8506]],
           "margemKm": 5,
           "divisao": "Woj Podlaskie"
         },
         "Krutyń (Mikołajki)": {
-          "caixas": [
-            [53.6871, 21.4302, 53.6872, 21.4302]
-          ],
+          "caixas": [[53.6871, 21.4302, 53.6872, 21.4302]],
           "margemKm": 10,
           "soPonto": true,
           "divisao": "Woj Warmińsko-Mazurskie"
         },
         "Kurowo (Białystok)": {
-          "caixas": [
-            [53.0965, 22.7596, 53.1217, 22.8117]
-          ],
+          "caixas": [[53.0965, 22.7596, 53.1217, 22.8117]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Podlaskie"
@@ -987,32 +756,24 @@
           "divisao": "Woj Podkarpackie"
         },
         "Lesko (Sanok)": {
-          "caixas": [
-            [49.3793, 22.2613, 49.5503, 22.4317]
-          ],
+          "caixas": [[49.3793, 22.2613, 49.5503, 22.4317]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Podkarpackie"
         },
         "Leżajsk (Sanok)": {
-          "caixas": [
-            [50.1638, 22.2334, 50.3433, 22.6089]
-          ],
+          "caixas": [[50.1638, 22.2334, 50.3433, 22.6089]],
           "margemKm": 5,
           "divisao": "Woj Podkarpackie"
         },
         "Lidzbark Warmiński (Mikołajki)": {
-          "caixas": [
-            [53.9984, 20.3046, 54.2288, 20.7098]
-          ],
+          "caixas": [[53.9984, 20.3046, 54.2288, 20.7098]],
           "margemKm": 5,
           "isolada": true,
           "divisao": "Woj Warmińsko-Mazurskie"
         },
         "Lublin": {
-          "caixas": [
-            [51.1398, 22.4538, 51.2966, 22.6735]
-          ],
+          "caixas": [[51.1398, 22.4538, 51.2966, 22.6735]],
           "margemKm": 5,
           "divisao": "Woj Lubelskie"
         },
@@ -1039,24 +800,18 @@
           "repetido": true
         },
         "Mikołajki": {
-          "caixas": [
-            [53.7223, 21.4047, 53.8952, 21.7438]
-          ],
+          "caixas": [[53.7223, 21.4047, 53.8952, 21.7438]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Warmińsko-Mazurskie"
         },
         "Muczne (Sanok)": {
-          "caixas": [
-            [49.0834, 22.7078, 49.1401, 22.7832]
-          ],
+          "caixas": [[49.0834, 22.7078, 49.1401, 22.7832]],
           "margemKm": 5,
           "divisao": "Woj Podkarpackie"
         },
         "Nałęczów (Lublin)": {
-          "caixas": [
-            [51.2621, 22.1644, 51.3552, 22.3142]
-          ],
+          "caixas": [[51.2621, 22.1644, 51.3552, 22.3142]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Lubelskie"
@@ -1071,57 +826,43 @@
           "repetido": true
         },
         "Odrzykoń (Sanok)": {
-          "caixas": [
-            [49.7191, 21.7124, 49.7675, 21.7871]
-          ],
+          "caixas": [[49.7191, 21.7124, 49.7675, 21.7871]],
           "margemKm": 5,
           "divisao": "Woj Podkarpackie"
         },
         "Olsztyn (Mikołajki)": {
-          "caixas": [
-            [53.7241, 20.3665, 53.829, 20.5666]
-          ],
+          "caixas": [[53.7241, 20.3665, 53.829, 20.5666]],
           "margemKm": 5,
           "isolada": true,
           "repetido": true,
           "divisao": "Woj Warmińsko-Mazurskie"
         },
         "Olsztynek (Mikołajki)": {
-          "caixas": [
-            [53.4537, 20.1117, 53.6941, 20.6047]
-          ],
+          "caixas": [[53.4537, 20.1117, 53.6941, 20.6047]],
           "margemKm": 5,
           "isolada": true,
           "divisao": "Woj Warmińsko-Mazurskie"
         },
         "Osowiec-Twierdza (Białystok)": {
-          "caixas": [
-            [53.4538, 22.6169, 53.4864, 22.697]
-          ],
+          "caixas": [[53.4538, 22.6169, 53.4864, 22.697]],
           "margemKm": 5,
           "isolada": true,
           "divisao": "Woj Podlaskie"
         },
         "Przemyśl (Sanok)": {
-          "caixas": [
-            [49.6829, 22.591, 49.8539, 22.8742]
-          ],
+          "caixas": [[49.6829, 22.591, 49.8539, 22.8742]],
           "margemKm": 5,
           "repetido": true
         },
         "Puławy (Lublin)": {
-          "caixas": [
-            [51.3702, 21.761, 51.5484, 22.0328]
-          ],
+          "caixas": [[51.3702, 21.761, 51.5484, 22.0328]],
           "margemKm": 5,
           "isolada": true,
           "repetido": true,
           "divisao": "Woj Lubelskie"
         },
         "Radruż (Zamość)": {
-          "caixas": [
-            [50.1441, 23.3171, 50.2195, 23.4428]
-          ],
+          "caixas": [[50.1441, 23.3171, 50.2195, 23.4428]],
           "margemKm": 5,
           "divisao": "Woj Podkarpackie"
         },
@@ -1136,39 +877,29 @@
           "divisao": "Woj Warmińsko-Mazurskie"
         },
         "Reszel (Mikołajki)": {
-          "caixas": [
-            [53.9382, 21.0697, 54.1017, 21.3112]
-          ],
+          "caixas": [[53.9382, 21.0697, 54.1017, 21.3112]],
           "margemKm": 5,
           "divisao": "Woj Warmińsko-Mazurskie"
         },
         "Ryn (Mikołajki)": {
-          "caixas": [
-            [53.8546, 21.4297, 54.0634, 21.72]
-          ],
+          "caixas": [[53.8546, 21.4297, 54.0634, 21.72]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Warmińsko-Mazurskie"
         },
         "Rzeszów (Sanok)": {
-          "caixas": [
-            [49.9326, 21.8587, 50.0942, 22.0942]
-          ],
+          "caixas": [[49.9326, 21.8587, 50.0942, 22.0942]],
           "margemKm": 5,
           "divisao": "Woj Podkarpackie"
         },
         "Sandomierz (Lublin)": {
-          "caixas": [
-            [50.6416, 21.7004, 50.7176, 21.7938]
-          ],
+          "caixas": [[50.6416, 21.7004, 50.7176, 21.7938]],
           "margemKm": 5,
           "isolada": true,
           "divisao": "Woj Świętokrzyskie"
         },
         "Sanok": {
-          "caixas": [
-            [49.4749, 22.0575, 49.6857, 22.3638]
-          ],
+          "caixas": [[49.4749, 22.0575, 49.6857, 22.3638]],
           "margemKm": 5,
           "divisao": "Woj Podkarpackie"
         },
@@ -1191,83 +922,61 @@
           "repetido": true
         },
         "Solina (Sanok)": {
-          "caixas": [
-            [49.2566, 22.3083, 49.455, 22.5222]
-          ],
+          "caixas": [[49.2566, 22.3083, 49.455, 22.5222]],
           "margemKm": 5,
           "divisao": "Woj Podkarpackie"
         },
         "Stańczyki (Mikołajki)": {
-          "caixas": [
-            [54.2841, 22.6218, 54.3011, 22.6675]
-          ],
+          "caixas": [[54.2841, 22.6218, 54.3011, 22.6675]],
           "margemKm": 5,
           "isolada": true,
           "divisao": "Woj Warmińsko-Mazurskie"
         },
         "Stębark (Mikołajki)": {
-          "caixas": [
-            [53.4718, 20.0923, 53.5252, 20.1785]
-          ],
+          "caixas": [[53.4718, 20.0923, 53.5252, 20.1785]],
           "margemKm": 5,
           "isolada": true,
           "divisao": "Woj Warmińsko-Mazurskie"
         },
         "Supraśl (Białystok)": {
-          "caixas": [
-            [53.1256, 23.2394, 53.2787, 23.5126]
-          ],
+          "caixas": [[53.1256, 23.2394, 53.2787, 23.5126]],
           "margemKm": 5,
           "divisao": "Woj Podlaskie"
         },
         "Susiec (Zamość)": {
-          "caixas": [
-            [50.3589, 23.048, 50.5059, 23.3581]
-          ],
+          "caixas": [[50.3589, 23.048, 50.5059, 23.3581]],
           "margemKm": 5,
           "divisao": "Woj Lubelskie"
         },
         "Święta Lipka (Mikołajki)": {
-          "caixas": [
-            [54.0254, 21.2168, 54.0254, 21.2168]
-          ],
+          "caixas": [[54.0254, 21.2168, 54.0254, 21.2168]],
           "margemKm": 10,
           "soPonto": true,
           "divisao": "Woj Warmińsko-Mazurskie"
         },
         "Szczebrzeszyn (Zamość)": {
-          "caixas": [
-            [50.6483, 22.8825, 50.7682, 23.1259]
-          ],
+          "caixas": [[50.6483, 22.8825, 50.7682, 23.1259]],
           "margemKm": 5,
           "divisao": "Woj Lubelskie"
         },
         "Sztynort (Mikołajki)": {
-          "caixas": [
-            [54.1324, 21.6829, 54.1324, 21.6829]
-          ],
+          "caixas": [[54.1324, 21.6829, 54.1324, 21.6829]],
           "margemKm": 10,
           "soPonto": true,
           "divisao": "Woj Warmińsko-Mazurskie"
         },
         "Trześcianka (Białystok)": {
-          "caixas": [
-            [52.9095, 23.4184, 52.9591, 23.4872]
-          ],
+          "caixas": [[52.9095, 23.4184, 52.9591, 23.4872]],
           "margemKm": 5,
           "divisao": "Woj Podlaskie"
         },
         "Turzańsk (Sanok)": {
-          "caixas": [
-            [49.3458, 22.1162, 49.3791, 22.1696]
-          ],
+          "caixas": [[49.3458, 22.1162, 49.3791, 22.1696]],
           "margemKm": 5,
           "divisao": "Woj Podkarpackie"
         },
         "Tykocin (Białystok)": {
-          "caixas": [
-            [53.1137, 22.6079, 53.2773, 22.9092]
-          ],
+          "caixas": [[53.1137, 22.6079, 53.2773, 22.9092]],
           "margemKm": 5,
           "divisao": "Woj Podlaskie"
         },
@@ -1282,38 +991,28 @@
           "divisao": "Woj Lubelskie"
         },
         "Ustrzyki Górne (Sanok)": {
-          "caixas": [
-            [49.0669, 22.5743, 49.1339, 22.7368]
-          ],
+          "caixas": [[49.0669, 22.5743, 49.1339, 22.7368]],
           "margemKm": 5,
           "divisao": "Woj Podkarpackie"
         },
         "Wasilków (Białystok)": {
-          "caixas": [
-            [53.1666, 23.0813, 53.2782, 23.3365]
-          ],
+          "caixas": [[53.1666, 23.0813, 53.2782, 23.3365]],
           "margemKm": 5,
           "divisao": "Woj Podlaskie"
         },
         "Wetlina (Sanok)": {
-          "caixas": [
-            [49.0858, 22.4402, 49.1853, 22.5531]
-          ],
+          "caixas": [[49.0858, 22.4402, 49.1853, 22.5531]],
           "margemKm": 5,
           "divisao": "Woj Podkarpackie"
         },
         "Wigry (Białystok)": {
-          "caixas": [
-            [54.0648, 23.0781, 54.0722, 23.0979]
-          ],
+          "caixas": [[54.0648, 23.0781, 54.0722, 23.0979]],
           "margemKm": 5,
           "isolada": true,
           "divisao": "Woj Podlaskie"
         },
         "Włodawa (Lublin)": {
-          "caixas": [
-            [51.3879, 23.3549, 51.6749, 23.6864]
-          ],
+          "caixas": [[51.3879, 23.3549, 51.6749, 23.6864]],
           "margemKm": 5,
           "isolada": true,
           "repetido": true,
@@ -1331,18 +1030,14 @@
           "divisao": "Woj Lubelskie"
         },
         "Wojnowo (Mikołajki)": {
-          "caixas": [
-            [53.6625, 21.4743, 53.6625, 21.4743]
-          ],
+          "caixas": [[53.6625, 21.4743, 53.6625, 21.4743]],
           "margemKm": 10,
           "soPonto": true,
           "repetido": true,
           "divisao": "Woj Warmińsko-Mazurskie"
         },
         "Wołosate (Sanok)": {
-          "caixas": [
-            [49.0389, 22.634, 49.0954, 22.7717]
-          ],
+          "caixas": [[49.0389, 22.634, 49.0954, 22.7717]],
           "margemKm": 5,
           "divisao": "Woj Podkarpackie"
         },
@@ -1357,35 +1052,26 @@
           "divisao": "Woj Lubelskie"
         },
         "Zamość": {
-          "caixas": [
-            [50.6177, 23.0792, 50.7891, 23.3352]
-          ],
+          "caixas": [[50.6177, 23.0792, 50.7891, 23.3352]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Lubelskie"
         },
         "Żłobek (Lublin)": {
-          "caixas": [
-            [51.3879, 23.5052, 51.511, 23.6143]
-          ],
+          "caixas": [[51.3879, 23.5052, 51.511, 23.6143]],
           "margemKm": 5,
           "isolada": true,
           "repetido": true,
           "divisao": "Woj Lubelskie"
         },
         "Zwierzyniec (Zamość)": {
-          "caixas": [
-            [50.5192, 22.8732, 50.6698, 23.1105]
-          ],
+          "caixas": [[50.5192, 22.8732, 50.6698, 23.1105]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Lubelskie"
         }
       },
-      "semCerca": [
-        "Mamerki",
-        "Pranie"
-      ]
+      "semCerca": ["Mamerki", "Pranie"]
     },
     "wroclaw-lower-silesia": {
       "vaoKm": 16.5,
@@ -1408,32 +1094,24 @@
           "repetido": true
         },
         "Brzeg (Wrocław)": {
-          "caixas": [
-            [50.8389, 17.4181, 50.8789, 17.5075]
-          ],
+          "caixas": [[50.8389, 17.4181, 50.8789, 17.5075]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Opolskie"
         },
         "Bukowiec (Karpacz)": {
-          "caixas": [
-            [50.8053, 15.8021, 50.8449, 15.8594]
-          ],
+          "caixas": [[50.8053, 15.8021, 50.8449, 15.8594]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Dolnoslaskie"
         },
         "Bystrzyca Kłodzka (Kłodzko)": {
-          "caixas": [
-            [50.195, 16.4363, 50.3796, 16.8376]
-          ],
+          "caixas": [[50.195, 16.4363, 50.3796, 16.8376]],
           "margemKm": 5,
           "divisao": "Woj Dolnoslaskie"
         },
         "Duszniki-Zdrój (Kłodzko)": {
-          "caixas": [
-            [50.3192, 16.3511, 50.4215, 16.4126]
-          ],
+          "caixas": [[50.3192, 16.3511, 50.4215, 16.4126]],
           "margemKm": 5,
           "divisao": "Woj Dolnoslaskie"
         },
@@ -1466,130 +1144,96 @@
           "repetido": true
         },
         "Jelenia Góra (Karpacz)": {
-          "caixas": [
-            [50.7678, 15.5779, 50.9326, 15.8772]
-          ],
+          "caixas": [[50.7678, 15.5779, 50.9326, 15.8772]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Dolnoslaskie"
         },
         "Kamieniec Ząbkowicki (Kłodzko)": {
-          "caixas": [
-            [50.473, 16.793, 50.569, 17.0264]
-          ],
+          "caixas": [[50.473, 16.793, 50.569, 17.0264]],
           "margemKm": 5,
           "divisao": "Woj Dolnoslaskie"
         },
         "Karłów (Kłodzko)": {
-          "caixas": [
-            [50.4465, 16.3223, 50.4898, 16.3932]
-          ],
+          "caixas": [[50.4465, 16.3223, 50.4898, 16.3932]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Dolnoslaskie"
         },
         "Karpacz": {
-          "caixas": [
-            [50.7359, 15.6805, 50.7918, 15.8084]
-          ],
+          "caixas": [[50.7359, 15.6805, 50.7918, 15.8084]],
           "margemKm": 5,
           "divisao": "Woj Dolnoslaskie"
         },
         "Kletno (Kłodzko)": {
-          "caixas": [
-            [50.2511, 16.8467, 50.2666, 16.8853]
-          ],
+          "caixas": [[50.2511, 16.8467, 50.2666, 16.8853]],
           "margemKm": 5,
           "divisao": "Woj Dolnoslaskie"
         },
         "Kłodzko": {
-          "caixas": [
-            [50.3321, 16.522, 50.5621, 16.8151]
-          ],
+          "caixas": [[50.3321, 16.522, 50.5621, 16.8151]],
           "margemKm": 5,
           "divisao": "Woj Dolnoslaskie"
         },
         "Kowary (Karpacz)": {
-          "caixas": [
-            [50.7427, 15.7917, 50.8147, 15.8938]
-          ],
+          "caixas": [[50.7427, 15.7917, 50.8147, 15.8938]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Dolnoslaskie"
         },
         "Krzeszów (Karpacz)": {
-          "caixas": [
-            [50.7187, 16.031, 50.7796, 16.1142]
-          ],
+          "caixas": [[50.7187, 16.031, 50.7796, 16.1142]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Dolnoslaskie"
         },
         "Kudowa-Zdrój (Kłodzko)": {
-          "caixas": [
-            [50.4069, 16.1956, 50.4847, 16.3422]
-          ],
+          "caixas": [[50.4069, 16.1956, 50.4847, 16.3422]],
           "margemKm": 5,
           "divisao": "Woj Dolnoslaskie"
         },
         "Lądek-Zdrój (Kłodzko)": {
-          "caixas": [
-            [50.2893, 16.7445, 50.4092, 16.9393]
-          ],
+          "caixas": [[50.2893, 16.7445, 50.4092, 16.9393]],
           "margemKm": 5,
           "divisao": "Woj Dolnoslaskie"
         },
         "Legnica (Wrocław)": {
-          "caixas": [
-            [51.1605, 16.0833, 51.2488, 16.2332]
-          ],
+          "caixas": [[51.1605, 16.0833, 51.2488, 16.2332]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Dolnoslaskie"
         },
         "Łęknica (Wrocław)": {
-          "caixas": [
-            [51.5177, 14.7113, 51.5769, 14.8013]
-          ],
+          "caixas": [[51.5177, 14.7113, 51.5769, 14.8013]],
           "margemKm": 5,
           "isolada": true,
           "repetido": true
         },
         "Lubiąż (Wrocław)": {
-          "caixas": [
-            [51.2265, 16.4292, 51.2926, 16.5113]
-          ],
+          "caixas": [[51.2265, 16.4292, 51.2926, 16.5113]],
           "margemKm": 5,
           "divisao": "Woj Dolnoslaskie"
         },
         "Lwówek Śląski (Karpacz)": {
-          "caixas": [
-            [51.0446, 15.4433, 51.1993, 15.7614]
-          ],
+          "caixas": [[51.0446, 15.4433, 51.1993, 15.7614]],
           "margemKm": 5,
           "divisao": "Woj Dolnoslaskie"
         },
         "Międzygórze (Kłodzko)": {
-          "caixas": [
-            [50.195, 16.73, 50.2599, 16.8376]
-          ],
+          "caixas": [[50.195, 16.73, 50.2599, 16.8376]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Dolnoslaskie"
         },
         "Moszna (Wrocław)": {
-          "caixas": [
-            [50.4082, 17.752, 50.4567, 17.7881]
-          ],
+          "caixas": [[50.4082, 17.752, 50.4567, 17.7881]],
           "margemKm": 5,
           "isolada": true,
           "repetido": true,
           "divisao": "Woj Opolskie"
         },
         "Niemcza (Wrocław)": {
-          "caixas": [
-            [50.6599, 16.7259, 50.7707, 16.8953]
-          ],
+          "caixas": [[50.6599, 16.7259, 50.7707, 16.8953]],
           "margemKm": 5,
           "repetido": true
         },
@@ -1603,179 +1247,130 @@
           "repetido": true
         },
         "Paczków (Kłodzko)": {
-          "caixas": [
-            [50.402, 16.9079, 50.4892, 17.1607]
-          ],
+          "caixas": [[50.402, 16.9079, 50.4892, 17.1607]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Opolskie"
         },
         "Pilchowice (Karpacz)": {
-          "caixas": [
-            [50.949, 15.6143, 51.002, 15.6641]
-          ],
+          "caixas": [[50.949, 15.6143, 51.002, 15.6641]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Dolnoslaskie"
         },
         "Polanica-Zdrój (Kłodzko)": {
-          "caixas": [
-            [50.3718, 16.4677, 50.426, 16.5312]
-          ],
+          "caixas": [[50.3718, 16.4677, 50.426, 16.5312]],
           "margemKm": 5,
           "divisao": "Woj Dolnoslaskie"
         },
         "Rogoźnica (Wrocław)": {
-          "caixas": [
-            [50.9892, 16.2651, 51.0192, 16.3189]
-          ],
+          "caixas": [[50.9892, 16.2651, 51.0192, 16.3189]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Dolnoslaskie"
         },
         "Ruda Sułowska (Wrocław)": {
-          "caixas": [
-            [51.4936, 17.0812, 51.5505, 17.143]
-          ],
+          "caixas": [[51.4936, 17.0812, 51.5505, 17.143]],
           "margemKm": 5,
           "divisao": "Woj Dolnoslaskie"
         },
         "Rzeczka (Kłodzko)": {
-          "caixas": [
-            [50.6603, 16.4261, 50.6989, 16.4867]
-          ],
+          "caixas": [[50.6603, 16.4261, 50.6989, 16.4867]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Dolnoslaskie"
         },
         "Sierpnica (Wrocław)": {
-          "caixas": [
-            [50.647, 16.3967, 50.6841, 16.4578]
-          ],
+          "caixas": [[50.647, 16.3967, 50.6841, 16.4578]],
           "margemKm": 5,
           "divisao": "Woj Dolnoslaskie"
         },
         "Sobótka (Wrocław)": {
-          "caixas": [
-            [50.8366, 16.6716, 50.976, 16.8605]
-          ],
+          "caixas": [[50.8366, 16.6716, 50.976, 16.8605]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Dolnoslaskie"
         },
         "Srebrna Góra (Kłodzko)": {
-          "caixas": [
-            [50.5628, 16.6022, 50.5967, 16.6727]
-          ],
+          "caixas": [[50.5628, 16.6022, 50.5967, 16.6727]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Dolnoslaskie"
         },
         "Sucha (Karpacz)": {
-          "caixas": [
-            [51.0242, 15.2902, 51.0357, 15.3186]
-          ],
+          "caixas": [[51.0242, 15.2902, 51.0357, 15.3186]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Dolnoslaskie"
         },
         "Świdnica (Wrocław)": {
-          "caixas": [
-            [50.7112, 16.3322, 50.9053, 16.6057]
-          ],
+          "caixas": [[50.7112, 16.3322, 50.9053, 16.6057]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Dolnoslaskie"
         },
         "Świeradów-Zdrój (Karpacz)": {
-          "caixas": [
-            [50.8906, 15.2669, 50.9433, 15.3796]
-          ],
+          "caixas": [[50.8906, 15.2669, 50.9433, 15.3796]],
           "margemKm": 5,
           "divisao": "Woj Dolnoslaskie"
         },
         "Szklarska Poręba (Karpacz)": {
-          "caixas": [
-            [50.7755, 15.3662, 50.8531, 15.5667]
-          ],
+          "caixas": [[50.7755, 15.3662, 50.8531, 15.5667]],
           "margemKm": 5,
           "divisao": "Woj Dolnoslaskie"
         },
         "Trzcińsko (Karpacz)": {
-          "caixas": [
-            [50.8535, 15.8513, 50.8976, 15.9127]
-          ],
+          "caixas": [[50.8535, 15.8513, 50.8976, 15.9127]],
           "margemKm": 5,
           "divisao": "Woj Dolnoslaskie"
         },
         "Trzebnica (Wrocław)": {
-          "caixas": [
-            [51.2396, 16.9828, 51.4701, 17.2213]
-          ],
+          "caixas": [[51.2396, 16.9828, 51.4701, 17.2213]],
           "margemKm": 5,
           "divisao": "Woj Dolnoslaskie"
         },
         "Wałbrzych (Wrocław)": {
-          "caixas": [
-            [50.7161, 16.2272, 50.8541, 16.3553]
-          ],
+          "caixas": [[50.7161, 16.2272, 50.8541, 16.3553]],
           "margemKm": 5,
           "divisao": "Woj Dolnoslaskie"
         },
         "Wambierzyce (Kłodzko)": {
-          "caixas": [
-            [50.4604, 16.4069, 50.5004, 16.4746]
-          ],
+          "caixas": [[50.4604, 16.4069, 50.5004, 16.4746]],
           "margemKm": 5,
           "divisao": "Woj Dolnoslaskie"
         },
         "Wieściszowice (Karpacz)": {
-          "caixas": [
-            [50.8071, 15.9413, 50.85, 15.9994]
-          ],
+          "caixas": [[50.8071, 15.9413, 50.85, 15.9994]],
           "margemKm": 5,
           "divisao": "Woj Dolnoslaskie"
         },
         "Wojanów (Karpacz)": {
-          "caixas": [
-            [50.8675, 15.8052, 50.8972, 15.8541]
-          ],
+          "caixas": [[50.8675, 15.8052, 50.8972, 15.8541]],
           "margemKm": 5,
           "divisao": "Woj Dolnoslaskie"
         },
         "Wrocław": {
-          "caixas": [
-            [51.0427, 16.8073, 51.2101, 17.1762]
-          ],
+          "caixas": [[51.0427, 16.8073, 51.2101, 17.1762]],
           "margemKm": 5,
           "divisao": "Woj Dolnoslaskie"
         },
         "Ząbkowice Śląskie (Kłodzko)": {
-          "caixas": [
-            [50.5271, 16.736, 50.67, 16.9329]
-          ],
+          "caixas": [[50.5271, 16.736, 50.67, 16.9329]],
           "margemKm": 5,
           "divisao": "Woj Dolnoslaskie"
         },
         "Zagórze Śląskie (Wrocław)": {
-          "caixas": [
-            [50.7359, 16.3627, 50.7694, 16.4553]
-          ],
+          "caixas": [[50.7359, 16.3627, 50.7694, 16.4553]],
           "margemKm": 5,
           "divisao": "Woj Dolnoslaskie"
         },
         "Złoty Stok (Kłodzko)": {
-          "caixas": [
-            [50.3974, 16.7553, 50.4888, 16.9478]
-          ],
+          "caixas": [[50.3974, 16.7553, 50.4888, 16.9478]],
           "margemKm": 5,
           "divisao": "Woj Dolnoslaskie"
         }
       },
-      "semCerca": [
-        "Parque Nacional Karkonosze",
-        "Radków e Karłów"
-      ]
+      "semCerca": ["Parque Nacional Karkonosze", "Radków e Karłów"]
     },
     "poznan-greater-poland-kuyavia": {
       "vaoKm": 37.9,
@@ -1792,56 +1387,42 @@
           "divisao": "Woj Wielkopolskie"
         },
         "Biskupin (Gniezno)": {
-          "caixas": [
-            [52.7879, 17.7303, 52.7879, 17.7303]
-          ],
+          "caixas": [[52.7879, 17.7303, 52.7879, 17.7303]],
           "margemKm": 10,
           "soPonto": true,
           "repetido": true,
           "divisao": "Woj Kujawsko-Pomorskie"
         },
         "Bydgoszcz": {
-          "caixas": [
-            [53.0501, 17.8742, 53.2094, 18.2026]
-          ],
+          "caixas": [[53.0501, 17.8742, 53.2094, 18.2026]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Kujawsko-Pomorskie"
         },
         "Ciechocinek (Bydgoszcz)": {
-          "caixas": [
-            [52.8608, 18.7544, 52.9078, 18.8355]
-          ],
+          "caixas": [[52.8608, 18.7544, 52.9078, 18.8355]],
           "margemKm": 5,
           "divisao": "Woj Kujawsko-Pomorskie"
         },
         "Czerniejewo (Gniezno)": {
-          "caixas": [
-            [52.3792, 17.3819, 52.4978, 17.6062]
-          ],
+          "caixas": [[52.3792, 17.3819, 52.4978, 17.6062]],
           "margemKm": 5,
           "divisao": "Woj Wielkopolskie"
         },
         "Dobrzyca (Poznań)": {
-          "caixas": [
-            [51.7917, 17.514, 51.9037, 17.7397]
-          ],
+          "caixas": [[51.7917, 17.514, 51.9037, 17.7397]],
           "margemKm": 5,
           "repetido": true
         },
         "Dziekanowice (Gniezno)": {
-          "caixas": [
-            [52.5199, 17.3881, 52.5199, 17.3881]
-          ],
+          "caixas": [[52.5199, 17.3881, 52.5199, 17.3881]],
           "margemKm": 10,
           "soPonto": true,
           "repetido": true,
           "divisao": "Woj Wielkopolskie"
         },
         "Fojutowo (Bydgoszcz)": {
-          "caixas": [
-            [53.7255, 17.9019, 53.7255, 17.9019]
-          ],
+          "caixas": [[53.7255, 17.9019, 53.7255, 17.9019]],
           "margemKm": 10,
           "soPonto": true,
           "isolada": true,
@@ -1864,9 +1445,7 @@
           "divisao": "Woj Wielkopolskie"
         },
         "Gołuchów (Poznań)": {
-          "caixas": [
-            [51.7597, 17.8269, 51.9085, 18.043]
-          ],
+          "caixas": [[51.7597, 17.8269, 51.9085, 18.043]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Wielkopolskie"
@@ -1880,9 +1459,7 @@
           "repetido": true
         },
         "Inowrocław (Bydgoszcz)": {
-          "caixas": [
-            [52.7084, 18.1382, 52.8832, 18.415]
-          ],
+          "caixas": [[52.7084, 18.1382, 52.8832, 18.415]],
           "margemKm": 5,
           "divisao": "Woj Kujawsko-Pomorskie"
         },
@@ -1905,24 +1482,18 @@
           "repetido": true
         },
         "Kórnik (Poznań)": {
-          "caixas": [
-            [52.1516, 16.925, 52.3421, 17.1978]
-          ],
+          "caixas": [[52.1516, 16.925, 52.3421, 17.1978]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Wielkopolskie"
         },
         "Kruszwica (Gniezno)": {
-          "caixas": [
-            [52.5372, 18.2348, 52.7356, 18.5039]
-          ],
+          "caixas": [[52.5372, 18.2348, 52.7356, 18.5039]],
           "margemKm": 5,
           "divisao": "Woj Kujawsko-Pomorskie"
         },
         "Ląd (Poznań)": {
-          "caixas": [
-            [52.2073, 17.8934, 52.2073, 17.8934]
-          ],
+          "caixas": [[52.2073, 17.8934, 52.2073, 17.8934]],
           "margemKm": 10,
           "soPonto": true,
           "repetido": true,
@@ -1938,51 +1509,39 @@
           "repetido": true
         },
         "Lednica (Gniezno)": {
-          "caixas": [
-            [50.927, 17.4435, 50.927, 17.4435]
-          ],
+          "caixas": [[50.927, 17.4435, 50.927, 17.4435]],
           "margemKm": 10,
           "soPonto": true,
           "isolada": true,
           "divisao": "Woj Opolskie"
         },
         "Licheń Stary (Poznań)": {
-          "caixas": [
-            [52.3162, 18.3545, 52.3162, 18.3545]
-          ],
+          "caixas": [[52.3162, 18.3545, 52.3162, 18.3545]],
           "margemKm": 10,
           "soPonto": true,
           "divisao": "Woj Wielkopolskie"
         },
         "Lubostroń (Bydgoszcz)": {
-          "caixas": [
-            [52.9124, 17.8866, 52.9124, 17.8866]
-          ],
+          "caixas": [[52.9124, 17.8866, 52.9124, 17.8866]],
           "margemKm": 10,
           "soPonto": true,
           "divisao": "Woj Kujawsko-Pomorskie"
         },
         "Mosina (Poznań)": {
-          "caixas": [
-            [52.1674, 16.7321, 52.3339, 17.0196]
-          ],
+          "caixas": [[52.1674, 16.7321, 52.3339, 17.0196]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Wielkopolskie"
         },
         "Osieczna (Poznań)": {
-          "caixas": [
-            [51.8416, 16.614, 51.9681, 16.8332]
-          ],
+          "caixas": [[51.8416, 16.614, 51.9681, 16.8332]],
           "margemKm": 5,
           "isolada": true,
           "repetido": true,
           "divisao": "Woj Wielkopolskie"
         },
         "Osiek nad Notecią (Bydgoszcz)": {
-          "caixas": [
-            [53.0847, 17.2523, 53.138, 17.3609]
-          ],
+          "caixas": [[53.0847, 17.2523, 53.138, 17.3609]],
           "margemKm": 5,
           "divisao": "Woj Wielkopolskie"
         },
@@ -2003,96 +1562,72 @@
           "repetido": true
         },
         "Pobiedziska (Gniezno)": {
-          "caixas": [
-            [52.41, 17.1151, 52.5531, 17.3977]
-          ],
+          "caixas": [[52.41, 17.1151, 52.5531, 17.3977]],
           "margemKm": 5,
           "divisao": "Woj Wielkopolskie"
         },
         "Poznań": {
-          "caixas": [
-            [52.2919, 16.7316, 52.5093, 17.0717]
-          ],
+          "caixas": [[52.2919, 16.7316, 52.5093, 17.0717]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Wielkopolskie"
         },
         "Rogalin (Poznań)": {
-          "caixas": [
-            [52.2147, 16.8952, 52.2723, 16.9785]
-          ],
+          "caixas": [[52.2147, 16.8952, 52.2723, 16.9785]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Wielkopolskie"
         },
         "Rydzyna (Poznań)": {
-          "caixas": [
-            [51.7049, 16.5651, 51.8508, 16.7905]
-          ],
+          "caixas": [[51.7049, 16.5651, 51.8508, 16.7905]],
           "margemKm": 5,
           "isolada": true,
           "repetido": true
         },
         "Słońsk (Poznań)": {
-          "caixas": [
-            [52.5072, 14.6473, 52.6222, 14.9653]
-          ],
+          "caixas": [[52.5072, 14.6473, 52.6222, 14.9653]],
           "margemKm": 5,
           "isolada": true,
           "divisao": "Woj Lubuskie"
         },
         "Śmiełów (Poznań)": {
-          "caixas": [
-            [52.1084, 17.5714, 52.1084, 17.5714]
-          ],
+          "caixas": [[52.1084, 17.5714, 52.1084, 17.5714]],
           "margemKm": 10,
           "soPonto": true,
           "divisao": "Woj Wielkopolskie"
         },
         "Strzelno (Gniezno)": {
-          "caixas": [
-            [52.5286, 18.0584, 52.7326, 18.2909]
-          ],
+          "caixas": [[52.5286, 18.0584, 52.7326, 18.2909]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Kujawsko-Pomorskie"
         },
         "Świebodzin (Poznań)": {
-          "caixas": [
-            [52.1266, 15.3944, 52.3591, 15.664]
-          ],
+          "caixas": [[52.1266, 15.3944, 52.3591, 15.664]],
           "margemKm": 5,
           "isolada": true,
           "repetido": true,
           "divisao": "Woj Lubuskie"
         },
         "Szamotuły (Poznań)": {
-          "caixas": [
-            [52.518, 16.3631, 52.6672, 16.7408]
-          ],
+          "caixas": [[52.518, 16.3631, 52.6672, 16.7408]],
           "margemKm": 5,
           "divisao": "Woj Wielkopolskie"
         },
         "Wenecja (Gniezno)": {
-          "caixas": [
-            [52.786, 17.7162, 52.8191, 17.7984]
-          ],
+          "caixas": [[52.786, 17.7162, 52.8191, 17.7984]],
           "margemKm": 5,
           "repetido": true,
           "divisao": "Woj Kujawsko-Pomorskie"
         },
         "Wolsztyn (Poznań)": {
-          "caixas": [
-            [51.9772, 15.9643, 52.1762, 16.2845]
-          ],
+          "caixas": [[51.9772, 15.9643, 52.1762, 16.2845]],
           "margemKm": 5,
           "isolada": true,
           "divisao": "Woj Wielkopolskie"
         }
       },
-      "semCerca": [
-        "Gniezno e arredores"
-      ]
+      "semCerca": ["Gniezno e arredores"]
     }
   }
 }
