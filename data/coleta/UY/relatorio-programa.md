@@ -28,7 +28,7 @@ UY: 57 lugar(es) no guia, 0 negado(s), 0 para conferir.
 overture: consultando a área 1 de 1...
 Overture 2026-12-16.0: 5472 registros na área, 2089 com site.
 openstreetmap: consultando a área 1 de 1...
-OpenStreetMap: 1281 registros com nome na área.
+OpenStreetMap: 1280 registros com nome na área.
 
 isla-gorriti (Isla Gorriti)
   posição CONFIRMADA: overture:meta e wikidata, a 102 m uma da outra
@@ -156,10 +156,10 @@ confirmada  praia-brava | overture:meta e wikidata concordam, a 109 m
 confirmada  praia-mansa | wikidata e wikivoyage:de concordam, a 485 m
 confirmada  museo-ralli | overture:meta e wikivoyage:de concordam, a 19 m
 confirmada  cachimba-del-rey | overture:meta e wikidata concordam, a 2 m
-REPROVADA   isla-de-lobos | fora do país: a 8 km dele; ponto arredondado: só 3 casa(s) decimal(is)
-em dúvida   feria-artesanos-plaza-artigas | sem fonte anotada: o único apoio, openstreetmap "Plaza Artigas" a 238 m, pode ser a própria fonte
+em dúvida   isla-de-lobos | só a própria fonte da posição a apoia (wikimedia)
+em dúvida   feria-artesanos-plaza-artigas | só a própria fonte da posição a apoia (openstreetmap)
 
-68 lugar(es) em candidatos.json: 59 confirmada(s), 2 provável(is), 6 em dúvida, 1 reprovada(s).
+68 lugar(es) em candidatos.json: 59 confirmada(s), 2 provável(is), 7 em dúvida, 0 reprovada(s).
 Confirmadas mais prováveis entre os escolhidos para o guia: 61 de 68 (89,7%). Passa no mínimo de 70%.
 ```
 
@@ -177,6 +177,7 @@ abriu                               praia-mansa  https://de.wikivoyage.org/wiki/
 abriu                               museo-ralli  https://de.wikivoyage.org/wiki/Punta_del_Este
 abriu                               isla-gorriti  http://www.islagorriti.com/
 não existe ou site fora do ar       nuestra-senora-de-la-candelaria  Http://www.diocesismaldonado.org.uy/index.php/home.html  (o endereço está escrito errado)
+não existe ou site fora do ar       praia-brava  https://www.ensepro.com.uy  (o endereço do site não foi encontrado)
 abriu                               faro-de-punta-del-este  https://es.wikivoyage.org/wiki/Punta_del_Este
 abriu                               mano-de-punta-del-este  https://es.wikivoyage.org/wiki/Punta_del_Este
 abriu                               puerto-de-punta-del-este  https://es.wikivoyage.org/wiki/Punta_del_Este
@@ -184,16 +185,15 @@ abriu                               praia-brava  https://es.wikivoyage.org/wiki/
 abriu                               praia-mansa  https://es.wikivoyage.org/wiki/Punta_del_Este
 abriu                               isla-de-lobos  https://es.wikivoyage.org/wiki/Punta_del_Este
 abriu                               feria-artesanos-plaza-artigas  https://es.wikivoyage.org/wiki/Punta_del_Este
-não existe ou site fora do ar       praia-brava  https://www.ensepro.com.uy  (o endereço do site não foi encontrado)
 abriu                               museo-ralli  https://en.wikivoyage.org/wiki/Punta_del_Este
 abriu                               feria-artesanos-plaza-artigas  https://en.wikivoyage.org/wiki/Punta_del_Este
-não existe ou site fora do ar       museo-ralli  https://www.museoralli.com.uy/web/index.html  (o site respondeu com erro 404)
-abriu                               faro-de-punta-del-este  https://en.wikipedia.org/wiki/Punta_del_Este_Lighthouse
 abriu                               faro-de-punta-del-este  https://es.wikipedia.org/wiki/Faro_de_Punta_del_Este
-abriu                               puerto-de-punta-del-este  https://es.wikipedia.org/wiki/Puerto_de_Punta_del_Este
+abriu                               faro-de-punta-del-este  https://en.wikipedia.org/wiki/Punta_del_Este_Lighthouse
+não existe ou site fora do ar       museo-ralli  https://www.museoralli.com.uy/web/index.html  (o site respondeu com erro 404)
 abriu                               nuestra-senora-de-la-candelaria  https://en.wikipedia.org/wiki/Nuestra_Se%C3%B1ora_de_la_Candelaria,_Punta_del_Este
-não existe ou site fora do ar       isla-de-lobos  https://en.wikipedia.org/wiki/Isla_de_Lobos_(Uruguay)  (o site respondeu com erro 404)
+abriu                               puerto-de-punta-del-este  https://es.wikipedia.org/wiki/Puerto_de_Punta_del_Este
 abriu                               nuestra-senora-de-la-candelaria  https://es.wikipedia.org/wiki/Iglesia_de_la_Candelaria_(Punta_del_Este)
+não existe ou site fora do ar       isla-de-lobos  https://en.wikipedia.org/wiki/Isla_de_Lobos_(Uruguay)  (o site respondeu com erro 404)
 abriu                               praia-brava  https://es.wikipedia.org/wiki/Playa_Brava_(Maldonado)
 abriu                               praia-mansa  https://es.wikipedia.org/wiki/Playa_Mansa_(Maldonado)
 abriu                               museo-ralli  https://es.wikipedia.org/wiki/Museo_Ralli_(Punta_del_Este)
